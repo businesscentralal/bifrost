@@ -12,6 +12,8 @@ This page is for the people who decide on the app and run it. It lists the versi
 
 ## 28.3.4 — 27 November 2026
 
+This version is not yet available on Microsoft AppSource. Until it is, Microsoft AppSource offers 28.3.3, and Business Central does not report 28.3.4 as an update.
+
 ### Added
 
 - Calculate cross-dock suggestions for a warehouse receipt, for the whole receipt or only the lines you name. Applying the suggestions saves them: Business Central replaces its working cross-dock suggestions and updates the cross-dock quantities on the selected receipt lines. Previewing shows the suggestions without saving anything. Neither option posts the receipt or deletes the receipt, its lines or ledger entries.

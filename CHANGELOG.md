@@ -63,6 +63,9 @@
 
 ### Fixed
 
+- `data/versions.json` named Warehouse 28.3.4.62, which is not on Microsoft AppSource, so Business Central told companies on 28.3.3.58 that a newer version was available on AppSource (#249). Warehouse is back to 28.3.3.58, released 2026-11-26, the version and date on its AppSource listing. The other ten entries already matched their listings (checked 30 November 2026). The Warehouse 28.3.4 release notes stay published and say that version is not yet available on Microsoft AppSource.
+- Release rule (#249): a `data/versions.json` version changes only after the AppSource listing shows it. `tools/update-released-version.mjs` refuses a version change without `--appsource-live-confirmed <version>`, and `tools/validate-apps.mjs` fails a pull request that changes a version without an `AppSource live: <app> <version>` line in its body. CONTRIBUTING.md describes the rule.
+
 - Dashboard help describes Enabled as controlling data refresh in English and Icelandic, and uses the displayed Copy chart and Maximum Pages captions (#177).
 
 - The top navigation no longer overlaps on desktop screens: Foundation and the apps are now one Apps menu instead of a row of buttons, built from apps.ts so a new app appears there without a navbar change, and check:structure fails if app buttons come back on the bar. Same in English and Icelandic.
