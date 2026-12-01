@@ -10,6 +10,21 @@ description: "What changed in each version of Bifröst Inventory published on Mi
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Inventory published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.3.4 — 1 December 2026
+
+### Changed
+
+- **Inventory Setup** opens from **Bifröst** under **Related**, right after **Bifrost Setup**. English and Icelandic.
+- Your AI assistant finds Inventory operations by everyday Icelandic words.
+- Bifröst Inventory now runs on Business Central 28.0 and later (it previously required 28.3).
+- Bifröst Inventory now needs Bifröst Foundation 28.0.19 or later.
+
+### Fixed
+
+- Creating a new price list on Business Central 28.0 no longer fails with a number series error.
+- Operations that ask for a confirmation count check the document first. An unknown document, or an order with no lines, is answered as such instead of with a request to confirm.
+- Reading the inventory valuation uses the item named in the request. A request whose item differs from its item filter is refused instead of the item being ignored.
+
 ## 28.3.3 — 22 November 2026
 
 ### Added
