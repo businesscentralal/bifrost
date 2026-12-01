@@ -10,9 +10,23 @@ description: "What changed in each version of Bifröst Warehouse published on Mi
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Warehouse published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.3.5 — 1 December 2026
+
+This version also includes the changes of 28.3.4, which was not published on Microsoft AppSource.
+
+### Added
+
+- Create warehouse shipments for service orders, and get service orders as source documents for a shipment. A service order is then picked with a warehouse pick from the shipment. This needs Business Central Premium and read access to service orders. Inventory picks for a service order are refused with a pointer to the shipment and pick flow.
+
+### Changed
+
+- **Set up Bifrost Warehouse** opens from **Bifröst** under **Related**, right after **Bifrost Setup**. English and Icelandic.
+- Your AI assistant finds Warehouse operations by everyday Icelandic words.
+- Bifröst Warehouse now needs Bifröst Foundation 28.0.19 or later.
+
 ## 28.3.4 — 27 November 2026
 
-This version is not yet available on Microsoft AppSource. Until it is, Microsoft AppSource offers 28.3.3, and Business Central does not report 28.3.4 as an update.
+This version was not published on Microsoft AppSource. Its changes are part of 28.3.5.
 
 ### Added
 
