@@ -3,7 +3,7 @@ id: bifrost-dashboards
 title: "Mælaborð Bifröst"
 ---
 
-**Mælaborð Bifröst** sýnir mælaborðin sem eru vistuð í Bifröst. Mælaborð er síða með myndritum og töflum sem er fyllt með lifandi gögnum úr Business Central. Opnaðu mælaborð til að sjá það í skoðaranum, uppfæra gögnin, eða sýna það á öllum skjánum. Mælaborð eru búin til og þeim breytt utan þessarar síðu; hér opnarðu þau og fjarlægir eða skoðar útgáfuferil þeirra.
+**Mælaborð Bifröst** sýnir mælaborðin sem eru vistuð í Bifröst. Mælaborð er síða með myndritum og töflum sem er fyllt með lifandi gögnum úr Business Central. Opnaðu mælaborð til að sjá það í skoðaranum, uppfæra gögnin, eða sýna það á öllum skjánum. Mælaborð eru búin til og þeim breytt utan þessarar síðu; hér opnarðu þau og fjarlægir, bætir þeim við Mín Bifröst mælaborð eða skoðar útgáfuferil þeirra.
 
 ## Reitir {#fields}
 
@@ -26,8 +26,9 @@ title: "Mælaborð Bifröst"
 | Aðgerð | Lýsing |
 | --- | --- |
 | **Opna mælaborð** | Sýnir valið mælaborð í skoðaranum. |
-| **Útgáfuferill** | Opnar [Útgáfur mælaborðs](/help/foundation/bifrost-dashboard-versions/) til að skoða, endurheimta, sækja eða fjarlægja vistaðar skilgreiningar. |
-| **Fjarlægja mælaborð** | Fjarlægir valið mælaborð og gagnagjafa þess. Krefst heimildasamstæðunnar `BIFROST Dash ori`. |
+| **Útgáfuferill** | Opnar [Útgáfur mælaborðs](/help/foundation/bifrost-dashboard-versions/) til að skoða, endurheimta, sækja eða fjarlægja vistaðar skilgreiningar. Vistaðar skilgreiningar haldast eftir að mælaborð er fjarlægt. |
+| **Bæta við mín mælaborð** | Bætir völdum mælaborðum við Mín Bifröst mælaborð. |
+| **Fjarlægja mælaborð** | Fjarlægir valið mælaborð og gagnagjafa þess. Vistaðar skilgreiningar haldast í **Útgáfuferli**. Krefst heimildasamstæðunnar `BIFROST Dash ori`. |
 | **Gagnagjafar** | Sýnir gagnagjafana sem fylla valið mælaborð. Sjá [Gagnagjafar mælaborðs](/help/foundation/bifrost-dashboard-data-sources/). |
 
 ## Skoðari mælaborðs {#the-dashboard-viewer}
@@ -37,7 +38,7 @@ title: "Mælaborð Bifröst"
 | Aðgerð | Lýsing |
 | --- | --- |
 | **Uppfæra** | Uppfærir gögnin með þínum eigin heimildum. |
-| **Allur skjárinn** | Sýnir mælaborðið á allri síðunni. Sama tækjastika er þar. |
+| **Allur skjárinn** | Sýnir mælaborðið á allri síðunni. **Uppfæra** og **Vista sem PDF** eru áfram tiltækar. Spjallið er ekki í boði þar; opnaðu mælaborðsspjaldið til að nota spjallið. |
 | **Vista sem PDF** | Vistar allt mælaborðið, líka efni sem þarf að skruna að, með upprunalegu gögnunum sem viðhengjum. Sjá [PDF og klemmuspjald](#pdf-and-clipboard). |
 | **Gagnagjafar** | Sýnir gagnagjafana sem fylla þetta mælaborð. |
 | **Í beinni** | Uppfærir gögnin með reglulegu millibili. Bilið er aldrei styttra en lágmarkstími mælaborðsins og aldrei undir 30 sekúndum. |
@@ -60,7 +61,7 @@ Veldu graf áður en þú notar **Afrita graf**; annars er fyrsta grafið afrita
 
 ## Spjallsvæði {#chat-panel}
 
-Þegar þú hefur aðgang að spjalli Bifröst birtist spjallsvæðið til hliðar við listann og í skoðaranum. Spjallið veit hvaða mælaborð er valið eða opið, svo þú getur spurt beint um það, til dæmis hvað tiltekin tala þýðir eða hvaða gagnagjafi fyllir myndrit. Svæðið birtist aðeins ef þú hefur heimildasamstæðuna `BIFROST Chat ori` og spjallveita hefur verið sett upp, sama regla og á öðrum síðum Bifröst. Sjá [Spjall Bifröst í Business Central](/language-models/chat/).
+Þegar þú hefur aðgang að spjalli Bifröst birtist spjallsvæðið til hliðar við listann og í skoðaranum. Spjallið veit hvaða mælaborð er valið eða opið, svo þú getur spurt beint um það, til dæmis hvað tiltekin tala þýðir eða hvaða gagnagjafi fyllir myndrit. Svæðið birtist aðeins ef þú hefur heimildasamstæðuna `BIFROST Chat ori` og spjallveita hefur verið sett upp, sama regla og á öðrum síðum Bifröst. Spjallið er ekki í boði í **Allur skjárinn**; opnaðu mælaborðsspjaldið til að nota það. Sjá [Spjall Bifröst í Business Central](/language-models/chat/).
 
 ## Algeng verkefni {#common-tasks}
 

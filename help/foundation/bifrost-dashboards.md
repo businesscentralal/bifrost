@@ -3,7 +3,7 @@ id: bifrost-dashboards
 title: "Bifrost Dashboards"
 ---
 
-**Bifrost Dashboards** lists the dashboards that are stored in Bifrost. A dashboard is a page of charts and tables that is filled with live Business Central data. Open one to see it in the viewer, refresh its data, or show it on the whole screen. Dashboards are created and changed outside this page; here you open and remove them, or inspect their version history.
+**Bifrost Dashboards** lists the dashboards that are stored in Bifrost. A dashboard is a page of charts and tables that is filled with live Business Central data. Open one to see it in the viewer, refresh its data, or show it on the whole screen. Dashboards are created and changed outside this page; here you open and remove them, add them to My Bifrost Dashboards, or inspect their version history.
 
 ## Fields
 
@@ -26,8 +26,9 @@ title: "Bifrost Dashboards"
 | Action | Description |
 | --- | --- |
 | **Open Dashboard** | Shows the selected dashboard in the viewer. |
-| **Version History** | Opens [Dashboard Versions](/help/foundation/bifrost-dashboard-versions/) to view, restore, download or remove saved definitions. |
-| **Remove Dashboard** | Removes the selected dashboard and its data sources. Needs the `BIFROST Dash ori` permission set. |
+| **Version History** | Opens [Dashboard Versions](/help/foundation/bifrost-dashboard-versions/) to view, restore, download or remove saved definitions. Stored definitions remain after a dashboard is removed. |
+| **Add to My Dashboards** | Adds the selected dashboards to My Bifrost Dashboards. |
+| **Remove Dashboard** | Removes the selected dashboard and its data sources. Stored definitions remain in **Version History**. Needs the `BIFROST Dash ori` permission set. |
 | **Data Sources** | Shows the data sources that fill the selected dashboard. See [Dashboard Data Sources](/help/foundation/bifrost-dashboard-data-sources/). |
 
 ## The dashboard viewer
@@ -37,7 +38,7 @@ title: "Bifrost Dashboards"
 | Action | Description |
 | --- | --- |
 | **Refresh** | Refreshes the data using your own permissions. |
-| **Full Screen** | Shows the dashboard on the whole page. The same toolbar is available there. |
+| **Full Screen** | Shows the dashboard on the whole page. **Refresh** and **Save as PDF** stay available. The chat is not available there; open the dashboard card to use the chat. |
 | **Save as PDF** | Saves the full dashboard, including scrolled content, with its original data attached. See [PDF and clipboard](#pdf-and-clipboard). |
 | **Data Sources** | Shows the data sources that fill this dashboard. |
 | **Live** | Refreshes the data at an interval. The interval is never shorter than the minimum refresh time of the dashboard, and never below 30 seconds. |
@@ -60,7 +61,7 @@ Select a chart before using **Copy chart**; otherwise it uses the first chart. C
 
 ## Chat panel
 
-When you can use Bifrost Chat, the list and viewer show the chat panel on the side. The chat knows which dashboard is selected or open, so you can ask about it directly, for example what a figure means or which data source fills a chart. The panel is shown only when you have the `BIFROST Chat ori` permission set and a chat provider is set up, the same rule as on the other Bifrost pages. See [Bifrost Chat in Business Central](/language-models/chat/).
+When you can use Bifrost Chat, the list and viewer show the chat panel on the side. The chat knows which dashboard is selected or open, so you can ask about it directly, for example what a figure means or which data source fills a chart. The panel is shown only when you have the `BIFROST Chat ori` permission set and a chat provider is set up, the same rule as on the other Bifrost pages. The chat is not available in **Full Screen**; open the dashboard card to use it. See [Bifrost Chat in Business Central](/language-models/chat/).
 
 ## Common tasks
 
