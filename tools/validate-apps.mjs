@@ -4,9 +4,18 @@
  * referenced logo file exists on disk and is actually a 250x250 PNG, and that
  * every summary reads as prose rather than being empty/whitespace.
  *
+ * Also checks the optional per-app `signals` detection rules (caps, uniqueness, both
+ * languages; see tools/lib/signals.mjs).
+ *
  * Also checks data/versions.json: schemaVersion stays 1, and every released
  * entry has a non-empty brief and description (copied from that version's
  * app.json by tools/update-released-version.mjs).
+ *
+ * In a pull request run it also compares data/versions.json with the base
+ * branch: every app whose version or released date changes needs the line
+ * "AppSource live: <name> <version>" in the pull request body (#249). The
+ * body and base commit come from GITHUB_EVENT_PATH, so the workflow is not
+ * changed. Editing the body later does not rerun the check; push a commit.
  *
  * Run standalone:  node tools/validate-apps.mjs
  * Wired into CI:   .github/workflows/validate-apps.yml (runs this, then the
@@ -20,7 +29,8 @@ import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
-import {releasedCopyErrors} from './lib/versions-file.mjs';
+import {missingLiveConfirmations, releasedCopyErrors, versionChanges} from './lib/versions-file.mjs';
+import {signalErrors} from './lib/signals.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataPath = path.join(root, 'data', 'apps.json');
@@ -133,6 +143,14 @@ for (const app of apps) {
   }
 }
 
+// --- signals: per-app and total caps, uniqueness, both languages -----------------------
+for (const message of signalErrors(apps)) fail(message);
+
+const signalTests = spawnSync(process.execPath, ['--test', path.join(root, 'tools/signals.test.mjs')], {encoding: 'utf8'});
+if (signalTests.status !== 0) {
+  fail(`signals tests failed:\n${signalTests.stdout}${signalTests.stderr}`);
+}
+
 // --- versions.json: brief and description on every released entry ----------------------
 // validate-apps.yml runs this script for data/**. The check lives here because
 // the workflow file itself is not edited.
@@ -144,6 +162,22 @@ try {
   process.exit(1);
 }
 for (const message of releasedCopyErrors(versions)) fail(message);
+
+// --- versions.json: a version change in a pull request needs AppSource-live lines (#249) --
+if (process.env.GITHUB_EVENT_NAME === 'pull_request' && process.env.GITHUB_EVENT_PATH) {
+  const event = JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH, 'utf8'));
+  const base = event.pull_request && event.pull_request.base && event.pull_request.base.sha;
+  const git = (args) => spawnSync('git', args, {cwd: root, encoding: 'utf8'});
+  if (base) git(['fetch', '--no-tags', '--depth=1', 'origin', base]);
+  const shown = base ? git(['show', `${base}:data/versions.json`]) : {status: 1};
+  if (shown.status !== 0) {
+    fail(`could not read data/versions.json at the base commit ${base || '(none)'} to check AppSource-live confirmations`);
+  } else {
+    const changes = versionChanges(JSON.parse(shown.stdout), versions);
+    for (const message of missingLiveConfirmations(changes, event.pull_request.body)) fail(message);
+    if (changes.length > 0) console.log(`data/versions.json changes ${changes.length} app version${changes.length === 1 ? '' : 's'}; AppSource-live lines checked.`);
+  }
+}
 
 const versionTests = spawnSync(process.execPath, ['--test', path.join(root, 'tools/versions-file.test.mjs')], {encoding: 'utf8'});
 if (versionTests.status !== 0) {
