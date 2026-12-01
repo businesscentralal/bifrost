@@ -3,7 +3,7 @@ id: bg-sessions-fact-box
 title: "Background Sessions"
 ---
 
-The **Background Sessions** FactBox appears on the [Bifrost Setup](/help/foundation/bifrost-setup/) page. It lists all active background sessions currently running in the system. Use this panel to monitor and stop individual background sessions when needed.
+The **Background Sessions** FactBox appears on the [Bifröst](/help/foundation/bifrost/) page. It lists all active background sessions currently running in the system. Use this panel to monitor and stop individual background sessions when needed.
 
 ## Columns
 

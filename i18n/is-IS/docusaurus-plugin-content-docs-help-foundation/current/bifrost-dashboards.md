@@ -3,7 +3,7 @@ id: bifrost-dashboards
 title: "Mælaborð Bifröst"
 ---
 
-**Mælaborð Bifröst** sýnir mælaborðin sem eru vistuð í Bifröst. Mælaborð er síða með myndritum og töflum sem er fyllt með lifandi gögnum úr Business Central. Opnaðu mælaborð til að sjá það í skoðaranum, uppfæra gögnin, eða sýna það á öllum skjánum. Mælaborð eru búin til og þeim breytt utan þessarar síðu; hér opnarðu þau, uppfærir og fjarlægir.
+**Mælaborð Bifröst** sýnir mælaborðin sem eru vistuð í Bifröst. Mælaborð er síða með myndritum og töflum sem er fyllt með lifandi gögnum úr Business Central. Opnaðu mælaborð til að sjá það í skoðaranum, uppfæra gögnin, eða sýna það á öllum skjánum. Mælaborð eru búin til og þeim breytt utan þessarar síðu; hér opnarðu þau og fjarlægir eða skoðar útgáfuferil þeirra.
 
 ## Reitir {#fields}
 
@@ -15,7 +15,7 @@ title: "Mælaborð Bifröst"
 | **Virkt** | Hvort hægt er að uppfæra gögn mælaborðsins. |
 | **Útgáfa** | Hversu oft mælaborðið hefur verið skrifað. |
 | **Lágmarkstími milli uppfærslna (sek.)** | Stysti tími milli tveggja uppfærslna. Uppfærsla innan þess tíma skilar vistuðu gögnunum. |
-| **Uppfæra sjálfkrafa við opnun** | Hvort mælaborðið uppfærir gögnin sín þegar það er opnað. |
+| **Uppfæra sjálfkrafa við opnun** | Vistuð stilling mælaborðs. Við opnun eða endurhleðslu eru núverandi gögn þín notuð eins og lýst er í [Uppfærslu gagna](#data-refresh). |
 | **Síðast uppfært** | Hvenær gögnin voru síðast uppfærð. |
 | **Staða síðustu uppfærslu** | Niðurstaða síðustu uppfærslu. |
 | **Hlaðið upp** | Hvenær mælaborðið var síðast skrifað. |
@@ -26,32 +26,45 @@ title: "Mælaborð Bifröst"
 | Aðgerð | Lýsing |
 | --- | --- |
 | **Opna mælaborð** | Sýnir valið mælaborð í skoðaranum. |
-| **Uppfæra** | Uppfærir gögn valins mælaborðs með þínum eigin heimildum. |
+| **Útgáfuferill** | Opnar [Útgáfur mælaborðs](/help/foundation/bifrost-dashboard-versions/) til að skoða, endurheimta, sækja eða fjarlægja vistaðar skilgreiningar. |
 | **Fjarlægja mælaborð** | Fjarlægir valið mælaborð og gagnagjafa þess. Krefst heimildasamstæðunnar `BIFROST Dash ori`. |
 | **Gagnagjafar** | Sýnir gagnagjafana sem fylla valið mælaborð. Sjá [Gagnagjafar mælaborðs](/help/foundation/bifrost-dashboard-data-sources/). |
 
 ## Skoðari mælaborðs {#the-dashboard-viewer}
 
-**Opna mælaborð** sýnir mælaborðið með hópnum **Nánar** sem endurtekur lýsinguna, tíma síðustu uppfærslu og stöðu hennar. Tækjastika skoðarans býður meira:
+**Opna mælaborð** sýnir mælaborðið með hópnum **Nánar** sem endurtekur lýsinguna, tíma síðustu uppfærslu og stöðu hennar. Notaðu aðgerðastiku Business Central fyrir **Uppfæra**, **Vista sem PDF** og **Allur skjárinn**. Uppfæra og Vista sem PDF eru líka tiltækar í Allur skjárinn. Á tækjastiku skoðarans eru **Í beinni** og **Afrita graf**.
 
 | Aðgerð | Lýsing |
 | --- | --- |
 | **Uppfæra** | Uppfærir gögnin með þínum eigin heimildum. |
 | **Allur skjárinn** | Sýnir mælaborðið á allri síðunni. Sama tækjastika er þar. |
-| **Vista sem PDF** | Vistar sýnilegt mælaborð sem PDF, nákvæmlega eins og það birtist, með gögnunum sem viðhengjum í PDF-skjalinu: einni JSON-skrá og einni CSV-skrá fyrir hverja töflu. Opnaðu viðhengin í PDF-lesaranum (til dæmis í viðhengjaglugganum í Adobe Acrobat). |
+| **Vista sem PDF** | Vistar allt mælaborðið, líka efni sem þarf að skruna að, með upprunalegu gögnunum sem viðhengjum. Sjá [PDF og klemmuspjald](#pdf-and-clipboard). |
 | **Gagnagjafar** | Sýnir gagnagjafana sem fylla þetta mælaborð. |
 | **Í beinni** | Uppfærir gögnin með reglulegu millibili. Bilið er aldrei styttra en lágmarkstími mælaborðsins og aldrei undir 30 sekúndum. |
-| **Afrita graf** | Afritar fyrsta myndritið sem mynd. Ef ekkert myndrit er til er fyrsta taflan afrituð sem texti. |
+| **Afrita graf** | Afritar valið graf eða fyrsta grafið ef ekkert er valið. Sjá [PDF og klemmuspjald](#pdf-and-clipboard) um takmarkanir og afritun töflu í stað myndar. |
+| **Útgáfuferill** | Opnar [Útgáfur mælaborðs](/help/foundation/bifrost-dashboard-versions/). |
 
 Til að skoða mælaborð þarf aðeins heimildasamstæðuna `BIFROST Read ori`. Mælaborð sýnir þau gögn sem þú mátt sjá.
 
+## Uppfærsla gagna {#data-refresh}
+
+Mælaborð sýnir gögnin sem þú átt nú þegar þegar þú opnar það eða endurhleður; enginn gagnagjafi er keyrður. Gögn uppfærast aðeins þegar þú velur **Uppfæra** í skoðaranum (eða með **Í beinni**), einu sinni við fyrstu opnun þegar þú átt engin gögn í mælaborðinu, eða einu sinni þegar mælaborðið er með nýrri útgáfu en gögnin þín. Gögnin eru þín eigin: þau eru búin til með þínum heimildum og aðrir notendur sjá þau ekki. Mælaborðslistinn hefur ekki aðgerðina Uppfæra; notaðu **Opna mælaborð**.
+
+Hleðslusvæðið sýnir núverandi gagnagjafa og fjölda gagnasafna sem hafa hlaðist. Það hverfur án þess að skilja eftir autt svæði þegar allir gagnagjafar hafa hlaðist án villna. Ef villa kemur upp eða þú hættir við helst svæðið sýnilegt með stöðunni og nöfnum gagnagjafa sem brugðust. Uppfæra og Í beinni sýna svæðið aftur á meðan ný gögn hlaðast.
+
+## PDF og klemmuspjald {#pdf-and-clipboard}
+
+**Vista sem PDF** tekur alla breidd og hæð mælaborðsins með, líka efni sem þarf að skruna að. Spjöld, gröf og töflulínur haldast á einni síðu; efni sem er hærra en síða er minnkað svo það komist fyrir. Upprunaleg JSON-gögn og ein CSV-skrá fyrir hvert fylki eða töflu fylgja sem viðhengi. Viðhengin varðveita upprunaleg gagnagildi. PDF-lesari sem styður viðhengi getur vistað þau. Ef farið er yfir stærðarmörk birtast villuboð og engin hluta-PDF-skrá er sótt.
+
+Veldu graf áður en þú notar **Afrita graf**; annars er fyrsta grafið afritað. Canvas- og SVG-graf er afritað sem PNG-mynd þegar vafrinn leyfir afritun mynda á klemmuspjaldið. Annars er fyrsta taflan afrituð með tölusniði svæðisstillinganna. Staðan segir „Tafla afrituð í stað myndar“ og hnappurinn segir **Afrita töflu**. Ef ekkert er til að afrita eða vafrinn hafnar afritun kemur það fram.
+
 ## Spjallsvæði {#chat-panel}
 
-Þegar þú hefur aðgang að spjalli Bifröst birtist spjallsvæðið til hliðar við listann. Spjallið veit hvaða mælaborð er valið, svo þú getur spurt beint um það, til dæmis hvað tiltekin tala þýðir eða hvaða gagnagjafi fyllir myndrit. Svæðið birtist aðeins ef þú hefur heimildasamstæðuna `BIFROST Chat ori` og spjallveita hefur verið sett upp, sama regla og á öðrum síðum Bifröst. Sjá [Spjall Bifröst í Business Central](/language-models/chat/).
+Þegar þú hefur aðgang að spjalli Bifröst birtist spjallsvæðið til hliðar við listann og í skoðaranum. Spjallið veit hvaða mælaborð er valið eða opið, svo þú getur spurt beint um það, til dæmis hvað tiltekin tala þýðir eða hvaða gagnagjafi fyllir myndrit. Svæðið birtist aðeins ef þú hefur heimildasamstæðuna `BIFROST Chat ori` og spjallveita hefur verið sett upp, sama regla og á öðrum síðum Bifröst. Sjá [Spjall Bifröst í Business Central](/language-models/chat/).
 
 ## Algeng verkefni {#common-tasks}
 
 - **Sjá mælaborð:** veldu það og veldu **Opna mælaborð**.
 - **Deila mælaborði með gögnunum:** opnaðu það, uppfærðu og veldu **Vista sem PDF**. Gögnin fylgja PDF-skjalinu sem viðhengi.
-- **Uppfæra tölurnar:** veldu **Uppfæra**. Ef lágmarkstíminn er ekki liðinn færðu vistuðu gögnin.
+- **Uppfæra tölurnar:** opnaðu mælaborðið og veldu **Uppfæra** í skoðaranum. Ef lágmarkstíminn er ekki liðinn færðu vistuðu gögnin.
 - **Kanna hvaðan tölurnar koma:** veldu **Gagnagjafar**.
