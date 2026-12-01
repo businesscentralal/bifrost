@@ -3,7 +3,7 @@ id: bifrost-dashboard-versions
 title: "Útgáfur mælaborðs"
 ---
 
-**Útgáfur mælaborðs** gerir notendum kleift að skoða eldri skilgreiningar og stjórnendum mælaborða að endurheimta þær eða fjarlægja. Opnaðu **Útgáfuferil** af [mælaborðslistanum eða úr skoðaranum](/help/foundation/bifrost-dashboards/). Skilgreining er útlit og stillingar mælaborðsins, þar á meðal gagnagjafar þess; vistuð útgáfa er ekki sögulegt afrit af viðskiptagögnunum.
+Síðan **Útgáfur mælaborðs** gerir notendum kleift að skoða eldri skilgreiningar og stjórnendum mælaborða að endurheimta þær eða fjarlægja. Opnaðu **Útgáfuferil** af [mælaborðslistanum eða úr skoðaranum](/help/foundation/bifrost-dashboards/). Skilgreining er útlit og stillingar mælaborðsins, þar á meðal gagnagjafar þess; vistuð útgáfa er ekki sögulegt afrit af viðskiptagögnunum.
 
 ## Reitir {#fields}
 

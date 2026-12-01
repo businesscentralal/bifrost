@@ -24,7 +24,7 @@ Ef aðgerð er ótiltæk skaltu fyrst lesa ástæðuna. Biddu stjórnandann þin
 
 ## Hópar {#groups}
 
-Upplýsingaspjaldið **Hópar** sýnir kóða og heiti hvers hóps, hvort hann er sjálfgefinn, hvort hann **Gerir þessa tegund óvirka** og **Meðlimi**. Fyrir sjálfgefna hópinn eru notendur án úthlutaðs hóps taldir með.
+Upplýsingaspjaldið **Hópar** sýnir kóða og heiti hvers hóps, hvort hann er sjálfgefinn, hvort hann **Gerir þessa tegund óvirka** og fjölda í reitnum **Meðlimir**. Fyrir sjálfgefna hópinn eru notendur án úthlutaðs hóps taldir með.
 
 Þetta er yfirlit til lestrar. Stjórnendur geta valið hópkóða til að opna spjald hans eða valið **Hópar…** til að opna [Bifröst-hópa](/help/foundation/bifrost-groups/) og breyta óvirkum aðgerðum hópsins. Breytingarnar hafa áhrif á meðlimi hópsins.
 
