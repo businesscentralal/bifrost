@@ -22,7 +22,7 @@ Fjármála- og sjálfbærniteymi geta lesið losun og haldið sjálfbærnibækur
 
 Lestu bókaða losun eftir umfangi og tímabili, þar á meðal CO2, CH4, N2O, CO2e og kolefnisgjald, og vatn, úrgang og orku þegar þú biður um það. Lestu stöður reikninga og skorkort með framvindu markmiða þess. Lestur breytir engu.
 
-Stofnaðu eða uppfærðu sjálfbærnireikninga, flokka og undirflokkana sem þú tilgreinir, og skorkort með markmiðum. Bættu við óbókuðum bókarlínum, athugaðu keyrsluna og forskoðaðu bókunina. Bókaðu þegar þú staðfestir línufjöldann úr forskoðuninni. Fjarlægðu valdar óbókaðar línur þegar leiðrétta þarf keyrslu áður en hún er bókuð.
+Stofnaðu eða uppfærðu sjálfbærnireikninga, flokka og undirflokkana sem þú tilgreinir, og skorkort með markmiðum. Bættu við óbókuðum bókarlínum, athugaðu keyrsluna og forskoðaðu bókunina. Bókaðu þegar þú staðfestir línufjöldann úr forskoðuninni og bakfærðu bókaðar færslur þegar þú staðfestir fjölda þeirra. Fjarlægðu valdar óbókaðar línur þegar leiðrétta þarf keyrslu áður en hún er bókuð.
 
 Forritið krefst Bifröst Foundation, sjálfbærniforrits Microsoft og heimilda fyrir vinnunni sem er framkvæmd. Bókun skrifar sjálfbærnifærslur; yfirfarðu forskoðunina áður en þú staðfestir. Línufjöldi sem stemmir ekki lengur við keyrsluna bókar engu. Endurtekin beiðni um að bæta við línum býr til fleiri línur. Heimildasettið til lestrar getur ekki breytt gögnum og bókun krefst sérstakrar bókunarheimildar.
 
@@ -40,7 +40,7 @@ Fjármálastjórnun
 
 ## Kröfur og tungumál {#requirements-and-languages}
 
-- Microsoft Dynamics 365 Business Central með sjálfbærniforriti Microsoft uppsettu.
+- Microsoft Dynamics 365 Business Central 29.0 eða nýrri með sjálfbærniforriti Microsoft uppsettu.
 - Bifröst Foundation og heimildirnar sem lýst er í [yfirlitinu](./index.md#before-you-start).
 - Enska (Bandaríkin) og íslenska (Ísland).
 

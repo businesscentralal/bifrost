@@ -10,7 +10,7 @@ description: "Customer-facing changes in Bifröst Sustainability."
 
 These notes help sustainability teams and administrators review what the app changes. To check your installed version, open **Extension Management** in Business Central.
 
-## 28.0.0 — date set at release
+## 29.0.0 — date set at release
 
 ### Initial capabilities
 
@@ -22,7 +22,8 @@ These notes help sustainability teams and administrators review what the app cha
 - Check a journal batch without changing it. An empty batch is reported as not ready.
 - Preview posting. The journal, its number series and the ledger stay unchanged, and you receive the line count to confirm.
 - Post the batch after you confirm that line count, using Business Central's standard sustainability posting. A missing or different count posts nothing. Posting uses a separate posting permission that the full permission set does not include. Recurring journals are refused.
+- Reverse posted sustainability ledger entries with Business Central's standard reversal, after you confirm the number of entries. A missing or different count reverses nothing. Reversing uses the same posting permission as posting.
 - Remove selected unposted lines in one batch. Lines you do not select stay. This never posts.
 - Use English or Icelandic guidance. The operations are offered when Sustainability Setup has an emission unit of measure or the company has a sustainability account. A read-only user cannot change data.
 
-The app requires Bifröst Foundation 28.0.19 and Microsoft Sustainability.
+The app requires Business Central 29.0 or later, Bifröst Foundation 28.0.19 and Microsoft Sustainability.

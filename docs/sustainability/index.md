@@ -23,12 +23,13 @@ An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start
 - **Check a journal batch.** You learn whether it is ready and see each line error. The check changes nothing.
 - **Preview posting.** You see the sustainability ledger entries and the totals the standard posting would create, and the number of lines in the batch. The journal is left unchanged.
 - **Post the batch** when you confirm that line count. If the count no longer matches, nothing is posted. Posting needs a separate posting permission. Recurring journals are refused.
+- **Reverse posted entries** with Business Central's standard reversal when you confirm the number of entries. If the count does not match, nothing is reversed. Reversing needs the same posting permission as posting.
 - **Remove selected unposted lines.** Name the lines in that batch. Lines you do not name stay. This never posts.
 
 ## Before you start
 
 1. Follow [Set it up](/setup/) to prepare Foundation and connect your assistant or integration.
-2. Install Bifröst Sustainability. Microsoft's Sustainability app must be installed. Have your administrator set Sustainability up in Business Central: an emission unit of measure on Sustainability Setup, or at least one sustainability account, so the operations are offered. Add categories, journals and scorecards as you use them. There is no separate switch.
+2. Install Bifröst Sustainability on Business Central 29.0 or later. Microsoft's Sustainability app must be installed. Have your administrator set Sustainability up in Business Central: an emission unit of measure on Sustainability Setup, or at least one sustainability account, so the operations are offered. Add categories, journals and scorecards as you use them. There is no separate switch.
 3. Ask your administrator for the app's full permission set and the Business Central permissions for the sustainability work you do. The read-only set cannot change anything. Posting needs a separate posting permission that is not part of the full or read-only sets.
 4. Try the work with sample data first and review the results in Business Central.
 

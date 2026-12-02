@@ -23,12 +23,13 @@ Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 - **Athuga bókarkeyrslu.** Þú sérð hvort hún er tilbúin og hverja línuvillu. Athugunin breytir engu.
 - **Forskoða bókun.** Þú sérð sjálfbærnifærslurnar og samtölurnar sem stöðluð bókun myndi stofna, og fjölda lína í keyrslunni. Bókin helst óbreytt.
 - **Bóka keyrsluna** þegar þú staðfestir þann línufjölda. Sé fjöldinn ekki lengur sá sami er engu bókað. Bókun krefst sérstakrar bókunarheimildar. Bókum sem eru endurteknar er hafnað.
+- **Bakfæra bókaðar færslur** með staðlaðri bakfærslu Business Central þegar þú staðfestir fjölda færslnanna. Stemmi fjöldinn ekki er engu bakfært. Bakfærsla krefst sömu bókunarheimildar og bókun.
 - **Fjarlægja valdar óbókaðar línur.** Nefndu línurnar í þeirri keyrslu. Línur sem þú nefnir ekki haldast. Þetta bókar aldrei.
 
 ## Áður en þú byrjar {#before-you-start}
 
 1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.
-2. Settu upp Bifröst sjálfbærni. Sjálfbærniforrit Microsoft verður að vera uppsett. Láttu kerfisstjóra setja sjálfbærni upp í Business Central: mælieiningu losunar í uppsetningu sjálfbærni, eða að minnsta kosti einn sjálfbærnireikning, svo aðgerðirnar bjóðist. Bættu við flokkum, bókum og skorkortum eftir því sem þú notar þau. Það er enginn sérstakur rofi.
+2. Settu upp Bifröst sjálfbærni á Business Central 29.0 eða nýrri. Sjálfbærniforrit Microsoft verður að vera uppsett. Láttu kerfisstjóra setja sjálfbærni upp í Business Central: mælieiningu losunar í uppsetningu sjálfbærni, eða að minnsta kosti einn sjálfbærnireikning, svo aðgerðirnar bjóðist. Bættu við flokkum, bókum og skorkortum eftir því sem þú notar þau. Það er enginn sérstakur rofi.
 3. Biddu kerfisstjórann um fullt heimildasett forritsins og þær heimildir í Business Central sem sjálfbærnivinnan krefst. Heimildasettið til lestrar getur ekki breytt neinu. Bókun krefst sérstakrar bókunarheimildar sem er ekki hluti af fullu heimildasetti eða lestrarsetti.
 4. Prófaðu vinnuna fyrst með sýnigögnum og yfirfarðu niðurstöðurnar í Business Central.
 
