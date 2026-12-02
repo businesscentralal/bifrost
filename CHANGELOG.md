@@ -26,6 +26,7 @@
 
 ### Changed
 
+- `data/versions.json`: Warehouse 28.3.5.68, Attachments 28.3.4.169 and Inventory 28.3.4.170 (released 2026-12-01), now live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from each release's app.json.
 - FAQ in English and Icelandic: update the ARM consent answer, explain how sign-in tokens are protected, and add answers about assistant access, data, setup, missing companies and timed-out changes.
 
 - Projects help and overview in English and Icelandic: screenshots of all five help topics, including Time Sheet Date on an unposted demo invoice. Time Sheet Date help now explains visibility per document and the existing sales permissions. No objects added.
