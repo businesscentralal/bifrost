@@ -4,7 +4,7 @@ title: "Ritill notandauppsetningar"
 ---
 
 Í **Ritli notandauppsetningar** stillir þú hvern notanda Bifröst: hóp, gjaldfærslutegund,
-hvernig uppruni setu er samþykktur, mánaðarlegan skilaboðakvóta, tengingu notandans við færslur í
+hvernig uppruni setu er samþykktur, mánaðarlegan skilaboðakvóta, eigin reitaaðgangsreglur notandans, tengingu notandans við færslur í
 Business Central og eigin kerfisleiðbeiningar.
 
 ## Almennt {#general}
@@ -40,6 +40,12 @@ Business Central og eigin kerfisleiðbeiningar.
 | **Tengiliðsnr.** | Tengiliðurinn sem er tengdur notandanum. |
 | **Kóði birgðageymslu** | Sjálfgefin birgðageymsla notandans. |
 
+## Reitaaðgangur {#field-access}
+
+Hlutinn **Reitaaðgangur** sýnir eigin [reitaaðgangsreglur Bifröst](/help/foundation/bifrost-field-accesses/) notandans, með sömu reitum og sú síða: **Töflunúmer**, **Heiti töflu**, **Reitur nr.**, **Heiti reits** og **Tegund takmarkana**. Reglur sem notandinn fær frá Bifröst-hópi eru ekki sýndar hér; þær eru á spjaldi hópsins. Þegar notandinn hefur eigin reglur koma þær í stað allra reitaaðgangsreglna hópsins (sjá **Er með reitaaðgangsfærslu**).
+
+Þú getur bætt við, breytt og eytt reglum notandans beint á spjaldinu. Ný regla tilheyrir alltaf notanda spjaldsins. Reglurnar eru prófaðar á sama hátt og á síðunni Reitaaðgangur Bifröst og aðeins stjórnandi Bifröst (BIFROST Full ori) getur breytt þeim.
+
 ## Kerfisleiðbeiningar {#system-prompt}
 
 Eigin texti á markdown-sniði sem gefur gervigreindinni viðbótarleiðbeiningar í spjalli, þegar
@@ -48,7 +54,7 @@ samhengi fyrirtækisins eða takmarka svör við tiltekin svið.
 
 Upplýsingareiturinn [Forskoðun notandauppsetningar](/help/foundation/bifrost-user-setup-fact-box/) sýnir gjaldskyld skilaboð notandans í þessum og síðasta mánuði og heiti tengdu færslnanna.
 
-## Sjá einnig
+## Sjá einnig {#see-also}
 
 -   [Forskoðun notandauppsetningar](/help/foundation/bifrost-user-setup-fact-box/) – Fljótlegt yfirlit
 -   [Samþykkja uppruna setu](/help/foundation/session-source-approval/) – Samþykkja uppruna skilaboða fyrir notandann þinn

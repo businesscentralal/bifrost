@@ -3,9 +3,9 @@ id: bg-sessions-fact-box
 title: "Bakgrunnslotur"
 ---
 
-Upplýsingareiturinn **Bakgrunnslotur** birtist á síðunni [Bifröst uppsetningu](/help/foundation/bifrost-setup/). Hann sýnir allar virkar bakgrunnslotur sem eru í gangi í kerfinu. Nota má þennan glugga til að hafa eftirlit með og stöðva einstakar bakgrunnslotur.
+Upplýsingareiturinn **Bakgrunnslotur** birtist á síðunni [Bifröst](/help/foundation/bifrost/). Hann sýnir allar virkar bakgrunnslotur sem eru í gangi í kerfinu. Nota má þennan glugga til að hafa eftirlit með og stöðva einstakar bakgrunnslotur.
 
-## Dálkar
+## Dálkar {#columns}
 
 | Dálkur | Lýsing |
 | --- | --- |
@@ -13,7 +13,7 @@ Upplýsingareiturinn **Bakgrunnslotur** birtist á síðunni [Bifröst uppsetnin
 | **Einkvæmt lotuauðkenni** | GUID sem auðkennir þessa lotu á einkvæman hátt jafnvel þegar fleiri lotur deila sama lotuauðkenni. |
 | **Notandaauðkenni** | Notandareikningurinn sem keyrir bakgrunnslotuna. |
 
-## Aðgerðir
+## Aðgerðir {#actions}
 
 | Aðgerð | Lýsing |
 | --- | --- |
