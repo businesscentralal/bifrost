@@ -21,6 +21,7 @@ export const APP_ROUTES = {
   'projects': {route: 'projects', title: 'Projects'},
   'shopify': {route: 'shopify', title: 'Shopify'},
   'service-management': {route: 'service-management', title: 'Service Management'},
+  'sustainability': {route: 'sustainability', title: 'Sustainability'},
 };
 
 /**

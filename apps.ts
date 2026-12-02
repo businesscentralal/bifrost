@@ -38,6 +38,7 @@ export const apps: BifrostApp[] = [
   {id: 'projects', title: 'Projects', appName: 'Bifrost Projects', titleIs: 'Verkefni'},
   {id: 'shopify', title: 'Shopify', appName: 'Bifrost Shopify', titleIs: 'Shopify'},
   {id: 'service-management', title: 'Service Management', appName: 'Bifrost Service Management', titleIs: 'Þjónustustjórnun'},
+  {id: 'sustainability', title: 'Sustainability', appName: 'Bifrost Sustainability', titleIs: 'Sjálfbærni'},
 ];
 
 /**

@@ -544,6 +544,25 @@
       }
     },
     {
+      "appId": "4610dc38-9c6c-43da-bd9f-b6954d74694a",
+      "name": "Bifrost Sustainability",
+      "publisher": "Origo",
+      "summary": "Read emissions and balances, maintain sustainability accounts, categories and goals, and prepare, check, preview and post sustainability journals.",
+      "summary_is": "Lestu losun og stöður, haltu við sjálfbærnireikningum, flokkum og markmiðum og undirbúðu, athugaðu, forskoðaðu og bókaðu sjálfbærnibækur.",
+      "domains": [
+        "finance"
+      ],
+      "foundationMinVersion": "28.0.19.0",
+      "status": "coming-soon",
+      "links": {
+        "appSource": null,
+        "docs": "https://docs.bifrost.origo.is/en-us/sustainability/",
+        "repository": null,
+        "support": "https://www.origo.is/",
+        "logo": "static/img/apps/sustainability.png"
+      }
+    },
+    {
       "appId": "61a67425-c1e2-45e1-85b5-9e01488f6c1d",
       "name": "Bifrost Shopify",
       "publisher": "Origo",
