@@ -524,6 +524,25 @@
       ]
     },
     {
+      "appId": "bd08a710-8845-4316-a53b-afd28f21f75a",
+      "name": "Bifrost Manufacturing",
+      "publisher": "Origo",
+      "summary": "Run production from an assistant or integration: production orders and their statuses, production BOMs and routings, where-used, availability, the production journal and corrections.",
+      "summary_is": "Stýrðu framleiðslunni úr aðstoð eða samþættingu: framleiðslupantanir og staða þeirra, framleiðsluefnislistar og vinnsluleiðir, notkunarstaðir, tiltækileiki, framleiðslubók og leiðréttingar.",
+      "domains": [
+        "inventory"
+      ],
+      "foundationMinVersion": "28.0.16.1",
+      "status": "coming-soon",
+      "links": {
+        "appSource": null,
+        "docs": "https://docs.bifrost.origo.is/en-us/manufacturing/",
+        "repository": null,
+        "support": "https://www.origo.is/",
+        "logo": "static/img/apps/manufacturing.png"
+      }
+    },
+    {
       "appId": "f74e6852-7965-4c14-afb7-1102e080cda7",
       "name": "Bifrost Service Management",
       "publisher": "Origo",
