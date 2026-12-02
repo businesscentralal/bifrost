@@ -10,6 +10,19 @@ description: "What changed in each version of Bifröst Attachments published on 
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Attachments published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.3.4 — 1 December 2026
+
+### Added
+
+- **Save an uploaded file to storage or as an attachment.** A file waiting in Bifröst's temporary storage for uploaded files can be written to a path on a storage connection, or turned into an attachment on a record or an incoming document with its content kept in storage. The temporary copy is then removed. An existing file or attachment is replaced only when you ask for it.
+
+### Changed
+
+- **Export a payment batch again on purpose.** Exporting payments refuses a batch with lines that were already exported to a payment file, names those lines and says how to export again. Asking for a new export explicitly exports the batch again.
+- **Bifrost Attachments Setup** opens from **Bifröst** under **Related**, right after **Bifrost Setup**. English and Icelandic.
+- Bifröst Attachments now runs on Business Central 28.0 and later (it previously required 28.3).
+- Bifröst Attachments now needs Bifröst Foundation 28.0.19 or later.
+
 ## 28.3.3 — 22 November 2026
 
 ### Changed
