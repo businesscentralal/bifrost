@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- `data/versions.json`: Warehouse 28.3.5.68, Attachments 28.3.4.169 and Inventory 28.3.4.170 (released 2026-12-01), now live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from each release's app.json.
+
 ### Added
 
 - Attachments release notes 28.3.4 (1 December 2026) in `docs/attachments/release-notes.md`: save an uploaded file to storage or as an attachment (#244), deliberate payment re-export (#251), Bifrost Attachments Setup on Bifröst Related (#255), Business Central 28.0 minimum (#246) and Foundation 28.0.19 minimum (businesscentralal/bc-origo-bifrost-attachments, release 28.3.4). English only. `data/versions.json` is not changed until the version is live on AppSource.
