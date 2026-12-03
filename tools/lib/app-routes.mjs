@@ -23,6 +23,7 @@ export const APP_ROUTES = {
   'service-management': {route: 'service-management', title: 'Service Management'},
   'sustainability': {route: 'sustainability', title: 'Sustainability'},
   'dimensions': {route: 'dimensions', title: 'Dimensions'},
+  'subcontracting': {route: 'subcontracting', title: 'Subcontracting'},
 };
 
 /**
