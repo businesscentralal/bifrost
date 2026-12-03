@@ -182,6 +182,7 @@ const appSections = [
   ['shopify', 'Bifröst Shopify — Shopify orders, products and customers into Business Central, sales documents and refund credit memos, and prices, stock and posted shipments back to Shopify'],
   ['service-management', 'Bifröst Service Management — service orders and their release, allocation and posting, quotes, loaners, resource and fault resolution suggestions, price adjustment and service contract billing'],
   ['sustainability', 'Bifröst Sustainability — emission summaries and account balances, sustainability accounts, categories, goals and scorecards, and sustainability journals from preparation and check through preview and posting'],
+  ['dimensions', 'Bifröst Dimensions — find posted entries and documents by their dimensions, preview and run dimension corrections with validation and a correction log, background runs, and undo'],
   ['foundation', 'Bifröst Foundation (the base app, always installed) — how Bifröst works, and the standard Business Central operations'],
 ];
 
