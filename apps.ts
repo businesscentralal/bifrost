@@ -41,6 +41,7 @@ export const apps: BifrostApp[] = [
   {id: 'sustainability', title: 'Sustainability', appName: 'Bifrost Sustainability', titleIs: 'Sjálfbærni'},
   {id: 'dimensions', title: 'Dimensions', appName: 'Bifrost Dimensions', titleIs: 'Víddir'},
   {id: 'csp', title: 'CSP', appName: 'Bifrost CSP', titleIs: 'CSP'},
+  {id: 'subcontracting', title: 'Subcontracting', appName: 'Bifrost Subcontracting', titleIs: 'Undirverktakar'},
 ];
 
 /**

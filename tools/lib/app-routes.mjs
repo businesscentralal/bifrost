@@ -24,6 +24,7 @@ export const APP_ROUTES = {
   'sustainability': {route: 'sustainability', title: 'Sustainability'},
   'dimensions': {route: 'dimensions', title: 'Dimensions'},
   'csp': {route: 'csp', title: 'CSP'},
+  'subcontracting': {route: 'subcontracting', title: 'Subcontracting'},
 };
 
 /**

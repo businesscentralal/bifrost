@@ -184,6 +184,7 @@ const appSections = [
   ['sustainability', 'Bifröst Sustainability — emission summaries and account balances, sustainability accounts, categories, goals and scorecards, and sustainability journals from preparation and check through preview and posting'],
   ['dimensions', 'Bifröst Dimensions — find posted entries and documents by their dimensions, preview and run dimension corrections with validation and a correction log, background runs, and undo'],
   ['csp', 'Bifröst CSP — for support and CSP users: read users, effective permissions, the environment, job queue, sessions and locks directly, and prepare user and permission changes that a person reviews and applies in Business Central'],
+  ['subcontracting', 'Bifröst Subcontracting — Microsoft Subcontracting from an assistant: the subcontracting worksheet and its setup, subcontracting purchase orders, dispatch lists, subcontractor prices, and adjusting and reopening subcontracting WIP'],
   ['foundation', 'Bifröst Foundation (the base app, always installed) — how Bifröst works, and the standard Business Central operations'],
 ];
 

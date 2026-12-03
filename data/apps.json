@@ -620,6 +620,25 @@
       }
     },
     {
+      "appId": "a1a7e927-8beb-4ab5-b2c3-68d0f339e43b",
+      "name": "Bifrost Subcontracting",
+      "publisher": "Origo",
+      "summary": "Run Microsoft's Subcontracting app from an assistant or integration: the subcontracting worksheet, subcontracting purchase orders, dispatch lists, subcontractor prices and subcontracting WIP.",
+      "summary_is": "Stýrðu undirverktakaforriti Microsoft úr aðstoð eða samþættingu: undirverktakavinnublað, innkaupapantanir undirverktaka, afhendingarlistar, undirverktakaverð og verk í vinnslu hjá undirverktökum.",
+      "domains": [
+        "inventory"
+      ],
+      "foundationMinVersion": "28.0.19.0",
+      "status": "coming-soon",
+      "links": {
+        "appSource": null,
+        "docs": "https://docs.bifrost.origo.is/en-us/subcontracting/",
+        "repository": null,
+        "support": "https://www.origo.is/",
+        "logo": "static/img/apps/subcontracting.png"
+      }
+    },
+    {
       "appId": "61a67425-c1e2-45e1-85b5-9e01488f6c1d",
       "name": "Bifrost Shopify",
       "publisher": "Origo",

@@ -67,6 +67,13 @@ test('CSP names and routes are allowed on the first-release chapter', () => {
   }
 });
 
+test('Subcontracting names and routes are allowed on the first-release chapter', () => {
+  for (const file of ['docs/subcontracting/fixture.md',
+    'i18n/is-IS/docusaurus-plugin-content-docs-subcontracting/current/fixture.md']) {
+    assert.equal(check('Bifrost Subcontracting · Bifröst Subcontracting [Overview](/subcontracting/)', file).status, 0, file);
+  }
+});
+
 test('published Orchestrator names and routes are allowed', () => {
   for (const file of ['docs/orchestrator/fixture.md', 'help/orchestrator/fixture.md']) {
     assert.equal(check('Bifrost Orchestrator · Bifröst Orchestrator [Overview](/orchestrator/) [Help](/help/orchestrator/playbooks/)', file).status, 0, file);
