@@ -14,10 +14,19 @@ These scenarios help a quality inspector or supervisor work through an inspectio
 
 1. Select the source record for the goods and ask your assistant to create a quality inspection. Choose a template, or let the configured generation rules choose it.
 2. Open the resulting inspection in Business Central and check the source and tests before recording measurements.
-3. Ask the assistant to record the measured value for a named test on that open inspection. Review the recalculated result.
+3. Ask the assistant to record the measured value for a named test on that open inspection. Review the recalculated result. If you took a photo of the goods, ask the assistant to add it to the inspection; it replaces the inspection's most recent picture.
 4. When the inspection is ready, ask the assistant to finish it. Business Central checks the result and required item tracking. Resolve any refusal before continuing.
 
 **Result:** a finished inspection that you can review on the standard Quality Management pages. Creating the inspection does not post the source document.
+
+## Find and report on inspections
+
+1. Select a source record, such as a purchase line or an item tracking line, and ask the assistant which inspections belong to it. Choose whether to match on the item, the item tracking or the document.
+2. Review the list: newest first, with each inspection's status and result. Only the latest re-inspection of each inspection is listed unless you ask for all revisions.
+3. Ask the assistant to print the Certificate of Analysis, the Non-Conformance report or the general inspection report for one inspection, in English or Icelandic.
+4. Open the PDF and check it before you send it on.
+
+**Result:** the inspections for the source record and a PDF report. Nothing in Business Central changes.
 
 ## Correct a result or inspect again
 
@@ -30,12 +39,18 @@ These scenarios help a quality inspector or supervisor work through an inspectio
 
 ## Separate inspected stock
 
-1. Review the inspection's passed and failed quantities and choose which quantity to move.
-2. Choose the destination location or bin and check the source stock. Your inventory permissions and Business Central's location and warehouse setup determine which methods are available.
-3. Tell the assistant whether to prepare movement work or post a reclassification immediately, then confirm the intended movement.
-4. Review the resulting journals, movement work or posted entries in Business Central. Do not repeat a successful request to undo it; posted stock changes need the appropriate Business Central correction process.
+1. Review the inspection's passed and failed quantities and choose which quantity to handle, all of it or a part.
+2. Choose what should happen to the goods:
+   - **Move** them to another location or bin, as movement work or a posted reclassification.
+   - **Transfer** them to another location with an open transfer order.
+   - **Put them away** with an internal or warehouse put-away.
+   - **Write them off** with a negative inventory adjustment, with a reason code if you use one.
+   - **Change their item tracking**: a new lot, serial or package number, or a new expiration date.
+3. Check the source stock and the destination. Your inventory permissions and Business Central's location and warehouse setup determine which methods are available.
+4. For a movement, a write-off or an item tracking change, tell the assistant whether to prepare the work or post it immediately. Then confirm the request.
+5. Review the resulting journals, documents or posted entries in Business Central. Do not repeat a successful request to undo it; posted stock changes need the appropriate Business Central correction process.
 
-**Result:** the selected inspected quantity has movement work prepared or has been moved by posting, according to the method you approved.
+**Result:** the selected quantity has work prepared, a document created or a posting made, according to the method you approved.
 
 ## Return failed goods to a vendor
 
@@ -45,5 +60,16 @@ These scenarios help a quality inspector or supervisor work through an inspectio
 4. Process and post the return through your usual purchasing procedure after review.
 
 **Result:** an unposted purchase return order. Creating it does not post a vendor credit memo. Check for an existing return before asking again.
+
+## Prepare templates and scheduled inspections
+
+This scenario is for a quality administrator.
+
+1. To start a new template from an existing one, ask the assistant to copy the template to a new code, with a new description if you like. The copy has all the lines and result conditions of the original. Adjust it on the standard template page.
+2. To create inspections on a schedule, check the generation rules of the schedule group first. Every rule in the group needs a condition, item or item attribute filter.
+3. Ask the assistant to schedule the group with a start time, the weekdays and the minutes between runs. The job is created on hold.
+4. Review the job on **Job Queue Entries**. When it is right, set it to ready there, or ask the assistant to activate it when you create it.
+
+**Result:** a new template, or one recurring job that creates inspections from the generation rules. A group with a scheduled job is refused a second one; change the existing job on **Job Queue Entries**.
 
 For changes included in the app, see the [release notes](./release-notes.md).

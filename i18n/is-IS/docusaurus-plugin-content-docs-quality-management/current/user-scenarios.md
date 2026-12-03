@@ -14,10 +14,19 @@ description: "Fylgdu skoðun frá stofnun til niðurstaðna, endurskoðunar og r
 
 1. Veldu upprunafærslu varanna og biddu aðstoðina um að stofna gæðaskoðun. Veldu sniðmát eða láttu uppsettar stofnunarreglur velja það.
 2. Opnaðu skoðunina í Business Central og athugaðu uppruna og prófanir áður en mælingar eru skráðar.
-3. Biddu aðstoðina um að skrá mælt gildi fyrir tiltekna prófun á opinni skoðun. Farðu yfir endurreiknaða niðurstöðu.
+3. Biddu aðstoðina um að skrá mælt gildi fyrir tiltekna prófun á opinni skoðun. Farðu yfir endurreiknaða niðurstöðu. Ef þú tókst mynd af vörunum skaltu biðja aðstoðina um að bæta henni við skoðunina; hún kemur í stað nýjustu myndar skoðunarinnar.
 4. Þegar skoðunin er tilbúin skaltu biðja aðstoðina um að ljúka henni. Business Central athugar niðurstöðuna og nauðsynlegan vörurekjanleika. Leystu úr höfnun áður en haldið er áfram.
 
 **Niðurstaða:** lokin skoðun sem þú getur yfirfarið á hefðbundnum síðum Quality Management. Stofnun skoðunar bókar ekki upprunaskjalið.
+
+## Finna skoðanir og prenta skýrslur {#find-and-report-on-inspections}
+
+1. Veldu upprunafærslu, til dæmis innkaupalínu eða rakningarlínu, og spurðu aðstoðina hvaða skoðanir tilheyra henni. Veldu hvort leitað sé eftir vöru, vörurakningu eða skjali.
+2. Farðu yfir listann: nýjustu fyrst, með stöðu og niðurstöðu hverrar skoðunar. Aðeins nýjasta endurskoðun hverrar skoðunar er sýnd nema þú biðjir um allar útgáfur.
+3. Biddu aðstoðina um að prenta greiningarvottorð, frávikaskýrslu eða almenna skoðunarskýrslu fyrir eina skoðun, á ensku eða íslensku.
+4. Opnaðu PDF-skjalið og athugaðu það áður en þú sendir það áfram.
+
+**Niðurstaða:** skoðanir upprunafærslunnar og PDF-skýrsla. Engu er breytt í Business Central.
 
 ## Leiðrétta niðurstöðu eða skoða aftur {#correct-a-result-or-inspect-again}
 
@@ -30,12 +39,18 @@ description: "Fylgdu skoðun frá stofnun til niðurstaðna, endurskoðunar og r
 
 ## Aðskilja skoðaðar birgðir {#separate-inspected-stock}
 
-1. Farðu yfir samþykkt og hafnað magn skoðunarinnar og veldu hvort flytja eigi samþykkt eða hafnað magn.
-2. Veldu áfangastað eða hólf og athugaðu upprunabirgðirnar. Birgðaheimildir þínar og uppsetning birgðastaða og vöruhúss í Business Central ráða hvaða aðferðir eru tiltækar.
-3. Segðu aðstoðinni hvort undirbúa eigi flutningsvinnu eða bóka endurflokkun strax og staðfestu síðan fyrirhugaðan flutning.
-4. Farðu yfir dagbækur, flutningsvinnu eða bókaðar færslur í Business Central. Ekki endurtaka heppnaða beiðni til að afturkalla hana; bókaðar birgðabreytingar þarf að leiðrétta með viðeigandi ferli í Business Central.
+1. Farðu yfir samþykkt og hafnað magn skoðunarinnar og veldu hvaða magn á að meðhöndla, allt eða hluta.
+2. Veldu hvað á að gera við vörurnar:
+   - **Flytja** þær á annan birgðastað eða í annað hólf, sem flutningsvinnu eða bókaða endurflokkun.
+   - **Senda** þær á annan birgðastað með opinni millilagerfærslu.
+   - **Ganga frá** þeim með innri frágangi eða vöruhúsafrágangi.
+   - **Afskrifa** þær með neikvæðri birgðaleiðréttingu, með ástæðukóða ef hann er notaður.
+   - **Breyta vörurakningu** þeirra: nýtt lotu-, rað- eða pakkanúmer eða ný fyrningardagsetning.
+3. Athugaðu upprunabirgðirnar og áfangastaðinn. Birgðaheimildir þínar og uppsetning birgðastaða og vöruhúss í Business Central ráða hvaða aðferðir eru tiltækar.
+4. Fyrir flutning, afskrift eða breytingu á vörurakningu skaltu segja aðstoðinni hvort undirbúa eigi vinnuna eða bóka hana strax. Staðfestu síðan beiðnina.
+5. Farðu yfir færslubækur, skjöl eða bókaðar færslur í Business Central. Ekki endurtaka heppnaða beiðni til að afturkalla hana; bókaðar birgðabreytingar þarf að leiðrétta með viðeigandi ferli í Business Central.
 
-**Niðurstaða:** flutningsvinna fyrir valið skoðað magn hefur verið undirbúin eða magnið hefur verið flutt með bókun samkvæmt samþykktri aðferð.
+**Niðurstaða:** fyrir valið magn hefur vinna verið undirbúin, skjal stofnað eða bókun gerð samkvæmt samþykktri aðferð.
 
 ## Skila höfnunarmagni til lánardrottins {#return-failed-goods-to-a-vendor}
 
@@ -45,5 +60,16 @@ description: "Fylgdu skoðun frá stofnun til niðurstaðna, endurskoðunar og r
 4. Afgreiddu og bókaðu skilin samkvæmt venjulegu innkaupaferli eftir yfirferð.
 
 **Niðurstaða:** óbókuð innkaupaskilapöntun. Stofnun hennar bókar ekki kreditnótu lánardrottins. Athugaðu hvort skil hafi þegar verið stofnuð áður en þú biður aftur.
+
+## Undirbúa sniðmát og tímasettar skoðanir {#prepare-templates-and-scheduled-inspections}
+
+Þetta dæmi er fyrir gæðastjóra.
+
+1. Til að byrja nýtt sniðmát út frá fyrirliggjandi sniðmáti skaltu biðja aðstoðina um að afrita það í nýjan kóða, með nýrri lýsingu ef þú vilt. Afritið fær allar línur og niðurstöðuskilyrði upprunans. Aðlagaðu það á hefðbundinni sniðmátssíðu.
+2. Til að stofna skoðanir samkvæmt tímaáætlun skaltu fyrst athuga stofnunarreglur tímaáætlunarflokksins. Hver regla í flokknum þarf skilyrði, vörusíu eða síu á vörueigind.
+3. Biddu aðstoðina um að tímasetja flokkinn með upphafstíma, vikudögum og mínútum milli keyrslna. Verkið er stofnað í bið.
+4. Farðu yfir verkið í verkbiðraðarfærslum. Þegar það er rétt skaltu gera það tilbúið þar, eða biðja aðstoðina um að virkja það þegar það er stofnað.
+
+**Niðurstaða:** nýtt sniðmát eða eitt endurtekið verk sem stofnar skoðanir út frá stofnunarreglunum. Flokkur sem þegar hefur tímasett verk fær ekki annað; breyttu fyrirliggjandi verki í verkbiðraðarfærslum.
 
 Sjá [útgáfuupplýsingarnar á ensku](https://docs.bifrost.origo.is/en-us/quality-management/release-notes/) fyrir breytingar í forritinu.

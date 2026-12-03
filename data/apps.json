@@ -487,13 +487,13 @@
       "appId": "d3ca6790-e2c1-44c1-a026-fd75a3f5b52d",
       "name": "Bifrost Quality Management",
       "publisher": "Origo",
-      "summary": "Create and complete quality inspections, record test results, arrange re-inspections and handle inspected inventory through Microsoft Quality Management.",
-      "summary_is": "Stofnaðu og ljúktu gæðaskoðunum, skráðu prófunarniðurstöður, stofnaðu endurskoðanir og ráðstafaðu skoðuðum birgðum með Quality Management frá Microsoft.",
+      "summary": "Create, find and complete quality inspections, record test results and pictures, print quality reports, arrange re-inspections and handle inspected inventory through Microsoft Quality Management.",
+      "summary_is": "Stofnaðu, finndu og ljúktu gæðaskoðunum, skráðu prófunarniðurstöður og myndir, prentaðu gæðaskýrslur, stofnaðu endurskoðanir og ráðstafaðu skoðuðum birgðum með Quality Management frá Microsoft.",
       "domains": [
         "inventory",
         "purchasing"
       ],
-      "foundationMinVersion": "28.0.15.6",
+      "foundationMinVersion": "28.0.19.0",
       "status": "coming-soon",
       "links": {
         "appSource": null,
