@@ -16,12 +16,14 @@ setup per company; it is created the first time the page opens.
 
 ![Document Exchange Setup with the Advania and Unimaze groups, each with its environment set to Production and the credentials not set, and the secure connection status showing not connected on a development install](/img/iceland-docex/en-us/docex-setup.png)
 
-Each network has its own group with an **Environment** field and a read-only **Credentials** status.
+Each network has its own group with an **Environment** field and a read-only **Credentials** status
+(for Centara, **Client Credentials**).
 
 | Group | Fields |
 | --- | --- |
 | **Advania** | **Advania Environment** (Production or Test), **Advania Web UI User Name**, **Credentials** |
 | **Unimaze** | **Unimaze Environment** (Production or Test), **Credentials** |
+| **Centara** | **Centara Environment** (Production or Test (staging)), **Client Credentials** |
 
 - **Environment** decides which service is called. Credentials are stored per network **and** per
   environment, so a Test credential is never used for a Production call. When you change the environment, the
@@ -39,6 +41,7 @@ Bifröst secret store and never shown again.
 | --- | --- |
 | Advania | The user name and password of the Advania web service user. |
 | Unimaze | The user name and password. To sign in with an API key instead, leave the user name empty and store the key with **Set Password or API Key**. |
+| Centara | The client ID and client secret from Centara's customer portal. Centara needs no API key. |
 
 Credentials are not copied from an earlier app or an upgrade. Enter them again after installing.
 
@@ -55,6 +58,9 @@ Credentials are not copied from an earlier app or an upgrade. Enter them again a
 | **Unimaze** | **Set Username** / **Set Password or API Key** | Stores the value for the selected environment. |
 | | **Clear Credentials** | Removes both values for the selected environment, after you confirm. |
 | | **Test Unimaze Connection** | Signs in to Unimaze and shows the company's party on the network, found by the **Registration No.** on **Company Information**, and how many messages are in the inbox and unread, or says why the connection failed and what to check. |
+| **Centara** | **Set Centara Client ID** / **Set Centara Client Secret** | Stores the value for the selected environment. |
+| | **Clear Centara Credentials** | Removes the client ID and client secret for the selected environment, after you confirm. |
+| | **Check Centara Connection** | Signs in to Centara with the client ID and client secret and says whether the connection succeeded, or why it failed and what to check. |
 | **General** | Refresh secure connection status | Checks the secure connection again and updates its status. |
 | | **App Secrets** | Opens the list of the app's secrets: which are stored, when and by whom. |
 | | **Setup Wizard** | Opens the Bifrost Setup Wizard, which allows HTTP requests for the Bifröst apps. |
@@ -92,9 +98,11 @@ network succeeds and **Bifrost Setup** shows a notification with **Start setup w
 1. On **Bifrost Setup**, choose **Document Exchange Setup**. If HTTP requests are not allowed yet, choose
    **Setup Wizard** first.
 2. Make sure **Registration No.** on **Company Information** holds the company's kennitala.
-3. Choose **Test** as the environment of each network you use.
-4. Enter the credentials with **Set Username** and **Set Password** (or **Set Password or API Key**).
-5. Choose **Test Advania Connection** or **Test Unimaze Connection** and read the result.
+3. Choose **Test** as the environment of each network you use (for Centara, **Test (staging)**).
+4. Enter the credentials with **Set Username** and **Set Password** (or **Set Password or API Key**;
+   for Centara, **Set Centara Client ID** and **Set Centara Client Secret**).
+5. Choose **Test Advania Connection**, **Test Unimaze Connection** or **Check Centara Connection** and read
+   the result.
 6. If you receive invoices, choose **Update BII Data Exchange Definitions** and fill in the
    [BIS30 Code Map](/help/iceland-docex/bis30-code-map/) and the
    [Vendor VAT G/L Account Map](/help/iceland-docex/vend-vat-gl-map/).
