@@ -197,18 +197,10 @@
         },
         "status": { "$ref": "#/$defs/status" },
         "setupPage": {
-          "description": "The app's own setup page in Business Central, or null when the app is set up on Bifrost Setup (Bifrost Foundation). Foundation's Help.Apps.Get builds the web client URL from the id at runtime, only for installed apps, because tenant, environment and company differ per caller.",
+          "description": "Page object ID of the app's own setup page in Business Central, or null when the app is set up on Bifrost Setup (Bifrost Foundation). Foundation's Help.Apps.Get builds the web client URL from the id at runtime, only for installed apps, and reads the localized page caption from AllObjWithCaption, because tenant, environment, company and language differ per caller.",
           "oneOf": [
             { "type": "null" },
-            {
-              "type": "object",
-              "required": ["id", "caption"],
-              "additionalProperties": false,
-              "properties": {
-                "id": { "type": "integer", "minimum": 1, "description": "Page object ID." },
-                "caption": { "type": "string", "minLength": 1, "description": "English page caption, for readers; Business Central shows the user's language." }
-              }
-            }
+            { "type": "integer", "minimum": 1 }
           ]
         },
         "links": { "$ref": "#/$defs/links" },

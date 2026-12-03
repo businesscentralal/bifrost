@@ -12,10 +12,7 @@
       ],
       "foundationMinVersion": "28.0.0.0",
       "status": "available",
-      "setupPage": {
-        "id": 10077914,
-        "caption": "Bifrost Setup"
-      },
+      "setupPage": 10077914,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_foundation%7CPAPPID.7505e808-6e52-4b96-a328-82573391297a",
         "docs": "https://docs.bifrost.origo.is/en-us/foundation/",
@@ -35,10 +32,7 @@
       ],
       "foundationMinVersion": "28.0.0.0",
       "status": "available",
-      "setupPage": {
-        "id": 10035421,
-        "caption": "Bifrost Language Models Setup"
-      },
+      "setupPage": 10035421,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_language_models%7CPAPPID.f1722684-0c24-4022-a2e0-0f63154aca76",
         "docs": "https://docs.bifrost.origo.is/en-us/language-models/",
@@ -59,10 +53,7 @@
       ],
       "foundationMinVersion": "28.0.3.530",
       "status": "available",
-      "setupPage": {
-        "id": 10035135,
-        "caption": "Bifrost Attachments Setup"
-      },
+      "setupPage": 10035135,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_attachments%7CPAPPID.672df32a-a0c5-4a22-b591-0efa38023e95",
         "docs": "https://docs.bifrost.origo.is/en-us/attachments/",
@@ -101,10 +92,7 @@
       ],
       "foundationMinVersion": "28.0.4.554",
       "status": "available",
-      "setupPage": {
-        "id": 10035536,
-        "caption": "Bifrost Orchestrator Setup"
-      },
+      "setupPage": 10035536,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_orchestrator%7CPAPPID.7da3f512-5c19-47cd-bbe4-4c2bc713f1db",
         "docs": "https://docs.bifrost.origo.is/en-us/orchestrator/",
@@ -148,10 +136,7 @@
       ],
       "foundationMinVersion": "28.0.3.530",
       "status": "available",
-      "setupPage": {
-        "id": 10076835,
-        "caption": "Inventory Setup"
-      },
+      "setupPage": 10076835,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_inventory%7CPAPPID.02701c94-c962-4825-92c7-ef9f70311a2b",
         "docs": "https://docs.bifrost.origo.is/en-us/inventory/",
@@ -332,10 +317,7 @@
       ],
       "foundationMinVersion": "28.0.2.523",
       "status": "available",
-      "setupPage": {
-        "id": 10077382,
-        "caption": "Bifrost Iceland Setup"
-      },
+      "setupPage": 10077382,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_iceland%7CPAPPID.e1276ba8-3405-4589-ba68-51d725992ef6",
         "docs": "https://docs.bifrost.origo.is/en-us/iceland/",
@@ -386,10 +368,7 @@
       ],
       "foundationMinVersion": "28.0.0.186",
       "status": "available",
-      "setupPage": {
-        "id": 10036398,
-        "caption": "Document Exchange Setup"
-      },
+      "setupPage": 10036398,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_iceland_docex%7CPAPPID.54d53040-b92f-4745-8980-89573b6b0463",
         "docs": "https://docs.bifrost.origo.is/en-us/iceland-docex/",
@@ -420,10 +399,7 @@
       ],
       "foundationMinVersion": "28.0.2.523",
       "status": "available",
-      "setupPage": {
-        "id": 10035693,
-        "caption": "Bifrost Iceland Treasury Setup"
-      },
+      "setupPage": 10035693,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_iceland_treasury%7CPAPPID.54f038b6-4e7a-4e7d-bd95-a70587f27dd2",
         "docs": "https://docs.bifrost.origo.is/en-us/iceland-treasury/",
@@ -475,10 +451,7 @@
       ],
       "foundationMinVersion": "28.0.15.0",
       "status": "available",
-      "setupPage": {
-        "id": 70013500,
-        "caption": "Projects Setup"
-      },
+      "setupPage": 70013500,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_projects%7CPAPPID.c847bab7-2525-4ff5-93c4-15512b3be1e5",
         "docs": "https://docs.bifrost.origo.is/en-us/projects/",
