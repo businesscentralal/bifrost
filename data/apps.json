@@ -582,6 +582,25 @@
       }
     },
     {
+      "appId": "a28df59b-665a-4e29-a84b-8fa4de15eec1",
+      "name": "Bifrost Dimensions",
+      "publisher": "Origo",
+      "summary": "Find posted entries and documents by their dimensions, preview and run dimension corrections with validation and a correction log, and undo them.",
+      "summary_is": "Finndu bókaðar færslur og bókuð skjöl eftir víddum, forskoðaðu og framkvæmdu víddaleiðréttingar með sannprófun og leiðréttingarskrá, og afturkallaðu þær.",
+      "domains": [
+        "finance"
+      ],
+      "foundationMinVersion": "28.0.19.0",
+      "status": "coming-soon",
+      "links": {
+        "appSource": null,
+        "docs": "https://docs.bifrost.origo.is/en-us/dimensions/",
+        "repository": null,
+        "support": "https://www.origo.is/",
+        "logo": "static/img/apps/dimensions.png"
+      }
+    },
+    {
       "appId": "61a67425-c1e2-45e1-85b5-9e01488f6c1d",
       "name": "Bifrost Shopify",
       "publisher": "Origo",
