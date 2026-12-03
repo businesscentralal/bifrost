@@ -60,6 +60,13 @@ test('Dimensions names and routes are allowed on the first-release chapter', () 
   }
 });
 
+test('CSP names and routes are allowed on the first-release chapter', () => {
+  for (const file of ['docs/csp/fixture.md',
+    'i18n/is-IS/docusaurus-plugin-content-docs-csp/current/fixture.md']) {
+    assert.equal(check('Bifrost CSP · Bifröst CSP [Overview](/csp/)', file).status, 0, file);
+  }
+});
+
 test('published Orchestrator names and routes are allowed', () => {
   for (const file of ['docs/orchestrator/fixture.md', 'help/orchestrator/fixture.md']) {
     assert.equal(check('Bifrost Orchestrator · Bifröst Orchestrator [Overview](/orchestrator/) [Help](/help/orchestrator/playbooks/)', file).status, 0, file);
