@@ -617,6 +617,25 @@
       }
     },
     {
+      "appId": "8f42bceb-ae75-4611-b786-3775d870a86c",
+      "name": "Bifrost CSP",
+      "publisher": "Origo",
+      "summary": "For support and CSP users: read users, permissions and the environment directly, and prepare user and permission changes that a person reviews and applies in Business Central.",
+      "summary_is": "Fyrir stoðþjónustu- og CSP-notendur: lestu notendur, heimildir og umhverfið beint og undirbúðu breytingar á notendum og heimildum sem einstaklingur fer yfir og framkvæmir í Business Central.",
+      "domains": [
+        "other"
+      ],
+      "foundationMinVersion": "28.0.20.0",
+      "status": "coming-soon",
+      "links": {
+        "appSource": null,
+        "docs": "https://docs.bifrost.origo.is/en-us/csp/",
+        "repository": null,
+        "support": "https://www.origo.is/",
+        "logo": "static/img/apps/csp.png"
+      }
+    },
+    {
       "appId": "a1a7e927-8beb-4ab5-b2c3-68d0f339e43b",
       "name": "Bifrost Subcontracting",
       "publisher": "Origo",
