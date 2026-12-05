@@ -14,7 +14,7 @@ connected to Bifröst. See "Test Credentials" and "AI assistant" below.
 
 ## Test Credentials
 
-This extension exchanges documents through the Advania and Unimaze networks.
+This extension exchanges documents through the Advania, Unimaze and Centara networks.
 
 **Provide:** Test credentials for the Unimaze test environment for two test parties, a sender and a
 receiver, each with the kennitala the party is registered with. Origo supplies them with the submission.
@@ -22,6 +22,12 @@ The credentials are entered with **Set Username** and **Set Password or API Key*
 Exchange Setup** page and kept in the Bifröst secret store; the page shows only whether they are stored.
 The network finds the company by the **Registration No.** on **Company Information**, so the scenarios
 switch it between the two test parties.
+
+For Scenario 10, **provide** also a test client ID and client secret for Centara's test environment
+(staging), for a test company registered there with its kennitala, the kennitala of a Peppol participant
+that can receive invoices, and at least one test invoice waiting in the test company's received invoices.
+Origo supplies them with the submission. They are entered with **Set Centara Client ID** and **Set Centara
+Client Secret** on **Document Exchange Setup**; the page shows only whether they are stored.
 
 The Peppol code lists need no credentials.
 
@@ -53,7 +59,7 @@ Request Log**, with the credentials masked.
 
 ### Expected Results
 - The extension installs without errors
-- "Document Exchange Setup" opens with an "Advania" and a "Unimaze" group, each with an environment and a "Credentials" status of "Not set"
+- "Document Exchange Setup" opens with an "Advania", a "Unimaze" and a "Centara" group, each with an environment and a status of "Not set" ("Credentials", for Centara "Client Credentials")
 
 ---
 
@@ -197,7 +203,38 @@ Request Log**, with the credentials masked.
 
 ---
 
-## Scenario 10: Uninstall
+## Scenario 10: Send and receive through Centara
+
+**Area:** Sales and Purchase
+
+### Setup
+1. On "Company Information", set "Registration No." to the kennitala of the Centara test company
+2. On "Document Exchange Setup", set "Centara Environment" to "Test (staging)", choose "Set Centara Client ID" and "Set Centara Client Secret" and enter the Centara test values
+3. A customer with the kennitala of the receiving Peppol participant in "Registration No.", and a posted sales invoice for it, for example two lines of 10 pieces at 1.500 ISK each
+4. At least one test invoice from a supplier waiting in Centara's received invoices for the test company, and a vendor with the supplier's kennitala in "Registration No."
+
+### Steps
+1. Choose "Check Centara Connection"
+2. Ask the assistant: "Can the company with kennitala [kennitala] receive e-invoices? Look it up through Centara."
+3. Ask the assistant: "Send posted sales invoice [invoice no.] to the customer as an e-invoice through Centara."
+4. Open the posted sales invoice and look at "Document Exchange Status"
+5. Ask the assistant: "What is the delivery status of invoice [invoice no.] at Centara?"
+6. Ask the assistant to send the same invoice again through Centara
+7. Ask the assistant: "Which invoices have we received in Centara? Bring the new ones into Business Central as incoming documents."
+8. Open "Incoming Documents", then repeat step 7
+
+### Expected Results
+- Step 1 says that the connection to Centara succeeded
+- Step 2 says whether the participant is registered and which kinds of document it can receive
+- Step 3 confirms that Centara accepted the invoice; step 4 shows "Sent to Document Exchange Service"
+- Step 5 returns the status from Centara; a status code Centara has not documented is shown as unknown, with Centara's own code
+- Step 6 is refused: the invoice has already been sent; nothing is sent
+- Step 7 lists the received invoices, oldest first, and creates one incoming document for each new invoice, with the e-invoice attached and the supplier's kennitala filled in
+- Step 8 shows the new incoming documents; repeating step 7 creates nothing new, and the invoices are reported as already imported
+
+---
+
+## Scenario 11: Uninstall
 
 **Area:** Installation
 

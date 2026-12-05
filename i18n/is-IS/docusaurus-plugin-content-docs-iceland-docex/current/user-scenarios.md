@@ -14,7 +14,7 @@ Bifröst. Sjá „Prófunarauðkenni“ og „Aðstoðarmaður“ hér fyrir ne�
 
 ## Prófunarauðkenni {#test-credentials}
 
-Þessi viðbót skiptist á skjölum í gegnum skjalaskiptanet Advania og Unimaze.
+Þessi viðbót skiptist á skjölum í gegnum skjalaskiptanet Advania, Unimaze og Centara.
 
 **Útvegið:** Prófunarauðkenni fyrir prófunarumhverfi Unimaze fyrir tvo prófunaraðila, sendanda og
 viðtakanda, hvorn með þeirri kennitölu sem aðilinn er skráður með. Origo lætur þau fylgja umsókninni.
@@ -22,6 +22,13 @@ Auðkennin eru slegin inn með **Skrá notandanafn** og **Skrá lykilorð eða A
 **Uppsetning skjalaskipta** og geymd í leyndarmálageymslu Bifröst; síðan sýnir aðeins hvort þau séu
 geymd. Netið finnur fyrirtækið eftir **Kennitala** í **Fyrirtækjaupplýsingum**, svo sviðsmyndirnar skipta
 henni á milli prófunaraðilanna tveggja.
+
+Fyrir sviðsmynd 10 **útvegið** einnig prófunarbiðlaraauðkenni og -biðlaraleyndarmál fyrir prófunarumhverfi
+Centara (sandkassa), fyrir prófunarfyrirtæki sem er skráð þar með kennitölu sinni, kennitölu
+Peppol-þátttakanda sem getur tekið á móti reikningum, og að minnsta kosti einn prófunarreikning sem bíður í
+mótteknum reikningum prófunarfyrirtækisins. Origo lætur þau fylgja umsókninni. Þau eru slegin inn með
+**Skrá Centara biðlaraauðkenni** og **Skrá Centara biðlaraleyndarmál** á **Uppsetning skjalaskipta**;
+síðan sýnir aðeins hvort þau séu geymd.
 
 Peppol-kóðalistarnir krefjast engra auðkenna.
 
@@ -53,7 +60,7 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 
 ### Væntar niðurstöður {#expected-results}
 - Viðbótin er sett upp án villna
-- „Uppsetning skjalaskipta“ opnast með flokkunum „Advania“ og „Unimaze“, hvorum með umhverfi og stöðunni „Ekki skráðar“ í „Innskráningarupplýsingar“
+- „Uppsetning skjalaskipta“ opnast með flokkunum „Advania“, „Unimaze“ og „Centara“, hverjum með umhverfi og stöðunni „Ekki skráðar“ („Innskráningarupplýsingar“, hjá Centara „Biðlaraauðkenni“)
 
 ---
 
@@ -197,14 +204,45 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 
 ---
 
-## Sviðsmynd 10: Fjarlæging {#scenario-10-uninstall}
+## Sviðsmynd 10: Senda og taka á móti í gegnum Centara {#scenario-10-send-and-receive-through-centara}
+
+**Svið:** Sala og innkaup
+
+### Undirbúningur {#setup-5}
+1. Á „Fyrirtækjaupplýsingar“ setur þú „Kennitala“ á kennitölu prófunarfyrirtækisins hjá Centara
+2. Á „Uppsetning skjalaskipta“ setur þú „Centara umhverfi“ á „Sandkassi“, velur „Skrá Centara biðlaraauðkenni“ og „Skrá Centara biðlaraleyndarmál“ og slærð inn prófunargildin fyrir Centara
+3. Viðskiptamaður með kennitölu Peppol-viðtakandans í „Kennitala“, og bókaður sölureikningur á hann, til dæmis tvær línur með 10 stykkjum á 1.500 kr. hvert
+4. Að minnsta kosti einn prófunarreikningur frá birgi sem bíður í mótteknum reikningum Centara hjá prófunarfyrirtækinu, og lánardrottinn með kennitölu birgisins í „Kennitala“
+
+### Skref {#steps-9}
+1. Veldu „Athuga Centara tengingu“
+2. Spyrðu aðstoðarmanninn: „Getur fyrirtækið með kennitöluna [kennitala] tekið á móti rafrænum reikningum? Flettu því upp í gegnum Centara.“
+3. Spyrðu aðstoðarmanninn: „Sendu bókaða sölureikninginn [reikningsnr.] til viðskiptamannsins sem rafrænan reikning í gegnum Centara.“
+4. Opnaðu bókaða sölureikninginn og skoðaðu stöðu skjalaskipta
+5. Spyrðu aðstoðarmanninn: „Hver er afhendingarstaða reiknings [reikningsnr.] hjá Centara?“
+6. Biddu aðstoðarmanninn að senda sama reikning aftur í gegnum Centara
+7. Spyrðu aðstoðarmanninn: „Hvaða reikningar hafa borist okkur í Centara? Sæktu þá nýju inn í Business Central sem skjöl á innleið.“
+8. Opnaðu skjöl á innleið og endurtaktu svo skref 7
+
+### Væntar niðurstöður {#expected-results-9}
+- Skref 1 segir að tenging við Centara hafi tekist
+- Skref 2 segir hvort þátttakandinn sé skráður og hvaða tegundum skjala hann getur tekið á móti
+- Skref 3 staðfestir að Centara hafi tekið við reikningnum; skref 4 sýnir að skjalið hafi verið sent til skjalaskiptaþjónustu
+- Skref 5 skilar stöðunni frá Centara; stöðukóði sem Centara hefur ekki lýst birtist sem óþekktur, með eigin kóða Centara
+- Skrefi 6 er hafnað: reikningurinn hefur þegar verið sendur; ekkert er sent
+- Skref 7 listar móttekna reikninga, elstu fyrst, og stofnar eitt skjal á innleið fyrir hvern nýjan reikning, með rafræna reikninginn sem viðhengi og kennitölu birgisins skráða
+- Skref 8 sýnir nýju skjölin á innleið; þegar skref 7 er endurtekið er ekkert nýtt stofnað og reikningarnir sagðir þegar innfluttir
+
+---
+
+## Sviðsmynd 11: Fjarlæging {#scenario-11-uninstall}
 
 **Svið:** Uppsetning
 
-### Skref {#steps-9}
+### Skref {#steps-10}
 1. Opnaðu „Umsjón viðbóta“ og fjarlægðu „Bifrost Iceland DocEx“
 2. Settu hana upp aftur
 
-### Væntar niðurstöður {#expected-results-9}
+### Væntar niðurstöður {#expected-results-10}
 - Viðbótin er fjarlægð og sett upp aftur án villna
 - Bifrost Foundation og önnur Bifröst-forrit virka áfram
