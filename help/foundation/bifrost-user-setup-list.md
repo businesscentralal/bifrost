@@ -32,7 +32,7 @@ When the user first uses Bifröst, the pre-added setup is kept as it is. Nobody 
 -   **Logging.** The user's messages are logged under that user, with or without a setup.
 -   **Charging.** A user with a setup is charged by the **Charge Type** on the setup. A user without a setup can still use Bifröst and is charged as the pool for the account: **User** for a person, **App Registration** for an application.
 -   **User quota.** The **Monthly Message Quota** is a field on the setup, so a user without a setup has no per-user quota. The company and pool quotas apply to every user. See [How the monthly quotas are counted](/licensing/license-types/#how-monthly-quotas-are-counted).
--   **User count.** The number of users on the license is the number of setups, so a user without a setup is not counted.
+-   **User count.** The license counts distinct users with an **Active** setup in at least one company. Each user is counted once across all companies. A user without a setup, or with only inactive setups, is not counted.
 
 ## Fields
 
