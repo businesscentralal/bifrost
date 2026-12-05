@@ -150,6 +150,16 @@
         }
       }
     },
+    "guidanceExamples": {
+      "type": "object",
+      "required": ["everyday", "advanced"],
+      "additionalProperties": false,
+      "description": "Two short examples: one for everyday work, one advanced. One line each.",
+      "properties": {
+        "everyday": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n]+$", "description": "Example for everyday work." },
+        "advanced": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n]+$", "description": "Example for an advanced user." }
+      }
+    },
     "app": {
       "type": "object",
       "required": ["appId", "name", "publisher", "summary", "domains", "foundationMinVersion", "status", "links"],
@@ -211,6 +221,42 @@
             "$ref": "#/$defs/signal"
           },
           "description": "Optional detection rules for Foundation's setup guidance (max 5 per app, 60 in total)."
+        },
+        "tryFirst": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "^[^\\r\\n]+$",
+          "description": "Optional. The first thing to try once the app is set up, in one line. Needs tryFirst_is. Content comes only from the confirmed setup guidance (#242)."
+        },
+        "tryFirst_is": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "^[^\\r\\n]+$",
+          "description": "Icelandic twin of tryFirst. Required when tryFirst is set, and the other way round."
+        },
+        "examples": {
+          "$ref": "#/$defs/guidanceExamples",
+          "description": "Optional everyday and advanced examples. Needs examples_is."
+        },
+        "examples_is": {
+          "$ref": "#/$defs/guidanceExamples",
+          "description": "Icelandic twin of examples. Required when examples is set, and the other way round."
+        },
+        "scenario": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "pattern": "^[^\\r\\n]+$",
+          "description": "Optional. One line for people who do not have the app: what it would do for them. Needs scenario_is."
+        },
+        "scenario_is": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "pattern": "^[^\\r\\n]+$",
+          "description": "Icelandic twin of scenario. Required when scenario is set, and the other way round."
         }
       }
     }

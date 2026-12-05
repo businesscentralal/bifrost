@@ -7,6 +7,10 @@
  * Also checks the optional per-app `signals` detection rules (caps, uniqueness, both
  * languages; see tools/lib/signals.mjs).
  *
+ * Also checks the optional setup-guidance fields tryFirst, examples and
+ * scenario (#242): each needs its is-IS twin and no value is blank (lengths and
+ * the one-line rule are in the schema; see tools/lib/guidance.mjs).
+ *
  * Also checks data/versions.json: schemaVersion stays 1, and every released
  * entry has a non-empty brief and description (copied from that version's
  * app.json by tools/update-released-version.mjs).
@@ -31,6 +35,7 @@ import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 import {missingLiveConfirmations, releasedCopyErrors, versionChanges} from './lib/versions-file.mjs';
 import {signalErrors} from './lib/signals.mjs';
+import {guidanceErrors} from './lib/guidance.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataPath = path.join(root, 'data', 'apps.json');
@@ -149,6 +154,14 @@ for (const message of signalErrors(apps)) fail(message);
 const signalTests = spawnSync(process.execPath, ['--test', path.join(root, 'tools/signals.test.mjs')], {encoding: 'utf8'});
 if (signalTests.status !== 0) {
   fail(`signals tests failed:\n${signalTests.stdout}${signalTests.stderr}`);
+}
+
+// --- setup guidance (#242): is-IS twins, no blank values ---------------------------------
+for (const message of guidanceErrors(apps)) fail(message);
+
+const guidanceTests = spawnSync(process.execPath, ['--test', path.join(root, 'tools/guidance.test.mjs')], {encoding: 'utf8'});
+if (guidanceTests.status !== 0) {
+  fail(`guidance tests failed:\n${guidanceTests.stdout}${guidanceTests.stderr}`);
 }
 
 // --- versions.json: brief and description on every released entry ----------------------
