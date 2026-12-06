@@ -18,6 +18,7 @@
     "test:versions": "node --test tools/versions-file.test.mjs",
     "test:signals": "node --test tools/signals.test.mjs",
     "test:guidance": "node --test tools/guidance.test.mjs",
+    "test:what-you-need": "node --test tools/what-you-need.test.mjs",
     "typecheck": "tsc",
     "check:ip-boundary": "npm run test:ip-boundary && node tools/check-docs.mjs ipBoundary",
     "check:docs": "node tools/check-docs.mjs",
