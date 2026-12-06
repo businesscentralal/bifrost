@@ -11,6 +11,12 @@
  * scenario (#242): each needs its is-IS twin and no value is blank (lengths and
  * the one-line rule are in the schema; see tools/lib/guidance.mjs).
  *
+ * Also checks the optional "What you need" rows (#280): no blank language, no text
+ * that looks like a secret or personal data, no duplicate value within an app, and
+ * the help pages: an app with rows has ::what-you-need on an EN and an is-IS help
+ * page, and that page has no hand-written "What you need" section (see
+ * tools/lib/what-you-need.mjs; shape and limits are in the schema).
+ *
  * Also checks data/versions.json: schemaVersion stays 1, and every released
  * entry has a non-empty brief and description (copied from that version's
  * app.json by tools/update-released-version.mjs).
@@ -36,6 +42,7 @@ import addFormats from 'ajv-formats';
 import {missingLiveConfirmations, releasedCopyErrors, versionChanges} from './lib/versions-file.mjs';
 import {signalErrors} from './lib/signals.mjs';
 import {guidanceErrors} from './lib/guidance.mjs';
+import {whatYouNeedErrors, pageErrors, helpPages} from './lib/what-you-need.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataPath = path.join(root, 'data', 'apps.json');
@@ -162,6 +169,15 @@ for (const message of guidanceErrors(apps)) fail(message);
 const guidanceTests = spawnSync(process.execPath, ['--test', path.join(root, 'tools/guidance.test.mjs')], {encoding: 'utf8'});
 if (guidanceTests.status !== 0) {
   fail(`guidance tests failed:\n${guidanceTests.stdout}${guidanceTests.stderr}`);
+}
+
+// --- What you need (#280): text rules and help-page placement ---------------------------
+for (const message of whatYouNeedErrors(apps)) fail(message);
+for (const message of pageErrors(apps, helpPages(root))) fail(message);
+
+const whatYouNeedTests = spawnSync(process.execPath, ['--test', path.join(root, 'tools/what-you-need.test.mjs')], {encoding: 'utf8'});
+if (whatYouNeedTests.status !== 0) {
+  fail(`what-you-need tests failed:\n${whatYouNeedTests.stdout}${whatYouNeedTests.stderr}`);
 }
 
 // --- versions.json: brief and description on every released entry ----------------------
