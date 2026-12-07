@@ -17,6 +17,8 @@ A file account holds the provider configuration. A Bifröst storage connection s
 2. If setup is incomplete, choose **Setup Wizard** and complete the shared Bifröst setup. An administrator must allow the required HTTP requests.
 3. Return to **Bifrost Attachments Setup**. Its **Storage Connections** section shows the connections already configured.
 
+![Attachments setup with the storage actions and an empty connection list](/img/guides/en-us/attachments-storage-setup-settings.png)
+
 The separate Attachments setup wizard checks HTTP access: read its welcome, choose **Next**, enable HTTP requests or ask an administrator to do so, choose **Verify**, then continue and finish. Completing that wizard does not register a file account. See [Attachments setup](/help/attachments/attachments-setup/) and [wizard help](/help/attachments/storage-setup/#attachments-setup-wizard).
 
 ## Register the file account
@@ -27,6 +29,8 @@ The separate Attachments setup wizard checks HTTP access: read its welcome, choo
 4. Finish the wizard. Choose **Storage Setup** to check that the registered account appears.
 
 The connector determines the account settings and checks. If it cannot connect, resolve the account configuration and provider permissions before creating a Bifröst connection.
+
+![The file account wizard welcomes you before you choose a connector](/img/guides/en-us/attachments-storage-setup-wizard-welcome.png)
 
 ## Create and test the connection
 

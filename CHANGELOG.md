@@ -4,7 +4,7 @@
 
 ### Documentation
 
-- Attachments usage guide (English and Icelandic): explain selecting the file account through its lookup and selecting it again after changing the connector. No objects added.
+- Attachments usage guide (English and Icelandic): explain selecting the file account through its lookup and selecting it again after changing the connector; add matching screenshots of Attachments setup and the file-account wizard welcome. No objects added.
 
 ### Added
 

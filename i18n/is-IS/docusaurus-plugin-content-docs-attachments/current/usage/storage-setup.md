@@ -17,6 +17,8 @@ Skráareikningur geymir stillingar fyrir veitandann. Geymslutenging í Bifröst 
 2. Ef uppsetningu er ólokið skaltu velja **Uppsetningarleiðsögn** og ljúka sameiginlegri uppsetningu Bifröst. Stjórnandi þarf að leyfa nauðsynlegar HTTP-beiðnir.
 3. Farðu aftur í **Uppsetning Bifröst viðhengja**. Hlutinn **Geymslutengingar** sýnir tengingar sem þegar hafa verið settar upp.
 
+![Uppsetning viðhengja með geymsluaðgerðum og tómum lista yfir tengingar](/img/guides/is-is/attachments-storage-setup-settings.png)
+
 Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu innganginn, veldu **Áfram**, virkjaðu HTTP-beiðnir eða fáðu stjórnanda til þess, veldu **Staðfesta** og ljúktu síðan leiðsögninni. Þetta skráir ekki skráareikning. Sjá [uppsetningu viðhengja](/help/attachments/attachments-setup/) og [hjálp við geymsluuppsetningu](/help/attachments/storage-setup/).
 
 ## Skrá skráareikning
@@ -27,6 +29,8 @@ Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu inngangi
 4. Ljúktu leiðsögninni. Veldu **Uppsetning geymslu** og staðfestu að skráði reikningurinn birtist.
 
 Tengillinn ræður hvaða stillingar og athuganir reikningurinn þarf. Ef tenging tekst ekki skaltu leiðrétta reikningsstillingar og heimildir hjá veitandanum áður en þú stofnar Bifröst tengingu.
+
+![Upphafssíða leiðsagnarforrits fyrir skráareikninga áður en tengill er valinn](/img/guides/is-is/attachments-storage-setup-wizard-welcome.png)
 
 ## Stofna og prófa tengingu
 
