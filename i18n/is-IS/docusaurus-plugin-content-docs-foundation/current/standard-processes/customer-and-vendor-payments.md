@@ -10,12 +10,16 @@ Biddu aðstoðarmanninn að jafna greiðslu á móti reikningi, afjafna þá jö
 
 ## Hvað er hægt að gera {#what-you-can-do}
 
-- **Jafna** opnar færslur viðskiptamanns hverja við aðra, eða opnar færslur lánardrottins hverja við aðra, og bóka jöfnunina svo færslurnar lokist.
+- **Jafna** opnar færslur viðskiptamanns hverja við aðra, eða opnar færslur lánardrottins hverja við aðra, og bóka jöfnunina þannig að eftirstöðvar þeirra lækki eða verði núll.
 - **Afjafna** bókaða jöfnun svo færslurnar verði opnar aftur.
 - **Leggja til lánardrottnagreiðslur** í greiðslubókarkeyrslu sem er þegar til. Tillagan bætir við línum og bókar ekkert.
 - **Lesa** eftirstöðvar lánsheimildar viðskiptamanns, vörurnar sem hann fékk reikningsfærðar og reikningsyfirlit á PDF-skjali.
 
 Jöfnun viðskiptamanna og lánardrottna fylgir sömu reglum. Síðurnar í Business Central eru Færslur viðskiptamannabókar og Færslur lánardrottnabókar.
+
+## Áður en hafist er handa {#before-you-start}
+
+Hafa þarf viðskiptamann eða lánardrottin með bókuðum reikningum og greiðslum, greiðslubókarkeyrslu og heimildirnar sem lýst er hér að neðan. Fyrir reikningsyfirlit skaltu yfirfara staðlaða yfirlitsskýrslu og útlit hennar með kerfisstjóra.
 
 ## Jafna færslur {#applying-entries}
 
@@ -29,13 +33,15 @@ Jöfnun viðskiptamanna og lánardrottna fylgir sömu reglum. Síðurnar í Busi
 - Ef þú sleppir upphæðinni eru allar eftirstöðvarnar jafnaðar, að því marki sem nefndu færslurnar leyfa.
 - Business Central getur veitt greiðsluafslátt eða greiðsluvikmörk og jafnað þá aðra upphæð, eða jafnað líka færslu sem þú nefndir ekki. Þá er ekkert jafnað.
 
-Þegar athuganirnar standast merkir Bifröst aðeins nefndu færslurnar og bókar í gegnum eigin jöfnun Business Central á bókuðum færslum. Jöfnunarkenni, upphæð til jöfnunar og merking jöfnunarfærslunnar eru skrifuð fyrir þessa keyrslu.
+Þegar athuganirnar standast jafnar Bifröst aðeins nefndu færslurnar í Business Central. Endurnýjaðu færslur viðskiptamannabókar eða lánardrottnabókar og athugaðu eftirstöðvarnar. Skoðaðu jafnaðar færslur eða sundurliðaðar færslur til að yfirfara jöfnunina.
 
-**Allt eða ekkert.** Business Central staðfestir venjulega í miðri jöfnun, svo seinni höfnun gæti skilið þessi merki eftir á færslunum. Í þessari keyrslu er þeim staðfestingum haldið aftur. Höfnun á hvaða skrefi sem er bakfærir merkin og bókunina. Færslurnar standa óbreyttar. Önnur viðbót sem staðfestir sjálf meðan á jöfnuninni stendur getur samt rofið þessa einu færslu.
+**Allt eða ekkert.** Ef athugun mistekst við jöfnunina er tilraunin bakfærð, ásamt tímabundnum jöfnunarmerkingum. Yfirfarðu ástæðuna fyrir höfnuninni og færslurnar áður en þú reynir aftur.
 
 Jöfnun bókar á fjárhagsbók. Hún er óafturkræf í þeim skilningi að bókaða jöfnunin stendur þar til hún er afjöfnuð.
 
 ![Opnar færslur viðskiptamannabókar áður en greiðslan er jöfnuð á móti reikningnum](/img/guides/is-is/customer-and-vendor-payments-open-entries.png)
+
+Myndin sýnir gluggann **Bóka jöfnun** sem birtist þegar aðgerðin er framkvæmd handvirkt í Business Central. Þegar aðstoðarmaður jafnar færslur í gegnum Bifröst skaltu yfirfara staðfestingu hans áður en haldið er áfram.
 
 ![Staðfestingin sem Business Central sýnir áður en jöfnunin er bókuð](/img/guides/is-is/customer-and-vendor-payments-confirm.png)
 
@@ -47,8 +53,8 @@ Jöfnun bókar á fjárhagsbók. Hún er óafturkræf í þeim skilningi að bó
 
 Afjöfnun ógildir bókaða jöfnun svo færslurnar verði opnar aftur. Þú nefnir færsluna og, þegar þú þarft tiltekna jöfnun, sundurliðuðu færsluna fyrir þá jöfnun. Ef þú nefnir ekki sundurliðaða færslu er síðasta jöfnun færslunnar sú sem er ógilt.
 
-- Sundurliðuð færsla sem þú nefnir verður að vera jöfnun þeirrar færslu og hún verður að vera sú síðasta sem Business Central getur afjafnað. Eldri jöfnun er hafnað. Hún er ekki skipt út fyrir þá síðustu.
-- Ef jöfnunin situr í færslu sem heldur líka annarri jöfnun er ekkert afjafnað. Business Central myndi afjafna alla færsluna.
+- Sundurliðuð færsla sem þú nefnir verður að vera jöfnun þeirrar færslu og hún verður að vera sú síðasta sem Business Central getur afjafnað. Eldri jöfnun er hafnað. Síðasta jöfnunin er ekki valin í hennar stað.
+- Ef sama bókun inniheldur fleiri jafnanir er beiðninni hafnað, því Business Central myndi afjafna þær allar saman.
 - Athugunin keyrir áður en eitthvað er bókað.
 
 Afjöfnun bókar í gegnum Business Central. Færslurnar eru opnar aftur að því loknu. Til að loka þeim aftur er þeim jafnað á ný.
@@ -69,13 +75,13 @@ Tillaga að lánardrottnagreiðslum fyllir greiðslubókarkeyrslu sem er þegar 
 
 Tillagan bætir við línum og bókar ekkert. Þú færð línurnar sem urðu til og heildarupphæð þeirra. Yfirfarðu þær á greiðslubókarsíðunni: reikninga, lánardrottna, dagsetningar, fjárhæðir, víddir og fylgiskjalsnúmer. Fjarlægðu eða breyttu línum áður en einhver bókar. Bókun bókarinnar er sérstakt skref. Fylgdu [Undirbúa og yfirfara færslubækur](../journal-preparation.md) fyrir villuprófun, forskoðun og bókun.
 
-Lokuðum lánardrottni, keyrslu sem er ekki greiðslubók, eða vantar fylgiskjalsnúmer (þegar keyrslan hefur enga númeraröð) er hafnað áður en skýrslan keyrir.
+Beiðninni er hafnað áður en skýrslan keyrir ef keyrslan er ekki greiðslubók, mótreikningur er lokaður eða fylgiskjalsnúmer vantar þegar engin númeraröð er á keyrslunni. Fjárhagsreikningur sem notaður er sem mótreikningur verður einnig að leyfa beina bókun.
 
 ![Greiðslubókarkeyrsla fyllt með tillögu að greiðslu fyrir einn lánardrottinn](/img/guides/is-is/customer-and-vendor-payments-suggestion.png)
 
 ## Lánamörk, sölusaga og reikningsyfirlit {#credit-sales-history-and-statements}
 
-Þetta er lestur á venjulegum gögnum viðskiptamannsins í Business Central. Ekkert er bókað, nema hvað reikningsyfirlit notar yfirlitsskýrslu Business Central, sem hækkar síðasta yfirlitsnúmer viðskiptamannsins um einn í hvert sinn sem hún keyrir.
+Lánamörk og sölusaga eru lesin úr venjulegum gögnum viðskiptamannsins í Business Central. Reikningsyfirlit er útbúið sem PDF með staðlaðri yfirlitsskýrslu viðskiptamanna. Það bókar engar fjárhagsfærslur.
 
 ### Eftirstöðvar lánsheimildar {#remaining-credit}
 
@@ -84,7 +90,7 @@ Tölurnar koma af viðskiptamanninum og af opnum sölupöntunum:
 - **Staða** er öll opin staða, í staðbundinni mynt, án dagsetningarsíu.
 - **Gjaldfallið** er staða með gjalddaga í gær eða fyrr.
 - **Útistandandi pantanir** eru útistandandi fjárhæð og sent en ekki reikningsfært á sölupöntunum viðskiptamannsins.
-- **Eftirstöðvar lánsheimildar**, þegar lánamörk eru hærri en núll, eru lánamörkin mínus staðan mínus útistandandi pantanir. Vikmörk í prósentum á síðunni Bifrost Setup bætast við áður en lánamörkin teljast rofin. Lánamörk sem eru núll teljast ekki rofin.
+- **Eftirstöðvar lánsheimildar**, þegar lánamörk eru hærri en núll, eru lánamörkin mínus staðan mínus útistandandi pantanir. Vikmörk í prósentum á síðunni Uppsetning Bifröst bætast við áður en lánamörkin teljast rofin. Lánamörk sem eru núll teljast ekki rofin.
 
 Viðskiptamannaspjaldið sýnir lánamörkin og stöðuna. Eftirstöðvar lánsheimildar eru útreikningurinn hér að ofan. Þær eru ekki sérstakur reitur á spjaldinu.
 
@@ -92,21 +98,19 @@ Viðskiptamannaspjaldið sýnir lánamörkin og stöðuna. Eftirstöðvar lánsh
 
 ### Sölusaga {#sales-history}
 
-Sölusaga telur hvað einum viðskiptamanni var reikningsfært á tímabili. Hún les vörubókunarfærslur af gerðinni Sala fyrir viðskiptamanninn: aðeins neikvætt, reikningsfært magn. Færslum er raðað saman eftir vöru og afbrigði. Hver hópur inniheldur lýsingu vörunnar, grunnmælieiningu og hversu margar slíkar vörubókunarfærslur hann hefur. Magn er ekki lagt saman.
+Sölusaga sýnir hvaða vörur einum viðskiptamanni voru reikningsfærðar á tímabili. Hún les vörubókunarfærslur af gerðinni Sala fyrir viðskiptamanninn: aðeins neikvætt, reikningsfært magn. Færslum er raðað saman eftir vöru og afbrigði. Hver hópur inniheldur lýsingu vörunnar, grunnmælieiningu og hversu margar slíkar vörubókunarfærslur hann hefur. Magn er ekki lagt saman.
 
 Upphafsdagsetning er nauðsynleg. Lokadagsetning er í dag ef henni er sleppt. Öllum listanum sem passar er skilað, svo styttra tímabil er leiðin til að halda honum litlum. Upphafsdagsetningu sem er á eftir lokadagsetningu er hafnað.
 
 ### Reikningsyfirlit {#statements}
 
-Reikningsyfirlit er yfirlit viðskiptamannsins, birt sem PDF með yfirlitsskýrslunni sem valin er í vali skýrslna. Sjálfgefið tímabil er síðustu 30 dagarnir fram til dagsins í dag. Þú getur stillt upphaf og lok. Upphafið verður að vera sama dag eða á undan lokinu. Færslur eru valdar eftir gjalddaga nema þú biðjir um bókunardagsetningu.
+Reikningsyfirlit er yfirlit viðskiptamannsins, birt sem PDF með staðlaðri yfirlitsskýrslu Business Central. Sjálfgefið tímabil er síðustu 30 dagarnir fram til dagsins í dag. Þú getur stillt upphaf og lok. Upphafið verður að vera sama dag eða á undan lokinu. Færslur eru valdar eftir gjalddaga nema þú biðjir um bókunardagsetningu.
 
-Hvert yfirlit sem tekst hækkar **Síðasta yfirlitsnr.** viðskiptamannsins um einn, sem er það sem Business Central gerir þegar skýrslan keyrir.
-
-![Forskoðun á reikningsyfirliti fyrir tilbúinn viðskiptamann](/img/guides/is-is/customer-and-vendor-payments-statement.png)
+Athugaðu viðskiptamann, tímabil og færslur á PDF-skjalinu áður en þú deilir því.
 
 ## Heimildir og staðfesting {#permissions-and-confirmation}
 
-Jöfnun og afjöfnun bóka á fjárhagsbók. Notandinn þarf heimild til að bóka í Business Central og hliðið fyrir bókun á fjárhagsbók sem lýst er í [Heimildum](/documentation/end-customers/permissions/). Tillaga að greiðslum bætir aðeins við línum í færslubók. Bókun þeirrar bókar þarf sama hlið. Lánamörk og sölusaga bóka ekki. Reikningsyfirlit bókar ekki færslur en notar næsta yfirlitsnúmer.
+Jöfnun og afjöfnun bóka á fjárhagsbók. Notandinn þarf heimild til að bóka í Business Central og hliðið fyrir bókun á fjárhagsbók sem lýst er í [Heimildum](/documentation/end-customers/permissions/). Tillaga að greiðslum bætir aðeins við línum í færslubók. Bókun þeirrar bókar þarf sama hlið. Lánamörk og sölusaga bóka ekki. Reikningsyfirlit útbýr PDF-skjal án þess að bóka fjárhagsfærslur.
 
 Áður en jöfnun er bókuð staðfestir þú. Staðfestingin telur færslurnar sem verða jafnaðar. Áður en afjöfnun er bókuð staðfestir þú aftur og sú staðfesting telur sundurliðuðu jöfnunarfærslurnar sem verða afjafnaðar. Bókunarhliðið er athugað sem hluti af þeirri staðfestingu. Ekkert er bókað fyrr en þú staðfestir.
 

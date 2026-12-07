@@ -10,12 +10,16 @@ Ask the assistant to apply a payment to an invoice, undo that application, fill 
 
 ## What you can do
 
-- **Apply** open customer entries to each other, or open vendor entries to each other, and post the application so the entries close.
+- **Apply** open customer entries to each other, or open vendor entries to each other, and post the application to reduce or clear their remaining amounts.
 - **Unapply** a posted application so those entries are open again.
 - **Suggest vendor payments** into a payment journal you already have. The suggestion adds lines and posts nothing.
 - **Read** a customer's remaining credit, the items that customer was invoiced, and a statement of account as a PDF.
 
 Customer and vendor applications follow the same rules. The pages in Business Central are Customer Ledger Entries and Vendor Ledger Entries.
+
+## Before you start
+
+Have a customer or vendor with posted invoices and payments, an existing payment journal batch, and the permissions described below. For statements, check the standard customer statement report and its layout with your administrator.
 
 ## Applying entries
 
@@ -29,13 +33,15 @@ Before anything is written, Bifröst checks every named entry:
 - If you leave the amount out, the whole remaining amount is applied, as far as the named entries allow.
 - Business Central may grant a payment discount or a payment tolerance and then apply a different amount, or also apply an entry you did not name. In that case nothing is applied.
 
-When the checks pass, Bifröst marks only the named entries and posts through Business Central's own application of posted entries. The applies-to id, the amount to apply and the applying-entry mark are written for this run.
+When the checks pass, Bifröst applies only the named entries through Business Central. Refresh Customer Ledger Entries or Vendor Ledger Entries and check the remaining amounts. Use Applied Entries or Detailed Ledger Entries to review the application.
 
-**All or nothing.** Business Central normally commits in the middle of an application, so a later refusal could leave those marks on the ledger entries. For this run those commits are held back. A refusal at any step rolls back the marks and the posting. The entries stay as they were. Another extension that commits on its own during the application can still break that single transaction.
+**All or nothing.** If a check fails during the application, the attempt is rolled back, including temporary application marks. Review the refusal and the entries before trying again.
 
 Applying posts to the general ledger. It is irreversible in the sense that the posted application stays until you unapply it.
 
 ![Customer ledger entries open, before the payment is applied to the invoice](/img/guides/en-us/customer-and-vendor-payments-open-entries.png)
+
+The pictured **Post Application** dialog belongs to the manual Business Central action. When an assistant applies entries through Bifröst, review the assistant's confirmation before proceeding.
 
 ![The confirmation Business Central shows before the application is posted](/img/guides/en-us/customer-and-vendor-payments-confirm.png)
 
@@ -69,13 +75,13 @@ You choose:
 
 The suggestion adds lines and posts nothing. You get the lines that were created and their total. Review them on the payment journal page: accounts, vendors, dates, amounts, dimensions and document numbers. Remove or change lines before anyone posts. Posting the journal is a separate step. Follow [Prepare and revise journals](../journal-preparation.md) for checks, preview and posting.
 
-A blocked vendor, a batch that is not a payment journal, or a missing document number (when the batch has no number series) is refused before the report runs.
+A batch that is not a payment journal, a blocked balancing account, or a missing document number (when the batch has no number series) is refused before the report runs. A balancing G/L account must also allow direct posting.
 
 ![A payment journal batch filled with a suggested payment for one vendor](/img/guides/en-us/customer-and-vendor-payments-suggestion.png)
 
 ## Credit, sales history and statements
 
-These are reads over the customer's ordinary Business Central data. They do not post, except that a statement uses Business Central's statement report, which raises the customer's last statement number by one each time it runs.
+Credit and sales history read the customer's ordinary Business Central data. A statement generates a PDF through the standard customer statement report; it does not post ledger entries.
 
 ### Remaining credit
 
@@ -98,15 +104,13 @@ The start date is required. The end date defaults to today. The whole matching l
 
 ### Statements
 
-A statement is the customer's statement of account, rendered as a PDF by the statement report selected in Report Selection. The default period is the last 30 days through today. You can set the start and the end; the start has to be on or before the end. Entries are selected by due date unless you ask for posting date.
+A statement is the customer's statement of account, rendered as a PDF by Business Central's Standard Statement report. The default period is the last 30 days through today. You can set the start and the end; the start has to be on or before the end. Entries are selected by due date unless you ask for posting date.
 
-Every successful statement raises the customer's **Last Statement No.** by one, which is what Business Central does when that report runs.
-
-![A customer statement preview for a synthetic customer](/img/guides/en-us/customer-and-vendor-payments-statement.png)
+Check the customer, period and entries on the PDF before sharing it.
 
 ## Permissions and confirmation
 
-Applying and unapplying post to the general ledger. The user needs permission to post in Business Central, and the general-ledger posting gate described in [Permissions](/documentation/end-customers/permissions/). Suggesting payments only adds journal lines. Posting that journal needs the same gate. Credit and sales history do not post. A statement does not post ledger entries, but it does consume the next statement number.
+Applying and unapplying post to the general ledger. The user needs permission to post in Business Central, and the general-ledger posting gate described in [Permissions](/documentation/end-customers/permissions/). Suggesting payments only adds journal lines. Posting that journal needs the same gate. Credit and sales history do not post. A statement generates a PDF without posting ledger entries.
 
 Before an application is posted, you confirm. The confirmation counts the ledger entries that will be applied. Before an unapply is posted, you confirm again, and that confirmation counts the detailed application entries that will be unapplied. The posting gate is checked as part of that confirmation. Nothing is posted until you confirm.
 

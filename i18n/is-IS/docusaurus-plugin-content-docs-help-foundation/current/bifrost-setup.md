@@ -5,6 +5,8 @@ title: "Uppsetning Bifröst"
 
 Síðan **Uppsetning Bifröst** er miðlæg uppsetningarsíða Bifröst. Hér velur þú útfærsluna að baki hverjum viðskiptaþætti, stillir sjálfgefið tungumál og mánaðarlegan skilaboðakvóta, sérð um leyndarmál og leyfi og hefur [uppsetningarham](#setup-mode).
 
+Staða, tengiupplýsingar og vöktun eru á síðunni [**Bifröst**](/help/foundation/bifrost/). Þegar þú opnar Uppsetningu Bifröst í fyrsta sinn sýnir Business Central tilkynningu með þeim texta, einu sinni fyrir þig. **Opna Bifröst** opnar síðuna Bifröst. **Ekki sýna aftur** slekkur á tilkynningunni og það gerir það líka að opna síðuna Bifröst. Kveiktu aftur á tilkynningunni í **Mínum tilkynningum** ef þú vilt sjá hana einu sinni enn. Þegar tilkynningin um HTTP-biðlarabeiðnir er einnig sýnd kemur hún fyrst og þessi bíður þar til þú opnar Uppsetningu Bifröst næst.
+
 ## Tilkynningar {#notifications}
 
 Allar uppsetningartilkynningar Bifröst-fjölskyldunnar birtast hér og aldrei á síðu annars forrits. Eftir aðstæðum sérðu:
@@ -12,6 +14,7 @@ Allar uppsetningartilkynningar Bifröst-fjölskyldunnar birtast hér og aldrei �
 | Tilkynning | Aðgerð |
 | --- | --- |
 | _HTTP-biðlarabeiðnir eru ekki virkar fyrir: &lt;forrit&gt;_ | **Hefja uppsetningarleiðsögn** opnar [uppsetningarleiðsögnina](/help/foundation/bifrost-setup-wizard/) á HTTP-skrefinu. |
+| _Staða, tengiupplýsingar og vöktun eru nú á síðunni Bifröst._ | **Opna Bifröst** opnar síðuna Bifröst. **Ekki sýna aftur** slekkur á tilkynningunni fyrir þig. |
 | _Notendaleyfissamningur Bifröst hefur ekki verið samþykktur fyrir þetta fyrirtæki_ | **Hefja uppsetningarleiðsögn**. Þar til samningurinn hefur verið samþykktur er öllum köllum fyrirtækisins hafnað. |
 | _Skilaboðakvóti Bifröst er að klárast_ | Birtist þegar færri en 200 skilaboð eru eftir í potti prufuleyfis. |
 | _Villuleitarstilling beiðna er VIRK_ | Áminning um að slökkva á **Villuleitarstilling beiðna** að villuleit lokinni. |
@@ -36,9 +39,9 @@ Engin tilkynning er um vantandi auðkenni: auðkenni sem hefur ekki verið skrá
 | **Mánaðarlegur skilaboðakvóti fyrirtækis** | Hámarksfjöldi gjaldskyldra skilaboða sem fyrirtækið má nota í almanaksmánuði, á hvorri leyfistegundinni sem er. `0` þýðir engin takmörk. Gildir ekki í sandkassa. Þegar kvótanum er náð er köllum hafnað til næsta mánaðar. Í áskrift telur hann ekki forritsskráningarskilaboð. Talið út frá Bifröst-skilaboðum mánaðarins, svo geymdu Bifröst-skilaboð í minnst 31 dag í varðveislustefnunni. Sjá [Hvernig mánaðarlegu kvótarnir eru taldir](/licensing/license-types/#how-monthly-quotas-are-counted). Aðeins notendur með BIFROST Full ori eða SUPER geta breytt Mánaðarlegum skilaboðakvóta fyrirtækis á uppsetningarspjaldi Bifröst. Leyfisstjórnandi án þessara uppsetningarheimilda getur skoðað kvótann en ekki breytt honum, heldur ekki í breytingaham. Tilraun til að þvinga vistun er hafnað og vistaður kvóti helst óbreyttur. |
 | **Upphafskvóti skilaboða notanda** | Undir *Sýna meira*. Mánaðarlegi skilaboðakvótinn sem hver ný notandauppsetning Bifröst fær. `0` þýðir engin takmörk. Breyting á gildinu breytir ekki núverandi notendum. |
 
-Flipinn **Umhverfi** (aðeins í skýinu) sýnir **Heiti umhverfis**, **Kenni fyrirtækis**, **Azure leigjandakenni**, **Vefslóð verkefna-API** og **Vefslóð biðraðar-API** þessa fyrirtækis ásamt **Biðja um Tengingu**, texta sem þú getur límt inn í gervigreindaraðstoðarmann til að tengja hann við þetta umhverfi.
+Flipinn **Umhverfi** (aðeins í skýinu) sýnir **Heiti umhverfis**, **Kenni fyrirtækis**, **Entra leigjandakenni**, **Vefslóð verkefna-API** og **Vefslóð biðraðar-API** þessa fyrirtækis ásamt **Biðja um Tengingu**, texta sem þú getur límt inn í gervigreindaraðstoðarmann til að tengja hann við þetta umhverfi.
 
-Síðan sýnir einnig **Tiltækar skilaboðategundir** og, fyrir leyfisstjóra, [upplýsingareitinn Leyfi](/help/foundation/license-fact-box/).
+Undir **Tiltækar skilaboðategundir** er bent á aðgerðina **Skilaboðagerðir**, sem opnar [Bifröst-skilaboðagerðir](/help/foundation/bifrost-message-types/). Þar sérðu hvað er virkt fyrir þig og hvers vegna. [Leyfisspjaldið](/help/foundation/license-fact-box/) birtist leyfisstjórnendum.
 
 ## Leyfisupplýsingar eftir uppsetningu {#licensing-display-by-installation}
 
@@ -57,7 +60,8 @@ birt í framleiðsluumhverfi í skýinu notar þessa AppSource-birtingu.
 
 | Flokkur | Aðgerð | Lýsing |
 | --- | --- | --- |
-| Skilaboð | **Bifröst skilaboð** | Skilaboðin í biðröðinni. |
+| Skilaboð | **Skilaboðagerðir** | Opnar [Bifröst-skilaboðagerðir](/help/foundation/bifrost-message-types/), með upplýsingaspjöldunum Tiltækileiki og Hópar. |
+| | **Bifröst skilaboð** | Skilaboðin í biðröðinni. |
 | | **Annáll beiðna** | Útleiðar HTTP-beiðnir þínar - sjá [Annáll beiðna Bifröst](/help/foundation/bifrost-request-log/). |
 | | **Eyðingaskrá** / **Uppsetning eyðingarskráningar** | Endurskoðunarskrá yfir eyddar færslur og uppsetning hennar. |
 | Uppsetning | **Uppsetning notenda** | Uppsetning fyrir hvern notanda: tengdar færslur, hópur, kerfisfyrirmæli, mánaðarlegur skilaboðakvóti - sjá [Uppsetning notenda](/help/foundation/bifrost-user-setup-list/). |
