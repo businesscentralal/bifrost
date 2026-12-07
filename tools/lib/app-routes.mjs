@@ -20,6 +20,11 @@ export const APP_ROUTES = {
   'iceland-treasury': {route: 'iceland-treasury', title: 'Iceland Treasury'},
   'projects': {route: 'projects', title: 'Projects'},
   'shopify': {route: 'shopify', title: 'Shopify'},
+  'service-management': {route: 'service-management', title: 'Service Management'},
+  'sustainability': {route: 'sustainability', title: 'Sustainability'},
+  'dimensions': {route: 'dimensions', title: 'Dimensions'},
+  'csp': {route: 'csp', title: 'CSP'},
+  'subcontracting': {route: 'subcontracting', title: 'Subcontracting'},
 };
 
 /**

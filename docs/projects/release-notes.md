@@ -10,7 +10,26 @@ description: "What changed in each version of Bifröst Projects published on Mic
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Projects published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
-## 28.1.1 — TBD
+## 28.1.2 — 1 December 2026
+
+### Added
+
+- **Set up Bifrost Projects guide.** A guided setup, opened from Assisted Setup or from **Projects Setup**, shows whether the app may make outgoing web requests and lets an administrator allow them, then walks through user access, the areas to turn on and the field service settings. Nothing is saved until you finish the guide.
+- **Turn areas on per company.** Project operations, time sheets, time sheet usage, field service and van, follow-up requests, and reports and statistics can each be turned on or off for a company. Operations in an area that is turned off are not offered to your AI assistant, and a request for one is refused with what to do next. A new company starts with every area off. Companies that already used Bifröst Projects keep every area on after the update.
+- **Copy tasks when you create a project.** Creating a project can copy the tasks of an existing project, and optionally its planning lines, prices, quantities and dimensions, in the same step. If the source project is not found or an option is wrong, nothing is created.
+
+### Changed
+
+- **Projects Setup** opens from **Bifröst** under **Related**, right after **Bifrost Setup**. English and Icelandic.
+- Your AI assistant finds Projects operations by everyday Icelandic words, such as *nýtt verkefni* or *loka verkefni*.
+- The help for creating a project says that a bill-to customer is optional when the project is created, and that the project needs one before it can be invoiced.
+- Bifröst Projects now needs Bifröst Foundation 28.0.19 or later.
+
+### Fixed
+
+- The project register report returns every entry in the register, not only the first one.
+
+## 28.1.1 — 27 November 2026
 
 ### First version on Microsoft AppSource
 
