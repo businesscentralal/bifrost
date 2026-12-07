@@ -30,7 +30,7 @@ Sniðmáti sem er ekki undirverktakasniðmát er hafnað og framleiðsluuppsetni
 ## Undirbúa framleiðslupöntunina
 
 1. Stofnaðu lánardrottin fyrir undirverktakann.
-2. Stofnaðu vinnustöð og skráðu undirverktakann á hana.
+2. Stofnaðu vinnustöð og veldu þann lánardrottin sem undirverktaka hennar. Athugaðu bókunarflokka og VSK-uppsetningu. Veldu vinnudagatal með vinnudögum og reiknaðu dagatal vinnustöðvarinnar fyrir dagsetningar framleiðslupöntunarinnar áður en þú endurnýjar hana.
 3. Stofnaðu og vottaðu leið sem notar vinnustöðina og tengdu leiðina við vöruna sem þú framleiðir.
 4. Stofnaðu fastáætlaða framleiðslupöntun fyrir vöruna. Skráðu jákvætt magn og gjalddaga og vistaðu pöntunina.
 5. Endurnýjaðu framleiðslupöntunina með línur, leiðir og íhlutaþörf valin. Athugaðu að línan og leiðin sem verða til innihaldi undirverktakaaðgerðina.
@@ -52,6 +52,8 @@ Ef hópurinn hefur línur en engin þeirra er samþykkt er framkvæmdinni hafna�
 
 ![Undirverktakavinnublað með einni samþykktri línu fyrir sýnishornsvöruna, vinnustöðina og framleiðslupöntunina](/img/guides/is-is/subcontracting-plan-and-order-worksheet.png)
 
+![Innkaupapöntun fyrir sýnishornsundirverktakann, stofnuð úr samþykktri vinnublaðslínu.](/img/guides/is-is/subcontracting-plan-and-order-purchase-order.png)
+
 ## Útbúa afhendingarlistann
 
 Biddu um afhendingarlista einnar innkaupapöntunar undirverktaka. Þú færð staðlaðan afhendingarlista Microsoft sem PDF-skrá. Þú getur hengt skrána við skilaboð eða geymt hana. Forritið sendir hana ekki í tölvupósti fyrir þig.
@@ -61,6 +63,8 @@ Að útbúa listann á þennan hátt er lestur. Business Central setur það ein
 Listinn er fyrir eina innkaupapöntun. Hann safnar ekki öllum pöntunum á spjaldi vinnustöðvar.
 
 Ef þú prentar sömu skýrslu sjálfur af innkaupapöntuninni er það venjuleg prentun í Business Central. Skjalasafn, samskiptaskráning og talning prentaðra eintaka fylgja þá þeirri prentun.
+
+![Afhendingarlisti fyrir sýnishornsundirverktakann með vöru, magni og framleiðslupöntun.](/img/guides/is-is/subcontracting-plan-and-order-dispatch-list.png)
 
 ## Dæmi um fyrirmæli
 

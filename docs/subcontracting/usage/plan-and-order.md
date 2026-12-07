@@ -30,7 +30,7 @@ A template that is not a subcontracting template is refused, and Manufacturing S
 ## Prepare the production order
 
 1. Create a vendor for the subcontractor.
-2. Create a work center and set its subcontractor to that vendor.
+2. Create a work center and set its subcontractor to that vendor. Check its posting groups and VAT setup. Set a shop calendar with working days and calculate the work center calendar across the production order dates before you refresh the order.
 3. Create and certify a routing that uses the work center, and assign the routing to the item you produce.
 4. Create a firm planned production order for that item. Enter a positive quantity and a due date, then save it.
 5. Run **Refresh Production Order** with **Lines**, **Routings** and **Component Need** enabled. Check that the generated line and routing include the subcontracting operation.

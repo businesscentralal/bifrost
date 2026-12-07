@@ -23,7 +23,11 @@ Notaðu þetta þegar verð undirverktakans hefur breyst og þú vilt ekki endur
 Ef fjöldi undirverktakaaðgerða er ekki talan sem þú nefndir breytist ekkert. Aðgerð án nothæfs verðs heldur kostnaðinum sem hún hefur. Allar aðgerðir eru uppfærðar saman: ef verðútreikningur mistekst á einni breytist engin. Lokinni framleiðslupöntun er hafnað. Ef þú keyrir skrefið aftur þegar verð, magn, gengi og vinnudagsetning eru óbreytt helst kostnaðurinn eins.
 
 
-![Sýnishorn af undirverktakaaðgerð á leið framleiðslupöntunar. Undirverktakinn er sýnishornssöluaðilinn. Innkaupapöntunarmagn og verk í vinnslu eru bæði núll.](/img/guides/is-is/subcontracting-costs-and-wip-costs-before.png)
+Ef dálkurinn **Unit Cost per** er falinn skaltu bæta honum við með **Stillingar → Sérstilla**. Í þessu dæmi er aðgerð 10 hjá undirverktaka en aðgerð 20 er innanhúss og helst óbreytt.
+
+![Aðgerð 10 hefur einingakostnað 18 áður en verði undirverktakans er beitt aftur.](/img/guides/is-is/subcontracting-costs-and-wip-costs-before.png)
+
+![Sama aðgerð hefur einingakostnað 24 á eftir. Innanhússaðgerðin heldur kostnaðinum 1,20.](/img/guides/is-is/subcontracting-costs-and-wip-costs-after.png)
 
 ## Leiðrétta magn í vinnslu
 
@@ -36,13 +40,15 @@ Notaðu þetta þegar magnið sem Business Central heldur sem WIP hjá undirverk
 Nýja magnið má ekki vera neikvætt og það má ekki vera hærra en magn línu framleiðslupöntunarinnar. Beiðnin verður að passa við nákvæmlega eitt WIP-magn. Ef fleiri magn passa skaltu þrengja að einni aðgerð, einni staðsetningu eða magni í flutningi og reyna aftur. Ekkert er skrifað fyrr en aðeins eitt passar.
 
 
-![Færslur verks í vinnslu fyrir undirverktöku. Listinn er tómur, svo ekkert er til að leiðrétta.](/img/guides/is-is/subcontracting-costs-and-wip-wip-entries.png)
+![Bókuð millifærsla á fimm einingum af verki í vinnslu og leiðrétting um mínus eina skilja eftir fjórar einingar.](/img/guides/is-is/subcontracting-costs-and-wip-wip-entries.png)
+
+Færslurnar urðu til við bókaða millifærslu á verki í vinnslu til undirverktakans. Innkaupapöntunin ein stofnar þær ekki. Sýnishornspöntuninni hefur síðan verið lokið; leiðréttingin var gerð meðan hún var útgefin.
 
 ## Opna aftur verk í vinnslu á lokinni pöntun
 
 Notaðu þetta þegar lokin framleiðslupöntun er enn með verk í vinnslu hjá undirverktaka sem á að vera opið aftur.
 
-1. Opnaðu loknu framleiðslupöntunina.
+1. Opnaðu loknu framleiðslupöntunina. Hún verður að hafa bókað frálag: Business Central hafnar því að opna aftur pöntun sem var lokið án frálags.
 2. Breyttu stöðu hennar aftur í útgefna. Business Central opnar aftur WIP-færslur undirverktaka sem hluta af þeirri stöðubreytingu. Engar fjárhagsfærslur eru bókaðar.
 3. Athugaðu stöðu pöntunarinnar og WIP-færslurnar.
 
