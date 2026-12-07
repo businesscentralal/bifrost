@@ -65,6 +65,10 @@ The pictures use a company-local sample account. The connector name is whatever 
 
 **Base Path** is a path prefix. Set access rights on the file account and at the provider as well. A successful connection test does not replace checking that the account has the rights needed for the actual file operation.
 
+The pictures above use a registered file account. The file, attachment and payment-file examples later in this chapter were checked on a separate credential-free test backend. On the storage card, set **Storage Type** to **Mock**, leave **File Account Name** empty, set **Base Path** and turn on **Enabled**. Mock keeps the files in the company and sends no request to a provider. Use it to verify a flow. It is not a production setup. A live connection still needs the file account for Azure Blob, Azure File Share or SharePoint.
+
+![Credential-free test backend: Storage Type Mock, base path guides and no file account](/img/guides/en-us/attachments-storage-mock-card.png)
+
 For field details, see [storage connections](/help/attachments/storage-setup/), the [connection card](/help/attachments/storage-card/) and [account selection](/help/attachments/storage-account-lookup/).
 
 ## Example prompts

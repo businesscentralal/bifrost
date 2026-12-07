@@ -51,6 +51,10 @@ For a payment export:
 
 A Bifröst payment export saves the generated file to its chosen storage destination. This does not mean every manual export in Business Central is redirected there. Producing a file does not send it to a bank or post the journal. Follow your organisation's separate approval, submission and posting process.
 
+A payment export checked for this guide wrote a SEPA credit-transfer file to the credential-free test backend and created a credit transfer register with status **File Created**. The file stayed in the company. An import of a stored sample rate file created a data exchange entry for inspection and did not process it into currency rates.
+
+![Credit transfer register after a local SEPA file was created](/img/guides/en-us/attachments-credit-transfer.png)
+
 ## Example prompts
 
 Ask in plain language.

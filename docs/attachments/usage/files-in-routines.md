@@ -22,7 +22,7 @@ Start with a new sample file in a dedicated folder. Keep credentials out of the 
 
 The connection's **Base Path** is applied to file paths. Use relative paths within the intended folder and ask the administrator to set provider permissions appropriately. Do not use path changes as a substitute for account access control.
 
-Turn the connection on and set a base path before a routine uses it. This sample connection starts in the folder guides. The file account is the company-local sample account shown on the card.
+Turn the connection on and set a base path before a routine uses it. The picture shows a company-local sample account that starts in the folder guides. The file writes checked for this guide used the credential-free test backend in [storage setup](storage-setup.md). That backend is for verification without credentials. It is not a production setup.
 
 ![Storage connection turned on, with base path guides and the company-local sample file account](/img/guides/en-us/attachments-files-in-routines-connection-enabled.png)
 

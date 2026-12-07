@@ -21,6 +21,10 @@ Uploading an attachment in the normal Business Central page and moving its conte
 
 Bifröst keeps the attachment linked to the document and retrieves its contents when needed. Where Business Central shows external-storage information, use it alongside the file name and the operation result. The app records whether the attachment has been offloaded; it does not add a separate attachment page or a new offload button to every document.
 
+A sample file stored through the credential-free test backend stays on the document's **Attachments** factbox. Open it from there and compare it with the sample. The backend is not a production setup.
+
+![Document attachment stored through the credential-free test backend](/img/guides/en-us/attachments-document-file.png)
+
 ## Incoming document attachments
 
 1. Open the intended **Incoming Document** and add a sample attachment.
@@ -29,7 +33,9 @@ Bifröst keeps the attachment linked to the document and retrieves its contents 
 4. Open the attachment again from the incoming document and check that it is readable.
 5. For an import, follow [data exchange](data-exchange.md) and review the processing result. Moving the file to storage does not process the incoming document by itself.
 
-An incoming document can use a stored main attachment in its configured data exchange processing. The selected data exchange type and definition must still match the file.
+An incoming document can use a stored main attachment in its configured data exchange processing. The selected data exchange type and definition must still match the file. The document below uses the sample file incoming-note.txt from the credential-free test backend. No vendor payment details are filled in.
+
+![Incoming document whose main attachment is the stored sample file](/img/guides/en-us/attachments-incoming-document.png)
 
 ## If the file cannot be opened
 

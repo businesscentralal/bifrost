@@ -65,6 +65,10 @@ Myndirnar nota fyrirtækisbundinn sýnishornsreikning. Heiti tengilsins fer efti
 
 **Grunnslóð** er slóðarforskeyti. Stilltu einnig aðgangsheimildir á skráareikningnum og hjá veitandanum. Heppnuð tengiprófun kemur ekki í stað þess að athuga hvort reikningurinn hafi heimildir fyrir þeirri skráaraðgerð sem á að framkvæma.
 
+Myndirnar hér að ofan nota skráðan skráareikning. Skráa-, viðhengja- og greiðsluskrárdæmin síðar í þessum kafla voru prófuð á sérstökum prófunarbakenda sem þarf engin skilríki. Á spjaldi geymslutengingar skal setja **Geymslutegund** á **Prófunargeymsla**, skilja **Heiti skráareiknings** eftir autt, setja **Grunnslóð** og kveikja á **Virk**. Prófunargeymsla heldur skránum í fyrirtækinu og sendir enga beiðni til veitanda. Notaðu hana til að sannreyna flæði. Hún er ekki uppsetning fyrir rekstur. Lifandi tenging þarf eftir sem áður skráareikning fyrir Azure Blob, Azure File Share eða SharePoint.
+
+![Prófunarbakendi án skilríkja: geymslutegundin Prófunargeymsla, grunnslóðin guides og enginn skráareikningur](/img/guides/is-is/attachments-storage-mock-card.png)
+
 Sjá nánar [geymslutengingar](/help/attachments/storage-setup/), [tengingarspjaldið](/help/attachments/storage-card/) og [val á skráareikningi](/help/attachments/storage-account-lookup/).
 
 ## Dæmi um fyrirspurnir

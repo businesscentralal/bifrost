@@ -22,7 +22,7 @@ Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga
 
 **Grunnslóð** tengingarinnar bætist við skráarslóðir. Notaðu afstæðar slóðir innan fyrirhugaðrar möppu og fáðu stjórnanda til að stilla heimildir hjá veitanda. Breytingar á slóð koma ekki í stað aðgangsstýringar reiknings.
 
-Kveiktu á tengingunni og settu grunnslóð áður en verkferli notar hana. Þessi sýnishornstenging byrjar í möppunni guides. Skráareikningurinn er fyrirtækisbundni sýnishornsreikningurinn á spjaldinu.
+Kveiktu á tengingunni og settu grunnslóð áður en verkferli notar hana. Myndin sýnir fyrirtækisbundinn sýnishornsreikning sem byrjar í möppunni guides. Skráaskrifin sem voru prófuð fyrir þessar leiðbeiningar notuðu prófunarbakendann án skilríkja í [uppsetningu geymslu](storage-setup.md). Sá bakendi er til sannprófunar án skilríkja. Hann er ekki uppsetning fyrir rekstur.
 
 ![Virk geymslutenging með grunnslóðina guides og fyrirtækisbundinn sýnishornsreikning](/img/guides/is-is/attachments-files-in-routines-connection-enabled.png)
 

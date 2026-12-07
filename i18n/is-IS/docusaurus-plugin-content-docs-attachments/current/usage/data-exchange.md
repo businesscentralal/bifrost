@@ -51,6 +51,10 @@ Fyrir útflutning greiðslna:
 
 Greiðsluútflutningur Bifröst vistar skrána á völdum áfangastað í geymslu. Það þýðir ekki að öllum handvirkum útflutningi í Business Central sé beint þangað. Stofnun skráar sendir hana ekki til banka og bókar ekki greiðslubókina. Fylgdu sérstöku samþykktar-, sendingar- og bókunarferli fyrirtækisins.
 
+Greiðsluútflutningur sem var prófaður fyrir þessar leiðbeiningar skrifaði SEPA-millifærsluskrá í prófunarbakendann án skilríkja og stofnaði skráningu kreditmillifærslu með stöðunni **Skrá stofnuð**. Skráin varð eftir í fyrirtækinu. Innflutningur á vistaðri tilraunaskrá með gengi stofnaði gagnaskiptafærslu til yfirferðar og vann hana ekki yfir í gengisskráningu.
+
+![Skráning kreditmillifærslu eftir að staðbundin SEPA-skrá var stofnuð](/img/guides/is-is/attachments-credit-transfer.png)
+
 ## Dæmi um fyrirspurnir
 
 Spyrðu í venjulegu máli.

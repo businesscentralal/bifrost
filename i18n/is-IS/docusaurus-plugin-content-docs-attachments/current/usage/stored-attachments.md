@@ -21,6 +21,10 @@ Að bæta við viðhengi á venjulegri síðu í Business Central og að flytja 
 
 Bifröst heldur tengingu viðhengisins við skjalið og sækir innihaldið þegar þess þarf. Þar sem Business Central sýnir upplýsingar um ytri geymslu má nota þær ásamt skráarheitinu og niðurstöðu aðgerðarinnar. Forritið skráir hvort viðhenginu hafi verið útvistað; það bætir ekki sérstakri viðhengjasíðu eða nýjum útvistunarhnappi við hvert skjal.
 
+Tilraunaskrá sem er vistuð í gegnum prófunarbakendann án skilríkja situr á **Viðhengi** skjalsins. Opnaðu hana þaðan og berðu hana saman við tilraunaskrána. Bakendinn er ekki uppsetning fyrir rekstur.
+
+![Skjalaviðhengi vistað í gegnum prófunarbakenda án skilríkja](/img/guides/is-is/attachments-document-file.png)
+
 ## Viðhengi innkominna skjala
 
 1. Opnaðu rétt innkomið skjal og bættu við tilraunaviðhengi.
@@ -29,7 +33,9 @@ Bifröst heldur tengingu viðhengisins við skjalið og sækir innihaldið þega
 4. Opnaðu viðhengið aftur af innkomna skjalinu og athugaðu að hægt sé að lesa það.
 5. Fylgdu leiðbeiningum um [gagnaskipti](data-exchange.md) við innflutning og farðu yfir niðurstöðu vinnslunnar. Flutningur í geymslu vinnur ekki sjálfkrafa úr innkomna skjalinu.
 
-Innkomið skjal getur notað aðalviðhengi úr geymslu við skilgreinda gagnaskiptavinnslu. Valin tegund og skilgreining gagnaskipta þurfa eftir sem áður að passa við skrána.
+Innkomið skjal getur notað aðalviðhengi úr geymslu við skilgreinda gagnaskiptavinnslu. Valin tegund og skilgreining gagnaskipta þurfa eftir sem áður að passa við skrána. Skjalið hér að neðan notar tilraunaskrána incoming-note.txt úr prófunarbakendanum án skilríkja. Engar greiðsluupplýsingar lánardrottins eru útfylltar.
+
+![Innkomið skjal með aðalviðhengi úr geymslu](/img/guides/is-is/attachments-incoming-document.png)
 
 ## Ef ekki er hægt að opna skrána
 
