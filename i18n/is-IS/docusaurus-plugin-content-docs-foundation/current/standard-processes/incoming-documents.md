@@ -37,6 +37,8 @@ Biddu aðstoðarmanninn að vinna skjalið. Business Central stofnar þá innkau
 
 Ef villa kemur upp við vinnslu skaltu fyrst athuga hvort innkaupaskjal eða færslulína hafi verið stofnuð og fylgja tenglinum á móttekna skjalinu. Niðurstaða sem Business Central hefur þegar vistað helst þótt síðara skref mistakist. Ef vinnslu lýkur án þess að tilætlað skjal verði til skaltu yfirfara skilaboðin á móttekna skjalinu, leiðrétta uppsetninguna eða skjalið og reyna aftur eftir að þú hefur athugað niðurstöðuna.
 
+![Óbókaður innkaupareikningur sem var stofnaður úr skjali á innleið, með tilbúnum lánardrottni, þjónustulínu og upprunalegu viðhengi.](/img/guides/is-is/incoming-documents-purchase.png)
+
 ## Velja aðalviðhengi {#choose-the-main-attachment}
 
 Fyrsta viðhengi skjals er aðalviðhengi þess, og það er skráin sem Business Central les þegar skjalið er unnið. Þegar skjal hefur tvö viðhengi eða fleiri geturðu beðið aðstoðarmanninn að gera annað viðhengi að aðalviðhengi. Foundation endurnúmerar viðhengin þannig að valda viðhengið verður það fyrsta og hin fylgja í fyrri röð. Að minnsta kosti tvö viðhengi þarf.

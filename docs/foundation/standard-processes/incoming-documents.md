@@ -37,6 +37,8 @@ Ask the assistant to process the document. Business Central then creates a purch
 
 If processing reports an error, first check whether a purchase document or journal line was created and follow the link from the incoming document. A result already saved by Business Central remains even if a later step fails. If processing finishes without creating the intended document, review the messages on the incoming document, correct the setup or the document, and try again only after checking the result.
 
+![Unposted purchase invoice created from the incoming document, with the synthetic vendor, service line and original attachment.](/img/guides/en-us/incoming-documents-purchase.png)
+
 ## Choose the main attachment
 
 The first attachment of a document is its main attachment, and it is the file Business Central reads when it processes the document. When a document has two or more attachments you can ask the assistant to make another attachment the main one. Foundation renumbers the attachments so that the chosen attachment becomes the first one and the others follow in their previous order. At least two attachments are needed.
