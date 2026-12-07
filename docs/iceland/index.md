@@ -64,6 +64,15 @@ Some services need an agreement of their own: a license for Umsjá, web service 
 Skatturinn, a password for each Skilagrein collector and an account with Síminn for SMS. The
 exchange rates from Seðlabanki Íslands, the island.is lookups and the reference data need none.
 
+## Usage guide
+
+Step-by-step guides with screenshots:
+
+- [Set up Bifröst Iceland](/iceland/usage/iceland-setup/)
+- [Annual returns (gagnaskil)](/iceland/usage/gagnaskil/)
+- [Pension and union returns (skilagrein) and payslips](/iceland/usage/skilagrein/)
+- [Tax claims, contractors and the national registry](/iceland/usage/tax-claims-and-registry/)
+
 ## Set it up
 
 | Step | What | Who |

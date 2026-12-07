@@ -1,0 +1,43 @@
+---
+title: "Set up Bifröst Iceland"
+sidebar_position: 1
+description: "Run the Bifröst Iceland setup wizard, open Iceland Setup, check Company Information and mark contractors on the vendor card."
+---
+
+# Set up Bifröst Iceland
+
+This guide takes you through the first setup of Bifröst Iceland in Business Central. Work through it
+once per company. The [overview](/iceland/) lists what each service needs from you.
+
+## Run the setup wizard
+
+1. Search for **Bifrost Iceland Connector Setup** (or start it from **Assisted Setup**).
+2. The first step explains that outgoing HTTP requests and stored credentials are set once for all
+   Bifröst apps, in the Bifröst setup guide. Do that first if you have not, because the Icelandic
+   connections cannot reach any service without it.
+3. Choose **Next** to reach the connector clients, enter the credentials you have and choose **Finish**.
+
+## Iceland Setup
+
+Open **Bifrost Iceland Setup**. It has one section for each service: Umsjá (license number),
+SMS (provider and sender), Skatturinn (test or live environment and the passwords for VAT, payroll and
+capital income tax), Skilagrein (collector passwords), yearly statements (gagnaskil) and Já Gagnatorg.
+The page only says whether a credential is stored; it never shows it. The actions on the page open the
+Skilagrein master data (collectors, pension funds, unions, pension supplements and rehabilitation funds),
+the national registry entries and the price list.
+
+## Company Information
+
+Skatturinn reads the company's kennitala from **Registration No.** on **Company Information**. Check that
+it holds the kennitala before you send anything.
+
+## Mark a contractor on the vendor card
+
+On the **Vendor Card**, turn on **Gagnaskil Contractor** for vendors whose payments are reported in the
+annual contractor statement, and enter the vendor's ten-digit kennitala in **Registration No.** See
+[Tax claims, contractors and the national registry](/iceland/usage/tax-claims-and-registry/).
+
+## Permissions
+
+Give `BIFROST Full ori` to the people and services that use the app. The extra permission sets in the
+overview let you give single tasks, such as sending Skilagrein returns, to chosen users only.
