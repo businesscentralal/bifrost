@@ -44,7 +44,7 @@ Stofnun frágangs skráir hann ekki og bókar ekki. Að gefa innri frágang út 
 
 ![Óafgreidd tillaga að millilagerfærslu fyrir þrjár tilbúnar einingar.](/img/guides/is-is/quality-management-dispositions-transfer.png)
 
-Dæmið er drög að flutningi. Ekki eru nægar birgðir á upprunabirgðastaðnum. Leystu úr birgðastöðu og staðfestu upprunabirgðastað áður en afhent er; stofnuð færsla staðfestir ekki að hægt sé að flytja birgðirnar.
+Dæmið er drög að flutningi. Engar birgðir eru á upprunabirgðastaðnum. Leystu úr birgðastöðu og staðfestu upprunabirgðastað áður en afhent er; stofnuð færsla staðfestir ekki að hægt sé að flytja birgðirnar.
 
 ## Neikvæð birgðaleiðrétting {#negative-adjustment}
 

@@ -44,7 +44,7 @@ Creating a put-away does not register or post it. Releasing an internal put-away
 
 ![Unshipped transfer proposal for three synthetic units.](/img/guides/en-us/quality-management-dispositions-transfer.png)
 
-The example is a draft proposal. Its source location has insufficient stock, as the notification shows. Resolve availability and verify the source location before shipping; creating an order is not proof that stock can be moved.
+The example is a draft proposal. Its source location has no stock. Resolve availability and verify the source location before shipping; creating an order is not proof that stock can be moved.
 
 ## Negative adjustment
 
