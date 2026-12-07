@@ -1,6 +1,6 @@
 ---
 title: "Standard processes"
-sidebar_label: "Overview"
+sidebar_label: "Standard processes"
 sidebar_position: 1
 description: "Use Bifröst Foundation to prepare and carry out standard Business Central processes, then review the results in Business Central."
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Hefðbundin ferli"
-sidebar_label: "Yfirlit"
+sidebar_label: "Hefðbundin ferli"
 sidebar_position: 1
 description: "Notaðu Bifröst Foundation til að undirbúa og framkvæma hefðbundin ferli í Business Central og yfirfara niðurstöðurnar þar."
 ---
