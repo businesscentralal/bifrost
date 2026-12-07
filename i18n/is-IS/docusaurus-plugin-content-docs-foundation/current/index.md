@@ -25,12 +25,12 @@ Foundation kemur með hefðbundin svið Business Central, flokkuð eftir léni:
 
 | Lén | Svið |
 |---|---|
-| **Sales** | Tilboð, pantanir, reikningar og kreditreikningar, frá fyrstu línu til bókunar og sendingar |
+| **[Sales](./standard-processes/sales-documents.md)** | Tilboð, pantanir, reikningar og kreditreikningar, frá fyrstu línu til bókunar og sendingar |
 | **Purchase** | Innkaupatilboð, pantanir og reikningar, frá fyrstu línu til bókunar |
 | **Customer** | Hámarksskuld, sölusaga, yfirlit og jöfnun greiðslna |
 | **Vendor** | Jöfnun greiðslna á lánardrottnafærslur |
 | **Item** | Framboð, birgðir og verð |
-| **Finance** | Færslubækur, bankaafstemming, gengi og fjárhagsskýrslur |
+| **Finance** | Færslubækur, [bankaafstemming](./standard-processes/index.md), gengi og fjárhagsskýrslur |
 | **Inventory** | Birgðabækur |
 | **Projects** | Verkbækur, og reikningar úr verkum |
 | **Resources** | Forðabækur |
@@ -46,6 +46,8 @@ Foundation kemur með hefðbundin svið Business Central, flokkuð eftir léni:
 | **Webhook** | Vefkrókar frá öðrum kerfum |
 | **Help** | Hvað er uppsett og hvað hver hluti gerir |
 | **Bifrost** | Staða leyfis og notkun |
+
+Í [Hefðbundnum ferlum](./standard-processes/index.md) er lýst hvaða verk þú getur beðið um og hvað þú yfirferð í Business Central.
 
 **Hvar það stoppar.** Foundation getur lesið flest gögnin þín, en vinnur aðeins þau verk sem það var smíðað fyrir.
 Önnur Bifröst forrit bæta við eigin lénum; sjá
