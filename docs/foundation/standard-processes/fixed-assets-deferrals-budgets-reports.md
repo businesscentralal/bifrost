@@ -20,6 +20,8 @@ The dedicated fixed asset journal route is for posting types that the book does 
 
 A successful posting is not undone by asking the assistant to repeat it. Check the register and ledger entries before retrying after an uncertain response. A posting error rolls back that posting attempt; correct the cause before trying again.
 
+![Synthetic fixed asset with its depreciation book, straight-line method and five-year depreciation period.](/img/guides/en-us/fixed-assets-deferrals-budgets-reports-asset.png)
+
 ## Deferrals
 
 Use a deferral schedule to spread an expense or revenue over the relevant periods. Set up the deferral template and its accounts before asking the assistant to apply it.

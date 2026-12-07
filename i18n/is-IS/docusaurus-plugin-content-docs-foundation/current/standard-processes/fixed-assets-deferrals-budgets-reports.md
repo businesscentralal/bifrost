@@ -20,6 +20,8 @@ Sérstaka leiðin fyrir eignafærslubók er fyrir bókunartegundir sem afskrifta
 
 Ekki er hægt að afturkalla bókun með því að biðja aðstoðarmanninn um að endurtaka hana. Athugaðu eignadagbók og eignafærslur áður en þú reynir aftur ef svarið var óljóst. Bókunarvilla bakfærir breytingar úr þeirri tilraun; leiðréttu orsökina áður en þú reynir aftur.
 
+![Tilbúin prófunareign með afskriftabók, línulegri afskrift og fimm ára afskriftatíma.](/img/guides/is-is/fixed-assets-deferrals-budgets-reports-asset.png)
+
 ## Frestanir {#deferrals}
 
 Með frestunaráætlun er gjöldum eða tekjum dreift á viðeigandi tímabil. Settu upp frestunarsniðmát og reikninga þess áður en þú biður aðstoðarmanninn um að nota það.
