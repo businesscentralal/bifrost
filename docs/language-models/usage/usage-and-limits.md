@@ -29,6 +29,8 @@ Set up a [language model](/language-models/usage/model-setup/). To read usage, a
 4. Check **Usage Not Reported**. Missing usage is not proof that a call was free. Failed calls have zero recorded tokens.
 5. Compare costs only within the same currency. The card's monthly totals include both detailed calls and compressed daily history for that model and the selected usage currency.
 
+![LLM Usage Log with example calls](/img/guides/en-us/lm-usage-log.png)
+
 Under **Usage and pricing** on the language model card, the administrator records input and output prices per million tokens and a usage currency. Recorded costs are estimates using the prices in force for each call. Changing a price does not recalculate historical costs. Use the provider's statement when reconciling actual charges.
 
 Usage records hold call metadata, not prompts, answers, file contents or API keys. The **Usage guide** action on the log also explains how accounting and compression work.
@@ -43,6 +45,10 @@ Compression replaces older detailed calls with daily totals. Decide how much det
 4. Return to the log and choose **Compress usage** when you are ready to replace older detail with daily totals.
 5. Choose **Daily totals** to review the result on **LLM Daily Usage**. Compare the date, model, currency, call count and error count, as well as token and cost totals.
 
+![LLM Usage Setup with compression settings](/img/guides/en-us/lm-usage-setup.png)
+
+![LLM Daily Usage with example daily totals](/img/guides/en-us/lm-usage-daily.png)
+
 **Compress usage applies to the entire company, even when the log is filtered.** It removes the detailed rows it has aggregated. The filter you use to inspect one model does not narrow the compression action.
 
 For regular processing, ask your Business Central administrator to schedule compression through the job queue. Keep it ahead of retention processing so daily history exists before old detailed calls are deleted.
@@ -55,6 +61,18 @@ For regular processing, ask your Business Central administrator to schedule comp
 4. Arrange compression before retention if you want to retain daily totals after the detailed history expires.
 
 Retention deletes expired records; compression first preserves their totals. Existing retention choices are kept when the app finds policies already configured.
+
+## Example prompts
+
+Ask your AI assistant, connected to Bifröst, for example:
+
+- "How many language model calls did we make in December, and how many of them failed?"
+- "Which language model used the most tokens in December, and what did it cost?"
+- "Show the daily usage totals for October by language model."
+- "How long do we keep detailed usage before it is compressed into daily totals?"
+- "Prepare a short December usage summary per language model that I can send to the finance manager."
+
+The assistant reads the usage records. Changing the compression settings is done on **LLM Usage Setup**, unless your administrator allows those fields in the change log write guard.
 
 ## Next steps
 

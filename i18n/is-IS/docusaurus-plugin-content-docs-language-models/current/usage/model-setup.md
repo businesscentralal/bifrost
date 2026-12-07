@@ -24,6 +24,8 @@ Veldu veitanda og líkan sem fyrirtækið hefur samþykkt fyrir gögn sín. Copi
 6. Í **Notendur** velurðu þá sem eiga að fá spjallaðgang. Veldu **Veita völdum notendum spjallaðgang**, veldu síðan **Mállíkan fyrir valda notendur** og **Setja mállíkan fyrir valda notendur**. Farðu yfir dálkana fyrir heimildir og mállíkan hjá völdum notendum.
 7. Í **Ljúka uppsetningu** ferðu yfir stöðuna. Leystu skref sem þarfnast stjórnanda og veldu **Ljúka**. Biddu notendur um að loka Business Central síðunni og opna hana aftur áður en þeir prófa spjallið.
 
+![Uppsetningarleiðsögn Bifröst mállíkana, skref fyrir veitanda](/img/guides/is-is/lm-wizard.png)
+
 **Til baka** og **Áfram** færa þig á milli skrefa. Stillingaaðgerðir og breytingar á sjálfgefnu mállíkani taka gildi þegar þær eru framkvæmdar. Þær ganga ekki til baka þegar leiðsögninni er lokað. **Ljúka** skráir að uppsetningu með hjálp sé lokið. Lokið ferli staðfestir ekki að tenging hvers notanda við veitandann sé tilbúin.
 
 ## Bæta við mállíkani {#add-a-language-model}
@@ -35,6 +37,10 @@ Veldu veitanda og líkan sem fyrirtækið hefur samþykkt fyrir gögn sín. Copi
 5. Ef veitandinn þarf lykil velurðu **Setja inn sameiginlegan API-lykil** fyrir fyrirtækið eða **Setja inn persónulegan API-lykil** fyrir eigin aðgang. Persónulegur lykill hefur forgang yfir sameiginlegan lykil. Vísarnir um geymda lykla sýna hvort lykill sé til án þess að birta hann.
 6. Veldu **Prófa tengingu** til að athuga veitandann og síðan **Prófa** þegar þú ert tilbúin(n) að senda prófspurningu. Þessar aðgerðir hafa samband við valinn veitanda. Notaðu því samþykkta prófspurningu án viðkvæmra gagna.
 7. Úthlutaðu mállíkaninu til þeirra sem eiga að nota það, í leiðsögninni eða í **Kóða mállíkans** í [Bifröst notandauppsetningu](/help/foundation/bifrost-user-setup-editor/).
+
+![Listi Bifröst mállíkana með tveimur dæmamállíkönum](/img/guides/is-is/lm-list.png)
+
+![Spjald Bifröst mállíkans fyrir dæmamállíkan](/img/guides/is-is/lm-card.png)
 
 **Sjálfgefið** velur mállíkanið sem er notað þegar hvorki mállíkan né mállíkan notanda er tilgreint í beiðni. Það velur ekki mállíkan fyrir spjall hvers notanda. Breyting á því kemur því ekki í stað úthlutunar til notenda.
 
@@ -49,6 +55,17 @@ Notaðu [heimildatöflu mállíkana](/language-models/#permission-sets) þegar �
 - `BIFROST ChatSvc ori` þarf til að skrá eða hreinsa sameiginlegan API-lykil.
 
 Spjallaðgangsaðgerð leiðsagnarinnar úthlutar spjallheimildasamstæðum Foundation og mállíkana fyrir núverandi fyrirtæki. Hún kemur ekki í stað þeirra heimilda sem notandi þarf við vinnu sína í Business Central. Sjá [Heimildasamstæður og hlið](/documentation/end-customers/permissions/).
+
+## Dæmi um kvaðningar {#example-prompts}
+
+Þú getur til dæmis beðið gervigreindaraðstoðarmanninn þinn, sem er tengdur við Bifröst:
+
+- „Hvaða mállíkön eru sett upp í Business Central og hvert þeirra er sjálfgefið?“
+- „Hjá hvaða veitanda er fjármálaaðstoðarmaðurinn okkar og hvaða líkan notar hann?“
+- „Hvert mállíkananna er ætlað fyrir fjármálaspurningar og er það sjálfgefið?“
+- „Skrifaðu stutta orðsendingu til samstarfsfólks um hvaða mállíkan er sjálfgefið og til hvers hvert líkan er notað.“
+
+Breytingar á mállíkani, til dæmis að gera annað mállíkan sjálfgefið, gerirðu á spjaldinu. Aðstoðarmaðurinn getur aðeins breytt þessum stillingum ef stjórnandi leyfir reitina í skrifvörn breytingaskrár.
 
 ## Næstu skref {#next-steps}
 

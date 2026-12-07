@@ -29,6 +29,8 @@ Settu upp [mállíkan](/language-models/usage/model-setup/). Úthlutaðu `BIFROS
 4. Athugaðu hvort notkun vanti. Vöntun notkunarupplýsinga staðfestir ekki að kall hafi verið ókeypis. Misheppnuð köll hafa engin skráð tákn.
 5. Berðu aðeins saman kostnað í sama gjaldmiðli. Mánaðarsamtöl spjaldsins innihalda bæði nákvæmar kallfærslur og þjöppuð dagsamtöl fyrir mállíkanið og valinn notkunargjaldmiðil.
 
+![Notkunarskrá mállíkana með dæmaköllum](/img/guides/is-is/lm-usage-log.png)
+
 Í **Notkun og verð** á mállíkanaspjaldinu skráir stjórnandi verð á milljón inntaks- og úttakstákna og notkunargjaldmiðil. Skráður kostnaður er áætlun miðað við verðið þegar kallið fór fram. Verðbreyting endurreiknar ekki sögulegan kostnað. Notaðu yfirlit veitandans til að stemma af raunveruleg gjöld.
 
 Notkunarfærslur geyma upplýsingar um köll en ekki kvaðningar, svör, skráainnihald eða API-lykla. Aðgerðin **Leiðbeiningar um notkun** á skránni útskýrir einnig skráningu og þjöppun.
@@ -43,6 +45,10 @@ Notkunarfærslur geyma upplýsingar um köll en ekki kvaðningar, svör, skráai
 4. Farðu aftur í skrána og veldu **Þjappa notkun** þegar þú ert tilbúin(n) að skipta eldri nákvæmum færslum út fyrir dagsamtöl.
 5. Veldu **Dagsamtöl** til að skoða niðurstöðuna á **Dagleg mállíkananotkun**. Berðu saman dagsetningu, mállíkan, gjaldmiðil, fjölda kalla og fjölda villna ásamt tákna- og kostnaðarsamtölum.
 
+![Uppsetning mállíkananotkunar með þjöppunarstillingum](/img/guides/is-is/lm-usage-setup.png)
+
+![Dagleg mállíkananotkun með dæmum um dagsamtölur](/img/guides/is-is/lm-usage-daily.png)
+
 **Þjappa notkun nær yfir allt fyrirtækið þótt notkunarskráin sé síuð.** Aðgerðin fjarlægir þær nákvæmu færslur sem hún hefur lagt saman. Sía sem þú notar til að skoða eitt mállíkan takmarkar ekki þjöppunina.
 
 Biddu stjórnanda Business Central um að tímasetja þjöppun í verkröð ef hún á að keyra reglulega. Láttu hana keyra á undan varðveisluvinnslu svo dagsagan verði til áður en eldri nákvæmum köllum er eytt.
@@ -55,6 +61,18 @@ Biddu stjórnanda Business Central um að tímasetja þjöppun í verkröð ef h
 4. Láttu þjöppun keyra á undan varðveislu ef þú vilt halda dagsamtölum eftir að varðveislutíma nákvæmrar sögu lýkur.
 
 Varðveisla eyðir útrunnum færslum. Þjöppun varðveitir fyrst samtöl þeirra. Fyrirliggjandi varðveislustillingum er haldið þegar forritið finnur reglur sem hafa þegar verið settar upp.
+
+## Dæmi um kvaðningar {#example-prompts}
+
+Þú getur til dæmis beðið gervigreindaraðstoðarmanninn þinn, sem er tengdur við Bifröst:
+
+- „Hversu mörg köll gerðum við í mállíkön í desember og hve mörg þeirra mistókust?“
+- „Hvaða mállíkan notaði flest tókn í desember og hvað kostaði það?“
+- „Sýndu mér daglega notkun í október eftir mállíkönum.“
+- „Hversu lengi geymum við nákvæma notkun áður en henni er þjappað í dagsamtölur?“
+- „Taktu saman stutt yfirlit yfir notkun hvers mállíkans í desember sem ég get sent fjármálastjóranum.“
+
+Aðstoðarmaðurinn les notkunarfærslurnar. Þjöppunarstillingum breytirðu í **Uppsetningu mállíkananotkunar**, nema stjórnandi leyfi reitina í skrifvörn breytingaskrár.
 
 ## Næstu skref {#next-steps}
 
