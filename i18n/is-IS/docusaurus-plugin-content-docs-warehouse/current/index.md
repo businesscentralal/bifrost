@@ -49,7 +49,7 @@ varðandi verð.
 
 ## Uppsetning {#set-it-up}
 
-Bifröst vöruhús hefur enga uppsetningarsíðu.
+Opnaðu **Setja upp Bifröst vöruhús** undir **Tengt** á Bifröst-síðunni eða úr **Uppsetning með hjálp**. Sjá [uppsetningarleiðbeiningar](./usage/warehouse-setup.md) og [hjálp leiðsagnarinnar](/help/warehouse/warehouse-setup-wizard/).
 
 | Skref | Hvað | Hver |
 |---|---|---|
@@ -75,3 +75,9 @@ Bifröst vöruhús hefur enga uppsetningarsíðu.
 - **Skilaboðategundir.** Aðgerðirnar sem þetta forrit bætir við eru taldar upp með öllum hinum af
   MCP-verkfærunum (`list_domains`, `describe_domains`, `describe_message_type`) og á síðunni
   **Bifrost Message Types**, og hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.
+
+## Notkunarleiðbeiningar
+
+- [Setja upp Bifröst vöruhús](./usage/warehouse-setup.md)
+- [Taka á móti og ganga frá](./usage/receive-and-put-away.md)
+- [Tína og afhenda](./usage/pick-and-ship.md)
