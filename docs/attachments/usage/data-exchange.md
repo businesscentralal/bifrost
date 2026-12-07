@@ -21,6 +21,12 @@ Use a new sample file and a separate test definition for the first run. Match it
 
 A definition file describes the processing setup. It is different from the business data file you will import with that setup.
 
+The demo company already includes a PEPPOL invoice definition. Open **Data Exchange Definitions** and review the file type, the line definitions and the mappings before you use it. The list in the picture is filtered to those PEPPOL definitions.
+
+![Data exchange definitions filtered to the PEPPOL definitions](/img/guides/en-us/attachments-data-exchange-definition-list.png)
+
+![PEPPOL invoice definition: an XML import with a header line and an invoice line](/img/guides/en-us/attachments-data-exchange-definition-card.png)
+
 ## Run an import and read the result
 
 1. Select the import definition and the new source file. For a stored file, check the connection and relative path.
@@ -44,6 +50,15 @@ For a payment export:
 5. If the lines have already been exported, only request another export deliberately. Check the first result before creating a second payment file.
 
 A Bifröst payment export saves the generated file to its chosen storage destination. This does not mean every manual export in Business Central is redirected there. Producing a file does not send it to a bank or post the journal. Follow your organisation's separate approval, submission and posting process.
+
+## Example prompts
+
+Ask in plain language.
+
+- Which data exchange definitions does this company already have?
+- Show the PEPPOL invoice definition: its file type, line definitions and mappings.
+- Is there a definition for SEPA bank statements?
+- Are there any data exchange entries yet?
 
 ## Next step
 

@@ -37,6 +37,14 @@ Check that the connection is enabled and that the account and file are still ava
 
 Keep linked files under the attachment workflow. Renaming or deleting them directly at the provider can prevent Business Central from retrieving them. Deleting an attachment can also remove its stored content; follow your organisation's retention policy.
 
+## Example prompts
+
+Before the first sample attachment, ask in plain language.
+
+- Which storage connection should I use for a new sample attachment?
+- Are there any files in that connection yet?
+- What happens if the folder I name is outside the connection?
+
 ## Next step
 
 See [files in assistants and routines](files-in-routines.md) for other file operations, or return to the [Attachments overview](/attachments/).

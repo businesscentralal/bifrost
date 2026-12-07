@@ -37,6 +37,14 @@ Athugaðu að tengingin sé virk og að reikningurinn og skráin séu enn tiltæ
 
 Meðhöndlaðu tengdar skrár í gegnum viðhengjaferlið. Ef heiti þeirra er breytt eða þeim eytt beint hjá veitanda getur Business Central misst aðgang að innihaldinu. Eyðing viðhengis getur einnig fjarlægt vistað innihald þess; fylgdu varðveislureglum fyrirtækisins.
 
+## Dæmi um fyrirspurnir
+
+Áður en fyrsta sýnishornsviðhengið er vistað skaltu spyrja í venjulegu máli.
+
+- Hvaða geymslutengingu á að nota fyrir nýtt sýnishornsviðhengi?
+- Eru einhverjar skrár þegar í tengingunni?
+- Hvað gerist ef mappan sem er nefnd er utan tengingarinnar?
+
 ## Næsta skref
 
 Sjá [skrár í aðstoðarmönnum og verkferlum](files-in-routines.md) fyrir aðrar skráaraðgerðir eða farðu aftur í [yfirlit viðhengja](/attachments/).

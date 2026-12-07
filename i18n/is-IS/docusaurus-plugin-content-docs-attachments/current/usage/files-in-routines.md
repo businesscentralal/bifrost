@@ -22,11 +22,24 @@ Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga
 
 **Grunnslóð** tengingarinnar bætist við skráarslóðir. Notaðu afstæðar slóðir innan fyrirhugaðrar möppu og fáðu stjórnanda til að stilla heimildir hjá veitanda. Breytingar á slóð koma ekki í stað aðgangsstýringar reiknings.
 
+Kveiktu á tengingunni og settu grunnslóð áður en verkferli notar hana. Þessi sýnishornstenging byrjar í möppunni guides. Skráareikningurinn er fyrirtækisbundni sýnishornsreikningurinn á spjaldinu.
+
+![Virk geymslutenging með grunnslóðina guides og fyrirtækisbundinn sýnishornsreikning](/img/guides/is-is/attachments-files-in-routines-connection-enabled.png)
+
 ## Athuga villu áður en reynt er aftur
 
 Óvirk tenging, óaðgengilegur reikningur, skrá sem vantar eða ónógar heimildir geta stöðvað aðgerð. Skoðaðu niðurstöðuna og viðeigandi færslu í beiðnaskrá Bifröst og leiðréttu síðan orsökina. Ef niðurstaðan er óljós skaltu skoða skráalistann áður en þú reynir aftur svo að lokið verk sé ekki endurtekið.
 
 Fyrir skrár sem tengjast færslu í Business Central skaltu nota [viðhengjaferlið](stored-attachments.md). Fyrir skipulagðan inn- og útflutning skaltu nota [gagnaskipti](data-exchange.md).
+
+## Dæmi um fyrirspurnir
+
+Spyrðu í venjulegu máli.
+
+- Hvaða skráareikninga getur þetta fyrirtæki notað?
+- Er geymslutengingin virk og í hvaða möppu byrjar hún?
+- Hvaða skrár eru í tengingunni?
+- Hvað gerist ef ég bið um möppu utan tengingarinnar?
 
 ## Næsta skref
 

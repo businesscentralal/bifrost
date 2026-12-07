@@ -51,7 +51,7 @@ The pages after this welcome step belong to the connector you select. Those page
 
 **File Account Name** is filled by **Select File Account**; you cannot type it directly. Changing **Connector** clears the selected file account. Select the account again before testing the connection.
 
-The pictures use a company-local sample account named CRONUS sample files. The connector name is whatever was prepared for that company. Azure Blob, Azure File Share and SharePoint appear when those accounts are registered. In these pictures **Enabled** is still off and **Base Path** is empty. The connection test can succeed in that state. Turn **Enabled** on, and set a base path when work should start in a folder, before you use the connection in a routine.
+The pictures use a company-local sample account. The connector name is whatever was prepared for that company. Azure Blob, Azure File Share and SharePoint appear when those accounts are registered. In these pictures **Enabled** is still off and **Base Path** is empty. The connection test can succeed in that state. Turn **Enabled** on, and set a base path when work should start in a folder, before you use the connection in a routine.
 
 ![Bifrost Storage Setup, with the sample connection](/img/guides/en-us/attachments-storage-setup-list.png)
 
@@ -66,6 +66,15 @@ The pictures use a company-local sample account named CRONUS sample files. The c
 **Base Path** is a path prefix. Set access rights on the file account and at the provider as well. A successful connection test does not replace checking that the account has the rights needed for the actual file operation.
 
 For field details, see [storage connections](/help/attachments/storage-setup/), the [connection card](/help/attachments/storage-card/) and [account selection](/help/attachments/storage-account-lookup/).
+
+## Example prompts
+
+Ask in plain language.
+
+- Which file accounts can this company use?
+- Is the storage connection turned on, and which folder does it start in?
+- Which files are already in that connection?
+- What happens if I ask for a folder outside the connection?
 
 ## Next step
 

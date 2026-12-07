@@ -21,6 +21,12 @@ Notaðu nýja tilraunaskrá og sérstaka prófunarskilgreiningu í fyrstu keyrsl
 
 Skilgreiningarskrá lýsir vinnsluuppsetningunni. Hún er ekki sama skrá og viðskiptagögnin sem þú flytur síðar inn með þeirri uppsetningu.
 
+Fyrirtækið í dæminu er þegar með skilgreiningu fyrir PEPPOL-reikning. Opnaðu **Skilgreiningar gagnaskipta** og farðu yfir skráargerð, línuskilgreiningar og vörpun áður en þú notar hana. Listinn á myndinni er síaður á þessar PEPPOL-skilgreiningar.
+
+![Skilgreiningar gagnaskipta, síaðar á PEPPOL-skilgreiningar](/img/guides/is-is/attachments-data-exchange-definition-list.png)
+
+![Skilgreining PEPPOL-reiknings: XML-innflutningur með hauslínu og reikningslínu](/img/guides/is-is/attachments-data-exchange-definition-card.png)
+
 ## Keyra innflutning og lesa niðurstöðuna
 
 1. Veldu innflutningsskilgreiningu og nýju upprunaskrána. Fyrir skrá í geymslu skaltu athuga tenginguna og afstæða slóð.
@@ -44,6 +50,15 @@ Fyrir útflutning greiðslna:
 5. Ef línurnar hafa þegar verið fluttar út skaltu aðeins biðja um endurútflutning að vel athuguðu máli. Athugaðu fyrri niðurstöðu áður en önnur greiðsluskrá er búin til.
 
 Greiðsluútflutningur Bifröst vistar skrána á völdum áfangastað í geymslu. Það þýðir ekki að öllum handvirkum útflutningi í Business Central sé beint þangað. Stofnun skráar sendir hana ekki til banka og bókar ekki greiðslubókina. Fylgdu sérstöku samþykktar-, sendingar- og bókunarferli fyrirtækisins.
+
+## Dæmi um fyrirspurnir
+
+Spyrðu í venjulegu máli.
+
+- Hvaða skilgreiningar gagnaskipta eru þegar til í fyrirtækinu?
+- Sýndu skilgreininguna fyrir PEPPOL-reikning: skráartegund, línuskilgreiningar og vörpun.
+- Er til skilgreining fyrir SEPA-reikningsyfirlit?
+- Eru einhverjar gagnaskiptafærslur til?
 
 ## Næsta skref
 

@@ -22,11 +22,24 @@ Start with a new sample file in a dedicated folder. Keep credentials out of the 
 
 The connection's **Base Path** is applied to file paths. Use relative paths within the intended folder and ask the administrator to set provider permissions appropriately. Do not use path changes as a substitute for account access control.
 
+Turn the connection on and set a base path before a routine uses it. This sample connection starts in the folder guides. The file account is the company-local sample account shown on the card.
+
+![Storage connection turned on, with base path guides and the company-local sample file account](/img/guides/en-us/attachments-files-in-routines-connection-enabled.png)
+
 ## Check a failure before retrying
 
 A disabled connection, unavailable account, missing file or insufficient rights can stop an operation. Check the operation result and the relevant Bifröst request log, then correct the cause. If the outcome is uncertain, list the files before retrying so that you do not repeat a completed change.
 
 For files attached to a Business Central record, use [the attachment workflow](stored-attachments.md). For structured imports and exports, use [data exchange](data-exchange.md).
+
+## Example prompts
+
+Ask in plain language.
+
+- Which file accounts can this company use?
+- Is the storage connection turned on, and which folder does it start in?
+- Which files are in the connection?
+- What happens if I ask for a folder outside the connection?
 
 ## Next step
 
