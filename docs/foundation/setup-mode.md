@@ -26,7 +26,7 @@ Setup Mode, not to work around the guard.
 ## Who can turn it on
 
 Only a Bifröst administrator: a user with the permission set `BIFROST Full ori`, or `SUPER`. Anyone else who opens the
-wizard is told that only a Bifröst administrator can manage Setup Mode. The permission sets are described in
+wizard is told that only a Bifröst administrator can manage Setup Mode. Normal license and quota checks still apply to the assistant’s work. The permission sets are described in
 [Permission sets and gates](/documentation/end-customers/permissions/).
 
 ## Turn it on with the wizard
@@ -36,7 +36,7 @@ wizard is told that only a Bifröst administrator can manage Setup Mode. The per
    checks remain. If apps other than Foundation are installed, their own setup scope is listed here too. Choose **Next**.
 3. **Step 2 of 2: Company and duration.** Set the **Duration**. The default is 2 hours; it must be more than zero and at
    most 8 hours.
-4. Choose **Finish**. Setup Mode starts for this company and runs for the duration you set. Foundation records who started it and when.
+4. Choose **Finish**. Setup Mode starts for this company and runs for the duration you set. Bifröst records who started it and when. There is no separate confirmation dialog.
 
 ![Step 1 of the Setup Mode wizard](/img/guides/en-us/setup-mode-wizard-start.png)
 
@@ -77,17 +77,17 @@ is a platform limit, and Setup Mode does not change it.
 
 ## While it is on
 
+The Web Client shows the company window. An assistant reports **its own session’s access**: until you approve that source during the window, it has no Setup Mode access even when the company window is open.
+
 - **License FactBox.** The Setup Mode line on the **License** FactBox shows **Active until** and the end time; otherwise it shows **Not active**.
 - **Banner.** An approved assistant is told that Bifröst is in setup until the end time and that all new sessions require approval.
 - **Logging.** Every successful setup write is logged with the table, the user and the session, and the normal Change Log and
   audit records are kept. Setup Mode adds no table of its own.
-- **Other Bifröst apps.** An app built on Bifröst can ask Foundation whether Setup Mode is on for the calling source and
-  report each setup write it allows. It may open only its own setup tables, never credentials, connection secrets, users, permissions or logs.
-  It cannot start, extend or end Setup Mode.
+- **Other Bifröst apps.** Installed apps may allow changes to their own setup while the approved session has Setup Mode access. Their scope is shown in the wizard. You still start and end the company window in Bifrost Setup.
 
 ![The License FactBox while Setup Mode is on](/img/guides/en-us/setup-mode-banner-active.png)
 
-![Bifrost Setup while Setup Mode is on](/img/guides/en-us/setup-mode-setup-page-open-while-active.png)
+![The example retention periods created while Setup Mode is on](/img/guides/en-us/setup-mode-setup-page-open-while-active.png)
 
 ## End Setup Mode
 
@@ -120,13 +120,11 @@ the recommended path: it is limited to a company and a time, needs your approval
 
 ## Example prompts
 
-Type these to your AI assistant once it is connected to Bifröst. They are written the way you would ask a colleague.
+Ask your connected AI assistant in plain language. For the retention example, first start Setup Mode and approve the session when asked. Use an unused code; the example creates a retention period without applying a policy or deleting records.
 
-- "Is Setup Mode on in this company, and when does it end?"
-- "Which setup tables can you change while Setup Mode is on, and which are off limits?"
-- "I have started Setup Mode. Ask for approval for this session, then set the change log retention to 90 days."
-- "Setup Mode ends in a few minutes. Tell me what you changed in setup during this window and who approved it."
-- "You were refused a setup change. Work out whether Setup Mode is off, the window has ended or the table is closed, and tell me what to do."
+- "Does this session have Setup Mode access, and when does that access end?"
+- "I have started Setup Mode. Ask me to approve this session, then create a retention period called SETUP-90D-EN with a length of 90 days. Do not apply a retention policy or delete records."
+- "You were refused a setup change. Check this session's approval and Setup Mode access, then explain what I should do next."
 
 ## Next step
 
