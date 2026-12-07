@@ -37,6 +37,8 @@ The connector determines the account settings and checks. If it cannot connect, 
 5. Turn on **Enabled**, then choose **Test Connection**.
 6. If the test fails, check the selected account, connector and provider access. After correcting the setup, test again before using the connection in a routine.
 
+**File Account Name** is filled by **Select File Account**; you cannot type it directly. Changing **Connector** clears the selected file account. Select the account again before testing the connection.
+
 **Base Path** is a path prefix. Set access rights on the file account and at the provider as well. A successful connection test does not replace checking that the account has the rights needed for the actual file operation.
 
 For field details, see [storage connections](/help/attachments/storage-setup/), the [connection card](/help/attachments/storage-card/) and [account selection](/help/attachments/storage-account-lookup/).

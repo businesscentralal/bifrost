@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Documentation
+
+- Attachments usage guide (English and Icelandic): explain selecting the file account through its lookup and selecting it again after changing the connector. No objects added.
+
 ### Added
 
 - App catalogue setup-guidance fields (#242 AC04): optional `tryFirst`, `examples` (`everyday`, `advanced`) and `scenario` per app in `data/apps.schema.json`, each with an Icelandic twin (`tryFirst_is`, `examples_is`, `scenario_is`). One line each, at most 120 characters (`scenario` 160), so the apps overview stays one line per app. `tools/validate-apps.mjs` checks that every field has its twin and no value is blank (new `tools/lib/guidance.mjs`, tests in `tools/guidance.test.mjs`, `npm run test:guidance`). No values are added yet: content comes only from the confirmed setup guidance (H1-H3). The setup help pages (What you need, Try this, kick-off message) follow per area. No objects added.

@@ -37,6 +37,8 @@ Tengillinn ræður hvaða stillingar og athuganir reikningurinn þarf. Ef tengin
 5. Kveiktu á **Virk** og veldu **Prófa tengingu**.
 6. Ef prófun mistekst skaltu athuga valinn reikning, tengil og aðgang hjá veitanda. Prófaðu aftur eftir leiðréttingu áður en tengingin er notuð í verkferli.
 
+**Heiti skráareiknings** fyllist út þegar þú notar **Velja skráareikning**; ekki er hægt að slá heitið beint inn. Þegar þú velur annan tengil hreinsast valinn skráareikningur. Veldu reikninginn aftur áður en þú prófar tenginguna.
+
 **Grunnslóð** er slóðarforskeyti. Stilltu einnig aðgangsheimildir á skráareikningnum og hjá veitandanum. Heppnuð tengiprófun kemur ekki í stað þess að athuga hvort reikningurinn hafi heimildir fyrir þeirri skráaraðgerð sem á að framkvæma.
 
 Sjá nánar [geymslutengingar](/help/attachments/storage-setup/), [tengingarspjaldið](/help/attachments/storage-card/) og [val á skráareikningi](/help/attachments/storage-account-lookup/).
