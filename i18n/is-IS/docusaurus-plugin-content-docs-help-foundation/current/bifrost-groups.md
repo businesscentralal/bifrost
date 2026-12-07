@@ -68,3 +68,5 @@ Listinn tilheyrir úthlutaða hópnum eða sjálfgefna hópnum ef meðlimurinn h
 Reitaaðgangsfærslur hópsins og línur fyrir óvirkar aðgerðir eyðast með honum. Ekki er hægt að eyða hópi sem hefur úthlutaða meðlimi eða er sjálfgefinn.
 
 Eftir breytingu á hópi skaltu skoða viðkomandi aðgang í [Uppsetningu notanda Bifröst](/help/foundation/bifrost-user-setup-list/) og ganga úr skugga um að hópaðild og eigin stillingar séu eins og til var ætlast.
+
+Til að sjá hvort aðgerð er virk fyrir þig og hvaða hópar gera hana óvirka opnarðu [Bifröst-skilaboðagerðir](/help/foundation/bifrost-message-types/).
