@@ -35,7 +35,11 @@ Leit breytir ekki færslunum. Geymdu færslunúmerin svo þú getir borið saman
 4. Þegar heilt skjal er valið skaltu líka yfirfara línur þess og tengdar færslur. Breytingin nær til lína sem hafa sama víddarsett og upprunalegi hausinn. Línum með eigin víddir er sleppt. Sjálfgefið kemur synjun á einni línu í skjalavali í veg fyrir að skjölin í beiðninni séu leiðrétt. Biddu aðeins um leiðréttingu að hluta ef þú hefur meðvitað samþykkt þann mun sem verður eftir.
 5. Láttu framkvæmdina byggja á forskoðuninni sem þú yfirfórst. Ef valið eða víddirnar breytast áður en þú framkvæmir leiðréttinguna skaltu biðja um nýja forskoðun og yfirfara breytingarnar aftur.
 
-Forskoðunin birtist í svari aðstoðarinnar. Síðan **Víddaleiðréttingar** frá Microsoft sýnir ekki þessa forskoðun Bifröst.
+**Hvað forskoðunin sýnir.** Svar aðstoðarinnar telur upp hverja línu sem leiðréttingin myndi ná til: töfluna og færsluna, núverandi víddir hennar, víddirnar sem hún fengi eftir leiðréttingu og hvort línan sé tilbúin, sniðgengin eða henni hafnað. Fyrir sniðgengna línu kemur fram hvers vegna, til dæmis að hún hafi eigin víddir eða að engu yrði breytt. Fyrir línu sem er hafnað kemur fram hvaða regla er brotin og hvað þarf að gera næst. Svarið gefur líka samtölur fyrir hverja töflu og, þegar heilt skjal er valið, hvort hægt sé að leiðrétta hvert skjal og hve mörgum línum þess var hafnað.
+
+Forskoðun gildir í 30 mínútur. Ef hún er útrunnin, eða víddir færslnanna hafa breyst síðan, er framkvæmdinni hafnað; biddu þá um nýja forskoðun og yfirfarðu hana aftur. Mjög stóru vali (sjálfgefið fleiri en 5.000 línum) er hafnað; þrengdu það fyrst.
+
+Forskoðunin birtist aðeins í svari aðstoðarinnar. Síðan **Víddaleiðréttingar** frá Microsoft sýnir ekki þessa forskoðun Bifröst.
 
 ## Framkvæma og fylgjast með framvindu {#run-it-and-follow-progress}
 
@@ -52,6 +56,8 @@ Ef bakgrunnsvinnsla er ekki tiltæk skaltu velja færri færslur og yfirfara ný
 2. Opnaðu **Víddir** á færslunum og berðu gildin saman við forskoðunina. Athugaðu líka valda skjalhausa og línur. Fjárhæðir, reikningar, dagsetningar og fylgiskjalsnúmer eiga að vera óbreytt.
 3. Biddu aðstoðina um leiðréttingarsöguna fyrir leiðréttingarnúmerið, með línum. Athugaðu stöðu, ástæðu, fjölda lína og gömlu og nýju víddirnar á hverri línu. Biddu um línurnar sem vantar ef niðurstaðan er ekki öll sýnd.
 4. Ef fjárhagsfærslum var breytt skaltu yfirfara viðeigandi **Greiningarsýnir**. Leiðréttingin uppfærir greiningarsýnir sem innihalda breytta vídd.
+
+**Finna eldri leiðréttingu.** Ef þú ert ekki lengur með leiðréttingarnúmerið skaltu biðja aðstoðina að lista víddaleiðréttingarnar. Listinn sýnir þær nýjustu fyrst, með númeri, stöðu, notanda, stofntíma, ástæðu og fjölda lína hverrar leiðréttingar. Þrengdu listann eftir stöðu (í keyrslu, lokið, mistókst eða afturkölluð), eftir notandanum sem framkvæmdi hana eða eftir dögunum sem hún var stofnuð. Sjálfgefið eru 100 leiðréttingar sýndar og fram kemur ef fleiri passa; þrengdu listann eða biddu um fleiri. Biddu síðan um það leiðréttingarnúmer með línum. Svarið gefur fjölda lína eftir töflum og gömlu og nýju víddirnar á hverri línu; leiðrétting sem mistókst sýnir líka villuna. Ef númerið er ekki til kemur það fram í svarinu; listaðu þá leiðréttingarnar aftur til að finna rétta númerið.
 
 ![Leiðrétta æfingafærslan hefur víddina GUIDEAREA með gildinu NORTH í víddasamstæðufærslum.](/img/guides/is-is/dimensions-correct-dimensions-corrected.png)
 

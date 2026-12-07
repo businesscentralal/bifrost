@@ -35,7 +35,11 @@ Finding entries does not change them. Keep the entry numbers so that you can com
 4. When selecting a whole document, review its lines and related ledger entries too. A change carries through to rows whose dimension set matches the original header. Rows with their own dimensions are skipped. By default, a refused row in a document selection prevents the request from correcting the documents. Ask for a partial correction only if you have deliberately accepted the resulting differences.
 5. Keep the run tied to the preview you reviewed. If the selection or dimensions change before you run it, ask for a new preview rather than accepting different changes without review.
 
-The preview appears in the assistant's answer. Opening Microsoft's **Dimension Corrections** page does not show this Bifröst preview.
+**What the preview shows.** The assistant's answer lists every row the correction would touch: the table and entry, its current dimensions, the dimensions it would have afterwards, and whether the row is ready, skipped or refused. A skipped row says why, for example that it has its own dimensions or that nothing would change. A refused row names the rule it breaks and what to do next. The answer also gives totals per table and, for a whole-document selection, whether each document can be corrected and how many of its rows were refused.
+
+A preview is valid for 30 minutes. If it has expired, or the entries' dimensions have changed since, the run is refused; ask for a new preview and review it again. A very large selection (by default more than 5,000 rows) is refused; narrow it first.
+
+The preview appears only in the assistant's answer. Microsoft's **Dimension Corrections** page does not show this Bifröst preview.
 
 ## Run it and follow progress
 
@@ -52,6 +56,8 @@ If background processing is unavailable, use a smaller selection and review its 
 2. Open **Dimensions** on the entries and compare the values with the preview. Check any selected document headers and lines as well. The amounts, accounts, dates and document numbers should be unchanged.
 3. Ask the assistant for the correction history for your correction number, including its lines. Check the status, reason, row counts and each row's old and new dimensions. Ask for the remaining lines if the result is incomplete.
 4. If G/L entries changed, review the affected **Analysis Views**. The correction updates analysis views that include a changed dimension.
+
+**Find an earlier correction.** If you no longer have the correction number, ask the assistant to list the dimension corrections. The list shows the newest first, with each correction's number, status, user, creation time, reason and row count. Narrow it by status (running, completed, failed or undone), by the user who ran it, or by the days on which it was created. By default it shows 100 corrections and says when more match; narrow the list or ask for more. Then ask for that correction number with its lines. The answer gives the row counts per table and the old and new dimensions on each row; a failed correction also shows its error. If the number does not exist, the answer says so; list the corrections again to find the right one.
 
 ![The corrected training entry has GUIDEAREA set to NORTH in Dimension Set Entries.](/img/guides/en-us/dimensions-correct-dimensions-corrected.png)
 
