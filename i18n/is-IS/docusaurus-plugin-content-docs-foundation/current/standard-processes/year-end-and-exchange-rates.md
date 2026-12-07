@@ -15,9 +15,11 @@ Athugaðu fyrirtækið og heimildir þínar áður en þú biður aðstoðarmann
 
 Fyrir áramótauppgjör þarf reikningsár í **Fjárhagstímabilum** með bókuðum rekstrarfærslum. Lokaðu reikningsárinu fyrst. Lokadagurinn verður að vera síðasti dagur þess reikningsárs og upphaf næsta reikningsárs þarf að vera skráð í Fjárhagstímabilum.
 
-Hafðu færslubókarkeyrslu tilbúna undir sniðmáti sem er ekki endurtekið og með númeraröð. Veldu ólokaðan bókunarreikning á efnahagsreikningi fyrir óráðstafað eigið fé. Taktu með allar víddir sem fjárhagsreikningarnir krefjast og ákveðið hvort loka eigi eftir rekstrareiningu. Við lokun rekstrarreiknings í gegnum Bifröst þarf **Aukagjaldmiðill skýrslna** að vera auður: ef hann er tilgreindur myndi hefðbundna vinnslan bóka beint í stað þess að skilja eftir færslubókarlínur til yfirferðar.
+![Lokuð fjárhagstímabil tilbúin fyrir undirbúning áramótauppgjörs.](/img/guides/is-is/year-end-and-exchange-rates-accounting-periods.png)
 
-Fyrir gengisleiðréttingu þarf að athuga gjaldmiðla, dagsett gengi og reikninga fyrir gengishagnað og gengistap. Fyrir þurfa að vera færslur í erlendum gjaldmiðli sem á að leiðrétta. Athugaðu bókunarflokka viðkomandi viðskiptamanna og lánardrottna. Veldu gjaldmiðla og reikningaflokka sem eiga að vera með. Leiðrétting fjárhagsreikninga krefst aukagjaldmiðils skýrslna; slepptu þeim hluta ef fyrirtækið notar hann ekki. VSK-færslur eru afgreiddar sérstaklega.
+Hafðu færslubókarkeyrslu tilbúna undir sniðmáti sem er ekki endurtekið og með númeraröð. Veldu ólokaðan bókunarreikning á efnahagsreikningi fyrir óráðstafað eigið fé. Taktu með allar víddir sem fjárhagsreikningarnir krefjast. Ákveðið með aðstoðarmanninum hvort loka eigi eftir rekstrareiningu. Við lokun rekstrarreiknings í gegnum Bifröst þarf **Annar skýrslugjaldmiðill** að vera auður: ef hann er tilgreindur myndi hefðbundna vinnslan bóka beint í stað þess að skilja eftir færslubókarlínur til yfirferðar.
+
+Fyrir gengisleiðréttingu þarf að athuga gjaldmiðla, dagsett gengi og reikninga fyrir gengishagnað og gengistap. Fyrir þurfa að vera færslur í erlendum gjaldmiðli sem á að leiðrétta. Athugaðu bókunarflokka viðkomandi viðskiptamanna og lánardrottna. Veldu gjaldmiðla og reikningaflokka sem eiga að vera með. Leiðrétting fjárhagsreikninga krefst annars skýrslugjaldmiðils; slepptu þeim hluta ef fyrirtækið notar hann ekki. VSK-færslur eru afgreiddar sérstaklega.
 
 ## Stofna lokafærslur {#create-the-closing-lines}
 
@@ -27,11 +29,17 @@ Fyrir gengisleiðréttingu þarf að athuga gjaldmiðla, dagsett gengi og reikni
 4. Opnaðu viðkomandi **Almenna færslubók** og yfirfarðu línurnar sem voru stofnaðar á lokunardagsetningu. Aðstoðarmaðurinn skilar línunum og fjölda þeirra. Undirbúningurinn bókar þær ekki.
 5. Forskoðaðu og bókaðu færslubókina í sérstöku skrefi eftir að hafa yfirfarið reikninga, fjárhæðir og víddir. Sjá [Undirbúa og yfirfara færslubækur](../journal-preparation.md).
 
+![Tvær lokafærslulínur tilbúnar í valinni almennri færslubókarkeyrslu.](/img/guides/is-is/year-end-and-exchange-rates-closing-lines.png)
+
 ### Yfirfara víddir {#check-the-dimensions}
 
 Víddirnar sem ákveðnar eru fyrir þessa keyrslu ráða flokkun staða. Allar víddir sem fjárhagsreikningur krefst þurfa að vera með. Lokunin notar þetta val án þess að lesa eða breyta vistuðu víddavali þínu í skýrslunni **Loka rekstrarreikningi**.
 
 Vistað val í skýrslunni kemur því ekki í stað þess að ákveða víddir með aðstoðarmanninum. Yfirfarðu víddir lokafærslanna áður en þær eru bókaðar.
+
+![Vistaða skýrsluvíddin D1776 er enn valin eftir að aðstoðarmaðurinn undirbýr lokunina.](/img/guides/is-is/year-end-and-exchange-rates-dimensions.png)
+
+Í þessu dæmi undirbýr aðstoðarmaðurinn lokun án flokkunar eftir víddum. Vistað val skýrslunnar er áfram **D1776** eftir keyrsluna; það ræður ekki víddavali keyrslu aðstoðarmannsins.
 
 ## Forskoða gengisleiðréttingu {#preview-an-exchange-rate-adjustment}
 
@@ -43,13 +51,17 @@ Gjaldmiðlavalið afmarkar leiðréttinguna fyrir viðkomandi gjaldmiðla. Sá h
 
 Ef ekkert þarf að leiðrétta telst vinnslan hafa tekist án þess að stofna færslur.
 
+![Fyrirhugaðar fjárhagsfærslur í bókunarforskoðun gengisleiðréttingar.](/img/guides/is-is/year-end-and-exchange-rates-preview.png)
+
 ## Staðfesta og bóka leiðréttingu {#confirm-and-post-the-adjustment}
 
 Eftir yfirferð forskoðunar skaltu biðja sérstaklega um bókun. Yfirfarðu staðfestinguna og fjölda reikninga sem falla undir vinnsluna áður en þú samþykkir. Hér er talinn fjöldi reikninga, ekki fjöldi færslna eða fjárhæð sem á að bóka.
 
 Bifröst athugar valið aftur fyrir bókun. Ef staðfestingu er hafnað vegna þess að umfangið hefur breyst skaltu yfirfara núverandi val og staðfesta aftur. Forskoðun heimilar ekki síðari bókun.
 
-Eftir bókun skaltu yfirfara nýja **Fjárhagsskráningu**, færslubilið og samtölur eftir gjaldmiðli sem aðstoðarmaðurinn skilar. Í **Gengisleiðréttingarskrám** má skoða skráningu leiðréttingarinnar. Ef ekki þurfti nýjar færslur er engin ný fjárhagsskráning til að opna.
+Eftir bókun skaltu opna **Fjárhagur - Dagbók** og yfirfara nýju dagbókina, færslubil hennar og samtölur eftir gjaldmiðli sem aðstoðarmaðurinn skilar. Í **Gengisleiðréttingarskrám** má skoða skráningu leiðréttingarinnar. Ef ekki þurfti nýjar færslur er engin ný fjárhagsdagbók til að opna.
+
+![Bókuð gengisleiðrétting prófgjaldmiðils í gengisleiðréttingarskrá.](/img/guides/is-is/year-end-and-exchange-rates-posted-adjustment.png)
 
 Bókun breytir bókhaldinu. Yfirfarðu niðurstöðuna áður en önnur keyrsla er hafin. Ekki endurtaka lokna bókun eingöngu til að sjá færslurnar aftur.
 
@@ -61,7 +73,7 @@ Bókun breytir bókhaldinu. Yfirfarðu niðurstöðuna áður en önnur keyrsla 
 | Færslubókarkeyrslu eða númeraröð vantar, eða sniðmátið er endurtekið | Veldu fyrirliggjandi almenna færslubókarkeyrslu sem er ekki endurtekin og settu upp númeraröð hennar. |
 | Reikningur fyrir óráðstafað eigið fé er óhæfur eða lokaður | Veldu ólokaðan bókunarreikning á efnahagsreikningi. |
 | Nauðsynlegar víddir vantar | Taktu með víddirnar sem tilgreindar eru í höfnuninni og undirbúðu lokun aftur. |
-| Aukagjaldmiðill skýrslna kemur í veg fyrir undirbúning færslubókar | Notaðu hefðbundið áramótauppgjör Business Central með bókaranum þínum. Þessi leið stofnar ekki lokafærslubókarlínur til yfirferðar við þessa uppsetningu. |
+| Annar skýrslugjaldmiðill kemur í veg fyrir undirbúning færslubókar | Notaðu hefðbundið áramótauppgjör Business Central með bókaranum þínum. Þessi leið stofnar ekki lokafærslubókarlínur til yfirferðar við þessa uppsetningu. |
 | Uppsetning gjaldmiðils eða gengis er ófullnægjandi | Athugaðu valda gjaldmiðla, dagsett gengi, bókunarflokka og reikninga fyrir gengishagnað og gengistap. Forskoðaðu síðan aftur. |
 | Bókunarheimild eða staðfestingu vantar | Biddu stjórnanda að athuga aðgang þinn og bókunarstillingar Bifröst. Yfirfarðu og samþykktu núverandi bókunarval. |
 | Business Central hafnar vinnslunni | Lestu skýringuna sem kom til baka og leiðréttu bókhaldsuppsetninguna áður en reynt er aftur. |
