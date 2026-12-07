@@ -1,0 +1,163 @@
+---
+id: payroll-withholding-return
+title: "Payroll withholding return (Staðgreiðsluskilagrein)"
+sidebar_label: "Payroll withholding return"
+sidebar_position: 2
+sidebar_custom_props:
+  top: true
+description: "How Bifröst Iceland files the monthly payroll withholding return with Skatturinn: laun and reiknað endurgjald, the totals, Engin laun, validation, the receipt and two worked examples."
+---
+
+# Payroll withholding return (Staðgreiðsluskilagrein)
+
+**For the accountant or payroll officer who files staðgreiðsla with Skatturinn.** Bifröst Iceland lets
+your assistant or an integration send the monthly payroll withholding return straight from Business
+Central: fetch the period, validate the return, send it and keep the receipt. This page explains what is
+sent, how the owner's reiknað endurgjald is kept apart from laun, and how the totals are built, with two
+worked examples.
+
+## The return {#the-return}
+
+The payroll withholding return (staðgreiðsluskilagrein) tells Skatturinn what the company paid in wages in
+a month, what it withheld in tax (staðgreiðsla) and what it owes in social security tax (tryggingagjald).
+
+- **One return per month.** A period is a calendar month. The period is fetched from Skatturinn with its
+  rates and tax brackets, and is created in Business Central as **Open** when it does not exist yet.
+- **One line per employee.** Each line holds the employee's kennitala, laun, pension contribution
+  (lífeyrissjóður), the tax bands, persónuafsláttur and the withheld tax, as your payroll calculated them.
+  Bifröst sends the amounts as they are recorded; it does not calculate the tax.
+- **Totals from the lines.** The totals of the return are built from the lines when it is sent, so they
+  always match them. Tryggingagjald is the amount recorded on the period; when the return does not state
+  it, it is calculated from the rate Skatturinn gave for the period.
+
+## Before you start {#before-you-start}
+
+- **Registration No.** on **Company Information** holds the company's kennitala. Skatturinn reads it from
+  there, and it also decides which line is reiknað endurgjald (see below).
+- **E-Mail** on **Company Information** is filled in. A return is not filed without it.
+- The payroll web service password is stored on [Bifrost Iceland Setup](/help/iceland/iceland-setup/)
+  (**Set Payroll Password**), for the Skatturinn environment chosen there. Start with **Test**.
+- The person or service that files the return has `BIFROST Payroll ori`. It is included in
+  `BIFROST Full ori`; see [Permissions](/iceland/#permissions).
+
+## From period to receipt {#from-period-to-receipt}
+
+| Step | What happens | Status after |
+|---|---|---|
+| 1 | **Fetch the period.** Skatturinn's rates and tax brackets for the month are stored on the period. | Open |
+| 2 | **Record the lines.** Use the lines already recorded on the period, or give the whole return in the request. A new return replaces the active lines; the earlier ones stay as history. | Open |
+| 3 | **Validate.** Skatturinn checks the return without filing it. Bifröst compares Skatturinn's totals with the recorded lines and lists any difference. When Skatturinn refuses the return, its messages explain why and the period stays Open. | Validated |
+| 4 | **Send.** The return is filed. The answer carries the payment details Skatturinn gives: the claim, the OCR reference and the due date, or where to pay when no claim was created. | Submitted |
+| 5 | **Get the receipt.** The receipt is the PDF that Skatturinn returned with the filing, kept on the period. | Submitted |
+
+Always validate before you send. Sending a return given in the request validates it first and files
+nothing when Skatturinn refuses it.
+
+**To correct a return**, reopen the period. It goes back to Open with its lines, and the stored answer and
+receipt are cleared. Reopening does not contact Skatturinn and does not withdraw a filing: sending again
+is a new submission. Check with Skatturinn before you send a period again that it has already accepted.
+
+## Laun or Reiknað endurgjald {#laun-or-reiknad-endurgjald}
+
+Every line is one of two types, and Bifröst decides which from one rule: **a line whose employee kennitala
+is the company's own kennitala** (**Registration No.** on **Company Information**) **is the owner's
+reiknað endurgjald.** That is the owner of a business run on their own kennitala paying themselves. Every
+other line is laun.
+
+| Line type | When | What is sent for the line | Where its amounts are counted |
+|---|---|---|---|
+| **Laun** | The employee's kennitala differs from the company's | The line as recorded, not marked as reiknað endurgjald | Laun in **Heildarlaun**; withheld tax in **Staðgreiðsla af launum** |
+| **Reiknað endurgjald** | The employee's kennitala is the company's | The line as recorded, marked as reiknað endurgjald | Laun in **Reiknað endurgjald**; withheld tax in **Staðgreiðsla af reiknuðu endurgjaldi** |
+
+The amount stays in the line's laun in both cases, and the tax bands follow the same rule for both: they
+add up to laun plus taxable dagpeningar and ökutækjastyrkur, less the employee's pension contribution.
+Only the mark on the line and the totals it is counted in differ.
+
+## Totals {#totals}
+
+| Total | What it holds |
+|---|---|
+| **Fjöldi launamanna** | The number of lines, both types |
+| **Heildarlaun** | Laun of the laun lines only; reiknað endurgjald is not included. Taxable dagpeningar and ökutækjastyrkur are sent on each line in their own fields. |
+| **Reiknað endurgjald** | Laun of the reiknað endurgjald lines |
+| **Staðgreiðsla af launum** | Withheld tax of the laun lines |
+| **Staðgreiðsla af reiknuðu endurgjaldi** | Withheld tax of the reiknað endurgjald lines |
+| **Tryggingagjald** | The social security tax of the period |
+| **Heildarstaðgreiðsla** | Staðgreiðsla af launum + staðgreiðsla af reiknuðu endurgjaldi + tryggingagjald |
+
+## Engin laun {#engin-laun}
+
+When **Heildarlaun** is zero, the return is sent with **Engin laun** (no wages) marked. That includes a
+month with only reiknað endurgjald: the owner was paid, but there were no laun. This is correct, and
+Skatturinn refuses such a return without the mark. When there is at least one laun line, Engin laun is not
+marked.
+
+## Worked examples {#worked-examples}
+
+The amounts below are illustrative. Withheld tax and tryggingagjald are what your payroll calculated for
+the month; Bifröst sends them as recorded.
+
+### Owner only {#owner-only}
+
+The owner pays themselves 400.000 kr. in the month.
+
+| Line | Type | Laun | Lífeyrissjóður | Tax bands | Staðgreiðsla |
+|---|---|---:|---:|---:|---:|
+| Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.429 kr. |
+
+| Total | Amount |
+|---|---:|
+| Fjöldi launamanna | 1 |
+| Heildarlaun | 0 kr. |
+| Reiknað endurgjald | 400.000 kr. |
+| Staðgreiðsla af launum | 0 kr. |
+| Staðgreiðsla af reiknuðu endurgjaldi | 48.429 kr. |
+| Tryggingagjald | 25.400 kr. |
+| Heildarstaðgreiðsla | 73.829 kr. |
+| Engin laun | Marked |
+
+Heildarlaun is zero, so Engin laun is marked although the owner was paid.
+
+### Owner and one employee {#owner-and-one-employee}
+
+The same owner, and one employee with 300.000 kr. in laun.
+
+| Line | Type | Laun | Lífeyrissjóður | Tax bands | Staðgreiðsla |
+|---|---|---:|---:|---:|---:|
+| Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.429 kr. |
+| Employee | Laun | 300.000 kr. | 12.000 kr. | 288.000 kr. | 18.199 kr. |
+
+| Total | Amount |
+|---|---:|
+| Fjöldi launamanna | 2 |
+| Heildarlaun | 300.000 kr. |
+| Reiknað endurgjald | 400.000 kr. |
+| Staðgreiðsla af launum | 18.199 kr. |
+| Staðgreiðsla af reiknuðu endurgjaldi | 48.429 kr. |
+| Tryggingagjald | 44.450 kr. |
+| Heildarstaðgreiðsla | 111.078 kr. |
+| Engin laun | Not marked |
+
+Heildarstaðgreiðsla is 18.199 kr. + 48.429 kr. + 44.450 kr. = 111.078 kr.
+
+## What to ask your assistant {#what-to-ask-your-assistant}
+
+- *"Fetch last month's payroll period from Skatturinn."*
+- *"Validate the payroll withholding return for last month and show me the totals."*
+- *"Send it, and give me the receipt."*
+
+## Permissions {#permissions}
+
+Filing the return needs `BIFROST Payroll ori`, which is included in `BIFROST Full ori`. Give it on its
+own to the people who may send payroll returns to Skatturinn; see [Permissions](/iceland/#permissions) on
+the app page.
+
+## Good to know {#good-to-know}
+
+- **The return is your responsibility.** Check the lines and totals before you send, and use Skatturinn's
+  **Test** environment until a return has gone through from start to finish.
+- **The request log hides the content.** The content of payroll calls is masked in the request log.
+  Kennitalas, passwords, e-mail and the receipt stay masked even while **Request Debug Mode** is on.
+- **Every call is logged** on **Bifrost Messages** and runs with the caller's own Business Central
+  permissions.
+- Back to [Bifröst Iceland](/iceland/).

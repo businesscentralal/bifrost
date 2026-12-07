@@ -94,3 +94,50 @@ export function applyReleasedCopy(data, appJson, options = {}) {
   }
   return entry;
 }
+
+/**
+ * Release rule (#249): a version in data/versions.json is the version live on
+ * the public AppSource listing. Foundation tells every tenant with an older
+ * version that a newer one "is available on AppSource", so a version may only
+ * change after the listing shows it. Neither the GitHub release nor the
+ * AppSource submission is enough.
+ *
+ * Returns the error for a version change that is not confirmed, or '' when the
+ * change may go ahead. confirmed is the version read from the AppSource listing.
+ */
+export function appSourceLiveError(entry, version, confirmed) {
+  if (version === undefined || !entry || entry.version === version) return '';
+  if (confirmed === undefined || confirmed === '') {
+    return `"${entry.name}" ${entry.version} -> ${version}: pass --appsource-live-confirmed ${version} only after the public AppSource listing shows Version ${version}. A GitHub release or an AppSource submission is not enough.`;
+  }
+  if (confirmed !== version) {
+    return `"${entry.name}": --appsource-live-confirmed ${confirmed} does not match --version ${version}. Use the version the AppSource listing shows.`;
+  }
+  return '';
+}
+
+/** Entries whose version or released date differs between two versions.json objects. */
+export function versionChanges(before, after) {
+  const old = new Map(((before && before.apps) || []).map((app) => [String(app.appId || '').toLowerCase(), app]));
+  const changes = [];
+  for (const app of (after && after.apps) || []) {
+    const prev = old.get(String(app.appId || '').toLowerCase());
+    if (prev && prev.version === app.version && prev.released === app.released) continue;
+    changes.push({appId: app.appId, name: app.name, from: prev ? prev.version : '', to: app.version});
+  }
+  return changes;
+}
+
+const escapeRegExp = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/**
+ * A pull request that changes a version must say, one line per app, that the
+ * AppSource listing shows it:  AppSource live: Bifrost Warehouse 28.3.3.58
+ * Returns one message per change without that line.
+ */
+export function missingLiveConfirmations(changes, body) {
+  const text = typeof body === 'string' ? body : '';
+  return changes
+    .filter((change) => !new RegExp(`^[\\s>*-]*AppSource live:\\s*${escapeRegExp(change.name)}\\s+${escapeRegExp(change.to)}\\s*$`, 'im').test(text))
+    .map((change) => `"${change.name}" ${change.from || '(new)'} -> ${change.to}: the pull request body needs the line "AppSource live: ${change.name} ${change.to}", added only after the public AppSource listing shows that version`);
+}
