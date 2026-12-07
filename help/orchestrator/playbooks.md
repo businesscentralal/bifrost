@@ -5,6 +5,8 @@ sidebar_label: "Bifrost Playbooks"
 sidebar_position: 9
 ---
 
+Open **Bifröst > Related > Bifrost Orchestrator Setup** to configure Orchestrator. The action follows **Bifrost Setup**. **Bifrost Playbooks** and **Tools** follow it; Tools contains **Playbook Execution Log**, **Table Data**, **Table Data Worksheet**, **Copy Tables Mapping** and **Copy Plans**. **Bifrost Setup > Apps** retains the setup entry; playbooks and tools are now on **Bifröst**.
+
 A **playbook** is a routine that Bifrost Orchestrator runs step by step. Each step either calls a Bifröst
 operation in Business Central or transforms data locally. The result of a step can fill in the input
 of a later step, and a step can repeat for every element of an array or decide which step runs next. A playbook can run when you
