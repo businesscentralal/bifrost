@@ -48,7 +48,7 @@ Uppsetningin er sameiginleg fyrir verk fyrirtækisins, en viðtakandi er valinn 
 Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri niðurstöðu sem þú vilt; þú þarft ekki að nefna neina tæknilega aðgerð. Yfirfarðu svarið áður en þú treystir á það.
 
 - “Hvaða auðkenni þjónusta eru til og hafa gildin verið færð inn?”
-- “Sýndu mér vistaðar stillingar fyrir skýrsluna Færslulisti saldóskrár.”
+- “Sýndu mér vistaðar stillingar fyrir skýrsluna „Detail Trial Balance“.”
 - “Finndu skýrslurnar um bókhaldslykilinn.”
 - “Er Telegram-vélmennið sett upp fyrir þetta fyrirtæki?”
 
