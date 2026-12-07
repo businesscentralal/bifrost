@@ -96,3 +96,12 @@ when:
 
 After you have posted what was missing, finish the order again. Continue with
 [Post consumption and output](./production-journal.md).
+
+## Example prompts
+
+Ask your assistant, connected to Bifröst, in ordinary language:
+
+- Create a firm planned production order for 5 of the item named W13 Assembled Frame, due 31 March 2027.
+- Refresh that firm planned order and tell me its component and its dates.
+- Is any component short, and what is the order expected to cost?
+- The component is not in stock. Should I release the order today or wait until it arrives? Do not finish the order.

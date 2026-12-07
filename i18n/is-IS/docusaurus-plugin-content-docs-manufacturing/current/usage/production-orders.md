@@ -9,9 +9,12 @@ description: "Stofnaðu framleiðslupöntun út frá sölupöntun, endurnýjaðu
 # Framleiðslupantanir frá upphafi til enda
 
 Bifröst framleiðsla hefur engar eigin síður. Forritið vinnur það sem liggur að baki aðgerðum í stöðluðu
-framleiðslusíðunum, svo þú fylgir framleiðslupöntun á síðum sem þú þekkir: **Sölupantanir**,
-**Fastákveðnar framleiðslupantanir**, **Útgefnar framleiðslupantanir** og **Lokaðar framleiðslupantanir**.
+framleiðslusíðunum, svo þú fylgir framleiðslupöntun á síðum sem þú þekkir.
 Þessi leiðbeining fer í gegnum eina pöntun, frá sölupöntuninni sem myndar eftirspurnina til loknu pöntunarinnar.
+
+Þegar íslenska er valin þýðist skelin: **Heim**, **Stjórna**, **Sýna meira**, **Fleiri valkostir**, **Loka**,
+**Vinnudagsetning** og **Athugasemdir**. Heiti framleiðslusíðnanna eru á ensku í þessari uppsetningu, eins og
+á myndunum: **Firm Planned Prod. Order**, **Released Production Order** og **Finished Production Order**.
 
 Áður en þú byrjar skaltu setja upp framleiðslu eins og þú gerir í dag: vöru með framleiðsluefnislista og
 vinnsluleið, hvort tveggja **Vottað**, og vinnustöð með vinnudagatali. Heimildarsöfnin eru í
@@ -30,7 +33,7 @@ ofan á aðalheimildarsafnið.
 Í stöðluðu síðunum gerirðu þetta úr sölupöntuninni: **Aðgerðir**, **Plan**, **Planning**, síðan **Create Prod. Order**.
 Síðan spyr um stöðu nýju pöntunarinnar (Planned, Firm Planned eða Released) og tegund hennar (Item Order eða
 Project Order). Bifröst framleiðsla velur það sama án glugga, svo niðurstaðan er sú sama. Skilaboð nefna nýju
-pöntunina og hún birtist í **Fastákveðnum framleiðslupöntunum**.
+pöntunina og hún birtist á **Firm Planned Prod. Order**.
 
 ![Fastákveðin framleiðslupöntun stofnuð út frá sölupöntun, með pöntunarlínu](/img/guides/is-is/manufacturing-production-orders-firm-planned.png)
 
@@ -94,3 +97,12 @@ sem vantaði, og engar færslur eru bókaðar við enduropnunina sjálfa. Enduro
 
 Þegar þú hefur bókað það sem vantaði skaltu ljúka pöntuninni aftur. Haltu áfram með
 [Bóka notkun og afköst](./production-journal.md).
+
+## Dæmi um fyrirmæli
+
+Þú getur beðið aðstoðarmanninn þinn, tengdan við Bifröst, um þetta með venjulegu máli:
+
+- Stofnaðu fastákveðna framleiðslupöntun fyrir fimm stykki af vörunni sem heitir W13 Assembled Frame, með skiladegi 31. mars 2027.
+- Endurnýjaðu þessa fastákveðnu pöntun og segðu mér íhlutinn og dagsetningarnar.
+- Vantar eitthvað af íhlutum, og hvað á pöntunin að kosta?
+- Íhlutinn vantar á lager. Á ég að gefa pöntunina út í dag eða bíða þar til hann er kominn inn? Ekki ljúka pöntuninni.

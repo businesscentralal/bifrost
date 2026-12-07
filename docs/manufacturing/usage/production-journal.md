@@ -63,3 +63,11 @@ A wrong posting is corrected as a whole, never line by line:
 3. The reversing entry is posted and points back to the original, so the correction is traceable.
 
 The same permission and rollback rules apply as for posting.
+
+## Example prompts
+
+Ask your assistant, connected to Bifröst, in ordinary language:
+
+- Show me the production journal for this released order.
+- Preview posting that journal and tell me whether it would succeed. Do not post it.
+- What would stop me from finishing this order? Change nothing.
