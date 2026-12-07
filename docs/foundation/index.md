@@ -30,7 +30,7 @@ Foundation brings the standard Business Central capabilities, grouped by domain:
 | **Customer** | Credit, sales history, statements and applying payments |
 | **Vendor** | Applying payments to vendor entries |
 | **Item** | Availability, inventory and prices |
-| **Finance** | Journals, bank reconciliation, exchange rates and financial reports |
+| **Finance** | Journals, [bank reconciliation](./standard-processes/index.md), exchange rates and financial reports |
 | **Inventory** | Item journals |
 | **Projects** | Project journals, and invoicing from a project |
 | **Resources** | Resource journals |
@@ -46,6 +46,8 @@ Foundation brings the standard Business Central capabilities, grouped by domain:
 | **Webhook** | Webhooks from other systems |
 | **Help** | Finding out what is installed and what each part does |
 | **Bifrost** | License status and usage |
+
+See [Standard processes](./standard-processes/index.md) for the work you can request and what to review in Business Central.
 
 **Where it stops.** Foundation can read most of your data, but it carries out only the tasks it was built for. Other
 Bifröst apps add domains of their own; see
