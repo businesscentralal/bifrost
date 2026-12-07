@@ -9,4 +9,4 @@ Með Bifröst Foundation getur aðstoðarmaður framkvæmt studd ferli Business 
 - [Fastafjármunir, frestanir, áætlanir og fjárhagsskýrslur](./fixed-assets-deferrals-budgets-reports.md): undirbúa eignafærslur, yfirfara áætlanir og reikna skýrslur.
 - [Undirbúa og yfirfara færslubækur](../journal-preparation.md): yfirfara línur og fylgiskjalsnúmer áður en bókað er.
 
-Sjá [Heimildir](/documentation/administrators/permissions/) fyrir sameiginlegar heimildir þessara verkferla.
+Sjá [Heimildir](/documentation/end-customers/permissions/) fyrir sameiginlegar heimildir þessara verkferla.

@@ -9,4 +9,4 @@ Bifröst Foundation lets an assistant carry out supported Business Central proce
 - [Fixed assets, deferrals, budgets and financial reports](./fixed-assets-deferrals-budgets-reports.md): prepare asset work, review schedules and budgets, and calculate reports.
 - [Prepare and revise journals](../journal-preparation.md): review journal lines and document numbering before posting.
 
-See [Permissions](/documentation/administrators/permissions/) for the permissions shared across these workflows.
+See [Permissions](/documentation/end-customers/permissions/) for the permissions shared across these workflows.

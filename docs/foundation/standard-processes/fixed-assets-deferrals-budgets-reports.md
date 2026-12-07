@@ -58,4 +58,4 @@ Your administrator must give you the ordinary Business Central permissions for t
 
 Posting a fixed asset journal through Bifröst also requires the **FA Posting Gate** permission set, **BIFROST FA Post ori**, assigned explicitly by an administrator. The posting gate is not included in Bifröst's general read or full permission sets. It enables the Bifröst posting step; the underlying Business Central permissions and posting setup are still required. Previewing a posting is a separate review step and does not grant permission to post.
 
-Use the assistant's current environment help to check which operations are available in your installed version. For the shared permission model, see [Permissions](/documentation/administrators/permissions/). Return to [Standard processes](./index.md) for related workflows.
+Use the assistant's current environment help to check which operations are available in your installed version. For the shared permission model, see [Permissions](/documentation/end-customers/permissions/). Return to [Standard processes](./index.md) for related workflows.

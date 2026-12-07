@@ -58,4 +58,4 @@ Stjórnandi þarf að veita þér venjulegar Business Central-heimildir fyrir vi
 
 Til að bóka eignafærslubók í gegnum Bifröst þarf einnig heimildasamstæðuna **Bókunarhlið fastafjármuna**, **BIFROST FA Post ori**, sem stjórnandi úthlutar sérstaklega. Bókunarhliðið fylgir ekki almennum les- eða fullum heimildasamstæðum Bifröst. Það heimilar bókunarskrefið í Bifröst; viðeigandi Business Central-heimildir og bókunaruppsetning þurfa einnig að vera til staðar. Forskoðun er sérstakt yfirferðarskref og veitir ekki heimild til bókunar.
 
-Biddu aðstoðarmanninn um að lesa hjálp núverandi umhverfis til að sjá hvaða aðgerðir eru tiltækar í uppsettu útgáfunni. Sjá [Heimildir](/documentation/administrators/permissions/) fyrir sameiginlegt heimildalíkan. Farðu aftur í [Hefðbundin ferli](./index.md) til að finna tengd verkferli.
+Biddu aðstoðarmanninn um að lesa hjálp núverandi umhverfis til að sjá hvaða aðgerðir eru tiltækar í uppsettu útgáfunni. Sjá [Heimildir](/documentation/end-customers/permissions/) fyrir sameiginlegt heimildalíkan. Farðu aftur í [Hefðbundin ferli](./index.md) til að finna tengd verkferli.
