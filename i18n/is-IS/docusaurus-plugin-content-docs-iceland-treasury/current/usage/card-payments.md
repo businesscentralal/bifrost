@@ -66,6 +66,15 @@ aðra upphæð en hlekkurinn var gerður fyrir; starfsmaður ákveður hvað er 
 - Hvorki fullt kortanúmer né öryggiskóði er geymt í Business Central.
 - Bifröst bókar ekki kortagreiðslur í fjárhag.
 
+## Dæmi um fyrirmæli
+
+Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð.
+
+- Sendu viðskiptamanninum greiðsluhlekk fyrir nýjasta bókaða sölureikninginn.
+- Hvaða viðskiptamenn eru með vistað kort?
+- Sýndu mér kortafærslur vikunnar og hvort þær hafa verið gerðar upp.
+- Hvaða gjöld tók kortaþjónustan í síðasta uppgjöri?
+
 ## Næstu skref
 
 - [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/)

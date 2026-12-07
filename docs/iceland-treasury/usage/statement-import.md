@@ -46,6 +46,15 @@ check that runs for every statement you read, so you do not have to mark anythin
 - A warning on the summary does not stop the import. Compare the calculated and the reported balance before you post.
 - Nothing is sent to the bank by an import; it only reads.
 
+## Example prompts
+
+Try these in plain words with your assistant. Business Central needs no special wording.
+
+- Import the latest bank statement for our main bank account and tell me how many lines came in.
+- Which lines in this reconciliation have no match yet?
+- Did the statement mark any of our payments as paid?
+- Does the calculated ending balance agree with the balance the bank reported?
+
 ## Next steps
 
 - [Payments and claims](/iceland-treasury/payments-and-claims/)

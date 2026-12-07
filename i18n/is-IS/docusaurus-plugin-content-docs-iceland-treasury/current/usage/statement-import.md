@@ -42,6 +42,15 @@ sem þú lest, svo þú þarft ekki að merkja neitt handvirkt. Sjá [Greiðslur
 - Aðvörun á samantektinni stöðvar ekki innfærsluna. Berðu saman reiknuðu stöðuna og stöðuna frá bankanum áður en þú bókar.
 - Innfærsla sendir ekkert til bankans; hún les aðeins.
 
+## Dæmi um fyrirmæli
+
+Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð.
+
+- Sæktu nýjasta bankayfirlitið fyrir aðalreikninginn okkar og segðu mér hversu margar línur komu inn.
+- Hvaða línur í þessari afstemmingu hafa enga pörun enn?
+- Merkti yfirlitið einhverjar greiðslur frá okkur sem greiddar?
+- Stemmir reiknaða lokastaðan við stöðuna sem bankinn gaf upp?
+
 ## Næstu skref
 
 - [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/)

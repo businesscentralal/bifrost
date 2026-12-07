@@ -78,6 +78,25 @@ overwritten.
 
 Passwords, certificates and API keys do not carry over. Enter them once after the switch.
 
+## Step by step: import your first statement
+
+1. Open **Bifrost Iceland Treasury Setup** and check that the Landsbankinn row is enabled and that **Secrets** shows **Complete**.
+2. Open the bank account card in Business Central. Check that **Bank Account No.** is the Landsbankinn account and that **Bank Statement Import Format** is `LBI-FEED-IN`.
+3. Open **Bank Acc. Reconciliations**, choose the bank account and choose **Import Bank Statement**. The first time, enter the start date when it asks.
+4. Read the **Statement Import Summary**. If it warns, compare the calculated balance with the balance the bank reported before you go on.
+5. Close the summary and reconcile the lines as usual, with **Match Automatically** or by hand.
+6. Open **Bank Payment Batches** to see that payments shown on the statement are marked **Paid**.
+
+## Example prompts
+
+Try these in plain words with your assistant. Business Central needs no special wording.
+
+- Import the latest statement for our Landsbankinn account and tell me how many lines came in.
+- Does the balance on the imported statement agree with the balance the bank reported?
+- Which payments from last week are now marked as paid?
+- Which of our payment batches are still waiting for approval at the bank?
+- Show me the lines in this bank reconciliation that have not been matched yet.
+
 ## Next steps
 
 - [Bifrost Iceland Treasury Setup](/help/iceland-treasury/treasury-setup/)

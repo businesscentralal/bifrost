@@ -79,6 +79,25 @@ er aldrei skrifað yfir.
 
 Lykilorð, skírteini og API-lyklar flytjast ekki. Skráðu þau einu sinni eftir skiptin.
 
+## Skref fyrir skref: fyrsta yfirlitið
+
+1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Landsbankinn sé virk og að **Leyndarmál** sýni **Fullskráð**.
+2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Landsbankann og að **Innflutningssnið bankayfirlits** sé `LBI-FEED-IN`.
+3. Opnaðu **bankaafstemmingar**, veldu bankareikninginn og veldu **Lesa inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
+4. Lestu **Innfærsla yfirlits — samantekt**. Ef hún varar við skaltu bera reiknaða stöðu saman við stöðuna sem bankinn gaf upp áður en þú heldur áfram.
+5. Lokaðu samantektinni og afstemmdu línurnar eins og venjulega, með **Para sjálfvirkt** eða handvirkt.
+6. Opnaðu **Greiðslubunka í banka** og athugaðu að greiðslur sem koma fram á yfirlitinu séu merktar **Greitt**.
+
+## Dæmi um fyrirmæli
+
+Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð.
+
+- Sæktu nýjasta yfirlitið fyrir reikninginn okkar hjá Landsbankann og segðu mér hversu margar línur komu inn.
+- Stemmir staðan á innfærða yfirlitinu við stöðuna sem bankinn gaf upp?
+- Hvaða greiðslur frá síðustu viku eru núna merktar sem greiddar?
+- Hvaða greiðslubunkar bíða enn samþykkis í bankanum?
+- Sýndu mér línurnar í þessari bankaafstemmingu sem hafa ekki enn verið paraðar.
+
 ## Næstu skref {#next-steps}
 
 - [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)

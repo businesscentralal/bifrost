@@ -50,6 +50,15 @@ that the card holder marked it as private use.
 - The transaction pages are read-only; they are written by Bifröst.
 - A transaction changes to **Posted** when its journal line is posted in Business Central.
 
+## Example prompts
+
+Try these in plain words with your assistant. Business Central needs no special wording.
+
+- Import this month's expense card transactions, without creating any documents yet.
+- Which imported transactions have no mapping to an account yet?
+- Show me the transactions the card holders marked as private.
+- Create journal lines for the transactions I have selected.
+
 ## Next steps
 
 - [Arion banki](/iceland-treasury/banks/arion/) · [Landsbankinn](/iceland-treasury/banks/landsbankinn/)
