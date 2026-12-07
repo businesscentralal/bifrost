@@ -24,12 +24,12 @@ Ekki er hægt að afturkalla bókun með því að biðja aðstoðarmanninn um a
 
 ## Frestanir {#deferrals}
 
-Með frestunaráætlun er gjöldum eða tekjum dreift á viðeigandi tímabil. Settu upp frestunarsniðmát og reikninga þess áður en þú biður aðstoðarmanninn um að nota það.
+Með frestunaráætlun er gjöldum eða tekjum dreift á viðeigandi tímabil. Settu upp sniðmát frestunar og reikninga þess áður en þú biður aðstoðarmanninn um að nota það.
 
 1. Tilgreindu rétta línu á opnu sölu- eða innkaupaskjali.
 2. Biddu aðstoðarmanninn um að lesa núverandi frestunaráætlun eða nota frestunarsniðmát sem er þegar til.
 3. Ef breyta þarf dagsetningum eða fjárhæðum skaltu biðja um nýja áætlun í stað þeirrar fyrri. Heildarfjárhæð hennar þarf að vera jöfn fjárhæð línunnar til frestunar og bókunardagsetningar innan leyfðs bókunartímabils. Línan þarf að hafa frestunarkóða áður en hægt er að skipta um áætlun.
-4. Opnaðu **Frestunaráætlun** línunnar í Business Central og yfirfarðu upphafsdagsetningu, tímabil og fjárhæðir áður en skjalið er bókað með venjulegu sölu- eða innkaupaferli.
+4. Opnaðu **Áætlun frestunar** línunnar í Business Central og yfirfarðu upphafsdagsetningu, tímabil og fjárhæðir áður en skjalið er bókað með venjulegu sölu- eða innkaupaferli.
 
 Breyting á áætlun bókar ekki skjalið. Bifröst getur einnig lesið áætlanir bókaðra sölu- og innkaupaskjala en breytir ekki þeim áætlunum og fjarlægir ekki frestunarkóða með þessu ferli.
 
