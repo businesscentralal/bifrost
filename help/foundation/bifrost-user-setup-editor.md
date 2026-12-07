@@ -3,7 +3,7 @@ id: bifrost-user-setup-editor
 title: "User Setup Editor"
 ---
 
-The **User Setup Editor** allows you to configure per-user settings for Bifröst. This includes the user's group, charge type and session source approval, a monthly message quota, linking your user to specific business records and defining a custom system prompt.
+The **User Setup Editor** allows you to configure per-user settings for Bifröst. This includes the user's group, charge type and session source approval, a monthly message quota, the user's own field access rules, linking your user to specific business records and defining a custom system prompt.
 
 ## General
 
@@ -37,6 +37,12 @@ These fields link your user to specific business entities, enabling the system t
 | **Salesperson Code** | The salesperson/purchaser code linked to this user. |
 | **Contact No.** | The contact record linked to this user. |
 | **Location Code** | The default location (warehouse) for this user. |
+
+## Field Access
+
+The **Field Access** part lists this user's own [Bifrost Field Access](/help/foundation/bifrost-field-accesses/) rules, with the same fields as that page: **Table No.**, **Table Name**, **Field No.**, **Field Name** and **Restriction Type**. Rules that the user gets from a Bifröst group are not listed here; see the group's card for them. When the user has own rules, they replace all the field access rules of the group (see **Has Field Access Entry**).
+
+You can add, change and delete the user's rules directly on the card. A new rule always belongs to the card's user. Rules are checked the same way as on the Bifrost Field Access page, and only a Bifröst administrator (BIFROST Full ori) can change them.
 
 ## System Prompt
 
