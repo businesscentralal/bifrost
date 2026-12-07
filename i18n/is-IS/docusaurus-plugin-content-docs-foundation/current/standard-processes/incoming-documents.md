@@ -1,26 +1,32 @@
 ---
-title: "Móttekin skjöl"
+title: "Skjöl á innleið"
 sidebar_position: 3
 description: "Stofnaðu móttekin skjöl, vinndu með viðhengi og tengdar vefslóðir, breyttu skjölum í innkaupareikninga, kreditreikninga eða færslubókarlínur og veldu aðalviðhengi."
 ---
 
-Foundation bætir staðlaða Business Central ferlið **Móttekin skjöl** þannig að aðstoðarmaður getur tekið á móti skjali, geymt allar skrár og vefslóðir sem tilheyra því og breytt því í innkaupaskjal. Þessi síða lýsir því sem þú og aðstoðarmaðurinn fáið.
+Foundation bætir staðlaða Business Central ferlið **Skjöl á innleið** þannig að aðstoðarmaður getur tekið á móti skjali, geymt allar skrár og vefslóðir sem tilheyra því og breytt því í innkaupaskjal. Þessi síða lýsir því sem þú og aðstoðarmaðurinn fáið.
 
-## Hvað breytist á spjaldi móttekins skjals
+## Hvað breytist á spjaldi móttekins skjals {#what-changes-on-the-incoming-document-card}
 
-Á spjaldinu **Móttekið skjal** birtist listinn **Tengdar vefslóðir** fyrir neðan staðlaða hlutann fyrir viðhengi. Hann sýnir vefslóðir sem tengjast skjalinu, til dæmis frumrit skjals sem barst í gegnum Bifröst. Veldu vefslóð til að opna hana í vafranum. Listinn er skrifvarinn; þú getur ekki bætt við eða breytt vefslóðum í þessum hluta.
+Á spjaldinu **Skjal á innleið** birtist listinn **Tengdar vefslóðir** fyrir neðan staðlaða hlutann **Stuðningsviðhengi**. Hann sýnir vefslóðir sem tengjast skjalinu, til dæmis frumrit skjals sem barst í gegnum Bifröst. Veldu vefslóð til að opna hana í vafranum. Listinn er skrifvarinn; þú getur ekki bætt við eða breytt vefslóðum í þessum hluta.
 
 Listinn birtist aðeins þegar skjalið hefur að minnsta kosti eina vefslóð. Skjal án vefslóða lítur eins út og í hefðbundnu Business Central.
 
 Sjá [Vefslóðir á móttekið skjal](/help/foundation/incoming-document-urls/) fyrir lýsingu á reitnum.
 
-## Stofna skjal og hengja við skrár
+![Skjal á innleið með stuðningsviðhengi og tengdri vefslóð.](/img/guides/is-is/incoming-documents-urls.png)
+
+![Sama skjal án vefslóða; hlutinn Tengdar vefslóðir er falinn.](/img/guides/is-is/incoming-documents-no-urls.png)
+
+## Stofna skjal og hengja við skrár {#create-a-document-and-attach-files}
 
 Biddu aðstoðarmanninn að stofna móttekið skjal úr skrá, til dæmis birgjareikning á PDF-sniði. Aðstoðarmaðurinn stofnar skjalið og skráin verður aðalviðhengi þess. Biddu hann að bæta fleiri skrám við sama skjal þegar skjalið er í mörgum hlutum. Vefslóðir sem þegar tengjast skjalinu birtast sérstaklega á spjaldinu.
 
-Yfirfarðu niðurstöðuna á síðunni **Móttekin skjöl**. Opnaðu skjalið og athugaðu lýsingu, viðhengi og tengdar vefslóðir ef þær eru til staðar.
+Yfirfarðu niðurstöðuna á síðunni **Skjöl á innleið**. Opnaðu skjalið og athugaðu lýsingu, viðhengi og tengdar vefslóðir ef þær eru til staðar.
 
-## Breyta skjalinu í innkaupaskjal
+![Skjöl á innleið með nýja skjalinu og yfirliti yfir aðalviðhengi og stuðningsviðhengi.](/img/guides/is-is/incoming-documents-list.png)
+
+## Breyta skjalinu í innkaupaskjal {#turn-the-document-into-a-purchase-document}
 
 Áður en þú biður aðstoðarmanninn að vinna skjalið skaltu athuga uppsetninguna sem hann byggir á:
 
@@ -31,12 +37,26 @@ Biddu aðstoðarmanninn að vinna skjalið. Business Central stofnar þá innkau
 
 Ef villa kemur upp við vinnslu skaltu fyrst athuga hvort innkaupaskjal eða færslulína hafi verið stofnuð og fylgja tenglinum á móttekna skjalinu. Niðurstaða sem Business Central hefur þegar vistað helst þótt síðara skref mistakist. Ef vinnslu lýkur án þess að tilætlað skjal verði til skaltu yfirfara skilaboðin á móttekna skjalinu, leiðrétta uppsetninguna eða skjalið og reyna aftur eftir að þú hefur athugað niðurstöðuna.
 
-## Velja aðalviðhengi
+## Velja aðalviðhengi {#choose-the-main-attachment}
 
 Fyrsta viðhengi skjals er aðalviðhengi þess, og það er skráin sem Business Central les þegar skjalið er unnið. Þegar skjal hefur tvö viðhengi eða fleiri geturðu beðið aðstoðarmanninn að gera annað viðhengi að aðalviðhengi. Foundation endurnúmerar viðhengin þannig að valda viðhengið verður það fyrsta og hin fylgja í fyrri röð. Að minnsta kosti tvö viðhengi þarf.
 
-## Hvar niðurstaðan sést
+![Aðalviðhengið fyrir breytingu er reikningsskráin; fylgiskráin er stuðningsviðhengi.](/img/guides/is-is/incoming-documents-main-before.png)
 
-- Listinn og spjaldið **Móttekin skjöl**: skjalið, staða þess, viðhengi og tengdar vefslóðir.
+![Eftir breytingu er fylgiskráin aðalviðhengi og reikningsskráin stuðningsviðhengi.](/img/guides/is-is/incoming-documents-main-after.png)
+
+## Hvar niðurstaðan sést {#where-to-see-the-result}
+
+- Listinn og spjaldið **Skjöl á innleið**: skjalið, staða þess, viðhengi og tengdar vefslóðir.
 - **Innkaupareikningar**, **Innkaupakreditreikningar** eða færslubókin: skjalið sem vinnslan stofnaði. Móttekna skjalið sýnir tengil á það.
-- **Viðhengi** á spjaldinu: röð viðhengja eftir að aðalviðhengi er breytt.
+- **Aðalviðhengi** og **Stuðningsviðhengi** á spjaldinu: röð viðhengja eftir að aðalviðhengi er breytt.
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Vísaðu í móttekna skjalið sem þú ert að vinna með og láttu nauðsynlegar skrár fylgja. Yfirfarðu aðalviðhengið áður en þú lætur vinna skjalið.
+
+- „Stofnaðu móttekið skjal úr meðfylgjandi reikningsskrá.“
+- „Bættu fylgiskránni við þetta móttekna skjal.“
+- „Sýndu mér þetta móttekna skjal og viðhengi þess.“
+- „Gerðu fylgiskrána að aðalviðhengi þessa móttekna skjals.“
+- „Skoðaðu skrárnar á þessu móttekna skjali og útskýrðu hvaða skrá verður lesin við vinnslu.“

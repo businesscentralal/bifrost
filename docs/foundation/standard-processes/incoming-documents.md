@@ -14,11 +14,17 @@ The list is only shown when the document has at least one web address. A documen
 
 See [Incoming Document Urls](/help/foundation/incoming-document-urls/) for the field description.
 
+![Incoming Document card with a supporting attachment and web address.](/img/guides/en-us/incoming-documents-urls.png)
+
+![The same document without web addresses; Supporting Urls is hidden.](/img/guides/en-us/incoming-documents-no-urls.png)
+
 ## Create a document and attach files
 
 Ask the assistant to create an incoming document from a file, for example a supplier invoice as a PDF. The assistant creates the document, and the file becomes its main attachment. Ask it to add more files to the same document when a document consists of several parts. Supporting web addresses already linked to the document appear separately on the card.
 
 Review the result on the **Incoming Documents** page. Open the document and check the description, the attachments and, if present, the supporting web addresses.
+
+![Incoming Documents filtered to the new document, with the main and supporting attachments in the overview.](/img/guides/en-us/incoming-documents-list.png)
 
 ## Turn the document into a purchase document
 
@@ -35,8 +41,22 @@ If processing reports an error, first check whether a purchase document or journ
 
 The first attachment of a document is its main attachment, and it is the file Business Central reads when it processes the document. When a document has two or more attachments you can ask the assistant to make another attachment the main one. Foundation renumbers the attachments so that the chosen attachment becomes the first one and the others follow in their previous order. At least two attachments are needed.
 
+![Before choosing a different main attachment: invoice file as main and supporting file below.](/img/guides/en-us/incoming-documents-main-before.png)
+
+![After choosing the supporting file as main: the invoice file appears under Supporting Attachments.](/img/guides/en-us/incoming-documents-main-after.png)
+
 ## Where to see the result
 
 - **Incoming Documents** list and card: the document, its status, its attachments and its supporting web addresses.
 - **Purchase Invoices**, **Purchase Credit Memos** or the journal: the document created by processing. The incoming document shows a link to it.
-- **Attachments** on the card: the order of the attachments after you change the main attachment.
+- **Main Attachment** and **Supporting Attachments** on the card: the order of the attachments after you change the main attachment.
+
+## Example prompts
+
+Use the incoming document you are working on and attach the files the assistant needs. Review the main attachment before processing.
+
+- “Create an incoming document from the attached invoice file.”
+- “Add the supporting file to this incoming document.”
+- “Show me this incoming document and its attachments.”
+- “Make the supporting file the main attachment of this incoming document.”
+- “Check the files on this incoming document and explain which one will be read when it is processed.”
