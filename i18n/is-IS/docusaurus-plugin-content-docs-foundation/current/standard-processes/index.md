@@ -39,6 +39,7 @@ Greiðslutillaga sendir ekki greiðslu í banka. Til þess bær einstaklingur yf
 ## Leiðbeiningar um ferli {#process-guides}
 
 - [Undirbúa og yfirfara færslubækur](../journal-preparation.md): undirbúa línur í almennri færslubók, birgðabók og verkbók, breyta bókarkeyrslu og yfirfara fyrir bókun.
+- [Skjöl á innleið](./incoming-documents.md): halda viðhengjum og tengdum vefslóðum saman, stofna innkaupaskjal og velja aðalviðhengi.
 
 Taflan hér að ofan sýnir öll ferlin. Leiðbeiningar eru tengdar héðan þegar þær eru til. Þar til þá gilda yfirferðarskrefin á þessari síðu.
 

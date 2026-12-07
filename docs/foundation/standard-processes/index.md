@@ -39,6 +39,7 @@ Preparing a payment proposal does not release a bank payment. An authorized pers
 ## Process guides
 
 - [Prepare and revise journals](../journal-preparation.md): prepare general, item and project journal lines, revise the batch and review it before posting.
+- [Incoming documents](./incoming-documents.md): keep files and supporting web addresses together, create a purchase document and choose its main attachment.
 
 The table above lists every process. A guide is linked from this section when it is available. Until then, use the review steps on this page.
 
