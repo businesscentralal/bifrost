@@ -3,7 +3,7 @@ id: active-tasks-fact-box
 title: "Active Background Tasks"
 ---
 
-The **Active Background Tasks** FactBox appears on the [Bifrost Setup](/help/foundation/bifrost-setup/) page. It lists all bifrost messages that currently have a running background task, showing entries up to 48 hours old. Use this panel to monitor and cancel in-progress processing tasks.
+The **Active Background Tasks** FactBox appears on the [Bifröst](/help/foundation/bifrost/) page. It lists all bifrost messages that currently have a running background task, showing entries up to 48 hours old. Use this panel to monitor and cancel in-progress processing tasks.
 
 ## Columns
 
