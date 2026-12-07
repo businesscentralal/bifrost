@@ -6,6 +6,14 @@ description: "Prepare purchase documents with an assistant, review and post them
 
 Use this guide when you want an assistant to prepare purchase documents in Business Central and you need to review the result before posting. Bifröst Foundation supports purchase quotes, blanket orders, orders, invoices, credit memos and return orders. Your company's purchasing, approval and posting rules still apply.
 
+## Example prompts
+
+Replace the example vendor and item names with your own. The second and third prompts continue from the order created by the first.
+
+- “Create a purchase order for Docs Test Vendor for two units of Docs Test Item at a unit cost of 10 in local currency. Leave it unposted.”
+- “Show me the lines and total including VAT on the purchase order you just created.”
+- “We need three units of Docs Test Item. Compare that with the order and tell me how many more we need to order. Leave the order unchanged.”
+
 ## Create and edit
 
 1. Check that the vendor and the items or accounts exist and are available for purchasing. An administrator must prepare the relevant posting groups, VAT posting setup and document number series in **Purchases & Payables Setup**.
