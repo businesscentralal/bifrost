@@ -65,6 +65,18 @@ After posting, review the new **G/L Register**, its entry range and the currency
 
 Posting changes the books. Review the result before starting another run; do not repeat a completed posting simply because you want to see its entries again.
 
+## Example prompts
+
+These examples use synthetic accounts and a synthetic currency. Replace the year, accounts, currency and dates with the values you want to review.
+
+> Check whether fiscal year 2200 is ready for year-end close. Look at its accounting periods and the posted entries for account D1776INC, explain what is missing, and leave the books unchanged.
+
+> Show the exchange rates for currency D1776FX dated 1 and 7 December 2026.
+
+> Preview an exchange rate adjustment for bank accounts in D1776FX as of 7 December 2026, using that posting date and document D1776-PROMPT. Leave customers, vendors, employees and G/L accounts out, summarise the debit and credit totals, and do not post.
+
+The first prompt checks readiness without preparing closing lines. The second reads dated rates. The third previews an adjustment without posting; review the totals before asking for a posted run.
+
 ## When the process refuses to continue
 
 | What needs attention | What to do |

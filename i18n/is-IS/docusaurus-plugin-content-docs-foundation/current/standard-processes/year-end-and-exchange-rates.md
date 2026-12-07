@@ -65,6 +65,18 @@ Eftir bókun skaltu opna **Fjárhagur - Dagbók** og yfirfara nýju dagbókina, 
 
 Bókun breytir bókhaldinu. Yfirfarðu niðurstöðuna áður en önnur keyrsla er hafin. Ekki endurtaka lokna bókun eingöngu til að sjá færslurnar aftur.
 
+## Dæmi um fyrirspurnir {#example-prompts}
+
+Í þessum dæmum eru notaðir prófreikningar og prófgjaldmiðill. Skiptu út reikningsári, reikningum, gjaldmiðli og dagsetningum fyrir þau gildi sem þú vilt skoða.
+
+> Athugaðu hvort reikningsárið 2200 sé tilbúið til lokunar. Skoðaðu fjárhagstímabilin og bókaðar færslur á reikningi D1776INC, segðu mér hvað vantar og breyttu engu í bókhaldinu.
+
+> Sýndu mér gengi gjaldmiðilsins D1776FX frá 1. og 7. desember 2026.
+
+> Forskoðaðu gengisleiðréttingu bankareikninga í D1776FX miðað við 7. desember 2026. Notaðu sama bókunardag og fylgiskjalsnúmerið D1776-PROMPT. Slepptu viðskiptamönnum, lánardrottnum, starfsmönnum og fjárhagsreikningum. Taktu saman debet og kredit en ekki bóka.
+
+Fyrsta fyrirspurnin athugar hvort reikningsárið sé tilbúið án þess að undirbúa lokafærslur. Önnur fyrirspurnin sýnir gengi á tilteknum dagsetningum. Sú þriðja forskoðar leiðréttingu án bókunar. Yfirfarðu samtölurnar áður en þú biður um bókun.
+
 ## Þegar vinnslan stöðvast {#when-the-process-refuses-to-continue}
 
 | Hvað þarf að athuga | Hvað á að gera |
