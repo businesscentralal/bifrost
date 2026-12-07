@@ -35,3 +35,11 @@ Do not treat an import as ready for invoicing simply because the file was accept
 Once the usage entries have been processed, follow [Billing proposals and invoices](billing.md). Review the consumption period, quantity, price and amount on the proposal and the created invoice before posting. Keep the supplier’s source file and import reference for reconciliation.
 
 For changes to access or missing operations, return to [setup](setup.md). The [overview](../index.md) describes the app’s other contract and period-end operations.
+
+## Example prompts
+
+Identify the supplier and import entry before asking your connected assistant:
+
+- “Import this usage file for the supplier I select and show me the new import entry.”
+- “Show the processing status and errors for this usage import.”
+- “Prepare this import for usage billing and show the quantities and billing periods before creating invoices.”

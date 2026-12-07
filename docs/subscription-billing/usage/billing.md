@@ -38,3 +38,11 @@ Open each created sales invoice and confirm the customer, dates, currency, lines
 Before posting, an incorrect proposal or its unposted documents can be removed using the billing actions. After posting, use Business Central’s standard cancellation or correction process. Do not try to undo a posted invoice by deleting a proposal.
 
 For charges based on consumption, continue with [Usage-based billing](usage-based-billing.md). See the [overview](../index.md) for other contract operations and [validation scenarios](../user-scenarios.md) for the existing test walkthrough.
+
+## Example prompts
+
+Select the intended contract and supply the dates before asking your connected assistant:
+
+- “Show the charges due for this customer subscription contract in the billing period I specify.”
+- “Create a billing proposal for my selected template and dates, without creating or posting invoices.”
+- “Create an invoice for this contract and billing period, then show it to me without posting it.”

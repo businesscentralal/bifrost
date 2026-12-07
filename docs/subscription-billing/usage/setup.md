@@ -16,8 +16,8 @@ In **Subscription Contract Setup**, set at least one of the subscription, custom
 1. Open **Assisted Setup** and choose **Set up Bifrost Subscription Billing**. You can also start it from the Subscription Billing section on the **Bifröst** page.
 2. On the welcome step, choose **Show operations** to inspect the available operations. Opening this list does not create a contract or run billing. Return to the wizard when finished.
 3. Choose **Next** and check **HTTP enabled**. If it is off, an administrator can choose **Enable HTTP in Bifrost Setup**. Return and choose **Verify** to refresh the status. The Subscription Billing wizard does not enable HTTP itself.
-4. Choose **Next** and review access. Users need their Foundation permissions and **Bifrost Sub. Billing**. This grants access to the operations within the user’s existing access to business data.
-5. Give **Sub. Billing Posting** separately to people who may post billing documents. **Open Users** and **Open Permission Sets** open the standard access pages; the wizard assigns no permissions.
+4. Choose **Next** and review access. Users need their Foundation permissions and `BIFROST SubBil ori`. This grants access to the operations within the user’s existing access to business data.
+5. Give `BIFROST SubPost ori` separately to people who may post billing documents. **Open Users** and **Open Permission Sets** open the standard access pages; the wizard assigns no permissions.
 6. Review the summary and choose **Finish**. This marks the assisted setup complete. You can run it again. Closing it early leaves its earlier completion state unchanged.
 
 ## Check the operations page
@@ -25,6 +25,14 @@ In **Subscription Contract Setup**, set at least one of the subscription, custom
 Open **Show operations** from the welcome step. Read the description of the operation you plan to use and check that it is available in the current company. If subscription operations are missing, check the installed apps, the contract number series and your permissions before trying to bill.
 
 The operations list describes what is installed. Contract lines, proposals, invoices and usage results are reviewed on Microsoft’s standard Subscription Billing pages.
+
+## Example prompts
+
+Ask your connected assistant:
+
+- “Check whether Subscription Billing is available in this company.”
+- “Show me the subscription contracts for the customer I select.”
+- “Show the billing schedule for the subscription contract I select without changing it.”
 
 ## Next steps
 
