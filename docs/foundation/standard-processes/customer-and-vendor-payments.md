@@ -115,3 +115,13 @@ Applying and unapplying post to the general ledger. The user needs permission to
 Before an application is posted, you confirm. The confirmation counts the ledger entries that will be applied. Before an unapply is posted, you confirm again, and that confirmation counts the detailed application entries that will be unapplied. The posting gate is checked as part of that confirmation. Nothing is posted until you confirm.
 
 If a request is refused, read the reason, fix the entries or the amount, and try again. Do not assume that part of the application was posted.
+
+## Example prompts
+
+Use your own customer, vendor and journal names in place of these examples. Review the assistant's proposed entries, amounts and dates before you confirm an application.
+
+- “Apply the payment of 500 from Docs Test Customer to their invoice for 500.”
+- “Undo the last application on that customer payment so I can correct it.”
+- “Suggest payments due by the end of this month for Docs Test Vendor in my payment journal. Leave the journal unposted.”
+- “How much credit does Docs Test Customer have left, including their outstanding orders?”
+- “Prepare a statement for Docs Test Customer for this month for me to review.”

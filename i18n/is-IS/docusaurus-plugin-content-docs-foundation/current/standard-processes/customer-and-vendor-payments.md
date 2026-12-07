@@ -92,7 +92,7 @@ Tölurnar koma af viðskiptamanninum og af opnum sölupöntunum:
 - **Útistandandi pantanir** eru útistandandi fjárhæð og sent en ekki reikningsfært á sölupöntunum viðskiptamannsins.
 - **Eftirstöðvar lánsheimildar**, þegar lánamörk eru hærri en núll, eru lánamörkin mínus staðan mínus útistandandi pantanir. Vikmörk í prósentum á síðunni Uppsetning Bifröst bætast við áður en lánamörkin teljast rofin. Lánamörk sem eru núll teljast ekki rofin.
 
-Viðskiptamannaspjaldið sýnir lánamörkin og stöðuna. Eftirstöðvar lánsheimildar eru útreikningurinn hér að ofan. Þær eru ekki sérstakur reitur á spjaldinu.
+Viðskiptamannaspjaldið sýnir lánamörkin í reitnum **Hámarksskuld (SGM)** og stöðuna í reitnum **Staða (SGM)**. Eftirstöðvar lánsheimildar eru útreikningurinn hér að ofan. Þær eru ekki sérstakur reitur á spjaldinu.
 
 ![Viðskiptamannaspjald með lánamörkum og opinni stöðu](/img/guides/is-is/customer-and-vendor-payments-credit-limit.png)
 
@@ -115,3 +115,13 @@ Jöfnun og afjöfnun bóka á fjárhagsbók. Notandinn þarf heimild til að bó
 Áður en jöfnun er bókuð staðfestir þú. Staðfestingin telur færslurnar sem verða jafnaðar. Áður en afjöfnun er bókuð staðfestir þú aftur og sú staðfesting telur sundurliðuðu jöfnunarfærslurnar sem verða afjafnaðar. Bókunarhliðið er athugað sem hluti af þeirri staðfestingu. Ekkert er bókað fyrr en þú staðfestir.
 
 Ef beiðni er hafnað skaltu lesa ástæðuna, laga færslurnar eða upphæðina og reyna aftur. Ekki gera ráð fyrir að hluti jöfnunarinnar hafi verið bókaður.
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Settu heiti eigin viðskiptamanns, lánardrottins og bókar í stað heitanna í dæmunum. Farðu yfir færslurnar, fjárhæðirnar og dagsetningarnar sem aðstoðarmaðurinn leggur til áður en þú staðfestir jöfnun.
+
+- „Jafnaðu greiðsluna að fjárhæð 500 frá Docs Test Customer á móti reikningi viðskiptamannsins að fjárhæð 500.“
+- „Afturkallaðu síðustu jöfnun á þessari greiðslu viðskiptamanns svo ég geti leiðrétt hana.“
+- „Gerðu tillögu að greiðslum til Docs Test Vendor með gjalddaga fyrir lok þessa mánaðar í greiðslubókinni minni. Ekki bóka bókina.“
+- „Hversu mikið svigrúm hefur Docs Test Customer innan lánamarksins þegar tekið hefur verið tillit til útistandandi pantana?“
+- „Útbúðu reikningsyfirlit fyrir Docs Test Customer fyrir þennan mánuð svo ég geti farið yfir það.“
