@@ -19,6 +19,12 @@ Azure OpenAI, Anthropic, Google Gemini, xAI eða líkan sem þú hýsir sjálf(u
 viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á
 [Hvernig Bifröst virkar](/documentation/how-it-works/).
 
+## Notkunarleiðbeiningar {#usage-guide}
+
+- [Setja upp mállíkön](/language-models/usage/model-setup/): nota leiðsögnina, stilla mállíkan og úthluta spjallaðgangi.
+- [Notkun, mörk og skrár](/language-models/usage/usage-and-limits/): skoða köll, stilla þjöppun og varðveita sögu.
+- [Bifröst spjall í Business Central](/language-models/chat/): nota mállíkanið samhliða færslunum þínum.
+
 ## Hvað þú getur gert {#what-you-can-do}
 
 - **Spurt um færsluna sem er fyrir framan þig.** Á sölupöntun: *„Vantar eitthvað á lager fyrir þessa

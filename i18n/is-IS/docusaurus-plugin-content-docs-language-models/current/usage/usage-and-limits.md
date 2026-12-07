@@ -1,0 +1,61 @@
+---
+title: "Notkun, mörk og skrár"
+sidebar_position: 2
+description: "Skoðaðu notkun mállíkana, stilltu þjöppun og varðveittu þá sögu sem fyrirtækið þarf."
+---
+
+# Notkun, mörk og skrár
+
+Þessar leiðbeiningar eru fyrir stjórnendur og þá sem fylgjast með notkun mállíkana. Þú skoðar kallsögu, greinir á milli notkunar hjá veitanda og skilaboðakvóta Bifrastar og ákveður varðveislutíma nákvæmra færslna og dagsamtala.
+
+## Áður en þú byrjar {#before-you-start}
+
+Settu upp [mállíkan](/language-models/usage/model-setup/). Úthlutaðu `BIFROST LLM UseR ori` til að lesa notkun. Stjórnendur sem stilla og keyra þjöppun þurfa `BIFROST LLM Use ori`, sem felur einnig í sér lesaðgang. Varðveisla notar auk þess staðlaðar heimildir Business Central fyrir varðveislureglur.
+
+## Velja rétt mörk {#choose-the-right-limit}
+
+**Uppsetning mállíkananotkunar** stýrir þjöppun skráðrar notkunar. Þar er ekki stillt kostnaðarhámark eða táknakvóti.
+
+- Á mállíkanaspjaldinu takmarkar **Hámarksfjöldi tákna** lengd svars og **Samhengistákn** ráða hversu mikið af samtalinu má senda líkaninu. Skoðaðu reiti hvers veitanda í [hjálp spjaldsins](/help/language-models/bifrost-lang-model-card/).
+- Fyrir verkferli sem biður mállíkan að fletta upp gögnum eru hámörk og sjálfgefin gildi fyrir verkfæraköll, umferðir, stærð niðurstaðna og keyrslutíma í **Uppsetningu Bifröst mállíkana**. Umferð er beiðni til líkanaveitandans. Sjálfgefin gildi gilda þegar verkferlið velur ekki mörk og mega ekki fara yfir hámörk fyrirtækisins. Sjá [hjálp uppsetningarinnar](/help/language-models/language-models-setup/).
+- Veitandinn getur sett eigin kvóta eða tíðnimörk á reikninginn. Farðu yfir þær stillingar með þeim sem sér um aðganginn hjá veitandanum.
+- Aðgerðir sem aðstoðarmaðurinn framkvæmir í Business Central teljast einnig til notkunar Bifrastar. Sjá skilaboðakvóta í [Notkun og gjaldtöku](/licensing/usage-and-billing/).
+
+## Lesa notkunarskrána {#read-the-usage-log}
+
+1. Opnaðu mállíkanaspjald og veldu **Notkunarskrá** til að sjá köll þess, eða leitaðu að **Notkunarskrá mállíkana** til að skoða sögu fyrirtækisins.
+2. Síaðu eftir dagsetningu, mállíkani, notanda eða uppruna kalls. Athugaðu hvort kallið tókst og skoðaðu villuupplýsingar áður en þú túlkar táknafjöldann.
+3. Skoðaðu inntaks- og úttakstákn ásamt táknum úr skyndiminni eða röksemdafærslutáknum þegar veitandinn skilar þeim. Tákn eru textabrotin sem líkanið vinnur með.
+4. Athugaðu hvort notkun vanti. Vöntun notkunarupplýsinga staðfestir ekki að kall hafi verið ókeypis. Misheppnuð köll hafa engin skráð tákn.
+5. Berðu aðeins saman kostnað í sama gjaldmiðli. Mánaðarsamtöl spjaldsins innihalda bæði nákvæmar kallfærslur og þjöppuð dagsamtöl fyrir mállíkanið og valinn notkunargjaldmiðil.
+
+Í **Notkun og verð** á mállíkanaspjaldinu skráir stjórnandi verð á milljón inntaks- og úttakstákna og notkunargjaldmiðil. Skráður kostnaður er áætlun miðað við verðið þegar kallið fór fram. Verðbreyting endurreiknar ekki sögulegan kostnað. Notaðu yfirlit veitandans til að stemma af raunveruleg gjöld.
+
+Notkunarfærslur geyma upplýsingar um köll en ekki kvaðningar, svör, skráainnihald eða API-lykla. Aðgerðin **Leiðbeiningar um notkun** á skránni útskýrir einnig skráningu og þjöppun.
+
+## Stilla og keyra þjöppun {#configure-and-run-compression}
+
+Þjöppun kemur í stað eldri nákvæmra kallfærslna með dagsamtölum. Ákveddu hversu nákvæma sögu fyrirtækið þarf áður en þú keyrir hana.
+
+1. Veldu **Uppsetning þjöppunar** á **Notkunarskrá mállíkana** eða leitaðu að **Uppsetning mállíkananotkunar**.
+2. Stilltu **Þjappa eftir daga**. Sjálfgefið gildi er 30 dagar og lágmarkið er einn dagur.
+3. Ákveddu hvort kveikja eigi á **Geyma notanda í dagsamtölum**. Sjálfgefið er slökkt, þannig að dagsamtöl geyma ekki auðkenni notanda. Ef kveikt er á reitnum haldast samtöl eftir notanda.
+4. Farðu aftur í skrána og veldu **Þjappa notkun** þegar þú ert tilbúin(n) að skipta eldri nákvæmum færslum út fyrir dagsamtöl.
+5. Veldu **Dagsamtöl** til að skoða niðurstöðuna á **Dagleg mállíkananotkun**. Berðu saman dagsetningu, mállíkan, gjaldmiðil, fjölda kalla og fjölda villna ásamt tákna- og kostnaðarsamtölum.
+
+**Þjappa notkun nær yfir allt fyrirtækið þótt notkunarskráin sé síuð.** Aðgerðin fjarlægir þær nákvæmu færslur sem hún hefur lagt saman. Sía sem þú notar til að skoða eitt mállíkan takmarkar ekki þjöppunina.
+
+Biddu stjórnanda Business Central um að tímasetja þjöppun í verkröð ef hún á að keyra reglulega. Láttu hana keyra á undan varðveisluvinnslu svo dagsagan verði til áður en eldri nákvæmum köllum er eytt.
+
+## Stilla varðveislureglur {#set-retention-policies}
+
+1. Opnaðu **Varðveislureglur** úr notkunarskránni eða með leit.
+2. Skoðaðu færslurnar fyrir **Notkunarskrá mállíkana** og **Dagleg mállíkananotkun**. Forritið býr til óvirkar sjálfgefnar reglur fyrir 90 daga af nákvæmum köllum og tvö ár af dagsamtölum ef reglurnar eru ekki þegar til.
+3. Veldu tímabil sem uppfylla varðveisluþarfir fyrirtækisins. Virkjaðu reglurnar aðeins eftir að hafa farið yfir hvaða færslum þær munu eyða.
+4. Láttu þjöppun keyra á undan varðveislu ef þú vilt halda dagsamtölum eftir að varðveislutíma nákvæmrar sögu lýkur.
+
+Varðveisla eyðir útrunnum færslum. Þjöppun varðveitir fyrst samtöl þeirra. Fyrirliggjandi varðveislustillingum er haldið þegar forritið finnur reglur sem hafa þegar verið settar upp.
+
+## Næstu skref {#next-steps}
+
+Farðu aftur í [Bifröst spjall](/language-models/chat/) til að nota mállíkanið eða skoðaðu [uppsetningu mállíkana](/language-models/usage/model-setup/) ef notandi getur ekki hafið samtal.

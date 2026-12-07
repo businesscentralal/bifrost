@@ -45,6 +45,21 @@ The menu next to the title has two actions:
 
 ![The chat opened with Focus on a full page, with an answer that lists the customer's open entries in a table](/img/language-models/en-us/chat-focus.png)
 
+### Find chat on a sales document or entry page {#find-chat-on-a-sales-document-or-entry-page}
+
+Open the page you work with and expand its FactBox pane. These page captions help you find the relevant record:
+
+| Work area | Pages with chat |
+|---|---|
+| Customers, vendors and items | Customer List and Customer Card; Vendor List and Vendor Card; Item List and Item Card |
+| Sales | Sales Quotes, Sales Order List, Sales Invoice List, Sales Credit Memos and Sales Return Order List, plus the corresponding document cards |
+| Purchases | Purchase Quotes, Purchase Orders, Purchase Invoices, Purchase Credit Memos and Purchase Return Orders, plus the corresponding document cards |
+| Finance | General Ledger Entries, Customer Ledger Entries, Detailed Cust. Ledg. Entries, Vendor Ledger Entries, VAT Entries and Bank Account Ledger Entries |
+| Inventory | Item Ledger Entries and Value Entries |
+| Incoming documents | Incoming Documents and Incoming Document |
+
+On a sales order, select the document before asking about its lines. On General Ledger Entries, select the entry you want to discuss and state any date or account range in your question. The chat follows the selected record; verify the scope of the answer before using it.
+
 ## Before you start {#before-you-start}
 
 The chat shows only when all of the following are in place. Until then it does not appear on the pages above.
@@ -122,3 +137,5 @@ oldest first?"*, *"Is anything on this order short in stock?"*, *"Summarise thes
 - [Chat via Bifrost](/help/language-models/bifrost-chat/): the help of the chat itself
 - [Bifrost Language Model](/help/language-models/bifrost-lang-model-card/): provider, model, key, Context Tokens and skill
 - [Usage and billing](/licensing/usage-and-billing/): how the chat's calls are counted
+
+For administrator walkthroughs, see [Set up language models](/language-models/usage/model-setup/) and [Usage, limits and logs](/language-models/usage/usage-and-limits/).

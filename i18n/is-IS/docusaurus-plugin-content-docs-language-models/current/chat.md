@@ -45,6 +45,21 @@ fylgir spjallið þér og byrjar nýtt samtal um hana.
 
 ![Spjallið opnað á heilli síðu með Fókus](/img/language-models/is-is/chat-focus.png)
 
+### Finna spjall á söluskjali eða færslusíðu {#find-chat-on-a-sales-document-or-entry-page}
+
+Opnaðu síðuna sem þú vinnur á og stækkaðu upplýsingareitinn. Þessi síðuheiti hjálpa þér að finna réttu færsluna:
+
+| Verksvið | Síður með spjalli |
+|---|---|
+| Viðskiptamenn, lánardrottnar og vörur | Listar og spjöld viðskiptamanna, lánardrottna og vara |
+| Sala | Sölutilboð, sölupantanir, sölureikningar, sölukreditreikningar og söluskilapantanir, bæði listar og skjöl |
+| Innkaup | Innkaupatilboð, innkaupapantanir, innkaupareikningar, innkaupakreditreikningar og innkaupaskilapantanir, bæði listar og skjöl |
+| Fjármál | Fjárhagsfærslur, viðskiptamannafærslur, ítarlegar viðskiptamannafærslur, lánardrottnafærslur, VSK-færslur og bankareikningsfærslur |
+| Birgðir | Vörufærslur og virðisfærslur |
+| Innkomin skjöl | Listi innkominna skjala og einstakt innkomið skjal |
+
+Veldu sölupöntunina áður en þú spyrð um línur hennar. Í fjárhagsfærslum velurðu færsluna sem þú vilt ræða og tilgreinir dagsetningar eða reikningsbil í spurningunni. Spjallið fylgir valinni færslu. Athugaðu hvaða gögn svarið nær yfir áður en þú notar það.
+
 ## Áður en þú byrjar {#before-you-start}
 
 Spjallið birtist aðeins þegar allt eftirfarandi er til staðar. Fram að því sést það ekki á síðunum hér fyrir
@@ -124,3 +139,5 @@ reikningum.“*
 - [Spjalla með Bifröst](/help/language-models/bifrost-chat/): hjálp spjallsins sjálfs
 - [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/): veita, líkan, lykill, samhengistákn og hæfni
 - [Notkun og reikningsfærsla](/licensing/usage-and-billing/): hvernig köll spjallsins eru talin
+
+Stjórnendur finna skref fyrir skref leiðbeiningar í [Setja upp mállíkön](/language-models/usage/model-setup/) og [Notkun, mörk og skrár](/language-models/usage/usage-and-limits/).
