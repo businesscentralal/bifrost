@@ -60,6 +60,14 @@ við listann **Skjöl á innleið**.
 | **Lánardrottnalisti** | Dálkurinn **Bókunaraðferð skjala á innleið**. |
 | **VSK fjárhagsreikn.vörpun lánardrottins** | **Nr. lánardrottins**, **Fjárhagsreikningsnr.**, **VSK %** (reiknað, ekki breytanlegt) og **Lýsing**. Opnaðu hana af **Uppsetning skjalaskipta** eða af lánardrottninum. |
 
+![Skjöl á innleið, með reikningnum sem búinn var til fyrir þessa leiðbeiningu.](/img/guides/is-is/iceland-docex-incoming-documents-list.png)
+
+![Skjalið á innleið. Kennitala lánardrottins kemur úr rafræna reikningnum.](/img/guides/is-is/iceland-docex-incoming-documents-card.png)
+
+![Lánardrottnaspjald, Reikningsfærsla. Bókunaraðferð skjala á innleið er Innkaupaskjal.](/img/guides/is-is/iceland-docex-incoming-documents-vendor.png)
+
+![VSK fjárhagsreikn.vörpun lánardrottins, ein lína fyrir birginn.](/img/guides/is-is/iceland-docex-incoming-documents-vatmap.png)
+
 **Bókunaraðferð skjala á innleið** ræður því hvað **Stofna skjal** býr til fyrir þann lánardrottin.
 **Innkaupaskjal** býr til innkaupareikning eða kreditreikning. **Fjárhagsbók** býr til færslubókarlínur.
 Línur sem eru ekki vörur taka fjárhagsreikning úr þessari vörpun þegar VSK % stemmir, og annars úr
@@ -81,6 +89,8 @@ og vera ekki lokaður.
    rafræna reikninginn og stofnaðu skjalið aftur.
 5. Yfirfarðu innkaupareikninginn eða færslubókarlínurnar og bókaðu eins og venjulega.
 
+![Innkaupareikningur 1002 fyrir Mock Supplies ehf., tilbúinn til yfirferðar.](/img/guides/is-is/iceland-docex-incoming-documents-purchase.png)
+
 ## Svara birgjanum {#answer-the-supplier}
 
 Þegar rafræni reikningurinn kom um skjalaskiptanet skaltu láta netið vita að þú hafir tekið við honum,
@@ -90,13 +100,18 @@ PDF-skjal, skönnun eða ljósmynd á ekkert net að svara.
 
 ## Hvað þú getur beðið aðstoðina um {#what-to-ask-your-assistant}
 
-- *„Hvaða reikningar bíða okkar hjá Unimaze? Sæktu þá inn sem skjöl á innleið.“*
-- *„Skjal á innleið 1042 er reikningur á PDF-sniði. Gerðu rafrænan Peppol-reikning úr honum og bættu
-  honum við skjalið.“*
-- *„Sýndu mér rafræna reikninginn sem þú gerðir við hlið PDF-skjalsins: lánardrottin, línur, VSK og
-  upphæð.“*
-- *„Gerðu innkaupareikninginn fyrir skjal á innleið 1042.“*
-- *„Láttu birgjann vita í gegnum Unimaze að reikningur 2026-118 hafi verið greiddur.“*
+Þetta var prófað á gögnum sem búin voru til frá grunni. Að spyrja hvað bíður býr ekki ein og sér til
+skjal á innleið. Að mynda Peppol-skrána gerir það, og hún helst inni í Business Central.
+
+- *„Hvaða reikningar bíða okkar hjá Advania?“* Æfingasvarið er einn reikningur, INV-001, að upphæð
+  12.500 frá Mock Sender.
+- *„Hvaða reikningar bíða okkar hjá Unimaze?“* Æfingasvarið er einn reikningur, UMZ-001, að upphæð
+  8.500 frá Mock Unimaze Sender.
+- *„Gerðu rafrænan Peppol-reikning fyrir birginn Mock Supplies ehf., reikning MOCK-1001, upphæð 8.500,
+  og geymdu hann sem skjal á innleið.“* Business Central stofnar skjalið á innleið og festir rafræna
+  reikninginn við það. Ekkert er sent.
+- *„Láttu birgjann vita í gegnum Unimaze að reikningur UMZ-001 hafi verið greiddur.“* Æfingakallið
+  tekst.
 
 ## UBL-myndun {#ubl-rendering}
 

@@ -2,14 +2,15 @@
 title: "Send e-invoices"
 sidebar_label: "Send e-invoices"
 sidebar_position: 1
-description: "Check that a customer can receive an e-invoice, send a posted sales invoice or credit memo, and follow the delivery status on the posted document."
+description: "Check that a customer can receive an e-invoice, send a posted sales invoice or credit memo, and follow the delivery with your assistant."
 ---
 
 # Send e-invoices
 
-**A posted sales invoice or credit memo goes out as a Peppol BIS 3.0 e-invoice, and the posted
-document itself shows whether it was delivered.** You ask your assistant to send it. Posted Sales
-Invoice has no separate send action for this app. The same steps apply to a posted sales credit memo.
+**A posted sales invoice or credit memo goes out as a Peppol BIS 3.0 e-invoice.** You ask your
+assistant to send it and to tell you whether it was delivered. Posted Sales Invoice has no separate
+send action for this app, and the page does not show the status. The same steps apply to a posted
+sales credit memo.
 
 You need an agreement with one of the networks on **Document Exchange Setup**: **Advania**, **Unimaze**
 or **Centara**. Start on that network's test environment and send one document from start to finish
@@ -40,6 +41,8 @@ before you switch to production.
 call the network. Use it only to practise the steps. A real test document uses **Test** and your
 network agreement.
 
+![Document Exchange Setup with Advania and Unimaze on Mock. Credentials stay Not set until you store them.](/img/guides/en-us/iceland-docex-send-invoices-setup.png)
+
 The people who send documents need `BIFROST Full ori`.
 
 ## Send a posted sales invoice {#send-a-posted-sales-invoice}
@@ -48,14 +51,16 @@ The people who send documents need `BIFROST Full ori`.
    posted document, not from the open invoice.
 2. Ask your assistant to send that posted invoice as an e-invoice. Say if the PDF should go with it.
    Name the invoice number so the right document is sent.
-3. When the network accepts it, **Document Exchange Status** on the posted sales invoice becomes
-   **Sent to Document Exchange Service**.
+3. When the network accepts it, the assistant reports **Sent to Document Exchange Service**.
 4. A document that has already been sent, is waiting for the recipient, or has been delivered is not
    sent again. Ask to send it again only when you mean to.
 
+![Posted sales invoice 103033 for Mock Buyer ehf. The page has no send action.](/img/guides/en-us/iceland-docex-send-invoices-posted.png)
+
 ## Follow the status {#follow-the-status}
 
-Open the posted sales invoice or the posted sales credit memo and read **Document Exchange Status**.
+Ask the assistant for the status of the posted sales invoice or the posted sales credit memo. The page
+does not show the status, so the answer is how you follow it.
 
 | Status | What it means |
 |---|---|
@@ -65,9 +70,9 @@ Open the posted sales invoice or the posted sales credit memo and read **Documen
 | **Delivered to Recipient** | The recipient's side has the document. |
 | **Delivery Failed** | The network could not deliver it. |
 
-Ask your assistant to refresh the status of that posted document. The field on the posted document is
-updated. You can also ask for the history of the document: what was checked, and what the recipient
-sees.
+Ask your assistant to refresh the status of that posted document. You can also ask for the history of
+the document: what was checked, and what the recipient sees. With **Mock**, the call stays inside
+Business Central and the posted document is not marked sent.
 
 ## Common errors {#common-errors}
 
@@ -82,6 +87,16 @@ sees.
 - **The network did not answer.** The call is on the **Bifrost Request Log**, with the credentials
   masked. Fix the connection and try the same posted document again. A document that never left
   Business Central can be sent without asking to force it.
+
+## Example prompts {#example-prompts}
+
+These were tried in a practice company with **Mock** on, so nothing left Business Central.
+
+- *"Can the customer with registration number BIFT-MOCK-001 receive an e-invoice?"* The assistant says
+  the recipient can receive one.
+- *"Send posted sales invoice 103033 as an e-invoice."* The practice call succeeds. The posted invoice
+  is not marked sent, because nothing was handed to a network.
+- *"What happened to the document the network is holding?"* The practice answer is that it was delivered.
 
 ## Where to go next {#where-to-go-next}
 

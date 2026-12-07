@@ -14,6 +14,8 @@
 
 ### Changed
 
+- Iceland DocEx usage guide, in English and Icelandic: screenshots of Document Exchange Setup, a posted sales invoice, incoming documents, the vendor card and the vendor VAT G/L account map, plus example prompts that were tried in a practice company. No objects added.
+
 - FAQ in English and Icelandic: update the ARM consent answer, explain how sign-in tokens are protected, and add answers about assistant access, data, setup, missing companies and timed-out changes.
 
 - Projects help and overview in English and Icelandic: screenshots of all five help topics, including Time Sheet Date on an unposted demo invoice. Time Sheet Date help now explains visibility per document and the existing sales permissions. No objects added.

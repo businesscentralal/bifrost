@@ -2,15 +2,15 @@
 title: "Senda rafræna reikninga"
 sidebar_label: "Senda rafræna reikninga"
 sidebar_position: 1
-description: "Athugaðu hvort viðskiptamaður geti tekið á móti rafrænum reikningi, sendu bókaðan sölureikning eða kreditreikning og fylgstu með afhendingarstöðunni á bókaða skjalinu."
+description: "Athugaðu hvort viðskiptamaður geti tekið á móti rafrænum reikningi, sendu bókaðan sölureikning eða kreditreikning og fylgstu með afhendingunni hjá aðstoðinni."
 ---
 
 # Senda rafræna reikninga
 
-**Bókaður sölureikningur eða kreditreikningur fer út sem rafrænn reikningur á Peppol BIS 3.0 sniði, og
-bókaða skjalið sjálft sýnir hvort hann hafi verið afhentur.** Þú biður aðstoðina að senda hann. Á
-bókuðum sölureikningi er engin sérstök sendingaraðgerð fyrir þetta forrit. Sömu skref eiga við um
-bókaðan sölukreditreikning.
+**Bókaður sölureikningur eða kreditreikningur fer út sem rafrænn reikningur á Peppol BIS 3.0 sniði.**
+Þú biður aðstoðina að senda hann og að segja þér hvort hann hafi verið afhentur. Á bókuðum
+sölureikningi er engin sérstök sendingaraðgerð fyrir þetta forrit, og síðan sýnir ekki stöðuna. Sömu
+skref eiga við um bókaðan sölukreditreikning.
 
 Þú þarft samning við eitt af netunum á **Uppsetning skjalaskipta**: **Advania**, **Unimaze** eða
 **Centara**. Byrjaðu á prófunarumhverfi netsins og sendu eitt skjal frá upphafi til enda áður en þú
@@ -41,6 +41,8 @@ skiptir yfir í raunumhverfi.
 netið. Notaðu það aðeins til að æfa skrefin. Raunverulegt prófunarskjal notar **Prófun** og samninginn
 þinn við netið.
 
+![Uppsetning skjalaskipta með Advania og Unimaze á Hermir. Innskráningarupplýsingar eru Ekki skráðar þar til þú vistar þær.](/img/guides/is-is/iceland-docex-send-invoices-setup.png)
+
 Þeir sem senda skjöl þurfa `BIFROST Full ori`.
 
 ## Senda bókaðan sölureikning {#send-a-posted-sales-invoice}
@@ -49,14 +51,16 @@ netið. Notaðu það aðeins til að æfa skrefin. Raunverulegt prófunarskjal 
    byggður á bókaða skjalinu, ekki á opna reikningnum.
 2. Biddu aðstoðina að senda þann bókaða reikning sem rafrænan reikning. Segðu til ef PDF-skjalið á að
    fylgja með. Nefndu reikningsnúmerið svo rétt skjal sé sent.
-3. Þegar netið tekur við verður **staða skjalaskipta** á bókaða sölureikningnum **Sent í
-   skjalaskiptaþjónustu**.
+3. Þegar netið tekur við segir aðstoðin **Sent í skjalaskiptaþjónustu**.
 4. Skjal sem þegar hefur verið sent, bíður viðtakandans eða hefur verið afhent er ekki sent aftur.
    Biddu um að senda það aftur aðeins þegar þú meinar það.
 
+![Bókaður sölureikningur 103033 fyrir Mock Buyer ehf. Síðan hefur enga sendingaraðgerð.](/img/guides/is-is/iceland-docex-send-invoices-posted.png)
+
 ## Fylgjast með stöðunni {#follow-the-status}
 
-Opnaðu bókaða sölureikninginn eða bókaða sölukreditreikninginn og lestu **stöðu skjalaskipta**.
+Biddu aðstoðina um stöðu bókaða sölureikningsins eða bókaða sölukreditreikningsins. Síðan sýnir ekki
+stöðuna, svo svarið er hvernig þú fylgist með.
 
 | Staða | Hvað hún þýðir |
 |---|---|
@@ -66,8 +70,9 @@ Opnaðu bókaða sölureikninginn eða bókaða sölukreditreikninginn og lestu 
 | **Afhent viðtakanda** | Viðtakandinn hefur skjalið. |
 | **Afhending mistókst** | Netið gat ekki afhent skjalið. |
 
-Biddu aðstoðina að endurnýja stöðu þess bókaða skjals. Svæðið á bókaða skjalinu er uppfært. Þú getur
-líka beðið um söguna: hvað var prófað, og hvað viðtakandinn sér.
+Biddu aðstoðina að endurnýja stöðu þess bókaða skjals. Þú getur líka beðið um söguna: hvað var prófað,
+og hvað viðtakandinn sér. Með **Hermir** helst kallið inni í Business Central og bókaða skjalið er ekki
+merkt sent.
 
 ## Algeng villur {#common-errors}
 
@@ -83,6 +88,16 @@ líka beðið um söguna: hvað var prófað, og hvað viðtakandinn sér.
 - **Netið svaraði ekki.** Kallið er í **Annáll beiðna**, með innskráningarupplýsingarnar faldar.
   Lagaðu tenginguna og reyndu sama bókaða skjalið aftur. Skjal sem aldrei fór úr Business Central er
   hægt að senda án þess að biðja um að þvinga sendinguna.
+
+## Dæmi um það sem þú getur beðið um {#example-prompts}
+
+Þetta var prófað í æfingafyrirtæki með **Hermir** valið, svo ekkert fór úr Business Central.
+
+- *„Getur viðskiptamaðurinn með kennitöluna BIFT-MOCK-001 tekið á móti rafrænum reikningi?“* Aðstoðin
+  segir að viðtakandinn geti tekið við.
+- *„Sendu bókaðan sölureikning 103033 sem rafrænan reikning.“* Æfingakallið tekst. Bókaði reikningurinn
+  er ekki merktur sendur, því ekkert var afhent skjalaskiptaneti.
+- *„Hvað varð um skjalið sem netið er með?“* Æfingasvarið er að það hafi verið afhent.
 
 ## Áfram {#where-to-go-next}
 

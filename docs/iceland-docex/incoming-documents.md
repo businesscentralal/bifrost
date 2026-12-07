@@ -58,6 +58,14 @@ The app adds a few fields and actions to the pages you already use. It does not 
 | **Vendor List** | The column **Incoming Doc. Posting Mode**. |
 | **Vendor VAT G/L Account Map** | **Vendor No.**, **G/L Account No.**, **VAT %** (calculated, not editable) and **Description**. Open it from **Document Exchange Setup** or from the vendor. |
 
+![Incoming Documents, with the invoice created for this guide.](/img/guides/en-us/iceland-docex-incoming-documents-list.png)
+
+![The incoming document. Vendor Registration No. comes from the e-invoice.](/img/guides/en-us/iceland-docex-incoming-documents-card.png)
+
+![Vendor card, Invoicing. Incoming Doc. Posting Mode is Purchase Document.](/img/guides/en-us/iceland-docex-incoming-documents-vendor.png)
+
+![Vendor VAT G/L Account Map, one line for the supplier.](/img/guides/en-us/iceland-docex-incoming-documents-vatmap.png)
+
 **Incoming Doc. Posting Mode** decides what **Create Document** builds for that vendor. **Purchase
 Document** creates a purchase invoice or credit memo. **G/L Journal** creates general journal lines.
 Lines that are not items take their G/L account from this map when the VAT % matches, and otherwise
@@ -78,6 +86,8 @@ not be blocked.
    create it again.
 5. Review the purchase invoice or the journal lines and post them as usual.
 
+![Purchase invoice 1002 for Mock Supplies ehf., ready to review.](/img/guides/en-us/iceland-docex-incoming-documents-purchase.png)
+
 ## Answer the supplier {#answer-the-supplier}
 
 When the e-invoice came through a network, tell the network that you received it, so the same document
@@ -87,11 +97,17 @@ photo has no network to answer.
 
 ## What to ask your assistant
 
-- *"Which invoices are waiting for us at Unimaze? Bring them in as incoming documents."*
-- *"Incoming document 1042 is a PDF invoice. Make a Peppol e-invoice of it and add it to the document."*
-- *"Show me the e-invoice you made next to the PDF: vendor, lines, VAT and total."*
-- *"Create the purchase invoice for incoming document 1042."*
-- *"Tell the supplier through Unimaze that invoice 2026-118 has been paid."*
+These were tried from scratch data. Listing what is waiting does not by itself create an incoming
+document. Making the Peppol file does, and it stays inside Business Central.
+
+- *"Which invoices are waiting for us at Advania?"* The practice answer is one invoice, INV-001, for
+  12,500 from Mock Sender.
+- *"Which invoices are waiting for us at Unimaze?"* The practice answer is one invoice, UMZ-001, for
+  8,500 from Mock Unimaze Sender.
+- *"Make a Peppol e-invoice for supplier Mock Supplies ehf., invoice MOCK-1001, amount 8,500, and store
+  it as an incoming document."* Business Central creates the incoming document and attaches the
+  e-invoice. Nothing is sent.
+- *"Tell the supplier through Unimaze that invoice UMZ-001 has been paid."* The practice call succeeds.
 
 ## UBL rendering
 
