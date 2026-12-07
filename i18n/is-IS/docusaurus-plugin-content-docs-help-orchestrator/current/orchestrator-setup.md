@@ -5,6 +5,8 @@ sidebar_label: "Uppsetning Bifröst stjórnanda"
 sidebar_position: 17
 ---
 
+Opnaðu **Bifröst > Tengt > Uppsetning Bifröst stjórnanda** til að stilla stjórnandann. Aðgerðin er á eftir **Uppsetning Bifröst**. Þar á eftir eru **Bifröst keðjur** og **Verkfæri**, með **Keyrsluskrá keðju**, **Töflugögn**, **Vinnublað töflugagna**, **Töfluafritun - vörpun** og **Afritunaráætlanir**. **Uppsetning Bifröst > Forrit** heldur uppsetningaraðgerðinni; keðjur og verkfæri eru nú á síðunni **Bifröst**.
+
 **Uppsetning Bifröst stjórnanda** er uppsetningarsíða Bifröst stjórnanda, fyrir kerfisstjórann sem setur
 forritið upp. Þar eru stillingar stjórnunarvinnsluraðafærslunnar sem fylgist með og endurræsir verkin
 sem eru undir eftirliti, staða Telegram-vélmennislykilsins og listi yfir vinnsluraðarfærslurnar.

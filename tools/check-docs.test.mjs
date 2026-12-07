@@ -10,7 +10,6 @@ const source = readFileSync(new URL('./check-docs.mjs', import.meta.url), 'utf8'
 const hash = (value) => createHash('sha256').update(value).digest('hex').slice(0, 16);
 const protectedNames = [
   'a046c4f0a310ac2f', '17214a07d5b7578b',
-  '63874763be005259',
   '2756636f5ac88609', '90a45c6dcbb66d38',
   '9a91356d3b648e62',
 ];
@@ -45,6 +44,34 @@ test('Attachments names are allowed in English and Icelandic content, case insen
 
 test('Attachments docs and help links are allowed', () => {
   assert.equal(check('[Overview](/attachments/) [Setup](/help/attachments/storage-setup/)').status, 0);
+});
+
+test('Sustainability names and routes are allowed on the first-release chapter', () => {
+  for (const file of ['docs/sustainability/fixture.md',
+    'i18n/is-IS/docusaurus-plugin-content-docs-sustainability/current/fixture.md']) {
+    assert.equal(check('Bifrost Sustainability · Bifröst Sustainability [Overview](/sustainability/)', file).status, 0, file);
+  }
+});
+
+test('Dimensions names and routes are allowed on the first-release chapter', () => {
+  for (const file of ['docs/dimensions/fixture.md',
+    'i18n/is-IS/docusaurus-plugin-content-docs-dimensions/current/fixture.md']) {
+    assert.equal(check('Bifrost Dimensions · Bifröst Dimensions [Overview](/dimensions/)', file).status, 0, file);
+  }
+});
+
+test('CSP names and routes are allowed on the first-release chapter', () => {
+  for (const file of ['docs/csp/fixture.md',
+    'i18n/is-IS/docusaurus-plugin-content-docs-csp/current/fixture.md']) {
+    assert.equal(check('Bifrost CSP · Bifröst CSP [Overview](/csp/)', file).status, 0, file);
+  }
+});
+
+test('Subcontracting names and routes are allowed on the first-release chapter', () => {
+  for (const file of ['docs/subcontracting/fixture.md',
+    'i18n/is-IS/docusaurus-plugin-content-docs-subcontracting/current/fixture.md']) {
+    assert.equal(check('Bifrost Subcontracting · Bifröst Subcontracting [Overview](/subcontracting/)', file).status, 0, file);
+  }
 });
 
 test('published Orchestrator names and routes are allowed', () => {
