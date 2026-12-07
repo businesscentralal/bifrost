@@ -21,7 +21,7 @@ This version also includes the changes of version 28.0.21, which was not publish
 
 ### Changed
 - **Posting previews are read operations.** Previewing the posting of sales and purchase documents and of general, item, fixed asset and project journals now counts as a read. The preview still posts nothing, and posting permissions and checks are unchanged. An integration that sends a posting preview as a write request must now send it as a read request.
-- **Licensing in sandboxes.** A SaaS sandbox keeps its licensing records apart from production, so it never reads or changes the production license. A partner can now invite a customer that has accepted the Terms of Use only in a sandbox.
+- **Licensing in sandboxes.** A SaaS sandbox keeps its licensing records apart from production, so it never reads or changes the production license.
 
 ### Fixed
 - **On-premises license and Microsoft Entra tenants.** An on-premises license no longer stops working when users sign in through a different Microsoft Entra tenant than the one it was activated with. An affected installation repairs itself on upgrade. On-premises, Bifrost Setup shows the Entra tenant ID.
