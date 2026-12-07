@@ -10,6 +10,46 @@ description: "What changed in each version of Bifröst Foundation published on M
 
 This page is for Business Central administrators and users who want to know what changed in Bifröst Foundation. It lists the versions published on Microsoft AppSource, newest first. To see which version you have installed, open **Extension Management** in Business Central and look for **Bifrost Foundation**.
 
+## 28.0.20 — 1 December 2026
+
+This version also includes the changes made since 28.0.16, including those of versions 28.0.17, 28.0.18 and 28.0.19, which were not published on AppSource.
+
+### Added
+- **The Bifröst page.** A new read-only **Bifröst** page is the place for daily use. It shows the connection information, the status, activity cues with the company's monthly message quota used and its limit, and the license and Setup Mode status, with the License, Active Tasks and Background Sessions FactBoxes beside them. Its actions open the messages, the request log, memory, translations, dashboards and the other pages you use to follow Bifröst. Users with read access to Bifröst can open it.
+- **Message Types list.** A new **Bifrost Message Types** list, opened from Bifrost Setup and from the Bifröst page, shows the operations installed in the environment. The **Availability** FactBox says whether an operation is enabled for you and your group, and why. The **Groups** FactBox shows which Bifröst groups disable it and who their members are.
+- **Dashboard version history.** Every time a dashboard is saved, the version it replaces is kept: the page, instructions, parameters, data sources and settings. You can view or download an earlier version, restore it as the new current version, or copy it to a new dashboard. Administrators can delete selected versions or set how long versions are kept. Users who can view a dashboard can read its history, and removing a dashboard keeps its history.
+- **Bifrost Chat on the dashboard viewer.** The chat panel is now also on the dashboard viewer, with the same rule as on the Dashboards list: the Chat permission set and a configured chat provider. Its context is the open dashboard. When the chat saves a new version of the dashboard, the viewer reloads it. Full Screen has no chat panel; open the dashboard to use it.
+- **Field Access on the Bifröst user card.** The user card has a **Field Access** part where you can see and maintain the user's own field access rules. Rules that come from the user's group are not shown there. Changing rules needs write permission, as on the **Bifrost Field Accesses** page.
+- **Warning for disposed fixed assets.** When Bifröst reads a depreciation book of a disposed fixed asset, the answer warns that the book value is the value before disposal, and names the asset, the book and the disposal date.
+
+### Changed
+- **Bifrost Setup.** Bifrost Setup keeps the layout of 28.0.16, with three changes: a **Message Types** action and a **Bifröst** action, a short instructional text in place of the message type list, and a notice, shown once for each user, that status, connection details and monitoring are on the Bifröst page. **Open Bifröst** opens the page, and **Don't show again** turns the notice off. Opening the Bifröst page also turns it off. You can turn it back on in **My Notifications**.
+- **On-premises license per installation.** On an on-premises or other non-SaaS installation, the license now belongs to the installation, not to the company. One activation covers every company in the environment, so messages are no longer refused as "trial not started" in the other companies. A license that was activated in one company is carried over on upgrade, with no new activation. The user limit counts distinct active users across all companies. The setup wizard in another company shows the shared license and its activation date. The Terms of Use are still approved per company: each company needs its own approval before its messages are accepted. A copied or restored database shares the installation and the license of its source; contact us to have it re-keyed.
+- **Warnings in every answer.** Every answer can now carry a `warnings` field next to `status` and `code`, and the description of every operation says so. A warning about an unknown parameter has the severity `low`. A subject sent to an operation that does not use one now returns a warning instead of being ignored silently.
+- **Dashboards open with your data.** A dashboard opens with the data you already have and runs no data source. It refreshes once when you have no data for it yet, or when the dashboard has a newer version than your data. Otherwise choose **Refresh** in the viewer or use Live refresh. Your data is made with your permissions, and other users never see it. The **Refresh** action is no longer on the Dashboards and My Bifrost Dashboards lists; use **Open Dashboard**.
+- **Dashboard loading.** The viewer and Full Screen load one data source at a time as the viewing user and show the progress, with **Cancel**. The loading panel stays visible with counts and the names of failed sources after an error or a cancellation, and closes when every source succeeded.
+- **Dashboard PDF and copying.** **Save as PDF** captures the whole dashboard at its full width and height, prints scrolling tables in full, honours page breaks set in the page, and keeps cards, charts and table rows together. **Refresh** and **Save as PDF** are actions in the Business Central action bar, also in Full Screen. **Copy chart** copies the selected chart as an image, or, when the browser does not allow that, the first table in your regional number format.
+- **New items and resources are complete or refused.** When Bifröst creates an item or a resource that would be left without a base unit of measure, a VAT product posting group or a search name, the request is refused with a next step and nothing is saved. An unknown unit of measure code is named in the error. Item journal lines take the item's general product posting group.
+- **Sending invoices and credit memos.** Sending a sales invoice or a sales credit memo now reports whether the document is queued, sent or failed, and a failed send says why and what to do next. The answer no longer says "sent" for a document that is only queued.
+- **Next steps match what is installed.** When a refusal suggests an operation that another Bifröst app provides, it names that operation only when the app is installed. Otherwise it names the app, and the Foundation alternative where there is one.
+- **Journal posting errors name the line.** A failed item or resource journal posting names the journal line and gives a next step. The descriptions of the check and preview operations say which Business Central checks they run, and that a successful check does not guarantee that posting succeeds.
+- **Financial reports.** A financial report whose column layout has blank or repeated column numbers can now be calculated by line number.
+- **Icelandic search.** Assistants can find Foundation operations by Icelandic search phrases, for example *prenta reikning*.
+- **Setup Mode log.** For each record changed while Setup Mode is on, the log records the record and the approved source of the change.
+- **Spelling.** English texts use the spelling **Bifrost** throughout. Icelandic texts are unchanged.
+- **Built-in guidance.** The guidance that assistants read no longer names tools that were removed, describes how records are matched and created when they are saved, and reports requested fields that were not returned, and why.
+
+### Fixed
+- **Opening the Bifröst page as license administrator.** Users with only the license administrator permission set can open the Bifröst page.
+- **Physical inventory journals.** Creating an ordinary adjustment line in a physical inventory journal is refused before anything is written, with a next step.
+- **Cancelling purchase credit memos with approvals.** When a purchase invoice approval workflow applies, the cancellation is refused with a next step, and no draft invoice is left behind. A failed cancellation no longer opens a dialog.
+- **Exports from other Bifröst apps.** The read and write roles of other Bifröst apps no longer need extra permissions on Foundation to export or import records. Your own table permissions and field rules still apply.
+- **Pages with an uninstalled chat provider.** The Dashboards list and the dashboard viewer open even when Bifrost Setup still names a chat provider whose app was uninstalled.
+- **My Bifrost Dashboards.** Entering a dashboard code fills the name, description and refresh details on the line at once. The Icelandic name of the page is *Mín Bifröst mælaborð*.
+- **A dashboard opens with one refresh.** A dashboard page that starts its own refresh no longer starts a second one when it opens.
+- **Copying documents.** Copying purchase documents accepts the same names for the target document as copying sales documents, and the former names still work.
+- **Parameter hints.** When a request uses a wrong name for a source or target, or a start or end parameter, the refusal suggests the right one.
+
 ## 28.0.16 — 25 November 2026
 
 ### Added
