@@ -40,6 +40,8 @@ Creating a put-away does not register or post it. Releasing an internal put-away
 3. Open each returned transfer order. Check transfer-from and transfer-to locations, item, quantity, bins and tracking details.
 4. Release, ship and receive the order through your normal transfer procedure after review.
 
+![Transfer order created from a quality inspection, from the main location to quarantine](/img/guides/en-us/quality-management-dispositions-transfer-order-created.png)
+
 **Check:** the created transfer orders are unposted and unshipped. Creating them does not move the stock. Check for an existing order before retrying, because another successful request can create another order.
 
 ![Unshipped transfer proposal for three synthetic units.](/img/guides/en-us/quality-management-dispositions-transfer.png)
@@ -87,3 +89,9 @@ A blank source location means no location was assigned; it is not the name of a 
 Read the explanation and check the inspection, available quantity, permissions and setup it identifies. Resolve that cause before trying again. If the response was interrupted, look for the resulting document or entries first; repeating a successful request can create additional work.
 
 Return to [Inspect received goods](./inspections.md) when another examination is needed, or see the [user scenarios](../user-scenarios.md) for the overall flow.
+
+## Example prompts
+
+Name the inspection, the quantity and the locations so the assistant moves the intended stock.
+
+- "Create a transfer order for 5 passed units from inspection QI00000001, from SYNQM-MAIN to SYNQM-QUAR through SYNQM-TRAN."

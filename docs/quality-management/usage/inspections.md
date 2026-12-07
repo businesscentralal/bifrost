@@ -22,6 +22,10 @@ Have the purchase order, receipt reference, item, received quantity and any lot 
 3. Find **Quality Inspections** through Business Central search and open the inspection returned by the assistant. Check its number, source document, item, quantity, location and tracking details against the delivery.
 4. Review the test lines. Confirm that the template and required measurements suit the goods before entering results.
 
+![Posted purchase receipt for the synthetic test delivery](/img/guides/en-us/quality-management-inspections-purchase-receipt.png)
+
+![Quality Inspections list with the new open inspection](/img/guides/en-us/quality-management-inspections-inspection-created.png)
+
 **Check:** the inspection refers to the intended delivery. Creating an inspection does not receive or post the purchase document. If no inspection can be created, ask the administrator to check the source mapping, generation rules, template and number series before retrying.
 
 ![Posted receipt for ten units from a synthetic supplier.](/img/guides/en-us/quality-management-inspections-receipt.png)
@@ -35,6 +39,8 @@ Have the purchase order, receipt reference, item, received quantity and any lot 
 3. Review the saved test value and the recalculated inspection result in Business Central. Continue with the remaining tests; a single measurement is not a substitute for the required inspection.
 4. Review the passed and failed quantities, overall result and required item tracking. Ask the assistant to finish the inspection when the checks are complete.
 5. Read the status back in Business Central. If finishing is refused, resolve the result or tracking problem and then try again.
+
+![Quality Inspection with a recorded test value and the result Pass](/img/guides/en-us/quality-management-inspections-inspection-results.png)
 
 **Check:** the inspection is finished and its result and quantities agree with your measurements. Finishing an inspection does not by itself move the goods. Follow [Separate, move or return inspected stock](./dispositions.md) for the next step.
 
@@ -67,3 +73,11 @@ Replace the sample receipt reference, inspection number and test code with the o
 If no tests failed, the assistant should say so and distinguish the test results from the quantities classified as failed. Review the recorded measurements in Business Central before finishing the inspection.
 
 For a short walkthrough of the wider workflow, see the existing [user scenarios](../user-scenarios.md).
+
+## Example prompts
+
+Ask your assistant in plain language. Name the document and line so that it picks the intended delivery.
+
+- "Create a quality inspection for line 10000 on purchase order 106082 using template SYNQM-RECV."
+- "Find the open quality inspection for line 10000 on purchase order 106082."
+- "Record 98.5 for test SYNQM-WEIGHT on inspection QI00000001."
