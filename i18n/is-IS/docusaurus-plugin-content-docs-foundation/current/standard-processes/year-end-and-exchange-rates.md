@@ -55,9 +55,9 @@ Ef ekkert þarf að leiðrétta telst vinnslan hafa tekist án þess að stofna 
 
 ## Staðfesta og bóka leiðréttingu {#confirm-and-post-the-adjustment}
 
-Eftir yfirferð forskoðunar skaltu biðja sérstaklega um bókun. Yfirfarðu staðfestinguna og fjölda reikninga sem falla undir vinnsluna áður en þú samþykkir. Hér er talinn fjöldi reikninga, ekki fjöldi færslna eða fjárhæð sem á að bóka.
+Eftir yfirferð forskoðunar skaltu biðja sérstaklega um bókun. Þegar staðfestingar er krafist fær aðstoðarmaðurinn fyrst samantekt á tungumáli beiðninnar um fjölda gjaldmiðlareikninga sem verða leiðréttir. Ekkert er bókað á þessu stigi. Hér er talinn fjöldi reikninga, ekki fjöldi færslna eða fjárhæð sem á að bóka.
 
-Bifröst athugar valið aftur fyrir bókun. Ef staðfestingu er hafnað vegna þess að umfangið hefur breyst skaltu yfirfara núverandi val og staðfesta aftur. Forskoðun heimilar ekki síðari bókun.
+Yfirfarðu samantektina og staðfestu sama fjölda svo aðstoðarmaðurinn geti sent beiðnina aftur. Bifröst telur reikningana aftur fyrir bókun. Hafi fjöldinn breyst er keyrslunni hafnað aftur án þess að nokkru sé breytt. Yfirfarðu þá nýju samantektina og staðfestu aftur. Forskoðun krefst ekki þessarar staðfestingar og heimilar ekki síðari bókun.
 
 Eftir bókun skaltu opna **Fjárhagur - Dagbók** og yfirfara nýju dagbókina, færslubil hennar og samtölur eftir gjaldmiðli sem aðstoðarmaðurinn skilar. Í **Gengisleiðréttingarskrám** má skoða skráningu leiðréttingarinnar. Ef ekki þurfti nýjar færslur er engin ný fjárhagsdagbók til að opna.
 

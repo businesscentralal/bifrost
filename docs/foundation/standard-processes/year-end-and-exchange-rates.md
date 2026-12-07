@@ -55,9 +55,9 @@ If there is nothing to adjust, that is a successful result with no entries, rath
 
 ## Confirm and post the adjustment
 
-After reviewing the preview, explicitly ask to post. Review the confirmation and the number of accounts in scope before approving. This is a count of accounts, not a count of entries or the amount to be posted.
+After reviewing the preview, explicitly ask to post. When confirmation is required, Bifröst first tells the assistant how many currency accounts it would adjust, in the language of the request, and posts nothing. This is a count of accounts, not a count of entries or the amount to be posted.
 
-Bifröst checks the selection again before posting. If the confirmation is refused because the scope changed, review the current selection and confirm again. A preview does not authorize a later posted run.
+Review that summary and confirm the same number so the assistant can send the request again. Bifröst recounts the accounts before posting. If the number has changed, the run is refused again and nothing changes; review the new summary and confirm again. A preview never needs this confirmation and does not authorize a later posted run.
 
 After posting, review the new **G/L Register**, its entry range and the currency totals reported by the assistant. Use **Exchange Rate Adjmt. Registers** to inspect the adjustment record. When no new entries were needed, there is no new G/L register to open.
 
