@@ -99,3 +99,12 @@ A register reversal covers every entry in that register. A transaction reversal 
 Recurring posting processes lines due on or before the selected date that have not expired. Future and expired lines stay unchanged. The posted lines remain in the journal and advance to their next posting date using their recurring frequency. Variable and balance methods reset the amount to zero as Business Central requires.
 
 Review the returned G/L register, next posting dates and expired lines. Refresh **Recurring General Journals** before the next run so that the retained lines are not mistaken for an unposted ordinary batch.
+
+## Example prompts
+
+Ask in ordinary business language and name the journal template and batch you prepared. The names below are examples. Posting and reversal wait until you confirm the described selection.
+
+- Show me the lines in general journal batch D295 on the GENERAL template. Tell me the document numbers, accounts and amounts, and whether the document balances.
+- Check general journal batch D295. If there are no errors, preview the ledger entries that posting would create and summarise the accounts and totals.
+- Post general journal batch D295 after I confirm. Tell me the G/L register and the accounts and amounts that were posted.
+- Look at that G/L register. Summarise the debit and credit, and reverse the whole register if every entry is still eligible and the posting period is open.

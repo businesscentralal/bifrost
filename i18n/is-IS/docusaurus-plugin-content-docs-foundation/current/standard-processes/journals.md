@@ -99,3 +99,12 @@ Bakfærsla skráningar nær yfir allar færslur í þeirri skráningu. Bakfærsl
 Ítrekunarbókun vinnur úr línum með bókunardagsetningu á eða fyrir valinn dag sem eru ekki útrunnar. Framtíðarlínur og útrunnar línur haldast óbreyttar. Bókaðar línur haldast í bókinni og færast á næstu bókunardagsetningu samkvæmt ítrekunartíðni. Breytilegar aðferðir og stöðuaðferðir núllstilla fjárhæðina samkvæmt reglum Business Central.
 
 Yfirfarðu fjárhagsskráninguna, næstu bókunardagsetningar og útrunnar línur í svarinu. Endurnýjaðu **Ítrekunarbækur** fyrir næstu keyrslu svo ekki sé litið á línurnar sem eftir eru sem óbókaðan venjulegan flokk.
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Biddu um verkið í venjulegu máli og nefndu sniðmátið og bókarkeyrsluflokkinn sem þú undirbjóst. Nöfnin hér að neðan eru dæmi. Bókun og bakfærsla bíða þar til þú staðfestir valið sem lýst er.
+
+- Sýndu mér línurnar í flokknum D295 í sniðmátinu GENERAL. Ég þarf fylgiskjalsnúmer, reikninga, fjárhæðir og hvort fylgiskjalið stemmi.
+- Villuleitaðu flokkinn D295. Ef allt er í lagi, forskoðaðu bókunina og dragðu saman hvaða reikningar hreyfast og um hvaða fjárhæðir.
+- Bókaðu flokkinn D295 þegar ég hef staðfest. Segðu mér númer fjárhagsskráningarinnar og hvað var bókað.
+- Skoðaðu þessa fjárhagsskráningu, dragðu saman debet og kredit og bakfærðu hana í heild ef færslurnar eru enn gjaldgengar og tímabilið er opið.
