@@ -1,14 +1,14 @@
 ---
 title: "Móttekin skjöl"
 sidebar_position: 3
-description: "Stofnaðu móttekin skjöl, hengdu við skrár eða vefslóðir, breyttu þeim í innkaupareikninga, kreditreikninga eða færslubókarlínur og veldu aðalviðhengi."
+description: "Stofnaðu móttekin skjöl, vinndu með viðhengi og tengdar vefslóðir, breyttu skjölum í innkaupareikninga, kreditreikninga eða færslubókarlínur og veldu aðalviðhengi."
 ---
 
 Foundation bætir staðlaða Business Central ferlið **Móttekin skjöl** þannig að aðstoðarmaður getur tekið á móti skjali, geymt allar skrár og vefslóðir sem tilheyra því og breytt því í innkaupaskjal. Þessi síða lýsir því sem þú og aðstoðarmaðurinn fáið.
 
 ## Hvað breytist á spjaldi móttekins skjals
 
-Á spjaldinu **Móttekið skjal** birtist listinn **Tengdar vefslóðir** fyrir neðan staðlaða hlutann fyrir viðhengi. Hann sýnir vefslóðir sem tengjast skjalinu, til dæmis frumrit skjals sem barst í gegnum Bifröst. Veldu vefslóð til að opna hana í vafranum.
+Á spjaldinu **Móttekið skjal** birtist listinn **Tengdar vefslóðir** fyrir neðan staðlaða hlutann fyrir viðhengi. Hann sýnir vefslóðir sem tengjast skjalinu, til dæmis frumrit skjals sem barst í gegnum Bifröst. Veldu vefslóð til að opna hana í vafranum. Listinn er skrifvarinn; þú getur ekki bætt við eða breytt vefslóðum í þessum hluta.
 
 Listinn birtist aðeins þegar skjalið hefur að minnsta kosti eina vefslóð. Skjal án vefslóða lítur eins út og í hefðbundnu Business Central.
 
@@ -16,7 +16,7 @@ Sjá [Vefslóðir á móttekið skjal](/help/foundation/incoming-document-urls/)
 
 ## Stofna skjal og hengja við skrár
 
-Biddu aðstoðarmanninn að stofna móttekið skjal úr skrá, til dæmis birgjareikning á PDF-sniði. Aðstoðarmaðurinn stofnar skjalið og skráin verður aðalviðhengi þess. Biddu hann að bæta fleiri skrám eða vefslóðum við sama skjal þegar skjalið er í mörgum hlutum.
+Biddu aðstoðarmanninn að stofna móttekið skjal úr skrá, til dæmis birgjareikning á PDF-sniði. Aðstoðarmaðurinn stofnar skjalið og skráin verður aðalviðhengi þess. Biddu hann að bæta fleiri skrám við sama skjal þegar skjalið er í mörgum hlutum. Vefslóðir sem þegar tengjast skjalinu birtast sérstaklega á spjaldinu.
 
 Yfirfarðu niðurstöðuna á síðunni **Móttekin skjöl**. Opnaðu skjalið og athugaðu lýsingu, viðhengi og tengdar vefslóðir ef þær eru til staðar.
 
@@ -27,7 +27,9 @@ Yfirfarðu niðurstöðuna á síðunni **Móttekin skjöl**. Opnaðu skjalið o
 - Skjalið hefur gagnaskiptagerð sem er sett upp til að lesa aðalviðhengið og stofna skjal af réttri tegund.
 - Lánardrottinn er til og þú hefur heimild til að stofna innkaupaskjöl og vinna með móttekin skjöl.
 
-Biddu aðstoðarmanninn að vinna skjalið. Business Central stofnar þá innkaupareikning, innkaupakreditreikning eða færslulínu, eins og aðgerðin **Stofna skjal** á spjaldinu. Aðstoðarmaðurinn hafnar skjali sem er þegar tengt öðru skjali eða hefur verið bókað. Ef Business Central tekst ekki að stofna skjalið heldur móttekna skjalið skilaboðunum sem Business Central skráði og engu er afturkallað. Opnaðu skjalið til að lesa þau, lagaðu uppsetninguna eða skjalið og biddu aftur.
+Biddu aðstoðarmanninn að vinna skjalið. Business Central stofnar þá innkaupareikning, innkaupakreditreikning eða færslulínu, eins og aðgerðin **Stofna skjal** á spjaldinu. Aðstoðarmaðurinn hafnar skjali sem er þegar tengt öðru skjali eða hefur verið bókað. Nýja innkaupaskjalið er hvorki gefið út né bókað í þessu skrefi.
+
+Ef villa kemur upp við vinnslu skaltu fyrst athuga hvort innkaupaskjal eða færslulína hafi verið stofnuð og fylgja tenglinum á móttekna skjalinu. Niðurstaða sem Business Central hefur þegar vistað helst þótt síðara skref mistakist. Ef vinnslu lýkur án þess að tilætlað skjal verði til skaltu yfirfara skilaboðin á móttekna skjalinu, leiðrétta uppsetninguna eða skjalið og reyna aftur eftir að þú hefur athugað niðurstöðuna.
 
 ## Velja aðalviðhengi
 
