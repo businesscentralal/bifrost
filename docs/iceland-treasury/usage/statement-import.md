@@ -54,9 +54,10 @@ check that runs for every statement you read, so you do not have to mark anythin
 
 ## Example prompts
 
-Try these in plain words with your assistant. Business Central needs no special wording.
+Try these in plain words with your assistant. Business Central needs no special wording. The assistant reads
+the reconciliation; you start the import itself on the bank reconciliation page.
 
-- Import the latest bank statement for our main bank account and tell me how many lines came in.
+- How many lines are in the open bank reconciliation for our main bank account?
 - Which lines in this reconciliation have no match yet?
 - Did the statement mark any of our payments as paid?
 - Does the calculated ending balance agree with the balance the bank reported?

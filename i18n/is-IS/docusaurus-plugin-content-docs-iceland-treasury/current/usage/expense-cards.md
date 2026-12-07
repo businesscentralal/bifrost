@@ -57,12 +57,13 @@ Færsla hefur stöðuna Ný, Skjal stofnað, Bókarlína stofnuð, Bókuð eða 
 
 ## Dæmi um fyrirmæli
 
-Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð.
+Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð. Aðstoðarmaðurinn
+les innfluttu færslurnar; þú flytur þær inn og stofnar skjöl eða færslubókarlínur á síðunum hér að ofan.
 
-- Sæktu færslur útgjaldakorta í þessum mánuði, án þess að stofna skjöl enn.
+- Sýndu mér færslur útgjaldakorta sem voru fluttar inn í þessum mánuði.
 - Hvaða innfluttu færslur eru ekki enn varpaðar á reikning?
 - Sýndu mér færslurnar sem korthafar merktu sem einkanotkun.
-- Stofnaðu færslubókarlínur fyrir færslurnar sem ég hef valið.
+- Hvaða færslur eru enn með stöðuna Ný?
 
 ## Næstu skref
 

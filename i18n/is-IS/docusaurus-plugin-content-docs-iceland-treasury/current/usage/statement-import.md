@@ -50,9 +50,10 @@ sem þú lest, svo þú þarft ekki að merkja neitt handvirkt. Sjá [Greiðslur
 
 ## Dæmi um fyrirmæli
 
-Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð.
+Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð. Aðstoðarmaðurinn
+les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
 
-- Sæktu nýjasta bankayfirlitið fyrir aðalreikninginn okkar og segðu mér hversu margar línur komu inn.
+- Hversu margar línur eru í opnu bankaafstemmingunni fyrir aðalreikninginn okkar?
 - Hvaða línur í þessari afstemmingu hafa enga pörun enn?
 - Merkti yfirlitið einhverjar greiðslur frá okkur sem greiddar?
 - Stemmir reiknaða lokastaðan við stöðuna sem bankinn gaf upp?

@@ -58,12 +58,13 @@ that the card holder marked it as private use.
 
 ## Example prompts
 
-Try these in plain words with your assistant. Business Central needs no special wording.
+Try these in plain words with your assistant. Business Central needs no special wording. The assistant reads
+the imported transactions; you import them and create documents or journal lines on the pages above.
 
-- Import this month's expense card transactions, without creating any documents yet.
+- Show me the expense card transactions imported this month.
 - Which imported transactions have no mapping to an account yet?
 - Show me the transactions the card holders marked as private.
-- Create journal lines for the transactions I have selected.
+- Which transactions still have the status New?
 
 ## Next steps
 
