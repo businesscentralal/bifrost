@@ -10,6 +10,24 @@ description: "What changed in each version of Bifröst Language Models published
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Language Models published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.0.6 — 1 December 2026
+
+### Added
+
+- **Language Models Setup** opens from **Bifröst** under **Related**, right after **Bifrost Setup**, in English and Icelandic.
+
+### Changed
+
+- On the language model card, **General** now comes first and **Usage and pricing** is at the bottom, after the skill. The fields and what they do are unchanged.
+- Your AI assistant finds the question and prompt operations when you ask in everyday Icelandic, for example to ask a language model, write text, summarise text or read a document.
+- Bifröst Language Models now needs Bifröst Foundation 28.0.17 or later.
+
+### Fixed
+
+- Azure OpenAI, OpenAI and models you host yourself can use the Responses API. When the chat path, or the base URL when no chat path is set, ends in `/responses`, questions, prompts and tool rounds are sent as Responses requests, and the answer and token usage are read from the Responses reply. This covers models in Azure AI Foundry that offer only the Responses API. A chat completions path works as before, and keys and sign-in are unchanged.
+- Usage is recorded for every call to a language model, also when the user has no Language Models permission set. Seeing the usage log still needs the usage permissions, and no permission was widened.
+- A question that lets the model read data no longer stops with a general error when one read fails. The model is told that the read failed and carries on. Very large usage figures from a provider, as xAI reports them, no longer stop a question with many rounds. When the provider fails during a question, the answer gives a clear error with the rounds and reads so far.
+
 ## 28.0.5 — 25 November 2026
 
 Version 28.0.4 was not published. This version includes every change since 28.0.3.
