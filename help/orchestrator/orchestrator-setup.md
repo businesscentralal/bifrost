@@ -5,6 +5,8 @@ sidebar_label: "Bifrost Orchestrator Setup"
 sidebar_position: 17
 ---
 
+Open **Bifröst > Related > Bifrost Orchestrator Setup** to configure Orchestrator. The action follows **Bifrost Setup**. **Bifrost Playbooks** and **Tools** follow it; Tools contains **Playbook Execution Log**, **Table Data**, **Table Data Worksheet**, **Copy Tables Mapping** and **Copy Plans**. **Bifrost Setup > Apps** retains the setup entry; playbooks and tools are now on **Bifröst**.
+
 **Bifrost Orchestrator Setup** is the setup page of Bifrost Orchestrator, for the administrator who sets
 the app up. It holds the settings of the management job queue entry that monitors and restarts the
 supervised jobs, the status of the Telegram bot token, and the list of orchestrator entries. Playbooks,

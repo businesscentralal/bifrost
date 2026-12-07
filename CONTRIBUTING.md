@@ -55,9 +55,21 @@ If you are unsure, leave it out and ask the maintainers.
 
 Update that app's existing row in `data/versions.json`. Do not add an app that is not already listed. This repository is public and the file only names released apps.
 
+`data/versions.json` lists the version that is live on Microsoft AppSource, not the latest GitHub release. Foundation reads this file and tells every company with an older version that a newer one "is available on AppSource". So change an app's `version` only after its public AppSource listing shows that version (**Details + support** › **Version**). A GitHub release or an AppSource submission is not enough. Release notes for a version that is not live yet may be published, with a line saying the version is not yet available on Microsoft AppSource.
+
 ```powershell
-node tools/update-released-version.mjs --app-json path\to\app.json --version 28.0.10.632 --released 2026-10-28
+node tools/update-released-version.mjs --app-json path\to\app.json --version 28.0.10.632 --released 2026-10-28 --appsource-live-confirmed 28.0.10.632
 ```
+
+The command refuses a version change without `--appsource-live-confirmed`, or when that value is not the `--version`. Set it to the version you read on the AppSource listing. Use the listing's **Updated** date for `--released`.
+
+In the pull request body, add one line per changed app, as the command prints it:
+
+```text
+AppSource live: Bifrost Warehouse 28.3.3.58
+```
+
+`node tools/validate-apps.mjs` fails a pull request that changes a `version` or `released` date in `data/versions.json` without that line. It reads the body when the check starts, so if you add the line later, push a commit to run the check again.
 
 Use the `app.json` from the release the `version` names. The command copies `brief` and `description` exactly from that file and leaves every other app untouched. `schemaVersion` stays 1, because Foundation's update check only reads the existing keys.
 

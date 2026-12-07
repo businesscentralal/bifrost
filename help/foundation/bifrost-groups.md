@@ -68,3 +68,5 @@ The list belongs to the assigned group, or to the default group when the member 
 The group's field-access and disabled-operation lines are removed with it. You cannot delete a group while it has assigned members or is the default.
 
 After changing a group, check the affected account on [Bifrost User Setup](/help/foundation/bifrost-user-setup-list/) and confirm that its assignment and individual settings are as intended.
+
+To see whether an operation is enabled for you and which groups disable it, open [Bifrost Message Types](/help/foundation/bifrost-message-types/).
