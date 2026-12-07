@@ -66,6 +66,17 @@ The calculation reads existing ledger entries, budgets and report setup. It does
 
 ![Financial report calculated from the synthetic budget, with a result of 2,400.](/img/guides/en-us/fixed-assets-deferrals-budgets-reports-report.png)
 
+## Example prompts
+
+These examples use sample records. Replace their names with your own prepared records and review journal lines before authorizing posting.
+
+- “Show me the depreciation book and useful life of fixed asset DOC1777-W3.”
+- “Prepare an acquisition of 12,000 for fixed asset DOC1777-W3 in journal DOC1777W3, using depreciation book DOC1777W3, dated 1 January 2026 with document number DOC1777-ACQ-W3. Leave it unposted for me to review.”
+- “Show me the deferral schedule for line 10000 of sales invoice DOC1777-W3 and explain how its amount is spread over the periods.”
+- “Add 2,400 to the DOC1777W3 budget for account 9991777 on 1 January 2026.”
+- “Compare the DOC1777W3 budget with actual amounts for account 9991777 in January 2026 and explain the difference.”
+- “Calculate financial report DOC1777W3 for January 2026 using budget DOC1777W3.”
+
 ## Permissions and limits
 
 Your administrator must give you the ordinary Business Central permissions for the records and processes involved. Reading a report or budget does not give permission to change it.

@@ -66,6 +66,17 @@ Biddu aðstoðarmanninn um að reikna **fjárhagsskýrslu** sem er til, svo sem 
 
 ![Fjárhagsskýrsla reiknuð út frá tilbúinni fjárhagsáætlun; niðurstaðan er 2.400.](/img/guides/is-is/fixed-assets-deferrals-budgets-reports-report.png)
 
+## Dæmi um fyrirspurnir {#example-prompts}
+
+Í þessum dæmum eru notuð tilbúin gögn. Notaðu heiti eigin gagna sem þú hefur sett upp og yfirfarðu færslubókarlínur áður en þú heimilar bókun.
+
+- “Sýndu mér afskriftabók og afskriftatíma fastafjármunar DOC1777-W3.”
+- “Settu kaup á fastafjármun DOC1777-W3 að fjárhæð 12.000 í eignafærslubók DOC1777W3 með afskriftabók DOC1777W3. Notaðu 1. janúar 2026 og fylgiskjalsnúmer DOC1777-ACQ-W3. Skildu færsluna eftir óbókaða svo ég geti yfirfarið hana.”
+- “Sýndu mér frestunaráætlun línu 10000 á sölureikningi DOC1777-W3 og útskýrðu hvernig fjárhæðin skiptist á tímabilin.”
+- “Bættu 2.400 við fjárhagsáætlun DOC1777W3 á reikningi 9991777 þann 1. janúar 2026.”
+- “Berðu fjárhagsáætlun DOC1777W3 saman við raunfjárhæðir á reikningi 9991777 í janúar 2026 og útskýrðu mismuninn.”
+- “Reiknaðu fjárhagsskýrslu DOC1777W3 fyrir janúar 2026 miðað við fjárhagsáætlun DOC1777W3.”
+
 ## Heimildir og takmarkanir {#permissions-and-limits}
 
 Stjórnandi þarf að veita þér venjulegar Business Central-heimildir fyrir viðkomandi gögn og ferli. Lesheimild á skýrslu eða áætlun veitir ekki heimild til að breyta henni.
