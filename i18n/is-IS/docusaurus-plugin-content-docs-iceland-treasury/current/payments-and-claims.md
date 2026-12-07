@@ -100,6 +100,17 @@ greiðslur krafna, svo þessir reitir eru auðir. Bókaðu greiðslur og greiðs
 eins og þú gerir í dag. Bankareikningurinn sem hver bunki er greiddur af, og sem hver krafa er greidd inn
 á, er sýndur svo auðvelt sé að finna þær.
 
+## Dæmi um fyrirmæli
+
+Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð.
+
+- Stofnaðu greiðslubunka fyrir alla lánardrottnareikninga sem eru á gjalddaga í þessari viku og sýndu mér heildarfjárhæðina.
+- Hvaða greiðslur í bunkanum vantar bankareikning lánardrottins?
+- Sendu bunkann í bankann og láttu mig vita þegar hann hefur verið samþykktur.
+- Stofnaðu kröfu fyrir hvern opinn sölureikning sem er meira en 30 daga fallinn á gjalddaga.
+- Hvaða kröfur voru greiddar í þessum mánuði og hverjar eru enn opnar?
+- Felldu niður kröfuna fyrir reikning 103001.
+
 ## Næstu skref {#next-steps}
 
 - Síður bankanna: [Arion banki](/iceland-treasury/banks/arion/) · [Íslandsbanki](/iceland-treasury/banks/islandsbanki/) ·

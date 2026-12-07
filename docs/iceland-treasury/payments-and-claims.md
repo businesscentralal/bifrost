@@ -97,6 +97,17 @@ claim payments, so these fields are blank. Post payments and claim payments in B
 do today. The bank account each batch is paid from, and each claim is paid into, is shown so you can
 find them.
 
+## Example prompts
+
+Try these in plain words with your assistant. Business Central needs no special wording.
+
+- Create a payment batch for all vendor invoices due this week and show me the total.
+- Which payments in the batch are missing a vendor bank account?
+- Send the batch to the bank and tell me when it has been accepted.
+- Create a claim for every open customer invoice that is more than 30 days overdue.
+- Which claims were paid this month, and which are still open?
+- Cancel the claim for invoice 103001.
+
 ## Next steps
 
 - The bank pages: [Arion banki](/iceland-treasury/banks/arion/) · [Íslandsbanki](/iceland-treasury/banks/islandsbanki/) ·

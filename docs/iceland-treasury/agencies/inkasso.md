@@ -68,6 +68,8 @@ Try these in plain words with your assistant. Business Central needs no special 
 - Which customers have an open claim over 100,000 ISK?
 - Was the last batch of claims accepted by InKasso?
 - Which claims have expired?
+- Create a claim at InKasso for each open customer invoice that is more than 30 days overdue, and send the batch.
+- Create a claim at InKasso for invoice 103001, then tell me when the batch has been accepted.
 
 ## Next steps
 
