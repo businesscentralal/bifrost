@@ -3,7 +3,7 @@
 ## [Unreleased]
 
 ### Added
-- Language Models usage guides in English and Icelandic: model setup, user access, usage history, compression and retention, linked from the overview and chat guide, with paired English and Icelandic screenshots (wizard, model list and card, usage log, daily usage, usage setup) and Example prompts sections. No AL objects added.
+- Language Models usage guides in English and Icelandic: model setup, user access, usage history, compression and retention, linked from the overview and chat guide, with paired English and Icelandic screenshots (wizard, model list and card, usage log, daily usage, usage setup, chat on a sales order and on General Ledger Entries) and Example prompts sections. No AL objects added.
 
 
 - Bifröst MCP release notes for the hosted service, with dated November 2026 entries (including retirement of the Azure Resource Manager permission), and links from the footer and Connect your assistant.
