@@ -1,0 +1,33 @@
+---
+title: "Vinna með skrár í aðstoðarmanni eða verkferli"
+sidebar_position: 3
+---
+
+Aðstoðarmaður eða verkferli getur notað uppsetta geymslutengingu til að birta skráalista, lesa, stofna og færa skrár. Þessar leiðbeiningar hjálpa þér að velja skýran áfangastað og athuga hvað breyttist.
+
+## Undirbúa vinnuna
+
+[Stofnaðu tengingu og prófaðu hana](storage-setup.md). Ákveddu kóða tengingarinnar, möppuna og vænta niðurstöðu með þeim sem ber ábyrgð á skránum. Tiltækar aðgerðir fara eftir uppsettum forritum, tengli og heimildum þínum; skoðaðu lifandi aðgerðaskrá með aðstoðarmanninum.
+
+Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga ekki heima í samtalinu eða skilgreiningu verkferlisins. Stjórnandi sér um þær á skráareikningnum.
+
+## Keyra lítið skráaverkefni
+
+1. Veldu tenginguna og biddu aðstoðarmanninn að birta skrár í fyrirhugaðri möppu.
+2. Athugaðu skráarheitin áður en þú velur skrá til að lesa eða færa.
+3. Fyrir nýja skrá skaltu tilgreina áfangastað og innihald eða upphlaðna skrá sem á að vista. Notaðu nýtt skráarheiti í fyrstu keyrslu.
+4. Farðu yfir fyrirhugaða breytingu áður en þú heimilar að skipt sé út, fært eða eytt. Skýrt samþykki þarf til að skipta út skrá sem er þegar til; skrá sem tengist viðhengi á að meðhöndla í gegnum viðhengjaferlið.
+5. Keyrðu verkefnið einu sinni og lestu niðurstöðuna. Fyrir vistað verkferli skaltu fara yfir valda tengingu og áfangastað áður en þú byrjar.
+6. Birtu skráalistann á áfangastað aftur og athugaðu skrána sjálfa í geymslureikningnum. Eftir flutning skaltu athuga bæði upprunalega staðinn og áfangastaðinn. Opnaðu eða sæktu niðurstöðuna til að sannreyna innihaldið.
+
+**Grunnslóð** tengingarinnar bætist við skráarslóðir. Notaðu afstæðar slóðir innan fyrirhugaðrar möppu og fáðu stjórnanda til að stilla heimildir hjá veitanda. Breytingar á slóð koma ekki í stað aðgangsstýringar reiknings.
+
+## Athuga villu áður en reynt er aftur
+
+Óvirk tenging, óaðgengilegur reikningur, skrá sem vantar eða ónógar heimildir geta stöðvað aðgerð. Skoðaðu niðurstöðuna og viðeigandi færslu í beiðnaskrá Bifröst og leiðréttu síðan orsökina. Ef niðurstaðan er óljós skaltu skoða skráalistann áður en þú reynir aftur svo að lokið verk sé ekki endurtekið.
+
+Fyrir skrár sem tengjast færslu í Business Central skaltu nota [viðhengjaferlið](stored-attachments.md). Fyrir skipulagðan inn- og útflutning skaltu nota [gagnaskipti](data-exchange.md).
+
+## Næsta skref
+
+Þegar litla prófunin tekst skaltu fara yfir vistaða verkferlið með ábyrgðaraðila þess og ákveða hver má keyra það og hvernig niðurstöður verða yfirfarnar. Sjá [Hvernig Bifröst virkar](/documentation/how-it-works/) um tengsl aðstoðarmanna, verkferla og uppsettra forrita.

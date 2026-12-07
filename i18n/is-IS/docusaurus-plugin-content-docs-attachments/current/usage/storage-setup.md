@@ -1,0 +1,46 @@
+---
+title: "Tengja skráageymslu"
+sidebar_position: 1
+---
+
+Stjórnendur nota geymslutengingu til að velja hvaða skráareikning í Business Central aðstoðarmaður eða verkferli má nota. Settu tenginguna upp og prófaðu hana áður en hún er notuð fyrir viðhengi eða inn- og útflutning.
+
+## Áður en þú byrjar
+
+Fáðu **Bifröst geymsla** og þær Foundation heimildir sem starfið krefst hjá stjórnanda. Skráareikningurinn þarf einnig viðeigandi heimildir hjá geymsluveitanda. Veldu reikning og möppu sem ætluð eru fyrirtækinu og ákveðið hver má lesa, skipta út og fjarlægja skrár.
+
+Skráareikningur geymir stillingar fyrir veitandann. Geymslutenging í Bifröst vísar á þann reikning og gefur honum kóða sem aðstoðarmenn og verkferlar geta notað. Stofnun annars stofnar ekki hitt.
+
+## Opna uppsetningu viðhengja
+
+1. Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning Bifröst viðhengja** í **Forrit**. Einnig má opna síðuna úr **Tengt** á **Bifröst** síðunni.
+2. Ef uppsetningu er ólokið skaltu velja **Uppsetningarleiðsögn** og ljúka sameiginlegri uppsetningu Bifröst. Stjórnandi þarf að leyfa nauðsynlegar HTTP-beiðnir.
+3. Farðu aftur í **Uppsetning Bifröst viðhengja**. Hlutinn **Geymslutengingar** sýnir tengingar sem þegar hafa verið settar upp.
+
+Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu innganginn, veldu **Áfram**, virkjaðu HTTP-beiðnir eða fáðu stjórnanda til þess, veldu **Staðfesta** og ljúktu síðan leiðsögninni. Þetta skráir ekki skráareikning. Sjá [uppsetningu viðhengja](/help/attachments/attachments-setup/) og [hjálp við geymsluuppsetningu](/help/attachments/storage-setup/).
+
+## Skrá skráareikning
+
+1. Í **Uppsetning Bifröst viðhengja** skaltu velja **Leiðsagnarforrit geymsluuppsetningar**.
+2. Veldu geymslutengilinn sem stjórnandi hefur undirbúið. Valkostir fara eftir þeim tenglum sem hafa verið settir upp í Business Central.
+3. Fylgdu skrefum tengilsins til að gefa reikningnum heiti og stilla hann. Stjórnandi færir inn aðgangsupplýsingar veitandans; þær eiga ekki heima í samtali við aðstoðarmann.
+4. Ljúktu leiðsögninni. Veldu **Uppsetning geymslu** og staðfestu að skráði reikningurinn birtist.
+
+Tengillinn ræður hvaða stillingar og athuganir reikningurinn þarf. Ef tenging tekst ekki skaltu leiðrétta reikningsstillingar og heimildir hjá veitandanum áður en þú stofnar Bifröst tengingu.
+
+## Stofna og prófa tengingu
+
+1. Veldu **Uppsetning Bifröst geymslu** og stofnaðu nýja tengingu.
+2. Færðu inn stuttan **Kóða** og **Lýsingu** á tilgangi tengingarinnar.
+3. Veldu **Tengill** og notaðu síðan **Velja skráareikning** til að velja skráða reikninginn. Athugaðu **Heiti skráareiknings** áður en þú heldur áfram.
+4. Færðu inn **Grunnslóð** ef vinnan á að hefjast í tiltekinni möppu. Notaðu slóðir miðað við þá staðsetningu þegar þú biður aðstoðarmann eða verkferli að vinna með skrár.
+5. Kveiktu á **Virk** og veldu **Prófa tengingu**.
+6. Ef prófun mistekst skaltu athuga valinn reikning, tengil og aðgang hjá veitanda. Prófaðu aftur eftir leiðréttingu áður en tengingin er notuð í verkferli.
+
+**Grunnslóð** er slóðarforskeyti. Stilltu einnig aðgangsheimildir á skráareikningnum og hjá veitandanum. Heppnuð tengiprófun kemur ekki í stað þess að athuga hvort reikningurinn hafi heimildir fyrir þeirri skráaraðgerð sem á að framkvæma.
+
+Sjá nánar [geymslutengingar](/help/attachments/storage-setup/), [tengingarspjaldið](/help/attachments/storage-card/) og [val á skráareikningi](/help/attachments/storage-account-lookup/).
+
+## Næsta skref
+
+Prófaðu nýja tilraunaskrá með [aðstoðarmanni eða verkferli](files-in-routines.md). Athugaðu niðurstöðuna áður en tengingin er notuð fyrir [skjalaviðhengi](stored-attachments.md) eða [gagnaskipti](data-exchange.md).

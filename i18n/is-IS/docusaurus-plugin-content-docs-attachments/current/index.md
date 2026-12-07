@@ -44,3 +44,10 @@ slíkar breytingar með þeim sem ber ábyrgð á ferlinu áður en þeim er bei
 
 Tiltækar aðgerðir er að finna í lifandi aðgerðaskrá uppsetts umhverfis. Sjá
 [Hvernig Bifröst virkar](/documentation/how-it-works/).
+
+## Notkunarleiðbeiningar
+
+- [Tengja skráageymslu](usage/storage-setup.md)
+- [Skjalaviðhengi í ytri geymslu](usage/stored-attachments.md)
+- [Vinna með skrár í aðstoðarmanni eða verkferli](usage/files-in-routines.md)
+- [Skilgreiningar og færslur gagnaskipta](usage/data-exchange.md)

@@ -44,3 +44,10 @@ with the person responsible for those processes before applying them.
 
 For the available operations, use the live catalogue in your installed environment. See
 [How Bifröst works](/documentation/how-it-works/).
+
+## Usage guide
+
+- [Connect file storage](usage/storage-setup.md)
+- [Document attachments in external storage](usage/stored-attachments.md)
+- [Work with files from an assistant or routine](usage/files-in-routines.md)
+- [Data exchange definitions and entries](usage/data-exchange.md)
