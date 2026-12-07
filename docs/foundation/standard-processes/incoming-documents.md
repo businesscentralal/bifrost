@@ -24,7 +24,7 @@ Review the result on the **Incoming Documents** page. Open the document and chec
 
 Before you ask the assistant to process the document, check the setup it relies on:
 
-- The document has a data exchange type, or Business Central can determine the target document type from its main attachment.
+- The document has a data exchange type set up to read its main attachment and create the intended document type.
 - The vendor exists and you have permission to create purchase documents and to work with incoming documents.
 
 Ask the assistant to process the document. Business Central then creates a purchase invoice, a purchase credit memo or a journal line, the same as the **Create Document** action on the card. The assistant refuses a document that is already linked to a document or that has been posted. When Business Central cannot create the document, the incoming document keeps the messages Business Central recorded, and nothing is undone. Open the document to read them, fix the setup or the document, and ask again.

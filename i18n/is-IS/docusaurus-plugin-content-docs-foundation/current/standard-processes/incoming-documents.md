@@ -24,7 +24,7 @@ Yfirfarðu niðurstöðuna á síðunni **Móttekin skjöl**. Opnaðu skjalið o
 
 Áður en þú biður aðstoðarmanninn að vinna skjalið skaltu athuga uppsetninguna sem hann byggir á:
 
-- Skjalið hefur gagnaskiptagerð, eða Business Central getur ákvarðað tegund skjalsins út frá aðalviðhenginu.
+- Skjalið hefur gagnaskiptagerð sem er sett upp til að lesa aðalviðhengið og stofna skjal af réttri tegund.
 - Lánardrottinn er til og þú hefur heimild til að stofna innkaupaskjöl og vinna með móttekin skjöl.
 
 Biddu aðstoðarmanninn að vinna skjalið. Business Central stofnar þá innkaupareikning, innkaupakreditreikning eða færslulínu, eins og aðgerðin **Stofna skjal** á spjaldinu. Aðstoðarmaðurinn hafnar skjali sem er þegar tengt öðru skjali eða hefur verið bókað. Ef Business Central tekst ekki að stofna skjalið heldur móttekna skjalið skilaboðunum sem Business Central skráði og engu er afturkallað. Opnaðu skjalið til að lesa þau, lagaðu uppsetninguna eða skjalið og biddu aftur.
