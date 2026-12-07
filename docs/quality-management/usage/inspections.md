@@ -19,7 +19,7 @@ Have the purchase order, receipt reference, item, received quantity and any lot 
 
 1. Open the purchase order and check the vendor, item, location and quantity to receive. Receive the goods through your normal purchasing or warehouse procedure. If the receipt workflow has already created an inspection, open that inspection before requesting another one.
 2. Give the assistant the document and line that identify the received goods. Ask it to create a quality inspection for that source, using the agreed template or the configured generation rules.
-3. Open the inspection returned by the assistant on the standard Quality Management pages. Check its number, source document, item, quantity, location and tracking details against the delivery.
+3. Find **Quality Inspections** through Business Central search and open the inspection returned by the assistant. Check its number, source document, item, quantity, location and tracking details against the delivery.
 4. Review the test lines. Confirm that the template and required measurements suit the goods before entering results.
 
 **Check:** the inspection refers to the intended delivery. Creating an inspection does not receive or post the purchase document. If no inspection can be created, ask the administrator to check the source mapping, generation rules, template and number series before retrying.

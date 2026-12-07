@@ -19,7 +19,7 @@ Hafðu innkaupapöntun, tilvísun í móttöku, vöru, móttekið magn og lotu- 
 
 1. Opnaðu innkaupapöntunina og athugaðu lánardrottin, vöru, birgðastað og magn til móttöku. Taktu á móti vörunum samkvæmt venjulegu innkaupa- eða vöruhúsaferli. Ef móttökuferlið hefur þegar stofnað skoðun skaltu opna hana áður en þú óskar eftir annarri.
 2. Gefðu aðstoðinni skjalið og línuna sem auðkenna mótteknu vörurnar. Biddu hana um að stofna gæðaskoðun fyrir þann uppruna með samþykktu sniðmáti eða uppsettum stofnunarreglum.
-3. Opnaðu skoðunina sem aðstoðin skilaði á hefðbundnum síðum Quality Management. Berðu númer hennar, upprunaskjal, vöru, magn, birgðastað og rekjanleikaupplýsingar saman við sendinguna.
+3. Finndu **Gæðaeftirlit** með leitinni í Business Central og opnaðu skoðunina sem aðstoðin skilaði. Berðu númer hennar, upprunaskjal, vöru, magn, birgðastað og rekjanleikaupplýsingar saman við sendinguna.
 4. Farðu yfir prófunarlínurnar. Gakktu úr skugga um að sniðmátið og mælingarnar sem krafist er eigi við vörurnar áður en niðurstöður eru skráðar.
 
 **Athugaðu:** skoðunin á að vísa í rétta afhendingu. Stofnun skoðunar tekur ekki á móti vörum og bókar ekki innkaupaskjalið. Ef ekki er hægt að stofna skoðun skaltu fá kerfisstjóra til að athuga tengingu við upprunafærslu, stofnunarreglur, sniðmát og númeraraðir áður en þú reynir aftur.
@@ -30,7 +30,7 @@ Hafðu innkaupapöntun, tilvísun í móttöku, vöru, móttekið magn og lotu- 
 2. Framkvæmdu mælinguna og biddu aðstoðina um að skrá hana fyrir rétta prófun. Notaðu prófunarkóðann á skoðuninni svo ekki sé ruglað saman prófunum með svipuð heiti.
 3. Farðu yfir vistað prófunargildi og endurreiknaða niðurstöðu skoðunarinnar í Business Central. Haltu áfram með aðrar prófanir; ein mæling kemur ekki í stað allrar skoðunarinnar sem krafist er.
 4. Farðu yfir samþykkt og hafnað magn, heildarniðurstöðu og nauðsynlegan vörurekjanleika. Biddu aðstoðina um að ljúka skoðuninni þegar athugunum er lokið.
-5. Lestu stöðuna aftur í Business Central. Ef ekki er hægt að ljúka skoðuninni skaltu leysa úr vandanum við niðurstöðu eða rekjanleika og reyna síðan aftur.
+5. Lestu stöðuna aftur í Business Central. Á síðunni **Gæðaeftirlit** heita aðgerðirnar **Ljúka**, **Enduropna** og **Búa til endur-eftirlit**. Ef ekki er hægt að ljúka skoðuninni skaltu leysa úr vandanum við niðurstöðu eða rekjanleika og reyna síðan aftur.
 
 **Athugaðu:** skoðuninni á að vera lokið og niðurstaða og magn eiga að samræmast mælingunum. Lok skoðunar flytja vörurnar ekki sjálfkrafa. Fylgdu [Aðskilja, flytja eða skila skoðuðum birgðum](./dispositions.md) fyrir næsta skref.
 
