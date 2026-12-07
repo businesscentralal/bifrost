@@ -21,6 +21,8 @@ Notaðu þessar leiðbeiningar þegar áskriftargjald ræðst af mældri notkun.
 
 Ef vinnsla mistekst eftir að innflutningurinn hefur verið vistaður getur hann enn verið til. Skoðaðu færsluna áður en skráin er send aftur. Nýr innflutningur kemur ekki í stað þess að leiðrétta þann fyrri.
 
+![Innflutningur notkunargagna með dæmi um innflutning birgis](/img/guides/is-is/subscription-billing-usage-based-billing-import.png)
+
 ## Vinna notkun til reikningagerðar {#process-usage-for-billing}
 
 1. Vinnðu innfluttu línurnar til að reikna notkunarmagn.
@@ -29,6 +31,8 @@ Ef vinnsla mistekst eftir að innflutningurinn hefur verið vistaður getur hann
 4. Leiðréttu rangar tengingar eða uppsetningu og keyrðu þau skref sem eftir eru á fyrirliggjandi innflutningi. Vinnsluskref geta vistað breytingar hvert í sínu lagi. Athugaðu því hvað er þegar búið áður en þú reynir aftur.
 
 Ekki líta á innflutning sem tilbúinn til reikningagerðar eingöngu vegna þess að skráin var samþykkt. Farðu fyrst yfir reikningsfærslur notkunar og leystu villur. Ekki er hægt að vinna innflutning aftur ef honum hefur þegar verið lokað.
+
+![Reikningar vegna notkunargagna tengdir dæmisamningi](/img/guides/is-is/subscription-billing-usage-based-billing-billing.png)
 
 ## Gera reikning fyrir notkun {#bill-the-usage}
 

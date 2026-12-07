@@ -21,6 +21,8 @@ Use this guide when a subscription’s charge depends on measured consumption. I
 
 If processing fails after the import is saved, the import can remain available. Review that entry before sending the file again; creating a second import is not a substitute for correcting the first.
 
+![Usage Data Imports with a sample supplier import](/img/guides/en-us/subscription-billing-usage-based-billing-import.png)
+
 ## Process usage for billing
 
 1. Process the imported lines to calculate usage quantities.
@@ -29,6 +31,8 @@ If processing fails after the import is saved, the import can remain available. 
 4. Correct failed connections or setup, then run the necessary remaining stages on the existing import. Processing stages can save work separately; check which stages completed before retrying.
 
 Do not treat an import as ready for invoicing simply because the file was accepted. Review the resulting usage billing entries and resolve errors first. An already closed import cannot be processed again.
+
+![Usage Data Billings linked to a sample contract](/img/guides/en-us/subscription-billing-usage-based-billing-billing.png)
 
 ## Bill the usage
 

@@ -13,18 +13,22 @@ Settu upp **Subscription Billing** frá Microsoft og **Bifröst Foundation**, s�
 
 ## Keyra leiðsögn um uppsetningu {#run-the-assisted-setup}
 
-1. Opnaðu **Leiðsögn um uppsetningu** og veldu **Setja upp Bifröst áskriftareikningagerð**. Einnig er hægt að hefja leiðsögnina í hluta áskriftareikningagerðar á síðunni **Bifröst**.
+1. Opnaðu **Uppsetning með hjálp** og veldu **Setja upp Bifröst áskriftareikningagerð**. Einnig er hægt að hefja leiðsögnina í hluta áskriftareikningagerðar á síðunni **Bifröst**.
 2. Veldu **Sýna aðgerðir** í upphafsskrefinu til að skoða tiltækar aðgerðir. Það eitt að opna listann stofnar hvorki samning né keyrir reikningagerð. Farðu aftur í leiðsögnina að skoðun lokinni.
 3. Veldu **Áfram** og athugaðu **HTTP virkt**. Ef slökkt er getur kerfisstjóri valið **Virkja HTTP í uppsetningu Bifröst**. Farðu aftur og veldu **Staðfesta** til að lesa stöðuna að nýju. Leiðsögn áskriftareikningagerðar virkjar ekki HTTP sjálf.
 4. Veldu **Áfram** og farðu yfir aðgang. Notendur þurfa heimildir Foundation og heimildasamstæðuna `BIFROST SubBil ori`. Hún veitir aðgang að aðgerðunum innan núverandi aðgangs notandans að viðskiptagögnum.
 5. Úthlutaðu `BIFROST SubPost ori` sérstaklega til þeirra sem mega bóka reikningsskjöl. **Opna notendur** og **Opna heimildasamstæður** opna stöðluðu aðgangssíðurnar; leiðsögnin úthlutar engum heimildum.
 6. Farðu yfir samantektina og veldu **Ljúka**. Þá er leiðsögnin merkt sem lokið. Hægt er að keyra hana aftur. Ef henni er lokað fyrr helst fyrri lokastaða óbreytt.
 
+![Leiðsögn um uppsetningu áskriftareikningagerðar](/img/guides/is-is/subscription-billing-setup-wizard.png)
+
 ## Skoða aðgerðalistann {#check-the-operations-page}
 
 Veldu **Sýna aðgerðir** í upphafsskrefinu. Lestu lýsingu aðgerðarinnar sem þú ætlar að nota og athugaðu hvort hún sé tiltæk í fyrirtækinu. Ef áskriftaraðgerðir vantar skaltu athuga uppsett forrit, númeraraðir samninga og heimildir áður en þú reynir að gera reikninga.
 
 Listinn sýnir uppsettar aðgerðir. Samningslínur, reikningstillögur, reikningar og niðurstöður notkunarvinnslu eru skoðaðar á stöðluðu síðum áskriftareikningagerðar Microsoft.
+
+![Lýsingar reikningaaðgerða á aðgerðasíðunni](/img/guides/is-is/subscription-billing-setup-operations.png)
 
 ## Dæmi um fyrirmæli {#example-prompts}
 

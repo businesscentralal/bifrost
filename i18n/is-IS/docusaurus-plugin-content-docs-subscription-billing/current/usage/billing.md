@@ -8,7 +8,7 @@ Hér er farið yfir regluleg gjöld og hvernig þau verða að reikningum. Reikn
 ## Undirbúa reikningskeyrslu {#prepare-the-billing-run}
 
 1. Ljúktu [uppsetningu](setup.md). Athugaðu vinnudagsetningu, bókunardagsetningu, upplýsingar um viðskiptamann eða lánardrottin og bókunaruppsetningu áður en þú byrjar.
-2. Opnaðu áskriftarsamning viðskiptamanns og farðu yfir virkar línur, verð, magn, reikningstakt og næstu reikningsdagsetningu. Fyrir lánardrottnasamning þarf einnig að athuga reikningsnúmer lánardrottins áður en bókað er.
+2. Opnaðu áskriftarsamning viðskiptamanns og farðu yfir virkar línur, verð, magn, tíðni reikningagerðar og næstu reikningsdagsetningu. Fyrir lánardrottnasamning þarf einnig að athuga reikningsnúmer lánardrottins áður en bókað er.
 3. Veldu reikningssniðmát sem afmarkar þá samninga sem á að gera reikninga fyrir. Haltu reikningagerð viðskiptamanna og lánardrottna í aðskildum keyrslum.
 4. Ákveddu reikningsdagsetningu og lok tímabilsins sem á að reikningsfæra. Athugaðu afmarkanir sniðmátsins, sérstaklega þegar aðeins á að gera reikning fyrir einn samning.
 
@@ -20,6 +20,8 @@ Hér er farið yfir regluleg gjöld og hvernig þau verða að reikningum. Reikn
 4. Leiðréttu uppsetningu eða upplýsingar á samningi áður en skjöl eru stofnuð. Ef keyrsla mistekst skaltu skoða línur sem þegar eru til áður en þú endurtekur hana; eldri hlutar tillögunnar geta hafa varðveist.
 
 Ef aðstoðarmaðurinn býður forskoðun skaltu nota hana til að fara yfir væntanleg skjöl áður en þau eru stofnuð. Breytingar úr forskoðun eru ekki vistaðar.
+
+![Endurtekin reikningagerð með dæmilínu í tillögu](/img/guides/is-is/subscription-billing-billing-proposal.png)
 
 ## Gera reikning fyrir einn samning eða heila keyrslu {#bill-one-contract-or-create-the-runs-invoices}
 

@@ -21,6 +21,8 @@ Use this guide to review recurring charges and turn them into invoices. A billin
 
 Where a preview is available through your assistant, use it to review expected documents before creating them. A preview does not keep its proposed writes.
 
+![Recurring Billing with a sample proposal line](/img/guides/en-us/subscription-billing-billing-proposal.png)
+
 ## Bill one contract or create the run’s invoices
 
 For a single contract, identify its number, billing date and period explicitly when asking the assistant to bill it. Ask to create the invoice without posting, then review the result on the contract and in **Sales Invoices**.
