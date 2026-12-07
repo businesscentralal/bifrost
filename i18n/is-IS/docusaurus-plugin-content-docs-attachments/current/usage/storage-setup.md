@@ -21,6 +21,12 @@ Skráareikningur geymir stillingar fyrir veitandann. Geymslutenging í Bifröst 
 
 Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu innganginn, veldu **Áfram**, virkjaðu HTTP-beiðnir eða fáðu stjórnanda til þess, veldu **Staðfesta** og ljúktu síðan leiðsögninni. Þetta skráir ekki skráareikning. Sjá [uppsetningu viðhengja](/help/attachments/attachments-setup/) og [hjálp við geymsluuppsetningu](/help/attachments/storage-setup/).
 
+![Uppsetningarleiðsögn viðhengja: velkomin](/img/guides/is-is/attachments-storage-setup-http-welcome.png)
+
+![Uppsetningarleiðsögn viðhengja: HTTP-biðlarabeiðnir virkar](/img/guides/is-is/attachments-storage-setup-wizard-http-checked.png)
+
+![Uppsetningarleiðsögn viðhengja: uppsetningu lokið](/img/guides/is-is/attachments-storage-setup-wizard-finish.png)
+
 ## Skrá skráareikning
 
 1. Í **Uppsetning Bifröst viðhengja** skaltu velja **Leiðsagnarforrit geymsluuppsetningar**.
@@ -32,6 +38,8 @@ Tengillinn ræður hvaða stillingar og athuganir reikningurinn þarf. Ef tengin
 
 ![Upphafssíða leiðsagnarforrits fyrir skráareikninga áður en tengill er valinn](/img/guides/is-is/attachments-storage-setup-wizard-welcome.png)
 
+Síðurnar á eftir þessari upphafssíðu tilheyra tenglinum sem þú velur. Þær eru ekki sýndar hér, því skráning Azure Blob, Azure File Share eða SharePoint krefst aðgangsupplýsinga veitanda. Undirbúðu þann reikning fyrir fyrirtækið sérstaklega. Geymslutengingin hér að neðan notar reikning sem þegar hefur verið skráður.
+
 ## Stofna og prófa tengingu
 
 1. Veldu **Uppsetning Bifröst geymslu** og stofnaðu nýja tengingu.
@@ -42,6 +50,18 @@ Tengillinn ræður hvaða stillingar og athuganir reikningurinn þarf. Ef tengin
 6. Ef prófun mistekst skaltu athuga valinn reikning, tengil og aðgang hjá veitanda. Prófaðu aftur eftir leiðréttingu áður en tengingin er notuð í verkferli.
 
 **Heiti skráareiknings** fyllist út þegar þú notar **Velja skráareikning**; ekki er hægt að slá heitið beint inn. Þegar þú velur annan tengil hreinsast valinn skráareikningur. Veldu reikninginn aftur áður en þú prófar tenginguna.
+
+Myndirnar nota fyrirtækisbundinn sýnishornsreikning sem heitir CRONUS sample files. Heiti tengilsins fer eftir því sem undirbúið er fyrir fyrirtækið. Azure Blob, Azure File Share og SharePoint birtast þegar þeir reikningar hafa verið skráðir. Á myndunum er **Virk** enn óhakað og **Grunnslóð** tóm. Tengingaprófun getur tekist í því ástandi. Kveiktu á **Virk**, og settu grunnslóð þegar vinna á að hefjast í möppu, áður en tengingin er notuð í verkferli.
+
+![Uppsetning Bifröst geymslu, með sýnishornstengingu](/img/guides/is-is/attachments-storage-setup-list.png)
+
+![Velja skráareikning](/img/guides/is-is/attachments-storage-setup-account-lookup.png)
+
+![Geymslutenging eftir að reikningur hefur verið valinn](/img/guides/is-is/attachments-storage-setup-account-selected.png)
+
+![Prófun tengingar tókst](/img/guides/is-is/attachments-storage-setup-test-result.png)
+
+![Uppsetning Bifröst viðhengja, með einni geymslutengingu](/img/guides/is-is/attachments-storage-setup-attachments-setup-with-connection.png)
 
 **Grunnslóð** er slóðarforskeyti. Stilltu einnig aðgangsheimildir á skráareikningnum og hjá veitandanum. Heppnuð tengiprófun kemur ekki í stað þess að athuga hvort reikningurinn hafi heimildir fyrir þeirri skráaraðgerð sem á að framkvæma.
 

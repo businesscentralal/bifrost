@@ -21,6 +21,12 @@ A file account holds the provider configuration. A Bifröst storage connection s
 
 The separate Attachments setup wizard checks HTTP access: read its welcome, choose **Next**, enable HTTP requests or ask an administrator to do so, choose **Verify**, then continue and finish. Completing that wizard does not register a file account. See [Attachments setup](/help/attachments/attachments-setup/) and [wizard help](/help/attachments/storage-setup/#attachments-setup-wizard).
 
+![Attachments setup wizard: welcome](/img/guides/en-us/attachments-storage-setup-http-welcome.png)
+
+![Attachments setup wizard: HTTP client requests enabled](/img/guides/en-us/attachments-storage-setup-wizard-http-checked.png)
+
+![Attachments setup wizard: setup complete](/img/guides/en-us/attachments-storage-setup-wizard-finish.png)
+
 ## Register the file account
 
 1. On **Bifrost Attachments Setup**, choose **Storage Setup Wizard**.
@@ -32,6 +38,8 @@ The connector determines the account settings and checks. If it cannot connect, 
 
 ![The file account wizard welcomes you before you choose a connector](/img/guides/en-us/attachments-storage-setup-wizard-welcome.png)
 
+The pages after this welcome step belong to the connector you select. Those pages are not shown here, because registering Azure Blob, Azure File Share or SharePoint needs provider credentials. Prepare that account for the company separately. The storage connection below uses an account that is already registered.
+
 ## Create and test the connection
 
 1. Choose **Bifrost Storage Setup**, then **New**.
@@ -42,6 +50,18 @@ The connector determines the account settings and checks. If it cannot connect, 
 6. If the test fails, check the selected account, connector and provider access. After correcting the setup, test again before using the connection in a routine.
 
 **File Account Name** is filled by **Select File Account**; you cannot type it directly. Changing **Connector** clears the selected file account. Select the account again before testing the connection.
+
+The pictures use a company-local sample account named CRONUS sample files. The connector name is whatever was prepared for that company. Azure Blob, Azure File Share and SharePoint appear when those accounts are registered. In these pictures **Enabled** is still off and **Base Path** is empty. The connection test can succeed in that state. Turn **Enabled** on, and set a base path when work should start in a folder, before you use the connection in a routine.
+
+![Bifrost Storage Setup, with the sample connection](/img/guides/en-us/attachments-storage-setup-list.png)
+
+![Select File Account](/img/guides/en-us/attachments-storage-setup-account-lookup.png)
+
+![Storage connection after the account is selected](/img/guides/en-us/attachments-storage-setup-account-selected.png)
+
+![Test Connection succeeded](/img/guides/en-us/attachments-storage-setup-test-result.png)
+
+![Bifrost Attachments Setup, with one storage connection](/img/guides/en-us/attachments-storage-setup-attachments-setup-with-connection.png)
 
 **Base Path** is a path prefix. Set access rights on the file account and at the provider as well. A successful connection test does not replace checking that the account has the rights needed for the actual file operation.
 
