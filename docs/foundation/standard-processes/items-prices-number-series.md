@@ -34,9 +34,9 @@ In-transit locations are excluded. Stock without a location code is included as 
 
 ## How the sales price is chosen
 
-With an eligible customer and item, Foundation uses Business Central's sales-price calculation for that customer, including the bill-to customer's pricing context. The quantity, date, variant, unit of measure, currency and applicable discounts can affect the answer. If you omit the date, the work date is used; an omitted or non-positive quantity is treated as one for this calculation. Prices can be returned for both the base unit and a different sales unit of measure.
+With an eligible customer and item, Foundation uses Business Central's sales-price calculation for that customer, including the bill-to customer's pricing context. The quantity, date, variant, unit of measure, currency and applicable discounts can affect the answer. If you omit the date, the work date is used; an omitted quantity or zero is treated as one for this calculation. A negative quantity is rejected. Prices can be returned for both the base unit and a different sales unit of measure.
 
-Without a calculated customer price, Foundation can return active sales-price-list lines for **All Customers** in local currency when extended price calculation is enabled. These are general price information: inspect their dates, minimum quantities and units before treating a line as applicable to a sale. If no line is available, the item-card price is returned.
+Without a calculated customer price, Foundation can return active sales-price-list lines for **All Customers** in local currency when extended price calculation is enabled. These are general price information: the requested date and quantity do not filter them. Inspect their dates, minimum quantities and units before treating a line as applicable to a sale. If no line is available, the item-card price is returned.
 
 1. Identify the customer, item, quantity and date for the sale.
 2. Review the returned unit, currency, discount and whether the amount includes VAT.
@@ -55,6 +55,16 @@ Make your intent explicit. **Checking** the next number does not consume or rese
 4. Refresh the series lines and review the result after taking a number.
 
 Taking a number does not create a document. A second take can consume another number, so after a lost response, check the series and the result before repeating the request. Manual-only series and series with no available number for the requested date cannot supply a number. Date ordering, increments and **Allow Gaps in Nos.** follow Business Central's rules.
+
+## Example prompts
+
+Replace the example names and date with your own records and delivery date. The last prompt takes a number; it does not create a document.
+
+- “How many units of Docs Test Item are on hand at Docs Test Location?”
+- “Can we deliver 10 units of Docs Test Item from Docs Test Location on 10 December 2026? Explain the difference between stock on hand and availability.”
+- “What is the price of one unit of Docs Test Item for Docs Test Customer on 10 December 2026, and does it include VAT?”
+- “Check the next number in Docs Test Numbers for 10 December 2026 without taking it.”
+- “Take one number from Docs Test Numbers for 10 December 2026 and tell me which number was used.”
 
 ## Limits and next steps
 
