@@ -22,6 +22,10 @@ A successful posting is not undone by asking the assistant to repeat it. Check t
 
 ![Synthetic fixed asset with its depreciation book, straight-line method and five-year depreciation period.](/img/guides/en-us/fixed-assets-deferrals-budgets-reports-asset.png)
 
+![Depreciation calculation has created an unposted journal line of −200 for 30 days.](/img/guides/en-us/fixed-assets-deferrals-budgets-reports-journal.png)
+
+![Fixed asset ledger entry for the synthetic acquisition of 12,000.](/img/guides/en-us/fixed-assets-deferrals-budgets-reports-ledger.png)
+
 ## Deferrals
 
 Use a deferral schedule to spread an expense or revenue over the relevant periods. Set up the deferral template and its accounts before asking the assistant to apply it.
@@ -32,6 +36,10 @@ Use a deferral schedule to spread an expense or revenue over the relevant period
 4. Open the line's **Deferral Schedule** in Business Central and check the start date, periods and amounts before posting the document through the normal sales or purchase workflow.
 
 Changing a schedule does not post the document. Bifröst can also read schedules belonging to posted sales and purchase documents; it does not change those posted schedules or remove a deferral code through this workflow.
+
+![Synthetic deferral template for three straight-line periods.](/img/guides/en-us/fixed-assets-deferrals-budgets-reports-deferral-template.png)
+
+![An unposted sales invoice defers 1,200 over three periods of 400.](/img/guides/en-us/fixed-assets-deferrals-budgets-reports-deferral-schedule.png)
 
 ## G/L budgets
 
@@ -44,6 +52,8 @@ Start with a named budget and the dimensions you need. Bifröst can create or up
 
 Budget work does not post general ledger entries. Confirm the target budget and whether amounts should be added before authorizing a copy or import.
 
+![Synthetic G/L budget with a January entry of 2,400.](/img/guides/en-us/fixed-assets-deferrals-budgets-reports-budget.png)
+
 ## Financial reports
 
 Ask the assistant to calculate an existing **Financial Report**, such as an income statement or balance sheet. The report must have usable row and column definitions. This returns calculated values rather than just a list of report definitions.
@@ -54,6 +64,8 @@ Ask the assistant to calculate an existing **Financial Report**, such as an inco
 
 The calculation reads existing ledger entries, budgets and report setup. It does not create entries or change the report. Amount signs follow the report's setup; do not assume that every negative amount is unfavorable. Repair missing definitions or an invalid date filter before recalculating.
 
+![Financial report calculated from the synthetic budget, with a result of 2,400.](/img/guides/en-us/fixed-assets-deferrals-budgets-reports-report.png)
+
 ## Permissions and limits
 
 Your administrator must give you the ordinary Business Central permissions for the records and processes involved. Reading a report or budget does not give permission to change it.
@@ -61,3 +73,5 @@ Your administrator must give you the ordinary Business Central permissions for t
 Posting a fixed asset journal through Bifröst also requires the **FA Posting Gate** permission set, **BIFROST FA Post ori**, assigned explicitly by an administrator. The posting gate is not included in Bifröst's general read or full permission sets. It enables the Bifröst posting step; the underlying Business Central permissions and posting setup are still required. Previewing a posting is a separate review step and does not grant permission to post.
 
 Use the assistant's current environment help to check which operations are available in your installed version. For the shared permission model, see [Permissions](/documentation/end-customers/permissions/). Return to [Standard processes](./index.md) for related workflows.
+
+![The separate FA Posting Gate permission set in Business Central.](/img/guides/en-us/fixed-assets-deferrals-budgets-reports-posting-gate.png)

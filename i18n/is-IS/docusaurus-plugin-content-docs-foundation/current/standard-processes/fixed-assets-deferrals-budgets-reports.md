@@ -22,6 +22,10 @@ Ekki er hægt að afturkalla bókun með því að biðja aðstoðarmanninn um a
 
 ![Tilbúin prófunareign með afskriftabók, línulegri afskrift og fimm ára afskriftatíma.](/img/guides/is-is/fixed-assets-deferrals-budgets-reports-asset.png)
 
+![Útreikningur afskrifta hefur stofnað óbókaða færslubókarlínu að fjárhæð −200 fyrir 30 daga.](/img/guides/is-is/fixed-assets-deferrals-budgets-reports-journal.png)
+
+![Eignafærsla fyrir kaup á tilbúinni prófunareign að fjárhæð 12.000.](/img/guides/is-is/fixed-assets-deferrals-budgets-reports-ledger.png)
+
 ## Frestanir {#deferrals}
 
 Með frestunaráætlun er gjöldum eða tekjum dreift á viðeigandi tímabil. Settu upp sniðmát frestunar og reikninga þess áður en þú biður aðstoðarmanninn um að nota það.
@@ -32,6 +36,10 @@ Með frestunaráætlun er gjöldum eða tekjum dreift á viðeigandi tímabil. S
 4. Opnaðu **Áætlun frestunar** línunnar í Business Central og yfirfarðu upphafsdagsetningu, tímabil og fjárhæðir áður en skjalið er bókað með venjulegu sölu- eða innkaupaferli.
 
 Breyting á áætlun bókar ekki skjalið. Bifröst getur einnig lesið áætlanir bókaðra sölu- og innkaupaskjala en breytir ekki þeim áætlunum og fjarlægir ekki frestunarkóða með þessu ferli.
+
+![Sniðmát frestunar fyrir þrjú tímabil með línulegri skiptingu.](/img/guides/is-is/fixed-assets-deferrals-budgets-reports-deferral-template.png)
+
+![Á óbókuðum sölureikningi er 1.200 dreift á þrjú tímabil, 400 á hvert.](/img/guides/is-is/fixed-assets-deferrals-budgets-reports-deferral-schedule.png)
 
 ## Fjárhagsáætlanir {#gl-budgets}
 
@@ -44,6 +52,8 @@ Byrjaðu á nafngreindri áætlun og þeim víddum sem þú þarft. Bifröst get
 
 Vinna með áætlun bókar ekki fjárhagsfærslur. Staðfestu markáætlunina og hvort bæta eigi fjárhæðum við áður en þú heimilar afritun eða innflutning.
 
+![Tilbúin fjárhagsáætlun með færslu að fjárhæð 2.400 í janúar.](/img/guides/is-is/fixed-assets-deferrals-budgets-reports-budget.png)
+
 ## Fjárhagsskýrslur {#financial-reports}
 
 Biddu aðstoðarmanninn um að reikna **fjárhagsskýrslu** sem er til, svo sem rekstrarreikning eða efnahagsreikning. Skýrslan þarf gildar línu- og dálkaskilgreiningar. Niðurstaðan er útreiknaðar fjárhæðir en ekki aðeins listi yfir skýrsluskilgreiningar.
@@ -54,6 +64,8 @@ Biddu aðstoðarmanninn um að reikna **fjárhagsskýrslu** sem er til, svo sem 
 
 Útreikningurinn les fyrirliggjandi fjárhagsfærslur, áætlanir og uppsetningu skýrslunnar. Hann stofnar ekki færslur og breytir ekki skýrslunni. Formerki fjárhæða fylgja uppsetningu skýrslunnar; neikvæð fjárhæð er ekki endilega óhagstæð. Leiðréttu skilgreiningar sem vantar eða ógilda dagsetningarsíu áður en þú reiknar aftur.
 
+![Fjárhagsskýrsla reiknuð út frá tilbúinni fjárhagsáætlun; niðurstaðan er 2.400.](/img/guides/is-is/fixed-assets-deferrals-budgets-reports-report.png)
+
 ## Heimildir og takmarkanir {#permissions-and-limits}
 
 Stjórnandi þarf að veita þér venjulegar Business Central-heimildir fyrir viðkomandi gögn og ferli. Lesheimild á skýrslu eða áætlun veitir ekki heimild til að breyta henni.
@@ -61,3 +73,5 @@ Stjórnandi þarf að veita þér venjulegar Business Central-heimildir fyrir vi
 Til að bóka eignafærslubók í gegnum Bifröst þarf einnig heimildasamstæðuna **Bókunarhlið fastafjármuna**, **BIFROST FA Post ori**, sem stjórnandi úthlutar sérstaklega. Bókunarhliðið fylgir ekki almennum les- eða fullum heimildasamstæðum Bifröst. Það heimilar bókunarskrefið í Bifröst; viðeigandi Business Central-heimildir og bókunaruppsetning þurfa einnig að vera til staðar. Forskoðun er sérstakt yfirferðarskref og veitir ekki heimild til bókunar.
 
 Biddu aðstoðarmanninn um að lesa hjálp núverandi umhverfis til að sjá hvaða aðgerðir eru tiltækar í uppsettu útgáfunni. Sjá [Heimildir](/documentation/end-customers/permissions/) fyrir sameiginlegt heimildalíkan. Farðu aftur í [Hefðbundin ferli](./index.md) til að finna tengd verkferli.
+
+![Sérstaka heimildasamstæðan Bókunarhlið fastafjármuna í Business Central.](/img/guides/is-is/fixed-assets-deferrals-budgets-reports-posting-gate.png)
