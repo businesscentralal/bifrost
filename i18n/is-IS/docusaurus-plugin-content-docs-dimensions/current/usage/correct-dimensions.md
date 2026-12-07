@@ -25,11 +25,13 @@ Notaðu þessar leiðbeiningar þegar vídd vantar á bókaða færslu eða víd
 
 Leit breytir ekki færslunum. Geymdu færslunúmerin svo þú getir borið saman sömu færslur eftir leiðréttinguna, jafnvel þótt þær passi þá ekki lengur við upprunalegu víddasíuna.
 
+![Tilbúnar færslur fyrir GUIDE-D31, afmarkaðar eftir fylgiskjalsnúmeri, með tóman víddalista fyrir leiðréttingu.](/img/guides/is-is/dimensions-correct-dimensions-missing.png)
+
 ## Forskoða leiðréttinguna {#preview-the-correction}
 
 1. Biddu aðstoðina að forskoða valdar færslur með víddargildinu sem á að bæta við eða skipta út, eða víddinni sem á að fjarlægja. Taktu ástæðuna með.
 2. Yfirfarðu gömlu og fyrirhuguðu víddirnar fyrir hverja línu, samtölur og línur sem yrðu sniðgengnar eða hafnað. Forskoðun leiðréttir ekki bókuðu færslurnar.
-3. Leysið úr synjunum áður en þú framkvæmir leiðréttinguna. Forskoðun athugar hvort víddir og gildi séu til og ólæst, hvort gildin séu af gerðinni Venjulegt og hvort reglur um víddasamsetningar og sjálfgefnar víddir leyfi niðurstöðuna. Báðir læstir listar víddaleiðréttinga og leyfilegt bókunartímabil eru einnig athuguð.
+3. Leystu úr synjunum áður en þú framkvæmir leiðréttinguna. Forskoðun athugar hvort víddir og gildi séu til og ólæst, hvort gildin séu af gerðinni Venjulegt og hvort reglur um víddasamsetningar og sjálfgefnar víddir leyfi niðurstöðuna. Báðir læstir listar víddaleiðréttinga og leyfilegt bókunartímabil eru einnig athuguð.
 4. Þegar heilt skjal er valið skaltu líka yfirfara línur þess og tengdar færslur. Breytingin nær til lína sem hafa sama víddarsett og upprunalegi hausinn. Línum með eigin víddir er sleppt. Sjálfgefið kemur synjun á einni línu í skjalavali í veg fyrir að skjölin í beiðninni séu leiðrétt. Biddu aðeins um leiðréttingu að hluta ef þú hefur meðvitað samþykkt þann mun sem verður eftir.
 5. Láttu framkvæmdina byggja á forskoðuninni sem þú yfirfórst. Ef valið eða víddirnar breytast áður en þú framkvæmir leiðréttinguna skaltu biðja um nýja forskoðun og yfirfara breytingarnar aftur.
 
@@ -52,3 +54,12 @@ Ef bakgrunnsvinnsla er ekki tiltæk skaltu velja færri færslur og yfirfara ný
 4. Ef fjárhagsfærslum var breytt skaltu yfirfara viðeigandi **Greiningarsýnir**. Leiðréttingin uppfærir greiningarsýnir sem innihalda breytta vídd.
 
 Ef taka þarf leiðréttinguna til baka skaltu halda áfram í [Afturkalla víddaleiðréttingu](./undo-correction.md). Sjá [yfirlit Bifröst vídda](../index.md) um víðara notkunarsvið og takmarkanir.
+
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Skiptu fylgiskjalsnúmerinu, víddinni og gildinu út fyrir þitt eigið val. Yfirfarðu forskoðunina áður en þú biður um leiðréttinguna.
+
+- „Finndu fjárhagsfærslur fyrir fylgiskjalið GUIDE-D31 þar sem víddina GUIDEAREA vantar.“
+- „Forskoðaðu að bæta víddinni GUIDEAREA með gildinu NORTH á þessar færslur. Ástæðan er að færa þjálfunarkostnað á rétt svæði.“
+- „Framkvæmdu leiðréttinguna sem ég var að yfirfara, með sömu færslum, sama víddargildi og sömu ástæðu.“

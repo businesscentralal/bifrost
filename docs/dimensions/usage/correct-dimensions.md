@@ -25,6 +25,8 @@ You request the correction through your connected assistant. Bifröst Dimensions
 
 Finding entries does not change them. Keep the entry numbers so that you can compare the same selection after the correction, even when it no longer matches the original dimension filter.
 
+![Synthetic GUIDE-D31 entries filtered by document number, with an empty dimension list before correction.](/img/guides/en-us/dimensions-correct-dimensions-missing.png)
+
 ## Preview the correction
 
 1. Ask the assistant to preview the selected entries with the dimension value you want to add or replace, or the dimension you want to remove. Include the reason.
@@ -52,3 +54,12 @@ If background processing is unavailable, use a smaller selection and review its 
 4. If G/L entries changed, review the affected **Analysis Views**. The correction updates analysis views that include a changed dimension.
 
 If the result needs to be reversed, continue with [Undo a dimension correction](./undo-correction.md). For the wider scope and limitations, see the [Dimensions overview](../index.md).
+
+
+## Example prompts
+
+Replace the document number, dimension and value with your own selection. Review the preview before asking for the correction.
+
+- “Find the G/L entries for document GUIDE-D31 that are missing the GUIDEAREA dimension.”
+- “Preview adding GUIDEAREA value NORTH to those entries. The reason is to allocate the training expense to the correct area.”
+- “Run the correction I just reviewed, with the same entries, dimension value and reason.”

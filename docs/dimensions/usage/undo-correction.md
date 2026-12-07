@@ -17,6 +17,7 @@ For finding and correcting entries, start with [Find and correct dimensions on p
 4. Check the [permissions and posting period](./correct-dimensions.md#before-you-start). Undo requires the full Dimensions permission set. If any logged row falls outside the allowed period, the entire undo is refused and nothing is changed.
 5. Check any refusal about blocked dimensions. A change to a dimension on either correction blocked list is refused. A blocked dimension or value in the old dimensions also prevents restoration. Ask the responsible administrator to review the relevant restriction; there is no override that bypasses it.
 
+
 ## Undo and verify
 
 1. Ask the assistant to undo the chosen correction number and give the reason. If the request is refused, read the explanation and resolve it before trying again.
@@ -28,3 +29,12 @@ For finding and correcting entries, start with [Find and correct dimensions on p
 Bifröst's correction history is read through the assistant. Microsoft's **Dimension Corrections** page is a separate history and does not display these records.
 
 An undo is itself a correction. If you later need to undo it, use its new correction number and review the same checks again. To make a different change instead, return to [Find and correct dimensions on posted entries](./correct-dimensions.md).
+
+
+## Example prompts
+
+Use the correction number returned when you ran the correction. Check the original values before asking for undo.
+
+- “Show the history and lines for my GUIDE-D31 dimension correction, including the old and new dimensions.”
+- “Undo that correction. The reason is to restore the dimensions before the training allocation.”
+- “Show the original correction and its undo, and confirm which dimensions the GUIDE-D31 entries have now.”

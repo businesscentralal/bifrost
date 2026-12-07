@@ -17,6 +17,7 @@ Til að finna og leiðrétta færslur skaltu byrja á [Finna og leiðrétta víd
 4. Athugaðu [heimildir og bókunartímabil](./correct-dimensions.md#before-you-start). Afturköllun krefst fulls heimildasafns Bifröst vídda. Ef einhver skráð lína er utan leyfilegs bókunartímabils er allri afturkölluninni hafnað og engu breytt.
 5. Yfirfarðu synjanir vegna læstra vídda. Breytingu á vídd sem er á öðrum hvorum læsta lista víddaleiðréttinga er hafnað. Læst vídd eða víddargildi í gömlu víddunum kemur líka í veg fyrir endurheimt. Biddu ábyrgan kerfisstjóra að yfirfara viðeigandi takmörkun; ekki er hægt að hnekkja henni við afturköllun.
 
+
 ## Afturkalla og sannreyna {#undo-and-verify}
 
 1. Biddu aðstoðina að afturkalla valið leiðréttingarnúmer og tilgreindu ástæðuna. Ef beiðninni er hafnað skaltu lesa skýringuna og leysa úr henni áður en þú reynir aftur.
@@ -28,3 +29,12 @@ Til að finna og leiðrétta færslur skaltu byrja á [Finna og leiðrétta víd
 Leiðréttingarsaga Bifröst er lesin með aðstoðinni. Síðan **Víddaleiðréttingar** frá Microsoft sýnir aðra leiðréttingarsögu og birtir ekki þessar færslur.
 
 Afturköllun er sjálf leiðrétting. Ef þú þarft síðar að afturkalla hana skaltu nota nýja leiðréttingarnúmerið og yfirfara sömu skilyrði aftur. Til að gera aðra breytingu skaltu fara aftur í [Finna og leiðrétta víddir á bókuðum færslum](./correct-dimensions.md).
+
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Notaðu leiðréttingarnúmerið sem kom til baka þegar þú framkvæmdir leiðréttinguna. Athugaðu upprunalegu gildin áður en þú biður um afturköllun.
+
+- „Sýndu sögu og línur víddaleiðréttingarinnar minnar fyrir GUIDE-D31, með gömlu og nýju víddunum.“
+- „Afturkallaðu þá leiðréttingu. Ástæðan er að endurheimta víddirnar eins og þær voru fyrir úthlutun þjálfunarkostnaðar.“
+- „Sýndu upprunalegu leiðréttinguna og afturköllun hennar og staðfestu hvaða víddir eru nú á færslum fyrir GUIDE-D31.“

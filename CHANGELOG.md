@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Dimensions usage guides: paired English and Icelandic example prompts for correction and undo, and screenshots of entries with missing dimensions. No new objects.
+
 ### Added
 
 - Dimensions usage guides in English and Icelandic: finding and correcting posted entries, following background progress, reviewing the correction history and undoing a correction. No new objects.
