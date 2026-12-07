@@ -1,0 +1,82 @@
+---
+title: "Taktu upp heimildir og veittu hækkaðan aðgang"
+sidebar_position: 3
+description: "Taktu upp hvaða heimildir verkefni þarf, breyttu upptökunni í breytingarbeiðni, veittu heimildasett í takmarkaðan tíma og finndu út hvers vegna notandi getur ekki opnað síðu."
+---
+
+Þegar notandi getur ekki unnið verkefni hefur stoðþjónustu- eða CSP-notandi þrjú verkfæri: lesa virkar
+heimildir notandans, taka upp hvaða heimildir verkefnið þarf, eða gefa notandanum heimildasett í
+takmarkaðan tíma. Allar breytingar fara samt í gegnum breytingarbeiðni sem einstaklingur framkvæmir í
+Business Central.
+
+## Finndu út hvers vegna notandi getur ekki opnað síðu {#find-out-why-a-user-cannot-open-a-page}
+
+Spurðu aðstoðina hvers vegna notandinn getur ekki opnað síðuna eða unnið verkefnið. Hún les virkar
+heimildir notandans fyrir hlutinn í fyrirtækinu og sýnir hvaðan hver réttur kemur: úr heimildasetti,
+öryggishópi, innbyggðri heimild eða leyfi notandans. Lesturinn breytir engu.
+
+Ef augljóslega vantar eitt heimildasett skaltu biðja aðstoðina að undirbúa breytingu sem bætir því við. Ef
+ekki er ljóst hvaða hluti verkefnið snertir skaltu taka verkefnið upp.
+
+## Taktu upp hvaða heimildir verkefni þarf {#record-what-permissions-a-task-needs}
+
+Upptaka notar heimildaupptöku Business Central sjálfs. Aðeins notandinn sem vinnur verkefnið tekur það upp,
+í eigin lotu og fyrirtæki.
+
+1. Stoðþjónustu- eða CSP-notandinn biður aðstoðina að undirbúa upptöku fyrir notandann, með stuttri lýsingu
+   á verkefninu. Upptakan er stofnuð með stöðuna **Óskað**.
+2. Aðstoðin skilar tengli á upptökuna. Notandinn opnar hann og þá opnast síðan **CSP heimildaupptaka** fyrir
+   upptökuna. Síðan sýnir **Verkefni**, **Fyrirtæki** og **Staða**, ásamt stuttum leiðbeiningum.
+3. Notandinn velur **Hefja upptöku** (staðan **Upptaka**), vinnur verkefnið í sömu lotu, kemur aftur á
+   síðuna og velur **Stöðva upptöku** (staðan **Skráð**).
+4. **Skráðar heimildir** sýnir alla hluti sem verkefnið notaði, með les-, innsetningar-, breytingar-,
+   eyðingar- og keyrsluheimildinni sem verkefnið þurfti (Engin, Bein eða Óbein). **Skráðir hlutir** sýnir
+   hve margir þeir eru.
+5. Veldu **Undirbúa tillögu**. Business Central ber upptökuna saman við núverandi heimildir notandans og
+   undirbýr eina breytingarbeiðni: nýtt heimildasett með því sem vantar og úthlutun þess til notandans.
+   Staðfestingarsíðan opnast og breytingarbeiðnin er tengd upptökunni. Ef ekkert vantar er engin beiðni
+   stofnuð.
+6. Stjórnandi fer yfir beiðnina og framkvæmir hana eins og lýst er í
+   [Farðu yfir og staðfestu breytingarbeiðni](review-change-requests.md). Upptakan sjálf úthlutar aldrei
+   heimildum.
+
+Veldu **Hafna** til að fleygja upptöku sem þú þarft ekki. Upptaka getur að hámarki náð yfir 2000 hluti;
+taktu upp minna verkefni ef það er stærra. Stöðvaðu upptöku í sömu lotu og hóf hana, og ljúktu einni
+upptöku áður en þú hefur aðra.
+
+## Veittu hækkaðan aðgang í takmarkaðan tíma {#grant-elevated-access-for-a-limited-time}
+
+Stundum þarf notandi heimildasett aðeins fyrir stutt verkefni, til dæmis meðan stoðþjónustumál er opið.
+
+1. Stoðþjónustu- eða CSP-notandinn biður aðstoðina að undirbúa tímabundinn aðgang: heimildasettið,
+   lokatímann, ástæðu og, ef hún er til, tilvísun í mál. Áminning fyrir lokatímann er valfrjáls.
+2. Sá sem framkvæmir fer yfir beiðnina. Með því að framkvæma hana samþykkir hann líka að aðgangurinn sé
+   fjarlægður sjálfkrafa á lokatíma.
+3. **CSP hækkaður aðgangur** sýnir veitingarnar: **Staða**, **Auðkenni hlutverks** (heimildasettið),
+   **Heiti fyrirtækis**, **Rennur út**, **Ástæða**, **Tilvísun í mál**, hver veitti aðganginn og hvenær.
+
+| Staða | Merking |
+| --- | --- |
+| Virkt | Notandinn hefur heimildasettið þar til **Rennur út**. |
+| Framlengt | Lokatíminn var færður aftar með nýrri breytingarbeiðni. |
+| Afturkallað | Aðgangi var lokið fyrr með breytingarbeiðni. |
+| Útrunnið | Aðgangurinn var fjarlægður sjálfkrafa á lokatíma. |
+
+Til að fá meiri tíma skaltu biðja um framlengingu með síðari lokatíma. Til að ljúka aðganginum fyrr skaltu
+biðja um afturköllun. Hvort tveggja eru breytingarbeiðnir. Ef sjálfvirka fjarlægingin getur ekki keyrt,
+til dæmis af því að notandinn er síðasti virki notandinn með `SUPER`, segir **Athugasemd** hvers vegna og
+aðgangurinn helst þar til einhver bregst við.
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+- „Hvers vegna getur DEMO-ANNA ekki opnað lánardrottnalistann í þessu fyrirtæki?“
+- „DEMO-ANNA getur ekki bókað sölureikninga. Undirbúðu upptöku svo hún geti sýnt okkur verkefnið.“
+- „Hvað fann upptakan hjá DEMO-ANNA og hvað vantar?“
+- „Gefðu DEMO-ANNA heimildasettið fyrir innkaup til klukkan 17 í dag vegna stoðþjónustumáls DEMO-42.“
+- „Hver er með hækkaðan aðgang núna og hvenær rennur hann út?“
+- „Ljúktu hækkaða aðganginum hjá DEMO-ANNA núna.“
+
+## Næstu skref {#next-steps}
+
+- [Farðu yfir og staðfestu breytingarbeiðni](review-change-requests.md)
+- [Stofnaðu og fjarlægðu notendur með hlutverkasniðmátum](role-templates.md)
