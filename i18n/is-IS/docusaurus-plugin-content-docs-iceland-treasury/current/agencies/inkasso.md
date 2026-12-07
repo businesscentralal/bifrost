@@ -69,7 +69,6 @@ Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business C
 - Var síðasti kröfubunki samþykktur hjá InKasso?
 - Hvaða kröfur eru fallnar úr gildi?
 - Stofnaðu kröfu hjá InKasso fyrir hvern opinn sölureikning sem er meira en 30 daga fallinn á gjalddaga og sendu bunkann.
-- Stofnaðu kröfu hjá InKasso fyrir reikning 103001 og láttu mig vita þegar bunkinn hefur verið samþykktur.
 
 ## Næstu skref {#next-steps}
 

@@ -19,7 +19,7 @@ adds what it needs on top of the standard Business Central import.
 
 ## Steps
 
-1. Open **Payment Reconciliation Journals** or **Bank Acc. Reconciliations** and choose the bank account.
+1. Open **Bank Acc. Reconciliations** and choose the bank account.
 2. Choose **Import Bank Statement**. Business Central fetches the statement from the bank with the account's
    import format.
 3. Read the summary that opens after the import. For the savings banks (*Sparisjóðir*) the **Statement
