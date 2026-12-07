@@ -15,7 +15,7 @@ Foundation uses Business Central's business rules to carry out these tasks. The 
 |---|---|---|
 | Bank account reconciliation | Prepare a reconciliation, match entries and post the reconciliation. | Bank account reconciliation lines, differences and the posted bank account statement. |
 | Document approvals | Request approval, approve, reject, delegate or cancel an approval request. | The document's status and approval entries. |
-| Notifications and email drafts | Receive notifications and prepare email drafts. | Notifications and the email draft before sending. |
+| [Notifications and email drafts](./notifications-and-email-drafts.md) | Receive notifications and prepare email drafts. | Notifications and the email draft before sending. |
 | Customer and vendor payments | Apply or unapply entries and prepare suggested vendor payments. | Customer or vendor ledger entries and the payment journal. |
 | Sales documents | Prepare sales documents, release and post them, and work with posted documents. | Document lines, status and the resulting posted document and entries. |
 | Purchase documents | Prepare purchase documents, release and post them, and work with posted documents. | Document lines, status and the resulting posted document and entries. |
@@ -37,6 +37,8 @@ Preparing a payment proposal does not release a bank payment. An authorized pers
 5. Refresh the relevant Business Central page and check the status and resulting entries. If a request fails or times out, check the result before retrying.
 
 ## Process guides
+
+- [Notifications and email drafts](./notifications-and-email-drafts.md): Receive approval notifications and review email drafts before sending.
 
 - [Prepare and revise journals](../journal-preparation.md): prepare general, item and project journal lines, revise the batch and review it before posting.
 

@@ -41,8 +41,8 @@ Foundation brings the standard Business Central capabilities, grouped by domain:
 | **ChangeLog** | Who changed what, and restoring earlier values |
 | **Field** | Translations |
 | **Memory** | What assistants remember between conversations |
-| **User** | Notifications between users |
-| **Email** | E-mail drafts |
+| **User** | [Notifications between users](./standard-processes/notifications-and-email-drafts.md) |
+| **Email** | [E-mail drafts](./standard-processes/notifications-and-email-drafts.md#prepare-and-review-an-email-draft) |
 | **Webhook** | Webhooks from other systems |
 | **Help** | Finding out what is installed and what each part does |
 | **Bifrost** | License status and usage |

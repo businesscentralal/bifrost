@@ -41,8 +41,8 @@ Foundation kemur með hefðbundin svið Business Central, flokkuð eftir léni:
 | **ChangeLog** | Hver breytti hverju, og endurheimt fyrri gilda |
 | **Field** | Þýðingar |
 | **Memory** | Það sem aðstoðarmenn muna milli samtala |
-| **User** | Tilkynningar milli notenda |
-| **Email** | Drög að tölvupósti |
+| **User** | [Tilkynningar milli notenda](./standard-processes/notifications-and-email-drafts.md) |
+| **Email** | [Drög að tölvupósti](./standard-processes/notifications-and-email-drafts.md#prepare-and-review-an-email-draft) |
 | **Webhook** | Vefkrókar frá öðrum kerfum |
 | **Help** | Hvað er uppsett og hvað hver hluti gerir |
 | **Bifrost** | Staða leyfis og notkun |
