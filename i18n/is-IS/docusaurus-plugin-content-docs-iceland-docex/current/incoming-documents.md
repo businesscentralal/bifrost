@@ -47,6 +47,47 @@ hann á sama hátt.
 | 5 | **Yfirfarðu og bókaðu** innkaupaskjalið eða færslubókarlínurnar í Business Central eins og venjulega. | | |
 | 6 | **Ljúktu málinu gagnvart birgjanum.** | Staðfestu móttökuna við skjalaskiptanetið. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
 
+## Á síðunum {#on-the-pages}
+
+Forritið bætir nokkrum svæðum og aðgerðum við síðurnar sem þú notar nú þegar. Það bætir ekki dálkum
+við listann **Skjöl á innleið**.
+
+| Síða | Það sem þú sérð |
+|---|---|
+| **Skjöl á innleið** | Aðgerðin **VSK fjárhagsreikn.vörpun**. Hún opnar vörpunina fyrir lánardrottininn á völdu skjali. |
+| **Skjal á innleið** | **Kennitala lánardrottins**, kennitala birgis úr rafræna reikningnum, á eftir **VSK-númeri lánardrottins**. Sama aðgerðin **VSK fjárhagsreikn.vörpun**. |
+| **Lánardrottnaspjald**, **Reikningsfærsla** | **Bókunaraðferð skjala á innleið**: **Innkaupaskjal** eða **Fjárhagsbók**. Aðgerðin **VSK fjárhagsreikn.vörpun** opnar vörpunina fyrir þennan lánardrottin. |
+| **Lánardrottnalisti** | Dálkurinn **Bókunaraðferð skjala á innleið**. |
+| **VSK fjárhagsreikn.vörpun lánardrottins** | **Nr. lánardrottins**, **Fjárhagsreikningsnr.**, **VSK %** (reiknað, ekki breytanlegt) og **Lýsing**. Opnaðu hana af **Uppsetning skjalaskipta** eða af lánardrottninum. |
+
+**Bókunaraðferð skjala á innleið** ræður því hvað **Stofna skjal** býr til fyrir þann lánardrottin.
+**Innkaupaskjal** býr til innkaupareikning eða kreditreikning. **Fjárhagsbók** býr til færslubókarlínur.
+Línur sem eru ekki vörur taka fjárhagsreikning úr þessari vörpun þegar VSK % stemmir, og annars úr
+**Vörpun texta á reikning**. Fjárhagsreikningurinn verður að leyfa beina bókun, vera innkaupareikningur
+og vera ekki lokaður.
+
+## Frá skjali á innleið í innkaupareikning {#to-the-purchase-invoice}
+
+1. Opnaðu skjalið á innleið. Berðu **Kennitala lánardrottins** saman við **Kennitölu** lánardrottinsins.
+   Ef enginn lánardrottinn stemmir skaltu stofna hann eða laga kennitöluna áður en þú heldur áfram.
+2. Á lánardrottnaspjaldinu stillir þú **Bókunaraðferð skjala á innleið**. Láttu hana vera
+   **Innkaupaskjal** þegar þú vilt innkaupareikning.
+3. Fyrir kostnaðarlínur opnar þú **VSK fjárhagsreikn.vörpun** og bætir við einni línu fyrir hvert VSK %
+   sem birgirinn notar. Veldu fjárhagsreikninginn. **VSK %** fyllist út frá lánardrottninum og
+   reikningnum.
+4. Stofnaðu innkaupaskjalið út frá skjalinu á innleið, sjálfur eða með því að biðja aðstoðina. Upphæðin
+   verður að stemma við þá upphæð sem birgirinn biður um að fá greidda, og VSK hverrar línu verður að
+   stemma við reikninginn. Ef svo er ekki hafnar Business Central skjalinu. Lagaðu vörpunina eða
+   rafræna reikninginn og stofnaðu skjalið aftur.
+5. Yfirfarðu innkaupareikninginn eða færslubókarlínurnar og bókaðu eins og venjulega.
+
+## Svara birgjanum {#answer-the-supplier}
+
+Þegar rafræni reikningurinn kom um skjalaskiptanet skaltu láta netið vita að þú hafir tekið við honum,
+svo sama skjal sé ekki sótt aftur. Í gegnum **Unimaze** getur þú líka látið birgjann vita að
+reikningurinn hafi verið greiddur, eða hafnað honum. Höfnun þarf ástæðu og hvað birgirinn á að gera.
+PDF-skjal, skönnun eða ljósmynd á ekkert net að svara.
+
 ## Hvað þú getur beðið aðstoðina um {#what-to-ask-your-assistant}
 
 - *„Hvaða reikningar bíða okkar hjá Unimaze? Sæktu þá inn sem skjöl á innleið.“*

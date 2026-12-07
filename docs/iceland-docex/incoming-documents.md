@@ -45,6 +45,46 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 | 5 | **Review and post** the purchase document or journal lines in Business Central as usual. | | |
 | 6 | **Close the loop with the supplier.** | Confirm the receipt to the network. Through Unimaze you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
 
+## On the pages {#on-the-pages}
+
+The app adds a few fields and actions to the pages you already use. It does not add columns to the
+**Incoming Documents** list.
+
+| Page | What you see |
+|---|---|
+| **Incoming Documents** | The action **VAT G/L Account Map**. It opens the map for the vendor on the selected document. |
+| **Incoming Document** | **Vendor Registration No.**, the supplier's kennitala from the e-invoice, after **Vendor VAT Registration No.** The same **VAT G/L Account Map** action. |
+| **Vendor Card**, **Invoicing** | **Incoming Doc. Posting Mode**: **Purchase Document** or **G/L Journal**. The action **VAT G/L Account Map** opens the map for this vendor. |
+| **Vendor List** | The column **Incoming Doc. Posting Mode**. |
+| **Vendor VAT G/L Account Map** | **Vendor No.**, **G/L Account No.**, **VAT %** (calculated, not editable) and **Description**. Open it from **Document Exchange Setup** or from the vendor. |
+
+**Incoming Doc. Posting Mode** decides what **Create Document** builds for that vendor. **Purchase
+Document** creates a purchase invoice or credit memo. **G/L Journal** creates general journal lines.
+Lines that are not items take their G/L account from this map when the VAT % matches, and otherwise
+from **Text-to-Account Mapping**. The G/L account must allow direct posting, be a purchase account, and
+not be blocked.
+
+## From the incoming document to the purchase invoice {#to-the-purchase-invoice}
+
+1. Open the incoming document. Check **Vendor Registration No.** against the vendor's **Registration
+   No.** If no vendor matches, create the vendor or fix the kennitala before you continue.
+2. On the vendor card, set **Incoming Doc. Posting Mode**. Leave it on **Purchase Document** when you
+   want a purchase invoice.
+3. For expense lines, open **VAT G/L Account Map** and add one line per VAT % the supplier uses. Pick
+   the G/L account. **VAT %** fills in from the vendor and the account.
+4. Create the purchase document from the incoming document, yourself or by asking your assistant. The
+   total must match the amount the supplier asks to be paid, and each line's VAT must match the
+   account. If it does not, Business Central refuses the document. Fix the map or the e-invoice and
+   create it again.
+5. Review the purchase invoice or the journal lines and post them as usual.
+
+## Answer the supplier {#answer-the-supplier}
+
+When the e-invoice came through a network, tell the network that you received it, so the same document
+is not brought in again. Through **Unimaze** you can also tell the supplier that the invoice has been
+paid, or reject it. A rejection needs the reason and what the supplier should do. A PDF, a scan or a
+photo has no network to answer.
+
 ## What to ask your assistant
 
 - *"Which invoices are waiting for us at Unimaze? Bring them in as incoming documents."*

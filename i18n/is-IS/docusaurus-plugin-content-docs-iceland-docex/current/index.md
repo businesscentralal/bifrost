@@ -53,13 +53,22 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   mælieiningum, VSK-flokkum, skjalategundum og rafrænum auðkenniskerfum. Engar innskráningarupplýsingar
   þarf.
 
+## Notkunarleiðbeiningar {#usage-guide}
+
+- **[Senda rafræna reikninga](/iceland-docex/usage/send-invoices/).** Settu netið upp, athugaðu hvort
+  viðskiptamaðurinn geti tekið á móti rafrænum reikningi, sendu bókaðan sölureikning eða kreditreikning
+  og lestu afhendingarstöðuna á bókaða skjalinu.
+- **[Skjöl á innleið frá upphafi til enda](/iceland-docex/incoming-documents/).** Sæktu reikning frá
+  birgi og gerðu úr honum innkaupareikning eða færslubókarlínur, þar á meðal bókunaraðferð
+  lánardrottins og VSK-fjárhagsreikningsvörpunina.
+
 ## Svið {#capabilities}
 
 | Lén | Svið |
 |---|---|
 | **Sales** | Senda bókaða sölureikninga og kreditreikninga sem rafræna reikninga, halda afhendingarstöðu þeirra á bókuðu skjölunum, athuga hvort viðskiptamaður getur tekið á móti rafrænum reikningum |
 | **Purchase** | Taka á móti rafrænum reikningum og kreditreikningum sem skjölum á innleið með viðhengjum, breyta PDF-skjali, skönnun eða ljósmynd af reikningi í rafrænan reikning, gera úr þeim innkaupareikninga, kreditreikninga eða færslubókarlínur, láta birgi vita að reikningur sé greiddur eða hafnað |
-| **Integration** | Rafræn skjalaskipti í gegnum Advania og Unimaze, rafrænir reikningar og viðmiðunargögn Peppol BIS 3.0, UBL XML fyrir reikninga, kreditreikninga, pantanir, afhendingarseðla og yfirlit |
+| **Integration** | Rafræn skjalaskipti í gegnum Advania, Unimaze og Centara, rafrænir reikningar og viðmiðunargögn Peppol BIS 3.0, UBL XML fyrir reikninga, kreditreikninga, pantanir, afhendingarseðla og yfirlit |
 
 ## Sæktu forritið {#get-it}
 
@@ -68,9 +77,9 @@ Central samstarfsaðilann þinn. Forritið er fyrir fyrirtæki á Íslandi. Þa�
 nýrra, Essentials eða Premium, og Bifröst Foundation. Hafðu samband við Business Central
 samstarfsaðilann þinn varðandi verð.
 
-Þú þarft líka samning við að minnsta kosti eitt skjalaskiptanet: **Advania** eða **Unimaze**. Netið
-lætur þig fá notandanafnið og lykilorðið (eða API lykil) sem forritið skráir sig inn með.
-Peppol-kóðalistarnir krefjast einskis slíks.
+Þú þarft líka samning við að minnsta kosti eitt skjalaskiptanet: **Advania**, **Unimaze** eða
+**Centara**. Advania og Unimaze láta þig fá notandanafn og lykilorð (eða API lykil). Centara lætur þig
+fá biðlaraauðkenni og biðlaraleyndarmál. Peppol-kóðalistarnir krefjast einskis slíks.
 
 ## Uppsetning {#set-it-up}
 
@@ -78,7 +87,7 @@ Peppol-kóðalistarnir krefjast einskis slíks.
 |---|---|---|
 | 1 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, og settu síðan upp **Bifrost Iceland DocEx**. | Kerfisstjóri Business Central |
 | 2 | Leyfðu útsendar HTTP-beiðnir fyrir forritið í [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Ekkert fer til skjalaskiptanets fyrr en HTTP-beiðnir eru leyfðar. | Kerfisstjóri Business Central |
-| 3 | Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning skjalaskipta** í flokknum **Forrit**. Fyrir hvert net sem þú notar velur þú **Prófun** eða **Framleiðsla**, slærð inn innskráningarupplýsingarnar og velur **Prófa Advania tengingu** eða **Prófa Unimaze tengingu**. | Kerfisstjóri Business Central |
+| 3 | Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning skjalaskipta** í flokknum **Forrit**. Fyrir hvert net sem þú notar — **Advania**, **Unimaze** eða **Centara** — velur þú prófunarumhverfið, slærð inn innskráningarupplýsingarnar og keyrir **Prófa Advania tengingu**, **Prófa Unimaze tengingu** eða **Athuga Centara tengingu**. | Kerfisstjóri Business Central |
 | 4 | Gakktu úr skugga um að **Kennitala** í **Fyrirtækjaupplýsingum** sé kennitala fyrirtækisins og **VSK-númer** virðisaukaskattsnúmer þess. Netin þekkja fyrirtækið á þeim. | Bókari eða kerfisstjóri |
 | 5 | Ef þú tekur á móti reikningum: veldu **Uppfæra BII gagnaskiptaskilgreiningar**, skráðu kennitölu hvers lánardrottins í **Kennitala**, og ákveddu hvernig línur bókast: **Vörpun texta á reikning** í Business Central, **VSK fjárhagsreikn.vörpun** og **BIS30 kóðavörpun**. Veldu **Bókunaraðferð skjala á innleið** hjá lánardrottnum sem eiga að fá færslubókarlínur. | Bókari eða Business Central samstarfsaðili |
 | 6 | Veittu þeim sem senda eða taka á móti skjölum `BIFROST Full ori`. | Kerfisstjóri Business Central |
