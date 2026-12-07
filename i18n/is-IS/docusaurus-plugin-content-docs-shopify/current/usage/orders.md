@@ -1,0 +1,46 @@
+---
+id: orders
+title: "Sækja Shopify pantanir"
+sidebar_label: "Sækja Shopify pantanir"
+sidebar_position: 2
+description: "Sækja pantanir úr Shopify verslun, stofna sölupöntun eða reikning fyrir pöntun og stofna kreditnótu endurgreiðslu."
+---
+
+# Sækja Shopify pantanir
+
+Sæktu pantanir einnar Shopify verslunar, breyttu pöntun í söluskjal og stofnaðu kreditnótu fyrir endurgreiðslu. Þú biður aðstoðina eða samþættinguna um hvert skref og ferð yfir niðurstöðuna í Business Central.
+
+## Áður en þú byrjar {#before-you-start}
+
+- Bifröst Foundation, Shopify Connector frá Microsoft og Bifrost Shopify eru uppsett og þú hefur heimildasamstæðuna **Bifröst Shopify allur aðgangur** ([Áður en þú byrjar](/shopify/#before-you-start)).
+- Verslunin er stofnuð, **virk** og tengd við Shopify í Shopify Connector.
+- Á spjaldi verslunarinnar skaltu athuga hvernig fyrirtækið meðhöndlar skil og endurgreiðslur. **Return and Refund Process** ræður því hvaða skref hér að neðan þú getur notað.
+
+## Sækja pöntun og stofna söluskjalið {#import-an-order}
+
+1. Biddu um nýjar og breyttar pantanir verslunarinnar. Seinni beiðni sækir aðeins það sem breyttist frá þeirri síðustu.
+2. Opnaðu síðuna **Shopify Orders** í Shopify Connector. Innfluttu pantanirnar birtast með Shopify pöntunarnúmeri, viðskiptavini og stöðu.
+3. Opnaðu pöntun til að fara yfir línur, upphæðir og heimilisföng á spjaldi pöntunarinnar.
+4. Biddu um söluskjal fyrir pöntunina. Svarið segir hvort sölupöntun eða sölureikningur var stofnaður og stöðu hans: Open, Released, Pending Approval eða Pending Prepayment.
+5. Opnaðu sölupöntunina eða reikninginn í Business Central og haltu áfram eins og venjulega: gefa út, senda, bóka.
+
+Pöntun sem þegar hefur söluskjal er ekki stofnuð aftur; svarið segir frá því. Pöntun eða verslun sem finnst ekki, og verslun sem er ekki virk, er hafnað áður en nokkru er breytt.
+
+## Kreditnótur endurgreiðslna {#credit-memos}
+
+1. Opnaðu pöntunina á síðunni **Shopify Orders** og athugaðu að endurgreiðslan sé sótt.
+2. Biddu um kreditnótu þeirrar endurgreiðslu.
+3. Opnaðu nýju sölukreditnótuna í Business Central, farðu yfir hana og bókaðu hana sjálfur. Forritið bókar hana ekki fyrir þig.
+
+Seinni beiðni fyrir sömu endurgreiðslu segir að hún hafi þegar verið afgreidd.
+
+## Þegar verslunin stofnar kreditnótur sjálfkrafa {#auto-credit-memos}
+
+Þegar **Return and Refund Process** á versluninni er **Auto Create Credit Memo** er stofnun söluskjalsins hafnað áður en nokkru er breytt. Sú keyrsla myndi einnig stofna kreditnótur fyrir endurgreiðslur sem þú baðst ekki um. Stofnaðu annaðhvort kreditnótu hverrar endurgreiðslu sér, eða notaðu verslun þar sem skilaferlið stofnar ekki kreditnótur inni í keyrslu söluskjalsins.
+
+## Gott að vita {#good-to-know}
+
+- Innflutningur pantana getur skilið eftir pantanir sem voru vistaðar áður en seinni villa kom. Farðu yfir það sem kom og sæktu aftur fyrir það sem enn vantar.
+- Eigin heimildir þínar gilda, ásamt Microsoft Shopify heimildum fyrir skjölin sem þú snertir.
+
+Næst: [Vörur, verð, birgðir og viðskiptavinir](/shopify/usage/catalog-and-stock/).

@@ -1,0 +1,30 @@
+---
+id: fulfilment-and-payments
+title: "Ship orders and suggest payments"
+sidebar_label: "Ship orders and suggest payments"
+sidebar_position: 4
+description: "Send a posted sales shipment to Shopify as a fulfilment, and suggest the shop's payments in a cash receipt journal without posting."
+---
+
+# Ship orders and suggest payments
+
+Tell Shopify what shipped, and bring the shop's payments into a cash receipt journal for you to review.
+
+## Fulfilments {#fulfilments}
+
+1. Post the sales shipment of the Shopify order in Business Central as usual.
+2. Ask for the fulfilment of that posted shipment.
+3. The answer confirms that Shopify accepted the fulfilment. Open the order on the **Shopify Orders** page to see the fulfilment status.
+
+A fulfilment is a write to Shopify. A shipment that already has a fulfilment is refused. If the send fails before Shopify accepts it, the shipment can be tried again. A fulfilment that Shopify has accepted stays.
+
+## Suggest payments into a journal {#suggest-payments}
+
+1. Check that the shop is enabled and that a cash receipt journal template and batch exist.
+2. Ask for the payments of the shop to be suggested in that batch. Successful capture, sale and refund transactions of the shop's orders are used.
+3. Business Central does not open the journal for you. Open the cash receipt journal and the batch yourself.
+4. Review the suggested lines. They are written to the journal but not posted. Correct or delete lines as needed, then post the journal yourself.
+
+If the suggestion fails, the journal lines of that run are rolled back, so nothing is left half done.
+
+Back to the [usage guide](/shopify/usage/).

@@ -1,0 +1,46 @@
+---
+id: orders
+title: "Bring Shopify orders in"
+sidebar_label: "Bring Shopify orders in"
+sidebar_position: 2
+description: "Import orders from a Shopify shop, create the sales order or invoice for an order, and create the credit memo of a refund."
+---
+
+# Bring Shopify orders in
+
+Import the orders of one Shopify shop, turn an order into a sales document and create the credit memo for a refund. You ask your assistant or integration for each step and review the result in Business Central.
+
+## Before you start {#before-you-start}
+
+- Bifröst Foundation, Microsoft's Shopify Connector and Bifrost Shopify are installed, and you have the permission set **Bifrost Shopify Full** ([Before you start](/shopify/#before-you-start)).
+- The shop is created, **enabled** and connected to Shopify in the Shopify Connector.
+- On the shop card, check how the company handles returns and refunds. **Return and Refund Process** decides which of the steps below you can use.
+
+## Import an order and create the sales document {#import-an-order}
+
+1. Ask for the new and changed orders of the shop. A later request fetches only what changed since the last one.
+2. Open the **Shopify Orders** page of the Shopify Connector. The imported orders are listed with their Shopify order number, customer and status.
+3. Open an order to review its lines, amounts and addresses on the order card.
+4. Ask for the sales document of that order. The answer tells you whether a sales order or a sales invoice was created, and its status: Open, Released, Pending Approval or Pending Prepayment.
+5. Open the sales order or invoice in Business Central and continue as usual: release, ship, post.
+
+An order that already has a sales document is not created again; the answer says so. An order or a shop that cannot be found, and a shop that is not enabled, are refused before anything changes.
+
+## Credit memos for refunds {#credit-memos}
+
+1. Open the order on the **Shopify Orders** page and check that the refund is imported.
+2. Ask for the credit memo of that refund.
+3. Open the new sales credit memo in Business Central, review it and post it yourself. The app does not post it for you.
+
+A second request for the same refund reports that it is already processed.
+
+## When the shop creates credit memos automatically {#auto-credit-memos}
+
+When **Return and Refund Process** on the shop is **Auto Create Credit Memo**, creating the sales document is refused before anything changes. That run would also create credit memos for refunds you did not ask for. Either create the credit memo of each refund on its own, or use a shop whose return process does not create credit memos inside the sales document run.
+
+## Good to know {#good-to-know}
+
+- Importing orders can keep the orders saved before a later failure. Review what arrived and run the import again for what is still missing.
+- Your own permissions apply, together with the Microsoft Shopify permissions for the documents you touch.
+
+Next: [Products, prices, stock and customers](/shopify/usage/catalog-and-stock/).
