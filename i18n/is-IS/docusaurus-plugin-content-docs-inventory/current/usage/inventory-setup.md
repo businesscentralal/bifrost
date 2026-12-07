@@ -25,7 +25,7 @@ sérð um aðgang notenda. Ákveddu hverjir mega lesa, breyta og bóka birgðask
    viðbótarinnar. Hjálpin sýnir stöðuna; hún virkjar ekki stillinguna þegar þú heldur áfram.
 4. Undir **Aðgangur** skaltu fara yfir heimildasamstæðurnar. Úthlutaðu **BIFROST Read ori** til þeirra
    sem lesa og **BIFROST Full ori** til þeirra sem breyta færslum, ásamt Business Central heimildum
-   fyrir verkin. Bættu **Inv. Posting Gate** (**BIFROST InvPost ori**) aðeins við hjá þeim sem þurfa
+   fyrir verkin. Bættu **Bókunarhlið birgða** (**BIFROST InvPost ori**) aðeins við hjá þeim sem þurfa
    að sinna birgðabókunum sem lýst er í [uppsetningarhjálpinni](/help/inventory/inventory-setup/).
 5. Undir **Svið** skaltu yfirfara birgðasvið fyrirtækisins. Veldu **Tillaga að uppsetningu** til að
    skoða tillögu eða opnaðu **Uppsetning birgða** til að velja sviðin sjálf.
@@ -73,7 +73,7 @@ Notaðu þessi dæmi með tengdum aðstoðarmanni eftir uppsetningu. Skiptu út 
 fyrir þín eigin. Biddu um yfirferð áður en þú heimilar breytingar.
 
 - „Sýndu mér hvaða birgðaverk þú getur hjálpað mér með í þessu fyrirtæki.“
-- „Sýndu mér tiltækt magn af DEMO-BOX í birgðageymslunni DEMO-EAST.“
+- „Undirbúðu flutningspöntun fyrir tvö DEMO-BOX úr DEMO-EAST í DEMO-WEST. Sýndu mér pöntunina og láttu hana vera óbókaða.“
 - „Segðu mér hvaða upplýsingar um vöru og birgðageymslu vantar áður en við áætlum innkaup á DEMO-BOX.“
 
 ## Næstu skref

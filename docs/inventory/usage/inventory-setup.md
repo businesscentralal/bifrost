@@ -72,7 +72,7 @@ Use these with your connected assistant after setup. Replace the example item an
 with your own. Ask for a review before authorizing changes.
 
 - “Show me which inventory tasks you can help with in this company.”
-- “Show me the available quantity of DEMO-BOX at location DEMO-EAST.”
+- “Prepare a transfer order for two DEMO-BOX from DEMO-EAST to DEMO-WEST. Show me the order and leave it unposted.”
 - “Before we plan replenishment for DEMO-BOX, tell me which item and location details are missing.”
 
 ## Next steps
