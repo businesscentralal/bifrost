@@ -37,6 +37,14 @@ Check that the connection is enabled and that the account and file are still ava
 
 Keep linked files under the attachment workflow. Renaming or deleting them directly at the provider can prevent Business Central from retrieving them. Deleting an attachment can also remove its stored content; follow your organisation's retention policy.
 
+## Example prompts
+
+- “Attach this contract file to customer 10000.”
+- “Move the contract attachment on customer 10000 to the sample files storage connection.”
+- “Bring the contract attachment on customer 10000 back into Business Central.”
+
+Use your own record and connection. Check the attachment on the record afterwards: it should still open in the same way after it has been moved to storage or brought back.
+
 ## Next step
 
 See [files in assistants and routines](files-in-routines.md) for other file operations, or return to the [Attachments overview](/attachments/).

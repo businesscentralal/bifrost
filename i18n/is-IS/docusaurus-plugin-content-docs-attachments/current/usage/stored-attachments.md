@@ -37,6 +37,14 @@ Athugaðu að tengingin sé virk og að reikningurinn og skráin séu enn tiltæ
 
 Meðhöndlaðu tengdar skrár í gegnum viðhengjaferlið. Ef heiti þeirra er breytt eða þeim eytt beint hjá veitanda getur Business Central misst aðgang að innihaldinu. Eyðing viðhengis getur einnig fjarlægt vistað innihald þess; fylgdu varðveislureglum fyrirtækisins.
 
+## Dæmi um beiðnir {#example-prompts}
+
+- „Hengdu þessa samningsskrá við viðskiptamann 10000.“
+- „Færðu samningsviðhengið á viðskiptamanni 10000 í geymslutenginguna fyrir sýnishornaskrár.“
+- „Sæktu samningsviðhengið á viðskiptamanni 10000 aftur inn í Business Central.“
+
+Notaðu þína eigin færslu og tengingu. Athugaðu viðhengið á færslunni á eftir: það á að opnast á sama hátt eftir að það hefur verið fært í geymslu eða sótt aftur.
+
 ## Næsta skref
 
 Sjá [skrár í aðstoðarmönnum og verkferlum](files-in-routines.md) fyrir aðrar skráaraðgerðir eða farðu aftur í [yfirlit viðhengja](/attachments/).

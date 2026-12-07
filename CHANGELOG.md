@@ -5,6 +5,7 @@
 ### Documentation
 
 - Attachments usage guide (English and Icelandic): explain selecting the file account through its lookup and selecting it again after changing the connector; add matching screenshots of Attachments setup and the file-account wizard welcome. No objects added.
+- Attachments usage guides (English and Icelandic): an Example prompts section on each of the four usage pages (storage setup, stored attachments, files in routines, data exchange), with prompts that were run in both languages on a scratch connection. No objects added.
 - Attachments storage usage guide: screenshots of the attachments HTTP setup wizard, the storage list, Select File Account and a successful connection test, in English and Icelandic. The pictures use a company-local sample account. Connector-specific provider registration pages are described in text. No objects added.
 
 ### Added

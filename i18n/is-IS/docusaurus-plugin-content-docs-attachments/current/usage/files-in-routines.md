@@ -28,6 +28,15 @@ Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga
 
 Fyrir skrár sem tengjast færslu í Business Central skaltu nota [viðhengjaferlið](stored-attachments.md). Fyrir skipulagðan inn- og útflutning skaltu nota [gagnaskipti](data-exchange.md).
 
+## Dæmi um beiðnir {#example-prompts}
+
+- „Vistaðu þennan afhendingarseðil sem afhending.txt í möppunni innholf í tengingunni fyrir sýnishornaskrár.“
+- „Hvaða skrár eru í möppunni innholf?“
+- „Afritaðu afhendingarseðilinn í innholf og færðu afritið í möppuna safn.“
+- „Sýndu mér innihald skrárinnar afhending.txt í möppunni safn.“
+
+Prófaðu hverja beiðni á prófunarmöppu áður en þú setur sömu skref í verkferil. Athugaðu innihald möppunnar eftir hvert skref sem afritar, færir eða eyðir skrám.
+
 ## Næsta skref
 
 Þegar litla prófunin tekst skaltu fara yfir vistaða verkferlið með ábyrgðaraðila þess og ákveða hver má keyra það og hvernig niðurstöður verða yfirfarnar. Sjá [Hvernig Bifröst virkar](/documentation/how-it-works/) um tengsl aðstoðarmanna, verkferla og uppsettra forrita.

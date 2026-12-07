@@ -45,6 +45,15 @@ For a payment export:
 
 A Bifröst payment export saves the generated file to its chosen storage destination. This does not mean every manual export in Business Central is redirected there. Producing a file does not send it to a bank or post the journal. Follow your organisation's separate approval, submission and posting process.
 
+## Example prompts
+
+- “Which data exchange definitions do we have?”
+- “Save the ECB exchange rates definition as an XML file in the definitions folder of the sample files connection.”
+- “Read the exchange rate file in the inbox folder with the ECB exchange rates definition, but do not process it yet.”
+- “Show me what was read into that data exchange entry.”
+
+Use your own definition, connection and file. Review the entry before you ask for it to be processed.
+
 ## Next step
 
 Review the tested definition and results with the process owner before including the operation in a [routine](files-in-routines.md). Return to the [Attachments overview](/attachments/) for setup and permissions.

@@ -67,6 +67,14 @@ Myndirnar nota fyrirtækisbundinn sýnishornsreikning sem heitir CRONUS sample f
 
 Sjá nánar [geymslutengingar](/help/attachments/storage-setup/), [tengingarspjaldið](/help/attachments/storage-card/) og [val á skráareikningi](/help/attachments/storage-account-lookup/).
 
+## Dæmi um beiðnir {#example-prompts}
+
+- „Hvaða skráageymslutengingar eru settar upp og hverjar þeirra eru virkar?“
+- „Stofnaðu möppu sem heitir innholf í tengingunni fyrir sýnishornaskrár.“
+- „Er skrá sem heitir afhending.txt í möppunni innholf í tengingunni fyrir sýnishornaskrár?“
+
+Notaðu þinn eigin tengingarkóða og þín eigin möppuheiti. Aðstoðarmaðurinn getur aðeins unnið með tengingar sem stjórnandi hefur stofnað og gert virkar.
+
 ## Næsta skref
 
 Prófaðu nýja tilraunaskrá með [aðstoðarmanni eða verkferli](files-in-routines.md). Athugaðu niðurstöðuna áður en tengingin er notuð fyrir [skjalaviðhengi](stored-attachments.md) eða [gagnaskipti](data-exchange.md).

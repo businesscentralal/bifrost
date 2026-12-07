@@ -67,6 +67,14 @@ The pictures use a company-local sample account named CRONUS sample files. The c
 
 For field details, see [storage connections](/help/attachments/storage-setup/), the [connection card](/help/attachments/storage-card/) and [account selection](/help/attachments/storage-account-lookup/).
 
+## Example prompts
+
+- “Which file storage connections are set up, and which of them are enabled?”
+- “Create a folder called inbox in the sample files connection.”
+- “Is there a file called delivery-note.txt in the inbox folder of the sample files connection?”
+
+Use your own connection code and folder names. The assistant can only work with connections that an administrator has created and enabled.
+
 ## Next step
 
 Try a new, disposable file using [an assistant or routine](files-in-routines.md), then check the result before using the connection for [document attachments](stored-attachments.md) or [data exchange](data-exchange.md).

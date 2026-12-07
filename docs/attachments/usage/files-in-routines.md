@@ -28,6 +28,15 @@ A disabled connection, unavailable account, missing file or insufficient rights 
 
 For files attached to a Business Central record, use [the attachment workflow](stored-attachments.md). For structured imports and exports, use [data exchange](data-exchange.md).
 
+## Example prompts
+
+- “Save this delivery note as delivery-note.txt in the inbox folder of the sample files connection.”
+- “Which files are in the inbox folder?”
+- “Copy the delivery note in the inbox and move the copy to the archive folder.”
+- “Show me the content of delivery-note.txt in the archive folder.”
+
+Try each prompt on a test folder before you put the same steps in a routine. Check the folder contents after every step that copies, moves or deletes files.
+
 ## Next step
 
 Once the small test succeeds, review the saved routine with its owner and decide who may run it and how its results will be checked. See [How Bifröst works](/documentation/how-it-works/) for the relationship between assistants, routines and the installed apps.

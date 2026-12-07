@@ -45,6 +45,15 @@ Fyrir útflutning greiðslna:
 
 Greiðsluútflutningur Bifröst vistar skrána á völdum áfangastað í geymslu. Það þýðir ekki að öllum handvirkum útflutningi í Business Central sé beint þangað. Stofnun skráar sendir hana ekki til banka og bókar ekki greiðslubókina. Fylgdu sérstöku samþykktar-, sendingar- og bókunarferli fyrirtækisins.
 
+## Dæmi um beiðnir {#example-prompts}
+
+- „Hvaða skilgreiningar gagnaskipta höfum við?“
+- „Vistaðu skilgreininguna fyrir gengi Evrópska seðlabankans sem XML-skrá í möppunni skilgreiningar í tengingunni fyrir sýnishornaskrár.“
+- „Lestu gengisskrána í möppunni innholf með skilgreiningunni fyrir gengi Evrópska seðlabankans, en vinnðu ekki úr henni strax.“
+- „Sýndu mér hvað var lesið inn í þá gagnaskiptafærslu.“
+
+Notaðu þína eigin skilgreiningu, tengingu og skrá. Yfirfarðu færsluna áður en þú biður um að unnið sé úr henni.
+
 ## Næsta skref
 
 Farðu yfir prófaða skilgreiningu og niðurstöður með ábyrgðaraðila áður en aðgerðin er sett í [verkferli](files-in-routines.md). Sjá [yfirlit viðhengja](/attachments/) fyrir uppsetningu og heimildir.
