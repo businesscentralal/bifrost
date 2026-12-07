@@ -18,6 +18,8 @@ For finding and correcting entries, start with [Find and correct dimensions on p
 5. Check any refusal about blocked dimensions. A change to a dimension on either correction blocked list is refused. A blocked dimension or value in the old dimensions also prevents restoration. Ask the responsible administrator to review the relevant restriction; there is no override that bypasses it.
 
 
+![Before undo, the training entry has GUIDEAREA set to NORTH. Compare this with the correction history in your assistant.](/img/guides/en-us/dimensions-undo-correction-before.png)
+
 ## Undo and verify
 
 1. Ask the assistant to undo the chosen correction number and give the reason. If the request is refused, read the explanation and resolve it before trying again.
@@ -25,6 +27,8 @@ For finding and correcting entries, start with [Find and correct dimensions on p
 3. In Business Central, open the ledger page used to check the correction. Filter by the same entry numbers or document number. Refresh the page and open **Dimensions** on the entries.
 4. Compare the restored dimensions with the old values in the original correction history. Check the affected posted document headers and lines too, when applicable. Review affected analysis views for G/L changes.
 5. Ask the assistant to show both correction records. Confirm that the original is undone and that the new record identifies the correction it undid, with the expected rows and restored values.
+
+![After undo, the training entry's dimension list is empty again.](/img/guides/en-us/dimensions-undo-correction-restored.png)
 
 Bifröst's correction history is read through the assistant. Microsoft's **Dimension Corrections** page is a separate history and does not display these records.
 

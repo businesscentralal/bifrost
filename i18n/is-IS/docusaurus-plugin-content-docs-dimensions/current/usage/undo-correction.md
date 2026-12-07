@@ -18,6 +18,8 @@ Til að finna og leiðrétta færslur skaltu byrja á [Finna og leiðrétta víd
 5. Yfirfarðu synjanir vegna læstra vídda. Breytingu á vídd sem er á öðrum hvorum læsta lista víddaleiðréttinga er hafnað. Læst vídd eða víddargildi í gömlu víddunum kemur líka í veg fyrir endurheimt. Biddu ábyrgan kerfisstjóra að yfirfara viðeigandi takmörkun; ekki er hægt að hnekkja henni við afturköllun.
 
 
+![Fyrir afturköllun hefur æfingafærslan víddina GUIDEAREA með gildinu NORTH. Berðu þetta saman við leiðréttingarsöguna hjá aðstoðinni.](/img/guides/is-is/dimensions-undo-correction-before.png)
+
 ## Afturkalla og sannreyna {#undo-and-verify}
 
 1. Biddu aðstoðina að afturkalla valið leiðréttingarnúmer og tilgreindu ástæðuna. Ef beiðninni er hafnað skaltu lesa skýringuna og leysa úr henni áður en þú reynir aftur.
@@ -25,6 +27,8 @@ Til að finna og leiðrétta færslur skaltu byrja á [Finna og leiðrétta víd
 3. Opnaðu færslusíðuna í Business Central sem þú notaðir til að yfirfara leiðréttinguna. Síaðu eftir sömu færslunúmerum eða fylgiskjalsnúmeri. Endurnýjaðu síðuna og opnaðu **Víddir** á færslunum.
 4. Berðu endurheimtu víddirnar saman við gömlu gildin í upprunalegu leiðréttingarsögunni. Athugaðu líka viðeigandi bókaða skjalhausa og línur. Yfirfarðu viðeigandi greiningarsýnir ef fjárhagsfærslum var breytt.
 5. Biddu aðstoðina að sýna báðar leiðréttingarnar. Staðfestu að sú upprunalega sé afturkölluð og að nýja færslan tilgreini leiðréttinguna sem hún afturkallaði, með réttum línum og endurheimtum gildum.
+
+![Eftir afturköllun er víddalisti æfingafærslunnar aftur tómur.](/img/guides/is-is/dimensions-undo-correction-restored.png)
 
 Leiðréttingarsaga Bifröst er lesin með aðstoðinni. Síðan **Víddaleiðréttingar** frá Microsoft sýnir aðra leiðréttingarsögu og birtir ekki þessar færslur.
 

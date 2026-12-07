@@ -53,6 +53,8 @@ Ef bakgrunnsvinnsla er ekki tiltæk skaltu velja færri færslur og yfirfara ný
 3. Biddu aðstoðina um leiðréttingarsöguna fyrir leiðréttingarnúmerið, með línum. Athugaðu stöðu, ástæðu, fjölda lína og gömlu og nýju víddirnar á hverri línu. Biddu um línurnar sem vantar ef niðurstaðan er ekki öll sýnd.
 4. Ef fjárhagsfærslum var breytt skaltu yfirfara viðeigandi **Greiningarsýnir**. Leiðréttingin uppfærir greiningarsýnir sem innihalda breytta vídd.
 
+![Leiðrétta æfingafærslan hefur víddina GUIDEAREA með gildinu NORTH í víddasamstæðufærslum.](/img/guides/is-is/dimensions-correct-dimensions-corrected.png)
+
 Ef taka þarf leiðréttinguna til baka skaltu halda áfram í [Afturkalla víddaleiðréttingu](./undo-correction.md). Sjá [yfirlit Bifröst vídda](../index.md) um víðara notkunarsvið og takmarkanir.
 
 

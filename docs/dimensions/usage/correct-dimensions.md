@@ -53,6 +53,8 @@ If background processing is unavailable, use a smaller selection and review its 
 3. Ask the assistant for the correction history for your correction number, including its lines. Check the status, reason, row counts and each row's old and new dimensions. Ask for the remaining lines if the result is incomplete.
 4. If G/L entries changed, review the affected **Analysis Views**. The correction updates analysis views that include a changed dimension.
 
+![The corrected training entry has GUIDEAREA set to NORTH in Dimension Set Entries.](/img/guides/en-us/dimensions-correct-dimensions-corrected.png)
+
 If the result needs to be reversed, continue with [Undo a dimension correction](./undo-correction.md). For the wider scope and limitations, see the [Dimensions overview](../index.md).
 
 
