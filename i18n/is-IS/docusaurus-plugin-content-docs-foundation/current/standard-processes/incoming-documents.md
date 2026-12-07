@@ -12,7 +12,7 @@ Foundation bætir staðlaða Business Central ferlið **Móttekin skjöl** þann
 
 Listinn birtist aðeins þegar skjalið hefur að minnsta kosti eina vefslóð. Skjal án vefslóða lítur eins út og í hefðbundnu Business Central.
 
-Sjá [Vefslóðir á móttekið skjal](../../../help/foundation/incoming-document-urls.md) fyrir lýsingu á reitnum.
+Sjá [Vefslóðir á móttekið skjal](/help/foundation/incoming-document-urls/) fyrir lýsingu á reitnum.
 
 ## Stofna skjal og hengja við skrár
 

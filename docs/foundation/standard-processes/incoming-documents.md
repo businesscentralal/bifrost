@@ -12,7 +12,7 @@ The **Incoming Document** card shows a **Supporting Urls** list below the standa
 
 The list is only shown when the document has at least one web address. A document without web addresses looks the same as it does in standard Business Central.
 
-See [Incoming Document Urls](../../../help/foundation/incoming-document-urls.md) for the field description.
+See [Incoming Document Urls](/help/foundation/incoming-document-urls/) for the field description.
 
 ## Create a document and attach files
 
