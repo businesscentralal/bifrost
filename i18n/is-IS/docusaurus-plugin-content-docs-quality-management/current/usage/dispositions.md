@@ -40,6 +40,8 @@ Stofnun frágangs skráir hann ekki og bókar ekki. Að gefa innri frágang út 
 3. Opnaðu hverja millilagerfærslu sem varð til. Athugaðu uppruna- og áfangabirgðastaði, vöru, magn, hólf og rekjanleikaupplýsingar.
 4. Gefðu færsluna út og afgreiddu afhendingu og móttöku samkvæmt venjulegu millilagerfærsluferli eftir yfirferð.
 
+![Millilagerfærsla stofnuð út frá gæðaeftirliti, frá aðalbirgðageymslu í sóttkví](/img/guides/is-is/quality-management-dispositions-transfer-order-created.png)
+
 **Athugaðu:** millilagerfærslurnar eru óbókaðar og hafa ekki verið afhentar. Stofnun þeirra flytur ekki birgðir. Athugaðu hvort færsla hafi þegar verið stofnuð áður en þú reynir aftur, því önnur heppnuð beiðni getur stofnað aðra færslu.
 
 ## Neikvæð birgðaleiðrétting {#negative-adjustment}
@@ -67,3 +69,9 @@ Notaðu neikvæða birgðaleiðréttingu þegar afskrifa á vörurnar. Fáðu ti
 Lestu skýringuna og athugaðu skoðun, tiltækt magn, heimildir og uppsetningu sem hún vísar til. Leystu úr orsökinni áður en þú reynir aftur. Ef svar barst ekki skaltu fyrst leita að skjalinu eða færslunum sem kunna að hafa orðið til; endurtekin heppnuð beiðni getur stofnað viðbótarvinnu.
 
 Farðu aftur í [Skoða mótteknar vörur](./inspections.md) þegar þörf er á annarri athugun eða sjáðu heildarferlið í [notkunardæmunum](../user-scenarios.md).
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Nefndu gæðaeftirlitið, magnið og birgðageymslurnar svo að aðstoðin flytji réttar birgðir.
+
+- „Stofnaðu millilagerfærslu fyrir 5 samþykktar einingar úr gæðaeftirliti QI00000001, frá SYNQM-MAIN til SYNQM-QUAR um SYNQM-TRAN.“
