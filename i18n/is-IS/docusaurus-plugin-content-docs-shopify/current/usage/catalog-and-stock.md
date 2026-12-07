@@ -14,24 +14,30 @@ Haltu því sem verslunin selur í takt við Business Central: vörum og verði,
 
 1. Á spjaldi verslunarinnar skaltu stilla hvernig vörur eru samstilltar: hvort vörur koma frá Shopify, hvort breyttar vörur fara til Shopify og hvaða vörusniðmát nýjar vörur nota.
 2. Biddu um vörusamstillingu. Vörur eru fluttar inn og breyttar vörur fluttar út eins og verslunin er sett upp.
-3. Opnaðu síðuna **Shopify Products** til að fara yfir vörur og afbrigði þeirra og tengdar vörur í Business Central.
+3. Opnaðu síðuna **Shopify-vörur** til að fara yfir vörur og afbrigði þeirra og tengdar vörur í Business Central.
 4. Til að stofna og tengja vörur fyrir afbrigði vöru sem er þegar í Business Central skaltu biðja um vörur fyrir þá vöru. Afbrigði sem þegar er tengt, eða vara sem þegar er til fyrir vörunúmerið, er tengt í stað þess að vera stofnað aftur. Fyrirtækið þarf vörusniðmátið sem tengillinn biður um.
 5. Til að breyta aðeins verði skaltu biðja um sendingu verðs. Afbrigði er sent þegar verð, samanburðarverð eða kostnaðarverð er annað en Shopify hefur. Önnur sending með sömu verðum sendir ekkert.
 
 Misheppnuð sending verðs setur afbrigði verslunarinnar til baka, svo næsta sending geti reynt aftur. Vörusamstilling getur skilið eftir það sem hún vistaði áður en seinni villa kom: farðu yfir það sem kom og keyrðu aftur.
 
+![Shopify-vara og afbrigði hennar tengd vöru í Business Central](/img/guides/is-is/shopify-catalog-and-stock-products.png)
+
 ## Birgðir og birgðastaðir {#inventory-and-locations}
 
-1. Biddu um birgðastaði verslunarinnar og opnaðu síðuna **Shopify Shop Locations** til að sjá þá við hlið birgðastaða í Business Central sem þeir tengjast.
+1. Biddu um birgðastaði verslunarinnar og opnaðu síðuna **Staðsetningar Shopify-verslana** til að sjá þá við hlið birgðastaða í Business Central sem þeir tengjast.
 2. Athugaðu birgðastillingu hvers birgðastaðar á versluninni.
 3. Biddu um að birgðir séu sendar. Birgðastaða hvers birgðastaðar er send fyrir eina virka verslun. Hægt er að senda birgðir án þess að flytja vörur inn fyrst og takmarka sendinguna við eitt afbrigði.
+
+![Staðsetningar Shopify-verslunar með vörpun birgðastaða](/img/guides/is-is/shopify-catalog-and-stock-locations.png)
 
 ## Viðskiptavinir og fyrirtæki {#customers-and-companies}
 
 1. Á spjaldi verslunarinnar skaltu stilla innflutning og uppfærslu viðskiptavina eins og fyrirtækið vinnur.
 2. Biddu um innflutning viðskiptavina, eða um að Shopify viðskiptavinir séu uppfærðir úr Business Central. Hvað er flutt inn og uppfært ræðst af viðskiptavinastillingum verslunarinnar.
-3. Opnaðu síðuna **Shopify Customers** til að fara yfir niðurstöðuna. Viðskiptavinir sem þegar eru tengdir eru paraðir, ekki stofnaðir aftur.
+3. Opnaðu síðuna **Viðskiptamenn Shopify** til að fara yfir niðurstöðuna. Viðskiptavinir sem þegar eru tengdir eru paraðir, ekki stofnaðir aftur.
 4. Fyrirtæki eru meðhöndluð á sama hátt fyrir verslanir sem nota Shopify fyrirtæki.
+
+![Dæmi um viðskiptamann á síðunni Viðskiptamenn Shopify](/img/guides/is-is/shopify-catalog-and-stock-customers.png)
 
 ## Dæmi um fyrirmæli {#example-prompts}
 

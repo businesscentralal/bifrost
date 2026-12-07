@@ -20,11 +20,15 @@ Keep what the shop sells aligned with Business Central: products and prices, sto
 
 A failed price send puts the shop's variants back, so the next send can try again. A product sync can keep what it saved before a later failure: review what arrived and run it again.
 
+![Shopify product and variant mapped to a Business Central item](/img/guides/en-us/shopify-catalog-and-stock-products.png)
+
 ## Inventory and locations {#inventory-and-locations}
 
 1. Ask for the shop's locations and open the **Shopify Shop Locations** page to see them next to the Business Central locations they map to.
 2. Check the stock setting of each location on the shop.
 3. Ask for stock to be sent. The stock level of each location is sent for one enabled shop. You can send stock without importing products first, and limit the send to one variant.
+
+![Shopify shop locations with Business Central location mappings](/img/guides/en-us/shopify-catalog-and-stock-locations.png)
 
 ## Customers and companies {#customers-and-companies}
 
@@ -32,6 +36,8 @@ A failed price send puts the shop's variants back, so the next send can try agai
 2. Ask for customers to be imported, or for Shopify customers to be updated from Business Central. What is imported and updated follows the shop's own customer settings.
 3. Open the **Shopify Customers** page to review the result. Customers that are already mapped are matched, not created again.
 4. Companies are handled the same way, for shops that use Shopify companies.
+
+![Example customer on the Shopify Customers page](/img/guides/en-us/shopify-catalog-and-stock-customers.png)
 
 ## Example prompts {#example-prompts}
 

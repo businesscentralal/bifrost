@@ -14,11 +14,11 @@ Import the orders of one Shopify shop, turn an order into a sales document and c
 
 - Bifröst Foundation, Microsoft's Shopify Connector and Bifrost Shopify are installed, and you have the permission set **Bifrost Shopify Full** ([Before you start](/shopify/#before-you-start)).
 - The shop is created, **enabled** and connected to Shopify in the Shopify Connector.
-- On the shop card, check how the company handles returns and refunds. **Return and Refund Process** decides which of the steps below you can use.
+- On the shop card, check how the company handles returns and refunds. **Return and Refund Processing** decides which of the steps below you can use.
 
 ## Import an order and create the sales document {#import-an-order}
 
-Before you create the sales document, **Return and Refund Process** on the shop must be a setting other than **Auto Create Credit Memo**. See [When the shop creates credit memos automatically](#auto-credit-memos).
+Before you create the sales document, **Return and Refund Processing** on the shop must be a setting other than **Auto Create Sales Document**. See [When the shop creates credit memos automatically](#auto-credit-memos).
 
 1. Ask for the new and changed orders of the shop. A later request fetches only what changed since the last one.
 2. Open the **Shopify Orders** page of the Shopify Connector. The imported orders are listed with their Shopify order number, customer and status.
@@ -28,9 +28,15 @@ Before you create the sales document, **Return and Refund Process** on the shop 
 
 An order that already has a sales document is not created again; the answer says so. An order or a shop that cannot be found, and a shop that is not enabled, are refused before anything changes.
 
+![Imported Shopify orders in the orders list](/img/guides/en-us/shopify-orders-list.png)
+
+![Shopify order card linked to the created sales order](/img/guides/en-us/shopify-orders-card.png)
+
+![Created sales order with an item line and Open status](/img/guides/en-us/shopify-orders-sales-order.png)
+
 ## Credit memos for refunds {#credit-memos}
 
-This needs the opposite setting: **Return and Refund Process** on the shop must be **Auto Create Credit Memo**. With any other setting the request for a credit memo is refused and nothing is created.
+This needs the opposite setting: **Return and Refund Processing** on the shop must be **Auto Create Sales Document**. With any other setting the request for a credit memo is refused and nothing is created.
 
 1. Open the order on the **Shopify Orders** page and check that the refund is imported.
 2. Ask for the credit memo of that refund.
@@ -38,9 +44,11 @@ This needs the opposite setting: **Return and Refund Process** on the shop must 
 
 A second request for the same refund reports that it is already processed.
 
+![Unposted refund sales credit memo with Released status](/img/guides/en-us/shopify-orders-credit-memo.png)
+
 ## When the shop creates credit memos automatically {#auto-credit-memos}
 
-When **Return and Refund Process** on the shop is **Auto Create Credit Memo**, creating the sales document is refused before anything changes. That run would also create credit memos for refunds you did not ask for. Either create the credit memo of each refund on its own, or use a shop whose return process does not create credit memos inside the sales document run.
+When **Return and Refund Processing** on the shop is **Auto Create Sales Document**, creating the sales document is refused before anything changes. That run would also create credit memos for refunds you did not ask for. Either create the credit memo of each refund on its own, or use a shop whose return process does not create credit memos inside the sales document run.
 
 ## Good to know {#good-to-know}
 

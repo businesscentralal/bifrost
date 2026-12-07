@@ -18,6 +18,8 @@ Tell Shopify what shipped, and bring the shop's payments into a cash receipt jou
 
 A fulfilment is a write to Shopify. A shipment that already has a fulfilment is refused. If the send fails before Shopify accepts it, the shipment can be tried again. A fulfilment that Shopify has accepted stays.
 
+![Example completed Shopify fulfilment with a tracking number](/img/guides/en-us/shopify-fulfilment-and-payments-result.png)
+
 ## Suggest payments into a journal {#suggest-payments}
 
 1. Check that the shop is enabled and that a cash receipt journal template and batch exist.
@@ -26,6 +28,8 @@ A fulfilment is a write to Shopify. A shipment that already has a fulfilment is 
 4. Review the suggested lines. They are written to the journal but not posted. Correct or delete lines as needed, then post the journal yourself.
 
 If the suggestion fails, the journal lines of that run are rolled back, so nothing is left half done.
+
+![Suggested payment lines in an unposted cash receipt journal](/img/guides/en-us/shopify-fulfilment-and-payments-journal.png)
 
 ## Example prompts {#example-prompts}
 

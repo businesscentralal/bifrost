@@ -14,9 +14,11 @@ Segðu Shopify hvað var sent og færðu greiðslur verslunarinnar í inngreiðs
 
 1. Bókaðu sölusendingu Shopify pöntunarinnar í Business Central eins og venjulega.
 2. Biddu um afhendingu fyrir þá bókuðu sendingu.
-3. Svarið staðfestir að Shopify hafi samþykkt afhendinguna. Opnaðu pöntunina á síðunni **Shopify Orders** til að sjá stöðu afhendingarinnar.
+3. Svarið staðfestir að Shopify hafi samþykkt afhendinguna. Opnaðu pöntunina á síðunni **Shopify-pantanir** til að sjá stöðu afhendingarinnar.
 
 Afhending er skrif í Shopify. Sendingu sem þegar hefur afhendingu er hafnað. Ef sendingin mistekst áður en Shopify samþykkir hana má reyna aftur. Afhending sem Shopify hefur samþykkt stendur.
+
+![Lokið dæmi um uppfyllingu í Shopify með rakningarnúmeri](/img/guides/is-is/shopify-fulfilment-and-payments-result.png)
 
 ## Leggja til greiðslur í bók {#suggest-payments}
 
@@ -26,6 +28,8 @@ Afhending er skrif í Shopify. Sendingu sem þegar hefur afhendingu er hafnað. 
 4. Farðu yfir tillögulínurnar. Þær eru skrifaðar í bókina en ekki bókaðar. Lagfærðu eða eyddu línum eftir þörfum og bókaðu síðan bókina sjálfur.
 
 Ef tillagan mistekst eru bókarlínur þeirrar keyrslu dregnar til baka, svo ekkert situr eftir hálfklárað.
+
+![Tillögur að greiðslum í óbókaðri inngreiðslubók](/img/guides/is-is/shopify-fulfilment-and-payments-journal.png)
 
 ## Dæmi um fyrirmæli {#example-prompts}
 

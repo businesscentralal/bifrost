@@ -9,6 +9,8 @@ description: "Step-by-step guides for the daily work with Bifröst Shopify: orde
 
 Step-by-step guides for the work you do with Bifröst Shopify. Set the app up first: see [Before you start](/shopify/#before-you-start). The app has no pages of its own, so you ask your assistant or integration to do the work and review the result on the Shopify Connector pages and the standard Business Central pages.
 
+The screenshots use example records. Replace their shop, item and document numbers with your own.
+
 | Guide | Use it to |
 |---|---|
 | [Bring Shopify orders in](/shopify/usage/orders/) | Import orders, create the sales order or invoice, and create the credit memo of a refund |
