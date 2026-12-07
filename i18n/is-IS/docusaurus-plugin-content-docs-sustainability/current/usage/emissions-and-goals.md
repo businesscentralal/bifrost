@@ -47,4 +47,12 @@ Endurtekið viðhald á sömu færslum uppfærir þær færslur. Það bókar ek
 
 Markmið sem þú sleppir í uppfærslu haldast óbreytt. Ef Business Central hafnar dagsetningu, ábyrgðaraðila eða öðru gildi skaltu leiðrétta vandann sem tilgreindur er og reyna aftur. Beiðni sem er hafnað vistar ekki hluta af uppfærslu árangursmats eða markmiða.
 
+## Dæmi um fyrirmæli {#example-prompts}
+
+Dæmin nota reikning, flokk og undirflokk R293. Undirbúðu flokkinn og undirflokkinn fyrst og notaðu eigin kóða.
+
+- "Stofnaðu eða uppfærðu sjálfbærnireikning R293 með heitinu Synthetic fuel, flokknum R293 og undirflokknum R293. Hafðu hann sem bókunarreikning og leyfðu beina bókun."
+- "Sýndu stöðu og nettóbreytingu sjálfbærnireiknings R293 á bókunardeginum í þessu dæmi."
+- "Taktu saman losun CO2, CH4 og N2O á reikningi R293 þennan dag eftir umfangi losunar. Útskýrðu tengsl talnanna við stöðu reikningsins."
+
 Næst: [undirbúðu, athugaðu og bókaðu sjálfbærnifærslubók](./journals.md). Fylgdu [notkunardæmunum](../user-scenarios.md) til að æfa allt ferlið.

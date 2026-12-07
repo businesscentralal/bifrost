@@ -47,4 +47,12 @@ A scorecard groups goals so that you can compare a baseline with current results
 
 Goals you leave out of an update remain in place. If Business Central refuses a date, owner or other value, correct the reported problem and try again; the refused request does not save a partial scorecard or goal update.
 
+## Example prompts
+
+These examples use account, category and subcategory R293. Prepare the category and subcategory first, and use your own codes.
+
+- "Create or update posting sustainability account R293 named Synthetic fuel, using category R293 and subcategory R293, and allow direct posting."
+- "Show the balance and net change for sustainability account R293 for the posting date used in this example."
+- "Summarize CO2, CH4 and N2O emissions for account R293 for that date, grouped by emission scope. Explain how the totals relate to its balance."
+
 Next: [prepare, check and post a sustainability journal](./journals.md). For an end-to-end practice sequence, follow the [user scenarios](../user-scenarios.md).

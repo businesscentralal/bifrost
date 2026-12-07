@@ -46,6 +46,8 @@ The preview uses Business Central's posting logic without saving the simulated e
 4. After successful posting, open **Sustainability Ledger Entries**. Filter to your posting date and account, then check the descriptions and quantities against the preview.
 5. Return to **Sustainability Journal** and check the batch's remaining lines.
 
+![Posted synthetic entries filtered to their sustainability account](/img/guides/en-us/sustainability-journals-ledger.png)
+
 Posting creates ledger entries. Repeating the request is not a way to undo them. If a posted entry is wrong, review the standard reversal process with the person responsible for posting; deleting an unposted line cannot correct a posted entry.
 
 ## Remove unposted lines
@@ -56,5 +58,13 @@ Posting creates ledger entries. Repeating the request is not a way to undo them.
 4. Run the check and preview again before posting the remaining lines.
 
 A selection containing a line outside the chosen batch is refused and the batch stays unchanged. Removing unposted lines does not post anything or delete ledger entries.
+
+## Example prompts
+
+These examples use account, category and subcategory R293. The journal examples use template TSTTMPL and batch R293. Prepare your own records first and substitute their codes. Review the preview before confirming posting.
+
+- "Add one unposted line to sustainability journal template TSTTMPL, batch R293, for account R293 on the work date. Use 10 litres of fuel and let the batch assign the document number."
+- "Check batch R293 under template TSTTMPL, then preview posting. Show the expected emissions and the number of lines to confirm."
+- "Post the reviewed batch R293 under template TSTTMPL with the line count from the preview, then show the posted ledger entry and any remaining journal lines."
 
 Next: [review emissions and goal progress](./emissions-and-goals.md), or work through the [user scenarios](../user-scenarios.md).
