@@ -40,4 +40,4 @@ Contract runs are bounded: you state the contracts and the expected number, and 
 
 The app adds no pages of its own. Review the results on the standard Service Management pages, such as **Service Orders**, **Service Quotes**, **Service Contracts** and **Posted Service Shipments**.
 
-Next: follow the [user scenarios](./user-scenarios.md), or read the [release notes](./release-notes.md).
+Next: follow [Service orders from quote to invoice](./usage/service-orders.md) in the usage guide, browse the [user scenarios](./user-scenarios.md), or read the [release notes](./release-notes.md).

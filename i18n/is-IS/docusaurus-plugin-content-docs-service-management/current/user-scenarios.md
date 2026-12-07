@@ -10,6 +10,8 @@ description: "Fylgdu þjónustuvinnu frá tilboði og úthlutun til bókunar, l�
 
 Þessi dæmi hjálpa þjónustustjóra eða þjónustukerfisstjóra að vinna þjónustuverkefni með aðstoð eða samþættingu og yfirfara niðurstöðuna í Business Central. Ljúktu fyrst við [forsendurnar](./index.md#before-you-start). Dæmin lýsa niðurstöðunni sem þú biður um; aðstoðin les tiltækar aðgerðir úr uppsettu umhverfi þínu.
 
+Í leiðbeiningunum [Þjónustupantanir frá tilboði að reikningi](./usage/service-orders.md) eru skrefin í réttri röð ásamt athugunum á stöðluðum þjónustusíðum.
+
 ## Breyttu tilboði í úthlutaða pöntun
 
 1. Veldu þjónustutilboðið og biddu aðstoðina að breyta því í þjónustupöntun. Yfirfarðu nýju pöntunina í Business Central.
@@ -30,8 +32,8 @@ description: "Fylgdu þjónustuvinnu frá tilboði og úthlutun til bókunar, l�
 
 ## Lánaðu lánstæki
 
-1. Veldu opnu pöntunarlínuna, bókuðu afhendingarlínuna eða lánstækjanúmerið.
-2. Biddu aðstoðina að lána lánstækið og síðan að taka á móti því þegar viðskiptavinurinn skilar því.
+1. Veldu þjónustuvörulínu á opinni pöntun og tiltækt lánstæki.
+2. Biddu aðstoðina um að lána tækið. Þegar viðskiptamaðurinn skilar því skaltu biðja um að taka við því og tilgreina pöntunarlínu, bókaða afhendingarlínu eða lánstækjanúmer.
 3. Yfirfarðu lánstækið og lánasögu þess í Business Central.
 
 **Niðurstaða:** lánstækið er lánað og móttekið með ferli Business Central og lánasagan varðveitist. Að breyta lánstækjanúmeri beint er ekki leiðin til að lána; notaðu lánsbeiðnina.
