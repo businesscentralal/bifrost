@@ -29,10 +29,18 @@ fyrir sjálfgefna vörpun sem gildir fyrir alla þjónustuaðila.
 
 1. Opnaðu **Færslur fyrirtækjakorta**.
 2. Veldu undir **Innflutningsvalkostir** **Uppruna**, **Frá dagsetningu** og **Til dagsetningar**.
-3. Til að stofna skjöl um leið skaltu kveikja á **Stofna skjöl fyrir valdar færslur** og færa inn **Heiti bókarsniðmáts** og **Heiti bókarkeyrslu**.
-4. Keyrðu innflutninginn. Hver færsla er lína með uppruna, færsluauðkenni þjónustuveitu, stöðu, dagsetningu,
+3. Keyrðu innflutninginn með **Stofna skjöl fyrir valdar færslur** slökkt. Hver færsla er lína með uppruna, færsluauðkenni þjónustuveitu, stöðu, dagsetningu,
    söluaðila, upphæð, gjaldmiðli, korti, notanda, flokki og teymi.
-5. Opnaðu línu til að sjá **Færsla fyrirtækjakorts** með **Víddum þjónustuveitu** sem þjónustuveitan sendi.
+4. Opnaðu línu til að sjá **Færsla fyrirtækjakorts** með **Víddum þjónustuveitu** sem þjónustuveitan sendi.
+
+## Stofnaðu skjöl úr innfluttum færslum
+
+Innflutningur og skjalastofnun eru tvær aðskildar keyrslur. Þegar kveikt er á **Stofna skjöl fyrir valdar færslur** sækir keyrslan ekkert frá þjónustuveitunni. Hún vinnur aðeins úr línum sem þú hefur þegar valið.
+
+1. Fluttu færslurnar fyrst inn, eins og að ofan, með rofann slökktan.
+2. Farðu yfir innfluttu línurnar og veldu þær sem á að vinna.
+3. Kveiktu á **Stofna skjöl fyrir valdar færslur** og færðu inn **Heiti bókarsniðmáts** og **Heiti bókarkeyrslu**.
+4. Keyrðu aftur. Valdar línur fá skjöl og staða þeirra breytist.
 
 Færsla hefur stöðuna Ný, Skjal stofnað, Bókarlína stofnuð, Bókuð eða Hunsuð. **Einkanotkun** sýnir að korthafinn merkti hana sem einkanotkun.
 

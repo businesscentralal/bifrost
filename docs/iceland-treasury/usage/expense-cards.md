@@ -29,10 +29,18 @@ Open **Expense Card Mappings**. Each row maps a value from the card provider to 
 
 1. Open **Expense Card Transactions**.
 2. Under **Import Options**, choose the **Source**, **From Date** and **To Date**.
-3. To create documents at the same time, turn on **Create Documents for Selected Rows** and enter the **Journal Template Name** and **Journal Batch Name**.
-4. Run the import. Each transaction is a row with source, provider transaction id, status, date,
+3. Run the import with **Create Documents for Selected Rows** turned off. Each transaction is a row with source, provider transaction id, status, date,
    merchant, amount, currency, card, user, category and team.
-5. Open a row to see **Expense Card Transaction** with the **Provider Dimensions** the provider sent.
+4. Open a row to see **Expense Card Transaction** with the **Provider Dimensions** the provider sent.
+
+## Create documents from imported transactions
+
+Importing and creating documents are two separate runs. With **Create Documents for Selected Rows** turned on, the run does not fetch anything from the provider. It only processes the rows you have already selected.
+
+1. Import the transactions first, as above, with the toggle off.
+2. Review the imported rows and select the ones to process.
+3. Turn on **Create Documents for Selected Rows** and enter the **Journal Template Name** and **Journal Batch Name**.
+4. Run it again. The selected rows get documents and their status changes.
 
 A transaction has the status New, Document Created, Journal Created, Posted or Ignored. **Private** shows
 that the card holder marked it as private use.
