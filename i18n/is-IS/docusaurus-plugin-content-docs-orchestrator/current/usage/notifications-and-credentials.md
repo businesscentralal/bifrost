@@ -16,6 +16,8 @@ Hér lærirðu að undirbúa það sem verk undir eftirliti eða keðja þarf: t
 
 Það að stofna tilvísunina eitt og sér setur ekki upp virka tengingu. Sjá [Auðkenni biðlara](/help/orchestrator/credentials-list/) og [Spjald auðkenni biðlara](/help/orchestrator/credentials-card/). Breytt auðkenni geta haft áhrif á öll verk sem nota tilvísunina.
 
+![Auðkenni þjónusta með stöðu þeirra](/img/guides/is-is/orchestrator-notifications-and-credentials-credentials-list.png)
+
 ## Vista afmarkanir og valkosti skýrslu
 
 1. Biddu aðstoðarmanninn að finna skýrsluna og opnaðu **Forsendur skýrslu** með tenglinum sem hann skilar.
@@ -25,6 +27,8 @@ Hér lærirðu að undirbúa það sem verk undir eftirliti eða keðja þarf: t
 5. Keyrðu skýrsluna með þessum valkostum og yfirfarðu úttakið áður en þú notar hana í endurteknu verki.
 
 Forstillingin tilheyrir notandanum sem vistaði hana; hver notandi á eina forstillingu fyrir hverja skýrslu. Tímasett verk eða keðja notar forstillingu þess notanda sem keyrir verkið. Valkostir sem eru gefnir sérstaklega fyrir keyrslu ganga framar. **Hreinsa forsendur** fjarlægir vistaða valkosti en heldur tilvísuninni í skýrsluna. Sjá [Forsendur skýrslu](/help/orchestrator/report-preset-card/).
+
+![Spjald vistaðra skýrslustillinga fyrir skýrslu](/img/guides/is-is/orchestrator-notifications-and-credentials-report-preset.png)
 
 ## Undirbúa Telegram- og tölvupósttilkynningar
 
@@ -36,5 +40,16 @@ Forstillingin tilheyrir notandanum sem vistaði hana; hver notandi á eina forst
 6. Notaðu aðstoðarhnapp viðtakandareitsins aðeins þegar þú ætlar að senda prófunartilkynningu til viðtakandans. Aðgerðin sendir raunverulega tilkynningu.
 
 Uppsetningin er sameiginleg fyrir verk fyrirtækisins, en viðtakandi er valinn fyrir hverja færslu undir eftirliti. **Engin** slekkur á tilkynningum fyrir færsluna. Tilkynningar geta innihaldið upplýsingar um verk; veldu því viðtakendur sem mega fá þær.
+
+![Uppsetning stjórnanda með stöðu Telegram-lykils](/img/guides/is-is/orchestrator-notifications-and-credentials-telegram-setup.png)
+
+## Dæmi um fyrirspurnir
+
+Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri niðurstöðu sem þú vilt; þú þarft ekki að nefna neina tæknilega aðgerð. Yfirfarðu svarið áður en þú treystir á það.
+
+- “Hvaða auðkenni þjónusta eru til og hafa gildin verið færð inn?”
+- “Sýndu mér vistaðar stillingar fyrir skýrsluna Færslulisti saldóskrár.”
+- “Finndu skýrslurnar um bókhaldslykilinn.”
+- “Er Telegram-vélmennið sett upp fyrir þetta fyrirtæki?”
 
 Sjá einstakar stillingar í [Uppsetningu Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/). Næst skaltu [setja verk undir eftirlit](./job-queue-supervision.md) eða [tímasetja keðju](./playbooks.md) og yfirfara tilkynningarnar áður en keyrsla hefst.

@@ -15,6 +15,10 @@ Use this guide to inspect table permissions and make controlled changes to selec
 
 The permissions shown describe your access; the page does not grant new rights. If **Edit records** or import is unavailable, ask an administrator to check your permissions instead of trying another route. See [permissions and data access](/documentation/end-customers/permissions/).
 
+![Table Data Management with the Home actions open](/img/guides/en-us/orchestrator-table-data-management.png)
+
+![Table permissions overview](/img/guides/en-us/orchestrator-table-data-permissions.png)
+
 ## Edit a small selection
 
 1. Select the intended table and choose **Edit records**.
@@ -23,6 +27,8 @@ The permissions shown describe your access; the page does not grant new rights. 
 4. Close the editor and check the same records through their normal Business Central page.
 
 Saving an edit changes the underlying records. Do not use table editing as a substitute for posting documents or the business process that owns the data.
+
+![Table editor showing one synthetic payment term](/img/guides/en-us/orchestrator-table-data-editor.png)
 
 ## Prepare and review an import
 
@@ -34,6 +40,8 @@ Saving an edit changes the underlying records. Do not use table editing as a sub
 
 The Excel preview works on the proposed rows before they are written. JSON import uses its own import flow; do not expect the Excel preview for a JSON file. Keep validation enabled and resolve reported errors rather than assuming all rows were imported.
 
+![Excel actions for export and import of table records](/img/guides/en-us/orchestrator-table-data-import.png)
+
 ## Review a table-copy mapping
 
 1. From **Bifrost Playbooks**, choose **Tools** > **Copy Tables Mapping**.
@@ -43,5 +51,14 @@ The Excel preview works on the proposed rows before they are written. JSON impor
 5. Choose **Copy Table Data** only after reviewing the mapping and scope. Review the destination records afterwards.
 
 Copying can insert or change destination records. A mapping is different from a view of the source table. **Show Filter as View** helps you inspect its selection before you act.
+
+## Example prompts
+
+Ask your assistant in your own words. These prompts describe the business result you want; you do not need to name any technical operation. Check the answer before you rely on it.
+
+- “Am I allowed to read and change the payment terms table?”
+- “Show me the payment term GUIDE-30D.”
+- “Give me a copy of that payment term before I change anything.”
+- “Change the description of payment term GUIDE-30D to “Net 30 days”.”
 
 Next: [build a playbook](./playbooks.md) only after the individual data operation has been reviewed. For the other Orchestrator tools, return to the [overview](/orchestrator/) or [playbook list help](/help/orchestrator/playbooks/).

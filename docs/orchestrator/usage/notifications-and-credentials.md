@@ -16,6 +16,8 @@ Use this guide to prepare the settings a supervised job or playbook needs: a cli
 
 Creating the reference alone does not configure a working connection. See [Client Credentials](/help/orchestrator/credentials-list/) and [Client Credentials Card](/help/orchestrator/credentials-card/). Changing credentials can affect every job that uses the reference.
 
+![Client credential references with their status](/img/guides/en-us/orchestrator-notifications-and-credentials-credentials-list.png)
+
 ## Save report filters and options
 
 1. Ask your assistant to find the report and open the **Report Request Preset** card from the link it returns.
@@ -25,6 +27,8 @@ Creating the reference alone does not configure a working connection. See [Clien
 5. Run the report with those options and review the output before using it in a recurring routine.
 
 A preset belongs to the user who saved it, with one preset per report for that user. A scheduled job or playbook uses the preset of its running user. Explicit options supplied for a run take precedence. **Clear Preset** removes saved options but keeps the report reference. See [Report Request Preset](/help/orchestrator/report-preset-card/).
+
+![Report request preset card for a report](/img/guides/en-us/orchestrator-notifications-and-credentials-report-preset.png)
 
 ## Prepare Telegram and e-mail notifications
 
@@ -36,5 +40,16 @@ A preset belongs to the user who saved it, with one preset per report for that u
 6. Use the recipient field's assistance action only when you intend to send a test notification to that recipient. It sends a real notification.
 
 The setup is shared by jobs in the company; recipients belong to individual supervised entries. **None** disables notifications for an entry. Notification content can include job information, so choose recipients who are entitled to receive it.
+
+![Orchestrator setup with the Telegram bot token status](/img/guides/en-us/orchestrator-notifications-and-credentials-telegram-setup.png)
+
+## Example prompts
+
+Ask your assistant in your own words. These prompts describe the business result you want; you do not need to name any technical operation. Check the answer before you rely on it.
+
+- “Which client credential references exist, and have their values been entered?”
+- “Show me the saved options for the Detail Trial Balance report.”
+- “Find the reports about the chart of accounts.”
+- “Is the Telegram bot set up for this company?”
 
 For the individual settings, see [Orchestrator Setup](/help/orchestrator/orchestrator-setup/). Next, [supervise a job](./job-queue-supervision.md) or [schedule a playbook](./playbooks.md#schedule-the-checked-routine) and review its notification settings before it runs.

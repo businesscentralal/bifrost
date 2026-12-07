@@ -26,6 +26,12 @@ Stjórnunarvinnsluröðin fylgist með þeim færslum sem þú bætir við. Aðr
 
 Á [venjulegu færsluspjaldi](/help/orchestrator/job-queue-entry-card/) sést hvort eftirlit sé virkt. Á [spjaldi færslu undir eftirliti](/help/orchestrator/scheduled-entry-card/) eru áætlun, endurprófunarreglur og tilkynningar stilltar.
 
+![Listi yfir vinnsluraðafærslur með verki undir eftirliti](/img/guides/is-is/orchestrator-job-queue-supervision-entries.png)
+
+![Spjald vinnsluraðafærslu með aðgerðinni til að bæta við Bifröst stjórnandann](/img/guides/is-is/orchestrator-job-queue-supervision-entry-card.png)
+
+![Spjald vinnsluraðarafærslu með áætlun, endurprófunarreglu og tilkynningum](/img/guides/is-is/orchestrator-job-queue-supervision-scheduled-entry.png)
+
 ## Endurnýta keyrsluáætlun
 
 1. Á uppsetningarsíðu stjórnandans skaltu velja **Endurtekningarsniðmát** og stofna sniðmát með kóða og lýsingu sem segir til hvers það er.
@@ -34,6 +40,8 @@ Stjórnunarvinnsluröðin fylgist með þeim færslum sem þú bætir við. Aðr
 4. Yfirfarðu áætlun færslunnar áður en þú opnar hana fyrir keyrslu.
 
 Sniðmátið geymir endurnýtanlega áætlun, ekki afrit af verkinu. Sjá reitina á [Endurtekningarsniðmáti vinnsluraða](/help/orchestrator/recurring-template/) og listann [Endurtekningarsniðmát vinnsluraða](/help/orchestrator/recurring-templates/).
+
+![Endurtekningarsniðmát með vikudögum, tímabili og bili milli keyrslna](/img/guides/is-is/orchestrator-job-queue-supervision-recurring-template.png)
 
 ## Bregðast við villu og láta ábyrgðaraðila vita
 
@@ -44,5 +52,14 @@ Sniðmátið geymir endurnýtanlega áætlun, ekki afrit af verkinu. Sjá reitin
 5. Veldu **Keyra einu sinni (forgrunni)** aðeins þegar þú ætlar að keyra verkið strax. Aðgerðin keyrir afrit einu sinni og getur breytt viðskiptagögnum.
 
 **Endurræsa vinnsluröð** á uppsetningarsíðunni endurræsir stjórnunarvinnsluröðina; hún endurtímasetur ekki eitt tiltekið verk. Tölvupóstur og Telegram þurfa sérstaka uppsetningu. Haltu áfram í [tilkynningar og auðkenni](./notifications-and-credentials.md).
+
+## Dæmi um fyrirspurnir
+
+Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri niðurstöðu sem þú vilt; þú þarft ekki að nefna neina tæknilega aðgerð. Yfirfarðu svarið áður en þú treystir á það.
+
+- “Er vinnsluraðastjórinn í gangi og hversu mörg verk eru undir eftirliti?”
+- “Hvaða verk undir eftirliti hafa mistekist frá því þau heppnuðust síðast?”
+- “Sýndu mér endurtekningarsniðmátin sem ég get notað fyrir verk undir eftirliti.”
+- “Settu verkið sem keyrir skýrsluna Bókhaldslykill undir eftirlit og hafðu það lokað þar til ég hef yfirfarið áætlunina.”
 
 Næst: [búa til og keyra keðjur](./playbooks.md) og nota sama eftirlit til að skoða tímasettar keyrslur þeirra.

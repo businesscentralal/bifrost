@@ -15,6 +15,8 @@ Use this guide to turn a repeatable Business Central task into a playbook and re
 
 There is no separate template gallery on the card. An imported playbook supplies reusable steps; the **Playbook Template Editor** edits the input of an individual step. See [the playbook list](/help/orchestrator/playbooks/) and [card](/help/orchestrator/playbook-card/).
 
+![Playbook card with steps and the last execution](/img/guides/en-us/orchestrator-playbooks-card.png)
+
 ## Arrange steps and prepare their input
 
 1. On the card, add a row under **Steps**. Give it a sequence number and description.
@@ -26,6 +28,10 @@ There is no separate template gallery on the card. An imported playbook supplies
 
 An **Action** step treats a false success condition as a failure. For a **Check** step it is an answer to branch on. A transform prepares data for later steps rather than writing Business Central records. Use the [steps help](/help/orchestrator/playbook-steps/), [template editor help](/help/orchestrator/playbook-template-editor/) and [request template help](/help/orchestrator/playbook-step-template-fact-box/) for the detailed controls.
 
+![Request template of the selected step on the playbook card](/img/guides/en-us/orchestrator-playbooks-template-editor.png)
+
+![Playbook steps with the second step selected](/img/guides/en-us/orchestrator-playbooks-steps.png)
+
 ## Add conditions to the selected step
 
 1. Select a step under **Steps**, then add its rules under **Step Conditions**.
@@ -34,6 +40,8 @@ An **Action** step treats a false success condition as a failure. For a **Check*
 4. Review the rules again after changing the selected step or its input.
 
 See [Step Conditions](/help/orchestrator/playbook-conditions/) for comparison options. Keep the first trial small enough to check the expected branch by hand.
+
+![Start and success conditions of the selected step](/img/guides/en-us/orchestrator-playbooks-conditions.png)
 
 ## Run once and read the result
 
@@ -45,11 +53,24 @@ See [Step Conditions](/help/orchestrator/playbook-conditions/) for comparison op
 
 See [execution log](/help/orchestrator/playbook-instances/), [instance card](/help/orchestrator/playbook-instance-card/) and [step logs](/help/orchestrator/playbook-step-logs/). Running again can repeat earlier actions, so correct the cause and check the records first.
 
+![Playbook execution detail with status and counters](/img/guides/en-us/orchestrator-playbooks-instance.png)
+
+![Step log and response of the selected step in the execution detail](/img/guides/en-us/orchestrator-playbooks-step-logs.png)
+
 ## Schedule the checked routine
 
 1. On the playbook card, choose **Schedule** once the manual result is correct.
 2. Select a recurring template and check the category, retry policy and notification choices in [Schedule Playbook](/help/orchestrator/schedule-playbook/), then confirm.
 3. The card now shows **Scheduled**. Choose **Orchestrator Entry** to inspect or change the schedule; the Schedule action is disabled while a schedule already exists.
 4. Follow [job queue supervision](./job-queue-supervision.md) to review retries, notifications and the underlying job queue entry.
+
+## Example prompts
+
+Ask your assistant in your own words. These prompts describe the business result you want; you do not need to name any technical operation. Check the answer before you rely on it.
+
+- “Check whether the playbook GUIDE-STATUS is safe to run.”
+- “Run the status check playbook now and tell me how many steps ran.”
+- “Schedule it to run every weekday between 08:00 and 17:00 using the weekday schedule.”
+- “Show me how the last run of that playbook went and whether any step failed.”
 
 A scheduled run uses the permissions of its job queue user. If the routine needs report options or notifications, prepare [report presets and notification setup](./notifications-and-credentials.md) for that user before scheduling it.

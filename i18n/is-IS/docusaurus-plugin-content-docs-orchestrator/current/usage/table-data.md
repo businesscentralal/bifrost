@@ -15,6 +15,10 @@ Hér lærirðu að skoða töfluheimildir og gera afmarkaðar breytingar á fær
 
 Heimildirnar sem birtast lýsa aðgangi þínum; síðan veitir ekki nýjar heimildir. Ef **Breyta færslum** eða innflutningur er ekki tiltækur skaltu biðja kerfisstjóra að athuga heimildirnar í stað þess að leita annarrar leiðar. Sjá [heimildir og aðgang að gögnum](/documentation/end-customers/permissions/).
 
+![Vinna með töflugögn með aðgerðum undir Heim opnum](/img/guides/is-is/orchestrator-table-data-management.png)
+
+![Yfirlit yfir töfluheimildir](/img/guides/is-is/orchestrator-table-data-permissions.png)
+
 ## Breyta fáum völdum færslum
 
 1. Veldu viðeigandi töflu og svo **Breyta færslum**.
@@ -23,6 +27,8 @@ Heimildirnar sem birtast lýsa aðgangi þínum; síðan veitir ekki nýjar heim
 4. Lokaðu ritlinum og skoðaðu sömu færslur á venjulegri síðu þeirra í Business Central.
 
 Vistuð breyting breytir færslunum sjálfum. Notaðu ekki töfluritil í stað þess að bóka skjöl eða fylgja því viðskiptaferli sem á gögnin.
+
+![Töfluritill með einum tilbúnum greiðsluskilmála](/img/guides/is-is/orchestrator-table-data-editor.png)
 
 ## Undirbúa og yfirfara innflutning
 
@@ -34,6 +40,8 @@ Vistuð breyting breytir færslunum sjálfum. Notaðu ekki töfluritil í stað 
 
 Excel-forskoðunin vinnur með fyrirhugaðar línur áður en þær eru skrifaðar. JSON-innflutningur fer sína eigin leið; ekki búast við Excel-forskoðun fyrir JSON-skrá. Hafðu sannprófun virka og leystu villur sem koma fram í stað þess að gera ráð fyrir að allar línur hafi verið fluttar inn.
 
+![Excel-aðgerðir til að flytja töflufærslur út og inn](/img/guides/is-is/orchestrator-table-data-import.png)
+
 ## Yfirfara vörpun við töfluafritun
 
 1. Í **Bifröst keðjur** skaltu velja **Verkfæri** > **Töfluafritun - vörpun**.
@@ -43,5 +51,14 @@ Excel-forskoðunin vinnur með fyrirhugaðar línur áður en þær eru skrifað
 5. Veldu **Afrita töfluggögn** aðeins eftir að vörpun og umfang hafa verið yfirfarin. Skoðaðu viðtökufærslurnar að því loknu.
 
 Afritun getur stofnað eða breytt færslum í viðtökutöflu. Vörpun er annað en sýn á upprunatöfluna. **Sýna afmörkun sem sjónarhorn** hjálpar þér að skoða valið áður en þú framkvæmir aðgerð.
+
+## Dæmi um fyrirspurnir
+
+Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri niðurstöðu sem þú vilt; þú þarft ekki að nefna neina tæknilega aðgerð. Yfirfarðu svarið áður en þú treystir á það.
+
+- “Má ég lesa og breyta töflunni með greiðsluskilmálum?”
+- “Sýndu mér greiðsluskilmálann GUIDE-30D.”
+- “Gefðu mér afrit af þessum greiðsluskilmála áður en ég breyti einhverju.”
+- “Breyttu lýsingu greiðsluskilmálans GUIDE-30D í „Nettó 30 dagar“.”
 
 Næst: [búa til keðju](./playbooks.md), eftir að gagnavinnslan sjálf hefur verið yfirfarin. Aðrar aðgerðir stjórnandans eru á [yfirlitssíðunni](/orchestrator/) og í [hjálp keðjulistans](/help/orchestrator/playbooks/).

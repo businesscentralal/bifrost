@@ -26,6 +26,12 @@ The management job monitors the entries you add. It does not make every job in t
 
 The [standard entry card](/help/orchestrator/job-queue-entry-card/) shows whether supervision is enabled. The [Orchestrator entry card](/help/orchestrator/scheduled-entry-card/) owns the schedule, retries and notifications.
 
+![Job queue entries list with a supervised report job](/img/guides/en-us/orchestrator-job-queue-supervision-entries.png)
+
+![Job queue entry card with the Add to Bifrost Orchestrator action](/img/guides/en-us/orchestrator-job-queue-supervision-entry-card.png)
+
+![Orchestrator entry card with schedule, retry policy and notification settings](/img/guides/en-us/orchestrator-job-queue-supervision-scheduled-entry.png)
+
 ## Reuse a recurring schedule
 
 1. On Orchestrator Setup, choose **Recurring Templates**, then create a template with a code and a useful description.
@@ -34,6 +40,8 @@ The [standard entry card](/help/orchestrator/job-queue-entry-card/) shows whethe
 4. Review the entry's resulting schedule before making it available to run.
 
 A template is a reusable schedule, not a copy of the job itself. See [Recurring Template](/help/orchestrator/recurring-template/) for the schedule fields and [Recurring Templates](/help/orchestrator/recurring-templates/) for the list.
+
+![Recurring template with weekdays, time window and interval](/img/guides/en-us/orchestrator-job-queue-supervision-recurring-template.png)
 
 ## Retry a failed job and notify its owner
 
@@ -44,5 +52,14 @@ A template is a reusable schedule, not a copy of the job itself. See [Recurring 
 5. Use **Run once (foreground)** only when you intend to execute the job immediately. It runs a copy once and can change business data.
 
 **Restart Job Queue** on setup restarts the management job; it is different from rescheduling one supervised job. E-mail and Telegram need their own setup: continue with [notifications and credentials](./notifications-and-credentials.md).
+
+## Example prompts
+
+Ask your assistant in your own words. These prompts describe the business result you want; you do not need to name any technical operation. Check the answer before you rely on it.
+
+- “Is the job scheduler running, and how many jobs are under supervision?”
+- “Which supervised jobs have failed since they last succeeded?”
+- “Show me the recurring schedules I can reuse for supervised jobs.”
+- “Put the chart of accounts report job under supervision and keep it blocked until I have checked its schedule.”
 
 Next: [build and run playbooks](./playbooks.md), then use the same supervision tools to review their scheduled runs.

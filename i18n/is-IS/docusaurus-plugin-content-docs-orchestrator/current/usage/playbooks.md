@@ -15,6 +15,8 @@ Hér lærirðu að setja endurtekið verk í Business Central upp sem keðju og 
 
 Á spjaldinu er ekki sérstakt safn sniðmáta. Innflutt keðja leggur til endurnýtanleg skref, en **Ritill keðjusniðmáts** er notaður til að breyta inntaki einstaks skrefs. Sjá [keðjulistann](/help/orchestrator/playbooks/) og [keðjuspjaldið](/help/orchestrator/playbook-card/).
 
+![Spjald keðju með skrefum og síðustu keyrslu](/img/guides/is-is/orchestrator-playbooks-card.png)
+
 ## Raða skrefum og undirbúa inntak
 
 1. Bættu línu við undir **Skref** á spjaldinu. Skráðu raðnúmer og lýsingu.
@@ -26,6 +28,10 @@ Hér lærirðu að setja endurtekið verk í Business Central upp sem keðju og 
 
 Skref af gerðinni **Aðgerð** lítur á ósatt árangursskilyrði sem villu. Fyrir **Athugun** er það svar sem velur framhaldsleið. Umbreyting undirbýr gögn fyrir síðari skref í stað þess að skrifa í færslur Business Central. Sjá nánar [Keðjuskref](/help/orchestrator/playbook-steps/), [Ritil keðjusniðmáts](/help/orchestrator/playbook-template-editor/) og [Sniðmát beiðni](/help/orchestrator/playbook-step-template-fact-box/).
 
+![Sniðmát beiðni valins skrefs á spjaldi keðju](/img/guides/is-is/orchestrator-playbooks-template-editor.png)
+
+![Skref keðju þar sem annað skrefið er valið](/img/guides/is-is/orchestrator-playbooks-steps.png)
+
 ## Setja skilyrði á valið skref
 
 1. Veldu skref undir **Skref** og bættu reglum við undir **Skilyrði skrefa**.
@@ -34,6 +40,8 @@ Skref af gerðinni **Aðgerð** lítur á ósatt árangursskilyrði sem villu. F
 4. Yfirfarðu reglurnar aftur þegar þú skiptir um valið skref eða breytir inntaki þess.
 
 Í [Skilyrðum skrefa](/help/orchestrator/playbook-conditions/) er farið yfir samanburðarvalkosti. Hafðu fyrstu prófunina svo litla að þú getir sjálf eða sjálfur athugað hvort rétt leið sé farin.
+
+![Upphafs- og árangursskilyrði valins skrefs](/img/guides/is-is/orchestrator-playbooks-conditions.png)
 
 ## Keyra einu sinni og skoða niðurstöðuna
 
@@ -45,11 +53,24 @@ Skref af gerðinni **Aðgerð** lítur á ósatt árangursskilyrði sem villu. F
 
 Sjá [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/), [keyrsluspjaldið](/help/orchestrator/playbook-instance-card/) og [skrefaskrána](/help/orchestrator/playbook-step-logs/). Endurkeyrsla getur endurtekið fyrri aðgerðir. Leystu því orsök villunnar og athugaðu færslurnar fyrst.
 
+![Keyrsluupplýsingar keðju með stöðu og talningum](/img/guides/is-is/orchestrator-playbooks-instance.png)
+
+![Skrefaskrá og svar valins skrefs í keyrsluupplýsingum](/img/guides/is-is/orchestrator-playbooks-step-logs.png)
+
 ## Tímasetja yfirfarna keðju
 
 1. Þegar niðurstaða handvirkrar keyrslu er rétt skaltu velja **Tímasetja** á keðjuspjaldinu.
 2. Veldu endurtekningarsniðmát og yfirfarðu flokk, endurprófunarreglur og tilkynningar í [Tímasetja keðju](/help/orchestrator/schedule-playbook/) og staðfestu.
 3. Nú sést á spjaldinu að keðjan er tímasett. Veldu **Vinnsluraðarstjórafærsla** til að skoða eða breyta áætluninni. Ekki er hægt að velja Tímasetja meðan áætlun er þegar til.
 4. Fylgdu [leiðbeiningum um eftirlit með vinnsluröðum](./job-queue-supervision.md) til að skoða endurkeyrslur, tilkynningar og vinnsluraðafærsluna sjálfa.
+
+## Dæmi um fyrirspurnir
+
+Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri niðurstöðu sem þú vilt; þú þarft ekki að nefna neina tæknilega aðgerð. Yfirfarðu svarið áður en þú treystir á það.
+
+- “Athugaðu hvort keðjan GUIDE-STATUS sé óhætt að keyra.”
+- “Keyrðu stöðuathugunarkeðjuna núna og segðu mér hversu mörg skref voru keyrð.”
+- “Tímasettu hana á hverjum virkum degi milli 08:00 og 17:00 með virkra daga áætluninni.”
+- “Sýndu mér hvernig síðasta keyrsla keðjunnar gekk og hvort eitthvert skref mistókst.”
 
 Tímasett keyrsla notar heimildir notandans sem keyrir vinnsluröðina. Ef keðjan þarf skýrslustillingar eða tilkynningar skaltu undirbúa [forstillingar og tilkynningar](./notifications-and-credentials.md) fyrir þann notanda áður en hún er tímasett.
