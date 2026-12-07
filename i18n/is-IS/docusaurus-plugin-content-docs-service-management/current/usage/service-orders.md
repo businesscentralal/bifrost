@@ -19,6 +19,8 @@ Fylgdu þessum leiðbeiningum til að skipuleggja vinnu út frá samþykktu þj�
 
 Þjónustuvörulína tilgreinir tækið sem er til viðgerðar eða viðhalds. Þjónustulínur hennar tilgreina forða, varahluti og gjöld. Úthlutun forða ráðstafar fyrirhuguðum vinnustundum á þjónustuvörulínuna en reikningsfærir þær ekki.
 
+![Þjónustutilboð SQ000001 fyrir tilbúinn viðskiptamann með einni þjónustuvörulínu, sýnt í Business Central með íslensku viðmóti.](/img/guides/is-is/service-management-service-orders-quote.png)
+
 ## Breyttu tilboðinu í pöntun
 
 1. Segðu aðstoðinni hvaða þjónustutilboði á að breyta. Tilgreindu tilboðsnúmerið og biddu hana um að gera þjónustupöntun.
@@ -37,6 +39,8 @@ Umbreytingin notar staðlaða ferlið **Gera pöntun** í Business Central. Þa�
 5. Ef áætlunin breytist skaltu biðja um að breyta úthlutuninni og yfirfara nýjan forða og tímafjölda.
 
 Úthlutun utan þjónustusvæðis er hafnað nema þú samþykkir hana sérstaklega. Leiðréttu svæðið eða samþykktu undantekninguna að yfirlögðu ráði. Ekki er hægt að úthluta á pantanir eða þjónustuvörulínur sem er lokið með þessu ferli.
+
+![Úthlutun forða á þjónustupöntun: virk úthlutun upp á 20 klukkustundir fyrir einn forða á þjónustuvörulínunni, sýnd með íslensku viðmóti.](/img/guides/is-is/service-management-service-orders-allocation.png)
 
 ## Gefðu pöntunina út
 
@@ -66,6 +70,8 @@ Bókun breytir bókhaldi og birgðum. Það afturkallar ekki bókun að endurtak
 
 Ef reikningsfæra á nokkrar samræmanlegar afhendingar saman skaltu biðja aðstoðina um að safna þeim á óbókaðan þjónustureikning. Yfirfarðu reikninginn, forskoðaðu bókun hans og staðfestu bókunina sérstaklega.
 
+![Bókaður þjónustureikningur sem varð til úr pöntuninni, með viðskiptamanni, pöntunarnúmeri og forðalínu, sýndur með íslensku viðmóti.](/img/guides/is-is/service-management-service-orders-posted-invoice.png)
+
 ## Afturkallaðu afhendingu eða notkun þegar skilyrði leyfa
 
 1. Opnaðu **Bókaðar þjónustuafhendingar** og finndu afhendinguna sem á að leiðrétta. Tilgreindu línurnar og athugaðu hvort þær hafi verið reikningsfærðar eða notaðar.
@@ -77,6 +83,8 @@ Ef reikningsfæra á nokkrar samræmanlegar afhendingar saman skaltu biðja aðs
 Afturköllun varðveitir bókuðu afhendinguna og bætir við leiðréttingarfærslum. Upprunalega pöntunarlínan þarf enn að vera til og Business Central þarf að leyfa bakfærslu vörufærslnanna. Ekki er hægt að afturkalla afhendingarlínur sem stofnuðu þjónustuvörur. Ekki er heldur hægt að leiðrétta reikningsfærðar línur með afturköllun afhendingar eða notkunar; notaðu kreditreikning þjónustu til að leiðrétta reikningsfærðar upphæðir.
 
 Notaðu sérstaka, óreikningsfærða afhendingu þegar þú prófar afturköllun í fyrsta sinn. Afhending sem þegar hefur verið reikningsfærð samkvæmt kaflanum hér á undan hentar ekki sem dæmi um afturköllun afhendingar.
+
+![Bókaðar afhendingarlínur þjónustu eftir afturköllun: upphaflega línan og leiðréttingarlína með neikvæðu magni, sýndar með íslensku viðmóti.](/img/guides/is-is/service-management-service-orders-undo-result.png)
 
 ## Lánaðu og taktu við lánstæki
 

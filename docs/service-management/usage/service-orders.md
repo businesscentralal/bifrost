@@ -19,6 +19,8 @@ Use this guide to turn an accepted service quote into planned work, invoice the 
 
 A service item line identifies the equipment being serviced. Its service lines describe the resources, parts and charges. A resource allocation reserves planned hours against the service item line; it does not invoice those hours.
 
+![Service quote SQ000001 for a synthetic customer with one service item line, shown in Business Central in English.](/img/guides/en-us/service-management-service-orders-quote.png)
+
 ## Turn the quote into an order
 
 1. Tell your assistant which service quote to convert. Include the quote number and ask it to make a service order.
@@ -37,6 +39,8 @@ Converting uses Business Central's **Make Order** process. It creates the servic
 5. If the plan changes, ask to reallocate the existing allocation and review the new resource and hours.
 
 An allocation outside the service zone is refused unless you explicitly accept it. Resolve the mismatch or approve the exception deliberately. Finished orders or finished service item lines cannot be allocated through this process.
+
+![Resource allocations for a service order: an active allocation of 20 hours for one resource on the service item line, shown in English.](/img/guides/en-us/service-management-service-orders-allocation.png)
 
 ## Release the order
 
@@ -66,6 +70,8 @@ Posting changes your books and stock. Repeating a posting request is not a way t
 
 For several compatible shipments billed together, ask your assistant to collect the shipments on an unposted service invoice. Review it, preview its posting and confirm the posting separately.
 
+![Posted service invoice created from the order, with the customer, the order number and the resource line, shown in English.](/img/guides/en-us/service-management-service-orders-posted-invoice.png)
+
 ## Undo an eligible shipment or consumption
 
 1. Open **Posted Service Shipments** and find the shipment to correct. Identify the affected lines and check whether they have been invoiced or consumed.
@@ -77,6 +83,8 @@ For several compatible shipments billed together, ask your assistant to collect 
 Undo keeps the posted shipment and adds correcting entries. The original order line must still exist, and Business Central must allow the item entries to be reversed. Shipment undo refuses lines that created service items. Invoiced lines cannot be corrected with shipment or consumption undo; use the service credit memo process for invoiced amounts.
 
 Use a separate, uninvoiced shipment when trying an undo for the first time. The invoice from the previous section is not an eligible shipment-undo example.
+
+![Posted service shipment lines after an undo: the original shipment line and its negative correction line, shown in English.](/img/guides/en-us/service-management-service-orders-undo-result.png)
 
 ## Lend and receive a loaner
 
