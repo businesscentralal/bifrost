@@ -38,8 +38,8 @@ period: what is paid, the tax base, deductions and the amounts that make up the 
 
 ## Print a payslip
 
-Run the **Iceland Payslip** report for an employee and period to print their payslip from the
-payslip lines.
+Ask your assistant to prepare a payslip PDF from the saved payslip lines for the employee and period.
+Choose English or Icelandic, open the returned PDF and use the PDF viewer to print it.
 
 ![A payslip for September 2026](/img/guides/en-us/iceland-skilagrein-payslip.png)
 
@@ -52,3 +52,5 @@ kennitala masked unless you ask for it in full.
 - Preview the September 2026 payslip for employee VIDR-E1 on a monthly salary of 700,000. Do not save it.
 - What would be withheld and what is the net pay on that payslip?
 - Give me the payslip LS-VIDR1 as a PDF in English, and then in Icelandic.
+
+Next, follow [Payroll withholding return](/iceland/payroll-withholding-return/) to review the return.

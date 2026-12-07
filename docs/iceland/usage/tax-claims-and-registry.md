@@ -6,6 +6,8 @@ description: "Review late-tax claims, see which payments are reported for contra
 
 # Tax claims, contractors and the national registry
 
+Use this guide to review late-tax claims, trace contractor payments and check the local national registry.
+
 ## Tax claims
 
 **Late-tax claims** lists the claims for late tax (vanskilaskattur) for employees. Each claim shows the
@@ -19,6 +21,15 @@ import, which is kept with its total and line count so you can compare it to the
 Payments to vendors marked **Gagnaskil Contractor** on the vendor card are collected into the contractor
 statement. **Contractor Payment Sources** shows, for a submission, which vendor ledger entries make up
 each recipient's amount (vendor, posting date and amount in local currency).
+
+1. Mark the vendor as a contractor and enter their registration number as described in
+   [Set up Bifröst Iceland](/iceland/usage/iceland-setup/#mark-a-contractor-on-the-vendor-card).
+2. Prepare a contractor statement for the payment year. It collects payments and refunds by posting
+   date and leaves reversed entries out. Review the draft before sending it.
+3. Open the draft from **Gagnaskil** and expand **Contractor payments**. Compare each source entry,
+   vendor, posting date and paid amount with the recipient's total.
+
+![Payment sources on a draft contractor statement](/img/guides/en-us/iceland-tax-claims-and-registry-contractor-payment-sources.png)
 
 ## The national registry and fade reasons
 
@@ -37,3 +48,5 @@ environment; give access only to those who need it.
 - Import the file and list the open late-tax claims with employee, amount and date.
 - Which employees have an open late-tax claim, and what is the total?
 - Is there a national registry loaded, and how many entries does it hold?
+
+Next, [review an annual return](/iceland/usage/gagnaskil/) before sending it.

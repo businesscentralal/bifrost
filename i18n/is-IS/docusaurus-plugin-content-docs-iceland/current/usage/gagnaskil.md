@@ -10,13 +10,13 @@ Gagnaskil eru árlegu miðarnir sem sendir eru til Skattsins, svo sem launamiða
 fjármagnstekjumiðar, hlutafjármiðar og bifreiðahlunnindi. Hvert skil er geymt í Business Central sem
 skilafærsla með móttakendum og gildum hvers reits.
 
-## Hvað má senda
+## Hvað má senda {#what-can-be-submitted}
 
 Laun, verktakagreiðslur, fjármagnstekjur, hlutafjármiða, stofnfjármiða og stofnsjóðsmiða,
 atvinnuleysisbætur, lífeyrissjóði, sveitarfélög, almannaheillafélög, tryggingafélög, TR-miða og
 bifreiðahlunnindi.
 
-## Undirbúa skil
+## Undirbúa skil {#prepare-a-submission}
 
 Opnaðu **Gagnaskil**. Hver færsla sýnir tekjuár, tegund miða, kennitölu greiðanda og stöðu (Drög, Staðfest,
 Sent, Samþykkt, Hafnað eða Leiðrétt).
@@ -39,7 +39,7 @@ yfirfer línurnar áður en skilin eru búin til.
 
 ![Reitir á drögunum](/img/guides/is-is/iceland-gagnaskil-field-values.png)
 
-## Hluthafar, arður, bifreiðar og stofnfé
+## Hluthafar, arður, bifreiðar og stofnfé {#shareholders-dividends-car-data-and-co-op-capital}
 
 - **Hluthafaskrá (hlutafjármiði)** og **Uppsetning arðs** geyma hluthafa, hlutafé og jöfnunarhlutabréf
   og fjárhagsreikningana fyrir arð og staðgreiðslu af honum.
@@ -53,13 +53,13 @@ yfirfer línurnar áður en skilin eru búin til.
 ![Bifreiðagögn](/img/guides/is-is/iceland-gagnaskil-car-data.png)
 - Færslur stofnfjár renna í stofnfjármiðann.
 
-## Yfirfara og senda
+## Yfirfara og senda {#review-and-send}
 
 Yfirfarðu skilin, staðfestu þau og sendu þau síðan. Byrjaðu á **prófunarumhverfi** Skattsins í
 **Uppsetning Bifröst Ísland**. Eftir sendingu eru staða og kvittun frá Skattinum geymd á skilunum; ef þeim
 er hafnað kemur ástæðan fram. Samþykkt skil eru leiðrétt með nýjum skilum sem vísa í þau fyrri.
 
-## Dæmi um fyrirmæli
+## Dæmi um fyrirmæli {#example-prompts}
 
 - Sýndu mér drög að lífeyrissjóðsmiða fyrir 2025 og hver er á honum.
 - Búðu til drög að lífeyrissjóðsmiða fyrir 2025 út frá innlestrarlínum. Ekki senda þau.

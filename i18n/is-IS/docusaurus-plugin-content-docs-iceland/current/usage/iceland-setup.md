@@ -9,7 +9,7 @@ description: "Keyrðu uppsetningarleiðsögn Bifröst Ísland, opnaðu uppsetnin
 Þessi leiðbeining fer með þig í gegnum fyrstu uppsetningu Bifröst Ísland í Business Central. Þetta þarf að
 gera einu sinni fyrir hvert fyrirtæki. Í [yfirlitinu](/iceland/) kemur fram hvað hver þjónusta þarf.
 
-## Keyra uppsetningarleiðsögnina
+## Keyra uppsetningarleiðsögnina {#run-the-setup-wizard}
 
 ![Uppsetningarleiðsögn Bifröst Ísland, fyrsta skref](/img/guides/is-is/iceland-iceland-setup-setup-wizard.png)
 
@@ -20,7 +20,7 @@ gera einu sinni fyrir hvert fyrirtæki. Í [yfirlitinu](/iceland/) kemur fram hv
 3. Veldu **Áfram** til að sjá biðlara tenginga, sláðu inn innskráningarupplýsingarnar sem þú hefur og
    veldu **Ljúka**.
 
-## Uppsetning Bifröst Ísland
+## Uppsetning Bifröst Ísland {#iceland-setup}
 
 ![Síðan Uppsetning Bifröst Ísland](/img/guides/is-is/iceland-iceland-setup-iceland-setup.png)
 
@@ -31,14 +31,14 @@ Gagnatorg. Síðan segir aðeins hvort innskráningarupplýsingar séu geymdar e
 síðunni opna grunngögn Skilagreinar (innheimtuaðila, lífeyrissjóði, stéttarfélög, lífeyrisauka og
 endurhæfingarsjóði), einingar þjóðskrár og verðskrána.
 
-## Upplýsingar um fyrirtæki
+## Upplýsingar um fyrirtæki {#company-information}
 
 ![Upplýsingar um fyrirtæki með íslensku reitunum](/img/guides/is-is/iceland-iceland-setup-company-information.png)
 
-Skatturinn les kennitölu fyrirtækisins úr **Kennitala** í **Upplýsingar um fyrirtæki**. Gakktu úr skugga um
+Skatturinn les kennitölu fyrirtækisins úr reitnum **Kennitala fyrirtækis** í **Stofngögnum**. Gakktu úr skugga um
 að hún sé skráð áður en þú sendir nokkuð.
 
-## Merkja verktaka á lánardrottnaspjaldi
+## Merkja verktaka á lánardrottnaspjaldi {#mark-a-contractor-on-the-vendor-card}
 
 ![Lánardrottnaspjald með stillingu fyrir verktaka](/img/guides/is-is/iceland-iceland-setup-vendor-contractor.png)
 
@@ -46,12 +46,12 @@ að hún sé skráð áður en þú sendir nokkuð.
 tilkynntar í árlegu verktakamiðanum, og skráir tíu stafa kennitölu lánardrottins. Sjá
 [Kröfur, verktakar og þjóðskrá](/iceland/usage/tax-claims-and-registry/).
 
-## Heimildir
+## Heimildir {#permissions}
 
 Gefðu `BIFROST Full ori` þeim notendum og þjónustum sem nota forritið. Aukaheimildirnar í yfirlitinu gera
 þér kleift að veita einstök verk, til dæmis sendingu skilagreina, völdum notendum.
 
-## Dæmi um fyrirmæli
+## Dæmi um fyrirmæli {#example-prompts}
 
 - Hvaða gerð biðlara er stillt fyrir hverja íslenska þjónustu og eru lykilorð þjónustunnar vistuð?
 - Er kennitala fyrirtækisins útfyllt í upplýsingum um fyrirtæki?
