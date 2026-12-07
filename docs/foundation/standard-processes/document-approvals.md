@@ -49,6 +49,10 @@ Bifröst can assign several approvals to the same document. You can combine appr
 | Mixed | Have IT and facilities approve their respective lines in parallel. Finance approves the total in the next stage. |
 | Assistant-assisted | For a phone bill with one line per number, have your assistant match each number to an employee and find their manager. Review the assignments before sending each line to the corresponding manager and the total to finance. The lookup depends on the employee and reporting information the assistant can access. |
 
+On the **Approval Entries** page, each approval has a **Sequence No.**. In this mixed example, the two approvers in sequence 1 are **Open** and can act at once. The approver in sequence 2 stays **Created** until sequence 1 is approved.
+
+![Approval Entries for a mixed request: two approvers in sequence 1 are Open and one approver in sequence 2 is Created.](/img/guides/en-us/document-approvals-routing.png)
+
 ## Handle a request
 
 Open **Requests to Approve**, or ask your assistant for approvals assigned to you. Review the related document and comments before acting. An assistant's list of your assignments can include completed entries; check that an entry is **Open** before deciding on it. You only receive details for related documents you may read.

@@ -49,6 +49,10 @@ Bifröst getur úthlutað fleiri en einni samþykkt fyrir sama skjal. Þú getur
 | Blönduð | Tölvudeildin og umsjónarmaður húsnæðis samþykkja sínar línur samhliða. Fjármálasvið samþykkir heildarfjárhæðina í næsta þrepi. |
 | Með aðstoð aðstoðarmanns | Ef símareikningur er með eina línu fyrir hvert símanúmer getur aðstoðarmaðurinn flett upp hver notar númerið og hver er yfirmaður viðkomandi. Farðu yfir tillöguna áður en hver lína er send til viðeigandi yfirmanns og heildarfjárhæðin til fjármálasviðs. Uppflettingin fer eftir því hvaða upplýsingar um starfsfólk og yfirmenn aðstoðarmaðurinn hefur aðgang að. |
 
+Á síðunni **Samþykktarfærslur** hefur hver samþykkt **Nr. raðar**. Í þessu blandaða dæmi eru báðir samþykkjendurnir í röð 1 með stöðuna **Opið** og geta afgreitt beiðnina strax. Samþykkjandinn í röð 2 er með stöðuna **Stofnað** þar til röð 1 hefur verið samþykkt.
+
+![Samþykktarfærslur fyrir blandaða beiðni: tveir samþykkjendur í röð 1 eru með stöðuna Opið og einn í röð 2 með stöðuna Stofnað.](/img/guides/is-is/document-approvals-routing.png)
+
 ## Afgreiða beiðni {#handle-a-request}
 
 Opnaðu **Beiðnir til að samþykkja** eða biddu aðstoðarmanninn að sýna samþykktir sem þér hefur verið úthlutað. Yfirfarðu tengt skjal og athugasemdir áður en þú afgreiðir beiðnina. Listi aðstoðarmanns yfir þínar samþykktir getur einnig sýnt afgreiddar færslur. Athugaðu því að færslan sé opin áður en þú tekur afstöðu. Þú færð aðeins upplýsingar um tengd skjöl sem þú mátt lesa.
