@@ -53,4 +53,4 @@ description: "Fylgdu þjónustuvinnu frá tilboði og úthlutun til bókunar, l�
 
 **Niðurstaða:** óbókuð skjöl fyrir valda samninga; samningslínurnar haldast. Athugaðu hvaða skjöl eru til áður en þú biður aftur.
 
-Sjá [útgáfuskýringarnar](./release-notes.md) fyrir breytingar í forritinu.
+Sjá [útgáfuskýringarnar](/service-management/release-notes/) fyrir breytingar í forritinu.
