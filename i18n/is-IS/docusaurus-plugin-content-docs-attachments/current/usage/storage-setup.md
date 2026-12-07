@@ -51,7 +51,7 @@ Síðurnar á eftir þessari upphafssíðu tilheyra tenglinum sem þú velur. Þ
 
 **Heiti skráareiknings** fyllist út þegar þú notar **Velja skráareikning**; ekki er hægt að slá heitið beint inn. Þegar þú velur annan tengil hreinsast valinn skráareikningur. Veldu reikninginn aftur áður en þú prófar tenginguna.
 
-Myndirnar nota fyrirtækisbundinn sýnishornsreikning sem heitir CRONUS sample files. Heiti tengilsins fer eftir því sem undirbúið er fyrir fyrirtækið. Azure Blob, Azure File Share og SharePoint birtast þegar þeir reikningar hafa verið skráðir. Á myndunum er **Virk** enn óhakað og **Grunnslóð** tóm. Tengingaprófun getur tekist í því ástandi. Kveiktu á **Virk**, og settu grunnslóð þegar vinna á að hefjast í möppu, áður en tengingin er notuð í verkferli.
+Myndirnar nota fyrirtækisbundinn sýnishornsreikning. Heiti tengilsins fer eftir því sem undirbúið er fyrir fyrirtækið. Azure Blob, Azure File Share og SharePoint birtast þegar þeir reikningar hafa verið skráðir. Á myndunum er **Virk** enn óhakað og **Grunnslóð** tóm. Tengingaprófun getur tekist í því ástandi. Kveiktu á **Virk**, og settu grunnslóð þegar vinna á að hefjast í möppu, áður en tengingin er notuð í verkferli.
 
 ![Uppsetning Bifröst geymslu, með sýnishornstengingu](/img/guides/is-is/attachments-storage-setup-list.png)
 

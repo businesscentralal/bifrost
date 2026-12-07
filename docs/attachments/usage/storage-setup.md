@@ -51,7 +51,7 @@ The pages after this welcome step belong to the connector you select. Those page
 
 **File Account Name** is filled by **Select File Account**; you cannot type it directly. Changing **Connector** clears the selected file account. Select the account again before testing the connection.
 
-The pictures use a company-local sample account named CRONUS sample files. The connector name is whatever was prepared for that company. Azure Blob, Azure File Share and SharePoint appear when those accounts are registered. In these pictures **Enabled** is still off and **Base Path** is empty. The connection test can succeed in that state. Turn **Enabled** on, and set a base path when work should start in a folder, before you use the connection in a routine.
+The pictures use a company-local sample account. The connector name is whatever was prepared for that company. Azure Blob, Azure File Share and SharePoint appear when those accounts are registered. In these pictures **Enabled** is still off and **Base Path** is empty. The connection test can succeed in that state. Turn **Enabled** on, and set a base path when work should start in a folder, before you use the connection in a routine.
 
 ![Bifrost Storage Setup, with the sample connection](/img/guides/en-us/attachments-storage-setup-list.png)
 
