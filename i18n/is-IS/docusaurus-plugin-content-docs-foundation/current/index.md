@@ -27,8 +27,8 @@ Foundation kemur með hefðbundin svið Business Central, flokkuð eftir léni:
 |---|---|
 | **Sales** | Tilboð, pantanir, reikningar og kreditreikningar, frá fyrstu línu til bókunar og sendingar |
 | **Purchase** | Innkaupatilboð, pantanir og reikningar, frá fyrstu línu til bókunar |
-| **Customer** | Hámarksskuld, sölusaga, yfirlit og jöfnun greiðslna |
-| **Vendor** | Jöfnun greiðslna á lánardrottnafærslur |
+| **Customer** | [Hámarksskuld, sölusaga, yfirlit og jöfnun greiðslna](./standard-processes/customer-and-vendor-payments.md) |
+| **Vendor** | [Jöfnun greiðslna og tillaga að lánardrottnagreiðslum](./standard-processes/customer-and-vendor-payments.md) |
 | **Item** | Framboð, birgðir og verð |
 | **Finance** | Færslubækur, bankaafstemming, gengi og fjárhagsskýrslur |
 | **Inventory** | Birgðabækur |
@@ -60,6 +60,7 @@ Settu **Bifrost Foundation** upp frá [AppSource](https://marketplace.microsoft.
 ## Gott að vita {#good-to-know}
 
 - **Undirbúningur færslubóka:** fylgdu [Undirbúa og yfirfara færslubækur](./journal-preparation.md) áður en almenn færslubók, birgðabók eða verkbók er bókuð.
+- **Greiðslur og jöfnun:** fylgdu [Greiðslum og jöfnun viðskiptamanna og lánardrottna](./standard-processes/customer-and-vendor-payments.md) til að jafna eða afjafna færslur, leggja til lánardrottnagreiðslur og lesa lánamörk, sölusögu og reikningsyfirlit. Önnur [hefðbundin ferli](./standard-processes/) standa við hliðina á henni.
 - **Síður þess í Business Central** (Bifrost Setup, Bifrost Messages, Reitaaðgangur og hinar) hafa hver sína eigin
   hjálparsíðu.
 - **Annað er eins fyrir öll Bifröst forrit:** hvernig það virkar, notkun, rekstur og heimildir eru undir
