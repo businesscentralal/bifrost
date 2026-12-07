@@ -108,4 +108,13 @@ Lending starts from a service order item line. Receiving can also find the loan 
 
 A price preview changes nothing. Adjustments and resets refuse invoiced lines. A reset recalculates standard prices; it is not a promise to restore a manually entered price from before the adjustment. If no lines are covered or setup is missing, correct the service price setup before retrying.
 
+## Example prompts
+
+Use these with your connected assistant. Replace the sample quote number with your own; the later prompts refer to the order the assistant just created. Review the result in Business Central before continuing.
+
+- “Show me service quote S60W3ENQ, its customer and the hours and prices on its lines.”
+- “The customer has accepted service quote S60W3ENQ. Turn it into a service order and give me the new order number.”
+- “Release the service order you just created for shipment.”
+- “Review that service order and explain what has been released, what has been shipped or invoiced, and what I should check before posting. Do not post anything.”
+
 Next: review the [user scenarios](../user-scenarios.md) for shorter examples, or return to the [Service Management overview](../index.md).

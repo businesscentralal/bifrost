@@ -108,4 +108,13 @@ Notaðu sérstaka, óreikningsfærða afhendingu þegar þú prófar afturköllu
 
 Forskoðun verðs breytir engu. Ekki er hægt að leiðrétta eða endurstilla reikningsfærðar línur. Endurstilling endurreiknar staðlað verð; hún tryggir ekki að handfært verð frá því fyrir leiðréttinguna komi aftur. Ef engar línur falla undir leiðréttinguna eða uppsetningu vantar skaltu leiðrétta þjónustuverðuppsetninguna áður en þú reynir aftur.
 
+## Dæmi um beiðnir {#example-prompts}
+
+Prófaðu þessar beiðnir hjá tengda aðstoðarmanninum þínum. Settu þitt eigið tilboðsnúmer í stað dæmisnúmersins. Síðari beiðnirnar eiga við pöntunina sem aðstoðarmaðurinn var að stofna. Skoðaðu niðurstöðuna í Business Central áður en þú heldur áfram.
+
+- „Sýndu mér þjónustutilboð S60W3ISQ, viðskiptamanninn og vinnustundir og verð í línunum.“
+- „Viðskiptamaðurinn hefur samþykkt þjónustutilboð S60W3ISQ. Breyttu því í þjónustupöntun og segðu mér nýja pöntunarnúmerið.“
+- „Gefðu þjónustupöntunina sem þú varst að stofna út til afhendingar.“
+- „Farðu yfir þjónustupöntunina og útskýrðu hvað hefur verið gefið út, afhent eða reikningsfært og hvað ég þarf að athuga fyrir bókun. Ekki bóka neitt.“
+
 Næst: skoðaðu styttri dæmi í [notkunardæmunum](../user-scenarios.md) eða farðu aftur í [yfirlit þjónustustjórnunar](../index.md).
