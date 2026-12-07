@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {applyReleasedCopy, releasedCopyErrors} from './lib/versions-file.mjs';
+import {appSourceLiveError, applyReleasedCopy, missingLiveConfirmations, releasedCopyErrors, versionChanges} from './lib/versions-file.mjs';
 
 const entry = () => ({
   schemaVersion: 1,
@@ -79,4 +79,28 @@ test('DATE is the only non-date allowed for released and updated', () => {
   assert.match(errors, /updated must be a YYYY-MM-DD date or the placeholder DATE/);
   assert.match(errors, /released "SOON" must be YYYY-MM-DD or the placeholder DATE/);
   assert.throws(() => applyReleasedCopy(entry(), appJson, {released: 'SOON'}), /placeholder DATE/);
+});
+
+test('a version change needs the version the AppSource listing shows (#249)', () => {
+  const current = entry().apps[0];
+  assert.match(appSourceLiveError(current, '28.0.11.700', undefined), /appsource-live-confirmed 28\.0\.11\.700/);
+  assert.match(appSourceLiveError(current, '28.0.11.700', '28.0.10.632'), /does not match/);
+  assert.equal(appSourceLiveError(current, '28.0.11.700', '28.0.11.700'), '');
+  // Copy-only runs and an unchanged version need no confirmation.
+  assert.equal(appSourceLiveError(current, undefined, undefined), '');
+  assert.equal(appSourceLiveError(current, '28.0.10.632', undefined), '');
+});
+
+test('a pull request that changes a version needs an AppSource live line per app (#249)', () => {
+  const before = entry();
+  const after = entry();
+  after.apps[0].version = '28.0.11.700';
+  after.apps[0].released = '2026-11-30';
+  const changes = versionChanges(before, after);
+  assert.deepEqual(changes, [{appId: before.apps[0].appId, name: 'Bifrost Foundation', from: '28.0.10.632', to: '28.0.11.700'}]);
+  assert.equal(missingLiveConfirmations(changes, undefined).length, 1);
+  assert.equal(missingLiveConfirmations(changes, 'AppSource live: Bifrost Foundation 28.0.10.632').length, 1);
+  assert.equal(missingLiveConfirmations(changes, 'AppSource live: Bifrost Foundation 28.0.11.7000').length, 1);
+  assert.deepEqual(missingLiveConfirmations(changes, 'Release.\r\n- AppSource live: Bifrost Foundation 28.0.11.700\r\n'), []);
+  assert.deepEqual(versionChanges(before, entry()), []);
 });

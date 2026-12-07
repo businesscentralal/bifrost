@@ -29,7 +29,8 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   Umsjár-leyfið þitt.
 - **Skilað skattframtölum til Skattsins.** Sæktu tímabil og stöðu þeirra, staðfestu skil áður en þau eru
   send, sendu þau, leiðréttu eða opnaðu aftur þar sem Skatturinn leyfir, og fáðu kvittun sem PDF. Þetta
-  nær yfir virðisaukaskatt (VSK), staðgreiðslu og fjármagnstekjuskatt.
+  nær yfir virðisaukaskatt (VSK), staðgreiðslu og fjármagnstekjuskatt. Sjá
+  [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/).
 - **Undirbúið og lokið VSK.** Forskoðaðu VSK-yfirlitið eftir reitanúmeri, tilbúið til að varpa á skilin,
   og keyrðu útreikning og bókun VSK-uppgjörs eins og Business Central gerir það.
 - **Sótt gengi og vexti hjá Seðlabanka Íslands.** Fáðu gengi beint inn í gjaldmiðla Business Central og

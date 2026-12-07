@@ -30,7 +30,8 @@ with [How Bifröst works](/documentation/how-it-works/).*
 - **File tax returns with Skatturinn.** Fetch the periods and their status, validate a return before it
   is sent, submit it, correct or reopen it where Skatturinn allows it, and get the receipt as a PDF.
   This covers virðisaukaskattur (VAT), staðgreiðsla (payroll withholding) and fjármagnstekjuskattur
-  (capital income tax).
+  (capital income tax). See
+  [Payroll withholding return (Staðgreiðsluskilagrein)](/iceland/payroll-withholding-return/).
 - **Prepare and close VAT.** Preview the VAT statement per box number, ready to be mapped to the
   return, and run Business Central's own Calculate and Post VAT Settlement.
 - **Get rates from Seðlabanki Íslands.** Bring exchange rates straight into Business Central's

@@ -12,6 +12,7 @@
       ],
       "foundationMinVersion": "28.0.0.0",
       "status": "available",
+      "setupPage": 10077914,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_foundation%7CPAPPID.7505e808-6e52-4b96-a328-82573391297a",
         "docs": "https://docs.bifrost.origo.is/en-us/foundation/",
@@ -31,6 +32,7 @@
       ],
       "foundationMinVersion": "28.0.0.0",
       "status": "available",
+      "setupPage": 10035421,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_language_models%7CPAPPID.f1722684-0c24-4022-a2e0-0f63154aca76",
         "docs": "https://docs.bifrost.origo.is/en-us/language-models/",
@@ -51,13 +53,32 @@
       ],
       "foundationMinVersion": "28.0.3.530",
       "status": "available",
+      "setupPage": 10035135,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_attachments%7CPAPPID.672df32a-a0c5-4a22-b591-0efa38023e95",
         "docs": "https://docs.bifrost.origo.is/en-us/attachments/",
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/attachments.png"
-      }
+      },
+      "signals": [
+        {
+          "tableId": 1173,
+          "minCount": 10,
+          "reason": {
+            "en": "Document attachments: {count}",
+            "is": "Skjalaviðhengi: {count}"
+          }
+        },
+        {
+          "tableId": 133,
+          "minCount": 10,
+          "reason": {
+            "en": "Incoming document attachments: {count}",
+            "is": "Viðhengi móttekinna skjala: {count}"
+          }
+        }
+      ]
     },
     {
       "appId": "7da3f512-5c19-47cd-bbe4-4c2bc713f1db",
@@ -71,13 +92,38 @@
       ],
       "foundationMinVersion": "28.0.4.554",
       "status": "available",
+      "setupPage": 10035536,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_orchestrator%7CPAPPID.7da3f512-5c19-47cd-bbe4-4c2bc713f1db",
         "docs": "https://docs.bifrost.origo.is/en-us/orchestrator/",
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/orchestrator.png"
-      }
+      },
+      "signals": [
+        {
+          "tableId": 472,
+          "minCount": 3,
+          "reason": {
+            "en": "Job queue entries: {count}",
+            "is": "Færslur í verkröð: {count}"
+          }
+        },
+        {
+          "tableId": 1501,
+          "filters": [
+            {
+              "fieldNo": 3,
+              "value": true
+            }
+          ],
+          "reason": {
+            "en": "Enabled workflows: {count}",
+            "is": "Virk vinnuflæði: {count}"
+          },
+          "minCount": 1
+        }
+      ]
     },
     {
       "appId": "02701c94-c962-4825-92c7-ef9f70311a2b",
@@ -90,13 +136,54 @@
       ],
       "foundationMinVersion": "28.0.3.530",
       "status": "available",
+      "setupPage": 10076835,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_inventory%7CPAPPID.02701c94-c962-4825-92c7-ef9f70311a2b",
         "docs": "https://docs.bifrost.origo.is/en-us/inventory/",
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/inventory.png"
-      }
+      },
+      "signals": [
+        {
+          "tableId": 27,
+          "filters": [
+            {
+              "fieldNo": 10,
+              "value": 0
+            }
+          ],
+          "minCount": 25,
+          "reason": {
+            "en": "Inventory items: {count}",
+            "is": "Birgðavörur: {count}"
+          }
+        },
+        {
+          "tableId": 32,
+          "minCount": 100,
+          "reason": {
+            "en": "Item ledger entries: {count}",
+            "is": "Vörufærslur: {count}"
+          }
+        },
+        {
+          "tableId": 5700,
+          "reason": {
+            "en": "Stockkeeping units: {count}",
+            "is": "Birgðahaldseiningar: {count}"
+          },
+          "minCount": 1
+        },
+        {
+          "tableId": 6505,
+          "reason": {
+            "en": "Lot number records: {count}",
+            "is": "Færslur lotunúmera: {count}"
+          },
+          "minCount": 1
+        }
+      ]
     },
     {
       "appId": "dd7b8bd8-f93e-4ac4-a251-1a132a14ef3d",
@@ -109,13 +196,34 @@
       ],
       "foundationMinVersion": "28.0.3.530",
       "status": "available",
+      "setupPage": null,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_subscription_billing%7CPAPPID.dd7b8bd8-f93e-4ac4-a251-1a132a14ef3d",
         "docs": "https://docs.bifrost.origo.is/en-us/subscription-billing/",
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/subscription-billing.png"
-      }
+      },
+      "signals": [
+        {
+          "tableId": 8052,
+          "reason": {
+            "en": "Subscription contracts with customers: {count}",
+            "is": "Áskriftarsamningar við viðskiptavini: {count}"
+          },
+          "requiresApp": "3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c",
+          "minCount": 1
+        },
+        {
+          "tableId": 8057,
+          "reason": {
+            "en": "Subscriptions: {count}",
+            "is": "Áskriftir: {count}"
+          },
+          "requiresApp": "3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c",
+          "minCount": 1
+        }
+      ]
     },
     {
       "appId": "47acac54-3873-496f-9e88-157f36413e89",
@@ -128,13 +236,74 @@
       ],
       "foundationMinVersion": "28.0.3.530",
       "status": "available",
+      "setupPage": null,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_warehouse%7CPAPPID.47acac54-3873-496f-9e88-157f36413e89",
         "docs": "https://docs.bifrost.origo.is/en-us/warehouse/",
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/warehouse.png"
-      }
+      },
+      "signals": [
+        {
+          "tableId": 14,
+          "filters": [
+            {
+              "fieldNo": 5730,
+              "value": true
+            }
+          ],
+          "reason": {
+            "en": "Locations that require warehouse receipts: {count}",
+            "is": "Staðsetningar sem krefjast vöruhúsamóttöku: {count}"
+          },
+          "minCount": 1
+        },
+        {
+          "tableId": 14,
+          "filters": [
+            {
+              "fieldNo": 5731,
+              "value": true
+            }
+          ],
+          "reason": {
+            "en": "Locations that require warehouse shipments: {count}",
+            "is": "Staðsetningar sem krefjast vöruhúsaafhendingar: {count}"
+          },
+          "minCount": 1
+        },
+        {
+          "tableId": 14,
+          "filters": [
+            {
+              "fieldNo": 5727,
+              "value": true
+            }
+          ],
+          "reason": {
+            "en": "Locations that require warehouse picks: {count}",
+            "is": "Staðsetningar sem krefjast vöruhúsatínslu: {count}"
+          },
+          "minCount": 1
+        },
+        {
+          "tableId": 7354,
+          "minCount": 5,
+          "reason": {
+            "en": "Bins set up: {count}",
+            "is": "Hólf sem hafa verið stofnuð: {count}"
+          }
+        },
+        {
+          "tableId": 7301,
+          "reason": {
+            "en": "Warehouse employees set up: {count}",
+            "is": "Vöruhúsastarfsmenn sem hafa verið stofnaðir: {count}"
+          },
+          "minCount": 1
+        }
+      ]
     },
     {
       "appId": "e1276ba8-3405-4589-ba68-51d725992ef6",
@@ -148,13 +317,44 @@
       ],
       "foundationMinVersion": "28.0.2.523",
       "status": "available",
+      "setupPage": 10077382,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_iceland%7CPAPPID.e1276ba8-3405-4589-ba68-51d725992ef6",
         "docs": "https://docs.bifrost.origo.is/en-us/iceland/",
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/iceland.png"
-      }
+      },
+      "signals": [
+        {
+          "tableId": 18,
+          "filters": [
+            {
+              "fieldNo": 35,
+              "value": "IS"
+            }
+          ],
+          "minCount": 5,
+          "reason": {
+            "en": "Customers in Iceland: {count}",
+            "is": "Viðskiptamenn á Íslandi: {count}"
+          }
+        },
+        {
+          "tableId": 23,
+          "filters": [
+            {
+              "fieldNo": 35,
+              "value": "IS"
+            }
+          ],
+          "minCount": 5,
+          "reason": {
+            "en": "Vendors in Iceland: {count}",
+            "is": "Lánardrottnar á Íslandi: {count}"
+          }
+        }
+      ]
     },
     {
       "appId": "54d53040-b92f-4745-8980-89573b6b0463",
@@ -168,13 +368,24 @@
       ],
       "foundationMinVersion": "28.0.0.186",
       "status": "available",
+      "setupPage": 10036398,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_iceland_docex%7CPAPPID.54d53040-b92f-4745-8980-89573b6b0463",
         "docs": "https://docs.bifrost.origo.is/en-us/iceland-docex/",
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/iceland-docex.png"
-      }
+      },
+      "signals": [
+        {
+          "tableId": 130,
+          "minCount": 5,
+          "reason": {
+            "en": "Incoming documents: {count}",
+            "is": "Móttekin skjöl: {count}"
+          }
+        }
+      ]
     },
     {
       "appId": "54f038b6-4e7a-4e7d-bd95-a70587f27dd2",
@@ -188,13 +399,46 @@
       ],
       "foundationMinVersion": "28.0.2.523",
       "status": "available",
+      "setupPage": 10035693,
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_iceland_treasury%7CPAPPID.54f038b6-4e7a-4e7d-bd95-a70587f27dd2",
         "docs": "https://docs.bifrost.origo.is/en-us/iceland-treasury/",
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/iceland-treasury.png"
-      }
+      },
+      "signals": [
+        {
+          "tableId": 270,
+          "filters": [
+            {
+              "fieldNo": 35,
+              "value": "IS"
+            }
+          ],
+          "reason": {
+            "en": "Bank accounts in Iceland: {count}",
+            "is": "Bankareikningar á Íslandi: {count}"
+          },
+          "minCount": 1
+        },
+        {
+          "tableId": 1205,
+          "reason": {
+            "en": "Credit transfer registers: {count}",
+            "is": "Millifærsluskrár: {count}"
+          },
+          "minCount": 1
+        },
+        {
+          "tableId": 273,
+          "minCount": 3,
+          "reason": {
+            "en": "Bank reconciliations: {count}",
+            "is": "Bankaafstemmingar: {count}"
+          }
+        }
+      ]
     },
     {
       "appId": "c847bab7-2525-4ff5-93c4-15512b3be1e5",
@@ -206,14 +450,49 @@
         "projects"
       ],
       "foundationMinVersion": "28.0.15.0",
-      "status": "coming-soon",
+      "status": "available",
+      "setupPage": 70013500,
       "links": {
-        "appSource": null,
+        "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_projects%7CPAPPID.c847bab7-2525-4ff5-93c4-15512b3be1e5",
         "docs": "https://docs.bifrost.origo.is/en-us/projects/",
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/projects.png"
-      }
+      },
+      "signals": [
+        {
+          "tableId": 167,
+          "reason": {
+            "en": "Projects: {count}",
+            "is": "Verkefni: {count}"
+          },
+          "minCount": 1
+        },
+        {
+          "tableId": 1001,
+          "minCount": 5,
+          "reason": {
+            "en": "Project tasks: {count}",
+            "is": "Verkþættir: {count}"
+          }
+        },
+        {
+          "tableId": 1003,
+          "minCount": 10,
+          "reason": {
+            "en": "Project planning lines: {count}",
+            "is": "Verkáætlunarlínur: {count}"
+          }
+        },
+        {
+          "tableId": 169,
+          "minCount": 10,
+          "reason": {
+            "en": "Project ledger entries: {count}",
+            "is": "Verkfærslur: {count}"
+          }
+        }
+      ]
     },
     {
       "appId": "d3ca6790-e2c1-44c1-a026-fd75a3f5b52d",
@@ -227,12 +506,152 @@
       ],
       "foundationMinVersion": "28.0.15.6",
       "status": "coming-soon",
+      "setupPage": null,
       "links": {
         "appSource": null,
         "docs": "https://docs.bifrost.origo.is/en-us/quality-management/",
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/quality-management.png"
+      },
+      "signals": [
+        {
+          "tableId": 20405,
+          "minCount": 1,
+          "reason": {
+            "en": "Quality inspections: {count}",
+            "is": "Gæðaskoðanir: {count}"
+          },
+          "requiresApp": "bc7b3891-f61b-4883-bbb3-384cdef88bec"
+        },
+        {
+          "tableId": 20402,
+          "minCount": 1,
+          "reason": {
+            "en": "Quality inspection templates: {count}",
+            "is": "Sniðmát gæðaskoðana: {count}"
+          },
+          "requiresApp": "bc7b3891-f61b-4883-bbb3-384cdef88bec"
+        }
+      ]
+    },
+    {
+      "appId": "bd08a710-8845-4316-a53b-afd28f21f75a",
+      "name": "Bifrost Manufacturing",
+      "publisher": "Origo",
+      "summary": "Run production from an assistant or integration: production orders and their statuses, production BOMs and routings, where-used, availability, the production journal and corrections.",
+      "summary_is": "Stýrðu framleiðslunni úr aðstoð eða samþættingu: framleiðslupantanir og staða þeirra, framleiðsluefnislistar og vinnsluleiðir, notkunarstaðir, tiltækileiki, framleiðslubók og leiðréttingar.",
+      "domains": [
+        "inventory"
+      ],
+      "foundationMinVersion": "28.0.16.1",
+      "status": "coming-soon",
+      "setupPage": null,
+      "links": {
+        "appSource": null,
+        "docs": "https://docs.bifrost.origo.is/en-us/manufacturing/",
+        "repository": null,
+        "support": "https://www.origo.is/",
+        "logo": "static/img/apps/manufacturing.png"
+      }
+    },
+    {
+      "appId": "f74e6852-7965-4c14-afb7-1102e080cda7",
+      "name": "Bifrost Service Management",
+      "publisher": "Origo",
+      "summary": "Release, allocate, post and bill service orders, lend loaners and run service contract billing from an assistant or integration.",
+      "summary_is": "Gefðu út, úthlutaðu, bókaðu og reikningsfærðu þjónustupantanir, lánaðu lánstæki og keyrðu reikningagerð þjónustusamninga úr aðstoð eða samþættingu.",
+      "domains": [
+        "sales",
+        "inventory"
+      ],
+      "foundationMinVersion": "28.0.11.669",
+      "status": "coming-soon",
+      "setupPage": null,
+      "links": {
+        "appSource": null,
+        "docs": "https://docs.bifrost.origo.is/en-us/service-management/",
+        "repository": null,
+        "support": "https://www.origo.is/",
+        "logo": "static/img/apps/service-management.png"
+      }
+    },
+    {
+      "appId": "4610dc38-9c6c-43da-bd9f-b6954d74694a",
+      "name": "Bifrost Sustainability",
+      "publisher": "Origo",
+      "summary": "Read emissions and balances, maintain sustainability accounts, categories and goals, and prepare, check, preview and post sustainability journals.",
+      "summary_is": "Lestu losun og stöður, haltu við sjálfbærnireikningum, flokkum og markmiðum og undirbúðu, athugaðu, forskoðaðu og bókaðu sjálfbærnibækur.",
+      "domains": [
+        "finance"
+      ],
+      "foundationMinVersion": "28.0.19.0",
+      "status": "coming-soon",
+      "setupPage": null,
+      "links": {
+        "appSource": null,
+        "docs": "https://docs.bifrost.origo.is/en-us/sustainability/",
+        "repository": null,
+        "support": "https://www.origo.is/",
+        "logo": "static/img/apps/sustainability.png"
+      }
+    },
+    {
+      "appId": "a28df59b-665a-4e29-a84b-8fa4de15eec1",
+      "name": "Bifrost Dimensions",
+      "publisher": "Origo",
+      "summary": "Find posted entries and documents by their dimensions, preview and run dimension corrections with validation and a correction log, and undo them.",
+      "summary_is": "Finndu bókaðar færslur og bókuð skjöl eftir víddum, forskoðaðu og framkvæmdu víddaleiðréttingar með sannprófun og leiðréttingarskrá, og afturkallaðu þær.",
+      "domains": [
+        "finance"
+      ],
+      "foundationMinVersion": "28.0.19.0",
+      "status": "coming-soon",
+      "setupPage": null,
+      "links": {
+        "appSource": null,
+        "docs": "https://docs.bifrost.origo.is/en-us/dimensions/",
+        "repository": null,
+        "support": "https://www.origo.is/",
+        "logo": "static/img/apps/dimensions.png"
+      }
+    },
+    {
+      "appId": "8f42bceb-ae75-4611-b786-3775d870a86c",
+      "name": "Bifrost CSP",
+      "publisher": "Origo",
+      "summary": "For support and CSP users: read users, permissions and the environment directly, and prepare user and permission changes that a person reviews and applies in Business Central.",
+      "summary_is": "Fyrir stoðþjónustu- og CSP-notendur: lestu notendur, heimildir og umhverfið beint og undirbúðu breytingar á notendum og heimildum sem einstaklingur fer yfir og framkvæmir í Business Central.",
+      "domains": [
+        "other"
+      ],
+      "foundationMinVersion": "28.0.20.0",
+      "status": "coming-soon",
+      "links": {
+        "appSource": null,
+        "docs": "https://docs.bifrost.origo.is/en-us/csp/",
+        "repository": null,
+        "support": "https://www.origo.is/",
+        "logo": "static/img/apps/csp.png"
+      }
+    },
+    {
+      "appId": "a1a7e927-8beb-4ab5-b2c3-68d0f339e43b",
+      "name": "Bifrost Subcontracting",
+      "publisher": "Origo",
+      "summary": "Run Microsoft's Subcontracting app from an assistant or integration: the subcontracting worksheet, subcontracting purchase orders, dispatch lists, subcontractor prices and subcontracting WIP.",
+      "summary_is": "Stýrðu undirverktakaforriti Microsoft úr aðstoð eða samþættingu: undirverktakavinnublað, innkaupapantanir undirverktaka, afhendingarlistar, undirverktakaverð og verk í vinnslu hjá undirverktökum.",
+      "domains": [
+        "inventory"
+      ],
+      "foundationMinVersion": "28.0.19.0",
+      "status": "coming-soon",
+      "links": {
+        "appSource": null,
+        "docs": "https://docs.bifrost.origo.is/en-us/subcontracting/",
+        "repository": null,
+        "support": "https://www.origo.is/",
+        "logo": "static/img/apps/subcontracting.png"
       }
     },
     {
@@ -247,13 +666,40 @@
       ],
       "foundationMinVersion": "28.0.5.590",
       "status": "coming-soon",
+      "setupPage": null,
       "links": {
         "appSource": null,
         "docs": "https://docs.bifrost.origo.is/en-us/shopify/",
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/shopify.png"
-      }
+      },
+      "signals": [
+        {
+          "tableId": 30102,
+          "filters": [
+            {
+              "fieldNo": 3,
+              "value": true
+            }
+          ],
+          "reason": {
+            "en": "Enabled Shopify shops: {count}",
+            "is": "Virkar Shopify-verslanir: {count}"
+          },
+          "requiresApp": "ec255f57-31d0-4ca2-b751-f2fa7c745abb",
+          "minCount": 1
+        },
+        {
+          "tableId": 30118,
+          "minCount": 5,
+          "reason": {
+            "en": "Shopify orders: {count}",
+            "is": "Shopify-pantanir: {count}"
+          },
+          "requiresApp": "ec255f57-31d0-4ca2-b751-f2fa7c745abb"
+        }
+      ]
     }
   ]
 }
