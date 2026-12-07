@@ -27,6 +27,8 @@ An administrator must enable the project operations in [Projects Setup](/help/pr
 
 If an assistant cannot create the project, check the customer, task and line information it reports before trying again. A refused project creation does not leave a partly created project to finish.
 
+![Planning lines for the dock inspection, filtered to the synthetic technician](/img/guides/en-us/projects-projects-and-planning-planning-lines.png)
+
 ## Invoice the planned work
 
 1. Open the planning lines for the work to invoice and check that they are billable.
@@ -37,6 +39,8 @@ If an assistant cannot create the project, check the customer, task and line inf
 
 The date also appears on project-related sales credit memos. See [Time Sheet Date](/help/projects/time-sheet-date/) for visibility and personalisation.
 
+![Sales invoice with the time sheet date on the dock inspection lines](/img/guides/en-us/projects-projects-and-planning-sales-invoice.png)
+
 ## Turn Projects off for a company
 
 1. Open Bifröst **Projects Setup**, which has **General**, **Domains** and **Field service** groups. Business Central also has its own project setup page with a similar name.
@@ -44,6 +48,15 @@ The date also appears on project-related sales credit memos. See [Time Sheet Dat
 3. Check the affected work with the people who use it. The separate time-sheet, usage, field-service, follow-up and reporting switches control their own groups; do not assume the project switch or **Enabled** turns every group off.
 
 Turning a group off does not delete the project's records or replace Business Central permissions. An administrator can use **Set up Bifrost Projects** to review the setup together.
+
+## Example prompts
+
+These examples were checked on a synthetic dock-inspection project. Use your own customer, project and dates.
+
+- Find the project for Synth Dock Co and list its tasks and dates.
+- On project B140, which planning lines are billable and what is the planned price?
+- Create the sales invoice for the billable planning lines on the dock inspection for Synth Dock Co.
+- Show the open sales invoice for Synth Dock Co and the time sheet date on its lines.
 
 ## Next steps
 

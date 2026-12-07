@@ -19,12 +19,16 @@ Use this guide to take a week's work from a time sheet through approval and post
 4. Check the line descriptions and totals. When copying a previous sheet, check the hours separately rather than assuming last week's hours apply again.
 5. Submit the completed lines for approval. When using an assistant, only the sheet's owner can submit its lines.
 
+![Time sheet with the site inspection submitted and the dock visit still open](/img/guides/en-us/projects-time-sheets-time-sheet.png)
+
 ## Approve or reject
 
 1. As the named approver, open the time sheets awaiting your decision, or ask your assistant to show them.
 2. Check the work, dates and hours. Approve the lines that are correct.
 3. Reject a line that needs correction and give the owner a useful reason. The owner checks the comments, corrects the work and submits it again.
 4. Check the status before moving on. Submission alone is not approval, and approval alone does not post the work.
+
+![Manager time sheet for the same week, with submitted and open lines](/img/guides/en-us/projects-time-sheets-approval.png)
 
 ## Follow usage lines
 
@@ -33,6 +37,8 @@ Parts, kilometres and other resource usage are separate from the hours. Ask the 
 1. As the owner, check the usage and submit it.
 2. As the named approver, check and approve or reject it. The owner cannot approve their own usage.
 3. Open [Time Sheet Usage Lines](/help/projects/ts-usage-lines/) to check the result. It is a read-only list; recording and approval happen through the assistant or integration.
+
+![Usage line recorded for the synthetic technician](/img/guides/en-us/projects-time-sheets-usage-lines.png)
 
 ## Transfer and post
 
@@ -43,6 +49,14 @@ Parts, kilometres and other resource usage are separate from the hours. Ask the 
 5. Archive a completed time sheet when the period is finished and the work has been posted.
 
 If posting fails, correct the reported journal problem before trying again. Do not create another copy of the usage just because a transferred line is not yet posted.
+
+## Example prompts
+
+The owner and the approver must be different people before the assistant can approve a line. These examples were checked with a synthetic technician.
+
+- Show the time sheet for technician B140TECH for the week of 7 December 2026 and the status of each line.
+- Enter four hours of site inspection for technician B140TECH on project B140, task 1100, and submit that line.
+- The owner and the approver on that time sheet are the same person. Which lines are waiting for approval, and why should the assistant not approve them?
 
 ## Next steps
 

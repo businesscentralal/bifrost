@@ -21,6 +21,8 @@ sidebar_position: 3
 
 Sjá [Uppsetningu tæknimanna](/help/projects/technician-setup/) um reiti og réttindi. Án bíluppsetningar er enn hægt að skrá heimsóknir og stundir en ekki taka vörur úr bílnum í gegnum aðstoðarmanninn.
 
+![Uppsetning tæknimanns með staðsetningu bíls](/img/guides/is-is/projects-field-service-technician-setup.png)
+
 ## Skrá heimsókn
 
 1. Biddu aðstoðarmanninn um að sýna dagskrá tæknimannsins. Yfirfarðu verkefni, verkhluta, stað og áætlaða vinnu áður en byrjað er.
@@ -34,6 +36,8 @@ Sjá [Uppsetningu tæknimanna](/help/projects/technician-setup/) um reiti og ré
 
 Biddu aðstoðarmanninn um heimsóknarskýrslu fyrir loknu heimsóknina á ensku eða íslensku. Yfirfarðu tíma, magn, niðurstöðu og undirskrift viðskiptavinar áður en þú deilir henni. Skýrslan sýnir ekki verð. Hún nær til einnar heimsóknar, svo veldu réttu heimsóknina í stað bils.
 
+![Beiðnisíða heimsóknarskýrslu fyrir eina vettvangsheimsókn](/img/guides/is-is/projects-field-service-visit-report.png)
+
 ## Biðja um og ákveða eftirfylgni
 
 1. Sem tæknimaður biður þú aðstoðarmanninn um að skrá viðbótarvinnuna á upprunalegan verkhluta verkefnisins. Gefðu skýra lýsingu og, ef vitað er, áætlaðar stundir, vörur, æskilega dagsetningu og forgang.
@@ -43,6 +47,16 @@ Biddu aðstoðarmanninn um heimsóknarskýrslu fyrir loknu heimsóknina á ensku
 5. Yfirfarðu stöðu beiðninnar og verkhluta og áætlunarlínur sem urðu til. Umbreyting áætlar vinnu en bókar hana ekki. Engin tilkynning er send sjálfkrafa, svo ákveðið hver fylgist með opnum beiðnum.
 
 Tæknimenn geta beðið um vinnu en ekki tekið ákvörðun um hana. Númer nýs eftirfylgniverkhluta miðast við hækkunina í uppsetningu verkefna og þarf að rúmast innan hóps upprunalega verkhlutans.
+
+![Opin eftirfylgnibeiðni um að skipta um ljós á bryggjunni](/img/guides/is-is/projects-field-service-follow-up-requests.png)
+
+## Dæmi um fyrirspurnir
+
+Þessi dæmi voru prófuð á gerviheimsókn á bryggju. Notaðu þinn eigin tæknimann, verkefni og dagsetningar.
+
+- Sýndu staðsetningu bílsins sem er uppsett fyrir tæknimann B140TECH.
+- Ljúktu heimsókninni á bryggjuna: ljósið var skoðað og beðið var um eftirfylgni.
+- Hvaða eftirfylgni á bryggjuverkefninu ættum við að taka fyrst og hvers vegna?
 
 ## Næstu skref
 

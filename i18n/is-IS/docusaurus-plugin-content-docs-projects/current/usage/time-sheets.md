@@ -19,12 +19,16 @@ sidebar_position: 2
 4. Yfirfarðu lýsingar og samtölur. Þegar síðasta tímaskýrsla er afrituð skaltu yfirfara stundirnar sérstaklega í stað þess að gera ráð fyrir sömu vinnu og í síðustu viku.
 5. Sendu fullgerðar línur til samþykktar. Í gegnum aðstoðarmann getur aðeins eigandi tímaskýrslunnar sent línur hennar inn.
 
+![Tímaskýrsla með innsendri skoðun og opinni heimsókn á bryggju](/img/guides/is-is/projects-time-sheets-time-sheet.png)
+
 ## Samþykkja eða hafna
 
 1. Sem skráður samþykkjandi opnar þú tímaskýrslurnar sem bíða ákvörðunar eða biður aðstoðarmanninn um að sýna þær.
 2. Yfirfarðu vinnu, dagsetningar og stundir. Samþykktu línurnar sem eru réttar.
 3. Hafnaðu línu sem þarf að leiðrétta og gefðu eigandanum skýra ástæðu. Eigandinn les athugasemdirnar, leiðréttir vinnuna og sendir inn aftur.
 4. Athugaðu stöðuna áður en lengra er haldið. Innsending er ekki samþykkt og samþykkt bókar ekki vinnuna.
+
+![Tímaskýrsla stjórnanda fyrir sömu viku, með innsendri línu og opinni línu](/img/guides/is-is/projects-time-sheets-approval.png)
 
 ## Fylgja eftir notkunarlínum
 
@@ -33,6 +37,8 @@ Vörur, kílómetrar og önnur forðanotkun eru skráð sérstaklega frá vinnus
 1. Sem eigandi yfirferðu notkunina og sendir hana inn.
 2. Sem skráður samþykkjandi yfirferðu hana og samþykkir eða hafnar. Eigandinn getur ekki samþykkt eigin notkun.
 3. Opnaðu [Notkunarlínur tímaskýrslna](/help/projects/ts-usage-lines/) til að sjá niðurstöðuna. Listinn er skrifvarinn; skráning og samþykkt fara fram í gegnum aðstoðarmann eða samþættingu.
+
+![Notkunarlína sem skráð er á gervitæknimanninn](/img/guides/is-is/projects-time-sheets-usage-lines.png)
 
 ## Flytja og bóka
 
@@ -43,6 +49,14 @@ Vörur, kílómetrar og önnur forðanotkun eru skráð sérstaklega frá vinnus
 5. Settu lokna tímaskýrslu í safn þegar tímabilinu er lokið og vinnan hefur verið bókuð.
 
 Ef bókun tekst ekki skaltu leiðrétta villuna í færslubókinni áður en þú reynir aftur. Ekki skrá notkunina aftur eingöngu vegna þess að flutt lína er enn óbókuð.
+
+## Dæmi um fyrirspurnir
+
+Eigandi og samþykkjandi þurfa að vera sitt hvor aðilinn áður en aðstoðarmaðurinn getur samþykkt línu. Dæmin voru prófuð með gervitæknimanni.
+
+- Sýndu tímaskýrslu tæknimanns B140TECH fyrir vikuna 7. desember 2026 og stöðu hverrar línu.
+- Skráðu fjórar klukkustundir í vettvangsskoðun fyrir tæknimann B140TECH á verkefni B140, verkhluta 1100, og sendu línuna inn.
+- Eigandi og samþykkjandi tímaskýrslunnar eru sami aðilinn. Hvaða línur bíða samþykktar og hvers vegna á aðstoðarmaðurinn ekki að samþykkja þær?
 
 ## Næstu skref
 

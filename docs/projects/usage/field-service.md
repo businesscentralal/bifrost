@@ -21,6 +21,8 @@ Use this guide to prepare a technician's van, record a visit and pass follow-up 
 
 See [Technician Setup](/help/projects/technician-setup/) for the fields and permissions. Without a van setup, visits and hours can still be recorded, but parts cannot be taken from the van through the assistant.
 
+![Technician setup with the synthetic van location](/img/guides/en-us/projects-field-service-technician-setup.png)
+
 ## Record the visit
 
 1. Ask the assistant to show the technician's planned day. Check the project, task, site and planned work before starting.
@@ -34,6 +36,8 @@ See [Technician Setup](/help/projects/technician-setup/) for the fields and perm
 
 Ask the assistant for the visit report for the completed visit in English or Icelandic. Check the time, quantities, outcome and customer signature before sharing it. The report has no prices. It covers one visit, so choose the intended visit rather than a range.
 
+![Visit report request for one field visit](/img/guides/en-us/projects-field-service-visit-report.png)
+
 ## Request and decide follow-up work
 
 1. As the technician, ask the assistant to record the work still needed against the original project task. Include a clear description and, where known, estimated hours, parts, a preferred date and urgency.
@@ -43,6 +47,16 @@ Ask the assistant for the visit report for the completed visit in English or Ice
 5. Check the request's status and resulting task and planning lines. Conversion plans work; it does not post it. No notification is sent automatically, so agree who will check open requests.
 
 Technicians can request work but cannot decide it. New follow-up task numbers use the increment in Projects Setup and must fit within the original task's group.
+
+![Open follow-up request to replace the dock light](/img/guides/en-us/projects-field-service-follow-up-requests.png)
+
+## Example prompts
+
+These examples were checked on a synthetic dock visit. Use your own technician, project and dates.
+
+- Show the van location set up for technician B140TECH.
+- Finish the dock visit: the dock light was checked and follow-up work was requested.
+- Which follow-up on the dock project should we do first, and why?
 
 ## Next steps
 

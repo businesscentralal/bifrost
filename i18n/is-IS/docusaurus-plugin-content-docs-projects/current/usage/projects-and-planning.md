@@ -16,6 +16,8 @@ Kerfisstjóri þarf að virkja verkefnaaðgerðir í [Uppsetningu verkefna](/hel
 3. Bættu við verkhlutum sem skipta vinnunni niður. Notaðu bókunarverkhluta fyrir vinnu með áætlunarlínum og notkun; notaðu fyrirsagnir og samtölur til að skipuleggja listann.
 4. Yfirfarðu númer og lýsingar verkhluta og stöðu verkefnisins á verkefnisspjaldinu. Ef þú notar samtölur skaltu inndraga verkhlutana og ganga úr skugga um að rétt vinna falli undir hvern hóp.
 
+![Verkefnisspjald með gerviverkefni um skoðun bryggju](/img/guides/is-is/projects-projects-and-planning-project-card.png)
+
 ## Bæta við áætlunarlínum
 
 1. Opnaðu **Áætlunarlínur verkefnis** fyrir bókunarverkhlutann.
@@ -24,6 +26,8 @@ Kerfisstjóri þarf að virkja verkefnaaðgerðir í [Uppsetningu verkefna](/hel
 4. Yfirfarðu dagsetningar og magn á verkhlutunum. Áætlunarlína bókar ekki notkun og stofnar ekki sölureikning ein og sér.
 
 Ef aðstoðarmaðurinn getur ekki stofnað verkefnið skaltu yfirfara upplýsingar um viðskiptavin, verkhluta og línur sem hann bendir á áður en þú reynir aftur. Höfnun við stofnun skilur ekki eftir hálfklárað verkefni.
+
+![Áætlunarlínur fyrir skoðun bryggju, síaðar á gervitæknimann](/img/guides/is-is/projects-projects-and-planning-planning-lines.png)
 
 ## Reikningsfæra áætlaða vinnu
 
@@ -35,6 +39,8 @@ Ef aðstoðarmaðurinn getur ekki stofnað verkefnið skaltu yfirfara upplýsing
 
 Dagsetningin birtist einnig á sölukreditreikningum sem tengjast verkefni. Sjá [Dagsetningu vinnuskýrslu](/help/projects/time-sheet-date/) um sýnileika og sérstillingu.
 
+![Sölureikningur með dagsetningu vinnuskýrslu á línum skoðunarinnar](/img/guides/is-is/projects-projects-and-planning-sales-invoice.png)
+
 ## Slökkva á verkefnaaðgerðum í fyrirtæki
 
 1. Opnaðu **Uppsetningu verkefna** í Bifröst. Þar eru flokkarnir **Almennt**, **Svið** og **Vettvangsþjónusta**. Business Central hefur einnig eigin uppsetningarsíðu verkefna með svipuðu heiti.
@@ -42,6 +48,15 @@ Dagsetningin birtist einnig á sölukreditreikningum sem tengjast verkefni. Sjá
 3. Farðu yfir áhrifin með þeim sem nota aðgerðirnar. Sérstakir rofar fyrir tímaskýrslur, notkun, vettvangsþjónustu, eftirfylgni og skýrslur stjórna hver sínu sviði; ekki gera ráð fyrir að verkefnarofinn eða **Virkt** slökkvi á þeim öllum.
 
 Þótt slökkt sé á sviði eyðast verkefnisgögnin ekki og réttindi Business Central gilda áfram. Kerfisstjóri getur valið **Setja upp Bifröst verkefni** til að fara saman yfir uppsetninguna.
+
+## Dæmi um fyrirspurnir
+
+Þessi dæmi voru prófuð á gerviverkefni um skoðun bryggju. Notaðu þinn eigin viðskiptavin, verkefni og dagsetningar.
+
+- Finndu verkefnið fyrir Synth Dock Co og teldu upp verkhluta þess og dagsetningar.
+- Á verkefni B140, hvaða áætlunarlínur eru reikningshæfar og hvert er áætlað verð?
+- Stofnaðu sölureikning fyrir reikningshæfu áætlunarlínurnar á skoðun bryggjunnar fyrir Synth Dock Co.
+- Sýndu opna sölureikninginn fyrir Synth Dock Co og dagsetningu vinnuskýrslu á línum hans.
 
 ## Næstu skref
 
