@@ -41,7 +41,7 @@ Hvorug aðgerðin bókar pöntunina. Breyta þarf innkaupatilboði eða standand
 2. Leystu úr því ef uppsetningu vantar, lánardrottinn eða vara er lokuð, víddir eru rangar eða dagsetning er utan leyfilegs tímabils. Árangursrík forskoðun merkir ekki að skjalið hafi verið samþykkt í verkflæði.
 3. Ljúktu nauðsynlegu samþykktarferli og gefðu skjalið út. Yfirfarðu magnið sem á að taka á móti, reikningsfæra eða skila.
 4. Staðfestu skjalið og fyrirhugaða bókun áður en þú biður aðstoðarmanninn að bóka. Á innkaupapöntun velurðu hvort taka eigi á móti vörum, reikningsfæra eða hvort tveggja. Á vöruskilapöntun velurðu hvort senda eigi vörurnar til baka, kreditfæra eða hvort tveggja. Ef hvorugur þátturinn er tilgreindur fer niðurstaðan eftir bókunarstillingum skjalsins; ekki ganga út frá ákveðnu sjálfgefnu vali.
-5. Opnaðu bókuðu skjölin og skoðaðu lánardrottnafærsluna fyrir reikning eða kreditreikning. Svar aðstoðarmannsins tilgreinir skjölin sem urðu til, þar á meðal móttökur eða bókaðar vöruskilasendingar eftir því sem við á.
+5. Opnaðu bókuðu skjölin og skoðaðu lánardrottnafærsluna fyrir reikning eða kreditreikning. Svar aðstoðarmannsins tilgreinir bókaðan reikning eða kreditreikning. Fyrir innkaupapöntun eða vöruskilapöntun tilgreinir það einnig móttöku eða vöruskilasendingu þegar sá hluti er bókaður. Notaðu leit að færslum í Business Central til að skoða tengd skjöl og færslur.
 
 Vefbiðlarinn biður um staðfestingu áður en reikningurinn er bókaður. Yfirfarðu skjalið og fyrirhuguð áhrif áður en þú staðfestir.
 
@@ -65,7 +65,7 @@ Eftir afturköllun eða leiðréttingu skaltu nota skjalanúmerin í svarinu til
 
 ## Heimildir og takmarkanir
 
-Auðkennið sem aðstoðarmaðurinn notar þarf aðgang að Bifröst og viðeigandi innkaupagögnum. Bókun, forskoðun bókunar, leiðrétting og afturköllun krefjast **Bókunarhliðs fjárhags**, auk nauðsynlegs aðgangs í Business Central. **Bókunarhlið vara** á við um bókun í vörufærslubókum; það kemur ekki í stað bókunarhliðs fjárhags fyrir innkaupaskjöl með vörulínum. Stjórnandi úthlutar hliðum sérstaklega, einnig til stjórnenda sem þurfa þær.
+Auðkennið sem aðstoðarmaðurinn notar þarf aðgang að Bifröst og viðeigandi innkaupagögnum. Bókun, forskoðun bókunar, leiðrétting og afturköllun krefjast **Bókunarhliðs fjárhags**, auk nauðsynlegs aðgangs í Business Central. **Bókunarhlið vara** á við um bókun í birgðabókum; það kemur ekki í stað bókunarhliðs fjárhags fyrir innkaupaskjöl með vörulínum. Stjórnandi úthlutar hliðum sérstaklega, einnig til stjórnenda sem þurfa þær.
 
 Takmarkanir á reitum geta stýrt því hverju aðstoðarmaðurinn má breyta eða sýna. Þótt fjárhæð vanti í svar merkir það ekki að hún sé núll. Ef breytingu er hafnað skaltu lesa ástæðuna og athuga núverandi stöðu skjalsins áður en þú reynir aftur.
 

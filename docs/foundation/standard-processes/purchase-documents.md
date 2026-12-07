@@ -47,7 +47,7 @@ Neither conversion posts the order. A quote or blanket order must become an orde
 2. Resolve missing setup, blocked vendors or items, dimension errors and date restrictions. A successful preview does not mean that workflow approval has been granted.
 3. Complete any required approval and release the document. Review the intended receipt, invoice or return quantities.
 4. Confirm the document and the intended posting before asking the assistant to post. For an order, decide whether to receive, invoice, or do both. For a return order, decide whether to ship the return, credit it, or do both. If neither part is specified, the result follows the document's posting settings; do not rely on an assumed default.
-5. Open the resulting posted documents and inspect the vendor ledger entry for an invoice or credit memo. The assistant's answer identifies the documents created, including receipts or return shipments where applicable.
+5. Open the resulting posted documents and inspect the vendor ledger entry for an invoice or credit memo. The assistant's answer identifies the posted invoice or credit memo. For an order or return order, it also identifies the receipt or return shipment when that part is posted. Use **Find entries** in Business Central to review related documents and ledger entries.
 
 ![Posting preview lists the ledger entries for the synthetic purchase invoice without committing them.](/img/guides/en-us/purchase-documents-posting-preview.png)
 
