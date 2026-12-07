@@ -133,7 +133,7 @@ Business Central must allow the operation: the invoice must not already be cance
 2. Ask the assistant for its PDF.
 3. Open the PDF and check the document number, customer, lines and totals before sharing it.
 
-Business Central uses the report selected for that document and customer. If no suitable report is configured, correct the report selection first. Producing the PDF can increase **No. Printed** on the posted document. A different report can behave differently; the counter does not prove that an email reached the customer.
+Business Central uses the report selected for that document and customer. If no suitable report is configured, correct the report selection first. Producing the PDF can increase **No. Printed** on the posted document. A different report can behave differently; the counter does not prove that an email reached the customer. The report layout can use a different language from the Business Central interface; check the PDF itself before sharing it.
 
 
 ![PDF preview of the posted invoice for Docs Test Customer.](/img/guides/en-us/sales-documents-pdf.png)

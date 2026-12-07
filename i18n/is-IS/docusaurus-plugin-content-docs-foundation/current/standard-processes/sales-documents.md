@@ -46,7 +46,7 @@ Ef svar aðstoðarmannsins berst ekki skaltu athuga hvort skjalið sé þegar ti
 | Verk | Hvað á að yfirfara á eftir |
 |---|---|
 | Gefa út | **Stöðu** skjalsins, yfirleitt **Útgefið**. Business Central getur fyrst krafist fyrirframgreiðslu. |
-| Opna aftur | **Staða** er **Opið** og hægt er að breyta skjalinu aftur. |
+| Opna aftur | **Staða** er **Opnað** og hægt er að breyta skjalinu aftur. |
 | Afrita skjal | Nýja eða fyrirliggjandi opna markskjalið og línurnar sem bættust við. Upprunaskjalið helst óbreytt. |
 | Stofna pöntun úr tilboði | Nýju sölupöntunina. Upprunalega tilboðinu er eytt þegar umbreyting tekst. |
 | Stofna pöntun úr standandi pöntun | Nýju pöntunina fyrir línur þar sem **Magn til afhendingar** er meira en núll. Standandi pöntunin helst og þetta magn er núllstillt. |
@@ -60,7 +60,7 @@ Við afritun skaltu tilgreina bæði upprunaskjal og fyrirhugað markskjal. Fyri
 
 ![Dæmi um sölupöntun með stöðuna Útgefið.](/img/guides/is-is/sales-documents-released.png)
 
-![Sölupöntunin opnuð aftur til breytinga, með stöðuna Opið.](/img/guides/is-is/sales-documents-reopened.png)
+![Sölupöntunin opnuð aftur til breytinga, með stöðuna Opnað.](/img/guides/is-is/sales-documents-reopened.png)
 
 ![Ný sölupöntun afrituð úr dæmi um sölutilboð.](/img/guides/is-is/sales-documents-copy-document.png)
 
@@ -133,7 +133,7 @@ Business Central þarf að heimila aðgerðina: reikningurinn má ekki þegar ve
 2. Biddu aðstoðarmanninn um PDF-skjal þess.
 3. Opnaðu PDF-skjalið og yfirfarðu skjalanúmer, viðskiptamann, línur og samtölur áður en þú deilir því.
 
-Business Central notar skýrsluna sem er valin fyrir viðkomandi skjal og viðskiptamann. Ef engin viðeigandi skýrsla er uppsett þarf fyrst að laga skýrsluvalið. Gerð PDF-skjals getur hækkað teljarann **Prentað** á bókaða skjalinu. Önnur skýrsla getur hagað sér öðruvísi. Teljarinn sannar ekki að tölvupóstur hafi borist viðskiptamanni.
+Business Central notar skýrsluna sem er valin fyrir viðkomandi skjal og viðskiptamann. Ef engin viðeigandi skýrsla er uppsett þarf fyrst að laga skýrsluvalið. Gerð PDF-skjals getur hækkað teljarann **Prentað** á bókaða skjalinu. Önnur skýrsla getur hagað sér öðruvísi. Teljarinn sannar ekki að tölvupóstur hafi borist viðskiptamanni. Skýrslusniðið getur verið á öðru tungumáli en viðmót Business Central. Athugaðu tungumál PDF-skjalsins áður en þú deilir því.
 
 
 ![PDF-forskoðun bókaða reikningsins fyrir Docs Test Customer.](/img/guides/is-is/sales-documents-pdf.png)
