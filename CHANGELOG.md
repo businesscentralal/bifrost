@@ -4,6 +4,8 @@
 
 ### Added
 
+- Foundation Standard processes overview in English and Icelandic, with navigation from the Foundation overview and a link to the existing journal guide. No new object IDs.
+
 - Bifröst MCP release notes for the hosted service, with dated November 2026 entries (including retirement of the Azure Resource Manager permission), and links from the footer and Connect your assistant.
 
 - Foundation release notes 28.0.16 (25 November 2026) in `docs/foundation/release-notes.md`: My Bifröst Dashboards, Save as PDF, the dashboard-only permission set, Chat on the Dashboards list, app identity in status answers, shared field-read rules for Bifröst apps, Sync enabling Vendor/Partner roles, permission reports, Icelandic wording and fixes (core#1568). English only. `data/versions.json` moves Foundation to 28.0.16.823, released 2026-11-25.
