@@ -115,12 +115,22 @@ Nýr gluggi krefst nýrra samþykkja.
 | Töflu er neitað þótt uppsetningarhamur sé virkur | Hún gæti verið á listanum yfir lokað hér að ofan, eða bundin við staðbundnar uppsetningar. |
 | „Uppsetningarhamur getur ekki breytt þinni eigin færslu í eiginleikum notanda…“ | Biddu annan stjórnanda að breyta þínum eigin aðgangi. |
 
-![Neitun sem vísar á uppsetningarham](/img/guides/is-is/setup-mode-refusal-points-to-setup-mode.png)
+![Villan þegar tímalengd er yfir 8 klukkustundir](/img/guides/is-is/setup-mode-refusal-points-to-setup-mode.png)
 
 ## Uppsetningarhamur og þvinguð skrif {#compared}
 
 Hægt er að sniðganga sumar varnir fyrir ein skrif í einu, en það gera þróunaraðilar. Bifröst biður þig aldrei um það.
 Uppsetningarhamur er ráðlagða leiðin: hann er bundinn við fyrirtæki og tíma, þú samþykkir hvern uppruna og allt er skráð.
+
+## Dæmi um fyrirspurnir
+
+Skrifaðu þetta til gervigreindaraðstoðarmannsins þegar hann er tengdur við Bifröst. Spurðu eins og þú myndir spyrja samstarfsmann.
+
+- „Er uppsetningarhamur virkur í þessu fyrirtæki og hvenær rennur hann út?“
+- „Hvaða uppsetningartöflum máttu breyta á meðan uppsetningarhamur er virkur og hverjar eru lokaðar?“
+- „Ég er búinn að hefja uppsetningarham. Óskaðu eftir samþykki fyrir þessa lotu og stilltu síðan varðveislu breytingaskrár á 90 daga.“
+- „Uppsetningarhamur rennur út eftir nokkrar mínútur. Segðu mér hvað þú breyttir í uppsetningu á þessum tíma og hver samþykkti það.“
+- „Þér var neitað um uppsetningarbreytingu. Finndu út hvort uppsetningarhamur sé slökktur, glugginn runninn út eða taflan lokuð og segðu mér hvað ég á að gera.“
 
 ## Næsta skref
 

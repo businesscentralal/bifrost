@@ -111,12 +111,22 @@ A new window needs fresh approvals.
 | A table is refused although Setup Mode is on | It may be on the closed list above, or limited to on-premises installations. |
 | "Setup mode cannot change your own User Property row…" | Ask another administrator to change your own access. |
 
-![A refusal that points to Setup Mode](/img/guides/en-us/setup-mode-refusal-points-to-setup-mode.png)
+![The error when the Duration is more than 8 hours](/img/guides/en-us/setup-mode-refusal-points-to-setup-mode.png)
 
 ## Setup Mode and forcing a write
 
 Some guards can also be overridden for a single write by a developer. Bifröst never asks you to do that. Setup Mode is
 the recommended path: it is limited to a company and a time, needs your approval of each source, and is logged.
+
+## Example prompts
+
+Type these to your AI assistant once it is connected to Bifröst. They are written the way you would ask a colleague.
+
+- "Is Setup Mode on in this company, and when does it end?"
+- "Which setup tables can you change while Setup Mode is on, and which are off limits?"
+- "I have started Setup Mode. Ask for approval for this session, then set the change log retention to 90 days."
+- "Setup Mode ends in a few minutes. Tell me what you changed in setup during this window and who approved it."
+- "You were refused a setup change. Work out whether Setup Mode is off, the window has ended or the table is closed, and tell me what to do."
 
 ## Next step
 
