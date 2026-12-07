@@ -11,6 +11,8 @@ once per company. The [overview](/iceland/) lists what each service needs from y
 
 ## Run the setup wizard
 
+![The Bifröst Iceland setup wizard, welcome step](/img/guides/en-us/iceland-iceland-setup-setup-wizard.png)
+
 1. Search for **Bifrost Iceland Connector Setup** (or start it from **Assisted Setup**).
 2. The first step explains that outgoing HTTP requests and stored credentials are set once for all
    Bifröst apps, in the Bifröst setup guide. Do that first if you have not, because the Icelandic
@@ -18,6 +20,8 @@ once per company. The [overview](/iceland/) lists what each service needs from y
 3. Choose **Next** to reach the connector clients, enter the credentials you have and choose **Finish**.
 
 ## Iceland Setup
+
+![The Iceland Setup page](/img/guides/en-us/iceland-iceland-setup-iceland-setup.png)
 
 Open **Bifrost Iceland Setup**. It has one section for each service: Umsjá (license number),
 SMS (provider and sender), Skatturinn (test or live environment and the passwords for VAT, payroll and
@@ -28,10 +32,14 @@ the national registry entries and the price list.
 
 ## Company Information
 
+![Company Information with the Iceland fields](/img/guides/en-us/iceland-iceland-setup-company-information.png)
+
 Skatturinn reads the company's kennitala from **Registration No.** on **Company Information**. Check that
 it holds the kennitala before you send anything.
 
 ## Mark a contractor on the vendor card
+
+![Vendor card with the contractor setting](/img/guides/en-us/iceland-iceland-setup-vendor-contractor.png)
 
 On the **Vendor Card**, turn on **Gagnaskil Contractor** for vendors whose payments are reported in the
 annual contractor statement, and enter the vendor's ten-digit kennitala in **Registration No.** See

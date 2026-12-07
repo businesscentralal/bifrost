@@ -11,6 +11,8 @@ gera einu sinni fyrir hvert fyrirtæki. Í [yfirlitinu](/iceland/) kemur fram hv
 
 ## Keyra uppsetningarleiðsögnina
 
+![Uppsetningarleiðsögn Bifröst Ísland, fyrsta skref](/img/guides/is-is/iceland-iceland-setup-setup-wizard.png)
+
 1. Leitaðu að **Uppsetning tenginga Bifröst Ísland** (eða ræstu hana úr **Aðstoð við uppsetningu**).
 2. Fyrsta skrefið segir að HTTP-útleið og geymdar innskráningarupplýsingar séu stilltar einu sinni fyrir
    öll Bifröst-forrit, í uppsetningarleiðsögn Bifrastar. Gerðu það fyrst ef það hefur ekki verið gert, því
@@ -19,6 +21,8 @@ gera einu sinni fyrir hvert fyrirtæki. Í [yfirlitinu](/iceland/) kemur fram hv
    veldu **Ljúka**.
 
 ## Uppsetning Bifröst Ísland
+
+![Síðan Uppsetning Bifröst Ísland](/img/guides/is-is/iceland-iceland-setup-iceland-setup.png)
 
 Opnaðu **Uppsetning Bifröst Ísland**. Hún er með einn hluta fyrir hverja þjónustu: Umsjá (leyfisnúmer),
 SMS (þjónustuaðili og sendandi), Skatturinn (prófunar- eða raunumhverfi og lykilorð fyrir VSK,
@@ -29,10 +33,14 @@ endurhæfingarsjóði), einingar þjóðskrár og verðskrána.
 
 ## Upplýsingar um fyrirtæki
 
+![Upplýsingar um fyrirtæki með íslensku reitunum](/img/guides/is-is/iceland-iceland-setup-company-information.png)
+
 Skatturinn les kennitölu fyrirtækisins úr **Kennitala** í **Upplýsingar um fyrirtæki**. Gakktu úr skugga um
 að hún sé skráð áður en þú sendir nokkuð.
 
 ## Merkja verktaka á lánardrottnaspjaldi
+
+![Lánardrottnaspjald með stillingu fyrir verktaka](/img/guides/is-is/iceland-iceland-setup-vendor-contractor.png)
 
 Á **lánardrottnaspjaldi** kveikir þú á **Verktaki í gagnaskilum** fyrir lánardrottna sem greiðslur til eru
 tilkynntar í árlegu verktakamiðanum, og skráir tíu stafa kennitölu lánardrottins. Sjá
