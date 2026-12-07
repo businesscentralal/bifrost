@@ -10,6 +10,24 @@ description: "What changed in each version of Bifröst Foundation published on M
 
 This page is for Business Central administrators and users who want to know what changed in Bifröst Foundation. It lists the versions published on Microsoft AppSource, newest first. To see which version you have installed, open **Extension Management** in Business Central and look for **Bifrost Foundation**.
 
+## 28.0.22 — 7 December 2026
+
+This version also includes the changes of version 28.0.21, which was not published on AppSource.
+
+### Added
+- **Overview of your Bifröst apps.** An assistant can ask Bifröst which Bifröst apps are installed, which version each one has, whether a newer version is available and in which order to update them, and whether each app is set up. On SaaS the answer links to the Business Central admin center and AppSource. Bifröst apps can report their own setup steps and the next thing to do, and Bifröst can suggest apps that fit the data already in the company. It only counts records, with the user's own permissions, and never reads their values.
+- **Export dashboards to Excel.** The dashboard viewer and Full Screen have an **Export to Excel** button next to **Save as PDF**. It downloads every visible table of the dashboard as an Excel file, one sheet per table, with numbers and dates as real Excel values. A table copied from a dashboard also pastes into Excel as numbers.
+- **Chargeable project journal lines.** When Bifröst creates project journal lines, each line can say whether it is chargeable. Without it, the Business Central default applies.
+
+### Changed
+- **Posting previews are read operations.** Previewing the posting of sales and purchase documents and of general, item, fixed asset and project journals now counts as a read. The preview still posts nothing, and posting permissions and checks are unchanged. An integration that sends a posting preview as a write request must now send it as a read request.
+- **Licensing in sandboxes.** A SaaS sandbox keeps its licensing records apart from production, so it never reads or changes the production license. A partner can now invite a customer that has accepted the Terms of Use only in a sandbox.
+
+### Fixed
+- **On-premises license and Microsoft Entra tenants.** An on-premises license no longer stops working when users sign in through a different Microsoft Entra tenant than the one it was activated with. An affected installation repairs itself on upgrade. On-premises, Bifrost Setup shows the Entra tenant ID.
+- **Bifrost Setup on-premises.** The notice that the license quota is running low no longer appears on on-premises installations, where it does not apply.
+- **Smaller fixes.** The Setup Mode wizard shows until when Setup Mode is active and lets you end it from every step. The chat **Focus** action waits until the answer is complete. Posting an item journal counts the same lines in the expected and the posted count, leaving out empty lines with no item and no quantity.
+
 ## 28.0.20 — 1 December 2026
 
 This version also includes the changes made since 28.0.16, including those of versions 28.0.17, 28.0.18 and 28.0.19, which were not published on AppSource.
