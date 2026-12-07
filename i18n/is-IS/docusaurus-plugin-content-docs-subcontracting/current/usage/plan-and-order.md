@@ -16,7 +16,7 @@ Bifröst undirverktakar bæta engum síðum við. Þú skoðar niðurstöðuna �
 
 Þetta er gert einu sinni í hverju fyrirtæki.
 
-1. Opnaðu **Framleiðsluuppsetningu**. Í Business Central 29 eða nýrri geturðu þess í stað lokið **aðstoðaðri uppsetningu undirverktaka** frá Microsoft. Hún vistar sömu reiti og merkir aðstoðuðu uppsetninguna lokna.
+1. Opnaðu **Framleiðsluuppsetningu**. Ef **aðstoðuð uppsetning undirverktaka** frá Microsoft er tiltæk geturðu notað hana í staðinn. Hún vistar sömu reiti og merkir aðstoðuðu uppsetninguna lokna.
 2. Veldu sniðmát undirverktakavinnublaðsins og hóp þess. Bæði þarf að fylla út. Sniðmátið verður að vera sniðmát undirverktakabeiðna, og hópurinn verður að tilheyra því sniðmáti.
 3. Ef þú vilt skaltu stilla sjálfgildi fyrirtækisins fyrir innkaupapantanir undirverktaka:
    - hvort pöntunin fær upplýsingalínu framleiðslupöntunar
@@ -25,14 +25,16 @@ Bifröst undirverktakar bæta engum síðum við. Þú skoðar niðurstöðuna �
    - sjálfgefna staðsetningu íhluta: af innkaupapöntuninni, úr fyrirtækinu eða úr framleiðslu
 4. Vistaðu. Ef þú vistar sömu gildi aftur breytist ekkert. Ef þú sleppir valfrjálsu sjálfgildi helst gildið sem þegar er vistað.
 
-Sniðmáti sem er ekki undirverktakasniðmát er hafnað og framleiðsluuppsetningin helst óbreytt. Í Business Central 28.5 er síða hjálparinnar ekki til, svo sniðmátið og hópurinn vistast samt og aðstoðaða uppsetningin helst ólokin.
+Sniðmáti sem er ekki undirverktakasniðmát er hafnað og framleiðsluuppsetningin helst óbreytt. Ef aðstoðaða uppsetningin er ekki tiltæk vistarðu sniðmátið og hópinn í framleiðsluuppsetningu.
 
 ## Undirbúa framleiðslupöntunina
 
-1. Stofnaðu lánardrottinn fyrir undirverktakann.
+1. Stofnaðu lánardrottin fyrir undirverktakann.
 2. Stofnaðu vinnustöð og skráðu undirverktakann á hana.
-3. Stofnaðu leið sem notar vinnustöðina og tengdu leiðina við vöruna sem þú framleiðir.
-4. Stofnaðu framleiðslupöntun fyrir vöruna og gefðu hana út.
+3. Stofnaðu og vottaðu leið sem notar vinnustöðina og tengdu leiðina við vöruna sem þú framleiðir.
+4. Stofnaðu fastáætlaða framleiðslupöntun fyrir vöruna. Skráðu jákvætt magn og gjalddaga og vistaðu pöntunina.
+5. Endurnýjaðu framleiðslupöntunina með línur, leiðir og íhlutaþörf valin. Athugaðu að línan og leiðin sem verða til innihaldi undirverktakaaðgerðina.
+6. Breyttu stöðunni í útgefna og athugaðu að aðgerðin sé enn á pöntuninni.
 
 Vinnublaðið stingur aðeins upp á aðgerðum af útgefnum framleiðslupöntunum, og aðeins þar sem vinnustöðin er með undirverktaka.
 
@@ -62,8 +64,8 @@ Ef þú prentar sömu skýrslu sjálfur af innkaupapöntuninni er það venjuleg
 
 ## Dæmi um fyrirmæli
 
-- Sýndu mér línur undirverktakavinnublaðsins fyrir útgefnu framleiðslupöntunina á vörunni GUIDE-SUB-ITEM, með vöru, vinnustöð og aðgerð.
-- Reiknaðu undirverktakavinnublaðið fyrir vinnustöðina GUIDE-WC og framleiðslupöntunina GUIDE-PO, og segðu mér hversu margar línur voru lagðar til.
-- Lestu nýjustu innkaupapöntunina fyrir Guide Sample Subcontractor og dragðu saman vöruna, magnið og hvaða framleiðslupöntun hún þjónar.
+- Reiknaðu undirverktakavinnublaðið fyrir sýnishornsvinnustöðina og útgefnu sýnishornsframleiðslupöntunina. Segðu mér hversu margar línur voru lagðar til.
+- Búðu til innkaupapantanir úr samþykktu línunum í sýnishornshópi undirverktakavinnublaðsins. Skildu hinar línurnar eftir til yfirferðar.
+- Útbúðu afhendingarlistann fyrir innkaupapöntun sýnishornsundirverktakans. Ekki senda hann.
 
 Næst: [beittu verðum aftur og leiðréttu verk í vinnslu](./costs-and-wip.md). [Yfirlitið](/subcontracting/) segir hvað hvert skref má breyta.

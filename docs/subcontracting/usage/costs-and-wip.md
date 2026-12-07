@@ -52,8 +52,8 @@ Doing it again finds no finished order and changes nothing. Reopening the same o
 
 ## Example prompts
 
-- What are the costs on the subcontracting operations of the released production order for item GUIDE-SUB-ITEM?
-- The expected operation cost is 60. The purchase order line direct unit cost is 12 and the quantity is 5. Do these describe the same cost, and what would you tell the buyer?
-- Is there any subcontracting work in progress on production order GUIDE-PO? If there is none, do not post an adjustment.
+- Re-apply the subcontractor prices to the sample released production order. I expect one subcontracting operation; show its costs afterwards.
+- Set the subcontracting work in progress on the sample released production order to four units. Apply this only to its single subcontracting operation.
+- Reopen the subcontracting work in progress on the sample finished production order and check that the order is released again.
 
 Next: the [overview](/subcontracting/) sums up what each change writes, and [plan, order and dispatch](./plan-and-order.md) is the path that creates the purchase order.

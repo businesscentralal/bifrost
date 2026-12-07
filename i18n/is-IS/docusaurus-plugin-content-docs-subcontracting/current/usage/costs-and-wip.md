@@ -52,8 +52,8 @@ Ef þetta er gert aftur finnst engin lokin pöntun og engu er breytt. Ef þú op
 
 ## Dæmi um fyrirmæli
 
-- Hver er kostnaðurinn á undirverktakaaðgerðum útgefnu framleiðslupöntunarinnar fyrir vöruna GUIDE-SUB-ITEM?
-- Áætlaður aðgerðarkostnaður er 60. Beint einingaverð á línu innkaupapöntunarinnar er 12 og magnið er 5. Er þetta sami kostnaðurinn, og hvað myndirðu segja kaupmanninum?
-- Er eitthvert verk í vinnslu hjá undirverktaka á framleiðslupöntuninni GUIDE-PO? Ef ekkert er þar skaltu ekki bóka leiðréttingu.
+- Beittu undirverktakaverðunum aftur á útgefnu sýnishornsframleiðslupöntunina. Ég býst við einni undirverktakaaðgerð; sýndu kostnaðinn á henni á eftir.
+- Stilltu verk í vinnslu hjá undirverktaka á útgefnu sýnishornsframleiðslupöntuninni á fjórar einingar. Veldu aðeins undirverktakaaðgerðina á pöntuninni.
+- Opnaðu aftur verk í vinnslu hjá undirverktaka á loknu sýnishornsframleiðslupöntuninni og athugaðu að pöntunin sé aftur útgefin.
 
 Næst: [yfirlitið](/subcontracting/) dregur saman hvað hver breyting skrifar, og [áætla, panta og útbúa afhendingarlista](./plan-and-order.md) er leiðin sem býr innkaupapöntunina til.

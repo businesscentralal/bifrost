@@ -16,7 +16,7 @@ Bifröst Subcontracting adds no pages of its own. You review the result on the s
 
 Do this once in each company.
 
-1. Open **Manufacturing Setup**. On Business Central 29 or later you can finish Microsoft's **Subcontracting Setup Wizard** instead. The wizard saves the same fields and marks the assisted setup complete.
+1. Open **Manufacturing Setup**. If Microsoft's **Subcontracting Setup Wizard** is available, you can finish it instead. The wizard saves the same fields and marks the assisted setup complete.
 2. Choose the subcontracting worksheet template and its batch. Both are required. The template must be a subcontracting requisition template, and the batch must belong to that template.
 3. Optionally set the company defaults for subcontracting purchase orders:
    - whether the order includes a production order information line
@@ -25,14 +25,16 @@ Do this once in each company.
    - the default component location: the purchase order, the company, or manufacturing
 4. Save. Saving the same values again changes nothing. If you leave an optional default out, the value already stored stays.
 
-A template that is not a subcontracting template is refused, and Manufacturing Setup is left unchanged. On Business Central 28.5 the wizard page is not there, so the template and the batch are still saved and the assisted setup stays incomplete.
+A template that is not a subcontracting template is refused, and Manufacturing Setup is left unchanged. If the wizard is unavailable, save the template and batch on Manufacturing Setup.
 
 ## Prepare the production order
 
 1. Create a vendor for the subcontractor.
 2. Create a work center and set its subcontractor to that vendor.
-3. Create a routing that uses the work center, and assign the routing to the item you produce.
-4. Create a production order for that item and release it.
+3. Create and certify a routing that uses the work center, and assign the routing to the item you produce.
+4. Create a firm planned production order for that item. Enter a positive quantity and a due date, then save it.
+5. Run **Refresh Production Order** with **Lines**, **Routings** and **Component Need** enabled. Check that the generated line and routing include the subcontracting operation.
+6. Use **Change Status** to release the order. Check that the released order still has that operation.
 
 The worksheet proposes operations only from released production orders, and only where the work center has a subcontractor.
 
@@ -66,8 +68,8 @@ Printing the same report yourself from the purchase order is ordinary Business C
 
 ## Example prompts
 
-- Show the subcontracting worksheet lines for the released production order of item GUIDE-SUB-ITEM, including the item, the work center and the operation.
-- Calculate the subcontracting worksheet for work center GUIDE-WC and production order GUIDE-PO, and tell me how many lines were proposed.
-- Read the newest purchase order for Guide Sample Subcontractor and summarise the item, the quantity and which production order it serves.
+- Calculate the subcontracting worksheet for the sample work center and released production order. Tell me how many lines were proposed.
+- Create purchase orders from the accepted lines in the sample subcontracting worksheet batch. Leave the other lines for review.
+- Produce the dispatch list for the sample subcontracting purchase order. Do not send it.
 
 Next: [re-apply prices and correct the work in progress](./costs-and-wip.md). The [overview](/subcontracting/) lists what each step is allowed to change.
