@@ -60,6 +60,12 @@ bankans þar til hún er greidd, og hvar þú sérð hvert skref í Business Cen
 - [Ferilskrá bankaaðgerða](/help/iceland-treasury/bank-tracking-log/): hver aðgerð í banka, með stöðunni
   eftir hana.
 
+![Greiðslubunkar í banka](/img/guides/is-is/iceland-treasury-payments-and-claims-batches.png)
+
+![Greiðslur í banka](/img/guides/is-is/iceland-treasury-payments-and-claims-lines.png)
+
+![Ferilskrá bankaaðgerða](/img/guides/is-is/iceland-treasury-payments-and-claims-tracking.png)
+
 ## Krafa frá upphafi til enda {#a-claim-start-to-finish}
 
 1. **Settu upp innheimtusamninginn.** Hver innheimtusamningur við banka eða innheimtufyrirtæki er
@@ -91,6 +97,10 @@ innheimtufyrirtækið sem banka.
 - [Kröfubunkar í banka](/help/iceland-treasury/bank-claim-batches/): hver bunki krafna sem sendur var til banka.
 - [Greiðslur krafna í banka](/help/iceland-treasury/bank-claim-payments/): hver greiðsla sem bankarnir og innheimtufyrirtækin tilkynntu.
 - Upplýsingareiturinn [Upplýsingar um viðskiptamannafærslu](/help/iceland-treasury/customer-ledger-factbox/).
+
+![Kröfur í banka](/img/guides/is-is/iceland-treasury-payments-and-claims-claims.png)
+
+![Viðskiptamannafærsla með upplýsingum um kröfu](/img/guides/is-is/iceland-treasury-payments-and-claims-ledger.png)
 
 ## Bókun {#posting}
 

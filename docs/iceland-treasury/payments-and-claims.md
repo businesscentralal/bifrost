@@ -59,6 +59,12 @@ bank until it is paid, and where you see each step in Business Central.
 - [Bank Tracking Log](/help/iceland-treasury/bank-tracking-log/): every action at a bank, with the
   status after it.
 
+![Bank Payment Batches](/img/guides/en-us/iceland-treasury-payments-and-claims-batches.png)
+
+![Bank Payments](/img/guides/en-us/iceland-treasury-payments-and-claims-lines.png)
+
+![Bank Tracking Log](/img/guides/en-us/iceland-treasury-payments-and-claims-tracking.png)
+
 ## A claim, start to finish
 
 1. **Set up the collection agreement.** Each collection agreement with a bank or a claim collection
@@ -88,6 +94,10 @@ with the agency as the bank.
 - [Bank Claim Batches](/help/iceland-treasury/bank-claim-batches/): every batch of claims sent to a bank.
 - [Bank Claim Payments](/help/iceland-treasury/bank-claim-payments/): every payment the banks and agencies reported.
 - The [Customer Ledger Entry Details FactBox](/help/iceland-treasury/customer-ledger-factbox/).
+
+![Bank Claims](/img/guides/en-us/iceland-treasury-payments-and-claims-claims.png)
+
+![Customer ledger entry with claim details](/img/guides/en-us/iceland-treasury-payments-and-claims-ledger.png)
 
 ## Posting
 

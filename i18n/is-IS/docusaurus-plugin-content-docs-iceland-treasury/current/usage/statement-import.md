@@ -30,6 +30,12 @@ staðlaða innfærslu í Business Central.
    Central: paraðu hverja línu við færslu eða notaðu **Para sjálfvirkt**.
 5. Þegar línurnar eru paraðar og staðan stemmir skaltu bóka afstemminguna eins og venjulega.
 
+![Veldu upphafsdagsetningu](/img/guides/is-is/iceland-treasury-statement-import-date.png)
+
+![Innfærsla yfirlits — samantekt](/img/guides/is-is/iceland-treasury-statement-import-summary.png)
+
+![Bankaafstemming](/img/guides/is-is/iceland-treasury-statement-import-reconciliation.png)
+
 ## Hvað appið gerir eftir innfærsluna
 
 Þegar yfirlit hefur verið fært inn ber Bifröst það saman við greiðslubunka og kröfur sem það fylgist með: greiðsla eða

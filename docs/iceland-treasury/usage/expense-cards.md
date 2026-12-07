@@ -25,6 +25,8 @@ Open **Expense Card Mappings**. Each row maps a value from the card provider to 
 3. Enter what it maps to: **G/L Account No.**, **VAT Prod. Posting Group**, **Dimension Code** and
    **Dimension Value Code**, **Employee No.**, and **Bal. Account Type** and **Bal. Account No.** as needed.
 
+![Expense Card Mappings](/img/guides/en-us/iceland-treasury-expense-cards-mappings.png)
+
 ## Import and process the transactions
 
 1. Open **Expense Card Transactions**.
@@ -32,6 +34,10 @@ Open **Expense Card Mappings**. Each row maps a value from the card provider to 
 3. Run the import with **Create Documents for Selected Rows** turned off. Each transaction is a row with source, provider transaction id, status, date,
    merchant, amount, currency, card, user, category and team.
 4. Open a row to see **Expense Card Transaction** with the **Provider Dimensions** the provider sent.
+
+![Expense Card Transactions, with document creation turned off](/img/guides/en-us/iceland-treasury-expense-cards-list.png)
+
+![Expense Card Transaction](/img/guides/en-us/iceland-treasury-expense-cards-card.png)
 
 ## Create documents from imported transactions
 

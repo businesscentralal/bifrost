@@ -33,6 +33,12 @@ adds what it needs on top of the standard Business Central import.
    Central: match each line to an entry, or use **Match Automatically**.
 5. When the lines are matched and the balance fits, post the reconciliation with **Post** as usual.
 
+![Select Start Date](/img/guides/en-us/iceland-treasury-statement-import-date.png)
+
+![Statement Import Summary](/img/guides/en-us/iceland-treasury-statement-import-summary.png)
+
+![Bank Acc. Reconciliation](/img/guides/en-us/iceland-treasury-statement-import-reconciliation.png)
+
 ## What the app does after the import
 
 When a statement has been imported, Bifröst checks it against the payment batches and claims it follows: a

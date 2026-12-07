@@ -20,6 +20,10 @@ and follow card charges and settlements.
 3. Give each user who works with cards the permission set `BIFROST TToken ori` (cards) or
    `BIFROST TCharge ori` (charges).
 
+![Verifone Setup](/img/guides/en-us/iceland-treasury-card-payments-verifone.png)
+
+![Straumur Setup](/img/guides/en-us/iceland-treasury-card-payments-straumur.png)
+
 ## Collect a card from a customer
 
 **With Verifone**
@@ -42,6 +46,8 @@ Open the **Customer Card** and choose **Card Tokens**. **Customer Card Tokens** 
 digits of each card, the brand, the expiry, the status and a reference. **Add Card** adds a card. A card
 whose provider never returns the expiry is marked **Expiry Unknown** and is not treated as expired.
 
+![Customer Card Tokens](/img/guides/en-us/iceland-treasury-card-payments-tokens.png)
+
 ## Send a payment link for a posted sales invoice
 
 1. Open the **Posted Sales Invoice** and, under **Payment Link**, choose **Create Teya Payment Link**. The
@@ -54,12 +60,20 @@ whose provider never returns the expiry is marked **Expiry Unknown** and is not 
 A link has the status Open, Paid, Amount Differs, Cancelled or Expired. **Amount Differs** means the provider confirmed
 another amount than the link amount; a person decides what to do. Only the last four digits of the card are stored.
 
+![Posted Sales Invoices](/img/guides/en-us/iceland-treasury-card-payments-invoice.png)
+
+![Payment Links](/img/guides/en-us/iceland-treasury-card-payments-links.png)
+
 ## Card charges and settlements
 
 - **Card Charge Batches** lists the charge runs with provider, status, date basis, period and filters;
   choose **Lines** to see the lines of a batch.
 - **Card Settlements** lists the settlements reported by the card acquirer; choose **Card** to open one
   with its lines and fees.
+
+![Card Charge Batches](/img/guides/en-us/iceland-treasury-card-payments-charges.png)
+
+![Card Settlements](/img/guides/en-us/iceland-treasury-card-payments-settlement.png)
 
 ## Good to know
 

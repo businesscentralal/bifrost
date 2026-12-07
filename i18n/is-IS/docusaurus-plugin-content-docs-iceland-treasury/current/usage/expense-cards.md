@@ -25,6 +25,8 @@ fyrir sjálfgefna vörpun sem gildir fyrir alla þjónustuaðila.
 3. Færðu inn það sem hann varpast á: **Fjárhagsreikningsnr.**, **VSK vörubókunarflokk**, **Víddarkóða** og
    **Víddargildiskóða**, **Starfsmannsnr.**, og **Tegund mótreiknings** og **Mótreikningsnr.** eftir þörfum.
 
+![Varpanir fyrirtækjakorta](/img/guides/is-is/iceland-treasury-expense-cards-mappings.png)
+
 ## Fluttu inn og afgreiddu færslurnar
 
 1. Opnaðu **Færslur fyrirtækjakorta**.
@@ -32,6 +34,10 @@ fyrir sjálfgefna vörpun sem gildir fyrir alla þjónustuaðila.
 3. Keyrðu innflutninginn með **Stofna skjöl fyrir valdar færslur** slökkt. Hver færsla er lína með uppruna, færsluauðkenni þjónustuveitu, stöðu, dagsetningu,
    söluaðila, upphæð, gjaldmiðli, korti, notanda, flokki og teymi.
 4. Opnaðu línu til að sjá **Færsla fyrirtækjakorts** með **Víddum þjónustuveitu** sem þjónustuveitan sendi.
+
+![Færslur fyrirtækjakorta, með skjalastofnun slökkt](/img/guides/is-is/iceland-treasury-expense-cards-list.png)
+
+![Færsla fyrirtækjakorts](/img/guides/is-is/iceland-treasury-expense-cards-card.png)
 
 ## Stofnaðu skjöl úr innfluttum færslum
 

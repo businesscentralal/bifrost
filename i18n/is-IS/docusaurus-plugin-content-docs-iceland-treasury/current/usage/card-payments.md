@@ -20,6 +20,10 @@ fylgjast með kortakeyrslum og uppgjörum.
 3. Gefðu hverjum notanda sem vinnur með kort heimildasamstæðuna `BIFROST TToken ori` (kort) eða
    `BIFROST TCharge ori` (keyrslur).
 
+![Uppsetning Verifone](/img/guides/is-is/iceland-treasury-card-payments-verifone.png)
+
+![Uppsetning Straumur](/img/guides/is-is/iceland-treasury-card-payments-straumur.png)
+
 ## Sæktu kort hjá viðskiptamanni
 
 **Með Verifone**
@@ -42,6 +46,8 @@ Opnaðu **viðskiptamannaspjaldið** og veldu **Kortalyklar**. **Kortalyklar vi�
 stafi hvers korts, kortategund, gildistíma, stöðu og tilvísun. **Bæta við korti** bætir við korti. Kort
 sem þjónustuaðilinn skilar aldrei gildistíma fyrir er merkt **Gildistími óþekktur** og er ekki talið útrunnið.
 
+![Kortalyklar viðskiptamanna](/img/guides/is-is/iceland-treasury-card-payments-tokens.png)
+
 ## Sendu greiðsluhlekk fyrir bókaðan sölureikning
 
 1. Opnaðu **bókaðan sölureikning** og veldu **Stofna greiðsluhlekk hjá Teya** undir **Greiðsluhlekkur**. Hlekkurinn
@@ -54,12 +60,20 @@ sem þjónustuaðilinn skilar aldrei gildistíma fyrir er merkt **Gildistími ó
 Hlekkur hefur stöðuna Opin, Greidd, Upphæð víkur frá, Afturkölluð eða Útrunnin. **Upphæð víkur frá** þýðir að þjónustuaðilinn staðfesti
 aðra upphæð en hlekkurinn var gerður fyrir; starfsmaður ákveður hvað er gert. Aðeins síðustu fjórir stafir kortsins eru geymdir.
 
+![Bókaðir sölureikningar](/img/guides/is-is/iceland-treasury-card-payments-invoice.png)
+
+![Greiðsluhlekkir](/img/guides/is-is/iceland-treasury-card-payments-links.png)
+
 ## Kortakeyrslur og uppgjör
 
 - **Kortakeyrsluhópar** sýnir keyrslur með þjónustuaðila, stöðu, dagsetningagrunni, tímabili og síum;
   veldu **Línur** til að sjá línur hóps.
 - **Kortauppgjör** sýnir uppgjör sem færsluhirðirinn skilar; veldu **Spjald** til að opna eitt
   með línum og gjöldum.
+
+![Kortakeyrsluhópar](/img/guides/is-is/iceland-treasury-card-payments-charges.png)
+
+![Kortauppgjör](/img/guides/is-is/iceland-treasury-card-payments-settlement.png)
 
 ## Gott að vita
 
