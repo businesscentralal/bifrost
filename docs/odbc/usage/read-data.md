@@ -34,3 +34,12 @@ Assistants can inspect source setup, test a connection, read metadata and run re
 Share the source code, time and safe error summary with your administrator. Keep passwords, connection strings, keys and query results containing personal data out of support requests.
 
 Next: administrators can review [Set up ODBC sources](setup.md); users can refine their question and repeat a small read.
+
+## Example prompts
+
+Type these to your assistant once ODBC is set up. Replace the source description with the one your administrator gave you.
+
+- "Show me the tables and columns in the warehouse stock database before you read anything."
+- "Read the id column for the first two rows of the table in the warehouse stock database."
+- "Read a couple of rows from the warehouse stock table. Could there be more matching rows than you showed me? Tell me what I should do next."
+- "Read two rows from the warehouse stock table, list the ids and tell me whether that is the full list."

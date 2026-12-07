@@ -76,3 +76,11 @@ Skjámyndirnar nota tilbúnar uppsetningarfærslur. Uppsprettan er læst, engar 
 **Læst** kemur í veg fyrir notkun uppsprettu meðan á viðhaldi stendur. Stöðvaðu þjónustuna áður en aðgangsupplýsingar eru endurnýjaðar, uppfærðu báða hluta og ræstu síðan aftur. Prófaðu tenginguna áður en aðgangur er opnaður á ný.
 
 Næst: [Lesa gögn úr uppsprettu](read-data.md).
+
+## Dæmi um fyrirspurnir
+
+Sláðu þetta inn hjá aðstoðarmanninum þegar ODBC hefur verið sett upp. Skiptu út lýsingu uppsprettunnar fyrir þá sem kerfisstjórinn gaf þér.
+
+- "Er birgðauppsprettan eingöngu til lestrar og er hún læst?"
+- "Prófaðu tenginguna við birgðauppsprettuna og segðu mér hvaða rekill og hvaða gagnagrunnskerfi svaraði."
+- "Segðu mér eftir prófunina hvort birgðauppsprettan líti út eins og Business Central gagnagrunnur og hvaða fyrirtæki hún sýnir."

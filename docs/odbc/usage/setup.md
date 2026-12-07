@@ -76,3 +76,11 @@ The illustrations use synthetic setup records. The source is blocked, no working
 **Blocked** prevents use of a source during maintenance. Stop the service before rotating credentials, update both sides together, then restart and test before restoring access.
 
 Next: [Read data from a source](read-data.md).
+
+## Example prompts
+
+Type these to your assistant once ODBC is set up. Replace the source description with the one your administrator gave you.
+
+- "Is the warehouse stock source read-only, and is it blocked?"
+- "Test the connection to the warehouse stock source and tell me which driver and database system answered."
+- "After testing the warehouse stock source, tell me whether it looks like a Business Central database and which companies it lists."

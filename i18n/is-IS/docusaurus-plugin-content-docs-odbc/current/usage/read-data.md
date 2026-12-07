@@ -34,3 +34,12 @@ Aðstoðarmenn geta skoðað uppsetningu uppsprettu, prófað tengingu, lesið l
 Sendu kerfisstjóra kóða uppsprettu, tíma og örugga samantekt villunnar. Ekki hafa lykilorð, tengistrengi, lykla eða fyrirspurnarniðurstöður með persónuupplýsingum í þjónustubeiðnum.
 
 Næst: kerfisstjórar geta yfirfarið [uppsetningu ODBC-uppspretta](setup.md); notendur geta afmarkað spurninguna betur og endurtekið lítinn lestur.
+
+## Dæmi um fyrirspurnir
+
+Sláðu þetta inn hjá aðstoðarmanninum þegar ODBC hefur verið sett upp. Skiptu út lýsingu uppsprettunnar fyrir þá sem kerfisstjórinn gaf þér.
+
+- "Sýndu mér töflurnar og dálkana í birgðagagnagrunninum áður en þú lest nokkuð."
+- "Lestu id-dálkinn fyrir fyrstu tvær línurnar í töflunni í birgðagagnagrunninum."
+- "Lestu nokkrar línur úr birgðatöflunni. Gætu fleiri línur passað en þú sýndir mér? Segðu mér hvað ég ætti að gera næst."
+- "Lestu tvær línur úr birgðatöflunni, taktu saman auðkennin og segðu mér hvort þetta sé allur listinn."

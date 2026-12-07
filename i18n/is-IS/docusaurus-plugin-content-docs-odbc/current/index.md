@@ -31,3 +31,11 @@ Gagnagrunnsnotandinn verður einnig að hafa eingöngu lesheimildir að þeim g�
 2. [Lesa gögn úr uppsprettu](usage/read-data.md): velja rétta uppsprettu, sækja gögn og athuga hvort niðurstaða sé tæmandi.
 
 Ertu að byrja með Bifröst? Fylgdu fyrst [uppsetningu fyrir fyrirtækið](/setup/business-central/).
+
+## Dæmi um fyrirspurnir
+
+Sláðu þetta inn hjá aðstoðarmanninum þegar ODBC hefur verið sett upp. Skiptu út lýsingu uppsprettunnar fyrir þá sem kerfisstjórinn gaf þér.
+
+- "Hvaða ytri gagnagrunna getur þú lesið fyrir mig og er einhver þeirra læstur?"
+- "Athugaðu hvort þú náir sambandi við birgðagagnagrunninn og segðu mér á hvaða gagnagrunnskerfi hann keyrir."
+- "Lestu nokkrar línur úr birgðagagnagrunninum og segðu mér hvort ég sjái öll gögnin eða aðeins hluta þeirra."

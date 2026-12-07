@@ -31,3 +31,11 @@ The database account must also have read-only permissions on the intended data. 
 2. [Read data from a source](usage/read-data.md): choose the right source, request data and check incomplete results.
 
 New to Bifröst? Follow [the company setup guide](/setup/business-central/) first.
+
+## Example prompts
+
+Type these to your assistant once ODBC is set up. Replace the source description with the one your administrator gave you.
+
+- "Which external databases can you read for me, and is any of them blocked?"
+- "Check that you can reach the warehouse stock database and tell me which database system it runs on."
+- "Read a few rows from the warehouse stock database and tell me whether I am seeing everything or only part of it."
