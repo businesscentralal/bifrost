@@ -33,4 +33,13 @@ Misheppnuð sending verðs setur afbrigði verslunarinnar til baka, svo næsta s
 3. Opnaðu síðuna **Shopify Customers** til að fara yfir niðurstöðuna. Viðskiptavinir sem þegar eru tengdir eru paraðir, ekki stofnaðir aftur.
 4. Fyrirtæki eru meðhöndluð á sama hátt fyrir verslanir sem nota Shopify fyrirtæki.
 
+## Dæmi um fyrirmæli {#example-prompts}
+
+Skiptu dæmunum um verslun, skjal og keyrslu út fyrir eigin nöfn og númer. Uppfylltu forsendurnar hér að ofan áður en þú biður um breytingu.
+
+- “Samstilltu vörur fyrir verslunina GUIDE samkvæmt núverandi stillingum hennar.”
+- “Sendu breytt verð fyrir verslunina GUIDE til Shopify.”
+- “Sýndu mér Shopify birgðastaði verslunarinnar GUIDE og tengda birgðastaði í Business Central.”
+- “Sæktu viðskiptavini úr versluninni GUIDE samkvæmt viðskiptavinastillingum hennar.”
+
 Næst: [Senda pantanir og leggja til greiðslur](/shopify/usage/fulfilment-and-payments/).

@@ -33,4 +33,13 @@ A failed price send puts the shop's variants back, so the next send can try agai
 3. Open the **Shopify Customers** page to review the result. Customers that are already mapped are matched, not created again.
 4. Companies are handled the same way, for shops that use Shopify companies.
 
+## Example prompts {#example-prompts}
+
+Replace the example shop, document and batch names with your own. Follow the prerequisites above before requesting a change.
+
+- “Synchronise products for shop GUIDE using its current shop settings.”
+- “Send the changed prices for shop GUIDE to Shopify.”
+- “Show me the Shopify locations for shop GUIDE and their linked Business Central locations.”
+- “Import customers from shop GUIDE using its customer settings.”
+
 Next: [Ship orders and suggest payments](/shopify/usage/fulfilment-and-payments/).

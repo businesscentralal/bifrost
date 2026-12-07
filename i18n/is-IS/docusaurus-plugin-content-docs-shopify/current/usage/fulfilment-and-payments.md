@@ -27,4 +27,12 @@ Afhending er skrif í Shopify. Sendingu sem þegar hefur afhendingu er hafnað. 
 
 Ef tillagan mistekst eru bókarlínur þeirrar keyrslu dregnar til baka, svo ekkert situr eftir hálfklárað.
 
+## Dæmi um fyrirmæli {#example-prompts}
+
+Skiptu dæmunum um verslun, skjal og keyrslu út fyrir eigin nöfn og númer. Uppfylltu forsendurnar hér að ofan áður en þú biður um breytingu.
+
+- “Sendu afhendingu fyrir bókaða sölusendingu GUIDE-SHIP-1001 til Shopify.”
+- “Leggðu til greiðslur fyrir verslunina GUIDE í keyrslunni GUIDE í inngreiðslubókinni. Ekki bóka bókina.”
+- “Sýndu mér tillögulínurnar í keyrslunni GUIDE svo ég geti farið yfir þær áður en bókað er.”
+
 Til baka í [notkunarleiðbeiningar](/shopify/usage/).

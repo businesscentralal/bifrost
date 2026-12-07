@@ -47,4 +47,12 @@ Seinni beiðni fyrir sömu endurgreiðslu segir að hún hafi þegar verið afgr
 - Innflutningur pantana getur skilið eftir pantanir sem voru vistaðar áður en seinni villa kom. Farðu yfir það sem kom og sæktu aftur fyrir það sem enn vantar.
 - Eigin heimildir þínar gilda, ásamt Microsoft Shopify heimildum fyrir skjölin sem þú snertir.
 
+## Dæmi um fyrirmæli {#example-prompts}
+
+Skiptu dæmunum um verslun, skjal og keyrslu út fyrir eigin nöfn og númer. Uppfylltu forsendurnar hér að ofan áður en þú biður um breytingu.
+
+- “Sæktu nýjar og breyttar pantanir úr versluninni GUIDE.”
+- “Stofnaðu söluskjal fyrir Shopify pöntun GUIDE-1001 og segðu mér númer þess og stöðu.”
+- “Stofnaðu sölukreditnótu fyrir endurgreiðsluna á Shopify pöntun GUIDE-1002. Ekki bóka hana.”
+
 Næst: [Vörur, verð, birgðir og viðskiptavinir](/shopify/usage/catalog-and-stock/).

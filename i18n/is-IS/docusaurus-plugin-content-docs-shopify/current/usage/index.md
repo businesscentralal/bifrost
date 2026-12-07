@@ -15,4 +15,12 @@ Skref fyrir skref leiðbeiningar um vinnuna með Bifröst Shopify. Settu forriti
 | [Vörur, verð, birgðir og viðskiptavinir](/shopify/usage/catalog-and-stock/) | Halda vörum, verði, birgðastöðu, birgðastöðum, viðskiptavinum og fyrirtækjum í takt við verslunina |
 | [Senda pantanir og leggja til greiðslur](/shopify/usage/fulfilment-and-payments/) | Segja Shopify hvað var sent og leggja til greiðslur verslunarinnar í inngreiðslubók |
 
+## Dæmi um fyrirmæli {#example-prompts}
+
+Skiptu dæmunum um verslun, skjal og keyrslu út fyrir eigin nöfn og númer. Uppfylltu forsendurnar hér að ofan áður en þú biður um breytingu.
+
+- “Hvaða Shopify pantanir á eftir að stofna söluskjal fyrir?”
+- “Sýndu mér vörurnar sem tengjast versluninni GUIDE og samsvarandi vörur í Business Central.”
+- “Sýndu mér greiðslutillögurnar í keyrslunni GUIDE í inngreiðslubókinni.”
+
 Nýr í forritinu? Lestu [yfirlitið](/shopify/) fyrst. Til að prófa uppsetningu skaltu fylgja [notkunardæmunum](/shopify/user-scenarios/).

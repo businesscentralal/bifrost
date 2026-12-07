@@ -27,4 +27,12 @@ A fulfilment is a write to Shopify. A shipment that already has a fulfilment is 
 
 If the suggestion fails, the journal lines of that run are rolled back, so nothing is left half done.
 
+## Example prompts {#example-prompts}
+
+Replace the example shop, document and batch names with your own. Follow the prerequisites above before requesting a change.
+
+- “Send the fulfilment for posted sales shipment GUIDE-SHIP-1001 to Shopify.”
+- “Suggest payments for shop GUIDE in cash receipt journal batch GUIDE. Do not post the journal.”
+- “Show me the suggested journal lines in batch GUIDE so I can review them before posting.”
+
 Back to the [usage guide](/shopify/usage/).

@@ -47,4 +47,12 @@ When **Return and Refund Process** on the shop is **Auto Create Credit Memo**, c
 - Importing orders can keep the orders saved before a later failure. Review what arrived and run the import again for what is still missing.
 - Your own permissions apply, together with the Microsoft Shopify permissions for the documents you touch.
 
+## Example prompts {#example-prompts}
+
+Replace the example shop, document and batch names with your own. Follow the prerequisites above before requesting a change.
+
+- “Import new and changed orders from shop GUIDE.”
+- “Create the sales document for Shopify order GUIDE-1001 and tell me its number and status.”
+- “Create a sales credit memo for the refund on Shopify order GUIDE-1002. Do not post it.”
+
 Next: [Products, prices, stock and customers](/shopify/usage/catalog-and-stock/).

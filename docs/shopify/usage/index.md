@@ -15,4 +15,12 @@ Step-by-step guides for the work you do with Bifröst Shopify. Set the app up fi
 | [Products, prices, stock and customers](/shopify/usage/catalog-and-stock/) | Keep products, prices, stock levels, locations, customers and companies aligned with the shop |
 | [Ship orders and suggest payments](/shopify/usage/fulfilment-and-payments/) | Tell Shopify what shipped and suggest the shop's payments in a cash receipt journal |
 
+## Example prompts {#example-prompts}
+
+Replace the example shop, document and batch names with your own. Follow the prerequisites above before requesting a change.
+
+- “Which Shopify orders still need a sales document?”
+- “Show me the products linked to shop GUIDE and their Business Central items.”
+- “Show me the suggested payments in the GUIDE cash receipt journal batch.”
+
 New to the app? Read the [overview](/shopify/) first. To check an installation, follow the [user scenarios](/shopify/user-scenarios/).
