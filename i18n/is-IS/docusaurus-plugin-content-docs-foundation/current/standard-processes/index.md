@@ -40,4 +40,6 @@ Greiðslutillaga sendir ekki greiðslu í banka. Til þess bær einstaklingur yf
 
 - [Undirbúa og yfirfara færslubækur](../journal-preparation.md): undirbúa línur í almennri færslubók, birgðabók og verkbók, breyta bókarkeyrslu og yfirfara fyrir bókun.
 
+Taflan hér að ofan sýnir öll ferlin. Leiðbeiningar eru tengdar héðan þegar þær eru til. Þar til þá gilda yfirferðarskrefin á þessari síðu.
+
 Um aðgang og uppsetningu er fjallað í [Heimildum](/documentation/end-customers/permissions/) og [Uppsetningu](/setup/). Í [Hvernig það virkar](/documentation/how-it-works/) er lýst hvernig aðstoðarmaður finnur þær aðgerðir sem eru í boði í umhverfinu þínu.
