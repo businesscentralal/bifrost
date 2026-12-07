@@ -1,0 +1,63 @@
+---
+title: "Item availability, prices and number series"
+sidebar_position: 13
+description: "Check stock, assess availability for a delivery date, look up a sales price and distinguish checking a number from taking it."
+---
+
+Use Bifröst Foundation to check an item's stock and availability, look up its sales price or obtain the next number from a number series. This guide explains what each answer means and where to review it in Business Central.
+
+## Choose the right question
+
+| You want to know | What the answer tells you | Where to review it |
+|---|---|---|
+| How much is on hand? | Posted stock by location, in the item's base unit of measure. | Item card and item ledger entries. |
+| How much is available for a delivery date? | Stock adjusted for reservations, demand and incoming supply through that date. | Item availability and the underlying orders and planning lines. |
+| What is the sales price? | Customer pricing for the requested circumstances, or general price information. | Sales price lists and the item card. |
+| What is the next document number? | A number checked without taking it, or a number actually taken from the series. | No. Series and its lines. |
+
+Have the item, location and any variant ready. For a customer price, identify the customer, quantity and delivery date. Your administrator must have configured sales pricing, including **VAT Bus. Posting Gr. (Price)** in **Sales & Receivables Setup**. To work with numbers, identify an existing number series and the date it should apply to. Your permissions must allow the operation; taking a number also needs permission to change the number-series line.
+
+## Stock and calculated availability
+
+**Physical stock** comes from item ledger entries. It does not subtract reservations or open sales orders and does not add expected purchases. Quantities are in the base unit of measure. Specify a location and variant when you need a narrower answer; without a variant selection, stock is combined across variants.
+
+**Calculated availability** starts with that stock, subtracts reserved quantity and demand, and adds scheduled and planned receipts. It uses the delivery date you specify, or the Business Central work date if you do not give one. The date limits demand and supply; it does not turn the posted stock figure into a historical stock balance.
+
+The calculation includes outstanding sales orders, project planning lines, assembly components and outbound transfers as demand. Purchase orders, assembly orders and inbound transfers contribute receipts; requisition lines contribute planned receipts. When the Premium experience is enabled, service orders and production orders and components also contribute. Due dates and remaining quantities affect the result.
+
+1. Ask for physical stock and calculated availability for the same item, location and variant.
+2. Open the item in Business Central and review its ledger entries and availability.
+3. Check the orders, reservations and planning lines behind a difference. A planned receipt is not stock already received.
+4. Recheck before promising delivery. The calculation does not reserve stock or create an order.
+
+In-transit locations are excluded. Stock without a location code is included as a separate line only when no location filter is applied. Locations without relevant quantities may be absent from the answer. An empty result therefore needs to be read together with the selected location, variant and date.
+
+## How the sales price is chosen
+
+With an eligible customer and item, Foundation uses Business Central's sales-price calculation for that customer, including the bill-to customer's pricing context. The quantity, date, variant, unit of measure, currency and applicable discounts can affect the answer. If you omit the date, the work date is used; an omitted or non-positive quantity is treated as one for this calculation. Prices can be returned for both the base unit and a different sales unit of measure.
+
+Without a calculated customer price, Foundation can return active sales-price-list lines for **All Customers** in local currency when extended price calculation is enabled. These are general price information: inspect their dates, minimum quantities and units before treating a line as applicable to a sale. If no line is available, the item-card price is returned.
+
+1. Identify the customer, item, quantity and date for the sale.
+2. Review the returned unit, currency, discount and whether the amount includes VAT.
+3. Open **Sales Price Lists** and check the relevant line. If the answer comes from the item card, review **Unit Price** there.
+4. Review the actual sales document before accepting its price. A lookup does not create or update a sales line.
+
+A price answer is not permission to sell a blocked item or to a blocked customer. General price information can still be returned when customer-price calculation is unavailable. Missing setup, VAT configuration or exchange rates can also affect the calculation.
+
+## Check a number or take it
+
+Make your intent explicit. **Checking** the next number does not consume or reserve it. **Taking** the number advances the series using Business Central's numbering rules. Merely checking is the default.
+
+1. Open **No. Series** and its lines. Check the start date, starting and ending numbers, increment and last number used.
+2. Ask to check the next number for the required date. The number has not been set aside for you.
+3. Only when you need to allocate a number, ask to take it. Another user may have taken the number you checked in the meantime.
+4. Refresh the series lines and review the result after taking a number.
+
+Taking a number does not create a document. A second take can consume another number, so after a lost response, check the series and the result before repeating the request. Manual-only series and series with no available number for the requested date cannot supply a number. Date ordering, increments and **Allow Gaps in Nos.** follow Business Central's rules.
+
+## Limits and next steps
+
+Stock, availability and price lookups read the existing business data. They do not post transactions, replenish inventory, reserve stock or agree a sales price. Number allocation is different: it changes numbering state even though it creates no document.
+
+For inventory changes, see [Prepare and revise journals](../journal-preparation.md). For other tasks, return to [Standard processes](./index.md). Your administrator can review [Permissions](/documentation/end-customers/permissions/) if an operation is unavailable.

@@ -29,7 +29,7 @@ Foundation brings the standard Business Central capabilities, grouped by domain:
 | **Purchase** | Purchase quotes, orders and invoices, from the first line to posting |
 | **Customer** | Credit, sales history, statements and applying payments |
 | **Vendor** | Applying payments to vendor entries |
-| **Item** | Availability, inventory and prices |
+| **Item** | [Availability, inventory and prices](./standard-processes/items-prices-number-series.md) |
 | **Finance** | Journals, [bank reconciliation](./standard-processes/index.md), exchange rates and financial reports |
 | **Inventory** | Item journals |
 | **Projects** | Project journals, and invoicing from a project |

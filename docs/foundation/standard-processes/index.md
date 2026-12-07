@@ -24,7 +24,7 @@ Foundation uses Business Central's business rules to carry out these tasks. The 
 | Fixed assets, deferrals, budgets and financial reports | Prepare fixed asset work, manage deferral schedules and budgets, and calculate financial reports. | The relevant journal, schedule, budget or report result. |
 | Project billing | Prepare sales invoices or credit memos from project planning lines. | The project planning lines and the resulting sales document. |
 | Incoming documents | Create incoming documents and manage their attachments and supporting links. | The incoming document card and its attachments. |
-| Item availability, prices and number series | Check availability and prices and obtain a document number. | Item availability, the applicable price and number series. |
+| [Item availability, prices and number series](./items-prices-number-series.md) | Check availability and prices and obtain a document number. | Item availability, the applicable price and number series. |
 
 Preparing a payment proposal does not release a bank payment. An authorized person reviews and releases payments outside Bifröst.
 
@@ -37,6 +37,8 @@ Preparing a payment proposal does not release a bank payment. An authorized pers
 5. Refresh the relevant Business Central page and check the status and resulting entries. If a request fails or times out, check the result before retrying.
 
 ## Process guides
+
+- [Item availability, prices and number series](./items-prices-number-series.md): check stock and availability, review sales prices and distinguish checking a number from taking it.
 
 - [Prepare and revise journals](../journal-preparation.md): prepare general, item and project journal lines, revise the batch and review it before posting.
 
