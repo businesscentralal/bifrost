@@ -18,6 +18,8 @@ Import the orders of one Shopify shop, turn an order into a sales document and c
 
 ## Import an order and create the sales document {#import-an-order}
 
+Before you create the sales document, **Return and Refund Process** on the shop must be a setting other than **Auto Create Credit Memo**. See [When the shop creates credit memos automatically](#auto-credit-memos).
+
 1. Ask for the new and changed orders of the shop. A later request fetches only what changed since the last one.
 2. Open the **Shopify Orders** page of the Shopify Connector. The imported orders are listed with their Shopify order number, customer and status.
 3. Open an order to review its lines, amounts and addresses on the order card.
@@ -27,6 +29,8 @@ Import the orders of one Shopify shop, turn an order into a sales document and c
 An order that already has a sales document is not created again; the answer says so. An order or a shop that cannot be found, and a shop that is not enabled, are refused before anything changes.
 
 ## Credit memos for refunds {#credit-memos}
+
+This needs the opposite setting: **Return and Refund Process** on the shop must be **Auto Create Credit Memo**. With any other setting the request for a credit memo is refused and nothing is created.
 
 1. Open the order on the **Shopify Orders** page and check that the refund is imported.
 2. Ask for the credit memo of that refund.

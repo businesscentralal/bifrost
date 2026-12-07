@@ -18,6 +18,8 @@ Sæktu pantanir einnar Shopify verslunar, breyttu pöntun í söluskjal og stofn
 
 ## Sækja pöntun og stofna söluskjalið {#import-an-order}
 
+Áður en þú stofnar söluskjalið þarf **Return and Refund Process** á versluninni að vera annað gildi en **Auto Create Credit Memo**. Sjá [Þegar verslunin stofnar kreditnótur sjálfkrafa](#auto-credit-memos).
+
 1. Biddu um nýjar og breyttar pantanir verslunarinnar. Seinni beiðni sækir aðeins það sem breyttist frá þeirri síðustu.
 2. Opnaðu síðuna **Shopify Orders** í Shopify Connector. Innfluttu pantanirnar birtast með Shopify pöntunarnúmeri, viðskiptavini og stöðu.
 3. Opnaðu pöntun til að fara yfir línur, upphæðir og heimilisföng á spjaldi pöntunarinnar.
@@ -27,6 +29,8 @@ Sæktu pantanir einnar Shopify verslunar, breyttu pöntun í söluskjal og stofn
 Pöntun sem þegar hefur söluskjal er ekki stofnuð aftur; svarið segir frá því. Pöntun eða verslun sem finnst ekki, og verslun sem er ekki virk, er hafnað áður en nokkru er breytt.
 
 ## Kreditnótur endurgreiðslna {#credit-memos}
+
+Hér þarf öfuga stillingu: **Return and Refund Process** á versluninni verður að vera **Auto Create Credit Memo**. Með öðrum gildum er beiðni um kreditnótu hafnað og engu er stofnað.
 
 1. Opnaðu pöntunina á síðunni **Shopify Orders** og athugaðu að endurgreiðslan sé sótt.
 2. Biddu um kreditnótu þeirrar endurgreiðslu.
