@@ -11,7 +11,7 @@ Notaðu þessar leiðbeiningar eftir [skoðun móttekinna vara](./inspections.md
 
 ## Áður en þú byrjar {#before-you-start}
 
-Farðu yfir skoðunarnúmer og númer endurskoðunar, vöru, upprunabirgðastað og hólf, rekjanleikaupplýsingar og samþykkt og hafnað magn. Ákveddu hvaða magn á að vinna með. Athugaðu tiltækar birgðir og fyrri ráðstafanir áður en þú óskar eftir nýrri vinnu.
+Farðu yfir skoðunarnúmer og **Númer endur-eftirlits**, vöru, upprunabirgðastað og hólf, rekjanleikaupplýsingar og samþykkt og hafnað magn. Ákveddu hvaða magn á að vinna með. Athugaðu tiltækar birgðir og fyrri ráðstafanir áður en þú óskar eftir nýrri vinnu.
 
 Fáðu kerfisstjóra til að undirbúa birgðastaði, hólf, færslubókarbunka og vöruhúsaheimildir fyrir valda aðferð. Farðu yfir áfangastað og magn áður en þú staðfestir. Fáðu skýrt fram hvort undirbúa eigi vinnu eða bóka strax.
 

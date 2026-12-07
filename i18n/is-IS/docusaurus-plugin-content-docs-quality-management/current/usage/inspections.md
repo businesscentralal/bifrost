@@ -42,10 +42,10 @@ Veldu leiðina sem á við:
 | --- | --- | --- |
 | Leiðrétta mælingu á opinni skoðun | Skráðu leiðrétt gildi fyrir sömu prófun. | Vistað gildi og endurreiknaða niðurstöðu. |
 | Leiðrétta lokna skoðun | Biddu gæðastjóra með tilskildar heimildir um að opna hana aftur, skráðu leiðréttinguna og ljúktu henni aftur. | Samþykkt og hafnað magn, sem helst þegar skoðunin er opnuð aftur. |
-| Skrá nýja athugun á vörunum | Óskaðu eftir endurskoðun, skráðu niðurstöður á nýju útgáfuna og ljúktu henni. | Númer endurskoðunar, hreinsaðar niðurstöður og nýjar sniðmátslínur. |
+| Skrá nýja athugun á vörunum | Óskaðu eftir endurskoðun, skráðu niðurstöður á nýju útgáfuna og ljúktu henni. | **Númer endur-eftirlits**, hreinsaðar niðurstöður og nýjar sniðmátslínur. |
 
 Síðari endurskoðun kemur í veg fyrir að eldri lokin skoðun sé opnuð aftur. Endurskoðun byggir á nýjustu útgáfunni þótt þú hafir valið eldri útgáfu. Ef sú útgáfa er opin þarf hún að standast hefðbundnar athuganir við lok skoðunar áður en ný útgáfa er stofnuð.
 
-Athugaðu hvaða endurskoðun var stofnuð áður en beiðnin er endurtekin: hver heppnuð beiðni um endurskoðun stofnar aðra útgáfu. Geymdu skoðunarnúmer og númer endurskoðunar með móttökugögnum svo starfsfólk vöruhúss noti rétta niðurstöðu.
+Athugaðu hvaða endurskoðun var stofnuð áður en beiðnin er endurtekin: hver heppnuð beiðni um endurskoðun stofnar aðra útgáfu. Geymdu skoðunarnúmer og **Númer endur-eftirlits** með móttökugögnum svo starfsfólk vöruhúss noti rétta niðurstöðu.
 
 Sjá stutt yfirlit yfir ferlið í [notkunardæmunum](../user-scenarios.md).
