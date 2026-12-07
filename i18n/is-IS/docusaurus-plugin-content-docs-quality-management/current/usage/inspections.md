@@ -22,10 +22,6 @@ Hafðu innkaupapöntun, tilvísun í móttöku, vöru, móttekið magn og lotu- 
 3. Finndu **Gæðaeftirlit** með leitinni í Business Central og opnaðu skoðunina sem aðstoðin skilaði. Berðu númer hennar, upprunaskjal, vöru, magn, birgðastað og rekjanleikaupplýsingar saman við sendinguna.
 4. Farðu yfir prófunarlínurnar. Gakktu úr skugga um að sniðmátið og mælingarnar sem krafist er eigi við vörurnar áður en niðurstöður eru skráðar.
 
-![Bókuð innkaupamóttaka fyrir prófunarafhendingu](/img/guides/is-is/quality-management-inspections-purchase-receipt.png)
-
-![Listi yfir gæðaeftirlit með nýju, opnu eftirliti](/img/guides/is-is/quality-management-inspections-inspection-created.png)
-
 **Athugaðu:** skoðunin á að vísa í rétta afhendingu. Stofnun skoðunar tekur ekki á móti vörum og bókar ekki innkaupaskjalið. Ef ekki er hægt að stofna skoðun skaltu fá kerfisstjóra til að athuga tengingu við upprunafærslu, stofnunarreglur, sniðmát og númeraraðir áður en þú reynir aftur.
 
 ![Bókuð móttaka tíu eininga frá tilbúnum lánardrottni.](/img/guides/is-is/quality-management-inspections-receipt.png)
@@ -39,8 +35,6 @@ Hafðu innkaupapöntun, tilvísun í móttöku, vöru, móttekið magn og lotu- 
 3. Farðu yfir vistað prófunargildi og endurreiknaða niðurstöðu skoðunarinnar í Business Central. Haltu áfram með aðrar prófanir; ein mæling kemur ekki í stað allrar skoðunarinnar sem krafist er.
 4. Farðu yfir samþykkt og hafnað magn, heildarniðurstöðu og nauðsynlegan vörurekjanleika. Biddu aðstoðina um að ljúka skoðuninni þegar athugunum er lokið.
 5. Lestu stöðuna aftur í Business Central. Á síðunni **Gæðaeftirlit** heita aðgerðirnar **Ljúka**, **Enduropna** og **Búa til endur-eftirlit**. Ef ekki er hægt að ljúka skoðuninni skaltu leysa úr vandanum við niðurstöðu eða rekjanleika og reyna síðan aftur.
-
-![Gæðaeftirlit með skráðu prófunargildi og niðurstöðunni Pass](/img/guides/is-is/quality-management-inspections-inspection-results.png)
 
 **Athugaðu:** skoðuninni á að vera lokið og niðurstaða og magn eiga að samræmast mælingunum. Lok skoðunar flytja vörurnar ekki sjálfkrafa. Fylgdu [Aðskilja, flytja eða skila skoðuðum birgðum](./dispositions.md) fyrir næsta skref.
 
@@ -73,11 +67,3 @@ Skiptu út tilvísun í móttöku, skoðunarnúmeri og prófunarkóða fyrir gil
 Ef allar prófanir stóðust á aðstoðin að segja það og greina á milli prófunarniðurstaðna og magns sem var hafnað. Yfirfarðu skráðar mælingar í Business Central áður en skoðuninni er lokið.
 
 Sjá stutt yfirlit yfir ferlið í [notkunardæmunum](../user-scenarios.md).
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-Talaðu við aðstoðina á venjulegu máli. Nefndu skjalið og línuna svo að hún velji rétta afhendingu.
-
-- „Stofnaðu gæðaeftirlit fyrir línu 10000 í innkaupapöntun 106082 með sniðmátinu SYNQM-RECV.“
-- „Finndu opna gæðaeftirlitið fyrir línu 10000 í innkaupapöntun 106082.“
-- „Skráðu 98,5 sem gildi prófunarinnar SYNQM-WEIGHT í gæðaeftirliti QI00000001.“
