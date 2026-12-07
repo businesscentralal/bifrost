@@ -45,7 +45,7 @@ const ALLOWED_TYPE_NAMES = new Set(['Help.MessageTypes.Get', 'Help.Implementatio
 // as hashes: the first 16 hex digits of SHA-256 over the lower-cased name (ö written as o), one to three
 // words, and over each docs route. `node tools/check-docs.mjs hash "<name or route>"` prints the value to
 // add. When an app is published, remove its hashes in the same pull request that brings its pages back.
-// Attachments has explicit permission to be documented before publication; its hashes remain below.
+// Attachments and ODBC have documentation permission before publication; their hashes remain below.
 const UNPUBLISHED_NAME_HASHES = new Set([
   'a046c4f0a310ac2f', '17214a07d5b7578b',
   '63874763be005259',
@@ -61,9 +61,9 @@ const shortHash = (value) => createHash('sha256').update(value).digest('hex').sl
 // Narrow documentation permission, independent of AppSource publication. Do not exempt a whole
 // line or page: other unpublished apps and every other public-site restriction still apply.
 const DOCUMENTATION_NAME_EXCEPTIONS = new Set(
-  ['attachments', 'bifrost attachments'].map(shortHash),
+  ['attachments', 'bifrost attachments', 'odbc', 'bifrost odbc'].map(shortHash),
 );
-const DOCUMENTATION_ROUTE_EXCEPTIONS = new Set([shortHash('attachments')]);
+const DOCUMENTATION_ROUTE_EXCEPTIONS = new Set([shortHash('attachments'), shortHash('odbc')]);
 
 /** A pattern-like object: true when a line names a blocked unpublished app or links to its route. */
 const UNPUBLISHED_APPS = {
