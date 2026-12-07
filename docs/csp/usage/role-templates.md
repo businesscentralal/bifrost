@@ -29,6 +29,10 @@ in [Review and confirm a change request](review-change-requests.md).
 To change a role later, edit the lines. Users who already have the role keep their permission sets; the
 next request from the template uses the new lines.
 
+![The DEMO-SALES role template](/img/guides/en-us/csp-role-templates-list.png)
+
+![Permission set lines of the demo role template](/img/guides/en-us/csp-role-templates-lines.png)
+
 ## Onboard a user from a template
 
 1. The support or CSP user asks the assistant to give one or more users the role. The users must already
@@ -44,6 +48,8 @@ requester, and the page shows a warning.
 A template only gives permission sets. To set the user's language, region, time zone, profile or company,
 ask for a user settings change; to give a user the sets and settings that another user has, ask for a
 copy from a template user.
+
+![The onboarding change request prepared from DEMO-SALES](/img/guides/en-us/csp-role-templates-onboarding.png)
 
 ## Offboard a user
 

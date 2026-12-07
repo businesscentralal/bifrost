@@ -43,6 +43,10 @@ Choose **Discard** to drop a recording you do not need. A recording can hold at 
 record a smaller task if it is larger. Stop a recording in the same session that started it, and finish
 one recording before you start another.
 
+![The demo task while permission recording is active](/img/guides/en-us/csp-permission-recording-active.png)
+
+![The permissions captured by the demo task recording](/img/guides/en-us/csp-permission-recording-entries.png)
+
 ## Grant elevated access for a limited time
 
 Sometimes a user needs a permission set only for a short task, for example while a support case is open.
@@ -53,6 +57,8 @@ Sometimes a user needs a permission set only for a short task, for example while
    removed automatically at the end time.
 3. **CSP Elevated Access** lists the grants: **Status**, **Role ID** (the permission set), **Company Name**, **Expires At**,
    **Reason**, **Ticket Reference**, who granted it and when.
+
+![The active demo grant and its end time on CSP Elevated Access](/img/guides/en-us/csp-permission-recording-elevated-access.png)
 
 | Status | Meaning |
 | --- | --- |
@@ -69,8 +75,8 @@ enabled user with `SUPER`, **Finding** says why, and the access stays until some
 
 - “Why can’t DEMO-ANNA open the vendor list in this company?”
 - “DEMO-ANNA cannot post sales invoices. Prepare a recording so she can show us the task.”
-- “What did DEMO-ANNA’s recording find, and what is missing?”
-- “Give DEMO-ANNA the purchasing permission set until 5 pm today for support case DEMO-42.”
+- “What did my recording find, and is any access missing?”
+- “Give DEMO-ANNA the purchasing permission set until 5 pm tomorrow for support case DEMO-42.”
 - “Who has elevated access right now, and when does it end?”
 - “End DEMO-ANNA’s elevated access now.”
 

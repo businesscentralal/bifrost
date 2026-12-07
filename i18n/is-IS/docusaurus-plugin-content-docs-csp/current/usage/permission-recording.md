@@ -44,6 +44,10 @@ Veldu **Hafna** til að fleygja upptöku sem þú þarft ekki. Upptaka getur að
 taktu upp minna verkefni ef það er stærra. Stöðvaðu upptöku í sömu lotu og hóf hana, og ljúktu einni
 upptöku áður en þú hefur aðra.
 
+![Prufuverkefnið meðan heimildaupptaka er í gangi](/img/guides/is-is/csp-permission-recording-active.png)
+
+![Heimildirnar sem upptaka prufuverkefnisins skráði](/img/guides/is-is/csp-permission-recording-entries.png)
+
 ## Veittu hækkaðan aðgang í takmarkaðan tíma {#grant-elevated-access-for-a-limited-time}
 
 Stundum þarf notandi heimildasett aðeins fyrir stutt verkefni, til dæmis meðan stoðþjónustumál er opið.
@@ -54,6 +58,8 @@ Stundum þarf notandi heimildasett aðeins fyrir stutt verkefni, til dæmis með
    fjarlægður sjálfkrafa á lokatíma.
 3. **CSP hækkaður aðgangur** sýnir veitingarnar: **Staða**, **Auðkenni hlutverks** (heimildasettið),
    **Heiti fyrirtækis**, **Rennur út**, **Ástæða**, **Tilvísun í mál**, hver veitti aðganginn og hvenær.
+
+![Virk prufuheimild og lokatími hennar á síðunni CSP hækkaður aðgangur](/img/guides/is-is/csp-permission-recording-elevated-access.png)
 
 | Staða | Merking |
 | --- | --- |
@@ -71,8 +77,8 @@ aðgangurinn helst þar til einhver bregst við.
 
 - „Hvers vegna getur DEMO-ANNA ekki opnað lánardrottnalistann í þessu fyrirtæki?“
 - „DEMO-ANNA getur ekki bókað sölureikninga. Undirbúðu upptöku svo hún geti sýnt okkur verkefnið.“
-- „Hvað fann upptakan hjá DEMO-ANNA og hvað vantar?“
-- „Gefðu DEMO-ANNA heimildasettið fyrir innkaup til klukkan 17 í dag vegna stoðþjónustumáls DEMO-42.“
+- „Hvað fann upptakan mín og vantar einhverjar heimildir?“
+- „Gefðu DEMO-ANNA heimildasettið fyrir innkaup til klukkan 17 á morgun vegna stoðþjónustumáls DEMO-42.“
 - „Hver er með hækkaðan aðgang núna og hvenær rennur hann út?“
 - „Ljúktu hækkaða aðganginum hjá DEMO-ANNA núna.“
 

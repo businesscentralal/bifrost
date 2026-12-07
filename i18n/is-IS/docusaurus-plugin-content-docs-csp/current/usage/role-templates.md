@@ -29,6 +29,10 @@ og framkvæmir, eins og lýst er í [Farðu yfir og staðfestu breytingarbeiðni
 Til að breyta hlutverki síðar skaltu breyta línunum. Notendur sem hafa hlutverkið nú þegar halda sínum
 heimildasettum; næsta beiðni úr sniðmátinu notar nýju línurnar.
 
+![Hlutverkasniðmátið DEMO-SALES](/img/guides/is-is/csp-role-templates-list.png)
+
+![Línur heimildasetta í prufuhlutverkasniðmátinu](/img/guides/is-is/csp-role-templates-lines.png)
+
 ## Stofnaðu notanda úr sniðmáti {#onboard-a-user-from-a-template}
 
 1. Stoðþjónustu- eða CSP-notandinn biður aðstoðina að gefa einum eða fleiri notendum hlutverkið. Notendurnir
@@ -44,6 +48,8 @@ viðvörun.
 Sniðmát gefur aðeins heimildasett. Til að stilla tungumál, svæði, tímabelti, notandasnið eða fyrirtæki
 notandans skaltu biðja um breytingu á stillingum notanda; til að gefa notanda heimildasett og stillingar
 sem annar notandi hefur skaltu biðja um afritun frá fyrirmyndarnotanda.
+
+![Breytingarbeiðni fyrir nýjan notanda, undirbúin úr DEMO-SALES](/img/guides/is-is/csp-role-templates-onboarding.png)
 
 ## Taktu notanda úr notkun {#offboard-a-user}
 

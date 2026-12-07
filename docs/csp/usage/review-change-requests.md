@@ -32,6 +32,12 @@ The header shows the **Type** of change, the **Target**, the **Status**, who ask
 (**Requested By**, **Requested At**) and when the request ends (**Expires At**). A **Warning** group
 appears when the change needs extra care, for example when it adds `SUPER` or `SECURITY`.
 
+![Prepared demo requests in CSP Change Requests](/img/guides/en-us/csp-review-change-requests-list.png)
+
+![A demo permission request on CSP Change Confirmation](/img/guides/en-us/csp-review-change-requests-confirm.png)
+
+![Change lines show the permission before and after](/img/guides/en-us/csp-review-change-requests-lines.png)
+
 ## Validate, then apply or reject
 
 1. Choose **Validate**. Business Central checks the request against the current data and fills in the
@@ -49,13 +55,15 @@ next policy run delete expired records. When you choose **Apply** on such a requ
 **Confirm a high-risk change** page opens. It explains what will be deleted and shows a text. Type that
 text in **Type to confirm** and choose **OK**. If the text does not match, nothing is applied.
 
+![The typed confirmation for a high-risk maintenance request](/img/guides/en-us/csp-review-change-requests-typed-confirm.png)
+
 Some maintenance requests also have an apply window. If you apply before the window starts, Business
 Central tells you from when you can apply it.
 
 ## What is applied and what is logged
 
 - **The request is used once.** After it is applied, rejected, cancelled or expired, it cannot be applied
-  again. A request expires 60 minutes after it is prepared.
+  again. A permission or user change request expires 60 minutes after it is prepared; a maintenance request allows 24 hours.
 - **The data must still be current.** If the user or the permissions changed after the request was
   prepared, **Apply** marks it **Failed**. Ask for a new request.
 - **Bulk changes go step by step.** A step that is no longer valid is skipped and recorded as failed. The
@@ -75,6 +83,8 @@ The status of the request shows the outcome:
 | Cancelled | Withdrawn by the requester. |
 | Expired | Not applied within the time limit. |
 | Failed | The data changed after the request was prepared, or Business Central refused the change. |
+
+![The demo permission request after Apply, with status Applied](/img/guides/en-us/csp-review-change-requests-applied.png)
 
 ## Follow up on open requests
 

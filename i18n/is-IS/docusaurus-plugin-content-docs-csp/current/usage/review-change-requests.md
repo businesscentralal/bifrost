@@ -33,6 +33,12 @@ Hausinn sýnir **Tegund** breytingarinnar, **Viðfang**, **Staða**, hver bað u
 **Viðvörun** birtist þegar breytingin krefst sérstakrar aðgátar, til dæmis þegar hún bætir við `SUPER`
 eða `SECURITY`.
 
+![Undirbúnar prufubeiðnir á síðunni CSP breytingarbeiðnir](/img/guides/is-is/csp-review-change-requests-list.png)
+
+![Prufubeiðni um heimildir á síðunni CSP breytingarstaðfesting](/img/guides/is-is/csp-review-change-requests-confirm.png)
+
+![Breytingarlínur sýna heimildina fyrir og eftir](/img/guides/is-is/csp-review-change-requests-lines.png)
+
 ## Sannreyndu, svo framkvæmdu eða hafnaðu {#validate-then-apply-or-reject}
 
 1. Veldu **Sannreyna**. Business Central ber beiðnina saman við núverandi gögn og fyllir út gildin fyrir og
@@ -50,14 +56,16 @@ næstu keyrslu stefnunnar eyða útrunnum færslum. Þegar þú velur **Framkvæ
 síðan **Staðfesta breytingu með mikilli áhættu**. Hún útskýrir hverju verður eytt og sýnir texta. Sláðu
 textann inn í **Sláðu inn til að staðfesta** og veldu **Í lagi**. Ef textinn passar ekki er engu beitt.
 
+![Textastaðfesting viðhaldsbeiðni með mikilli áhættu](/img/guides/is-is/csp-review-change-requests-typed-confirm.png)
+
 Sumar viðhaldsbeiðnir hafa líka tímaglugga. Ef þú framkvæmir áður en glugginn opnast segir Business
 Central þér frá hvaða tíma þú getur framkvæmt hana.
 
 ## Hvað er framkvæmt og hvað er skráð {#what-is-applied-and-what-is-logged}
 
 - **Beiðni er notuð einu sinni.** Eftir að hún hefur verið framkvæmd, henni hafnað, hún afturkölluð eða
-  hún runnið út er ekki hægt að framkvæma hana aftur. Beiðni rennur út 60 mínútum eftir að hún er
-  undirbúin.
+  hún runnið út er ekki hægt að framkvæma hana aftur. Beiðni um breytingu á notanda eða heimildum
+  rennur út 60 mínútum eftir undirbúning; viðhaldsbeiðni gildir í 24 klukkustundir.
 - **Gögnin verða að vera óbreytt.** Ef notandinn eða heimildirnar breyttust eftir að beiðnin var
   undirbúin merkir **Framkvæma** hana **Mistókst**. Biddu um nýja beiðni.
 - **Magnbreytingar eru framkvæmdar skref fyrir skref.** Skref sem er ekki lengur gilt er sleppt og skráð
@@ -77,6 +85,8 @@ Staða beiðninnar sýnir niðurstöðuna:
 | Afturkölluð | Beiðandinn dró hana til baka. |
 | Útrunnin | Ekki framkvæmd innan tímamarka. |
 | Mistókst | Gögnin breyttust eftir að beiðnin var undirbúin, eða Business Central synjaði breytingunni. |
+
+![Prufubeiðnin um heimildir eftir Framkvæma, með stöðuna Framkvæmd](/img/guides/is-is/csp-review-change-requests-applied.png)
 
 ## Fylgstu með opnum beiðnum {#follow-up-on-open-requests}
 
