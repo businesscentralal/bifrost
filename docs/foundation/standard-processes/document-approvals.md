@@ -1,0 +1,85 @@
+---
+title: "Document approvals"
+sidebar_label: "Document approvals"
+sidebar_position: 3
+description: "Request and handle document approvals through Bifröst, then review the document, approval entries and notifications in Business Central."
+---
+
+Use this guide when you request approval of a document or decide whether to approve it. Bifröst Foundation connects work requested through your assistant with Business Central's approval entries. You can review the document and its approval history in Business Central before taking the next step.
+
+## Before you start
+
+Ask your administrator to check the following:
+
+- **Approval users:** the requester and each approver must be set up in Business Central's **User Setup**. Check the approver assignments, the order in which approval is needed, and the purchase or sales approval limits in local currency. An approver's limit must cover the amount assigned to them, unless unlimited approval is enabled.
+- **Document and workflow setup:** agree which documents require approval. Bifröst supports sales documents, purchase documents and incoming documents. A request that belongs to a standard Business Central workflow continues to follow that workflow.
+- **Bifröst access:** complete [Bifrost Setup](/help/foundation/bifrost-setup/) and give users the [permissions](/documentation/end-customers/permissions/) needed for their work and the related documents.
+
+| Permission or role | What it allows |
+|---|---|
+| **Approval Admin** | Sending approval requests through Bifröst. The requester also needs permission to change the document. |
+| **Approval Log Read** | Reading the Bifröst approval log, subject to access to the related document. |
+| Assigned approver or **Approval Administrator** in BC User Setup | Approving, rejecting or delegating an open entry. Having Approval Admin or having sent the request does not by itself make you its approver. |
+
+![Approval Admin and Approval Log Read permission sets in Business Central.](/img/guides/en-us/document-approvals-permissions.png)
+
+## Request approval
+
+1. Open the document and check its lines, amounts and supporting information.
+2. Tell your assistant which document needs approval and who should approve it. Make the approval order and any due date clear.
+3. If approval covers selected sales or purchase lines, identify those lines explicitly. Bifröst calculates the approval amount from those lines and adds a comment showing the portion of the document covered. Incoming-document approval does not support selecting individual lines.
+4. Review any confirmation request before proceeding. After the request succeeds, refresh the document: a sales or purchase document is **Pending Approval**.
+5. Open **Approval Entries** to check the assigned approvers, amounts and status. The first approval stage is open; later stages wait their turn.
+
+Bifröst records the request and its context in the approval log. Sending for approval does not post the document.
+
+## Handle a request
+
+Open **Requests to Approve**, or ask your assistant for approvals assigned to you. Review the related document and comments before acting. An assistant's list of your assignments can include completed entries; check that an entry is **Open** before deciding on it. You only receive details for related documents you may read.
+
+### Approve
+
+Approve the entry when the document is correct. Further approval stages can still be required. After the final outstanding approval, a pending document is released. **Released** means the approval process has finished; posting is a separate step.
+
+### Reject
+
+Include a comment explaining what needs correction. Rejection reopens a pending sales or purchase document and cancels the remaining open or waiting entries of that Bifröst request. A pending incoming document returns to **New**. The requester can correct the document and send a new request; check the new request rather than acting on the old one.
+
+### Delegate
+
+Delegate an open entry to another approver when someone else should handle it. The new approver must exist in **User Setup**. Refresh the entry and check that **Approver ID** now identifies that person. Delegation changes the assignment; it does not approve or release the document.
+
+### Cancel
+
+Ask to cancel the document's approval request when approval is no longer needed or the document needs revision. Cancellation requires an open entry and cancels both open entries and waiting stages for the document. A pending sales or purchase document reopens; an incoming document returns to **New**. Review the cancelled entries and the document before sending another request.
+
+## Review the approval history
+
+Business Central's approval entries show the people, amounts and decisions associated with the document. The **Bifrost Approval Log** keeps the request context and the history recorded through Bifröst. Ask your assistant for the document's approval history when you need to review that context alongside its approval entries.
+
+Foundation also responds to approval actions in the normal Business Central pages. For requests outside a standard workflow, approval can release the document, rejection reopens it and cancels the remaining entries of that request, and delegation can notify the new approver. Standard workflow entries remain under the workflow's control.
+
+When the document is posted, the Bifröst approval history and related notes follow the posted document. Approval entries and posted approval entries let you review decisions before and after posting. The approval log is not a substitute for checking the document's current status.
+
+If you monitor processing in [Bifrost Messages](/help/foundation/bifrost-messages/), check the result of the request as well as the document and approval entries. After a failure or timeout, review what completed before retrying.
+
+## Notifications
+
+With the **Bifrost** notification method configured for approval notifications, users can receive approval notes in [Bifrost notes](/help/foundation/bifrost-notes/). The recipient's notification setup matters; do not assume a note or email was sent just because an approval entry exists. Use the note's **Navigate** action to open its related record, then check the current approval status.
+
+For notification topics in this series, see [Notifications and email drafts in Standard processes](index.md#choose-a-process). The [notes guide](/help/foundation/bifrost-notes/) explains the inbox and read/unread actions.
+
+## Limits and refusals
+
+| What prevents the action | What to check next |
+|---|---|
+| The entry is no longer open. | Refresh the entries. Someone may already have approved, rejected, delegated or cancelled the request. |
+| You are not the assigned approver or an approval administrator. | Ask the assigned approver to act, or ask your administrator to review the assignment. |
+| The delegate is not set up. | Have the administrator add or correct that person's User Setup before delegating. |
+| The requester or approver is missing from approval setup, or the approval amount exceeds the limit. | Correct the setup or choose an approver with sufficient authority. |
+| You cannot read or change the related document. | Ask the administrator to review your document permissions. |
+| There is nothing to approve, or no open request to cancel. | Check the document and its existing approval entries before making a new request. |
+
+For a batch of approval actions, Bifröst checks every requested entry first and then changes them. After processing, review the result for each entry and refresh the document before continuing.
+
+Return to [Standard processes](index.md) to choose the next task.

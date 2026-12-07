@@ -1,0 +1,85 @@
+---
+title: "Samþykktir skjala"
+sidebar_label: "Samþykktir skjala"
+sidebar_position: 3
+description: "Óskaðu eftir samþykki og afgreiddu samþykktarbeiðnir með Bifröst. Yfirfarðu síðan skjalið, samþykktarfærslur og tilkynningar í Business Central."
+---
+
+Þessar leiðbeiningar eru fyrir þig sem óskar eftir samþykki skjals eða tekur afstöðu til samþykktarbeiðni. Bifröst Foundation tengir vinnu aðstoðarmannsins við samþykktarfærslur Business Central. Þú getur yfirfarið skjalið og samþykktarsögu þess í Business Central áður en þú heldur áfram.
+
+## Áður en þú byrjar {#before-you-start}
+
+Biddu stjórnanda að yfirfara eftirfarandi:
+
+- **Samþykktarnotendur:** bæði sendandi og allir samþykkjendur þurfa að vera skráðir í **Notandauppsetningu** í Business Central. Athugið hverjum er úthlutað samþykkt, í hvaða röð samþykkja á og hver samþykktarmörk innkaupa eða sölu eru í staðbundinni mynt. Heimild samþykkjanda þarf að ná yfir fjárhæðina sem honum er falin, nema ótakmörkuð samþykkt sé virk.
+- **Uppsetning skjala og verkflæðis:** ákveðið hvaða skjöl þurfa samþykki. Bifröst styður söluskjöl, innkaupaskjöl og innkomin skjöl. Beiðni sem tilheyrir hefðbundnu verkflæði Business Central fylgir áfram því verkflæði.
+- **Aðgangur að Bifröst:** ljúkið [uppsetningu Bifröst](/help/foundation/bifrost-setup/) og veitið notendum þær [heimildir](/documentation/end-customers/permissions/) sem þeir þurfa fyrir vinnuna og tengd skjöl.
+
+| Heimildasamstæða eða hlutverk | Það sem heimildin nær til |
+|---|---|
+| **Samþykktarstjórnun** | Að senda samþykktarbeiðnir með Bifröst. Sendandi þarf einnig heimild til að breyta skjalinu. |
+| **Samþykktarannáll - Lesaðgangur** | Að lesa samþykktarskrá Bifröst, með fyrirvara um aðgang að tengdu skjali. |
+| Tilgreindur samþykkjandi eða samþykktarstjóri í notandauppsetningu BC | Að samþykkja, hafna eða úthluta opinni færslu á annan notanda. Samþykktarstjórnun eða það að hafa sent beiðnina veitir ekki eitt og sér rétt til að samþykkja hana. |
+
+![Heimildasamstæðurnar Samþykktarstjórnun og Samþykktarannáll - Lesaðgangur í Business Central.](/img/guides/is-is/document-approvals-permissions.png)
+
+## Óska eftir samþykki {#request-approval}
+
+1. Opnaðu skjalið og yfirfarðu línur, fjárhæðir og fylgigögn.
+2. Segðu aðstoðarmanninum hvaða skjal þarf samþykki og hver á að samþykkja það. Taktu skýrt fram röð samþykkta og gjalddaga beiðninnar, ef við á.
+3. Ef samþykktin nær aðeins til valinna sölu- eða innkaupalína skaltu tilgreina þær. Bifröst reiknar samþykktarfjárhæðina út frá þeim línum og bætir við athugasemd sem sýnir hversu stóran hluta skjalsins samþykktin nær til. Ekki er hægt að velja einstakar línur við samþykkt innkomins skjals.
+4. Yfirfarðu beiðni um staðfestingu áður en þú heldur áfram. Þegar sendingin hefur tekist skaltu endurnýja skjalið. Sölu- eða innkaupaskjal er þá í stöðunni **Bíður samþykkis**.
+5. Opnaðu **Samþykktarfærslur** og athugaðu samþykkjendur, fjárhæðir og stöðu. Fyrsta samþykktarþrepið er opið; seinni þrep bíða þar til að þeim kemur.
+
+Bifröst skráir beiðnina og samhengi hennar í samþykktarskrána. Skjalið er ekki bókað við það að senda það til samþykktar.
+
+## Afgreiða beiðni {#handle-a-request}
+
+Opnaðu **Beiðnir til samþykktar** eða biddu aðstoðarmanninn að sýna samþykktir sem þér hefur verið úthlutað. Yfirfarðu tengt skjal og athugasemdir áður en þú afgreiðir beiðnina. Listi aðstoðarmanns yfir þínar samþykktir getur einnig sýnt afgreiddar færslur. Athugaðu því að færslan sé opin áður en þú tekur afstöðu. Þú færð aðeins upplýsingar um tengd skjöl sem þú mátt lesa.
+
+### Samþykkja {#approve}
+
+Samþykktu færsluna þegar skjalið er rétt. Fleiri samþykktarþrep geta enn verið eftir. Þegar síðasta útistandandi samþykktin berst er skjal sem beið samþykkis gefið út. **Útgefið** merkir að samþykktarferlinu sé lokið; bókun er sérstakt skref.
+
+### Hafna {#reject}
+
+Skrifaðu athugasemd um það sem þarf að leiðrétta. Höfnun opnar aftur sölu- eða innkaupaskjal sem beið samþykkis og afturkallar þær færslur sömu Bifröst-beiðni sem enn eru opnar eða bíða. Innkomið skjal sem beið samþykkis fer aftur í stöðuna **Nýtt**. Sendandi getur leiðrétt skjalið og sent nýja beiðni. Yfirfarðu nýju beiðnina í stað þess að afgreiða þá gömlu.
+
+### Úthluta öðrum samþykkt {#delegate}
+
+Úthlutaðu opinni færslu á annan samþykkjanda ef annar á að afgreiða hana. Nýi samþykkjandinn þarf að vera skráður í **Notandauppsetningu**. Endurnýjaðu færsluna og athugaðu að kenni samþykkjanda vísi nú á þann notanda. Úthlutunin breytir ábyrgð á afgreiðslunni; hún samþykkir hvorki skjalið né gefur það út.
+
+### Afturkalla beiðni {#cancel}
+
+Biddu um að afturkalla samþykktarbeiðni skjalsins ef samþykkis er ekki lengur þörf eða breyta þarf skjalinu. Opin færsla þarf að vera til staðar. Við afturköllun eru bæði opnar færslur og samþykktarþrep sem bíða afturkölluð fyrir skjalið. Sölu- eða innkaupaskjal sem beið samþykkis opnast aftur; innkomið skjal fer aftur í stöðuna **Nýtt**. Yfirfarðu afturkölluðu færslurnar og skjalið áður en þú sendir aðra beiðni.
+
+## Yfirfara samþykktarsöguna {#review-the-approval-history}
+
+Samþykktarfærslur Business Central sýna notendur, fjárhæðir og ákvarðanir sem tengjast skjalinu. **Samþykktarskrá Bifröst** geymir samhengi beiðninnar og söguna sem er skráð í gegnum Bifröst. Biddu aðstoðarmanninn um samþykktarsögu skjalsins til að yfirfara það samhengi ásamt samþykktarfærslunum.
+
+Foundation bregst einnig við samþykktaraðgerðum á venjulegum síðum Business Central. Fyrir beiðnir utan hefðbundins verkflæðis getur samþykkt gefið skjalið út, höfnun opnar það aftur og afturkallar aðrar færslur sömu beiðni og úthlutun getur sent nýjum samþykkjanda tilkynningu. Hefðbundið verkflæði heldur áfram að stýra sínum eigin færslum.
+
+Þegar skjalið er bókað fylgja samþykktarsaga Bifröst og tengdar athugasemdir bókaða skjalinu. Samþykktarfærslur og bókaðar samþykktarfærslur sýna ákvarðanir fyrir og eftir bókun. Samþykktarskráin kemur ekki í stað þess að athuga núverandi stöðu skjalsins.
+
+Ef þú fylgist með vinnslu á síðunni [Bifröst skilaboð](/help/foundation/bifrost-messages/) skaltu skoða niðurstöðu beiðninnar ásamt skjalinu og samþykktarfærslunum. Ef vinnsla mistekst eða rennur út á tíma skaltu athuga hvað tókst áður en þú reynir aftur.
+
+## Tilkynningar {#notifications}
+
+Þegar tilkynningaaðferðin **Bifrost** er valin fyrir samþykktartilkynningar geta notendur fengið þær í [athugasemdum Bifröst](/help/foundation/bifrost-notes/). Uppsetning tilkynninga hjá viðtakanda skiptir máli. Ekki gera ráð fyrir að athugasemd eða tölvupóstur hafi borist eingöngu vegna þess að samþykktarfærsla er til. Notaðu aðgerðina til að opna tengda færslu úr tilkynningunni og athugaðu síðan núverandi stöðu samþykktar.
+
+Sjá [Tilkynningar og drög að tölvupósti í Hefðbundnum ferlum](index.md#choose-a-process) fyrir yfirlit þessa efnisflokks. Í [leiðbeiningum um athugasemdir](/help/foundation/bifrost-notes/) er fjallað um innhólfið og hvernig merkja má tilkynningar lesnar eða ólesnar.
+
+## Takmarkanir og synjanir {#limits-and-refusals}
+
+| Það sem kemur í veg fyrir aðgerðina | Það sem þú athugar næst |
+|---|---|
+| Færslan er ekki lengur opin. | Endurnýjaðu færslurnar. Einhver gæti þegar hafa samþykkt, hafnað, úthlutað eða afturkallað beiðnina. |
+| Þú ert hvorki tilgreindur samþykkjandi né samþykktarstjóri. | Biddu tilgreindan samþykkjanda að afgreiða beiðnina eða stjórnanda að yfirfara úthlutunina. |
+| Nýi samþykkjandinn er ekki skráður. | Láttu stjórnanda bæta við eða leiðrétta notandauppsetningu viðkomandi áður en þú úthlutar færslunni. |
+| Sendandi eða samþykkjandi vantar í uppsetningu, eða fjárhæðin er yfir samþykktarmörkum. | Leiðréttu uppsetninguna eða veldu samþykkjanda með næga heimild. |
+| Þú mátt ekki lesa eða breyta tengdu skjali. | Biddu stjórnanda að yfirfara heimildir þínar að skjalinu. |
+| Ekkert er til að samþykkja eða engin opin beiðni til að afturkalla. | Athugaðu skjalið og fyrirliggjandi samþykktarfærslur áður en þú sendir nýja beiðni. |
+
+Þegar margar samþykktarfærslur eru afgreiddar saman athugar Bifröst þær allar áður en breytingar hefjast. Að vinnslu lokinni skaltu yfirfara niðurstöðu hverrar færslu og endurnýja skjalið áður en þú heldur áfram.
+
+Farðu aftur í [Hefðbundin ferli](index.md) til að velja næsta verk.
