@@ -32,6 +32,10 @@ The calculation includes outstanding sales orders, project planning lines, assem
 
 In-transit locations are excluded. Stock without a location code is included as a separate line only when no location filter is applied. Locations without relevant quantities may be absent from the answer. An empty result therefore needs to be read together with the selected location, variant and date.
 
+In this example, **Item Availability by Location** shows 20 units in stock and demand for 8, leaving 12 available. There are no reservations or expected receipts.
+
+![Item availability showing 20 units in stock, demand for 8 and 12 available.](/img/guides/en-us/items-prices-number-series-availability.png)
+
 ## How the sales price is chosen
 
 With an eligible customer and item, Foundation uses Business Central's sales-price calculation for that customer, including the bill-to customer's pricing context. The quantity, date, variant, unit of measure, currency and applicable discounts can affect the answer. If you omit the date, the work date is used; an omitted quantity or zero is treated as one for this calculation. A negative quantity is rejected. Prices can be returned for both the base unit and a different sales unit of measure.
@@ -45,6 +49,10 @@ Without a calculated customer price, Foundation can return active sales-price-li
 
 A price answer is not permission to sell a blocked item or to a blocked customer. General price information can still be returned when customer-price calculation is unavailable. Missing setup, VAT configuration or exchange rates can also affect the calculation.
 
+The example sales price list has an active line for all customers, with a minimum quantity of 1 and a unit price of 18.
+
+![Active sales price list with the example item priced at 18.](/img/guides/en-us/items-prices-number-series-price.png)
+
 ## Check a number or take it
 
 Make your intent explicit. **Checking** the next number does not consume or reserve it. **Taking** the number advances the series using Business Central's numbering rules. Merely checking is the default.
@@ -55,6 +63,18 @@ Make your intent explicit. **Checking** the next number does not consume or rese
 4. Refresh the series lines and review the result after taking a number.
 
 Taking a number does not create a document. A second take can consume another number, so after a lost response, check the series and the result before repeating the request. Manual-only series and series with no available number for the requested date cannot supply a number. Date ordering, increments and **Allow Gaps in Nos.** follow Business Central's rules.
+
+Before taking a number, **Last No. Used** and **Last Date Used** are blank for this new series.
+
+![Number series before allocation, starting at DOC0001.](/img/guides/en-us/items-prices-number-series-series-before.png)
+
+![Number-series line before allocation, with no last number used.](/img/guides/en-us/items-prices-number-series-lines-before.png)
+
+After taking one number, both views show **DOC0001** as the last number used. Checking the next number now returns **DOC0002** without taking it.
+
+![Number series after allocation, showing DOC0001 as the last number used.](/img/guides/en-us/items-prices-number-series-series-after.png)
+
+![Number-series line after allocation, showing DOC0001 and the date it was used.](/img/guides/en-us/items-prices-number-series-lines-after.png)
 
 ## Example prompts
 

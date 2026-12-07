@@ -32,6 +32,10 @@ Eftirstöðvar sölupantana, áætlunarlínur verka, íhlutir samsetningar og mi
 
 Birgðageymslur í flutningi eru undanskildar. Birgðir án birgðageymslukóða birtast í sérstakri línu aðeins þegar engin afmörkun er á birgðageymslu. Birgðageymslur án viðeigandi magns geta vantað í niðurstöðuna. Tóma niðurstöðu þarf því að skoða með hliðsjón af birgðageymslu, afbrigði og dagsetningu sem voru valin.
 
+Í þessu dæmi sýnir síðan **Tiltækar vörur e. birgðag.** 20 einingar í birgðum og brúttóþörf upp á 8. Þá eru 12 einingar til ráðstöfunar. Engar frátektir eða væntanlegar móttökur eru til staðar.
+
+![Tiltækar vörur með 20 einingar í birgðum, brúttóþörf 8 og 12 einingar til ráðstöfunar.](/img/guides/is-is/items-prices-number-series-availability.png)
+
 ## Hvernig söluverð er valið {#how-the-sales-price-is-chosen}
 
 Þegar viðskiptamaður og vara uppfylla skilyrðin notar Foundation söluverðsútreikning Business Central fyrir viðskiptamanninn. Þar er einnig tekið mið af þeim viðskiptamanni sem reikningurinn er stílaður á. Magn, dagsetning, afbrigði, mælieining, gjaldmiðill og afslættir geta haft áhrif á niðurstöðuna. Sé engin dagsetning gefin upp er vinnudagsetningin notuð. Sé magn ekki gefið upp eða núll er reiknað fyrir eina einingu. Neikvæðu magni er hafnað. Niðurstaðan getur innihaldið verð bæði fyrir grunneiningu og aðra sölueiningu.
@@ -45,16 +49,32 @@ Ef ekki fæst reiknað verð fyrir viðskiptamann getur Foundation skilað virku
 
 Verðniðurstaða heimilar ekki sölu á lokaðri vöru eða til lokaðs viðskiptamanns. Almennar verðupplýsingar geta enn birst þótt ekki sé hægt að reikna verð fyrir viðskiptamanninn. Ófullnægjandi uppsetning, VSK-uppsetning eða gengi geta einnig haft áhrif á útreikninginn.
 
+Söluverðlistinn í dæminu er með virka línu fyrir alla viðskiptamenn, lágmarksmagn 1 og einingarverð 18.
+
+![Virkur söluverðlisti þar sem einingarverð dæmavörunnar er 18.](/img/guides/is-is/items-prices-number-series-price.png)
+
 ## Skoða næsta númer eða taka það {#check-a-number-or-take-it}
 
 Taktu skýrt fram hvað þú vilt gera. Að **skoða** næsta númer notar það hvorki né tekur það frá. Að **taka** númer færir númeraröðina áfram samkvæmt númerareglum Business Central. Sjálfgefið er aðeins að skoða númerið.
 
-1. Opnaðu **Númeraraðir** og línur raðarinnar. Athugaðu upphafsdagsetningu, upphafs- og lokanúmer, aukningu og síðasta númer sem var notað.
+1. Opnaðu **Númeraröð** og línur raðarinnar. Athugaðu upphafsdagsetningu, upphafs- og lokanúmer, aukningu og síðasta númer sem var notað.
 2. Biddu um að skoða næsta númer fyrir viðkomandi dagsetningu. Númerið er ekki tekið frá fyrir þig.
 3. Biddu aðeins um að taka númer þegar þú þarft að úthluta því. Annar notandi gæti þá þegar hafa tekið númerið sem þú sást áður.
 4. Endurnýjaðu línur númeraraðarinnar og yfirfarðu niðurstöðuna eftir að númer hefur verið tekið.
 
 Að taka númer stofnar ekki skjal. Ef þú tekur númer aftur getur annað númer verið notað. Ef svarið berst ekki skaltu því skoða númeraröðina og niðurstöðuna áður en þú endurtekur beiðnina. Ekki er hægt að sækja númer úr röð sem leyfir eingöngu handvirk númer eða hefur ekkert tiltækt númer fyrir viðkomandi dagsetningu. Dagsetningaröð, aukning og heimild til bila í númerum fylgja reglum Business Central.
+
+Áður en númer er tekið eru **Síðasta notað nr.** og **Síðast notað dags.** auð fyrir þessa nýju númeraröð.
+
+![Númeraröð áður en númer er tekið, með upphafsnúmerið DOC0001.](/img/guides/is-is/items-prices-number-series-series-before.png)
+
+![Númeraraðarlína áður en númer er tekið, þar sem síðasta notaða númer er autt.](/img/guides/is-is/items-prices-number-series-lines-before.png)
+
+Eftir að eitt númer hefur verið tekið sýna báðar síðurnar **DOC0001** sem síðasta notaða númerið. Ef næsta númer er skoðað nú fæst **DOC0002**, án þess að það sé tekið.
+
+![Númeraröð eftir úthlutun, þar sem DOC0001 er síðasta notaða númerið.](/img/guides/is-is/items-prices-number-series-series-after.png)
+
+![Númeraraðarlína eftir úthlutun, með DOC0001 og dagsetningunni þegar það var tekið.](/img/guides/is-is/items-prices-number-series-lines-after.png)
 
 ## Dæmi um fyrirmæli {#example-prompts}
 
