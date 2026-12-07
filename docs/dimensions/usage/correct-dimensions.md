@@ -37,7 +37,7 @@ Finding entries does not change them. Keep the entry numbers so that you can com
 
 **What the preview shows.** The assistant's answer lists every row the correction would touch: the table and entry, its current dimensions, the dimensions it would have afterwards, and whether the row is ready, skipped or refused. A skipped row says why, for example that it has its own dimensions or that nothing would change. A refused row names the rule it breaks and what to do next. The answer also gives totals per table and, for a whole-document selection, whether each document can be corrected and how many of its rows were refused.
 
-A preview is valid for 30 minutes. If it has expired, or the entries' dimensions have changed since, the run is refused; ask for a new preview and review it again. A very large selection (by default more than 5,000 rows) is refused; narrow it first.
+The answer says when the preview expires: 30 minutes after it was made. The correction is refused if a selected entry's dimensions have changed since that preview, or if the selection or the changes are not the ones you reviewed. Ask for a new preview and review it again. A very large selection (by default more than 5,000 rows) is refused; narrow it first.
 
 The preview appears only in the assistant's answer. Microsoft's **Dimension Corrections** page does not show this Bifröst preview.
 

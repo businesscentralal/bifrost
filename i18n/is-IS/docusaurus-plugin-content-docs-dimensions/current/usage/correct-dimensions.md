@@ -37,7 +37,7 @@ Leit breytir ekki færslunum. Geymdu færslunúmerin svo þú getir borið saman
 
 **Hvað forskoðunin sýnir.** Svar aðstoðarinnar telur upp hverja línu sem leiðréttingin myndi ná til: töfluna og færsluna, núverandi víddir hennar, víddirnar sem hún fengi eftir leiðréttingu og hvort línan sé tilbúin, sniðgengin eða henni hafnað. Fyrir sniðgengna línu kemur fram hvers vegna, til dæmis að hún hafi eigin víddir eða að engu yrði breytt. Fyrir línu sem er hafnað kemur fram hvaða regla er brotin og hvað þarf að gera næst. Svarið gefur líka samtölur fyrir hverja töflu og, þegar heilt skjal er valið, hvort hægt sé að leiðrétta hvert skjal og hve mörgum línum þess var hafnað.
 
-Forskoðun gildir í 30 mínútur. Ef hún er útrunnin, eða víddir færslnanna hafa breyst síðan, er framkvæmdinni hafnað; biddu þá um nýja forskoðun og yfirfarðu hana aftur. Mjög stóru vali (sjálfgefið fleiri en 5.000 línum) er hafnað; þrengdu það fyrst.
+Í svarinu kemur fram hvenær forskoðunin rennur út: 30 mínútum eftir að hún var gerð. Leiðréttingunni er hafnað ef víddir valinnar færslu hafa breyst eftir forskoðunina, eða ef valið eða breytingarnar eru ekki þær sömu og þú yfirfórst. Biddu þá um nýja forskoðun og yfirfarðu hana aftur. Mjög stóru vali (sjálfgefið fleiri en 5.000 línum) er hafnað; þrengdu það fyrst.
 
 Forskoðunin birtist aðeins í svari aðstoðarinnar. Síðan **Víddaleiðréttingar** frá Microsoft sýnir ekki þessa forskoðun Bifröst.
 
