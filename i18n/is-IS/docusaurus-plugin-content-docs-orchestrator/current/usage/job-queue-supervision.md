@@ -18,7 +18,7 @@ Stjórnunarvinnsluröðin fylgist með þeim færslum sem þú bætir við. Aðr
 ## Bæta verki við og yfirfara áætlun
 
 1. Leitaðu að **Vinnsluraðafærslur** og veldu verkið sem á að fylgjast með. Athugaðu hlutinn sem á að keyra og lýsinguna áður en þú heldur áfram.
-2. Veldu **Bæta við Bifröst stjórnandann**. Merking um eftirlit birtist bæði á listanum og á venjulegu spjaldi vinnsluraðafærslunnar.
+2. Veldu **Bæta við Bifröst stjórnandann**. Dálkurinn **Tímaröðun virk** á listanum sýnir hvort færslan sé undir eftirliti. Skrunaðu til hliðar ef dálkurinn sést ekki.
 3. Á uppsetningarsíðu stjórnandans skaltu opna viðeigandi línu undir **Vinnsluraðarfærslur**. Þá opnast **Spjald vinnsluraðarafærslu**, þar sem þú stjórnar verkinu sem er undir eftirliti.
 4. Yfirfarðu hlutinn, flokkinn og fyrsta leyfilega upphafstíma. Ef um skýrslu er að ræða skaltu einnig athuga úttakssniðið. Þar sem **Notendaauðkenni** er sýnt skaltu athuga hver keyrir verkið.
 5. Hafðu færsluna lokaða meðan þú undirbýrð nýja áætlun. Veldu vikudaga, upphafs- og lokatíma, bil milli keyrslna og tímabelti eða veldu endurtekningarsniðmát eins og lýst er hér á eftir.

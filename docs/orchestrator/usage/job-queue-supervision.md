@@ -18,7 +18,7 @@ The management job monitors the entries you add. It does not make every job in t
 ## Add a job and check its schedule
 
 1. Search for **Job Queue Entries** and select the job you want to supervise. Check its object and description before you continue.
-2. Choose **Add to Bifrost Orchestrator**. The supervision indicator is shown on the list and on the standard job queue entry card.
+2. Choose **Add to Bifrost Orchestrator**. On the list, **Scheduler Enabled** shows whether the selected entry is supervised. Scroll horizontally if the column is outside the visible area.
 3. From Orchestrator Setup, open the corresponding line in **Orchestrator Entries**. This opens **Job Queue Orchestrator Entry Card**, where you manage the supervised job.
 4. Check the object, category and **Earliest Start Date/Time**. For a report, also check its output type. On installations that show **Job Queue User ID**, check who will run the job.
 5. Keep **Blocked** selected while you prepare a new schedule. Choose the days, start and end times, interval and time zone, or select a recurring template as described below.
@@ -26,7 +26,7 @@ The management job monitors the entries you add. It does not make every job in t
 
 The [standard entry card](/help/orchestrator/job-queue-entry-card/) shows whether supervision is enabled. The [Orchestrator entry card](/help/orchestrator/scheduled-entry-card/) owns the schedule, retries and notifications.
 
-![Job queue entries list with a supervised report job](/img/guides/en-us/orchestrator-job-queue-supervision-entries.png)
+![Job queue entries with Scheduler Enabled and Add to Bifrost Orchestrator visible](/img/guides/en-us/orchestrator-job-queue-supervision-entries.png)
 
 ![Job queue entry card with the Add to Bifrost Orchestrator action](/img/guides/en-us/orchestrator-job-queue-supervision-entry-card.png)
 
