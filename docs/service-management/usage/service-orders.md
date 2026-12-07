@@ -12,6 +12,16 @@ Use this guide to turn an accepted service quote into planned work, invoice the 
 
 Captions depend on the language and localization installed in Business Central. The Icelandic screenshots use Icelandic UI settings, but some service captions remain in English in that installation.
 
+## Example prompts
+
+Open or identify the relevant quote or order first. You can then ask your connected assistant:
+
+- “Summarize this service quote and the work requested.”
+- “Turn this accepted quote into a service order and tell me its number.”
+- “Find a technician who can do two hours of this work tomorrow and explain your choice.”
+- “Allocate that technician to the service item on this order for two hours tomorrow at nine.”
+- “Preview shipping and invoicing this service order and summarize the entries.”
+
 ## Prepare the work
 
 1. Complete the [Service Management prerequisites](../index.md#before-you-start).

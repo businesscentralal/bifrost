@@ -12,6 +12,16 @@ Fylgdu þessum leiðbeiningum til að skipuleggja vinnu út frá samþykktu þj�
 
 Heiti á skjánum fara eftir tungumáli og staðfærslu Business Central. Í myndunum er íslenska valin sem viðmótstungumál en sum heiti á þjónustusíðum eru enn á ensku. **Release Status** heitir **Afgreiðslustaða** í íslenskri staðfærslu, **Release to Ship** heitir **Gefa út til afhendingar** og **Loaner No.** heitir **Nr. lánshlutar**.
 
+## Dæmi um fyrirmæli
+
+Opnaðu eða tilgreindu fyrst tilboðið eða pöntunina sem þú vilt vinna með. Þú getur síðan beðið tengdan aðstoðarmann um eftirfarandi:
+
+- “Taktu saman þetta þjónustutilboð og lýstu verkinu sem er beðið um.”
+- “Breyttu þessu samþykkta tilboði í þjónustupöntun og segðu mér pöntunarnúmerið.”
+- “Hver getur unnið þetta verk í tvær klukkustundir á morgun? Sýndu mér tillögu að forða og útskýrðu valið.”
+- “Úthlutaðu þeim forða á þjónustuvöruna í þessari pöntun í tvær klukkustundir í fyrramálið klukkan níu.”
+- “Forskoðaðu afhendingu og reikningsfærslu þessarar þjónustupöntunar og taktu saman færslurnar sem yrðu til.”
+
 ## Undirbúðu vinnuna
 
 1. Farðu yfir [forsendur þjónustustjórnunar](../index.md#before-you-start).
