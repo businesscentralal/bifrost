@@ -10,6 +10,29 @@ description: "What changed in each version of Bifröst Orchestrator published on
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Orchestrator published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.0.7 — 1 December 2026
+
+### Added
+
+- **Table Data Management.** Administrators can list a table's records with audit fields and date filters, change several records at once in an editor, delete selected lines, and export to or import from a JSON or Excel file, with a preview before an Excel import. Every change goes through Bifröst's guarded writes, so restricted tables and fields stay protected. A read-only permission set lets someone view and export without changing anything. JSON files have the same shape as in Tools for Power Users, so files move between the two.
+- **Data copy.** **Copy Tables Mapping** copies records from one table to another with field mappings, templates and transformation rules, including a new rule that reverses the sign of an amount. Every write goes through Bifröst's guarded writes. Copy plans can still generate a playbook.
+- **Remove orphan steps.** The **Bifrost Playbooks** list has a new action that removes steps, conditions and transform rows left behind by playbooks that were deleted earlier, and says how many rows it removed.
+- Your AI assistant can search the list of reports by name or caption.
+
+### Changed
+
+- **Bifrost Orchestrator Setup** opens from **Bifröst** under **Related**, right after **Bifrost Setup**, followed by **Bifrost Playbooks** and **Tools**. **Bifrost Setup** keeps the setup entry. English and Icelandic.
+- **Table Data** in Tools opens Table Data Management. The earlier worksheet is still there as **Table Data Worksheet**.
+- The help for reading and uploading report layouts explains how to edit a Word layout with the Business Central Word add-in.
+- Bifröst Orchestrator now needs Bifröst Foundation 28.0.20 or later.
+
+### Fixed
+
+- Deleting a playbook also deletes its steps, conditions and transform rows. The run history is kept.
+- A report saved as Word, Excel or XML gets its real file type. PDF works as before.
+- The built-in help counts and lists only the operations that are turned on for you in this company.
+- A user with read-only table data access can export.
+
 ## 28.0.6 — 22 November 2026
 
 ### Bug-fix release
