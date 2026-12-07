@@ -47,4 +47,13 @@ A scorecard groups goals so that you can compare a baseline with current results
 
 Goals you leave out of an update remain in place. If Business Central refuses a date, owner or other value, correct the reported problem and try again; the refused request does not save a partial scorecard or goal update.
 
+## Example prompts
+
+Try these prompts with your assistant, using your own accounts, categories and dates.
+
+- "Show my Scope 1, 2 and 3 emissions for December 2026 with CO2, CH4 and N2O."
+- "What are the net change and balance of sustainability account A293 for December 2026?"
+- "Create category A293 for Scope 1 fuel and electricity with one subcategory, then create account A293 under it."
+- "Create scorecard A293 with a goal to cut fuel emissions in 2027 against the 2026 baseline, then show its progress."
+
 Next: [prepare, check and post a sustainability journal](./journals.md). For an end-to-end practice sequence, follow the [user scenarios](../user-scenarios.md).

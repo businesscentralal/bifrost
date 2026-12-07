@@ -46,6 +46,10 @@ The preview uses Business Central's posting logic without saving the simulated e
 4. After successful posting, open **Sustainability Ledger Entries**. Filter to your posting date and account, then check the descriptions and quantities against the preview.
 5. Return to **Sustainability Journal** and check the batch's remaining lines.
 
+![The posted example entry on Sustainability Ledger Entries](/img/guides/en-us/sustainability-journals-ledger.png)
+
+![The posted example entry on Sustainability Ledger Entries](/img/guides/en-us/sustainability-journals-ledger.png)
+
 Posting creates ledger entries. Repeating the request is not a way to undo them. If a posted entry is wrong, review the standard reversal process with the person responsible for posting; deleting an unposted line cannot correct a posted entry.
 
 ## Remove unposted lines
@@ -56,5 +60,14 @@ Posting creates ledger entries. Repeating the request is not a way to undo them.
 4. Run the check and preview again before posting the remaining lines.
 
 A selection containing a line outside the chosen batch is refused and the batch stays unchanged. Removing unposted lines does not post anything or delete ledger entries.
+
+## Example prompts
+
+Try these prompts with your assistant, using your own template, batch and accounts.
+
+- "Add one line to journal batch A293 on 7 December 2026 for account A293: company vehicle fuel, 100 units."
+- "Check whether journal batch A293 is ready to post and tell me what is missing."
+- "Preview posting journal batch A293 and show me the expected entries, totals and line count."
+- "Post journal batch A293 once I have confirmed the preview's line count of 1."
 
 Next: [review emissions and goal progress](./emissions-and-goals.md), or work through the [user scenarios](../user-scenarios.md).

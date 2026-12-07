@@ -47,4 +47,13 @@ Endurtekið viðhald á sömu færslum uppfærir þær færslur. Það bókar ek
 
 Markmið sem þú sleppir í uppfærslu haldast óbreytt. Ef Business Central hafnar dagsetningu, ábyrgðaraðila eða öðru gildi skaltu leiðrétta vandann sem tilgreindur er og reyna aftur. Beiðni sem er hafnað vistar ekki hluta af uppfærslu árangursmats eða markmiða.
 
+## Dæmi um fyrirspurnir {#example-prompts}
+
+Prófaðu þessar fyrirspurnir með aðstoðarmanninum og notaðu þína eigin reikninga, flokka og dagsetningar.
+
+- „Sýndu mér losun í umfangi 1, 2 og 3 fyrir desember 2026, sundurliðaða í CO2, CH4 og N2O.“
+- „Hver er hreyfing og staða sjálfbærnireiknings A293 fyrir desember 2026?“
+- „Stofnaðu flokk A293 fyrir umfang 1 með eldsneyti og rafmagni og einum undirflokki og síðan reikning A293 undir honum.“
+- „Stofnaðu árangursmat A293 með markmiði um að draga úr losun frá eldsneyti árið 2027 miðað við grunnlínu ársins 2026 og sýndu mér framvinduna.“
+
 Næst: [undirbúðu, athugaðu og bókaðu sjálfbærnifærslubók](./journals.md). Fylgdu [notkunardæmunum](../user-scenarios.md) til að æfa allt ferlið.

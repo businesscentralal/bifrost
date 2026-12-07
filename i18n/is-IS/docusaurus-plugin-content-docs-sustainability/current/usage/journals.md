@@ -46,6 +46,8 @@ Forskoðunin notar bókunarvinnslu Business Central án þess að vista færslur
 4. Opnaðu sjálfbærnifærslurnar þegar bókun hefur tekist. Afmarkaðu við bókunardag og reikning og berðu lýsingar og magn saman við forskoðunina.
 5. Farðu aftur í **Færslubók fyrir sjálfbærni** og athugaðu þær línur sem eftir eru í keyrslunni.
 
+![Bókuð dæmifærsla í sjálfbærnifærslum](/img/guides/is-is/sustainability-journals-ledger.png)
+
 Bókun stofnar færslur. Endurtekin beiðni afturkallar þær ekki. Ef bókuð færsla er röng skaltu fara yfir staðlaða bakfærslu með þeim sem ber ábyrgð á bókun. Eyðing óbókaðrar línu leiðréttir ekki bókaða færslu.
 
 ## Fjarlægðu óbókaðar línur {#remove-unposted-lines}
@@ -56,5 +58,14 @@ Bókun stofnar færslur. Endurtekin beiðni afturkallar þær ekki. Ef bókuð f
 4. Athugaðu og forskoðaðu aftur áður en þú bókar þær línur sem eftir eru.
 
 Ef valið inniheldur línu utan valinnar keyrslu er því hafnað og keyrslan helst óbreytt. Fjarlæging óbókaðra lína bókar ekkert og eyðir ekki bókuðum færslum.
+
+## Dæmi um fyrirspurnir {#example-prompts}
+
+Prófaðu þessar fyrirspurnir með aðstoðarmanninum og notaðu þína eigin færslubókarsniðmát, keyrslu og reikninga.
+
+- „Bættu einni línu við færslubókarkeyrslu A293 með bókunardagsetningu 7. desember 2026 á reikning A293: eldsneyti á fyrirtækjabíl, 100 einingar.“
+- „Athugaðu hvort færslubókarkeyrsla A293 sé tilbúin til bókunar og segðu mér hvað vantar.“
+- „Forskoðaðu bókun færslubókarkeyrslu A293 og sýndu mér væntar færslur, heildir og línufjölda.“
+- „Bókaðu færslubókarkeyrslu A293 þegar ég hef staðfest línufjölda forskoðunarinnar, 1.“
 
 Næst: [skoðaðu losun og framvindu markmiða](./emissions-and-goals.md) eða fylgdu [notkunardæmunum](../user-scenarios.md).
