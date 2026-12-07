@@ -700,6 +700,25 @@
           "requiresApp": "ec255f57-31d0-4ca2-b751-f2fa7c745abb"
         }
       ]
+    },
+    {
+      "appId": "a83ef9e7-287e-4a1d-922c-c30686c4fd5d",
+      "name": "Bifrost ODBC",
+      "publisher": "Origo",
+      "summary": "Read data from any ODBC data source next to your Business Central from an assistant or integration. Read-only.",
+      "summary_is": "Lestu gögn úr hvaða ODBC-gagnalind sem er við hlið Business Central úr aðstoð eða samþættingu. Aðeins lestur.",
+      "domains": [
+        "integration"
+      ],
+      "foundationMinVersion": "28.0.19.0",
+      "status": "coming-soon",
+      "links": {
+        "appSource": null,
+        "docs": null,
+        "repository": null,
+        "support": "https://www.origo.is/",
+        "logo": "static/img/apps/odbc.png"
+      }
     }
   ]
 }
