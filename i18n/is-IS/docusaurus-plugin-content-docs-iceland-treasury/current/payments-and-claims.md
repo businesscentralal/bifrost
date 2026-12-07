@@ -107,3 +107,4 @@ eins og þú gerir í dag. Bankareikningurinn sem hver bunki er greiddur af, og 
   [Sparisjóðir](/iceland-treasury/banks/sparisjodir/)
 - Innheimtufyrirtækin: [Gjaldskil](/iceland-treasury/agencies/gjaldskil/) · [InKasso](/iceland-treasury/agencies/inkasso/)
 - [Heimildasamstæður](/iceland-treasury/#permissions) fyrir greiðslur og kröfur
+- [Notkunarleiðbeiningar](/iceland-treasury/usage/): [innfærsla yfirlits](/iceland-treasury/usage/statement-import/), [kortagreiðslur](/iceland-treasury/usage/card-payments/), [fyrirtækjakort](/iceland-treasury/usage/expense-cards/)

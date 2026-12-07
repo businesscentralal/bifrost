@@ -104,3 +104,4 @@ find them.
   [Sparisjóðir](/iceland-treasury/banks/sparisjodir/)
 - The claim collection agencies: [Gjaldskil](/iceland-treasury/agencies/gjaldskil/) · [InKasso](/iceland-treasury/agencies/inkasso/)
 - [Permission sets](/iceland-treasury/#permissions) for payments and claims
+- [Usage guide](/iceland-treasury/usage/): [statement import](/iceland-treasury/usage/statement-import/), [card payments](/iceland-treasury/usage/card-payments/), [expense cards](/iceland-treasury/usage/expense-cards/)

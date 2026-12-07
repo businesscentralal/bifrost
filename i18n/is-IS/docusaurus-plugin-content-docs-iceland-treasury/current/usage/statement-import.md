@@ -1,0 +1,48 @@
+---
+id: statement-import
+title: "Innfærsla bankayfirlits í bankaafstemmingu"
+sidebar_label: "Innfærsla yfirlits"
+description: "Færðu bankayfirlit frá íslenska bankanum þínum inn í bankaafstemmingu í Business Central, lestu samantektina og afstemmdu línurnar."
+---
+
+# Innfærsla bankayfirlits í bankaafstemmingu
+
+Notaðu þessar leiðbeiningar til að sækja yfirlit frá bankanum í **bankaafstemmingu** og afstemma það. Þetta virkar eins hjá
+öllum bönkum sem appið styður. Hver banki hefur sitt innlestrarsnið og appið bætir við því sem það þarf ofan á
+staðlaða innfærslu í Business Central.
+
+## Áður en þú byrjar
+
+- Bankinn er settur upp á **Bifrost Iceland Treasury Setup** (sjá [Uppsetning](/iceland-treasury/#set-it-up)).
+- Bankareikningurinn í Business Central hefur **innlestrarsnið bankayfirlits** bankans og **bankareikningsnúmer** hans.
+- Þú hefur heimildasamstæðuna `BIFROST TStmt ori` eða `BIFROST Full ori`.
+
+## Skref
+
+1. Opnaðu **bankaafstemmingar** og veldu bankareikninginn.
+2. Veldu **Lesa inn bankayfirlit**. Business Central sækir yfirlitið frá bankanum með innlestrarsniði reikningsins.
+3. Lestu samantektina sem opnast eftir innfærsluna. Hjá sparisjóðunum sýnir síðan **Innfærsla yfirlits — samantekt**:
+   - **Niðurstaða**: bankareikninginn, yfirlitsnúmerið og hve margar afstemmingarlínur voru stofnaðar.
+   - **Aðvörun**: til dæmis ef upphafsstaða reiknuð úr fyrstu línu stemmir ekki.
+   - **Stöður**: reiknaða opnunarstöðu og lokastöðu, stöðu frá banka, ráðstöfunarfé, yfirdráttarheimild og upphæð sem bíður bókunar.
+   - **Reikningur**: reikningsnúmer, IBAN, mynt, eiganda og stöðu eins og bankinn skilaði.
+4. Lokaðu samantektinni. Innfærðu línurnar eru komnar í afstemminguna. Afstemmdu þær eins og venjulega í Business
+   Central: paraðu hverja línu við færslu eða notaðu **Para sjálfvirkt**.
+5. Þegar línurnar eru paraðar og staðan stemmir skaltu bóka afstemminguna eins og venjulega.
+
+## Hvað appið gerir eftir innfærsluna
+
+Þegar yfirlit hefur verið fært inn ber Bifröst það saman við greiðslubunka og kröfur sem það fylgist með: greiðsla eða
+kröfugreiðsla sem sést á yfirlitinu er merkt greidd á rakningarsíðunum. Þessi samanburður er sá sami og fyrir hvert yfirlit
+sem þú lest, svo þú þarft ekki að merkja neitt handvirkt. Sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
+
+## Gott að vita
+
+- Yfirlit er aðeins fært inn í bankaafstemminguna; Bifröst bókar það ekki.
+- Aðvörun á samantektinni stöðvar ekki innfærsluna. Berðu saman reiknuðu stöðuna og stöðuna frá bankanum áður en þú bókar.
+- Innfærsla sendir ekkert til bankans; hún les aðeins.
+
+## Næstu skref
+
+- [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/)
+- Síður bankanna: [Arion banki](/iceland-treasury/banks/arion/) · [Íslandsbanki](/iceland-treasury/banks/islandsbanki/) · [Kvika banki](/iceland-treasury/banks/kvika/) · [Landsbankinn](/iceland-treasury/banks/landsbankinn/) · [Sparisjóðir](/iceland-treasury/banks/sparisjodir/)

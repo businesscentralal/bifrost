@@ -14,6 +14,7 @@
 
 ### Changed
 
+- Bifröst Iceland Treasury usage guide, in English and Icelandic: a Usage guide section with step-by-step pages for importing a bank statement into bank reconciliation, card payments and payment links, and expense card transactions, linked from the app overview and Payments and claims. Screenshots follow in a separate slice (OrigoSoftwareSolutions/bc-origo-bifrost-iceland-treasury#266).
 - FAQ in English and Icelandic: update the ARM consent answer, explain how sign-in tokens are protected, and add answers about assistant access, data, setup, missing companies and timed-out changes.
 
 - Projects help and overview in English and Icelandic: screenshots of all five help topics, including Time Sheet Date on an unposted demo invoice. Time Sheet Date help now explains visibility per document and the existing sales permissions. No objects added.
