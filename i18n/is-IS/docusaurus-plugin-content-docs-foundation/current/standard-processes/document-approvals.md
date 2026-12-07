@@ -7,10 +7,15 @@ description: "Óskaðu eftir samþykki og afgreiddu samþykktarbeiðnir með Bif
 
 Þessar leiðbeiningar eru fyrir þig sem óskar eftir samþykki skjals eða tekur afstöðu til samþykktarbeiðni. Bifröst Foundation tengir vinnu aðstoðarmannsins við samþykktarfærslur Business Central. Þú getur yfirfarið skjalið og samþykktarsögu þess í Business Central áður en þú heldur áfram.
 
+## Hvað breytist fyrir sendendur og samþykkjendur? {#what-changes-for-approvers-and-requesters}
+
+Þú notar áfram sömu samþykktarsíður og aðgerðir í Business Central. Með aðstoðarmanninum færðu aðra leið til að senda og afgreiða beiðnir, til dæmis fyrir valdar skjalalínur eða í fleiri en einu samþykktarþrepi. Færslur sem verkflæði Business Central stofnar fylgja áfram því verkflæði.
+
 ## Áður en þú byrjar {#before-you-start}
 
 Biddu stjórnanda að yfirfara eftirfarandi:
 
+- **Virkjaðu samþykktarverkflæði í Business Central** fyrir hverja skjalategund sem þarf að samþykkja fyrir bókun. Fyrir innkaupareikninga skaltu til dæmis virkja samþykktarverkflæði innkaupareikninga á síðunni **Verkflæði**. Jafnvel þegar Bifröst stofnar samþykktarfærslurnar skaltu ekki treysta á að þær einar stöðvi bókun án virks verkflæðis.
 - **Samþykktarnotendur:** bæði sendandi og allir samþykkjendur þurfa að vera skráðir á síðunni **Notandauppsetning samþykktar** í Business Central. Athugið hverjum er úthlutað samþykkt, í hvaða röð samþykkja á og hver samþykktarmörk innkaupa eða sölu eru í staðbundinni mynt. Heimild samþykkjanda þarf að ná yfir fjárhæðina sem honum er falin, nema ótakmörkuð samþykkt sé virk.
 - **Uppsetning skjala og verkflæðis:** ákveðið hvaða skjöl þurfa samþykki. Bifröst styður söluskjöl, innkaupaskjöl og innkomin skjöl. Beiðni sem tilheyrir hefðbundnu verkflæði Business Central fylgir áfram því verkflæði.
 - **Aðgangur að Bifröst:** ljúkið [uppsetningu Bifröst](/help/foundation/bifrost-setup/) og veitið notendum þær [heimildir](/documentation/end-customers/permissions/) sem þeir þurfa fyrir vinnuna og tengd skjöl.
@@ -32,6 +37,17 @@ Biddu stjórnanda að yfirfara eftirfarandi:
 5. Opnaðu **Samþykktarfærslur** og athugaðu samþykkjendur, fjárhæðir og stöðu. Fyrsta samþykktarþrepið er opið; seinni þrep bíða þar til að þeim kemur.
 
 Bifröst skráir beiðnina og samhengi hennar í samþykktarskrána. Skjalið er ekki bókað við það að senda það til samþykktar.
+
+### Velja hver samþykkir og í hvaða röð {#choose-how-to-route-approval}
+
+Bifröst getur úthlutað fleiri en einni samþykkt fyrir sama skjal. Þú getur látið samþykkja valdar línur og heildarfjárhæðina í sitt hvoru lagi í stað þess að fela einum samþykkjanda allt skjalið eða fylgja fastri úthlutun úr verkflæði.
+
+| Leið | Dæmi |
+|---|---|
+| Samhliða | Tölvudeildin fær búnaðarlínurnar og umsjónarmaður húsnæðis fær uppsetningarlínurnar. Bæði fá beiðnina á sama tíma. |
+| Í röð | Samþykkjendur yfirfara sínar línur fyrst. Síðan samþykkir fjármálasvið heildarfjárhæðina. |
+| Blönduð | Tölvudeildin og umsjónarmaður húsnæðis samþykkja sínar línur samhliða. Fjármálasvið samþykkir heildarfjárhæðina í næsta þrepi. |
+| Með aðstoð aðstoðarmanns | Ef símareikningur er með eina línu fyrir hvert símanúmer getur aðstoðarmaðurinn flett upp hver notar númerið og hver er yfirmaður viðkomandi. Farðu yfir tillöguna áður en hver lína er send til viðeigandi yfirmanns og heildarfjárhæðin til fjármálasviðs. Uppflettingin fer eftir því hvaða upplýsingar um starfsfólk og yfirmenn aðstoðarmaðurinn hefur aðgang að. |
 
 ## Afgreiða beiðni {#handle-a-request}
 

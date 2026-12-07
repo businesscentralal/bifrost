@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Clarify the workflow prerequisite and show four approval routing patterns in the bilingual Document approvals guide. No new object IDs.
+
 ### Added
 
 - English and Icelandic document-approval guides covering setup, permissions, request handling, history and notifications, linked from Standard processes. No new object IDs.

@@ -7,10 +7,15 @@ description: "Request and handle document approvals through Bifröst, then revie
 
 Use this guide when you request approval of a document or decide whether to approve it. Bifröst Foundation connects work requested through your assistant with Business Central's approval entries. You can review the document and its approval history in Business Central before taking the next step.
 
+## What changes for approvers and requesters
+
+Keep using the usual approval pages and actions in Business Central. Your assistant gives you another way to request and handle approvals, including requests for selected lines or with several approval stages. Entries created by a Business Central workflow still follow that workflow.
+
 ## Before you start
 
 Ask your administrator to check the following:
 
+- **Enable a Business Central approval workflow** for each document type whose posting must require approval. For example, enable the **Purchase Invoice Approval Workflow** from **Workflows** for purchase invoices. Even if Bifröst creates the approval entries, do not rely on the entries alone to prevent posting without an enabled workflow.
 - **Approval users:** the requester and each approver must be set up in Business Central's **Approval User Setup**. Check the approver assignments, the order in which approval is needed, and the purchase or sales approval limits in local currency. An approver's limit must cover the amount assigned to them, unless unlimited approval is enabled.
 - **Document and workflow setup:** agree which documents require approval. Bifröst supports sales documents, purchase documents and incoming documents. A request that belongs to a standard Business Central workflow continues to follow that workflow.
 - **Bifröst access:** complete [Bifrost Setup](/help/foundation/bifrost-setup/) and give users the [permissions](/documentation/end-customers/permissions/) needed for their work and the related documents.
@@ -32,6 +37,17 @@ Ask your administrator to check the following:
 5. Open **Approval Entries** to check the assigned approvers, amounts and status. The first approval stage is open; later stages wait their turn.
 
 Bifröst records the request and its context in the approval log. Sending for approval does not post the document.
+
+### Choose how to route approval
+
+Bifröst can assign several approvals to the same document. You can combine approvals for selected lines with an approval for the total instead of assigning the entire document to a single approver or using fixed workflow assignments.
+
+| Routing | Example |
+|---|---|
+| Parallel | Assign the hardware lines to IT and the installation lines to facilities at the same time. |
+| Sequential | Have the line approvers check their lines first, then have finance approve the total. |
+| Mixed | Have IT and facilities approve their respective lines in parallel. Finance approves the total in the next stage. |
+| Assistant-assisted | For a phone bill with one line per number, have your assistant match each number to an employee and find their manager. Review the assignments before sending each line to the corresponding manager and the total to finance. The lookup depends on the employee and reporting information the assistant can access. |
 
 ## Handle a request
 
