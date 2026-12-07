@@ -60,6 +60,5 @@ Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri n
 - “Er vinnsluraðastjórinn í gangi og hversu mörg verk eru undir eftirliti?”
 - “Hvaða verk undir eftirliti hafa mistekist frá því þau heppnuðust síðast?”
 - “Sýndu mér endurtekningarsniðmátin sem ég get notað fyrir verk undir eftirliti.”
-- “Settu verkið sem keyrir skýrsluna Bókhaldslykill undir eftirlit og hafðu það lokað þar til ég hef yfirfarið áætlunina.”
 
 Næst: [búa til og keyra keðjur](./playbooks.md) og nota sama eftirlit til að skoða tímasettar keyrslur þeirra.

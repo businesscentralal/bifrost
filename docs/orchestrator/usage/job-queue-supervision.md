@@ -60,6 +60,5 @@ Ask your assistant in your own words. These prompts describe the business result
 - “Is the job scheduler running, and how many jobs are under supervision?”
 - “Which supervised jobs have failed since they last succeeded?”
 - “Show me the recurring schedules I can reuse for supervised jobs.”
-- “Put the chart of accounts report job under supervision and keep it blocked until I have checked its schedule.”
 
 Next: [build and run playbooks](./playbooks.md), then use the same supervision tools to review their scheduled runs.
