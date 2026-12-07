@@ -1,0 +1,47 @@
+---
+id: bifrost
+title: "Bifröst"
+---
+
+The **Bifröst** page is your daily overview of Bifröst in the current company. Use it to check activity, connection details, quota use and license status, then open the messages or logs that need attention. Find **Bifrost** in Tell Me. To change configuration, open [Bifrost Setup](/help/foundation/bifrost-setup/) from **Related**.
+
+## Connection
+
+| Field | Description |
+| --- | --- |
+| **Connection Prompt** | Identifies the tenant, environment and company for your assistant's connection. Shown for Business Central online. See [Connect your assistant](/setup/connect-your-ai/). |
+| **Environment Name** | The current Business Central online environment. |
+| **Company Id** | The identifier of the current company. |
+| **Entra Tenant Id** | Your Microsoft Entra tenant identifier. On-premises installations without Microsoft Entra show a default value instead. |
+| **Task API Url**, **Queue API Url** | Connection addresses for this company, available under *Show more*. |
+
+## Status
+
+**License Type** shows the company's license type. On an on-premises installation, **License State** also shows the locally verified state. **Setup Mode Until** shows when the current setup window ends; blank means Setup Mode is inactive. Start or change Setup Mode on [Bifrost Setup](/help/foundation/bifrost-setup/#setup-mode).
+
+**Request Debug Mode** warns when full, unmasked request and response bodies are being stored. Change this setting on Bifrost Setup, and switch it off after troubleshooting.
+
+The [License fact box](/help/foundation/license-fact-box/) is shown to license administrators. Its fields depend on your installation. See [License types](/licensing/license-types/) for what the status and quotas mean.
+
+## Activity and quotas
+
+| Cue | What you can do |
+| --- | --- |
+| **Messages (24 h)** | Open messages received in the last 24 hours. |
+| **Failed Requests (24 h)** | Open the Request Log filtered to failed requests from the last 24 hours. |
+| **Active Tasks** | Open messages with a background task. |
+| **Monthly Quota Used** | Open the messages counted against the company's quota this calendar month. |
+| **Monthly Quota Limit** | Open Bifrost Setup to view or change the company quota. Zero means no limit. |
+| **Quota Remaining** | Open License Usage. The cue shows the remaining monthly User-pool quota last reported by the licensing service, and is blank when no figure is known. |
+
+The company quota and the User-pool balance are different limits. See [How the monthly quotas are counted](/licensing/license-types/#how-monthly-quotas-are-counted) before changing a quota.
+
+## Monitoring and Related
+
+Choose **Bifrost Messages** to inspect the queue, **Request Log** to investigate outbound requests, or **Message Types** to see [which operations are enabled for you](/help/foundation/bifrost-message-types/). The [Active Background Tasks](/help/foundation/active-tasks-fact-box/) and [Background Sessions](/help/foundation/bg-sessions-fact-box/) FactBoxes help you monitor work in progress.
+
+**Related** opens Bifrost Setup and monitoring pages such as **Delete Log**, as well as company memory, user memory, translations and integration. Installed Bifröst apps can add their own setup and work pages here. The entries you see depend on the installed apps and your permissions.
+
+License administrators on an AppSource installation in Business Central online can use **Connection Status** and **License Usage**. **Find Apps** opens the [Bifrost Apps](/help/foundation/bifrost-apps/) list. The connector store links help you find Bifröst in your assistant's store when those links are available.
+
+To investigate a problem, start with the failed-request cue or the relevant message, then use the log details before changing setup.
