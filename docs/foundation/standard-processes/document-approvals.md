@@ -17,7 +17,7 @@ Ask your administrator to check the following:
 
 | Permission or role | What it allows |
 |---|---|
-| **Approval Admin** | Sending approval requests through Bifröst. The requester also needs permission to change the document. |
+| **Approval Admin** | Sending and cancelling approval requests through Bifröst. For sending, the requester also needs permission to change the document. |
 | **Approval Log Read** | Reading the Bifröst approval log, subject to access to the related document. |
 | Assigned approver or **Approval Administrator** in **Approval User Setup** | Approving, rejecting or delegating an open entry. Having Approval Admin or having sent the request does not by itself make you its approver. |
 
@@ -51,7 +51,7 @@ Delegate an open entry to another approver when someone else should handle it. T
 
 ### Cancel
 
-Ask to cancel the document's approval request when approval is no longer needed or the document needs revision. Cancellation requires an open entry and cancels both open entries and waiting stages for the document. A pending sales or purchase document reopens; an incoming document returns to **New**. Review the cancelled entries and the document before sending another request.
+A user with **Approval Admin** can ask to cancel the document's approval request when approval is no longer needed or the document needs revision. Cancellation requires an open entry and cancels both open entries and waiting stages for the document. A pending sales or purchase document reopens; an incoming document returns to **New**. Review the cancelled entries and the document before sending another request. Existing notifications are not withdrawn by cancellation; check the entry's current status before acting on a notification.
 
 ## Review the approval history
 

@@ -17,7 +17,7 @@ Biddu stjórnanda að yfirfara eftirfarandi:
 
 | Heimildasamstæða eða hlutverk | Það sem heimildin nær til |
 |---|---|
-| **Samþykktarstjórnun** | Að senda samþykktarbeiðnir með Bifröst. Sendandi þarf einnig heimild til að breyta skjalinu. |
+| **Samþykktarstjórnun** | Að senda og afturkalla samþykktarbeiðnir með Bifröst. Við sendingu þarf sendandi einnig heimild til að breyta skjalinu. |
 | **Samþykktarannáll - Lesaðgangur** | Að lesa samþykktarskrá Bifröst, með fyrirvara um aðgang að tengdu skjali. |
 | Tilgreindur samþykkjandi eða notandi merktur **Samþykktastjórnandi** í notandauppsetningu samþykktar | Að samþykkja, hafna eða úthluta opinni færslu á annan notanda. Samþykktarstjórnun eða það að hafa sent beiðnina veitir ekki eitt og sér rétt til að samþykkja hana. |
 
@@ -51,7 +51,7 @@ Skrifaðu athugasemd um það sem þarf að leiðrétta. Höfnun opnar aftur sö
 
 ### Afturkalla beiðni {#cancel}
 
-Biddu um að afturkalla samþykktarbeiðni skjalsins ef samþykkis er ekki lengur þörf eða breyta þarf skjalinu. Opin færsla þarf að vera til staðar. Við afturköllun eru bæði opnar færslur og samþykktarþrep sem bíða afturkölluð fyrir skjalið. Sölu- eða innkaupaskjal sem beið samþykkis opnast aftur; innkomið skjal fer aftur í stöðuna **Nýtt**. Yfirfarðu afturkölluðu færslurnar og skjalið áður en þú sendir aðra beiðni.
+Notandi með **Samþykktarstjórnun** getur beðið um að afturkalla samþykktarbeiðni skjalsins ef samþykkis er ekki lengur þörf eða breyta þarf skjalinu. Opin færsla þarf að vera til staðar. Við afturköllun eru bæði opnar færslur og samþykktarþrep sem bíða afturkölluð fyrir skjalið. Sölu- eða innkaupaskjal sem beið samþykkis opnast aftur; innkomið skjal fer aftur í stöðuna **Nýtt**. Yfirfarðu afturkölluðu færslurnar og skjalið áður en þú sendir aðra beiðni. Fyrri tilkynningar eru ekki afturkallaðar með beiðninni. Athugaðu því núverandi stöðu færslunnar áður en þú bregst við tilkynningu.
 
 ## Yfirfara samþykktarsöguna {#review-the-approval-history}
 
