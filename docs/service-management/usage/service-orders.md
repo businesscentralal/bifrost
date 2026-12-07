@@ -10,6 +10,8 @@ description: "Convert a service quote, allocate a resource, release and post the
 
 Use this guide to turn an accepted service quote into planned work, invoice the work and review the results in Business Central. You can ask your connected assistant to carry out the steps, then check the standard service pages. Bifröst adds no separate service order page.
 
+Captions depend on the language and localization installed in Business Central. The Icelandic screenshots use Icelandic UI settings, but some service captions remain in English in that installation.
+
 ## Prepare the work
 
 1. Complete the [Service Management prerequisites](../index.md#before-you-start).

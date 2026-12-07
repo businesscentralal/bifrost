@@ -10,6 +10,8 @@ description: "Breyttu þjónustutilboði í pöntun, úthlutaðu forða, gefðu 
 
 Fylgdu þessum leiðbeiningum til að skipuleggja vinnu út frá samþykktu þjónustutilboði, reikningsfæra hana og yfirfara niðurstöðurnar í Business Central. Þú getur beðið tengda aðstoð um að framkvæma skrefin og skoðað svo niðurstöðurnar á stöðluðum þjónustusíðum. Bifröst bætir ekki við sérstakri þjónustupöntunarsíðu.
 
+Heiti á skjánum fara eftir tungumáli og staðfærslu Business Central. Í myndunum er íslenska valin sem viðmótstungumál en sum heiti á þjónustusíðum eru enn á ensku. **Release Status** heitir **Afgreiðslustaða** í íslenskri staðfærslu, **Release to Ship** heitir **Gefa út til afhendingar** og **Loaner No.** heitir **Nr. lánshlutar**.
+
 ## Undirbúðu vinnuna
 
 1. Farðu yfir [forsendur þjónustustjórnunar](../index.md#before-you-start).
@@ -45,10 +47,10 @@ Umbreytingin notar staðlaða ferlið **Gera pöntun** í Business Central. Þa�
 ## Gefðu pöntunina út
 
 1. Yfirfarðu viðskiptamann, þjónustuvörulínur, úthlutanir og þjónustulínur á síðunni **Þjónustupantanir**.
-2. Biddu aðstoðina um að gefa pöntunina út. Athugaðu útgáfustöðuna á pöntuninni; hún á að sýna að pöntunin sé gefin út til afhendingar.
+2. Biddu aðstoðina um að gefa pöntunina út. Athugaðu reitinn **Afgreiðslustaða** á pöntuninni; hann á að sýna að pöntunin sé gefin út til afhendingar.
 3. Ef breyta þarf útgefinni pöntun skaltu biðja um að opna hana aftur, gera breytingarnar og gefa hana út á ný þegar hún er tilbúin.
 
-Útgáfa og enduropnun nota staðlaðar athuganir Business Central. Pöntun sem þegar er útgefin er ekki gefin út aftur. Staða verks og útgáfustaða eru ekki það sama: útgáfa pöntunar þýðir ekki ein og sér að viðgerð sé lokið eða að hún hafi verið reikningsfærð.
+Útgáfa og enduropnun nota staðlaðar athuganir Business Central. Pöntun sem þegar er útgefin er ekki gefin út aftur. Staða verks og afgreiðslustaða eru ekki það sama: útgáfa pöntunar þýðir ekki ein og sér að viðgerð sé lokið eða að hún hafi verið reikningsfærð.
 
 ## Forskoðaðu, bókaðu og reikningsfærðu
 
@@ -64,7 +66,7 @@ Umbreytingin notar staðlaða ferlið **Gera pöntun** í Business Central. Þa�
    | **Afhenda og nota** | Bóka á afhendingu og notkun án reiknings. |
 
 4. Staðfestu pöntunina og bókunarkostinn við aðstoðina. Bókun krefst sérstakrar bókunarheimildar sem er lýst í [forsendunum](../index.md#before-you-start).
-5. Skráðu númer bókuðu skjalanna. Opnaðu **Bókaðar þjónustuafhendingar** með leitinni og **Bókaða þjónustureikninga** ef þú reikningsfærðir. Athugaðu viðskiptamann, línur, magn og heildarupphæðir.
+5. Skráðu númer bókuðu skjalanna. Opnaðu **Bókaðar þjónustuafhendingar** með leitinni og síðuna **Bókaðir þjónustureikningar** ef þú reikningsfærðir. Athugaðu viðskiptamann, línur, magn og heildarupphæðir.
 
 Bókun breytir bókhaldi og birgðum. Það afturkallar ekki bókun að endurtaka beiðnina. Ef niðurstaðan er óljós skaltu skoða bókuð skjöl og eftirstöðvar magns á pöntuninni áður en þú reynir aftur. Business Central getur fjarlægt pöntun þegar allt verkið hefur verið bókað; notaðu númer bókuðu skjalanna til að finna niðurstöðuna.
 
@@ -86,15 +88,15 @@ Notaðu sérstaka, óreikningsfærða afhendingu þegar þú prófar afturköllu
 
 ![Bókaðar afhendingarlínur þjónustu eftir afturköllun: upphaflega línan og leiðréttingarlína með neikvæðu magni, sýndar með íslensku viðmóti.](/img/guides/is-is/service-management-service-orders-undo-result.png)
 
-## Lánaðu og taktu við lánstæki
+## Lánaðu og taktu við lánsbúnaði
 
-1. Tilgreindu þjónustuvörulínuna á opnu þjónustupöntuninni og veldu tiltækt lánstæki. Athugaðu að það sé hvorki lokað né þegar í útláni og að ekkert lánstæki sé þegar í útláni á línunni.
-2. Biddu aðstoðina um að lána tækið á pöntunarlínuna.
-3. Opnaðu **Lánstæki** með leitinni og skoðaðu útlánsstöðu tækisins og lánasögu þess.
-4. Þegar viðskiptamaðurinn skilar tækinu skaltu biðja aðstoðina um að taka við því. Tilgreindu lánstækið, pöntunarlínu þess eða bókaða afhendingarlínu.
+1. Tilgreindu þjónustuvörulínuna á opnu þjónustupöntuninni og veldu tiltækan lánsbúnað. Athugaðu að hann sé hvorki lokaður né þegar í útláni og að enginn lánsbúnaður sé þegar í útláni á línunni.
+2. Biddu aðstoðina um að lána búnaðinn á pöntunarlínuna.
+3. Opnaðu **Lánsbúnaður** með leitinni og skoðaðu útlánsstöðu búnaðarins og lánasögu hans.
+4. Þegar viðskiptamaðurinn skilar búnaðinum skaltu biðja aðstoðina um að taka við honum. Tilgreindu lánsbúnaðinn, pöntunarlínu hans eða bókaða afhendingarlínu.
 5. Athugaðu að láninu sé lokið og að móttökudagsetning og tími hafi verið skráð.
 
-Útlán hefst á þjónustuvörulínu pöntunar. Við móttöku má einnig finna lánið út frá bókaðri afhendingarlínu eða lánstækjanúmeri. Taktu við lánstæki sem er í útláni áður en annað er lánað á sömu línu; það skráir ekki skil að breyta lánstækjanúmeri beint.
+Útlán hefst á þjónustuvörulínu pöntunar. Við móttöku má einnig finna lánið út frá bókaðri afhendingarlínu eða númeri lánshlutar. Taktu við lánsbúnaði sem er í útláni áður en annar búnaður er lánaður á sömu línu; það skráir ekki skil að breyta númeri lánshlutar beint.
 
 ## Leiðréttu verð fyrir reikningsfærslu
 
