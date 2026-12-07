@@ -3,9 +3,9 @@ id: active-tasks-fact-box
 title: "Virk bakgrunnsverkefni"
 ---
 
-Upplýsingareiturinn **Virk bakgrunnsverkefni** birtist á síðunni [Bifröst uppsetningu](/help/foundation/bifrost-setup/). Hann sýnir öll Bifröst skilaboð sem eru í vinnslu í bakgrunni og eru allt að 48 klukustundir gömul. Nota má þennan glugga til að fylgjast með og hætta við bakgrunnsvinnslu.
+Upplýsingareiturinn **Virk bakgrunnsverkefni** birtist á síðunni [Bifröst](/help/foundation/bifrost/). Hann sýnir öll Bifröst skilaboð sem eru í vinnslu í bakgrunni og eru allt að 48 klukustundir gömul. Nota má þennan glugga til að fylgjast með og hætta við bakgrunnsvinnslu.
 
-## Dálkar
+## Dálkar {#columns}
 
 | Dálkur | Lýsing |
 | --- | --- |
@@ -13,7 +13,7 @@ Upplýsingareiturinn **Virk bakgrunnsverkefni** birtist á síðunni [Bifröst u
 | **Dagsetning og tími** | Hvenær skilaboðin voru sett í biðröð til vinnslu. |
 | **Verkauðkenni** | Einstakt auðkenni bakgrunnsverkefnisins sem vinnur úr skilaboðunum. |
 
-## Aðgerðir
+## Aðgerðir {#actions}
 
 | Aðgerð | Lýsing |
 | --- | --- |
