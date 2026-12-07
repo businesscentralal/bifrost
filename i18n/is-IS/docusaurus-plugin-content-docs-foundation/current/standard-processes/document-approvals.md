@@ -11,7 +11,7 @@ description: "Óskaðu eftir samþykki og afgreiddu samþykktarbeiðnir með Bif
 
 Biddu stjórnanda að yfirfara eftirfarandi:
 
-- **Samþykktarnotendur:** bæði sendandi og allir samþykkjendur þurfa að vera skráðir í **Notandauppsetningu** í Business Central. Athugið hverjum er úthlutað samþykkt, í hvaða röð samþykkja á og hver samþykktarmörk innkaupa eða sölu eru í staðbundinni mynt. Heimild samþykkjanda þarf að ná yfir fjárhæðina sem honum er falin, nema ótakmörkuð samþykkt sé virk.
+- **Samþykktarnotendur:** bæði sendandi og allir samþykkjendur þurfa að vera skráðir á síðunni **Notandauppsetning samþykktar** í Business Central. Athugið hverjum er úthlutað samþykkt, í hvaða röð samþykkja á og hver samþykktarmörk innkaupa eða sölu eru í staðbundinni mynt. Heimild samþykkjanda þarf að ná yfir fjárhæðina sem honum er falin, nema ótakmörkuð samþykkt sé virk.
 - **Uppsetning skjala og verkflæðis:** ákveðið hvaða skjöl þurfa samþykki. Bifröst styður söluskjöl, innkaupaskjöl og innkomin skjöl. Beiðni sem tilheyrir hefðbundnu verkflæði Business Central fylgir áfram því verkflæði.
 - **Aðgangur að Bifröst:** ljúkið [uppsetningu Bifröst](/help/foundation/bifrost-setup/) og veitið notendum þær [heimildir](/documentation/end-customers/permissions/) sem þeir þurfa fyrir vinnuna og tengd skjöl.
 
@@ -19,7 +19,7 @@ Biddu stjórnanda að yfirfara eftirfarandi:
 |---|---|
 | **Samþykktarstjórnun** | Að senda samþykktarbeiðnir með Bifröst. Sendandi þarf einnig heimild til að breyta skjalinu. |
 | **Samþykktarannáll - Lesaðgangur** | Að lesa samþykktarskrá Bifröst, með fyrirvara um aðgang að tengdu skjali. |
-| Tilgreindur samþykkjandi eða samþykktarstjóri í notandauppsetningu BC | Að samþykkja, hafna eða úthluta opinni færslu á annan notanda. Samþykktarstjórnun eða það að hafa sent beiðnina veitir ekki eitt og sér rétt til að samþykkja hana. |
+| Tilgreindur samþykkjandi eða notandi merktur **Samþykktastjórnandi** í notandauppsetningu samþykktar | Að samþykkja, hafna eða úthluta opinni færslu á annan notanda. Samþykktarstjórnun eða það að hafa sent beiðnina veitir ekki eitt og sér rétt til að samþykkja hana. |
 
 ![Heimildasamstæðurnar Samþykktarstjórnun og Samþykktarannáll - Lesaðgangur í Business Central.](/img/guides/is-is/document-approvals-permissions.png)
 
@@ -47,7 +47,7 @@ Skrifaðu athugasemd um það sem þarf að leiðrétta. Höfnun opnar aftur sö
 
 ### Framselja samþykkt {#delegate}
 
-Úthlutaðu opinni færslu á annan samþykkjanda ef annar á að afgreiða hana. Nýi samþykkjandinn þarf að vera skráður í **Notandauppsetningu**. Endurnýjaðu færsluna og athugaðu að **Kenni samþykkjanda** vísi nú á þann notanda. Úthlutunin breytir ábyrgð á afgreiðslunni; hún samþykkir hvorki skjalið né gefur það út.
+Úthlutaðu opinni færslu á annan samþykkjanda ef annar á að afgreiða hana. Nýi samþykkjandinn þarf að vera skráður á síðunni **Notandauppsetning samþykktar**. Endurnýjaðu færsluna og athugaðu að **Kenni samþykkjanda** vísi nú á þann notanda. Úthlutunin breytir ábyrgð á afgreiðslunni; hún samþykkir hvorki skjalið né gefur það út.
 
 ### Afturkalla beiðni {#cancel}
 

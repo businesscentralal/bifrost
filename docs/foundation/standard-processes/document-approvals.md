@@ -11,7 +11,7 @@ Use this guide when you request approval of a document or decide whether to appr
 
 Ask your administrator to check the following:
 
-- **Approval users:** the requester and each approver must be set up in Business Central's **User Setup**. Check the approver assignments, the order in which approval is needed, and the purchase or sales approval limits in local currency. An approver's limit must cover the amount assigned to them, unless unlimited approval is enabled.
+- **Approval users:** the requester and each approver must be set up in Business Central's **Approval User Setup**. Check the approver assignments, the order in which approval is needed, and the purchase or sales approval limits in local currency. An approver's limit must cover the amount assigned to them, unless unlimited approval is enabled.
 - **Document and workflow setup:** agree which documents require approval. Bifröst supports sales documents, purchase documents and incoming documents. A request that belongs to a standard Business Central workflow continues to follow that workflow.
 - **Bifröst access:** complete [Bifrost Setup](/help/foundation/bifrost-setup/) and give users the [permissions](/documentation/end-customers/permissions/) needed for their work and the related documents.
 
@@ -19,7 +19,7 @@ Ask your administrator to check the following:
 |---|---|
 | **Approval Admin** | Sending approval requests through Bifröst. The requester also needs permission to change the document. |
 | **Approval Log Read** | Reading the Bifröst approval log, subject to access to the related document. |
-| Assigned approver or **Approval Administrator** in BC User Setup | Approving, rejecting or delegating an open entry. Having Approval Admin or having sent the request does not by itself make you its approver. |
+| Assigned approver or **Approval Administrator** in **Approval User Setup** | Approving, rejecting or delegating an open entry. Having Approval Admin or having sent the request does not by itself make you its approver. |
 
 ![Approval Admin and Approval Log Read permission sets in Business Central.](/img/guides/en-us/document-approvals-permissions.png)
 
@@ -47,7 +47,7 @@ Include a comment explaining what needs correction. Rejection reopens a pending 
 
 ### Delegate
 
-Delegate an open entry to another approver when someone else should handle it. The new approver must exist in **User Setup**. Refresh the entry and check that **Approver ID** now identifies that person. Delegation changes the assignment; it does not approve or release the document.
+Delegate an open entry to another approver when someone else should handle it. The new approver must exist in **Approval User Setup**. Refresh the entry and check that **Approver ID** now identifies that person. Delegation changes the assignment; it does not approve or release the document.
 
 ### Cancel
 
