@@ -1,0 +1,49 @@
+---
+title: "Tímaskýrslur"
+sidebar_position: 2
+---
+
+Þessi leiðbeining sýnir hvernig vinna vikunnar fer frá tímaskýrslu í samþykkt og bókun. Starfsfólk skráir eigin vinnu, samþykkjendur yfirfara hana og skrifstofan bókar samþykkta vinnu og notkun.
+
+## Undirbúa forða og tímabil
+
+1. Fáðu kerfisstjóra til að setja upp forða starfsmannsins með notkun tímaskýrslna, eiganda tímaskýrslu og samþykkjanda. Notaðu mælieininguna sem á að skrá vinnustundir í.
+2. Athugaðu að hver notandi hafi réttindi fyrir sinn þátt: skráningu, samþykkt eða bókun. Eigandi og samþykkjandi þurfa að vera sitt hvor aðilinn þegar samþykkt fer fram í gegnum aðstoðarmann.
+3. Athugaðu rofann **Tímaskýrslur** í [Uppsetningu verkefna](/help/projects/projects/). Virkjaðu einnig **Notkun á tímaskýrslum** ef skrá á vörur eða aðra forðanotkun.
+
+## Stofna og fylla út tímaskýrslu
+
+1. Stofnaðu tímaskýrslu fyrir forðann og vikuna með aðgerðinni **Stofna tímaskýrslur** eða aðstoðarmanninum. Kerfisstjóri getur stofnað skýrslur fyrir forða og tímabil sem hann hefur umsjón með.
+2. Opnaðu tímaskýrsluna og yfirfarðu forða og dagsetningar.
+3. Bættu við vinnulínum, með verkefni og verkhluta þar sem við á. Skráðu stundir á rétta daga eða biddu aðstoðarmanninn um að skrá þær.
+4. Yfirfarðu lýsingar og samtölur. Þegar síðasta tímaskýrsla er afrituð skaltu yfirfara stundirnar sérstaklega í stað þess að gera ráð fyrir sömu vinnu og í síðustu viku.
+5. Sendu fullgerðar línur til samþykktar. Í gegnum aðstoðarmann getur aðeins eigandi tímaskýrslunnar sent línur hennar inn.
+
+## Samþykkja eða hafna
+
+1. Sem skráður samþykkjandi opnar þú tímaskýrslurnar sem bíða ákvörðunar eða biður aðstoðarmanninn um að sýna þær.
+2. Yfirfarðu vinnu, dagsetningar og stundir. Samþykktu línurnar sem eru réttar.
+3. Hafnaðu línu sem þarf að leiðrétta og gefðu eigandanum skýra ástæðu. Eigandinn les athugasemdirnar, leiðréttir vinnuna og sendir inn aftur.
+4. Athugaðu stöðuna áður en lengra er haldið. Innsending er ekki samþykkt og samþykkt bókar ekki vinnuna.
+
+## Fylgja eftir notkunarlínum
+
+Vörur, kílómetrar og önnur forðanotkun eru skráð sérstaklega frá vinnustundum. Biddu aðstoðarmanninn um að skrá vöru eða forða, magn og dagsetningu á tímaskýrsluna. Fyrir vörur úr bíl þarf fyrst að [setja upp staðsetningu tæknimanns](field-service.md).
+
+1. Sem eigandi yfirferðu notkunina og sendir hana inn.
+2. Sem skráður samþykkjandi yfirferðu hana og samþykkir eða hafnar. Eigandinn getur ekki samþykkt eigin notkun.
+3. Opnaðu [Notkunarlínur tímaskýrslna](/help/projects/ts-usage-lines/) til að sjá niðurstöðuna. Listinn er skrifvarinn; skráning og samþykkt fara fram í gegnum aðstoðarmann eða samþættingu.
+
+## Flytja og bóka
+
+1. Fáðu skrifstofuna til að flytja samþykktar stundir í verkbók og samþykkta notkun í viðeigandi færslubók.
+2. Yfirfarðu færslubókina áður en bókað er: bókunardagsetningu, verkefni og verkhluta, vöru eða forða, magn, staðsetningu og rakningarupplýsingar.
+3. Bókaðu færslubókina í Business Central. Notkun sem tengist verkefni fer í verkbók; önnur vöru- eða forðanotkun fer í samsvarandi færslubók.
+4. Athugaðu stöðu notkunarlínunnar eftir bókun. **Flutt í færslubók** merkir að færslubókarlína hafi verið stofnuð; **Bókað** merkir að bókun sé lokið. Ef óbókaðri færslubókarlínu er eytt fer notkunin aftur í **Samþykkt**.
+5. Settu lokna tímaskýrslu í safn þegar tímabilinu er lokið og vinnan hefur verið bókuð.
+
+Ef bókun tekst ekki skaltu leiðrétta villuna í færslubókinni áður en þú reynir aftur. Ekki skrá notkunina aftur eingöngu vegna þess að flutt lína er enn óbókuð.
+
+## Næstu skref
+
+Sjá [Verkefni, verkhluta og áætlunarlínur](projects-and-planning.md) um reikningsfærslu eða [Vettvangsheimsóknir og eftirfylgni](field-service.md) um tíma sem skráður er í heimsókn. [Hjálp fyrir notkunarlínur](/help/projects/ts-usage-lines/) útskýrir stöður og reiti.
