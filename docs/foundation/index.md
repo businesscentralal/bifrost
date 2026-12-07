@@ -59,6 +59,7 @@ each saying who is needed.
 
 ## Good to know
 
+- **Standard processes:** [Bank account reconciliation](./standard-processes/bank-reconciliation.md) and [other processes](./standard-processes/index.md).
 - **Preparing journals:** follow [Prepare and revise journals](./journal-preparation.md) before posting general, item or project journals.
 - **Its pages in Business Central** (Bifrost Setup, Bifrost Messages, Field Access and the others) each have their
   own help page.
