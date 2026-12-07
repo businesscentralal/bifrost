@@ -66,6 +66,10 @@ og framkvæma á venjulegu áætlunarvinnublaði í stað þess að láta stofna
 Fylgdu venjulegu samþykktarferli við innkaup, sendingu, móttöku og bókun.
 Ef aðstoðarmaður bókar skaltu yfirfara tillögu hans og samþykkja það skref sérstaklega.
 
+![Innkaupapöntun sem var stofnuð úr tillögu á innkaupatillögublaði](/img/guides/is-is/inventory-planning-and-ordering-purchase-order.png)
+
+![Óbókuð flutningspöntun fyrir prófunarbirgðir](/img/guides/is-is/inventory-planning-and-ordering-transfer-order.png)
+
 ## Dæmi um fyrirmæli {#example-prompts}
 
 Skiptu út dæmigerðum vörum, birgðageymslum og keyrslum fyrir þín eigin gögn. Tilgreindu ákveðnar

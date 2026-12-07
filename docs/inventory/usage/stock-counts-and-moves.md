@@ -35,6 +35,8 @@ review or preview the journal and post it. Use one workflow for the count; do no
 and a journal for the same difference. If the order cannot finish, check for unrecorded lines and
 unfinished recordings before trying again.
 
+![A physical inventory order with its expected quantity](/img/guides/en-us/inventory-stock-counts-and-moves-physical-inventory-order.png)
+
 ## Transfer stock between locations
 
 1. Open or create a **Transfer Order**. Check **Transfer-from Code**, **Transfer-to Code**, the in-transit
@@ -54,6 +56,8 @@ If you only need to change a bin, lot, serial number or other inventory detail t
 use the appropriate **Item Reclassification Journal**, review or preview it, and authorize posting
 separately. Check the locations and warehouse requirements before using it to move stock.
 
+![A posted transfer receipt](/img/guides/en-us/inventory-stock-counts-and-moves-posted-transfer.png)
+
 ## Review reservations and availability
 
 1. Open the sales, purchase, transfer or assembly line you want to investigate and choose its
@@ -71,6 +75,8 @@ separately. Check the locations and warehouse requirements before using it to mo
 If stock cannot be reserved, check the location and variant, earlier reservations and supply dates.
 Do not cancel another demand's reservation without reviewing the effect on that order.
 
+![Reservation entries that show which supply covers each demand](/img/guides/en-us/inventory-stock-counts-and-moves-reservation-entries.png)
+
 ## Handle purchase and sales returns
 
 | Work | Steps and review |
@@ -83,6 +89,8 @@ Choose the document and posting options that match whether goods are moving, whe
 is already recorded and whether credit is due. Link to the original posted entries when reversing
 costs. A sales return is standard Business Central work; the inventory switches do not add a separate
 sales-return area.
+
+![A sales return order before it is received](/img/guides/en-us/inventory-stock-counts-and-moves-sales-return-order.png)
 
 ## Example prompts
 

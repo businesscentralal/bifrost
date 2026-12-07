@@ -64,6 +64,10 @@ worksheet instead of substituting a purchase or transfer order.
 Keep purchasing, shipping, receiving and posting under your normal approval process.
 If you use an assistant to post, review its proposal and give separate approval for that step.
 
+![A purchase order created from a requisition suggestion](/img/guides/en-us/inventory-planning-and-ordering-purchase-order.png)
+
+![An unposted transfer order for synthetic test stock](/img/guides/en-us/inventory-planning-and-ordering-transfer-order.png)
+
 ## Example prompts
 
 Replace the sample item, locations and worksheet batch with your own. Give actual dates when you use

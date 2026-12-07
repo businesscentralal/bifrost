@@ -34,6 +34,8 @@ sérð um aðgang notenda. Ákveddu hverjir mega lesa, breyta og bóka birgðask
 Það að opna hjálpina eða hætta við úthlutar hvorki heimildum né virkjar svið. Þegar þú samþykkir
 tillögu að uppsetningu er það sérstök breyting sem helst þótt þú lokir hjálpinni síðar.
 
+![Uppsetningarhjálp birgða](/img/guides/is-is/inventory-inventory-setup-wizard.png)
+
 ## Yfirfarðu uppsetningu birgða
 
 Rofi fyrir svið ræður því hvort aðstoðarmaðurinn sér aðgerðir þess sviðs á lista fyrir fyrirtækið.
@@ -49,6 +51,8 @@ fyrir ný og eldri fyrirtæki.
 Rofarnir stofna ekki birgðageymslur, flutningsleiðir, vörur eða bókarkeyrslur. Settu upp þær stöðluðu
 Business Central færslur sem verkin þurfa. Athugaðu mælieiningar og vöruflokka, bókunarflokka og
 númeraraðir áður en skjöl eru stofnuð.
+
+![Síðan Uppsetning birgða með rofum sviðanna](/img/guides/is-is/inventory-inventory-setup-card.png)
 
 ## Yfirfarðu tillöguna áður en þú samþykkir hana
 
@@ -66,6 +70,8 @@ skýrar. Tillagan er upphafspunktur; hún staðfestir ekki alla uppsetningu sem 
 Tillagan slekkur ekki á sviði sem er þegar virkt. Ef engu yrði breytt birtast skilaboð í stað tillögu.
 Keyrðu tillöguna aftur þegar þú hefur bætt við uppsetningu sem vantar. Til að gera svið óvirkt
 skaltu taka hakið úr reitnum sjálf.
+
+![Tillaga að uppsetningu sýnir sviðin sem yrðu virkjuð](/img/guides/is-is/inventory-inventory-setup-suggest.png)
 
 ## Dæmi um fyrirmæli {#example-prompts}
 

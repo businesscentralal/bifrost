@@ -34,6 +34,8 @@ permission sets. Decide who may read, change and post inventory documents.
 Opening or cancelling the wizard does not assign permissions or turn areas on. Applying a Suggest
 Setup proposal is a separate change, even if you later close the wizard.
 
+![The Inventory setup wizard](/img/guides/en-us/inventory-inventory-setup-wizard.png)
+
 ## Review Inventory Setup
 
 An area switch decides whether the assistant can discover that area's operations in this company.
@@ -50,6 +52,8 @@ Changing these switches does not create locations, transfer routes, items or jou
 the standard Business Central records the selected work requires. Check item units of measure and
 categories, posting groups and number series before creating documents.
 
+![The Inventory Setup page with its area switches](/img/guides/en-us/inventory-inventory-setup-card.png)
+
 ## Review Suggest Setup before applying it
 
 1. On **Inventory Setup**, choose **Suggest Setup**.
@@ -65,6 +69,8 @@ explains every rule. A proposal is a starting point, not a check of all the setu
 Suggest Setup does not turn an existing choice off. If no switch would change, it displays a message
 instead of a proposal. After adding missing setup, run it again; to turn an area off, clear its switch
 yourself.
+
+![Suggest Setup lists the areas it would turn on](/img/guides/en-us/inventory-inventory-setup-suggest.png)
 
 ## Example prompts
 

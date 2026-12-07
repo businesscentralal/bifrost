@@ -33,6 +33,8 @@ Birgðatalningarbók er annað ferli: reiknaðu birgðir, færðu inn talið mag
 bókina og bókaðu. Notaðu eitt ferli fyrir talninguna. Ekki bóka bæði pöntun og bók fyrir sama mismun.
 Ef ekki er hægt að ljúka pöntun skaltu athuga óskráðar línur og óloknar skráningar áður en þú reynir aftur.
 
+![Birgðatalningarpöntun með væntanlegu magni](/img/guides/is-is/inventory-stock-counts-and-moves-physical-inventory-order.png)
+
 ## Flyttu birgðir milli birgðageymslna {#transfer-stock-between-locations}
 
 1. Opnaðu eða stofnaðu **Flutningspöntun**. Athugaðu **Flutningur-frá kóði**, **Flutningur-til kóði**,
@@ -52,6 +54,8 @@ Ef aðeins þarf að breyta hólfi, lotu, raðnúmeri eða öðrum birgðaupplý
 viðeigandi **Endurflokkunarbók vöru**, yfirfara hana eða forskoða og samþykkja bókun sérstaklega.
 Athugaðu birgðageymslur og vöruhúsakröfur áður en þú notar hana til að flytja birgðir.
 
+![Bókuð flutningsmóttaka](/img/guides/is-is/inventory-stock-counts-and-moves-posted-transfer.png)
+
 ## Yfirfarðu frátektir og framboð
 
 1. Opnaðu sölu-, innkaupa-, flutnings- eða samsetningarlínuna sem þú vilt kanna og veldu aðgerðina
@@ -69,6 +73,8 @@ Athugaðu birgðageymslur og vöruhúsakröfur áður en þú notar hana til að
 Ef ekki er hægt að taka frá skaltu athuga birgðageymslu og afbrigði, eldri frátektir og
 framboðsdagsetningar. Ekki afturkalla frátekt fyrir aðra eftirspurn án þess að kanna áhrifin á þá pöntun.
 
+![Frátektarfærslur sem sýna hvaða framboð mætir hverri eftirspurn](/img/guides/is-is/inventory-stock-counts-and-moves-reservation-entries.png)
+
 ## Afgreiddu innkaupa- og söluskil
 
 | Verk | Skref og yfirferð |
@@ -80,6 +86,8 @@ Skilapöntun heldur utan um vöruflutning en kreditreikningur um fjárhagslega l
 Veldu skjal og bókunarvalkosti eftir því hvort vörur eru á ferð, hvort hreyfingin hafi þegar verið
 skráð og hvort veita eigi kredit. Tengdu við upphaflegar bókaðar færslur þegar kostnaður er bakfærður.
 Söluskil eru staðlað verk í Business Central. Birgðarofarnir bæta ekki við sérstöku sviði fyrir söluskil.
+
+![Söluskilapöntun áður en hún er móttekin](/img/guides/is-is/inventory-stock-counts-and-moves-sales-return-order.png)
 
 ## Dæmi um fyrirmæli {#example-prompts}
 
