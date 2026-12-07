@@ -22,7 +22,7 @@ Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 - **Leiðrétt verð** á þjónustulínum einnar þjónustuhlutalínu út frá þjónustuverðflokki, með forskoðun og endurstillingu.
 - **Bókað þjónustupantanir** (afhenda, reikningsfæra, afhenda og reikningsfæra, eða afhenda og nota), forskoðað bókunina fyrst og **afturkallað** bókaðar afhendingar- eða notkunarlínur.
 - **Reikningsfært án pöntunar**: safnað samræmanlegum afhendingum á einn reikning, forskoðað bókun og bókað reikninga eða kreditreikninga.
-- **Lánað og tekið á móti lánstækjum** gegn opnum pöntunarlínum, bókuðum afhendingarlínum eða lánstækjanúmerum.
+- **Lánað lánstæki** á þjónustuvörulínum pantana og **tekið við skilum** með pöntunarlínu, bókaðri afhendingarlínu eða lánstækjanúmeri.
 - **Keyrt þjónustusamninga**: breytt samningstilboði, undirritað, læst og opnað samning og stofnað reikninga, þjónustupantanir eða kreditreikning fyrir afmarkaðan hóp samninga. Skjölin eru stofnuð óbókuð og samningslínurnar haldast.
 
 ## Áður en þú byrjar {#before-you-start}

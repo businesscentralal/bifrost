@@ -22,7 +22,7 @@ An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start
 - **Adjust prices** on the service lines of one service item line from a service price group, with a preview and a reset.
 - **Post service orders** (ship, invoice, ship and invoice, or ship and consume), preview the posting first, and **undo** posted shipment or consumption lines.
 - **Bill without an order**: collect compatible shipments onto one invoice, preview the posting, and post invoices or credit memos.
-- **Lend and receive loaner equipment** against open order lines, posted shipment lines or loaner numbers.
+- **Lend loaner equipment** on service order item lines, and **receive returns** using the order line, posted shipment line or loaner number.
 - **Run service contracts**: convert a contract quote, sign, lock and unlock a contract, and create invoices, service orders or a credit memo for a bounded set of contracts. The documents are created unposted, and the contract lines are kept.
 
 ## Before you start
