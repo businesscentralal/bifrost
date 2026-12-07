@@ -37,4 +37,9 @@ Creating an inspection, a re-inspection, a movement or a purchase return again m
 
 The app adds no pages of its own. Use the standard Quality Management pages to review inspections and their history, and the standard inventory and purchasing pages to review the resulting work.
 
+## Usage guide
+
+- [Inspect received goods](./usage/inspections.md): create an inspection, record results and handle corrections or re-inspection.
+- [Separate, move or return inspected stock](./usage/dispositions.md): choose the follow-up work and review its stock effect.
+
 Next: follow the [user scenarios](./user-scenarios.md), or read the [release notes](./release-notes.md).
