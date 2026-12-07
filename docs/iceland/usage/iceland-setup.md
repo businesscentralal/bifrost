@@ -49,3 +49,9 @@ annual contractor statement, and enter the vendor's ten-digit kennitala in **Reg
 
 Give `BIFROST Full ori` to the people and services that use the app. The extra permission sets in the
 overview let you give single tasks, such as sending Skilagrein returns, to chosen users only.
+
+## Example prompts
+
+- Which client type is set for each Iceland service, and are the service passwords stored?
+- Is the company registration number filled in on Company Information?
+- Which vendors are marked as gagnaskil contractors?

@@ -50,3 +50,9 @@ tilkynntar í árlegu verktakamiðanum, og skráir tíu stafa kennitölu lánard
 
 Gefðu `BIFROST Full ori` þeim notendum og þjónustum sem nota forritið. Aukaheimildirnar í yfirlitinu gera
 þér kleift að veita einstök verk, til dæmis sendingu skilagreina, völdum notendum.
+
+## Dæmi um fyrirmæli
+
+- Hvaða gerð biðlara er stillt fyrir hverja íslenska þjónustu og eru lykilorð þjónustunnar vistuð?
+- Er kennitala fyrirtækisins útfyllt í upplýsingum um fyrirtæki?
+- Hvaða lánardrottnar eru merktir sem verktakar í gagnaskilum?

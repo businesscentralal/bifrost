@@ -17,6 +17,12 @@ núverandi lista frá þjónustu innheimtuaðila. Á **Innheimtuaðilar skilagre
 vefþjónustu** lykilorð innheimtuaðila og **Eyða lykilorði vefþjónustu** fjarlægir það; síðan sýnir aðeins
 hvort lykilorð sé geymt.
 
+![Listi lífeyrissjóða í skilagrein](/img/guides/is-is/iceland-skilagrein-pension-funds.png)
+
+![Listi stéttarfélaga í skilagrein](/img/guides/is-is/iceland-skilagrein-unions.png)
+
+![Listi innheimtuaðila í skilagrein](/img/guides/is-is/iceland-skilagrein-collectors.png)
+
 ## Undirbúa og senda skil
 
 Gakktu úr skugga um að gögn innheimtuaðila, sjóða og félaga séu í lagi og sendu síðan iðgjaldaskilin til
@@ -28,7 +34,21 @@ samþykkja eða hafna áður en skilunum lýkur.
 **Launaseðilslínur** sýna línur staðgreiðslunnar fyrir hvern starfsmann og tímabil: hvað er greitt,
 skattstofn, frádrætti og upphæðirnar sem mynda skilin.
 
+![Launaseðilslínur eins starfsmanns fyrir september 2026](/img/guides/is-is/iceland-skilagrein-paye-entries.png)
+
 ## Prenta launaseðil
 
 Keyrðu skýrsluna **Launaseðill** fyrir starfsmann og tímabil til að prenta launaseðil úr
 launaseðilslínunum.
+
+![Launaseðill fyrir september 2026](/img/guides/is-is/iceland-skilagrein-payslip.png)
+
+Launaseðillinn er útbúinn úr vistuðum launaseðilslínum og birtur á því tungumáli sem þú velur. Kennitala er
+dulin nema beðið sé um hana í heild.
+
+## Dæmi um fyrirmæli
+
+- Sýndu lífeyrissjóði, stéttarfélög og innheimtuaðila sem við getum notað á launaseðli.
+- Forskoðaðu launaseðil fyrir september 2026 fyrir starfsmann VIDR-E1 með 700.000 í mánaðarlaun. Ekki vista hann.
+- Hver yrði staðgreiðslan og hver eru útborguð laun á þessum launaseðli?
+- Gefðu mér launaseðil LS-VIDR1 sem PDF á ensku og síðan á íslensku.
