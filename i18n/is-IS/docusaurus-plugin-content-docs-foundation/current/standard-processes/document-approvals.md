@@ -26,7 +26,7 @@ Biddu stjórnanda að yfirfara eftirfarandi:
 ## Óska eftir samþykki {#request-approval}
 
 1. Opnaðu skjalið og yfirfarðu línur, fjárhæðir og fylgigögn.
-2. Segðu aðstoðarmanninum hvaða skjal þarf samþykki og hver á að samþykkja það. Taktu skýrt fram röð samþykkta og gjalddaga beiðninnar, ef við á.
+2. Segðu aðstoðarmanninum hvaða skjal þarf samþykki og hver á að samþykkja það. Taktu skýrt fram röð samþykkta og eindaga beiðninnar, ef við á.
 3. Ef samþykktin nær aðeins til valinna sölu- eða innkaupalína skaltu tilgreina þær. Bifröst reiknar samþykktarfjárhæðina út frá þeim línum og bætir við athugasemd sem sýnir hversu stóran hluta skjalsins samþykktin nær til. Ekki er hægt að velja einstakar línur við samþykkt innkomins skjals.
 4. Yfirfarðu beiðni um staðfestingu áður en þú heldur áfram. Þegar sendingin hefur tekist skaltu endurnýja skjalið. Sölu- eða innkaupaskjal er þá í stöðunni **Bíður samþykkis**.
 5. Opnaðu **Samþykktarfærslur** og athugaðu samþykkjendur, fjárhæðir og stöðu. Fyrsta samþykktarþrepið er opið; seinni þrep bíða þar til að þeim kemur.
@@ -35,7 +35,7 @@ Bifröst skráir beiðnina og samhengi hennar í samþykktarskrána. Skjalið er
 
 ## Afgreiða beiðni {#handle-a-request}
 
-Opnaðu **Beiðnir til samþykktar** eða biddu aðstoðarmanninn að sýna samþykktir sem þér hefur verið úthlutað. Yfirfarðu tengt skjal og athugasemdir áður en þú afgreiðir beiðnina. Listi aðstoðarmanns yfir þínar samþykktir getur einnig sýnt afgreiddar færslur. Athugaðu því að færslan sé opin áður en þú tekur afstöðu. Þú færð aðeins upplýsingar um tengd skjöl sem þú mátt lesa.
+Opnaðu **Beiðnir til að samþykkja** eða biddu aðstoðarmanninn að sýna samþykktir sem þér hefur verið úthlutað. Yfirfarðu tengt skjal og athugasemdir áður en þú afgreiðir beiðnina. Listi aðstoðarmanns yfir þínar samþykktir getur einnig sýnt afgreiddar færslur. Athugaðu því að færslan sé opin áður en þú tekur afstöðu. Þú færð aðeins upplýsingar um tengd skjöl sem þú mátt lesa.
 
 ### Samþykkja {#approve}
 
@@ -45,9 +45,9 @@ Samþykktu færsluna þegar skjalið er rétt. Fleiri samþykktarþrep geta enn 
 
 Skrifaðu athugasemd um það sem þarf að leiðrétta. Höfnun opnar aftur sölu- eða innkaupaskjal sem beið samþykkis og afturkallar þær færslur sömu Bifröst-beiðni sem enn eru opnar eða bíða. Innkomið skjal sem beið samþykkis fer aftur í stöðuna **Nýtt**. Sendandi getur leiðrétt skjalið og sent nýja beiðni. Yfirfarðu nýju beiðnina í stað þess að afgreiða þá gömlu.
 
-### Úthluta öðrum samþykkt {#delegate}
+### Framselja samþykkt {#delegate}
 
-Úthlutaðu opinni færslu á annan samþykkjanda ef annar á að afgreiða hana. Nýi samþykkjandinn þarf að vera skráður í **Notandauppsetningu**. Endurnýjaðu færsluna og athugaðu að kenni samþykkjanda vísi nú á þann notanda. Úthlutunin breytir ábyrgð á afgreiðslunni; hún samþykkir hvorki skjalið né gefur það út.
+Úthlutaðu opinni færslu á annan samþykkjanda ef annar á að afgreiða hana. Nýi samþykkjandinn þarf að vera skráður í **Notandauppsetningu**. Endurnýjaðu færsluna og athugaðu að **Kenni samþykkjanda** vísi nú á þann notanda. Úthlutunin breytir ábyrgð á afgreiðslunni; hún samþykkir hvorki skjalið né gefur það út.
 
 ### Afturkalla beiðni {#cancel}
 
@@ -65,7 +65,7 @@ Ef þú fylgist með vinnslu á síðunni [Bifröst skilaboð](/help/foundation/
 
 ## Tilkynningar {#notifications}
 
-Þegar tilkynningaaðferðin **Bifrost** er valin fyrir samþykktartilkynningar geta notendur fengið þær í [athugasemdum Bifröst](/help/foundation/bifrost-notes/). Uppsetning tilkynninga hjá viðtakanda skiptir máli. Ekki gera ráð fyrir að athugasemd eða tölvupóstur hafi borist eingöngu vegna þess að samþykktarfærsla er til. Notaðu aðgerðina til að opna tengda færslu úr tilkynningunni og athugaðu síðan núverandi stöðu samþykktar.
+Þegar tilkynningaaðferðin **Bifrost** er valin fyrir samþykktartilkynningar geta notendur fengið þær í [Tilkynningum Bifröst](/help/foundation/bifrost-notes/). Uppsetning tilkynninga hjá viðtakanda skiptir máli. Ekki gera ráð fyrir að athugasemd eða tölvupóstur hafi borist eingöngu vegna þess að samþykktarfærsla er til. Notaðu aðgerðina til að opna tengda færslu úr tilkynningunni og athugaðu síðan núverandi stöðu samþykktar.
 
 Sjá [Tilkynningar og drög að tölvupósti í Hefðbundnum ferlum](index.md#choose-a-process) fyrir yfirlit þessa efnisflokks. Í [leiðbeiningum um athugasemdir](/help/foundation/bifrost-notes/) er fjallað um innhólfið og hvernig merkja má tilkynningar lesnar eða ólesnar.
 
