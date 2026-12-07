@@ -45,7 +45,7 @@ Explicit matching can connect one line with one or several entries, or several l
 
 Ask the assistant to reset the matches on the selected reconciliation if you need to start matching again. This removes its match relationships and restores the line differences; it keeps the statement lines and bank entries. Review the page, then match again before posting.
 
-![The reconciliation after its matches have been reset](/img/guides/en-us/bank-reconciliation-reset.png)
+![After a reset, the reconciliation looks as it did before matching](/img/guides/en-us/bank-reconciliation-lines.png)
 
 ## Review confirmation and post
 

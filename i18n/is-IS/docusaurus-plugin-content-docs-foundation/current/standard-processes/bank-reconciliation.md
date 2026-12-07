@@ -45,7 +45,7 @@ Með skýrri tilvísun má jafna eina línu við eina eða fleiri færslur, eða
 
 Biddu aðstoðarmanninn að endurstilla jöfnun á valinni afstemmingu ef þú þarft að byrja jöfnunina aftur. Tengingar eru fjarlægðar og mismunur línanna kemur aftur fram; yfirlitslínur og bankafærslur haldast. Yfirfarðu síðuna og jafnaðu aftur áður en þú bókar.
 
-![Afstemmingin eftir að jöfnun hefur verið endurstillt](/img/guides/is-is/bank-reconciliation-reset.png)
+![Eftir endurstillingu lítur afstemmingin út eins og fyrir jöfnun](/img/guides/is-is/bank-reconciliation-lines.png)
 
 ## Yfirfara staðfestingu og bóka {#review-confirmation-and-post}
 
