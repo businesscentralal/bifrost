@@ -92,7 +92,7 @@ Bifröst does not register foreign payment batches at the savings banks.
 
 Try these in plain words with your assistant. Business Central needs no special wording.
 
-- Import the latest statement for our your savings bank account and tell me how many lines came in.
+- Import the latest statement for our savings bank account and tell me how many lines came in.
 - Does the balance on the imported statement agree with the balance the bank reported?
 - Which payments from last week are now marked as paid?
 - Which of our payment batches are still waiting for approval at the bank?
