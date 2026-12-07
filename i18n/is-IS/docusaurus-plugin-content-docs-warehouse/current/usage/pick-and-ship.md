@@ -40,4 +40,12 @@ Ef ekki er hægt að stofna tínslu skaltu athuga hvort birgðir séu tiltækar 
 
 Bókun breytir birgðum og upprunapöntun. Skoðaðu bókuð skjöl áður en aðgerð er endurtekin eftir rof. Ef aðeins hluti pöntunarinnar var afhentur skaltu halda áfram með óafgreidda magnið.
 
+## Dæmi um fyrirspurnir {#example-prompts}
+
+Biddu aðstoðarmanninn þinn með eigin orðum. Skiptu út númerum birgðageymslu og skjala í dæmunum fyrir þín eigin. Athugaðu rétta færslu áður en þú biður um breytingu. Dæmin nota opið, óbókað skjal.
+
+- “Sýndu mér vöruhúsaafhendingu BIFT150-S, vörurnar á henni, tínt magn og magnið sem á að afhenda.”
+- “Settu ytra skjalanúmer á vöruhúsaafhendingu BIFT150-S sem BIFT-OUT-01. Ekki bóka afhendinguna.”
+- “Lestu vöruhúsaafhendingu BIFT150-S. Hversu margar einingar eru valdar til afhendingar og hversu margar yrðu eftir að henni lokinni? Ekki bóka afhendinguna.”
+
 Farðu aftur í [Taka á móti og ganga frá](./receive-and-put-away.md), [uppsetningu vöruhúss](./warehouse-setup.md) eða á [yfirlit vöruhúss](/warehouse/).

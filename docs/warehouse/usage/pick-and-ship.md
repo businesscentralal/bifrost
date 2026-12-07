@@ -38,4 +38,12 @@ If no pick can be created, check that stock is available in an eligible bin and 
 
 Posting changes inventory and the source order. Review the posted documents before repeating an operation after an interruption. If only part of the order shipped, continue from the remaining outstanding quantity.
 
+## Example prompts
+
+Ask your assistant in your own words. Replace the example location and document numbers with your own. Check the target record before requesting a change. These examples use an open, unposted document.
+
+- “Show me warehouse shipment BIFT150-S, including its items, picked quantities and quantities selected to ship.”
+- “Set the external document number on warehouse shipment BIFT150-S to BIFT-OUT-01. Leave the shipment unposted.”
+- “Read warehouse shipment BIFT150-S. How many units are selected to ship, and how many would remain outstanding afterwards? Do not post it.”
+
 Return to [Receive and put away](./receive-and-put-away.md), [Warehouse setup](./warehouse-setup.md) or the [Warehouse overview](/warehouse/).

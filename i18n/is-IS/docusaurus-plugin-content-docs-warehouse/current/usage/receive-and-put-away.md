@@ -43,6 +43,14 @@ Við millilöndun eru mótteknar vörur færðar að þörf fyrir afhendingu í 
 
 ![Millilöndunartækifæri fyrir tilbúna móttöku](/img/guides/is-is/warehouse-receive-and-put-away-cross-dock.png)
 
+## Dæmi um fyrirspurnir {#example-prompts}
+
+Biddu aðstoðarmanninn þinn með eigin orðum. Skiptu út númerum birgðageymslu og skjala í dæmunum fyrir þín eigin. Athugaðu rétta færslu áður en þú biður um breytingu. Dæmin nota opið, óbókað skjal.
+
+- “Sýndu mér vöruhúsamóttöku BIFT150-R, vörurnar á henni, móttekið magn og magn sem enn á eftir að taka á móti.”
+- “Settu sendingarnúmer lánardrottins á vöruhúsamóttöku BIFT150-R sem BIFT-DEL-01. Ekki bóka móttökuna.”
+- “Lestu vöruhúsamóttöku BIFT150-R og segðu mér hversu margar einingar yrðu eftir ef við tækjum á móti magninu sem nú er valið. Ekki bóka móttökuna.”
+
 ## Athuga niðurstöðuna
 
 Finndu bókuðu móttökuna út frá upprunapöntun og athugaðu móttekið og óafgreitt magn. Eftir skráningu frágangs skaltu athuga **Innihald hólfa** (**Bin Contents**) í ákvörðunarhólfunum. Haltu áfram í [Tína og afhenda](./pick-and-ship.md) eða farðu aftur á [yfirlit vöruhúss](/warehouse/).

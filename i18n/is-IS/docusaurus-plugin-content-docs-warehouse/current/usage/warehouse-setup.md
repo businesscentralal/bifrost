@@ -33,6 +33,14 @@ Leiðsögnin stofnar ekki birgðageymslur eða hólf. Umsjónarmaður vöruhúss
 
 Notaðu útgefna innkaupapöntun fyrir móttöku og útgefna sölupöntun fyrir afhendingu. Næstu leiðbeiningar miðast við birgðageymslu sem krefst móttöku, frágangs, tínslu og afhendingar. Einfaldari uppsetning notar annað skjalaferli.
 
+## Dæmi um fyrirspurnir {#example-prompts}
+
+Biddu aðstoðarmanninn þinn með eigin orðum. Skiptu út númerum birgðageymslu og skjala í dæmunum fyrir þín eigin. Athugaðu rétta færslu áður en þú biður um breytingu. Hólfadæmið gerir ráð fyrir birgðageymslu án stýrðs frágangs og tínslu þar sem hólf A-01 er ekki enn til.
+
+- “Sýndu mér stillingar birgðageymslu BIFT150 fyrir móttöku, frágang, tínslu og afhendingu.”
+- “Stofnaðu tómt hólf A-01 í birgðageymslu BIFT150 með lýsingunni Æfingahilla.”
+- “Skoðaðu stillingar birgðageymslu BIFT150 og útskýrðu hvaða skjöl við þurfum frá móttöku vara þar til þær eru afhentar.”
+
 ## Næsta skref
 
 [Taka á móti og ganga frá](./receive-and-put-away.md) og síðan [tína og afhenda](./pick-and-ship.md). Á [yfirliti vöruhúss](/warehouse/) má sjá hvað forritið gerir.

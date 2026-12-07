@@ -31,6 +31,14 @@ The setup guide does not create locations or bins. Ask your warehouse supervisor
 
 Use a released purchase order for receiving and a released sales order for shipping. The steps below assume a location that requires receipts, put-aways, picks and shipments; a simpler location uses a different document flow.
 
+## Example prompts
+
+Ask your assistant in your own words. Replace the example location and document numbers with your own. Check the target record before requesting a change. The bin example assumes a location without directed put-away and pick, where A-01 does not yet exist.
+
+- “Show me the receiving, put-away, picking and shipping settings for warehouse location BIFT150.”
+- “Create an empty bin called A-01 at warehouse location BIFT150, with the description Training shelf.”
+- “Check the settings for warehouse location BIFT150 and explain which documents we need between receiving goods and shipping them.”
+
 ## Next step
 
 [Receive and put away](./receive-and-put-away.md), then [pick and ship](./pick-and-ship.md). Return to the [Warehouse overview](/warehouse/) for the app's capabilities.

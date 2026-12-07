@@ -41,6 +41,14 @@ Cross-docking sends received goods toward an outbound requirement rather than no
 
 ![Cross-dock opportunities for the synthetic receipt](/img/guides/en-us/warehouse-receive-and-put-away-cross-dock.png)
 
+## Example prompts
+
+Ask your assistant in your own words. Replace the example location and document numbers with your own. Check the target record before requesting a change. These examples use an open, unposted document.
+
+- “Show me warehouse receipt BIFT150-R, including its items, quantities received and quantities still outstanding.”
+- “Set the vendor shipment number on warehouse receipt BIFT150-R to BIFT-DEL-01. Leave the receipt unposted.”
+- “Read warehouse receipt BIFT150-R and tell me how many units would remain outstanding if we received the quantity currently selected. Do not post it.”
+
 ## Check the result
 
 Find the posted receipt from the source order and verify received and outstanding quantities. After registering the put-away, check **Bin Contents** for the destination bins. Continue with [Pick and ship](./pick-and-ship.md) or return to the [Warehouse overview](/warehouse/).
