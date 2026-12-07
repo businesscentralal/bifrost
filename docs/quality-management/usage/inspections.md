@@ -24,6 +24,10 @@ Have the purchase order, receipt reference, item, received quantity and any lot 
 
 **Check:** the inspection refers to the intended delivery. Creating an inspection does not receive or post the purchase document. If no inspection can be created, ask the administrator to check the source mapping, generation rules, template and number series before retrying.
 
+![Posted receipt for ten units from a synthetic supplier.](/img/guides/en-us/quality-management-inspections-receipt.png)
+
+![Open inspection with its temperature test and quantity classifications.](/img/guides/en-us/quality-management-inspections-created.png)
+
 ## Record results and finish
 
 1. Open the correct inspection revision and check that it is open.
@@ -33,6 +37,10 @@ Have the purchase order, receipt reference, item, received quantity and any lot 
 5. Read the status back in Business Central. If finishing is refused, resolve the result or tracking problem and then try again.
 
 **Check:** the inspection is finished and its result and quantities agree with your measurements. Finishing an inspection does not by itself move the goods. Follow [Separate, move or return inspected stock](./dispositions.md) for the next step.
+
+![Inspection results after recording a temperature of 20.](/img/guides/en-us/quality-management-inspections-results.png)
+
+In this example, the temperature test passes. The separately entered passed and failed quantities are classifications of the goods; a failed quantity does not by itself mean a test failed. Review any mismatch before accepting the delivery.
 
 ## Correct a result or re-inspect
 
@@ -47,5 +55,15 @@ Choose the route that matches what happened:
 A later re-inspection prevents reopening an older finished inspection. Re-inspection starts from the latest revision even if you selected an earlier one. If that revision is open, it must pass the normal finishing checks before the new revision can be created.
 
 Check the returned revision before repeating a request: another successful re-inspection request creates another revision. Keep the inspection number and revision with the receiving paperwork so the warehouse team uses the intended result.
+
+## Example prompts
+
+Replace the sample receipt reference, inspection number and test code with the ones shown on your documents.
+
+- “Show me the inspection results for receipt QM59-W7.”
+- “Record a temperature of 20 degrees for test QM59-TEMP on inspection QI00000001.”
+- “Summarise the failed tests on inspection QI00000001 and suggest what we should check before accepting the goods.”
+
+If no tests failed, the assistant should say so and distinguish the test results from the quantities classified as failed. Review the recorded measurements in Business Central before finishing the inspection.
 
 For a short walkthrough of the wider workflow, see the existing [user scenarios](../user-scenarios.md).

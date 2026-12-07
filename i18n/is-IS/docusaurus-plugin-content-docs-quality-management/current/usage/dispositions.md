@@ -42,6 +42,10 @@ Stofnun frágangs skráir hann ekki og bókar ekki. Að gefa innri frágang út 
 
 **Athugaðu:** millilagerfærslurnar eru óbókaðar og hafa ekki verið afhentar. Stofnun þeirra flytur ekki birgðir. Athugaðu hvort færsla hafi þegar verið stofnuð áður en þú reynir aftur, því önnur heppnuð beiðni getur stofnað aðra færslu.
 
+![Óafgreidd tillaga að millilagerfærslu fyrir þrjár tilbúnar einingar.](/img/guides/is-is/quality-management-dispositions-transfer.png)
+
+Dæmið er drög að flutningi. Ekki eru nægar birgðir á upprunabirgðastaðnum. Leystu úr birgðastöðu og staðfestu upprunabirgðastað áður en afhent er; stofnuð færsla staðfestir ekki að hægt sé að flytja birgðirnar.
+
 ## Neikvæð birgðaleiðrétting {#negative-adjustment}
 
 Notaðu neikvæða birgðaleiðréttingu þegar afskrifa á vörurnar. Fáðu tilskilið samþykki fyrir áhrifum á birgðir og bókhald áður en bókað er.
@@ -53,6 +57,8 @@ Notaðu neikvæða birgðaleiðréttingu þegar afskrifa á vörurnar. Fáðu ti
 
 **Athugaðu:** undirbúnar færslubókarlínur hafa ekki enn lækkað birgðir. Bókuð neikvæð leiðrétting hefur gert það. Endurtekin beiðni bakfærir ekki afskrift; notaðu hefðbundið leiðréttingarferli Business Central fyrir bókaðar færslur.
 
+![Óbókuð neikvæð birgðaleiðrétting fyrir þrjár tilbúnar einingar.](/img/guides/is-is/quality-management-dispositions-adjustment.png)
+
 ## Skil til lánardrottins {#return-to-vendor}
 
 1. Veldu skoðun sem á uppruna í innkaupalínu, með jákvætt hafnað magn og nægilegt móttekið magn fyrir skilin.
@@ -61,6 +67,20 @@ Notaðu neikvæða birgðaleiðréttingu þegar afskrifa á vörurnar. Fáðu ti
 4. Ljúktu innkaupaskilunum samkvæmt venjulegu yfirferðar- og bókunarferli.
 
 **Athugaðu:** pöntunin er stofnuð óbókuð. Stofnun hennar bókar ekki kreditnótu lánardrottins. Athugaðu númer pöntunarinnar sem var stofnuð áður en þú reynir aftur svo ekki séu undirbúin tvöföld skil.
+
+![Óbókuð innkaupaskilapöntun fyrir þrjár einingar sem var hafnað.](/img/guides/is-is/quality-management-dispositions-return.png)
+
+Myndirnar af millilagerfærslu, færslubók og skilapöntun sýna ólíka valkosti. Veldu viðeigandi leið; ekki bóka alla valkostina fyrir sömu einingar.
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Skiptu út skoðunarnúmerinu fyrir númer skoðunarinnar sem þú hefur yfirfarið.
+
+- „Sýndu mér hafnað magn og upprunabirgðastað fyrir gæðaeftirlit QI00000001.“
+- „Stofnaðu innkaupaskilapöntun fyrir þrjár einingar sem var hafnað í gæðaeftirliti QI00000001 og hafðu hana óbókaða til yfirferðar.“
+- „Farðu yfir niðurstöður gæðaeftirlits QI00000001, útskýrðu hvernig við getum ráðstafað vörunum og biddu mig að velja leið áður en birgðum er breytt.“
+
+Auður upprunabirgðastaður merkir að enginn birgðastaður var tilgreindur; hann er ekki heiti vöruhúss. Athugaðu raunverulegar birgðir áður en áfangastaður er valinn eða bókað er.
 
 ## Ef vinnunni er hafnað {#if-the-work-is-refused}
 

@@ -42,6 +42,10 @@ Creating a put-away does not register or post it. Releasing an internal put-away
 
 **Check:** the created transfer orders are unposted and unshipped. Creating them does not move the stock. Check for an existing order before retrying, because another successful request can create another order.
 
+![Unshipped transfer proposal for three synthetic units.](/img/guides/en-us/quality-management-dispositions-transfer.png)
+
+The example is a draft proposal. Its source location has insufficient stock, as the notification shows. Resolve availability and verify the source location before shipping; creating an order is not proof that stock can be moved.
+
 ## Negative adjustment
 
 Use a negative adjustment when the goods are to be written off. Obtain the required approval for the stock and accounting effect before posting.
@@ -53,6 +57,8 @@ Use a negative adjustment when the goods are to be written off. Obtain the requi
 
 **Check:** prepared journal lines have not yet reduced stock. A posted negative adjustment has reduced it. A repeated request does not reverse a write-off; use the normal Business Central correction procedure for posted entries.
 
+![Unposted negative adjustment for three synthetic units.](/img/guides/en-us/quality-management-dispositions-adjustment.png)
+
 ## Return to vendor
 
 1. Select an inspection sourced from a purchase line, with a positive failed quantity and enough received quantity for the return.
@@ -61,6 +67,20 @@ Use a negative adjustment when the goods are to be written off. Obtain the requi
 4. Complete the purchase return through your usual review and posting procedure.
 
 **Check:** the order is created unposted. Creating it does not post a vendor credit memo. Check the returned order number before retrying so that you do not prepare duplicate returns.
+
+![Unposted purchase return order for three failed units.](/img/guides/en-us/quality-management-dispositions-return.png)
+
+The transfer, journal and return images illustrate separate choices. Choose the appropriate route; do not post every alternative for the same units.
+
+## Example prompts
+
+Replace the sample inspection number with the one you reviewed.
+
+- “Show me the failed quantity and source location for inspection QI00000001.”
+- “Prepare a purchase return order for the three failed units from inspection QI00000001, and leave it unposted for review.”
+- “Review the failed inspection results for QI00000001, explain the options for handling the goods and ask me to choose before changing stock.”
+
+A blank source location means no location was assigned; it is not the name of a warehouse. Check the actual stock before selecting a destination or posting.
 
 ## If the work is refused
 

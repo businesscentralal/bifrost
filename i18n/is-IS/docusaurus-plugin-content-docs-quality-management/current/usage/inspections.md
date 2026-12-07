@@ -24,6 +24,10 @@ Hafðu innkaupapöntun, tilvísun í móttöku, vöru, móttekið magn og lotu- 
 
 **Athugaðu:** skoðunin á að vísa í rétta afhendingu. Stofnun skoðunar tekur ekki á móti vörum og bókar ekki innkaupaskjalið. Ef ekki er hægt að stofna skoðun skaltu fá kerfisstjóra til að athuga tengingu við upprunafærslu, stofnunarreglur, sniðmát og númeraraðir áður en þú reynir aftur.
 
+![Bókuð móttaka tíu eininga frá tilbúnum lánardrottni.](/img/guides/is-is/quality-management-inspections-receipt.png)
+
+![Opið gæðaeftirlit með hitaprófun og flokkun magns.](/img/guides/is-is/quality-management-inspections-created.png)
+
 ## Skrá niðurstöður og ljúka skoðun {#record-results-and-finish}
 
 1. Opnaðu rétta útgáfu skoðunarinnar og athugaðu að hún sé opin.
@@ -33,6 +37,10 @@ Hafðu innkaupapöntun, tilvísun í móttöku, vöru, móttekið magn og lotu- 
 5. Lestu stöðuna aftur í Business Central. Á síðunni **Gæðaeftirlit** heita aðgerðirnar **Ljúka**, **Enduropna** og **Búa til endur-eftirlit**. Ef ekki er hægt að ljúka skoðuninni skaltu leysa úr vandanum við niðurstöðu eða rekjanleika og reyna síðan aftur.
 
 **Athugaðu:** skoðuninni á að vera lokið og niðurstaða og magn eiga að samræmast mælingunum. Lok skoðunar flytja vörurnar ekki sjálfkrafa. Fylgdu [Aðskilja, flytja eða skila skoðuðum birgðum](./dispositions.md) fyrir næsta skref.
+
+![Niðurstöður gæðaeftirlits eftir að hitastigið 20 hefur verið skráð.](/img/guides/is-is/quality-management-inspections-results.png)
+
+Í þessu dæmi stenst hitaprófunin. Samþykkt og hafnað magn eru skráð sérstaklega til að flokka vörurnar; hafnað magn merkir ekki eitt og sér að prófun hafi fallið. Yfirfarðu misræmi áður en sendingin er samþykkt. Á skoðunarsíðunni heita magnsreitirnir **Magn (stofn)**, **Staðfest magn** og **Magn mistókst**.
 
 ## Leiðrétta niðurstöðu eða skoða aftur {#correct-a-result-or-re-inspect}
 
@@ -47,5 +55,15 @@ Veldu leiðina sem á við:
 Síðari endurskoðun kemur í veg fyrir að eldri lokin skoðun sé opnuð aftur. Endurskoðun byggir á nýjustu útgáfunni þótt þú hafir valið eldri útgáfu. Ef sú útgáfa er opin þarf hún að standast hefðbundnar athuganir við lok skoðunar áður en ný útgáfa er stofnuð.
 
 Athugaðu hvaða endurskoðun var stofnuð áður en beiðnin er endurtekin: hver heppnuð beiðni um endurskoðun stofnar aðra útgáfu. Geymdu skoðunarnúmer og **Númer endur-eftirlits** með móttökugögnum svo starfsfólk vöruhúss noti rétta niðurstöðu.
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Skiptu út tilvísun í móttöku, skoðunarnúmeri og prófunarkóða fyrir gildin á þínum skjölum.
+
+- „Sýndu mér niðurstöður gæðaeftirlits fyrir móttöku QM59-W7.“
+- „Skráðu 20 gráðu hita í prófun QM59-TEMP á gæðaeftirliti QI00000001.“
+- „Taktu saman hvaða prófanir stóðust ekki í gæðaeftirliti QI00000001 og leggðu til hvað við þurfum að athuga áður en við samþykkjum vörurnar.“
+
+Ef allar prófanir stóðust á aðstoðin að segja það og greina á milli prófunarniðurstaðna og magns sem var hafnað. Yfirfarðu skráðar mælingar í Business Central áður en skoðuninni er lokið.
 
 Sjá stutt yfirlit yfir ferlið í [notkunardæmunum](../user-scenarios.md).
