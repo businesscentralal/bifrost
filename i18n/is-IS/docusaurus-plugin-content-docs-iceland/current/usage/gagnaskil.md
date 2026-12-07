@@ -7,7 +7,7 @@ description: "Undirbúðu, yfirfarðu og sendu árleg gagnaskil til Skattsins: m
 # Gagnaskil
 
 Gagnaskil eru árlegu miðarnir sem sendir eru til Skattsins, svo sem launamiðar, verktakamiðar,
-fjármagnstekjumiðar, hlutafjármiðar og bifreiðahlunnindi. Hvert skil er geymt í Business Central sem
+fjármagnstekjumiðar, hlutafjármiðar og bifreiðahlunnindi. Hver miðasending er geymd í Business Central sem
 skilafærsla með móttakendum og gildum hvers reits.
 
 ## Hvað má senda {#what-can-be-submitted}
