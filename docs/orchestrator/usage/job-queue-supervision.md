@@ -26,7 +26,7 @@ The management job monitors the entries you add. It does not make every job in t
 
 The [standard entry card](/help/orchestrator/job-queue-entry-card/) shows whether supervision is enabled. The [Orchestrator entry card](/help/orchestrator/scheduled-entry-card/) owns the schedule, retries and notifications.
 
-![Job queue entries with Scheduler Enabled and Add to Bifrost Orchestrator visible](/img/guides/en-us/orchestrator-job-queue-supervision-entries.png)
+![Job Queue Entries list](/img/guides/en-us/orchestrator-job-queue-supervision-entries.png)
 
 ![Job queue entry card with the Add to Bifrost Orchestrator action](/img/guides/en-us/orchestrator-job-queue-supervision-entry-card.png)
 

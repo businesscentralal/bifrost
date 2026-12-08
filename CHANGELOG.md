@@ -36,7 +36,7 @@
 
 ### Changed
 
-- Orchestrator usage guides (#307): clarify the single Scheduler Enabled list column and Add to Bifrost Orchestrator action in English and Icelandic; replace collapsed step-log captures with own-tenant bilingual evidence. No new object IDs.
+- Orchestrator usage guides (#307): clarify the single Scheduler Enabled list column and Add to Bifrost Orchestrator action in English and Icelandic; replace collapsed step-log captures with own-tenant bilingual evidence and correct the job queue list image descriptions. No new object IDs.
 
 - `data/versions.json`: Projects 28.1.2.55 (released 2026-12-01), live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from the release's app.json.
 - `data/versions.json`: Warehouse 28.3.5.68, Attachments 28.3.4.169 and Inventory 28.3.4.170 (released 2026-12-01), now live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from each release's app.json.

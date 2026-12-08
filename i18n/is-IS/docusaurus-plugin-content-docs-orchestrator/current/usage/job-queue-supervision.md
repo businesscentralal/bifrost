@@ -26,7 +26,7 @@ Stjórnunarvinnsluröðin fylgist með þeim færslum sem þú bætir við. Aðr
 
 Á [venjulegu færsluspjaldi](/help/orchestrator/job-queue-entry-card/) sést hvort eftirlit sé virkt. Á [spjaldi færslu undir eftirliti](/help/orchestrator/scheduled-entry-card/) eru áætlun, endurprófunarreglur og tilkynningar stilltar.
 
-![Listi yfir vinnsluraðafærslur með verki undir eftirliti](/img/guides/is-is/orchestrator-job-queue-supervision-entries.png)
+![Listi yfir vinnsluraðafærslur](/img/guides/is-is/orchestrator-job-queue-supervision-entries.png)
 
 ![Spjald vinnsluraðafærslu með aðgerðinni til að bæta við Bifröst stjórnandann](/img/guides/is-is/orchestrator-job-queue-supervision-entry-card.png)
 
