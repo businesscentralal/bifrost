@@ -60,7 +60,7 @@ Open the page you work with and expand its FactBox pane. These page captions hel
 
 On a sales order, select the document before asking about its lines. On General Ledger Entries, select the entry you want to discuss and state any date or account range in your question. The chat follows the selected record; verify the scope of the answer before using it.
 
-![Chat via Bifrost on sales order 101016 for The Cannon Group PLC](/img/guides/en-us/language-models-chat-sales-order.png)
+![Chat via Bifrost on sales order 1001 for Guide Customer Ltd.](/img/guides/en-us/language-models-chat-sales-order.png)
 
 ![Chat via Bifrost on General Ledger Entries, beside the selected December entry](/img/guides/en-us/language-models-chat-gl-entries.png)
 

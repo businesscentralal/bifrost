@@ -60,7 +60,7 @@ Opnaðu síðuna sem þú vinnur á og stækkaðu upplýsingareitinn. Þessi sí
 
 Veldu sölupöntunina áður en þú spyrð um línur hennar. Í fjárhagsfærslum velurðu færsluna sem þú vilt ræða og tilgreinir dagsetningar eða reikningsbil í spurningunni. Spjallið fylgir valinni færslu. Athugaðu hvaða gögn svarið nær yfir áður en þú notar það.
 
-![Spjalla með Bifröst á sölupöntun 101016 fyrir The Cannon Group PLC](/img/guides/is-is/language-models-chat-sales-order.png)
+![Spjalla með Bifröst á sölupöntun 1001 fyrir Leiðbeiningar ehf.](/img/guides/is-is/language-models-chat-sales-order.png)
 
 ![Spjalla með Bifröst við fjárhagsfærslur, við hliðina á valinni desemberfærslu](/img/guides/is-is/language-models-chat-gl-entries.png)
 
