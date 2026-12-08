@@ -17,8 +17,11 @@ gera einu sinni fyrir hvert fyrirtæki. Í [yfirlitinu](/iceland/) kemur fram hv
 2. Fyrsta skrefið segir að HTTP-útleið og geymdar innskráningarupplýsingar séu stilltar einu sinni fyrir
    öll Bifröst-forrit, í uppsetningarleiðsögn Bifrastar. Gerðu það fyrst ef það hefur ekki verið gert, því
    íslensku tengingarnar ná ekki til neinnar þjónustu án þess.
-3. Veldu **Áfram** til að sjá biðlara tenginga, sláðu inn innskráningarupplýsingarnar sem þú hefur og
-   veldu **Ljúka**.
+3. Veldu **Áfram** til að velja biðlara tenginga. Leiðsögnin útskýrir hvar innskráningarupplýsingar eru
+   geymdar; skráðu þær í sameiginlegri uppsetningu Bifrastar, ekki í þessu skrefi. Veldu síðan **Áfram**
+   og **Ljúka**.
+
+![Skrefið Biðlarar tenginga eftir að valið er Áfram í uppsetningarleiðsögn Bifröst Ísland](/img/guides/is-is/iceland-iceland-setup-wizard-clients.png)
 
 ## Uppsetning Bifröst Ísland {#iceland-setup}
 
@@ -53,7 +56,9 @@ Gefðu `BIFROST Full ori` þeim notendum og þjónustum sem nota forritið. Auka
 
 ## Dæmi um fyrirmæli {#example-prompts}
 
-- Hvaða gerð biðlara er stillt fyrir hverja íslenska þjónustu og eru lykilorð þjónustunnar vistuð?
+- Hvaða tegund biðlara er stillt fyrir hverja íslenska þjónustu? Útskýrðu hvaða stillingar leyfa staðbundnar prófanir án þess að hafa samband við þjónustuaðila og hverju þyrfti að breyta áður en slík prófun hefst. Ekki hafa samband við neina þjónustu.
 - Er kennitala fyrirtækisins útfyllt í upplýsingum um fyrirtæki?
 - Hvaða lánardrottnar eru merktir sem verktakar í gagnaskilum?
-- Stofnaðu lánardrottin sem heitir „Scratch Contractor“ til prófunar, merktu hann sem verktaka í gagnaskilum og skráðu kennitöluna 0000000000. Sýndu mér síðan lánardrottininn svo ég geti athugað stillinguna. (Notaðu prófunarfyrirtæki og eyddu lánardrottninum á eftir.)
+- Stofnaðu lánardrottin sem heitir „Scratch Contractor“ til prófunar, merktu hann sem verktaka í gagnaskilum og skráðu kennitöluna 0000000000. Sýndu mér síðan lánardrottininn svo ég geti athugað stillinguna.
+
+Notaðu prófunarfyrirtæki fyrir dæmið um lánardrottin. Eyddu prófunarlánardrottninum síðan handvirkt á **lánardrottnaspjaldinu**.

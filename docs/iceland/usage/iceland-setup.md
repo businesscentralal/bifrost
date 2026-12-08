@@ -17,7 +17,10 @@ once per company. The [overview](/iceland/) lists what each service needs from y
 2. The first step explains that outgoing HTTP requests and stored credentials are set once for all
    Bifröst apps, in the Bifröst setup guide. Do that first if you have not, because the Icelandic
    connections cannot reach any service without it.
-3. Choose **Next** to reach the connector clients, enter the credentials you have and choose **Finish**.
+3. Choose **Next** to select the connector clients. The wizard explains where to store credentials;
+   enter them in the shared Bifröst setup, not in this step. Then choose **Next** and **Finish**.
+
+![The connector-client step after choosing Next in the Bifröst Iceland setup wizard](/img/guides/en-us/iceland-iceland-setup-wizard-clients.png)
 
 ## Iceland Setup
 
@@ -52,7 +55,9 @@ overview let you give single tasks, such as sending Skilagrein returns, to chose
 
 ## Example prompts
 
-- Which client type is set for each Iceland service, and are the service passwords stored?
+- Which client type is set for each Iceland service? Explain which settings allow local tests without contacting a provider and which would need changing before such a test. Do not contact any service.
 - Is the company registration number filled in on Company Information?
 - Which vendors are marked as gagnaskil contractors?
-- Create a vendor called "Scratch Contractor" for testing, mark it as a gagnaskil contractor and give it the registration number 0000000000. Then show me the vendor so I can check the setting. (Use a test company and delete the vendor afterwards.)
+- Create a vendor called "Scratch Contractor" for testing, mark it as a gagnaskil contractor and give it the registration number 0000000000. Then show me the vendor so I can check the setting.
+
+Use a test company for the vendor example. Afterwards, delete the scratch vendor manually on the **Vendor Card**.
