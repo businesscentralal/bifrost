@@ -81,9 +81,10 @@ greiddar.
 
 ## Dæmi um fyrirmæli
 
-Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð.
+Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð. Aðstoðarmaðurinn
+les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
 
-- Sæktu nýjasta yfirlitið fyrir reikninginn okkar hjá Íslandsbanka og segðu mér hversu margar línur komu inn.
+- Hversu margar línur eru í opnu bankaafstemmingunni fyrir reikninginn okkar hjá Íslandsbanka?
 - Stemmir staðan á innfærða yfirlitinu við stöðuna sem bankinn gaf upp?
 - Hvaða greiðslur frá síðustu viku eru núna merktar sem greiddar?
 - Hvaða greiðslubunkar bíða enn samþykkis í bankanum?

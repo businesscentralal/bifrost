@@ -89,9 +89,10 @@ Passwords, certificates and API keys do not carry over. Enter them once after th
 
 ## Example prompts
 
-Try these in plain words with your assistant. Business Central needs no special wording.
+Try these in plain words with your assistant. Business Central needs no special wording. The assistant reads
+the reconciliation; you start the import itself on the bank reconciliation page.
 
-- Import the latest statement for our Landsbankinn account and tell me how many lines came in.
+- How many lines are in the open bank reconciliation for our Landsbankinn account?
 - Does the balance on the imported statement agree with the balance the bank reported?
 - Which payments from last week are now marked as paid?
 - Which of our payment batches are still waiting for approval at the bank?
