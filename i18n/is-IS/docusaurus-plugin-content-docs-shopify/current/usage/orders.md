@@ -28,7 +28,9 @@ Sæktu pantanir einnar Shopify verslunar, breyttu pöntun í söluskjal og stofn
 
 Pöntun sem þegar hefur söluskjal er ekki stofnuð aftur; svarið segir frá því. Pöntun eða verslun sem finnst ekki, og verslun sem er ekki virk, er hafnað áður en nokkru er breytt.
 
-![Innfluttar Shopify-pantanir í lista](/img/guides/is-is/shopify-orders-list.png)
+![Tvær innfluttar Shopify-pantanir í lista (niðurstaða með prufutengli)](/img/guides/is-is/shopify-orders-list.png)
+
+*Niðurstaða með prufutengli: skjámyndin er úr prófun þar sem staðgengill kemur í stað kallsins til Shopify. Með tengda verslun sýnir síðan raunveruleg gögn.*
 
 ![Shopify-pöntun með tengingu í stofnaða sölupöntun](/img/guides/is-is/shopify-orders-card.png)
 

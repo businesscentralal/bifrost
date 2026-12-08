@@ -28,7 +28,9 @@ Before you create the sales document, **Return and Refund Processing** on the sh
 
 An order that already has a sales document is not created again; the answer says so. An order or a shop that cannot be found, and a shop that is not enabled, are refused before anything changes.
 
-![Imported Shopify orders in the orders list](/img/guides/en-us/shopify-orders-list.png)
+![Two imported Shopify orders in the orders list (mocked connector result)](/img/guides/en-us/shopify-orders-list.png)
+
+*Mocked connector result: the screenshot comes from a test run in which a local stand-in replaces the call to Shopify. With a connected shop the page shows your real data.*
 
 ![Shopify order card linked to the created sales order](/img/guides/en-us/shopify-orders-card.png)
 

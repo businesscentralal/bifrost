@@ -18,7 +18,9 @@ Segðu Shopify hvað var sent og færðu greiðslur verslunarinnar í inngreiðs
 
 Afhending er skrif í Shopify. Sendingu sem þegar hefur afhendingu er hafnað. Ef sendingin mistekst áður en Shopify samþykkir hana má reyna aftur. Afhending sem Shopify hefur samþykkt stendur.
 
-![Lokið dæmi um uppfyllingu í Shopify með rakningarnúmeri](/img/guides/is-is/shopify-fulfilment-and-payments-result.png)
+![Uppfyllingarkenni Shopify vistað fyrir sendinguna eftir sendingu (niðurstaða með prufutengli)](/img/guides/is-is/shopify-fulfilment-and-payments-result.png)
+
+*Niðurstaða með prufutengli: skjámyndin er úr prófun þar sem staðgengill kemur í stað kallsins til Shopify. Með tengda verslun sýnir síðan raunveruleg gögn.*
 
 ## Leggja til greiðslur í bók {#suggest-payments}
 
