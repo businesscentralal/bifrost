@@ -61,8 +61,6 @@ If background processing is unavailable, use a smaller selection and review its 
 
 ![The corrected training entry has GUIDEAREA set to NORTH in Dimension Set Entries.](/img/guides/en-us/dimensions-correct-dimensions-corrected.png)
 
-If the result needs to be reversed, continue with [Undo a dimension correction](./undo-correction.md). For the wider scope and limitations, see the [Dimensions overview](../index.md).
-
 
 ## Example prompts
 
@@ -71,3 +69,5 @@ Replace the document number, dimension and value with your own selection. Review
 - “Find the G/L entries for document GUIDE-D31 that are missing the GUIDEAREA dimension.”
 - “Preview adding GUIDEAREA value NORTH to those entries. The reason is to allocate the training expense to the correct area.”
 - “Run the correction I just reviewed, with the same entries, dimension value and reason.”
+
+If the result needs to be reversed, continue with [Undo a dimension correction](./undo-correction.md). For the wider scope and limitations, see the [Dimensions overview](../index.md).

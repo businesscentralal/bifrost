@@ -61,8 +61,6 @@ Ef bakgrunnsvinnsla er ekki tiltæk skaltu velja færri færslur og yfirfara ný
 
 ![Leiðrétta æfingafærslan hefur víddina GUIDEAREA með gildinu NORTH í víddasamstæðufærslum.](/img/guides/is-is/dimensions-correct-dimensions-corrected.png)
 
-Ef taka þarf leiðréttinguna til baka skaltu halda áfram í [Afturkalla víddaleiðréttingu](./undo-correction.md). Sjá [yfirlit Bifröst vídda](../index.md) um víðara notkunarsvið og takmarkanir.
-
 
 ## Dæmi um fyrirmæli {#example-prompts}
 
@@ -71,3 +69,5 @@ Skiptu fylgiskjalsnúmerinu, víddinni og gildinu út fyrir þitt eigið val. Yf
 - „Finndu fjárhagsfærslur fyrir fylgiskjalið GUIDE-D31 þar sem víddina GUIDEAREA vantar.“
 - „Forskoðaðu að bæta víddinni GUIDEAREA með gildinu NORTH á þessar færslur. Ástæðan er að færa þjálfunarkostnað á rétt svæði.“
 - „Framkvæmdu leiðréttinguna sem ég var að yfirfara, með sömu færslum, sama víddargildi og sömu ástæðu.“
+
+Ef taka þarf leiðréttinguna til baka skaltu halda áfram í [Afturkalla víddaleiðréttingu](./undo-correction.md). Sjá [yfirlit Bifröst vídda](../index.md) um víðara notkunarsvið og takmarkanir.
