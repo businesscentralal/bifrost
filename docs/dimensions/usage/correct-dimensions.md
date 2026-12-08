@@ -25,7 +25,7 @@ You request the correction through your connected assistant. Bifröst Dimensions
 
 Finding entries does not change them. Keep the entry numbers so that you can compare the same selection after the correction, even when it no longer matches the original dimension filter.
 
-![Synthetic GUIDE-D31 entries filtered by document number, with an empty dimension list before correction.](/img/guides/en-us/dimensions-correct-dimensions-missing.png)
+![Dimension Set Entries of the synthetic GUIDE-D31 G/L entry before correction: the dimension list is empty.](/img/guides/en-us/dimensions-correct-dimensions-missing.png)
 
 ## Preview the correction
 
