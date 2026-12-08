@@ -18,7 +18,7 @@ Sæktu pantanir einnar Shopify verslunar, breyttu pöntun í söluskjal og stofn
 
 ## Sækja pöntun og stofna söluskjalið {#import-an-order}
 
-Áður en þú stofnar söluskjalið þarf **Vinnsla á skilum og endurgreiðslu** á versluninni að vera annað gildi en **Stofna söluskjal sjálfkrafa**. Sjá [Þegar verslunin stofnar kreditnótur sjálfkrafa](#auto-credit-memos).
+Áður en þú stofnar söluskjalið þarf **Vinnsla á skilum og endurgreiðslu** á versluninni að vera annað gildi en **Stofna kreditnótu sjálfkrafa** (Auto Create Credit Memo). Sjá [Þegar verslunin stofnar kreditnótur sjálfkrafa](#auto-credit-memos).
 
 1. Biddu um nýjar og breyttar pantanir verslunarinnar. Seinni beiðni sækir aðeins það sem breyttist frá þeirri síðustu.
 2. Opnaðu síðuna **Shopify-pantanir** í Shopify Connector. Innfluttu pantanirnar birtast með Shopify pöntunarnúmeri, viðskiptavini og stöðu.
@@ -38,7 +38,7 @@ Pöntun sem þegar hefur söluskjal er ekki stofnuð aftur; svarið segir frá �
 
 ## Kreditnótur endurgreiðslna {#credit-memos}
 
-Hér þarf öfuga stillingu: **Vinnsla á skilum og endurgreiðslu** á versluninni verður að vera **Stofna söluskjal sjálfkrafa**. Með öðrum gildum er beiðni um kreditnótu hafnað og engu er stofnað.
+Hér þarf öfuga stillingu: **Vinnsla á skilum og endurgreiðslu** á versluninni verður að vera **Stofna kreditnótu sjálfkrafa** (Auto Create Credit Memo). Með öðrum gildum er beiðni um kreditnótu hafnað og engu er stofnað.
 
 1. Opnaðu pöntunina á síðunni **Shopify-pantanir** og athugaðu að endurgreiðslan sé sótt.
 2. Biddu um kreditnótu þeirrar endurgreiðslu.
@@ -50,7 +50,7 @@ Seinni beiðni fyrir sömu endurgreiðslu segir að hún hafi þegar verið afgr
 
 ## Þegar verslunin stofnar kreditnótur sjálfkrafa {#auto-credit-memos}
 
-Þegar **Vinnsla á skilum og endurgreiðslu** á versluninni er **Stofna söluskjal sjálfkrafa** er stofnun söluskjalsins hafnað áður en nokkru er breytt. Sú keyrsla myndi einnig stofna kreditnótur fyrir endurgreiðslur sem þú baðst ekki um. Stofnaðu annaðhvort kreditnótu hverrar endurgreiðslu sér, eða notaðu verslun þar sem skilaferlið stofnar ekki kreditnótur inni í keyrslu söluskjalsins.
+Þegar **Vinnsla á skilum og endurgreiðslu** á versluninni er **Stofna kreditnótu sjálfkrafa** (Auto Create Credit Memo) er stofnun söluskjalsins hafnað áður en nokkru er breytt. Sú keyrsla myndi einnig stofna kreditnótur fyrir endurgreiðslur sem þú baðst ekki um. Stofnaðu annaðhvort kreditnótu hverrar endurgreiðslu sér, eða notaðu verslun þar sem skilaferlið stofnar ekki kreditnótur inni í keyrslu söluskjalsins.
 
 ## Gott að vita {#good-to-know}
 
@@ -61,8 +61,10 @@ Seinni beiðni fyrir sömu endurgreiðslu segir að hún hafi þegar verið afgr
 
 Skiptu dæmunum um verslun, skjal og keyrslu út fyrir eigin nöfn og númer. Uppfylltu forsendurnar hér að ofan áður en þú biður um breytingu.
 
+- “Hvaða innfluttu pantanir úr versluninni GUIDE eru án söluskjals og hverjar þeirra eru með endurgreiðslur?”
 - “Sæktu nýjar og breyttar pantanir úr versluninni GUIDE.”
 - “Stofnaðu söluskjal fyrir Shopify pöntun GUIDE-1001 og segðu mér númer þess og stöðu.”
 - “Stofnaðu sölukreditnótu fyrir endurgreiðsluna á Shopify pöntun GUIDE-1002. Ekki bóka hana.”
+- “Skoðaðu pantanirnar sem voru sóttar í dag úr versluninni GUIDE og segðu mér hverjar ég ætti að sinna fyrst og hvers vegna.”
 
 Næst: [Vörur, verð, birgðir og viðskiptavinir](/shopify/usage/catalog-and-stock/).

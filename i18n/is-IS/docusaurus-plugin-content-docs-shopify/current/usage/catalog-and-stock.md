@@ -47,5 +47,6 @@ Skiptu dæmunum um verslun, skjal og keyrslu út fyrir eigin nöfn og númer. Up
 - “Sendu breytt verð fyrir verslunina GUIDE til Shopify.”
 - “Sýndu mér Shopify birgðastaði verslunarinnar GUIDE og tengda birgðastaði í Business Central.”
 - “Sæktu viðskiptavini úr versluninni GUIDE samkvæmt viðskiptavinastillingum hennar.”
+- “Berðu saman vörur verslunarinnar GUIDE og samsvarandi vörur í Business Central og segðu mér hverjar virðast ósamræmdar eða þarfnast athygli.”
 
 Næst: [Senda pantanir og leggja til greiðslur](/shopify/usage/fulfilment-and-payments/).

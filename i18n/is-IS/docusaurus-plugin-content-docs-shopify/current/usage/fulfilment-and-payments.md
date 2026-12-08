@@ -42,5 +42,6 @@ Skiptu dæmunum um verslun, skjal og keyrslu út fyrir eigin nöfn og númer. Up
 - “Sendu afhendingu fyrir bókaða sölusendingu GUIDE-SHIP-1001 til Shopify.”
 - “Leggðu til greiðslur fyrir verslunina GUIDE í keyrslunni GUIDE í inngreiðslubókinni. Ekki bóka bókina.”
 - “Sýndu mér tillögulínurnar í keyrslunni GUIDE svo ég geti farið yfir þær áður en bókað er.”
+- “Skoðaðu tillögulínurnar í keyrslunni GUIDE og segðu mér hverjar ég ætti að athuga áður en bókað er og hvers vegna.”
 
 Til baka í [notkunarleiðbeiningar](/shopify/usage/).

@@ -18,7 +18,7 @@ Import the orders of one Shopify shop, turn an order into a sales document and c
 
 ## Import an order and create the sales document {#import-an-order}
 
-Before you create the sales document, **Return and Refund Processing** on the shop must be a setting other than **Auto Create Sales Document**. See [When the shop creates credit memos automatically](#auto-credit-memos).
+Before you create the sales document, **Return and Refund Processing** on the shop must be a setting other than **Auto Create Credit Memo**. See [When the shop creates credit memos automatically](#auto-credit-memos).
 
 1. Ask for the new and changed orders of the shop. A later request fetches only what changed since the last one.
 2. Open the **Shopify Orders** page of the Shopify Connector. The imported orders are listed with their Shopify order number, customer and status.
@@ -38,7 +38,7 @@ An order that already has a sales document is not created again; the answer says
 
 ## Credit memos for refunds {#credit-memos}
 
-This needs the opposite setting: **Return and Refund Processing** on the shop must be **Auto Create Sales Document**. With any other setting the request for a credit memo is refused and nothing is created.
+This needs the opposite setting: **Return and Refund Processing** on the shop must be **Auto Create Credit Memo**. With any other setting the request for a credit memo is refused and nothing is created.
 
 1. Open the order on the **Shopify Orders** page and check that the refund is imported.
 2. Ask for the credit memo of that refund.
@@ -50,7 +50,7 @@ A second request for the same refund reports that it is already processed.
 
 ## When the shop creates credit memos automatically {#auto-credit-memos}
 
-When **Return and Refund Processing** on the shop is **Auto Create Sales Document**, creating the sales document is refused before anything changes. That run would also create credit memos for refunds you did not ask for. Either create the credit memo of each refund on its own, or use a shop whose return process does not create credit memos inside the sales document run.
+When **Return and Refund Processing** on the shop is **Auto Create Credit Memo**, creating the sales document is refused before anything changes. That run would also create credit memos for refunds you did not ask for. Either create the credit memo of each refund on its own, or use a shop whose return process does not create credit memos inside the sales document run.
 
 ## Good to know {#good-to-know}
 
@@ -61,8 +61,10 @@ When **Return and Refund Processing** on the shop is **Auto Create Sales Documen
 
 Replace the example shop, document and batch names with your own. Follow the prerequisites above before requesting a change.
 
+- “Which imported orders from shop GUIDE have no sales document yet, and which of them have refunds?”
 - “Import new and changed orders from shop GUIDE.”
 - “Create the sales document for Shopify order GUIDE-1001 and tell me its number and status.”
 - “Create a sales credit memo for the refund on Shopify order GUIDE-1002. Do not post it.”
+- “Look at the orders imported today from shop GUIDE and tell me which ones I should deal with first, and why.”
 
 Next: [Products, prices, stock and customers](/shopify/usage/catalog-and-stock/).

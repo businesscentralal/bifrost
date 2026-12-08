@@ -23,6 +23,8 @@ Skiptu dæmunum um verslun, skjal og keyrslu út fyrir eigin nöfn og númer. Up
 
 - “Hvaða Shopify pantanir á eftir að stofna söluskjal fyrir?”
 - “Sýndu mér vörurnar sem tengjast versluninni GUIDE og samsvarandi vörur í Business Central.”
+- “Sæktu nýjar og breyttar pantanir úr versluninni GUIDE.”
 - “Sýndu mér greiðslutillögurnar í keyrslunni GUIDE í inngreiðslubókinni.”
+- “Skoðaðu opnar Shopify pantanir og greiðslutillögur fyrir verslunina GUIDE og segðu mér hvað þarf athygli mína í dag.”
 
 Nýr í forritinu? Lestu [yfirlitið](/shopify/) fyrst. Til að prófa uppsetningu skaltu fylgja [notkunardæmunum](/shopify/user-scenarios/).

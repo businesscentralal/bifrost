@@ -42,5 +42,6 @@ Replace the example shop, document and batch names with your own. Follow the pre
 - “Send the fulfilment for posted sales shipment GUIDE-SHIP-1001 to Shopify.”
 - “Suggest payments for shop GUIDE in cash receipt journal batch GUIDE. Do not post the journal.”
 - “Show me the suggested journal lines in batch GUIDE so I can review them before posting.”
+- “Look at the suggested payment lines in batch GUIDE and tell me which ones I should check before posting, and why.”
 
 Back to the [usage guide](/shopify/usage/).

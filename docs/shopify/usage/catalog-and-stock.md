@@ -47,5 +47,6 @@ Replace the example shop, document and batch names with your own. Follow the pre
 - “Send the changed prices for shop GUIDE to Shopify.”
 - “Show me the Shopify locations for shop GUIDE and their linked Business Central locations.”
 - “Import customers from shop GUIDE using its customer settings.”
+- “Compare the products of shop GUIDE with their Business Central items and tell me which ones look inconsistent or need attention.”
 
 Next: [Ship orders and suggest payments](/shopify/usage/fulfilment-and-payments/).

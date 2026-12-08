@@ -23,6 +23,8 @@ Replace the example shop, document and batch names with your own. Follow the pre
 
 - “Which Shopify orders still need a sales document?”
 - “Show me the products linked to shop GUIDE and their Business Central items.”
+- “Import new and changed orders from shop GUIDE.”
 - “Show me the suggested payments in the GUIDE cash receipt journal batch.”
+- “Look at the open Shopify orders and the suggested payments for shop GUIDE and tell me what needs my attention today.”
 
 New to the app? Read the [overview](/shopify/) first. To check an installation, follow the [user scenarios](/shopify/user-scenarios/).
