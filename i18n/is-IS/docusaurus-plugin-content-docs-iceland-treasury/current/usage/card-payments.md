@@ -88,7 +88,7 @@ aðra upphæð en hlekkurinn var gerður fyrir; starfsmaður ákveður hvað er 
 
 Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð.
 
-- Sendu viðskiptamanninum greiðsluhlekk fyrir nýjasta bókaða sölureikninginn.
+- Hvaða greiðsluhlekkir eru enn opnir og fyrir hvaða reikninga?
 - Hvaða kortakeyrsluhópar hafa ekki verið bókaðir enn?
 - Sýndu mér kortafærslur vikunnar og hvort þær hafa verið gerðar upp.
 - Hvaða gjöld tók kortaþjónustan í síðasta uppgjöri?
