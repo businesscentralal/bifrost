@@ -37,6 +37,8 @@ adds what it needs on top of the standard Business Central import.
 
 ![Statement Import Summary](/img/guides/en-us/iceland-treasury-statement-import-summary.png)
 
+*The image shows the layout of the summary only. The figures appear after a real bank import, so the fields are empty here.*
+
 ![Bank Acc. Reconciliation](/img/guides/en-us/iceland-treasury-statement-import-reconciliation.png)
 
 ## What the app does after the import

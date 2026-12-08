@@ -34,6 +34,8 @@ staðlaða innfærslu í Business Central.
 
 ![Innfærsla yfirlits — samantekt](/img/guides/is-is/iceland-treasury-statement-import-summary.png)
 
+*Myndin sýnir aðeins útlit samantektarinnar. Tölurnar birtast eftir raunverulega bankainnfærslu, því eru reitirnir tómir hér.*
+
 ![Bankaafstemming](/img/guides/is-is/iceland-treasury-statement-import-reconciliation.png)
 
 ## Hvað appið gerir eftir innfærsluna
