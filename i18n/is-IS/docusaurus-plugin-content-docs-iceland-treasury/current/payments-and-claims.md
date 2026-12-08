@@ -98,10 +98,6 @@ innheimtufyrirtækið sem banka.
 - [Greiðslur krafna í banka](/help/iceland-treasury/bank-claim-payments/): hver greiðsla sem bankarnir og innheimtufyrirtækin tilkynntu.
 - Upplýsingareiturinn [Upplýsingar um viðskiptamannafærslu](/help/iceland-treasury/customer-ledger-factbox/).
 
-![Kröfur í banka](/img/guides/is-is/iceland-treasury-payments-and-claims-claims.png)
-
-![Viðskiptamannafærsla með upplýsingum um kröfu](/img/guides/is-is/iceland-treasury-payments-and-claims-ledger.png)
-
 ## Bókun {#posting}
 
 Rakningarsíðurnar hafa reiti fyrir bókun í Business Central: fylgiskjalsnúmer, bókunardagsetningu,

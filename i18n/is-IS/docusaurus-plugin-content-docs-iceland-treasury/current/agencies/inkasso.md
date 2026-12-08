@@ -54,7 +54,7 @@ Bifröst skráir ekki greiðslur, les ekki yfirlit og sækir ekki gengi hjá InK
 
 1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan InKasso sé virk og að **Leyndarmál** sýni **Fullskráð**.
 2. Opnaðu **Greiðsluhætti**. Fyrir hvern innheimtusamning við InKasso skaltu skrá kröfuauðkennið og síðasta kröfunúmer sem var notað. Kröfureikningurinn byrjar á bankanúmerinu `09`.
-3. Láttu stofna kröfurnar, með aðstoðarmanni, samþættingu eða rútínu. Sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
+3. Þessi leiðbeining fjallar um að fylgjast með kröfum, ekki um að stofna þær: kröfurnar sem þú hefur stofnað samkvæmt þessum samningi eru raktar frá skrefi 4. Sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
 4. Opnaðu **Kröfubunka í banka** til að sjá hvort InKasso samþykkti bunkann og niðurstöðu hverrar kröfu.
 5. Opnaðu **Kröfur í banka** til að fylgjast með kröfu og **Greiðslur krafna í banka** til að sjá greiðslurnar sem InKasso tilkynnti.
 6. Á viðskiptamannafærslu sýnir upplýsingareiturinn **Upplýsingar um viðskiptamannafærslu** kröfuna sem innheimtir hana.

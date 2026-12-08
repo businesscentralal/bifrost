@@ -55,7 +55,7 @@ Bifröst does not register payments, read statements or fetch currency rates at 
 
 1. Open **Bifrost Iceland Treasury Setup** and check that the Gjaldskil row is enabled and that **Secrets** shows **Complete**.
 2. Open **Payment Methods**. For each collection agreement with Gjaldskil, enter the claim identifier and the last claim number used. The claim account starts with the bank number `08`.
-3. Have the claims created, by an assistant, an integration or a routine. See [Payments and claims](/iceland-treasury/payments-and-claims/).
+3. This guide covers following claims, not creating them: the claims you have created under this agreement are followed from step 4. See [Payments and claims](/iceland-treasury/payments-and-claims/).
 4. Open **Bank Claim Batches** to see whether Gjaldskil accepted the batch and the outcome of each claim.
 5. Open **Bank Claims** to follow a claim, and **Bank Claim Payments** to see the payments Gjaldskil reported.
 6. On a customer ledger entry, the **Customer Ledger Entry Details** FactBox shows the claim that collects it.

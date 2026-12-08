@@ -46,8 +46,6 @@ Open the **Customer Card** and choose **Card Tokens**. **Customer Card Tokens** 
 digits of each card, the brand, the expiry, the status and a reference. **Add Card** adds a card. A card
 whose provider never returns the expiry is marked **Expiry Unknown** and is not treated as expired.
 
-![Customer Card Tokens](/img/guides/en-us/iceland-treasury-card-payments-tokens.png)
-
 ## Send a payment link for a posted sales invoice
 
 Before the first link, your Business Central partner sets up the Teya connection, including the **Teya store ID**.
@@ -65,16 +63,12 @@ another amount than the link amount; a person decides what to do. Only the last 
 
 ![Posted Sales Invoice with the Payment Link actions](/img/guides/en-us/iceland-treasury-card-payments-invoice.png)
 
-![Payment Links](/img/guides/en-us/iceland-treasury-card-payments-links.png)
-
 ## Card charges and settlements
 
 - **Card Charge Batches** lists the charge runs with provider, status, date basis, period and filters;
   choose **Lines** to see the lines of a batch.
 - **Card Settlements** lists the settlements reported by the card acquirer; choose **Card** to open one
   with its lines and fees.
-
-![Card Charge Batches](/img/guides/en-us/iceland-treasury-card-payments-charges.png)
 
 ![Card Settlement with its lines and fees](/img/guides/en-us/iceland-treasury-card-payments-settlement.png)
 
