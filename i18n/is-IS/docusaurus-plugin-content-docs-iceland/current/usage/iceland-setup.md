@@ -56,3 +56,4 @@ Gefðu `BIFROST Full ori` þeim notendum og þjónustum sem nota forritið. Auka
 - Hvaða gerð biðlara er stillt fyrir hverja íslenska þjónustu og eru lykilorð þjónustunnar vistuð?
 - Er kennitala fyrirtækisins útfyllt í upplýsingum um fyrirtæki?
 - Hvaða lánardrottnar eru merktir sem verktakar í gagnaskilum?
+- Stofnaðu lánardrottin sem heitir „Scratch Contractor“ til prófunar, merktu hann sem verktaka í gagnaskilum og skráðu kennitöluna 0000000000. Sýndu mér síðan lánardrottininn svo ég geti athugað stillinguna. (Notaðu prófunarfyrirtæki og eyddu lánardrottninum á eftir.)

@@ -55,3 +55,4 @@ overview let you give single tasks, such as sending Skilagrein returns, to chose
 - Which client type is set for each Iceland service, and are the service passwords stored?
 - Is the company registration number filled in on Company Information?
 - Which vendors are marked as gagnaskil contractors?
+- Create a vendor called "Scratch Contractor" for testing, mark it as a gagnaskil contractor and give it the registration number 0000000000. Then show me the vendor so I can check the setting. (Use a test company and delete the vendor afterwards.)
