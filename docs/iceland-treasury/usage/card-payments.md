@@ -60,7 +60,7 @@ whose provider never returns the expiry is marked **Expiry Unknown** and is not 
 A link has the status Open, Paid, Amount Differs, Cancelled or Expired. **Amount Differs** means the provider confirmed
 another amount than the link amount; a person decides what to do. Only the last four digits of the card are stored.
 
-![Posted Sales Invoices](/img/guides/en-us/iceland-treasury-card-payments-invoice.png)
+![Posted Sales Invoice with the Payment Link actions](/img/guides/en-us/iceland-treasury-card-payments-invoice.png)
 
 ![Payment Links](/img/guides/en-us/iceland-treasury-card-payments-links.png)
 
@@ -73,7 +73,7 @@ another amount than the link amount; a person decides what to do. Only the last 
 
 ![Card Charge Batches](/img/guides/en-us/iceland-treasury-card-payments-charges.png)
 
-![Card Settlements](/img/guides/en-us/iceland-treasury-card-payments-settlement.png)
+![Card Settlement with its lines and fees](/img/guides/en-us/iceland-treasury-card-payments-settlement.png)
 
 ## Good to know
 

@@ -60,7 +60,7 @@ sem þjónustuaðilinn skilar aldrei gildistíma fyrir er merkt **Gildistími ó
 Hlekkur hefur stöðuna Opin, Greidd, Upphæð víkur frá, Afturkölluð eða Útrunnin. **Upphæð víkur frá** þýðir að þjónustuaðilinn staðfesti
 aðra upphæð en hlekkurinn var gerður fyrir; starfsmaður ákveður hvað er gert. Aðeins síðustu fjórir stafir kortsins eru geymdir.
 
-![Bókaðir sölureikningar](/img/guides/is-is/iceland-treasury-card-payments-invoice.png)
+![Bókaður sölureikningur með aðgerðum greiðsluhlekks](/img/guides/is-is/iceland-treasury-card-payments-invoice.png)
 
 ![Greiðsluhlekkir](/img/guides/is-is/iceland-treasury-card-payments-links.png)
 
@@ -73,7 +73,7 @@ aðra upphæð en hlekkurinn var gerður fyrir; starfsmaður ákveður hvað er 
 
 ![Kortakeyrsluhópar](/img/guides/is-is/iceland-treasury-card-payments-charges.png)
 
-![Kortauppgjör](/img/guides/is-is/iceland-treasury-card-payments-settlement.png)
+![Kortauppgjör með línum og gjöldum](/img/guides/is-is/iceland-treasury-card-payments-settlement.png)
 
 ## Gott að vita
 
