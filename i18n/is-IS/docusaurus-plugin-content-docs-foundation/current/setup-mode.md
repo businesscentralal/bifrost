@@ -117,3 +117,11 @@ Ekki þvinga breytinguna. Ábending sem nefnir þvinguð skrif er ekki leiðin f
 ## Uppsetningarhamur og þvingun {#setup-mode-and-force}
 
 **BIFROST Force ori** getur hleypt breytingu fram hjá reitaaðgangi og fram hjá breytingaskrárvernd þegar hún er stillt á **Með þvingunarheimild**. Hún er ekki bundin við glugga fyrirtækis og Bifröst biður þig ekki um að breyta uppsetningu þannig. Notaðu uppsetningarham fyrir töflurnar á þessari síðu. Láttu þvingunina ónotaða.
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Aðstoðarmaðurinn sér hvort tengingin þín er í uppsetningarglugga. Hann kveikir ekki á glugganum og breytir ekki uppsetningartöflunum á þessari síðu á meðan slökkt er. Stjórnandi Bifröst gerir það á **Uppsetningu Bifröst**.
+
+- „Er uppsetningargluggi opinn fyrir þetta fyrirtæki núna? Ef svo er, segðu mér hvenær hann rennur út.“
+- „Geturðu kveikt á uppsetningarglugga í tvær klukkustundir svo ég geti breytt uppsetningu? Ef ekki, segðu mér hver gerir það og hvar.“
+- „Nýir viðskiptavinir eiga að skrást í breytingaskrána. Athugaðu hvort uppsetningargluggi sé opinn fyrir mig. Ef ekki, segðu mér hver á að kveikja á honum, í hve langan tíma, og hvað þarf að samþykkja áður en uppsetningunni er breytt. Breyttu engu.“

@@ -117,3 +117,11 @@ Do not force the change. A hint that mentions forcing a write is not the path fo
 ## Setup Mode and Force
 
 **BIFROST Force ori** can let a change past Field Access, and past the ChangeLog Write Guard when that guard is set to **Via force**. It is not limited to a company window, and it is not how Bifröst asks you to change setup. Use Setup Mode for the tables on this page. Leave Force unused.
+
+## Example prompts
+
+The assistant can see whether your connection is inside a setup window. It does not turn the window on, and it does not change the setup tables on this page while the window is off. A Bifröst administrator does that on **Bifrost Setup**.
+
+- “Is a setup window open for this company right now? If it is, tell me when it ends.”
+- “Can you turn on a two-hour setup window so I can change setup? If you cannot, say who does it and where.”
+- “I need new customers to be written to the change log. Look at whether a setup window is open for me. If it is not, tell me who should turn one on, for how long, and what they must approve before anyone changes that setup. Do not change anything.”
