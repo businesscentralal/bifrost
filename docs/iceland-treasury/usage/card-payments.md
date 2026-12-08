@@ -85,7 +85,7 @@ another amount than the link amount; a person decides what to do. Only the last 
 Try these in plain words with your assistant. Business Central needs no special wording.
 
 - Send a payment link for the latest posted sales invoice to the customer.
-- Which customers have a saved card?
+- Which card charge batches have not been posted yet?
 - Show me the card charges from this week and whether they were settled.
 - What fees did the card provider take in the last settlement?
 

@@ -112,14 +112,15 @@ eins og þú gerir í dag. Bankareikningurinn sem hver bunki er greiddur af, og 
 
 ## Dæmi um fyrirmæli
 
-Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð.
+Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð. Aðstoðarmaðurinn
+les greiðslubunka og kröfur; þú stofnar þær, sendir og fellir niður á síðunum.
 
-- Stofnaðu greiðslubunka fyrir alla lánardrottnareikninga sem eru á gjalddaga í þessari viku og sýndu mér heildarfjárhæðina.
+- Hvaða greiðslubunkar voru stofnaðir í þessari viku?
 - Hvaða greiðslur í bunkanum vantar bankareikning lánardrottins?
-- Sendu bunkann í bankann og láttu mig vita þegar hann hefur verið samþykktur.
-- Stofnaðu kröfu fyrir hvern opinn sölureikning sem er meira en 30 daga fallinn á gjalddaga.
+- Hefur bankinn lokið við síðasta greiðslubunkann sem við sendum?
+- Hvaða opnu kröfur eru meira en 30 daga fram yfir gjalddaga?
 - Hvaða kröfur voru greiddar í þessum mánuði og hverjar eru enn opnar?
-- Felldu niður kröfuna fyrir reikning 103001.
+- Hvaða kröfur hafa verið felldar niður?
 
 ## Næstu skref {#next-steps}
 

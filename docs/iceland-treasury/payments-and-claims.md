@@ -109,14 +109,15 @@ find them.
 
 ## Example prompts
 
-Try these in plain words with your assistant. Business Central needs no special wording.
+Try these in plain words with your assistant. Business Central needs no special wording. The assistant reads
+payment batches and claims; you create, send and cancel them on the pages.
 
-- Create a payment batch for all vendor invoices due this week and show me the total.
+- Which payment batches were created this week?
 - Which payments in the batch are missing a vendor bank account?
-- Send the batch to the bank and tell me when it has been accepted.
-- Create a claim for every open customer invoice that is more than 30 days overdue.
+- Has the bank completed the last payment batch we sent?
+- Which open claims are more than 30 days past their due date?
 - Which claims were paid this month, and which are still open?
-- Cancel the claim for invoice 103001.
+- Which claims have been cancelled?
 
 ## Next steps
 

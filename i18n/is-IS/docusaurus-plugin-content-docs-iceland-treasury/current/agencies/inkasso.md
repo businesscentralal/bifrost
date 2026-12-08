@@ -68,7 +68,7 @@ Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business C
 - Hvaða viðskiptamenn eru með opna kröfu yfir 100.000 krónum?
 - Var síðasti kröfubunki samþykktur hjá InKasso?
 - Hvaða kröfur eru fallnar úr gildi?
-- Stofnaðu kröfu hjá InKasso fyrir hvern opinn sölureikning sem er meira en 30 daga fallinn á gjalddaga og sendu bunkann.
+- Hvaða opnu kröfur hjá InKasso eru meira en 30 daga fram yfir gjalddaga?
 
 ## Næstu skref {#next-steps}
 
