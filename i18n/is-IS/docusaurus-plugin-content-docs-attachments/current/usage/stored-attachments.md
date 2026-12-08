@@ -25,6 +25,10 @@ Tilraunaskrá sem er vistuð í gegnum prófunarbakendann án skilríkja situr �
 
 ![Skjalaviðhengi vistað í gegnum prófunarbakenda án skilríkja](/img/guides/is-is/attachments-document-file.png)
 
+Þegar þú velur tilraunaviðhengið er innihald þess sótt úr geymslutengingunni. Opnaðu sóttu textaskrána í vafranum eða textaritli og berðu innihaldið saman við upprunalegu skrána.
+
+![Sótt tilraunaviðhengi opnað í vafranum](/img/guides/is-is/attachments-stored-attachments-opened.png)
+
 ## Viðhengi innkominna skjala {#incoming-document-attachments}
 
 1. Opnaðu rétt innkomið skjal og bættu við tilraunaviðhengi.

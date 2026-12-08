@@ -25,6 +25,10 @@ A sample file stored through the credential-free test backend stays on the docum
 
 ![Document attachment stored through the credential-free test backend](/img/guides/en-us/attachments-document-file.png)
 
+Selecting the sample attachment downloads its content from the storage connection. Open the downloaded text file in your browser or text editor and compare the contents with your original.
+
+![The downloaded sample attachment opened in the browser](/img/guides/en-us/attachments-stored-attachments-opened.png)
+
 ## Incoming document attachments
 
 1. Open the intended **Incoming Document** and add a sample attachment.
