@@ -95,7 +95,7 @@ Bifröst skráir ekki bunka erlendra greiðslna í sparisjóðunum.
 Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð. Aðstoðarmaðurinn
 les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
 
-- Hversu margar línur eru í opnu bankaafstemmingunni fyrir reikninginn okkar hjá sparisjóðnum okkar?
+- Hversu margar línur eru í opnu bankaafstemmingunni fyrir reikninginn okkar hjá sparisjóðnum?
 - Stemmir staðan á innfærða yfirlitinu við stöðuna sem bankinn gaf upp?
 - Hvaða greiðslur frá síðustu viku eru núna merktar sem greiddar?
 - Hvaða greiðslubunkar bíða enn samþykkis í bankanum?
