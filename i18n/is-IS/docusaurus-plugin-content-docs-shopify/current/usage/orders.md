@@ -23,7 +23,7 @@ Sæktu pantanir einnar Shopify verslunar, breyttu pöntun í söluskjal og stofn
 1. Biddu um nýjar og breyttar pantanir verslunarinnar. Seinni beiðni sækir aðeins það sem breyttist frá þeirri síðustu.
 2. Opnaðu síðuna **Shopify-pantanir** í Shopify Connector. Innfluttu pantanirnar birtast með Shopify pöntunarnúmeri, viðskiptavini og stöðu.
 3. Opnaðu pöntun til að fara yfir línur, upphæðir og heimilisföng á spjaldi pöntunarinnar.
-4. Biddu um söluskjal fyrir pöntunina. Svarið segir hvort sölupöntun eða sölureikningur var stofnaður og stöðu hans: Open, Released, Pending Approval eða Pending Prepayment.
+4. Biddu um söluskjal fyrir pöntunina. Svarið segir hvort sölupöntun eða sölureikningur var stofnaður og stöðu hans. Svarið notar ensku gildin Open, Released, Pending Approval eða Pending Prepayment; á spjaldi skjalsins heita fyrstu tvö **Opið** og **Útgefið**.
 5. Opnaðu sölupöntunina eða reikninginn í Business Central og haltu áfram eins og venjulega: gefa út, senda, bóka.
 
 Pöntun sem þegar hefur söluskjal er ekki stofnuð aftur; svarið segir frá því. Pöntun eða verslun sem finnst ekki, og verslun sem er ekki virk, er hafnað áður en nokkru er breytt.
@@ -32,7 +32,7 @@ Pöntun sem þegar hefur söluskjal er ekki stofnuð aftur; svarið segir frá �
 
 ![Shopify-pöntun með tengingu í stofnaða sölupöntun](/img/guides/is-is/shopify-orders-card.png)
 
-![Stofnuð sölupöntun með vörulínu og stöðunni Open](/img/guides/is-is/shopify-orders-sales-order.png)
+![Stofnuð sölupöntun með vörulínu og stöðunni Opið](/img/guides/is-is/shopify-orders-sales-order.png)
 
 ## Kreditnótur endurgreiðslna {#credit-memos}
 
@@ -44,7 +44,7 @@ Hér þarf öfuga stillingu: **Vinnsla á skilum og endurgreiðslu** á versluni
 
 Seinni beiðni fyrir sömu endurgreiðslu segir að hún hafi þegar verið afgreidd.
 
-![Óbókuð sölukreditnóta fyrir endurgreiðslu með stöðunni Released](/img/guides/is-is/shopify-orders-credit-memo.png)
+![Óbókuð sölukreditnóta fyrir endurgreiðslu með stöðunni Útgefið](/img/guides/is-is/shopify-orders-credit-memo.png)
 
 ## Þegar verslunin stofnar kreditnótur sjálfkrafa {#auto-credit-memos}
 
