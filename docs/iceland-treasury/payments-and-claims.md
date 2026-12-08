@@ -110,7 +110,7 @@ find them.
 ## Example prompts
 
 Try these in plain words with your assistant. Business Central needs no special wording. The assistant reads
-payment batches and claims; you create, send and cancel them on the pages.
+payment batches and claims for you.
 
 - Which payment batches were created this week?
 - Which payments in the batch are missing a vendor bank account?

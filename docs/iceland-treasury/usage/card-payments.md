@@ -50,6 +50,9 @@ whose provider never returns the expiry is marked **Expiry Unknown** and is not 
 
 ## Send a payment link for a posted sales invoice
 
+Before the first link, your Business Central partner sets up the Teya connection, including the **Teya store ID**.
+Until the store ID is set, creating a link stops with the message that the Teya store ID must be set first.
+
 1. Open the **Posted Sales Invoice** and, under **Payment Link**, choose **Create Teya Payment Link**. The
    link is single-use and is for the remaining amount of the invoice. An invoice has at most one valid link.
 2. Send the link to the customer. Choose **Payment Links** on the invoice to see its links.

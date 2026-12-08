@@ -113,7 +113,7 @@ eins og þú gerir í dag. Bankareikningurinn sem hver bunki er greiddur af, og 
 ## Dæmi um fyrirmæli
 
 Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð. Aðstoðarmaðurinn
-les greiðslubunka og kröfur; þú stofnar þær, sendir og fellir niður á síðunum.
+les greiðslubunka og kröfur fyrir þig.
 
 - Hvaða greiðslubunkar voru stofnaðir í þessari viku?
 - Hvaða greiðslur í bunkanum vantar bankareikning lánardrottins?

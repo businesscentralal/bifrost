@@ -50,6 +50,10 @@ sem þjónustuaðilinn skilar aldrei gildistíma fyrir er merkt **Gildistími ó
 
 ## Sendu greiðsluhlekk fyrir bókaðan sölureikning
 
+Áður en fyrsti hlekkurinn er stofnaður setur samstarfsaðili þinn í Business Central upp tenginguna við Teya, þar á meðal
+**auðkenni verslunar hjá Teya**. Þar til auðkennið er skráð stöðvast stofnun hlekks með skilaboðum um að skrá þurfi
+auðkenni verslunar hjá Teya fyrst.
+
 1. Opnaðu **bókaðan sölureikning** og veldu **Stofna greiðsluhlekk hjá Teya** undir **Greiðsluhlekkur**. Hlekkurinn
    gildir einu sinni og er fyrir eftirstöðvum reikningsins. Reikningur hefur í mesta lagi einn gildan hlekk.
 2. Sendu viðskiptamanninum hlekkinn. Veldu **Greiðsluhlekkir** á reikningnum til að sjá hlekki hans.
