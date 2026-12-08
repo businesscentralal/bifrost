@@ -5,13 +5,13 @@ sidebar_position: 2
 
 Þessar leiðbeiningar fjalla um skjalaviðhengi sem geymt er í gegnum geymslutengingu Bifröst. Viðhengið er áfram tengt færslunni í Business Central og notendur geta því opnað það á sama stað og áður.
 
-## Áður en þú byrjar
+## Áður en þú byrjar {#before-you-start}
 
 [Settu geymslutenginguna upp og prófaðu hana](storage-setup.md). Þú þarft heimildir fyrir skjalinu og viðhenginu auk geymsluaðgerðarinnar. Notaðu nýja, meinlausa tilraunaskrá við fyrstu athugun.
 
 Að bæta við viðhengi á venjulegri síðu í Business Central og að flytja innihald þess í ytri geymslu eru tvö aðskilin skref. Biddu aðstoðarmann eða notaðu samþykkt verkferli til að vista viðhengið í gegnum valda tengingu; ekki gera ráð fyrir að öll ný viðhengi flytjist sjálfkrafa.
 
-## Bæta við skrá og athuga hana
+## Bæta við skrá og athuga hana {#attach-a-file-and-check-it}
 
 1. Opnaðu rétt skjal í Business Central og athugaðu númer þess og tegund.
 2. Opnaðu viðhengin og bættu tilraunaskránni við með venjulegri viðhengisaðgerð.
@@ -25,7 +25,7 @@ Tilraunaskrá sem er vistuð í gegnum prófunarbakendann án skilríkja situr �
 
 ![Skjalaviðhengi vistað í gegnum prófunarbakenda án skilríkja](/img/guides/is-is/attachments-document-file.png)
 
-## Viðhengi innkominna skjala
+## Viðhengi innkominna skjala {#incoming-document-attachments}
 
 1. Opnaðu rétt innkomið skjal og bættu við tilraunaviðhengi.
 2. Ef vinna á úr skjalinu skaltu velja rétt aðalviðhengi og rétta tegund gagnaskipta.
@@ -37,13 +37,13 @@ Innkomið skjal getur notað aðalviðhengi úr geymslu við skilgreinda gagnask
 
 ![Innkomið skjal með aðalviðhengi úr geymslu](/img/guides/is-is/attachments-incoming-document.png)
 
-## Ef ekki er hægt að opna skrána
+## Ef ekki er hægt að opna skrána {#if-the-file-cannot-be-opened}
 
 Athugaðu að tengingin sé virk og að reikningurinn og skráin séu enn tiltæk. Fáðu stjórnanda til að prófa tenginguna og athuga aðgangsheimildir. Ekki eyða viðhenginu eingöngu til að reyna aftur að opna það.
 
 Meðhöndlaðu tengdar skrár í gegnum viðhengjaferlið. Ef heiti þeirra er breytt eða þeim eytt beint hjá veitanda getur Business Central misst aðgang að innihaldinu. Eyðing viðhengis getur einnig fjarlægt vistað innihald þess; fylgdu varðveislureglum fyrirtækisins.
 
-## Dæmi um fyrirspurnir
+## Dæmi um fyrirspurnir {#example-prompts}
 
 Áður en fyrsta sýnishornsviðhengið er vistað skaltu spyrja í venjulegu máli.
 
@@ -51,6 +51,6 @@ Meðhöndlaðu tengdar skrár í gegnum viðhengjaferlið. Ef heiti þeirra er b
 - Eru einhverjar skrár þegar í tengingunni?
 - Hvað gerist ef mappan sem er nefnd er utan tengingarinnar?
 
-## Næsta skref
+## Næsta skref {#next-step}
 
 Sjá [skrár í aðstoðarmönnum og verkferlum](files-in-routines.md) fyrir aðrar skráaraðgerðir eða farðu aftur í [yfirlit viðhengja](/attachments/).

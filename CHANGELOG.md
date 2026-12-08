@@ -4,6 +4,8 @@
 
 ### Documentation
 
+- Attachments usage guide: align Icelandic heading anchors with English, clarify the illustrated verification connection and crop screenshots to the relevant page content. No objects added.
+
 - Attachments usage guide (English and Icelandic): the file, attachment, incoming-document and payment-file examples were checked on the credential-free test backend (Storage Type Mock). It keeps files in the company without a file account or a provider call, and it is not a production setup. Screenshots of that storage card, a stored document attachment, an incoming document and a credit transfer register. No objects added.
 - Attachments usage guide (English and Icelandic): explain selecting the file account through its lookup and selecting it again after changing the connector; add matching screenshots of Attachments setup and the file-account wizard welcome. No objects added.
 - Attachments storage usage guide: screenshots of the attachments HTTP setup wizard, the storage list, Select File Account and a successful connection test, in English and Icelandic. The pictures use a company-local sample account. Connector-specific provider registration pages are described in text. No objects added.

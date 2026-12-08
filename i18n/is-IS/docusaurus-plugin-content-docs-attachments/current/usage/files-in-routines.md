@@ -5,13 +5,13 @@ sidebar_position: 3
 
 Aðstoðarmaður eða verkferli getur notað uppsetta geymslutengingu til að birta skráalista, lesa, stofna og færa skrár. Þessar leiðbeiningar hjálpa þér að velja skýran áfangastað og athuga hvað breyttist.
 
-## Undirbúa vinnuna
+## Undirbúa vinnuna {#prepare-the-work}
 
 [Stofnaðu tengingu og prófaðu hana](storage-setup.md). Ákveddu kóða tengingarinnar, möppuna og vænta niðurstöðu með þeim sem ber ábyrgð á skránum. Tiltækar aðgerðir fara eftir uppsettum forritum, tengli og heimildum þínum; skoðaðu lifandi aðgerðaskrá með aðstoðarmanninum.
 
 Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga ekki heima í samtalinu eða skilgreiningu verkferlisins. Stjórnandi sér um þær á skráareikningnum.
 
-## Keyra lítið skráaverkefni
+## Keyra lítið skráaverkefni {#run-a-small-file-task}
 
 1. Veldu tenginguna og biddu aðstoðarmanninn að birta skrár í fyrirhugaðri möppu.
 2. Athugaðu skráarheitin áður en þú velur skrá til að lesa eða færa.
@@ -26,13 +26,13 @@ Kveiktu á tengingunni og settu grunnslóð áður en verkferli notar hana. Mynd
 
 ![Virk geymslutenging með grunnslóðina guides og fyrirtækisbundinn sýnishornsreikning](/img/guides/is-is/attachments-files-in-routines-connection-enabled.png)
 
-## Athuga villu áður en reynt er aftur
+## Athuga villu áður en reynt er aftur {#check-a-failure-before-retrying}
 
 Óvirk tenging, óaðgengilegur reikningur, skrá sem vantar eða ónógar heimildir geta stöðvað aðgerð. Skoðaðu niðurstöðuna og viðeigandi færslu í beiðnaskrá Bifröst og leiðréttu síðan orsökina. Ef niðurstaðan er óljós skaltu skoða skráalistann áður en þú reynir aftur svo að lokið verk sé ekki endurtekið.
 
 Fyrir skrár sem tengjast færslu í Business Central skaltu nota [viðhengjaferlið](stored-attachments.md). Fyrir skipulagðan inn- og útflutning skaltu nota [gagnaskipti](data-exchange.md).
 
-## Dæmi um fyrirspurnir
+## Dæmi um fyrirspurnir {#example-prompts}
 
 Spyrðu í venjulegu máli.
 
@@ -41,6 +41,6 @@ Spyrðu í venjulegu máli.
 - Hvaða skrár eru í tengingunni?
 - Hvað gerist ef ég bið um möppu utan tengingarinnar?
 
-## Næsta skref
+## Næsta skref {#next-step}
 
 Þegar litla prófunin tekst skaltu fara yfir vistaða verkferlið með ábyrgðaraðila þess og ákveða hver má keyra það og hvernig niðurstöður verða yfirfarnar. Sjá [Hvernig Bifröst virkar](/documentation/how-it-works/) um tengsl aðstoðarmanna, verkferla og uppsettra forrita.

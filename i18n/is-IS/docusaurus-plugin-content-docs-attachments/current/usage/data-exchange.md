@@ -5,13 +5,13 @@ sidebar_position: 4
 
 Notaðu gagnaskipti til að lesa skipulagða skrá inn í Business Central eða búa til útflutningsskrá úr völdum gögnum. Skilgreining lýsir skráarsniði og vinnslu; færsla heldur utan um tiltekna skrá og samhengi vinnslu hennar.
 
-## Áður en þú byrjar
+## Áður en þú byrjar {#before-you-start}
 
 Fáðu **Bifröst gagnaskipti** og nauðsynlegar Business Central heimildir fyrir áfangagögnunum hjá stjórnanda. Ef skrár eru lesnar úr eða skrifaðar í geymslu skaltu einnig [undirbúa tenginguna](storage-setup.md). Ábyrgðaraðili viðskiptaferlisins ætti að samþykkja skilgreininguna og varpanir áður en þær eru notaðar.
 
 Notaðu nýja tilraunaskrá og sérstaka prófunarskilgreiningu í fyrstu keyrslu. Láttu snið, stafakóðun, dálka og varpanir passa við skrána. Innflutningsvinnsla getur skrifað viðskiptagögn, svo athugaðu áfangastaðinn áður en hún er keyrð.
 
-## Flytja skilgreiningu út eða inn
+## Flytja skilgreiningu út eða inn {#export-or-import-a-definition}
 
 1. Opnaðu skilgreiningar gagnaskipta og veldu skilgreininguna sem þú vilt endurnýta.
 2. Opnaðu spjaldið og farðu yfir skráarstillingar, línuskilgreiningar, dálka og reitavarpanir.
@@ -27,7 +27,7 @@ Fyrirtækið í dæminu er þegar með skilgreiningu fyrir PEPPOL-reikning. Opna
 
 ![Skilgreining PEPPOL-reiknings: XML-innflutningur með hauslínu og reikningslínu](/img/guides/is-is/attachments-data-exchange-definition-card.png)
 
-## Keyra innflutning og lesa niðurstöðuna
+## Keyra innflutning og lesa niðurstöðuna {#run-an-import-and-read-the-result}
 
 1. Veldu innflutningsskilgreiningu og nýju upprunaskrána. Fyrir skrá í geymslu skaltu athuga tenginguna og afstæða slóð.
 2. Ákveddu hvort eingöngu eigi að stofna gagnaskiptafærslu til yfirferðar eða einnig keyra vinnsluna. Láttu aðstoðarmann eða samþykkt verkferli framkvæma valda aðgerð.
@@ -37,7 +37,7 @@ Fyrirtækið í dæminu er þegar með skilgreiningu fyrir PEPPOL-reikning. Opna
 
 Fyrir innkomið skjal skaltu fyrst velja viðeigandi tegund gagnaskipta og aðalviðhengi. Viðhengið má vera vistað í gegnum tengingu; sjá [viðhengi innkominna skjala](stored-attachments.md).
 
-## Útflutningur og greiðslubækur
+## Útflutningur og greiðslubækur {#exports-and-payment-journals}
 
 Fyrir almennan gagnaútflutning skaltu velja útflutningsskilgreiningu, færslurnar sem á að flytja út og nýja áfangaskrá. Keyrðu samþykkta aðgerð og skoðaðu síðan úttakið í völdum geymslureikningi.
 
@@ -55,7 +55,7 @@ Greiðsluútflutningur sem var prófaður fyrir þessar leiðbeiningar skrifaði
 
 ![Skráning kreditmillifærslu eftir að staðbundin SEPA-skrá var stofnuð](/img/guides/is-is/attachments-credit-transfer.png)
 
-## Dæmi um fyrirspurnir
+## Dæmi um fyrirspurnir {#example-prompts}
 
 Spyrðu í venjulegu máli.
 
@@ -64,6 +64,6 @@ Spyrðu í venjulegu máli.
 - Er til skilgreining fyrir SEPA-reikningsyfirlit?
 - Eru einhverjar gagnaskiptafærslur til?
 
-## Næsta skref
+## Næsta skref {#next-step}
 
 Farðu yfir prófaða skilgreiningu og niðurstöður með ábyrgðaraðila áður en aðgerðin er sett í [verkferli](files-in-routines.md). Sjá [yfirlit viðhengja](/attachments/) fyrir uppsetningu og heimildir.

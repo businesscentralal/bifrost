@@ -45,7 +45,7 @@ slíkar breytingar með þeim sem ber ábyrgð á ferlinu áður en þeim er bei
 Tiltækar aðgerðir er að finna í lifandi aðgerðaskrá uppsetts umhverfis. Sjá
 [Hvernig Bifröst virkar](/documentation/how-it-works/).
 
-## Notkunarleiðbeiningar
+## Notkunarleiðbeiningar {#usage-guide}
 
 - [Tengja skráageymslu](usage/storage-setup.md)
 - [Skjalaviðhengi í ytri geymslu](usage/stored-attachments.md)
