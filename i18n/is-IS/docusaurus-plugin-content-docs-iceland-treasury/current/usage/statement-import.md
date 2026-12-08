@@ -13,7 +13,7 @@ staðlaða innfærslu í Business Central.
 
 ## Áður en þú byrjar
 
-- Bankinn er settur upp á **Bifrost Iceland Treasury Setup** (sjá [Uppsetning](/iceland-treasury/#set-it-up)).
+- Bankinn er settur upp á [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/) (sjá [Uppsetning](/iceland-treasury/#set-it-up)).
 - Bankareikningurinn í Business Central hefur **innlestrarsnið bankayfirlits** bankans og **bankareikningsnúmer** hans.
 - Þú hefur heimildasamstæðuna `BIFROST TStmt ori` eða `BIFROST Full ori`.
 

@@ -12,7 +12,7 @@ víddir og stofna skjöl úr þeim.
 
 ## Áður en þú byrjar
 
-- Bankinn er settur upp á **Bifrost Iceland Treasury Setup**.
+- Bankinn er settur upp á [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/).
 - Þú veist hvaða bókarsniðmát og bókarkeyrslu línurnar fara í, ef þú stofnar bókarlínur.
 
 ## Varpaðu færslunum

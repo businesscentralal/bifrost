@@ -16,7 +16,7 @@ fylgjast með kortakeyrslum og uppgjörum.
    **Uppsetning Straumur** skaltu færa inn **Vefkrókalykil** og **HMAC-lykil (sextándakerfi)** undir **Leyndarmál**. Leyndarmál eru færð inn
    einu sinni og aldrei sýnd aftur.
 2. Gakktu úr skugga um að útsendar HTTP-beiðnir séu leyfðar fyrir Bifröst-öpp í
-   [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/).
+   [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/).
 3. Gefðu hverjum notanda sem vinnur með kort heimildasamstæðuna `BIFROST TToken ori` (kort) eða
    `BIFROST TCharge ori` (keyrslur).
 
