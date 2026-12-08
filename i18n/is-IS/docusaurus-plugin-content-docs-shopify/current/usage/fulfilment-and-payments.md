@@ -31,7 +31,9 @@ Afhending er skrif í Shopify. Sendingu sem þegar hefur afhendingu er hafnað. 
 
 Ef tillagan mistekst eru bókarlínur þeirrar keyrslu dregnar til baka, svo ekkert situr eftir hálfklárað.
 
-![Tillögur að greiðslum í óbókaðri inngreiðslubók](/img/guides/is-is/shopify-fulfilment-and-payments-journal.png)
+![Tillögur að greiðslum í óbókaðri inngreiðslubók (niðurstaða með prufutengli)](/img/guides/is-is/shopify-fulfilment-and-payments-journal.png)
+
+*Niðurstaða með prufutengli: línurnar tvær dagsettar 11/26/2026 eru skrifaðar af staðgengli fyrir tillögu að Shopify-greiðslum. Línan sem var þegar í keyrslunni stendur óbreytt. Með tengda verslun sýnir bókin raunverulegar greiðslur.*
 
 ## Dæmi um fyrirmæli {#example-prompts}
 

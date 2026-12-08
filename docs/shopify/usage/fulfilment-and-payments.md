@@ -31,7 +31,9 @@ A fulfilment is a write to Shopify. A shipment that already has a fulfilment is 
 
 If the suggestion fails, the journal lines of that run are rolled back, so nothing is left half done.
 
-![Suggested payment lines in an unposted cash receipt journal](/img/guides/en-us/shopify-fulfilment-and-payments-journal.png)
+![Suggested payment lines in an unposted cash receipt journal (mocked connector result)](/img/guides/en-us/shopify-fulfilment-and-payments-journal.png)
+
+*Mocked connector result: the two lines dated 11/26/2026 are written by a local stand-in for the Shopify payment suggestion. The line already in the batch is left unchanged. With a connected shop the journal shows your real payments.*
 
 ## Example prompts {#example-prompts}
 
