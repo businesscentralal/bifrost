@@ -26,6 +26,8 @@ Biddu stjórnanda að yfirfara eftirfarandi:
 | **Samþykktarannáll - Lesaðgangur** | Að lesa samþykktarskrá Bifröst, með fyrirvara um aðgang að tengdu skjali. |
 | Tilgreindur samþykkjandi eða notandi merktur **Samþykktastjórnandi** í notandauppsetningu samþykktar | Að samþykkja, hafna eða úthluta opinni færslu á annan notanda. Samþykktarstjórnun eða það að hafa sent beiðnina veitir ekki eitt og sér rétt til að samþykkja hana. |
 
+![Virkt samþykktarverkflæði innkaupareikninga í verkflæðislistanum.](/img/guides/is-is/document-approvals-workflow.png)
+
 ![Heimildasamstæðurnar Samþykktarstjórnun og Samþykktarannáll - Lesaðgangur í Business Central.](/img/guides/is-is/document-approvals-permissions.png)
 
 ## Óska eftir samþykki {#request-approval}
@@ -51,9 +53,23 @@ Bifröst getur úthlutað fleiri en einni samþykkt fyrir sama skjal. Þú getur
 | Blönduð | Tölvudeildin og umsjónarmaður húsnæðis samþykkja sínar línur samhliða. Fjármálasvið samþykkir heildarfjárhæðina í næsta þrepi. |
 | Með aðstoð aðstoðarmanns | Ef símareikningur er með eina línu fyrir hvert símanúmer getur aðstoðarmaðurinn flett upp hver notar númerið og hver er yfirmaður viðkomandi. Farðu yfir tillöguna áður en hver lína er send til viðeigandi yfirmanns og heildarfjárhæðin til fjármálasviðs. Uppflettingin fer eftir því hvaða upplýsingar um starfsfólk og yfirmenn aðstoðarmaðurinn hefur aðgang að. |
 
-Á síðunni **Samþykktarfærslur** hefur hver samþykkt **Nr. raðar**. Í þessu blandaða dæmi eru báðir samþykkjendurnir í röð 1 með stöðuna **Opið** og geta afgreitt beiðnina strax. Samþykkjandinn í röð 2 er með stöðuna **Stofnað** þar til röð 1 hefur verið samþykkt.
+Á síðunni **Samþykktarfærslur** hefur hver samþykkt **Nr. raðar**. Færslur í sömu röð má samþykkja samhliða; síðari raðir bíða.
+
+**Samhliða:** báðar línusamþykktirnar eru með stöðuna **Opið**, fyrir fjárhæðirnar 100 og 200.
+
+![Tvær samhliða línusamþykktir, báðar með stöðuna Opið, fyrir fjárhæðirnar 100 og 200.](/img/guides/is-is/document-approvals-parallel.png)
+
+**Í röð:** einn samþykkjandi yfirfer báðar línurnar, samtals 300, áður en fjármálasvið samþykkir heildarfjárhæðina í röð 2.
+
+![Samþykktir í röð: línusamþykktin er með stöðuna Opið og samþykkt fjármálasviðs með stöðuna Stofnað.](/img/guides/is-is/document-approvals-sequential.png)
+
+**Blönduð leið:** báðir samþykkjendurnir í röð 1 eru með stöðuna **Opið** og geta afgreitt beiðnina strax. Samþykkjandinn í röð 2 er með stöðuna **Stofnað** þar til röð 1 hefur verið samþykkt.
 
 ![Samþykktarfærslur fyrir blandaða beiðni: tveir samþykkjendur í röð 1 eru með stöðuna Opið og einn í röð 2 með stöðuna Stofnað.](/img/guides/is-is/document-approvals-routing.png)
+
+**Símareikningur:** aðstoðarmaðurinn finnur starfsmennina sem nota símanúmerin á línunum tveimur, flettir upp yfirmönnum þeirra og finnur samþykktarnotendur yfirmannanna. Hver yfirmaður fær línu síns starfsmanns; fjármálasvið bíður eftir báðum áður en heildarfjárhæðin er samþykkt.
+
+![Símareikningur sendur til yfirmanna starfsmannanna tveggja og fjármálasvið bíður eftir að samþykkja heildarfjárhæðina.](/img/guides/is-is/document-approvals-phone.png)
 
 ## Afgreiða beiðni {#handle-a-request}
 
@@ -63,13 +79,23 @@ Opnaðu **Beiðnir til að samþykkja** eða biddu aðstoðarmanninn að sýna s
 
 Samþykktu færsluna þegar skjalið er rétt. Fleiri samþykktarþrep geta enn verið eftir. Þegar síðasta útistandandi samþykktin berst er skjal sem beið samþykkis gefið út. **Útgefið** merkir að samþykktarferlinu sé lokið; bókun er sérstakt skref.
 
+![Innkaupareikningur í stöðunni Útgefið eftir síðustu samþykkt á síðunni Beiðnir til að samþykkja.](/img/guides/is-is/document-approvals-released.png)
+
 ### Hafna {#reject}
 
 Skrifaðu athugasemd um það sem þarf að leiðrétta. Höfnun opnar aftur sölu- eða innkaupaskjal sem beið samþykkis og afturkallar þær færslur sömu Bifröst-beiðni sem enn eru opnar eða bíða. Innkomið skjal sem beið samþykkis fer aftur í stöðuna **Nýtt**. Sendandi getur leiðrétt skjalið og sent nýja beiðni. Yfirfarðu nýju beiðnina í stað þess að afgreiða þá gömlu.
 
+![Athugasemd við samþykkt þar sem óskað er staðfestingar á þjónustutímabilinu.](/img/guides/is-is/document-approvals-rejection-comment.png)
+
+![Innkaupareikningur opnaður aftur eftir höfnun á síðunni Beiðnir til að samþykkja.](/img/guides/is-is/document-approvals-rejected.png)
+
 ### Framselja samþykkt {#delegate}
 
 Úthlutaðu opinni færslu á annan samþykkjanda ef annar á að afgreiða hana. Nýi samþykkjandinn þarf að vera skráður á síðunni **Notandauppsetning samþykktar**. Endurnýjaðu færsluna og athugaðu að **Kenni samþykkjanda** vísi nú á þann notanda. Úthlutunin breytir ábyrgð á afgreiðslunni; hún samþykkir hvorki skjalið né gefur það út.
+
+Í samhliða dæminu hér að ofan er fyrsta línan hjá W8A299-A. Eftir framsal sér W8A299-FIN um sömu opnu færsluna; önnur línan er óbreytt.
+
+![Fyrsta samhliða samþykktin framseld til W8A299-FIN og báðar færslurnar enn með stöðuna Opið.](/img/guides/is-is/document-approvals-delegated.png)
 
 ### Afturkalla beiðni {#cancel}
 
@@ -77,21 +103,38 @@ Notandi með **Samþykktarstjórnun** getur beðið um að afturkalla samþykkta
 
 ![Innkaupareikningur aftur í stöðunni Opið eftir að samþykktarbeiðnin var afturkölluð.](/img/guides/is-is/document-approvals-cancelled.png)
 
+![Báðar opnu samþykktir símareikningsins og samþykkt fjármálasviðs sem beið eru með stöðuna Hætt við.](/img/guides/is-is/document-approvals-cancelled-entries.png)
+
 ## Yfirfara samþykktarsöguna {#review-the-approval-history}
 
 Samþykktarfærslur Business Central sýna notendur, fjárhæðir og ákvarðanir sem tengjast skjalinu. **Samþykktarskrá Bifröst** geymir samhengi beiðninnar og söguna sem er skráð í gegnum Bifröst. Biddu aðstoðarmanninn um samþykktarsögu skjalsins til að yfirfara það samhengi ásamt samþykktarfærslunum.
 
 Foundation bregst einnig við samþykktaraðgerðum á venjulegum síðum Business Central. Fyrir beiðnir utan hefðbundins verkflæðis getur samþykkt gefið skjalið út, höfnun opnar það aftur og afturkallar aðrar færslur sömu beiðni og úthlutun getur sent nýjum samþykkjanda tilkynningu. Hefðbundið verkflæði heldur áfram að stýra sínum eigin færslum.
 
-Þegar skjalið er bókað fylgja samþykktarsaga Bifröst og tengdar athugasemdir bókaða skjalinu. Samþykktarfærslur og bókaðar samþykktarfærslur sýna ákvarðanir fyrir og eftir bókun. Samþykktarskráin kemur ekki í stað þess að athuga núverandi stöðu skjalsins.
+Eftir bókun geturðu skoðað ákvarðanir í bókuðum samþykktarfærslum við hlið bókaða skjalsins. Vísaðu einnig til upprunalegu samþykktarbeiðninnar þegar þú biður aðstoðarmanninn um samhengi fyrri beiðni. Samþykktarskráin kemur ekki í stað þess að athuga núverandi stöðu skjalsins.
 
 Ef þú fylgist með vinnslu á síðunni [Bifröst skilaboð](/help/foundation/bifrost-messages/) skaltu skoða niðurstöðu beiðninnar ásamt skjalinu og samþykktarfærslunum. Ef vinnsla mistekst eða rennur út á tíma skaltu athuga hvað tókst áður en þú reynir aftur.
 
+![Vinnslu bæði beiðninnar og samþykktarinnar er lokið á síðunni Bifröst skilaboð.](/img/guides/is-is/document-approvals-messages.png)
+
 ## Tilkynningar {#notifications}
 
-Þegar tilkynningaaðferðin **Bifrost** er valin fyrir samþykktartilkynningar geta notendur fengið þær í [Tilkynningum Bifröst](/help/foundation/bifrost-notes/). Uppsetning tilkynninga hjá viðtakanda skiptir máli. Ekki gera ráð fyrir að athugasemd eða tölvupóstur hafi borist eingöngu vegna þess að samþykktarfærsla er til. Notaðu aðgerðina til að opna tengda færslu úr tilkynningunni og athugaðu síðan núverandi stöðu samþykktar.
+Þegar tilkynningaaðferðin **Bifrost** er valin fyrir samþykktartilkynningar geta notendur fengið þær í [Tilkynningum Bifröst](/help/foundation/bifrost-notes/). Uppsetning tilkynninga hjá viðtakanda skiptir máli. Ekki gera ráð fyrir að athugasemd eða tölvupóstur hafi borist eingöngu vegna þess að samþykktarfærsla er til. Notaðu **Sýna tengda færslu** til að opna tengda færslu úr tilkynningunni og athugaðu síðan núverandi stöðu samþykktar.
+
+![Ólesin samþykktartilkynning í Tilkynningum Bifröst.](/img/guides/is-is/document-approvals-notes.png)
 
 Sjá [Tilkynningar og drög að tölvupósti í Hefðbundnum ferlum](index.md#choose-a-process) fyrir yfirlit þessa efnisflokks. Í [leiðbeiningum um athugasemdir](/help/foundation/bifrost-notes/) er fjallað um innhólfið og hvernig merkja má tilkynningar lesnar eða ólesnar.
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Í þessum dæmum eru tilbúin reikningsnúmer og notandakenni samþykkjenda. Skiptu þeim út fyrir þín eigin.
+
+- **Samhliða:** „Sendu reikning W8A299-PAR í samþykkt: línu 10000 til W8A299-A og línu 20000 til W8A299-B samtímis.“
+- **Í röð:** „Sendu reikning W8A299-SEQ fyrst til W8A299-A til að samþykkja báðar línurnar og síðan til W8A299-FIN til að samþykkja heildarupphæðina.“
+- **Blönduð leið:** „Sendu línu 10000 á reikningi W8A299-MIX til W8A299-A og línu 20000 til W8A299-B til samþykktar samtímis. Sendu heildarupphæðina síðan til W8A299-FIN.“
+- **Símareikningur:** „Sendu símareikning W8A299-PHONE í samþykkt. Finndu starfsmanninn sem á símanúmerið á hverri línu og sendu línuna til yfirmanns hans. Sendu heildarupphæðina síðan til W8A299-FIN.“
+- **Yfirlit:** „Sýndu samþykktarferil reiknings W8A299-PHONE og hverjir eiga að samþykkja hann.“
+- **Afturköllun:** „Afturkallaðu samþykktarbeiðnina fyrir reikning W8A299-PHONE.“
 
 ## Takmarkanir og synjanir {#limits-and-refusals}
 
