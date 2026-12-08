@@ -110,6 +110,16 @@ Góð spurning segir hvað þú vilt vita og um hvað: *„Hvaða reikningar þe
 elstu fyrst?“*, *„Vantar eitthvað á lager fyrir þessa pöntun?“*, *„Taktu þessar færslur saman eftir
 reikningum.“*
 
+## Dæmi um kvaðningar {#example-prompts}
+
+Skrifaðu þetta í spjallið á síðunni sem nefnd er í sviga, eða lagaðu það að þínum eigin færslum:
+
+- **Lesa** (viðskiptamannaspjald): „Hver er staða þessa viðskiptamanns og hversu mikið af henni er gjaldfallið?“
+- **Lesa** (sölupöntun): „Vantar eitthvað á lager fyrir þessa pöntun?“
+- **Aðgerð** (sölupöntun): „Bættu athugasemdarlínu við þessa pöntun um að viðskiptamaðurinn hafi beðið um afhendingu á föstudag.“ Aðstoðarmaðurinn segir hvað hann ætlar að skrifa og bíður eftir staðfestingu þinni.
+- **Rökstuðningur** (sundurliðun fjárhagsfærslna): „Taktu þessar færslur saman eftir reikningum og segðu mér hvaða reikningur hreyfðist mest.“
+- **Rökstuðningur** (viðskiptamannaspjald): „Hvaða reikninga þessa viðskiptamanns ætti ég að innheimta fyrst og hvers vegna?“
+
 ## Svör sem þú getur treyst {#answers-you-can-trust}
 
 - **Tölur koma úr gögnum sem lesin voru í þessari umferð.** Aðstoðarmanninum er sagt að nefna aldrei

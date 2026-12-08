@@ -108,6 +108,16 @@ Type in the box at the bottom of the chat and choose **Send**, or press Enter.
 Good questions name what you want to know and about what: *"Which of this customer's invoices are overdue,
 oldest first?"*, *"Is anything on this order short in stock?"*, *"Summarise these entries by account."*
 
+## Example prompts {#example-prompts}
+
+Type these in the chat on the page named in brackets, or adapt them to your own records:
+
+- **Read** (customer card): "What is the balance of this customer, and how much of it is overdue?"
+- **Read** (sales order): "Is anything on this order short in stock?"
+- **Action** (sales order): "Add a comment line to this order saying the customer asked for delivery on Friday." The assistant says what it is about to write and waits for you to confirm.
+- **Reasoning** (G/L entries): "Summarise these entries by account and tell me which account moved the most."
+- **Reasoning** (customer card): "Which of this customer's invoices should I chase first, and why?"
+
 ## Answers you can trust {#answers-you-can-trust}
 
 - **Figures come from data read in this turn.** The assistant is told never to state a business figure it has
