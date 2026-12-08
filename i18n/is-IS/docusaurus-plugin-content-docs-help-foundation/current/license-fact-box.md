@@ -14,7 +14,7 @@ og notendaleyfissamningurinn birtast í hverri uppsetningu.
 líka áður en nokkur seta er samþykkt, eða **Óvirkur** þegar slökkt er á glugganum. Línan birtist
 fyrir DEV-viðbót, staðbundna uppsetningu og uppsetningu úr AppSource. Notandi með `BIFROST Full ori`
 eða SUPER byrjar eða lýkur honum með **Hefja uppsetningarham…** á
-[Uppsetningu Bifröst](/help/foundation/bifrost-setup/). Sjá [Uppsetningarham](/foundation/setup-mode/).
+[Uppsetningu Bifröst](/help/foundation/bifrost-setup/). Sjá [Uppsetningarham](https://github.com/businesscentralal/bifrost/blob/759f14a78ba33450e48a916307d01b2f9d90ceaa/i18n/is-IS/docusaurus-plugin-content-docs-foundation/current/setup-mode.md).
 
 ## DEV-útgáfa og staðbundin uppsetning {#dev-published-and-on-premises-installations}
 

@@ -189,10 +189,6 @@ Hvernig leyfismálum er háttað, og hvað gerist þegar kvóti klárast: [Leyfi
   villuleitarstillingu beiðna.
 - **Einu sinni:** settu varðveislutímabil, og ákveddu hver má lesa annálana.
 
-## Uppsetningarhamur {#setup-mode}
-
-Þegar aðstoðarmaður þarf að breyta uppsetningu sem annars er lokuð skaltu kveikja á [uppsetningarham](/foundation/setup-mode/) á **Uppsetningu Bifröst** (**Aðgerðir > Hefja uppsetningarham…**). Það er gluggi fyrirtækis, mest átta klukkustundir. Samþykktu setuna á því tímabili. Ekki þvinga breytinguna. Upplýsingareiturinn **Leyfi** sýnir **Virkur til** meðan glugginn er virkur og **Óvirkur** þegar slökkt er á honum.
-
 ## Úrræðaleit {#troubleshooting}
 
 Hér er eini staðurinn til að leita þegar einhverju er hafnað. Línurnar fylgja því sem notendur segja frá, með orðunum úr
@@ -213,8 +209,7 @@ Til að finna kall opnarðu **Bifröst skilaboð** og síar á notandann og tím
 | Að hann hafi ekki heimildir á tiltekinni töflu | Notandann vantar sjálfa heimild Business Central | Úthlutaðu venjulegri heimildasamstæðu Business Central, eins og fyrir biðlarann |
 | Ekki er hægt að senda samþykktarbeiðnir | Notandinn hefur ekki `BIFROST ApprAdm ori` | Úthlutaðu henni |
 | Hluta svarsins vantar | Lína í reitaaðgangi sem felur reitinn fyrir notandanum, sjálfgefið falinn reitur, eða **Virða næmi gagna** | Skoðaðu línur notandans á **Yfirliti reitaaðgangs Bifröst**; sjá [Reitaaðgangur](/documentation/end-customers/data-access/#field-access) og [Viðkvæmir reitir](/documentation/end-customers/data-access/#sensitive-fields) |
-| *Breytingaskrárverndin lokar reitnum* | Breytingaskráin skráir ekki breytingar á reitnum | Skráðu reitinn í **Uppsetningu breytingaskrár**, bættu við undanþágu, eða gefðu notandanum línu sem fer framhjá verndinni; sjá [Breytingaskrárverndin](/documentation/end-customers/data-access/#the-changelog-write-guard). Fyrir uppsetningartöflurnar sem uppsetningarhamur opnar skaltu kveikja á [uppsetningarham](/foundation/setup-mode/) í stað þess að þvinga breytinguna |
-| Uppsetningartafla er áfram lokuð | Slökkt er á uppsetningarham, eða þessi seta var ekki samþykkt á tímabilinu | [Kveiktu á uppsetningarham](/foundation/setup-mode/) og samþykktu setuna áður en glugganum lýkur |
+| *Breytingaskrárverndin lokar reitnum* | Breytingaskráin skráir ekki breytingar á reitnum | Skráðu reitinn í **Uppsetningu breytingaskrár**, bættu við undanþágu, eða gefðu notandanum línu sem fer framhjá verndinni; sjá [Breytingaskrárverndin](/documentation/end-customers/data-access/#the-changelog-write-guard) |
 | *Reiturinn er lokaður fyrir skrifum eða ekki leyfður* | Lína í reitaaðgangi sem lokar reitnum, sjálfgefin vernd, eða gögn sem Bifröst ver alltaf | Skoðaðu línur notandans á **Yfirliti reitaaðgangs Bifröst**; sjá [Reitaaðgangur](/documentation/end-customers/data-access/#field-access) og [Viðkvæmir reitir](/documentation/end-customers/data-access/#sensitive-fields) |
 | *Reiturinn tilheyrir grunnstillingu fyrirtækisins* | Einn af [grunnstillingarreitum fyrirtækisins](/documentation/end-customers/data-access/#company-configuration-fields) | Settu fyrirtækið upp sem notandi með `BIFROST Force ori` og biddu fulltrúann að þvinga breytinguna |
 | Ekki er hægt að lesa eða breyta töflunni | Ein af [töflunum sem Bifröst ver alltaf](/documentation/end-customers/data-access/#what-bifröst-always-protects), eða notandinn hefur ekki heimild á hana í Business Central | Notaðu síðu Business Central í staðinn, eða veittu heimildina |

@@ -87,7 +87,7 @@ birt í framleiðsluumhverfi í skýinu notar þessa AppSource-birtingu.
 
 Uppsetningarhamur er tímabundinn gluggi fyrir þetta fyrirtæki. Seta sem er samþykkt á tímabilinu má breyta
 uppsetningartöflunum sem leiðsögnin telur upp. Allur listinn, það sem er áfram lokað og hvernig setan er
-samþykkt er í [uppsetningarham](/foundation/setup-mode/). Glugginn samþykkir ekki setu af sjálfu sér og eldra
+samþykkt er í [uppsetningarham](https://github.com/businesscentralal/bifrost/blob/759f14a78ba33450e48a916307d01b2f9d90ceaa/i18n/is-IS/docusaurus-plugin-content-docs-foundation/current/setup-mode.md). Glugginn samþykkir ekki setu af sjálfu sér og eldra
 samþykki veitir ekki uppsetningarskrif.
 
 Uppsetningarhamur slakar aldrei á öðru. Heimildasamstæður, bókunarathuganir, samþykki uppruna setu,

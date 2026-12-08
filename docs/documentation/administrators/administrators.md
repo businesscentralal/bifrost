@@ -187,10 +187,6 @@ Prices: [Price](/price/).
   off.
 - **Once:** set retention periods, and decide who may read the logs.
 
-## Setup Mode
-
-When an assistant needs to change setup that is otherwise closed, turn on [Setup Mode](/foundation/setup-mode/) on **Bifrost Setup** (**Actions > Start Setup Mode…**). It is a company window of at most eight hours. Approve the session during that window. Do not force the change. The **License** fact box shows **Active until** while the window is on, and **Not active** when it is off.
-
 ## Troubleshooting
 
 This is the one place to look when something is refused. The rows follow what users report, in the words of
@@ -211,8 +207,7 @@ find a call, open **Bifrost Messages** and filter on the user and the time.
 | *You do not have the following permissions on ...* | The user lacks the Business Central permission itself | Assign the ordinary Business Central permission set, as for the client |
 | Approval requests cannot be sent | The user has no `BIFROST ApprAdm ori` | Assign it |
 | Part of the answer is missing | A Field Access row that hides the field from the user, a field hidden by default, or **Respect Data Sensitivity** | Check the user's rows on **Bifrost Field Access Overview**; see [Field Access](/documentation/end-customers/data-access/#field-access) and [Sensitive fields](/documentation/end-customers/data-access/#sensitive-fields) |
-| *The field is blocked by the ChangeLog Write Guard* | The change log does not log changes to the field | Log the field in **Change Log Setup**, add a guard exception, or give the user a row that skips the guard; see [The ChangeLog Write Guard](/documentation/end-customers/data-access/#the-changelog-write-guard). For the setup tables Setup Mode opens, turn on [Setup Mode](/foundation/setup-mode/) instead of forcing the change |
-| A setup table stays closed | Setup Mode is off, or this session was not approved during the window | [Turn on Setup Mode](/foundation/setup-mode/) and approve the session before the window ends |
+| *The field is blocked by the ChangeLog Write Guard* | The change log does not log changes to the field | Log the field in **Change Log Setup**, add a guard exception, or give the user a row that skips the guard; see [The ChangeLog Write Guard](/documentation/end-customers/data-access/#the-changelog-write-guard) |
 | *The field is write-restricted or not permitted* | A Field Access row that closes the field, a default protection, or data Bifröst always protects | Check the user's rows on **Bifrost Field Access Overview**; see [Field Access](/documentation/end-customers/data-access/#field-access) and [Sensitive fields](/documentation/end-customers/data-access/#sensitive-fields) |
 | *The field belongs to the company configuration* | One of the [company configuration fields](/documentation/end-customers/data-access/#company-configuration-fields) | Set up the company as a user with `BIFROST Force ori`, and ask the agent to force the change |
 | The table cannot be read or changed | One of the [tables Bifröst always protects](/documentation/end-customers/data-access/#what-bifröst-always-protects), or the user has no permission to it in Business Central | Use the Business Central page instead, or give the permission |
