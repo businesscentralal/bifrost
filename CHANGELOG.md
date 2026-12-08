@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Show purchase invoices awaiting approval and reopened after cancellation in the English and Icelandic document approval guides.
+
 - Clarify the workflow prerequisite and show four approval routing patterns in the bilingual Document approvals guide. No new object IDs.
 
 ### Added

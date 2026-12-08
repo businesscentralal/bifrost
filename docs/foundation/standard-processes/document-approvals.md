@@ -38,6 +38,8 @@ Ask your administrator to check the following:
 
 Bifröst records the request and its context in the approval log. Sending for approval does not post the document.
 
+![Purchase invoice with the status Pending Approval after its approval request was sent.](/img/guides/en-us/document-approvals-pending.png)
+
 ### Choose how to route approval
 
 Bifröst can assign several approvals to the same document. You can combine approvals for selected lines with an approval for the total instead of assigning the entire document to a single approver or using fixed workflow assignments.
@@ -72,6 +74,8 @@ Delegate an open entry to another approver when someone else should handle it. T
 ### Cancel
 
 A user with **Approval Admin** can ask to cancel the document's approval request when approval is no longer needed or the document needs revision. Cancellation requires an open entry and cancels both open entries and waiting stages for the document. A pending sales or purchase document reopens; an incoming document returns to **New**. Review the cancelled entries and the document before sending another request. Existing notifications are not withdrawn by cancellation; check the entry's current status before acting on a notification.
+
+![Purchase invoice reopened after its approval request was cancelled.](/img/guides/en-us/document-approvals-cancelled.png)
 
 ## Review the approval history
 

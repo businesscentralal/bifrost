@@ -38,6 +38,8 @@ Biddu stjórnanda að yfirfara eftirfarandi:
 
 Bifröst skráir beiðnina og samhengi hennar í samþykktarskrána. Skjalið er ekki bókað við það að senda það til samþykktar.
 
+![Innkaupareikningur í stöðunni Bíður samþykkis eftir að samþykktarbeiðnin var send.](/img/guides/is-is/document-approvals-pending.png)
+
 ### Velja hver samþykkir og í hvaða röð {#choose-how-to-route-approval}
 
 Bifröst getur úthlutað fleiri en einni samþykkt fyrir sama skjal. Þú getur látið samþykkja valdar línur og heildarfjárhæðina í sitt hvoru lagi í stað þess að fela einum samþykkjanda allt skjalið eða fylgja fastri úthlutun úr verkflæði.
@@ -72,6 +74,8 @@ Skrifaðu athugasemd um það sem þarf að leiðrétta. Höfnun opnar aftur sö
 ### Afturkalla beiðni {#cancel}
 
 Notandi með **Samþykktarstjórnun** getur beðið um að afturkalla samþykktarbeiðni skjalsins ef samþykkis er ekki lengur þörf eða breyta þarf skjalinu. Opin færsla þarf að vera til staðar. Við afturköllun eru bæði opnar færslur og samþykktarþrep sem bíða afturkölluð fyrir skjalið. Sölu- eða innkaupaskjal sem beið samþykkis opnast aftur; innkomið skjal fer aftur í stöðuna **Nýtt**. Yfirfarðu afturkölluðu færslurnar og skjalið áður en þú sendir aðra beiðni. Fyrri tilkynningar eru ekki afturkallaðar með beiðninni. Athugaðu því núverandi stöðu færslunnar áður en þú bregst við tilkynningu.
+
+![Innkaupareikningur aftur í stöðunni Opið eftir að samþykktarbeiðnin var afturkölluð.](/img/guides/is-is/document-approvals-cancelled.png)
 
 ## Yfirfara samþykktarsöguna {#review-the-approval-history}
 
