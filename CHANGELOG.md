@@ -4,6 +4,8 @@
 
 ### Added
 
+- Iceland setup-guidance draft (#242): EN and is-IS proposals for What you need, the kick-off message, three Try this prompts and catalogue values for Bifrost Iceland, marked UNCONFIRMED and sourced from the published Iceland setup help and overview. Kept outside the published site. No catalogue values and no site pages change. Tests in `tools/setup-guidance-packet.test.mjs`. No objects added.
+
 - Foundation help for Bifrost User Setup (#199): administrators and SUPER add an existing user in advance with New, when automatic creation happens, and how logging, charging and the user quota apply without a setup. English only.
 - Foundation setup-guidance draft (#242): EN and is-IS proposals for What you need, the kick-off message, three Try this prompts and catalogue values, confirmed by Gunnar on 5 December 2026 and linked to existing help. Confirmation and superseding ruling recorded; kept outside the published site pending docs approval and merge. Publication will use #280 catalogue rows. No objects added.
 
