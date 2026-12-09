@@ -13,7 +13,7 @@ Foundation notar viðskiptareglur Business Central við framkvæmd verkanna. Ni�
 
 | Ferli | Það sem þú getur gert með Foundation | Það sem þú yfirferð í Business Central |
 |---|---|---|
-| Bankaafstemming | Undirbúa afstemmingu, tengja færslur og bóka afstemminguna. | Línur bankaafstemmingar, mismun og bókað bankareikningsyfirlit. |
+| [Bankaafstemming](./bank-reconciliation.md) | Undirbúa afstemmingu, tengja færslur og bóka afstemminguna. | Línur bankaafstemmingar, mismun og bókað bankareikningsyfirlit. |
 | Samþykktir skjala | Óska eftir samþykki, samþykkja, hafna, úthluta öðrum samþykkt eða afturkalla samþykktarbeiðni. | Stöðu skjalsins og samþykktarfærslur. |
 | Tilkynningar og drög að tölvupósti | Taka við tilkynningum og útbúa drög að tölvupósti. | Tilkynningar og drög að tölvupósti áður en hann er sendur. |
 | Greiðslur viðskiptamanna og lánardrottna | Jafna færslur, afturkalla jöfnun og undirbúa greiðslutillögur til lánardrottna. | Viðskiptamanna- eða lánardrottnafærslur og greiðslubók. |

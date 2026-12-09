@@ -28,3 +28,5 @@ Greiðslubók sem fyllt er með tillögu að lánardrottnagreiðslum er yfirfari
 Eyðing eða endurnúmerun lína bókar ekki færslubókina og er ekki leið til að breyta hvaða reit sem er í línunum. Heimildir og færslubókarreglur Business Central gilda áfram. Ef breytingu er hafnað skaltu yfirfara villuna og bókarkeyrsluflokkinn áður en þú reynir aftur. Ekki gera ráð fyrir að aðeins hluti umbeðinnar breytingar hafi tekist.
 
 Aðgerðirnar sem aðstoðarmaðurinn getur notað ráðast af uppsettu forriti. Biddu hann að lesa yfirlit og hjálp úr umhverfinu áður en beiðni er undirbúin. Sjá [Hvernig það virkar](/documentation/how-it-works/) og [Heimildir](/documentation/end-customers/permissions/).
+
+Þegar færslur hafa verið bókaðar á bankareikning skaltu [stemma bankareikninginn af](./standard-processes/bank-reconciliation.md) við bankayfirlitið.

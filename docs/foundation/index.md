@@ -61,8 +61,10 @@ each saying who is needed.
 
 ## Good to know
 
+- **Standard processes:** [Bank account reconciliation](./standard-processes/bank-reconciliation.md) and [other processes](./standard-processes/index.md).
 - **Preparing journals:** follow [Prepare and revise journals](./journal-preparation.md) before posting general, item or project journals.
 - **Payments and applications:** follow [Customer and vendor payments](./standard-processes/customer-and-vendor-payments.md) to apply or unapply entries, suggest vendor payments, and read credit, sales history and statements. The other [standard processes](./standard-processes/) are collected beside it.
+- **Letting an assistant help with setup:** turn on [Setup Mode](./setup-mode.md) for a limited time.
 - **Its pages in Business Central** (Bifrost Setup, Bifrost Messages, Field Access and the others) each have their
   own help page.
 - **The rest is the same for every Bifröst app:** how it works, using it, running it and its permissions are in the

@@ -45,7 +45,7 @@ Myndin sýnir gluggann **Bóka jöfnun** sem birtist þegar aðgerðin er framkv
 
 ![Staðfestingin sem Business Central sýnir áður en jöfnunin er bókuð](/img/guides/is-is/customer-and-vendor-payments-confirm.png)
 
-![Sömu færslur eftir jöfnun: reikningurinn og greiðslan eru lokaðar](/img/guides/is-is/customer-and-vendor-payments-applied.png)
+![Sömu færslur eftir jöfnun: reikningurinn og greiðslan eru lokuð](/img/guides/is-is/customer-and-vendor-payments-applied.png)
 
 ![Sundurliðaðar færslur viðskiptamannabókar fyrir bókuðu jöfnunina](/img/guides/is-is/customer-and-vendor-payments-detailed.png)
 

@@ -13,7 +13,7 @@ Foundation uses Business Central's business rules to carry out these tasks. The 
 
 | Process | What you can do through Foundation | What to review in Business Central |
 |---|---|---|
-| Bank account reconciliation | Prepare a reconciliation, match entries and post the reconciliation. | Bank account reconciliation lines, differences and the posted bank account statement. |
+| [Bank account reconciliation](./bank-reconciliation.md) | Prepare a reconciliation, match entries and post the reconciliation. | Bank account reconciliation lines, differences and the posted bank account statement. |
 | Document approvals | Request approval, approve, reject, delegate or cancel an approval request. | The document's status and approval entries. |
 | Notifications and email drafts | Receive notifications and prepare email drafts. | Notifications and the email draft before sending. |
 | Customer and vendor payments | Apply or unapply entries and prepare suggested vendor payments. | Customer or vendor ledger entries and the payment journal. |
