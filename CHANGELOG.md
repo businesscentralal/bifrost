@@ -5,6 +5,8 @@
 - State that standard Approve releases a fully approved document, and standard Reject reopens it and cancels the remaining entries, for Bifröst-created approval entries outside a workflow. Entries owned by a standard workflow are left to that workflow. English and Icelandic. No new object IDs.
 - Add verified routing prompts and bilingual workflow, routing, delegation, rejection, release, cancellation, notification and processing screenshots to the document approval guides.
 - Clarify the workflow prerequisite and show four approval routing patterns in the bilingual Document approvals guide. No new object IDs.
+- Dimensions usage guides: what the correction preview shows and how to find an earlier correction in the history, described in English and Icelandic text (the app has no page for them).
+- Dimensions usage guides: paired English and Icelandic example prompts for correction and undo, and screenshots of entries with missing dimensions. No new objects.
 - Add English and Icelandic bank account reconciliation guides covering matching, reset, confirmation and posted results. No new Business Central objects.
 
 ### Added
@@ -13,7 +15,9 @@
 
 - Subcontracting usage guide in English and Icelandic (businesscentralal/bc-origo-bifrost-subcontracting#43): plan, order and dispatch, and costs and work in progress, with example prompts. Setup includes a calculated work center calendar and refreshing the firm planned order before release. Bilingual captures show the created order and dispatch list, operation costs before and after pricing, and populated WIP entries. Reopening requires posted output. The prompts cover the six guide actions. No objects added.
 - English and Icelandic document-approval guides covering setup, permissions, request handling, history and notifications, linked from Standard processes. No new object IDs.
+- Add English and Icelandic ODBC usage guidance, page help and navigation.
 - A *Release notes* tab in the top menu, between FAQ and Support, in English and Icelandic. The page separates the MCP server (dated updates) from the apps (version numbers), and shows the latest update or version of each with its date, linking to each release notes page. The menu in `tools/check-structure.mjs` now includes it (a guarded structure agreed 07.10.2026; flag to the reviewer).
+- Dimensions usage guides in English and Icelandic: finding and correcting posted entries, following background progress, reviewing the correction history and undoing a correction. No new objects.
 - Foundation Setup Mode chapter in English and Icelandic (`docs/foundation/setup-mode.md`): what it is, who can turn it on, the wizard, what it opens and keeps closed, ending it and refusals, verified example prompts, with 14 screenshots (1033 and 1039) and links from the Foundation overview and the administrator guide (core#1781).
 
 - Foundation help for Bifrost User Setup (#199): administrators and SUPER add an existing user in advance with New, when automatic creation happens, and how logging, charging and the user quota apply without a setup. English only.
