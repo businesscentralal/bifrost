@@ -505,10 +505,10 @@
         "purchasing"
       ],
       "foundationMinVersion": "28.0.15.6",
-      "status": "coming-soon",
+      "status": "available",
       "setupPage": null,
       "links": {
-        "appSource": null,
+        "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_quality_management%7CPAPPID.d3ca6790-e2c1-44c1-a026-fd75a3f5b52d",
         "docs": "https://docs.bifrost.origo.is/en-us/quality-management/",
         "repository": null,
         "support": "https://www.origo.is/",
@@ -545,10 +545,10 @@
         "inventory"
       ],
       "foundationMinVersion": "28.0.16.1",
-      "status": "coming-soon",
+      "status": "available",
       "setupPage": null,
       "links": {
-        "appSource": null,
+        "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_manufacturing%7CPAPPID.bd08a710-8845-4316-a53b-afd28f21f75a",
         "docs": "https://docs.bifrost.origo.is/en-us/manufacturing/",
         "repository": null,
         "support": "https://www.origo.is/",
@@ -566,10 +566,10 @@
         "inventory"
       ],
       "foundationMinVersion": "28.0.11.669",
-      "status": "coming-soon",
+      "status": "available",
       "setupPage": null,
       "links": {
-        "appSource": null,
+        "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_service_mgmt%7CPAPPID.f74e6852-7965-4c14-afb7-1102e080cda7",
         "docs": "https://docs.bifrost.origo.is/en-us/service-management/",
         "repository": null,
         "support": "https://www.origo.is/",
@@ -586,10 +586,10 @@
         "finance"
       ],
       "foundationMinVersion": "28.0.19.0",
-      "status": "coming-soon",
+      "status": "available",
       "setupPage": null,
       "links": {
-        "appSource": null,
+        "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_sustainability%7CPAPPID.4610dc38-9c6c-43da-bd9f-b6954d74694a",
         "docs": "https://docs.bifrost.origo.is/en-us/sustainability/",
         "repository": null,
         "support": "https://www.origo.is/",
@@ -606,10 +606,10 @@
         "finance"
       ],
       "foundationMinVersion": "28.0.19.0",
-      "status": "coming-soon",
+      "status": "available",
       "setupPage": null,
       "links": {
-        "appSource": null,
+        "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_dimensions%7CPAPPID.a28df59b-665a-4e29-a84b-8fa4de15eec1",
         "docs": "https://docs.bifrost.origo.is/en-us/dimensions/",
         "repository": null,
         "support": "https://www.origo.is/",
@@ -645,9 +645,9 @@
         "inventory"
       ],
       "foundationMinVersion": "28.0.19.0",
-      "status": "coming-soon",
+      "status": "available",
       "links": {
-        "appSource": null,
+        "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_subcontracting%7CPAPPID.a1a7e927-8beb-4ab5-b2c3-68d0f339e43b",
         "docs": "https://docs.bifrost.origo.is/en-us/subcontracting/",
         "repository": null,
         "support": "https://www.origo.is/",
@@ -665,10 +665,10 @@
         "inventory"
       ],
       "foundationMinVersion": "28.0.5.590",
-      "status": "coming-soon",
+      "status": "available",
       "setupPage": null,
       "links": {
-        "appSource": null,
+        "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_shopify%7CPAPPID.61a67425-c1e2-45e1-85b5-9e01488f6c1d",
         "docs": "https://docs.bifrost.origo.is/en-us/shopify/",
         "repository": null,
         "support": "https://www.origo.is/",

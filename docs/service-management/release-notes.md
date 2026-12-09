@@ -10,7 +10,7 @@ description: "Customer-facing changes in Bifröst Service Management."
 
 These notes help service teams and administrators review what the app changes. To check your installed version, open **Extension Management** in Business Central.
 
-## 28.0.0 — date set at release
+## 28.0.0 — 30 November 2026
 
 ### Initial capabilities
 
