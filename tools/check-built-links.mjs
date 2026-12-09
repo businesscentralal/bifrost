@@ -7,6 +7,7 @@
  */
 import {readdir, readFile} from 'node:fs/promises';
 import path from 'node:path';
+import {crossLocaleLinks} from './lib/built-links.mjs';
 
 const build = path.resolve(process.argv[2] ?? 'build');
 const pairs = [['is-is', 'en-us'], ['en-us', 'is-is']];
@@ -29,14 +30,9 @@ for (const [locale, other] of pairs) {
     // Listing pages are AppSource copy sheets: their absolute URLs are pasted into the marketplace verbatim.
     if (/[\\/]listing[\\/]index\.html$/.test(file)) continue;
     const html = await readFile(file, 'utf8');
-    for (const m of html.matchAll(/<a\b[^>]*?\shref="([^"]+)"[^>]*>/g)) {
-      const tag = m[0];
-      if (/navbar__link--active|dropdown__link/.test(tag) && /hreflang|locale/i.test(tag)) continue;
-      if (new RegExp(`^https://docs\\.bifrost\\.origo\\.is/${other}/`).test(m[1]) ||
-          new RegExp(`^/${other}/`).test(m[1]) && !/dropdown__link/.test(tag)) {
-        failed++;
-        console.log(`FAIL ${path.relative(build, file)} -> ${m[1]}`);
-      }
+    for (const href of crossLocaleLinks(html, other)) {
+      failed++;
+      console.log(`FAIL ${path.relative(build, file)} -> ${href}`);
     }
   }
 }
