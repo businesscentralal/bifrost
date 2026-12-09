@@ -38,6 +38,7 @@
 
 ### Changed
 
+- `data/versions.json`: Bifrost Foundation 28.0.23.914 and Bifrost Language Models 28.0.7.118 (released 2026-12-09), live on AppSource (confirmed by Gunnar, 09.12.2026).
 - `data/versions.json`: Bifrost Foundation 28.0.22.896, live on AppSource (confirmed by Gunnar, 07.12.2026). 28.0.21 was never on AppSource.
 - `data/versions.json`: Projects 28.1.2.55 (released 2026-12-01), live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from the release's app.json.
 - `data/versions.json`: Warehouse 28.3.5.68, Attachments 28.3.4.169 and Inventory 28.3.4.170 (released 2026-12-01), now live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from each release's app.json.
