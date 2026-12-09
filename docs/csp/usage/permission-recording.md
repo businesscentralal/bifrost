@@ -83,4 +83,4 @@ enabled user with `SUPER`, **Finding** says why, and the access stays until some
 ## Next steps
 
 - [Review and confirm a change request](review-change-requests.md)
-- [Onboard and offboard users with role templates](role-templates.md)
+- [Onboard users with role templates](role-templates.md)

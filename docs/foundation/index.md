@@ -29,13 +29,13 @@ Foundation brings the standard Business Central capabilities, grouped by domain:
 | **Purchase** | Purchase quotes, orders and invoices, from the first line to posting |
 | **Customer** | [Credit, sales history, statements and applying payments](./standard-processes/customer-and-vendor-payments.md) |
 | **Vendor** | [Applying payments, and suggesting vendor payments](./standard-processes/customer-and-vendor-payments.md) |
-| **Item** | Availability, inventory and prices |
+| **Item** | [Availability, inventory and prices](./standard-processes/items-prices-number-series.md) |
 | **Finance** | Journals, [bank reconciliation](./standard-processes/index.md), exchange rates and [financial processes](./standard-processes/index.md) |
 | **Inventory** | Item journals |
 | **Projects** | Project journals, and invoicing from a project |
 | **Resources** | Resource journals |
 | **Document** | Approvals of documents |
-| **Incoming** | Incoming documents and their attachments |
+| **Incoming** | [Incoming documents and their attachments](./standard-processes/incoming-documents.md) |
 | **Data** | Reading most of your data, and changing it through a guarded path |
 | **CSV** and **Deleted** | Data exports, and what was deleted, for systems that keep a copy |
 | **ChangeLog** | Who changed what, and restoring earlier values |
