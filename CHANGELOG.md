@@ -36,7 +36,7 @@
 
 ### Changed
 
-- FAQ, *Has Bifröst been penetration tested?*, in English and Icelandic: names Syndis ehf., the white-box test (OWASP Top 10 for web and AI applications), that no severe vulnerabilities were found, and that it is a point-in-time assessment. Gives the test dates (3 to 9 November 2026), the retest (26 November 2026) and the date of the Syndis attestation (30 November 2026). The letter itself is not published.
+- FAQ, *Has Bifröst been penetration tested?*, in English and Icelandic: names Syndis ehf., the white-box test (OWASP Top 10 for web and AI applications), that no severe vulnerabilities were found. Gives the test dates (3 to 9 November 2026), the retest (26 November 2026) and the date of the Syndis attestation (30 November 2026). The letter itself is not published.
 - `data/versions.json`: Projects 28.1.2.55 (released 2026-12-01), live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from the release's app.json.
 - `data/versions.json`: Warehouse 28.3.5.68, Attachments 28.3.4.169 and Inventory 28.3.4.170 (released 2026-12-01), now live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from each release's app.json.
 - FAQ in English and Icelandic: update the ARM consent answer, explain how sign-in tokens are protected, and add answers about assistant access, data, setup, missing companies and timed-out changes.

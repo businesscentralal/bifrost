@@ -183,6 +183,4 @@ test of Bifröst MCP from 3 to 9 November 2026. It covered the OWASP Top 10 for 
 - **Open findings after the retest:** 0 critical, 0 high, 0 medium, 0 low and 0 informational.
 - **Attestation:** Syndis issued a letter of attestation dated 30 November 2026.
 
-The test is a point-in-time assessment. It doesn't guarantee security in the future.
-
 </details>

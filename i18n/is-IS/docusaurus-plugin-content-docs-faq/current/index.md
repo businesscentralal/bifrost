@@ -185,6 +185,4 @@ aðferð 3.–9. nóvember 2026. Prófið náði yfir OWASP Top 10 fyrir vef- og
 - **Opnir veikleikar eftir endurprófun:** 0 critical, 0 high, 0 medium, 0 low og 0 informational.
 - **Staðfesting:** Syndis gaf út staðfestingarbréf dagsett 30. nóvember 2026.
 
-Prófið er mat á einum tímapunkti. Það tryggir ekki öryggi til frambúðar.
-
 </details>
