@@ -27,10 +27,10 @@ Foundation kemur með hefðbundin svið Business Central, flokkuð eftir léni:
 |---|---|
 | **Sales** | Tilboð, pantanir, reikningar og kreditreikningar, frá fyrstu línu til bókunar og sendingar |
 | **Purchase** | Innkaupatilboð, pantanir og reikningar, frá fyrstu línu til bókunar |
-| **Customer** | Hámarksskuld, sölusaga, yfirlit og jöfnun greiðslna |
-| **Vendor** | Jöfnun greiðslna á lánardrottnafærslur |
+| **Customer** | [Hámarksskuld, sölusaga, yfirlit og jöfnun greiðslna](./standard-processes/customer-and-vendor-payments.md) |
+| **Vendor** | [Jöfnun greiðslna og tillaga að lánardrottnagreiðslum](./standard-processes/customer-and-vendor-payments.md) |
 | **Item** | Framboð, birgðir og verð |
-| **Finance** | Færslubækur, bankaafstemming, gengi og [fjármálaferli](./standard-processes/index.md) |
+| **Finance** | Færslubækur, [bankaafstemming](./standard-processes/index.md), gengi og [fjármálaferli](./standard-processes/index.md) |
 | **Inventory** | Birgðabækur |
 | **Projects** | Verkbækur, og reikningar úr verkum |
 | **Resources** | Forðabækur |
@@ -47,6 +47,8 @@ Foundation kemur með hefðbundin svið Business Central, flokkuð eftir léni:
 | **Help** | Hvað er uppsett og hvað hver hluti gerir |
 | **Bifrost** | Staða leyfis og notkun |
 
+Í [Hefðbundnum ferlum](./standard-processes/index.md) er lýst hvaða verk þú getur beðið um og hvað þú yfirferð í Business Central.
+
 **Hvar það stoppar.** Foundation getur lesið flest gögnin þín, en vinnur aðeins þau verk sem það var smíðað fyrir.
 Önnur Bifröst forrit bæta við eigin lénum; sjá
 [Hvað það nær yfir](/documentation/how-it-works/#what-it-covers-and-how-it-grows).
@@ -61,6 +63,7 @@ Settu **Bifrost Foundation** upp frá [AppSource](https://marketplace.microsoft.
 
 - **Hefðbundin ferli:** [Bankaafstemming](./standard-processes/bank-reconciliation.md) og [önnur ferli](./standard-processes/index.md).
 - **Undirbúningur færslubóka:** fylgdu [Undirbúa og yfirfara færslubækur](./journal-preparation.md) áður en almenn færslubók, birgðabók eða verkbók er bókuð.
+- **Greiðslur og jöfnun:** fylgdu [Greiðslum og jöfnun viðskiptamanna og lánardrottna](./standard-processes/customer-and-vendor-payments.md) til að jafna eða afjafna færslur, leggja til lánardrottnagreiðslur og lesa lánamörk, sölusögu og reikningsyfirlit. Önnur [hefðbundin ferli](./standard-processes/) standa við hliðina á henni.
 - **Aðstoðarmaður hjálpar við uppsetningu:** kveiktu tímabundið á [uppsetningarhami](./setup-mode.md).
 - **Síður þess í Business Central** (Bifrost Setup, Bifrost Messages, Reitaaðgangur og hinar) hafa hver sína eigin
   hjálparsíðu.
