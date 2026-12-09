@@ -1,0 +1,96 @@
+---
+title: "Purchase documents"
+sidebar_position: 3
+description: "Prepare purchase documents with an assistant, review and post them, and correct or cancel posted purchase invoices."
+---
+
+Use this guide when you want an assistant to prepare purchase documents in Business Central and you need to review the result before posting. Bifröst Foundation supports purchase quotes, blanket orders, orders, invoices, credit memos and return orders. Your company's purchasing, approval and posting rules still apply.
+
+## Example prompts
+
+Replace the example vendor and item names with your own. The second and third prompts continue from the order created by the first.
+
+- “Create a purchase order for Docs Test Vendor for two units of Docs Test Item at a unit cost of 10 in local currency. Leave it unposted.”
+- “Show me the lines and total including VAT on the purchase order you just created.”
+- “We need three units of Docs Test Item. Compare that with the order and tell me how many more we need to order. Leave the order unchanged.”
+
+## Create and edit
+
+1. Check that the vendor and the items or accounts exist and are available for purchasing. An administrator must prepare the relevant posting groups, VAT posting setup and document number series in **Purchases & Payables Setup**.
+2. Choose the document type. Use a quote to record a vendor’s offer, a blanket order for quantities to call off over time, an order for goods to receive, an invoice to register a vendor invoice, or a credit memo or return order for a credit or return.
+3. Ask the assistant to create the document for the vendor, with the required lines. Specify quantities and, where needed, unit costs, discounts, location, unit of measure and expected receipt dates. Business Central fills in the vendor's defaults.
+4. Open the document in Business Central. Check the vendor, dates, currency, dimensions, line quantities, costs and VAT. Review the vendor's invoice or credit memo number before posting.
+5. Identify the existing document when asking for changes. Asking to create it again creates another document; it does not update the first one.
+
+A document can start with only a header, but it needs lines before release or posting. When the assistant creates a document with lines, invalid lines prevent the whole creation; review the reported problem before trying again.
+
+![An open purchase order for Docs Test Vendor with a Docs Test Item line and quantity two.](/img/guides/en-us/purchase-documents-created-order.png)
+
+## Release, reopen, copy and make order
+
+**Release** makes a prepared document **Released**. Reopen it before editing by choosing **Reopen**, which returns it to **Open**. An open approval request prevents these actions; complete or withdraw the approval request through your company's approval process first. Release does not replace a required approval.
+
+![A released synthetic purchase order with the Reopen action available.](/img/guides/en-us/purchase-documents-released-reopened.png)
+
+Use **Statistics** to review amounts, discounts, VAT and quantities without changing the document. Statistics are totals; posting preview shows the ledger entries that posting would create.
+
+### Copy a document
+
+Ask the assistant to copy an existing purchase document into a new draft, or to add its lines to an existing open draft. Choose whether to copy the header and whether to recalculate the lines using current Business Central rules.
+
+The source stays unchanged. Copying the header requires an empty target, and a document cannot be copied onto itself. Copying adds lines; it does not replace existing lines. Review the resulting vendor, dates, prices, discounts, VAT and dimensions before releasing or posting.
+
+### Make an order
+
+- **From a quote:** **Make Order** creates a purchase order with the quote's lines and removes the quote. Continue with the new order number.
+- **From a blanket order:** set **Qty. to Receive** for the quantities to call off, then use **Make Order**. Only lines with a positive quantity to receive are included. The blanket order remains, and the converted lines' quantity to receive becomes zero. Set that quantity again for the next call-off. Quantity received increases when the resulting order is received.
+
+Neither conversion posts the order. A quote or blanket order must become an order before it can be posted or its posting preview can be run.
+
+![The purchase order created from a synthetic purchase quote, retaining its vendor and item line.](/img/guides/en-us/purchase-documents-copy-make-order.png)
+
+## Preview and post
+
+1. Review the document and run **Preview Posting**. It shows the entries that would be created and rolls the preview back: it creates no posted documents and leaves the header unchanged. There must be something to post on the lines.
+2. Resolve missing setup, blocked vendors or items, dimension errors and date restrictions. A successful preview does not mean that workflow approval has been granted.
+3. Complete any required approval and release the document. Review the intended receipt, invoice or return quantities.
+4. Confirm the document and the intended posting before asking the assistant to post. For an order, decide whether to receive, invoice, or do both. For a return order, decide whether to ship the return, credit it, or do both. If neither part is specified, the result follows the document's posting settings; do not rely on an assumed default.
+5. Open the resulting posted documents and inspect the vendor ledger entry for an invoice or credit memo. The assistant's answer identifies the posted invoice or credit memo. For an order or return order, it also identifies the receipt or return shipment when that part is posted. Use **Find entries** in Business Central to review related documents and ledger entries.
+
+![Posting preview lists the ledger entries for the synthetic purchase invoice without committing them.](/img/guides/en-us/purchase-documents-posting-preview.png)
+
+The Web Client asks for confirmation before posting the invoice. Review the document and the intended effect before confirming.
+
+![The Web Client asks whether to post the synthetic purchase invoice, with Yes and No choices.](/img/guides/en-us/purchase-documents-before-posting.png)
+
+![Find entries connects the synthetic posted purchase invoice number to its vendor ledger entry and other posted entries.](/img/guides/en-us/purchase-documents-posted-invoice-ledger.png)
+
+Posting changes the books and cannot be undone by reopening the original document. Fully posted orders and return orders are removed. If a request times out or the result is unclear, check the posted documents and ledger entries before trying again.
+
+## Correct or cancel posted documents
+
+Posted invoices and credit memos are accounting records. Correction creates offsetting documents; it does not edit the posted amounts in place.
+
+| What you need | Result |
+|---|---|
+| Cancel a posted purchase invoice | A purchase credit memo is posted and applied to the invoice, and the invoice is marked cancelled. No replacement draft is created. |
+| Correct a posted purchase invoice | The invoice is cancelled with a posted credit memo, and a new draft purchase invoice is copied from it. Review, change and approve the draft before posting it separately. |
+| Cancel a posted purchase credit memo | A purchase invoice is posted to offset the credit memo, and the credit memo is marked cancelled. No replacement draft is created. This is available only for a credit memo that itself cancelled a posted purchase invoice. |
+
+![The posted purchase credit memo created to cancel the synthetic purchase invoice.](/img/guides/en-us/purchase-documents-cancelled-invoice.png)
+
+![The open replacement purchase invoice created by correcting the second synthetic posted invoice.](/img/guides/en-us/purchase-documents-corrected-invoice.png)
+
+For invoice cancellation or correction, the invoice must not already be cancelled or paid, and Business Central must allow the operation. Check the vendor, items, applications and open posting period. The cancelling credit memo is a real posting.
+
+For credit memo cancellation, the credit memo must not already be cancelled or applied to another entry besides the invoice it cancelled. An applicable purchase invoice approval workflow prevents the assistant from posting the offsetting invoice in one action. Have the responsible purchaser and approver handle an offsetting invoice through the normal approval process instead.
+
+After a successful cancellation or correction, use the returned document numbers to review the result. Do not repeat the original request: it has already changed the books.
+
+## Permissions and limits
+
+The identity used by the assistant needs access to Bifröst and the relevant purchasing data. Posting, posting preview, correction and cancellation require the **G/L Posting Gate** as well as the necessary Business Central access. The **Item Posting Gate** concerns item journals; it does not replace the G/L gate for purchase documents containing item lines. An administrator assigns gates explicitly, including to administrators who need them.
+
+Field restrictions can limit what the assistant may change or display. A missing amount in an answer does not mean zero. If a change is refused, read the reason and check the document's current state before retrying.
+
+See [Permission sets and gates](/documentation/end-customers/permissions/) for access setup and [Control what agents read and change](/documentation/end-customers/data-access/) for field restrictions. Return to the [Foundation overview](/foundation/) for other capabilities.

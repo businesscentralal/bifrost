@@ -1,0 +1,14 @@
+{
+  "sidebar.default.category.Usage guide": {
+    "message": "Notkunarleiðbeiningar",
+    "description": "The label for category 'Usage guide' in sidebar 'default'"
+  },
+  "sidebar.default.category.Usage guide.link.generated-index.title": {
+    "message": "Notkunarleiðbeiningar",
+    "description": "The generated-index page title for category 'Usage guide' in sidebar 'default'"
+  },
+  "sidebar.default.category.Usage guide.link.generated-index.description": {
+    "message": "Fylgdu þjónustuverki frá tilboði að bókuðum reikningi og afturkallaðu afhendingar þegar skilyrði leyfa.",
+    "description": "The generated-index page description for category 'Usage guide' in sidebar 'default'"
+  }
+}

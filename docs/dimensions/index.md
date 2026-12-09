@@ -21,7 +21,7 @@ An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start
 ## What you can do
 
 - **Find posted entries and documents** by document number, posting date, source number or their current dimensions, including entries where a dimension is missing. Search one table, or search a document number across every supported table. Ask for the document lines when you need them. Finding changes nothing.
-- **Preview a correction.** Name the entries or documents and the dimensions to set or remove. You see each row's old and new dimensions, which rows would be corrected, skipped or refused and why, and the totals. A previewed document header carries the change to its lines and, when you select by document number, to that document's ledger entries. A line or entry with dimensions of its own, different from the header's, is skipped. The preview changes no entries.
+- **Preview a correction.** Name the entries or documents and the dimensions to set or remove. You see each row's old and new dimensions, which rows would be corrected, skipped or refused and why, and the totals. A previewed document header carries the change to its lines and, when you select by document number, to that document's ledger entries. A line or entry with dimensions of its own, different from the header's, is skipped. When you select by document number and a row of the document is refused, the whole document is refused unless you allow a partial correction. The preview changes no entries.
 - **Run a previewed correction.** Only rows the preview marked as correctable are written. The app sets the new dimension set and the global and shortcut dimension fields on each row, and logs every row. When G/L entries change, analysis views that include a changed dimension are updated.
 - **Run a large correction in the background.** Above the background threshold, the correction is logged as running and written in batches. You get the correction number at once and follow it in the correction history.
 - **Read the correction history.** List corrections newest first, filtered by status, user and date, or open one with its row counts per table and, on request, each line's old and new dimensions.
@@ -51,6 +51,9 @@ A correction changes posted data. Preview it first and check every row:
 - **The preview expires.** It is valid for 30 minutes, and only while the selected rows stay as they were. If a row's dimensions change in the meantime, the run is refused and you preview again.
 - **Size limits.** A preview is limited to 5,000 rows unless you ask for a different limit. Narrow the selection if it is refused.
 - **Reason.** When the setup requires a reason, a preview, run or undo without one is refused.
+- **Whole documents.** When you select by document number, one refused row refuses the whole request and nothing is written or logged. You can allow a partial correction instead: only the rows that pass are corrected, and the document then keeps different dimensions on different rows. Use the same choice in the preview and the run. A selection of individual entries is checked row by row.
+- **Posting period.** Rows with a posting date outside the allowed posting period are refused. The period comes from **General Ledger Setup**, or from your own period in **User Setup** when one is set there. The refusal names the date and the period. Open the period, or correct only rows inside it.
+- **Request errors.** Every wrong value in a request is reported at once, with the value that was sent and what was expected, so you can correct them together.
 
 What happens if a run fails:
 
@@ -62,7 +65,8 @@ Undo is refused, and nothing is written, when:
 - the correction is still running or has already been undone;
 - it has no logged rows;
 - a logged row no longer exists or has been changed by a later correction or posting (the rows are listed). Undo the later correction first, or correct those rows with a new preview and run;
-- the old dimensions use a blocked dimension or value, or a dimension on a blocked list. There is no override.
+- the old dimensions use a blocked dimension or value, or a dimension on a blocked list. There is no override;
+- a logged row has a posting date outside the allowed posting period.
 
 The app adds no pages of its own. Review the results on the standard pages, such as **General Ledger Entries**, **Customer Ledger Entries**, **Vendor Ledger Entries** and the posted documents, with **Dimensions** on an entry or line, and on **Analysis Views**. The correction log is kept by the app and read through the correction history. It is separate from Business Central's own **Dimension Corrections** page.
 
