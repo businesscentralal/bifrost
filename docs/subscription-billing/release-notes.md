@@ -10,6 +10,18 @@ description: "What changed in each version of Bifröst Subscription Billing publ
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Subscription Billing published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.0.4 — DATE
+
+### Added
+
+- **Set up Subscription Billing** opens from **Bifröst** under **Related**, right after **Bifrost Setup**, in English and Icelandic.
+- Your AI assistant can check whether Subscription Billing is ready in the company: whether the contract number series are set, where to set them and what to do next, in English and Icelandic.
+
+### Changed
+
+- When updating the dates of contract lines is refused for lack of permission, the answer now tells you to ask a Business Central administrator to run or schedule the update from **Job Queue Entries**. It no longer suggests further permissions.
+- Bifröst Subscription Billing now needs Business Central 28.2 or later (before: 28.3) and Bifröst Foundation 28.0.22 or later.
+
 ## 28.0.3 — 22 November 2026
 
 ### Bug-fix release
