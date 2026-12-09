@@ -41,4 +41,4 @@ Ný viðbót lína býr til fleiri línur. Fjarlæging lína eyðir aðeins lín
 
 Forritið bætir engum síðum við. Yfirfarðu niðurstöðurnar á stöðluðum sjálfbærnisíðum, til dæmis **Sjálfbærnireikningar**, **Sjálfbærnibók**, **Sjálfbærniskorkort** og **Sjálfbærnifærslur**.
 
-Næst: fylgdu [notkunardæmunum](./user-scenarios.md), eða lestu [útgáfuskýringarnar](./release-notes.md).
+Næst: fylgdu [notkunardæmunum](./user-scenarios.md), eða lestu [útgáfuskýringarnar](/sustainability/release-notes/).
