@@ -69,12 +69,18 @@ varðandi verð.
 | Skref | Hvað | Hver |
 |---|---|---|
 | 1 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, og settu síðan upp **Bifrost Inventory**. | Kerfisstjóri Business Central |
-| 2 | Opnaðu **Uppsetning birgða** og athugaðu á hvaða sviðum af fimmtán er kveikt í þessu fyrirtæki. Í fyrirtæki sem var til fyrir þessa útgáfu kveikir kerfisstjóri hér á fjórum nýjustu sviðunum (vörutilvísunum, framboði, kostnaðarauka og vöruflokkum). | Kerfisstjóri Business Central |
+| 2 | Opnaðu **Uppsetning birgða** og yfirfarðu birgðasvið fyrirtækisins. Notaðu Tillögu að uppsetningu til að skoða tillögu áður en þú samþykkir hana eða veldu sviðin sjálf. | Kerfisstjóri Business Central |
 | 3 | Gakktu úr skugga um að fólk og þjónustur sem kalla á forritið hafi `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst; Bifröst birgðir bæta heimildum sínum við þau söfn. | Kerfisstjóri Business Central |
 | 4 | Úthlutaðu **Bókunarhlið birgða** (`BIFROST InvPost ori`) aðeins þeim sem mega bóka flutnings- og samsetningarpantanir, bóka eða forskoða endurflokkunar- og endurmatsbækur, keyra kostnaðarleiðréttingu eða bóka birgðakostnað í fjárhag. | Kerfisstjóri Business Central |
 | 5 | Athugaðu uppsetninguna í Business Central sem verkin þurfa: birgðageymslur og flutningsleiðir, samsetningaruppsetningu, vörurakningarkóta, bókarsniðmát og -keyrslur, birgðatímabil og bókunaruppsetningu. | Kerfisstjóri Business Central eða samstarfsaðili |
 
 Hjálp uppsetningarsíðunnar segir nánar frá: [Uppsetning birgða](/help/inventory/inventory-setup/).
+
+## Notkunarleiðbeiningar {#usage-guide}
+
+- [Setja upp Bifröst birgðir](usage/inventory-setup.md): farðu í gegnum hjálpina og yfirfarðu tillögur að sviðum.
+- [Áætla og panta vörur](usage/planning-and-ordering.md): yfirfarðu tillögur áður en pantanir eru stofnaðar.
+- [Talningar, flutningar, frátektir og skil](usage/stock-counts-and-moves.md): athugaðu magn og fylgdu skjölum eftir til bókunar.
 
 ## Gott að vita {#good-to-know}
 
@@ -84,8 +90,9 @@ Hjálp uppsetningarsíðunnar segir nánar frá: [Uppsetning birgða](/help/inve
   endurflokkunar- og endurmatsbækur, keyra kostnaðarleiðréttingu og bóka birgðakostnað í fjárhag þarf
   `BIFROST InvPost ori` til viðbótar við lestrar- og skrifheimildirnar. Samþætting getur stofnað og
   losað skjöl án þess að geta bókað þau.
-- **Slökkva má á hverju sviði.** Svið sem slökkt er á í **Uppsetning birgða** er ekki boðið
-  aðstoðarmönnum í því fyrirtæki, og aðgerðir þess svara með villu sem segir frá því. Slökkt er á sviði endurflokkunar þar til kerfisstjóri kveikir á því.
+- **Slökkva má á hverju sviði.** Svið sem slökkt er á í **Uppsetning birgða** er ekki á lista
+  aðstoðarmanna í því fyrirtæki. Rofinn stýrir því hvað er sýnt; heimildir Business Central
+  stýra aðgangi þegar aðgerð er kölluð.
 - **Sumum töflum er aðeins breytt með þessum aðgerðum.** Aðstoð getur ekki breytt vörueigindagögnum,
   vörurakningarlínum, frátektarfærslum, vöruflokkum, úthlutun kostnaðarauka eða Uppsetningu birgða í gegnum almennar gagnaaðgerðir
   Bifröst; hún notar aðgerðir þessa forrits, sem halda eigin athugunum Business Central.
