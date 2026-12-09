@@ -26,6 +26,8 @@ let pages = 0;
 for (const [locale, other] of pairs) {
   for (const file of await walk(path.join(build, locale))) {
     pages++;
+    // Listing pages are AppSource copy sheets: their absolute URLs are pasted into the marketplace verbatim.
+    if (/[\\/]listing[\\/]index\.html$/.test(file)) continue;
     const html = await readFile(file, 'utf8');
     for (const m of html.matchAll(/<a\b[^>]*?\shref="([^"]+)"[^>]*>/g)) {
       const tag = m[0];
