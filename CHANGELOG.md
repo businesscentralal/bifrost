@@ -3,6 +3,8 @@
 ## [Unreleased]
 
 ### Added
+- Language Models usage guides in English and Icelandic: model setup, user access, usage history, compression and retention, linked from the overview and chat guide, with paired English and Icelandic screenshots (wizard, model list and card, usage log, daily usage, usage setup, chat on a sales order and on General Ledger Entries) and Example prompts sections. No AL objects added.
+
 
 - Subcontracting usage guide in English and Icelandic (businesscentralal/bc-origo-bifrost-subcontracting#43): plan, order and dispatch, and costs and work in progress, with example prompts. Setup includes a calculated work center calendar and refreshing the firm planned order before release. Bilingual captures show the created order and dispatch list, operation costs before and after pricing, and populated WIP entries. Reopening requires posted output. The prompts cover the six guide actions. No objects added.
 - Foundation Setup Mode chapter in English and Icelandic (`docs/foundation/setup-mode.md`): what it is, who can turn it on, the wizard, what it opens and keeps closed, ending it and refusals, verified example prompts, with 14 screenshots (1033 and 1039) and links from the Foundation overview and the administrator guide (core#1781).
