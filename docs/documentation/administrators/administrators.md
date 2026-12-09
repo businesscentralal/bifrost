@@ -34,6 +34,10 @@ Don't give users with SUPER access through Bifröst: SUPER passes every gate and
 Why, and what to do instead: [Permission sets and gates](/documentation/end-customers/permissions/).
 :::
 
+## Setup Mode
+
+To let an assistant help you set Bifröst up, turn on [Setup Mode](/foundation/setup-mode/) for a limited time, from **Actions › Start Setup Mode…** on Bifrost Setup. It opens the setup tables for sources you approve during the window, and ends by itself.
+
 ## Users and agents
 
 **Setup › User Setup** lists every user of Bifröst in the company. Open a user to set:

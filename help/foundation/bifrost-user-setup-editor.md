@@ -5,11 +5,15 @@ title: "User Setup Editor"
 
 The **User Setup Editor** allows you to configure per-user settings for Bifröst. This includes the user's group, charge type and session source approval, a monthly message quota, the user's own field access rules, linking your user to specific business records and defining a custom system prompt.
 
+## Add a user in advance
+
+A Bifröst administrator, or a user with the SUPER permission set, opens this editor with **New** on [Bifrost User Setup](/help/foundation/bifrost-user-setup-list/) to create setup for an existing Business Central user before that user's first use. Choose the user in **User**. The setup gets the same defaults as automatic creation, including **Charge Type** and the initial monthly quota. You can then set the group, the system prompt and the quotas. First use keeps the pre-added setup, and other users cannot add setup manually. See [When a row is created](/help/foundation/bifrost-user-setup-list/#when-a-row-is-created).
+
 ## General
 
 | Field | Description |
 | --- | --- |
-| **User** | The user whose setup you are editing. |
+| **User** | The user whose setup you are editing. When an administrator adds a user with **New** on [Bifrost User Setup](/help/foundation/bifrost-user-setup-list/), choose an existing Business Central user who has no setup yet; the other fields stay locked until you do. |
 | **Group Code** | The group of this user or application. Empty uses the default group. Only a user who may change groups can change it. |
 | **Has Field Access Entry** | Read-only. Whether the user has Field Access lines of its own. Own lines replace all the field access rules of the group. |
 | **Effective Prompt Source** | Read-only. Whether the system prompt comes from the user, from the user's group or from the default group. |
