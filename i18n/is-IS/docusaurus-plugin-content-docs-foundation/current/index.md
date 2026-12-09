@@ -59,7 +59,9 @@ Settu **Bifrost Foundation** upp frá [AppSource](https://marketplace.microsoft.
 
 ## Gott að vita {#good-to-know}
 
+- **Hefðbundin ferli:** [Bankaafstemming](./standard-processes/bank-reconciliation.md) og [önnur ferli](./standard-processes/index.md).
 - **Undirbúningur færslubóka:** fylgdu [Undirbúa og yfirfara færslubækur](./journal-preparation.md) áður en almenn færslubók, birgðabók eða verkbók er bókuð.
+- **Aðstoðarmaður hjálpar við uppsetningu:** kveiktu tímabundið á [uppsetningarhami](./setup-mode.md).
 - **Síður þess í Business Central** (Bifrost Setup, Bifrost Messages, Reitaaðgangur og hinar) hafa hver sína eigin
   hjálparsíðu.
 - **Annað er eins fyrir öll Bifröst forrit:** hvernig það virkar, notkun, rekstur og heimildir eru undir

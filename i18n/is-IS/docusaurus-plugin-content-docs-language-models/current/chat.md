@@ -45,6 +45,25 @@ fylgir spjallið þér og byrjar nýtt samtal um hana.
 
 ![Spjallið opnað á heilli síðu með Fókus](/img/language-models/is-is/chat-focus.png)
 
+### Finna spjall á söluskjali eða færslusíðu {#find-chat-on-a-sales-document-or-entry-page}
+
+Opnaðu síðuna sem þú vinnur á og stækkaðu upplýsingareitinn. Þessi síðuheiti hjálpa þér að finna réttu færsluna:
+
+| Verksvið | Síður með spjalli |
+|---|---|
+| Viðskiptamenn, lánardrottnar og vörur | Listar og spjöld viðskiptamanna, lánardrottna og vara |
+| Sala | Sölutilboð, sölupantanir, sölureikningar, sölukreditreikningar og söluskilapantanir, bæði listar og skjöl |
+| Innkaup | Innkaupatilboð, innkaupapantanir, innkaupareikningar, innkaupakreditreikningar og innkaupaskilapantanir, bæði listar og skjöl |
+| Fjármál | Fjárhagsfærslur, viðskiptamannafærslur, ítarlegar viðskiptamannafærslur, lánardrottnafærslur, VSK-færslur og bankareikningsfærslur |
+| Birgðir | Vörufærslur og virðisfærslur |
+| Innkomin skjöl | Listi innkominna skjala og einstakt innkomið skjal |
+
+Veldu sölupöntunina áður en þú spyrð um línur hennar. Í fjárhagsfærslum velurðu færsluna sem þú vilt ræða og tilgreinir dagsetningar eða reikningsbil í spurningunni. Spjallið fylgir valinni færslu. Athugaðu hvaða gögn svarið nær yfir áður en þú notar það.
+
+![Spjalla með Bifröst á sölupöntun 1001 fyrir Leiðbeiningar ehf.](/img/guides/is-is/language-models-chat-sales-order.png)
+
+![Spjalla með Bifröst við fjárhagsfærslur, við hliðina á valinni desemberfærslu](/img/guides/is-is/language-models-chat-gl-entries.png)
+
 ## Áður en þú byrjar {#before-you-start}
 
 Spjallið birtist aðeins þegar allt eftirfarandi er til staðar. Fram að því sést það ekki á síðunum hér fyrir
@@ -91,6 +110,16 @@ Góð spurning segir hvað þú vilt vita og um hvað: *„Hvaða reikningar þe
 elstu fyrst?“*, *„Vantar eitthvað á lager fyrir þessa pöntun?“*, *„Taktu þessar færslur saman eftir
 reikningum.“*
 
+## Dæmi um kvaðningar {#example-prompts}
+
+Skrifaðu þetta í spjallið á síðunni sem nefnd er í sviga, eða lagaðu það að þínum eigin færslum:
+
+- **Lesa** (viðskiptamannaspjald): „Hver er staða þessa viðskiptamanns og hversu mikið af henni er gjaldfallið?“
+- **Lesa** (sölupöntun): „Vantar eitthvað á lager fyrir þessa pöntun?“
+- **Aðgerð** (sölupöntun): „Bættu athugasemdarlínu við þessa pöntun um að viðskiptamaðurinn hafi beðið um afhendingu á föstudag.“ Aðstoðarmaðurinn segir hvað hann ætlar að skrifa og bíður eftir staðfestingu þinni.
+- **Rökstuðningur** (sundurliðun fjárhagsfærslna): „Taktu þessar færslur saman eftir reikningum og segðu mér hvaða reikningur hreyfðist mest.“
+- **Rökstuðningur** (viðskiptamannaspjald): „Hvaða reikninga þessa viðskiptamanns ætti ég að innheimta fyrst og hvers vegna?“
+
 ## Svör sem þú getur treyst {#answers-you-can-trust}
 
 - **Tölur koma úr gögnum sem lesin voru í þessari umferð.** Aðstoðarmanninum er sagt að nefna aldrei
@@ -124,3 +153,5 @@ reikningum.“*
 - [Spjalla með Bifröst](/help/language-models/bifrost-chat/): hjálp spjallsins sjálfs
 - [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/): veita, líkan, lykill, samhengistákn og hæfni
 - [Notkun og reikningsfærsla](/licensing/usage-and-billing/): hvernig köll spjallsins eru talin
+
+Stjórnendur finna skref fyrir skref leiðbeiningar í [Setja upp mállíkön](/language-models/usage/model-setup/) og [Notkun, mörk og skrár](/language-models/usage/usage-and-limits/).
