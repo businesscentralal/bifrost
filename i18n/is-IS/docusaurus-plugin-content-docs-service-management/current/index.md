@@ -4,31 +4,31 @@ title: "Bifröst þjónustustjórnun"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Þjónustupantanir, úthlutun, bókun, lánstæki, þjónustutilboð og þjónustusamningar í Business Central úr aðstoð eða samþættingu."
+description: "Þjónustupantanir, úthlutun, bókun, lánsbúnaður, þjónustutilboð og þjónustusamningar í Business Central úr aðstoð eða samþættingu."
 ---
 
 # Bifröst þjónustustjórnun
 
-Bifröst þjónustustjórnun gerir þjónustuteymum kleift að keyra þjónustustjórnun Business Central úr aðstoð eða samþættingu: gefa út og opna aftur þjónustupantanir, úthluta auðlindum, breyta tilboðum í pantanir, bóka og afturkalla þjónustuvinnu, lána lánstæki og keyra reikningagerð þjónustusamninga. Hún notar staðlaða þjónustustjórnunarrökfræði Business Central, svo niðurstöðurnar birtast á stöðluðum þjónustusíðum.
+Bifröst þjónustustjórnun gerir þjónustuteymum kleift að keyra þjónustustjórnun Business Central úr aðstoð eða samþættingu: gefa út og opna aftur þjónustupantanir, úthluta forða, breyta tilboðum í pantanir, bóka og afturkalla þjónustuvinnu, lána lánsbúnað og keyra reikningagerð þjónustusamninga. Hún notar staðlaða þjónustustjórnunarrökfræði Business Central, svo niðurstöðurnar birtast á stöðluðum þjónustusíðum.
 
 Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).
 
 ## Hvað þú getur gert {#what-you-can-do}
 
 - **Gefið út og opnað aftur þjónustupantanir**, með eigin athugunum Business Central.
-- **Úthlutað auðlind eða auðlindahópi** á þjónustuhlutalínu, eða úthlutað aftur. Þjónustusvæði utan þess sem er sett upp fyrir pöntunina er hafnað nema þú samþykkir það sérstaklega.
+- **Úthlutað forða eða forðaflokki** á þjónustuvörulínu, eða úthlutað aftur. Þjónustusvæði utan þess sem er sett upp fyrir pöntunina er hafnað nema þú samþykkir það sérstaklega.
 - **Breytt þjónustutilboði í þjónustupöntun.**
-- **Fengið tillögur um auðlindir og lausnir á bilunum.** Raðaðu auðlindum fyrir þjónustuhlutalínu eftir hæfni, þjónustusvæði og lausum tímum á tímabili, og raðaðu lausnarkóðum eftir bilanakóðum og þjónustuhlutaflokki. Tillögur breyta engu.
-- **Leiðrétt verð** á þjónustulínum einnar þjónustuhlutalínu út frá þjónustuverðflokki, með forskoðun og endurstillingu.
+- **Fengið tillögur um forða og lausnir á bilunum.** Raðaðu forða fyrir þjónustuvörulínu eftir hæfni, þjónustusvæði og lausum tímum á tímabili, og raðaðu lausnarkóðum eftir bilanakóðum og þjónustuvöruflokki. Tillögur breyta engu.
+- **Leiðrétt verð** á þjónustulínum einnar þjónustuvörulínu út frá þjónustuverðflokki, með forskoðun og endurstillingu.
 - **Bókað þjónustupantanir** (afhenda, reikningsfæra, afhenda og reikningsfæra, eða afhenda og nota), forskoðað bókunina fyrst og **afturkallað** bókaðar afhendingar- eða notkunarlínur.
 - **Reikningsfært án pöntunar**: safnað samræmanlegum afhendingum á einn reikning, forskoðað bókun og bókað reikninga eða kreditreikninga.
-- **Lánað og tekið á móti lánstækjum** gegn opnum pöntunarlínum, bókuðum afhendingarlínum eða lánstækjanúmerum.
+- **Lánað lánsbúnað** á þjónustuvörulínum pantana og **tekið við skilum** með pöntunarlínu, bókaðri afhendingarlínu eða númeri lánshlutar.
 - **Keyrt þjónustusamninga**: breytt samningstilboði, undirritað, læst og opnað samning og stofnað reikninga, þjónustupantanir eða kreditreikning fyrir afmarkaðan hóp samninga. Skjölin eru stofnuð óbókuð og samningslínurnar haldast.
 
 ## Áður en þú byrjar {#before-you-start}
 
 1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.
-2. Settu upp Bifröst þjónustustjórnun. Þjónustustjórnun er hluti af grunnforriti Business Central og krefst Premium-leyfis fyrir notendur sem vinna með hana. Láttu kerfisstjóra setja upp þjónustustjórnun í Business Central: þjónustuuppsetningu, númeraraðir, þjónustuhlutaflokka, verðflokka, svæði, hæfni og samningssniðmát eftir því sem þú notar þau.
+2. Settu upp Bifröst þjónustustjórnun. Þjónustustjórnun er hluti af grunnforriti Business Central og krefst Premium-leyfis fyrir notendur sem vinna með hana. Láttu kerfisstjóra setja upp þjónustustjórnun í Business Central: þjónustuuppsetningu, númeraraðir, þjónustuvöruflokka, verðflokka, svæði, hæfni og samningssniðmát eftir því sem þú notar þau.
 3. Biddu kerfisstjórann um fullt heimildasett forritsins og þær heimildir í Business Central sem þjónustuvinnan krefst. Heimildasettið til lestrar getur ekki breytt neinu. Bókun krefst sérstakrar bókunarheimildar sem er ekki hluti af fullu heimildasetti eða lestrarsetti.
 4. Prófaðu vinnuna fyrst með sýnigögnum og yfirfarðu niðurstöðurnar í Business Central.
 
@@ -40,4 +40,4 @@ Samningakeyrslur eru afmarkaðar: þú tilgreinir samningana og væntanlegan fj�
 
 Forritið bætir engum síðum við. Yfirfarðu niðurstöðurnar á stöðluðum síðum þjónustustjórnunar, til dæmis **Þjónustupantanir**, **Þjónustutilboð**, **Þjónustusamningar** og **Bókaðar þjónustuafhendingar**.
 
-Næst: fylgdu [notkunardæmunum](./user-scenarios.md), eða lestu [útgáfuskýringarnar](/service-management/release-notes/).
+Næst: fylgdu leiðbeiningunum [Þjónustupantanir frá tilboði að reikningi](./usage/service-orders.md), skoðaðu [notkunardæmin](./user-scenarios.md) eða lestu [útgáfuskýringarnar](./release-notes.md).
