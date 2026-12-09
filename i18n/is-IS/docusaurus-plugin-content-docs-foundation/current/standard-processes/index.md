@@ -15,7 +15,7 @@ Foundation notar viðskiptareglur Business Central við framkvæmd verkanna. Ni�
 |---|---|---|
 | [Bankaafstemming](./bank-reconciliation.md) | Undirbúa afstemmingu, tengja færslur og bóka afstemminguna. | Línur bankaafstemmingar, mismun og bókað bankareikningsyfirlit. |
 | Samþykktir skjala | Óska eftir samþykki, samþykkja, hafna, úthluta öðrum samþykkt eða afturkalla samþykktarbeiðni. | Stöðu skjalsins og samþykktarfærslur. |
-| Tilkynningar og drög að tölvupósti | Taka við tilkynningum og útbúa drög að tölvupósti. | Tilkynningar og drög að tölvupósti áður en hann er sendur. |
+| [Tilkynningar og drög að tölvupósti](./notifications-and-email-drafts.md) | Taka við tilkynningum og útbúa drög að tölvupósti. | Tilkynningar og drög að tölvupósti áður en hann er sendur. |
 | Greiðslur viðskiptamanna og lánardrottna | Jafna færslur, afturkalla jöfnun og undirbúa greiðslutillögur til lánardrottna. | Viðskiptamanna- eða lánardrottnafærslur og greiðslubók. |
 | Söluskjöl | Undirbúa, gefa út og bóka söluskjöl og vinna með bókuð skjöl. | Línur og stöðu skjals, ásamt bókuðu skjali og færslum sem verða til. |
 | Innkaupaskjöl | Undirbúa, gefa út og bóka innkaupaskjöl og vinna með bókuð skjöl. | Línur og stöðu skjals, ásamt bókuðu skjali og færslum sem verða til. |
@@ -37,6 +37,8 @@ Greiðslutillaga sendir ekki greiðslu í banka. Til þess bær einstaklingur yf
 5. Endurnýjaðu viðkomandi síðu í Business Central og athugaðu stöðuna og færslurnar sem urðu til. Ef beiðni mistekst eða rennur út á tíma skaltu athuga niðurstöðuna áður en þú reynir aftur.
 
 ## Leiðbeiningar um ferli {#process-guides}
+
+- [Tilkynningar og drög að tölvupósti](./notifications-and-email-drafts.md): Taktu við samþykktartilkynningum og yfirfarðu tölvupóstsdrög áður en þú sendir.
 
 - [Undirbúa og yfirfara færslubækur](../journal-preparation.md): undirbúa línur í almennri færslubók, birgðabók og verkbók, breyta bókarkeyrslu og yfirfara fyrir bókun.
 - [Greiðslur og jöfnun viðskiptamanna og lánardrottna](customer-and-vendor-payments.md): jafna og afjafna færslur, leggja til lánardrottnagreiðslur og skoða lánamörk, sölusögu og reikningsyfirlit.
