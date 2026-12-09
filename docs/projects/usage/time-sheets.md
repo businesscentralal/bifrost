@@ -1,0 +1,63 @@
+---
+title: "Time sheets"
+sidebar_position: 2
+---
+
+Use this guide to take a week's work from a time sheet through approval and posting. Employees record their own work, approvers check it, and the back office posts approved work and usage.
+
+## Prepare the resource and period
+
+1. Have an administrator set up the employee's resource with **Use Time Sheet**, a time-sheet owner and an approver. Use the unit of measure intended for the hours being recorded.
+2. Check that the user has the permissions for their part of the process: recording, approval or posting. The owner and approver must be different people for the assistant's approval process.
+3. Check the **Time sheets** switch in [Projects Setup](/help/projects/projects/). Enable **Time sheet usage** too if people will record parts or other resource usage.
+
+## Create and fill a time sheet
+
+1. Create the time sheet for the resource and week, using **Create Time Sheets** or your assistant. An administrator can create sheets for the resources and periods they manage.
+2. Open the time sheet and check its resource and dates.
+3. Add the work lines, with the project and task where appropriate. Enter the hours against the correct days, or ask your assistant to record them.
+4. Check the line descriptions and totals. When copying a previous sheet, check the hours separately rather than assuming last week's hours apply again.
+5. Submit the completed lines for approval. When using an assistant, only the sheet's owner can submit its lines.
+
+![Time sheet with the site inspection submitted and the dock visit still open](/img/guides/en-us/projects-time-sheets-time-sheet.png)
+
+## Approve or reject
+
+1. As the named approver, open the time sheets awaiting your decision, or ask your assistant to show them.
+2. Check the work, dates and hours. Approve the lines that are correct.
+3. Reject a line that needs correction and give the owner a useful reason. The owner checks the comments, corrects the work and submits it again.
+4. Check the status before moving on. Submission alone is not approval, and approval alone does not post the work.
+
+![Manager time sheet for the same week, with submitted and open lines](/img/guides/en-us/projects-time-sheets-approval.png)
+
+## Follow usage lines
+
+Parts, kilometres and other resource usage are separate from the hours. Ask the assistant to record the item or resource, quantity and date against the time sheet. For parts from a van, set up the [technician's location](field-service.md) first.
+
+1. As the owner, check the usage and submit it.
+2. As the named approver, check and approve or reject it. The owner cannot approve their own usage.
+3. Open [Time Sheet Usage Lines](/help/projects/ts-usage-lines/) to check the result. It is a read-only list; recording and approval happen through the assistant or integration.
+
+![Usage line recorded for the synthetic technician](/img/guides/en-us/projects-time-sheets-usage-lines.png)
+
+## Transfer and post
+
+1. Have the back office transfer approved hours to a project journal and approved usage to the appropriate journal.
+2. Check the journal before posting: the posting date, project and task, item or resource, quantity, location and any tracking details.
+3. Post the journal in Business Central. Usage linked to a project goes to a project journal; other item or resource usage goes to its corresponding journal.
+4. Check the usage line's status after posting. **Transferred** means a journal line exists; **Posted** means posting has completed. Deleting an unposted journal line returns its usage to **Approved**.
+5. Archive a completed time sheet when the period is finished and the work has been posted.
+
+If posting fails, correct the reported journal problem before trying again. Do not create another copy of the usage just because a transferred line is not yet posted.
+
+## Example prompts
+
+The owner and the approver must be different people before the assistant can approve a line. These examples were checked with a synthetic technician.
+
+- Show the time sheet for technician B140TECH for the week of 7 December 2026 and the status of each line.
+- Enter four hours of site inspection for technician B140TECH on project B140, task 1100, and submit that line.
+- The owner and the approver on that time sheet are the same person. Which lines are waiting for approval, and why should the assistant not approve them?
+
+## Next steps
+
+See [Projects, tasks and planning lines](projects-and-planning.md) for invoicing, or [Field visits and follow-ups](field-service.md) for time recorded during a visit. The [usage-line help](/help/projects/ts-usage-lines/) explains each status and field.
