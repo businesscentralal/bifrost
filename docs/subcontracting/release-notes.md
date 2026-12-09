@@ -10,7 +10,7 @@ description: "Customer-facing changes in Bifröst Subcontracting."
 
 These notes help production planners, buyers and administrators review what the app changes. To check your installed version, open **Extension Management** in Business Central.
 
-## 28.0.0 — date set at release
+## 29.0.0 — 7 December 2026
 
 ### Initial capabilities
 

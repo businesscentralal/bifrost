@@ -102,3 +102,10 @@ standard Business Central job queue permissions.
   itself through `Help.Implementation.Get`.
 
 [AppSource listing text](./listing) · [AppSource validation scenarios](./user-scenarios)
+
+## Usage guide
+
+- [Supervise the job queue](./usage/job-queue-supervision.md)
+- [Build and run playbooks](./usage/playbooks.md)
+- [Manage table data](./usage/table-data.md)
+- [Credentials, report presets and notifications](./usage/notifications-and-credentials.md)
