@@ -10,6 +10,16 @@ description: "Customer-facing changes in Bifröst Quality Management."
 
 These notes help quality teams and administrators review what the app changes. To check your installed version, open **Extension Management** in Business Central.
 
+## 29.0.1 — DATE
+
+### Added
+
+- Your AI assistant can check whether Quality Management is ready for you: whether Quality Management Setup exists, whether there is at least one inspection template, and whether generation rules are set up (optional). The answer lists the setup steps and what to do next, in English and Icelandic. The check only reads the setup and changes nothing.
+
+### Changed
+
+- Bifröst Quality Management now needs Bifröst Foundation 28.0.22 or later.
+
 ## 29.0.0 — 7 December 2026
 
 ### Initial capabilities
