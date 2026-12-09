@@ -10,6 +10,16 @@ description: "Customer-facing changes in Bifröst Dimensions."
 
 These notes help finance teams and administrators review what the app changes. To check your installed version, open **Extension Management** in Business Central.
 
+## 28.0.1 — DATE
+
+### Added
+
+- Your AI assistant can check whether Dimensions is ready for you. The app works with its default settings, so the check reports it ready and suggests finding the entries to correct as the first step, in English and Icelandic. The check only reads the setup and changes nothing.
+
+### Changed
+
+- Bifröst Dimensions now needs Bifröst Foundation 28.0.22 or later.
+
 ## 28.0.0 — 7 December 2026
 
 ### Initial capabilities
