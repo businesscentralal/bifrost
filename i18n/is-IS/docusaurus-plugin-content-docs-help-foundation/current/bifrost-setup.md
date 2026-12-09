@@ -85,29 +85,26 @@ birt í framleiðsluumhverfi í skýinu notar þessa AppSource-birtingu.
 
 ## Uppsetningarhamur {#setup-mode}
 
-Uppsetningarhamur leyfir gervigreindaraðstoðarmanni að hjálpa þér að setja Bifröst upp í takmarkaðan tíma.
-Meðan kveikt er á honum fyrir einn af samþykktum uppruna setu hjá þér má sú seta breyta uppsetningu Bifröst
-sjálfrar: uppsetningu notenda, reitaaðgangi, undanþágum breytingaskrárverndar, uppsetningu eyðingarskráningar,
-næmi reita, hópum og uppsetningu breytingaskrár. Breytingaskrárverndin er opin fyrir þá setu og sjálfgefnar
-skrifhömlur gilda ekki.
+Uppsetningarhamur er tímabundinn gluggi fyrir þetta fyrirtæki. Seta sem er samþykkt á tímabilinu má breyta
+uppsetningartöflunum sem leiðsögnin telur upp. Allur listinn, það sem er áfram lokað og hvernig setan er
+samþykkt er í [uppsetningarham](/foundation/setup-mode/). Glugginn samþykkir ekki setu af sjálfu sér og eldra
+samþykki veitir ekki uppsetningarskrif.
 
 Uppsetningarhamur slakar aldrei á öðru. Heimildasamstæður, bókunarathuganir, samþykki uppruna setu,
 notendaleyfissamningurinn, leyfis- og kvótaathuganir, lesthömlur, næmi gagna og þínar eigin línur í
-reitaaðgangi gilda áfram. Uppsetning Bifröst, leyndarmál, notendur og heimildir eru áfram varin. Meðan
-uppsetningarhamur er virkur þarf hver kallari samþykktan uppruna setu og öll skrif eru skráð.
+reitaaðgangi gilda áfram. Uppsetning Bifröst, notandauppsetning Bifröst, leyndarmál, notendur og heimildir
+eru áfram varin. Meðan uppsetningarhamur er virkur þarf hver kallari samþykktan uppruna setu, og öll skrif
+eru skráð.
 
 Aðeins stjórnandi Bifröst (`BIFROST Full ori` eða SUPER) getur hafið eða lokið uppsetningarham. Veldu
-**Hefja uppsetningarham…** til að opna leiðsögnina:
+**Hefja uppsetningarham…**. Leiðsögnin hefur tvö skref og engan sérstakan staðfestingarglugga:
 
 | Skref | Það sem þú gerir |
 | --- | --- |
-| **1. Uppsetningaraðgangur** | Lestu hvað uppsetningarhamur opnar og hvaða öryggisathuganir gilda áfram. Veldu **Áfram**. |
-| **2. Uppruni og tímalengd** | Sláðu inn **Samþykktur uppruni setu**: einn af þínum eigin uppruna sem þú hefur þegar samþykkt á [Samþykkja uppruna setu](/help/foundation/session-source-approval/). Sláðu inn **Tímalengd**: sjálfgefið 2 klukkustundir, meira en núll og mest 8 klukkustundir. Veldu **Ljúka** til að hefja uppsetningarham aðeins fyrir þann uppruna. |
+| **1. Uppsetningaraðgangur** | Lestu hvað glugginn opnar og hvaða öryggisathuganir gilda áfram. Veldu **Áfram**. |
+| **2. Fyrirtæki og tímalengd** | Stilltu **Tímalengd**: sjálfgefið 2 klukkustundir, meira en núll og mest 8 klukkustundir. Veldu **Ljúka** til að hefja gluggann fyrir þetta fyrirtæki. Leiðsögnin biður ekki um uppruna setu. |
 
-Þegar uppsetningarhamur er þegar virkur fyrir upprunann sem þú slærð inn sýnir leiðsögnin **Virkur til** og
-**Tími eftir**, og **Ljúka uppsetningarham** lýkur honum strax fyrir þann uppruna; allar varnir gilda þá
-aftur. Annars lýkur uppsetningarham sjálfkrafa á lokatímanum. Að hefja eða ljúka honum breytir ekki
-samþykki upprunans.
+**Ljúka** lokar leiðsögninni. Samþykktu hverja setu á [Samþykkja uppruna setu](/help/foundation/session-source-approval/) meðan glugginn er virkur. Opnaðu leiðsögnina aftur til að sjá **Virkur til** og **Tími eftir**. **Ljúka uppsetningarham** (á skrefi 2) lýkur glugganum strax. Annars lýkur honum af sjálfu sér á þeim tíma. Að hefja eða ljúka honum breytir ekki vistaðri samþykkisreglu notanda.
 
 ## Kallarar {#callers}
 
