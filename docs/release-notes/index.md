@@ -39,7 +39,7 @@ The apps are Business Central extensions from Microsoft AppSource. Each one has 
 | [Bifröst Iceland DocEx](/iceland-docex/release-notes/) | 28.0.2 | 21 November 2026 |
 | [Bifröst Iceland Treasury](/iceland-treasury/release-notes/) | 28.0.4 | 23 November 2026 |
 | [Bifröst Projects](/projects/release-notes/) | 28.1.2 | 1 December 2026 |
-| [Bifröst Shopify](/shopify/release-notes/) | 28.0.0 | 26 November 2026 |
+| [Bifröst Shopify](/shopify/release-notes/) | Not released yet | |
 | [Bifröst Service Management](/service-management/release-notes/) | Not released yet | |
 | [Bifröst Sustainability](/sustainability/release-notes/) | Not released yet | |
 | [Bifröst Dimensions](/dimensions/release-notes/) | Not released yet | |

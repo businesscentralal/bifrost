@@ -39,7 +39,7 @@ Forritin eru Business Central viðbætur úr Microsoft AppSource. Hvert þeirra 
 | [Bifröst Ísland DocEx](/iceland-docex/release-notes/) | 28.0.2 | 21. nóvember 2026 |
 | [Bifröst Ísland Fjárstýring](/iceland-treasury/release-notes/) | 28.0.4 | 23. nóvember 2026 |
 | [Bifröst Verkefni](/projects/release-notes/) | 28.1.2 | 1. desember 2026 |
-| [Bifröst Shopify](/shopify/release-notes/) | 28.0.0 | 26. nóvember 2026 |
+| [Bifröst Shopify](/shopify/release-notes/) | Ekki komið út | |
 | [Bifröst Þjónustustjórnun](/service-management/release-notes/) | Ekki komið út | |
 | [Bifröst Sjálfbærni](/sustainability/release-notes/) | Ekki komið út | |
 | [Bifröst Víddir](/dimensions/release-notes/) | Ekki komið út | |
