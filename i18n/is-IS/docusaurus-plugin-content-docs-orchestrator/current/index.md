@@ -103,3 +103,10 @@ hefðbundnar vinnsluraðaheimildir Business Central.
   og hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.
 
 [Texti AppSource-skráningar](./listing) · [Prófunarsviðsmyndir fyrir AppSource](./user-scenarios)
+
+## Notkunarleiðbeiningar
+
+- [Hafa eftirlit með vinnsluröðum](./usage/job-queue-supervision.md)
+- [Búa til og keyra keðjur](./usage/playbooks.md)
+- [Vinna með töflugögn](./usage/table-data.md)
+- [Auðkenni, skýrsluforstillingar og tilkynningar](./usage/notifications-and-credentials.md)
