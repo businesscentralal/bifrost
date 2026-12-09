@@ -37,4 +37,9 @@ Endurtekin stofnun skoðunar, endurskoðunar, flutnings eða innkaupaskila getur
 
 Forritið bætir ekki við eigin síðum. Notaðu hefðbundnar síður Quality Management til að yfirfara skoðanir og sögu þeirra og hefðbundnar birgða- og innkaupasíður til að yfirfara vinnuna sem verður til.
 
+## Notkunarleiðbeiningar {#usage-guide}
+
+- [Skoða mótteknar vörur](./usage/inspections.md): stofna skoðun, skrá niðurstöður og leiðrétta eða skoða aftur.
+- [Aðskilja, flytja eða skila skoðuðum birgðum](./usage/dispositions.md): velja framhaldsverk og yfirfara áhrif á birgðir.
+
 Næst: fylgdu [notkunardæmunum](./user-scenarios.md) eða lestu [útgáfuupplýsingarnar á ensku](https://docs.bifrost.origo.is/en-us/quality-management/release-notes/).

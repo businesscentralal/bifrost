@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Quality Management usage guides in English and Icelandic for inspections, corrections, re-inspection and disposition of inspected stock, with matching navigation and overview links. No objects added. Results captures are cropped to exclude the assigned user ID; transfer captures show the same unposted draft in both languages. Unused earlier captures removed.
 - Service Management overview, Icelandic: the release-notes link uses the site route, so it no longer breaks in the is-IS build (release notes are English only).
 - Foundation guide to item availability, sales prices and number series in English and Icelandic, with example prompts, matching Business Central screenshots and links from Standard processes and the Foundation overview. It distinguishes stock from availability, general prices from customer prices, and checking a number from taking one. No new object IDs.
 - Dimensions usage guides: what the correction preview shows and how to find an earlier correction in the history, described in English and Icelandic text (the app has no page for them).
