@@ -162,3 +162,8 @@ forritsins.
 - **Hvert kall er skráð** á **Bifröst skilaboð** og keyrir með eigin heimildum þess sem kallar í
   Business Central.
 - Aftur á [Bifröst Ísland](/iceland/).
+
+## Sjá einnig {#see-also}
+
+- [Skilagrein og launaseðlar](/iceland/usage/skilagrein/): staðgreiðslufærslur launamanna á bak við þessa skilagrein og hvernig launaseðill er prentaður.
+- [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/): uppsetningarhjálpin, upplýsingar um fyrirtæki og heimildir.

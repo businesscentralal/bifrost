@@ -24,6 +24,12 @@ niðurstöðurnar birtast á stöðluðum síðum Business Central: verkefnisspj
 viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á
 [Hvernig Bifröst virkar](/documentation/how-it-works/).
 
+## Notkunarleiðbeiningar {#usage-guide}
+
+Byrjaðu á [Verkefni, verkhlutar og áætlunarlínur](usage/projects-and-planning.md) og haltu svo áfram í
+[Tímaskýrslur](usage/time-sheets.md) eða [Vettvangsheimsóknir og eftirfylgni](usage/field-service.md).
+Leiðbeiningarnar fylgja röð vinnunnar; tengdar hjálparsíður útskýra einstaka reiti.
+
 ## Hvað þú getur gert {#what-you-can-do}
 
 ### Verkefni og áætlanir {#projects-and-planning}
