@@ -21,7 +21,7 @@ These notes help service teams and administrators review what the app changes. T
 - Previewing the posting of a service order is now a read. Assistants and integrations ask for it the same way they read data. The preview still keeps nothing. An integration that asked for the preview as a change must now ask for it as a read.
 - Bifröst Service Management now needs Bifröst Foundation 28.0.22 or later.
 
-## 28.0.0 — date set at release
+## 28.0.0 — 30 November 2026
 
 ### Initial capabilities
 
