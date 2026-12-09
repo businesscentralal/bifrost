@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Foundation release notes: 28.0.23 section (English only). `data/versions.json` is not changed until 28.0.23 is live on AppSource.
 - Dimensions usage guides: what the correction preview shows and how to find an earlier correction in the history, described in English and Icelandic text (the app has no page for them).
 - Dimensions usage guides: paired English and Icelandic example prompts for correction and undo, and screenshots of entries with missing dimensions. No new objects.
 - Add English and Icelandic bank account reconciliation guides covering matching, reset, confirmation and posted results. No new Business Central objects.
