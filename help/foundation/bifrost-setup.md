@@ -85,27 +85,25 @@ published into an online production environment uses this AppSource display.
 
 ## Setup Mode {#setup-mode}
 
-Setup Mode lets an AI assistant help you set up Bifröst for a limited time. While it is on for one of your
-approved session sources, that session may change Bifröst's own setup: User Setup, Field Access, ChangeLog
-Guard Exceptions, Delete Setup, Field Sensitivities, Groups and the Change Log setup. The ChangeLog write
-guard is open for that session, and the default write restrictions are not applied.
+Setup Mode is a time-limited window for this company. A session approved during the window may change the
+setup tables listed in the wizard. The full list, what stays closed and how to approve the session are in
+[Setup Mode](/foundation/setup-mode/). The window does not approve a session by itself, and an earlier
+approval does not grant setup access.
 
 Setup Mode never relaxes the rest. Permission sets, posting checks, session source approval, the End-User
 License Agreement, license and quota checks, read restrictions, Data Sensitivity and your own Field Access
-lines still apply. Bifrost Setup, secrets, users and permissions stay protected. While Setup Mode is on,
-every caller needs an approved session source, and every write is logged.
+lines still apply. Bifrost Setup, Bifrost User Setup, secrets, users and permissions stay protected. While
+Setup Mode is on, every caller needs an approved session source, and every write is logged.
 
 Only a Bifröst administrator (`BIFROST Full ori` or SUPER) can start or end Setup Mode. Choose
-**Start Setup Mode…** to open the wizard:
+**Start Setup Mode…**. The wizard has two steps and no separate confirmation dialog:
 
 | Step | What you do |
 | --- | --- |
-| **1. Setup access** | Read what Setup Mode opens and which security checks remain. Choose **Next**. |
-| **2. Source and duration** | Enter the **Approved Session Source**: one of your own sources that you have already approved on [Approve Session Source](/help/foundation/session-source-approval/). Enter the **Duration**: 2 hours by default, more than zero and at most 8 hours. Choose **Finish** to start Setup Mode for that source only. |
+| **1. Setup access** | Read what the window opens and which security checks remain. Choose **Next**. |
+| **2. Company and duration** | Set **Duration**: 2 hours by default, more than zero and at most 8 hours. Choose **Finish** to start the window for this company. The wizard does not ask for a session source. |
 
-When Setup Mode is already on for the source you enter, the wizard shows **Active Until** and **Remaining
-Time**, and **End Setup Mode** ends it for that source at once; all guards then apply again. Otherwise Setup
-Mode ends by itself at the end time. Starting or ending it does not change the approval of the source.
+**Finish** closes the wizard. Approve each session on [Approve Session Source](/help/foundation/session-source-approval/) while the window is active. Reopen the wizard to see **Active Until** and **Remaining Time**. **End Setup Mode** (on step 2) ends the window at once. Otherwise it ends by itself at that time. Starting or ending it does not change a user's stored approval policy.
 
 ## Callers
 

@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Dimensions usage guides: what the correction preview shows and how to find an earlier correction in the history, described in English and Icelandic text (the app has no page for them).
+- Dimensions usage guides: paired English and Icelandic example prompts for correction and undo, and screenshots of entries with missing dimensions. No new objects.
 ### Documentation
 
 - Attachments usage guide: align Icelandic heading anchors with English, clarify the illustrated verification connection and crop screenshots to the relevant page content. No objects added.
@@ -17,8 +19,11 @@
 
 
 - Subcontracting usage guide in English and Icelandic (businesscentralal/bc-origo-bifrost-subcontracting#43): plan, order and dispatch, and costs and work in progress, with example prompts. Setup includes a calculated work center calendar and refreshing the firm planned order before release. Bilingual captures show the created order and dispatch list, operation costs before and after pricing, and populated WIP entries. Reopening requires posted output. The prompts cover the six guide actions. No objects added.
+- Add English and Icelandic ODBC usage guidance, page help and navigation.
 - A *Release notes* tab in the top menu, between FAQ and Support, in English and Icelandic. The page separates the MCP server (dated updates) from the apps (version numbers), and shows the latest update or version of each with its date, linking to each release notes page. The menu in `tools/check-structure.mjs` now includes it (a guarded structure agreed 07.10.2026; flag to the reviewer).
+- Dimensions usage guides in English and Icelandic: finding and correcting posted entries, following background progress, reviewing the correction history and undoing a correction. No new objects.
 - Foundation Setup Mode chapter in English and Icelandic (`docs/foundation/setup-mode.md`): what it is, who can turn it on, the wizard, what it opens and keeps closed, ending it and refusals, verified example prompts, with 14 screenshots (1033 and 1039) and links from the Foundation overview and the administrator guide (core#1781).
+- CSP usage guides in English and Icelandic (businesscentralal/bc-origo-bifrost-csp#67): review and confirm a change request, onboard and offboard users with role templates, and record permissions and grant elevated access; business-language example prompts and links from both overviews. Includes matching English and Icelandic screenshots of the workflows. No objects added.
 
 - Foundation help for Bifrost User Setup (#199): administrators and SUPER add an existing user in advance with New, when automatic creation happens, and how logging, charging and the user quota apply without a setup. English only.
 - App catalogue setup-guidance fields (#242 AC04): optional `tryFirst`, `examples` (`everyday`, `advanced`) and `scenario` per app in `data/apps.schema.json`, each with an Icelandic twin (`tryFirst_is`, `examples_is`, `scenario_is`). One line each, at most 120 characters (`scenario` 160), so the apps overview stays one line per app. `tools/validate-apps.mjs` checks that every field has its twin and no value is blank (new `tools/lib/guidance.mjs`, tests in `tools/guidance.test.mjs`, `npm run test:guidance`). No values are added yet: content comes only from the confirmed setup guidance (H1-H3). The setup help pages (What you need, Try this, kick-off message) follow per area. No objects added.
@@ -106,6 +111,7 @@
 
 ### Fixed
 
+- Corrected Bifrost Setup and License fact box help in English and Icelandic: Setup Mode is a company window, sessions must be approved during it, and the wizard asks for duration rather than a session source. No objects added.
 - `data/versions.json` named Warehouse 28.3.4.62, which is not on Microsoft AppSource, so Business Central told companies on 28.3.3.58 that a newer version was available on AppSource (#249). Warehouse is back to 28.3.3.58, released 2026-11-26, the version and date on its AppSource listing. The other ten entries already matched their listings (checked 30 November 2026). The Warehouse 28.3.4 release notes stay published and say that version is not yet available on Microsoft AppSource.
 - Release rule (#249): a `data/versions.json` version changes only after the AppSource listing shows it. `tools/update-released-version.mjs` refuses a version change without `--appsource-live-confirmed <version>`, and `tools/validate-apps.mjs` fails a pull request that changes a version without an `AppSource live: <app> <version>` line in its body. CONTRIBUTING.md describes the rule.
 
