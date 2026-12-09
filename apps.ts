@@ -36,6 +36,7 @@ export const apps: BifrostApp[] = [
   {id: 'iceland-docex', title: 'Iceland DocEx', appName: 'Bifrost Iceland DocEx', titleIs: 'Ísland DocEx'},
   {id: 'iceland-treasury', title: 'Iceland Treasury', appName: 'Bifrost Iceland Treasury', titleIs: 'Ísland Fjárstýring'},
   {id: 'projects', title: 'Projects', appName: 'Bifrost Projects', titleIs: 'Verkefni'},
+  {id: 'odbc', title: 'ODBC', appName: 'Bifrost ODBC', titleIs: 'ODBC'},
   {id: 'shopify', title: 'Shopify', appName: 'Bifrost Shopify', titleIs: 'Shopify'},
   {id: 'service-management', title: 'Service Management', appName: 'Bifrost Service Management', titleIs: 'Þjónustustjórnun'},
   {id: 'sustainability', title: 'Sustainability', appName: 'Bifrost Sustainability', titleIs: 'Sjálfbærni'},
