@@ -40,4 +40,4 @@ Samningakeyrslur eru afmarkaðar: þú tilgreinir samningana og væntanlegan fj�
 
 Forritið bætir engum síðum við. Yfirfarðu niðurstöðurnar á stöðluðum síðum þjónustustjórnunar, til dæmis **Þjónustupantanir**, **Þjónustutilboð**, **Þjónustusamningar** og **Bókaðar þjónustuafhendingar**.
 
-Næst: fylgdu leiðbeiningunum [Þjónustupantanir frá tilboði að reikningi](./usage/service-orders.md), skoðaðu [notkunardæmin](./user-scenarios.md) eða lestu [útgáfuskýringarnar](./release-notes.md).
+Næst: fylgdu leiðbeiningunum [Þjónustupantanir frá tilboði að reikningi](./usage/service-orders.md), skoðaðu [notkunardæmin](./user-scenarios.md) eða lestu [útgáfuskýringarnar](/service-management/release-notes/).
