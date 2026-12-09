@@ -3,7 +3,7 @@ id: user-scenarios
 title: "Notkunardæmi CSP"
 sidebar_label: "Notkunardæmi"
 sidebar_position: 5
-description: "Finndu út hvers vegna notandi getur ekki opnað síðu, gefðu notanda heimildasett, stofnaðu notanda eftir fyrirmynd, lokaðu aðgangi notanda og skoðaðu verkröð og læsingar."
+description: "Finndu út hvers vegna notandi getur ekki opnað síðu, gefðu notanda heimildasett, stofnaðu notanda eftir fyrirmynd og skoðaðu verkröð og læsingar."
 ---
 
 # Notkunardæmi CSP
@@ -36,14 +36,6 @@ description: "Finndu út hvers vegna notandi getur ekki opnað síðu, gefðu no
 4. Veldu **Framkvæma**, eða **Hafna** ef fyrirmyndin er röng.
 
 **Niðurstaða:** **BEN** hefur heimildasett og stillingar fyrirmyndarinnar og breytingarskráin sýnir hver undirbjó og hver framkvæmdi breytinguna.
-
-## Lokaðu aðgangi notanda {#offboard-a-user}
-
-1. Biddu um að undirbúa magnbreytingu fyrir notandann **CARL**: gera hann óvirkan og fjarlægja heimildasettin sem hann þarf ekki lengur.
-2. Opnaðu tengilinn, veldu **Sannreyna** og skoðaðu hvert skref.
-3. Veldu **Framkvæma**.
-
-**Niðurstaða:** **CARL** er óvirkur og heimildasettin eru fjarlægð. Skrefi sem er ekki lengur gilt þegar þú framkvæmir, til dæmis sett sem var þegar fjarlægt, er sleppt og það skráð sem mistókst; hin skrefin eru framkvæmd. Ekki er hægt að gera síðasta virka notandann með `SUPER` óvirkan eða taka af honum `SUPER`. Aðild að hópum í Microsoft Entra ID og leyfum er stýrt utan Business Central.
 
 ## Skoðaðu verkröð og læsingar þegar notendur segja að allt hangi {#check-the-job-queue-and-locks-when-users-report-that-things-hang}
 
