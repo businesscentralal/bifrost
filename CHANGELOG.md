@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Add English and Icelandic bank account reconciliation guides covering matching, reset, confirmation and posted results. No new Business Central objects.
+
 ### Added
 - Language Models usage guides in English and Icelandic: model setup, user access, usage history, compression and retention, linked from the overview and chat guide, with paired English and Icelandic screenshots (wizard, model list and card, usage log, daily usage, usage setup, chat on a sales order and on General Ledger Entries) and Example prompts sections. No AL objects added.
 
