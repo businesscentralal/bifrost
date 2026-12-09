@@ -44,4 +44,6 @@ description: "Lestu losun og skorkort, haltu við sjálfbærnigögnum og athuga�
 
 **Niðurstaða:** aðeins nafngreindu línurnar eru fjarlægðar. Línu sem er ekki í þeirri keyrslu er hafnað og keyrslan helst óbreytt. Fjarlæging bókar aldrei.
 
-Um breytingar í forritinu, sjá [útgáfuskýringarnar](./release-notes.md).
+Um breytingar í forritinu, sjá [útgáfuskýringarnar](/sustainability/release-notes/).
+
+Ítarleg skref eru í leiðbeiningunum um [losun, árangursmat og markmið](./usage/emissions-and-goals.md) og [sjálfbærnifærslubækur](./usage/journals.md).

@@ -26,3 +26,5 @@ Síðan **Bifröst tilkynningar** er innhólf notandans fyrir öll skilaboð og 
 ## Sjá einnig
 
 -   [Tilkynningaspjald](/help/foundation/bifrost-note-card/) – Nákvæmar upplýsingar um eina tilkynningu
+
+- [Tilkynningar og drög að tölvupósti](/foundation/standard-processes/notifications-and-email-drafts/)
