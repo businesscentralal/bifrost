@@ -80,7 +80,7 @@ Hver atburður er skráður í **CSP breytingarskrá**: stofnuð, sannreynd, fra
 ## Notkunarleiðbeiningar {#usage-guide}
 
 - [Farðu yfir og staðfestu breytingarbeiðni](usage/review-change-requests.md): opnaðu, sannreyndu, framkvæmdu eða hafnaðu undirbúinni breytingu og fylgstu með opnum beiðnum.
-- [Stofnaðu og fjarlægðu notendur með hlutverkasniðmátum](usage/role-templates.md): geymdu heimildasett hlutverks á einum stað og athugaðu hvað hindrar að notandi sé tekinn úr notkun.
+- [Stofnaðu notendur með hlutverkasniðmátum](usage/role-templates.md): geymdu heimildasett hlutverks á einum stað og gefðu nýjum notendum hlutverkið.
 - [Taktu upp heimildir og veittu hækkaðan aðgang](usage/permission-recording.md): finndu út hvers vegna notandi getur ekki opnað síðu, taktu upp verkefni og veittu tímabundinn aðgang.
 
 ## Það sem forritið gerir ekki {#what-the-app-does-not-do}
