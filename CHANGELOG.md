@@ -4,6 +4,15 @@
 
 - Dimensions usage guides: what the correction preview shows and how to find an earlier correction in the history, described in English and Icelandic text (the app has no page for them).
 - Dimensions usage guides: paired English and Icelandic example prompts for correction and undo, and screenshots of entries with missing dimensions. No new objects.
+
+### Documentation
+
+- Attachments usage guide: align Icelandic heading anchors with English, clarify the illustrated verification connection and crop screenshots to the relevant page content. No objects added.
+
+- Attachments usage guide (English and Icelandic): the file, attachment, incoming-document and payment-file examples were checked on the credential-free test backend (Storage Type Mock). It keeps files in the company without a file account or a provider call, and it is not a production setup. Screenshots of that storage card, a stored document attachment, an incoming document and a credit transfer register. No objects added.
+- Attachments usage guide (English and Icelandic): explain selecting the file account through its lookup and selecting it again after changing the connector; add matching screenshots of Attachments setup and the file-account wizard welcome. No objects added.
+- Attachments storage usage guide: screenshots of the attachments HTTP setup wizard, the storage list, Select File Account and a successful connection test, in English and Icelandic. The pictures use a company-local sample account. Connector-specific provider registration pages are described in text. No objects added.
+- Attachments usage guides (English and Icelandic): example prompts on each usage page, limited to questions that were run on the sample connection in both languages; a screenshot of a storage connection that is turned on with a base path; and screenshots of the data exchange definition list and the PEPPOL invoice definition card. No objects added.
 - Add English and Icelandic bank account reconciliation guides covering matching, reset, confirmation and posted results. No new Business Central objects.
 
 ### Added
@@ -47,6 +56,7 @@
 - Bifröst Service Management first release docs (#238): overview, Partner Center listing, user scenarios and release notes 28.0.0 (date set at release) under `docs/service-management/`, with Icelandic overview, listing and user scenarios (release notes English only), and the app's coming-soon entry.
 - Added English and Icelandic Projects usage guides for planning, time sheets, field visits and follow-up work. No new application objects.
 - Foundation guide in English and Icelandic for fixed assets, deferrals, budgets and financial reports, with Standard processes navigation and paired screenshots of asset setup, depreciation journals, posted asset entries, deferral templates and schedules, budgets, report results and the posting gate. No objects added.
+- Attachments usage guides in English and Icelandic: storage setup, stored attachments, files in routines and data exchange. No new object IDs.
 - Orchestrator usage guides in English and Icelandic: job queue supervision, playbooks, table data, credentials, report presets and notifications, with overview and help links. Includes three example prompts for job queue supervision in each language. No new object IDs.
 
 - Bifröst MCP release notes for the hosted service, with dated November 2026 entries (including retirement of the Azure Resource Manager permission), and links from the footer and Connect your assistant.
