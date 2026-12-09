@@ -4,6 +4,7 @@
 
 ### Added
 
+- Foundation help for Bifrost User Setup (#199): administrators and SUPER add an existing user in advance with New, when automatic creation happens, and how logging, charging and the user quota apply without a setup. English only.
 - Foundation setup-guidance draft (#242): EN and is-IS proposals for What you need, the kick-off message, three Try this prompts and catalogue values, confirmed by Gunnar on 5 December 2026 and linked to existing help. Confirmation and superseding ruling recorded; kept outside the published site pending docs approval and merge. Publication will use #280 catalogue rows. No objects added.
 
 - App catalogue setup-guidance fields (#242 AC04): optional `tryFirst`, `examples` (`everyday`, `advanced`) and `scenario` per app in `data/apps.schema.json`, each with an Icelandic twin (`tryFirst_is`, `examples_is`, `scenario_is`). One line each, at most 120 characters (`scenario` 160), so the apps overview stays one line per app. `tools/validate-apps.mjs` checks that every field has its twin and no value is blank (new `tools/lib/guidance.mjs`, tests in `tools/guidance.test.mjs`, `npm run test:guidance`). No values are added yet: content comes only from the confirmed setup guidance (H1-H3). The setup help pages (What you need, Try this, kick-off message) follow per area. No objects added.
@@ -37,6 +38,7 @@
 
 ### Changed
 
+- `data/versions.json`: Bifrost Foundation 28.0.22.896, live on AppSource (confirmed by Gunnar, 07.12.2026). 28.0.21 was never on AppSource.
 - `data/versions.json`: Projects 28.1.2.55 (released 2026-12-01), live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from the release's app.json.
 - `data/versions.json`: Warehouse 28.3.5.68, Attachments 28.3.4.169 and Inventory 28.3.4.170 (released 2026-12-01), now live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from each release's app.json.
 - FAQ in English and Icelandic: update the ARM consent answer, explain how sign-in tokens are protected, and add answers about assistant access, data, setup, missing companies and timed-out changes.
