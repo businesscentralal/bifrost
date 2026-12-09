@@ -59,6 +59,12 @@ bank until it is paid, and where you see each step in Business Central.
 - [Bank Tracking Log](/help/iceland-treasury/bank-tracking-log/): every action at a bank, with the
   status after it.
 
+![Bank Payment Batches](/img/guides/en-us/iceland-treasury-payments-and-claims-batches.png)
+
+![Bank Payments](/img/guides/en-us/iceland-treasury-payments-and-claims-lines.png)
+
+![Bank Tracking Log](/img/guides/en-us/iceland-treasury-payments-and-claims-tracking.png)
+
 ## A claim, start to finish
 
 1. **Set up the collection agreement.** Each collection agreement with a bank or a claim collection
@@ -97,6 +103,18 @@ claim payments, so these fields are blank. Post payments and claim payments in B
 do today. The bank account each batch is paid from, and each claim is paid into, is shown so you can
 find them.
 
+## Example prompts
+
+Try these in plain words with your assistant. Business Central needs no special wording. The assistant reads
+payment batches and claims for you.
+
+- Which payment batches were created this week?
+- Which payments in the batch are missing a vendor bank account?
+- Has the bank completed the last payment batch we sent?
+- Which open claims are more than 30 days past their due date?
+- Which claims were paid this month, and which are still open?
+- Which claims have been cancelled?
+
 ## Next steps
 
 - The bank pages: [Arion banki](/iceland-treasury/banks/arion/) · [Íslandsbanki](/iceland-treasury/banks/islandsbanki/) ·
@@ -104,3 +122,4 @@ find them.
   [Sparisjóðir](/iceland-treasury/banks/sparisjodir/)
 - The claim collection agencies: [Gjaldskil](/iceland-treasury/agencies/gjaldskil/) · [InKasso](/iceland-treasury/agencies/inkasso/)
 - [Permission sets](/iceland-treasury/#permissions) for payments and claims
+- [Usage guide](/iceland-treasury/usage/): [statement import](/iceland-treasury/usage/statement-import/), [card payments](/iceland-treasury/usage/card-payments/), [expense cards](/iceland-treasury/usage/expense-cards/)
