@@ -25,7 +25,7 @@ Notaðu þessar leiðbeiningar þegar vídd vantar á bókaða færslu eða víd
 
 Leit breytir ekki færslunum. Geymdu færslunúmerin svo þú getir borið saman sömu færslur eftir leiðréttinguna, jafnvel þótt þær passi þá ekki lengur við upprunalegu víddasíuna.
 
-![Víddarsafnsfærslur tilbúinnar GUIDE-D31 fjárhagsfærslu fyrir leiðréttingu: víddalistinn er tómur.](/img/guides/is-is/dimensions-correct-dimensions-missing.png)
+![Víddasamstæðufærslur tilbúinnar GUIDE-D31 fjárhagsfærslu fyrir leiðréttingu: víddalistinn er tómur.](/img/guides/is-is/dimensions-correct-dimensions-missing.png)
 
 ## Forskoða leiðréttinguna {#preview-the-correction}
 
