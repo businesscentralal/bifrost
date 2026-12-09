@@ -122,15 +122,15 @@ test('the complete unpublished hash inventory is retained', () => {
 });
 
 
-test('the documentation exception is limited to Attachments names and route', () => {
+test('the documentation exception is limited to Attachments and ODBC names and routes', () => {
   const names = source.match(/const DOCUMENTATION_NAME_EXCEPTIONS = new Set\(\s*(\[[\s\S]*?\])\.map\(shortHash\),?\s*\);/)[1];
   const routes = source.match(/const DOCUMENTATION_ROUTE_EXCEPTIONS = new Set\((\[[^\n]+\])\);/)[1];
-  assert.deepEqual([...names.matchAll(/'([^']+)'/g)].map((m) => m[1]), ['attachments', 'bifrost attachments']);
-  assert.deepEqual([...routes.matchAll(/shortHash\('([^']+)'\)/g)].map((m) => m[1]), ['attachments']);
+  assert.deepEqual([...names.matchAll(/'([^']+)'/g)].map((m) => m[1]), ['attachments', 'bifrost attachments', 'odbc', 'bifrost odbc']);
+  assert.deepEqual([...routes.matchAll(/shortHash\('([^']+)'\)/g)].map((m) => m[1]), ['attachments', 'odbc']);
 });
 
 test('every other unpublished name still blocks a line that also mentions Attachments', () => {
-  const exceptions = new Set(['attachments', 'bifrost attachments'].map(hash));
+  const exceptions = new Set(['attachments', 'bifrost attachments', 'odbc', 'bifrost odbc'].map(hash));
   for (const protectedHash of protectedNames.filter((h) => !exceptions.has(h))) {
     // Substitute a synthetic name to exercise hashed matching without disclosing private app names.
     const checker = source.replace("'" + protectedHash + "'", "'" + hash('unpublished fixture') + "'");
@@ -141,7 +141,7 @@ test('every other unpublished name still blocks a line that also mentions Attach
 });
 
 test('every other unpublished route still blocks docs and help links alongside Attachments', () => {
-  for (const protectedHash of protectedRoutes.filter((h) => h !== hash('attachments'))) {
+  for (const protectedHash of protectedRoutes.filter((h) => ![hash('attachments'), hash('odbc')].includes(h))) {
     const checker = source.replace("'" + protectedHash + "'", "'" + hash('unpublished-fixture') + "'");
     for (const prefix of ['', 'help/']) {
       const result = check('[Attachments](/attachments/) [Other](/' + prefix + 'unpublished-fixture/page/)', undefined, checker);
@@ -167,4 +167,17 @@ test('Attachments help must not acquire an index page', () => {
   const result = check('Bifröst Attachments', 'help/attachments/index.md');
   assert.equal(result.status, 1);
   assert.match(result.output, /\[help index page\]/);
+});
+
+
+test('ODBC documentation permission applies in both languages without relaxing other boundaries', () => {
+  for (const file of ['docs/odbc/fixture.md', 'help/odbc/fixture.md',
+    'i18n/is-IS/docusaurus-plugin-content-docs-odbc/current/fixture.md',
+    'i18n/is-IS/docusaurus-plugin-content-docs-help-odbc/current/fixture.md']) {
+    assert.equal(check('Bifrost ODBC · Bifröst ODBC · ODBC [Overview](/odbc/) [Help](/help/odbc/odbc-source/)', file).status, 0, file);
+    for (const forbidden of ['Key Vault', 'Private.Entity.Read']) {
+      assert.equal(check('Bifröst ODBC ' + forbidden, file).status, 1, file + forbidden);
+    }
+  }
+  assert.equal(check('Bifröst ODBC', 'help/odbc/index.md').status, 1);
 });
