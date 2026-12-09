@@ -10,11 +10,11 @@ End-User License Agreement appear in every installation.
 
 ## Setup Mode
 
-**Setup Mode** shows **Active until** and the latest end time when any of your approved session
-sources is in setup mode in this company, or **Not active** when none is. The line is shown for a
+**Setup Mode** shows **Active until** and the company end time while the company window is on, including
+before any session is approved, or **Not active** when the window is off. The line is shown for a
 DEV extension, an on-premises installation and an installation from AppSource. A user with
 `BIFROST Full ori` or SUPER starts or ends it with **Start Setup Mode…** on
-[Bifrost Setup](/help/foundation/bifrost-setup/).
+[Bifrost Setup](/help/foundation/bifrost-setup/). See [Setup Mode](/foundation/setup-mode/).
 
 ## DEV-published and on-premises installations
 

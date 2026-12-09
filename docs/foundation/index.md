@@ -30,7 +30,7 @@ Foundation brings the standard Business Central capabilities, grouped by domain:
 | **Customer** | Credit, sales history, statements and applying payments |
 | **Vendor** | Applying payments to vendor entries |
 | **Item** | Availability, inventory and prices |
-| **Finance** | Journals, [bank reconciliation](./standard-processes/index.md), exchange rates and financial reports |
+| **Finance** | Journals, [bank reconciliation](./standard-processes/bank-reconciliation.md), exchange rates and [financial reports](./standard-processes/fixed-assets-deferrals-budgets-reports.md) |
 | **Inventory** | Item journals |
 | **Projects** | Project journals, and invoicing from a project |
 | **Resources** | Resource journals |
@@ -61,7 +61,9 @@ each saying who is needed.
 
 ## Good to know
 
+- **Standard processes:** [Bank account reconciliation](./standard-processes/bank-reconciliation.md) and [other processes](./standard-processes/index.md).
 - **Preparing journals:** follow [Prepare and revise journals](./journal-preparation.md) before posting general, item or project journals.
+- **Letting an assistant help with setup:** turn on [Setup Mode](./setup-mode.md) for a limited time.
 - **Its pages in Business Central** (Bifrost Setup, Bifrost Messages, Field Access and the others) each have their
   own help page.
 - **The rest is the same for every Bifröst app:** how it works, using it, running it and its permissions are in the
