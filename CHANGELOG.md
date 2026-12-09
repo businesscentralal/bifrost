@@ -9,6 +9,7 @@
 
 
 - Subcontracting usage guide in English and Icelandic (businesscentralal/bc-origo-bifrost-subcontracting#43): plan, order and dispatch, and costs and work in progress, with example prompts. Setup includes a calculated work center calendar and refreshing the firm planned order before release. Bilingual captures show the created order and dispatch list, operation costs before and after pricing, and populated WIP entries. Reopening requires posted output. The prompts cover the six guide actions. No objects added.
+- Add English and Icelandic ODBC usage guidance, page help and navigation.
 - A *Release notes* tab in the top menu, between FAQ and Support, in English and Icelandic. The page separates the MCP server (dated updates) from the apps (version numbers), and shows the latest update or version of each with its date, linking to each release notes page. The menu in `tools/check-structure.mjs` now includes it (a guarded structure agreed 07.10.2026; flag to the reviewer).
 - Foundation Setup Mode chapter in English and Icelandic (`docs/foundation/setup-mode.md`): what it is, who can turn it on, the wizard, what it opens and keeps closed, ending it and refusals, verified example prompts, with 14 screenshots (1033 and 1039) and links from the Foundation overview and the administrator guide (core#1781).
 
