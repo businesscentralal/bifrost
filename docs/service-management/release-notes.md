@@ -10,6 +10,17 @@ description: "Customer-facing changes in Bifröst Service Management."
 
 These notes help service teams and administrators review what the app changes. To check your installed version, open **Extension Management** in Business Central.
 
+## 28.0.1 — DATE
+
+### Added
+
+- Your AI assistant can check whether Service Management is set up: **Service Mgt. Setup** exists, with number series for service documents, posted documents and contracts. The answer lists the setup steps and what to do next, in English and Icelandic, and notes when **Fault Reporting Level** is set to None.
+
+### Changed
+
+- Previewing the posting of a service order is now a read. Assistants and integrations ask for it the same way they read data. The preview still keeps nothing. An integration that asked for the preview as a change must now ask for it as a read.
+- Bifröst Service Management now needs Bifröst Foundation 28.0.22 or later.
+
 ## 28.0.0 — date set at release
 
 ### Initial capabilities
