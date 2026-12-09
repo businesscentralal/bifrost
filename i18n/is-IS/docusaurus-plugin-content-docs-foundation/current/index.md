@@ -29,7 +29,7 @@ Foundation kemur með hefðbundin svið Business Central, flokkuð eftir léni:
 | **Purchase** | Innkaupatilboð, pantanir og reikningar, frá fyrstu línu til bókunar |
 | **Customer** | [Hámarksskuld, sölusaga, yfirlit og jöfnun greiðslna](./standard-processes/customer-and-vendor-payments.md) |
 | **Vendor** | [Jöfnun greiðslna og tillaga að lánardrottnagreiðslum](./standard-processes/customer-and-vendor-payments.md) |
-| **Item** | Framboð, birgðir og verð |
+| **Item** | [Framboð, birgðir og verð](./standard-processes/items-prices-number-series.md) |
 | **Finance** | Færslubækur, [bankaafstemming](./standard-processes/index.md), gengi og [fjármálaferli](./standard-processes/index.md) |
 | **Inventory** | Birgðabækur |
 | **Projects** | Verkbækur, og reikningar úr verkum |
