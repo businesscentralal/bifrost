@@ -1,7 +1,7 @@
 ---
-title: "Stofnaðu og fjarlægðu notendur með hlutverkasniðmátum"
+title: "Stofnaðu notendur með hlutverkasniðmátum"
 sidebar_position: 2
-description: "Geymdu heimildasett hlutverks í hlutverkasniðmáti, gefðu nýjum notendum hlutverkið með breytingarbeiðni og athugaðu hvað hindrar að notandi sé tekinn úr notkun."
+description: "Geymdu heimildasett hlutverks í hlutverkasniðmáti, og gefðu nýjum notendum hlutverkið með breytingarbeiðni."
 ---
 
 Hlutverkasniðmát er nafngreindur listi yfir heimildasett fyrir hlutverk, til dæmis sölufólk eða
@@ -51,30 +51,11 @@ sem annar notandi hefur skaltu biðja um afritun frá fyrirmyndarnotanda.
 
 ![Breytingarbeiðni fyrir nýjan notanda, undirbúin úr DEMO-SALES](/img/guides/is-is/csp-role-templates-onboarding.png)
 
-## Taktu notanda úr notkun {#offboard-a-user}
-
-Áður en notandi hættir skaltu biðja aðstoðina að athuga hvað er enn háð notandanum. Athugunin les og
-breytir engu. Hún segir til dæmis frá því ef:
-
-- notandinn er eini virki notandinn með `SUPER` fyrir öll fyrirtæki;
-- færslur í verkröð keyra sem notandinn;
-- opnar samþykktarfærslur bíða eftir notandanum, eða aðrir notendur hafa hann sem samþykkjanda eða
-  staðgengil;
-- tilkynningauppsetning er tengd notandanum;
-- notandinn er með virka lotu.
-
-Hverri athugasemd fylgir hvað skal gera. Lagaðu athugasemdirnar fyrst, til dæmis með því að færa færslur í
-verkröð á annan notanda eða velja annan samþykkjanda í **Notandauppsetning**. Biddu síðan aðstoðina að
-undirbúa breytinguna sem gerir notandann óvirkan eða fjarlægir heimildasett hans, og framkvæmdu hana eins
-og venjulega. Ekki er hægt að taka `SUPER` af síðasta virka notandanum með `SUPER` eða gera hann óvirkan.
-
 ## Dæmi um fyrirmæli {#example-prompts}
 
 - „Hvaða hlutverkasniðmát eru til og hvaða heimildasett eru í DEMO-SALES?“
 - „Gefðu nýja notandanum DEMO-ANNA hlutverkið DEMO-SALES í þessu fyrirtæki.“
 - „Gefðu DEMO-ANNA og DEMO-BJORN hlutverkið DEMO-SALES í einni beiðni.“
-- „DEMO-TEMP er að hætta. Athugaðu hvað er enn háð notandanum áður en við gerum hann óvirkan.“
-- „Undirbúðu breytingu sem gerir DEMO-TEMP óvirkan og fjarlægir heimildasett hans.“
 
 ## Næstu skref {#next-steps}
 
