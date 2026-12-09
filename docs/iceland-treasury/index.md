@@ -158,6 +158,7 @@ for everyone else it opens read-only. Users enter their own bank password and AP
 ## Next steps
 
 - [Payments and claims](/iceland-treasury/payments-and-claims/): how a payment and a claim are followed
+- [Usage guide](/iceland-treasury/usage/): statement import, card payments and payment links, expense card transactions
 - [Arion banki](/iceland-treasury/banks/arion/) · [Íslandsbanki](/iceland-treasury/banks/islandsbanki/) · [Kvika banki](/iceland-treasury/banks/kvika/) · [Landsbankinn](/iceland-treasury/banks/landsbankinn/) · [Sparisjóðir](/iceland-treasury/banks/sparisjodir/)
 - Claim collection agencies: [Gjaldskil](/iceland-treasury/agencies/gjaldskil/) · [InKasso](/iceland-treasury/agencies/inkasso/)
 - [AppSource user scenarios](/iceland-treasury/user-scenarios/) · [AppSource listing text](/iceland-treasury/listing/)

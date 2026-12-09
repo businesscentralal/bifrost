@@ -60,6 +60,12 @@ bankans þar til hún er greidd, og hvar þú sérð hvert skref í Business Cen
 - [Ferilskrá bankaaðgerða](/help/iceland-treasury/bank-tracking-log/): hver aðgerð í banka, með stöðunni
   eftir hana.
 
+![Greiðslubunkar í banka](/img/guides/is-is/iceland-treasury-payments-and-claims-batches.png)
+
+![Greiðslur í banka](/img/guides/is-is/iceland-treasury-payments-and-claims-lines.png)
+
+![Ferilskrá bankaaðgerða](/img/guides/is-is/iceland-treasury-payments-and-claims-tracking.png)
+
 ## Krafa frá upphafi til enda {#a-claim-start-to-finish}
 
 1. **Settu upp innheimtusamninginn.** Hver innheimtusamningur við banka eða innheimtufyrirtæki er
@@ -100,6 +106,18 @@ greiðslur krafna, svo þessir reitir eru auðir. Bókaðu greiðslur og greiðs
 eins og þú gerir í dag. Bankareikningurinn sem hver bunki er greiddur af, og sem hver krafa er greidd inn
 á, er sýndur svo auðvelt sé að finna þær.
 
+## Dæmi um fyrirmæli
+
+Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð. Aðstoðarmaðurinn
+les greiðslubunka og kröfur fyrir þig.
+
+- Hvaða greiðslubunkar voru stofnaðir í þessari viku?
+- Hvaða greiðslur í bunkanum vantar bankareikning lánardrottins?
+- Hefur bankinn lokið við síðasta greiðslubunkann sem við sendum?
+- Hvaða opnu kröfur eru meira en 30 daga fram yfir gjalddaga?
+- Hvaða kröfur voru greiddar í þessum mánuði og hverjar eru enn opnar?
+- Hvaða kröfur hafa verið felldar niður?
+
 ## Næstu skref {#next-steps}
 
 - Síður bankanna: [Arion banki](/iceland-treasury/banks/arion/) · [Íslandsbanki](/iceland-treasury/banks/islandsbanki/) ·
@@ -107,3 +125,4 @@ eins og þú gerir í dag. Bankareikningurinn sem hver bunki er greiddur af, og 
   [Sparisjóðir](/iceland-treasury/banks/sparisjodir/)
 - Innheimtufyrirtækin: [Gjaldskil](/iceland-treasury/agencies/gjaldskil/) · [InKasso](/iceland-treasury/agencies/inkasso/)
 - [Heimildasamstæður](/iceland-treasury/#permissions) fyrir greiðslur og kröfur
+- [Notkunarleiðbeiningar](/iceland-treasury/usage/): [innfærsla yfirlits](/iceland-treasury/usage/statement-import/), [kortagreiðslur](/iceland-treasury/usage/card-payments/), [fyrirtækjakort](/iceland-treasury/usage/expense-cards/)

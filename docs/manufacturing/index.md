@@ -64,6 +64,11 @@ Premium. For the price, contact your Business Central partner.
 
 The app has no pages of its own: its results appear in the standard manufacturing pages.
 
+## Usage guide
+
+- [Production orders from start to finish](./usage/production-orders.md)
+- [Post consumption and output](./usage/production-journal.md)
+
 ## Good to know
 
 - **It acts as you.** The permission sets let a user run this app's operations only. They do not
