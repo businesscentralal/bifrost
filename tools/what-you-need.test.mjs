@@ -164,7 +164,7 @@ test('AC04 page check: directive placement and hand-written sections', () => {
 });
 
 test('AC04 duplicate guard: closed ATX and setext headings; code fences are not content', async () => {
-  for (const h of ['## What you need ##', '### Það sem þú þarft ###', 'What you need\n-------']) {
+  for (const h of ['## What you need ##', '### Það sem þú þarft ###', 'What you need\n-------', '## **What you need**', '## **What you need** ##', '## **Það sem þú þarft** ##', '### _Það sem þú þarft_', '## `What you need`', '## WHAT YOU NEED', '**What you need**\n=====']) {
     await assert.rejects(render(`${page}\n${h}\n\n| A | B |\n`, [app(fixture)], 'en'), /remove the hand-written/);
   }
   const fenced = '# Setup\n\n```md\n::what-you-need{app="warehouse"}\n## What you need\n```\n';

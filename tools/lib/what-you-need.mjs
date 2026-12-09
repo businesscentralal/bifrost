@@ -96,7 +96,6 @@ const HEADING_TEXT = '(?:What you need|Það sem þú þarft|Það sem þarf)';
 
 /** ATX headings (open or closed, e.g. "## What you need ##") that mark a hand-written "What you need" section. */
 export const HAND_WRITTEN_HEADING = new RegExp(`^ {0,3}#{2,6}[ \\t]+${HEADING_TEXT}[ \\t]*#*[ \\t]*$`, 'im');
-const SETEXT_HEADING = new RegExp(`^ {0,3}${HEADING_TEXT}[ \\t]*\\r?\\n {0,3}(?:=+|-+)[ \\t]*$`, 'im');
 
 /** Removes fenced code blocks (``` or ~~~, an unclosed fence runs to the end) so examples are not read as page content. */
 export function stripCodeFences(text) {
@@ -115,10 +114,28 @@ export function stripCodeFences(text) {
   return out.join('\n');
 }
 
-/** True when the page text (outside code fences) has a hand-written "What you need" heading. */
+/** Heading text without emphasis, code ticks, closing hashes, link wrappers and case, for comparing with the generated heading. */
+export const normalizeHeadingText = (raw) =>
+  String(raw ?? '')
+    .replace(/[ \t]+#+[ \t]*$/, '')
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[*_`~]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLocaleLowerCase('is');
+
+const KNOWN_HEADINGS = new Set(['What you need', 'Það sem þú þarft', 'Það sem þarf'].map(normalizeHeadingText));
+const ATX_LINE = /^ {0,3}#{1,6}(?:[ \t]+(.*))?$/;
+const SETEXT_UNDERLINE = /^ {0,3}(?:=+|-+)[ \t]*$/;
+
+/** True when the page text (outside code fences) has a hand-written "What you need" heading (ATX or setext, emphasis/closing hashes ignored). */
 export const hasHandWrittenSection = (text) => {
-  const body = stripCodeFences(text);
-  return HAND_WRITTEN_HEADING.test(body) || SETEXT_HEADING.test(body);
+  const lines = stripCodeFences(text).split(/\r?\n/);
+  return lines.some((line, i) => {
+    const atx = line.match(ATX_LINE);
+    if (atx) return KNOWN_HEADINGS.has(normalizeHeadingText(atx[1]));
+    return SETEXT_UNDERLINE.test(lines[i + 1] ?? '') && /^ {0,3}\S/.test(line) && KNOWN_HEADINGS.has(normalizeHeadingText(line));
+  });
 };
 
 /** The app route a help page belongs to (help/<route>/... or the is-IS help instance folder), or undefined. */
