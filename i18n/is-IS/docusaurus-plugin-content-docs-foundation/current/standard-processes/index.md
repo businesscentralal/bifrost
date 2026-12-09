@@ -13,7 +13,7 @@ Foundation notar viðskiptareglur Business Central við framkvæmd verkanna. Ni�
 
 | Ferli | Það sem þú getur gert með Foundation | Það sem þú yfirferð í Business Central |
 |---|---|---|
-| Bankaafstemming | Undirbúa afstemmingu, tengja færslur og bóka afstemminguna. | Línur bankaafstemmingar, mismun og bókað bankareikningsyfirlit. |
+| [Bankaafstemming](./bank-reconciliation.md) | Undirbúa afstemmingu, tengja færslur og bóka afstemminguna. | Línur bankaafstemmingar, mismun og bókað bankareikningsyfirlit. |
 | Samþykktir skjala | Óska eftir samþykki, samþykkja, hafna, úthluta öðrum samþykkt eða afturkalla samþykktarbeiðni. | Stöðu skjalsins og samþykktarfærslur. |
 | Tilkynningar og drög að tölvupósti | Taka við tilkynningum og útbúa drög að tölvupósti. | Tilkynningar og drög að tölvupósti áður en hann er sendur. |
 | Greiðslur viðskiptamanna og lánardrottna | Jafna færslur, afturkalla jöfnun og undirbúa greiðslutillögur til lánardrottna. | Viðskiptamanna- eða lánardrottnafærslur og greiðslubók. |
@@ -41,5 +41,9 @@ Greiðslutillaga sendir ekki greiðslu í banka. Til þess bær einstaklingur yf
 - [Framboð vara, verð og númeraraðir](./items-prices-number-series.md): athuga birgðastöðu og framboð, yfirfara söluverð og greina á milli þess að skoða númer og taka það.
 
 - [Undirbúa og yfirfara færslubækur](../journal-preparation.md): undirbúa línur í almennri færslubók, birgðabók og verkbók, breyta bókarkeyrslu og yfirfara fyrir bókun.
+
+- [Fastafjármunir, frestanir, áætlanir og fjárhagsskýrslur](./fixed-assets-deferrals-budgets-reports.md): undirbúa eignafærslubækur og yfirfara frestunaráætlanir, fjárhagsáætlanir og niðurstöður skýrslna.
+
+Taflan hér að ofan sýnir öll ferlin. Leiðbeiningar eru tengdar héðan þegar þær eru til. Þar til þá gilda yfirferðarskrefin á þessari síðu.
 
 Um aðgang og uppsetningu er fjallað í [Heimildum](/documentation/end-customers/permissions/) og [Uppsetningu](/setup/). Í [Hvernig það virkar](/documentation/how-it-works/) er lýst hvernig aðstoðarmaður finnur þær aðgerðir sem eru í boði í umhverfinu þínu.
