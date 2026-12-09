@@ -9,7 +9,9 @@ Use this guide when you request approval of a document or decide whether to appr
 
 ## What changes for approvers and requesters
 
-Keep using the usual approval pages and actions in Business Central. Your assistant gives you another way to request and handle approvals, including requests for selected lines or with several approval stages. Entries created by a Business Central workflow still follow that workflow.
+Keep using the usual approval pages and actions in Business Central. Your assistant gives you another way to request and handle approvals, including requests for selected lines or with several approval stages.
+
+For an entry that Bifröst created and that does not belong to a standard workflow, **Approve** releases the document once it is fully approved, and **Reject** reopens the document and cancels the remaining entries of that request. An entry that belongs to a standard workflow is left to that workflow.
 
 ## Before you start
 
@@ -77,13 +79,13 @@ Open **Requests to Approve**, or ask your assistant for approvals assigned to yo
 
 ### Approve
 
-Approve the entry when the document is correct. Further approval stages can still be required. After the final outstanding approval, a pending document is released. **Released** means the approval process has finished; posting is a separate step.
+Approve the entry when the document is correct. Further approval stages can still be required. For a Bifröst request outside a standard workflow, a pending document is released once it is fully approved. **Released** means the approval process has finished; posting is a separate step. An entry owned by a standard workflow is left to that workflow.
 
 ![Purchase invoice Released after the final approval in Requests to Approve.](/img/guides/en-us/document-approvals-released.png)
 
 ### Reject
 
-Include a comment explaining what needs correction. Rejection reopens a pending sales or purchase document and cancels the remaining open or waiting entries of that Bifröst request. A pending incoming document returns to **New**. The requester can correct the document and send a new request; check the new request rather than acting on the old one.
+Include a comment explaining what needs correction. For a Bifröst request outside a standard workflow, rejection reopens a pending sales or purchase document and cancels the remaining open or waiting entries of that request. A pending incoming document returns to **New**. An entry owned by a standard workflow is left to that workflow. The requester can correct the document and send a new request; check the new request rather than acting on the old one.
 
 ![Approval comment asking for the service dates to be confirmed.](/img/guides/en-us/document-approvals-rejection-comment.png)
 
@@ -109,7 +111,7 @@ A user with **Approval Admin** can ask to cancel the document's approval request
 
 Business Central's approval entries show the people, amounts and decisions associated with the document. The **Bifrost Approval Log** keeps the request context and the history recorded through Bifröst. Ask your assistant for the document's approval history when you need to review that context alongside its approval entries.
 
-Foundation also responds to approval actions in the normal Business Central pages. For requests outside a standard workflow, approval can release the document, rejection reopens it and cancels the remaining entries of that request, and delegation can notify the new approver. Standard workflow entries remain under the workflow's control.
+The same follow-up applies when you use Approve or Reject on the normal Business Central pages. For a Bifröst request outside a standard workflow, Approve releases the document once it is fully approved, and Reject reopens the document and cancels the remaining entries of that request. Delegation can notify the new approver when that person's approval notifications use the Bifrost method. Entries owned by a standard workflow are left alone.
 
 After posting, use the posted approval entries to review decisions alongside the posted document. When asking your assistant about earlier request context, refer to the original approval request as well. The approval log is not a substitute for checking the document's current status.
 

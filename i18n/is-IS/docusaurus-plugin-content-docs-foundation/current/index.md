@@ -30,11 +30,11 @@ Foundation kemur með hefðbundin svið Business Central, flokkuð eftir léni:
 | **Customer** | Hámarksskuld, sölusaga, yfirlit og jöfnun greiðslna |
 | **Vendor** | Jöfnun greiðslna á lánardrottnafærslur |
 | **Item** | Framboð, birgðir og verð |
-| **Finance** | Færslubækur, [bankaafstemming](./standard-processes/index.md), gengi og fjárhagsskýrslur |
+| **Finance** | Færslubækur, bankaafstemming, gengi og [fjármálaferli](./standard-processes/index.md) |
 | **Inventory** | Birgðabækur |
 | **Projects** | Verkbækur, og reikningar úr verkum |
 | **Resources** | Forðabækur |
-| **Document** | Samþykktir skjala |
+| **Document** | [Samþykktir skjala](./standard-processes/document-approvals.md) |
 | **Incoming** | Innkomin skjöl og viðhengi þeirra |
 | **Data** | Lestur flestra gagna þinna, og breytingar eftir varinni leið |
 | **CSV** og **Deleted** | Gagnaútdráttur, og hvað var eytt, fyrir kerfi sem halda afriti |
@@ -61,7 +61,9 @@ Settu **Bifrost Foundation** upp frá [AppSource](https://marketplace.microsoft.
 
 ## Gott að vita {#good-to-know}
 
+- **Hefðbundin ferli:** [Bankaafstemming](./standard-processes/bank-reconciliation.md) og [önnur ferli](./standard-processes/index.md).
 - **Undirbúningur færslubóka:** fylgdu [Undirbúa og yfirfara færslubækur](./journal-preparation.md) áður en almenn færslubók, birgðabók eða verkbók er bókuð.
+- **Aðstoðarmaður hjálpar við uppsetningu:** kveiktu tímabundið á [uppsetningarhami](./setup-mode.md).
 - **Síður þess í Business Central** (Bifrost Setup, Bifrost Messages, Reitaaðgangur og hinar) hafa hver sína eigin
   hjálparsíðu.
 - **Annað er eins fyrir öll Bifröst forrit:** hvernig það virkar, notkun, rekstur og heimildir eru undir

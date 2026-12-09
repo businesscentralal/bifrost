@@ -9,7 +9,9 @@ description: "Óskaðu eftir samþykki og afgreiddu samþykktarbeiðnir með Bif
 
 ## Hvað breytist fyrir sendendur og samþykkjendur? {#what-changes-for-approvers-and-requesters}
 
-Þú notar áfram sömu samþykktarsíður og aðgerðir í Business Central. Með aðstoðarmanninum færðu aðra leið til að senda og afgreiða beiðnir, til dæmis fyrir valdar skjalalínur eða í fleiri en einu samþykktarþrepi. Færslur sem verkflæði Business Central stofnar fylgja áfram því verkflæði.
+Þú notar áfram sömu samþykktarsíður og aðgerðir í Business Central. Með aðstoðarmanninum færðu aðra leið til að senda og afgreiða beiðnir, til dæmis fyrir valdar skjalalínur eða í fleiri en einu samþykktarþrepi.
+
+Þegar Bifröst hefur stofnað færsluna og hún tilheyrir ekki hefðbundnu verkflæði gefur **Samþykkja** skjalið út þegar það er að fullu samþykkt, og **Hafna** opnar skjalið aftur og afturkallar þær færslur sömu beiðni sem eftir eru. Færsla sem tilheyrir hefðbundnu verkflæði fylgir því verkflæði.
 
 ## Áður en þú byrjar {#before-you-start}
 
@@ -77,13 +79,13 @@ Opnaðu **Beiðnir til að samþykkja** eða biddu aðstoðarmanninn að sýna s
 
 ### Samþykkja {#approve}
 
-Samþykktu færsluna þegar skjalið er rétt. Fleiri samþykktarþrep geta enn verið eftir. Þegar síðasta útistandandi samþykktin berst er skjal sem beið samþykkis gefið út. **Útgefið** merkir að samþykktarferlinu sé lokið; bókun er sérstakt skref.
+Samþykktu færsluna þegar skjalið er rétt. Fleiri samþykktarþrep geta enn verið eftir. Fyrir Bifröst-beiðni utan hefðbundins verkflæðis er skjal sem beið samþykkis gefið út þegar það er að fullu samþykkt. **Útgefið** merkir að samþykktarferlinu sé lokið; bókun er sérstakt skref. Færsla sem tilheyrir hefðbundnu verkflæði fylgir því verkflæði.
 
 ![Innkaupareikningur í stöðunni Útgefið eftir síðustu samþykkt á síðunni Beiðnir til að samþykkja.](/img/guides/is-is/document-approvals-released.png)
 
 ### Hafna {#reject}
 
-Skrifaðu athugasemd um það sem þarf að leiðrétta. Höfnun opnar aftur sölu- eða innkaupaskjal sem beið samþykkis og afturkallar þær færslur sömu Bifröst-beiðni sem enn eru opnar eða bíða. Innkomið skjal sem beið samþykkis fer aftur í stöðuna **Nýtt**. Sendandi getur leiðrétt skjalið og sent nýja beiðni. Yfirfarðu nýju beiðnina í stað þess að afgreiða þá gömlu.
+Skrifaðu athugasemd um það sem þarf að leiðrétta. Fyrir Bifröst-beiðni utan hefðbundins verkflæðis opnar höfnun aftur sölu- eða innkaupaskjal sem beið samþykkis og afturkallar þær færslur sömu beiðni sem enn eru opnar eða bíða. Innkomið skjal sem beið samþykkis fer aftur í stöðuna **Nýtt**. Færsla sem tilheyrir hefðbundnu verkflæði fylgir því verkflæði. Sendandi getur leiðrétt skjalið og sent nýja beiðni. Yfirfarðu nýju beiðnina í stað þess að afgreiða þá gömlu.
 
 ![Athugasemd við samþykkt þar sem óskað er staðfestingar á þjónustutímabilinu.](/img/guides/is-is/document-approvals-rejection-comment.png)
 
@@ -109,7 +111,7 @@ Notandi með **Samþykktarstjórnun** getur beðið um að afturkalla samþykkta
 
 Samþykktarfærslur Business Central sýna notendur, fjárhæðir og ákvarðanir sem tengjast skjalinu. **Samþykktarskrá Bifröst** geymir samhengi beiðninnar og söguna sem er skráð í gegnum Bifröst. Biddu aðstoðarmanninn um samþykktarsögu skjalsins til að yfirfara það samhengi ásamt samþykktarfærslunum.
 
-Foundation bregst einnig við samþykktaraðgerðum á venjulegum síðum Business Central. Fyrir beiðnir utan hefðbundins verkflæðis getur samþykkt gefið skjalið út, höfnun opnar það aftur og afturkallar aðrar færslur sömu beiðni og úthlutun getur sent nýjum samþykkjanda tilkynningu. Hefðbundið verkflæði heldur áfram að stýra sínum eigin færslum.
+Sama eftirfylgni á við þegar þú notar Samþykkja eða Hafna á venjulegum síðum Business Central. Fyrir Bifröst-beiðni utan hefðbundins verkflæðis gefur Samþykkja skjalið út þegar það er að fullu samþykkt, og Hafna opnar skjalið aftur og afturkallar þær færslur sömu beiðni sem eftir eru. Úthlutun getur sent nýjum samþykkjanda tilkynningu þegar tilkynningaraðferð hans er Bifrost. Færslum sem tilheyra hefðbundnu verkflæði er ekki fylgt eftir.
 
 Eftir bókun geturðu skoðað ákvarðanir í bókuðum samþykktarfærslum við hlið bókaða skjalsins. Vísaðu einnig til upprunalegu samþykktarbeiðninnar þegar þú biður aðstoðarmanninn um samhengi fyrri beiðni. Samþykktarskráin kemur ekki í stað þess að athuga núverandi stöðu skjalsins.
 
