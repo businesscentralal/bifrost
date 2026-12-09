@@ -4,6 +4,7 @@
 
 - Dimensions usage guides: what the correction preview shows and how to find an earlier correction in the history, described in English and Icelandic text (the app has no page for them).
 - Dimensions usage guides: paired English and Icelandic example prompts for correction and undo, and screenshots of entries with missing dimensions. No new objects.
+
 ### Documentation
 
 - Attachments usage guide: align Icelandic heading anchors with English, clarify the illustrated verification connection and crop screenshots to the relevant page content. No objects added.
@@ -49,6 +50,7 @@
 - Added English and Icelandic Projects usage guides for planning, time sheets, field visits and follow-up work. No new application objects.
 - Foundation guide in English and Icelandic for fixed assets, deferrals, budgets and financial reports, with Standard processes navigation and paired screenshots of asset setup, depreciation journals, posted asset entries, deferral templates and schedules, budgets, report results and the posting gate. No objects added.
 - Attachments usage guides in English and Icelandic: storage setup, stored attachments, files in routines and data exchange. No new object IDs.
+- Orchestrator usage guides in English and Icelandic: job queue supervision, playbooks, table data, credentials, report presets and notifications, with overview and help links. Includes three example prompts for job queue supervision in each language. No new object IDs.
 
 - Bifröst MCP release notes for the hosted service, with dated November 2026 entries (including retirement of the Azure Resource Manager permission), and links from the footer and Connect your assistant.
 
@@ -63,6 +65,8 @@
 
 - `data/versions.json`: Bifrost Foundation 28.0.22.896, live on AppSource (confirmed by Gunnar, 07.12.2026). 28.0.21 was never on AppSource.
 - FAQ, *Has Bifröst been penetration tested?*, in English and Icelandic: names Syndis ehf., the white-box test (OWASP Top 10 for web and AI applications), that no severe vulnerabilities were found. Gives the test dates (3 to 9 November 2026), the retest (26 November 2026) and the date of the Syndis attestation (30 November 2026). The letter itself is not published.
+- Orchestrator usage guides (#307): clarify the single Scheduler Enabled list column and Add to Bifrost Orchestrator action in English and Icelandic; replace collapsed step-log captures with own-tenant bilingual evidence and correct the job queue list image descriptions. No new object IDs.
+
 - `data/versions.json`: Projects 28.1.2.55 (released 2026-12-01), live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from the release's app.json.
 - `data/versions.json`: Warehouse 28.3.5.68, Attachments 28.3.4.169 and Inventory 28.3.4.170 (released 2026-12-01), now live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from each release's app.json.
 - Bifröst Iceland Treasury usage guide, in English and Icelandic: a Usage guide section with step-by-step pages for importing a bank statement into bank reconciliation, card payments and payment links, and expense card transactions, linked from the app overview and Payments and claims. The pages include screenshots of those Business Central pages in both languages (OrigoSoftwareSolutions/bc-origo-bifrost-iceland-treasury#266). Payments and claims and the Gjaldskil and InKasso pages now include example prompts that read their data (batches, claims and their status).
