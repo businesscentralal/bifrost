@@ -41,6 +41,7 @@ Preparing a payment proposal does not release a bank payment. An authorized pers
 - [Notifications and email drafts](./notifications-and-email-drafts.md): Receive approval notifications and review email drafts before sending.
 - [Prepare and revise journals](../journal-preparation.md): prepare general, item and project journal lines, revise the batch and review it before posting.
 - [Customer and vendor payments](customer-and-vendor-payments.md): apply and unapply entries, suggest vendor payments, and review customer credit, sales history and statements.
+- [Incoming documents](./incoming-documents.md): keep files and supporting web addresses together, create a purchase document and choose its main attachment.
 - [Item availability, prices and number series](./items-prices-number-series.md): check stock and availability, review sales prices and distinguish checking a number from taking it.
 - [Fixed assets, deferrals, budgets and financial reports](./fixed-assets-deferrals-budgets-reports.md): prepare asset journals and review schedules, budgets and report results.
 

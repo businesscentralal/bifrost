@@ -41,6 +41,7 @@ Greiðslutillaga sendir ekki greiðslu í banka. Til þess bær einstaklingur yf
 - [Tilkynningar og drög að tölvupósti](./notifications-and-email-drafts.md): Taktu við samþykktartilkynningum og yfirfarðu tölvupóstsdrög áður en þú sendir.
 - [Undirbúa og yfirfara færslubækur](../journal-preparation.md): undirbúa línur í almennri færslubók, birgðabók og verkbók, breyta bókarkeyrslu og yfirfara fyrir bókun.
 - [Greiðslur og jöfnun viðskiptamanna og lánardrottna](customer-and-vendor-payments.md): jafna og afjafna færslur, leggja til lánardrottnagreiðslur og skoða lánamörk, sölusögu og reikningsyfirlit.
+- [Skjöl á innleið](./incoming-documents.md): halda viðhengjum og tengdum vefslóðum saman, stofna innkaupaskjal og velja aðalviðhengi.
 - [Framboð vara, verð og númeraraðir](./items-prices-number-series.md): athuga birgðastöðu og framboð, yfirfara söluverð og greina á milli þess að skoða númer og taka það.
 - [Fastafjármunir, frestanir, áætlanir og fjárhagsskýrslur](./fixed-assets-deferrals-budgets-reports.md): undirbúa eignafærslubækur og yfirfara frestunaráætlanir, fjárhagsáætlanir og niðurstöður skýrslna.
 
