@@ -13,6 +13,8 @@ Bifröst undirverktakar gerir framleiðsluskipuleggjendum og innkaupafólki klei
 
 Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).
 
+[Notkunarleiðbeiningarnar](./usage/plan-and-order.md) fara í gegnum sömu vinnu á stöðluðu síðunum: [áætla, panta og útbúa afhendingarlista](./usage/plan-and-order.md), og svo [kostnað og verk í vinnslu](./usage/costs-and-wip.md).
+
 ## Hvað þú getur gert {#what-you-can-do}
 
 - **Setja upp undirverktöku.** Vistaðu sniðmát og hóp undirverktakavinnublaðs á framleiðsluuppsetningu og, ef þú vilt, sjálfgildi fyrirtækisins fyrir innkaupapantanir undirverktaka: hvort þær fá upplýsingalínu framleiðslupöntunar, hvaðan innkaupsverð íhluta kemur, flutningstíma íhluta og sjálfgefna staðsetningu íhluta. Í Business Central 29 eða nýrri lýkur þetta einnig aðstoðaðri uppsetningu undirverktaka frá Microsoft. Endurtekið kall með sömu gildum breytir engu.
@@ -47,4 +49,4 @@ Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 
 Forritið bætir engum síðum við. Farðu yfir niðurstöðurnar á stöðluðu síðunum, til dæmis **Undirverktakavinnublaði**, **Innkaupapöntunum**, **Útgefnum framleiðslupöntunum**, leið framleiðslupöntunarinnar og WIP-færslum undirverktaka frá Microsoft.
 
-Næst: fylgdu [notkunardæmunum](./user-scenarios.md), eða lestu [útgáfuskýringarnar](/subcontracting/release-notes/).
+Næst: lestu [notkunarleiðbeiningarnar](./usage/plan-and-order.md), fylgdu [notkunardæmunum](./user-scenarios.md), eða lestu [útgáfuskýringarnar](/subcontracting/release-notes/).
