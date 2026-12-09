@@ -58,8 +58,12 @@ export function whatYouNeedErrors(apps) {
           }
         }
       }
-      if (typeof row?.issuerUrl === 'string' && SENSITIVE_PATTERNS[2].re.test(row.issuerUrl)) {
-        errors.push(`${at}.issuerUrl looks like it carries ${SENSITIVE_PATTERNS[2].name}`);
+      if (typeof row?.issuerUrl === 'string') {
+        let decoded = row.issuerUrl;
+        try { decoded = decodeURIComponent(row.issuerUrl); } catch { /* keep the raw text */ }
+        for (const {name, re} of SENSITIVE_PATTERNS) {
+          if (re.test(row.issuerUrl) || re.test(decoded)) errors.push(`${at}.issuerUrl looks like it carries ${name}`);
+        }
       }
       for (const lang of ['en', 'is']) {
         const value = row?.value?.[lang];
@@ -88,8 +92,43 @@ const LABELS = {
   },
 };
 
-/** Headings that mark a hand-written "What you need" section. */
-export const HAND_WRITTEN_HEADING = /^#{2,6}\s+(What you need|Það sem þú þarft|Það sem þarf)\s*$/im;
+const HEADING_TEXT = '(?:What you need|Það sem þú þarft|Það sem þarf)';
+
+/** ATX headings (open or closed, e.g. "## What you need ##") that mark a hand-written "What you need" section. */
+export const HAND_WRITTEN_HEADING = new RegExp(`^ {0,3}#{2,6}[ \\t]+${HEADING_TEXT}[ \\t]*#*[ \\t]*$`, 'im');
+const SETEXT_HEADING = new RegExp(`^ {0,3}${HEADING_TEXT}[ \\t]*\\r?\\n {0,3}(?:=+|-+)[ \\t]*$`, 'im');
+
+/** Removes fenced code blocks (``` or ~~~, an unclosed fence runs to the end) so examples are not read as page content. */
+export function stripCodeFences(text) {
+  const out = [];
+  let fence = null;
+  for (const line of String(text ?? '').split(/\r?\n/)) {
+    const m = line.match(/^ {0,3}(`{3,}|~{3,})/);
+    if (fence) {
+      if (m && m[1][0] === fence[0] && m[1].length >= fence.length && /^[`~]+\s*$/.test(line.trim())) fence = null;
+      out.push('');
+    } else if (m) {
+      fence = m[1];
+      out.push('');
+    } else out.push(line);
+  }
+  return out.join('\n');
+}
+
+/** True when the page text (outside code fences) has a hand-written "What you need" heading. */
+export const hasHandWrittenSection = (text) => {
+  const body = stripCodeFences(text);
+  return HAND_WRITTEN_HEADING.test(body) || SETEXT_HEADING.test(body);
+};
+
+/** The app route a help page belongs to (help/<route>/... or the is-IS help instance folder), or undefined. */
+export function ownerRouteForPath(filePath) {
+  const p = String(filePath ?? '').replace(/\\/g, '/');
+  const known = new Set(Object.values(APP_ROUTES).map((e) => e.route));
+  const hits = [...p.matchAll(/docusaurus-plugin-content-docs-help-([a-z][a-z-]*)\//g), ...p.matchAll(/(?:^|\/)help\/([a-z][a-z-]*)\//g)];
+  const last = hits.map((h) => ({i: h.index, route: h[1]})).filter((h) => known.has(h.route)).sort((a, b) => a.i - b.i).pop();
+  return last?.route;
+}
 
 /** Finds the catalogue entry for a route id from the directive (e.g. "iceland-treasury"). */
 export function appForRoute(apps, route) {
@@ -141,8 +180,12 @@ export function remarkWhatYouNeed(options = {}) {
             const route = child.attributes?.app;
             const app = appForRoute(apps, route);
             if (!app) throw new Error(`${file?.path ?? 'page'}: ::${DIRECTIVE}{app="${route ?? ''}"} names no catalogue app`);
+            const owner = ownerRouteForPath(file?.path);
+            if (owner && owner !== route) {
+              throw new Error(`${file?.path ?? 'page'}: ::${DIRECTIVE}{app="${route}"} is on a page of "${owner}"; a page shows only its own app's rows`);
+            }
             const rows = Array.isArray(app.whatYouNeed) ? app.whatYouNeed : [];
-            if (rows.length > 0 && HAND_WRITTEN_HEADING.test(String(file?.value ?? ''))) {
+            if (rows.length > 0 && hasHandWrittenSection(file?.value)) {
               throw new Error(`${file?.path ?? 'page'}: "${app.name}" has catalogue rows; remove the hand-written "What you need" section`);
             }
             const lang = options.lang ?? langForPath(file?.path);
@@ -193,16 +236,21 @@ export function pageErrors(apps, pages) {
   const errors = [];
   const placed = new Map();
   for (const page of pages) {
-    for (const match of page.text.matchAll(DIRECTIVE_LINE)) {
+    const owner = ownerRouteForPath(page.path);
+    for (const match of stripCodeFences(page.text).matchAll(DIRECTIVE_LINE)) {
       const app = appForRoute(apps, match[1]);
       if (!app) {
         errors.push(`${page.path}: ::${DIRECTIVE}{app="${match[1]}"} names no catalogue app`);
         continue;
       }
+      if (owner && owner !== match[1]) {
+        errors.push(`${page.path}: ::${DIRECTIVE}{app="${match[1]}"} is on a page of "${owner}"; a page shows only its own app's rows`);
+        continue;
+      }
       const langs = placed.get(app) ?? new Set();
       langs.add(page.lang);
       placed.set(app, langs);
-      if (Array.isArray(app.whatYouNeed) && app.whatYouNeed.length > 0 && HAND_WRITTEN_HEADING.test(page.text)) {
+      if (Array.isArray(app.whatYouNeed) && app.whatYouNeed.length > 0 && hasHandWrittenSection(page.text)) {
         errors.push(`${page.path}: "${app.name}" has catalogue rows; remove the hand-written "What you need" section`);
       }
     }

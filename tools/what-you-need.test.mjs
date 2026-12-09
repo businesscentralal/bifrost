@@ -8,7 +8,7 @@ import remarkParse from 'remark-parse';
 import remarkDirective from 'remark-directive';
 import remarkGfm from 'remark-gfm';
 import remarkStringify from 'remark-stringify';
-import {whatYouNeedErrors, remarkWhatYouNeed, pageErrors, langForPath} from './lib/what-you-need.mjs';
+import {whatYouNeedErrors, remarkWhatYouNeed, pageErrors, langForPath, ownerRouteForPath} from './lib/what-you-need.mjs';
 
 const schema = JSON.parse(readFileSync(new URL('../data/apps.schema.json', import.meta.url), 'utf8'));
 const ajv = new Ajv2020({allErrors: true, strict: true});
@@ -63,6 +63,9 @@ test('AC01 schema: required fields, {en, is} pairs, unknown properties', () => {
 test('AC01 schema: one line, https only, at most 8 rows', () => {
   schemaBad([row({askFor: pair('Line one\nline two', 'Lína')})]);
   schemaBad([row({whose: pair('Issuer', 'Útgefandi\r')})]);
+  for (const sep of ['\u0085', '\u2028', '\u2029']) schemaBad([row({askFor: pair(`Line one${sep}line two`, 'Lína')})]);
+  for (const bad of ['https://?issuer', 'https:///path', 'https://#x', 'https://user@']) schemaBad([row({issuerUrl: bad})]);
+  ok([row({issuerUrl: 'https://example.com'}), row({value: pair('B', 'B'), issuerUrl: 'https://example.com?x=1'})]);
   schemaBad([row({issuerUrl: 'http://example.com'})]);
   schemaBad([row({issuerUrl: 'mailto:someone@example.com'})]);
   schemaBad([row({issuerUrl: `https://example.com/${'a/'.repeat(1030)}`})]);
@@ -94,6 +97,8 @@ test('AC02 validator: text that looks like a kennitala, a phone number or a toke
   ruleBad([row({whoAtCustomer: pair('Call +354 555-1234', 'Hringið')})], /phone number/);
   ruleBad([row({value: pair('Key', `Lykill ${'a1B2'.repeat(8)}`)})], /token-like/);
   ruleBad([row({issuerUrl: `https://example.com/?key=${'Z9'.repeat(16)}`})], /issuerUrl/);
+  ruleBad([row({issuerUrl: 'https://example.com/?id=0101901234'})], /issuerUrl.*kennitala/);
+  ruleBad([row({issuerUrl: 'https://example.com/?phone=5551234'})], /issuerUrl.*phone/);
   // A 31-character run and short numbers such as a year or a page id stay valid.
   ok([row({value: pair(`Code ${'a'.repeat(31)}`, 'Kóði 2026, síða 10077914')})]);
 });
@@ -150,12 +155,36 @@ test('AC04 build check: rows plus a hand-written section, or an unknown app, fai
 test('AC04 page check: directive placement and hand-written sections', () => {
   const apps = [app(fixture)];
   const en = {path: 'help/warehouse/setup.md', lang: 'en', text: page};
-  const is = {path: 'i18n/is-IS/x/setup.md', lang: 'is', text: page};
+  const is = {path: 'i18n/is-IS/docusaurus-plugin-content-docs-help-warehouse/current/setup.md', lang: 'is', text: page};
   assert.deepEqual(pageErrors(apps, [en, is]), []);
   assert.ok(pageErrors(apps, [en]).some((e) => /no Icelandic help page/.test(e)));
   assert.ok(pageErrors(apps, [{...is, text: `${page}\n### Það sem þú þarft\n`}, en]).some((e) => /hand-written/.test(e)));
   assert.deepEqual(pageErrors([app(undefined)], []), []);
   assert.ok(pageErrors(apps, [{...en, text: '::what-you-need{app="nope"}\n'}]).some((e) => /names no catalogue app/.test(e)));
+});
+
+test('AC04 duplicate guard: closed ATX and setext headings; code fences are not content', async () => {
+  for (const h of ['## What you need ##', '### Það sem þú þarft ###', 'What you need\n-------']) {
+    await assert.rejects(render(`${page}\n${h}\n\n| A | B |\n`, [app(fixture)], 'en'), /remove the hand-written/);
+  }
+  const fenced = '# Setup\n\n```md\n::what-you-need{app="warehouse"}\n## What you need\n```\n';
+  const apps = [app(fixture)];
+  const en = {path: 'help/warehouse/setup.md', lang: 'en', text: fenced};
+  assert.ok(pageErrors(apps, [en]).some((e) => /no English help page/.test(e)));
+  assert.ok(!pageErrors(apps, [{...en, text: `${fenced}\n## Other\n`}]).some((e) => /hand-written/.test(e)));
+  const tilde = '~~~\n::what-you-need{app="warehouse"}\n~~~\n';
+  assert.ok(pageErrors(apps, [{...en, text: tilde}]).some((e) => /no English help page/.test(e)));
+  await render(`${fenced}\n`, [app(fixture)], 'en'); // an example heading in a fence is not a hand-written section
+});
+
+test('AC04/AC05 page ownership: a directive for another app fails', async () => {
+  const other = {...app(fixture), name: 'Bifröst Inventory'};
+  const inv = (p) => unified().use(remarkParse).use(remarkGfm).use(remarkDirective).use(remarkWhatYouNeed, {apps: [app(fixture), other], lang: 'en'}).use(remarkStringify).process({value: page, path: p});
+  await assert.rejects(inv('help/inventory/setup.md'), /page of "inventory"/);
+  await assert.rejects(inv('i18n/is-IS/docusaurus-plugin-content-docs-help-inventory/current/setup.md'), /page of "inventory"/);
+  await inv('help/warehouse/setup.md');
+  assert.ok(pageErrors([app(fixture), other], [{path: 'help/inventory/setup.md', lang: 'en', text: page}]).some((e) => /page of "inventory"/.test(e)));
+  assert.equal(ownerRouteForPath('/repo/i18n/is-IS/docusaurus-plugin-content-docs-help-iceland-docex/current/a.md'), 'iceland-docex');
 });
 
 test('language from the file path or the build locale', () => {

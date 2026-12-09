@@ -156,8 +156,8 @@
       "additionalProperties": false,
       "description": "Two short examples: one for everyday work, one advanced. One line each.",
       "properties": {
-        "everyday": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n]+$", "description": "Example for everyday work." },
-        "advanced": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n]+$", "description": "Example for an advanced user." }
+        "everyday": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$", "description": "Example for everyday work." },
+        "advanced": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$", "description": "Example for an advanced user." }
       }
     },
     "whatYouNeedValue": {
@@ -166,8 +166,8 @@
       "additionalProperties": false,
       "description": "The value, with field names as Business Central captions. At most 100 characters per language.",
       "properties": {
-        "en": { "type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[^\\r\\n]+$", "description": "English text, one line." },
-        "is": { "type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[^\\r\\n]+$", "description": "Icelandic text, one line." }
+        "en": { "type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$", "description": "English text, one line." },
+        "is": { "type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$", "description": "Icelandic text, one line." }
       }
     },
     "whatYouNeedWhose": {
@@ -176,8 +176,8 @@
       "additionalProperties": false,
       "description": "Whose the value is (customer, issuer, partner). At most 120 characters per language.",
       "properties": {
-        "en": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n]+$", "description": "English text, one line." },
-        "is": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n]+$", "description": "Icelandic text, one line." }
+        "en": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$", "description": "English text, one line." },
+        "is": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$", "description": "Icelandic text, one line." }
       }
     },
     "whatYouNeedWhoAtCustomer": {
@@ -186,8 +186,8 @@
       "additionalProperties": false,
       "description": "The role at the customer who gets the value: a role, never a person's name. At most 100 characters per language.",
       "properties": {
-        "en": { "type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[^\\r\\n]+$", "description": "English text, one line." },
-        "is": { "type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[^\\r\\n]+$", "description": "Icelandic text, one line." }
+        "en": { "type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$", "description": "English text, one line." },
+        "is": { "type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$", "description": "Icelandic text, one line." }
       }
     },
     "whatYouNeedAskFor": {
@@ -196,8 +196,8 @@
       "additionalProperties": false,
       "description": "What to ask for, in the issuer's own words. At most 240 characters per language.",
       "properties": {
-        "en": { "type": "string", "minLength": 1, "maxLength": 240, "pattern": "^[^\\r\\n]+$", "description": "English text, one line." },
-        "is": { "type": "string", "minLength": 1, "maxLength": 240, "pattern": "^[^\\r\\n]+$", "description": "Icelandic text, one line." }
+        "en": { "type": "string", "minLength": 1, "maxLength": 240, "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$", "description": "English text, one line." },
+        "is": { "type": "string", "minLength": 1, "maxLength": 240, "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$", "description": "Icelandic text, one line." }
       }
     },
     "whatYouNeedLeadTime": {
@@ -206,8 +206,8 @@
       "additionalProperties": false,
       "description": "Lead-time note, only when confirmed. At most 120 characters per language.",
       "properties": {
-        "en": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n]+$", "description": "English text, one line." },
-        "is": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n]+$", "description": "Icelandic text, one line." }
+        "en": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$", "description": "English text, one line." },
+        "is": { "type": "string", "minLength": 1, "maxLength": 120, "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$", "description": "Icelandic text, one line." }
       }
     },
     "whatYouNeedRow": {
@@ -220,7 +220,7 @@
         "whose": { "$ref": "#/$defs/whatYouNeedWhose" },
         "whoAtCustomer": { "$ref": "#/$defs/whatYouNeedWhoAtCustomer" },
         "askFor": { "$ref": "#/$defs/whatYouNeedAskFor" },
-        "issuerUrl": { "type": "string", "maxLength": 2048, "pattern": "^https://[^\\s]+$", "description": "Optional. The issuer's own page, https only." },
+        "issuerUrl": { "type": "string", "maxLength": 2048, "pattern": "^https://[^\\s/?#@\\u0085\\u2028\\u2029]+(?:[/?#][^\\s\\u0085\\u2028\\u2029]*)?$", "description": "Optional. The issuer's own page, https only, with a host." },
         "leadTime": { "$ref": "#/$defs/whatYouNeedLeadTime" }
       }
     },
@@ -290,14 +290,14 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 120,
-          "pattern": "^[^\\r\\n]+$",
+          "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$",
           "description": "Optional. The first thing to try once the app is set up, in one line. Needs tryFirst_is. Content comes only from the confirmed setup guidance (#242)."
         },
         "tryFirst_is": {
           "type": "string",
           "minLength": 1,
           "maxLength": 120,
-          "pattern": "^[^\\r\\n]+$",
+          "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$",
           "description": "Icelandic twin of tryFirst. Required when tryFirst is set, and the other way round."
         },
         "examples": {
@@ -312,14 +312,14 @@
           "type": "string",
           "minLength": 1,
           "maxLength": 160,
-          "pattern": "^[^\\r\\n]+$",
+          "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$",
           "description": "Optional. One line for people who do not have the app: what it would do for them. Needs scenario_is."
         },
         "scenario_is": {
           "type": "string",
           "minLength": 1,
           "maxLength": 160,
-          "pattern": "^[^\\r\\n]+$",
+          "pattern": "^[^\\r\\n\\u0085\\u2028\\u2029]+$",
           "description": "Icelandic twin of scenario. Required when scenario is set, and the other way round."
         },
         "whatYouNeed": {
