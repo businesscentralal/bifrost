@@ -14,7 +14,7 @@ End-User License Agreement appear in every installation.
 before any session is approved, or **Not active** when the window is off. The line is shown for a
 DEV extension, an on-premises installation and an installation from AppSource. A user with
 `BIFROST Full ori` or SUPER starts or ends it with **Start Setup Mode…** on
-[Bifrost Setup](/help/foundation/bifrost-setup/). See [Setup Mode](https://github.com/businesscentralal/bifrost/blob/759f14a78ba33450e48a916307d01b2f9d90ceaa/docs/foundation/setup-mode.md).
+[Bifrost Setup](/help/foundation/bifrost-setup/). See [Setup Mode](/foundation/setup-mode/).
 
 ## DEV-published and on-premises installations
 

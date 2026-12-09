@@ -87,7 +87,7 @@ published into an online production environment uses this AppSource display.
 
 Setup Mode is a time-limited window for this company. A session approved during the window may change the
 setup tables listed in the wizard. The full list, what stays closed and how to approve the session are in
-[Setup Mode](https://github.com/businesscentralal/bifrost/blob/759f14a78ba33450e48a916307d01b2f9d90ceaa/docs/foundation/setup-mode.md). The window does not approve a session by itself, and an earlier
+[Setup Mode](/foundation/setup-mode/). The window does not approve a session by itself, and an earlier
 approval does not grant setup access.
 
 Setup Mode never relaxes the rest. Permission sets, posting checks, session source approval, the End-User
