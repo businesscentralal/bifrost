@@ -566,10 +566,10 @@
         "inventory"
       ],
       "foundationMinVersion": "28.0.11.669",
-      "status": "coming-soon",
+      "status": "available",
       "setupPage": null,
       "links": {
-        "appSource": null,
+        "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_service_mgmt%7CPAPPID.f74e6852-7965-4c14-afb7-1102e080cda7",
         "docs": "https://docs.bifrost.origo.is/en-us/service-management/",
         "repository": null,
         "support": "https://www.origo.is/",
