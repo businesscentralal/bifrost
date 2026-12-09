@@ -35,6 +35,7 @@ creates both instances and both navbar entries.
 | `iceland-docex` | Bifrost Iceland DocEx | `bc-origo-bifrost-iceland-docex` |
 | `iceland-treasury` | Bifrost Iceland Treasury | `bc-origo-bifrost-iceland-treasury` |
 | `projects` | Bifrost Projects | `bc-origo-bifrost-projects` |
+| `odbc` | Bifrost ODBC | `bc-origo-bifrost-odbc` |
 | `shopify` | Bifrost Shopify | `bc-origo-bifrost-shopify` |
 | `sustainability` | Bifrost Sustainability | `bc-origo-bifrost-sustainability` |
 | `dimensions` | Bifrost Dimensions | `bc-origo-bifrost-dimensions` |
@@ -42,7 +43,7 @@ creates both instances and both navbar entries.
 | `subcontracting` | Bifrost Subcontracting | `bc-origo-bifrost-subcontracting` |
 
 The site documents published apps and the apps being prepared for AppSource (Attachments, Orchestrator,
-Inventory, Subscription Billing, Warehouse, Iceland, Iceland DocEx, Iceland Treasury, Projects, Shopify, Sustainability, Dimensions, CSP and Subcontracting are listed as coming soon). Every other unpublished app remains blocked.
+Inventory, Subscription Billing, Warehouse, Iceland, Iceland DocEx, Iceland Treasury, Projects, ODBC, Shopify, Sustainability, Dimensions, CSP and Subcontracting are listed as coming soon). Every other unpublished app remains blocked.
 Every listed app has a docs instance; a help instance exists only for an app with help pages, one page per
 Business Central page that carries `ContextSensitiveHelpPage`, and no index page.
 

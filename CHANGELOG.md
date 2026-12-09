@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Dimensions usage guides: what the correction preview shows and how to find an earlier correction in the history, described in English and Icelandic text (the app has no page for them).
+- Dimensions usage guides: paired English and Icelandic example prompts for correction and undo, and screenshots of entries with missing dimensions. No new objects.
 - Add English and Icelandic bank account reconciliation guides covering matching, reset, confirmation and posted results. No new Business Central objects.
 
 ### Added
@@ -9,8 +11,11 @@
 
 
 - Subcontracting usage guide in English and Icelandic (businesscentralal/bc-origo-bifrost-subcontracting#43): plan, order and dispatch, and costs and work in progress, with example prompts. Setup includes a calculated work center calendar and refreshing the firm planned order before release. Bilingual captures show the created order and dispatch list, operation costs before and after pricing, and populated WIP entries. Reopening requires posted output. The prompts cover the six guide actions. No objects added.
+- Add English and Icelandic ODBC usage guidance, page help and navigation.
 - A *Release notes* tab in the top menu, between FAQ and Support, in English and Icelandic. The page separates the MCP server (dated updates) from the apps (version numbers), and shows the latest update or version of each with its date, linking to each release notes page. The menu in `tools/check-structure.mjs` now includes it (a guarded structure agreed 07.10.2026; flag to the reviewer).
+- Dimensions usage guides in English and Icelandic: finding and correcting posted entries, following background progress, reviewing the correction history and undoing a correction. No new objects.
 - Foundation Setup Mode chapter in English and Icelandic (`docs/foundation/setup-mode.md`): what it is, who can turn it on, the wizard, what it opens and keeps closed, ending it and refusals, verified example prompts, with 14 screenshots (1033 and 1039) and links from the Foundation overview and the administrator guide (core#1781).
+- CSP usage guides in English and Icelandic (businesscentralal/bc-origo-bifrost-csp#67): review and confirm a change request, onboard and offboard users with role templates, and record permissions and grant elevated access; business-language example prompts and links from both overviews. Includes matching English and Icelandic screenshots of the workflows. No objects added.
 
 - Foundation help for Bifrost User Setup (#199): administrators and SUPER add an existing user in advance with New, when automatic creation happens, and how logging, charging and the user quota apply without a setup. English only.
 - App catalogue setup-guidance fields (#242 AC04): optional `tryFirst`, `examples` (`everyday`, `advanced`) and `scenario` per app in `data/apps.schema.json`, each with an Icelandic twin (`tryFirst_is`, `examples_is`, `scenario_is`). One line each, at most 120 characters (`scenario` 160), so the apps overview stays one line per app. `tools/validate-apps.mjs` checks that every field has its twin and no value is blank (new `tools/lib/guidance.mjs`, tests in `tools/guidance.test.mjs`, `npm run test:guidance`). No values are added yet: content comes only from the confirmed setup guidance (H1-H3). The setup help pages (What you need, Try this, kick-off message) follow per area. No objects added.
@@ -35,6 +40,7 @@
 - Bifröst Service Management first release docs (#238): overview, Partner Center listing, user scenarios and release notes 28.0.0 (date set at release) under `docs/service-management/`, with Icelandic overview, listing and user scenarios (release notes English only), and the app's coming-soon entry.
 - Added English and Icelandic Projects usage guides for planning, time sheets, field visits and follow-up work. No new application objects.
 - Foundation guide in English and Icelandic for fixed assets, deferrals, budgets and financial reports, with Standard processes navigation and paired screenshots of asset setup, depreciation journals, posted asset entries, deferral templates and schedules, budgets, report results and the posting gate. No objects added.
+- Orchestrator usage guides in English and Icelandic: job queue supervision, playbooks, table data, credentials, report presets and notifications, with overview and help links. Includes three example prompts for job queue supervision in each language. No new object IDs.
 - Inventory usage guides in English and Icelandic: setup wizard and suggested areas, planning and ordering, counts, transfers, reservations and returns; business-language example prompts and links from both overviews. Correct the overview to explain that area switches control discovery. No objects added.
 
 - Bifröst MCP release notes for the hosted service, with dated November 2026 entries (including retirement of the Azure Resource Manager permission), and links from the footer and Connect your assistant.
@@ -50,6 +56,8 @@
 
 - `data/versions.json`: Bifrost Foundation 28.0.22.896, live on AppSource (confirmed by Gunnar, 07.12.2026). 28.0.21 was never on AppSource.
 - FAQ, *Has Bifröst been penetration tested?*, in English and Icelandic: names Syndis ehf., the white-box test (OWASP Top 10 for web and AI applications), that no severe vulnerabilities were found. Gives the test dates (3 to 9 November 2026), the retest (26 November 2026) and the date of the Syndis attestation (30 November 2026). The letter itself is not published.
+- Orchestrator usage guides (#307): clarify the single Scheduler Enabled list column and Add to Bifrost Orchestrator action in English and Icelandic; replace collapsed step-log captures with own-tenant bilingual evidence and correct the job queue list image descriptions. No new object IDs.
+
 - `data/versions.json`: Projects 28.1.2.55 (released 2026-12-01), live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from the release's app.json.
 - `data/versions.json`: Warehouse 28.3.5.68, Attachments 28.3.4.169 and Inventory 28.3.4.170 (released 2026-12-01), now live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from each release's app.json.
 - Bifröst Iceland Treasury usage guide, in English and Icelandic: a Usage guide section with step-by-step pages for importing a bank statement into bank reconciliation, card payments and payment links, and expense card transactions, linked from the app overview and Payments and claims. The pages include screenshots of those Business Central pages in both languages (OrigoSoftwareSolutions/bc-origo-bifrost-iceland-treasury#266). Payments and claims and the Gjaldskil and InKasso pages now include example prompts that read their data (batches, claims and their status).
@@ -98,6 +106,7 @@
 
 ### Fixed
 
+- Corrected Bifrost Setup and License fact box help in English and Icelandic: Setup Mode is a company window, sessions must be approved during it, and the wizard asks for duration rather than a session source. No objects added.
 - `data/versions.json` named Warehouse 28.3.4.62, which is not on Microsoft AppSource, so Business Central told companies on 28.3.3.58 that a newer version was available on AppSource (#249). Warehouse is back to 28.3.3.58, released 2026-11-26, the version and date on its AppSource listing. The other ten entries already matched their listings (checked 30 November 2026). The Warehouse 28.3.4 release notes stay published and say that version is not yet available on Microsoft AppSource.
 - Release rule (#249): a `data/versions.json` version changes only after the AppSource listing shows it. `tools/update-released-version.mjs` refuses a version change without `--appsource-live-confirmed <version>`, and `tools/validate-apps.mjs` fails a pull request that changes a version without an `AppSource live: <app> <version>` line in its body. CONTRIBUTING.md describes the rule.
 
