@@ -35,7 +35,7 @@ Foundation brings the standard Business Central capabilities, grouped by domain:
 | **Projects** | Project journals, and invoicing from a project |
 | **Resources** | Resource journals |
 | **Document** | [Approvals of documents](./standard-processes/document-approvals.md) |
-| **Incoming** | Incoming documents and their attachments |
+| **Incoming** | [Incoming documents and their attachments](./standard-processes/incoming-documents.md) |
 | **Data** | Reading most of your data, and changing it through a guarded path |
 | **CSV** and **Deleted** | Data exports, and what was deleted, for systems that keep a copy |
 | **ChangeLog** | Who changed what, and restoring earlier values |

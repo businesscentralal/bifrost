@@ -1,7 +1,7 @@
 ---
-title: "Onboard and offboard users with role templates"
+title: "Onboard users with role templates"
 sidebar_position: 2
-description: "Keep the permission sets for a role in a role template, give new users that role through a change request, and check what blocks offboarding a user."
+description: "Keep the permission sets for a role in a role template, and give new users that role through a change request."
 ---
 
 A role template is a named list of permission sets for a role, such as sales staff or approvers. A
@@ -51,29 +51,11 @@ copy from a template user.
 
 ![The onboarding change request prepared from DEMO-SALES](/img/guides/en-us/csp-role-templates-onboarding.png)
 
-## Offboard a user
-
-Before a user leaves, ask the assistant to check what still depends on the user. The check reads, and
-changes nothing. It reports, for example:
-
-- the user is the only enabled user with `SUPER` for all companies;
-- job queue entries run as the user;
-- open approval entries wait for the user, or other users have the user as approver or substitute;
-- a notification setup is tied to the user;
-- the user has an active session.
-
-Each finding says what to do. Fix the findings first, for example by moving job queue entries to
-another user or by choosing another approver in **User Setup**. Then ask the assistant to prepare the
-change that disables the user or removes their permission sets, and apply it as usual. The last enabled
-user with `SUPER` cannot lose `SUPER` or be disabled.
-
 ## Example prompts
 
 - “Which role templates do we have, and which permission sets are in DEMO-SALES?”
 - “Give the new user DEMO-ANNA the DEMO-SALES role in this company.”
 - “Give DEMO-ANNA and DEMO-BJORN the DEMO-SALES role in one request.”
-- “DEMO-TEMP is leaving. Check what still depends on that user before we disable it.”
-- “Prepare a change that disables DEMO-TEMP and removes its permission sets.”
 
 ## Next steps
 

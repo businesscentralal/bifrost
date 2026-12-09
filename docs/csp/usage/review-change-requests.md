@@ -106,5 +106,5 @@ The assistant prepares and reads requests. Only a person in Business Central can
 
 ## Next steps
 
-- [Onboard and offboard users with role templates](role-templates.md)
+- [Onboard users with role templates](role-templates.md)
 - [Record permissions and grant elevated access](permission-recording.md)

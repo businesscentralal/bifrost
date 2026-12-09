@@ -4,6 +4,9 @@ import type {Options as DocsOptions} from '@docusaurus/plugin-content-docs';
 import {existsSync, readdirSync} from 'node:fs';
 import {themes as prismThemes} from 'prism-react-renderer';
 import {apps, crossAppInstances} from './apps';
+// "What you need" rows from data/apps.json on the setup help pages (#280).
+// @ts-ignore: plain ES module without type declarations
+import {remarkWhatYouNeed} from './tools/lib/what-you-need.mjs';
 
 /**
  * The site is built once per locale into a locale-prefixed folder, because
@@ -92,6 +95,8 @@ function docsInstance(id: string, routeBasePath: string, path: string, isApp = f
 /**
  * A help instance: one page per Business Central page, opened from that page's help icon and never
  * browsed. No sidebar, so no list of pages, no breadcrumbs and no previous/next links.
+ * `::what-you-need{app="<id>"}` on a setup help page renders that app's "What you need" rows
+ * from data/apps.json at build time (tools/lib/what-you-need.mjs).
  */
 function helpInstance(id: string, routeBasePath: string, path: string): [string, DocsOptions] {
   return [
@@ -103,6 +108,7 @@ function helpInstance(id: string, routeBasePath: string, path: string): [string,
       sidebarPath: false,
       breadcrumbs: false,
       showLastUpdateTime: true,
+      remarkPlugins: [remarkWhatYouNeed],
     } satisfies DocsOptions,
   ];
 }
