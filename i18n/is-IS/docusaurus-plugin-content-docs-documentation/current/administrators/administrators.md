@@ -33,6 +33,10 @@ Gefðu ekki notendum með SUPER aðgang í gegnum Bifröst: SUPER kemst í gegnu
 reitaaðgangi. Hvers vegna, og hvað í staðinn: [Heimildasamstæður og hlið](/documentation/end-customers/permissions/).
 :::
 
+## Uppsetningarhamur {#setup-mode}
+
+Til að láta aðstoðarmann hjálpa þér að setja Bifröst upp skaltu kveikja tímabundið á [uppsetningarham](/foundation/setup-mode/) með **Aðgerðir › Hefja uppsetningarham…** á Uppsetningu Bifröst. Hann opnar uppsetningartöflur fyrir upprunum sem þú samþykkir á meðan glugginn er opinn og lýkur sjálfkrafa.
+
 ## Notendur og fulltrúar {#users-and-agents}
 
 **Uppsetning › Uppsetning notenda** telur upp hvern notanda Bifröst í fyrirtækinu. Opnaðu notanda til að stilla:
