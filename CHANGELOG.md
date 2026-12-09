@@ -101,6 +101,7 @@
 
 ### Fixed
 
+- Corrected Bifrost Setup and License fact box help in English and Icelandic: Setup Mode is a company window, sessions must be approved during it, and the wizard asks for duration rather than a session source. No objects added.
 - `data/versions.json` named Warehouse 28.3.4.62, which is not on Microsoft AppSource, so Business Central told companies on 28.3.3.58 that a newer version was available on AppSource (#249). Warehouse is back to 28.3.3.58, released 2026-11-26, the version and date on its AppSource listing. The other ten entries already matched their listings (checked 30 November 2026). The Warehouse 28.3.4 release notes stay published and say that version is not yet available on Microsoft AppSource.
 - Release rule (#249): a `data/versions.json` version changes only after the AppSource listing shows it. `tools/update-released-version.mjs` refuses a version change without `--appsource-live-confirmed <version>`, and `tools/validate-apps.mjs` fails a pull request that changes a version without an `AppSource live: <app> <version>` line in its body. CONTRIBUTING.md describes the rule.
 
