@@ -40,6 +40,8 @@ Preparing a payment proposal does not release a bank payment. An authorized pers
 
 - [Prepare and revise journals](../journal-preparation.md): prepare general, item and project journal lines, revise the batch and review it before posting.
 
+- [Fixed assets, deferrals, budgets and financial reports](./fixed-assets-deferrals-budgets-reports.md): prepare asset journals and review schedules, budgets and report results.
+
 The table above lists every process. A guide is linked from this section when it is available. Until then, use the review steps on this page.
 
 For access and setup, see [Permissions](/documentation/end-customers/permissions/) and [Set it up](/setup/). For how an assistant finds the operations available in your environment, see [How it works](/documentation/how-it-works/).
