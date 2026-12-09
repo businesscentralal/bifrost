@@ -24,6 +24,12 @@ This page is for the people who decide on the app and set it up. Bifröst Projec
 [Bifröst Foundation](/foundation/). New to Bifröst? Start with
 [How Bifröst works](/documentation/how-it-works/).
 
+## Usage guide
+
+Start with [Projects, tasks and planning lines](usage/projects-and-planning.md), then follow
+[Time sheets](usage/time-sheets.md) or [Field visits and follow-ups](usage/field-service.md).
+These guides describe the work in order; the linked help pages explain individual fields.
+
 ## What you can do
 
 ### Projects and planning
