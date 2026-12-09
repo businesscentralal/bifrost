@@ -13,6 +13,8 @@ Bifröst Subcontracting lets production planners and buyers run Microsoft's Subc
 
 An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start with [How Bifröst works](/documentation/how-it-works/).
 
+The [usage guide](./usage/plan-and-order.md) walks through the same work on the standard pages: [plan, order and dispatch](./usage/plan-and-order.md), then [costs and work in progress](./usage/costs-and-wip.md).
+
 ## What you can do
 
 - **Configure subcontracting.** Save the subcontracting worksheet template and batch on Manufacturing Setup, and optionally the company defaults for subcontracting purchase orders: whether they get a production order information line, where the component direct unit cost comes from, the component transfer lead time and the default component location. On Business Central 29 or later this also completes Microsoft's subcontracting assisted setup. A repeated call with the same values changes nothing.
@@ -47,4 +49,4 @@ An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start
 
 The app adds no pages of its own. Review the results on the standard pages, such as **Subcontracting Worksheet**, **Purchase Orders**, **Released Production Orders**, the production order routing and Microsoft's subcontracting WIP entries.
 
-Next: follow the [user scenarios](./user-scenarios.md), or read the [release notes](./release-notes.md).
+Next: read the [usage guide](./usage/plan-and-order.md), follow the [user scenarios](./user-scenarios.md), or read the [release notes](./release-notes.md).
