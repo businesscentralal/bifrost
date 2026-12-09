@@ -62,6 +62,7 @@
 - Attachments usage guides in English and Icelandic: storage setup, stored attachments, files in routines and data exchange. No new object IDs.
 - Orchestrator usage guides in English and Icelandic: job queue supervision, playbooks, table data, credentials, report presets and notifications, with overview and help links. Includes three example prompts for job queue supervision in each language. No new object IDs.
 - Inventory usage guides in English and Icelandic: setup wizard and suggested areas, planning and ordering, counts, transfers, reservations and returns; business-language example prompts and links from both overviews. Correct the overview to explain that area switches control discovery. No objects added.
+- Incoming documents guide for Foundation in English and Icelandic, covering supporting web addresses, attachments, document processing and the main attachment, with links from the Foundation overview. Clarifies the read-only URL list and checking saved results before retrying processing. Adds five verified assistant prompts and screenshots of the URL, list, attachment and processed purchase invoice states in each language. No new objects.
 
 - Bifröst MCP release notes for the hosted service, with dated November 2026 entries (including retirement of the Azure Resource Manager permission), and links from the footer and Connect your assistant.
 
