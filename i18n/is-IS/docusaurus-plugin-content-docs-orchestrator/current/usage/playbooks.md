@@ -1,0 +1,76 @@
+---
+title: "Búa til og keyra keðjur"
+sidebar_position: 2
+description: "Stofna eða flytja inn keðju, raða skrefum og skilyrðum og skoða eða tímasetja keyrslu."
+---
+
+Hér lærirðu að setja endurtekið verk í Business Central upp sem keðju og skoða niðurstöðu keyrslu. Þú þarft heimild til að viðhalda og keyra keðjur; lesheimild ein og sér leyfir þér ekki að breyta þeim.
+
+## Stofna keðju eða endurnýta útflutta keðju
+
+1. Leitaðu að **Bifröst keðjur**. Þú getur einnig opnað listann frá **Uppsetning Bifröst stjórnanda**.
+2. Veldu **Nýtt**, skráðu kóða og lýstu tilgangi keðjunnar. Byrjaðu á litlu verki sem þú getur yfirfarið.
+3. Til að endurnýta yfirfarna keðju skaltu í staðinn velja **Flytja inn keðju** á listanum og velja útfluttu skrána. Yfirfarðu skrefin áður en þú keyrir þau; innflutningur getur uppfært keðju sem er þegar til.
+4. Veldu **Flytja út keðju** til að vista skilgreiningu sem hægt er að yfirfara eða nota í annarri uppsetningu.
+
+Á spjaldinu er ekki sérstakt safn sniðmáta. Innflutt keðja leggur til endurnýtanleg skref, en **Ritill keðjusniðmáts** er notaður til að breyta inntaki einstaks skrefs. Sjá [keðjulistann](/help/orchestrator/playbooks/) og [keðjuspjaldið](/help/orchestrator/playbook-card/).
+
+![Spjald keðju með skrefum og síðustu keyrslu](/img/guides/is-is/orchestrator-playbooks-card.png)
+
+## Raða skrefum og undirbúa inntak
+
+1. Bættu línu við undir **Skref** á spjaldinu. Skráðu raðnúmer og lýsingu.
+2. Veldu hvort skrefið á að framkvæma aðgerð í Business Central eða umbreyta gögnum fyrir síðara skref. Veldu aðgerðina á síðunni eða skilgreindu vörpun reita fyrir umbreytinguna.
+3. Veldu skrefið og opnaðu inntak þess úr **Sniðmát beiðni**. Yfirfarðu það eða breyttu því í ritlinum. Valið skref ræður því hvaða sniðmát og skilyrði birtast.
+4. Stilltu næsta skref við árangur og mistök. Númerið núll lýkur þeirri leið. Yfirfarðu báðar leiðir áður en þú keyrir keðjuna.
+5. Ef skref endurtekur aðgerð fyrir niðurstöður fyrra skrefs skaltu athuga hvaða skref leggur til safnið og hvort villa í einu atriði eigi að stöðva keyrsluna.
+6. Gerðu ókláruð skref óvirk svo þau keyri ekki. Yfirfarðu áhrif þess á leiðina sem eftir stendur.
+
+Skref af gerðinni **Aðgerð** lítur á ósatt árangursskilyrði sem villu. Fyrir **Athugun** er það svar sem velur framhaldsleið. Umbreyting undirbýr gögn fyrir síðari skref í stað þess að skrifa í færslur Business Central. Sjá nánar [Keðjuskref](/help/orchestrator/playbook-steps/), [Ritil keðjusniðmáts](/help/orchestrator/playbook-template-editor/) og [Sniðmát beiðni](/help/orchestrator/playbook-step-template-fact-box/).
+
+![Sniðmát beiðni valins skrefs á spjaldi keðju](/img/guides/is-is/orchestrator-playbooks-template-editor.png)
+
+![Skref keðju þar sem annað skrefið er valið](/img/guides/is-is/orchestrator-playbooks-steps.png)
+
+## Setja skilyrði á valið skref
+
+1. Veldu skref undir **Skref** og bættu reglum við undir **Skilyrði skrefa**.
+2. Notaðu upphafsskilyrði til að ákveða hvort skrefið keyrir. Árangursskilyrði velur leiðina fyrir árangur eða mistök. Villuskilyrði merkir keyrsluna sem misheppnaða.
+3. Settu skilyrði sem þurfa öll að standast í sama hóp. Notaðu aðskilda hópa fyrir valkosti: einn sannur hópur nægir.
+4. Yfirfarðu reglurnar aftur þegar þú skiptir um valið skref eða breytir inntaki þess.
+
+Í [Skilyrðum skrefa](/help/orchestrator/playbook-conditions/) er farið yfir samanburðarvalkosti. Hafðu fyrstu prófunina svo litla að þú getir sjálf eða sjálfur athugað hvort rétt leið sé farin.
+
+![Upphafs- og árangursskilyrði valins skrefs](/img/guides/is-is/orchestrator-playbooks-conditions.png)
+
+## Keyra einu sinni og skoða niðurstöðuna
+
+1. Yfirfarðu skref, inntak og fyrirhugaðar gagnabreytingar. **Keyra núna** framkvæmir keðjuna; aðgerðin er ekki forskoðun á allri keðjunni.
+2. Veldu **Keyra núna**. Skoðaðu **Síðasta keyrsla** fyrir hvert skref og **Síðasta keyrsla** í upplýsingareit spjaldsins.
+3. Veldu **Keyrsluskrá** og opnaðu keyrsluna. Athugaðu stöðu, upphafs- og lokatíma og villuupplýsingar.
+4. Finndu fyrsta misheppnaða skrefið í skrefaskrá keyrsluspjaldsins. Skoðaðu inntak, niðurstöðu og niðurstöðu staðfestingar áður en þú ákveður að keyra aftur.
+5. Skoðaðu líka viðkomandi færslur í Business Central. Villa síðar í keðjunni merkir ekki að fyrri staðfestar breytingar hafi verið afturkallaðar.
+
+Sjá [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/), [keyrsluspjaldið](/help/orchestrator/playbook-instance-card/) og [skrefaskrána](/help/orchestrator/playbook-step-logs/). Endurkeyrsla getur endurtekið fyrri aðgerðir. Leystu því orsök villunnar og athugaðu færslurnar fyrst.
+
+![Keyrsluupplýsingar keðju með stöðu og talningum](/img/guides/is-is/orchestrator-playbooks-instance.png)
+
+![Skrefaskrá og svar valins skrefs í keyrsluupplýsingum](/img/guides/is-is/orchestrator-playbooks-step-logs.png)
+
+## Tímasetja yfirfarna keðju
+
+1. Þegar niðurstaða handvirkrar keyrslu er rétt skaltu velja **Tímasetja** á keðjuspjaldinu.
+2. Veldu endurtekningarsniðmát og yfirfarðu flokk, endurprófunarreglur og tilkynningar í [Tímasetja keðju](/help/orchestrator/schedule-playbook/) og staðfestu.
+3. Nú sést á spjaldinu að keðjan er tímasett. Veldu **Vinnsluraðarstjórafærsla** til að skoða eða breyta áætluninni. Ekki er hægt að velja Tímasetja meðan áætlun er þegar til.
+4. Fylgdu [leiðbeiningum um eftirlit með vinnsluröðum](./job-queue-supervision.md) til að skoða endurkeyrslur, tilkynningar og vinnsluraðafærsluna sjálfa.
+
+## Dæmi um fyrirspurnir
+
+Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri niðurstöðu sem þú vilt; þú þarft ekki að nefna neina tæknilega aðgerð. Yfirfarðu svarið áður en þú treystir á það.
+
+- “Athugaðu hvort keðjan GUIDE-STATUS sé óhætt að keyra.”
+- “Keyrðu stöðuathugunarkeðjuna núna og segðu mér hversu mörg skref voru keyrð.”
+- “Tímasettu hana á hverjum virkum degi milli 08:00 og 17:00 með virkra daga áætluninni.”
+- “Sýndu mér hvernig síðasta keyrsla keðjunnar gekk og hvort eitthvert skref mistókst.”
+
+Tímasett keyrsla notar heimildir notandans sem keyrir vinnsluröðina. Ef keðjan þarf skýrslustillingar eða tilkynningar skaltu undirbúa [forstillingar og tilkynningar](./notifications-and-credentials.md) fyrir þann notanda áður en hún er tímasett.
