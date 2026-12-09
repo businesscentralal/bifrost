@@ -162,6 +162,16 @@ Do not resend merely because the assistant's response was lost: a second success
 
 ![A Document Sending Profile with email using default settings and the other channels disabled.](/img/guides/en-us/sales-documents-sending-profile.png)
 
+## Example prompts
+
+Ask in plain language.
+
+- Create a sales invoice for Docs Test Customer with two Docs Test Item and show me the total.
+- Which sales orders for Docs Test Customer are still open?
+- Show me what posting this invoice would do before I post it.
+- Create a credit memo that corrects the last posted invoice for Docs Test Customer.
+- Send me the posted invoice as a PDF.
+
 ## Check permissions and limits
 
 - Your Business Central license and the required Bifröst permissions apply. Posting requires the G/L posting permission; item posting also requires the item posting permission when applicable.

@@ -162,6 +162,16 @@ Ekki senda aftur eingöngu vegna þess að svar aðstoðarmannsins barst ekki: �
 
 ![Forstilling skjalasendingar með tölvupósti með sjálfgefnum stillingum og öðrum sendingarleiðum óvirkum.](/img/guides/is-is/sales-documents-sending-profile.png)
 
+## Dæmi um fyrirspurnir {#example-prompts}
+
+Spyrðu í venjulegu máli.
+
+- Stofnaðu sölureikning fyrir Docs Test Customer með tveimur Docs Test Item og sýndu mér heildarupphæðina.
+- Hvaða sölupantanir fyrir Docs Test Customer eru enn opnar?
+- Sýndu mér hvað gerist við að bóka þennan reikning áður en ég bóka hann.
+- Stofnaðu kreditreikning sem leiðréttir síðasta bókaða reikninginn fyrir Docs Test Customer.
+- Sendu mér bókaða reikninginn sem PDF-skjal.
+
 ## Athugaðu réttindi og takmarkanir
 
 - Business Central-leyfið þitt og nauðsynleg Bifröst-réttindi gilda. Bókun krefst réttinda til fjárhagsbókunar og birgðabókunar þegar það á við.
