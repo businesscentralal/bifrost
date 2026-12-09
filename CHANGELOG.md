@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Service Management overview, Icelandic: the release-notes link uses the site route, so it no longer breaks in the is-IS build (release notes are English only).
 - Dimensions usage guides: what the correction preview shows and how to find an earlier correction in the history, described in English and Icelandic text (the app has no page for them).
 - Dimensions usage guides: paired English and Icelandic example prompts for correction and undo, and screenshots of entries with missing dimensions. No new objects.
 
