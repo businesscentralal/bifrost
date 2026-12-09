@@ -85,4 +85,4 @@ aðgangurinn helst þar til einhver bregst við.
 ## Næstu skref {#next-steps}
 
 - [Farðu yfir og staðfestu breytingarbeiðni](review-change-requests.md)
-- [Stofnaðu og fjarlægðu notendur með hlutverkasniðmátum](role-templates.md)
+- [Stofnaðu notendur með hlutverkasniðmátum](role-templates.md)

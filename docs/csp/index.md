@@ -80,7 +80,7 @@ Every event is recorded in the **CSP Change Audit**: created, validated, applied
 ## Usage guide
 
 - [Review and confirm a change request](usage/review-change-requests.md): open, validate, apply or reject a prepared change, and follow up on open requests.
-- [Onboard and offboard users with role templates](usage/role-templates.md): keep the permission sets for a role in one place and check what blocks offboarding.
+- [Onboard users with role templates](usage/role-templates.md): keep the permission sets for a role in one place and give new users that role.
 - [Record permissions and grant elevated access](usage/permission-recording.md): find out why a user cannot open a page, record a task and give time-bound access.
 
 ## What the app does not do

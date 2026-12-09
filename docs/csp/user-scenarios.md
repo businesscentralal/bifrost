@@ -3,7 +3,7 @@ id: user-scenarios
 title: "CSP user scenarios"
 sidebar_label: "User scenarios"
 sidebar_position: 5
-description: "Find out why a user cannot open a page, give a user a permission set, onboard a user from a template, offboard a user and check the job queue and locks."
+description: "Find out why a user cannot open a page, give a user a permission set, onboard a user from a template and check the job queue and locks."
 ---
 
 # CSP user scenarios
@@ -36,14 +36,6 @@ These scenarios help a support or CSP user, or an administrator on the customer 
 4. Choose **Apply**, or **Reject** if the template is wrong.
 
 **Result:** **BEN** has the template's permission sets and settings, and the audit shows who prepared and who applied the change.
-
-## Offboard a user
-
-1. Ask to prepare a bulk change for user **CARL**: disable the user and remove the permission sets he no longer needs.
-2. Open the link, choose **Validate** and check each step.
-3. Choose **Apply**.
-
-**Result:** **CARL** is disabled and the permission sets are removed. A step that is no longer valid when you apply, for example a set that was already removed, is skipped and recorded as failed; the other steps are applied. The last enabled user with `SUPER` cannot be disabled or lose `SUPER`. Microsoft Entra ID group membership and licenses are managed outside Business Central.
 
 ## Check the job queue and locks when users report that things hang
 

@@ -108,5 +108,5 @@ Aðstoðin undirbýr og les beiðnir. Aðeins einstaklingur í Business Central 
 
 ## Næstu skref {#next-steps}
 
-- [Stofnaðu og fjarlægðu notendur með hlutverkasniðmátum](role-templates.md)
+- [Stofnaðu notendur með hlutverkasniðmátum](role-templates.md)
 - [Taktu upp heimildir og veittu hækkaðan aðgang](permission-recording.md)
