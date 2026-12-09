@@ -59,4 +59,6 @@ description: "Settu upp undirverktöku, reiknaðu og framkvæmdu vinnublaðið, 
 
 **Niðurstaða:** pöntunin er aftur útgefin með stöðubreytingu Business Central sjálfs og WIP-færslur undirverktaka á henni eru opnaðar aftur. Engar fjárhagsfærslur eru bókaðar. Athuganir Business Central við enduropnun lokinnar pöntunar gilda, og endurtekið kall mistekst án breytinga.
 
+Fyrir sömu vinnu á stöðluðu síðunum, með myndum, lestu [notkunarleiðbeiningarnar](./usage/plan-and-order.md).
+
 Sjá [útgáfuskýringarnar](/subcontracting/release-notes/) um breytingar í forritinu.
