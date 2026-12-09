@@ -36,6 +36,7 @@
 - Bifröst Service Management first release docs (#238): overview, Partner Center listing, user scenarios and release notes 28.0.0 (date set at release) under `docs/service-management/`, with Icelandic overview, listing and user scenarios (release notes English only), and the app's coming-soon entry.
 - Added English and Icelandic Projects usage guides for planning, time sheets, field visits and follow-up work. No new application objects.
 - Foundation Standard processes overview in English and Icelandic, with navigation from the Foundation overview and a link to the existing journal guide. This overview is the scaffold later process pages extend. No new object IDs.
+- Foundation guide in English and Icelandic for fixed assets, deferrals, budgets and financial reports, with Standard processes navigation and paired screenshots of asset setup, depreciation journals, posted asset entries, deferral templates and schedules, budgets, report results and the posting gate. No objects added.
 
 - Bifröst MCP release notes for the hosted service, with dated November 2026 entries (including retirement of the Azure Resource Manager permission), and links from the footer and Connect your assistant.
 
