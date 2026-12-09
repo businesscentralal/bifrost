@@ -10,6 +10,17 @@ description: "What changed in each version of Bifröst Manufacturing published o
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Manufacturing published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.0.1 — DATE
+
+### Added
+
+- Your AI assistant can check whether Manufacturing is set up: **Manufacturing Setup** exists, with number series for planned, firm planned and released production orders, and **Show Capacity In** is filled in. The answer lists the setup steps and what to do next, in English and Icelandic.
+
+### Changed
+
+- Previewing the posting of a production journal is now a read. Assistants and integrations ask for it the same way they read data. The preview still keeps nothing. An integration that asked for the preview as a change must now ask for it as a read.
+- Bifröst Manufacturing now needs Bifröst Foundation 28.0.22 or later.
+
 ## 28.0 — first release (date set at release)
 
 ### Added
