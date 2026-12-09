@@ -21,7 +21,7 @@ This page is for the people who decide on the app and run it. It lists the versi
 - Previewing the posting of a production journal is now a read. Assistants and integrations ask for it the same way they read data. The preview still keeps nothing. An integration that asked for the preview as a change must now ask for it as a read.
 - Bifröst Manufacturing now needs Bifröst Foundation 28.0.22 or later.
 
-## 28.0 — first release (date set at release)
+## 28.0.0 — 30 November 2026
 
 ### Added
 
