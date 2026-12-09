@@ -9,6 +9,7 @@
 
 
 - Subcontracting usage guide in English and Icelandic (businesscentralal/bc-origo-bifrost-subcontracting#43): plan, order and dispatch, and costs and work in progress, with example prompts. Setup includes a calculated work center calendar and refreshing the firm planned order before release. Bilingual captures show the created order and dispatch list, operation costs before and after pricing, and populated WIP entries. Reopening requires posted output. The prompts cover the six guide actions. No objects added.
+- A *Release notes* tab in the top menu, between FAQ and Support, in English and Icelandic. The page separates the MCP server (dated updates) from the apps (version numbers), and shows the latest update or version of each with its date, linking to each release notes page. The menu in `tools/check-structure.mjs` now includes it (a guarded structure agreed 07.10.2026; flag to the reviewer).
 - Warehouse usage guides in English and Icelandic: setup, receiving and put-away, and picking and shipping, linked from both overviews. Corrected the setup-wizard entry point and added three verified example prompts per page in both languages. No new Business Central objects.
 - Foundation Setup Mode chapter in English and Icelandic (`docs/foundation/setup-mode.md`): what it is, who can turn it on, the wizard, what it opens and keeps closed, ending it and refusals, verified example prompts, with 14 screenshots (1033 and 1039) and links from the Foundation overview and the administrator guide (core#1781).
 
@@ -47,6 +48,7 @@
 ### Changed
 
 - `data/versions.json`: Bifrost Foundation 28.0.22.896, live on AppSource (confirmed by Gunnar, 07.12.2026). 28.0.21 was never on AppSource.
+- FAQ, *Has Bifröst been penetration tested?*, in English and Icelandic: names Syndis ehf., the white-box test (OWASP Top 10 for web and AI applications), that no severe vulnerabilities were found. Gives the test dates (3 to 9 November 2026), the retest (26 November 2026) and the date of the Syndis attestation (30 November 2026). The letter itself is not published.
 - `data/versions.json`: Projects 28.1.2.55 (released 2026-12-01), live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from the release's app.json.
 - `data/versions.json`: Warehouse 28.3.5.68, Attachments 28.3.4.169 and Inventory 28.3.4.170 (released 2026-12-01), now live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from each release's app.json.
 - Bifröst Iceland Treasury usage guide, in English and Icelandic: a Usage guide section with step-by-step pages for importing a bank statement into bank reconciliation, card payments and payment links, and expense card transactions, linked from the app overview and Payments and claims. The pages include screenshots of those Business Central pages in both languages (OrigoSoftwareSolutions/bc-origo-bifrost-iceland-treasury#266). Payments and claims and the Gjaldskil and InKasso pages now include example prompts that read their data (batches, claims and their status).
