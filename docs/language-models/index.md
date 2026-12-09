@@ -19,6 +19,12 @@ This page is for the people who decide on the app and set it up. Bifröst Langua
 additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start with
 [How Bifröst works](/documentation/how-it-works/).
 
+## Usage guide
+
+- [Set up language models](/language-models/usage/model-setup/): use the wizard, configure a model and assign chat access.
+- [Usage, limits and logs](/language-models/usage/usage-and-limits/): review calls, configure compression and retain history.
+- [Bifrost Chat in Business Central](/language-models/chat/): use the model beside your records.
+
 ## What you can do
 
 - **Ask about the record in front of you.** On a sales order: *"Is anything on this order short in

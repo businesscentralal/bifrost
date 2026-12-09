@@ -56,6 +56,7 @@ export const crossAppInstances = [
   {id: 'price', title: 'Price'},
   {id: 'licensing', title: 'Licensing'},
   {id: 'faq', title: 'FAQ'},
+  {id: 'release-notes', title: 'Release notes'},
   {id: 'support', title: 'Support'},
   {id: 'mcp', title: 'MCP'},
   {id: 'apps', title: 'Apps'},
