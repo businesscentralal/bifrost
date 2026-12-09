@@ -259,6 +259,7 @@ const config: Config = {
         {label: buildLocale === 'is-IS' ? 'Verð' : 'Price', to: '/price/', position: 'left'},
         {label: buildLocale === 'is-IS' ? 'Leyfi' : 'Licensing', to: '/licensing/', position: 'left'},
         {label: buildLocale === 'is-IS' ? 'Spurt og svarað' : 'FAQ', to: '/faq/', position: 'left'},
+        {label: buildLocale === 'is-IS' ? 'Útgáfuglósur' : 'Release notes', to: '/release-notes/', position: 'left'},
         {label: buildLocale === 'is-IS' ? 'Aðstoð' : 'Support', to: '/support/', position: 'left'},
         // On the right, set apart: one Apps menu with Foundation, each additional app and the list
         // of all apps. It is built from apps.ts, so a new app appears here when it is added there,
