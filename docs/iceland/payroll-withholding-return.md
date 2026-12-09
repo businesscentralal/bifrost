@@ -161,3 +161,8 @@ the app page.
 - **Every call is logged** on **Bifrost Messages** and runs with the caller's own Business Central
   permissions.
 - Back to [Bifröst Iceland](/iceland/).
+
+## See also {#see-also}
+
+- [Pension and union returns (skilagrein) and payslips](/iceland/usage/skilagrein/): the PAYE employee entries behind this return and how to print a payslip.
+- [Set up Bifröst Iceland](/iceland/usage/iceland-setup/): the setup wizard, company information and permissions.
