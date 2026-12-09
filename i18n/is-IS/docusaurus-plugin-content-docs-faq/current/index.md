@@ -176,6 +176,14 @@ skiptir því út reglulega.
 <details id="penetration-test">
 <summary>Hefur Bifröst verið árásarprófað?</summary>
 
-Já. Syndis hefur árásarprófað Bifröst.
+Já. Syndis ehf., óháð öryggisfyrirtæki, gerði árásarpróf (penetration test) á Bifröst MCP með „white box“
+aðferð 3.–9. nóvember 2026. Prófið náði yfir OWASP Top 10 fyrir vef- og gervigreindarforrit.
+
+- **Niðurstaða:** engir alvarlegir veikleikar fundust.
+- **Endurprófun:** 26. nóvember 2026 prófaði Syndis alla veikleika sem fundust aftur og staðfesti að þeir voru
+  allir lagfærðir. Enginn veikleiki er opinn.
+- **Staðfesting:** Syndis gaf út staðfestingarbréf dagsett 30. nóvember 2026.
+
+Prófið er mat á einum tímapunkti. Það tryggir ekki öryggi til frambúðar.
 
 </details>
