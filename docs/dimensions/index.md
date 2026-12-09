@@ -13,6 +13,11 @@ Bifröst Dimensions lets finance teams correct dimensions on posted entries and 
 
 An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start with [How Bifröst works](/documentation/how-it-works/).
 
+## Usage guide
+
+- [Find and correct dimensions on posted entries](./usage/correct-dimensions.md)
+- [Undo a dimension correction](./usage/undo-correction.md)
+
 ## What you can do
 
 - **Find posted entries and documents** by document number, posting date, source number or their current dimensions, including entries where a dimension is missing. Search one table, or search a document number across every supported table. Ask for the document lines when you need them. Finding changes nothing.
