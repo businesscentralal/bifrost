@@ -3,18 +3,20 @@ id: user-scenarios
 title: "Notkunardæmi þjónustustjórnunar"
 sidebar_label: "Notkunardæmi"
 sidebar_position: 5
-description: "Fylgdu þjónustuvinnu frá tilboði og úthlutun til bókunar, lánstækja og samningareikninga."
+description: "Fylgdu þjónustuvinnu frá tilboði og úthlutun til bókunar, lánsbúnaðar og samningareikninga."
 ---
 
 # Notkunardæmi þjónustustjórnunar
 
 Þessi dæmi hjálpa þjónustustjóra eða þjónustukerfisstjóra að vinna þjónustuverkefni með aðstoð eða samþættingu og yfirfara niðurstöðuna í Business Central. Ljúktu fyrst við [forsendurnar](./index.md#before-you-start). Dæmin lýsa niðurstöðunni sem þú biður um; aðstoðin les tiltækar aðgerðir úr uppsettu umhverfi þínu.
 
+Í leiðbeiningunum [Þjónustupantanir frá tilboði að reikningi](./usage/service-orders.md) eru skrefin í réttri röð ásamt athugunum á stöðluðum þjónustusíðum.
+
 ## Breyttu tilboði í úthlutaða pöntun
 
 1. Veldu þjónustutilboðið og biddu aðstoðina að breyta því í þjónustupöntun. Yfirfarðu nýju pöntunina í Business Central.
-2. Biddu um tillögur um auðlindir fyrir þjónustuhlutalínu. Röðunin byggir á hæfni, þjónustusvæði og lausum tímum á tímabilinu sem þú gefur upp.
-3. Biddu aðstoðina að úthluta valdri auðlind, eða auðlindahópi, á línuna. Sé auðlindin utan þjónustusvæðis pöntunarinnar er beiðninni hafnað nema þú samþykkir það sérstaklega.
+2. Biddu um tillögur um forða fyrir þjónustuvörulínu. Röðunin byggir á hæfni, þjónustusvæði og lausum tímum á tímabilinu sem þú gefur upp.
+3. Biddu aðstoðina að úthluta völdum forða eða forðaflokki á línuna. Sé forðinn utan þjónustusvæðis pöntunarinnar er beiðninni hafnað nema þú samþykkir það sérstaklega.
 4. Gefðu pöntunina út þegar hún er tilbúin til vinnu.
 
 **Niðurstaða:** útgefin þjónustupöntun með úthlutunum. Tillögur breyta engu; breytingin og úthlutunin gera það.
@@ -26,19 +28,19 @@ description: "Fylgdu þjónustuvinnu frá tilboði og úthlutun til bókunar, l�
 3. Fyrir vinnu sem er reikningsfærð síðar skaltu biðja um að afhendingar séu sameinaðar á einn reikning, forskoða hann og bóka svo reikninginn eða kreditreikning.
 4. Yfirfarðu bókuðu skjölin á stöðluðum þjónustusíðum.
 
-**Niðurstaða:** bókuð þjónustuskjöl. Ekki er hægt að bakka bókun með því að endurtaka beiðnina. Til að leiðrétta bókaðar afhendingar- eða notkunarlínur skaltu biðja um afturköllun; línum þar sem afhendingin stofnaði þjónustuhluti er hafnað.
+**Niðurstaða:** bókuð þjónustuskjöl. Ekki er hægt að bakka bókun með því að endurtaka beiðnina. Til að leiðrétta bókaðar afhendingar- eða notkunarlínur skaltu biðja um afturköllun; línum þar sem afhendingin stofnaði þjónustuvörur er hafnað.
 
-## Lánaðu lánstæki
+## Lánaðu lánsbúnað
 
-1. Veldu opnu pöntunarlínuna, bókuðu afhendingarlínuna eða lánstækjanúmerið.
-2. Biddu aðstoðina að lána lánstækið og síðan að taka á móti því þegar viðskiptavinurinn skilar því.
-3. Yfirfarðu lánstækið og lánasögu þess í Business Central.
+1. Veldu þjónustuvörulínu á opinni pöntun og tiltækan lánsbúnað.
+2. Biddu aðstoðina um að lána búnaðinn. Þegar viðskiptamaðurinn skilar honum skaltu biðja um að taka við honum og tilgreina pöntunarlínu, bókaða afhendingarlínu eða númer lánshlutar.
+3. Yfirfarðu lánsbúnaðinn og lánasögu hans í Business Central.
 
-**Niðurstaða:** lánstækið er lánað og móttekið með ferli Business Central og lánasagan varðveitist. Að breyta lánstækjanúmeri beint er ekki leiðin til að lána; notaðu lánsbeiðnina.
+**Niðurstaða:** lánsbúnaðurinn er lánaður og móttekinn með ferli Business Central og lánasagan varðveitist. Að breyta númeri lánshlutar beint er ekki leiðin til að lána; notaðu lánsbeiðnina.
 
 ## Leiðréttu verð út frá verðflokki
 
-1. Veldu þjónustuhlutalínuna á pöntun eða tilboði og biddu aðstoðina að forskoða verðleiðréttingu út frá þjónustuverðflokki hennar.
+1. Veldu þjónustuvörulínuna á pöntun eða tilboði og biddu aðstoðina að forskoða verðleiðréttingu út frá þjónustuverðflokki hennar.
 2. Athugaðu niðurstöðuna úr föstu, hámarks- eða lágmarksverði. Forskoðun breytir engu.
 3. Framkvæmdu leiðréttinguna, eða biddu um endurstillingu til að fara aftur í staðalverð.
 
