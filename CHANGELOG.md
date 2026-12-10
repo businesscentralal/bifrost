@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-- Icelandic site: the Terms of Use sidebar label reads Notkunarskilmálar, the "Products your app works with" heading is Vörur sem forritið vinnur með on five listing pages, and the Listing and User scenarios sidebar labels are Icelandic (English unchanged; Iceland DocEx and Iceland Treasury untouched). No new object IDs.
+- Icelandic site: the Terms of Use sidebar label reads Notkunarskilmálar, the "Products your app works with" heading is Vörur sem forritið vinnur með on five listing pages, the Listing and User scenarios sidebar labels are Icelandic, and the MCP release notes sidebar label is Icelandic while its release-note content stays in English (English unchanged; Iceland DocEx and Iceland Treasury untouched). No new object IDs.
 - `npm run build` now also runs the link check, structure check, locale-path unit tests and the rendered cross-locale link check, so the main deploy build fails on a link to the other locale (apps-page docs buttons, issue #334). No new object IDs.
 - Release notes overview, English and Icelandic: the app table now shows each app's latest version and date from its own release-notes page (Foundation 28.0.23, Language Models 28.0.7, and the released Quality Management, Manufacturing, Shopify, Service Management, Sustainability, Dimensions and Subcontracting apps that were listed as not released). CSP stays not released.
 - State that standard Approve releases a fully approved document, and standard Reject reopens it and cancels the remaining entries, for Bifröst-created approval entries outside a workflow. Entries owned by a standard workflow are left to that workflow. English and Icelandic. No new object IDs.
