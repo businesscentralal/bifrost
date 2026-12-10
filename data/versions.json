@@ -149,8 +149,8 @@
     {
       "appId": "a1a7e927-8beb-4ab5-b2c3-68d0f339e43b",
       "name": "Bifrost Subcontracting",
-      "version": "29.0.0.16",
-      "released": "2026-12-07",
+      "version": "29.0.1.22",
+      "released": "2026-12-10",
       "releaseNotes": "https://docs.bifrost.origo.is/en-us/subcontracting/release-notes",
       "brief": "Bifrost Subcontracting - message types for subcontracting",
       "description": "Bifrost Subcontracting: run Microsoft's Subcontracting app from an assistant or integration: worksheet, purchase orders, dispatch lists, prices and WIP."
