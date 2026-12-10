@@ -76,6 +76,8 @@ These examples use sample records. Replace their names with your own prepared re
 - “Add 2,400 to the DOC1777W3 budget for account 9991777 on 1 January 2026.”
 - “Compare the DOC1777W3 budget with actual amounts for account 9991777 in January 2026 and explain the difference.”
 - “Calculate financial report DOC1777W3 for January 2026 using budget DOC1777W3.”
+- **Fixed asset journals and depreciation:** “Calculate depreciation for fixed asset W8A356-FA1 in depreciation book W8A356 up to 31 January 2027, with posting date 31 January 2027 and document number W8A356-DEP. Show me the journal lines it created and do not post them.”
+- **Deferrals:** “Apply deferral template W8A356-3M to line 10000 of purchase invoice W8A356-PI1 and show me the periods and amounts of the resulting deferral schedule.”
 
 ## Permissions and limits
 

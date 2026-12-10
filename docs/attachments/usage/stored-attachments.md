@@ -47,6 +47,10 @@ Check that the connection is enabled and that the account and file are still ava
 
 Keep linked files under the attachment workflow. Renaming or deleting them directly at the provider can prevent Business Central from retrieving them. Deleting an attachment can also remove its stored content; follow your organisation's retention policy.
 
+## Storage-managed fields
+
+The attachment storage operations maintain **Stored Externally**, **External Upload Date**, **External File Path** and **Stored Internally**. These fields cannot be changed through an ordinary assistant edit. Use the attachment storage process to move or retrieve content; changing an indicator or path alone does not move a file.
+
 ## Example prompts
 
 Before the first sample attachment, ask in plain language.
@@ -54,6 +58,7 @@ Before the first sample attachment, ask in plain language.
 - Which storage connection should I use for a new sample attachment?
 - Are there any files in that connection yet?
 - What happens if the folder I name is outside the connection?
+- **Attach a file and check it:** “Move the attachment GUIDE-ATT-1.txt on sales invoice GUIDE-ATT-INV to the storage connection GUIDE-TEST, and tell me whether the content was stored.”
 
 ## Next step
 

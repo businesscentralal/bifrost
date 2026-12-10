@@ -12,6 +12,10 @@ Fylgdu þessum leiðbeiningum til að skipuleggja vinnu út frá samþykktu þj�
 
 Heiti á skjánum fara eftir tungumáli og staðfærslu Business Central. Í myndunum er íslenska valin sem viðmótstungumál en sum heiti á þjónustusíðum eru enn á ensku. **Release Status** heitir **Afgreiðslustaða** í íslenskri staðfærslu, **Release to Ship** heitir **Gefa út til afhendingar** og **Loaner No.** heitir **Nr. lánshlutar**.
 
+## Afgreiðslustaða og bókað magn
+
+**Afgreiðslustaða** breytist þegar þjónustupöntun er gefin út eða enduropnuð, en ekki með venjulegri reitabreytingu. Bókun viðheldur **Afhent magn**, **Reikningsfært magn**, **Notað magn** og samsvarandi stofnmagni. Ekki er hægt að yfirskrifa þetta bókaða magn með venjulegri breytingu í gegnum aðstoðarmann. Yfirfarðu bókuð þjónustuskjöl og notaðu leiðréttingarferli þjónustu þegar leiðrétta þarf bókaða vinnu.
+
 ## Dæmi um fyrirmæli
 
 Opnaðu eða tilgreindu fyrst tilboðið eða pöntunina sem þú vilt vinna með. Þú getur síðan beðið tengdan aðstoðarmann um eftirfarandi:

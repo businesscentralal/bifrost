@@ -1,11 +1,13 @@
 ---
 title: "Document approvals"
 sidebar_label: "Document approvals"
-sidebar_position: 3
+sidebar_position: 2.9
 description: "Request and handle document approvals through Bifröst, then review the document, approval entries and notifications in Business Central."
 ---
 
 Use this guide when you request approval of a document or decide whether to approve it. Bifröst Foundation connects work requested through your assistant with Business Central's approval entries. You can review the document and its approval history in Business Central before taking the next step.
+
+Before requesting an edit of posted or approved details, see [what can be changed after posting or during approval](changes-after-posting-or-during-approval.md).
 
 ## What changes for approvers and requesters
 
@@ -137,6 +139,7 @@ These examples use invented invoice and approver references. Replace them with y
 - **Phone bill:** “Send phone invoice W8A299-PHONE for approval. Match each line's phone number to an employee, send the line to that employee's manager, and send the total to W8A299-FIN afterwards.”
 - **Read:** “Show the approval history and current approvers for invoice W8A299-PHONE.”
 - **Cancel:** “Cancel the approval request for invoice W8A299-PHONE.”
+- **Request approval:** “Send purchase invoice GUIDE-357-APP for approval by W8A299-357-A first, then W8A299-357-FIN. Set the due date to 31 December 2026. Do not post it.”
 
 ## Limits and refusals
 

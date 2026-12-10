@@ -57,6 +57,7 @@ These examples were checked on a synthetic dock visit. Use your own technician, 
 - Show the van location set up for technician B140TECH.
 - Finish the dock visit: the dock light was checked and follow-up work was requested.
 - Which follow-up on the dock project should we do first, and why?
+- **Record the visit:** “Show the planned day for technician GUIDE-TECH on 15 January, with the project, task and site of each visit.”
 
 ## Next steps
 
