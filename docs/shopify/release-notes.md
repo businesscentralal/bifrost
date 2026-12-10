@@ -10,7 +10,7 @@ description: "Customer-facing changes in Bifröst Shopify."
 
 These notes help sales, inventory and administrator teams review what the app changes. To check your installed version, open **Extension Management** in Business Central.
 
-## 29.0.0 — DATE
+## 29.0.0 — 10 December 2026
 
 This version is for Business Central 29. Version 28.0.0 remains the version for Business Central 28.
 
@@ -25,12 +25,16 @@ This version is for Business Central 29. Version 28.0.0 remains the version for 
 - **Metafields.** Load metafield definitions, or send changed metafield values, for a product, variant, customer or company.
 - **Locations.** Sync Shopify locations. A location that no longer exists in Shopify is removed from Business Central together with its mapping.
 - Your AI assistant can check whether Shopify is set up: a shop is created and at least one shop is enabled. The answer gives the next step, in English and Icelandic.
-- A failed import or sync is rolled back as a whole, including what the connector saved between its own steps.
+- When an import or sync fails, its changes in Business Central are rolled back, including what the connector saved between its own steps. Requests Shopify has already completed are not rolled back.
 - The new operations need the **Bifrost Shopify Full** permission set.
 
 ### Changed
 
 - Bifröst Shopify now needs Business Central 29.0 or later, Microsoft's Shopify Connector 29.0 or later, and Bifröst Foundation 28.0.22 or later.
+
+### Fixed
+
+- Users with **Bifrost Shopify Full** can now send a posted sales shipment to Shopify as a fulfillment. Microsoft's **Shpfy - Admin** permission set is also needed.
 
 ## 28.0.0 — 26 November 2026
 
