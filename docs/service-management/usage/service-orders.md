@@ -25,6 +25,12 @@ Open or identify the relevant quote or order first. You can then ask your connec
 - “Find a technician who can do two hours of this work tomorrow and explain your choice.”
 - “Allocate that technician to the service item on this order for two hours tomorrow at nine.”
 - “Preview shipping and invoicing this service order and summarize the entries.”
+- **Turn the quote into an order:** “Turn service quote W8A299-SQ1 into a service order and tell me the new order number.”
+- **Release the order:** “Release service order W8A299-SO1 and tell me its release status.”
+- **Preview, post and invoice:** “Preview posting service order W8A299-SO1 with Ship and Invoice and summarize the entries. Do not post yet.”
+- **Lend and receive a loaner:** “Lend loaner W8A299-L1 against service item line 10000 on service order W8A299-SO1.”
+- **Lend and receive a loaner (receive):** “Loaner W8A299-L1 has come back. Receive it and tell me when the loan was closed.”
+- **Adjust prices before invoicing:** “Preview a price adjustment for service item line 10000 on order W8A299-SO1 and show me the current and proposed totals.”
 
 ## Prepare the work
 
