@@ -14,10 +14,10 @@ Foundation notar viðskiptareglur Business Central við framkvæmd verkanna. Ni�
 | Ferli | Það sem þú getur gert með Foundation | Það sem þú yfirferð í Business Central |
 |---|---|---|
 | [Bankaafstemming](./bank-reconciliation.md) | Undirbúa afstemmingu, tengja færslur og bóka afstemminguna. | Línur bankaafstemmingar, mismun og bókað bankareikningsyfirlit. |
-| Samþykktir skjala | Óska eftir samþykki, samþykkja, hafna, úthluta öðrum samþykkt eða afturkalla samþykktarbeiðni. | Stöðu skjalsins og samþykktarfærslur. |
+| [Samþykktir skjala](document-approvals.md) | Óska eftir samþykki, samþykkja, hafna, úthluta öðrum samþykkt eða afturkalla samþykktarbeiðni. | Stöðu skjalsins og samþykktarfærslur. |
 | [Tilkynningar og drög að tölvupósti](./notifications-and-email-drafts.md) | Taka við tilkynningum og útbúa drög að tölvupósti. | Tilkynningar og drög að tölvupósti áður en hann er sendur. |
 | Greiðslur viðskiptamanna og lánardrottna | Jafna færslur, afturkalla jöfnun og undirbúa greiðslutillögur til lánardrottna. | Viðskiptamanna- eða lánardrottnafærslur og greiðslubók. |
-| Söluskjöl | Undirbúa, gefa út og bóka söluskjöl og vinna með bókuð skjöl. | Línur og stöðu skjals, ásamt bókuðu skjali og færslum sem verða til. |
+| [Söluskjöl](./sales-documents.md) | Undirbúa, gefa út og bóka söluskjöl og vinna með bókuð skjöl. | Línur og stöðu skjals, ásamt bókuðu skjali og færslum sem verða til. |
 | Innkaupaskjöl | Undirbúa, gefa út og bóka innkaupaskjöl og vinna með bókuð skjöl. | Línur og stöðu skjals, ásamt bókuðu skjali og færslum sem verða til. |
 | Færslubækur | Undirbúa og yfirfara línur, athuga þær og óska eftir bókun. | Bókarkeyrsluna og færslurnar sem verða til við bókun. |
 | Ársuppgjör og gengisleiðréttingar | Undirbúa lokunarfærslur og leiðrétta gengi. | Færslubók með lokunarfærslum og færslur sem verða til við gengisleiðréttingu. |
