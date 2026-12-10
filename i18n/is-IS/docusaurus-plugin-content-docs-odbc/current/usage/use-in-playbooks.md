@@ -4,7 +4,7 @@ sidebar_position: 3
 description: "Láttu skref í verkferli lesa ODBC-gögn og senda þau áfram: gildi úr fyrstu línu, skref fyrir hverja línu eða stóra niðurstöðu sem skrá."
 ---
 
-Skref í verkferli getur lesið gögn úr samþykktri ODBC-uppsprettu og sent niðurstöðuna áfram til skrefanna á eftir. Búðu verkferilinn til og keyrðu hann eins og lýst er í [Búa til og keyra verkferla](../../orchestrator/usage/playbooks.md). Þessar leiðbeiningar fjalla aðeins um það sem er öðruvísi þegar gögnin koma úr ytri gagnagrunni.
+Skref í verkferli getur lesið gögn úr samþykktri ODBC-uppsprettu og sent niðurstöðuna áfram til skrefanna á eftir. Búðu verkferilinn til og keyrðu hann eins og lýst er í [Búa til og keyra verkferla](/orchestrator/usage/playbooks). Þessar leiðbeiningar fjalla aðeins um það sem er öðruvísi þegar gögnin koma úr ytri gagnagrunni.
 
 Uppsprettan þarf fyrst að vera uppsett og samþykkt. Sjá [Setja upp ODBC-uppsprettur](setup.md). Verkferillinn keyrir með heimildum þess sem eða þeirrar áætlunar sem ræsir hann, þannig að sá notandi þarf heimild til að lesa uppsprettuna.
 
