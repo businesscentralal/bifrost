@@ -61,20 +61,73 @@ function hasPromptText(body) {
   return /[\p{L}\p{N}]/u.test(body.replace(/<[^>]*>/g, ''));
 }
 
+/** Column of the first non-whitespace character. Tabs use CommonMark stops of 4. */
+function contentIndent(line) {
+  let col = 0;
+  for (const ch of line) {
+    if (ch === ' ') col += 1;
+    else if (ch === '\t') col += 4 - (col % 4);
+    else break;
+  }
+  return col;
+}
+
+function isThematicBreak(line) {
+  const text = line.trim();
+  return /^([-*_])(?:[ \t]*\1){2,}[ \t]*$/.test(text) || /^={3,}[ \t]*$/.test(text);
+}
+
 /**
- * A following line belongs to the labelled bullet only when it is inside that item's
- * quoted or indented block. A sibling list item, or a blank line then unindented text,
- * ends the item (Architect ruling on PR #363, 10.12.2026).
+ * CommonMark §5.2 content column of a list item: marker column + marker width +
+ * the spaces after the marker (1–4). More than four spaces counts as one; the rest
+ * is content. An empty item uses one space. A thematic break is not a list item.
+ * @returns {{markerColumn: number, contentColumn: number} | null}
+ */
+function listItemBounds(line) {
+  let i = 0;
+  let col = 0;
+  while (i < line.length && (line[i] === ' ' || line[i] === '\t')) {
+    col += line[i] === ' ' ? 1 : 4 - (col % 4);
+    i += 1;
+  }
+  const marker = line.slice(i).match(/^([-*+]|\d{1,9}[.)])/);
+  if (!marker || isThematicBreak(line)) return null;
+  const markerWidth = marker[1].length;
+  let after = i + markerWidth;
+  let spaces = 0;
+  while (after < line.length && (line[after] === ' ' || line[after] === '\t')) {
+    const add = line[after] === ' ' ? 1 : 4 - ((col + markerWidth + spaces) % 4);
+    if (spaces + add > 4) break;
+    spaces += add;
+    after += 1;
+  }
+  if (spaces === 0 && after < line.length) return null;
+  if (spaces === 0) spaces = 1;
+  return {markerColumn: col, contentColumn: col + markerWidth + spaces};
+}
+
+/** A line that can continue the item's own paragraph (CommonMark lazy continuation). */
+function isLazyParagraph(line) {
+  const text = line.trimStart();
+  if (text.startsWith('>')) return false;
+  if (/^(?:```|~~~)/.test(text)) return false;
+  if (isThematicBreak(line)) return false;
+  return true;
+}
+
+/**
+ * A following line belongs to the labelled item only when it is indented to at least
+ * that item's content column, or it is a lazy continuation of the item's own paragraph.
+ * A sibling marker below the content column, a blank line followed by text below that
+ * column, or a heading ends the item (Architect ruling on PR #363, 10.12.2026).
  * Returns 'blank', 'keep' or 'stop'.
  */
 function promptContinuation(line, item) {
   if (line.trim() === '') return 'blank';
-  const indent = line.match(/^[ \t]*/)[0].length;
-  const isQuote = /^[ \t]*>/.test(line);
-  const isList = /^[ \t]*(?:[-*+]|\d+[.)])\s+/.test(line);
-  if (isList && indent <= item.indent) return 'stop';
-  if (item.pendingBlank && indent === 0 && !isQuote) return 'stop';
-  if (!isQuote && indent <= item.indent) return 'stop';
+  const bounds = listItemBounds(line);
+  if (bounds && bounds.markerColumn < item.contentColumn) return 'stop';
+  if (contentIndent(line) >= item.contentColumn) return 'keep';
+  if (item.pendingBlank || !isLazyParagraph(line)) return 'stop';
   return 'keep';
 }
 
@@ -114,10 +167,11 @@ export function parseGuide(source, locale) {
     if (promptsLevel) {
       const label = line.match(/^([ \t]*)[-*+]\s+\*\*(.+?)\*\*(.*)$/);
       if (label) {
+        const bounds = listItemBounds(line);
         current = {
           label: plainText(label[2].replace(/:\s*$/, '')),
           body: label[3],
-          indent: label[1].length,
+          contentColumn: bounds ? bounds.contentColumn : label[1].length + 2,
           pendingBlank: false,
         };
         labels.push(current);
@@ -134,8 +188,9 @@ export function parseGuide(source, locale) {
     }
     if (pattern.test(line)) steps.push({heading, line: index + 1, text: line.trim()});
   });
-  // A labelled entry is a prompt only when text follows the label (same
-  // bullet, or its quoted/indented continuation); a bare label is not one.
+  // A labelled entry is a prompt only when text follows the label inside that
+  // item (same bullet, a lazy paragraph, or a continuation indented to the
+  // content column). A bare label is not one.
   return {steps, labels: labels.filter((entry) => hasPromptText(entry.body)).map((entry) => entry.label)};
 }
 

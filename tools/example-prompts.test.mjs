@@ -55,6 +55,8 @@ test('en-US: a label-only bullet is not a prompt; same-line and quoted/indented 
   assert.deepEqual(findGaps(page(`${head}- **Request approval:** "Send invoice W8A299-REQ for approval."\n`), 'en-US'), []);
   assert.deepEqual(findGaps(page(`${head}- **Request approval:**\n  > Send invoice W8A299-REQ for approval.\n`), 'en-US'), []);
   assert.deepEqual(findGaps(page(`${head}- **Request approval:**\n  Send invoice W8A299-REQ for approval.\n`), 'en-US'), []);
+  assert.deepEqual(findGaps(page(`${head}- **Request approval:**\n  - Send invoice W8A299-REQ for approval.\n`), 'en-US'), []);
+  assert.deepEqual(findGaps(page(`${head}- **Request approval:**\nSend invoice W8A299-REQ for approval.\n`), 'en-US'), []);
 });
 
 test('en-US: a sibling bullet or a following paragraph does not fill an empty label', () => {
@@ -63,6 +65,11 @@ test('en-US: a sibling bullet or a following paragraph does not fill an empty la
   assert.equal(findGaps(sibling, 'en-US')[0].prompts, 0);
   const paragraph = page(`${head}- **Request approval:**\n\nThis guide is for internal use.\n`);
   assert.equal(findGaps(paragraph, 'en-US')[0].prompts, 0);
+  // CommonMark: one space of indentation is still below the content column.
+  const oneSpaceSibling = page(`${head}- **Request approval:**\n - This guide is for internal use.\n`);
+  assert.equal(findGaps(oneSpaceSibling, 'en-US')[0].prompts, 0);
+  const oneSpaceParagraph = page(`${head}- **Request approval:**\n\n This guide is for internal use.\n`);
+  assert.equal(findGaps(oneSpaceParagraph, 'en-US')[0].prompts, 0);
 });
 
 test('is-IS: a label-only bullet is not a prompt; same-line and quoted/indented prompts are', () => {
@@ -71,6 +78,8 @@ test('is-IS: a label-only bullet is not a prompt; same-line and quoted/indented 
   assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:** „Sendu reikning W8A299-REQ til samþykkis.“\n`), 'is-IS'), []);
   assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:**\n  > Sendu reikning W8A299-REQ til samþykkis.\n`), 'is-IS'), []);
   assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:**\n  Sendu reikning W8A299-REQ til samþykkis.\n`), 'is-IS'), []);
+  assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:**\n  - Sendu reikning W8A299-REQ til samþykkis.\n`), 'is-IS'), []);
+  assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:**\nSendu reikning W8A299-REQ til samþykkis.\n`), 'is-IS'), []);
 });
 
 test('is-IS: a sibling bullet or a following paragraph does not fill an empty label', () => {
@@ -79,6 +88,11 @@ test('is-IS: a sibling bullet or a following paragraph does not fill an empty la
   assert.equal(findGaps(sibling, 'is-IS')[0].prompts, 0);
   const paragraph = page(`${head}- **Óska eftir samþykki:**\n\nÞessi leiðbeining er til innri notkunar.\n`);
   assert.equal(findGaps(paragraph, 'is-IS')[0].prompts, 0);
+  // CommonMark: one space of indentation is still below the content column.
+  const oneSpaceSibling = page(`${head}- **Óska eftir samþykki:**\n - Þessi leiðbeining er til innri notkunar.\n`);
+  assert.equal(findGaps(oneSpaceSibling, 'is-IS')[0].prompts, 0);
+  const oneSpaceParagraph = page(`${head}- **Óska eftir samþykki:**\n\n Þessi leiðbeining er til innri notkunar.\n`);
+  assert.equal(findGaps(oneSpaceParagraph, 'is-IS')[0].prompts, 0);
 });
 
 const prior = {
