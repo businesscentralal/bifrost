@@ -39,6 +39,6 @@ An undo is itself a correction. If you later need to undo it, use its new correc
 
 Use the correction number returned when you ran the correction. Check the original values before asking for undo.
 
-- “Show the history and lines for my GUIDE-D31 dimension correction, including the old and new dimensions.”
-- “Undo that correction. The reason is to restore the dimensions before the training allocation.”
-- “Show the original correction and its undo, and confirm which dimensions the GUIDE-D31 entries have now.”
+- **Check whether undo is possible:** “Show the history and lines for the GUIDE-D31 dimension correction, including the old and new dimensions.”
+- **Undo and verify (restore the earlier dimensions):** “Undo the GUIDE-D31 dimension correction. The reason is to restore the dimensions before the training allocation.”
+- **Undo and verify (confirm both records):** “Show the original GUIDE-D31 correction and its undo, and confirm which dimensions the GUIDE-D31 entries have now.”
