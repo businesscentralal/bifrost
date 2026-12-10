@@ -27,7 +27,7 @@ Fyrir gengisleiðréttingu þarf að athuga gjaldmiðla, dagsett gengi og reikni
 2. Ákveðið reikning fyrir óráðstafað eigið fé, fylgiskjalsnúmer, lýsingu og víddir fyrir lokunina. Fylgiskjalsnúmer má sækja úr númeraröð keyrslunnar. Sjálfgefin lýsing lokunar er notuð ef önnur er ekki tilgreind.
 3. Biddu hann að undirbúa lokafærslurnar. Reikningsárið, keyrslan, reikningurinn og nauðsynlegar víddir eru athuguð áður en lokun er keyrð.
 4. Opnaðu viðkomandi **Almenna færslubók** og yfirfarðu línurnar sem voru stofnaðar á lokunardagsetningu. Aðstoðarmaðurinn skilar línunum og fjölda þeirra. Undirbúningurinn bókar þær ekki.
-5. Forskoðaðu og bókaðu færslubókina í sérstöku skrefi eftir að hafa yfirfarið reikninga, fjárhæðir og víddir. Sjá [Undirbúa og yfirfara færslubækur](../journal-preparation.md).
+5. Forskoðaðu og bókaðu færslubókina í sérstöku skrefi eftir að hafa yfirfarið reikninga, fjárhæðir og víddir. Sjá [Undirbúa og yfirfara færslubækur](./journal-preparation.md).
 
 ![Tvær lokafærslulínur tilbúnar í valinni almennri færslubókarkeyrslu.](/img/guides/is-is/year-end-and-exchange-rates-closing-lines.png)
 
@@ -90,4 +90,4 @@ Fyrsta fyrirspurnin athugar hvort reikningsárið sé tilbúið án þess að un
 | Bókunarheimild eða staðfestingu vantar | Biddu stjórnanda að athuga aðgang þinn og bókunarstillingar Bifröst. Yfirfarðu og samþykktu núverandi bókunarval. |
 | Business Central hafnar vinnslunni | Lestu skýringuna sem kom til baka og leiðréttu bókhaldsuppsetninguna áður en reynt er aftur. |
 
-Haltu áfram með [yfirferð og bókun færslubókar](../journal-preparation.md) eða farðu aftur í [yfirlit Foundation](../index.md).
+Haltu áfram með [yfirferð og bókun færslubókar](./journal-preparation.md) eða farðu aftur í [yfirlit Foundation](../index.md).
