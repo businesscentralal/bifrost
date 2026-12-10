@@ -1,0 +1,39 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {sitePath} from './lib/site-path.mjs';
+
+test('a site URL maps to the locale-less path', () => {
+  assert.equal(sitePath('https://docs.bifrost.origo.is/en-us/foundation/'), '/foundation/');
+  assert.equal(sitePath('https://docs.bifrost.origo.is/is-is/foundation/release-notes#x'), '/foundation/release-notes#x');
+});
+test('another host or an invalid value stays unchanged', () => {
+  assert.equal(sitePath('https://appsource.microsoft.com/en-us/product/x'), 'https://appsource.microsoft.com/en-us/product/x');
+  assert.equal(sitePath('/already/relative/'), '/already/relative/');
+});
+test('the locale root maps to /', () => {
+  assert.equal(sitePath('https://docs.bifrost.origo.is/en-us'), '/');
+});
+
+import {crossLocaleLinks, isLanguageSwitcher} from './lib/built-links.mjs';
+
+const switcher = '<a href="https://docs.bifrost.origo.is/en-us/" target="_self" rel="noopener noreferrer" class="dropdown__link">English</a>';
+const mobileSwitcher = '<a href="/en-us/apps/" target="_self" rel="noopener noreferrer" class="menu__link">English</a>';
+const appLink = '<a class="button" href="https://docs.bifrost.origo.is/en-us/foundation/">Docs</a>';
+const relativeAppLink = '<a href="/en-us/foundation/">Docs</a>';
+const ownLocale = '<a href="/is-is/foundation/">Skjölun</a>';
+
+test('the language switcher may cross locales', () => {
+  assert.ok(isLanguageSwitcher(switcher));
+  assert.ok(isLanguageSwitcher(mobileSwitcher));
+  assert.deepEqual(crossLocaleLinks(switcher + mobileSwitcher, 'en-us'), []);
+});
+test('an ordinary link to the other locale is reported', () => {
+  assert.equal(isLanguageSwitcher(appLink), false);
+  assert.deepEqual(crossLocaleLinks(appLink + relativeAppLink + ownLocale, 'en-us'),
+    ['https://docs.bifrost.origo.is/en-us/foundation/', '/en-us/foundation/']);
+});
+test('a dropdown link without the switcher markers is still reported', () => {
+  const other = '<a href="/en-us/apps/" class="dropdown__link">Apps</a>' +
+    '<a href="https://docs.bifrost.origo.is/en-us/apps/" target="_blank" class="dropdown__link">Apps</a>';
+  assert.deepEqual(crossLocaleLinks(other, 'en-us'), ['/en-us/apps/', 'https://docs.bifrost.origo.is/en-us/apps/']);
+});

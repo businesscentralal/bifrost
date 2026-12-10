@@ -16,6 +16,8 @@
     "write-translations": "docusaurus write-translations --locale is-IS",
     "validate:apps": "node tools/validate-apps.mjs",
     "test:versions": "node --test tools/versions-file.test.mjs",
+    "test:site-path": "node --test tools/site-path.test.mjs",
+    "check:built-links": "node tools/check-built-links.mjs",
     "test:signals": "node --test tools/signals.test.mjs",
     "test:guidance": "node --test tools/guidance.test.mjs",
     "test:what-you-need": "node --test tools/what-you-need.test.mjs",

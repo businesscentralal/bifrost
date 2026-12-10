@@ -42,4 +42,4 @@ Forritið bætir ekki við eigin síðum. Notaðu hefðbundnar síður Quality M
 - [Skoða mótteknar vörur](./usage/inspections.md): stofna skoðun, skrá niðurstöður og leiðrétta eða skoða aftur.
 - [Aðskilja, flytja eða skila skoðuðum birgðum](./usage/dispositions.md): velja framhaldsverk og yfirfara áhrif á birgðir.
 
-Næst: fylgdu [notkunardæmunum](./user-scenarios.md) eða lestu [útgáfuupplýsingarnar á ensku](https://docs.bifrost.origo.is/en-us/quality-management/release-notes/).
+Næst: fylgdu [notkunardæmunum](./user-scenarios.md) eða lestu [útgáfuupplýsingarnar á ensku](/is-is/quality-management/release-notes/).
