@@ -92,6 +92,6 @@ Use your own bank account and statement references. Review the assistant's propo
 
 ## Related work
 
-- [Prepare and revise journals](../journal-preparation.md) before reconciling their bank entries.
+- [Prepare and revise journals](./journal-preparation.md) before reconciling their bank entries.
 - [Standard processes](./index.md) for payment preparation and other finance tasks.
 - [Bifrost Messages](/help/foundation/bifrost-messages/) to review requests and results.

@@ -16,7 +16,7 @@ Prepare the fixed asset, its depreciation book and the required posting setup fi
 4. Ask for a journal check, then preview posting. A preview shows the entries that posting would create without keeping those entries. Resolve reported setup or line errors and review the batch again.
 5. Authorize posting as a separate step after reviewing the whole batch. Fixed asset journal posting processes the whole batch and removes the posted lines. Review the resulting fixed asset ledger entries and register afterwards.
 
-The dedicated fixed asset journal route is for posting types that the book does not integrate with the general ledger. For integrated posting, use the general journal workflow and its posting permissions. See [Prepare and revise journals](../journal-preparation.md).
+The dedicated fixed asset journal route is for posting types that the book does not integrate with the general ledger. For integrated posting, use the general journal workflow and its posting permissions. See [Prepare and revise journals](./journal-preparation.md).
 
 A successful posting is not undone by asking the assistant to repeat it. Check the register and ledger entries before retrying after an uncertain response. A posting error rolls back that posting attempt; correct the cause before trying again.
 

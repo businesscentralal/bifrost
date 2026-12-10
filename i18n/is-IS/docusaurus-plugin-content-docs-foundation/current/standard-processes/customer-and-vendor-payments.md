@@ -73,7 +73,7 @@ Tillaga að lánardrottnagreiðslum fyllir greiðslubókarkeyrslu sem er þegar 
 - Mótreikning, annað hvort fjárhagsreikning eða bankareikning. Sendu bæði gerðina og númerið, eða hvorugt. Reikningurinn verður að vera til og má ekki vera lokaður.
 - Fyrsta fylgiskjalsnúmer, þegar keyrslan hefur enga númeraröð.
 
-Tillagan bætir við línum og bókar ekkert. Þú færð línurnar sem urðu til og heildarupphæð þeirra. Yfirfarðu þær á greiðslubókarsíðunni: reikninga, lánardrottna, dagsetningar, fjárhæðir, víddir og fylgiskjalsnúmer. Fjarlægðu eða breyttu línum áður en einhver bókar. Bókun bókarinnar er sérstakt skref. Fylgdu [Undirbúa og yfirfara færslubækur](../journal-preparation.md) fyrir villuprófun, forskoðun og bókun.
+Tillagan bætir við línum og bókar ekkert. Þú færð línurnar sem urðu til og heildarupphæð þeirra. Yfirfarðu þær á greiðslubókarsíðunni: reikninga, lánardrottna, dagsetningar, fjárhæðir, víddir og fylgiskjalsnúmer. Fjarlægðu eða breyttu línum áður en einhver bókar. Bókun bókarinnar er sérstakt skref. Fylgdu [Undirbúa og yfirfara færslubækur](./journal-preparation.md) fyrir villuprófun, forskoðun og bókun.
 
 Beiðninni er hafnað áður en skýrslan keyrir ef keyrslan er ekki greiðslubók, mótreikningur er lokaður eða fylgiskjalsnúmer vantar þegar engin númeraröð er á keyrslunni. Fjárhagsreikningur sem notaður er sem mótreikningur verður einnig að leyfa beina bókun.
 
