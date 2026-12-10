@@ -61,6 +61,23 @@ function hasPromptText(body) {
   return /[\p{L}\p{N}]/u.test(body.replace(/<[^>]*>/g, ''));
 }
 
+/**
+ * A following line belongs to the labelled bullet only when it is inside that item's
+ * quoted or indented block. A sibling list item, or a blank line then unindented text,
+ * ends the item (Architect ruling on PR #363, 10.12.2026).
+ * Returns 'blank', 'keep' or 'stop'.
+ */
+function promptContinuation(line, item) {
+  if (line.trim() === '') return 'blank';
+  const indent = line.match(/^[ \t]*/)[0].length;
+  const isQuote = /^[ \t]*>/.test(line);
+  const isList = /^[ \t]*(?:[-*+]|\d+[.)])\s+/.test(line);
+  if (isList && indent <= item.indent) return 'stop';
+  if (item.pendingBlank && indent === 0 && !isQuote) return 'stop';
+  if (!isQuote && indent <= item.indent) return 'stop';
+  return 'keep';
+}
+
 export function parseGuide(source, locale) {
   const pattern = STEP_PATTERNS[locale];
   if (!pattern) throw new Error(`Unknown locale ${locale}`);
@@ -95,12 +112,23 @@ export function parseGuide(source, locale) {
       return;
     }
     if (promptsLevel) {
-      const label = line.match(/^\s*[-*+]\s+\*\*(.+?)\*\*(.*)$/);
+      const label = line.match(/^([ \t]*)[-*+]\s+\*\*(.+?)\*\*(.*)$/);
       if (label) {
-        current = {label: plainText(label[1].replace(/:\s*$/, '')), body: label[2]};
+        current = {
+          label: plainText(label[2].replace(/:\s*$/, '')),
+          body: label[3],
+          indent: label[1].length,
+          pendingBlank: false,
+        };
         labels.push(current);
       } else if (current) {
-        current.body += ` ${line}`;
+        const decision = promptContinuation(line, current);
+        if (decision === 'blank') current.pendingBlank = true;
+        else if (decision === 'stop') current = null;
+        else {
+          current.pendingBlank = false;
+          current.body += ` ${line}`;
+        }
       }
       return;
     }
@@ -131,4 +159,37 @@ export function findGaps(source, locale) {
     if (prompts < entry.steps) gaps.push({...entry, prompts});
   }
   return gaps;
+}
+
+/**
+ * The known-gap baseline only shrinks. An entry that is not on `base`, or an allowance
+ * higher than `base`, is a gain. Removing an entry or lowering its allowance is allowed.
+ * @param {Record<string, number>} base
+ * @param {Record<string, number>} current
+ * @returns {string[]}
+ */
+export function baselineGrowthErrors(base, current) {
+  const errors = [];
+  for (const [key, allowed] of Object.entries(current)) {
+    if (!Object.prototype.hasOwnProperty.call(base, key)) {
+      errors.push(`${key}: baseline gained an entry (allows ${allowed}). The known-gap baseline only shrinks.`);
+    } else if (Number(allowed) > Number(base[key])) {
+      errors.push(`${key}: baseline allowance rose from ${base[key]} to ${allowed}. The known-gap baseline only shrinks.`);
+    }
+  }
+  return errors;
+}
+
+/**
+ * Growth errors for one loaded base copy.
+ * `ok` compares with that copy. `unreadable` compares with nothing (an empty copy), so a
+ * missing git ref cannot pass silently. `absent` means the base commit is readable and the
+ * file is not on it yet: that is the initial snapshot (no previous list to grow), not a gain.
+ * @param {{status: string, baseline?: Record<string, number>}} load
+ * @param {Record<string, number>} current
+ * @returns {string[]}
+ */
+export function baselineGrowthViolations(load, current) {
+  if (load.status === 'absent') return [];
+  return baselineGrowthErrors(load.baseline ?? {}, current);
 }

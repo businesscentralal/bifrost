@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {findGaps, parseGuide} from './lib/example-prompts.mjs';
+import {baselineGrowthErrors, baselineGrowthViolations, findGaps, parseGuide} from './lib/example-prompts.mjs';
 
 const page = (body) => `---\ntitle: "Document approvals"\n---\n\n${body}`;
 
@@ -54,6 +54,15 @@ test('en-US: a label-only bullet is not a prompt; same-line and quoted/indented 
   assert.equal(findGaps(page(`${head}- **Request approval**\n\n- **Other:** text\n`), 'en-US')[0].prompts, 0);
   assert.deepEqual(findGaps(page(`${head}- **Request approval:** "Send invoice W8A299-REQ for approval."\n`), 'en-US'), []);
   assert.deepEqual(findGaps(page(`${head}- **Request approval:**\n  > Send invoice W8A299-REQ for approval.\n`), 'en-US'), []);
+  assert.deepEqual(findGaps(page(`${head}- **Request approval:**\n  Send invoice W8A299-REQ for approval.\n`), 'en-US'), []);
+});
+
+test('en-US: a sibling bullet or a following paragraph does not fill an empty label', () => {
+  const head = '## Request approval\n\n1. Tell your assistant which document needs approval.\n\n## Example prompts\n\n';
+  const sibling = page(`${head}- **Request approval:**\n- This guide is for internal use.\n`);
+  assert.equal(findGaps(sibling, 'en-US')[0].prompts, 0);
+  const paragraph = page(`${head}- **Request approval:**\n\nThis guide is for internal use.\n`);
+  assert.equal(findGaps(paragraph, 'en-US')[0].prompts, 0);
 });
 
 test('is-IS: a label-only bullet is not a prompt; same-line and quoted/indented prompts are', () => {
@@ -61,4 +70,54 @@ test('is-IS: a label-only bullet is not a prompt; same-line and quoted/indented 
   assert.equal(findGaps(page(`${head}- **Óska eftir samþykki:**\n`), 'is-IS')[0].prompts, 0);
   assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:** „Sendu reikning W8A299-REQ til samþykkis.“\n`), 'is-IS'), []);
   assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:**\n  > Sendu reikning W8A299-REQ til samþykkis.\n`), 'is-IS'), []);
+  assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:**\n  Sendu reikning W8A299-REQ til samþykkis.\n`), 'is-IS'), []);
+});
+
+test('is-IS: a sibling bullet or a following paragraph does not fill an empty label', () => {
+  const head = '## Óska eftir samþykki\n\n1. Segðu aðstoðarmanninum hvaða skjal þarf samþykki.\n\n## Dæmi um fyrirmæli\n\n';
+  const sibling = page(`${head}- **Óska eftir samþykki:**\n- Þessi leiðbeining er til innri notkunar.\n`);
+  assert.equal(findGaps(sibling, 'is-IS')[0].prompts, 0);
+  const paragraph = page(`${head}- **Óska eftir samþykki:**\n\nÞessi leiðbeining er til innri notkunar.\n`);
+  assert.equal(findGaps(paragraph, 'is-IS')[0].prompts, 0);
+});
+
+const prior = {
+  'en-US | docs/foundation/standard-processes/document-approvals.md | Request approval': 1,
+  'is-IS | i18n/is-IS/docusaurus-plugin-content-docs-foundation/current/standard-processes/document-approvals.md | Óska eftir samþykki': 1,
+};
+
+test('baseline growth: a new entry fails in en-US and is-IS', () => {
+  const current = {
+    ...prior,
+    'en-US | docs/foundation/standard-processes/document-approvals.md | Send the document': 1,
+    'is-IS | i18n/is-IS/docusaurus-plugin-content-docs-foundation/current/standard-processes/document-approvals.md | Senda skjalið': 1,
+  };
+  const errors = baselineGrowthErrors(prior, current);
+  assert.equal(errors.length, 2);
+  assert.match(errors[0], /^en-US \|/);
+  assert.match(errors[1], /^is-IS \|/);
+});
+
+test('baseline growth: a raised allowance fails in en-US and is-IS', () => {
+  const current = Object.fromEntries(Object.entries(prior).map(([key, allowed]) => [key, allowed + 1]));
+  const errors = baselineGrowthErrors(prior, current);
+  assert.equal(errors.length, 2);
+  assert.match(errors[0], /rose from 1 to 2/);
+  assert.match(errors[0], /^en-US \|/);
+  assert.match(errors[1], /^is-IS \|/);
+});
+
+test('baseline growth: a lowered or removed entry passes in en-US and is-IS', () => {
+  const lowered = Object.fromEntries(Object.keys(prior).map((key) => [key, 0]));
+  assert.deepEqual(baselineGrowthErrors({...prior, 'en-US | docs/extra.md | Extra': 2, 'is-IS | i18n/extra.md | Auka': 2}, lowered), []);
+  assert.deepEqual(baselineGrowthErrors(prior, {}), []);
+});
+
+test('an unreadable base compares with nothing; a missing base file is the initial baseline', () => {
+  const unread = baselineGrowthViolations({status: 'unreadable', baseline: {}}, prior);
+  assert.equal(unread.length, 2);
+  assert.match(unread[0], /^en-US \|/);
+  assert.match(unread[1], /^is-IS \|/);
+  assert.deepEqual(baselineGrowthViolations({status: 'absent', baseline: {}}, prior), []);
+  assert.deepEqual(baselineGrowthViolations({status: 'ok', baseline: prior}, prior), []);
 });
