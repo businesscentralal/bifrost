@@ -10,7 +10,7 @@ description: "What changed in each version of Bifröst Manufacturing published o
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Manufacturing published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
-## 28.0.1 — DATE
+## 28.0.1 — 10 December 2026
 
 ### Added
 
