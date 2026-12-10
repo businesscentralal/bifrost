@@ -91,7 +91,6 @@ Tilgreindu þær tilkynningar og skjöl sem þú ert að vinna með. Staðfestu 
 - „Merktu samþykktartilkynninguna fyrir þessa sölupöntun sem lesna.“
 - „Svaraðu í sama samtali: Ég mun yfirfara pöntunina í dag.“
 - „Útbúðu tölvupóst til customer@example.invalid með efninu ‘Docs Test: review order confirmation’ og textanum ‘Vinsamlegast yfirfarðu pöntunarstaðfestinguna.’ Vistaðu hann sem drög sem ég get yfirfarið.“
-- **Undirbúðu og yfirfarðu drög að tölvupósti:** „Útbúðu tölvupóst til customer@example.invalid með efninu „GUIDE-357: yfirfara pöntunarstaðfestingu“ og textanum „Vinsamlegast yfirfarðu pöntunarstaðfestinguna.“ Vistaðu hann sem drög sem ég get yfirfarið áður en hann er sendur.“
 
 ## Tengdar leiðbeiningar {#related-guidance}
 
