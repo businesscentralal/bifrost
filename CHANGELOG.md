@@ -5,6 +5,10 @@
 - State that standard Approve releases a fully approved document, and standard Reject reopens it and cancels the remaining entries, for Bifröst-created approval entries outside a workflow. Entries owned by a standard workflow are left to that workflow. English and Icelandic. No new object IDs.
 - Add verified routing prompts and bilingual workflow, routing, delegation, rejection, release, cancellation, notification and processing screenshots to the document approval guides.
 - Clarify the workflow prerequisite and show four approval routing patterns in the bilingual Document approvals guide. No new object IDs.
+- Foundation release notes: 28.0.23 section (English only). `data/versions.json` is not changed until 28.0.23 is live on AppSource.
+- Quality Management usage guides in English and Icelandic for inspections, corrections, re-inspection and disposition of inspected stock, with matching navigation and overview links. No objects added. Results captures are cropped to exclude the assigned user ID; transfer captures show the same unposted draft in both languages. Unused earlier captures removed.
+- Service Management overview, Icelandic: the release-notes link uses the site route, so it no longer breaks in the is-IS build (release notes are English only).
+- Foundation guide to item availability, sales prices and number series in English and Icelandic, with example prompts, matching Business Central screenshots and links from Standard processes and the Foundation overview. It distinguishes stock from availability, general prices from customer prices, and checking a number from taking one. No new object IDs.
 - Dimensions usage guides: what the correction preview shows and how to find an earlier correction in the history, described in English and Icelandic text (the app has no page for them).
 - Dimensions usage guides: paired English and Icelandic example prompts for correction and undo, and screenshots of entries with missing dimensions. No new objects.
 

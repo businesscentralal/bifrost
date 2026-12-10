@@ -24,7 +24,7 @@ Foundation uses Business Central's business rules to carry out these tasks. The 
 | Fixed assets, deferrals, budgets and financial reports | Prepare fixed asset work, manage deferral schedules and budgets, and calculate financial reports. | The relevant journal, schedule, budget or report result. |
 | Project billing | Prepare sales invoices or credit memos from project planning lines. | The project planning lines and the resulting sales document. |
 | Incoming documents | Create incoming documents and manage their attachments and supporting links. | The incoming document card and its attachments. |
-| Item availability, prices and number series | Check availability and prices and obtain a document number. | Item availability, the applicable price and number series. |
+| [Item availability, prices and number series](./items-prices-number-series.md) | Check availability and prices and obtain a document number. | Item availability, the applicable price and number series. |
 
 Preparing a payment proposal does not release a bank payment. An authorized person reviews and releases payments outside Bifröst.
 
@@ -42,6 +42,7 @@ Preparing a payment proposal does not release a bank payment. An authorized pers
 - [Prepare and revise journals](../journal-preparation.md): prepare general, item and project journal lines, revise the batch and review it before posting.
 - [Customer and vendor payments](customer-and-vendor-payments.md): apply and unapply entries, suggest vendor payments, and review customer credit, sales history and statements.
 - [Incoming documents](./incoming-documents.md): keep files and supporting web addresses together, create a purchase document and choose its main attachment.
+- [Item availability, prices and number series](./items-prices-number-series.md): check stock and availability, review sales prices and distinguish checking a number from taking it.
 - [Fixed assets, deferrals, budgets and financial reports](./fixed-assets-deferrals-budgets-reports.md): prepare asset journals and review schedules, budgets and report results.
 
 The table above lists every process. A guide is linked from this section when it is available. Until then, use the review steps on this page.
