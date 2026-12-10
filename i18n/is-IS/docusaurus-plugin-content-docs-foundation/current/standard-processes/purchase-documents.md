@@ -6,13 +6,14 @@ description: "Útbúðu innkaupaskjöl með aðstoðarmanni, yfirfarðu og bóka
 
 Þessi leiðbeining er fyrir þig sem vilt láta aðstoðarmann útbúa innkaupaskjöl í Business Central og yfirfara þau áður en þau eru bókuð. Bifröst Foundation styður innkaupatilboð, standandi innkaupapantanir, innkaupapantanir, innkaupareikninga, innkaupakreditreikninga og vöruskilapantanir innkaupa. Innkaupa-, samþykktar- og bókunarreglur fyrirtækisins gilda áfram.
 
-## Dæmi um beiðnir
+## Dæmi um fyrirmæli {#example-prompts}
 
 Notaðu heiti lánardrottins og vöru úr þínu fyrirtæki í stað dæmaheitanna. Síðari beiðnirnar vísa til pöntunarinnar sem var stofnuð í þeirri fyrstu.
 
 - “Stofnaðu innkaupapöntun á Docs Test Vendor fyrir tvö stykki af Prófunarvöru á einingarkostnaðinum 10 í staðbundnum gjaldmiðli. Ekki bóka pöntunina.”
 - “Sýndu mér línurnar og heildarfjárhæð með VSK á innkaupapöntuninni sem þú varst að stofna.”
 - “Okkur vantar þrjú stykki af Prófunarvöru. Berðu það saman við pöntunina og segðu mér hversu mörg stykki þarf að panta til viðbótar. Láttu pöntunina standa óbreytta.”
+- **Stofna og breyta:** „Stofnaðu innkaupapöntun á lánardrottin GUIDE-357-V fyrir tvö stykki af vöru GUIDE-357-I á einingarkostnaðinum 10 í staðbundnum gjaldmiðli. Ekki bóka pöntunina.“
 
 ## Stofna og breyta
 
