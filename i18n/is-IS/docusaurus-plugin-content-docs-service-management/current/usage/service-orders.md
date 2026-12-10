@@ -12,6 +12,10 @@ Fylgdu þessum leiðbeiningum til að skipuleggja vinnu út frá samþykktu þj�
 
 Heiti á skjánum fara eftir tungumáli og staðfærslu Business Central. Í myndunum er íslenska valin sem viðmótstungumál en sum heiti á þjónustusíðum eru enn á ensku. **Release Status** heitir **Afgreiðslustaða** í íslenskri staðfærslu, **Release to Ship** heitir **Gefa út til afhendingar** og **Loaner No.** heitir **Nr. lánshlutar**.
 
+## Afgreiðslustaða og bókað magn
+
+**Afgreiðslustaða** breytist þegar þjónustupöntun er gefin út eða enduropnuð, en ekki með venjulegri reitabreytingu. Bókun viðheldur **Afhent magn**, **Reikningsfært magn**, **Notað magn** og samsvarandi stofnmagni. Ekki er hægt að yfirskrifa þetta bókaða magn með venjulegri breytingu í gegnum aðstoðarmann. Yfirfarðu bókuð þjónustuskjöl og notaðu leiðréttingarferli þjónustu þegar leiðrétta þarf bókaða vinnu.
+
 ## Dæmi um fyrirmæli
 
 Opnaðu eða tilgreindu fyrst tilboðið eða pöntunina sem þú vilt vinna með. Þú getur síðan beðið tengdan aðstoðarmann um eftirfarandi:
@@ -21,6 +25,12 @@ Opnaðu eða tilgreindu fyrst tilboðið eða pöntunina sem þú vilt vinna me�
 - “Hver getur unnið þetta verk í tvær klukkustundir á morgun? Sýndu mér tillögu að forða og útskýrðu valið.”
 - “Úthlutaðu þeim forða á þjónustuvöruna í þessari pöntun í tvær klukkustundir í fyrramálið klukkan níu.”
 - “Forskoðaðu afhendingu og reikningsfærslu þessarar þjónustupöntunar og taktu saman færslurnar sem yrðu til.”
+- **Breyttu tilboðinu í pöntun:** “Breyttu þjónustutilboði W8A299-SQ1 í þjónustupöntun og segðu mér nýja pöntunarnúmerið.”
+- **Gefðu pöntunina út:** “Gefðu út þjónustupöntun W8A299-SO1 og segðu mér afgreiðslustöðu hennar.”
+- **Forskoðaðu, bókaðu og reikningsfærðu:** “Forskoðaðu bókun þjónustupöntunar W8A299-SO1 með kostinum Afhenda og reikningsfæra og taktu saman færslurnar. Ekki bóka strax.”
+- **Lánaðu og taktu við lánsbúnaði:** “Lánaðu lánsbúnað W8A299-L1 á þjónustuvörulínu 10000 í þjónustupöntun W8A299-SO1.”
+- **Lánaðu og taktu við lánsbúnaði (móttaka):** “Lánsbúnaður W8A299-L1 er kominn til baka. Taktu við honum og segðu mér hvenær láninu var lokað.”
+- **Leiðréttu verð fyrir reikningsfærslu:** “Forskoðaðu verðleiðréttingu fyrir þjónustuvörulínu 10000 í pöntun W8A299-SO1 og sýndu mér núverandi og fyrirhugaða heildarupphæð.”
 
 ## Undirbúðu vinnuna
 

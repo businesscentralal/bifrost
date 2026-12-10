@@ -57,6 +57,7 @@ Tæknimenn geta beðið um vinnu en ekki tekið ákvörðun um hana. Númer nýs
 - Sýndu staðsetningu bílsins sem er uppsett fyrir tæknimann B140TECH.
 - Ljúktu heimsókninni á bryggjuna: ljósið var skoðað og beðið var um eftirfylgni.
 - Hvaða eftirfylgni á bryggjuverkefninu ættum við að taka fyrst og hvers vegna?
+- **Skrá heimsókn:** “Sýndu dagskrá tæknimannsins GUIDE-TECH þann 15. janúar með verkefni, verkhluta og stað hverrar heimsóknar.”
 
 ## Næstu skref
 

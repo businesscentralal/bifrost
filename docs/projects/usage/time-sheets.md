@@ -50,6 +50,12 @@ Parts, kilometres and other resource usage are separate from the hours. Ask the 
 
 If posting fails, correct the reported journal problem before trying again. Do not create another copy of the usage just because a transferred line is not yet posted.
 
+## Changes through the time sheet process
+
+Time sheet headers, lines and daily details are maintained through the time sheet operations, rather than by ordinary record edits. Use the corresponding submission, approval, rejection, reopening, posting or archiving process to change their state.
+
+Time sheet usage also has its own process: submission, approval, rejection, transfer, registration and reversal maintain its status, quantities and links to journals or posted entries. A plain edit cannot change the usage state or those managed links. Review the resulting usage and any posted entries before the next step.
+
 ## Example prompts
 
 The owner and the approver must be different people before the assistant can approve a line. These examples were checked with a synthetic technician.

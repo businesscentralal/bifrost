@@ -66,5 +66,10 @@ These examples use account, category and subcategory R293. The journal examples 
 - "Add one unposted line to sustainability journal template TSTTMPL, batch R293, for account R293 on the work date. Use 10 litres of fuel and let the batch assign the document number."
 - "Check batch R293 under template TSTTMPL, then preview posting. Show the expected emissions and the number of lines to confirm."
 - "Post the reviewed batch R293 under template TSTTMPL with the line count from the preview, then show the posted ledger entry and any remaining journal lines."
+- **Prepare the batch:** "Create batch W8A356 under sustainability journal template TSTTMPL if it does not exist. Then add one line for account W8A356 on 10 December 2026 with 120 kWh of electricity and the description W8A356 office electricity."
+- **Check and correct:** "Check every line in batch W8A356 under template TSTTMPL and tell me which lines have errors and what to correct."
+- **Preview the result:** "Preview posting of batch W8A356 under template TSTTMPL. Show the expected ledger entries, their totals and the number of lines I will confirm."
+- **Confirm posting and review the ledger:** "Post batch W8A356 under template TSTTMPL with the confirmed line count of 1, then list the posted ledger entries for account W8A356."
+- **Remove unposted lines:** "Remove line 20000 from batch W8A356 under template TSTTMPL and leave the other lines unchanged."
 
 Next: [review emissions and goal progress](./emissions-and-goals.md), or work through the [user scenarios](../user-scenarios.md).

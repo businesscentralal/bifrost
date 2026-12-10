@@ -8,6 +8,8 @@ description: "Jafna og afjafna færslur viðskiptamanna og lánardrottna, leggja
 
 Biddu aðstoðarmanninn að jafna greiðslu á móti reikningi, afjafna þá jöfnun, fylla greiðslubók með tillögu að lánardrottnagreiðslum, eða lesa lánamörk, sölusögu eða reikningsyfirlit viðskiptamanns. Business Central bókar jöfnunina og prentar yfirlitið. Bifröst athugar beiðnina fyrst, biður um staðfestingu áður en jöfnun eða afjöfnun er bókuð, og bakfærir tilraunina ef athugun mistekst.
 
+Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-after-posting-or-during-approval.md) áður en þú biður um breytingu á bókuðum eða samþykktum upplýsingum.
+
 ## Hvað er hægt að gera {#what-you-can-do}
 
 - **Jafna** opnar færslur viðskiptamanns hverja við aðra, eða opnar færslur lánardrottins hverja við aðra, og bóka jöfnunina þannig að eftirstöðvar þeirra lækki eða verði núll.
