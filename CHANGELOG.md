@@ -3,7 +3,6 @@
 ## [Unreleased]
 
 - Dimensions usage guides, English and Icelandic: every assistant step now has a labelled example prompt (the bold label contains the section heading). The known-gap baseline drops those twelve entries. No new object IDs.
-
 - Project billing guide, Icelandic: the planning-lines screenshots before and after invoicing are retaken in the Icelandic Business Central client (language and region Icelandic) with fresh synthetic data (Refs core#1778). No new object IDs.
 - Service Management service-orders guide: labelled example prompts for converting the quote, releasing, previewing posting, lending and receiving a loaner and previewing a price adjustment, in English and Icelandic; the filled gaps leave tools/example-prompts-baseline.json (#359). No new object IDs.
 - Icelandic site: the Terms of Use sidebar label reads Notkunarskilmálar, the "Products your app works with" heading is Vörur sem forritið vinnur með on five listing pages, the Listing and User scenarios sidebar labels are Icelandic, and the MCP release notes sidebar label is Icelandic while its release-note content stays in English (English unchanged; Iceland DocEx and Iceland Treasury untouched). No new object IDs.
