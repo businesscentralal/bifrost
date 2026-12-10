@@ -1,7 +1,7 @@
 ---
 id: listing
 title: "Partner Center listing"
-sidebar_label: "Listing"
+sidebar_label: "Skráning"
 sidebar_position: 9
 description: "The marketplace listing copy for this extension: offer name, summary, categories and full description."
 ---
@@ -46,7 +46,7 @@ https://docs.bifrost.origo.is/is-is/orchestrator/
 ## Support Link {#support-link}
 https://www.origo.is/
 
-## Products your app works with {#products-your-app-works-with}
+## Vörur sem forritið vinnur með {#products-your-app-works-with}
 - Dynamics 365 Business Central
 
 ## Dependencies {#dependencies}

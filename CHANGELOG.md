@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 - Bifrost Attachments setup guidance packet (Refs #242, draft only): bilingual UNCONFIRMED prerequisites, kick-off, three prompts and catalogue proposals outside the published site and live catalogue. No new object IDs.
+- Icelandic navigation (#374, promoted from #380): Notkunarskilmálar in licensing, Icelandic listing headings and sidebar labels for Foundation, Manufacturing, Orchestrator, Projects and Subscription Billing, and an Icelandic MCP release-notes sidebar label. English and Iceland DocEx/Treasury content unchanged. No new object IDs.
 
 - Iceland DocEx setup guidance packet (#242, draft only): UNCONFIRMED "What you need" rows, kick-off message, three "Try this" prompts and catalogue values in English and Icelandic under `drafts/setup-guidance/iceland-docex/`, outside the published site and the live catalogue, with a packet test.
 - Bifröst ODBC docs, coming soon like CSP (Gunnar 10.12.2026): overview, usage guides for setting up sources and reading data with example prompts, and page help, in English and Icelandic, with paired screenshots of synthetic setup records. No release notes version and no AppSource link.

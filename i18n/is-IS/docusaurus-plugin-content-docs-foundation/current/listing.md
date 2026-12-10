@@ -1,7 +1,7 @@
 ---
 id: listing
 title: "Partner Center listing"
-sidebar_label: "Listing"
+sidebar_label: "Skráning"
 sidebar_position: 9
 description: "Skráningartextinn fyrir Bifrost Foundation á markaðstorginu: heiti tilboðs, samantekt og full lýsing."
 ---
@@ -20,7 +20,7 @@ Gervigreind sem vinnur í Business Central: tengdu Claude, ChatGPT, Copilot eða
 ## Help Link {#help-link}
 https://docs.bifrost.origo.is/is-is/foundation/
 
-## Products your app works with {#products-your-app-works-with}
+## Vörur sem forritið vinnur með {#products-your-app-works-with}
 - Dynamics 365 Business Central
 
 ---
