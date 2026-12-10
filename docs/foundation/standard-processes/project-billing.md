@@ -50,7 +50,7 @@ After you post the invoice and the credit memo, open **Project Planning Lines** 
 
 ![The project planning lines after posting, with the invoiced amounts filled in.](/img/guides/en-us/project-billing-project-invoiced.png)
 
-The assistant also lists planning lines that could not be put on the document, with the reason. A **G/L Account** line cannot be included on a sales document. If a created line has no VAT product posting group, you get a warning naming the document and line; set the group before posting.
+The assistant also lists planning lines that could not be put on the document, with the reason. A billable **G/L Account** line is included on the sales document with the other billable lines. A line is listed only when it still has a quantity to transfer after the run. If a created line has no VAT product posting group, you get a warning naming the document and line; set the group before posting.
 
 ## When a request is refused
 
