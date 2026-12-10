@@ -55,6 +55,10 @@ A payment export checked for this guide wrote a SEPA credit-transfer file to the
 
 ![Credit transfer register after a local SEPA file was created](/img/guides/en-us/attachments-credit-transfer.png)
 
+## Changes to incoming documents
+
+With Bifröst Attachments installed, **Data Exchange Type** is set through the incoming document and attachment operations, rather than by an ordinary field edit. Choose the appropriate processing operation for the file and review its result. An incoming document that is already posted or linked to a document cannot be processed again. A document in approval has no additional Bifröst editing rule: Business Central decides whether its current status permits the change.
+
 ## Example prompts
 
 Ask in plain language.

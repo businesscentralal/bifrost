@@ -7,6 +7,8 @@ description: "Prepare sales documents with Bifröst Foundation, review them in B
 
 Use Bifröst Foundation to ask an assistant to prepare sales documents, check them before posting, and work with the posted results. Review the customer, lines and totals in Business Central before you release, post or send anything.
 
+Before requesting an edit of posted or approved details, see [what can be changed after posting or during approval](changes-after-posting-or-during-approval.md).
+
 ## Prepare the customer and posting setup
 
 1. Check the customer's posting groups, payment terms, currency and dimensions. The customer must not be blocked for the work you intend to do.
@@ -53,7 +55,7 @@ If the assistant loses its response, check whether the document already exists b
 
 Release the document when its details are complete. An open approval request prevents release, reopening and posting through the assistant. Complete or cancel the approval request first; approval by the last approver normally releases the document. A document with no lines cannot be released.
 
-To change a released document, reopen it, make the changes and review it again. Repeating release on an already released document, or reopen on an already open document, is refused.
+Before changing commercial details that require an open document, reopen the released document, make the changes and review it again. The limited edits described in the linked reference do not require reopening. Repeating release on an already released document, or reopen on an already open document, is refused.
 
 When copying, identify both the source and the intended target. Existing target lines are preserved and copied lines are appended. Copying the header into a target that already has lines is refused, as is copying a document into itself. Check the resulting customer, currency, dimensions and line quantities. Repeating the request can append the lines again or create another document.
 
@@ -171,6 +173,8 @@ Ask in plain language.
 - Show me what posting this invoice would do before I post it.
 - Create a credit memo that corrects the last posted invoice for Docs Test Customer.
 - Send me the posted invoice as a PDF.
+- **Create and edit a sales document:** “Create a sales invoice for customer GUIDE-357-C with two units of item GUIDE-357-I at a unit price of 20 in local currency. Leave it unposted.”
+- **Get a PDF:** “Get the PDF for posted sales invoice GUIDE-357-PDF so I can review its document number, customer, lines and totals before sharing it.”
 
 ## Check permissions and limits
 

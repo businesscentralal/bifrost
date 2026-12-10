@@ -51,5 +51,6 @@ Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri n
 - “Sýndu mér vistaðar stillingar fyrir skýrsluna „Detail Trial Balance“.”
 - “Finndu skýrslurnar um bókhaldslykilinn.”
 - “Er Telegram-vélmennið sett upp fyrir þetta fyrirtæki?”
+- **Vista afmarkanir og valkosti skýrslu:** “Finndu skýrsluna „Detail Trial Balance“ og gefðu mér tengilinn á forsendur hennar svo ég geti vistað afmarkanir og valkosti.”
 
 Sjá einstakar stillingar í [Uppsetningu Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/). Næst skaltu [setja verk undir eftirlit](./job-queue-supervision.md) eða [tímasetja keðju](./playbooks.md) og yfirfara tilkynningarnar áður en keyrsla hefst.

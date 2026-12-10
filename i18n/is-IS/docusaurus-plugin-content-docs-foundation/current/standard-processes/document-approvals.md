@@ -1,11 +1,13 @@
 ---
 title: "Samþykktir skjala"
 sidebar_label: "Samþykktir skjala"
-sidebar_position: 3
+sidebar_position: 2.9
 description: "Óskaðu eftir samþykki og afgreiddu samþykktarbeiðnir með Bifröst. Yfirfarðu síðan skjalið, samþykktarfærslur og tilkynningar í Business Central."
 ---
 
 Þessar leiðbeiningar eru fyrir þig sem óskar eftir samþykki skjals eða tekur afstöðu til samþykktarbeiðni. Bifröst Foundation tengir vinnu aðstoðarmannsins við samþykktarfærslur Business Central. Þú getur yfirfarið skjalið og samþykktarsögu þess í Business Central áður en þú heldur áfram.
+
+Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-after-posting-or-during-approval.md) áður en þú biður um breytingu á bókuðum eða samþykktum upplýsingum.
 
 ## Hvað breytist fyrir sendendur og samþykkjendur? {#what-changes-for-approvers-and-requesters}
 
@@ -137,6 +139,7 @@ Sjá [Tilkynningar og drög að tölvupósti í Hefðbundnum ferlum](index.md#ch
 - **Símareikningur:** „Sendu símareikning W8A299-PHONE í samþykkt. Finndu starfsmanninn sem á símanúmerið á hverri línu og sendu línuna til yfirmanns hans. Sendu heildarupphæðina síðan til W8A299-FIN.“
 - **Yfirlit:** „Sýndu samþykktarferil reiknings W8A299-PHONE og hverjir eiga að samþykkja hann.“
 - **Afturköllun:** „Afturkallaðu samþykktarbeiðnina fyrir reikning W8A299-PHONE.“
+- **Óska eftir samþykki:** „Sendu innkaupareikning GUIDE-357-APP fyrst til W8A299-357-A til samþykktar og síðan til W8A299-357-FIN. Settu gjalddaga samþykktar á 31. desember 2026. Ekki bóka reikninginn.“
 
 ## Takmarkanir og synjanir {#limits-and-refusals}
 

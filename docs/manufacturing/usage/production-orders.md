@@ -97,6 +97,10 @@ when:
 After you have posted what was missing, finish the order again. Continue with
 [Post consumption and output](./production-journal.md).
 
+## Status and completion fields
+
+**Status**, **Finished Date** and **Reopened** are maintained by the production order status, finish and reopen operations. An ordinary assistant edit cannot set these fields. Complete the relevant production process and review the resulting status and entries; changing a status field is not a substitute for finishing or reopening the order.
+
 ## Example prompts
 
 Ask your assistant, connected to Bifröst, in ordinary language:

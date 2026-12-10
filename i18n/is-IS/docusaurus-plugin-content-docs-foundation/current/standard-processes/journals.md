@@ -108,3 +108,7 @@ Biddu um verkið í venjulegu máli og nefndu sniðmátið og bókarkeyrsluflokk
 - Villuleitaðu flokkinn D295. Ef allt er í lagi, forskoðaðu bókunina og dragðu saman hvaða reikningar hreyfast og um hvaða fjárhæðir.
 - Bókaðu flokkinn D295 þegar ég hef staðfest. Segðu mér númer fjárhagsskráningarinnar og hvað var bókað.
 - Skoðaðu þessa fjárhagsskráningu, dragðu saman debet og kredit og bakfærðu hana í heild ef færslurnar eru enn gjaldgengar og tímabilið er opið.
+- **Undirbúa færslubókina:** “Bættu línu að fjárhæð 150,00 við flokkinn W8A356 í sniðmátinu GENERAL fyrir reikning W8A356-EXP með mótreikningi W8A356-BAL, bókunardegi 10. desember 2026 og fylgiskjalsnúmerinu W8A356-1. Ekki bóka hana.”
+- **Villuleita og leiðrétta línurnar:** “Villuleitaðu flokkinn W8A356 í sniðmátinu GENERAL og telðu upp allar villur og viðvaranir með línu og fylgiskjalsnúmeri.”
+- **Staðfesta bókun og yfirfara skráningu:** “Bókaðu flokkinn W8A356 í sniðmátinu GENERAL þegar ég hef staðfest línufjöldann. Segðu mér síðan númer fjárhagsskráningarinnar og hvaða reikningar og fjárhæðir voru bókaðir.”
+- **Bakfæra gjaldgenga fjárhagsbókun:** “Finndu fjárhagsskráninguna sem bókaði fylgiskjal W8A356-1, sýndu mér færslurnar í henni og bakfærðu alla skráninguna þegar ég hef staðfest fjöldann.”
