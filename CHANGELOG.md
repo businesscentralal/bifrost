@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Icelandic site: the Terms of Use sidebar label reads Notkunarskilmálar, the "Products your app works with" heading is Vörur sem forritið vinnur með on five listing pages, the Listing and User scenarios sidebar labels are Icelandic, and the MCP release notes sidebar label is Icelandic while its release-note content stays in English (English unchanged; Iceland DocEx and Iceland Treasury untouched). No new object IDs.
 - Replace the Subscription Billing placeholder tiles for CSP, Dimensions, Manufacturing, Quality Management, Service Management, Shopify, Subcontracting and Sustainability with their own app labels. Restore the template-made ODBC tile and its catalogue logo reference. Shared by English and Icelandic catalogue and home-page cards (#344). No new objects.
 
 - `npm run build` now also runs the link check, structure check, locale-path unit tests and the rendered cross-locale link check, so the main deploy build fails on a link to the other locale (apps-page docs buttons, issue #334). No new object IDs.
