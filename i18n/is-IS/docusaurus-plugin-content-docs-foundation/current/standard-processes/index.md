@@ -22,7 +22,7 @@ Foundation notar viðskiptareglur Business Central við framkvæmd verkanna. Ni�
 | Færslubækur | Undirbúa og yfirfara línur, athuga þær og óska eftir bókun. | Bókarkeyrsluna og færslurnar sem verða til við bókun. |
 | Ársuppgjör og gengisleiðréttingar | Undirbúa lokunarfærslur og leiðrétta gengi. | Færslubók með lokunarfærslum og færslur sem verða til við gengisleiðréttingu. |
 | Eignir, frestanir, fjárhagsáætlanir og fjárhagsskýrslur | Undirbúa eignafærslur, vinna með frestunaráætlanir og fjárhagsáætlanir og reikna fjárhagsskýrslur. | Viðkomandi færslubók, áætlun eða niðurstöðu skýrslu. |
-| Reikningagerð vegna verka | Útbúa sölureikninga eða kreditreikninga úr áætlunarlínum verks. | Áætlunarlínur verks og söluskjalið sem verður til. |
+| [Reikningagerð vegna verka](./project-billing.md) | Útbúa sölureikninga eða kreditreikninga úr áætlunarlínum verks. | Áætlunarlínur verks og söluskjalið sem verður til. |
 | Innkomin skjöl | Stofna innkomin skjöl og vinna með viðhengi þeirra og tengla á fylgigögn. | Spjald innkomins skjals og viðhengi þess. |
 | [Framboð vara, verð og númeraraðir](./items-prices-number-series.md) | Athuga framboð og verð og sækja skjalsnúmer. | Framboð vöru, viðeigandi verð og númeraröð. |
 
@@ -44,6 +44,7 @@ Greiðslutillaga sendir ekki greiðslu í banka. Til þess bær einstaklingur yf
 - [Skjöl á innleið](./incoming-documents.md): halda viðhengjum og tengdum vefslóðum saman, stofna innkaupaskjal og velja aðalviðhengi.
 - [Framboð vara, verð og númeraraðir](./items-prices-number-series.md): athuga birgðastöðu og framboð, yfirfara söluverð og greina á milli þess að skoða númer og taka það.
 - [Fastafjármunir, frestanir, áætlanir og fjárhagsskýrslur](./fixed-assets-deferrals-budgets-reports.md): undirbúa eignafærslubækur og yfirfara frestunaráætlanir, fjárhagsáætlanir og niðurstöður skýrslna.
+- [Reikningagerð vegna verka](./project-billing.md): stofna sölureikninga eða kreditreikninga úr reikningshæfum áætlunarlínum og yfirfara þá áður en bókað er.
 
 Taflan hér að ofan sýnir öll ferlin. Leiðbeiningar eru tengdar héðan þegar þær eru til. Þar til þá gilda yfirferðarskrefin á þessari síðu.
 
