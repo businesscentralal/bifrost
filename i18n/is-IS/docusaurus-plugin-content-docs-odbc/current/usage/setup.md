@@ -24,7 +24,7 @@ Uppspretta er vistuð tenging í Business Central við samþykktan ytri gagnagru
 
 Hámark lína gildir áður en niðurstaðan er afhent. Jafnvel fáar línur geta þurft tímabundna skrá ef innihald þeirra er stórt. Margar stuttar línur geta aftur á móti rúmast beint í svarinu. Valkvæður **Blob-gámur** sér um sendingar til og frá miðlaranum og er aðskilinn frá tímabundnum niðurstöðum í Business Central. Sjá [Lesa gögn úr uppsprettu](read-data.md) um sókn niðurstaðna og hvernig athuga má hvort þær séu tæmandi.
 
-1. Biddu aðstoðarmanninn um að athuga aðgang og takmarkanir samþykktu uppsprettunnar áður en hún er notuð.
+1. Biddu aðstoðarmanninn um að athuga hvort samþykkta uppsprettan sé eingöngu til lestrar eða læst áður en hún er notuð.
 
 ## Undirbúa Azure Relay {#prepare-azure-relay}
 
@@ -119,7 +119,7 @@ Næst: [Lesa gögn úr uppsprettu](read-data.md).
 
 Sláðu þetta inn hjá aðstoðarmanninum þegar ODBC hefur verið sett upp. **GUIDE-STOCK** er tilbúinn uppsprettukóði fyrir samþykkt sýnigögn. Skiptu honum út fyrir kóða uppsprettunnar frá kerfisstjóra. Í síðustu fyrirmælunum skaltu einnig velja sýnifyrirtækið og vörutöfluna sem voru staðfest í skrefinu á undan. Settu aldrei tengistreng eða lykil í fyrirmæli.
 
-- **Uppsprettur:** "Segðu mér hvort uppsprettan GUIDE-STOCK sé eingöngu til lestrar eða læst og sýndu hámark lína, hámark beinnar niðurstöðu og tímamörk hennar."
+- **Uppsprettur:** "Segðu mér hvort uppsprettan GUIDE-STOCK sé eingöngu til lestrar eða læst."
 - **Sannreyna og prófa — tenging:** "Prófaðu tenginguna við uppsprettuna GUIDE-STOCK og segðu mér hvaða gagnagrunnskerfi og rekill svaraði."
 - **Sannreyna og prófa — greining gagnagrunns:** "Taktu saman gagnagrunnsupplýsingarnar sem voru vistaðar við tengiprófun á uppsprettunni GUIDE-STOCK: tegund gagnagrunns, útgáfu kerfis, hlutverk gagnagrunns, röðun texta og stafasett, greiningartíma og fyrirtæki. Segðu til ef gildi er óþekkt."
 - **Sannreyna og prófa — töflur og dálkar:** "Sýndu mér töflur og dálka í uppsprettunni GUIDE-STOCK svo ég geti valið vörutöflu samþykkta sýnifyrirtækisins. Ekki lesa línur hennar strax."

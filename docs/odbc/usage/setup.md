@@ -24,7 +24,7 @@ A source is a saved connection in Business Central to an approved external datab
 
 The row cap applies before the result is delivered. Even a few rows can need a temporary file if their contents are large. Conversely, many short rows can fit directly in the answer. The optional **Blob container** handles transfers to and from the agent; it is separate from temporary results held in Business Central. See [Read data from a source](read-data.md) for retrieving results and checking whether a result is complete.
 
-1. Ask the assistant to check the approved source's access and limits before using it.
+1. Ask the assistant whether the approved source is read-only or blocked before using it.
 
 ## Prepare Azure Relay {#prepare-azure-relay}
 
@@ -119,7 +119,7 @@ Next: [Read data from a source](read-data.md).
 
 Type these to your assistant once ODBC is set up. **GUIDE-STOCK** is an invented source code for approved demonstration data. Replace it with your administrator's source code. For the last prompt, also choose the demonstration company and item table confirmed by the preceding step. Never put a connection string or key in a prompt.
 
-- **Sources:** "For source GUIDE-STOCK, tell me whether it is read-only or blocked, and show its row cap, inline result size limit and timeout."
+- **Sources:** "For source GUIDE-STOCK, tell me whether it is read-only or blocked."
 - **Validate and test — connection:** "Test the connection to source GUIDE-STOCK and tell me which database system and driver answered."
 - **Validate and test — database detection:** "For source GUIDE-STOCK, summarize the database information saved by the connection test: database kind, platform version, database role, text sorting and character set, detection time and companies. Say when a value is unknown."
 - **Validate and test — tables and columns:** "Show me the tables and columns in source GUIDE-STOCK so I can choose the approved demonstration company's item table. Do not read its rows yet."
