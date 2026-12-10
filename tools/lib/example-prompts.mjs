@@ -57,6 +57,10 @@ function title(source) {
  * Finds the steps and example prompts of one page.
  * Returns {steps: [{heading, line, text}], labels: [label]}.
  */
+function hasPromptText(body) {
+  return /[\p{L}\p{N}]/u.test(body.replace(/<[^>]*>/g, ''));
+}
+
 export function parseGuide(source, locale) {
   const pattern = STEP_PATTERNS[locale];
   if (!pattern) throw new Error(`Unknown locale ${locale}`);
@@ -66,6 +70,7 @@ export function parseGuide(source, locale) {
   let heading = title(source);
   let inFence = false;
   let promptsLevel = 0;
+  let current = null;
   let inFrontMatter = lines[0] === '---';
   lines.forEach((line, index) => {
     if (inFrontMatter) {
@@ -80,6 +85,7 @@ export function parseGuide(source, locale) {
     const h = line.match(HEADING);
     if (h) {
       const level = h[1].length;
+      current = null;
       if (promptsLevel && level <= promptsLevel) promptsLevel = 0;
       if (isExamplePromptsHeading(h[2])) {
         promptsLevel = level;
@@ -89,13 +95,20 @@ export function parseGuide(source, locale) {
       return;
     }
     if (promptsLevel) {
-      const label = line.match(/^\s*[-*+]\s+\*\*(.+?)\*\*/);
-      if (label) labels.push(plainText(label[1].replace(/:\s*$/, '')));
+      const label = line.match(/^\s*[-*+]\s+\*\*(.+?)\*\*(.*)$/);
+      if (label) {
+        current = {label: plainText(label[1].replace(/:\s*$/, '')), body: label[2]};
+        labels.push(current);
+      } else if (current) {
+        current.body += ` ${line}`;
+      }
       return;
     }
     if (pattern.test(line)) steps.push({heading, line: index + 1, text: line.trim()});
   });
-  return {steps, labels};
+  // A labelled entry is a prompt only when text follows the label (same
+  // bullet, or its quoted/indented continuation); a bare label is not one.
+  return {steps, labels: labels.filter((entry) => hasPromptText(entry.body)).map((entry) => entry.label)};
 }
 
 /**

@@ -47,3 +47,18 @@ test('a step before any heading uses the page title', () => {
   const source = page('1. Tell your assistant what to approve.\n\n## Example prompts\n\n- **Document approvals:** “Send invoice W8A299-1 for approval.”\n');
   assert.deepEqual(findGaps(source, 'en-US'), []);
 });
+
+test('en-US: a label-only bullet is not a prompt; same-line and quoted/indented prompts are', () => {
+  const head = '## Request approval\n\n1. Tell your assistant which document needs approval.\n\n## Example prompts\n\n';
+  assert.equal(findGaps(page(`${head}- **Request approval:**\n`), 'en-US')[0].prompts, 0);
+  assert.equal(findGaps(page(`${head}- **Request approval**\n\n- **Other:** text\n`), 'en-US')[0].prompts, 0);
+  assert.deepEqual(findGaps(page(`${head}- **Request approval:** "Send invoice W8A299-REQ for approval."\n`), 'en-US'), []);
+  assert.deepEqual(findGaps(page(`${head}- **Request approval:**\n  > Send invoice W8A299-REQ for approval.\n`), 'en-US'), []);
+});
+
+test('is-IS: a label-only bullet is not a prompt; same-line and quoted/indented prompts are', () => {
+  const head = '## Óska eftir samþykki\n\n1. Segðu aðstoðarmanninum hvaða skjal þarf samþykki.\n\n## Dæmi um fyrirmæli\n\n';
+  assert.equal(findGaps(page(`${head}- **Óska eftir samþykki:**\n`), 'is-IS')[0].prompts, 0);
+  assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:** „Sendu reikning W8A299-REQ til samþykkis.“\n`), 'is-IS'), []);
+  assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:**\n  > Sendu reikning W8A299-REQ til samþykkis.\n`), 'is-IS'), []);
+});
