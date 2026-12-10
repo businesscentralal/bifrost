@@ -34,7 +34,7 @@ Foundation kemur með hefðbundin svið Business Central, flokkuð eftir léni:
 | **Inventory** | Birgðabækur |
 | **Projects** | Verkbækur, og reikningar úr verkum |
 | **Resources** | Forðabækur |
-| **Document** | Samþykktir skjala |
+| **Document** | [Samþykktir skjala](./standard-processes/document-approvals.md) |
 | **Incoming** | [Móttekin skjöl og viðhengi þeirra](./standard-processes/incoming-documents.md) |
 | **Data** | Lestur flestra gagna þinna, og breytingar eftir varinni leið |
 | **CSV** og **Deleted** | Gagnaútdráttur, og hvað var eytt, fyrir kerfi sem halda afriti |
