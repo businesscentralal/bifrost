@@ -1,11 +1,13 @@
 ---
 title: "Samþykktir skjala"
 sidebar_label: "Samþykktir skjala"
-sidebar_position: 3
+sidebar_position: 2.9
 description: "Óskaðu eftir samþykki og afgreiddu samþykktarbeiðnir með Bifröst. Yfirfarðu síðan skjalið, samþykktarfærslur og tilkynningar í Business Central."
 ---
 
 Þessar leiðbeiningar eru fyrir þig sem óskar eftir samþykki skjals eða tekur afstöðu til samþykktarbeiðni. Bifröst Foundation tengir vinnu aðstoðarmannsins við samþykktarfærslur Business Central. Þú getur yfirfarið skjalið og samþykktarsögu þess í Business Central áður en þú heldur áfram.
+
+Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-after-posting-or-during-approval.md) áður en þú biður um breytingu á bókuðum eða samþykktum upplýsingum.
 
 ## Hvað breytist fyrir sendendur og samþykkjendur? {#what-changes-for-approvers-and-requesters}
 

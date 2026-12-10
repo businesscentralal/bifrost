@@ -72,6 +72,10 @@ yourself.
 
 ![Suggest Setup lists the areas it would turn on](/img/guides/en-us/inventory-inventory-setup-suggest.png)
 
+## Item costs and prices
+
+With Bifröst Inventory installed, **Unit Cost**, **Standard Cost**, **Last Direct Cost** and **Unit Price** cannot be changed through an ordinary item field edit. Use the cost or price operations and review the selected item and value. Standard-costed items require the revaluation process for cost changes. A card cost or price change does not replace inventory revaluation or a correction of posted entries.
+
 ## Example prompts
 
 Use these with your connected assistant after setup. Replace the example item and location names
