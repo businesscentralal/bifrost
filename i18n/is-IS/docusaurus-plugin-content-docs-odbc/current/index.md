@@ -7,7 +7,7 @@ sidebar_label: "Yfirlit"
 
 Með Bifröst ODBC getur aðstoðarmaður eða samþætting lesið samþykktan ytri gagnagrunn samhliða Business Central. Kerfisstjórar skilgreina tiltækar uppsprettur og takmarkanir þeirra. Staðbundinn Windows-miðlari tengist gagnagrunninum og Business Central nær til miðlarans í gegnum Azure Relay.
 
-**Væntanlegt.** Fáðu upplýsingar um framboð hjá kerfisstjóra eða innleiðingaraðila.
+**Væntanlegt.**
 
 ODBC er staðall fyrir gagnagrunnstengingar. ODBC-rekill gerir miðlaranum kleift að eiga samskipti við viðkomandi gagnagrunn. DSN er vistuð uppsetning fyrir rekilinn.
 

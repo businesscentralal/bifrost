@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Clarify ODBC sources, access limits, connection-string encryption, setup validation and database detection in English and Icelandic, with a labelled example prompt for each assistant step. No new object IDs.
+
 - `npm run build` now also runs the link check, structure check, locale-path unit tests and the rendered cross-locale link check, so the main deploy build fails on a link to the other locale (apps-page docs buttons, issue #334). No new object IDs.
 - Release notes overview, English and Icelandic: the app table now shows each app's latest version and date from its own release-notes page (Foundation 28.0.23, Language Models 28.0.7, and the released Quality Management, Manufacturing, Shopify, Service Management, Sustainability, Dimensions and Subcontracting apps that were listed as not released). CSP stays not released.
 - State that standard Approve releases a fully approved document, and standard Reject reopens it and cancels the remaining entries, for Bifröst-created approval entries outside a workflow. Entries owned by a standard workflow are left to that workflow. English and Icelandic. No new object IDs.
