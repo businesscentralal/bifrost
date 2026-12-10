@@ -19,11 +19,11 @@ A small result comes back in the assistant's answer. A larger result, or one you
 
 1. Ask the assistant for the rows you need. For a small read, the rows appear directly in the answer.
 2. Ask the assistant to keep a larger result as a file when you want to hand it to a later step or review it as a whole. The answer then shows the file reference, not the rows.
-3. Ask the assistant to tell you whether the result was cut short. The source has an inline result limit and a row cap. A result above the inline limit becomes a file reference; a result above the row cap is cut off, and the answer says so.
+3. Ask the assistant to tell you whether the result was cut short. Your administrator sets an inline result limit and a row cap for each source. A result above the inline limit becomes a file reference; a result above the row cap is cut off, and the answer says so.
 
 Some results are too large even for a file. The assistant then reports that the result cannot be returned. Narrow the filter, choose fewer columns or split the request into smaller reads.
 
-The file reference is temporary. It is held in Business Central for a limited time and is used up when a later step consumes it, so it cannot be opened a second time. Ask for the data again if you need it later. Do not treat the reference as an archive. The optional Azure transport container is separate from temporary results held by Business Central.
+The file reference is temporary. Only the person who ran the read can use it, in the same company. It is used up when a later step consumes it, so it cannot be opened a second time, and an unused reference is removed by the regular clean-up of temporary files in Business Central. Ask for the data again if you need it later. Do not treat the reference as an archive. The optional Azure transport container is separate from temporary results held by Business Central.
 
 Assistants can inspect source setup, test a connection, read metadata and run read-only queries. Changing the source's **Read only** setting does not give an assistant write access.
 
@@ -33,9 +33,9 @@ When the source is a NAV or Business Central database, notes and other text are 
 
 1. Ask the assistant to read the notes or text columns you need. For a NAV or Business Central source they come back as readable text automatically, Icelandic letters included.
 2. Ask the assistant for the raw value instead if you want to see the stored data without conversion.
-3. Tell the assistant which columns hold text, and in which text format, when automatic detection does not apply.
+3. Tell the assistant which columns hold text, and in which text format, when automatic detection does not apply, for example when Icelandic letters come back wrong.
 
-For other databases nothing is converted automatically: a BLOB column comes back as stored. Name the columns and their text format if you want readable text, or ask for the raw value.
+For other databases nothing is converted, even when you ask for it: a BLOB column comes back as stored. Only binary columns are converted; ordinary text columns come back as they are in every database.
 
 ## Troubleshooting
 

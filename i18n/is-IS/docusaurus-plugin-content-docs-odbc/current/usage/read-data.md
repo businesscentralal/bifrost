@@ -19,11 +19,11 @@ Lítil niðurstaða kemur beint í svari aðstoðarmannsins. Stærri niðurstað
 
 1. Biddu aðstoðarmanninn um þær línur sem þú þarft. Við lítinn lestur birtast línurnar beint í svarinu.
 2. Biddu aðstoðarmanninn um að geyma stærri niðurstöðu sem skrá þegar þú vilt senda hana í síðara skref eða fara yfir hana í heild. Svarið sýnir þá tilvísun í skrána en ekki línurnar.
-3. Biddu aðstoðarmanninn um að segja þér hvort niðurstaðan hafi verið stytt. Uppsprettan hefur mörk fyrir niðurstöðu í svari og hámark lína. Niðurstaða yfir mörkum svars verður að tilvísun í skrá; niðurstaða umfram hámark lína er skorin af og svarið segir frá því.
+3. Biddu aðstoðarmanninn um að segja þér hvort niðurstaðan hafi verið stytt. Kerfisstjóri setur mörk fyrir niðurstöðu í svari og hámark lína fyrir hverja uppsprettu. Niðurstaða yfir mörkum svars verður að tilvísun í skrá; niðurstaða umfram hámark lína er skorin af og svarið segir frá því.
 
 Sumar niðurstöður eru of stórar jafnvel fyrir skrá. Aðstoðarmaðurinn segir þá að ekki sé hægt að skila niðurstöðunni. Þrengdu afmörkun, veldu færri dálka eða skiptu beiðninni í minni lestra.
 
-Tilvísun í skrána er tímabundin. Hún er varðveitt í Business Central í takmarkaðan tíma og er uppurin þegar síðara skref nýtir hana, þannig að ekki er hægt að opna hana í annað sinn. Biddu aftur um gögnin ef þú þarft þau síðar. Ekki nota tilvísunina sem skjalasafn. Valkvæði Azure-gámurinn fyrir flutning er aðskilinn frá tímabundnum niðurstöðum í Business Central.
+Tilvísun í skrána er tímabundin. Aðeins sá sem keyrði lesturinn getur notað hana, í sama fyrirtæki. Hún er uppurin þegar síðara skref nýtir hana, þannig að ekki er hægt að opna hana í annað sinn, og ónotaðri tilvísun er eytt við reglulega hreinsun tímabundinna skráa í Business Central. Biddu aftur um gögnin ef þú þarft þau síðar. Ekki nota tilvísunina sem skjalasafn. Valkvæði Azure-gámurinn fyrir flutning er aðskilinn frá tímabundnum niðurstöðum í Business Central.
 
 Aðstoðarmenn geta skoðað uppsetningu uppsprettu, prófað tengingu, lesið lýsigögn og keyrt lesfyrirspurnir. Breyting á **Eingöngu lestur** veitir aðstoðarmanni ekki skrifaðgang.
 
@@ -33,9 +33,9 @@ Aðstoðarmenn geta skoðað uppsetningu uppsprettu, prófað tengingu, lesið l
 
 1. Biddu aðstoðarmanninn um að lesa þá minnispunkta eða textadálka sem þú þarft. Fyrir NAV- eða Business Central-uppsprettu koma þeir sjálfkrafa sem læsilegur texti, íslenskir stafir meðtaldir.
 2. Biddu aðstoðarmanninn um hráa gildið í staðinn ef þú vilt sjá geymd gögn án umbreytingar.
-3. Segðu aðstoðarmanninum hvaða dálkar geyma texta og á hvaða textasniði þegar sjálfvirk greining á ekki við.
+3. Segðu aðstoðarmanninum hvaða dálkar geyma texta og á hvaða textasniði þegar sjálfvirk greining á ekki við, til dæmis þegar íslenskir stafir birtast rangt.
 
-Fyrir aðra gagnagrunna er ekkert umbreytt sjálfkrafa: BLOB-dálkur kemur eins og hann er geymdur. Nefndu dálkana og textasniðið ef þú vilt læsilegan texta, eða biddu um hráa gildið.
+Fyrir aðra gagnagrunna er ekkert umbreytt, jafnvel þótt þú biðjir um það: BLOB-dálkur kemur eins og hann er geymdur. Aðeins tvíundardálkum er umbreytt; venjulegir textadálkar koma eins og þeir eru í öllum gagnagrunnum.
 
 ## Úrræðaleit
 
