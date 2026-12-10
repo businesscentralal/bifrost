@@ -18,6 +18,7 @@
 
 ### Documentation
 
+- Foundation guide to project billing in English and Icelandic: creating sales invoices and credit memos from project planning lines, with four Business Central screenshots per language and example prompts. A billable G/L Account planning line is included on the sales document; a planning line is listed as excluded only when it still has a quantity to transfer after the run. No new object IDs.
 - Attachments usage guide: align Icelandic heading anchors with English, clarify the illustrated verification connection and crop screenshots to the relevant page content. No objects added.
 
 - Attachments usage guide (English and Icelandic): the file, attachment, incoming-document and payment-file examples were checked on the credential-free test backend (Storage Type Mock). It keeps files in the company without a file account or a provider call, and it is not a production setup. Screenshots of that storage card, a stored document attachment, an incoming document and a credit transfer register. No objects added.
