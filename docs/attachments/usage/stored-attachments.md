@@ -54,6 +54,7 @@ Before the first sample attachment, ask in plain language.
 - Which storage connection should I use for a new sample attachment?
 - Are there any files in that connection yet?
 - What happens if the folder I name is outside the connection?
+- **Attach a file and check it:** “Move the attachment GUIDE-ATT-1.txt on sales invoice GUIDE-ATT-INV to the storage connection GUIDE-TEST, and tell me whether the content was stored.”
 
 ## Next step
 
