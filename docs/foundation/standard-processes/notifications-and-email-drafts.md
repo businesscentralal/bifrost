@@ -91,6 +91,7 @@ Use your own notification and document details. Before preparing an email, confi
 - “Mark the approval notification for this sales order as read.”
 - “Reply in the same conversation: I will review the order today.”
 - “Prepare an email to customer@example.invalid with subject ‘Docs Test: review order confirmation’ and text ‘Please review the order confirmation.’ Save it as a draft for me to review.”
+- **Prepare and review an email draft:** “Prepare an email to customer@example.invalid with subject “GUIDE-357: review order confirmation” and body “Please review the order confirmation.” Save it as a draft for me to review before sending.”
 
 ## Related guidance
 
