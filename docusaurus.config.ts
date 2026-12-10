@@ -7,6 +7,7 @@ import {apps, crossAppInstances} from './apps';
 // "What you need" rows from data/apps.json on the setup help pages (#280).
 // @ts-ignore: plain ES module without type declarations
 import {remarkWhatYouNeed} from './tools/lib/what-you-need.mjs';
+import {orderAppSidebar} from './tools/lib/app-sidebar.mjs';
 
 /**
  * The site is built once per locale into a locale-prefixed folder, because
@@ -54,30 +55,22 @@ function ensureTrailingSlash(value: string): string {
   return value.endsWith('/') ? value : `${value}/`;
 }
 
-/** Builds a docs plugin instance with the conventions shared by every section. */
 /**
- * An app's sidebar keeps two items on top, Overview and Capabilities, and folds everything else
- * (message type guides, the generated reference, listing and validation texts) into one collapsed
- * "Reference" group. The pages and their addresses do not change. A guide page that belongs on top
- * as well sets `sidebar_custom_props: {top: true}` in its front matter.
+ * Every app's sidebar has the same order, in both locales (Gunnar, 10.12.2026):
+ *
+ *   Overview · Capabilities (if present) · Setup Mode · Standard processes · Release notes · Reference
+ *
+ * "Standard processes" is everything a reader works through: Foundation's standard-processes folder,
+ * an app's usage guide and any other guide page, in their sidebar_position order. "Reference" is one
+ * collapsed group holding only the listing, the generated reference and the validation texts (user
+ * scenarios). A page that belongs in Reference without one of those ids sets
+ * `sidebar_custom_props: {reference: true}`; `{top: true}` keeps a guide page among the processes.
+ * The sidebar only regroups items, so no page address changes. Logic and tests: tools/lib/app-sidebar.mjs.
  */
-const groupAppSidebar: NonNullable<DocsOptions['sidebarItemsGenerator']> = async ({defaultSidebarItemsGenerator, ...args}) => {
-  const items = await defaultSidebarItemsGenerator(args);
-  const top = items.filter((item) => item.type === 'doc' && (['index', 'capabilities'].includes(item.id) || item.customProps?.top === true));
-  const rest = items.filter((item) => !top.includes(item));
-  if (!rest.length) return items;
-  return [
-    ...top,
-    {
-      type: 'category',
-      label: buildLocale === 'is-IS' ? 'Tilvísanir' : 'Reference',
-      collapsed: true,
-      collapsible: true,
-      items: rest,
-    },
-  ];
-};
+const groupAppSidebar: NonNullable<DocsOptions['sidebarItemsGenerator']> = async ({defaultSidebarItemsGenerator, ...args}) =>
+  orderAppSidebar(await defaultSidebarItemsGenerator(args), buildLocale) as Awaited<ReturnType<typeof defaultSidebarItemsGenerator>>;
 
+/** Builds a docs plugin instance with the conventions shared by every section. */
 function docsInstance(id: string, routeBasePath: string, path: string, isApp = false): [string, DocsOptions] {
   return [
     '@docusaurus/plugin-content-docs',
