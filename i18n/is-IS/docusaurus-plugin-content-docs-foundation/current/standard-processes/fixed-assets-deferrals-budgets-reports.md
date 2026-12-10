@@ -16,7 +16,7 @@ Settu fyrst upp fastafjármuninn, afskriftabók hans og nauðsynlega bókunarupp
 4. Biddu um villuprófun færslubókarinnar og síðan forskoðun bókunar. Forskoðunin sýnir færslur sem yrðu til við bókun án þess að vista þær. Leiðréttu villur í uppsetningu eða línum og yfirfarðu bókarkeyrsluhlutann aftur.
 5. Heimilaðu bókun sérstaklega eftir að hafa yfirfarið allan bókarkeyrsluhlutann. Bókun eignafærslubókar vinnur allan hlutann og fjarlægir bókaðar línur. Skoðaðu síðan eignafærslurnar og eignadagbókina sem urðu til.
 
-Sérstaka leiðin fyrir eignafærslubók er fyrir bókunartegundir sem afskriftabókin samþættir ekki við fjárhag. Fyrir samþættar bókanir skaltu nota ferli fjárhagsfærslubókar og tilheyrandi bókunarheimildir. Sjá [Undirbúa og yfirfara færslubækur](../journal-preparation.md).
+Sérstaka leiðin fyrir eignafærslubók er fyrir bókunartegundir sem afskriftabókin samþættir ekki við fjárhag. Fyrir samþættar bókanir skaltu nota ferli fjárhagsfærslubókar og tilheyrandi bókunarheimildir. Sjá [Undirbúa og yfirfara færslubækur](./journal-preparation.md).
 
 Ekki er hægt að afturkalla bókun með því að biðja aðstoðarmanninn um að endurtaka hana. Athugaðu eignadagbók og eignafærslur áður en þú reynir aftur ef svarið var óljóst. Bókunarvilla bakfærir breytingar úr þeirri tilraun; leiðréttu orsökina áður en þú reynir aftur.
 

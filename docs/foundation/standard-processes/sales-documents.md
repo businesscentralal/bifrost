@@ -179,4 +179,4 @@ Ask in plain language.
 - Approval, prepayment, posting-period, warehouse and customer or item restrictions still apply. Ask an administrator to resolve the cause of a refusal.
 - Creating, editing, releasing, posting and sending are separate steps. A failure in a later step does not reverse earlier successful work.
 
-Return to [Standard processes](./index.md) to choose another workflow, or review [journal preparation](../journal-preparation.md) for work that belongs in a journal.
+Return to [Standard processes](./index.md) to choose another workflow, or review [journal preparation](./journal-preparation.md) for work that belongs in a journal.

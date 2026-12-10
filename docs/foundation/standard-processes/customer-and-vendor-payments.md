@@ -73,7 +73,7 @@ You choose:
 - A balancing account, either a G/L account or a bank account. Send both the type and the number, or neither. The account must exist and must not be blocked.
 - A starting document number, when the batch has no number series.
 
-The suggestion adds lines and posts nothing. You get the lines that were created and their total. Review them on the payment journal page: accounts, vendors, dates, amounts, dimensions and document numbers. Remove or change lines before anyone posts. Posting the journal is a separate step. Follow [Prepare and revise journals](../journal-preparation.md) for checks, preview and posting.
+The suggestion adds lines and posts nothing. You get the lines that were created and their total. Review them on the payment journal page: accounts, vendors, dates, amounts, dimensions and document numbers. Remove or change lines before anyone posts. Posting the journal is a separate step. Follow [Prepare and revise journals](./journal-preparation.md) for checks, preview and posting.
 
 A batch that is not a payment journal, a blocked balancing account, or a missing document number (when the batch has no number series) is refused before the report runs. A balancing G/L account must also allow direct posting.
 

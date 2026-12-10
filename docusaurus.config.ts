@@ -135,6 +135,8 @@ const slugRenames: Array<{from: string; to: string}> = [
   {from: '/licensing/rate-limits', to: '/licensing/license-types'},
   // The Guides overview page gave way to How it works, which leads to the page for each role.
   {from: '/documentation', to: '/documentation/how-it-works'},
+  // Prepare and revise journals moved into Standard processes, next to Check, preview and post journals (10.12.2026).
+  {from: '/foundation/journal-preparation', to: '/foundation/standard-processes/journal-preparation'},
 ];
 
 function withTrailingSlash(path: string): string {
