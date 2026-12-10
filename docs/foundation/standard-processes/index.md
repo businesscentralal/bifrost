@@ -47,4 +47,6 @@ Preparing a payment proposal does not release a bank payment. An authorized pers
 
 The table above lists every process. A guide is linked from this section when it is available. Until then, use the review steps on this page.
 
+If your assistant refuses a setup change and points to Setup Mode, a Bifröst administrator can turn on [Setup Mode](../setup-mode.md) for a limited time.
+
 For access and setup, see [Permissions](/documentation/end-customers/permissions/) and [Set it up](/setup/). For how an assistant finds the operations available in your environment, see [How it works](/documentation/how-it-works/).
