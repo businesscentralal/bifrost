@@ -30,6 +30,8 @@ for (const [locale, other] of pairs) {
     // Listing pages are AppSource copy sheets: their absolute URLs are pasted into the marketplace verbatim.
     if (/[\\/]listing[\\/]index\.html$/.test(file)) continue;
     const html = await readFile(file, 'utf8');
+    // Generated English-only fallback pages (build-root.mjs) intentionally link to /en-us/.
+    if (html.includes('<meta name="bifrost-forward" content="en-us">')) continue;
     for (const href of crossLocaleLinks(html, other)) {
       failed++;
       console.log(`FAIL ${path.relative(build, file)} -> ${href}`);
