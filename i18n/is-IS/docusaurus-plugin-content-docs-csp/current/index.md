@@ -77,6 +77,12 @@ Aðild að öryggishópum er stýrt í Microsoft Entra ID og er ekki hluti af fo
 
 Hver atburður er skráður í **CSP breytingarskrá**: stofnuð, sannreynd, framkvæmd, hafnað, afturkölluð, útrunnin, mistókst og synjað. Hver lína sýnir hver gerði hvað, hvenær og aðgangsleiðina: hvort einstaklingurinn komst inn með CSP-heimildasetti eða með `SUPER`. Ekki er hægt að breyta eða eyða línum í breytingarskránni úr forritinu.
 
+## Notkunarleiðbeiningar {#usage-guide}
+
+- [Farðu yfir og staðfestu breytingarbeiðni](usage/review-change-requests.md): opnaðu, sannreyndu, framkvæmdu eða hafnaðu undirbúinni breytingu og fylgstu með opnum beiðnum.
+- [Stofnaðu notendur með hlutverkasniðmátum](usage/role-templates.md): geymdu heimildasett hlutverks á einum stað og gefðu nýjum notendum hlutverkið.
+- [Taktu upp heimildir og veittu hækkaðan aðgang](usage/permission-recording.md): finndu út hvers vegna notandi getur ekki opnað síðu, taktu upp verkefni og veittu tímabundinn aðgang.
+
 ## Það sem forritið gerir ekki {#what-the-app-does-not-do}
 
 - Aðstoð eða samþætting getur ekki framkvæmt breytingu. Það getur aðeins einstaklingur á síðunni í Business Central.

@@ -63,6 +63,11 @@ Business Central samstarfsaðilann þinn varðandi verð.
 
 Forritið hefur engar eigin síður: niðurstöðurnar birtast á stöðluðum framleiðslusíðum.
 
+## Notkunarleiðbeiningar
+
+- [Framleiðslupantanir frá upphafi til enda](./usage/production-orders.md)
+- [Bóka notkun og afköst](./usage/production-journal.md)
+
 ## Gott að vita
 
 - **Það vinnur sem þú.** Heimildarsöfnin leyfa notanda aðeins að keyra aðgerðir þessa forrits. Þau auka ekki

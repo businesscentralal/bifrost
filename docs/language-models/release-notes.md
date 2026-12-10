@@ -10,6 +10,21 @@ description: "What changed in each version of Bifröst Language Models published
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Language Models published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.0.7 — 9 December 2026
+
+### Added
+
+- Your AI assistant can check whether Language Models is ready for you: whether a model is assigned to you or set as the default, whether its provider is set up, and whether the app may make outgoing calls. The answer lists the setup steps and what to do next, in English and Icelandic. The check reads only the setup in Business Central. It does not use keys or contact a provider.
+
+### Changed
+
+- Bifröst Language Models now needs Bifröst Foundation 28.0.22 or later.
+
+### Fixed
+
+- Questions and prompts sent to a model that uses the Responses API keep the model's own chat path and models path. Text files attached to a question or prompt are sent in the form that API expects. This covers Azure OpenAI and models you host yourself.
+- When a provider refuses or fails a question, the answer gives a clear error and the HTTP status. The provider's own reply text is not repeated in the answer.
+
 ## 28.0.6 — 1 December 2026
 
 ### Added

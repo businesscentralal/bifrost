@@ -89,10 +89,13 @@ https://bifrost.origo.is/mcp
 *Hver þarf að koma að: kerfisstjóri Microsoft 365 sem má stýra fulltrúum í Microsoft 365-stjórnborðinu. Fyrirtækið
 þarf líka að hafa gefið Bifröst [samþykki einu sinni](/setup/consent/).*
 
-1. **Sæktu fulltrúapakkann.** Meðan á prófuninni stendur er fulltrúinn
-   [`.zip`-skrá](https://origopublic.blob.core.windows.net/bifrost/appPackage_Bifrost_Copilot-20261119.zip). Hladdu henni upp eins og hún er; ekki pakka henni upp.
+1. **Sæktu fulltrúapakkann.** Meðan á prófuninni stendur er fulltrúinn `.zip`-skrá. Smelltu á hnappinn til að sækja hana.
+
+   <a className="button button--primary" href="https://origopublic.blob.core.windows.net/bifrost/appPackage_Bifrost_Copilot-20261119.zip">Sækja fulltrúapakkann (.zip)</a>
+
+   Hafðu skrána eins og hún er. Ekki pakka henni upp: þú hleður `.zip`-skránni sjálfri upp í næsta skrefi.
 2. **Hladdu honum upp.** Í Microsoft 365-stjórnborðinu skaltu opna **Agents › All agents**, velja **Add agent** og
-   hlaða svo [`.zip`-skránni](https://origopublic.blob.core.windows.net/bifrost/appPackage_Bifrost_Copilot-20261119.zip) upp.
+   hlaða upp `.zip`-skránni sem þú sóttir í skrefi 1.
 
    ![Add agent í lista yfir alla fulltrúa í Microsoft 365-stjórnborðinu](/img/setup/copilot-add-agent.png)
 

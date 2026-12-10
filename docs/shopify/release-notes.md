@@ -28,4 +28,4 @@ These notes help sales, inventory and administrator teams review what the app ch
 
 This version requires Bifröst Foundation **28.0.15** or later and Microsoft's Shopify Connector **28.0** or later, on Business Central 28.
 
-See the [overview](./index.md) for setup and the [user scenarios](./user-scenarios.md) for the work to review before you post a document or send a fulfillment.
+See the [overview](/shopify/) for setup and the [user scenarios](/shopify/user-scenarios/) for the work to review before you post a document or send a fulfillment.
