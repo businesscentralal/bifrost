@@ -40,3 +40,23 @@ test('does not publish the What you need section on the setup help page yet', ()
   assert.equal(page.includes('## What you need'), false);
   assert.equal(pageIs.includes('## Hvað þú þarft'), false);
 });
+
+for (const area of ['iceland-docex']) {
+  const enA = read(`drafts/setup-guidance/${area}/en-US.md`);
+  const isA = read(`drafts/setup-guidance/${area}/is-IS.md`);
+  test(`accepts the ${area} draft in English and Icelandic`, () => {
+    assert.deepEqual(packetErrors(enA, 'en-US'), []);
+    assert.deepEqual(packetErrors(isA, 'is-IS'), []);
+  });
+}
+
+test('keeps DocEx catalogue values and What you need out of the live registry and setup pages', () => {
+  const apps = JSON.parse(read('data/apps.json')).apps;
+  const docex = apps.find((app) => app.name === 'Bifrost Iceland DocEx');
+  assert.ok(docex, 'Bifrost Iceland DocEx is in the catalogue');
+  for (const field of ['tryFirst', 'tryFirst_is', 'examples', 'examples_is', 'scenario', 'scenario_is', 'whatYouNeed']) {
+    assert.equal(docex[field], undefined, field);
+  }
+  assert.equal(read('help/iceland-docex/docex-setup.md').includes('## What you need'), false);
+  assert.equal(read('i18n/is-IS/docusaurus-plugin-content-docs-help-iceland-docex/current/docex-setup.md').includes('## Hvað þú þarft'), false);
+});
