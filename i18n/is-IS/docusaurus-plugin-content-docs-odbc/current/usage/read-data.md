@@ -13,9 +13,29 @@ sidebar_position: 2
 4. Athugaðu merkingu dálka, eininga og dagsetninga í uppsprettunni. Gögnin koma úr ytri gagnagrunninum og verða ekki sjálfkrafa að færslum í Business Central.
 5. Athugaðu hvort niðurstaðan hafi verið stytt. Hámark lína getur valdið því að aðeins hluti gagnanna skili sér. Þrengdu afmörkun eða sæktu annan afmarkaðan hluta áður en þú dregur ályktun.
 
-Stórar niðurstöður geta komið sem tilvísun í tímabundna skrá. Láttu aðstoðarmann eða samþættingu sækja hana með tiltækum aðgerðum. Ekki nota tilvísunina sem varanlegt skjalasafn. Valkvæði Azure-gámurinn fyrir flutning er aðskilinn frá tímabundnum niðurstöðum í Business Central.
+## Litlar og stórar niðurstöður {#small-and-large-results}
+
+Lítil niðurstaða kemur beint í svari aðstoðarmannsins. Stærri niðurstaða, eða niðurstaða sem þú biður um að geyma sem skrá, kemur þess í stað sem tilvísun í tímabundna skrá sem er varðveitt í Business Central.
+
+1. Biddu aðstoðarmanninn um þær línur sem þú þarft. Við lítinn lestur birtast línurnar beint í svarinu.
+2. Biddu aðstoðarmanninn um að geyma stærri niðurstöðu sem skrá þegar þú vilt senda hana í síðara skref eða fara yfir hana í heild. Svarið sýnir þá tilvísun í skrána en ekki línurnar.
+3. Biddu aðstoðarmanninn um að segja þér hvort niðurstaðan hafi verið stytt. Uppsprettan hefur mörk fyrir niðurstöðu í svari og hámark lína. Niðurstaða yfir mörkum svars verður að tilvísun í skrá; niðurstaða umfram hámark lína er skorin af og svarið segir frá því.
+
+Sumar niðurstöður eru of stórar jafnvel fyrir skrá. Aðstoðarmaðurinn segir þá að ekki sé hægt að skila niðurstöðunni. Þrengdu afmörkun, veldu færri dálka eða skiptu beiðninni í minni lestra.
+
+Tilvísun í skrána er tímabundin. Hún er varðveitt í Business Central í takmarkaðan tíma og er uppurin þegar síðara skref nýtir hana, þannig að ekki er hægt að opna hana í annað sinn. Biddu aftur um gögnin ef þú þarft þau síðar. Ekki nota tilvísunina sem skjalasafn. Valkvæði Azure-gámurinn fyrir flutning er aðskilinn frá tímabundnum niðurstöðum í Business Central.
 
 Aðstoðarmenn geta skoðað uppsetningu uppsprettu, prófað tengingu, lesið lýsigögn og keyrt lesfyrirspurnir. Breyting á **Eingöngu lestur** veitir aðstoðarmanni ekki skrifaðgang.
+
+## Texti í gömlum NAV- og Business Central-reitum {#text-in-old-nav-and-business-central-fields}
+
+Þegar uppspretta er NAV- eða Business Central-gagnagrunnur eru minnispunktar og annar texti oft geymdur í BLOB-reitum, reitategund sem geymir hrá bæti en ekki læsilegan texta.
+
+1. Biddu aðstoðarmanninn um að lesa þá minnispunkta eða textadálka sem þú þarft. Fyrir NAV- eða Business Central-uppsprettu koma þeir sjálfkrafa sem læsilegur texti, íslenskir stafir meðtaldir.
+2. Biddu aðstoðarmanninn um hráa gildið í staðinn ef þú vilt sjá geymd gögn án umbreytingar.
+3. Segðu aðstoðarmanninum hvaða dálkar geyma texta og á hvaða textasniði þegar sjálfvirk greining á ekki við.
+
+Fyrir aðra gagnagrunna er ekkert umbreytt sjálfkrafa: BLOB-dálkur kemur eins og hann er geymdur. Nefndu dálkana og textasniðið ef þú vilt læsilegan texta, eða biddu um hráa gildið.
 
 ## Úrræðaleit
 
@@ -33,13 +53,15 @@ Aðstoðarmenn geta skoðað uppsetningu uppsprettu, prófað tengingu, lesið l
 
 Sendu kerfisstjóra kóða uppsprettu, tíma og örugga samantekt villunnar. Ekki hafa lykilorð, tengistrengi, lykla eða fyrirspurnarniðurstöður með persónuupplýsingum í þjónustubeiðnum.
 
-Næst: kerfisstjórar geta yfirfarið [uppsetningu ODBC-uppspretta](setup.md); notendur geta afmarkað spurninguna betur og endurtekið lítinn lestur.
+Næst: kerfisstjórar geta yfirfarið [uppsetningu ODBC-uppspretta](setup.md); notendur geta afmarkað spurninguna betur og endurtekið lítinn lestur, eða [notað ODBC-gögn í verkferlum](use-in-playbooks.md).
 
 ## Dæmi um fyrirspurnir
 
 Sláðu þetta inn hjá aðstoðarmanninum þegar ODBC hefur verið sett upp. Skiptu út lýsingu uppsprettunnar fyrir þá sem kerfisstjórinn gaf þér.
 
-- "Sýndu mér töflurnar og dálkana í birgðagagnagrunninum áður en þú lest nokkuð."
-- "Lestu id-dálkinn fyrir fyrstu tvær línurnar í töflunni í birgðagagnagrunninum."
-- "Lestu nokkrar línur úr birgðatöflunni. Gætu fleiri línur passað en þú sýndir mér? Segðu mér hvað ég ætti að gera næst."
-- "Lestu tvær línur úr birgðatöflunni, taktu saman auðkennin og segðu mér hvort þetta sé allur listinn."
+- **Sækja afmarkað gagnasafn:** "Sýndu mér töflurnar og dálkana í birgðagagnagrunninum áður en þú lest nokkuð."
+- **Sækja afmarkað gagnasafn (lítill lestur):** "Lestu id-dálkinn fyrir fyrstu tvær línurnar í töflunni í birgðagagnagrunninum."
+- **Litlar og stórar niðurstöður (stytt):** "Lestu nokkrar línur úr birgðatöflunni. Gætu fleiri línur passað en þú sýndir mér? Segðu mér hvað ég ætti að gera næst."
+- **Litlar og stórar niðurstöður (geymt sem skrá):** "Lestu allar línurnar í birgðatöflunni og geymdu niðurstöðuna sem skrá. Segðu mér hvort hún hafi verið of stór til að geyma."
+- **Texti í gömlum NAV- og Business Central-reitum:** "Lestu vörunúmer og minnispunkta fyrstu fimm varanna úr NAV-prufugagnagrunninum. Sýndu minnispunktana sem læsilegan texta."
+- **Texti í gömlum NAV- og Business Central-reitum (hrátt gildi):** "Lestu minnispunkta fyrstu vörunnar í NAV-prufugagnagrunninum aftur, en sýndu mér hráa geymda gildið í staðinn."

@@ -29,6 +29,7 @@ The database account must also have read-only permissions on the intended data. 
 
 1. [Set up ODBC sources](usage/setup.md): prepare the connection, install the agent and validate the source.
 2. [Read data from a source](usage/read-data.md): choose the right source, request data and check incomplete results.
+3. [Use ODBC data in playbooks](usage/use-in-playbooks.md): read rows in a playbook step and pass them on.
 
 New to Bifröst? Follow [the company setup guide](/setup/business-central/) first.
 
