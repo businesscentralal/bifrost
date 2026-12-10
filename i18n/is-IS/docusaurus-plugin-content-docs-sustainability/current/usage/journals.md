@@ -66,5 +66,10 @@ Dæmin nota reikning, flokk og undirflokk R293. Færslubókardæmin nota sniðm�
 - "Bættu einni óbókaðri línu við sjálfbærnibókina með sniðmátinu TSTTMPL og keyrslunni R293 fyrir reikning R293 á vinnudagsetningunni. Notaðu 10 lítra af eldsneyti og láttu keyrsluna úthluta fylgiskjalsnúmeri."
 - "Yfirfarðu keyrsluna R293 í sniðmátinu TSTTMPL og forskoðaðu síðan bókun. Sýndu áætlaða losun og fjölda lína sem þarf að staðfesta."
 - "Bókaðu yfirförnu keyrsluna R293 í sniðmátinu TSTTMPL með línufjöldanum úr forskoðuninni. Sýndu síðan bókuðu sjálfbærnifærsluna og þær bókarlínur sem eftir eru."
+- **Undirbúðu keyrsluna:** "Stofnaðu keyrsluna W8A356 í sniðmátinu TSTTMPL ef hún er ekki til. Bættu svo við einni línu fyrir reikning W8A356 þann 10. desember 2026 með 120 kWst af rafmagni og lýsingunni W8A356 rafmagn skrifstofu."
+- **Athugaðu og leiðréttu:** "Athugaðu allar línur í keyrslunni W8A356 í sniðmátinu TSTTMPL og segðu mér hvaða línur eru með villur og hvað þarf að leiðrétta."
+- **Forskoðaðu niðurstöðuna:** "Forskoðaðu bókun keyrslunnar W8A356 í sniðmátinu TSTTMPL. Sýndu væntanlegar sjálfbærnifærslur, samtölur þeirra og fjölda lína sem ég þarf að staðfesta."
+- **Staðfestu bókun og yfirfarðu færslur:** "Bókaðu keyrsluna W8A356 í sniðmátinu TSTTMPL með staðfestum línufjölda 1 og sýndu mér síðan bókuðu sjálfbærnifærslurnar á reikningi W8A356."
+- **Fjarlægðu óbókaðar línur:** "Fjarlægðu línu 20000 úr keyrslunni W8A356 í sniðmátinu TSTTMPL og láttu aðrar línur vera óbreyttar."
 
 Næst: [skoðaðu losun og framvindu markmiða](./emissions-and-goals.md) eða fylgdu [notkunardæmunum](../user-scenarios.md).
