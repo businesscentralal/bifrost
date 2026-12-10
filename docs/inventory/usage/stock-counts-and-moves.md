@@ -92,6 +92,10 @@ sales-return area.
 
 ![A sales return order before it is received](/img/guides/en-us/inventory-stock-counts-and-moves-sales-return-order.png)
 
+## Changes to reservations
+
+Reservations are maintained through the reservation operations, rather than by ordinary edits of reservation entries. Use the appropriate reservation or cancellation process, then review both the demand and the reserved supply. Do not overwrite a reservation entry to change its quantity or tracking link.
+
 ## Example prompts
 
 Replace the sample references with your own. Review any document the assistant prepares before asking

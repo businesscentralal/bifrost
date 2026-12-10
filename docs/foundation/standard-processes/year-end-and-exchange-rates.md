@@ -77,6 +77,11 @@ These examples use synthetic accounts and a synthetic currency. Replace the year
 
 The first prompt checks readiness without preparing closing lines. The second reads dated rates. The third previews an adjustment without posting; review the totals before asking for a posted run.
 
+Prompts for the individual steps:
+
+- **Create the closing lines:** “Prepare year-end closing lines for fiscal year 2200 in general journal batch W8A356YE on the GENERAL template. Use retained earnings account W8A356-RE, document number W8A356-YE and no dimensions. Do not post them.”
+- **Preview an exchange rate adjustment:** “Read back the ending date, posting date, document number, description, currencies and account groups for an exchange rate adjustment of customers and vendors in currency W8A356FX as of 31 December 2026. Then preview it and summarise the debit and credit totals without posting.”
+
 ## When the process refuses to continue
 
 | What needs attention | What to do |

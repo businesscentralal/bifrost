@@ -50,6 +50,12 @@ Vörur, kílómetrar og önnur forðanotkun eru skráð sérstaklega frá vinnus
 
 Ef bókun tekst ekki skaltu leiðrétta villuna í færslubókinni áður en þú reynir aftur. Ekki skrá notkunina aftur eingöngu vegna þess að flutt lína er enn óbókuð.
 
+## Breytingar í gegnum tímaskýrsluferlið
+
+Tímaskýrsluaðgerðir viðhalda hausum, línum og daglegum upplýsingum tímaskýrslna, en ekki venjulegar færslubreytingar. Notaðu viðeigandi ferli fyrir sendingu, samþykki, höfnun, enduropnun, bókun eða geymslu til að breyta stöðu þeirra.
+
+Notkun tímaskýrslna hefur einnig eigið ferli: sending, samþykki, höfnun, flutningur, skráning og bakfærsla viðhalda stöðu, magni og tengingum við færslubækur eða bókaðar færslur. Venjuleg reitabreyting getur ekki breytt notkunarstöðu eða þessum tengingum. Yfirfarðu notkunina og allar bókaðar færslur áður en haldið er áfram.
+
 ## Dæmi um fyrirspurnir
 
 Eigandi og samþykkjandi þurfa að vera sitt hvor aðilinn áður en aðstoðarmaðurinn getur samþykkt línu. Dæmin voru prófuð með gervitæknimanni.
