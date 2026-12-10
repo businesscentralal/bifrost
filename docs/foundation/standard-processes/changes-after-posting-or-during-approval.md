@@ -1,7 +1,7 @@
 ---
 title: "What can be changed after posting or during approval"
 sidebar_label: "Changes after posting or during approval"
-sidebar_position: 3.5
+sidebar_position: 2.95
 description: "Check which details Bifröst can change on entries, posted documents and documents in approval, and choose the right correction when a change is refused."
 ---
 

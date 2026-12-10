@@ -1,7 +1,7 @@
 ---
 title: "Samþykktir skjala"
 sidebar_label: "Samþykktir skjala"
-sidebar_position: 3
+sidebar_position: 2.9
 description: "Óskaðu eftir samþykki og afgreiddu samþykktarbeiðnir með Bifröst. Yfirfarðu síðan skjalið, samþykktarfærslur og tilkynningar í Business Central."
 ---
 

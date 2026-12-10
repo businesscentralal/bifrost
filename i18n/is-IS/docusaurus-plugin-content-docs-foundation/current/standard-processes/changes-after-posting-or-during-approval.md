@@ -1,7 +1,7 @@
 ---
 title: "Hverju má breyta eftir bókun eða meðan beðið er samþykkis"
 sidebar_label: "Breytingar eftir bókun eða í samþykktarferli"
-sidebar_position: 3.5
+sidebar_position: 2.95
 description: "Athugaðu hvaða upplýsingum Bifröst getur breytt á færslum, bókuðum skjölum og skjölum í samþykktarferli og veldu rétta leið til leiðréttingar."
 ---
 

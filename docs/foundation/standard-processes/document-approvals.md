@@ -1,7 +1,7 @@
 ---
 title: "Document approvals"
 sidebar_label: "Document approvals"
-sidebar_position: 3
+sidebar_position: 2.9
 description: "Request and handle document approvals through Bifröst, then review the document, approval entries and notifications in Business Central."
 ---
 
