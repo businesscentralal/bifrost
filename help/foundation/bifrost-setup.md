@@ -7,6 +7,8 @@ The **Bifrost Setup** page is the central configuration point for Bifröst. Use 
 
 Status, connection details and monitoring are on the [**Bifröst** page](/help/foundation/bifrost/). The first time you open Bifrost Setup, Business Central shows a notice with that text, once for your user. **Open Bifröst** opens the Bifröst page. **Don't show again** turns the notice off, and opening the Bifröst page turns it off as well. Turn the notice back on from **My Notifications** if you want to see it once more. When the notice about HTTP client requests is also shown, that notice comes first and this one waits until the next time you open Bifrost Setup.
 
+::what-you-need{app="foundation"}
+
 ## Notifications
 
 Every setup notification of the Bifröst family appears here, never on another application's page. Depending on the situation you see:
@@ -134,3 +136,27 @@ The caller code on a session approval request is optional for now. A request wit
 -   The setup record is created automatically when you open the page for the first time.
 -   Changing the **Default Language Code** takes effect immediately for all subsequent messages.
 -   The licensing actions are shown only to users with license administration permission.
+
+## Kick-off message
+
+Copy this message and send it to the people who help with setup. It contains no customer values or secrets.
+
+```text
+We want to set up Bifröst Foundation in a Business Central sandbox first.
+Business Central administrator: install Foundation, finish the Setup Wizard for the company and assign the users the permissions they need.
+Entra administrator: review the consent requested through Open Authorization Page and approve it for our organisation.
+Business Central administrator: give each user the MCP server address, the Connection Prompt for the intended company and the link to the user setup guide.
+Each user: connect your assistant and sign in as yourself. Ask “Who am I in Business Central?” and check the user, environment and company before continuing.
+The customer enters any required secret on the Business Central page. Never send secrets by email or chat.
+If a setup value is missing or unclear, ask your consultant.
+```
+
+The customer enters any required secret on the Business Central page, using **Secrets** and **Set...**. Never send secrets by email or chat, and do not add passwords, keys or tokens to the connection address or the Connection Prompt. See [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/).
+
+## Try this
+
+Connect the assistant and choose the intended sandbox company first. These three prompts ask for information without changing data. The answers depend on your permissions and the company's data.
+
+1. “Who am I in Business Central?” Check that the answer names your user and intended company.
+2. “Which customers have the highest balance due?” Review the figures returned for your company.
+3. “Which sales orders are past their shipment date? Group them by customer, with the amount outstanding.” Review the grouped answer.

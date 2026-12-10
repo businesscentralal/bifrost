@@ -1,6 +1,6 @@
 # Foundation setup guidance: confirmation packet
 
-Status: **CONFIRMED, awaiting docs approval and merge**. [Gunnar confirmed this packet on 5 December 2026](https://github.com/businesscentralal/bifrost/pull/278#issuecomment-7444199227). The [6 December superseding ruling](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7457491781) settles the former question; do not ask it again. Part of [issue #242](https://github.com/businesscentralal/bifrost/issues/242), following the [per-area draft ruling](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7440768676).
+Status: **CONFIRMED and published** on the Foundation setup help pages and in the catalogue. [Gunnar confirmed this packet on 5 December 2026](https://github.com/businesscentralal/bifrost/pull/278#issuecomment-7444199227). The [6 December superseding ruling](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7457491781) settles the former question; do not ask it again. Part of [issue #242](https://github.com/businesscentralal/bifrost/issues/242), following the [per-area draft ruling](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7440768676).
 
 - [English proposal](en-US.md)
 - [Icelandic proposal](is-IS.md)

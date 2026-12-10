@@ -159,6 +159,10 @@ export const langForPath = (filePath, envLocale = process.env.DOCUSAURUS_LOCALE)
 
 const loadApps = () => JSON.parse(readFileSync(path.join(root, 'data', 'apps.json'), 'utf8')).apps;
 
+/** Bifröst docs links in the catalogue are en-us; the is-IS render points at the is-is page. Other hosts are unchanged. */
+export const localizeIssuerUrl = (url, lang) =>
+  lang === 'is' ? String(url).replace(/^(https:\/\/docs\.bifrost\.origo\.is\/)en-us\//, '$1is-is/') : url;
+
 /** mdast nodes for one section: heading and table; lead time column only when a row has one. */
 function sectionNodes(rows, lang, depth) {
   const l = LABELS[lang];
@@ -170,7 +174,7 @@ function sectionNodes(rows, lang, depth) {
   const header = {type: 'tableRow', children: columns.map((c) => tableCell([text(c)]))};
   const body = rows.map((row) => {
     const cells = [pick(row.value), pick(row.whose), pick(row.whoAtCustomer), pick(row.askFor)].map((t) => tableCell([text(t)]));
-    cells.push(tableCell(row.issuerUrl ? [{type: 'link', url: row.issuerUrl, children: [text(l.link)]}] : [text('–')]));
+    cells.push(tableCell(row.issuerUrl ? [{type: 'link', url: localizeIssuerUrl(row.issuerUrl, lang), children: [text(l.link)]}] : [text('–')]));
     if (withLeadTime) cells.push(tableCell([text(row.leadTime ? pick(row.leadTime) : '–')]));
     return {type: 'tableRow', children: cells};
   });
