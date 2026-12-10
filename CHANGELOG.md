@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Replace the Subscription Billing placeholder tiles for CSP, Dimensions, Manufacturing, Quality Management, Service Management, Shopify, Subcontracting and Sustainability with their own app labels. Restore the template-made ODBC tile and its catalogue logo reference. Shared by English and Icelandic catalogue and home-page cards (#344). No new objects.
 - Clarify ODBC sources, access limits, connection-string encryption, setup validation and database detection in English and Icelandic, with a labelled example prompt for each assistant step. No new object IDs.
 
 - `npm run build` now also runs the link check, structure check, locale-path unit tests and the rendered cross-locale link check, so the main deploy build fails on a link to the other locale (apps-page docs buttons, issue #334). No new object IDs.
