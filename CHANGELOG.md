@@ -21,6 +21,8 @@
 
 ### Documentation
 
+- Foundation process guides: labelled English and Icelandic example prompts for requesting approval, preparing an email draft, creating purchase and sales documents, and getting a posted sales invoice PDF. No new object IDs.
+
 - Foundation guide to project billing in English and Icelandic: creating sales invoices and credit memos from project planning lines, with four Business Central screenshots per language and example prompts. A billable G/L Account planning line is included on the sales document; a planning line is listed as excluded only when it still has a quantity to transfer after the run. No new object IDs.
 - Attachments usage guide: align Icelandic heading anchors with English, clarify the illustrated verification connection and crop screenshots to the relevant page content. No objects added.
 
