@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Replace the Subscription Billing placeholder tiles for CSP, Dimensions, Manufacturing, Quality Management, Service Management, Shopify, Subcontracting and Sustainability with their own app labels. Restore the template-made ODBC tile and its catalogue logo reference. Shared by English and Icelandic catalogue and home-page cards (#344). No new objects.
 - Added a bilingual Foundation reference for ledger and posted-document edits, approval and released-document limits, and field access, with tested example prompts and links from the four related process guides.
 - Added app-specific guidance for attachment fields, service and production state, project links and time sheets, inventory costs and reservations, and subscription contract currency. No Business Central objects or IDs added.
 
