@@ -40,3 +40,9 @@ test('no Reference group when there is nothing to put in it', () => {
   const items = [doc('index'), doc('release-notes')];
   assert.deepEqual(names(orderAppSidebar(items, 'en-US')), ['index', 'release-notes']);
 });
+
+test('is-IS labels the Release notes entry in Icelandic and en-US keeps the page label', () => {
+  const items = [doc('index'), doc('release-notes')];
+  assert.equal(orderAppSidebar(items, 'is-IS')[1].label, 'Útgáfuglósur');
+  assert.equal(orderAppSidebar(items, 'en-US')[1].label, undefined);
+});

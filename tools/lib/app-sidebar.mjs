@@ -28,13 +28,19 @@ export function referenceLabel(locale) {
   return locale === 'is-IS' ? 'Tilvísanir' : 'Reference';
 }
 
+export function releaseNotesLabel(locale) {
+  return locale === 'is-IS' ? 'Útgáfuglósur' : undefined;
+}
+
 export function orderAppSidebar(items, locale) {
   const docWithId = (id) => items.filter((item) => item.type === 'doc' && item.id === id);
   const overview = docWithId('index');
   const capabilities = docWithId('capabilities');
   const setupMode = docWithId('setup-mode');
-  const releaseNotes = docWithId('release-notes');
-  const placed = new Set([...overview, ...capabilities, ...setupMode, ...releaseNotes]);
+  // Release notes pages are English-only by design, so the is-IS sidebar label is set here, not by a translated page.
+  const releaseNotesLabelText = releaseNotesLabel(locale);
+  const releaseNotes = docWithId('release-notes').map((item) => (releaseNotesLabelText ? {...item, label: releaseNotesLabelText} : item));
+  const placed = new Set([...overview, ...capabilities, ...setupMode, ...docWithId('release-notes')]);
   const reference = items.filter((item) => !placed.has(item) && isReferenceItem(item));
   const processes = items.filter((item) => !placed.has(item) && !reference.includes(item));
   return [
