@@ -67,8 +67,8 @@ function ensureTrailingSlash(value: string): string {
  * `sidebar_custom_props: {reference: true}`; `{top: true}` keeps a guide page among the processes.
  * The sidebar only regroups items, so no page address changes. Logic and tests: tools/lib/app-sidebar.mjs.
  */
-const groupAppSidebar: NonNullable<DocsOptions['sidebarItemsGenerator']> = async ({defaultSidebarItemsGenerator, ...args}) =>
-  orderAppSidebar(await defaultSidebarItemsGenerator(args), buildLocale) as Awaited<ReturnType<typeof defaultSidebarItemsGenerator>>;
+const groupAppSidebar = (routeBasePath: string): NonNullable<DocsOptions['sidebarItemsGenerator']> => async ({defaultSidebarItemsGenerator, ...args}) =>
+  orderAppSidebar(await defaultSidebarItemsGenerator(args), buildLocale, routeBasePath) as Awaited<ReturnType<typeof defaultSidebarItemsGenerator>>;
 
 /** Builds a docs plugin instance with the conventions shared by every section. */
 function docsInstance(id: string, routeBasePath: string, path: string, isApp = false): [string, DocsOptions] {
@@ -80,7 +80,7 @@ function docsInstance(id: string, routeBasePath: string, path: string, isApp = f
       routeBasePath,
       sidebarPath: './sidebars.ts',
       showLastUpdateTime: true,
-      ...(isApp ? {sidebarItemsGenerator: groupAppSidebar} : {}),
+      ...(isApp ? {sidebarItemsGenerator: groupAppSidebar(routeBasePath)} : {}),
     } satisfies DocsOptions,
   ];
 }
