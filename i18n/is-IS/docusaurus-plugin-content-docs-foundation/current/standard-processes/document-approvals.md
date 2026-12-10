@@ -137,6 +137,7 @@ Sjá [Tilkynningar og drög að tölvupósti í Hefðbundnum ferlum](index.md#ch
 - **Símareikningur:** „Sendu símareikning W8A299-PHONE í samþykkt. Finndu starfsmanninn sem á símanúmerið á hverri línu og sendu línuna til yfirmanns hans. Sendu heildarupphæðina síðan til W8A299-FIN.“
 - **Yfirlit:** „Sýndu samþykktarferil reiknings W8A299-PHONE og hverjir eiga að samþykkja hann.“
 - **Afturköllun:** „Afturkallaðu samþykktarbeiðnina fyrir reikning W8A299-PHONE.“
+- **Óska eftir samþykki:** „Sendu innkaupareikning GUIDE-357-APP fyrst til W8A299-357-A til samþykktar og síðan til W8A299-357-FIN. Settu gjalddaga samþykktar á 31. desember 2026. Ekki bóka reikninginn.“
 
 ## Takmarkanir og synjanir {#limits-and-refusals}
 
