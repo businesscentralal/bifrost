@@ -26,24 +26,24 @@ The apps are Business Central extensions from Microsoft AppSource. Each one has 
 
 | App | Latest version | Released |
 | --- | --- | --- |
-| [Bifröst Foundation](/foundation/release-notes/) | 28.0.20 | 1 December 2026 |
-| [Bifröst Language Models](/language-models/release-notes/) | 28.0.6 | 1 December 2026 |
+| [Bifröst Foundation](/foundation/release-notes/) | 28.0.23 | 9 December 2026 |
+| [Bifröst Language Models](/language-models/release-notes/) | 28.0.7 | 9 December 2026 |
 | [Bifröst Attachments](/attachments/release-notes/) | 28.3.4 | 1 December 2026 |
 | [Bifröst Inventory](/inventory/release-notes/) | 28.3.4 | 1 December 2026 |
 | [Bifröst Subscription Billing](/subscription-billing/release-notes/) | 28.0.3 | 22 November 2026 |
 | [Bifröst Orchestrator](/orchestrator/release-notes/) | 28.0.7 | 1 December 2026 |
-| [Bifröst Quality Management](/quality-management/release-notes/) | Not released yet | |
-| [Bifröst Manufacturing](/manufacturing/release-notes/) | Not released yet | |
+| [Bifröst Quality Management](/quality-management/release-notes/) | 29.0.0 | 7 December 2026 |
+| [Bifröst Manufacturing](/manufacturing/release-notes/) | 28.0.0 | 30 November 2026 |
 | [Bifröst Warehouse](/warehouse/release-notes/) | 28.3.5 | 1 December 2026 |
 | [Bifröst Iceland](/iceland/release-notes/) | 28.1.2 | 31 October 2026 |
 | [Bifröst Iceland DocEx](/iceland-docex/release-notes/) | 28.0.2 | 21 November 2026 |
 | [Bifröst Iceland Treasury](/iceland-treasury/release-notes/) | 28.0.4 | 23 November 2026 |
 | [Bifröst Projects](/projects/release-notes/) | 28.1.2 | 1 December 2026 |
-| [Bifröst Shopify](/shopify/release-notes/) | Not released yet | |
-| [Bifröst Service Management](/service-management/release-notes/) | Not released yet | |
-| [Bifröst Sustainability](/sustainability/release-notes/) | Not released yet | |
-| [Bifröst Dimensions](/dimensions/release-notes/) | Not released yet | |
+| [Bifröst Shopify](/shopify/release-notes/) | 28.0.0 | 26 November 2026 |
+| [Bifröst Service Management](/service-management/release-notes/) | 28.0.0 | 30 November 2026 |
+| [Bifröst Sustainability](/sustainability/release-notes/) | 29.0.0 | 7 December 2026 |
+| [Bifröst Dimensions](/dimensions/release-notes/) | 28.0.0 | 7 December 2026 |
 | [Bifröst CSP](/csp/release-notes/) | Not released yet | |
-| [Bifröst Subcontracting](/subcontracting/release-notes/) | Not released yet | |
+| [Bifröst Subcontracting](/subcontracting/release-notes/) | 29.0.0 | 7 December 2026 |
 
 The release notes themselves are in English.
