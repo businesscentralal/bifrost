@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Bifrost Attachments setup guidance packet (Refs #242, draft only): bilingual UNCONFIRMED prerequisites, kick-off, three prompts and catalogue proposals outside the published site and live catalogue. No new object IDs.
 - Bifrost Language Models setup guidance packet (Refs #242, draft only): bilingual UNCONFIRMED prerequisites, kick-off, three prompts and catalogue proposals outside the published site and live catalogue. No new object IDs.
 
 - Iceland DocEx setup guidance packet (#242, draft only): UNCONFIRMED "What you need" rows, kick-off message, three "Try this" prompts and catalogue values in English and Icelandic under `drafts/setup-guidance/iceland-docex/`, outside the published site and the live catalogue, with a packet test.
