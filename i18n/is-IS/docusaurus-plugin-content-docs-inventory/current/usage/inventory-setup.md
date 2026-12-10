@@ -73,6 +73,10 @@ skaltu taka hakið úr reitnum sjálf.
 
 ![Tillaga að uppsetningu sýnir sviðin sem yrðu virkjuð](/img/guides/is-is/inventory-inventory-setup-suggest.png)
 
+## Vörukostnaður og verð
+
+Þegar Bifröst Inventory er uppsett er ekki hægt að breyta **Kostn.verð**, **Staðlað kostn.verð**, **Síðasta innk.verð** og **Ein.verð** með venjulegri reitabreytingu á vöru. Notaðu kostnaðar- eða verðaðgerðir og yfirfarðu valda vöru og gildi. Kostnaðarbreytingar á vörum með staðalkostnað fara í gegnum endurmatsferlið. Breyting á kostnaði eða verði vöruspjalds kemur ekki í stað birgðaendurmats eða leiðréttingar bókaðra færslna.
+
 ## Dæmi um fyrirmæli {#example-prompts}
 
 Notaðu þessi dæmi með tengdum aðstoðarmanni eftir uppsetningu. Skiptu út vöru- og geymsluheitum

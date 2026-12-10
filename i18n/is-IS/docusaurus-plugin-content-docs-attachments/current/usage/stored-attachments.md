@@ -47,6 +47,10 @@ Athugaðu að tengingin sé virk og að reikningurinn og skráin séu enn tiltæ
 
 Meðhöndlaðu tengdar skrár í gegnum viðhengjaferlið. Ef heiti þeirra er breytt eða þeim eytt beint hjá veitanda getur Business Central misst aðgang að innihaldinu. Eyðing viðhengis getur einnig fjarlægt vistað innihald þess; fylgdu varðveislureglum fyrirtækisins.
 
+## Reitir sem geymsluferlið sér um
+
+Geymsluaðgerðir viðhengja viðhalda **Geymt hið ytra**, **Ytri hleðsludagur**, **Ytri skráarleið** og **Geymt í gagnagrunni**. Ekki er hægt að breyta þessum reitum með venjulegri reitabreytingu í gegnum aðstoðarmann. Notaðu geymsluferli viðhengja til að færa eða sækja efni; breyting á merkingu eða slóð ein og sér færir ekki skrá.
+
 ## Dæmi um fyrirspurnir {#example-prompts}
 
 Áður en fyrsta sýnishornsviðhengið er vistað skaltu spyrja í venjulegu máli.

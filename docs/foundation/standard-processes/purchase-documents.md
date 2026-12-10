@@ -6,6 +6,8 @@ description: "Prepare purchase documents with an assistant, review and post them
 
 Use this guide when you want an assistant to prepare purchase documents in Business Central and you need to review the result before posting. Bifröst Foundation supports purchase quotes, blanket orders, orders, invoices, credit memos and return orders. Your company's purchasing, approval and posting rules still apply.
 
+Before requesting an edit of posted or approved details, see [what can be changed after posting or during approval](changes-after-posting-or-during-approval.md).
+
 ## Example prompts
 
 Replace the example vendor and item names with your own. The second and third prompts continue from the order created by the first.
@@ -28,7 +30,7 @@ A document can start with only a header, but it needs lines before release or po
 
 ## Release, reopen, copy and make order
 
-**Release** makes a prepared document **Released**. Reopen it before editing by choosing **Reopen**, which returns it to **Open**. An open approval request prevents these actions; complete or withdraw the approval request through your company's approval process first. Release does not replace a required approval.
+**Release** makes a prepared document **Released**. Before changing commercial details that require an open document, choose **Reopen**, which returns it to **Open**. The limited edits described in the linked reference do not require reopening. An open approval request prevents these actions; complete or withdraw the approval request through your company's approval process first. Release does not replace a required approval.
 
 ![A released synthetic purchase order with the Reopen action available.](/img/guides/en-us/purchase-documents-released-reopened.png)
 

@@ -7,6 +7,8 @@ description: "Undirbúðu söluskjöl með Bifröst Foundation, yfirfarðu þau 
 
 Notaðu Bifröst Foundation til að biðja aðstoðarmann um að undirbúa söluskjöl, yfirfara þau fyrir bókun og vinna með bókuð skjöl. Yfirfarðu viðskiptamann, línur og samtölur í Business Central áður en þú gefur skjal út, bókar það eða sendir.
 
+Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-after-posting-or-during-approval.md) áður en þú biður um breytingu á bókuðum eða samþykktum upplýsingum.
+
 ## Undirbúðu viðskiptamann og bókunargrunn
 
 1. Athugaðu bókunarflokka, greiðsluskilmála, gjaldmiðil og víddir viðskiptamanns. Viðskiptamaðurinn má ekki vera lokaður fyrir þeim aðgerðum sem þú ætlar að framkvæma.
@@ -53,7 +55,7 @@ Ef svar aðstoðarmannsins berst ekki skaltu athuga hvort skjalið sé þegar ti
 
 Gefðu skjalið út þegar upplýsingarnar eru tilbúnar. Opin samþykktarbeiðni kemur í veg fyrir útgáfu, enduropnun og bókun í gegnum aðstoðarmanninn. Ljúktu fyrst við samþykktina eða afturkallaðu beiðnina. Samþykki síðasta samþykkjanda gefur skjalið yfirleitt út. Ekki er hægt að gefa út skjal án lína.
 
-Til að breyta útgefnu skjali skaltu opna það aftur, gera breytingarnar og yfirfara það á ný. Beiðni um útgáfu þegar útgefins skjals eða enduropnun þegar opins skjals er hafnað.
+Enduropnaðu útgefið skjal áður en þú breytir viðskiptaupplýsingum sem krefjast opins skjals. Gerðu breytingarnar og yfirfarðu það aftur. Takmarkaðar breytingar sem lýst er á tengdu yfirlitssíðunni þurfa ekki enduropnun. Ekki er hægt að gefa aftur út þegar útgefið skjal eða enduropna skjal sem er þegar opið.
 
 Við afritun skaltu tilgreina bæði upprunaskjal og fyrirhugað markskjal. Fyrirliggjandi línur haldast og afrituðum línum er bætt við. Ekki er hægt að afrita haus inn á markskjal sem hefur þegar línur eða afrita skjal inn á sjálft sig. Athugaðu viðskiptamann, gjaldmiðil, víddir og magn á niðurstöðunni. Endurtekin beiðni getur bætt sömu línum við aftur eða stofnað annað skjal.
 

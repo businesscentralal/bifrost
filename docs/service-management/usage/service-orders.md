@@ -12,6 +12,10 @@ Use this guide to turn an accepted service quote into planned work, invoice the 
 
 Captions depend on the language and localization installed in Business Central. The Icelandic screenshots use Icelandic UI settings, but some service captions remain in English in that installation.
 
+## Release and posted quantities
+
+**Release Status** is maintained by releasing or reopening the service order, rather than by an ordinary field edit. Posting maintains **Quantity Shipped**, **Quantity Invoiced**, **Quantity Consumed** and their base quantities. These posted quantities cannot be overwritten through a plain assistant edit. Review the posted service documents and use the service correction process when posted work needs correction.
+
 ## Example prompts
 
 Open or identify the relevant quote or order first. You can then ask your connected assistant:

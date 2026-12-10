@@ -7,6 +7,8 @@ description: "Óskaðu eftir samþykki og afgreiddu samþykktarbeiðnir með Bif
 
 Þessar leiðbeiningar eru fyrir þig sem óskar eftir samþykki skjals eða tekur afstöðu til samþykktarbeiðni. Bifröst Foundation tengir vinnu aðstoðarmannsins við samþykktarfærslur Business Central. Þú getur yfirfarið skjalið og samþykktarsögu þess í Business Central áður en þú heldur áfram.
 
+Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-after-posting-or-during-approval.md) áður en þú biður um breytingu á bókuðum eða samþykktum upplýsingum.
+
 ## Hvað breytist fyrir sendendur og samþykkjendur? {#what-changes-for-approvers-and-requesters}
 
 Þú notar áfram sömu samþykktarsíður og aðgerðir í Business Central. Með aðstoðarmanninum færðu aðra leið til að senda og afgreiða beiðnir, til dæmis fyrir valdar skjalalínur eða í fleiri en einu samþykktarþrepi.
