@@ -61,6 +61,7 @@ Check the returned revision before repeating a request: another successful re-in
 Replace the sample receipt reference, inspection number and test code with the ones shown on your documents.
 
 - “Show me the inspection results for receipt QM59-W7.”
+- **Create an inspection on receipt:** “Create a quality inspection for line 10000 of the received purchase order 106001 (receipt QM59-W7) using template QM59-GOODS, and show me the inspection number.”
 - “Record a temperature of 20 degrees for test QM59-TEMP on inspection QI00000001.”
 - “Summarise the failed tests on inspection QI00000001 and suggest what we should check before accepting the goods.”
 

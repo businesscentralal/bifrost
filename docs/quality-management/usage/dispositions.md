@@ -77,6 +77,9 @@ The transfer, journal and return images illustrate separate choices. Choose the 
 Replace the sample inspection number with the one you reviewed.
 
 - “Show me the failed quantity and source location for inspection QI00000001.”
+- **Transfer:** “Create an unshipped transfer order for the three failed units from inspection QI00000001 to location QUARANTINE and leave it for my review.”
+- **Negative adjustment:** “Prepare a negative adjustment for the three failed units from inspection QI00000001 in the quality journal batch, and leave the lines unposted for review.”
+- **Return to vendor:** “Create a purchase return order for the three failed units from inspection QI00000001 with the reason Damaged in transit, and leave it unposted for review.”
 - “Prepare a purchase return order for the three failed units from inspection QI00000001, and leave it unposted for review.”
 - “Review the failed inspection results for QI00000001, explain the options for handling the goods and ask me to choose before changing stock.”
 

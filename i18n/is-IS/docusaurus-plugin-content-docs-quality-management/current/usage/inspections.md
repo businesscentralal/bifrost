@@ -61,6 +61,7 @@ Athugaðu hvaða endurskoðun var stofnuð áður en beiðnin er endurtekin: hve
 Skiptu út tilvísun í móttöku, skoðunarnúmeri og prófunarkóða fyrir gildin á þínum skjölum.
 
 - „Sýndu mér niðurstöður gæðaeftirlits fyrir móttöku QM59-W7.“
+- **Stofna skoðun við móttöku:** „Stofnaðu gæðaskoðun fyrir línu 10000 í móttekinni innkaupapöntun 106001 (móttaka QM59-W7) með sniðmátinu QM59-GOODS og sýndu mér númer skoðunarinnar.“
 - „Skráðu 20 gráðu hita í prófun QM59-TEMP á gæðaeftirliti QI00000001.“
 - „Taktu saman hvaða prófanir stóðust ekki í gæðaeftirliti QI00000001 og leggðu til hvað við þurfum að athuga áður en við samþykkjum vörurnar.“
 
