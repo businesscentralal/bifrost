@@ -25,7 +25,7 @@ Foundation kemur með hefðbundin svið Business Central, flokkuð eftir léni:
 
 | Lén | Svið |
 |---|---|
-| **Sales** | Tilboð, pantanir, reikningar og kreditreikningar, frá fyrstu línu til bókunar og sendingar |
+| **[Sales](./standard-processes/sales-documents.md)** | Tilboð, pantanir, reikningar og kreditreikningar, frá fyrstu línu til bókunar og sendingar |
 | **Purchase** | Innkaupatilboð, pantanir og reikningar, frá fyrstu línu til bókunar |
 | **Customer** | [Hámarksskuld, sölusaga, yfirlit og jöfnun greiðslna](./standard-processes/customer-and-vendor-payments.md) |
 | **Vendor** | [Jöfnun greiðslna og tillaga að lánardrottnagreiðslum](./standard-processes/customer-and-vendor-payments.md) |

@@ -25,7 +25,7 @@ Foundation brings the standard Business Central capabilities, grouped by domain:
 
 | Domain | Capabilities |
 |---|---|
-| **Sales** | Quotes, orders, invoices and credit memos, from the first line to posting and sending |
+| **[Sales](./standard-processes/sales-documents.md)** | Quotes, orders, invoices and credit memos, from the first line to posting and sending |
 | **Purchase** | Purchase quotes, orders and invoices, from the first line to posting |
 | **Customer** | [Credit, sales history, statements and applying payments](./standard-processes/customer-and-vendor-payments.md) |
 | **Vendor** | [Applying payments, and suggesting vendor payments](./standard-processes/customer-and-vendor-payments.md) |
