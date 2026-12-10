@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Bifrost Language Models setup guidance packet (Refs #242, draft only): bilingual UNCONFIRMED prerequisites, kick-off, three prompts and catalogue proposals outside the published site and live catalogue. No new object IDs.
+
 - Iceland DocEx setup guidance packet (#242, draft only): UNCONFIRMED "What you need" rows, kick-off message, three "Try this" prompts and catalogue values in English and Icelandic under `drafts/setup-guidance/iceland-docex/`, outside the published site and the live catalogue, with a packet test.
 - Bifröst ODBC docs, coming soon like CSP (Gunnar 10.12.2026): overview, usage guides for setting up sources and reading data with example prompts, and page help, in English and Icelandic, with paired screenshots of synthetic setup records. No release notes version and no AppSource link.
 - Bifrost ODBC in the app registry (`data/apps.json`, status coming-soon, like CSP), so Help.Apps.Get shows an English and Icelandic description for it. The card links to the ODBC docs and needs Foundation 28.0.22, as the app does. Until an ODBC tile is signed off (#277, #344), the card shows the tile CSP uses (`static/img/apps/csp.png`); the unsigned `static/img/apps/odbc.png` is removed. No release-notes version and no `data/versions.json` row until the app is live on AppSource.
