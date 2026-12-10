@@ -41,4 +41,4 @@ Adding lines again creates more lines. Removing lines deletes only the lines you
 
 The app adds no pages of its own. Review the results on the standard Sustainability pages, such as **Sustainability Accounts**, **Sustainability Journal**, **Sustainability Scorecards** and **Sustainability Ledger Entries**.
 
-Next: follow the [user scenarios](./user-scenarios.md), or read the [release notes](./release-notes.md).
+Start with the usage guides: [emissions, scorecards and goals](./usage/emissions-and-goals.md), then [sustainability journals](./usage/journals.md). For an end-to-end practice sequence, follow the [user scenarios](./user-scenarios.md), or read the [release notes](./release-notes.md).

@@ -77,6 +77,12 @@ What protects the change:
 
 Every event is recorded in the **CSP Change Audit**: created, validated, applied, rejected, cancelled, expired, failed and refused. Each row shows who did it, when, and whether the person passed the access check through a CSP permission set or through `SUPER`. Audit rows cannot be changed or deleted from the app.
 
+## Usage guide
+
+- [Review and confirm a change request](usage/review-change-requests.md): open, validate, apply or reject a prepared change, and follow up on open requests.
+- [Onboard users with role templates](usage/role-templates.md): keep the permission sets for a role in one place and give new users that role.
+- [Record permissions and grant elevated access](usage/permission-recording.md): find out why a user cannot open a page, record a task and give time-bound access.
+
 ## What the app does not do
 
 - An assistant or integration cannot apply a change. Only a person on the Business Central page can.

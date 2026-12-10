@@ -59,4 +59,6 @@ These scenarios help a production planner, buyer or manufacturing administrator 
 
 **Result:** the order is Released again through Business Central's own status change, and its subcontracting WIP entries are reopened. No ledger entries are posted. Business Central's checks for reopening a finished order apply, and a repeated call fails without changes.
 
+For the same work on the standard pages, with pictures, read the [usage guide](./usage/plan-and-order.md).
+
 For changes included in the app, see the [release notes](./release-notes.md).

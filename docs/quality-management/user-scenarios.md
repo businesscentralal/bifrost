@@ -10,6 +10,8 @@ description: "Follow an inspection from creation to results, re-inspection and d
 
 These scenarios help a quality inspector or supervisor work through an inspection with an assistant or integration and review the result in Business Central. Complete the [prerequisites](./index.md#before-you-start) first. The examples describe the outcome to request; your assistant reads the available operations from your installed environment.
 
+For detailed steps, use the [inspection guide](./usage/inspections.md) and [stock disposition guide](./usage/dispositions.md).
+
 ## Inspect received goods
 
 1. Select the source record for the goods and ask your assistant to create a quality inspection. Choose a template, or let the configured generation rules choose it.

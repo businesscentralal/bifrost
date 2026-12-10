@@ -49,4 +49,4 @@ This is the first version. It is not yet available on Microsoft AppSource.
 
 This version requires Business Central **29.0** or later, Microsoft's Quality Management app **29.0** or later and Bifröst Foundation **28.0.19** or later.
 
-See the [overview](./index.md) for setup and the [user scenarios](./user-scenarios.md) for review steps before changing stock or creating returns.
+See the [overview](/quality-management/) for setup and the [user scenarios](/quality-management/user-scenarios/) for review steps before changing stock or creating returns.
