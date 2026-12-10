@@ -16,7 +16,7 @@ Creation adds lines to an existing batch. It does not create the batch or post a
 
 ![A dedicated general journal batch containing the newly created synthetic expense and offset lines.](/img/guides/en-us/journals-created.png)
 
-For the detailed preparation and removal workflow, see [Prepare and revise journals](/foundation/journal-preparation/).
+For the detailed preparation and removal workflow, see [Prepare and revise journals](./journal-preparation.md).
 
 ### Set up permissions and confirmation
 
@@ -74,7 +74,7 @@ Posted ordinary journal lines leave the batch. A resource batch without a number
 
 ## Revise a batch before posting
 
-1. Follow [Prepare and revise journals](/foundation/journal-preparation/#prepare-the-batch) to remove selected lines or every line of selected document numbers in a general, item or project batch.
+1. Follow [Prepare and revise journals](./journal-preparation.md#prepare-the-batch) to remove selected lines or every line of selected document numbers in a general, item or project batch.
 2. If the remaining documents need new numbers, ask for Business Central's document renumbering. The batch needs a number series for this operation.
 3. Refresh the batch and use the returned current document numbers. Check and preview the remaining lines before posting.
 

@@ -90,4 +90,4 @@ Replace the example names and date with your own records and delivery date. The 
 
 Stock, availability and price lookups read the existing business data. They do not post transactions, replenish inventory, reserve stock or agree a sales price. Number allocation is different: it changes numbering state even though it creates no document.
 
-For inventory changes, see [Prepare and revise journals](../journal-preparation.md). For other tasks, return to [Standard processes](./index.md). Your administrator can review [Permissions](/documentation/end-customers/permissions/) if an operation is unavailable.
+For inventory changes, see [Prepare and revise journals](./journal-preparation.md). For other tasks, return to [Standard processes](./index.md). Your administrator can review [Permissions](/documentation/end-customers/permissions/) if an operation is unavailable.

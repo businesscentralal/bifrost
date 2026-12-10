@@ -27,7 +27,7 @@ For exchange rate adjustment, check the currencies, dated exchange rates and gai
 2. Agree on the retained earnings account, document number, description and dimensions for this close. A document number can come from the batch's number series; a closing description is supplied if you leave it unspecified.
 3. Ask it to prepare the closing lines. The fiscal year, batch, account and required dimensions are checked before the close runs.
 4. Open the destination **General Journal** and review the lines created for the closing date. The assistant reports the created lines and their count. Preparing them does not post them.
-5. Preview and post the journal as a separate step after reviewing the accounts, amounts and dimensions. See [Prepare and revise journals](../journal-preparation.md).
+5. Preview and post the journal as a separate step after reviewing the accounts, amounts and dimensions. See [Prepare and revise journals](./journal-preparation.md).
 
 ![Two closing journal lines prepared in the selected general journal batch.](/img/guides/en-us/year-end-and-exchange-rates-closing-lines.png)
 
@@ -90,4 +90,4 @@ The first prompt checks readiness without preparing closing lines. The second re
 | Posting access or confirmation is missing | Ask your administrator to check your access and Bifröst posting settings; review and approve the current posting selection. |
 | Business Central rejects the run | Read the returned explanation and correct the accounting setup before retrying. |
 
-Continue with [journal review and posting](../journal-preparation.md), or return to the [Foundation overview](../index.md).
+Continue with [journal review and posting](./journal-preparation.md), or return to the [Foundation overview](../index.md).

@@ -92,6 +92,6 @@ Notaðu tilvísanir í þinn eigin bankareikning og yfirlit. Yfirfarðu jöfnuna
 
 ## Tengd verkefni {#related-work}
 
-- [Undirbúa og yfirfara færslubækur](../journal-preparation.md) áður en bankafærslur þeirra eru stemmdar af.
+- [Undirbúa og yfirfara færslubækur](./journal-preparation.md) áður en bankafærslur þeirra eru stemmdar af.
 - [Hefðbundin ferli](./index.md) um undirbúning greiðslna og önnur fjármálaverkefni.
 - [Bifröst skilaboð](/help/foundation/bifrost-messages/) til að yfirfara beiðnir og niðurstöður.

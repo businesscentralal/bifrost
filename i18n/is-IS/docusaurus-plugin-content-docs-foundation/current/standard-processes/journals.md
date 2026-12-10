@@ -16,7 +16,7 @@ Stofnun bætir línum við fyrirliggjandi bókarkeyrsluflokk. Hún stofnar ekki 
 
 ![Sérstakur bókarkeyrsluflokkur með nýstofnuðum prófunarlínum fyrir gjald og mótfærslu.](/img/guides/is-is/journals-created.png)
 
-Nánara verklag við undirbúning og eyðingu er í [Undirbúa og yfirfara færslubækur](/foundation/journal-preparation/).
+Nánara verklag við undirbúning og eyðingu er í [Undirbúa og yfirfara færslubækur](./journal-preparation.md).
 
 ### Stilla heimildir og staðfestingu {#set-up-permissions-and-confirmation}
 
@@ -74,7 +74,7 @@ Bókaðar línur venjulegra færslubóka fara úr flokknum. Í forðabók án n�
 
 ## Breyta flokki áður en bókað er {#revise-a-batch-before-posting}
 
-1. Fylgdu [Undirbúa og yfirfara færslubækur](/foundation/journal-preparation/#prepare-the-batch) til að fjarlægja valdar línur eða allar línur valinna fylgiskjalsnúmera í almennri færslubók, birgðabók eða verkbók.
+1. Fylgdu [Undirbúa og yfirfara færslubækur](./journal-preparation.md#prepare-the-batch) til að fjarlægja valdar línur eða allar línur valinna fylgiskjalsnúmera í almennri færslubók, birgðabók eða verkbók.
 2. Ef fylgiskjölin sem eftir standa þurfa ný númer skaltu biðja um endurnúmerun Business Central. Númeraröð þarf að vera á flokknum fyrir þessa aðgerð.
 3. Endurnýjaðu flokkinn og notaðu núverandi fylgiskjalsnúmer úr niðurstöðunni. Villuleitaðu og forskoðaðu línurnar sem eftir standa áður en bókað er.
 

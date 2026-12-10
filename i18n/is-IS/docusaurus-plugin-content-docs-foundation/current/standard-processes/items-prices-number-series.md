@@ -90,4 +90,4 @@ Skiptu dæmaheitunum og dagsetningunni út fyrir þín eigin gögn og afhendinga
 
 Fyrirspurnir um birgðir, framboð og verð lesa fyrirliggjandi gögn. Þær bóka ekki færslur, bæta ekki á birgðir, taka ekki frá vörur og staðfesta ekki söluverð. Úthlutun númers er annars eðlis: hún breytir stöðu númeraraðar þótt ekkert skjal sé stofnað.
 
-Um breytingar á birgðum er fjallað í [Undirbúa og yfirfara færslubækur](../journal-preparation.md). Önnur verkefni eru undir [Hefðbundnum ferlum](./index.md). Stjórnandi getur skoðað [Heimildir](/documentation/end-customers/permissions/) ef aðgerð er ekki tiltæk.
+Um breytingar á birgðum er fjallað í [Undirbúa og yfirfara færslubækur](./journal-preparation.md). Önnur verkefni eru undir [Hefðbundnum ferlum](./index.md). Stjórnandi getur skoðað [Heimildir](/documentation/end-customers/permissions/) ef aðgerð er ekki tiltæk.
