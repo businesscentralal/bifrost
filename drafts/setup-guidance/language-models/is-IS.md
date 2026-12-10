@@ -23,8 +23,8 @@ UNCONFIRMED
 Við viljum setja upp Bifröst mállíkön með Foundation, fyrir aðra veitu en Copilot.
 Kerfisstjóri: veljið veitu og hæfni, fáið tilskilinn lykil og upplýsingar um eigin endapunkt ef þarf, og leyfið HTTP-beiðnir með Uppsetningarleiðsögn Bifröst.
 Kerfisstjóri með BIFROST ChatSvc ori: skráið sameiginlegan lykil, eða látið hvern notanda skrá persónulegan lykil, á mállíkanaspjaldinu.
-Úthlutið BIFROST LLM Chat ori til þeirra sem nota veituna og veljið líkan í Bifröst-notandauppsetningu.
-Líkanaspjaldið býður tengiprófun og prufuspjall; semjið um prófun hjá veitu áður en hún er keyrð.
+Úthlutið BIFROST Chat ori og BIFROST LLM Rd ori til allra sem spjalla, auk BIFROST LLM Chat ori fyrir aðrar veitur en Copilot, og veljið líkan í Bifröst-notandauppsetningu.
+Líkanaspjaldið býður Prófa tengingu og Prófa; semjið um prófun hjá veitu áður en hún er keyrð.
 Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
 Ef eitthvað er óljóst, spurðu ráðgjafann þinn.
 ```

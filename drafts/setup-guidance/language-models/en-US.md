@@ -23,7 +23,7 @@ UNCONFIRMED
 We want to set up Bifrost Language Models beside Foundation, for a provider other than Copilot.
 Business Central administrator: choose the provider and skill, obtain the required key and any custom endpoint details, and allow HTTP requests through the Bifrost Setup Wizard.
 Administrator with BIFROST ChatSvc ori: enter the shared key, or let each user enter a personal key, on the language model card.
-Assign BIFROST LLM Chat ori to the people who use the provider and select their model on Bifröst user setup.
+Assign BIFROST Chat ori and BIFROST LLM Rd ori to everyone who chats, plus BIFROST LLM Chat ori for providers other than Copilot, and select their model on Bifröst user setup.
 The model card provides Test Connection and Try It; agree any provider test before running it.
 The customer enters all secrets on the Business Central page. Never send secrets by email or chat.
 If anything is unclear, ask your consultant.
