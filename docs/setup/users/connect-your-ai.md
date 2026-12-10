@@ -91,10 +91,13 @@ https://bifrost.origo.is/mcp
 *Who is needed: a Microsoft 365 administrator who may manage agents in the Microsoft 365 admin center. Your
 organisation must also have given its [consent once](/setup/consent/) to Bifröst.*
 
-1. **Download the agent package.** During the pilot, the agent is a
-   [`.zip` file](https://origopublic.blob.core.windows.net/bifrost/appPackage_Bifrost_Copilot-20261119.zip). Upload it as it is; don't unpack it.
+1. **Download the agent package.** During the pilot, the agent is a `.zip` file. Select the button to download it.
+
+   <a className="button button--primary" href="https://origopublic.blob.core.windows.net/bifrost/appPackage_Bifrost_Copilot-20261119.zip">Download the agent package (.zip)</a>
+
+   Keep the file as it is. Don't unpack it: you upload the `.zip` file itself in the next step.
 2. **Upload it.** In the Microsoft 365 admin center, open **Agents › All agents**, choose **Add agent**, then
-   upload the [`.zip` file](https://origopublic.blob.core.windows.net/bifrost/appPackage_Bifrost_Copilot-20261119.zip).
+   upload the `.zip` file you downloaded in step 1.
 
    ![Add agent in the list of all agents in the Microsoft 365 admin center](/img/setup/copilot-add-agent.png)
 

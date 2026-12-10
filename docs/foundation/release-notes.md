@@ -10,6 +10,21 @@ description: "What changed in each version of Bifröst Foundation published on M
 
 This page is for Business Central administrators and users who want to know what changed in Bifröst Foundation. It lists the versions published on Microsoft AppSource, newest first. To see which version you have installed, open **Extension Management** in Business Central and look for **Bifrost Foundation**.
 
+## 28.0.23 — 9 December 2026
+
+### Changed
+- **Licensing in sandboxes.** A customer can use Bifröst in a SaaS sandbox in the same way as in production, including reading its usage and license status. Usage in sandboxes and in production is counted together for the monthly quota and for billing; the usage breakdown by environment type is still shown for information. Partners and vendors see customers that are linked from a sandbox in their customer lists and usage figures.
+- **Vendor and partner roles in production only.** Registering, introducing or removing a vendor or partner, and asking or confirming to leave, are available in a production environment only. In a sandbox these steps are refused with a clear message before anything is sent to the licensing service. The customer side in a sandbox is unchanged.
+- **Bifröst page.** The Active Tasks and Background Sessions FactBoxes are hidden by default. You can show them again by personalizing the page.
+- **Clearer guidance when a write is refused.** When a change is refused because a table or field is protected, the message tells you to ask an administrator to change the setup, or to use Setup Mode, instead of suggesting that the check be bypassed. When a table is closed for general reading, the message names the dedicated read operation an installed Bifröst app provides for it, when there is one.
+
+### Fixed
+- **Faster record reads.** Reading records with calculated fields, such as balances and net change, fetches those fields together with each page of records instead of one record at a time. Field access rules are read once per page instead of once per field. Reading the change history of records also needs far fewer database calls. The answers are unchanged.
+- **Leaving a partner from a sandbox.** A production partner can confirm or reject the leave request of a customer that accepted the partner's invitation from a sandbox. When a customer has both a production and an older sandbox invitation, the production one now takes precedence.
+- **Complete lists from the licensing service.** Lists of invitations, cancellations and leave requests are read in full, also when the licensing service returns them in several pages. An incomplete answer now raises an error instead of showing a partial list.
+- **Dashboards.** The Dashboards list and the dashboard viewer show the time and status of the last refresh again, after a complete refresh in the viewer or in Full Screen.
+- **Smaller fixes.** The overview of installed Bifröst apps only links to an app's setup page when the link can be opened. The help for the PDF operations of customer statements and posted sales documents includes examples.
+
 ## 28.0.22 — 7 December 2026
 
 This version also includes the changes of version 28.0.21, which was not published on AppSource.

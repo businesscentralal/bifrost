@@ -27,3 +27,5 @@ The **Bifrost notes** page is your notification inbox. It shows all notification
 
 -   [Note Card](/help/foundation/bifrost-note-card/) – View full note details
 -   [Bifrost Setup](/help/foundation/bifrost-setup/) – Extension settings
+
+- [Notifications and email drafts](/foundation/standard-processes/notifications-and-email-drafts/)

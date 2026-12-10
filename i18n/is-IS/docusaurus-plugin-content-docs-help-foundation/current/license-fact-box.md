@@ -10,11 +10,11 @@ og notendaleyfissamningurinn birtast í hverri uppsetningu.
 
 ## Uppsetningarhamur {#setup-mode}
 
-**Uppsetningarhamur** sýnir **Virkur til** og síðasta lokatímann þegar einhver samþykktur uppruni setu
-hjá þér er í uppsetningarham í þessu fyrirtæki, eða **Óvirkur** þegar enginn er það. Línan birtist
+**Uppsetningarhamur** sýnir **Virkur til** og lokatíma fyrirtækisins meðan gluggi fyrirtækisins er virkur,
+líka áður en nokkur seta er samþykkt, eða **Óvirkur** þegar slökkt er á glugganum. Línan birtist
 fyrir DEV-viðbót, staðbundna uppsetningu og uppsetningu úr AppSource. Notandi með `BIFROST Full ori`
 eða SUPER byrjar eða lýkur honum með **Hefja uppsetningarham…** á
-[Uppsetningu Bifröst](/help/foundation/bifrost-setup/).
+[Uppsetningu Bifröst](/help/foundation/bifrost-setup/). Sjá [Uppsetningarham](/foundation/setup-mode/).
 
 ## DEV-útgáfa og staðbundin uppsetning {#dev-published-and-on-premises-installations}
 

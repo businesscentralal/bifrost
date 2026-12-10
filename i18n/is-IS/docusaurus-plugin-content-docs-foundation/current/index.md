@@ -25,27 +25,29 @@ Foundation kemur með hefðbundin svið Business Central, flokkuð eftir léni:
 
 | Lén | Svið |
 |---|---|
-| **Sales** | Tilboð, pantanir, reikningar og kreditreikningar, frá fyrstu línu til bókunar og sendingar |
+| **[Sales](./standard-processes/sales-documents.md)** | Tilboð, pantanir, reikningar og kreditreikningar, frá fyrstu línu til bókunar og sendingar |
 | **Purchase** | Innkaupatilboð, pantanir og reikningar, frá fyrstu línu til bókunar |
-| **Customer** | Hámarksskuld, sölusaga, yfirlit og jöfnun greiðslna |
-| **Vendor** | Jöfnun greiðslna á lánardrottnafærslur |
-| **Item** | Framboð, birgðir og verð |
-| **Finance** | Færslubækur, bankaafstemming, gengi og fjárhagsskýrslur |
+| **Customer** | [Hámarksskuld, sölusaga, yfirlit og jöfnun greiðslna](./standard-processes/customer-and-vendor-payments.md) |
+| **Vendor** | [Jöfnun greiðslna og tillaga að lánardrottnagreiðslum](./standard-processes/customer-and-vendor-payments.md) |
+| **Item** | [Framboð, birgðir og verð](./standard-processes/items-prices-number-series.md) |
+| **Finance** | Færslubækur, [bankaafstemming](./standard-processes/index.md), gengi og [fjármálaferli](./standard-processes/index.md) |
 | **Inventory** | Birgðabækur |
 | **Projects** | Verkbækur, og reikningar úr verkum |
 | **Resources** | Forðabækur |
-| **Document** | Samþykktir skjala |
-| **Incoming** | Innkomin skjöl og viðhengi þeirra |
+| **Document** | [Samþykktir skjala](./standard-processes/document-approvals.md) |
+| **Incoming** | [Móttekin skjöl og viðhengi þeirra](./standard-processes/incoming-documents.md) |
 | **Data** | Lestur flestra gagna þinna, og breytingar eftir varinni leið |
 | **CSV** og **Deleted** | Gagnaútdráttur, og hvað var eytt, fyrir kerfi sem halda afriti |
 | **ChangeLog** | Hver breytti hverju, og endurheimt fyrri gilda |
 | **Field** | Þýðingar |
 | **Memory** | Það sem aðstoðarmenn muna milli samtala |
-| **User** | Tilkynningar milli notenda |
-| **Email** | Drög að tölvupósti |
+| **User** | [Tilkynningar milli notenda](./standard-processes/notifications-and-email-drafts.md) |
+| **Email** | [Drög að tölvupósti](./standard-processes/notifications-and-email-drafts.md#prepare-and-review-an-email-draft) |
 | **Webhook** | Vefkrókar frá öðrum kerfum |
 | **Help** | Hvað er uppsett og hvað hver hluti gerir |
 | **Bifrost** | Staða leyfis og notkun |
+
+Í [Hefðbundnum ferlum](./standard-processes/index.md) er lýst hvaða verk þú getur beðið um og hvað þú yfirferð í Business Central.
 
 **Hvar það stoppar.** Foundation getur lesið flest gögnin þín, en vinnur aðeins þau verk sem það var smíðað fyrir.
 Önnur Bifröst forrit bæta við eigin lénum; sjá
@@ -59,7 +61,10 @@ Settu **Bifrost Foundation** upp frá [AppSource](https://marketplace.microsoft.
 
 ## Gott að vita {#good-to-know}
 
+- **Hefðbundin ferli:** [Bankaafstemming](./standard-processes/bank-reconciliation.md) og [önnur ferli](./standard-processes/index.md).
 - **Undirbúningur færslubóka:** fylgdu [Undirbúa og yfirfara færslubækur](./journal-preparation.md) áður en almenn færslubók, birgðabók eða verkbók er bókuð.
+- **Greiðslur og jöfnun:** fylgdu [Greiðslum og jöfnun viðskiptamanna og lánardrottna](./standard-processes/customer-and-vendor-payments.md) til að jafna eða afjafna færslur, leggja til lánardrottnagreiðslur og lesa lánamörk, sölusögu og reikningsyfirlit. Önnur [hefðbundin ferli](./standard-processes/) standa við hliðina á henni.
+- **Aðstoðarmaður hjálpar við uppsetningu:** kveiktu tímabundið á [uppsetningarhami](./setup-mode.md).
 - **Síður þess í Business Central** (Bifrost Setup, Bifrost Messages, Reitaaðgangur og hinar) hafa hver sína eigin
   hjálparsíðu.
 - **Annað er eins fyrir öll Bifröst forrit:** hvernig það virkar, notkun, rekstur og heimildir eru undir
