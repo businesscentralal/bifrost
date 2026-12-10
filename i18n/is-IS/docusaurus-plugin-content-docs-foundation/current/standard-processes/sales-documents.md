@@ -179,4 +179,4 @@ Spyrðu í venjulegu máli.
 - Kröfur um samþykki, fyrirframgreiðslu, bókunartímabil og vöruhúsavinnslu gilda áfram, ásamt takmörkunum viðskiptamanns og vöru. Fáðu stjórnanda til að leysa ástæðu höfnunar.
 - Stofnun, breyting, útgáfa, bókun og sending eru aðskilin skref. Villa í síðara skrefi afturkallar ekki fyrri verk sem tókust.
 
-Farðu aftur í [Hefðbundin ferli](./index.md) til að velja annað verk eða skoðaðu [undirbúning færslubóka](../journal-preparation.md) fyrir vinnu sem á heima í færslubók.
+Farðu aftur í [Hefðbundin ferli](./index.md) til að velja annað verk eða skoðaðu [undirbúning færslubóka](./journal-preparation.md) fyrir vinnu sem á heima í færslubók.
