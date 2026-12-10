@@ -64,7 +64,7 @@ Central samstarfsaðilann þinn varðandi verð.
 | 3 | Settu **Bifrost Subscription Billing** upp við hlið Bifröst Foundation. | Kerfisstjóri Business Central |
 | 4 | Gefðu hverjum notanda eða þjónustu sem kallar á forritið heimildasafnið **Bifrost Sub. Billing** (`BIFROST SubBil ori`), við hlið heimilda þeirra í Foundation. Bættu **Bókun áskriftareikninga** (`BIFROST SubPost ori`) aðeins við hjá þeim sem mega bóka reikningsskjöl. | Kerfisstjóri Business Central |
 
-Forritið hefur engar síður sjálft: niðurstöður þess birtast á stöðluðu síðum Subscription Billing.
+Byrjaðu á [uppsetningu](usage/setup.md) og haltu svo áfram í [Reikningstillögur og reikninga](usage/billing.md) eða [Reikningagerð eftir notkun](usage/usage-based-billing.md). Forritið hefur leiðsögn um uppsetningu og aðgerðasíðu. Niðurstöður reikningagerðar birtast á stöðluðu síðum áskriftareikningagerðar. Í [hjálp við uppsetningu](/help/subscription-billing/subscription-billing-setup/) er útskýrt hvernig leiðsögnin er notuð.
 
 ## Gott að vita {#good-to-know}
 

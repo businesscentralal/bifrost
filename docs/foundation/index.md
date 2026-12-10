@@ -27,25 +27,27 @@ Foundation brings the standard Business Central capabilities, grouped by domain:
 |---|---|
 | **Sales** | Quotes, orders, invoices and credit memos, from the first line to posting and sending |
 | **Purchase** | Purchase quotes, orders and invoices, from the first line to posting |
-| **Customer** | Credit, sales history, statements and applying payments |
-| **Vendor** | Applying payments to vendor entries |
-| **Item** | Availability, inventory and prices |
-| **Finance** | Journals, bank reconciliation, exchange rates and financial reports |
+| **Customer** | [Credit, sales history, statements and applying payments](./standard-processes/customer-and-vendor-payments.md) |
+| **Vendor** | [Applying payments, and suggesting vendor payments](./standard-processes/customer-and-vendor-payments.md) |
+| **Item** | [Availability, inventory and prices](./standard-processes/items-prices-number-series.md) |
+| **Finance** | Journals, [bank reconciliation](./standard-processes/index.md), exchange rates and [financial processes](./standard-processes/index.md) |
 | **Inventory** | Item journals |
 | **Projects** | Project journals, and invoicing from a project |
 | **Resources** | Resource journals |
 | **Document** | Approvals of documents |
-| **Incoming** | Incoming documents and their attachments |
+| **Incoming** | [Incoming documents and their attachments](./standard-processes/incoming-documents.md) |
 | **Data** | Reading most of your data, and changing it through a guarded path |
 | **CSV** and **Deleted** | Data exports, and what was deleted, for systems that keep a copy |
 | **ChangeLog** | Who changed what, and restoring earlier values |
 | **Field** | Translations |
 | **Memory** | What assistants remember between conversations |
-| **User** | Notifications between users |
-| **Email** | E-mail drafts |
+| **User** | [Notifications between users](./standard-processes/notifications-and-email-drafts.md) |
+| **Email** | [E-mail drafts](./standard-processes/notifications-and-email-drafts.md#prepare-and-review-an-email-draft) |
 | **Webhook** | Webhooks from other systems |
 | **Help** | Finding out what is installed and what each part does |
 | **Bifrost** | License status and usage |
+
+See [Standard processes](./standard-processes/index.md) for the work you can request and what to review in Business Central.
 
 **Where it stops.** Foundation can read most of your data, but it carries out only the tasks it was built for. Other
 Bifröst apps add domains of their own; see
@@ -59,7 +61,10 @@ each saying who is needed.
 
 ## Good to know
 
+- **Standard processes:** [Bank account reconciliation](./standard-processes/bank-reconciliation.md) and [other processes](./standard-processes/index.md).
 - **Preparing journals:** follow [Prepare and revise journals](./journal-preparation.md) before posting general, item or project journals.
+- **Payments and applications:** follow [Customer and vendor payments](./standard-processes/customer-and-vendor-payments.md) to apply or unapply entries, suggest vendor payments, and read credit, sales history and statements. The other [standard processes](./standard-processes/) are collected beside it.
+- **Letting an assistant help with setup:** turn on [Setup Mode](./setup-mode.md) for a limited time.
 - **Its pages in Business Central** (Bifrost Setup, Bifrost Messages, Field Access and the others) each have their
   own help page.
 - **The rest is the same for every Bifröst app:** how it works, using it, running it and its permissions are in the

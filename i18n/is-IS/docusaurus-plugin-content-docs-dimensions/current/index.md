@@ -13,6 +13,11 @@ Bifröst víddir gerir fjármálateymum kleift að leiðrétta víddir á bóku�
 
 Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).
 
+## Notkunarleiðbeiningar {#usage-guide}
+
+- [Finna og leiðrétta víddir á bókuðum færslum](./usage/correct-dimensions.md)
+- [Afturkalla víddaleiðréttingu](./usage/undo-correction.md)
+
 ## Hvað þú getur gert {#what-you-can-do}
 
 - **Finna bókaðar færslur og skjöl** eftir fylgiskjalsnúmeri, bókunardegi, upprunanúmeri eða núverandi víddum, þar á meðal færslur þar sem vídd vantar. Leitaðu í einni töflu, eða leitaðu að fylgiskjalsnúmeri í öllum studdum töflum. Biddu um skjalalínurnar þegar þú þarft þær. Leit breytir engu.

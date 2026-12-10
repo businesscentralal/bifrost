@@ -174,6 +174,13 @@ tenant and rotates it regularly.
 <details id="penetration-test">
 <summary>Has Bifröst been penetration tested?</summary>
 
-Yes. Bifröst has been penetration tested by Syndis.
+Yes. Syndis ehf., an independent security company, performed a white-box application penetration
+test of Bifröst MCP from 3 to 9 November 2026. It covered the OWASP Top 10 for web and AI applications.
+
+- **Result:** no severe vulnerabilities were found.
+- **Retest:** on 26 November 2026 Syndis retested every finding and confirmed that all of them were
+  remediated.
+- **Open findings after the retest:** 0 critical, 0 high, 0 medium, 0 low and 0 informational.
+- **Attestation:** Syndis issued a letter of attestation dated 30 November 2026.
 
 </details>

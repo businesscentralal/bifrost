@@ -10,6 +10,8 @@ description: "Fylgdu skoðun frá stofnun til niðurstaðna, endurskoðunar og r
 
 Þessi dæmi hjálpa gæðaskoðanda eða yfirmanni að vinna skoðun með aðstoð eða samþættingu og yfirfara niðurstöðuna í Business Central. Ljúktu fyrst [undirbúningnum](./index.md#before-you-start). Dæmin lýsa niðurstöðunni sem óskað er eftir; aðstoðin les tiltækar aðgerðir úr uppsetta umhverfinu þínu.
 
+Sjá ítarleg skref í [leiðbeiningum um skoðanir](./usage/inspections.md) og [ráðstöfun birgða](./usage/dispositions.md).
+
 ## Skoða mótteknar vörur {#inspect-received-goods}
 
 1. Veldu upprunafærslu varanna og biddu aðstoðina um að stofna gæðaskoðun. Veldu sniðmát eða láttu uppsettar stofnunarreglur velja það.
@@ -46,4 +48,4 @@ description: "Fylgdu skoðun frá stofnun til niðurstaðna, endurskoðunar og r
 
 **Niðurstaða:** óbókuð innkaupaskilapöntun. Stofnun hennar bókar ekki kreditnótu lánardrottins. Athugaðu hvort skil hafi þegar verið stofnuð áður en þú biður aftur.
 
-Sjá [útgáfuupplýsingarnar á ensku](https://docs.bifrost.origo.is/en-us/quality-management/release-notes/) fyrir breytingar í forritinu.
+Sjá [útgáfuupplýsingarnar á ensku](/is-is/quality-management/release-notes/) fyrir breytingar í forritinu.

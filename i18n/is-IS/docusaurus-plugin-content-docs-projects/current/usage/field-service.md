@@ -1,0 +1,63 @@
+---
+title: "Vettvangsheimsóknir og eftirfylgni"
+sidebar_position: 3
+---
+
+Þessi leiðbeining er fyrir þá sem undirbúa bíl tæknimanns, skrá heimsókn og koma eftirfylgni til verkefnisstjóra. Tæknimaðurinn skráir heimsóknina í gegnum aðstoðarmann sinn og skrifstofan yfirfer niðurstöðurnar í Business Central.
+
+## Undirbúa tæknimann
+
+1. Settu upp forða tæknimanns með tímaskýrslum, eiganda og samþykkjanda. Forði sem skráir vinnustundir í heimsókn ætti að nota klukkustundir sem mælieiningu.
+2. Veittu tæknimanninum réttindi fyrir vettvangsþjónustu og skrifstofunni réttindi til að viðhalda uppsetningu og vinna úr notkun.
+3. Í [Uppsetningu verkefna](/help/projects/projects/) virkjar þú **Vettvangsþjónustu og bíl** ásamt sviðunum fyrir tímaskýrslur og notkun sem vinnan krefst. Virkjaðu **Eftirfylgnibeiðnir** ef tæknimenn eiga að biðja um viðbótarvinnu.
+4. Yfirfarðu vinnutegund ferðar, forða fyrir kílómetra, námundun tíma og hve gamlar tímaskráningar mega vera. Ákveddu hvort hefja megi heimsókn á verkhluta án áætlunarlínu fyrir tæknimanninn.
+
+## Setja upp bílinn
+
+1. Stofnaðu staðsetningu í Business Central fyrir birgðir bílsins og hólf ef þeirra er þörf.
+2. Leitaðu að **Uppsetningu tæknimanna**. Bættu við **Aðfangsnr. starfsmanns** tæknimannsins og **Staðsetningarkóða bíls**.
+3. Veldu **Sjálfgefinn hólfkóða** ef hólf eru notuð á staðsetningu bílsins. Hólfið þarf að tilheyra þeirri staðsetningu.
+4. Gakktu úr skugga um að nauðsynlegar vörur séu í bílnum. Áfylling birgða fer fram með venjulegum birgðaaðgerðum, til dæmis millifærslupöntun.
+
+Sjá [Uppsetningu tæknimanna](/help/projects/technician-setup/) um reiti og réttindi. Án bíluppsetningar er enn hægt að skrá heimsóknir og stundir en ekki taka vörur úr bílnum í gegnum aðstoðarmanninn.
+
+![Uppsetning tæknimanns með staðsetningu bíls](/img/guides/is-is/projects-field-service-technician-setup.png)
+
+## Skrá heimsókn
+
+1. Biddu aðstoðarmanninn um að sýna dagskrá tæknimannsins. Yfirfarðu verkefni, verkhluta, stað og áætlaða vinnu áður en byrjað er.
+2. Hefðu ferð eða vinnu á réttum verkhluta. Stöðvaðu skráninguna þegar henni lýkur svo tíminn geti bæst á tímaskýrsluna.
+3. Skráðu vörurnar sem voru notaðar. Ef fleiri en ein vara passar skaltu velja rétta vöru áður en hún er skráð. Athugaðu viðvaranir um birgðaskort.
+4. Ljúktu heimsókninni með niðurstöðu og eknum kílómetrum ef við á. Yfirfarðu námundaðar stundir og kílómetra á tímaskýrslunni og notkunarlínunum.
+5. Yfirfarðu heimsóknina áður en viðskiptavinurinn skrifar undir. Undirritaðri heimsókn er læst. Geymdu aðeins myndir og undirskrift sem tilheyra heimsókninni og þú hefur heimild til að safna.
+6. Sendu tímaskýrslu og notkun inn þegar þær eru tilbúnar; lok heimsóknar senda þær hvorki inn né bóka þær. Haltu áfram í [Tímaskýrslur](time-sheets.md).
+
+## Yfirfara heimsóknarskýrslu
+
+Biddu aðstoðarmanninn um heimsóknarskýrslu fyrir loknu heimsóknina á ensku eða íslensku. Yfirfarðu tíma, magn, niðurstöðu og undirskrift viðskiptavinar áður en þú deilir henni. Skýrslan sýnir ekki verð. Hún nær til einnar heimsóknar, svo veldu réttu heimsóknina í stað bils.
+
+![Beiðnisíða heimsóknarskýrslu fyrir eina vettvangsheimsókn](/img/guides/is-is/projects-field-service-visit-report.png)
+
+## Biðja um og ákveða eftirfylgni
+
+1. Sem tæknimaður biður þú aðstoðarmanninn um að skrá viðbótarvinnuna á upprunalegan verkhluta verkefnisins. Gefðu skýra lýsingu og, ef vitað er, áætlaðar stundir, vörur, æskilega dagsetningu og forgang.
+2. Sem verkefnisstjóri yfirferðu beiðnina í aðstoðarmanninum eða opnar [Eftirfylgnibeiðnir verkefna](/help/projects/follow-up-requests/) í Business Central. Listinn sýnir beiðnirnar sem þú mátt sjá og er skrifvarinn.
+3. Forskoðaðu fyrirhugaða vinnu áður en þú umbreytir beiðninni. Veldu nýjan eða núverandi verkhluta og yfirfarðu áætlaðar stundir og vörur.
+4. Umbreyttu beiðninni þegar áætlunin er rétt eða hafnaðu henni með ástæðu. Ákvörðun er endanleg; opinni beiðni má enn breyta áður en ákvörðun er tekin.
+5. Yfirfarðu stöðu beiðninnar og verkhluta og áætlunarlínur sem urðu til. Umbreyting áætlar vinnu en bókar hana ekki. Engin tilkynning er send sjálfkrafa, svo ákveðið hver fylgist með opnum beiðnum.
+
+Tæknimenn geta beðið um vinnu en ekki tekið ákvörðun um hana. Númer nýs eftirfylgniverkhluta miðast við hækkunina í uppsetningu verkefna og þarf að rúmast innan hóps upprunalega verkhlutans.
+
+![Opin eftirfylgnibeiðni um að skipta um ljós á bryggjunni](/img/guides/is-is/projects-field-service-follow-up-requests.png)
+
+## Dæmi um fyrirspurnir
+
+Þessi dæmi voru prófuð á gerviheimsókn á bryggju. Notaðu þinn eigin tæknimann, verkefni og dagsetningar.
+
+- Sýndu staðsetningu bílsins sem er uppsett fyrir tæknimann B140TECH.
+- Ljúktu heimsókninni á bryggjuna: ljósið var skoðað og beðið var um eftirfylgni.
+- Hvaða eftirfylgni á bryggjuverkefninu ættum við að taka fyrst og hvers vegna?
+
+## Næstu skref
+
+Notaðu [Verkefni, verkhluta og áætlunarlínur](projects-and-planning.md) til að áætla og reikningsfæra eftirfylgnina. Sjá [yfirlit verkefna](../index.md) um önnur verkferli forritsins.
