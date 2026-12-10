@@ -36,6 +36,8 @@ Ask your Azure administrator to provision a hybrid connection, with separate Sen
 4. Choose **Set SAS key**, enter the key in the masked dialog and confirm. Do not enter it in a description or another visible field.
 5. Check **Has key** on the card. It confirms that a value is stored; it does not test whether the key works.
 
+**Azure Relay namespace** identifies the Azure resource holding the connection. **Hybrid connection name** selects the connection the agent listens to. **SAS key name** identifies the access policy; the secret value itself belongs in **Set SAS key**.
+
 See [ODBC Relay Connections](/help/odbc/odbc-relay-connections/) and the [relay connection card](/help/odbc/odbc-relay-connection/) for page help.
 
 ![ODBC Relay Connections with a newly created synthetic connection](/img/guides/en-us/odbc-setup-relay-connections.png)
@@ -50,7 +52,9 @@ A private Azure Blob container can carry larger transport payloads. The Azure ad
 2. Enter **Code**, **Description**, **Storage account** and **Container**. Enter resource names, rather than a full connection string.
 3. Select **Authentication type** to match the supplied credential.
 4. Choose **Set secret**, enter the credential in the masked dialog and confirm.
-5. Configure the agent to use the same container. Select this container on the source only when both sides are ready.
+5. Have the administrator configure the agent to use the same container. Select this container on the source only when both sides are ready.
+
+**Storage account** identifies the Azure account and **Container** identifies the storage area within it. Choose **SAS token** or **Account key** under **Authentication type** to match the credential the administrator supplied. **Has key** confirms that a secret was saved, not that access has been tested.
 
 See [ODBC Blob Containers](/help/odbc/odbc-blob-containers/) and the [container card](/help/odbc/odbc-blob-container/).
 

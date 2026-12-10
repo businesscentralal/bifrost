@@ -36,6 +36,8 @@ Fáðu Azure-kerfisstjóra til að stofna hybrid-tengingu með aðskildum sendia
 4. Veldu **Setja SAS-lykil**, færðu lykilinn inn í falda reitinn og staðfestu. Ekki setja hann í lýsingu eða annan sýnilegan reit.
 5. Athugaðu **Lykill til** á spjaldinu. Vísirinn staðfestir að gildi sé vistað en prófar ekki hvort lykillinn virki.
 
+**Azure Relay nafnrými** auðkennir Azure-tilfangið sem hýsir tenginguna. **Heiti hybrid-tengingar** velur tenginguna sem miðlarinn hlustar á. **Heiti SAS-lykils** auðkennir aðgangsstefnuna; sjálft leynigildið á að færa inn með **Setja SAS-lykil**.
+
 Sjá hjálp fyrir [ODBC relay-tengingar](/help/odbc/odbc-relay-connections/) og [spjald relay-tengingar](/help/odbc/odbc-relay-connection/).
 
 ![ODBC relay-tengingar með nýrri tilbúinni tengingu](/img/guides/is-is/odbc-setup-relay-connections.png)
@@ -50,7 +52,9 @@ Lokaður Azure Blob-gámur getur flutt stærri gögn. Azure-kerfisstjóri þarf 
 2. Færðu inn **Kóða**, **Lýsingu**, **Geymslureikning** og **Gám**. Notaðu heiti tilfanga en ekki heilan tengistreng.
 3. Veldu **Auðkenningartegund** sem samsvarar aðgangsupplýsingunum.
 4. Veldu **Setja leyndarmál**, færðu gildið inn í falda reitinn og staðfestu.
-5. Stilltu miðlarann fyrir sama gám. Veldu gáminn á uppsprettunni þegar báðir hlutar eru tilbúnir.
+5. Fáðu kerfisstjóra til að stilla miðlarann fyrir sama gám. Veldu gáminn á uppsprettunni þegar báðir hlutar eru tilbúnir.
+
+**Geymslureikningur** auðkennir Azure-reikninginn og **Gámur** geymslusvæðið innan hans. Veldu **SAS-tóki** eða **Aðgangslykill reiknings** í **Auðkenningartegund** eftir því hvaða aðgangsgildi kerfisstjórinn afhenti. **Lykill til** staðfestir að leyndarmál hafi verið vistað, ekki að aðgangur hafi verið prófaður.
 
 Sjá [ODBC blob-gámar](/help/odbc/odbc-blob-containers/) og [spjald blob-gáms](/help/odbc/odbc-blob-container/).
 
