@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Replace the Subscription Billing placeholder tiles for CSP, Dimensions, Manufacturing, Quality Management, Service Management, Shopify, Subcontracting and Sustainability with their own app labels. Restore the template-made ODBC tile and its catalogue logo reference. Shared by English and Icelandic catalogue and home-page cards (#344). No new objects.
+
 - `npm run build` now also runs the link check, structure check, locale-path unit tests and the rendered cross-locale link check, so the main deploy build fails on a link to the other locale (apps-page docs buttons, issue #334). No new object IDs.
 - Release notes overview, English and Icelandic: the app table now shows each app's latest version and date from its own release-notes page (Foundation 28.0.23, Language Models 28.0.7, and the released Quality Management, Manufacturing, Shopify, Service Management, Sustainability, Dimensions and Subcontracting apps that were listed as not released). CSP stays not released.
 - State that standard Approve releases a fully approved document, and standard Reject reopens it and cancels the remaining entries, for Bifröst-created approval entries outside a workflow. Entries owned by a standard workflow are left to that workflow. English and Icelandic. No new object IDs.
@@ -16,6 +18,7 @@
 
 ### Documentation
 
+- Foundation guide to project billing in English and Icelandic: creating sales invoices and credit memos from project planning lines, with four Business Central screenshots per language and example prompts. A billable G/L Account planning line is included on the sales document; a planning line is listed as excluded only when it still has a quantity to transfer after the run. No new object IDs.
 - Attachments usage guide: align Icelandic heading anchors with English, clarify the illustrated verification connection and crop screenshots to the relevant page content. No objects added.
 
 - Attachments usage guide (English and Icelandic): the file, attachment, incoming-document and payment-file examples were checked on the credential-free test backend (Storage Type Mock). It keeps files in the company without a file account or a provider call, and it is not a production setup. Screenshots of that storage card, a stored document attachment, an incoming document and a credit transfer register. No objects added.
