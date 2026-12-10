@@ -6,6 +6,9 @@ description: "New features, fixes and changes to the hosted Bifröst MCP service
 toc_max_heading_level: 2
 ---
 
+<!-- Only the sidebar label is localized. Keep the release notes in English,
+     in sync with docs/mcp/release-notes.md (CONTRIBUTING.md). -->
+
 # Bifröst MCP release notes
 
 See what's changed in the hosted Bifröst service that connects your AI assistant to Business Central
