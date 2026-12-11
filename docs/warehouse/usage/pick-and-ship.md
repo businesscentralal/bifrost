@@ -40,10 +40,10 @@ Posting changes inventory and the source order. Review the posted documents befo
 
 ## Print a warehouse document as PDF
 
-You can get one warehouse pick, put-away, movement, inventory pick, inventory put-away, inventory movement, warehouse receipt, warehouse shipment, posted receipt or posted shipment as a PDF (base64) from the print function. It uses the first report of the warehouse report selection in Business Central, in the language of your call. Nothing is saved: the print count (**No. Printed**) stays as it was, and any change a report makes is rolled back.
+This function is coming in an upcoming release of the warehouse app and is not available in the current version. Once released, you can get one warehouse pick, put-away, movement, inventory pick, inventory put-away, inventory movement, warehouse receipt, warehouse shipment, posted receipt or posted shipment as a PDF (base64) from the print function. It uses the first report of the warehouse report selection in Business Central, in the language of your call. The print count (**No. Printed**) stays as it was, and with the standard Business Central reports nothing is saved. A custom report or report extension that writes data of its own may still save it, so check such reports before you rely on this.
 
 - You need the Bifröst read set (**BIFROST Whse - Read ori**) and read access to the document.
-- A pick, put-away or movement (also the inventory ones) also needs write access (insert, modify and delete) on Warehouse Activity Header from your own Business Central warehouse role, because Business Central's reports count prints. Without it the answer is `PermissionDenied` and nothing is rendered. The Bifröst permission sets never grant that access.
+- A pick, put-away or movement (also the inventory ones) also needs write access (insert, modify and delete) on Warehouse Activity Header from your own Business Central warehouse role, because Business Central's reports count prints. Without it the request is refused and nothing is rendered. The Bifröst permission sets never grant that access.
 - Registered activities are not printed.
 
 ## Example prompts
