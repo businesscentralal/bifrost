@@ -171,6 +171,8 @@ Ask in plain language.
 - Show me what posting this invoice would do before I post it.
 - Create a credit memo that corrects the last posted invoice for Docs Test Customer.
 - Send me the posted invoice as a PDF.
+- **Create and edit a sales document:** “Create a sales invoice for customer GUIDE-357-C with two units of item GUIDE-357-I at a unit price of 20 in local currency. Leave it unposted.”
+- **Get a PDF:** “Get the PDF for posted sales invoice GUIDE-357-PDF so I can review its document number, customer, lines and totals before sharing it.”
 
 ## Check permissions and limits
 
