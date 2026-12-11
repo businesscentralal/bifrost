@@ -37,3 +37,38 @@ test('language-models kick-offs include the documented chat permissions and acti
     }
   }
 });
+
+for (const [locale, overview, card, administrator, contextField, contextWindow, selfHosted] of [
+  ['en-US', 'docs/language-models/index.md', 'help/language-models/bifrost-lang-model-card.md',
+    'Business Central administrator', 'Context Tokens', "model’s context window", 'self-hosted'],
+  ['is-IS', 'i18n/is-IS/docusaurus-plugin-content-docs-language-models/current/index.md',
+    'i18n/is-IS/docusaurus-plugin-content-docs-help-language-models/current/bifrost-lang-model-card.md',
+    'Kerfisstjóri', 'Samhengistákn', 'samhengisglugga líkansins', 'sjálfhýst'],
+]) {
+  test(locale + ': kick-off assigns the published language-model administrator permission', () => {
+    const packet = read('drafts/setup-guidance/language-models/' + locale + '.md');
+    const kickoff = packet.match(/```text\n([\s\S]*?)\n```/)[1];
+    const adminLine = kickoff.split('\n').find((line) => line.startsWith(administrator));
+    assert.ok(adminLine, 'missing administrator responsibility');
+    assert.ok(adminLine.includes('BIFROST LLM ori'), 'administrator must have BIFROST LLM ori');
+    const role = locale === 'en-US' ? 'create and change language models' : 'búa til og breyta mállíkönum';
+    assert.ok(adminLine.includes(role), 'permission must cover creating and changing models');
+    const publishedPermission = read(overview).split('\n').find((line) => line.includes('`BIFROST LLM ori`'));
+    assert.ok(publishedPermission.includes(role), 'administrator role must match the published permission table');
+  });
+
+  test(locale + ': self-hosted prerequisite asks for the context window in the published field', () => {
+    const packet = read('drafts/setup-guidance/language-models/' + locale + '.md');
+    const prerequisites = packet.split('\n## ')[1];
+    const row = prerequisites.split('\n').find((line) => line.startsWith('| ') && line.includes(contextField));
+    assert.ok(row, 'missing self-hosted context-window prerequisite');
+    const cells = row.split('|').slice(1, -1).map((cell) => cell.trim());
+    assert.equal(cells.length, 5, 'prerequisite must have five columns');
+    for (const cell of cells) assert.ok(cell.startsWith('**UNCONFIRMED:**'), 'each cell must be UNCONFIRMED');
+    assert.ok(cells[0].includes(selfHosted), 'prerequisite must identify the self-hosted model');
+    assert.ok(cells[3].includes(contextWindow), 'ask for the model context window');
+    assert.ok(cells[3].includes(contextField), 'name the field used to enter the context window');
+    assert.ok(cells[4].includes(card), 'cite the published model-card help for this locale');
+    assert.ok(read(card).includes('**' + contextField + '**'), 'field caption must be published');
+  });
+}

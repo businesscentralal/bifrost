@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Language Models UNCONFIRMED setup packet (#403): add the administrator permission set and self-hosted Context Tokens prerequisite in English and Icelandic, with regression tests. No new object IDs.
+
 - Bifrost Orchestrator setup guidance packet (Refs #242, draft only): bilingual UNCONFIRMED prerequisites, kick-off, three prompts and catalogue proposals outside the published site and live catalogue. No new object IDs.
 - Bifrost Attachments setup guidance packet (Refs #242, draft only): bilingual UNCONFIRMED prerequisites, kick-off, three prompts and catalogue proposals outside the published site and live catalogue. No new object IDs.
 - Icelandic navigation (#374, promoted from #380): Notkunarskilmálar in licensing, Icelandic listing headings and sidebar labels for Foundation, Manufacturing, Orchestrator, Projects and Subscription Billing, and an Icelandic MCP release-notes sidebar label. English and Iceland DocEx/Treasury content unchanged. No new object IDs.
