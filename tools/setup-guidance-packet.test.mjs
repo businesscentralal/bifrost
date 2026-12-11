@@ -41,7 +41,7 @@ test('does not publish the What you need section on the setup help page yet', ()
   assert.equal(pageIs.includes('## Hvað þú þarft'), false);
 });
 
-for (const area of ['iceland-docex']) {
+for (const area of ['iceland-docex', 'iceland-treasury']) {
   const enA = read(`drafts/setup-guidance/${area}/en-US.md`);
   const isA = read(`drafts/setup-guidance/${area}/is-IS.md`);
   test(`accepts the ${area} draft in English and Icelandic`, () => {
@@ -59,4 +59,14 @@ test('keeps DocEx catalogue values and What you need out of the live registry an
   }
   assert.equal(read('help/iceland-docex/docex-setup.md').includes('## What you need'), false);
   assert.equal(read('i18n/is-IS/docusaurus-plugin-content-docs-help-iceland-docex/current/docex-setup.md').includes('## Hvað þú þarft'), false);
+});
+
+test('keeps Treasury proposals out of the live catalogue and setup help', () => {
+  const app = JSON.parse(read('data/apps.json')).apps.find((app) => app.name === 'Bifrost Iceland Treasury');
+  assert.ok(app);
+  for (const field of ['tryFirst', 'tryFirst_is', 'examples', 'examples_is', 'scenario', 'scenario_is', 'whatYouNeed']) {
+    assert.equal(app[field], undefined, field);
+  }
+  assert.equal(read('help/iceland-treasury/treasury-setup.md').includes('## What you need'), false);
+  assert.equal(read('i18n/is-IS/docusaurus-plugin-content-docs-help-iceland-treasury/current/treasury-setup.md').includes('## Hvað þú þarft'), false);
 });
