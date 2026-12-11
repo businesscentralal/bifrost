@@ -1,6 +1,11 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {mkdirSync, mkdtempSync, rmSync, writeFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
 import {baselineGrowthErrors, baselineGrowthViolations, findGaps, parseGuide} from './lib/example-prompts.mjs';
+import {loadBaseBaseline, resolveBaselineBaseRef} from './check-example-prompts.mjs';
 
 const page = (body) => `---\ntitle: "Document approvals"\n---\n\n${body}`;
 
@@ -134,4 +139,118 @@ test('an unreadable base compares with nothing; a missing base file is the initi
   assert.match(unread[1], /^is-IS \|/);
   assert.deepEqual(baselineGrowthViolations({status: 'absent', baseline: {}}, prior), []);
   assert.deepEqual(baselineGrowthViolations({status: 'ok', baseline: prior}, prior), []);
+});
+
+// These synchronous fixtures restore cwd and event variables even when an assertion fails.
+function withGitFixture(env, check, {singleCommit = false} = {}) {
+  const cwd = process.cwd();
+  const dir = mkdtempSync(join(tmpdir(), 'example-prompts-'));
+  const keys = ['EXAMPLE_PROMPTS_BASE_REF', 'GITHUB_BASE_REF', 'GITHUB_EVENT_NAME', 'GITHUB_REF_NAME'];
+  const saved = Object.fromEntries(keys.map((key) => [key, process.env[key]]));
+  const git = (...args) => execFileSync('git', [
+    '-c', 'user.name=Example prompts test', '-c', 'user.email=example-prompts@example.invalid',
+    '-c', 'commit.gpgsign=false', ...args,
+  ], {cwd: dir, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe']}).trim();
+  try {
+    for (const key of keys) delete process.env[key];
+    Object.assign(process.env, env);
+    git('init', '-b', 'main');
+    mkdirSync(join(dir, 'tools'));
+    writeFileSync(join(dir, 'tools/example-prompts-baseline.json'), JSON.stringify(prior));
+    git('add', '.');
+    git('commit', '-m', 'Initial main baseline');
+    if (!singleCommit) {
+      git('update-ref', 'refs/remotes/origin/main', 'HEAD');
+      git('switch', '-c', 'staging');
+      writeFileSync(join(dir, 'tools/example-prompts-baseline.json'), '{}');
+      git('commit', '-am', 'Smaller staging baseline');
+      git('update-ref', 'refs/remotes/origin/staging', 'HEAD');
+      git('switch', 'main');
+      git('commit', '--allow-empty', '-m', 'Main deployment');
+    }
+    process.chdir(dir);
+    check(git);
+  } finally {
+    process.chdir(cwd);
+    for (const key of keys) {
+      if (saved[key] === undefined) delete process.env[key];
+      else process.env[key] = saved[key];
+    }
+    rmSync(dir, {recursive: true, force: true});
+  }
+}
+
+test('main pull_request uses origin/main despite a smaller origin/staging baseline', () => {
+  withGitFixture({GITHUB_EVENT_NAME: 'pull_request', GITHUB_BASE_REF: 'main'}, () => {
+    assert.equal(resolveBaselineBaseRef(), 'origin/main');
+    assert.deepEqual(loadBaseBaseline().baseline, prior);
+  });
+});
+
+test('pull_request falls back to the named local base before a merge parent', () => {
+  withGitFixture({GITHUB_EVENT_NAME: 'pull_request', GITHUB_BASE_REF: 'main'}, (git) => {
+    git('update-ref', '-d', 'refs/remotes/origin/main');
+    assert.equal(resolveBaselineBaseRef(), 'main');
+  });
+});
+
+test('pull_request falls back to the merge first parent, never staging', () => {
+  withGitFixture({GITHUB_EVENT_NAME: 'pull_request', GITHUB_BASE_REF: 'main'}, (git) => {
+    git('switch', '-c', 'feature');
+    git('commit', '--allow-empty', '-m', 'Feature commit');
+    git('switch', 'main');
+    git('merge', '--no-ff', 'feature', '-m', 'PR merge');
+    git('switch', '--detach');
+    git('branch', '-D', 'main');
+    git('update-ref', '-d', 'refs/remotes/origin/main');
+    assert.equal(resolveBaselineBaseRef(), 'HEAD^1');
+    assert.deepEqual(loadBaseBaseline().baseline, prior);
+  });
+});
+
+test('pull_request without a readable base or merge parent does not use staging', () => {
+  withGitFixture({GITHUB_EVENT_NAME: 'pull_request', GITHUB_BASE_REF: 'missing'}, () => {
+    assert.equal(resolveBaselineBaseRef(), null);
+    assert.equal(loadBaseBaseline().status, 'unreadable');
+  });
+});
+
+for (const event of ['push', 'workflow_dispatch']) {
+  test(`${event} on main compares with HEAD^1, not origin/staging`, () => {
+    withGitFixture({GITHUB_EVENT_NAME: event, GITHUB_REF_NAME: 'main'}, () => {
+      assert.equal(resolveBaselineBaseRef(), 'HEAD^1');
+      const base = loadBaseBaseline();
+      assert.equal(base.status, 'ok');
+      assert.deepEqual(base.baseline, prior);
+      assert.deepEqual(baselineGrowthViolations(base, prior), []);
+      const grown = Object.fromEntries(Object.entries(prior).map(([key, value]) => [key, value + 1]));
+      const errors = baselineGrowthViolations(base, grown);
+      assert.equal(errors.length, 2);
+      assert.ok(errors.every((error) => /rose from 1 to 2/.test(error)));
+    });
+  });
+}
+
+test('single-commit main push has no comparison revision and remains unreadable', () => {
+  withGitFixture({GITHUB_EVENT_NAME: 'push', GITHUB_REF_NAME: 'main'}, () => {
+    assert.equal(resolveBaselineBaseRef(), null);
+    assert.equal(loadBaseBaseline().status, 'unreadable');
+    assert.equal(baselineGrowthViolations(loadBaseBaseline(), prior).length, 2);
+  }, {singleCommit: true});
+});
+
+test('explicit override wins over deployment and pull_request discovery', () => {
+  withGitFixture({EXAMPLE_PROMPTS_BASE_REF: 'origin/staging', GITHUB_EVENT_NAME: 'push', GITHUB_BASE_REF: 'main'}, () => {
+    assert.equal(resolveBaselineBaseRef(), 'origin/staging');
+    process.env.GITHUB_EVENT_NAME = 'pull_request';
+    assert.equal(resolveBaselineBaseRef(), 'origin/staging');
+  });
+});
+
+test('local runs retain remote staging then local staging discovery', () => {
+  withGitFixture({}, (git) => {
+    assert.equal(resolveBaselineBaseRef(), 'origin/staging');
+    git('update-ref', '-d', 'refs/remotes/origin/staging');
+    assert.equal(resolveBaselineBaseRef(), 'staging');
+  });
 });

@@ -69,12 +69,19 @@ function refExists(ref) {
 export function resolveBaselineBaseRef() {
   if (process.env.EXAMPLE_PROMPTS_BASE_REF) return process.env.EXAMPLE_PROMPTS_BASE_REF;
   const name = process.env.GITHUB_BASE_REF;
+  const event = process.env.GITHUB_EVENT_NAME;
   const candidates = [];
-  if (name) candidates.push(`origin/${name}`, name);
-  candidates.push('origin/staging', 'staging');
+  if (name) {
+    candidates.push(`origin/${name}`, name);
+  } else if (event === 'push' || event === 'workflow_dispatch') {
+    // A deployment compares with the branch before this commit, not another branch's baseline.
+    return refExists('HEAD^1') ? 'HEAD^1' : null;
+  } else if (!event) {
+    candidates.push('origin/staging', 'staging');
+  }
   for (const ref of candidates) if (refExists(ref)) return ref;
   // actions/checkout on pull_request leaves HEAD as the merge commit; parent 1 is the base tip.
-  if (process.env.GITHUB_EVENT_NAME === 'pull_request') {
+  if (name || event === 'pull_request') {
     try {
       const line = execFileSync('git', ['rev-list', '--parents', '-n', '1', 'HEAD'], {
         encoding: 'utf8',
