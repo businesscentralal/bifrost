@@ -40,7 +40,7 @@ Posting changes inventory and the source order. Review the posted documents befo
 
 ## Print a warehouse document as PDF
 
-Ask for `Warehouse.Document.Print` to get one warehouse pick, put-away, movement, inventory pick, inventory put-away, inventory movement, warehouse receipt, warehouse shipment, posted receipt or posted shipment as a PDF (base64). It uses the first report of the warehouse report selection in Business Central, in the language of your call. Nothing is saved: the print count (**No. Printed**) stays as it was, and any change a report makes is rolled back.
+You can get one warehouse pick, put-away, movement, inventory pick, inventory put-away, inventory movement, warehouse receipt, warehouse shipment, posted receipt or posted shipment as a PDF (base64) from the print function. It uses the first report of the warehouse report selection in Business Central, in the language of your call. Nothing is saved: the print count (**No. Printed**) stays as it was, and any change a report makes is rolled back.
 
 - You need the Bifröst read set (**BIFROST Whse - Read ori**) and read access to the document.
 - A pick, put-away or movement (also the inventory ones) also needs write access (insert, modify and delete) on Warehouse Activity Header from your own Business Central warehouse role, because Business Central's reports count prints. Without it the answer is `PermissionDenied` and nothing is rendered. The Bifröst permission sets never grant that access.
