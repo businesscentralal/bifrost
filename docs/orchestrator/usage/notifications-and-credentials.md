@@ -51,5 +51,6 @@ Ask your assistant in your own words. These prompts describe the business result
 - “Show me the saved options for the Detail Trial Balance report.”
 - “Find the reports about the chart of accounts.”
 - “Is the Telegram bot set up for this company?”
+- **Save report filters and options:** “Find the Detail Trial Balance report and give me the link to its report request preset, so that I can save my filters and options.”
 
 For the individual settings, see [Orchestrator Setup](/help/orchestrator/orchestrator-setup/). Next, [supervise a job](./job-queue-supervision.md) or [schedule a playbook](./playbooks.md#schedule-the-checked-routine) and review its notification settings before it runs.
