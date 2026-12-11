@@ -7,9 +7,9 @@ import {apps} from '../../apps';
 import registry from '../../data/apps.json';
 import RoleDemo from '../components/RoleDemo';
 
-/** Summaries come from the app registry (data/apps.json), so they are written in one place. */
-const registrySummaries: Record<string, string> = Object.fromEntries(
-  (registry as {apps: {name: string; summary: string}[]}).apps.map((entry) => [entry.name, entry.summary]),
+/** Summaries and logos share the same app registry as the catalogue. */
+const registryApps = Object.fromEntries(
+  registry.apps.map((entry) => [entry.name, entry]),
 );
 
 const fallbackSummaries: Record<string, string> = {
@@ -17,10 +17,12 @@ const fallbackSummaries: Record<string, string> = {
 };
 
 function AppCard({id, title, appName}: {id: string; title: string; appName: string}): ReactNode {
-  const summary = registrySummaries[appName] ?? fallbackSummaries[id];
+  const app = registryApps[appName];
+  const summary = app?.summary ?? fallbackSummaries[id];
+  const logo = app?.links.logo?.replace(/^static\//, '') || `img/apps/${id}.png`;
   return (
     <Link className="bifrostCard" to={`/${id}/`}>
-      <img src={useBaseUrl(`img/apps/${id}.png`)} alt="" role="presentation" />
+      <img src={useBaseUrl(logo)} alt="" role="presentation" />
       <h3>{title}</h3>
       <p>{summary}</p>
     </Link>

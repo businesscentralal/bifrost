@@ -54,6 +54,7 @@ Meðhöndlaðu tengdar skrár í gegnum viðhengjaferlið. Ef heiti þeirra er b
 - Hvaða geymslutengingu á að nota fyrir nýtt sýnishornsviðhengi?
 - Eru einhverjar skrár þegar í tengingunni?
 - Hvað gerist ef mappan sem er nefnd er utan tengingarinnar?
+- **Bæta við skrá og athuga hana:** “Færðu viðhengið GUIDE-ATT-1.txt á sölureikningi GUIDE-ATT-INV í geymslutenginguna GUIDE-TEST og segðu mér hvort innihaldið hafi verið vistað.”
 
 ## Næsta skref {#next-step}
 

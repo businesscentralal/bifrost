@@ -1,11 +1,10 @@
 import {test} from 'node:test';
-import assert from 'node:assert/strict';
-import {execFileSync} from 'node:child_process';
-import {mkdirSync, mkdtempSync, rmSync, writeFileSync} from 'node:fs';
+import {execFileSync, spawnSync} from 'node:child_process';
+import {mkdtempSync, rmSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
+import assert from 'node:assert/strict';
 import {baselineGrowthErrors, baselineGrowthViolations, findGaps, parseGuide} from './lib/example-prompts.mjs';
-import {loadBaseBaseline, resolveBaselineBaseRef} from './check-example-prompts.mjs';
 
 const page = (body) => `---\ntitle: "Document approvals"\n---\n\n${body}`;
 
@@ -141,116 +140,93 @@ test('an unreadable base compares with nothing; a missing base file is the initi
   assert.deepEqual(baselineGrowthViolations({status: 'ok', baseline: prior}, prior), []);
 });
 
-// These synchronous fixtures restore cwd and event variables even when an assertion fails.
-function withGitFixture(env, check, {singleCommit = false} = {}) {
-  const cwd = process.cwd();
-  const dir = mkdtempSync(join(tmpdir(), 'example-prompts-'));
-  const keys = ['EXAMPLE_PROMPTS_BASE_REF', 'GITHUB_BASE_REF', 'GITHUB_EVENT_NAME', 'GITHUB_REF_NAME'];
-  const saved = Object.fromEntries(keys.map((key) => [key, process.env[key]]));
-  const git = (...args) => execFileSync('git', [
-    '-c', 'user.name=Example prompts test', '-c', 'user.email=example-prompts@example.invalid',
-    '-c', 'commit.gpgsign=false', ...args,
-  ], {cwd: dir, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe']}).trim();
-  try {
-    for (const key of keys) delete process.env[key];
-    Object.assign(process.env, env);
-    git('init', '-b', 'main');
-    mkdirSync(join(dir, 'tools'));
-    writeFileSync(join(dir, 'tools/example-prompts-baseline.json'), JSON.stringify(prior));
-    git('add', '.');
-    git('commit', '-m', 'Initial main baseline');
-    if (!singleCommit) {
-      git('update-ref', 'refs/remotes/origin/main', 'HEAD');
-      git('switch', '-c', 'staging');
-      writeFileSync(join(dir, 'tools/example-prompts-baseline.json'), '{}');
-      git('commit', '-am', 'Smaller staging baseline');
-      git('update-ref', 'refs/remotes/origin/staging', 'HEAD');
-      git('switch', 'main');
-      git('commit', '--allow-empty', '-m', 'Main deployment');
-    }
-    process.chdir(dir);
-    check(git);
-  } finally {
-    process.chdir(cwd);
-    for (const key of keys) {
-      if (saved[key] === undefined) delete process.env[key];
-      else process.env[key] = saved[key];
-    }
-    rmSync(dir, {recursive: true, force: true});
+// Use isolated real repositories so branch discovery exercises Git refs and merge parents.
+const checkerUrl = new URL('./check-example-prompts.mjs', import.meta.url).href;
+function gitFixture(t) {
+  const cwd = mkdtempSync(join(tmpdir(), 'example-prompts-'));
+  t.after(() => rmSync(cwd, {recursive: true, force: true}));
+  const git = (...args) => execFileSync('git', args, {cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe']}).trim();
+  git('init', '--initial-branch=main');
+  git('-c', 'user.name=Test', '-c', 'user.email=test@example.invalid', 'commit', '--allow-empty', '-m', 'initial');
+  git('update-ref', 'refs/remotes/origin/main', 'HEAD');
+  git('update-ref', 'refs/remotes/origin/staging', 'HEAD');
+  const run = (env = {}, script = `import {resolveBaselineBaseRef} from ${JSON.stringify(checkerUrl)}; console.log(JSON.stringify(resolveBaselineBaseRef()));`) => spawnSync(process.execPath, ['--input-type=module', '-e', script], {
+    cwd, encoding: 'utf8',
+    env: {...process.env, EXAMPLE_PROMPTS_BASE_REF: '', GITHUB_ACTIONS: 'true', GITHUB_EVENT_NAME: '', GITHUB_BASE_REF: '', GITHUB_REF_NAME: '', ...env},
+  });
+  const resolve = (env) => {
+    const result = run(env);
+    assert.equal(result.status, 0, result.stderr);
+    return JSON.parse(result.stdout);
+  };
+  return {cwd, git, run, resolve};
+}
+
+test('push to main selects main even when staging exists', (t) => {
+  const {resolve} = gitFixture(t);
+  assert.equal(resolve({GITHUB_EVENT_NAME: 'push', GITHUB_REF_NAME: 'main'}), 'origin/main');
+});
+
+test('PRs into main and staging select their target branch', (t) => {
+  const {resolve} = gitFixture(t);
+  for (const name of ['main', 'staging']) {
+    assert.equal(resolve({GITHUB_EVENT_NAME: 'pull_request', GITHUB_BASE_REF: name, GITHUB_REF_NAME: '402/merge'}), `origin/${name}`);
   }
-}
-
-test('main pull_request uses origin/main despite a smaller origin/staging baseline', () => {
-  withGitFixture({GITHUB_EVENT_NAME: 'pull_request', GITHUB_BASE_REF: 'main'}, () => {
-    assert.equal(resolveBaselineBaseRef(), 'origin/main');
-    assert.deepEqual(loadBaseBaseline().baseline, prior);
-  });
 });
 
-test('pull_request falls back to the named local base before a merge parent', () => {
-  withGitFixture({GITHUB_EVENT_NAME: 'pull_request', GITHUB_BASE_REF: 'main'}, (git) => {
-    git('update-ref', '-d', 'refs/remotes/origin/main');
-    assert.equal(resolveBaselineBaseRef(), 'main');
-  });
+test('an explicit override wins over PR and push discovery', (t) => {
+  const {resolve} = gitFixture(t);
+  for (const event of ['push', 'pull_request']) {
+    assert.equal(resolve({EXAMPLE_PROMPTS_BASE_REF: 'HEAD', GITHUB_EVENT_NAME: event, GITHUB_BASE_REF: 'staging', GITHUB_REF_NAME: 'main'}), 'HEAD');
+  }
 });
 
-test('pull_request falls back to the merge first parent, never staging', () => {
-  withGitFixture({GITHUB_EVENT_NAME: 'pull_request', GITHUB_BASE_REF: 'main'}, (git) => {
-    git('switch', '-c', 'feature');
-    git('commit', '--allow-empty', '-m', 'Feature commit');
-    git('switch', 'main');
-    git('merge', '--no-ff', 'feature', '-m', 'PR merge');
-    git('switch', '--detach');
-    git('branch', '-D', 'main');
-    git('update-ref', '-d', 'refs/remotes/origin/main');
-    assert.equal(resolveBaselineBaseRef(), 'HEAD^1');
-    assert.deepEqual(loadBaseBaseline().baseline, prior);
-  });
+test('push and dispatch into staging select staging', (t) => {
+  const {resolve} = gitFixture(t);
+  for (const event of ['push', 'workflow_dispatch']) {
+    assert.equal(resolve({GITHUB_EVENT_NAME: event, GITHUB_REF_NAME: 'staging'}), 'origin/staging');
+  }
 });
 
-test('pull_request without a readable base or merge parent does not use staging', () => {
-  withGitFixture({GITHUB_EVENT_NAME: 'pull_request', GITHUB_BASE_REF: 'missing'}, () => {
-    assert.equal(resolveBaselineBaseRef(), null);
-    assert.equal(loadBaseBaseline().status, 'unreadable');
-  });
+test('a local branch ref works when its remote ref is not fetched', (t) => {
+  const {git, resolve} = gitFixture(t);
+  git('update-ref', '-d', 'refs/remotes/origin/main');
+  assert.equal(resolve({GITHUB_EVENT_NAME: 'push', GITHUB_REF_NAME: 'main'}), 'main');
 });
 
-for (const event of ['push', 'workflow_dispatch']) {
-  test(`${event} on main compares with HEAD^1, not origin/staging`, () => {
-    withGitFixture({GITHUB_EVENT_NAME: event, GITHUB_REF_NAME: 'main'}, () => {
-      assert.equal(resolveBaselineBaseRef(), 'HEAD^1');
-      const base = loadBaseBaseline();
-      assert.equal(base.status, 'ok');
-      assert.deepEqual(base.baseline, prior);
-      assert.deepEqual(baselineGrowthViolations(base, prior), []);
-      const grown = Object.fromEntries(Object.entries(prior).map(([key, value]) => [key, value + 1]));
-      const errors = baselineGrowthViolations(base, grown);
-      assert.equal(errors.length, 2);
-      assert.ok(errors.every((error) => /rose from 1 to 2/.test(error)));
-    });
-  });
-}
-
-test('single-commit main push has no comparison revision and remains unreadable', () => {
-  withGitFixture({GITHUB_EVENT_NAME: 'push', GITHUB_REF_NAME: 'main'}, () => {
-    assert.equal(resolveBaselineBaseRef(), null);
-    assert.equal(loadBaseBaseline().status, 'unreadable');
-    assert.equal(baselineGrowthViolations(loadBaseBaseline(), prior).length, 2);
-  }, {singleCommit: true});
+test('a PR merge checkout falls back to its first parent', (t) => {
+  const {git, resolve} = gitFixture(t);
+  git('checkout', '-b', 'feature');
+  git('-c', 'user.name=Test', '-c', 'user.email=test@example.invalid', 'commit', '--allow-empty', '-m', 'feature');
+  git('checkout', 'main');
+  git('-c', 'user.name=Test', '-c', 'user.email=test@example.invalid', 'merge', '--no-ff', 'feature', '-m', 'PR merge');
+  assert.equal(resolve({GITHUB_EVENT_NAME: 'pull_request', GITHUB_BASE_REF: 'unfetched'}), 'HEAD^1');
 });
 
-test('explicit override wins over deployment and pull_request discovery', () => {
-  withGitFixture({EXAMPLE_PROMPTS_BASE_REF: 'origin/staging', GITHUB_EVENT_NAME: 'push', GITHUB_BASE_REF: 'main'}, () => {
-    assert.equal(resolveBaselineBaseRef(), 'origin/staging');
-    process.env.GITHUB_EVENT_NAME = 'pull_request';
-    assert.equal(resolveBaselineBaseRef(), 'origin/staging');
-  });
+test('local discovery uses the current upstream, never an unrelated staging ref', (t) => {
+  const {git, resolve} = gitFixture(t);
+  git('config', 'branch.main.remote', '.');
+  git('config', 'branch.main.merge', 'refs/remotes/origin/main');
+  assert.equal(resolve({GITHUB_ACTIONS: ''}), 'origin/main');
+  git('config', '--unset', 'branch.main.merge');
+  assert.equal(resolve({GITHUB_ACTIONS: ''}), null);
 });
 
-test('local runs retain remote staging then local staging discovery', () => {
-  withGitFixture({}, (git) => {
-    assert.equal(resolveBaselineBaseRef(), 'origin/staging');
-    git('update-ref', '-d', 'refs/remotes/origin/staging');
-    assert.equal(resolveBaselineBaseRef(), 'staging');
-  });
+test('CI without a readable comparison fails clearly even with an empty baseline', (t) => {
+  const {cwd, run} = gitFixture(t);
+  writeFileSync(join(cwd, 'apps.ts'), 'export const apps = []; export const crossAppInstances = [];');
+  const script = `process.argv[1] = ${JSON.stringify(new URL('./check-example-prompts.mjs', import.meta.url).pathname)}; await import(${JSON.stringify(checkerUrl)});`;
+  for (const env of [{}, {GITHUB_REF_NAME: 'unfetched'}, {EXAMPLE_PROMPTS_BASE_REF: 'missing'}]) {
+    const result = run(env, script);
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, /base copy cannot be read.*Set EXAMPLE_PROMPTS_BASE_REF/);
+    assert.doesNotMatch(result.stdout, /Comparing with nothing/);
+  }
+});
+
+test('a readable base without a baseline remains an initial snapshot', (t) => {
+  const {run} = gitFixture(t);
+  const result = run({}, `import {loadBaseBaseline} from ${JSON.stringify(checkerUrl)}; console.log(JSON.stringify(loadBaseBaseline('origin/main')));`);
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(JSON.parse(result.stdout).status, 'absent');
 });
