@@ -15,7 +15,7 @@ These notes help administrators, support staff and CSP partners review what the 
 ### Initial capabilities
 
 - Access only for support and CSP users: users with `BIFROST CSP ori` or `BIFROST CSPFull ori`, and users with `SUPER` for all companies. Everyone else does not see the operations, and a direct call is refused.
-- Direct reads that change nothing: a user's effective permissions with their sources, the environment and its installed apps, companies, features, retention policies and licenses, job queue entries and log entries with stalled-job hints, active sessions, database locks, missing-index suggestions and the status of a change request.
+- Direct reads that change nothing: a user's effective permissions with their sources, the environment and its installed apps, companies, features, retention policies and licenses, active sessions, database locks, missing-index suggestions and the status of a change request.
 - Change requests for users and permissions: add or remove a permission set, enable or disable a user, change a user's settings, copy permission sets and settings from a template user, and bulk changes. A prepared request returns a link and changes nothing.
 - Review and apply in Business Central on the **CSP Change Confirmation** page and the **CSP Change Requests** list: **Validate** shows each value before and after, then **Apply**, **Reject** or **Cancel Request**.
 - A request expires after 60 minutes, is used once and is refused when the user or permissions changed after it was prepared. It is applied with the permissions of the person who applies it.

@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- CSP docs, English and Icelandic: remove the job queue reads and the job queue troubleshooting step from the overview, listing, release notes and user scenarios, because Bifröst CSP no longer handles the job queue (Refs businesscentralal/bc-origo-bifrost-csp#80; job queue supervision is in Orchestrator). No new object IDs.
 - Add English and Icelandic session approval chapters, labelled example prompts and links from assistant connection, company setup, Setup Mode and approval field help (#409). No new object IDs.
 
 - Dimensions usage guides, English and Icelandic: every assistant step now has a labelled example prompt (the bold label contains the section heading). The known-gap baseline drops those twelve entries. No new object IDs.

@@ -40,7 +40,6 @@ A read returns data and writes nothing. It runs with the caller's own permission
 
 - **Users and permissions:** a user's effective permissions in a company, for every object or for one object. For one object you also see where each right comes from: a permission set, a security group, an inherent permission or the user's license.
 - **Environment:** the Business Central version and hosting, installed apps with their dependencies, companies, features and their data update status, retention policies, and licenses with the number of assigned users.
-- **Job queue:** job queue entries with owner, schedule, last run and errors, and recent log entries. A job that looks stalled or missed is flagged. The flag is a hint, not proof that the session has stopped.
 - **Diagnostics:** active sessions, current database locks and the missing-index suggestions from Business Central. No session is stopped, no lock is released and no index is created. SQL statements and locked record values are not shown.
 - **Change requests:** the status of a prepared change request.
 
