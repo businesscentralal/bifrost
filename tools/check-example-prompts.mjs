@@ -71,7 +71,12 @@ export function resolveBaselineBaseRef() {
   const name = process.env.GITHUB_BASE_REF;
   const candidates = [];
   if (name) candidates.push(`origin/${name}`, name);
-  candidates.push('origin/staging', 'staging');
+  // push, dispatch and schedule runs have no base branch: the previous revision of the
+  // pushed branch is the base. Comparing with staging would fail the main deployment.
+  const event = process.env.GITHUB_EVENT_NAME;
+  const branchEvent = Boolean(event) && event !== 'pull_request' && event !== 'pull_request_target';
+  if (!name && branchEvent) candidates.push('HEAD^1');
+  else candidates.push('origin/staging', 'staging');
   for (const ref of candidates) if (refExists(ref)) return ref;
   // actions/checkout on pull_request leaves HEAD as the merge commit; parent 1 is the base tip.
   if (process.env.GITHUB_EVENT_NAME === 'pull_request') {

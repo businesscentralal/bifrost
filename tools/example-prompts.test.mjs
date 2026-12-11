@@ -135,3 +135,42 @@ test('an unreadable base compares with nothing; a missing base file is the initi
   assert.deepEqual(baselineGrowthViolations({status: 'absent', baseline: {}}, prior), []);
   assert.deepEqual(baselineGrowthViolations({status: 'ok', baseline: prior}, prior), []);
 });
+
+test('en-US: one prompt cannot satisfy two sections whose headings overlap', () => {
+  const source = page('## Review\n\n1. Ask the assistant to review the entries.\n\n## Final review\n\n1. Ask the assistant to run the final review.\n\n## Example prompts\n\n- **Final review:** “Run the final review.”\n');
+  assert.deepEqual(findGaps(source, 'en-US').map(({heading, steps, prompts}) => ({heading, steps, prompts})), [
+    {heading: 'Review', steps: 1, prompts: 0},
+  ]);
+});
+
+test('is-IS: one prompt cannot satisfy two sections whose headings overlap', () => {
+  const source = page('## Yfirferð\n\n1. Biddu aðstoðina að yfirfara færslurnar.\n\n## Lokaúttekt og yfirferð\n\n1. Biddu aðstoðina að gera lokayfirferð.\n\n## Dæmi um fyrirmæli\n\n- **Lokaúttekt og yfirferð:** „Gerðu lokayfirferð.“\n');
+  assert.deepEqual(findGaps(source, 'is-IS').map(({heading, steps, prompts}) => ({heading, steps, prompts})), [
+    {heading: 'Yfirferð', steps: 1, prompts: 0},
+  ]);
+});
+
+test('overlapping headings each pass with their own prompt', () => {
+  const source = page('## Review\n\n1. Ask the assistant to review the entries.\n\n## Final review\n\n1. Ask the assistant to run the final review.\n\n## Example prompts\n\n- **Review:** “Review the entries.”\n- **Final review:** “Run the final review.”\n');
+  assert.deepEqual(findGaps(source, 'en-US'), []);
+});
+
+test('push to main resolves the previous revision, never staging; pull_request keeps its base', async () => {
+  const {resolveBaselineBaseRef} = await import('./check-example-prompts.mjs');
+  const keep = {...process.env};
+  try {
+    delete process.env.EXAMPLE_PROMPTS_BASE_REF;
+    delete process.env.GITHUB_BASE_REF;
+    process.env.GITHUB_EVENT_NAME = 'push';
+    process.env.GITHUB_REF = 'refs/heads/main';
+    assert.equal(resolveBaselineBaseRef(), 'HEAD^1');
+    process.env.GITHUB_EVENT_NAME = 'workflow_dispatch';
+    assert.equal(resolveBaselineBaseRef(), 'HEAD^1');
+    process.env.GITHUB_EVENT_NAME = 'pull_request';
+    process.env.GITHUB_BASE_REF = 'main';
+    assert.match(resolveBaselineBaseRef() ?? '', /main/);
+  } finally {
+    for (const key of Object.keys(process.env)) if (!(key in keep)) delete process.env[key];
+    Object.assign(process.env, keep);
+  }
+});
