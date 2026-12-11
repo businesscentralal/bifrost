@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Language Models UNCONFIRMED setup packet (#403): add the administrator permission set and self-hosted Context Tokens prerequisite in English and Icelandic, with regression tests. No new object IDs.
 - Dimensions usage guides, English and Icelandic: every assistant step now has a labelled example prompt (the bold label contains the section heading), promoted from staging #391. The example-prompt check runs in `npm run build`, and the twelve filled Dimensions gaps are not in the baseline. No new object IDs.
 
 - Bifrost Orchestrator setup guidance packet (Refs #242, draft only): bilingual UNCONFIRMED prerequisites, kick-off, three prompts and catalogue proposals outside the published site and live catalogue. No new object IDs.
