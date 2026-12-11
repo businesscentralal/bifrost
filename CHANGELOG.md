@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Add English and Icelandic session approval chapters, labelled example prompts and links from assistant connection, company setup, Setup Mode and approval field help (#409). No new object IDs.
+
 - Dimensions usage guides, English and Icelandic: every assistant step now has a labelled example prompt (the bold label contains the section heading). The known-gap baseline drops those twelve entries. No new object IDs.
 
 - Project billing guide, Icelandic: the planning-lines screenshots before and after invoicing are retaken in the Icelandic Business Central client (language and region Icelandic) with fresh synthetic data (Refs core#1778). No new object IDs.
