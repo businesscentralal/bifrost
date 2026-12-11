@@ -66,8 +66,10 @@ If background processing is unavailable, use a smaller selection and review its 
 
 Replace the document number, dimension and value with your own selection. Review the preview before asking for the correction.
 
-- “Find the G/L entries for document GUIDE-D31 that are missing the GUIDEAREA dimension.”
-- “Preview adding GUIDEAREA value NORTH to those entries. The reason is to allocate the training expense to the correct area.”
-- “Run the correction I just reviewed, with the same entries, dimension value and reason.”
+- **Before you start:** “Show the dimension correction setup for this company: whether a reason is required, which dimensions are blocked and when corrections run in the background.”
+- **Find entries with a missing or wrong dimension:** “Find the G/L entries for document GUIDE-D31 that are missing the GUIDEAREA dimension.”
+- **Preview the correction:** “Preview adding GUIDEAREA value NORTH to those entries. The reason is to allocate the training expense to the correct area.”
+- **Run it and follow progress:** “Run the correction I just reviewed, with the same entries, dimension value and reason.”
+- **Check the result and correction history:** “Show the correction history for the GUIDE-D31 correction I just ran, with its lines: the status, reason, row counts and the old and new dimensions on each line.”
 
 If the result needs to be reversed, continue with [Undo a dimension correction](./undo-correction.md). For the wider scope and limitations, see the [Dimensions overview](../index.md).

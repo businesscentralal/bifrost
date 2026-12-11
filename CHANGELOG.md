@@ -2,12 +2,15 @@
 
 ## [Unreleased]
 
+- Dimensions usage guides, English and Icelandic: every assistant step now has a labelled example prompt (the bold label contains the section heading). The known-gap baseline drops those twelve entries. No new object IDs.
+
 - Project billing guide, Icelandic: the planning-lines screenshots before and after invoicing are retaken in the Icelandic Business Central client (language and region Icelandic) with fresh synthetic data (Refs core#1778). No new object IDs.
 - Service Management service-orders guide: labelled example prompts for converting the quote, releasing, previewing posting, lending and receiving a loaner and previewing a price adjustment, in English and Icelandic; the filled gaps leave tools/example-prompts-baseline.json (#359). No new object IDs.
 - Icelandic site: the Terms of Use sidebar label reads Notkunarskilmálar, the "Products your app works with" heading is Vörur sem forritið vinnur með on five listing pages, the Listing and User scenarios sidebar labels are Icelandic, and the MCP release notes sidebar label is Icelandic while its release-note content stays in English (English unchanged; Iceland DocEx and Iceland Treasury untouched). No new object IDs.
 - Replace the Subscription Billing placeholder tiles for CSP, Dimensions, Manufacturing, Quality Management, Service Management, Shopify, Subcontracting and Sustainability with their own app labels. Restore the template-made ODBC tile and its catalogue logo reference. Shared by English and Icelandic catalogue and home-page cards (#344). No new objects.
 - Added a bilingual Foundation reference for ledger and posted-document edits, approval and released-document limits, and field access, with tested example prompts and links from the four related process guides.
 - Added app-specific guidance for attachment fields, service and production state, project links and time sheets, inventory costs and reservations, and subscription contract currency. No Business Central objects or IDs added.
+- Home page app cards in English and Icelandic use the registry logo, matching the catalogue, with the app-ID image as a fallback when no logo is set. Fixes the missing ODBC image without changing any image files. No new object IDs.
 - Clarify ODBC sources, access limits, connection-string encryption, setup validation and database detection in English and Icelandic, with a labelled example prompt for each assistant step. No new object IDs.
 
 - `npm run build` now also runs the link check, structure check, locale-path unit tests and the rendered cross-locale link check, so the main deploy build fails on a link to the other locale (apps-page docs buttons, issue #334). No new object IDs.
