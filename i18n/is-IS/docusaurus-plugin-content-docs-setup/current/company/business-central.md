@@ -117,6 +117,6 @@ fólk getur tengt aðstoðarmenn sem þú hefur ekki valið. Opnaðu notanda til
 
 ![Bifröst uppsetning notanda](/img/guides/is-is/user-setup-card.png)
 
-Sjá [Samþykkja uppruna setu](/help/foundation/session-source-approval/).
+Sjá skrefin í [Samþykktu setu aðstoðarmannsins](/foundation/session-approval/) og [reithjálp samþykkissíðunnar](/help/foundation/session-source-approval/).
 
 **Næst:** [Skref 3: Samþykktu einu sinni fyrir fyrirtækið](/setup/consent/)
