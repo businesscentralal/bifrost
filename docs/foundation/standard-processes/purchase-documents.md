@@ -13,6 +13,7 @@ Replace the example vendor and item names with your own. The second and third pr
 - “Create a purchase order for Docs Test Vendor for two units of Docs Test Item at a unit cost of 10 in local currency. Leave it unposted.”
 - “Show me the lines and total including VAT on the purchase order you just created.”
 - “We need three units of Docs Test Item. Compare that with the order and tell me how many more we need to order. Leave the order unchanged.”
+- **Create and edit:** “Create a purchase order for vendor GUIDE-357-V with two units of item GUIDE-357-I at a unit cost of 10 in local currency. Leave it unposted.”
 
 ## Create and edit
 
