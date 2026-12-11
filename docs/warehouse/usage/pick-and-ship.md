@@ -38,6 +38,14 @@ If no pick can be created, check that stock is available in an eligible bin and 
 
 Posting changes inventory and the source order. Review the posted documents before repeating an operation after an interruption. If only part of the order shipped, continue from the remaining outstanding quantity.
 
+## Print a warehouse document as PDF
+
+Ask for `Warehouse.Document.Print` to get one warehouse pick, put-away, movement, inventory pick, inventory put-away, inventory movement, warehouse receipt, warehouse shipment, posted receipt or posted shipment as a PDF (base64). It uses the first report of the warehouse report selection in Business Central, in the language of your call. Nothing is saved: the print count (**No. Printed**) stays as it was, and any change a report makes is rolled back.
+
+- You need the Bifröst read set (**BIFROST Whse - Read ori**) and read access to the document.
+- A pick, put-away or movement (also the inventory ones) also needs write access (insert, modify and delete) on Warehouse Activity Header from your own Business Central warehouse role, because Business Central's reports count prints. Without it the answer is `PermissionDenied` and nothing is rendered. The Bifröst permission sets never grant that access.
+- Registered activities are not printed.
+
 ## Example prompts
 
 Ask your assistant in your own words. Replace the example location and document numbers with your own. Check the target record before requesting a change. These examples use an open, unposted document.

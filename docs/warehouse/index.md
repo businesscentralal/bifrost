@@ -31,6 +31,8 @@ and put-aways, their registered and posted documents, and bin contents.
 - **Pick goods.** Create the pick for a warehouse shipment and register it when the goods are picked.
 - **Ship goods.** Create warehouse shipments from released sales orders and transfer orders, preview the
   posting and post the shipment, with or without invoicing the sales order.
+- **Print documents.** Get a warehouse pick, put-away, movement, receipt, shipment or posted document as a
+  PDF through the warehouse report selection, without changing the print count.
 
 ## Capabilities
 
