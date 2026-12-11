@@ -68,13 +68,13 @@ function refExists(ref) {
 /** Base branch for the shrink-only check. EXAMPLE_PROMPTS_BASE_REF overrides discovery. */
 export function resolveBaselineBaseRef() {
   if (process.env.EXAMPLE_PROMPTS_BASE_REF) return process.env.EXAMPLE_PROMPTS_BASE_REF;
-  const name = process.env.GITHUB_BASE_REF;
-  const candidates = [];
-  if (name) candidates.push(`origin/${name}`, name);
-  candidates.push('origin/staging', 'staging');
-  for (const ref of candidates) if (refExists(ref)) return ref;
+  const isPullRequest = Boolean(process.env.GITHUB_BASE_REF) || process.env.GITHUB_EVENT_NAME === 'pull_request';
+  const name = isPullRequest ? process.env.GITHUB_BASE_REF : process.env.GITHUB_REF_NAME;
+  if (name) {
+    for (const ref of [`origin/${name}`, name]) if (refExists(ref)) return ref;
+  }
   // actions/checkout on pull_request leaves HEAD as the merge commit; parent 1 is the base tip.
-  if (process.env.GITHUB_EVENT_NAME === 'pull_request') {
+  if (isPullRequest) {
     try {
       const line = execFileSync('git', ['rev-list', '--parents', '-n', '1', 'HEAD'], {
         encoding: 'utf8',
@@ -86,13 +86,24 @@ export function resolveBaselineBaseRef() {
       /* not a merge checkout */
     }
   }
+  if (!isPullRequest && !name && process.env.GITHUB_ACTIONS !== 'true') {
+    try {
+      const upstream = execFileSync('git', ['rev-parse', '--abbrev-ref', '--symbolic-full-name', '@{upstream}'], {
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'pipe'],
+      }).trim();
+      if (refExists(upstream)) return upstream;
+    } catch {
+      /* no local upstream */
+    }
+  }
   return null;
 }
 
 /**
  * Read the base branch's baseline. status `absent` means the commit exists and the file does not
- * (the initial snapshot). status `unreadable` means the revision could not be read; callers compare
- * with nothing rather than pass silently.
+ * (the initial snapshot). status `unreadable` means the revision could not be read; CI fails
+ * explicitly, while local checks compare with nothing rather than pass silently.
  */
 export function loadBaseBaseline(ref = resolveBaselineBaseRef()) {
   if (!ref || !refExists(ref)) {
@@ -145,7 +156,12 @@ function main() {
   if (baseLoad.status === 'absent') {
     console.log(`check-example-prompts: no ${BASELINE} on ${baseLoad.ref}. Comparing with nothing: this is the initial baseline, not a gain against a previous list.`);
   } else if (baseLoad.status === 'unreadable') {
-    console.log(`check-example-prompts: base copy cannot be read (${baseLoad.ref}: ${baseLoad.detail}). Comparing with nothing.`);
+    const detail = `base copy cannot be read (${baseLoad.ref}: ${baseLoad.detail})`;
+    if (process.env.GITHUB_ACTIONS === 'true') {
+      errors.push(`${detail}. Set EXAMPLE_PROMPTS_BASE_REF or fetch the branch being built or targeted.`);
+    } else {
+      console.log(`check-example-prompts: ${detail}. Comparing with nothing.`);
+    }
   } else {
     console.log(`check-example-prompts: baseline compared with ${baseLoad.ref}:${BASELINE} (${Object.keys(baseLoad.baseline).length} prior entries).`);
   }
