@@ -14,7 +14,7 @@ description: "Samþykktu setu aðstoðarmanns í Business Central, kynntu þér 
 
 ## Veldu sjálfvirkt eða handvirkt samþykki {#choose-approval}
 
-Stjórnandi opnar **Uppsetning Bifröst › Notandauppsetning**, velur notandann og opnar uppsetningu hans. Stilltu **Tegund samþykktar** eftir því hvaða fyrirkomulag á að gilda:
+Stjórnandi opnar **Uppsetning Bifröst › Uppsetning notenda**, velur notandann og opnar uppsetningu hans. Stilltu **Tegund samþykktar** eftir því hvaða fyrirkomulag á að gilda:
 
 | Tegund samþykktar | Hvað gerist með nýjan uppruna |
 | --- | --- |
