@@ -28,6 +28,8 @@
 
 ### Documentation
 
+- Foundation process guides: labelled English and Icelandic example prompts for requesting approval, preparing an email draft, creating purchase and sales documents, and getting a posted sales invoice PDF. No new object IDs.
+
 - What-you-need table: the is-IS render now links Bifröst docs destinations to their is-is pages (Microsoft links unchanged). Refs #242.
 - Attachments usage guide: align Icelandic heading anchors with English, clarify the illustrated verification connection and crop screenshots to the relevant page content. No objects added.
 
