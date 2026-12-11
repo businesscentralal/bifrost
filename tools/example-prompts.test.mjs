@@ -230,3 +230,22 @@ test('a readable base without a baseline remains an initial snapshot', (t) => {
   assert.equal(result.status, 0, result.stderr);
   assert.equal(JSON.parse(result.stdout).status, 'absent');
 });
+
+test('en-US: one prompt cannot satisfy two sections whose headings overlap', () => {
+  const source = page('## Review\n\n1. Ask the assistant to review the entries.\n\n## Final review\n\n1. Ask the assistant to run the final review.\n\n## Example prompts\n\n- **Final review:** “Run the final review.”\n');
+  assert.deepEqual(findGaps(source, 'en-US').map(({heading, steps, prompts}) => ({heading, steps, prompts})), [
+    {heading: 'Review', steps: 1, prompts: 0},
+  ]);
+});
+
+test('is-IS: one prompt cannot satisfy two sections whose headings overlap', () => {
+  const source = page('## Yfirferð\n\n1. Biddu aðstoðina að yfirfara færslurnar.\n\n## Lokaúttekt og yfirferð\n\n1. Biddu aðstoðina að gera lokayfirferð.\n\n## Dæmi um fyrirmæli\n\n- **Lokaúttekt og yfirferð:** „Gerðu lokayfirferð.“\n');
+  assert.deepEqual(findGaps(source, 'is-IS').map(({heading, steps, prompts}) => ({heading, steps, prompts})), [
+    {heading: 'Yfirferð', steps: 1, prompts: 0},
+  ]);
+});
+
+test('overlapping headings each pass with their own prompt', () => {
+  const source = page('## Review\n\n1. Ask the assistant to review the entries.\n\n## Final review\n\n1. Ask the assistant to run the final review.\n\n## Example prompts\n\n- **Review:** “Review the entries.”\n- **Final review:** “Run the final review.”\n');
+  assert.deepEqual(findGaps(source, 'en-US'), []);
+});
