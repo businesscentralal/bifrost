@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Home page app cards in English and Icelandic use the registry logo, matching the catalogue, with the app-ID image as a fallback when no logo is set. Fixes the missing ODBC image without changing any image files (#373, promoted from #377). No new object IDs.
 - Language Models UNCONFIRMED setup packet (#403): add the administrator permission set and self-hosted Context Tokens prerequisite in English and Icelandic, with regression tests. No new object IDs.
 
 - Bifrost Orchestrator setup guidance packet (Refs #242, draft only): bilingual UNCONFIRMED prerequisites, kick-off, three prompts and catalogue proposals outside the published site and live catalogue. No new object IDs.
