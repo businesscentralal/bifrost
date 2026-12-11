@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Session approval guide, English and Icelandic (#409, promoted from #411): explain approval policies, the approval steps, permissions, callers, Setup Mode, withdrawal limits and troubleshooting, with example prompts and links from assistant connection, company setup and field help. Icelandic approval options use the app captions. No new object IDs.
+
 - Home page app cards in English and Icelandic use the registry logo, matching the catalogue, with the app-ID image as a fallback when no logo is set. Fixes the missing ODBC image without changing any image files (#373, promoted from #377). No new object IDs.
 - Language Models UNCONFIRMED setup packet (#403): add the administrator permission set and self-hosted Context Tokens prerequisite in English and Icelandic, with regression tests. No new object IDs.
 - Dimensions usage guides, English and Icelandic: every assistant step now has a labelled example prompt (the bold label contains the section heading), promoted from staging #391. The example-prompt check runs in `npm run build`, and the twelve filled Dimensions gaps are not in the baseline. No new object IDs.

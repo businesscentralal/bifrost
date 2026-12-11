@@ -12,6 +12,8 @@ This page is for the Bifröst administrator who wants an AI assistant to help se
 turn **Setup Mode** on for a limited time, you know which setup tables it opens and which checks stay in force, and you
 can end it again.
 
+See [Approve your assistant's session](/foundation/session-approval/) to get an approval link, check the source and approve it in Business Central.
+
 ## What Setup Mode is
 
 Setup Mode is a **time-limited window for one company**. An administrator turns it on, chooses how long it lasts, and

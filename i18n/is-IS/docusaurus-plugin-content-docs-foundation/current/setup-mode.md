@@ -12,6 +12,8 @@ description: "Fyrir stjórnendur Bifröst: kveiktu tímabundið á uppsetningarh
 lesturinn veistu hvernig þú kveikir tímabundið á **uppsetningarhami**, hvaða uppsetningartöflur hann opnar, hvaða
 athuganir gilda áfram og hvernig þú slekkur á honum aftur.
 
+Sjá [Samþykktu setu aðstoðarmannsins](/foundation/session-approval/) til að fá samþykkistengil, yfirfara upprunann og samþykkja hann í Business Central.
+
 ## Hvað er uppsetningarhamur? {#what-setup-mode-is}
 
 Uppsetningarhamur er **tímabundinn gluggi fyrir eitt fyrirtæki**. Stjórnandi kveikir á honum og velur hve lengi hann

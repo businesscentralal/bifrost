@@ -119,6 +119,6 @@ approval is the safer choice when people may connect assistants you have not cho
 
 ![A user's Bifröst setup](/img/guides/en-us/user-setup-card.png)
 
-See [Approve session source](/help/foundation/session-source-approval/).
+Follow [Approve your assistant's session](/foundation/session-approval/) for the steps, or open the [approval page field help](/help/foundation/session-source-approval/).
 
 **Next:** [Step 3: Consent once for your organisation](/setup/consent/)
