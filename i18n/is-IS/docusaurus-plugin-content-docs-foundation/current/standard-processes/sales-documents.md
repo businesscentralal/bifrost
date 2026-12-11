@@ -162,7 +162,7 @@ Ekki senda aftur eingöngu vegna þess að svar aðstoðarmannsins barst ekki: �
 
 ![Forstilling skjalasendingar með tölvupósti með sjálfgefnum stillingum og öðrum sendingarleiðum óvirkum.](/img/guides/is-is/sales-documents-sending-profile.png)
 
-## Dæmi um fyrirmæli {#example-prompts}
+## Dæmi um fyrirspurnir {#example-prompts}
 
 Spyrðu í venjulegu máli.
 
@@ -171,8 +171,6 @@ Spyrðu í venjulegu máli.
 - Sýndu mér hvað gerist við að bóka þennan reikning áður en ég bóka hann.
 - Stofnaðu kreditreikning sem leiðréttir síðasta bókaða reikninginn fyrir Docs Test Customer.
 - Sendu mér bókaða reikninginn sem PDF-skjal.
-- **Stofnaðu söluskjal og breyttu því:** „Stofnaðu sölureikning á viðskiptamann GUIDE-357-C með tveimur stykkjum af vöru GUIDE-357-I á einingarverðinu 20 í staðbundnum gjaldmiðli. Ekki bóka reikninginn.“
-- **Sæktu PDF-skjal:** „Sæktu PDF-skjal fyrir bókaða sölureikninginn GUIDE-357-PDF svo ég geti yfirfarið skjalnúmer, viðskiptamann, línur og heildarfjárhæðir áður en ég deili því.“
 
 ## Athugaðu réttindi og takmarkanir
 
