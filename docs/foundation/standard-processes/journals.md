@@ -108,3 +108,7 @@ Ask in ordinary business language and name the journal template and batch you pr
 - Check general journal batch D295. If there are no errors, preview the ledger entries that posting would create and summarise the accounts and totals.
 - Post general journal batch D295 after I confirm. Tell me the G/L register and the accounts and amounts that were posted.
 - Look at that G/L register. Summarise the debit and credit, and reverse the whole register if every entry is still eligible and the posting period is open.
+- **Prepare the journal:** “Add a 150.00 line to general journal batch W8A356 on the GENERAL template for account W8A356-EXP with balancing account W8A356-BAL, posting date 10 December 2026 and document number W8A356-1. Do not post it.”
+- **Check and correct the lines:** “Check general journal batch W8A356 on the GENERAL template and list every error and warning with its line and document number.”
+- **Confirm posting and review the register:** “Post general journal batch W8A356 on the GENERAL template once I confirm the line count. Then tell me the G/L register number and the accounts and amounts that were posted.”
+- **Reverse an eligible general ledger posting:** “Find the G/L register that posted document W8A356-1, show me its entries and reverse the whole register after I confirm the count.”

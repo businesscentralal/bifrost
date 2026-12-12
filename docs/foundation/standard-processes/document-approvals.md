@@ -1,11 +1,13 @@
 ---
 title: "Document approvals"
 sidebar_label: "Document approvals"
-sidebar_position: 3
+sidebar_position: 2.9
 description: "Request and handle document approvals through Bifröst, then review the document, approval entries and notifications in Business Central."
 ---
 
 Use this guide when you request approval of a document or decide whether to approve it. Bifröst Foundation connects work requested through your assistant with Business Central's approval entries. You can review the document and its approval history in Business Central before taking the next step.
+
+Before requesting an edit of posted or approved details, see [what can be changed after posting or during approval](changes-after-posting-or-during-approval.md).
 
 ## What changes for approvers and requesters
 

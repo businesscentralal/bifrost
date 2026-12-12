@@ -6,6 +6,8 @@ description: "Útbúðu innkaupaskjöl með aðstoðarmanni, yfirfarðu og bóka
 
 Þessi leiðbeining er fyrir þig sem vilt láta aðstoðarmann útbúa innkaupaskjöl í Business Central og yfirfara þau áður en þau eru bókuð. Bifröst Foundation styður innkaupatilboð, standandi innkaupapantanir, innkaupapantanir, innkaupareikninga, innkaupakreditreikninga og vöruskilapantanir innkaupa. Innkaupa-, samþykktar- og bókunarreglur fyrirtækisins gilda áfram.
 
+Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-after-posting-or-during-approval.md) áður en þú biður um breytingu á bókuðum eða samþykktum upplýsingum.
+
 ## Dæmi um fyrirmæli {#example-prompts}
 
 Notaðu heiti lánardrottins og vöru úr þínu fyrirtæki í stað dæmaheitanna. Síðari beiðnirnar vísa til pöntunarinnar sem var stofnuð í þeirri fyrstu.
@@ -27,7 +29,7 @@ Hægt er að stofna skjal með haus einum saman, en það þarf línur áður en
 
 ## Gefa út, opna aftur, afrita og búa til pöntun
 
-Aðgerðin **Gefa út** breytir stöðu tilbúins skjals í **Útgefið**. Veldu **Enduropna** áður en þú breytir því; staðan verður þá **Opið**. Opin samþykktarbeiðni kemur í veg fyrir þessar aðgerðir. Ljúktu fyrst samþykktarferlinu eða afturkallaðu beiðnina samkvæmt verklagi fyrirtækisins. Útgáfa kemur ekki í stað nauðsynlegs samþykkis.
+Aðgerðin **Gefa út** breytir stöðu tilbúins skjals í **Útgefið**. Veldu **Enduropna** áður en þú breytir viðskiptaupplýsingum sem krefjast opins skjals; staðan verður þá **Opið**. Takmarkaðar breytingar sem lýst er á tengdu yfirlitssíðunni þurfa ekki enduropnun. Opin samþykktarbeiðni kemur í veg fyrir þessar aðgerðir. Ljúktu fyrst samþykktarferlinu eða afturkallaðu beiðnina samkvæmt verklagi fyrirtækisins. Útgáfa kemur ekki í stað nauðsynlegs samþykkis.
 
 Notaðu **Tölfræði** til að skoða fjárhæðir, afslætti, VSK og magn án þess að breyta skjalinu. Tölfræði sýnir samtölur; forskoðun bókunar sýnir færslurnar sem bókun myndi stofna.
 

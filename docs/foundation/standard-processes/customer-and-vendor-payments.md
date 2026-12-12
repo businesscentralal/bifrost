@@ -8,6 +8,8 @@ description: "Apply and unapply customer and vendor entries, suggest vendor paym
 
 Ask the assistant to apply a payment to an invoice, undo that application, fill a payment journal with suggested vendor payments, or read a customer's credit, sales history or statement. Business Central posts the application and prints the statement. Bifröst checks the request first, asks you to confirm before an application or an unapply is posted, and rolls the attempt back when a check fails.
 
+Before requesting an edit of posted or approved details, see [what can be changed after posting or during approval](changes-after-posting-or-during-approval.md).
+
 ## What you can do
 
 - **Apply** open customer entries to each other, or open vendor entries to each other, and post the application to reduce or clear their remaining amounts.
