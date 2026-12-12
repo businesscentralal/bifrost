@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Foundation guide to project billing in English and Icelandic: creating sales invoices and credit memos from project planning lines, with four Business Central screenshots per language and example prompts. A billable G/L Account planning line is included on the sales document; a planning line is listed as excluded only when it still has a quantity to transfer after the run. No new object IDs.
+- Project billing guide, Icelandic: the planning-lines screenshots before and after invoicing are retaken in the Icelandic Business Central client (language and region Icelandic) with fresh synthetic data (Refs core#1778). No new object IDs.
+- Images signed off by Gunnar on 12.12.2026: the eight project-billing screenshots (en-US and is-IS). The project billing guide's invoice and credit memo prompts carry section labels. No new object IDs.
 - CSP docs, English and Icelandic: remove the job queue reads and the job queue troubleshooting step from the overview, listing, release notes and user scenarios, because Bifröst CSP no longer handles the job queue (Refs businesscentralal/bc-origo-bifrost-csp#80; job queue supervision is in Orchestrator). No new object IDs.
 - Added a bilingual Foundation reference for ledger and posted-document edits, approval and released-document limits, and field access, with tested example prompts and links from the four related process guides.
 - Added app-specific guidance for attachment fields, service and production state, project links and time sheets, inventory costs and reservations, and subscription contract currency. No Business Central objects or IDs added.
