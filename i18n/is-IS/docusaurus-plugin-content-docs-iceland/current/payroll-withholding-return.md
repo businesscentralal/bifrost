@@ -96,11 +96,13 @@ Engin laun ekki merkt.
 
 ## Dæmi {#worked-examples}
 
-Þetta eru skýringardæmi um samtölur skila, ekki hlutfallatafla eða nýr útreikningur fyrir tiltekið
-tekjuár. Gert er ráð fyrir að staðgreiðsla, lífeyrir og launatengd gjöld í töflunum hafi þegar verið
-reiknuð og skráð. Dæmin sýna hvernig þær fjárhæðir fara í skilin. Við nýjan launaútreikning skal nota
-forsendur viðkomandi tímabils og telja mótframlag lífeyris með í tryggingagjaldsstofni;
-sjá [Reikna laun](/iceland/usage/payroll/).
+Dæmin nota forsendur september 2026: fyrsta skattþrep 31,49% upp að 498.122 kr.,
+mánaðarlegan persónuafslátt 72.492 kr. að fullu og tryggingagjald 6,35%. Báðir greiða
+4% í lífeyri og mótframlag launagreiðanda er 11,5%, án séreignar, afsláttar maka eða yfirfærðs
+afsláttar. Báðir skattstofnar eru innan fyrsta þreps. Skattur er námundaður í heilar krónur áður
+en persónuafsláttur er dreginn frá. Tryggingagjald inniheldur mótframlag lífeyris: stofninn er
+446.000 kr. hjá eigandanum og 334.500 kr. hjá starfsmanninum. Notaðu forsendur viðkomandi
+tímabils fyrir annan mánuð; sjá [Reikna laun](/iceland/usage/payroll/).
 
 ### Eingöngu eigandi {#owner-only}
 
@@ -108,7 +110,7 @@ Eigandinn greiðir sjálfum sér 400.000 kr. í mánuðinum.
 
 | Lína | Gerð | Laun | Lífeyrissjóður | Skattþrep | Staðgreiðsla |
 |---|---|---:|---:|---:|---:|
-| Eigandi | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.429 kr. |
+| Eigandi | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 
 | Samtala | Fjárhæð |
 |---|---:|
@@ -116,9 +118,9 @@ Eigandinn greiðir sjálfum sér 400.000 kr. í mánuðinum.
 | Heildarlaun | 0 kr. |
 | Reiknað endurgjald | 400.000 kr. |
 | Staðgreiðsla af launum | 0 kr. |
-| Staðgreiðsla af reiknuðu endurgjaldi | 48.429 kr. |
-| Tryggingagjald | 25.400 kr. |
-| Heildarstaðgreiðsla | 73.829 kr. |
+| Staðgreiðsla af reiknuðu endurgjaldi | 48.430 kr. |
+| Tryggingagjald | 28.321 kr. |
+| Heildarstaðgreiðsla | 76.751 kr. |
 | Engin laun | Merkt |
 
 Heildarlaun eru núll, svo Engin laun er merkt þótt eigandinn hafi fengið greitt.
@@ -129,7 +131,7 @@ Sami eigandi, og einn launamaður með 300.000 kr. í laun.
 
 | Lína | Gerð | Laun | Lífeyrissjóður | Skattþrep | Staðgreiðsla |
 |---|---|---:|---:|---:|---:|
-| Eigandi | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.429 kr. |
+| Eigandi | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 | Launamaður | Laun | 300.000 kr. | 12.000 kr. | 288.000 kr. | 18.199 kr. |
 
 | Samtala | Fjárhæð |
@@ -138,12 +140,12 @@ Sami eigandi, og einn launamaður með 300.000 kr. í laun.
 | Heildarlaun | 300.000 kr. |
 | Reiknað endurgjald | 400.000 kr. |
 | Staðgreiðsla af launum | 18.199 kr. |
-| Staðgreiðsla af reiknuðu endurgjaldi | 48.429 kr. |
-| Tryggingagjald | 44.450 kr. |
-| Heildarstaðgreiðsla | 111.078 kr. |
+| Staðgreiðsla af reiknuðu endurgjaldi | 48.430 kr. |
+| Tryggingagjald | 49.562 kr. |
+| Heildarstaðgreiðsla | 116.191 kr. |
 | Engin laun | Ekki merkt |
 
-Heildarstaðgreiðsla er 18.199 kr. + 48.429 kr. + 44.450 kr. = 111.078 kr.
+Heildarstaðgreiðsla er 18.199 kr. + 48.430 kr. + 49.562 kr. = 116.191 kr.
 
 ## Dæmi um fyrirmæli {#example-prompts}
 

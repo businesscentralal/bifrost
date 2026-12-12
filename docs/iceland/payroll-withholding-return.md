@@ -95,11 +95,13 @@ marked.
 
 ## Worked examples {#worked-examples}
 
-These are illustrative return-aggregation examples, not a rate table or a new calculation for a
-particular tax year. Assume the displayed withholding, pension and employer-charge amounts have
-already been calculated and recorded. The examples show how those recorded amounts enter the return.
-For a new payroll calculation, use the applicable period rates and include employer pension in the
-tryggingagjald base; see [Calculate payroll](/iceland/usage/payroll/).
+These worked examples use the September 2026 rates: first tax bracket 31.49% up to 498,122 kr.,
+monthly personal allowance 72,492 kr. used in full, and tryggingagjald 6.35%. Both people have
+4% employee pension and 11.5% employer pension, with no supplementary pension, spouse allowance
+or carried-in allowance. Both tax bases stay in the first bracket. Tax is rounded to whole krónur
+before subtracting the allowance. Tryggingagjald includes the employer pension: its bases are
+446,000 kr. for the owner and 334,500 kr. for the employee. Use the applicable period's rates for
+another month; see [Calculate payroll](/iceland/usage/payroll/).
 
 ### Owner only {#owner-only}
 
@@ -107,7 +109,7 @@ The owner pays themselves 400.000 kr. in the month.
 
 | Line | Type | Laun | Lífeyrissjóður | Tax bands | Staðgreiðsla |
 |---|---|---:|---:|---:|---:|
-| Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.429 kr. |
+| Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 
 | Total | Amount |
 |---|---:|
@@ -115,9 +117,9 @@ The owner pays themselves 400.000 kr. in the month.
 | Heildarlaun | 0 kr. |
 | Reiknað endurgjald | 400.000 kr. |
 | Staðgreiðsla af launum | 0 kr. |
-| Staðgreiðsla af reiknuðu endurgjaldi | 48.429 kr. |
-| Tryggingagjald | 25.400 kr. |
-| Heildarstaðgreiðsla | 73.829 kr. |
+| Staðgreiðsla af reiknuðu endurgjaldi | 48.430 kr. |
+| Tryggingagjald | 28.321 kr. |
+| Heildarstaðgreiðsla | 76.751 kr. |
 | Engin laun | Marked |
 
 Heildarlaun is zero, so Engin laun is marked although the owner was paid.
@@ -128,7 +130,7 @@ The same owner, and one employee with 300.000 kr. in laun.
 
 | Line | Type | Laun | Lífeyrissjóður | Tax bands | Staðgreiðsla |
 |---|---|---:|---:|---:|---:|
-| Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.429 kr. |
+| Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 | Employee | Laun | 300.000 kr. | 12.000 kr. | 288.000 kr. | 18.199 kr. |
 
 | Total | Amount |
@@ -137,12 +139,12 @@ The same owner, and one employee with 300.000 kr. in laun.
 | Heildarlaun | 300.000 kr. |
 | Reiknað endurgjald | 400.000 kr. |
 | Staðgreiðsla af launum | 18.199 kr. |
-| Staðgreiðsla af reiknuðu endurgjaldi | 48.429 kr. |
-| Tryggingagjald | 44.450 kr. |
-| Heildarstaðgreiðsla | 111.078 kr. |
+| Staðgreiðsla af reiknuðu endurgjaldi | 48.430 kr. |
+| Tryggingagjald | 49.562 kr. |
+| Heildarstaðgreiðsla | 116.191 kr. |
 | Engin laun | Not marked |
 
-Heildarstaðgreiðsla is 18.199 kr. + 48.429 kr. + 44.450 kr. = 111.078 kr.
+Heildarstaðgreiðsla is 18.199 kr. + 48.430 kr. + 49.562 kr. = 116.191 kr.
 
 ## Example prompts {#example-prompts}
 
