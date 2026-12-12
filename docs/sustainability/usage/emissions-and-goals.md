@@ -51,6 +51,8 @@ Goals you leave out of an update remain in place. If Business Central refuses a 
 
 These examples use account, category and subcategory R293. Prepare the category and subcategory first, and use your own codes.
 
+- **Maintain categories and accounts (category and subcategory):** "Create or update sustainability account category W8A361 named Guide category, with emission scope Scope 1, calculation foundation Fuel/Electricity and CO2 reported. Add subcategory W8A361 named Guide subcategory with a CO2 emission factor of 2.5. Leave other subcategories as they are."
+- **Set up a scorecard and goals:** "Create or update sustainability scorecard W8A361 named Guide scorecard with one goal, W8A361-1 named Guide goal. The baseline period is 1 January to 31 December 2025 and the goal period is 1 January to 31 December 2026. Use unit of measure KG, a CO2 target of 80, and make it the main goal."
 - "Create or update posting sustainability account R293 named Synthetic fuel, using category R293 and subcategory R293, and allow direct posting."
 - "Show the balance and net change for sustainability account R293 for the posting date used in this example."
 - "Summarize CO2, CH4 and N2O emissions for account R293 for that date, grouped by emission scope. Explain how the totals relate to its balance."
