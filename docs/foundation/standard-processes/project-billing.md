@@ -69,9 +69,9 @@ Business Central can also refuse for its own reasons, such as a missing bill-to 
 
 Name the project and the tasks you mean. The names below are examples.
 
-- “Invoice the billable work on project Docs Test Project, task 1000, and tell me the invoice number and the total.”
+- **Create an invoice:** “Invoice the billable work on project Docs Test Project, task 1000, and tell me the invoice number and the total.”
 - “Create one invoice for each task on project Docs Test Project.”
-- “Create a credit memo for the agreed credit on task 2000 of project Docs Test Project.”
+- **Create a credit memo:** “Create a credit memo for the agreed credit on task 2000 of project Docs Test Project.”
 - “Which planning lines on project Docs Test Project could not be put on the invoice, and why?”
 - “Post the invoice you created and show me the invoiced amount on the project afterwards.”
 

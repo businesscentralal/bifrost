@@ -18,8 +18,8 @@ Stjórnandi opnar **Uppsetning Bifröst › Uppsetning notenda**, velur notandan
 
 | Tegund samþykktar | Hvað gerist með nýjan uppruna |
 | --- | --- |
-| Sjálfvirkt samþykki | Setan er samþykkt án sérstaks samþykkisskrefs. Þetta er sjálfgefið, einnig fyrir notendur án notandauppsetningar í Bifröst. |
-| Handvirkt samþykki | Fyrsta viðskiptabeiðnin er stöðvuð þar til notandinn samþykkir upprunann í Business Central. |
+| **Sjálfvirkt** | Setan er samþykkt án sérstaks samþykkisskrefs. Þetta er sjálfgefið, einnig fyrir notendur án notandauppsetningar í Bifröst. |
+| **Handvirkt** | Fyrsta viðskiptabeiðnin er stöðvuð þar til notandinn samþykkir upprunann í Business Central. |
 
 Notaðu handvirkt samþykki þegar notendur eiga að yfirfara hvern nýjan uppruna áður en hann vinnur í þeirra nafni. Sjá uppsetningu og heimildir í [Ritli notandauppsetningar](/help/foundation/bifrost-user-setup-editor/) og [Heimildasöfnum og hliðum](/documentation/end-customers/permissions/).
 

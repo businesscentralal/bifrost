@@ -9,7 +9,7 @@ Use this reference when a due date, description or payment detail needs correcti
 
 ## Ledger entries
 
-Bifröst saves changes to these entries in the same way as Business Central's own entry editing. Changing an entry does not change its posted amount, account or posting date. Read the entry again after a change: a successful request does not mean that every requested field was stored. Business Central can leave other fields unchanged or refuse their validation.
+Bifröst saves changes to these entries in the same way as Business Central's own entry editing. Changing an entry does not change its posted amount, account or posting date. Read the entry again after a change: a successful request does not mean that every requested field was stored. Business Central can leave other fields unchanged or refuse their validation. From Foundation 28.0.24, the assistant reports a requested field that Business Central did not keep on a posted entry and explains the appropriate correction. For dimensions, use [dimension correction in Bifröst Dimensions](/dimensions/usage/correct-dimensions/); for amounts or accounts, use a correcting entry, credit memo or reversal as appropriate. Read the entry again even when no warning is shown.
 
 | Entry | What to check |
 |---|---|
@@ -49,6 +49,8 @@ For the following posted documents, the assistant can change the details offered
 | Service invoice | **Payment Method Code**, **Payment Reference**, **Company Bank Account Code** |
 | Service shipment | **Shipment Method Code**, **Shipping Agent Code** |
 
+From Foundation 28.0.24, the assistant also reports a requested field that Business Central did not keep on a posted document. Correct dimensions through [Bifröst Dimensions](/dimensions/usage/correct-dimensions/); correct amounts or accounts with a correcting entry, credit memo or reversal as appropriate. Read the posted document again to confirm the stored values.
+
 These updates do not replace the posted lines, amounts, customer or vendor. Correct or cancel an invoice through the relevant [sales](sales-documents.md) or [purchase](purchase-documents.md) process, using a credit memo where appropriate. Payment updates can also update the associated ledger entry; review both the posted invoice and its entry afterwards.
 
 ## Other posted entries and lines
@@ -64,7 +66,7 @@ Bifröst can change selected details while a document is **Pending Approval** or
 | **Pending Approval**: header | Fields that leave **Amount Including VAT** and **Bill-to Customer No.** on sales, or **Pay-to Vendor No.** on purchases, unchanged. | Cancel the approval request before changing the amount or customer/vendor, then review and request approval again. |
 | **Pending Approval**: line | Fields that leave both **Line Amount** and **Amount Including VAT** unchanged. This can include **Description**, dimensions, dates or another G/L account in **No.** | Leave the approved values unchanged, or cancel the request before revising them. |
 | **Released**: header and lines | The same amount and customer/vendor conditions apply. A line must also keep **No.**, **Quantity**, **Unit Price** on sales or **Direct Unit Cost** on purchases, **Line Discount %**, **Line Discount Amount** and **Unit of Measure Code** unchanged. | Reopen the document before changing those commercial details, then review it again. |
-| Add a line | Add it only when the document is **Open**. | Cancel the approval request or reopen the released document before adding the line. |
+| Add a line | Add it only when the document is **Open**. From Foundation 28.0.24, the assistant refuses a new line on a document in approval or released before anything is saved. | Cancel the approval request or reopen the released document before adding the line. |
 | Release with an open approval request | Complete the approval process. The final approval releases the document where the approval process provides for it. | Do not try to release around an open request. |
 | Reopen with an open approval request | Cancel the request first. Rejection also reopens a document in a Bifröst approval request outside a standard workflow. A pending document without an open request can be reopened directly. | Follow the [document approval process](document-approvals.md); a standard workflow controls its own follow-up. |
 
@@ -104,6 +106,12 @@ Use your own selected records in place of these invented references. The purchas
 - **Make and verify a change (description in approval):** “On the purchase invoice for Guide Test Vendor that I select, change the first line's Description to Service as agreed. Keep it in approval and leave the amounts unchanged. Show the saved description.”
 - **Make and verify a change (refused amount):** “On that purchase invoice in approval, change the first line's Direct Unit Cost from 100 to 110. If approval prevents it, leave the invoice unchanged and explain what I must do before changing the amount.”
 - **Make and verify a change (posted payment reference):** “On posted sales invoice GUIDE369-SINV, change Payment Reference to GUIDE369-REF and show me the saved reference.”
+
+- **Add a line in approval (refused):** “On the purchase invoice in approval that I select, add a G/L account line using account 6110, quantity 1 and Direct Unit Cost 100. If approval prevents it, leave the invoice unchanged and explain what I must do before adding the line.”
+- **Change a posted dimension (not stored):** “On the posted G/L entry that I select, change Global Dimension 1 Code to ADM and show me the stored value. If the dimension was not stored, explain how to correct it through Bifröst Dimensions.”
+- **Change a closed entry's due date (refused):** “On the closed customer entry that I select, change Due Date to 15 January 2027. If Business Central refuses it, leave the entry unchanged and explain what I must review about the payment application first.”
+
+The new line is refused before it is saved: cancel the approval request, or reopen a released document, before adding it. The posted dimension is not stored by an ordinary edit; use dimension correction in Bifröst Dimensions. Business Central refuses the due date change on the closed customer entry; review the payment application before deciding on a correction. Replace the example account and dimension with valid values in your company.
 
 For the amount example, the change is refused while the invoice is in approval. Cancel the approval request, review the revised amount and send a new approval request before continuing; do not treat the earlier approval as approval of a new amount.
 
