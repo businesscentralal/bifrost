@@ -51,6 +51,8 @@ Markmið sem þú sleppir í uppfærslu haldast óbreytt. Ef Business Central ha
 
 Dæmin nota reikning, flokk og undirflokk R293. Undirbúðu flokkinn og undirflokkinn fyrst og notaðu eigin kóða.
 
+- **Viðhaltu flokkum og reikningum (flokkur og undirflokkur):** "Stofnaðu eða uppfærðu flokk sjálfbærnireikninga W8A362 með heitinu Guide category, losunarumfangi Scope 1, útreikningsgrunni Fuel/Electricity og CO2 skráð. Bættu við undirflokki W8A362 með heitinu Guide subcategory og CO2-losunarstuðli 2,5. Láttu aðra undirflokka óbreytta."
+- **Settu upp árangursmat og markmið:** "Stofnaðu eða uppfærðu sjálfbærnimat W8A362 með heitinu Guide scorecard og einu markmiði, W8A362-1 með heitinu Guide goal. Grunntímabilið er 1. janúar til 31. desember 2025 og markmiðstímabilið er 1. janúar til 31. desember 2026. Notaðu mælieininguna KG, CO2-markmið upp á 80 og hafðu það aðalmarkmið."
 - "Stofnaðu eða uppfærðu sjálfbærnireikning R293 með heitinu Synthetic fuel, flokknum R293 og undirflokknum R293. Hafðu hann sem bókunarreikning og leyfðu beina bókun."
 - "Sýndu stöðu og nettóbreytingu sjálfbærnireiknings R293 á bókunardeginum í þessu dæmi."
 - "Taktu saman losun CO2, CH4 og N2O á reikningi R293 þennan dag eftir umfangi losunar. Útskýrðu tengsl talnanna við stöðu reikningsins."

@@ -40,7 +40,6 @@ Lestur skilar gögnum og skrifar ekkert. Hann keyrir með heimildum þess sem ka
 
 - **Notendur og heimildir:** virkar heimildir notanda í fyrirtæki, fyrir alla hluti eða einn hlut. Fyrir einn hlut sérðu líka hvaðan hver heimild kemur: úr heimildasetti, öryggishópi, innbyggðri heimild eða leyfi notandans.
 - **Umhverfi:** útgáfa Business Central og hýsing, uppsettar viðbætur og hvaða viðbætur þær eru háðar, fyrirtæki, eiginleikar og staða gagnauppfærslu, varðveislureglur og áskriftarleiðir með fjölda úthlutaðra notenda.
-- **Verkröð:** verkraðarfærslur með eiganda, tímaáætlun, síðustu keyrslu og villum, og nýlegar færslur í verkraðarskrá. Verk sem virðist stöðvað eða hafa misst af keyrslu er merkt. Merkið er vísbending, ekki sönnun um að lotan hafi stöðvast.
 - **Bilanagreining:** virkar lotur, núverandi gagnagrunnslæsingar og tillögur Business Central um vantandi vísa. Engin lota er stöðvuð, engri læsingu er sleppt og enginn vísir er stofnaður. SQL-fyrirspurnir og gildi læstra gagna eru ekki sýnd.
 - **Breytingarbeiðnir:** staða undirbúinnar breytingarbeiðni.
 

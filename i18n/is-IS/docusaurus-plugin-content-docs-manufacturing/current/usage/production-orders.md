@@ -98,6 +98,10 @@ sem vantaði, og engar færslur eru bókaðar við enduropnunina sjálfa. Enduro
 Þegar þú hefur bókað það sem vantaði skaltu ljúka pöntuninni aftur. Haltu áfram með
 [Bóka notkun og afköst](./production-journal.md).
 
+## Stöðu- og lokareitir
+
+Stöðu-, loka- og enduropnunaraðgerðir framleiðslupöntunar viðhalda **Staða**, **Lokið dags.** og **Enduropnað**. Ekki er hægt að stilla þessa reiti með venjulegri breytingu í gegnum aðstoðarmann. Ljúktu viðeigandi framleiðsluferli og yfirfarðu stöðuna og færslurnar sem verða til; breyting á stöðureit kemur ekki í stað þess að ljúka pöntun eða enduropna hana.
+
 ## Dæmi um fyrirmæli
 
 Þú getur beðið aðstoðarmanninn þinn, tengdan við Bifröst, um þetta með venjulegu máli:

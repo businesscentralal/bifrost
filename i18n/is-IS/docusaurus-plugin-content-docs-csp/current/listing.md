@@ -14,11 +14,11 @@ Lestu notendur, heimildir og umhverfið og undirbúðu breytingar á notendum og
 
 ## Samantekt tilboðs {#offer-summary}
 
-Bifröst CSP tengir aðstoð eða samþættingu við stoðþjónustu og CSP-vinnu í Business Central. Lestu virkar heimildir notanda, uppsettar viðbætur, verkröðina, lotur og læsingar beint. Breytingar á notendum og heimildum eru undirbúnar sem beiðnir og einstaklingur framkvæmir þær í Business Central.
+Bifröst CSP tengir aðstoð eða samþættingu við stoðþjónustu og CSP-vinnu í Business Central. Lestu virkar heimildir notanda, uppsettar viðbætur, lotur og læsingar beint. Breytingar á notendum og heimildum eru undirbúnar sem beiðnir og einstaklingur framkvæmir þær í Business Central.
 
 ## Ítarleg lýsing {#full-description}
 
-Starfsfólk stoðþjónustu, CSP-samstarfsaðilar og stjórnendur hjá viðskiptavininum geta svarað spurningum eins og „af hverju getur þessi notandi ekki opnað síðuna?“ eða „er verkröðin í gangi?“ án þess að breyta nokkru. Lestur skilar virkum heimildum notanda og hvaðan hver heimild kemur, umhverfinu og viðbótum þess, fyrirtækjum, eiginleikum, varðveislureglum, áskriftarleiðum, verkraðarfærslum og verkraðarskrá, virkum lotum, gagnagrunnslæsingum og tillögum um vantandi vísa.
+Starfsfólk stoðþjónustu, CSP-samstarfsaðilar og stjórnendur hjá viðskiptavininum geta svarað spurningum eins og „af hverju getur þessi notandi ekki opnað síðuna?“ eða „hver læsir þessari töflu?“ án þess að breyta nokkru. Lestur skilar virkum heimildum notanda og hvaðan hver heimild kemur, umhverfinu og viðbótum þess, fyrirtækjum, eiginleikum, varðveislureglum, áskriftarleiðum, virkum lotum, gagnagrunnslæsingum og tillögum um vantandi vísa.
 
 Hver breyting er sett í bið. Aðstoðin eða samþættingin undirbýr breytingarbeiðni, til dæmis um að bæta við heimildasetti, gera notanda óvirkan, breyta stillingum notanda eða afrita fyrirmyndarnotanda, og fær tengil. Einstaklingur opnar tengilinn í Business Central, sannreynir breytinguna til að sjá hvert gildi fyrir og eftir og framkvæmir hana eða hafnar henni. Breytingin keyrir með heimildum þess einstaklings.
 

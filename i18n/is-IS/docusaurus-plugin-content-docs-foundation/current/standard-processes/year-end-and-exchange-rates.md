@@ -77,6 +77,11 @@ Bókun breytir bókhaldinu. Yfirfarðu niðurstöðuna áður en önnur keyrsla 
 
 Fyrsta fyrirspurnin athugar hvort reikningsárið sé tilbúið án þess að undirbúa lokafærslur. Önnur fyrirspurnin sýnir gengi á tilteknum dagsetningum. Sú þriðja forskoðar leiðréttingu án bókunar. Yfirfarðu samtölurnar áður en þú biður um bókun.
 
+Fyrirspurnir fyrir einstök skref:
+
+- **Stofna lokafærslur:** “Undirbúðu lokafærslur fyrir reikningsárið 2200 í flokknum W8A356YE í sniðmátinu GENERAL. Notaðu reikninginn W8A356-RE fyrir óráðstafað eigið fé, fylgiskjalsnúmerið W8A356-YE og engar víddir. Ekki bóka línurnar.”
+- **Forskoða gengisleiðréttingu:** “Lestu upp lokadag, bókunardag, fylgiskjalsnúmer, lýsingu, gjaldmiðla og reikningsflokka fyrir gengisleiðréttingu viðskiptamanna og lánardrottna í gjaldmiðlinum W8A356FX miðað við 31. desember 2026. Forskoðaðu hana síðan og taktu saman debet og kredit án þess að bóka.”
+
 ## Þegar vinnslan stöðvast {#when-the-process-refuses-to-continue}
 
 | Hvað þarf að athuga | Hvað á að gera |

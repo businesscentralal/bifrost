@@ -76,6 +76,8 @@ Biddu aðstoðarmanninn um að reikna **fjárhagsskýrslu** sem er til, svo sem 
 - “Bættu 2.400 við fjárhagsáætlun DOC1777W3 á reikningi 9991777 þann 1. janúar 2026.”
 - “Berðu fjárhagsáætlun DOC1777W3 saman við raunfjárhæðir á reikningi 9991777 í janúar 2026 og útskýrðu mismuninn.”
 - “Reiknaðu fjárhagsskýrslu DOC1777W3 fyrir janúar 2026 miðað við fjárhagsáætlun DOC1777W3.”
+- **Eignafærslubækur og afskriftir:** “Reiknaðu afskriftir fastafjármunar W8A356-FA1 í afskriftabók W8A356 til 31. janúar 2027 með bókunardegi 31. janúar 2027 og fylgiskjalsnúmerinu W8A356-DEP. Sýndu mér færslubókarlínurnar sem urðu til og ekki bóka þær.”
+- **Frestanir:** “Settu frestunarsniðmátið W8A356-3M á línu 10000 á innkaupareikningi W8A356-PI1 og sýndu mér tímabilin og fjárhæðirnar í frestunaráætluninni sem verður til.”
 
 ## Heimildir og takmarkanir {#permissions-and-limits}
 
