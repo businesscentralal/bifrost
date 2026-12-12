@@ -24,8 +24,9 @@ a month, what it withheld in tax (staðgreiðsla) and what it owes in social sec
 - **One return per month.** A period is a calendar month. The period is fetched from Skatturinn with its
   rates and tax brackets, and is created in Business Central as **Open** when it does not exist yet.
 - **One line per employee.** Each line holds the employee's kennitala, laun, pension contribution
-  (lífeyrissjóður), the tax bands, persónuafsláttur and the withheld tax, as your payroll calculated them.
-  Bifröst sends the amounts as they are recorded; it does not calculate the tax.
+  (lífeyrissjóður), the tax bands, persónuafsláttur and the withheld tax, as calculated on the payslips.
+  Bifröst calculates these figures from the payroll inputs and the period rates, then builds the return
+  from the calculated rows. See [Calculate payroll](/iceland/usage/payroll/).
 - **Totals from the lines.** The totals of the return are built from the lines when it is sent, so they
   always match them. Tryggingagjald is the amount recorded on the period; when the return does not state
   it, it is calculated from the rate Skatturinn gave for the period.
@@ -37,15 +38,15 @@ a month, what it withheld in tax (staðgreiðsla) and what it owes in social sec
 - **E-Mail** on **Company Information** is filled in. A return is not filed without it.
 - The payroll web service password is stored on [Bifrost Iceland Setup](/help/iceland/iceland-setup/)
   (**Set Payroll Password**), for the Skatturinn environment chosen there. Start with **Test**.
-- The person or service that files the return has `BIFROST Payroll ori`. It is included in
-  `BIFROST Full ori`; see [Permissions](/iceland/#permissions).
+- The caller has `BIF PAYROLL VIEW ori` to fetch periods and read receipts, and
+  `BIF PAYROLL FILE ori` to validate, send or reopen. See [Payroll access](/iceland/usage/payroll-access/).
 
 ## From period to receipt {#from-period-to-receipt}
 
 | Step | What happens | Status after |
 |---|---|---|
 | 1 | **Fetch the period.** Skatturinn's rates and tax brackets for the month are stored on the period. | Open |
-| 2 | **Record the lines.** Use the lines already recorded on the period, or give the whole return in the request. A new return replaces the active lines; the earlier ones stay as history. | Open |
+| 2 | **Calculate and review payslips.** Bifröst rebuilds the employee totals and withholding return from their calculated rows. Check the employee, owner and employer-charge totals before validation. A complete externally calculated return can also be supplied; its replacement retains earlier lines as history. | Open |
 | 3 | **Validate.** Skatturinn checks the return without filing it. Bifröst compares Skatturinn's totals with the recorded lines and lists any difference. When Skatturinn refuses the return, its messages explain why and the period stays Open. | Validated |
 | 4 | **Send.** The return is filed. The answer carries the payment details Skatturinn gives: the claim, the OCR reference and the due date, or where to pay when no claim was created. | Submitted |
 | 5 | **Get the receipt.** The receipt is the PDF that Skatturinn returned with the filing, kept on the period. | Submitted |
@@ -94,8 +95,13 @@ marked.
 
 ## Worked examples {#worked-examples}
 
-The amounts below are illustrative. Withheld tax and tryggingagjald are what your payroll calculated for
-the month; Bifröst sends them as recorded.
+These worked examples use the September 2026 rates: first tax bracket 31.49% up to 498,122 kr.,
+monthly personal allowance 72,492 kr. used in full, and tryggingagjald 6.35%. Both people have
+4% employee pension and 11.5% employer pension, with no supplementary pension, spouse allowance
+or carried-in allowance. Both tax bases stay in the first bracket. Tax is rounded to whole krónur
+before subtracting the allowance. Tryggingagjald includes the employer pension: its bases are
+446,000 kr. for the owner and 334,500 kr. for the employee. Use the applicable period's rates for
+another month; see [Calculate payroll](/iceland/usage/payroll/).
 
 ### Owner only {#owner-only}
 
@@ -103,7 +109,7 @@ The owner pays themselves 400.000 kr. in the month.
 
 | Line | Type | Laun | Lífeyrissjóður | Tax bands | Staðgreiðsla |
 |---|---|---:|---:|---:|---:|
-| Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.429 kr. |
+| Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 
 | Total | Amount |
 |---|---:|
@@ -111,9 +117,9 @@ The owner pays themselves 400.000 kr. in the month.
 | Heildarlaun | 0 kr. |
 | Reiknað endurgjald | 400.000 kr. |
 | Staðgreiðsla af launum | 0 kr. |
-| Staðgreiðsla af reiknuðu endurgjaldi | 48.429 kr. |
-| Tryggingagjald | 25.400 kr. |
-| Heildarstaðgreiðsla | 73.829 kr. |
+| Staðgreiðsla af reiknuðu endurgjaldi | 48.430 kr. |
+| Tryggingagjald | 28.321 kr. |
+| Heildarstaðgreiðsla | 76.751 kr. |
 | Engin laun | Marked |
 
 Heildarlaun is zero, so Engin laun is marked although the owner was paid.
@@ -124,7 +130,7 @@ The same owner, and one employee with 300.000 kr. in laun.
 
 | Line | Type | Laun | Lífeyrissjóður | Tax bands | Staðgreiðsla |
 |---|---|---:|---:|---:|---:|
-| Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.429 kr. |
+| Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 | Employee | Laun | 300.000 kr. | 12.000 kr. | 288.000 kr. | 18.199 kr. |
 
 | Total | Amount |
@@ -133,24 +139,24 @@ The same owner, and one employee with 300.000 kr. in laun.
 | Heildarlaun | 300.000 kr. |
 | Reiknað endurgjald | 400.000 kr. |
 | Staðgreiðsla af launum | 18.199 kr. |
-| Staðgreiðsla af reiknuðu endurgjaldi | 48.429 kr. |
-| Tryggingagjald | 44.450 kr. |
-| Heildarstaðgreiðsla | 111.078 kr. |
+| Staðgreiðsla af reiknuðu endurgjaldi | 48.430 kr. |
+| Tryggingagjald | 49.562 kr. |
+| Heildarstaðgreiðsla | 116.191 kr. |
 | Engin laun | Not marked |
 
-Heildarstaðgreiðsla is 18.199 kr. + 48.429 kr. + 44.450 kr. = 111.078 kr.
+Heildarstaðgreiðsla is 18.199 kr. + 48.430 kr. + 49.562 kr. = 116.191 kr.
 
-## What to ask your assistant {#what-to-ask-your-assistant}
+## Example prompts {#example-prompts}
 
-- *"Fetch last month's payroll period from Skatturinn."*
-- *"Validate the payroll withholding return for last month and show me the totals."*
-- *"Send it, and give me the receipt."*
+- **Fetch the period:** “Fetch the payroll period for September 2026 and show its tax brackets, personal allowance and tryggingagjald rates.”
+- **Validate the return:** “Validate the September 2026 withholding return built from our calculated payslips and show the totals and any differences. Do not submit it.”
+- **Send and get the receipt:** “Submit the validated September 2026 withholding return and give me its stored PDF receipt.”
 
 ## Permissions {#permissions}
 
-Filing the return needs `BIFROST Payroll ori`, which is included in `BIFROST Full ori`. Give it on its
-own to the people who may send payroll returns to Skatturinn; see [Permissions](/iceland/#permissions) on
-the app page.
+Filing is an opt-in payroll capability. Assign `BIF PAYROLL FILE ori` to the people who may validate,
+send and reopen returns. It includes viewing access. `BIFROST Full ori` alone does not grant this
+capability; see [Payroll access](/iceland/usage/payroll-access/).
 
 ## Good to know {#good-to-know}
 
