@@ -92,6 +92,156 @@ on it, or it may already have completed.
 
 </details>
 
+## Terms: memory, instructions and skills {#terms-memory-instructions-skills}
+
+These names describe different things: facts to remember, instructions to follow, procedures for a
+particular task, and operations the assistant can carry out. The comparisons below use the vendors'
+public documentation checked on **12 December 2026**. Features depend on your plan and workspace settings;
+a similar name does not mean that the settings or permissions are shared.
+
+<details id="terms-operations">
+<summary>What are operations (Message Types), and how do they relate to my assistant's tools?</summary>
+
+| Bifröst term | What it is and when it is used | Where it lives | Who sets it |
+|---|---|---|---|
+| Operations (Message Types) | The things an assistant can do in Business Central, used when it reads or changes business data. | **Bifrost Setup › Message Types**, with company, group and user restrictions. | Administrators control availability; the signed-in user's permissions still apply. |
+
+A connector gives the assistant tools for reaching Business Central. Bifröst operations describe the
+business work behind that connection. One tool can lead to several operations; the tool list is not
+necessarily a copy of the **Message Types** page. See [Bifrost Message Types](/help/foundation/bifrost-message-types/)
+for the list in Business Central.
+
+| Assistant | Nearest term and difference |
+|---|---|
+| Claude | [Connectors](https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory) connect services; their tools provide access, rather than defining Bifröst permissions. |
+| Microsoft 365 Copilot | [Actions through MCP or API plugins](https://learn.microsoft.com/en-us/plugins/declarative-agent-architecture) are capabilities an agent can use. An agent is broader than one operation. |
+| ChatGPT | [Apps in plugins](https://learn.chatgpt.com/docs/build-plugins) connect services and supported actions. They do not grant extra Business Central permissions. |
+| Grok | [Apps and connectors](https://grok.com/product/grok/changelog) connect outside services. Their presence does not establish that a particular Bifröst operation is available. |
+
+</details>
+
+<details id="terms-company-memory">
+<summary>What is company memory, and is it the same as Claude's memory?</summary>
+
+| Bifröst term | What it is and when it is used | Where it lives | Who sets it |
+|---|---|---|---|
+| Company memory | Shared business facts and conventions, read by any connected assistant in every chat with the company. | **Bifrost Setup › Related › Memory** in the current company. | People with permission to change company memory; everyone in the company can read it. |
+
+For example, the company's financial year starting on 1 July is a business fact. It belongs in company
+memory, rather than in one person's assistant account. Bifröst keeps this memory in Business Central,
+so the same company context is available whichever connected assistant you use.
+
+| Assistant | Nearest term and difference |
+|---|---|
+| Claude | [Project knowledge and project instructions](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) in a shared project are the nearest comparison. Claude's own memory belongs to Claude, not to the BC company. |
+| Microsoft 365 Copilot | An agent's [knowledge sources](https://learn.microsoft.com/en-us/plugins/overview-declarative-agent) can supply shared business context. This is separate from personal Copilot Memory. |
+| ChatGPT | [Projects](https://learn.chatgpt.com/docs/projects) provide shared files and instructions to their chats. Their scope is the project, not every connection to the BC company. |
+| Grok | [Projects and Collections search](https://grok.com/news/grok-business) provide business knowledge. There is no direct equivalent to Bifröst's company memory shared across different assistants. |
+
+</details>
+
+<details id="terms-user-memory">
+<summary>What is user memory, and does it follow me to another assistant?</summary>
+
+| Bifröst term | What it is and when it is used | Where it lives | Who sets it |
+|---|---|---|---|
+| User memory | Your preferences, available to connected assistants in your Bifröst chats. | **Bifrost Setup › Related › User Memory**, associated with your BC user. | You maintain your own preferences. |
+
+Bifröst user memory follows your Business Central user when you change assistants. It does not copy
+or synchronise the assistant provider's own memory. A preference for whole-number amounts in reports
+can live here; company-wide accounting conventions belong in company memory.
+
+| Assistant | Nearest term and difference |
+|---|---|
+| Claude | [Memory](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) carries context between Claude conversations. It is separate from Bifröst user memory. |
+| Microsoft 365 Copilot | [Copilot Memory / Saved memories](https://support.microsoft.com/en-us/microsoft-365-copilot/manage-copilot-memory-in-microsoft-365-copilot) personalises Copilot; it does not update BC memory. |
+| ChatGPT | [ChatGPT memory](https://learn.chatgpt.com/docs/customization/memories) is managed in ChatGPT's personalisation settings, separately from the memory in BC. |
+| Grok | [Memory](https://grok.com/product/grok/changelog) is managed in Grok. Its saved context is separate from the preferences stored by Bifröst. |
+
+</details>
+
+<details id="terms-system-prompt">
+<summary>What is a system prompt, and how is it different from memory?</summary>
+
+| Bifröst term | What it is and when it is used | Where it lives | Who sets it |
+|---|---|---|---|
+| System prompt | Standing instructions for how the assistant should work in Bifröst conversations, rather than facts to remember. | **Bifrost Setup › User Setup › System Prompt**, or **Groups › System Prompt**. | Users set their own instructions; administrators maintain group instructions. |
+
+The user's own non-blank prompt wins. If it is blank, Bifröst uses the assigned group's prompt, then
+the default group's prompt if needed. These are fallbacks, not three prompts added together. See
+[User Setup](/help/foundation/bifrost-user-setup-editor/) and [Groups](/help/foundation/bifrost-groups/).
+Instructions guide the assistant; they do not replace Business Central permissions or grant access.
+
+| Assistant | Nearest term and difference |
+|---|---|
+| Claude | [Instructions for Claude and project instructions](https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features) apply at account or project scope, rather than following Bifröst's user/group fallback. |
+| Microsoft 365 Copilot | [Agent instructions](https://learn.microsoft.com/en-us/plugins/overview-declarative-agent) define an agent's behaviour; personal [custom instructions](https://support.microsoft.com/en-us/microsoft-365-copilot/customize-how-microsoft-365-copilot-responds-to-you) tailor your Copilot conversations. |
+| ChatGPT | [Custom instructions](https://learn.chatgpt.com/docs/prompting) and [project instructions](https://learn.chatgpt.com/docs/projects) guide ChatGPT at their respective scopes. They are separate settings from the BC prompt. |
+| Grok | [Custom instructions](https://grok.com/product/grok/changelog) tailor Grok's responses. Editing them does not change Bifröst user or group setup. |
+
+</details>
+
+<details id="terms-language-model-skill">
+<summary>What does “skill” mean on a Bifröst language model card?</summary>
+
+| Bifröst term | What it is and when it is used | Where it lives | Who sets it |
+|---|---|---|---|
+| Skill in Language Models | Instructions sent with every Bifröst chat that uses that language model **inside Business Central**. | The **Skill** editor on the **Bifrost Language Model** card. | The administrator who configures the language model. |
+
+**This skill is only for Bifröst chat inside Business Central. It is never sent to, or used by, an
+outside assistant connected to Bifröst, including Claude, Microsoft 365 Copilot, ChatGPT or Grok.**
+That remains true when the in-BC chat uses a model from the same provider as the outside assistant.
+
+For an outside assistant, use the Bifröst user/group system prompt, Bifröst memory, or that assistant's
+own instructions and task skills. Changing the language model card will not change its behaviour.
+See [Bifrost Chat](/language-models/chat/) and the [language model card](/help/language-models/bifrost-lang-model-card/#skill).
+
+| Assistant | Nearest term and difference |
+|---|---|
+| Claude | [Project instructions](https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features) are closer than Claude Skills: standing guidance rather than a procedure loaded only for a matching task. |
+| Microsoft 365 Copilot | [Agent instructions](https://learn.microsoft.com/en-us/plugins/overview-declarative-agent) are the nearest concept. There is no direct equivalent to the BC language model card's setting. |
+| ChatGPT | [Custom instructions](https://learn.chatgpt.com/docs/prompting) are the nearest concept. They live in ChatGPT and do not read this card's skill. |
+| Grok | [Custom instructions](https://grok.com/product/grok/changelog) are the nearest concept. They live in Grok and do not read this card's skill. |
+
+</details>
+
+<details id="terms-task-skills">
+<summary>What are Claude skills or business skills, and when would I use one?</summary>
+
+| Term | What it is and when it is used | Where it lives | Who sets it |
+|---|---|---|---|
+| Task skills / business skills | Reusable how-tos for a particular job, loaded or selected when that job needs them. | In the assistant's skill or workflow configuration, **not** on a BC language model card. | The skill author or your organisation; workspace administrators control availability. |
+
+A month-end close skill can describe which operations to use, in which order, and where a person
+must review the result. It is a procedure, not a new permission or a new Business Central operation.
+Its storage and activation depend on the assistant.
+
+| Assistant | Nearest term and difference |
+|---|---|
+| Claude | [Skills](https://support.claude.com/en/articles/12512176-what-are-skills) package task instructions and resources. Claude loads relevant skills when needed. |
+| Microsoft 365 Copilot | [Agents and custom skills (preview)](https://learn.microsoft.com/en-us/plugins/declarative-agent-best-practices): an agent provides a dedicated experience; a skill supplies modular task guidance where supported. |
+| ChatGPT | [GPTs and their replacement plugins](https://learn.chatgpt.com/docs/migrate-custom-gpts) package reusable workflows. Plugins can include task skills and apps; OpenAI is moving Enterprise custom GPT workflows to plugins. |
+| Grok | [Grok Bot skills / recorded playbooks](https://grok.com/guides/bot/grok-bot-for-mobile-app-development) are a related task feature. They belong to Grok Bot; they are not the Bifröst card's always-sent instructions. |
+
+</details>
+
+<details id="terms-choose">
+<summary>Which one should I use?</summary>
+
+| What you need | Where it belongs |
+|---|---|
+| A fact everyone in the company should know | [Company memory](#terms-company-memory). |
+| Your own preference | [User memory](#terms-user-memory). |
+| Behaviour the assistant should always follow | [System prompt](#terms-system-prompt). For an outside assistant, its own instructions can also apply. |
+| A repeatable task with a method and review steps | A [task skill](#terms-task-skills) in the assistant. |
+| Instructions for every chat using a particular model inside BC | The [Language Models skill](#terms-language-model-skill). |
+| Control over what may be read or changed in BC | [Operation availability and permissions](#terms-operations), maintained by the administrator. |
+
+Company memory is shared. Keep passwords and personal data out of it. For locations and access, see
+[What the assistant remembers](/documentation/end-customers/users/#what-the-assistant-remembers).
+
+</details>
+
 ## Sign-in and access
 
 <details id="on-behalf-of">
