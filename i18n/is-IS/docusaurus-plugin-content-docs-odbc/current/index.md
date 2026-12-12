@@ -29,6 +29,7 @@ Gagnagrunnsnotandinn verður einnig að hafa eingöngu lesheimildir að þeim g�
 
 1. [Setja upp ODBC-uppsprettur](usage/setup.md): undirbúa tengingu, setja upp miðlara og sannreyna uppsprettu.
 2. [Lesa gögn úr uppsprettu](usage/read-data.md): velja rétta uppsprettu, sækja gögn og athuga hvort niðurstaða sé tæmandi.
+3. [Nota ODBC-gögn í verkferlum](usage/use-in-playbooks.md): lesa línur í skrefi verkferils og senda þær áfram.
 
 Ertu að byrja með Bifröst? Fylgdu fyrst [uppsetningu fyrir fyrirtækið](/setup/business-central/).
 

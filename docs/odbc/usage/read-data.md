@@ -13,9 +13,29 @@ This guide is for people using an assistant or integration to read external data
 4. Check column names, units and dates against the source's meaning. The returned data belongs to the external database; it is not automatically a Business Central record.
 5. Check whether the result was truncated. A row limit can return only part of the matching data. Refine the filter or ask for another bounded read before drawing a conclusion.
 
-Large results may be returned as a temporary file reference. Have the assistant or integration retrieve it through the installed facilities. Do not treat that reference as a permanent archive. The optional Azure transport container is separate from temporary results held by Business Central.
+## Small and large results {#small-and-large-results}
+
+A small result comes back in the assistant's answer. A larger result, or one you ask to keep as a file, comes back as a temporary file reference held in Business Central instead.
+
+1. Ask the assistant for the rows you need. For a small read, the rows appear directly in the answer.
+2. Ask the assistant to keep a larger result as a file when you want to hand it to a later step or review it as a whole. The answer then shows the file reference, not the rows.
+3. Ask the assistant to tell you whether the result was cut short. Your administrator sets an inline result limit and a row cap for each source. A result above the inline limit becomes a file reference; a result above the row cap is cut off, and the answer says so.
+
+Some results are too large even for a file. The assistant then reports that the result cannot be returned. Narrow the filter, choose fewer columns or split the request into smaller reads.
+
+The file reference is temporary. Only the person who ran the read can use it, in the same company. It is used up when a later step consumes it, so it cannot be opened a second time, and an unused reference is removed by the regular clean-up of temporary files in Business Central. Ask for the data again if you need it later. Do not treat the reference as an archive. The optional Azure transport container is separate from temporary results held by Business Central.
 
 Assistants can inspect source setup, test a connection, read metadata and run read-only queries. Changing the source's **Read only** setting does not give an assistant write access.
+
+## Text in old NAV and Business Central fields {#text-in-old-nav-and-business-central-fields}
+
+When the source is a NAV or Business Central database, notes and other text are often stored in BLOB fields, a field type that holds raw bytes rather than readable text.
+
+1. Ask the assistant to read the notes or text columns you need. For a NAV or Business Central source they come back as readable text automatically, Icelandic letters included.
+2. Ask the assistant for the raw value instead if you want to see the stored data without conversion.
+3. Tell the assistant which columns hold text, and in which text format, when automatic detection does not apply, for example when Icelandic letters come back wrong.
+
+For other databases nothing is converted, even when you ask for it: a BLOB column comes back as stored. Only binary columns are converted; ordinary text columns come back as they are in every database.
 
 ## Troubleshooting
 
@@ -33,13 +53,15 @@ Assistants can inspect source setup, test a connection, read metadata and run re
 
 Share the source code, time and safe error summary with your administrator. Keep passwords, connection strings, keys and query results containing personal data out of support requests.
 
-Next: administrators can review [Set up ODBC sources](setup.md); users can refine their question and repeat a small read.
+Next: administrators can review [Set up ODBC sources](setup.md); users can refine their question and repeat a small read, or [use ODBC data in playbooks](use-in-playbooks.md).
 
 ## Example prompts
 
 Type these to your assistant once ODBC is set up. Replace the source description with the one your administrator gave you.
 
-- "Show me the tables and columns in the warehouse stock database before you read anything."
-- "Read the id column for the first two rows of the table in the warehouse stock database."
-- "Read a couple of rows from the warehouse stock table. Could there be more matching rows than you showed me? Tell me what I should do next."
-- "Read two rows from the warehouse stock table, list the ids and tell me whether that is the full list."
+- **Make a bounded request:** "Show me the tables and columns in the warehouse stock database before you read anything."
+- **Make a bounded request (small read):** "Read the id column for the first two rows of the table in the warehouse stock database."
+- **Small and large results (cut short):** "Read a couple of rows from the warehouse stock table. Could there be more matching rows than you showed me? Tell me what I should do next."
+- **Small and large results (kept as a file):** "Read all the rows of the warehouse stock table and keep the result as a file. Tell me whether it was too large to keep."
+- **Text in old NAV and Business Central fields:** "Read the item numbers and notes for the first five items from the NAV demo database. Show the notes as readable text."
+- **Text in old NAV and Business Central fields (raw value):** "Read the notes of the first item in the NAV demo database again, but show me the raw stored value instead."
