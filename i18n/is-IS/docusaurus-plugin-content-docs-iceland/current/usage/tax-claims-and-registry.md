@@ -16,6 +16,18 @@ með heildarupphæð og línufjölda svo hægt sé að bera hann saman við list
 
 ![Listi krafna vanskilaskatts](/img/guides/is-is/iceland-tax-claims-and-registry-tax-claims.png)
 
+Prófaðu innlestur kröfuskrár frá Skattinum án skrifa áður en þú flytur hana inn. Yfirfarðu dagsetningu,
+launagreiðanda, línufjölda, samtölu og niðurstöðu hverrar línu. Skráin þarf línur með fastri breidd og
+samsvarandi lokalínu: fjárhæðir eru heilar krónur og kennitala launagreiðanda þarf að passa við
+Fyrirtækjaupplýsingar. Ógildri skrá er hafnað í heild án vistunar. Í annars gildri skrá er línu fyrir
+óþekktan starfsmann eða tvítekinni línu sleppt sérstaklega; yfirfarðu ástæður þess áður en þú heldur áfram.
+
+Þegar forskoðun er rétt flyturðu skrána inn og geymir innlestrarauðkennið. Síaðu **Vanskilaskattskröfur**
+eftir því til að stemma línur af við samtölu skrárinnar. Ný krafa er **Opin** og getur síðar orðið
+**Dregin frá** eða **Skilað**. Listinn er skrifvarinn; leiðréttu ekki innlesna kröfu beint þar.
+Skrá í tímabundinni skráageymslu er notuð einu sinni, einnig við forskoðun; hlaða þarf henni upp aftur
+fyrir eiginlegan innlestur. [Reitahjálpin](/help/iceland/tax-claims/) útskýrir dálka og síur.
+
 ## Uppruni verktakagreiðslna {#contractor-payment-sources}
 
 Greiðslur til lánardrottna sem merktir eru **Verktaki í gagnaskilum** á lánardrottnaspjaldi safnast í
@@ -31,6 +43,9 @@ hvers móttakanda (lánardrottinn, bókunardagur og upphæð í SGM).
 
 ![Uppruni greiðslna á drögum að verktakamiða](/img/guides/is-is/iceland-tax-claims-and-registry-contractor-payment-sources.png)
 
+Greiðslufjárhæð miðans er brúttó, með VSK; engin staðbundin VSK-sundurliðun fylgir.
+Endurgreiðslur lækka samtöluna.
+
 ## Þjóðskrá og ástæður útfalls {#the-national-registry-and-fade-reasons}
 
 **Einingar þjóðskrár** geymir staðbundið afrit af þjóðskrá með einstaklingi eða fyrirtæki, heimilisfangi,
@@ -44,9 +59,10 @@ veittu aðgang aðeins þeim sem þurfa hann.
 
 ## Dæmi um fyrirmæli {#example-prompts}
 
-- Athugaðu þessa kröfuskrá vanskilaskatts án þess að lesa hana inn og segðu mér hve margar kröfur eru í henni og fyrir hverja.
-- Lestu skrána inn og sýndu opnar kröfur vanskilaskatts með starfsmanni, fjárhæð og dagsetningu.
-- Hvaða starfsmenn eru með opna kröfu vanskilaskatts og hver er heildarfjárhæðin?
-- Er þjóðskrá innlesin og hve margar færslur eru í henni?
+Notaðu tilbúna kröfuskrá og prófunarfyrirtæki áður en þú vinnur með raunveruleg launagögn.
 
-Næst skaltu [yfirfara gagnaskilin](/iceland/usage/gagnaskil/) áður en þú sendir þau.
+- **Kröfur vanskilaskatts (forskoðun):** „Athugaðu þessa vanskilaskattskrá án innlesturs. Útskýrðu línufjölda, samtölu og línur sem er sleppt.“
+- **Kröfur vanskilaskatts (innlestur):** „Lestu inn skrána sem ég hef yfirfarið og sýndu síðan opnar kröfur úr þessum innlestri með starfsmanni, fjárhæð og dagsetningu.“
+- **Kröfur vanskilaskatts (yfirferð):** „Hvaða starfsmenn eru með opnar vanskilaskattskröfur og hver er samtalan?“
+
+Næst skaltu [yfirfara gagnaskil](/iceland/usage/gagnaskil/) áður en þú sendir þau.
