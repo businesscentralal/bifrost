@@ -10,6 +10,33 @@ description: "What changed in each version of Bifröst Orchestrator published on
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Orchestrator published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## Version 28.0.9 — DATE
+
+This version is not yet available on Microsoft AppSource.
+
+### Added
+
+- **Legacy data take-over with Copy Table Mapping.** Define field rules and value translations, preview the selection without keeping changes, then confirm a foreground copy or queue a larger copy. Parent and child mappings can retain their relationships. Run history shows progress, counts and issue codes without exposing source values. Interrupted copies can resume from their last completed batch.
+- **Report files for later use.** A caller can ask Bifröst to stage a report file and return a file reference. Files above 1 MiB are staged automatically; files above 25 MB are refused. Smaller reports still come back directly by default.
+- **Playbook maintenance.** **Delete Disabled Steps** confirms the affected steps before removing them and keeps run history. **Verify** identifies conditions and field transforms left without a step; **Remove orphaned rows** removes them after confirmation.
+
+### Changed
+
+- **Copy Plan is retired.** Its navigation and playbook generator are gone. Existing data stays, and its retained actions do nothing. Use [Copy Table Mapping](/orchestrator/usage/table-data/#take-over-legacy-data) instead.
+- The five Orchestrator API pages are deprecated and will be removed in a later version.
+- **Commit After Step** controls when playbook changes are saved. It is on by default. Turning it off groups compatible operation steps so changes for an item are saved together or rolled back together. Operations that post or save independently cannot join such a group.
+- **Copy Fields Mapping** now uses the same field rules as assistant-authored mappings, including constant values, validation choices and value translations. Existing definitions are converted on upgrade.
+- Assistants can see whether Orchestrator setup is ready and which setup step is still needed. Scheduling guidance directs an administrator to the entry card to pause, resume or retire scheduled playbooks.
+- Bifröst Orchestrator now needs Bifröst Foundation 28.0.23 or later.
+
+### Fixed
+
+- Empty new **Recurring Template** and **Scheduled Entry** cards close silently. Saved definitions without a schedule ask whether to close anyway, instead of trapping the user in an error. A saved scheduled entry still needs an object to run.
+- Playbook conditions and field transforms need a saved step. Imports save parents before children and roll back if a row fails; renumbering a step updates its references while preserving history. Upgrade cleans up old orphaned rows. When adding a step with old saved rows, a notification offers to attach or delete them.
+- An unambiguous report layout can be exported by name without first selecting its owning app. Duplicate names still need a more precise selection.
+- Upgrade restarts the management job when it is in error and a valid job queue user is configured. Status information shows management-job errors and failed scheduled entries for follow-up.
+- Telegram restart notifications display their symbols correctly.
+
 ## 28.0.7 — 1 December 2026
 
 ### Added

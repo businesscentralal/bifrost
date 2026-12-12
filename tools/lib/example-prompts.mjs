@@ -208,9 +208,24 @@ export function findGaps(source, locale) {
     bySection.set(step.heading, entry);
   }
   const gaps = [];
-  for (const entry of bySection.values()) {
+  // Each prompt satisfies at most one step. The most specific heading (longest) claims its
+  // labels first, so a `Final review` prompt cannot also stand in for `Review`.
+  const available = labels.map((label) => normalize(label));
+  const sections = [...bySection.values()].sort((a, b) => normalize(b.heading).length - normalize(a.heading).length);
+  const claimed = new Map();
+  for (const entry of sections) {
     const wanted = normalize(entry.heading);
-    const prompts = labels.filter((label) => wanted && normalize(label).includes(wanted)).length;
+    let prompts = 0;
+    for (let i = 0; i < available.length && prompts < entry.steps; i += 1) {
+      if (available[i] !== null && wanted && available[i].includes(wanted)) {
+        available[i] = null;
+        prompts += 1;
+      }
+    }
+    claimed.set(entry, prompts);
+  }
+  for (const entry of bySection.values()) {
+    const prompts = claimed.get(entry);
     if (prompts < entry.steps) gaps.push({...entry, prompts});
   }
   return gaps;
