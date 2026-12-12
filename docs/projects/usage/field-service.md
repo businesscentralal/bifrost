@@ -23,6 +23,12 @@ See [Technician Setup](/help/projects/technician-setup/) for the fields and perm
 
 ![Technician setup with the synthetic van location](/img/guides/en-us/projects-field-service-technician-setup.png)
 
+## Choosing the resource
+
+Visits, parts recorded from a van, customer sign-off, visit reports and follow-up requests can identify the resource explicitly. It must be a resource whose time-sheet owner is the signed-in user. With exactly one owned resource, leaving the choice out uses that resource. With several, the request returns the owned choices so the technician can select one before anything is written. An unknown resource or one owned by someone else is refused.
+
+The chosen resource determines the time sheet and van setup used. For an existing visit, it must also match that visit's resource; choosing another resource does not transfer a visit or grant access to it. The same resource choice applies when stopping or completing the visit and when requesting its report, signature or follow-up work.
+
 ## Record the visit
 
 1. Ask the assistant to show the technician's planned day. Check the project, task, site and planned work before starting.

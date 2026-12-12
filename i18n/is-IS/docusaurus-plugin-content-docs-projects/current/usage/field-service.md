@@ -15,13 +15,19 @@ sidebar_position: 3
 ## Setja upp bílinn
 
 1. Stofnaðu staðsetningu í Business Central fyrir birgðir bílsins og hólf ef þeirra er þörf.
-2. Leitaðu að **Uppsetningu tæknimanna**. Bættu við **Aðfangsnr. starfsmanns** tæknimannsins og **Staðsetningarkóða bíls**.
+2. Leitaðu að **Uppsetningu tæknimanna**. Bættu við **Forðanr.** tæknimannsins og **Staðsetningarkóða bíls**.
 3. Veldu **Sjálfgefinn hólfkóða** ef hólf eru notuð á staðsetningu bílsins. Hólfið þarf að tilheyra þeirri staðsetningu.
 4. Gakktu úr skugga um að nauðsynlegar vörur séu í bílnum. Áfylling birgða fer fram með venjulegum birgðaaðgerðum, til dæmis millifærslupöntun.
 
 Sjá [Uppsetningu tæknimanna](/help/projects/technician-setup/) um reiti og réttindi. Án bíluppsetningar er enn hægt að skrá heimsóknir og stundir en ekki taka vörur úr bílnum í gegnum aðstoðarmanninn.
 
 ![Uppsetning tæknimanns með staðsetningu bíls](/img/guides/is-is/projects-field-service-technician-setup.png)
+
+## Val á forða
+
+Hægt er að tilgreina forða sérstaklega fyrir heimsóknir, vörur skráðar úr bíl, undirritun viðskiptavinar, heimsóknarskýrslur og eftirfylgnibeiðnir. Innskráður notandi þarf að vera eigandi tímaskýrslna forðans. Ef notandinn á nákvæmlega einn forða er hann notaður þegar valinu er sleppt. Ef forðarnir eru fleiri skilar beiðnin valkostum notandans svo tæknimaðurinn geti valið áður en nokkuð er skráð. Óþekktum forða eða forða annars eiganda er hafnað.
+
+Valinn forði ákvarðar hvaða tímaskýrsla og bíluppsetning eru notaðar. Fyrir heimsókn sem er þegar til þarf hann einnig að vera forði þeirrar heimsóknar; val á öðrum forða flytur ekki heimsóknina og veitir ekki aðgang að henni. Sama forðaval gildir þegar heimsókn er stöðvuð eða lokið og þegar beðið er um skýrslu, undirskrift eða eftirfylgni vegna hennar.
 
 ## Skrá heimsókn
 
