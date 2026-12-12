@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "apps": [
     {
       "appId": "7505e808-6e52-4b96-a328-82573391297a",
@@ -113,8 +113,8 @@
     {
       "appId": "bd08a710-8845-4316-a53b-afd28f21f75a",
       "name": "Bifrost Manufacturing",
-      "version": "28.0.0.25",
-      "released": "2026-11-30",
+      "version": "28.0.1.31",
+      "released": "2026-12-10",
       "releaseNotes": "https://docs.bifrost.origo.is/en-us/manufacturing/release-notes",
       "brief": "Bifrost Manufacturing - message types for production",
       "description": "Bifrost Manufacturing: run production from an assistant or integration: orders, BOMs, routings, output and consumption."
@@ -122,8 +122,8 @@
     {
       "appId": "d3ca6790-e2c1-44c1-a026-fd75a3f5b52d",
       "name": "Bifrost Quality Management",
-      "version": "29.0.0.29",
-      "released": "2026-12-07",
+      "version": "29.0.1.35",
+      "released": "2026-12-11",
       "releaseNotes": "https://docs.bifrost.origo.is/en-us/quality-management/release-notes",
       "brief": "Bifrost Quality Management - quality inspections",
       "description": "Bifrost Quality Management: run quality inspections and handle inspected goods from an assistant or integration."
@@ -140,8 +140,8 @@
     {
       "appId": "61a67425-c1e2-45e1-85b5-9e01488f6c1d",
       "name": "Bifrost Shopify",
-      "version": "28.0.0.17",
-      "released": "2026-11-26",
+      "version": "29.0.0.43",
+      "released": "2026-12-10",
       "releaseNotes": "https://docs.bifrost.origo.is/en-us/shopify/release-notes",
       "brief": "Bifrost Shopify - Shopify Connector message types",
       "description": "Bifrost Shopify: run a Shopify shop from an assistant or integration: orders, products, customers, prices, stock and shipments."
@@ -158,8 +158,8 @@
     {
       "appId": "4610dc38-9c6c-43da-bd9f-b6954d74694a",
       "name": "Bifrost Sustainability",
-      "version": "29.0.0.18",
-      "released": "2026-12-07",
+      "version": "29.0.1.23",
+      "released": "2026-12-10",
       "releaseNotes": "https://docs.bifrost.origo.is/en-us/sustainability/release-notes",
       "brief": "Bifrost Sustainability - emissions and sustainability journals",
       "description": "Bifrost Sustainability: read emissions, maintain sustainability data and post sustainability journals from an assistant or integration."

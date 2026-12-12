@@ -10,7 +10,7 @@ description: "Customer-facing changes in Bifröst Quality Management."
 
 These notes help quality teams and administrators review what the app changes. To check your installed version, open **Extension Management** in Business Central.
 
-## 29.0.1 — 10 December 2026
+## 29.0.1 — 11 December 2026
 
 ### Added
 
