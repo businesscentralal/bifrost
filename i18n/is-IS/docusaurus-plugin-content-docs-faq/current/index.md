@@ -94,6 +94,156 @@ Business Central gæti enn verið að vinna úr beiðninni eða hafa þegar loki
 
 </details>
 
+## Hugtök: minni, fyrirmæli og hæfni {#terms-memory-instructions-skills}
+
+Þessi heiti lýsa ólíkum hlutum: staðreyndum sem þarf að muna, fyrirmælum sem á að fylgja, verklagi fyrir
+ákveðið verkefni og aðgerðum sem aðstoðarmaðurinn getur framkvæmt. Samanburðurinn hér byggir á opinberum
+leiðbeiningum þjónustuveitenda sem voru skoðaðar **12. desember 2026**. Aðgengi fer eftir áskrift og
+stillingum vinnusvæðis; svipuð heiti þýða ekki að stillingar eða heimildir séu sameiginlegar.
+
+<details id="terms-operations">
+<summary>Hvað eru aðgerðir (skilaboðategundir) og hvernig tengjast þær verkfærum aðstoðarmannsins?</summary>
+
+| Bifröst-hugtak | Hvað það er og hvenær það er notað | Hvar það er | Hver stillir það |
+|---|---|---|---|
+| Aðgerðir (skilaboðategundir) | Það sem aðstoðarmaður getur gert í Business Central þegar hann les eða breytir viðskiptagögnum. | **Uppsetning Bifröst › Skilaboðategundir**, með takmörkunum eftir fyrirtæki, hópi og notanda. | Kerfisstjórar stjórna aðgengi; heimildir innskráðs notanda gilda áfram. |
+
+Tenging veitir aðstoðarmanninum verkfæri til að ná í Business Central. Bifröst-aðgerðir lýsa vinnunni
+sem fer fram á bak við tenginguna. Eitt verkfæri getur leitt til margra aðgerða; verkfæralistinn er ekki
+endilega afrit af síðunni **Skilaboðategundir**. Sjá [Bifröst skilaboðategundir](/help/foundation/bifrost-message-types/)
+fyrir listann í Business Central.
+
+| Aðstoðarmaður | Næsta hugtak og munurinn |
+|---|---|
+| Claude | [Connectors](https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory) tengja þjónustur; verkfæri þeirra veita aðgang en skilgreina ekki Bifröst-heimildir. |
+| Microsoft 365 Copilot | [Actions í gegnum MCP eða API plugins](https://learn.microsoft.com/en-us/plugins/declarative-agent-architecture) eru aðgerðir sem agent getur notað. Agent nær yfir meira en eina aðgerð. |
+| ChatGPT | [Apps í plugins](https://learn.chatgpt.com/docs/build-plugins) tengja þjónustur og studdar aðgerðir. Þau veita ekki auknar heimildir í Business Central. |
+| Grok | [Apps og connectors](https://grok.com/product/grok/changelog) tengja ytri þjónustur. Þótt þau séu til staðar þýðir það ekki að tiltekin Bifröst-aðgerð sé í boði. |
+
+</details>
+
+<details id="terms-company-memory">
+<summary>Hvað er fyrirtækisminni og er það það sama og minni Claude?</summary>
+
+| Bifröst-hugtak | Hvað það er og hvenær það er notað | Hvar það er | Hver stillir það |
+|---|---|---|---|
+| Fyrirtækisminni | Sameiginlegar staðreyndir og venjur fyrirtækisins sem allir tengdir aðstoðarmenn lesa í hverju spjalli við fyrirtækið. | **Uppsetning Bifröst › Tengt › Minni** í núverandi fyrirtæki. | Fólk með heimild til að breyta fyrirtækisminni; allir í fyrirtækinu geta lesið það. |
+
+Til dæmis er það staðreynd um reksturinn að fjárhagsár fyrirtækisins hefjist 1. júlí. Hún á heima í
+fyrirtækisminni fremur en á aðgangi eins einstaklings hjá aðstoðarmanni. Bifröst geymir þetta minni í
+Business Central svo sama samhengi fyrirtækisins sé tiltækt óháð því hvaða tengda aðstoðarmann þú notar.
+
+| Aðstoðarmaður | Næsta hugtak og munurinn |
+|---|---|
+| Claude | [Project knowledge og project instructions](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) í sameiginlegu verkefni eru næsti samanburður. Eigið minni Claude tilheyrir Claude, ekki fyrirtækinu í BC. |
+| Microsoft 365 Copilot | [Knowledge sources](https://learn.microsoft.com/en-us/plugins/overview-declarative-agent) hjá agent geta veitt sameiginlegt samhengi um reksturinn. Þær eru aðskildar frá persónulegu Copilot Memory. |
+| ChatGPT | [Projects](https://learn.chatgpt.com/docs/projects) veita spjöllum sínum sameiginlegar skrár og fyrirmæli. Þau ná yfir verkefnið, ekki allar tengingar við fyrirtækið í BC. |
+| Grok | [Projects og Collections search](https://grok.com/news/grok-business) veita fyrirtækjaþekkingu. Ekkert beint samsvarandi hugtak er fyrir fyrirtækisminni Bifröst sem nýtist milli ólíkra aðstoðarmanna. |
+
+</details>
+
+<details id="terms-user-memory">
+<summary>Hvað er notandaminni og fylgir það mér til annars aðstoðarmanns?</summary>
+
+| Bifröst-hugtak | Hvað það er og hvenær það er notað | Hvar það er | Hver stillir það |
+|---|---|---|---|
+| Notandaminni | Óskir þínar sem tengdir aðstoðarmenn geta notað í Bifröst-spjöllunum þínum. | **Uppsetning Bifröst › Tengt › Notandaminni**, tengt BC-notandanum þínum. | Þú viðheldur eigin óskum. |
+
+Notandaminni Bifröst fylgir notandanum þínum í Business Central þegar þú skiptir um aðstoðarmann. Það
+hvorki afritar né samstillir eigið minni þjónustuveitandans. Ósk um heilar krónur í skýrslum getur átt
+heima hér; sameiginlegar bókhaldsvenjur fyrirtækisins eiga heima í fyrirtækisminni.
+
+| Aðstoðarmaður | Næsta hugtak og munurinn |
+|---|---|
+| Claude | [Memory](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context) varðveitir samhengi milli samtala í Claude. Það er aðskilið frá notandaminni Bifröst. |
+| Microsoft 365 Copilot | [Copilot Memory / Saved memories](https://support.microsoft.com/en-us/microsoft-365-copilot/manage-copilot-memory-in-microsoft-365-copilot) lagar Copilot að þér; það uppfærir ekki minni í BC. |
+| ChatGPT | [ChatGPT memory](https://learn.chatgpt.com/docs/customization/memories) er stjórnað í sérstillingum ChatGPT, aðskilið frá minninu í BC. |
+| Grok | [Memory](https://grok.com/product/grok/changelog) er stjórnað í Grok. Vistað samhengi þar er aðskilið frá óskunum sem Bifröst geymir. |
+
+</details>
+
+<details id="terms-system-prompt">
+<summary>Hvað eru kerfisfyrirmæli og hvernig eru þau frábrugðin minni?</summary>
+
+| Bifröst-hugtak | Hvað það er og hvenær það er notað | Hvar það er | Hver stillir það |
+|---|---|---|---|
+| Kerfisfyrirmæli (system prompt) | Viðvarandi fyrirmæli um vinnubrögð aðstoðarmannsins í Bifröst-samtölum, fremur en staðreyndir til að muna. | **Uppsetning Bifröst › Notandauppsetning › Kerfisleiðbeiningar**, eða **Hópar › Kerfisleiðbeiningar**. | Notendur setja eigin fyrirmæli; kerfisstjórar viðhalda fyrirmælum hópa. |
+
+Eigin fyrirmæli notandans ganga fyrir ef þau eru ekki auð. Séu þau auð notar Bifröst fyrirmæli úthlutaðs
+hóps og síðan fyrirmæli sjálfgefna hópsins ef þörf er á. Þetta eru varakostir, ekki þrír textar lagðir
+saman. Sjá [Notandauppsetningu](/help/foundation/bifrost-user-setup-editor/) og [Hópa](/help/foundation/bifrost-groups/).
+Fyrirmæli leiðbeina aðstoðarmanninum; þau koma ekki í stað heimilda í Business Central og veita ekki aðgang.
+
+| Aðstoðarmaður | Næsta hugtak og munurinn |
+|---|---|
+| Claude | [Instructions for Claude og project instructions](https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features) gilda fyrir aðgang eða verkefni, fremur en að fylgja forgangsröð notanda og hópa í Bifröst. |
+| Microsoft 365 Copilot | [Agent instructions](https://learn.microsoft.com/en-us/plugins/overview-declarative-agent) skilgreina hegðun agent; persónuleg [custom instructions](https://support.microsoft.com/en-us/microsoft-365-copilot/customize-how-microsoft-365-copilot-responds-to-you) laga Copilot-samtöl að þér. |
+| ChatGPT | [Custom instructions](https://learn.chatgpt.com/docs/prompting) og [project instructions](https://learn.chatgpt.com/docs/projects) leiðbeina ChatGPT innan síns gildissviðs. Þetta eru aðrar stillingar en fyrirmælin í BC. |
+| Grok | [Custom instructions](https://grok.com/product/grok/changelog) móta svör Grok. Breyting á þeim breytir ekki notanda- eða hópauppsetningu Bifröst. |
+
+</details>
+
+<details id="terms-language-model-skill">
+<summary>Hvað merkir „hæfni“ á mállíkansspjaldi Bifröst?</summary>
+
+| Bifröst-hugtak | Hvað það er og hvenær það er notað | Hvar það er | Hver stillir það |
+|---|---|---|---|
+| Hæfni (skill) í Mállíkönum | Fyrirmæli sem fylgja hverju Bifröst-spjalli sem notar viðkomandi mállíkan **inni í Business Central**. | Ritillinn **Hæfni** á spjaldinu **Bifröst mállíkan**. | Kerfisstjórinn sem stillir mállíkanið. |
+
+**Þessi hæfni er aðeins fyrir Bifröst-spjall inni í Business Central. Hún er aldrei send til eða notuð
+af ytri aðstoðarmanni tengdum Bifröst, þar á meðal Claude, Microsoft 365 Copilot, ChatGPT eða Grok.**
+Það gildir líka þegar spjallið inni í BC notar líkan frá sama þjónustuveitanda og ytri aðstoðarmaðurinn.
+
+Fyrir ytri aðstoðarmann notarðu kerfisfyrirmæli notanda eða hóps í Bifröst, Bifröst-minni eða eigin
+fyrirmæli og verkefnahæfni þess aðstoðarmanns. Breyting á mállíkansspjaldinu breytir ekki hegðun hans.
+Sjá [Bifröst-spjall](/language-models/chat/) og [mállíkansspjaldið](/help/language-models/bifrost-lang-model-card/#skill).
+
+| Aðstoðarmaður | Næsta hugtak og munurinn |
+|---|---|
+| Claude | [Project instructions](https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features) eru nær en Claude Skills: viðvarandi leiðbeiningar fremur en verklag sem er aðeins hlaðið þegar verkefni kallar á það. |
+| Microsoft 365 Copilot | [Agent instructions](https://learn.microsoft.com/en-us/plugins/overview-declarative-agent) eru næsta hugtak. Ekkert beint samsvarandi hugtak er fyrir þessa stillingu á mállíkansspjaldi BC. |
+| ChatGPT | [Custom instructions](https://learn.chatgpt.com/docs/prompting) eru næsta hugtak. Þau eru í ChatGPT og lesa ekki hæfnina á þessu spjaldi. |
+| Grok | [Custom instructions](https://grok.com/product/grok/changelog) eru næsta hugtak. Þau eru í Grok og lesa ekki hæfnina á þessu spjaldi. |
+
+</details>
+
+<details id="terms-task-skills">
+<summary>Hvað eru Claude skills eða hæfni fyrir viðskiptaverkefni og hvenær nýtast þau?</summary>
+
+| Hugtak | Hvað það er og hvenær það er notað | Hvar það er | Hver stillir það |
+|---|---|---|---|
+| Verkefnahæfni / business skills | Endurnýtanlegt verklag fyrir ákveðið verk, hlaðið eða valið þegar verkið kallar á það. | Í hæfni- eða verklagsstillingum aðstoðarmannsins, **ekki** á mállíkansspjaldi í BC. | Höfundur hæfninnar eða fyrirtækið; stjórnendur vinnusvæðis ráða aðgengi. |
+
+Hæfni fyrir mánaðaruppgjör getur lýst hvaða aðgerðir á að nota, í hvaða röð og hvar einstaklingur þarf
+að yfirfara niðurstöðuna. Hún er verklag, ekki ný heimild eða ný Business Central-aðgerð. Geymsla og
+virkjun fara eftir aðstoðarmanninum.
+
+| Aðstoðarmaður | Næsta hugtak og munurinn |
+|---|---|
+| Claude | [Skills](https://support.claude.com/en/articles/12512176-what-are-skills) safna saman verklagsfyrirmælum og stuðningsefni. Claude hleður viðeigandi hæfni þegar þörf er á. |
+| Microsoft 365 Copilot | [Agents og custom skills (preview)](https://learn.microsoft.com/en-us/plugins/declarative-agent-best-practices): agent býður sérstakt vinnuumhverfi; skill veitir afmarkaðar verklagsleiðbeiningar þar sem það er stutt. |
+| ChatGPT | [GPTs og plugins sem taka við af þeim](https://learn.chatgpt.com/docs/migrate-custom-gpts) pakka saman endurnýtanlegu verklagi. Plugins geta innihaldið verkefnahæfni og apps; OpenAI er að færa verklag sérsniðinna Enterprise GPTs yfir í plugins. |
+| Grok | [Grok Bot skills / recorded playbooks](https://grok.com/guides/bot/grok-bot-for-mobile-app-development) eru skyldur eiginleiki fyrir verkefni. Þau tilheyra Grok Bot; þau eru ekki fyrirmælin á Bifröst-spjaldinu sem fylgja hverju spjalli. |
+
+</details>
+
+<details id="terms-choose">
+<summary>Hvað á ég að nota?</summary>
+
+| Það sem þú þarft | Hvar það á heima |
+|---|---|
+| Staðreynd sem allir í fyrirtækinu eiga að þekkja | [Fyrirtækisminni](#terms-company-memory). |
+| Þín eigin ósk | [Notandaminni](#terms-user-memory). |
+| Hegðun sem aðstoðarmaðurinn á alltaf að fylgja | [Kerfisfyrirmæli](#terms-system-prompt). Eigin fyrirmæli ytri aðstoðarmanns geta einnig gilt. |
+| Endurtekið verkefni með aðferð og yfirferðarskrefum | [Verkefnahæfni](#terms-task-skills) í aðstoðarmanninum. |
+| Fyrirmæli fyrir hvert spjall með tilteknu líkani inni í BC | [Hæfni í Mállíkönum](#terms-language-model-skill). |
+| Stjórn á því hvað má lesa eða breyta í BC | [Aðgengi að aðgerðum og heimildir](#terms-operations), í umsjón kerfisstjóra. |
+
+Fyrirtækisminni er sameiginlegt. Þar eiga hvorki lykilorð né persónuupplýsingar heima. Sjá staðsetningu
+og aðgang í [Hvað aðstoðarmaðurinn man](/documentation/end-customers/users/#what-the-assistant-remembers).
+
+</details>
+
 ## Innskráning og aðgangur {#sign-in-and-access}
 
 <details id="on-behalf-of">

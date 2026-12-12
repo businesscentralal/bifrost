@@ -98,7 +98,8 @@ import AskOrAct from '@site/src/components/AskOrAct';
 
 ## Hvað aðstoðarmaðurinn man {#what-the-assistant-remembers}
 
-Aðstoðarmenn gleyma öllu milli spjalla. Bifröst gefur þeim minni í Business Central sem þeir geta lesið næst:
+Aðstoðarmaðurinn getur haft eigið minni. Bifröst geymir sérstakt minni í Business Central sem er tiltækt
+óháð því hvaða aðstoðarmann þú tengir:
 
 - **Fyrirtækisminni**, sameiginlegt öllum í fyrirtækinu: venjur á borð við *Fjárhagsárið okkar byrjar 1. júlí*.
 - **Notandaminni**, aðeins þitt: hvernig þú vilt hafa hlutina, til dæmis *Sýndu upphæðir án aukastafa*.
@@ -112,6 +113,9 @@ Biddu aðstoðarmanninn að muna eitthvað (*„Mundu að fjárhagsárið okkar 
 
 Til að breyta fyrirtækisminninu þarf heimild sem kerfisstjórinn veitir (`BIFROST CoMem ori`). Settu ekki lykilorð eða
 persónuupplýsingar í minni: allir í fyrirtækinu geta lesið fyrirtækisminnið.
+
+Sjá [Hugtök: minni, fyrirmæli og hæfni](/faq/#terms-company-memory) fyrir muninn á Bifröst-minni,
+minni aðstoðarmannsins, kerfisfyrirmælum og verkefnahæfni.
 
 ## Samþykki nýs aðstoðarmanns {#approving-a-new-assistant}
 
