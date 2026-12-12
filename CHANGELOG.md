@@ -5,6 +5,25 @@
 - Add bilingual Treasury context help for card settlements and their detail card, card charge batches, lines and attempts, Verifone checkouts, and payment links (#416). Existing pages 10036250, 10036251, 10036265–10036267, 10036271 and 10036384; no new object IDs.
 - CSP docs, English and Icelandic: remove the job queue reads and the job queue troubleshooting step from the overview, listing, release notes and user scenarios, because Bifröst CSP no longer handles the job queue (Refs businesscentralal/bc-origo-bifrost-csp#80; job queue supervision is in Orchestrator). No new object IDs.
 - Add English and Icelandic session approval chapters, labelled example prompts and links from assistant connection, company setup, Setup Mode and approval field help (#409). No new object IDs.
+- Session approval guide, English and Icelandic (#409, promoted from #411): explain approval policies, the approval steps, permissions, callers, Setup Mode, withdrawal limits and troubleshooting, with example prompts and links from assistant connection, company setup and field help. Icelandic approval options use the app captions. No new object IDs.
+
+- Home page app cards in English and Icelandic use the registry logo, matching the catalogue, with the app-ID image as a fallback when no logo is set. Fixes the missing ODBC image without changing any image files (#373, promoted from #377). No new object IDs.
+- Language Models UNCONFIRMED setup packet (#403): add the administrator permission set and self-hosted Context Tokens prerequisite in English and Icelandic, with regression tests. No new object IDs.
+- Dimensions usage guides, English and Icelandic: every assistant step now has a labelled example prompt (the bold label contains the section heading), promoted from staging #391. The example-prompt check runs in `npm run build`, and the twelve filled Dimensions gaps are not in the baseline. No new object IDs.
+
+- Bifrost Orchestrator setup guidance packet (Refs #242, draft only): bilingual UNCONFIRMED prerequisites, kick-off, three prompts and catalogue proposals outside the published site and live catalogue. No new object IDs.
+- Bifrost Attachments setup guidance packet (Refs #242, draft only): bilingual UNCONFIRMED prerequisites, kick-off, three prompts and catalogue proposals outside the published site and live catalogue. No new object IDs.
+- Icelandic navigation (#374, promoted from #380): Notkunarskilmálar in licensing, Icelandic listing headings and sidebar labels for Foundation, Manufacturing, Orchestrator, Projects and Subscription Billing, and an Icelandic MCP release-notes sidebar label. English and Iceland DocEx/Treasury content unchanged. No new object IDs.
+- Iceland Treasury setup guidance packet (Refs #242, draft only): bilingual UNCONFIRMED prerequisites, kick-off, three prompts and catalogue proposals outside the published site and live catalogue. No new object IDs.
+- Bifrost Language Models setup guidance packet (Refs #242, draft only): bilingual UNCONFIRMED prerequisites, kick-off, three prompts and catalogue proposals outside the published site and live catalogue. No new object IDs.
+
+- Iceland DocEx setup guidance packet (#242, draft only): UNCONFIRMED "What you need" rows, kick-off message, three "Try this" prompts and catalogue values in English and Icelandic under `drafts/setup-guidance/iceland-docex/`, outside the published site and the live catalogue, with a packet test.
+- Bifröst ODBC docs, coming soon like CSP (Gunnar 10.12.2026): overview, usage guides for setting up sources and reading data with example prompts, and page help, in English and Icelandic, with paired screenshots of synthetic setup records. No release notes version and no AppSource link.
+- Foundation setup guidance (#242, Foundation area only): the confirmed "What you need" rows, kick-off message and three "Try this" prompts are published on the English and Icelandic Bifrost Setup help pages, and the Foundation catalogue entry gains `whatYouNeed`, `tryFirst`, `examples` and `scenario` with Icelandic twins. No object IDs.
+
+- What-you-need table: the is-IS render now links Bifröst docs destinations to their is-is pages (Microsoft links unchanged). Refs #242.
+
+- Iceland setup-guidance draft (#242): EN and is-IS proposals for What you need, the kick-off message, three Try this prompts and catalogue values for Bifrost Iceland, marked UNCONFIRMED and sourced from the published Iceland setup help and overview. Kept outside the published site. No catalogue values and no site pages change. Tests in `tools/setup-guidance-packet.test.mjs`. No objects added.
 
 - Dimensions usage guides, English and Icelandic: every assistant step now has a labelled example prompt (the bold label contains the section heading). The known-gap baseline drops those twelve entries. No new object IDs.
 
@@ -43,7 +62,6 @@
 
 ### Added
 - Language Models usage guides in English and Icelandic: model setup, user access, usage history, compression and retention, linked from the overview and chat guide, with paired English and Icelandic screenshots (wizard, model list and card, usage log, daily usage, usage setup, chat on a sales order and on General Ledger Entries) and Example prompts sections. No AL objects added.
-
 
 - Foundation notification-method and email-draft guide in English and Icelandic, including paired screenshots and example prompts, with links from the process overview, Foundation overview and Notes help. No new object IDs.
 - Subcontracting usage guide in English and Icelandic (businesscentralal/bc-origo-bifrost-subcontracting#43): plan, order and dispatch, and costs and work in progress, with example prompts. Setup includes a calculated work center calendar and refreshing the firm planned order before release. Bilingual captures show the created order and dispatch list, operation costs before and after pricing, and populated WIP entries. Reopening requires posted output. The prompts cover the six guide actions. No objects added.
