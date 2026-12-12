@@ -162,7 +162,7 @@ function AppCard({app, isIcelandic}: {app: RegistryApp; isIcelandic: boolean}): 
           <span className={`${styles.actionButton} ${styles.comingSoonPill}`}>{t.comingSoonPill}</span>
         )}
         {app.links.docs && (
-          <Link className={`button button--secondary button--sm ${styles.actionButton}`} to={sitePath(app.links.docs)}>
+          <Link className={`button button--secondary button--sm ${styles.actionButton}`} to={sitePath(app.links.docs)} data-app-id={app.appId}>
             {t.docs}
           </Link>
         )}

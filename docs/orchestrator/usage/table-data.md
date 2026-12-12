@@ -42,20 +42,46 @@ The Excel preview works on the proposed rows before they are written. JSON impor
 
 ![Excel actions for export and import of table records](/img/guides/en-us/orchestrator-table-data-import.png)
 
-## Review a table-copy mapping
+## Take over legacy data {#take-over-legacy-data}
 
-1. From **Bifrost Playbooks**, choose **Tools** > **Copy Tables Mapping**.
-2. Open the mapping and check the source table, destination table and source filter. The source filter determines which records are considered.
-3. Open **Field Mapping** and review which source values go to which destination fields. Check matching fields and the conflict and error choices on the mapping card.
-4. Check whether field validation and insert or modify triggers are required for the intended business behaviour. Do not turn them off merely to get past a validation error.
-5. Choose **Copy Table Data** only after reviewing the mapping and scope. Review the destination records afterwards.
+**Copy Table Mapping** replaces the retired Copy Plan and its playbook generator. Existing Copy Plan data is retained, but its old actions do nothing. Creating a mapping defines the copy; it does not move data.
 
-Copying can insert or change destination records. A mapping is different from a view of the source table. **Show Filter as View** helps you inspect its selection before you act.
+1. From **Bifrost Playbooks**, choose **Tools** > **Copy Tables Mapping**. Open your mapping and review the source and destination tables, source selection, matching strategy, conflict choices and error handling.
+2. Open **Field Mapping**. Select each destination field first, then its source or constant and any transformation. Check validation and insert/modify trigger choices with the table owner. Keep parent and child mappings together when generated keys must preserve relationships.
+3. Tell your assistant to preview the mapping before copying. Start with the schema check, then simulate the proposed copy. A trial can test validation without retaining changes. Review the total selection, evaluated sample, proposed inserts, changes, skips and failures. A sample is not the whole selection.
+4. Correct every refusal before proceeding. Preview gives the mapping revision and selected count for confirmation. If the definition or selection changes, preview again; do not reuse an old confirmation.
+5. For a small selection, ask the assistant to run the confirmed copy in the foreground. For more than 5,000 rows, queue it. Review the first small run before taking over the remaining data.
+6. Ask for the run history. Check status, counts and issue codes; copying does not return source values. An interrupted run can resume from the last completed batch once the previous session has ended. Earlier completed batches remain saved if a later batch fails.
+
+A queued copy runs as its submitting user and has **no Setup Mode**. A destination that is writable only in Setup Mode can be accepted into the queue and still fail when the job runs. For such a destination, an administrator must use the foreground copy in an approved Setup Mode session. Permissions and Bifröst's data-access rules still apply. You can use only your own mappings and run history.
+
+![Mapping card for the synthetic legacy take-over example](/img/guides/en-us/orchestrator-copy-mapping-release.png)
+
+## Prepare card-token expiry values {#card-token-expiry}
+
+For a card-token take-over, prepare the expiry month and year as separate **integer** fields before mapping them. For example, a synthetic expiry of **12/2030** must already be represented as month **12** and year **2030**. A substring produces text and cannot write directly to an integer expiry field.
+
+Review these destination values with the data owner:
+
+| Destination | Mapping intention |
+| --- | --- |
+| Identifier | Generate a new identifier. |
+| Provider | Use the agreed provider, for example ValitorPay. |
+| Customer | Copy the customer reference and require an existing related customer. |
+| Card token | Copy the legacy token reference, without showing token values in the conversation. |
+| Expiry month / year | Copy the two prepared integer fields. |
+| Status | Translate legacy blocked status to **Blocked**, and unblocked status to **Active**. |
+| Registration source | Mark the records as a legacy take-over. |
+
+Use key matching that preserves generated identifiers and skip existing target records when that is the agreed take-over policy. The destination must allow writes under your permissions and Bifröst's rules. Preview the definition using synthetic data first; a copy does not contact the payment provider.
 
 ## Example prompts
 
 Ask your assistant in your own words. These prompts describe the business result you want; you do not need to name any technical operation. Check the answer before you rely on it.
 
+- **Take over legacy data (preview):** “Preview the LEGACY-DEMO table mapping without keeping any changes. Show the counts and any problems; wait for my confirmation before copying.”
+- **Take over legacy data (run):** “Run the confirmed LEGACY-DEMO copy now using the revision and count we just reviewed. Then show its run history.”
+- **Take over legacy data (history):** “Show the last run of the LEGACY-DEMO copy, its status, counts and any problems.”
 - “Am I allowed to read and change the payment terms table?”
 - “Show me the payment term GUIDE-30D.”
 - “Give me a copy of that payment term before I change anything.”

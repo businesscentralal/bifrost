@@ -7,6 +7,8 @@ Síðan **Uppsetning Bifröst** er miðlæg uppsetningarsíða Bifröst. Hér ve
 
 Staða, tengiupplýsingar og vöktun eru á síðunni [**Bifröst**](/help/foundation/bifrost/). Þegar þú opnar Uppsetningu Bifröst í fyrsta sinn sýnir Business Central tilkynningu með þeim texta, einu sinni fyrir þig. **Opna Bifröst** opnar síðuna Bifröst. **Ekki sýna aftur** slekkur á tilkynningunni og það gerir það líka að opna síðuna Bifröst. Kveiktu aftur á tilkynningunni í **Mínum tilkynningum** ef þú vilt sjá hana einu sinni enn. Þegar tilkynningin um HTTP-biðlarabeiðnir er einnig sýnd kemur hún fyrst og þessi bíður þar til þú opnar Uppsetningu Bifröst næst.
 
+::what-you-need{app="foundation"}
+
 ## Tilkynningar {#notifications}
 
 Allar uppsetningartilkynningar Bifröst-fjölskyldunnar birtast hér og aldrei á síðu annars forrits. Eftir aðstæðum sérðu:
@@ -135,3 +137,27 @@ Kallarakóði í beiðni um samþykkt setu er valkvæður í bili. Beiðni án k
 -   Uppsetningarfærslan er búin til sjálfkrafa þegar þú opnar síðuna í fyrsta skipti.
 -   Breyting á **Sjálfgefinn tungumálakóði** tekur strax gildi fyrir öll síðari skilaboð.
 -   Leyfisaðgerðirnar birtast aðeins notendum með leyfisstjórnunarheimild.
+
+## Upphafsskilaboð
+
+Afritaðu þessi skilaboð og sendu þau til þeirra sem aðstoða við uppsetninguna. Þau innihalda engin gildi eða leyndarmál viðskiptavinarins.
+
+```text
+Við viljum fyrst setja Bifröst Foundation upp í Business Central-sandkassa.
+Kerfisstjóri Business Central: settu Foundation upp, ljúktu uppsetningarleiðsögninni fyrir fyrirtækið og úthlutaðu nauðsynlegum notendaheimildum.
+Entra-stjórnandi: farðu yfir heimildirnar sem óskað er eftir með Opna heimildasíðu og samþykktu þær fyrir stofnunina okkar.
+Kerfisstjóri Business Central: láttu hvern notanda fá slóð MCP-þjónsins, textann Biðja um Tengingu fyrir rétt fyrirtæki og tengil á uppsetningarleiðbeiningar notenda.
+Hver notandi: tengdu aðstoðarmanninn þinn og skráðu þig inn sem þú sjálf(ur). Spurðu „Hver er ég í Business Central?“ og athugaðu notanda, umhverfi og fyrirtæki áður en þú heldur áfram.
+Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál með tölvupósti eða í spjalli.
+Ef uppsetningargildi vantar eða er óljóst skaltu spyrja ráðgjafann þinn.
+```
+
+Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central með **Leyndarmál** og **Skrá...**. Aldrei senda leyndarmál með tölvupósti eða í spjalli. Ekki bæta lykilorðum, lyklum eða aðgangstáknum við slóðina eða tengitextann. Sjá [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/).
+
+## Prófaðu þetta
+
+Tengdu aðstoðarmanninn og veldu rétt fyrirtæki í sandkassa fyrst. Þessar þrjár spurningar biðja um upplýsingar án þess að breyta gögnum. Svörin ráðast af heimildum þínum og gögnum fyrirtækisins.
+
+1. „Hver er ég í Business Central?“ Athugaðu að svarið nefni þinn notanda og rétt fyrirtæki.
+2. „Hvaða viðskiptamenn eiga hæstu gjaldfallnu stöðuna?“ Farðu yfir tölurnar fyrir fyrirtækið þitt.
+3. „Hvaða sölupantanir eru komnar fram yfir afhendingardag? Flokkaðu þær eftir viðskiptamanni, með útistandandi upphæð.“ Farðu yfir flokkaða svarið.

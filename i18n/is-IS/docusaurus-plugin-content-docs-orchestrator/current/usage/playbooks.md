@@ -74,3 +74,11 @@ Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri n
 - “Sýndu mér hvernig síðasta keyrsla keðjunnar gekk og hvort eitthvert skref mistókst.”
 
 Tímasett keyrsla notar heimildir notandans sem keyrir vinnsluröðina. Ef keðjan þarf skýrslustillingar eða tilkynningar skaltu undirbúa [forstillingar og tilkynningar](./notifications-and-credentials.md) fyrir þann notanda áður en hún er tímasett.
+
+## Viðhalda keðju fyrir næstu keyrslu {#maintain-playbook}
+
+Hafðu **Bóka eftir skref** virkt nema samhæf skref þurfi að vistast eða afturkallast saman fyrir hvern hlut. Yfirfarðu [takmarkanir hópunar](/help/orchestrator/playbook-steps/#commit-after-step) og sannreyndu keðjuna fyrir keyrslu.
+
+Notaðu **Eyða óvirkum skrefum** aðeins eftir að hafa yfirfarið skrefanúmer í staðfestingunni. Lagaðu fyrst tilvísanir í niðurstöður þeirra. Fyrir eldri skilyrði eða reitaumbreytingar án skrefs skaltu nota **Sannreyna**, síðan **Fjarlægja munaðarlausar línur** á spjaldinu. Þegar nýtt skref býður **Tengja þær** eða **Eyða þeim** skaltu yfirfara gömlu línurnar áður en þú velur. Sjá [viðgerð vistaðra lína](/help/orchestrator/playbook-card/#orphaned-rows). Keyrslusagan helst.
+
+Til að gera hlé á tímasettri keðju skaltu biðja stjórnanda að loka **vinnsluraðarafærslunni** á spjaldinu. Opnaðu hana aftur til að halda áfram, eftir yfirferð áætlunar. Til að leggja keðjuna af skal halda færslunni lokaðri og yfirfara tímasetninguna áður en nokkuð er fjarlægt; eyðing keðjunnar ein og sér er ekki hléstýringin.
