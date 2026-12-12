@@ -21,7 +21,7 @@ Notandi getur átt fleiri en einn tæknimannsforða. Hver forði hefur eigin upp
 
 | Reitur | Hvað hann gerir |
 | --- | --- |
-| **Forðanr.** | Forði tæknimannsins. Ein lína fyrir hvern forða. |
+| **Aðfangsnr. starfsmanns** | Númer forða tæknimannsins. Ein lína fyrir hvern forða. |
 | **Staðsetningarkóði bíls** | Staðsetningin sem geymir birgðirnar í bíl tæknimannsins. Settu hvern bíl upp sem staðsetningu í Business Central. |
 | **Sjálfgefinn hólfkóði** | Hólfið sem vörur eru teknar úr þegar tæknimaðurinn segir ekki hvaða hólf. Aðeins er hægt að velja hólf á staðsetningu bílsins. Hafðu reitinn auðan ef staðsetning bílsins notar ekki hólf. |
 

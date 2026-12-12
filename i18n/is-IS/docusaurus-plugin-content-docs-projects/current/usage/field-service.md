@@ -15,7 +15,7 @@ sidebar_position: 3
 ## Setja upp bílinn
 
 1. Stofnaðu staðsetningu í Business Central fyrir birgðir bílsins og hólf ef þeirra er þörf.
-2. Leitaðu að **Uppsetningu tæknimanna**. Bættu við **Forðanr.** tæknimannsins og **Staðsetningarkóða bíls**.
+2. Leitaðu að **Uppsetningu tæknimanna**. Bættu við forðanúmeri tæknimannsins og **Staðsetningarkóða bíls**.
 3. Veldu **Sjálfgefinn hólfkóða** ef hólf eru notuð á staðsetningu bílsins. Hólfið þarf að tilheyra þeirri staðsetningu.
 4. Gakktu úr skugga um að nauðsynlegar vörur séu í bílnum. Áfylling birgða fer fram með venjulegum birgðaaðgerðum, til dæmis millifærslupöntun.
 
