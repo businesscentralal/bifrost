@@ -10,6 +10,26 @@ description: "What changed in each version of Bifröst Projects published on Mic
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Projects published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.1.3 — DATE
+
+### Added
+
+- **Setup status for your assistant.** The assistant can see whether Projects is ready in the company, what is missing and how an administrator can complete the setup. Once ready, the suggested first step reads information from an enabled area. The status also explains the enabled areas and relevant field-service settings without changing them.
+
+### Changed
+
+- **Time sheets are closed to general data readers by default.** This includes current and archived time sheets, their lines, daily details, comments and posting entries. Owners and approvers continue to read through the time-sheet features for their roles. If a general reader needs access, an administrator can add a per-user, whole-table **None** restriction on **Bifrost Field Accesses** for the required time-sheet table. This is a deliberate exception; it does not replace Business Central permissions or permit ordinary edits of protected time-sheet fields.
+- **Choose your resource for field work.** A technician can name the resource to use when starting, stopping or completing visits, recording parts from a van, signing a visit, requesting its report or requesting follow-up work. The resource must belong to the signed-in time-sheet owner. With one owned resource it can be selected automatically; with several, the assistant asks which one to use before recording anything.
+- **Clearer time-sheet help.** The help for owners and approvers explains the required information, permissions and conditions, and what to do when a request is refused.
+- Icelandic wording consistently uses **Forði** for resource and **Verkefni** for project.
+- Bifröst Foundation **28.0.23 or later** is required.
+
+### Fixed
+
+- Owners can set whether their own open time-sheet lines are chargeable and see that choice in the result.
+- Explicitly changing an eligible open line to a total of zero hours removes the line and its daily details. Submitted, approved and posted lines remain protected.
+- Own time-sheet entries accept compatible project, task and hour information more consistently.
+
 ## 28.1.2 — 1 December 2026
 
 ### Added
