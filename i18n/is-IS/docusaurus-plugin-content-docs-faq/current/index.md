@@ -8,6 +8,7 @@ displayed_sidebar: null
 description: "Svör við algengum spurningum um notkun Bifröst, tengingu aðstoðarmanna, gögn, heimildir, innskráningu og öryggi."
 ---
 
+import {BusinessAreaApps} from '@site/src/components/AppRegistry';
 import LinkedFaqAnswer from '@site/src/components/LinkedFaqAnswer';
 
 # Spurt og svarað
@@ -100,6 +101,121 @@ Business Central gæti enn verið að vinna úr beiðninni eða hafa þegar loki
 ákveðið verkefni og aðgerðum sem aðstoðarmaðurinn getur framkvæmt. Samanburðurinn hér byggir á opinberum
 leiðbeiningum þjónustuveitenda sem voru skoðaðar **12. desember 2026**. Aðgengi fer eftir áskrift og
 stillingum vinnusvæðis; svipuð heiti þýða ekki að stillingar eða heimildir séu sameiginlegar.
+
+<details id="terms-parts">
+<summary>Úr hvaða hlutum er Bifröst, hvað gerir hver hluti og hvar er hann?</summary>
+
+| Hluti | Hvað hann gerir | Hvar hann er |
+|---|---|---|
+| Gervigreindaraðstoðarmaðurinn þinn (Claude, Microsoft 365 Copilot, ChatGPT, Grok …) | Skilur spurninguna, velur hvað þarf að gera, sækir niðurstöður í gegnum Bifröst og skrifar svarið. | Hjá þjónustuveitandanum, samkvæmt samningi fyrirtækisins við hann. |
+| Bifröst-tengingin | Skráir þig inn hjá Microsoft, sendir beiðnir til Business Central og skilar svörum án þess að geyma innihaldið. | Í hýstri þjónustu Origo fyrir Business Central í skýi; staðbundin uppsetning notar staðbundna tengingu. |
+| [Bifröst Foundation](/foundation/) | Sameiginlega gáttin: aðgerðaskrá og hjálp, heimildir, reitatakmarkanir, bókunarheimildir, notkunarmörk og skráning í **Bifröst skilaboð**. Þar eru líka fyrirtækis- og notandaminni, notandauppsetning, hópar og kerfisfyrirmæli. | Í Business Central hjá þér, með uppsetningu í hverju fyrirtæki. |
+| Viðbætur fyrir rekstrarsvið | Bæta aðgerðum og uppsetningu fyrir tiltekið rekstrarsvið við sömu skrá og fylgja sömu reglum. Núverandi heiti og tenglar eru hér fyrir neðan. | Í Business Central hjá þér, samhliða Foundation. |
+| Verkfæri þvert á rekstrarsvið | Playbooks, Scheduler, spjall, Attachments og ODBC nýtast á fleiri en einu sviði. Hvert þeirra er útskýrt hér fyrir neðan. | Í Business Central og þjónustunum sem þú stillir, eins og sýnt er hér fyrir neðan. |
+| Leiðbeiningar og hjálp í kerfinu | Leiðbeiningar fyrir fólk og aðgerðahjálp sem aðstoðarmenn lesa áður en þeir framkvæma aðgerð. | Á þessum leiðbeiningavef og í hjálp sem Foundation veitir í Business Central hjá þér. |
+
+**Viðbætur fyrir rekstrarsvið**, úr sömu skrá og [Allar viðbætur](/apps/):
+
+<BusinessAreaApps />
+
+**Verkfæri þvert á rekstrarsvið:**
+
+| Verkfæri | Hvað það gerir | Hvar það er |
+|---|---|---|
+| [Playbooks](/orchestrator/usage/playbooks/) (Bifröst Orchestrator) | Tengja skref í endurtekið verklag. Gervigreindarskref geta notað uppsett tungumálalíkan. | Í Business Central hjá þér; gervigreindarskref nota Bifröst Language Models og líkanaþjónustuna sem þú stillir. |
+| [Scheduler](/orchestrator/) (Bifröst Orchestrator) | Keyrir verk á áætlun og hefur eftirlit með verkbiðröðinni. | Í Business Central hjá þér. |
+| [Spjall](/language-models/chat/) (Bifröst Language Models) | Leyfir þér að spjalla við hlið færslna í Business Central með líkani að eigin vali. Language Models veitir líka gervigreindarstuðning í Playbooks. | Í Business Central hjá þér, með köllum í líkanaþjónustuna sem þú stillir. |
+| [Bifröst Attachments](/attachments/) | Leyfir aðstoðarmönnum og sjálfvirkum verkum að vinna með skrár í gegnum uppsetta reikninga og með gagnaskipti í Business Central. | Viðbótin og uppsetningin eru í Business Central; skrárnar eru í tengdri skráageymslu. |
+| [Bifröst ODBC](/odbc/) — væntanlegt | Veitir lesaðgang að samþykktum ytri gagnagrunnum. | Uppsetning í Business Central, með staðbundnum tengibúnaði við ytri gagnagrunninn. |
+
+Hæfnin á spjaldi tungumálalíkans er fyrir eigin notkun Bifrastar. Hún er aldrei send til ytri
+aðstoðarmanna; sjá [svarið um hæfni Language Models](#terms-language-model-skill).
+
+Sjá [Hvernig Bifröst virkar](/documentation/how-it-works/#how-it-fits-together) fyrir yfirlitsmyndina og
+[mynd af gagnaflæði](/documentation/how-it-works/#where-your-data-goes).
+
+</details>
+
+<details id="terms-sign-in">
+<summary>Hvernig virkar innskráning?</summary>
+
+1. **Einu sinni fyrir fyrirtækið, í skýi:** Microsoft Entra-kerfisstjóri samþykkir fyrirtækjaforritið
+   **Origo Bifrost**. Það leyfir hýstu tengingunni að skrá fólk inn en veitir engum aðgang eitt og sér.
+   Business Central-kerfisstjóri úthlutar líka nauðsynlegum Bifröst-heimildum.
+2. **Einu sinni fyrir hvern notanda:** bættu tengingarvistfanginu við aðstoðarmanninn, skráðu þig inn með
+   eigin Microsoft-vinnureikningi sem hefur aðgang að Business Central og samþykktu. Hvorki þarf
+   auðkenni biðlara né leyndarmál.
+3. **Öll köll keyra í þínu nafni.** Heimildir þínar í Business Central og Bifröst, reitatakmarkanir og
+   bókunarheimildir gilda alltaf. Tengingin hefur engan sjálfstæðan aðgang.
+4. **Fyrsta viðskiptabeiðnin getur krafist samþykkis fyrir lotu í Business Central.** Það er annað skref
+   en innskráning og leyfi fyrir verkfærum hjá aðstoðarmanninum.
+5. **Aðstoðarmaðurinn biður líka um leyfi til að nota verkfæri.** Claude býður til dæmis **Allow once**
+   og **Always allow**. Byrjaðu á **Allow once** til að geta yfirfarið hverja beiðni.
+6. **Til að stöðva aðgang:** aftengdu tenginguna hjá aðstoðarmanninum. Til að stöðva aðgang fyrir allt
+   fyrirtækið slekkur Entra-kerfisstjóri á fyrirtækjaforritinu eða eyðir því.
+7. **Staðbundin uppsetning:** notaðu Local MCP server í stað hýstu tengingarinnar. Samþættingar með
+   eigið Entra-forrit eru aðskildar og verða ekki fyrir áhrifum þegar þetta samþykki er afturkallað.
+
+**Frá tengingu að fyrstu viðskiptaspurningunni:**
+
+```mermaid
+sequenceDiagram
+  actor You as Þú
+  participant A as Aðstoðarmaðurinn þinn
+  participant M as Microsoft-innskráning
+  participant B as Bifröst
+  participant BC as Business Central hjá þér
+  Note over M: Einu sinni fyrir fyrirtækið: kerfisstjóri samþykkir Bifröst
+  You->>A: Tengdu Bifröst
+  A->>M: Skráðu þig inn í eigin nafni
+  M-->>A: Þú ert skráð inn
+  You->>A: Fyrsta viðskiptaspurningin
+  A->>B: Beiðni í þínu nafni
+  B->>BC: Keyra í þínu nafni
+  BC-->>You: Samþykktu þennan aðstoðarmann einu sinni (ef þarf)
+```
+
+Fylgdu [Samþykki fyrir fyrirtækið](/setup/consent/), [Tengdu aðstoðarmanninn](/setup/connect-your-ai/) og
+[Samþykki fyrir uppruna lotu](/help/foundation/session-source-approval/) fyrir uppsetningu og samþykki.
+
+</details>
+
+<details id="terms-question-answer">
+<summary>Hvað gerist frá því að ég spyr þar til ég fæ svar?</summary>
+
+1. Aðstoðarmaðurinn les föst fyrirmæli, fyrirtækisminni og notandaminni.
+2. Hann leitar í aðgerðaskránni með þínum orðum.
+3. Hann les hjálp valinnar aðgerðar til að vita hvað hún þarf og hverju hún skilar.
+4. Hann kallar á aðgerðina.
+5. Foundation athugar heimildir þínar, keyrir aðgerðina í þínu nafni og skráir beiðni og svar í **Bifröst skilaboð**.
+6. Aðstoðarmaðurinn svarar á einföldu máli.
+
+Fyrir breytingar getur aðstoðarmaðurinn sýnt forskoðun fyrst, til dæmis færslurnar sem bókun myndi
+búa til án þess að bóka þær. Í raunumhverfi verður hann að staðfesta áður en breyting er send inn.
+Ef eitthvað fer úrskeiðis segir villan hvað á að gera næst; aðstoðarmaðurinn getur leiðrétt beiðnina
+eða spurt þig.
+
+**Frá spurningu að svari, með þínum heimildum alla leið:**
+
+```mermaid
+sequenceDiagram
+  actor You as Þú
+  participant A as Aðstoðarmaðurinn þinn
+  participant B as Bifröst
+  participant BC as Business Central hjá þér
+  You->>A: Spurðu með eigin orðum
+  A->>B: Finna hvað getur svarað og hvernig á að nota það
+  A->>B: Sækja gögnin í þínu nafni
+  B->>BC: Athuga heimildir, keyra í þínu nafni, skrá ferilinn
+  BC-->>A: Niðurstaðan
+  A-->>You: Svarið á einföldu máli
+  Note over A,BC: Breytingar: forskoða fyrst.<br/>Í raunumhverfi staðfestir aðstoðarmaðurinn áður en hann sendir inn
+```
+
+Sjá dæmi í [Hvað gerist þegar þú spyrð](/documentation/how-it-works/#what-happens-when-you-ask) og
+staðfestingarreglur í [Hvað getur aðstoðarmaðurinn séð eða breytt?](#what-can-my-assistant-do).
+
+</details>
 
 <details id="terms-operations">
 <summary>Hvað eru aðgerðir (skilaboðategundir) og hvernig tengjast þær verkfærum aðstoðarmannsins?</summary>

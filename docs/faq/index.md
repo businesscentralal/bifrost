@@ -8,6 +8,7 @@ displayed_sidebar: null
 description: "Answers to common questions about using Bifröst, connecting assistants, data and permissions, sign-in and security."
 ---
 
+import {BusinessAreaApps} from '@site/src/components/AppRegistry';
 import LinkedFaqAnswer from '@site/src/components/LinkedFaqAnswer';
 
 # Frequently asked questions
@@ -98,6 +99,119 @@ These names describe different things: facts to remember, instructions to follow
 particular task, and operations the assistant can carry out. The comparisons below use the vendors'
 public documentation checked on **12 December 2026**. Features depend on your plan and workspace settings;
 a similar name does not mean that the settings or permissions are shared.
+
+<details id="terms-parts">
+<summary>What are the parts of Bifröst, what does each do, and where does it sit?</summary>
+
+| Part | What it does | Where it sits |
+|---|---|---|
+| Your AI assistant (Claude, Microsoft 365 Copilot, ChatGPT, Grok …) | Understands your question, chooses what to do, asks Bifröst for the results and writes the answer. | The provider's service, under your organisation's agreement with them. |
+| Bifröst connector | Signs you in with Microsoft, passes requests to Business Central and returns answers without keeping their contents. | Origo's hosted service for Business Central online; on-premises uses the local connector. |
+| [Bifröst Foundation](/foundation/) | The shared gate: the operation catalogue and help, permissions, field restrictions, posting gates, usage limits and logs in **Bifrost Messages**. It also holds company and user memory, user setup, groups and system prompts. | Your Business Central, with setup in each company. |
+| Business-area apps | Add operations and setup for an area of your business to the same catalogue, under the same rules. The current names and links are listed below. | Your Business Central, alongside Foundation. |
+| Horizontal tools | Work across business areas: Playbooks, Scheduler, Chat, Attachments and ODBC. Each is explained below. | Business Central and the services you configure, as shown below. |
+| Docs and in-app help | Guides for people, plus operation help that assistants read before they act. | This documentation site and help supplied by Foundation in your Business Central. |
+
+**Business-area apps**, from the same catalogue as [All apps](/apps/):
+
+<BusinessAreaApps />
+
+**Horizontal tools:**
+
+| Tool | What it does | Where it sits |
+|---|---|---|
+| [Playbooks](/orchestrator/usage/playbooks/) (Bifröst Orchestrator) | Join business steps into a repeatable routine. AI steps can use a configured language model. | Your Business Central; AI steps use Bifröst Language Models and the model provider you configure. |
+| [Scheduler](/orchestrator/) (Bifröst Orchestrator) | Runs work on a schedule and supervises the job queue. | Your Business Central. |
+| [Chat](/language-models/chat/) (Bifröst Language Models) | Lets you chat beside your Business Central records using a model you choose. Language Models also supplies AI support for Playbooks. | Your Business Central, calling the model provider you configure. |
+| [Bifröst Attachments](/attachments/) | Lets assistants and routines work with files through the accounts you configure, and with Business Central data exchange. | The app and setup are in Business Central; files are in the connected storage. |
+| [Bifröst ODBC](/odbc/) — coming soon | Gives read-only access to approved external databases. | Setup in Business Central, with a local agent beside the external database. |
+
+The skill on the language model card is for Bifröst's own use. It is never sent to outside assistants;
+see [the Language Models skill answer](#terms-language-model-skill).
+
+See [How Bifröst works](/documentation/how-it-works/#how-it-fits-together) for the platform map and
+[data-flow diagram](/documentation/how-it-works/#where-your-data-goes).
+
+</details>
+
+<details id="terms-sign-in">
+<summary>How does signing in work?</summary>
+
+1. **Once per organisation, online:** a Microsoft Entra administrator consents to the **Origo Bifrost**
+   enterprise application. This lets the hosted connector sign people in; it gives nobody access by
+   itself. A Business Central administrator also gives users the required Bifröst permissions.
+2. **Once per user:** add the connector address to your assistant, sign in with your own Microsoft work
+   account that has Business Central access, and accept. No client ID or secret is needed.
+3. **Every call runs as you.** Your Business Central and Bifröst permissions, field restrictions and
+   posting gates all apply. The connector has no access of its own.
+4. **Your first business request may need session approval in Business Central.** This is separate
+   from signing in and allowing tools in the assistant.
+5. **The assistant also asks before using tools.** For example, Claude offers **Allow once** and
+   **Always allow**; start with **Allow once** so you can check each request.
+6. **To stop access:** disconnect the connector in your assistant. To stop access for the organisation,
+   an Entra administrator disables or deletes the enterprise application.
+7. **On-premises:** use the Local MCP server instead of the hosted connector. Integrations with their
+   own Entra application are separate and are not affected by withdrawing this consent.
+
+**From connecting to your first business question:**
+
+```mermaid
+sequenceDiagram
+  actor You
+  participant A as Your AI assistant
+  participant M as Microsoft sign-in
+  participant B as Bifröst
+  participant BC as Your Business Central
+  Note over M: Once per organisation: your administrator approves Bifröst
+  You->>A: Connect Bifröst
+  A->>M: Sign in as you
+  M-->>A: You are signed in
+  You->>A: First business question
+  A->>B: Request as you
+  B->>BC: Run as you
+  BC-->>You: Approve this assistant once (if required)
+```
+
+Follow [Consent once](/setup/consent/), [Connect your assistant](/setup/connect-your-ai/) and
+[Approve Session Source](/help/foundation/session-source-approval/) for the setup and approval steps.
+
+</details>
+
+<details id="terms-question-answer">
+<summary>What happens between my question and the answer?</summary>
+
+1. The assistant reads your standing instructions and your company and user memory.
+2. It searches the operation catalogue in your words.
+3. It reads the chosen operation's help so it knows what it needs and what it returns.
+4. It calls the operation.
+5. Foundation checks your permissions, runs it as you and logs the request and answer in **Bifrost Messages**.
+6. The assistant answers in plain words.
+
+For changes, the assistant can preview first: for example, show the entries a posting would create
+without posting them. In production it must confirm before submitting a change. If something goes
+wrong, the error explains what to do next; the assistant can correct the request or ask you.
+
+**From your question to an answer, with your permissions throughout:**
+
+```mermaid
+sequenceDiagram
+  actor You
+  participant A as Your AI assistant
+  participant B as Bifröst
+  participant BC as Your Business Central
+  You->>A: Ask in your own words
+  A->>B: Find what can answer it and how to use it
+  A->>B: Ask for the data, as you
+  B->>BC: Check your permissions, run it as you, keep a log
+  BC-->>A: The result
+  A-->>You: The answer in plain words
+  Note over A,BC: For changes: preview first.<br/>In production the assistant confirms before submitting
+```
+
+See [What happens when you ask](/documentation/how-it-works/#what-happens-when-you-ask) for a worked
+example, and [What can my assistant see or change?](#what-can-my-assistant-do) for confirmation rules.
+
+</details>
 
 <details id="terms-operations">
 <summary>What are operations (Message Types), and how do they relate to my assistant's tools?</summary>

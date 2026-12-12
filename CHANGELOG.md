@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Extend the bilingual FAQ with the parts of Bifröst, a registry-backed business-area list, and plain-language sign-in and question-to-answer diagrams. Explain the shared tools, Language Models support for Playbooks, and ODBC as coming soon (Refs #437). No new Business Central objects or IDs.
+
 - Add a bilingual FAQ comparing Bifröst memory, system prompts, operations and skills with Claude, Microsoft 365 Copilot, ChatGPT and Grok; clarify that the Language Models skill is only for chat inside Business Central. Link both user and chat guides (#437). No new Business Central objects or IDs.
 
 - Setup Mode guide, English and Icelandic: the page now covers setting up Bifröst and the company's own data in a new, empty company (chart of accounts, posting and VAT setup, payment terms, dimensions, source codes and accounting periods), with a walkthrough and labelled example prompts. Fields that stay closed until a later Foundation change are not promised. No new object IDs. Closes #440.

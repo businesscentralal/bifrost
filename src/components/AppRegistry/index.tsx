@@ -43,6 +43,26 @@ type RegistryApp = {
 
 const apps = (registry as {apps: RegistryApp[]}).apps;
 
+/** Business areas share the catalogue's names, links and availability. */
+export function BusinessAreaApps(): ReactNode {
+  const {i18n} = useDocusaurusContext();
+  const isIcelandic = i18n.currentLocale === 'is-IS';
+  const platformPaths = new Set([
+    '/foundation/', '/language-models/', '/attachments/', '/orchestrator/', '/odbc/',
+  ]);
+  return (
+    <ul>
+      {apps.filter((app) => app.links.docs && !platformPaths.has(sitePath(app.links.docs))).map((app) => (
+        <li key={app.appId}>
+          <Link to={sitePath(app.links.docs!)}>{app.name}</Link>
+          {app.status === 'coming-soon' && (isIcelandic ? ' — væntanlegt' : ' — coming soon')}
+          {app.status === 'preview' && (isIcelandic ? ' — forskoðun' : ' — preview')}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 type ReleasedVersion = {
   appId: string;
   version: string;
