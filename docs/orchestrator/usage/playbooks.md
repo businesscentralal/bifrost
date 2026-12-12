@@ -74,3 +74,11 @@ Ask your assistant in your own words. These prompts describe the business result
 - “Show me how the last run of that playbook went and whether any step failed.”
 
 A scheduled run uses the permissions of its job queue user. If the routine needs report options or notifications, prepare [report presets and notification setup](./notifications-and-credentials.md) for that user before scheduling it.
+
+## Maintain a playbook before its next run {#maintain-playbook}
+
+Keep **Commit After Step** on unless compatible steps must save or roll back together for each item. Review the [grouping restrictions](/help/orchestrator/playbook-steps/#commit-after-step), then verify the playbook before running it.
+
+Use **Delete Disabled Steps** only after reviewing the confirmation's step numbers. Resolve references to their results first. For older conditions or field transforms with no step, use **Verify**, then **Remove orphaned rows** on the card. When adding a step offers **Attach them** or **Delete them**, review the old rows before choosing. See [repair saved rows](/help/orchestrator/playbook-card/#orphaned-rows). Run history is retained.
+
+To pause a scheduled playbook, ask an administrator to block its **Scheduled Entry** on the entry card. Unblock it to resume, after reviewing its schedule. To retire it, keep it blocked and review the scheduling definition before removing anything; deleting the playbook alone is not the pause control.

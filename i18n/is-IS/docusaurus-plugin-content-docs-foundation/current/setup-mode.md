@@ -3,27 +3,40 @@ id: setup-mode
 title: "Uppsetningarhamur"
 sidebar_label: "Uppsetningarhamur"
 sidebar_position: 3
-description: "Fyrir stjórnendur Bifröst: kveiktu tímabundið á uppsetningarhami svo samþykktir upprunar geti hjálpað til við uppsetningu, sjáðu hvað hann opnar og hvernig honum lýkur."
+description: "Fyrir stjórnendur Bifröst: kveiktu tímabundið á uppsetningarhami svo samþykktur aðstoðarmaður geti sett upp Bifröst og eigin gögn fyrirtækisins, sjáðu hvað hann opnar og hvernig honum lýkur."
 ---
 
 # Uppsetningarhamur
 
-Þessi síða er fyrir stjórnanda Bifröst sem vill að gervigreindaraðstoðarmaður hjálpi til við að setja Bifröst upp. Eftir
-lesturinn veistu hvernig þú kveikir tímabundið á **uppsetningarhami**, hvaða uppsetningartöflur hann opnar, hvaða
-athuganir gilda áfram og hvernig þú slekkur á honum aftur.
+Þessi síða er fyrir stjórnanda Bifröst sem vill að gervigreindaraðstoðarmaður setji upp Bifröst og eigin gögn fyrirtækisins.
+Í nýju, tómu fyrirtæki í Business Central, með uppsetningarham virkan, getur aðstoðarmaðurinn sett upp reikningslykilinn
+og uppsetninguna sem honum fylgir, tilbúinn til að hefja bókhald. Eftir lesturinn veistu hvernig þú kveikir tímabundið á
+**uppsetningarhami**, hvaða uppsetningu hann opnar, hvaða athuganir gilda áfram og hvernig þú slekkur á honum aftur.
 
 Sjá [Samþykktu setu aðstoðarmannsins](/foundation/session-approval/) til að fá samþykkistengil, yfirfara upprunann og samþykkja hann í Business Central.
 
 ## Hvað er uppsetningarhamur? {#what-setup-mode-is}
 
 Uppsetningarhamur er **tímabundinn gluggi fyrir eitt fyrirtæki**. Stjórnandi kveikir á honum og velur hve lengi hann
-varir, og á meðan mega samþykktir upprunar breyta uppsetningu Bifröst sjálfrar: töflunum þar sem breytingaskrárstillingar,
-varðveisla, reitavernd og aðrar stillingar eru vistaðar, sjá [hér að neðan](#what-it-opens). Þetta er örugga leiðin til að
-leyfa aðstoðarmanni að vinna uppsetningarvinnu, því allt er innan glugga sem þú opnar og lokar, allar breytingar eru skráðar og
-aðrar varnir Business Central gilda áfram.
+varir, og á meðan má samþykktur uppruni breyta tvenns konar uppsetningu:
+
+- **Uppsetning Bifröst sjálfrar:** töflunum þar sem breytingaskrárstillingar, varðveisla, reitavernd og aðrar stillingar
+  eru vistaðar, sjá [hér að neðan](#what-it-opens).
+- **Eigin uppsetningargögn fyrirtækisins:** reikningslykillinn, bókunarhópar og bókunaruppsetning, VSK-uppsetning,
+  greiðsluskilmálar, víddir, upprunakóðar og reikningstímabil. Heimildir og sannprófun Business Central gilda áfram.
+
+Uppsetningartöflur Business Central eru áfram aðgengilegar í biðlaranum fyrir notanda sem hefur heimild, með eða án
+uppsetningarhams. Tómt fyrirtæki þarf gluggann áður en aðstoðarmaður getur fyllt þær út. **Breytingaskrárverndin** byrjar
+lokuð og breytingaskráin er ekki virk, svo utan uppsetningarhams er aðstoðarmanni neitað um breytingar á þessum töflum
+þar til breytingaskráin eða verndin er sett upp. Uppsetningarhamur lyftir þeirri breytingaskrárvernd og sjálfgefnu
+skrifatakmörkununum fyrir samþykktan uppruna. Þess vegna getur aðstoðarmaðurinn stofnað reikningslykilinn og uppsetninguna
+sem honum fylgir.
+
+Þetta er örugga leiðin til að leyfa aðstoðarmanni að vinna þessa vinnu, því allt er innan glugga sem þú opnar og lokar,
+allar breytingar eru skráðar og aðrar varnir Business Central gilda áfram.
 
 Bifröst biður þig aldrei um að fara framhjá vörn. Ef aðstoðarmanni er neitað um uppsetningarbreytingu er svarið að kveikja
-á uppsetningarhami, ekki að sniðganga vörnina.
+á uppsetningarhami og samþykkja setuna, ekki að sniðganga vörnina.
 
 ## Hver getur kveikt á honum {#who-can-turn-it-on}
 
@@ -67,10 +80,15 @@ aðeins upprunar sem þú samþykkir á meðan glugginn er opinn fá uppsetninga
 - **Varðveisla og viðkvæmni:** uppsetning varðveislureglna, varðveislutímabil, gagnanæmi, Næmi reita og uppsetning reitavöktunar.
 - **Kerfi:** færslur verkraðaskrár, setur, atburðaáskriftir, tímasett verk og afkastasnið.
 - **Uppsetning Bifröst:** hópar, reitaaðgangur, undanþágur breytingaskrárverndar, uppsetning eyðinga, minni og mælaborð.
+- **Uppsetningargögn fyrirtækisins:** reikningslykillinn, almennir viðskipta- og vörubókunarhópar, almenn bókunaruppsetning,
+  VSK-viðskipta- og vörubókunarhópar, VSK-bókunaruppsetning, greiðsluskilmálar, víddir og víddargildi, upprunakóðar og
+  reikningstímabil.
 
-Tæmandi og núverandi listi er alltaf sýndur í skrefi 1 í leiðsögninni, ásamt því sem önnur uppsett forrit bæta við. Business
-Central í skýinu getur áfram neitað töflu sem er bundin við staðbundnar uppsetningar, svo sem eiginleikum notanda. Það er
-takmörkun pallsins og uppsetningarhamur breytir henni ekki.
+Skref 1 í leiðsögninni sýnir Bifröst-hópana hér að ofan, ásamt því sem önnur uppsett forrit bæta við. Uppsetningargögn
+fyrirtækisins eru eigin fjárhagsuppsetning fyrirtækisins. Glugginn opnar þau fyrir samþykktan uppruna vegna þess að
+uppsetningarhamur lyftir breytingaskrárverndinni; leiðsögnin birtir þessar töflur Business Central ekki sem sérstakan hóp.
+Business Central í skýinu getur áfram neitað töflu sem er bundin við staðbundnar uppsetningar, svo sem eiginleikum notanda.
+Það er takmörkun pallsins og uppsetningarhamur breytir henni ekki.
 
 **Það sem er áfram lokað:**
 
@@ -106,6 +124,21 @@ Nýr gluggi krefst nýrra samþykkja.
 
 ![Uppsetningarham lokið](/img/guides/is-is/setup-mode-end-setup-mode.png)
 
+## Settu upp nýtt, tómt fyrirtæki {#set-up-a-new-empty-company}
+
+Notaðu þetta þegar fyrirtækið hefur engan reikningslykil og þú vilt að aðstoðarmaðurinn undirbúi það fyrir bókhald.
+
+1. Í Business Central stofnarðu fyrirtækið og opnar það.
+2. Settu upp Bifröst ef það er ekki þegar uppsett og opnaðu síðan **Uppsetning Bifröst**.
+3. Veldu **Aðgerðir › Hefja uppsetningarham…** og ljúktu leiðsögninni. Skrefin eru [hér að ofan](#turn-it-on-with-the-wizard).
+4. Samþykktu setu aðstoðarmannsins á samþykktarsíðunni. Á meðan uppsetningarhamur er virkur þarf hver ný seta það samþykki.
+5. Biddu aðstoðarmanninn um einn hluta uppsetningar í einu, í þeirri röð sem merktu dæmin [hér að neðan](#example-prompts)
+   sýna: reikningslykilinn, síðan bókunarhópa og VSK-uppsetningu, síðan greiðsluskilmála og vídd, og að lokum eina prufulínu
+   í færslubók sem er bókuð og bakfærð.
+
+Dæmin nota lítið íslenskt þjónustufyrirtæki, með 24% og 11% VSK, og tilbúna kóða (`DEPARTMENT`, `ADMIN`, `SALES`). Sýndu
+listann og bíddu eftir jái áður en aðstoðarmaðurinn stofnar reikningana.
+
 ## Þegar svarið er nei {#when-it-says-no}
 
 | Það sem þú sérð | Hvað á að gera |
@@ -113,6 +146,7 @@ Nýr gluggi krefst nýrra samþykkja.
 | „Aðeins stjórnandi Bifröst getur stjórnað uppsetningarham.“ | Biddu notanda með `BIFROST Full ori` eða `SUPER` að kveikja á honum. |
 | „Tímalengd uppsetningarhams verður að vera meiri en núll og ekki lengri en 8 klukkustundir.“ | Sláðu inn **Tímalengd** sem er meiri en núll og í mesta lagi 8 klukkustundir. |
 | Aðstoðarmaður tilkynnir að uppsetningarbreyting sé ekki leyfð | Kveiktu á uppsetningarhami og samþykktu upprunann á meðan glugginn er opinn. |
+| Aðstoðarmanni í nýju fyrirtæki er neitað um breytingar á reikningslyklinum eða annarri uppsetningu fyrirtækisins | Kveiktu á uppsetningarhami og samþykktu setuna. |
 | Aðstoðarmanni er neitað þótt uppsetningarhamur sé virkur | Uppruninn var samþykktur áður en glugginn hófst, eða glugganum er lokið: láttu aðstoðarmanninn óska eftir samþykki aftur og samþykktu það. |
 | Töflu er neitað þótt uppsetningarhamur sé virkur | Hún gæti verið á listanum yfir lokaðar töflur hér að ofan, eða bundin við staðbundnar uppsetningar. |
 | „Uppsetningarhamur getur ekki breytt þinni eigin færslu í eiginleikum notanda…“ | Biddu annan stjórnanda að breyta þínum eigin aðgangi. |
@@ -126,11 +160,15 @@ Uppsetningarhamur er ráðlagða leiðin: hann er bundinn við fyrirtæki og tí
 
 ## Dæmi um fyrirspurnir {#example-prompts}
 
-Biddu tengdan gervigreindaraðstoðarmann um verkið á venjulegu máli. Fyrir dæmið um varðveislu skaltu fyrst hefja uppsetningarham og samþykkja setuna þegar þess er óskað. Veldu ónotaðan kóða; dæmið stofnar varðveislutímabil án þess að virkja varðveislustefnu eða eyða færslum.
+Biddu tengdan gervigreindaraðstoðarmann um verkið á venjulegu máli. Fyrir hvert dæmi skaltu fyrst hefja uppsetningarham og samþykkja setuna þegar þess er óskað. Dæmin um uppsetningu fyrirtækisins heyra undir [Settu upp nýtt, tómt fyrirtæki](#set-up-a-new-empty-company). Dæmið um varðveislu notar ónotaðan kóða og stofnar varðveislutímabil án þess að virkja varðveislustefnu eða eyða færslum.
 
-- „Hefur þessi seta aðgang í uppsetningarhami og hvenær lýkur þeim aðgangi?“
-- „Ég hef hafið uppsetningarham. Biddu mig um að samþykkja þessa setu og stofnaðu síðan 90 daga varðveislutímabil með kóðanum SETUP-90D-IS. Ekki virkja varðveislustefnu eða eyða færslum.“
-- „Þér var neitað um uppsetningarbreytingu. Athugaðu samþykki þessarar setu og aðgang hennar í uppsetningarhami og útskýrðu hvað ég ætti að gera næst.“
+- **Settu upp nýtt, tómt fyrirtæki (reikningslykill):** „Uppsetningarhamur er virkur og ég hef samþykkt þessa setu. Þetta er nýtt, tómt fyrirtæki. Stofnaðu reikningslykil fyrir lítið íslenskt þjónustufyrirtæki: efnahags- og rekstrarreikninga með fyrirsögnum og samtölum. Sýndu mér listann áður en þú stofnar hann.“
+- **Settu upp nýtt, tómt fyrirtæki (bókun og VSK):** „Stofnaðu almenna viðskipta- og vörubókunarhópa, almenna bókunaruppsetningu og VSK-bókunaruppsetningu fyrir 24% og 11% VSK og notaðu reikningana sem þú varst að stofna.“
+- **Settu upp nýtt, tómt fyrirtæki (greiðsluskilmálar og vídd):** „Stofnaðu greiðsluskilmála með 14 og 30 dögum og víddina DEPARTMENT með gildunum ADMIN og SALES.“
+- **Settu upp nýtt, tómt fyrirtæki (prufubókun):** „Athugaðu hvort uppsetningin nægi til að bóka, bókaðu síðan eina prufulínu í færslubók og bakfærðu hana.“
+- **Á meðan hann er virkur:** „Hefur þessi seta aðgang í uppsetningarhami og hvenær lýkur þeim aðgangi?“
+- **Á meðan hann er virkur (varðveislutímabil):** „Ég hef hafið uppsetningarham. Biddu mig um að samþykkja þessa setu og stofnaðu síðan 90 daga varðveislutímabil með kóðanum SETUP-90D-IS. Ekki virkja varðveislustefnu eða eyða færslum.“
+- **Þegar svarið er nei:** „Þér var neitað um uppsetningarbreytingu. Athugaðu samþykki þessarar setu og aðgang hennar í uppsetningarhami og útskýrðu hvað ég ætti að gera næst.“
 
 ## Næsta skref {#next-step}
 

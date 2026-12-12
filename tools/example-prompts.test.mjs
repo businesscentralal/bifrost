@@ -1,4 +1,8 @@
 import {test} from 'node:test';
+import {execFileSync, spawnSync} from 'node:child_process';
+import {mkdtempSync, rmSync, writeFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
 import assert from 'node:assert/strict';
 import {baselineGrowthErrors, baselineGrowthViolations, findGaps, parseGuide} from './lib/example-prompts.mjs';
 
@@ -134,4 +138,114 @@ test('an unreadable base compares with nothing; a missing base file is the initi
   assert.match(unread[1], /^is-IS \|/);
   assert.deepEqual(baselineGrowthViolations({status: 'absent', baseline: {}}, prior), []);
   assert.deepEqual(baselineGrowthViolations({status: 'ok', baseline: prior}, prior), []);
+});
+
+// Use isolated real repositories so branch discovery exercises Git refs and merge parents.
+const checkerUrl = new URL('./check-example-prompts.mjs', import.meta.url).href;
+function gitFixture(t) {
+  const cwd = mkdtempSync(join(tmpdir(), 'example-prompts-'));
+  t.after(() => rmSync(cwd, {recursive: true, force: true}));
+  const git = (...args) => execFileSync('git', args, {cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe']}).trim();
+  git('init', '--initial-branch=main');
+  git('-c', 'user.name=Test', '-c', 'user.email=test@example.invalid', 'commit', '--allow-empty', '-m', 'initial');
+  git('update-ref', 'refs/remotes/origin/main', 'HEAD');
+  git('update-ref', 'refs/remotes/origin/staging', 'HEAD');
+  const run = (env = {}, script = `import {resolveBaselineBaseRef} from ${JSON.stringify(checkerUrl)}; console.log(JSON.stringify(resolveBaselineBaseRef()));`) => spawnSync(process.execPath, ['--input-type=module', '-e', script], {
+    cwd, encoding: 'utf8',
+    env: {...process.env, EXAMPLE_PROMPTS_BASE_REF: '', GITHUB_ACTIONS: 'true', GITHUB_EVENT_NAME: '', GITHUB_BASE_REF: '', GITHUB_REF_NAME: '', ...env},
+  });
+  const resolve = (env) => {
+    const result = run(env);
+    assert.equal(result.status, 0, result.stderr);
+    return JSON.parse(result.stdout);
+  };
+  return {cwd, git, run, resolve};
+}
+
+test('push to main selects main even when staging exists', (t) => {
+  const {resolve} = gitFixture(t);
+  assert.equal(resolve({GITHUB_EVENT_NAME: 'push', GITHUB_REF_NAME: 'main'}), 'origin/main');
+});
+
+test('PRs into main and staging select their target branch', (t) => {
+  const {resolve} = gitFixture(t);
+  for (const name of ['main', 'staging']) {
+    assert.equal(resolve({GITHUB_EVENT_NAME: 'pull_request', GITHUB_BASE_REF: name, GITHUB_REF_NAME: '402/merge'}), `origin/${name}`);
+  }
+});
+
+test('an explicit override wins over PR and push discovery', (t) => {
+  const {resolve} = gitFixture(t);
+  for (const event of ['push', 'pull_request']) {
+    assert.equal(resolve({EXAMPLE_PROMPTS_BASE_REF: 'HEAD', GITHUB_EVENT_NAME: event, GITHUB_BASE_REF: 'staging', GITHUB_REF_NAME: 'main'}), 'HEAD');
+  }
+});
+
+test('push and dispatch into staging select staging', (t) => {
+  const {resolve} = gitFixture(t);
+  for (const event of ['push', 'workflow_dispatch']) {
+    assert.equal(resolve({GITHUB_EVENT_NAME: event, GITHUB_REF_NAME: 'staging'}), 'origin/staging');
+  }
+});
+
+test('a local branch ref works when its remote ref is not fetched', (t) => {
+  const {git, resolve} = gitFixture(t);
+  git('update-ref', '-d', 'refs/remotes/origin/main');
+  assert.equal(resolve({GITHUB_EVENT_NAME: 'push', GITHUB_REF_NAME: 'main'}), 'main');
+});
+
+test('a PR merge checkout falls back to its first parent', (t) => {
+  const {git, resolve} = gitFixture(t);
+  git('checkout', '-b', 'feature');
+  git('-c', 'user.name=Test', '-c', 'user.email=test@example.invalid', 'commit', '--allow-empty', '-m', 'feature');
+  git('checkout', 'main');
+  git('-c', 'user.name=Test', '-c', 'user.email=test@example.invalid', 'merge', '--no-ff', 'feature', '-m', 'PR merge');
+  assert.equal(resolve({GITHUB_EVENT_NAME: 'pull_request', GITHUB_BASE_REF: 'unfetched'}), 'HEAD^1');
+});
+
+test('local discovery uses the current upstream, never an unrelated staging ref', (t) => {
+  const {git, resolve} = gitFixture(t);
+  git('config', 'branch.main.remote', '.');
+  git('config', 'branch.main.merge', 'refs/remotes/origin/main');
+  assert.equal(resolve({GITHUB_ACTIONS: ''}), 'origin/main');
+  git('config', '--unset', 'branch.main.merge');
+  assert.equal(resolve({GITHUB_ACTIONS: ''}), null);
+});
+
+test('CI without a readable comparison fails clearly even with an empty baseline', (t) => {
+  const {cwd, run} = gitFixture(t);
+  writeFileSync(join(cwd, 'apps.ts'), 'export const apps = []; export const crossAppInstances = [];');
+  const script = `process.argv[1] = ${JSON.stringify(new URL('./check-example-prompts.mjs', import.meta.url).pathname)}; await import(${JSON.stringify(checkerUrl)});`;
+  for (const env of [{}, {GITHUB_REF_NAME: 'unfetched'}, {EXAMPLE_PROMPTS_BASE_REF: 'missing'}]) {
+    const result = run(env, script);
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, /base copy cannot be read.*Set EXAMPLE_PROMPTS_BASE_REF/);
+    assert.doesNotMatch(result.stdout, /Comparing with nothing/);
+  }
+});
+
+test('a readable base without a baseline remains an initial snapshot', (t) => {
+  const {run} = gitFixture(t);
+  const result = run({}, `import {loadBaseBaseline} from ${JSON.stringify(checkerUrl)}; console.log(JSON.stringify(loadBaseBaseline('origin/main')));`);
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(JSON.parse(result.stdout).status, 'absent');
+});
+
+test('en-US: one prompt cannot satisfy two sections whose headings overlap', () => {
+  const source = page('## Review\n\n1. Ask the assistant to review the entries.\n\n## Final review\n\n1. Ask the assistant to run the final review.\n\n## Example prompts\n\n- **Final review:** “Run the final review.”\n');
+  assert.deepEqual(findGaps(source, 'en-US').map(({heading, steps, prompts}) => ({heading, steps, prompts})), [
+    {heading: 'Review', steps: 1, prompts: 0},
+  ]);
+});
+
+test('is-IS: one prompt cannot satisfy two sections whose headings overlap', () => {
+  const source = page('## Yfirferð\n\n1. Biddu aðstoðina að yfirfara færslurnar.\n\n## Lokaúttekt og yfirferð\n\n1. Biddu aðstoðina að gera lokayfirferð.\n\n## Dæmi um fyrirmæli\n\n- **Lokaúttekt og yfirferð:** „Gerðu lokayfirferð.“\n');
+  assert.deepEqual(findGaps(source, 'is-IS').map(({heading, steps, prompts}) => ({heading, steps, prompts})), [
+    {heading: 'Yfirferð', steps: 1, prompts: 0},
+  ]);
+});
+
+test('overlapping headings each pass with their own prompt', () => {
+  const source = page('## Review\n\n1. Ask the assistant to review the entries.\n\n## Final review\n\n1. Ask the assistant to run the final review.\n\n## Example prompts\n\n- **Review:** “Review the entries.”\n- **Final review:** “Run the final review.”\n');
+  assert.deepEqual(findGaps(source, 'en-US'), []);
 });
