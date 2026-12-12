@@ -79,8 +79,12 @@ Use the reversal process below for a posted payslip.
 
 Choose the journal template and batch, expense G/L accounts, and receivers for this posting. Supply
 accounts for wages, tryggingagjald, employer pension, other employer funds and benefit offsets as
-needed. Supply vendors for withholding, tryggingagjald and each collector. These choices are supplied
-with each posting request, not taken from payroll setup tables. The journal batch must be empty.
+needed. These choices are supplied with each posting request, not taken from payroll setup tables.
+The journal batch must be empty.
+
+For the withholding tax, tryggingagjald, pension and union lines we recommend a **vendor** as the
+receiver. Only an open vendor balance can later be paid through a Bifröst Iceland Treasury payment batch. A G/L account
+also works as the receiver, but then the amount does not appear as an open payable.
 
 1. Tell your assistant to post the reviewed document numbers with the chosen journal, accounts and receivers.
 2. Review the G/L, Vendor Ledger and **Employee Ledger Entries**. Net pay is recorded for the employee.

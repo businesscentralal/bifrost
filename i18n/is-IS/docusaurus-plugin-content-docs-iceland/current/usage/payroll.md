@@ -78,9 +78,12 @@ Notaðu bakfærsluferlið hér fyrir neðan fyrir bókaðan launaseðil.
 
 Veldu færslubókarsnið og keyrslu, kostnaðarreikninga í fjárhag og viðtakendur fyrir þessa bókun.
 Tilgreindu reikninga fyrir laun, tryggingagjald, mótframlag lífeyris, aðra sjóði launagreiðanda og
-mótbókun hlunninda eftir þörfum. Tilgreindu lánardrottna fyrir staðgreiðslu, tryggingagjald og hvern
-innheimtuaðila. Þetta val fylgir hverri bókunarbeiðni en kemur ekki úr launauppsetningartöflum.
-Færslubókarkeyrslan verður að vera tóm.
+mótbókun hlunninda eftir þörfum. Þetta val fylgir hverri bókunarbeiðni en kemur ekki úr
+launauppsetningartöflum. Færslubókarkeyrslan verður að vera tóm.
+
+Fyrir staðgreiðslu, tryggingagjald, lífeyrissjóði og stéttarfélög mælum við með **lánardrottni** sem
+viðtakanda. Aðeins opna stöðu lánardrottins er síðar hægt að greiða í greiðslubunka í Bifröst Iceland Treasury.
+Fjárhagsreikningur virkar líka sem viðtakandi, en þá birtist fjárhæðin ekki sem opin skuld.
 
 1. Biddu aðstoðarmanninn að bóka yfirfarin skjalanúmer með völdum færslubókum, reikningum og viðtakendum.
 2. Yfirfarðu fjárhagsfærslur, lánardrottnafærslur og **Starfsmannafærslur**. Útborgun er færð á starfsmanninn.
