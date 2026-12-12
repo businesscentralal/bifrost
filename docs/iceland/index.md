@@ -73,6 +73,7 @@ Step-by-step guides with screenshots:
 - [Annual returns (gagnaskil)](/iceland/usage/gagnaskil/)
 - [Pension and union returns (skilagrein) and payslips](/iceland/usage/skilagrein/)
 - [Tax claims, contractors and the national registry](/iceland/usage/tax-claims-and-registry/)
+- [Payroll cost for a month](/iceland/usage/payroll-cost/)
 
 ## Set it up
 

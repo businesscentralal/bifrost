@@ -69,6 +69,7 @@ Leiðbeiningar skref fyrir skref með skjámyndum:
 - [Gagnaskil](/iceland/usage/gagnaskil/)
 - [Skilagrein og launaseðlar](/iceland/usage/skilagrein/)
 - [Kröfur, verktakar og þjóðskrá](/iceland/usage/tax-claims-and-registry/)
+- [Launakostnaður mánaðar](/iceland/usage/payroll-cost/)
 
 ## Uppsetning {#set-it-up}
 
