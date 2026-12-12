@@ -5,7 +5,7 @@ sidebar_label: "Skjöl á innleið"
 sidebar_position: 2
 sidebar_custom_props:
   top: true
-description: "Afgreiddu alla reikninga sem berast í Business Central með aðstoðinni: rafræna reikninga frá Advania og Unimaze, og reikninga í PDF, skönnun eða á ljósmynd sem breytt er í rafræna reikninga á Peppol BIS 3.0 sniði með UBL-myndun."
+description: "Afgreiddu alla reikninga sem berast í Business Central með aðstoðinni: rafræna reikninga frá Advania, Unimaze og Centara, og reikninga í PDF, skönnun eða á ljósmynd sem breytt er í rafræna reikninga á Peppol BIS 3.0 sniði með UBL-myndun."
 ---
 
 # Skjöl á innleið frá upphafi til enda
@@ -13,7 +13,7 @@ description: "Afgreiddu alla reikninga sem berast í Business Central með aðst
 **Allir reikningar frá birgjum fara sömu leið, á hvaða formi sem þeir berast.** Ásamt
 [Bifröst Foundation](/foundation/) gerir Bifröst Ísland DocEx aðstoðinni kleift að fara með skjal á
 innleið frá fyrstu skrá að innkaupareikningi eða færslubókarlínum í Business Central. Rafrænn reikningur
-frá Advania eða Unimaze er lesinn eins og hann er. Reikningi sem berst sem PDF-skjal, skönnun eða ljósmynd er
+frá Advania, Unimaze eða Centara er lesinn eins og hann er. Reikningi sem berst sem PDF-skjal, skönnun eða ljósmynd er
 fyrst breytt í rafrænan reikning á Peppol BIS 3.0 sniði með **UBL-myndun**, svo Business Central lesi
 hann á sama hátt.
 
@@ -22,7 +22,7 @@ hann á sama hátt.
 | Forrit | Hvað það bætir við |
 |---|---|
 | **Bifröst Foundation** | Stofnar skjal á innleið úr skrá, bætir fleiri skrám við það, velur hver skráin er aðalskráin, les skjalið og skrár þess, og gerir úr því innkaupareikning, kreditreikning eða færslubókarlínur. |
-| **Bifröst Ísland DocEx** | Sækir rafræna reikninga frá Advania og Unimaze, myndar rafrænan UBL-reikning úr gögnum reiknings í PDF, skönnun eða á ljósmynd, finnur lánardrottin eftir kennitölu, varpar Peppol-kóðum og ákveður fjárhagsreikningana. |
+| **Bifröst Ísland DocEx** | Sækir rafræna reikninga frá Advania, Unimaze og Centara, myndar rafrænan UBL-reikning úr gögnum reiknings í PDF, skönnun eða á ljósmynd, finnur lánardrottin eftir kennitölu, varpar Peppol-kóðum og ákveður fjárhagsreikningana. |
 
 ## Áður en þú byrjar {#before-you-start}
 
@@ -45,7 +45,7 @@ hann á sama hátt.
 | 3 | **Yfirfarðu það.** Lánardrottinn finnst eftir kennitölu, kóðum er varpað í gegnum BIS30 kóðavörpun, og upphæðin verður að stemma við þá upphæð sem birgirinn biður um að fá greidda. | | Berðu rafræna reikninginn saman við frumritið: lánardrottin, dagsetningar, línur, VSK og upphæð. |
 | 4 | **Gerðu innkaupaskjalið.** | Innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar **Bókunaraðferð skjala á innleið** hjá lánardrottninum segir svo. Línur sem eru ekki vörur fá fjárhagsreikning úr VSK fjárhagsreikn.vörpun lánardrottins, annars úr **Vörpun texta á reikning**. | Það sama. |
 | 5 | **Yfirfarðu og bókaðu** innkaupaskjalið eða færslubókarlínurnar í Business Central eins og venjulega. | | |
-| 6 | **Ljúktu málinu gagnvart birgjanum.** | Staðfestu móttökuna við skjalaskiptanetið. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
+| 6 | **Ljúktu málinu gagnvart birgjanum.** | Hjá Advania og Unimaze staðfestir þú móttökuna við skjalaskiptanetið. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
 
 ## Hvað þú getur beðið aðstoðina um {#what-to-ask-your-assistant}
 

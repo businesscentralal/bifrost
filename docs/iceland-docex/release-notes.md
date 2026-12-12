@@ -10,6 +10,28 @@ description: "What changed in each version of Bifröst Iceland DocEx published o
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Iceland DocEx published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.0.3 — date set at release
+
+This version is not yet available on Microsoft AppSource. It needs Bifröst Foundation 28.0.19 or later.
+
+### Centara
+
+- **Centara is a new document exchange network**, next to Advania and Unimaze. Send posted sales invoices and credit memos as Peppol BIS 3.0 e-invoices, read their delivery status, receive supplier invoices and credit notes from Centara's received invoices into **Incoming Documents**, and check whether a Peppol participant can receive before you send.
+- Received invoices are fetched step by step: each fetch continues where the last one stopped, per company and environment, and an invoice that is already an incoming document is not brought in again. You can also read again from a date.
+- **Document Exchange Setup** has a **Centara** group: choose **Production** or **Test (staging)**, enter the client ID and client secret from Centara's customer portal with **Set Centara Client ID** and **Set Centara Client Secret**, and choose **Check Centara Connection**. Centara needs no API key.
+- Status codes Centara has not documented show as unknown, with Centara's own code. Documents are not resent automatically, and a posted document that has already been sent is refused.
+- Invoices are read from Centara's received invoices, not from its eDocument inbox, so another system can keep reading that inbox.
+- Calls to Centara are logged on the **Bifrost Request Log** with the credentials and party identifiers masked.
+
+### Other changes
+
+- **Icelandic search phrases.** Every operation carries everyday Icelandic search phrases, for example "senda reikning" or "sækja PDF", so an assistant finds the right one when you ask in Icelandic.
+- **Unimaze needs its connector app and a license.** Unimaze operations need the Unimaze connector app and a valid Bifröst license for the environment. Without them, a request is refused with a clear next step before anything is sent to Unimaze.
+- **Order totals and units.** A UBL order for a purchase order now carries its expected total from the lines (line amounts, invoice discount and amounts without VAT) instead of 0.00. Orders, order responses and catalogues send each unit as its international standard code, for example EA for a piece. A line without a unit gets C62, and a unit of measure without an international standard code is refused, naming the line and the unit.
+- **Billing checks.** An e-invoice line whose amount does not match the quantity times the price, plus charges and minus allowances, is refused, and so is a taxable amount that does not match its VAT category. The answer names the rule and the line or category. You get a warning when an invoice has neither a buyer reference nor an order reference.
+- **Bifröst page.** **Document Exchange Setup** is under **Related** on the **Bifröst** page, right after **Bifrost Setup**.
+- **Requirements.** Bifröst Foundation 28.0.19 or later.
+
 ## 28.0.2 — 21 November 2026
 
 ### Bug-fix release

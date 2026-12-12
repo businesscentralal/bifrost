@@ -5,7 +5,7 @@ sidebar_label: "Incoming documents"
 sidebar_position: 2
 sidebar_custom_props:
   top: true
-description: "Handle every incoming invoice in Business Central with your assistant: e-invoices from Advania and Unimaze, and PDF, scanned or photographed invoices turned into Peppol BIS 3.0 e-invoices with UBL rendering."
+description: "Handle every incoming invoice in Business Central with your assistant: e-invoices from Advania, Unimaze and Centara, and PDF, scanned or photographed invoices turned into Peppol BIS 3.0 e-invoices with UBL rendering."
 ---
 
 # Incoming documents from start to finish
@@ -13,7 +13,7 @@ description: "Handle every incoming invoice in Business Central with your assist
 **Every supplier invoice goes the same way, whatever it arrives as.** Together with
 [Bifröst Foundation](/foundation/), Bifröst Iceland DocEx lets your assistant take an incoming
 document from the first file to a purchase invoice or journal lines in Business Central. An e-invoice
-from Advania or Unimaze is read as it is. An invoice that arrives as a PDF, a scan or a photo is first turned into
+from Advania, Unimaze or Centara is read as it is. An invoice that arrives as a PDF, a scan or a photo is first turned into
 a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it the same way.
 
 ## What each app does
@@ -21,7 +21,7 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 | App | What it adds |
 |---|---|
 | **Bifröst Foundation** | Creates an incoming document from a file, adds more files to it, chooses which file is the main one, reads the document and its files, and creates the purchase invoice, credit memo or journal lines from it. |
-| **Bifröst Iceland DocEx** | Brings e-invoices in from Advania and Unimaze, renders a UBL e-invoice from the data of a PDF, scanned or photographed invoice, finds the vendor by kennitala, translates Peppol codes and decides the G/L accounts. |
+| **Bifröst Iceland DocEx** | Brings e-invoices in from Advania, Unimaze and Centara, renders a UBL e-invoice from the data of a PDF, scanned or photographed invoice, finds the vendor by kennitala, translates Peppol codes and decides the G/L accounts. |
 
 ## Before you start
 
@@ -43,7 +43,7 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 | 3 | **Check it.** The vendor is found by kennitala, codes are translated through the BIS30 Code Map, and the total must match the amount the supplier asks to be paid. | | Compare the e-invoice with the original: vendor, dates, lines, VAT and total. |
 | 4 | **Create the purchase document.** | A purchase invoice or credit memo, or general journal lines when the vendor's **Incoming Doc. Posting Mode** says so. Lines that are not items get their G/L account from the Vendor VAT G/L Account Map, or else from **Text-to-Account Mapping**. | The same. |
 | 5 | **Review and post** the purchase document or journal lines in Business Central as usual. | | |
-| 6 | **Close the loop with the supplier.** | Confirm the receipt to the network. Through Unimaze you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
+| 6 | **Close the loop with the supplier.** | With Advania and Unimaze, confirm the receipt to the network. Through Unimaze you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
 
 ## What to ask your assistant
 
