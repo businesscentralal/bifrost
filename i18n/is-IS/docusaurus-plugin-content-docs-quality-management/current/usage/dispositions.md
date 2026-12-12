@@ -77,6 +77,9 @@ Myndirnar af millilagerfærslu, færslubók og skilapöntun sýna ólíka valkos
 Skiptu út skoðunarnúmerinu fyrir númer skoðunarinnar sem þú hefur yfirfarið.
 
 - „Sýndu mér hafnað magn og upprunabirgðastað fyrir gæðaeftirlit QI00000001.“
+- **Millilagerfærsla:** „Stofnaðu óafgreidda millilagerfærslu fyrir þrjár einingar sem var hafnað í gæðaeftirliti QI00000001 á birgðastaðinn QUARANTINE og láttu mig yfirfara hana.“
+- **Neikvæð birgðaleiðrétting:** „Undirbúðu neikvæða birgðaleiðréttingu fyrir þrjár einingar sem var hafnað í gæðaeftirliti QI00000001 í gæðabunkanum og skildu línurnar eftir óbókaðar til yfirferðar.“
+- **Skil til lánardrottins:** „Stofnaðu innkaupaskilapöntun fyrir þrjár einingar sem var hafnað í gæðaeftirliti QI00000001 með skilaástæðunni Skemmdist í flutningi og hafðu hana óbókaða til yfirferðar.“
 - „Stofnaðu innkaupaskilapöntun fyrir þrjár einingar sem var hafnað í gæðaeftirliti QI00000001 og hafðu hana óbókaða til yfirferðar.“
 - „Farðu yfir niðurstöður gæðaeftirlits QI00000001, útskýrðu hvernig við getum ráðstafað vörunum og biddu mig að velja leið áður en birgðum er breytt.“
 
