@@ -39,6 +39,8 @@ Veldu helst lánardrottin. Fjárhagsreikningur er ekki opin skuld og aðeins opn
 
 ## Segðu aðstoðinni
 
+Segðu aðstoðinni við hvaða launaár þú átt áður en þú notar þessi septemberdæmi.
+
 **Sýndu launakostnað septembermánaðar eftir starfsmanni**
 
 Aðstoðin skilar báðum yfirlitum og skránni fyrir mánuðinn.

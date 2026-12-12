@@ -39,6 +39,8 @@ People who may view payroll can open the report. The kennitala stays masked unle
 
 ## Tell your assistant
 
+Tell the assistant which payroll year you mean before using these September examples.
+
 **Show the payroll cost for September by employee**
 
 The assistant returns the two views and the file for that month.
