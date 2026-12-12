@@ -3,27 +3,39 @@ id: setup-mode
 title: "Setup Mode"
 sidebar_label: "Setup Mode"
 sidebar_position: 3
-description: "For Bifröst administrators: turn on Setup Mode for a limited time so approved assistants can help with setup, see what it opens and how it ends."
+description: "For Bifröst administrators: turn on Setup Mode for a limited time so an approved assistant can set up Bifröst and the company's own data, see what it opens and how it ends."
 ---
 
 # Setup Mode
 
-This page is for the Bifröst administrator who wants an AI assistant to help set Bifröst up. After reading it you can
-turn **Setup Mode** on for a limited time, you know which setup tables it opens and which checks stay in force, and you
-can end it again.
+This page is for the Bifröst administrator who wants an AI assistant to set up Bifröst and the company's own data. In a
+new, empty company in Business Central, with Setup Mode on, the assistant can set up the chart of accounts and the
+setups that go with it, ready to start bookkeeping. After reading it you can turn **Setup Mode** on for a limited time,
+you know which setup it opens and which checks stay in force, and you can end it again.
 
 See [Approve your assistant's session](/foundation/session-approval/) to get an approval link, check the source and approve it in Business Central.
 
 ## What Setup Mode is
 
 Setup Mode is a **time-limited window for one company**. An administrator turns it on, chooses how long it lasts, and
-for that time approved sources may change Bifröst's own setup: the tables that hold the change log setup, retention,
-field protection and the other settings listed [below](#what-it-opens). It is the safe way to let an assistant do
-setup work, because everything stays inside a window you open and close, every write is logged, and the rest of
-Business Central's protections keep working.
+for that time an approved source may change two kinds of setup:
+
+- **Bifröst's own setup:** the tables that hold the change log setup, retention, field protection and the other
+  settings listed [below](#what-it-opens).
+- **The company's own setup data:** the chart of accounts, posting groups and posting setups, VAT setup, payment terms,
+  dimensions, source codes and accounting periods. Business Central's own permissions and validation still apply.
+
+Business Central's own setup tables stay reachable in the client for a user who has permission, with or without Setup
+Mode. An empty company needs the window before an assistant can fill them in. The **ChangeLog Write Guard** starts
+blocked, and Change Log is not active, so outside Setup Mode the assistant is refused changes to those tables until
+the change log or the guard is set up. Setup Mode lifts that change log protection and the default write restrictions
+for the approved source. That is what lets the assistant create the chart of accounts and the setups that go with it.
+
+It is the safe way to let an assistant do this work, because everything stays inside a window you open and close,
+every write is logged, and the rest of Business Central's protections keep working.
 
 Bifröst never asks you to bypass a protection. When an assistant is refused a setup change, the answer is to turn on
-Setup Mode, not to work around the guard.
+Setup Mode and approve the session, not to work around the guard.
 
 ## Who can turn it on
 
@@ -64,10 +76,15 @@ While Setup Mode is on, an approved source can read and change these groups of s
 - **Retention and sensitivity:** Retention Policy Setup, retention periods, Data Sensitivity, Field Sensitivity and Field Monitoring Setup.
 - **System:** Job Queue Log Entry, sessions, event subscriptions, scheduled tasks and performance profiles.
 - **Bifröst setup:** groups, Field Access, guard exceptions, Delete Setup, memory and dashboards.
+- **Company setup data:** the chart of accounts, general business and product posting groups, general posting setup,
+  VAT business and product posting groups, VAT posting setup, payment terms, dimensions and dimension values, source
+  codes, and accounting periods.
 
-The complete, current list is always shown in step 1 of the wizard, including what other installed apps add. Business
-Central in the cloud can still refuse a table that is limited to on-premises installations, such as User Property. That
-is a platform limit, and Setup Mode does not change it.
+Step 1 of the wizard lists the Bifröst setup groups above, including what other installed apps add. Company setup data
+is the company's own finance setup. The window opens it for an approved source because Setup Mode lifts the change log
+write guard; the wizard does not list those Business Central tables as a separate group. Business Central in the cloud
+can still refuse a table that is limited to on-premises installations, such as User Property. That is a platform limit,
+and Setup Mode does not change it.
 
 **What stays closed:**
 
@@ -102,6 +119,21 @@ A new window needs fresh approvals.
 
 ![Ending Setup Mode](/img/guides/en-us/setup-mode-end-setup-mode.png)
 
+## Set up a new, empty company
+
+Use this when the company has no chart of accounts yet and you want the assistant to prepare it for bookkeeping.
+
+1. In Business Central, create the company and open it.
+2. Install Bifröst if it is not already installed, then open **Bifrost Setup**.
+3. Choose **Actions › Start Setup Mode…** and finish the wizard. The steps are [above](#turn-it-on-with-the-wizard).
+4. Approve the assistant's session on the approval page. While Setup Mode is on, every new session needs that approval.
+5. Ask the assistant for one piece of setup at a time, in the order of the labelled examples [below](#example-prompts):
+   the chart of accounts, then posting groups and VAT setup, then payment terms and a dimension, then one test journal
+   line that is posted and reversed.
+
+The examples use a small Icelandic service company, with 24% and 11% VAT, and invented codes (`DEPARTMENT`, `ADMIN`,
+`SALES`). Show the list and wait for a yes before the assistant creates the accounts.
+
 ## When it says no
 
 | What you see | What to do |
@@ -109,6 +141,7 @@ A new window needs fresh approvals.
 | "Only a Bifrost administrator can manage setup mode." | Ask a user with `BIFROST Full ori` or `SUPER` to turn it on. |
 | "The setup mode duration must be greater than zero and no longer than 8 hours." | Enter a **Duration** of more than zero and at most 8 hours. |
 | An assistant reports that a setup change is not allowed | Turn on Setup Mode, then approve the assistant's source during the window. |
+| An assistant in a new company is refused changes to the chart of accounts or other company setup | Turn on Setup Mode and approve the session. |
 | An assistant is refused although Setup Mode is on | The source was approved before the window started, or the window has ended: ask the assistant to request approval again and approve it. |
 | A table is refused although Setup Mode is on | It may be on the closed list above, or limited to on-premises installations. |
 | "Setup mode cannot change your own User Property row…" | Ask another administrator to change your own access. |
@@ -122,11 +155,15 @@ the recommended path: it is limited to a company and a time, needs your approval
 
 ## Example prompts
 
-Ask your connected AI assistant in plain language. For the retention example, first start Setup Mode and approve the session when asked. Use an unused code; the example creates a retention period without applying a policy or deleting records.
+Ask your connected AI assistant in plain language. For every example, first start Setup Mode and approve the session when asked. The company-setup examples belong to [Set up a new, empty company](#set-up-a-new-empty-company). The retention example uses an unused code and creates a retention period without applying a policy or deleting records.
 
-- "Does this session have Setup Mode access, and when does that access end?"
-- "I have started Setup Mode. Ask me to approve this session, then create a retention period called SETUP-90D-EN with a length of 90 days. Do not apply a retention policy or delete records."
-- "You were refused a setup change. Check this session's approval and Setup Mode access, then explain what I should do next."
+- **Set up a new, empty company (chart of accounts):** “Setup Mode is on and I have approved this session. This is a new, empty company. Create a chart of accounts for a small Icelandic service company: balance sheet and income statement accounts with headings and totals. Show me the list before you create it.”
+- **Set up a new, empty company (posting and VAT):** “Create the general business and product posting groups, the general posting setup and the VAT posting setup for 24% and 11% VAT, using the accounts you just created.”
+- **Set up a new, empty company (payment terms and dimension):** “Create payment terms of 14 and 30 days, and a DEPARTMENT dimension with values ADMIN and SALES.”
+- **Set up a new, empty company (test posting):** “Check the setup is complete enough to post, then post one test journal line and reverse it.”
+- **While it is on:** “Does this session have Setup Mode access, and when does that access end?”
+- **While it is on (retention period):** “I have started Setup Mode. Ask me to approve this session, then create a retention period called SETUP-90D-EN with a length of 90 days. Do not apply a retention policy or delete records.”
+- **When it says no:** “You were refused a setup change. Check this session's approval and Setup Mode access, then explain what I should do next.”
 
 ## Next step
 
