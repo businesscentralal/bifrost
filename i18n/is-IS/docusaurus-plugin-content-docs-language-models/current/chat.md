@@ -76,6 +76,10 @@ ofan.
 | 3 | Úthlutaðu heimildasamstæðunum: `BIFROST Chat ori` og `BIFROST LLM Rd ori` öllum sem spjalla, og líka `BIFROST LLM Chat ori` þegar veita líkansins er ekki Copilot. | Kerfisstjóri |
 | 4 | Veldu líkanið í **Kóði mállíkans** í notandauppsetningu Bifröst hjá hverjum og einum. | Kerfisstjóri, eða notandinn |
 
+Hæfnin á mállíkansspjaldinu gildir aðeins fyrir Bifröst-spjall inni í Business Central. Hún er aldrei
+send til ytri aðstoðarmanns tengds Bifröst. Sjá [Hvað „hæfni“ merkir](/faq/#terms-language-model-skill)
+fyrir muninn á henni, Claude Skills og verkefnaeiginleikum annarra aðstoðarmanna.
+
 ![Kóði mállíkans í notandauppsetningu Bifröst, með spjallið tilbúið við hliðina](/img/language-models/is-is/chat-user-setup.png)
 
 Þegar þú hefur breytt **Kóða mállíkans** skaltu loka síðunni og opna hana aftur: spjallið les líkanið þegar
