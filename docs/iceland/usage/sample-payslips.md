@@ -45,13 +45,19 @@ language; saved pay-item descriptions retain the wording entered on the payslip.
    attached. An employee without an email address is reported as skipped; creating a draft sends
    nothing.
 
-## Monthly salary
+## Monthly salary, overtime and holiday pay
 
-Employee **BIFT-431-1**, *Example Monthly*, earns 700,000 kr. The employee pays 4% pension, 4%
-supplementary pension and 0.7% union dues. The tax base is 644,000 kr.; withholding is 139,786 kr.
-and net pay is **499,314 kr.**
+Employee **BIFT-431-1**, *Example Monthly*, earns 700,000 kr. in monthly salary and 45,000 kr.
+for 10 overtime hours at 4,500 kr. Holiday pay of 10.17% on the overtime is paid with the wages:
+4,577 kr., rounded to whole krónur. The monthly salary is outside that holiday-pay base.
 
-![Monthly salary payslip: net pay 499,314 kr.](/img/iceland/payslips/en-us/monthly-salary.png)
+Gross pay is 749,577 kr. The employee pays 4% pension (29,983 kr.), 4% supplementary pension
+(29,983 kr.) and 0.7% union dues (5,247 kr.). The employer's pension and supplementary pension
+shares are 86,201 kr. and 14,992 kr. The tax base is 689,611 kr.; withholding after the full
+72,492 kr. personal allowance is 157,114 kr. Net pay is **527,250 kr.** With no earlier payroll,
+year-to-date gross pay, withholding and pension are 749,577 kr., 157,114 kr. and 29,983 kr.
+
+![Monthly salary, overtime and holiday pay: net pay 527,250 kr.](/img/iceland/payslips/en-us/monthly-salary.png)
 
 ## Deductions and an employee receiver
 
@@ -86,13 +92,13 @@ The demonstration tax bands are 31.49% up to 498,122 kr., 37.99% from there up t
 and 46.29% above that; the monthly personal allowance is 72,492 kr. The employer's social charge
 is 6.35%. These are example inputs, not a request to fetch rates from an external service.
 
-### Monthly salary prompts
+### Monthly salary, overtime and holiday pay prompts
 
-- **Monthly salary — select:** “Select employee BIFT-431-1, Example Monthly. Show their employee number and name.”
-- **Monthly salary — calculate:** “Calculate and save September 2026 for employee BIFT-431-1 as payslip BIFT431-E1. Use the example tax bands and 72,492 kr. allowance above, with the full allowance and no carry-in. Monthly salary 700,000 kr.; full employment; industry 62010; occupation 2512; employment began 1 February 2024; payout account BANK-1. Pension: fund 9101 through collector 9100, employee 4% and employer 11.5%. Supplementary pension: fund 9301 through collector 9300, employee 4% and employer 2%. Union 9201 through collector 9100: employee dues 0.7%; employer sickness fund 1%, holiday-home fund 0.25% and education fund 0.3%. Employer rehabilitation contribution 0.1% through fund 9401 and collector 9100. Use the pension age limits 16–70 and deduction limits 4% mandatory and 4% supplementary; round to whole krónur. No holiday pay accrual or payout. Post date 30 September, payment date 1 October 2026. Show the result before posting.”
-- **Monthly salary — review:** “Open the saved September 2026 payslip PDF BIFT431-E1 for employee BIFT-431-1, including earnings, pension deductions, union dues, employer contributions, withholding, allowance and net pay. Check net pay against 499,314 kr.”
-- **Monthly salary — post:** “Post the reviewed September 2026 payslip BIFT431-E1 for employee BIFT-431-1. Use journal BIFT431, batch SAMPLES; wages expense 8710, social charge expense 8720, pension expense 8730 and other employer funds expense 8750. Pay tax and social charges to vendor BIFT-431-TAX, collector 9100 to vendor BIFT-431-PEN and collector 9300 to vendor BIFT-431-SUP. Post exactly this one payslip.”
-- **Monthly salary — PDF:** “Give me the posted September 2026 payslip BIFT431-E1 for employee BIFT-431-1 as a PDF in English. Keep the kennitala masked.”
+- **Monthly salary, overtime and holiday pay — select:** “Select employee BIFT-431-1, Example Monthly. Show their employee number and name.”
+- **Monthly salary, overtime and holiday pay — calculate:** “Calculate and save September 2026 for employee BIFT-431-1 as payslip BIFT431-S9. Use the example tax bands and 72,492 kr. allowance above, with the full allowance and no carry-in. Monthly salary 700,000 kr. plus 10 overtime hours at 4,500 kr. per hour, labelled Yfirvinna. Pay 10.17% holiday pay, labelled Orlof, on the overtime with the wages; exclude the monthly salary from the holiday-pay base. Include salary, overtime and holiday pay in the tax, pension, union and employer social-charge bases. Full employment; industry 62010; occupation 2512; employment began 1 February 2024; payout account BANK-1. Pension: fund 9101 through collector 9100, employee 4% and employer 11.5%. Supplementary pension: fund 9301 through collector 9300, employee 4% and employer 2%. Union 9201 through collector 9100: employee dues 0.7%; employer sickness fund 1%, holiday-home fund 0.25% and education fund 0.3%. Employer rehabilitation contribution 0.1% through fund 9401 and collector 9100. Use the pension age limits 16–70 and deduction limits 4% mandatory and 4% supplementary; round to whole krónur. No holiday pay accrual. Post date 30 September, payment date 1 October 2026. Show the result before posting.”
+- **Monthly salary, overtime and holiday pay — review:** “Open the saved September 2026 payslip PDF BIFT431-S9 for employee BIFT-431-1, including salary 700,000 kr., overtime 45,000 kr., holiday pay 4,577 kr., both pension shares, supplementary pension, union dues 5,247 kr., withholding 157,114 kr., allowance 72,492 kr. and net pay 527,250 kr. Check year-to-date gross pay 749,577 kr., withholding 157,114 kr. and pension 29,983 kr.”
+- **Monthly salary, overtime and holiday pay — post:** “Post the reviewed September 2026 payslip BIFT431-S9 for employee BIFT-431-1. Use journal BIFT431, batch SAMPLES; wages expense 8710, social charge expense 8720, pension expense 8730 and other employer funds expense 8750. Pay tax and social charges to vendor BIFT-431-TAX, collector 9100 to vendor BIFT-431-PEN and collector 9300 to vendor BIFT-431-SUP. Post exactly this one payslip.”
+- **Monthly salary, overtime and holiday pay — PDF:** “Give me the posted September 2026 payslip BIFT431-S9 for employee BIFT-431-1 as a PDF in English. Keep the kennitala masked.”
 
 ### Employee deduction prompts
 

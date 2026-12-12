@@ -44,13 +44,19 @@ völdu tungumáli; vistaðar lýsingar launaliða halda því orðalagi sem var 
 5. Yfirfarðu skjölin áður en þú afhendir þau. Einnig má biðja um ósend tölvupóstsdrög með hverjum
    launaseðli í viðhengi. Starfsmaður án netfangs er skráður sem slepptur; ekkert er sent við gerð draga.
 
-## Mánaðarlaun
+## Mánaðarlaun, yfirvinna og orlof
 
-Starfsmaður **BIFT-431-1**, *Example Monthly*, er með 700.000 kr. í laun. Starfsmaður greiðir 4% í
-lífeyrissjóð, 4% í séreign og 0,7% í stéttarfélagsgjald. Staðgreiðslustofn er 644.000 kr.; staðgreiðsla
-er 139.786 kr. og útborguð laun **499.314 kr.**
+Starfsmaður **BIFT-431-1**, *Example Monthly*, er með 700.000 kr. í mánaðarlaun og 45.000 kr.
+fyrir 10 yfirvinnustundir á 4.500 kr. Orlof, 10,17% af yfirvinnunni, greiðist með laununum:
+4.577 kr., námundað að heilum krónum. Mánaðarlaunin eru utan þess orlofsstofns.
 
-![Launaseðill með mánaðarlaunum: útborgað 499.314 kr.](/img/iceland/payslips/is-is/monthly-salary.png)
+Heildarlaun eru 749.577 kr. Starfsmaður greiðir 4% í lífeyrissjóð (29.983 kr.), 4% í séreign
+(29.983 kr.) og 0,7% í stéttarfélagsgjald (5.247 kr.). Mótframlag vinnuveitanda í lífeyrissjóð
+er 86.201 kr. og í séreign 14.992 kr. Staðgreiðslustofn er 689.611 kr.; staðgreiðsla eftir allan
+72.492 kr. persónuafsláttinn er 157.114 kr. Útborguð laun eru **527.250 kr.** Án fyrri launa
+á árinu eru laun, staðgreiðsla og lífeyrir frá áramótum 749.577 kr., 157.114 kr. og 29.983 kr.
+
+![Mánaðarlaun, yfirvinna og orlof: útborgað 527.250 kr.](/img/iceland/payslips/is-is/monthly-salary.png)
 
 ## Frádráttur og starfsmaður sem viðtakandi
 
@@ -85,13 +91,13 @@ Skattþrep dæmanna eru 31,49% að 498.122 kr., 37,99% þaðan að 1.398.450 kr.
 persónuafsláttur mánaðarins er 72.492 kr. Tryggingagjald vinnuveitanda er 6,35%. Þetta eru
 forsendur dæma, ekki beiðni um að sækja forsendur frá ytri þjónustu.
 
-### Fyrirmæli fyrir mánaðarlaun
+### Fyrirmæli fyrir mánaðarlaun, yfirvinnu og orlof
 
-- **Mánaðarlaun — velja:** „Veldu starfsmann BIFT-431-1, Example Monthly. Sýndu númer og nafn starfsmannsins.“
-- **Mánaðarlaun — reikna:** „Reiknaðu og vistaðu september 2026 fyrir starfsmann BIFT-431-1 sem launaseðil BIFT431-E1. Notaðu skattþrep dæmisins og 72.492 kr. persónuafslátt hér að ofan, allan persónuafsláttinn og engan fluttan afslátt. Mánaðarlaun 700.000 kr.; fullt starf; atvinnugrein 62010; starf 2512; ráðning hófst 1. febrúar 2024; útborgunarreikningur BANK-1. Lífeyrir: sjóður 9101 hjá innheimtuaðila 9100, starfsmaður 4% og vinnuveitandi 11,5%. Séreign: sjóður 9301 hjá innheimtuaðila 9300, starfsmaður 4% og vinnuveitandi 2%. Stéttarfélag 9201 hjá innheimtuaðila 9100: félagsgjald 0,7%; framlög vinnuveitanda í sjúkrasjóð 1%, orlofsheimilasjóð 0,25% og starfsmenntasjóð 0,3%. Framlag vinnuveitanda í endurhæfingarsjóð 0,1% hjá sjóði 9401 og innheimtuaðila 9100. Notaðu lífeyrisaldursmörk 16–70 ára og frádráttarmörk 4% fyrir skyldulífeyri og 4% fyrir séreign; námundaðu að heilum krónum. Engin orlofsávinnsla eða orlofsútborgun. Bókunardagur 30. september og greiðsludagur 1. október 2026. Sýndu niðurstöðuna áður en bókað er.“
-- **Mánaðarlaun — yfirfara:** „Opnaðu PDF-skjal vistaðs launaseðils BIFT431-E1 fyrir september 2026 og starfsmann BIFT-431-1, með launum, lífeyrisfrádrætti, stéttarfélagsgjaldi, mótframlögum, staðgreiðslu, persónuafslætti og útborgun. Athugaðu að útborgun sé 499.314 kr.“
-- **Mánaðarlaun — bóka:** „Bókaðu yfirfarinn launaseðil BIFT431-E1 fyrir september 2026 og starfsmann BIFT-431-1. Notaðu færslubók BIFT431, keyrslu SAMPLES; launakostnað 8710, tryggingagjaldskostnað 8720, lífeyriskostnað 8730 og önnur sjóðsframlög vinnuveitanda 8750. Færðu staðgreiðslu og tryggingagjald á lánardrottin BIFT-431-TAX, innheimtuaðila 9100 á lánardrottin BIFT-431-PEN og innheimtuaðila 9300 á lánardrottin BIFT-431-SUP. Bókaðu nákvæmlega þennan eina launaseðil.“
-- **Mánaðarlaun — PDF:** „Gefðu mér bókaðan launaseðil BIFT431-E1 fyrir september 2026 og starfsmann BIFT-431-1 sem PDF-skjal á íslensku. Hafðu kennitöluna hulda að hluta.“
+- **Mánaðarlaun, yfirvinna og orlof — velja:** „Veldu starfsmann BIFT-431-1, Example Monthly. Sýndu númer og nafn starfsmannsins.“
+- **Mánaðarlaun, yfirvinna og orlof — reikna:** „Reiknaðu og vistaðu september 2026 fyrir starfsmann BIFT-431-1 sem launaseðil BIFT431-S9. Notaðu skattþrep dæmisins og 72.492 kr. persónuafslátt hér að ofan, allan persónuafsláttinn og engan fluttan afslátt. Mánaðarlaun 700.000 kr. og 10 yfirvinnustundir á 4.500 kr., merktar Yfirvinna. Greiddu 10,17% orlof, merkt Orlof, af yfirvinnunni með laununum; mánaðarlaunin eru utan orlofsstofnsins. Mánaðarlaun, yfirvinna og orlof eru í stofni staðgreiðslu, lífeyris, félagsgjalds og tryggingagjalds. Fullt starf; atvinnugrein 62010; starf 2512; ráðning hófst 1. febrúar 2024; útborgunarreikningur BANK-1. Lífeyrir: sjóður 9101 hjá innheimtuaðila 9100, starfsmaður 4% og vinnuveitandi 11,5%. Séreign: sjóður 9301 hjá innheimtuaðila 9300, starfsmaður 4% og vinnuveitandi 2%. Stéttarfélag 9201 hjá innheimtuaðila 9100: félagsgjald 0,7%; framlög vinnuveitanda í sjúkrasjóð 1%, orlofsheimilasjóð 0,25% og starfsmenntasjóð 0,3%. Framlag vinnuveitanda í endurhæfingarsjóð 0,1% hjá sjóði 9401 og innheimtuaðila 9100. Notaðu lífeyrisaldursmörk 16–70 ára og frádráttarmörk 4% fyrir skyldulífeyri og 4% fyrir séreign; námundaðu að heilum krónum. Engin orlofsávinnsla. Bókunardagur 30. september og greiðsludagur 1. október 2026. Sýndu niðurstöðuna áður en bókað er.“
+- **Mánaðarlaun, yfirvinna og orlof — yfirfara:** „Opnaðu PDF-skjal vistaðs launaseðils BIFT431-S9 fyrir september 2026 og starfsmann BIFT-431-1, með mánaðarlaunum 700.000 kr., yfirvinnu 45.000 kr., orlofi 4.577 kr., báðum hlutum lífeyris, séreign, félagsgjaldi 5.247 kr., staðgreiðslu 157.114 kr., persónuafslætti 72.492 kr. og útborgun 527.250 kr. Athugaðu laun 749.577 kr., staðgreiðslu 157.114 kr. og lífeyri 29.983 kr. frá áramótum.“
+- **Mánaðarlaun, yfirvinna og orlof — bóka:** „Bókaðu yfirfarinn launaseðil BIFT431-S9 fyrir september 2026 og starfsmann BIFT-431-1. Notaðu færslubók BIFT431, keyrslu SAMPLES; launakostnað 8710, tryggingagjaldskostnað 8720, lífeyriskostnað 8730 og önnur sjóðsframlög vinnuveitanda 8750. Færðu staðgreiðslu og tryggingagjald á lánardrottin BIFT-431-TAX, innheimtuaðila 9100 á lánardrottin BIFT-431-PEN og innheimtuaðila 9300 á lánardrottin BIFT-431-SUP. Bókaðu nákvæmlega þennan eina launaseðil.“
+- **Mánaðarlaun, yfirvinna og orlof — PDF:** „Gefðu mér bókaðan launaseðil BIFT431-S9 fyrir september 2026 og starfsmann BIFT-431-1 sem PDF-skjal á íslensku. Hafðu kennitöluna hulda að hluta.“
 
 ### Fyrirmæli fyrir frádrátt á starfsmann
 
