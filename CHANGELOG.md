@@ -16,6 +16,7 @@
 - Added a bilingual Foundation reference for ledger and posted-document edits, approval and released-document limits, and field access, with tested example prompts and links from the four related process guides.
 - Added app-specific guidance for attachment fields, service and production state, project links and time sheets, inventory costs and reservations, and subscription contract currency. No Business Central objects or IDs added.
 - Home page app cards in English and Icelandic use the registry logo, matching the catalogue, with the app-ID image as a fallback when no logo is set. Fixes the missing ODBC image without changing any image files. No new object IDs.
+- Clarify ODBC sources, access limits, connection-string encryption, setup validation and database detection in English and Icelandic, with a labelled example prompt for each assistant step. No new object IDs.
 
 - `npm run build` now also runs the link check, structure check, locale-path unit tests and the rendered cross-locale link check, so the main deploy build fails on a link to the other locale (apps-page docs buttons, issue #334). No new object IDs.
 - Release notes overview, English and Icelandic: the app table now shows each app's latest version and date from its own release-notes page (Foundation 28.0.23, Language Models 28.0.7, and the released Quality Management, Manufacturing, Shopify, Service Management, Sustainability, Dimensions and Subcontracting apps that were listed as not released). CSP stays not released.
