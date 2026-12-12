@@ -14,11 +14,11 @@ Read users, permissions and the environment, and prepare user and permission cha
 
 ## Offer summary
 
-Bifröst CSP connects an assistant or integration to support and CSP work in Business Central. Read a user's effective permissions, the installed apps, the job queue, sessions and locks directly. Changes to users and permissions are prepared as requests and applied by a person in Business Central.
+Bifröst CSP connects an assistant or integration to support and CSP work in Business Central. Read a user's effective permissions, the installed apps, sessions and locks directly. Changes to users and permissions are prepared as requests and applied by a person in Business Central.
 
 ## Full description
 
-Support staff, CSP partners and customer administrators can answer questions such as "why can't this user open the page?" or "is the job queue running?" without changing anything. Reads return a user's effective permissions and where each right comes from, the environment and its apps, companies, features, retention policies, licenses, job queue entries and their log, active sessions, database locks and missing-index suggestions.
+Support staff, CSP partners and customer administrators can answer questions such as "why can't this user open the page?" or "who is locking this table?" without changing anything. Reads return a user's effective permissions and where each right comes from, the environment and its apps, companies, features, retention policies, licenses, active sessions, database locks and missing-index suggestions.
 
 Every change is staged. The assistant or integration prepares a change request, such as adding a permission set, disabling a user, changing user settings or copying a template user, and gets a link. A person opens the link in Business Central, validates the change to see each value before and after, and applies or rejects it. The change runs with that person's own permissions.
 

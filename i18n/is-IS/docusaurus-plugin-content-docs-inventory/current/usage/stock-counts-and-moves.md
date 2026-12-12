@@ -89,6 +89,10 @@ Söluskil eru staðlað verk í Business Central. Birgðarofarnir bæta ekki vi�
 
 ![Söluskilapöntun áður en hún er móttekin](/img/guides/is-is/inventory-stock-counts-and-moves-sales-return-order.png)
 
+## Breytingar á frátektum
+
+Frátektaraðgerðir viðhalda frátektum, en ekki venjulegar breytingar á frátektarfærslum. Notaðu viðeigandi frátektar- eða afturköllunarferli og yfirfarðu síðan bæði eftirspurnina og birgðirnar sem teknar eru frá. Ekki yfirskrifa frátektarfærslu til að breyta magni eða rakningartengingu.
+
 ## Dæmi um fyrirmæli {#example-prompts}
 
 Skiptu út dæmigerðum tilvísunum fyrir þín eigin gögn. Yfirfarðu skjal sem aðstoðarmaðurinn undirbýr

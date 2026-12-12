@@ -81,7 +81,7 @@ Add customer-visible changes to [MCP release notes](docs/mcp/release-notes.md) o
 confirmed. Use one heading per rollout date (for example, `24 November 2026`), newest first. Group
 changes that roll out on the same day. Don't use the merge or build date as the rollout date.
 Describe what users will notice and what they need to do, if anything. Keep the notes in English,
-like the app release notes, and follow the same review steps below.
+like the app release notes, and follow the same review steps below. Copy each new entry to `i18n/is-IS/docusaurus-plugin-content-docs-mcp/current/release-notes.md` too; that page keeps the English content and carries an Icelandic sidebar label.
 
 ## Before you open a pull request
 

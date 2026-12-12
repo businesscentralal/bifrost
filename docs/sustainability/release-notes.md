@@ -10,6 +10,16 @@ description: "Customer-facing changes in Bifröst Sustainability."
 
 These notes help sustainability teams and administrators review what the app changes. To check your installed version, open **Extension Management** in Business Central.
 
+## 29.0.1 — 10 December 2026
+
+### Added
+
+- Your AI assistant can check whether Sustainability is ready for you: the emission unit of measure, at least one account category, an account and a journal template, in that order. The answer lists the setup steps and what to do next, in English and Icelandic. The check only reads the setup and changes nothing.
+
+### Changed
+
+- Bifröst Sustainability now needs Bifröst Foundation 28.0.22 or later.
+
 ## 29.0.0 — 7 December 2026
 
 ### Initial capabilities

@@ -39,6 +39,6 @@ Afturköllun er sjálf leiðrétting. Ef þú þarft síðar að afturkalla hana
 
 Notaðu leiðréttingarnúmerið sem kom til baka þegar þú framkvæmdir leiðréttinguna. Athugaðu upprunalegu gildin áður en þú biður um afturköllun.
 
-- „Sýndu sögu og línur víddaleiðréttingarinnar minnar fyrir GUIDE-D31, með gömlu og nýju víddunum.“
-- „Afturkallaðu þá leiðréttingu. Ástæðan er að endurheimta víddirnar eins og þær voru fyrir úthlutun þjálfunarkostnaðar.“
-- „Sýndu upprunalegu leiðréttinguna og afturköllun hennar og staðfestu hvaða víddir eru nú á færslum fyrir GUIDE-D31.“
+- **Athuga hvort hægt sé að afturkalla:** „Sýndu sögu og línur víddaleiðréttingarinnar minnar fyrir GUIDE-D31, með gömlu og nýju víddunum.“
+- **Afturkalla og sannreyna (afturköllun):** „Afturkallaðu þá leiðréttingu. Ástæðan er að endurheimta víddirnar eins og þær voru fyrir úthlutun þjálfunarkostnaðar.“
+- **Afturkalla og sannreyna (báðar færslur):** „Sýndu upprunalegu leiðréttinguna og afturköllun hennar og staðfestu hvaða víddir eru nú á færslum fyrir GUIDE-D31.“

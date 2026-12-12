@@ -66,8 +66,10 @@ Ef bakgrunnsvinnsla er ekki tiltæk skaltu velja færri færslur og yfirfara ný
 
 Skiptu fylgiskjalsnúmerinu, víddinni og gildinu út fyrir þitt eigið val. Yfirfarðu forskoðunina áður en þú biður um leiðréttinguna.
 
-- „Finndu fjárhagsfærslur fyrir fylgiskjalið GUIDE-D31 þar sem víddina GUIDEAREA vantar.“
-- „Forskoðaðu að bæta víddinni GUIDEAREA með gildinu NORTH á þessar færslur. Ástæðan er að færa þjálfunarkostnað á rétt svæði.“
-- „Framkvæmdu leiðréttinguna sem ég var að yfirfara, með sömu færslum, sama víddargildi og sömu ástæðu.“
+- **Áður en þú byrjar:** „Sýndu uppsetningu víddaleiðréttinga fyrir þetta fyrirtæki: hvort ástæðu sé krafist, hvaða víddir eru læstar og hvenær leiðréttingar keyra í bakgrunni.“
+- **Finna færslur þar sem vídd vantar eða er röng:** „Finndu fjárhagsfærslur fyrir fylgiskjalið GUIDE-D31 þar sem víddina GUIDEAREA vantar.“
+- **Forskoða leiðréttinguna:** „Forskoðaðu að bæta víddinni GUIDEAREA með gildinu NORTH á þessar færslur. Ástæðan er að færa þjálfunarkostnað á rétt svæði.“
+- **Framkvæma og fylgjast með framvindu:** „Framkvæmdu leiðréttinguna sem ég var að yfirfara, með sömu færslum, sama víddargildi og sömu ástæðu.“
+- **Athuga niðurstöðuna og leiðréttingarsöguna:** „Sýndu leiðréttingarsöguna fyrir GUIDE-D31 leiðréttinguna sem ég var að framkvæma, með línum: stöðu, ástæðu, fjölda lína og gömlu og nýju víddirnar á hverri línu.“
 
 Ef taka þarf leiðréttinguna til baka skaltu halda áfram í [Afturkalla víddaleiðréttingu](./undo-correction.md). Sjá [yfirlit Bifröst vídda](../index.md) um víðara notkunarsvið og takmarkanir.

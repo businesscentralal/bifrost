@@ -11,6 +11,12 @@ Use this guide to take a week's work from a time sheet through approval and post
 2. Check that the user has the permissions for their part of the process: recording, approval or posting. The owner and approver must be different people for the assistant's approval process.
 3. Check the **Time sheets** switch in [Projects Setup](/help/projects/projects/). Enable **Time sheet usage** too if people will record parts or other resource usage.
 
+## Reading time sheets
+
+General data readers cannot read current or archived time sheets, their lines, daily details, comments or posting entries by default. The time-sheet features remain available: an owner reads their own sheets and the named approver reads the sheets awaiting their decision, with the permissions for that role. A general read refusal is not a reason to switch to another person's resource.
+
+Where a general reader has a justified need, an administrator can open [Bifrost Field Accesses](/help/foundation/bifrost-field-accesses/), select that user and add a line for the required time-sheet table, all its fields, with **Restriction Type = None**. A whole-table line is needed; opening one field does not reopen the table. The exception applies to that user and still requires Business Central permissions. It does not allow ordinary edits to protected time-sheet fields. A rule for all tables would grant a broader exception, so use the required table only.
+
 ## Create and fill a time sheet
 
 1. Create the time sheet for the resource and week, using **Create Time Sheets** or your assistant. An administrator can create sheets for the resources and periods they manage.
@@ -49,6 +55,12 @@ Parts, kilometres and other resource usage are separate from the hours. Ask the 
 5. Archive a completed time sheet when the period is finished and the work has been posted.
 
 If posting fails, correct the reported journal problem before trying again. Do not create another copy of the usage just because a transferred line is not yet posted.
+
+## Changes through the time sheet process
+
+Time sheet headers, lines and daily details are maintained through the time sheet operations, rather than by ordinary record edits. Use the corresponding submission, approval, rejection, reopening, posting or archiving process to change their state.
+
+Time sheet usage also has its own process: submission, approval, rejection, transfer, registration and reversal maintain its status, quantities and links to journals or posted entries. A plain edit cannot change the usage state or those managed links. Review the resulting usage and any posted entries before the next step.
 
 ## Example prompts
 

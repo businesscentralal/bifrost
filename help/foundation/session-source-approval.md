@@ -3,6 +3,8 @@ id: session-source-approval
 title: "Approve Session Source"
 ---
 
+Follow [Approve your assistant's session](/foundation/session-approval/) for the steps, permissions and troubleshooting.
+
 **Approve Session Source** asks you to approve a message source - for example an AI assistant or an
 integration - before it may submit Bifröst messages as your user. When your user setup requires
 approval, messages from a source you have not approved are refused; the source then asks for

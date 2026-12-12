@@ -3,7 +3,7 @@ id: user-scenarios
 title: "Notkunardæmi CSP"
 sidebar_label: "Notkunardæmi"
 sidebar_position: 5
-description: "Finndu út hvers vegna notandi getur ekki opnað síðu, gefðu notanda heimildasett, stofnaðu notanda eftir fyrirmynd og skoðaðu verkröð og læsingar."
+description: "Finndu út hvers vegna notandi getur ekki opnað síðu, gefðu notanda heimildasett, stofnaðu notanda eftir fyrirmynd og skoðaðu lotur og læsingar."
 ---
 
 # Notkunardæmi CSP
@@ -37,13 +37,12 @@ description: "Finndu út hvers vegna notandi getur ekki opnað síðu, gefðu no
 
 **Niðurstaða:** **BEN** hefur heimildasett og stillingar fyrirmyndarinnar og breytingarskráin sýnir hver undirbjó og hver framkvæmdi breytinguna.
 
-## Skoðaðu verkröð og læsingar þegar notendur segja að allt hangi {#check-the-job-queue-and-locks-when-users-report-that-things-hang}
+## Skoðaðu lotur og læsingar þegar notendur segja að allt hangi {#check-sessions-and-locks-when-users-report-that-things-hang}
 
-1. Biddu um verkraðarfærslur fyrirtækisins, þar sem stöðvaðar keyrslur eða keyrslur sem misstu af eru merktar, og um nýjustu færslur í verkraðarskrá fyrir verk sem mistekst.
-2. Biddu um virkar lotur og núverandi gagnagrunnslæsingar.
-3. Biddu um tillögur um vantandi vísa á töflunum sem eiga í hlut.
+1. Biddu um virkar lotur og núverandi gagnagrunnslæsingar.
+2. Biddu um tillögur um vantandi vísa á töflunum sem eiga í hlut.
 
-**Niðurstaða:** yfirlit yfir verk, lotur og læsingar á þeirri stundu. Engu er hætt, sleppt eða stofnað. Ef setja þarf verk í bið eða loka lotu er það gert í Business Central, eftir samtal við eigandann.
+**Niðurstaða:** yfirlit yfir lotur og læsingar á þeirri stundu. Engu er hætt eða sleppt. Ef loka þarf lotu er það gert í Business Central, eftir samtal við eigandann.
 
 ## Fylgdu eftir opnum beiðnum {#follow-up-on-open-requests}
 
