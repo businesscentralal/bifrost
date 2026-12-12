@@ -12,6 +12,10 @@ Search for **Technician Setup** in Business Central to open it. Add one line per
 
 ![Technician Setup](/img/projects/en-us/technician-setup.png)
 
+## More than one resource
+
+A user can own more than one technician resource. Each resource has its own setup line and van location. Visits, van parts, visit sign-off and reports, and follow-up requests can specify which owned resource to use. If the user owns several and no resource is chosen, the request asks for a choice before writing. Choosing a resource owned by someone else is refused. See [Choosing the resource](/projects/usage/field-service/#choosing-the-resource).
+
 ## Fields
 
 | Field | What it does |
