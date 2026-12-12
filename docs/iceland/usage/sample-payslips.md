@@ -1,0 +1,118 @@
+---
+title: "Sample payslips"
+sidebar_position: 5
+description: "Read sample Icelandic payslips, print saved payroll and request individual or combined PDFs."
+---
+
+# Sample payslips
+
+Use this guide to check a payslip before giving it to an employee, and to request the same payslip
+as a PDF. The examples use fictitious employees and September 2026 figures. They illustrate payroll
+calculations; use the rates and employee agreements that apply to your own payroll.
+
+## Read a payslip
+
+The payslip identifies the company, document, employee, period, payment date and payout account.
+The employee's kennitala comes from **Social Security No.** on the employee card and is masked by
+default. Identify an employee in a request by their number or name.
+
+The report groups earnings, benefits, deductions, employer contributions, net pay and information.
+Check these lines together:
+
+| Line | What to check |
+| --- | --- |
+| Basic pay and overtime | The agreed salary, or hours multiplied by the relevant rate. Overtime must be included in the saved earnings. |
+| Holiday pay | Whether it is paid with wages, accrued or released, and which holiday account is used. A holiday-home fund contribution is a different item. |
+| Withholding and personal allowance | The tax base, tax bands, allowance used and withholding after the allowance. |
+| Pension | The employee deduction and the separate employer contribution. |
+| Supplementary pension | Both shares, where the employee has a supplementary pension agreement. |
+| Union dues | The employee deduction; employer fund contributions are shown separately. |
+| Year to date | Gross pay, withholding and pension totals. |
+| Net pay | The amount payable after employee deductions and withholding. A non-cash benefit increases taxable pay without increasing cash wages. |
+
+A **Draft** mark means the saved payslip has not been posted. A reversed document is marked
+**Reversed**. Requesting or printing a PDF does not post payroll. Report captions follow the chosen
+language; saved pay-item descriptions retain the wording entered on the payslip.
+
+## Print or download
+
+1. Open **Payslip Lines**, select the relevant payroll and choose **Print payslips**.
+2. Check the report's employee and period filters before printing.
+3. Alternatively, ask for a PDF for the selected payslip document. Choose English or Icelandic.
+4. For a month, choose one combined PDF or separate PDFs for the employees. Each payslip starts on a
+   new page in a combined PDF. A request can contain up to 500 payslips.
+5. Review the files before sharing them. You can also request unsent email drafts with each PDF
+   attached. An employee without an email address is reported as skipped; creating a draft sends
+   nothing.
+
+## Monthly salary
+
+Employee **BIFT-431-1**, *Example Monthly*, earns 700,000 kr. The employee pays 4% pension, 4%
+supplementary pension and 0.7% union dues. The tax base is 644,000 kr.; withholding is 139,786 kr.
+and net pay is **499,314 kr.**
+
+![Monthly salary payslip: net pay 499,314 kr.](/img/iceland/payslips/en-us/monthly-salary.png)
+
+## Deductions and an employee receiver
+
+Employee **BIFT-431-2**, *Example Deductions*, earns 500,000 kr. The employee pays 4% pension, 2%
+supplementary pension, 0.7% union dues and a further 2,000 kr. deduction. Withholding is 75,511 kr.
+and net pay is **388,989 kr.**
+
+The additional deduction is assigned to **this employee's own balance**. A different employee
+cannot receive it. If it settles an existing advance, identify that advance when posting. Without
+an advance to apply to, the deduction creates an open credit on the employee's account. This
+sample illustrates that open credit; it does not claim that an advance has been settled.
+
+![Payslip with pension, union and an employee deduction: net pay 388,989 kr.](/img/iceland/payslips/en-us/employee-deduction.png)
+
+## Vehicle benefit
+
+Employee **BIFT-431-3**, *Example Vehicle*, earns 700,000 kr. in cash wages and has a 60,000 kr.
+vehicle benefit. Gross taxable pay is 760,000 kr.; the pension base remains 700,000 kr. Withholding
+is 173,217 kr. and net pay is **493,883 kr.** The benefit is not an extra cash payment.
+
+![Payslip with a vehicle benefit: net pay 493,883 kr.](/img/iceland/payslips/en-us/vehicle-benefit.png)
+
+## Example prompts
+
+Use the following prompts in order for each sample. These employees, funds, collectors, bank
+accounts and posting accounts must already be set up in a demonstration company. The three
+employees have no earlier payroll in this example year. Review before confirming a post; posting
+creates ledger entries.
+
+For these examples, use September 2026, posting date 30 September and payment date 1 October.
+The demonstration tax bands are 31.49% up to 498,122 kr., 37.99% from there up to 1,398,450 kr.
+and 46.29% above that; the monthly personal allowance is 72,492 kr. The employer's social charge
+is 6.35%. These are example inputs, not a request to fetch rates from an external service.
+
+### Monthly salary prompts
+
+- **Monthly salary — select:** “Select employee BIFT-431-1, Example Monthly. Show their employee number and name.”
+- **Monthly salary — calculate:** “Calculate and save September 2026 for employee BIFT-431-1 as payslip BIFT431-E1. Use the example tax bands and 72,492 kr. allowance above, with the full allowance and no carry-in. Monthly salary 700,000 kr.; full employment; industry 62010; occupation 2512; employment began 1 February 2024; payout account BANK-1. Pension: fund 9101 through collector 9100, employee 4% and employer 11.5%. Supplementary pension: fund 9301 through collector 9300, employee 4% and employer 2%. Union 9201 through collector 9100: employee dues 0.7%; employer sickness fund 1%, holiday-home fund 0.25% and education fund 0.3%. Employer rehabilitation contribution 0.1% through fund 9401 and collector 9100. Use the pension age limits 16–70 and deduction limits 4% mandatory and 4% supplementary; round to whole krónur. No holiday pay accrual or payout. Post date 30 September, payment date 1 October 2026. Show the result before posting.”
+- **Monthly salary — review:** “Open the saved September 2026 payslip PDF BIFT431-E1 for employee BIFT-431-1, including earnings, pension deductions, union dues, employer contributions, withholding, allowance and net pay. Check net pay against 499,314 kr.”
+- **Monthly salary — post:** “Post the reviewed September 2026 payslip BIFT431-E1 for employee BIFT-431-1. Use journal BIFT431, batch SAMPLES; wages expense 8710, social charge expense 8720, pension expense 8730 and other employer funds expense 8750. Pay tax and social charges to vendor BIFT-431-TAX, collector 9100 to vendor BIFT-431-PEN and collector 9300 to vendor BIFT-431-SUP. Post exactly this one payslip.”
+- **Monthly salary — PDF:** “Give me the posted September 2026 payslip BIFT431-E1 for employee BIFT-431-1 as a PDF in English. Keep the kennitala masked.”
+
+### Employee deduction prompts
+
+- **Deductions and an employee receiver — select:** “Select employee BIFT-431-2, Example Deductions. Show their employee number and name.”
+- **Deductions and an employee receiver — calculate:** “Calculate and save September 2026 for employee BIFT-431-2 as payslip BIFT431-E2. Use the example tax bands and 72,492 kr. allowance above, with the full allowance and no carry-in. Monthly salary 500,000 kr.; full employment; industry 62010; occupation 4110; employment began 1 May 2021; payout account BANK-1. Pension: fund 9101 through collector 9100, employee 4% and employer 11.5%. Supplementary pension: fund 9301 through collector 9300, employee 2% and employer 2%. Union 9201 through collector 9100: dues 0.7%; employer sickness fund 1%, holiday-home fund 0.25% and education fund 0.3%. Employer rehabilitation contribution 0.1% through fund 9401 and collector 9100. Add a 2,000 kr. deduction called Frádráttur á starfsmann. Use pension age limits 16–70 and deduction limits 4% mandatory and 4% supplementary; round to whole krónur. No holiday pay accrual or payout. Post date 30 September, payment date 1 October 2026. Show the result before posting.”
+- **Deductions and an employee receiver — review:** “Open the saved September 2026 payslip PDF BIFT431-E2 for employee BIFT-431-2. Check pension 20,000 kr., supplementary pension 10,000 kr., union dues 3,500 kr., the further deduction 2,000 kr., withholding 75,511 kr. and net pay 388,989 kr.”
+- **Deductions and an employee receiver — post:** “Post the reviewed September 2026 payslip BIFT431-E2 for employee BIFT-431-2. Use journal BIFT431, batch SAMPLES, and the same expense accounts and collector vendors as the monthly salary example. Assign the 2,000 kr. deduction to employee BIFT-431-2's own balance, without applying it to an advance. Post exactly this one payslip.”
+- **Deductions and an employee receiver — PDF:** “Give me the posted September 2026 payslip BIFT431-E2 for employee BIFT-431-2 as a PDF in English. Keep the kennitala masked.”
+
+### Vehicle benefit prompts
+
+- **Vehicle benefit — select:** “Select employee BIFT-431-3, Example Vehicle. Show their employee number and name.”
+- **Vehicle benefit — calculate:** “Calculate and save September 2026 for employee BIFT-431-3 as payslip BIFT431-S6. Use the example tax bands and 72,492 kr. allowance above, with the full allowance and no carry-in. Monthly cash salary 700,000 kr. plus vehicle benefit 60,000 kr.; full employment; industry 62010; occupation 2433; employment began 1 March 2022; payout account BANK-1. Include the benefit in taxable pay and the employer social-charge base, but not pension or union dues. Pension: fund 9101 through collector 9100, employee 4% and employer 11.5%; no supplementary pension. Union 9201 through collector 9100: dues 0.7%; employer sickness fund 1%, holiday-home fund 0.25% and education fund 0.3%. Employer rehabilitation contribution 0.1% through fund 9401 and collector 9100. Record the financial-activities tax base. The fictitious car AB456 is a Synthetic EV, first registered 1 June 2025, market value 7,200,000 kr., full use for one month and benefit value 60,000 kr. Use pension age limits 16–70 and deduction limits 4% mandatory and 4% supplementary; round to whole krónur. No holiday pay accrual or payout. Post date 30 September, payment date 1 October 2026. Show the result before posting.”
+- **Vehicle benefit — review:** “Open the saved September 2026 payslip PDF BIFT431-S6 for employee BIFT-431-3. Check cash wages 700,000 kr., benefit 60,000 kr., pension 28,000 kr., union dues 4,900 kr., withholding 173,217 kr. and net pay 493,883 kr.”
+- **Vehicle benefit — post:** “Post the reviewed September 2026 payslip BIFT431-S6 for employee BIFT-431-3. Use journal BIFT431, batch SAMPLES, the same expense accounts and collector vendor as the monthly salary example, and benefit offset account BIFT431-OFF. Post exactly this one payslip.”
+- **Vehicle benefit — PDF:** “Give me the posted September 2026 payslip BIFT431-S6 for employee BIFT-431-3 as a PDF in English. Keep the kennitala masked.”
+
+### All employees for the month
+
+- **All employees — combined PDF:** “Give me one combined PDF in English of all employees' saved payslips for September 2026. Keep the kennitölur masked.”
+- **All employees — separate PDFs:** “Give me separate PDFs in English of all employees' saved payslips for September 2026. Keep the kennitölur masked.”
+
+Next, check each PDF against the reviewed payroll before handing it to an employee.

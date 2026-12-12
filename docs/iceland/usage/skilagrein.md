@@ -54,3 +54,5 @@ kennitala masked unless you ask for it in full.
 - Give me the payslip LS-VIDR1 as a PDF in English, and then in Icelandic.
 
 Next, follow [Payroll withholding return](/iceland/payroll-withholding-return/) to review the return.
+
+See [Sample payslips](/iceland/usage/sample-payslips/) for three worked examples and step-by-step prompts.

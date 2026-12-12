@@ -54,3 +54,5 @@ dulin nema beðið sé um hana í heild.
 - Gefðu mér launaseðil LS-VIDR1 sem PDF á ensku og síðan á íslensku.
 
 Næst skaltu fylgja [leiðbeiningum um staðgreiðsluskil](/iceland/payroll-withholding-return/) til að yfirfara skilin.
+
+Sjá [Dæmi um launaseðla](/iceland/usage/sample-payslips/) fyrir þrjú dæmi og fyrirmæli í réttri röð.
