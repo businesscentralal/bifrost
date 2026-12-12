@@ -11,7 +11,9 @@ interval and the time zone. When an [orchestrator entry](/help/orchestrator/sche
 instead of its own recurrence fields.
 
 Open the card from [Job Queue Recurring Templates](/help/orchestrator/recurring-templates/). The
-schedule is checked when you close the card, so an incomplete schedule cannot be saved.
+schedule is checked when you accept the card. A new empty card closes silently. For a saved template without a schedule, choose whether to close anyway: **No** returns to editing, **Yes** closes without making the schedule complete. Cancelling the card does not ask this question.
+
+![Confirmation when a saved template has no schedule](/img/guides/en-us/orchestrator-recurring-close-release.png)
 
 ## General
 
