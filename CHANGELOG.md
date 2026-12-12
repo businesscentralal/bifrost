@@ -2,7 +2,6 @@
 
 ## [Unreleased]
 
-- AppSource live dates from the Business Central extension marketplace (Gunnar, 12.12.2026): `data/versions.json` dates Quality Management 2026-12-11 and Manufacturing, Shopify, Subcontracting and Sustainability 2026-12-10, with `updated` 2026-12-12. No version numbers change. The first-release headings in each app's release notes and the English and Icelandic release notes overview carry the same dates (Refs #226). No new object IDs.
 - Add bilingual Treasury context help for card settlements and their detail card, card charge batches, lines and attempts, Verifone checkouts, and payment links (#416). Existing pages 10036250, 10036251, 10036265–10036267, 10036271 and 10036384; no new object IDs.
 - CSP docs, English and Icelandic: remove the job queue reads and the job queue troubleshooting step from the overview, listing, release notes and user scenarios, because Bifröst CSP no longer handles the job queue (Refs businesscentralal/bc-origo-bifrost-csp#80; job queue supervision is in Orchestrator). No new object IDs.
 - Add English and Icelandic session approval chapters, labelled example prompts and links from assistant connection, company setup, Setup Mode and approval field help (#409). No new object IDs.

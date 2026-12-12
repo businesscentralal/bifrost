@@ -32,18 +32,18 @@ Forritin eru Business Central viðbætur úr Microsoft AppSource. Hvert þeirra 
 | [Bifröst Birgðir](/inventory/release-notes/) | 28.3.4 | 1. desember 2026 |
 | [Bifröst Áskriftarreikningagerð](/subscription-billing/release-notes/) | 28.0.3 | 22. nóvember 2026 |
 | [Bifröst Stjórnandi](/orchestrator/release-notes/) | 28.0.7 | 1. desember 2026 |
-| [Bifröst Gæðastjórnun](/quality-management/release-notes/) | 29.0.0 | 11. desember 2026 |
-| [Bifröst Framleiðsla](/manufacturing/release-notes/) | 28.0.0 | 10. desember 2026 |
+| [Bifröst Gæðastjórnun](/quality-management/release-notes/) | 29.0.0 | 7. desember 2026 |
+| [Bifröst Framleiðsla](/manufacturing/release-notes/) | 28.0.0 | 30. nóvember 2026 |
 | [Bifröst Vöruhús](/warehouse/release-notes/) | 28.3.5 | 1. desember 2026 |
 | [Bifröst Ísland](/iceland/release-notes/) | 28.1.2 | 31. október 2026 |
 | [Bifröst Ísland DocEx](/iceland-docex/release-notes/) | 28.0.2 | 21. nóvember 2026 |
 | [Bifröst Ísland Fjárstýring](/iceland-treasury/release-notes/) | 28.0.4 | 23. nóvember 2026 |
 | [Bifröst Verkefni](/projects/release-notes/) | 28.1.2 | 1. desember 2026 |
-| [Bifröst Shopify](/shopify/release-notes/) | 28.0.0 | 10. desember 2026 |
+| [Bifröst Shopify](/shopify/release-notes/) | 28.0.0 | 26. nóvember 2026 |
 | [Bifröst Þjónustustjórnun](/service-management/release-notes/) | 28.0.0 | 30. nóvember 2026 |
-| [Bifröst Sjálfbærni](/sustainability/release-notes/) | 29.0.0 | 10. desember 2026 |
+| [Bifröst Sjálfbærni](/sustainability/release-notes/) | 29.0.0 | 7. desember 2026 |
 | [Bifröst Víddir](/dimensions/release-notes/) | 28.0.0 | 7. desember 2026 |
 | [Bifröst CSP](/csp/release-notes/) | Ekki komið út | |
-| [Bifröst Undirverktakar](/subcontracting/release-notes/) | 29.0.0 | 10. desember 2026 |
+| [Bifröst Undirverktakar](/subcontracting/release-notes/) | 29.0.0 | 7. desember 2026 |
 
 Útgáfuglósurnar sjálfar eru á ensku.
