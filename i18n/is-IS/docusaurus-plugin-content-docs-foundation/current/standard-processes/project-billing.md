@@ -69,9 +69,9 @@ Business Central getur einnig hafnað af eigin ástæðum, til dæmis vegna vant
 
 Nefndu verkið og verkhlutana sem þú átt við. Nöfnin hér að neðan eru dæmi.
 
-- „Reikningsfærðu reikningshæfu vinnuna á verkinu Docs Test Project, verkhluta 1000, og segðu mér reikningsnúmerið og heildarupphæðina.“
+- **Stofnaðu reikning:** „Reikningsfærðu reikningshæfu vinnuna á verkinu Docs Test Project, verkhluta 1000, og segðu mér reikningsnúmerið og heildarupphæðina.“
 - „Stofnaðu einn reikning fyrir hvern verkhluta á verkinu Docs Test Project.“
-- „Stofnaðu kreditreikning fyrir umsömdu kreditfærsluna á verkhluta 2000 í verkinu Docs Test Project.“
+- **Stofnaðu kreditreikning:** „Stofnaðu kreditreikning fyrir umsömdu kreditfærsluna á verkhluta 2000 í verkinu Docs Test Project.“
 - „Hvaða áætlunarlínur á verkinu Docs Test Project komust ekki á reikninginn og hvers vegna?“
 - „Bókaðu reikninginn sem þú stofnaðir og sýndu mér síðan reikningsfærðu upphæðina á verkinu.“
 
