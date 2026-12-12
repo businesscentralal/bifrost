@@ -122,6 +122,7 @@
 - `data/versions.json`: Bifrost Foundation 28.0.22.896, live on AppSource (confirmed by Gunnar, 07.12.2026). 28.0.21 was never on AppSource.
 - FAQ, *Has Bifröst been penetration tested?*, in English and Icelandic: names Syndis ehf., the white-box test (OWASP Top 10 for web and AI applications), that no severe vulnerabilities were found. Gives the test dates (3 to 9 November 2026), the retest (26 November 2026) and the date of the Syndis attestation (30 November 2026). The letter itself is not published.
 - Orchestrator usage guides (#307): clarify the single Scheduler Enabled list column and Add to Bifrost Orchestrator action in English and Icelandic; replace collapsed step-log captures with own-tenant bilingual evidence and correct the job queue list image descriptions. No new object IDs.
+- Iceland DocEx usage guide, in English and Icelandic: screenshots of Document Exchange Setup, a posted sales invoice, incoming documents, the vendor card and the vendor VAT G/L account map, plus example prompts that were tried in a practice company. No objects added.
 
 - `data/versions.json`: Projects 28.1.2.55 (released 2026-12-01), live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from the release's app.json.
 - `data/versions.json`: Warehouse 28.3.5.68, Attachments 28.3.4.169 and Inventory 28.3.4.170 (released 2026-12-01), now live on AppSource as confirmed by Gunnar on 2 December 2026. Brief and description copied from each release's app.json.
