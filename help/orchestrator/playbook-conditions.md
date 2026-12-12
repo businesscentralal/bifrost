@@ -9,6 +9,9 @@ The **Step Conditions** part of the [Bifrost Playbook](/help/orchestrator/playbo
 
 An enabled step without conditions runs when reached, and succeeds when its operation or transform completes without an error.
 
+
+Save the step before adding conditions. An unsaved step shows an empty conditions part. If **Verify** reports saved rows without a step, use the [playbook card’s repair choices](/help/orchestrator/playbook-card/#orphaned-rows) before running. Renumbering a saved step moves its conditions and updates references; run history stays unchanged.
+
 ## Fields
 
 | Field | Description |

@@ -43,10 +43,19 @@ Uppsetningin er sameiginleg fyrir verk fyrirtækisins, en viðtakandi er valinn 
 
 ![Uppsetning stjórnanda með stöðu Telegram-lykils](/img/guides/is-is/orchestrator-notifications-and-credentials-telegram-setup.png)
 
+## Sækja skýrslu sem er vistuð til síðari nota {#staged-report-output}
+
+Skýrsla skilar yfirleitt skránni beint. Biðlari eða aðstoðarmaður getur í staðinn beðið Bifröst um að vista myndaða skrá til síðari nota og skila tilvísun, heiti, sniði, efnisgerð og stærð. Skrá yfir **1 MiB (1.048.576 bætum)** er vistuð sjálfkrafa, einnig þegar óskað var eftir beinu svari. Biðlarar þurfa að geta tekið við báðum svörum. Skrá yfir **25 MB** er hafnað og ekkert vistað; þrengdu skýrslusíur eða skiptu verkinu upp.
+
+Skráin er í **safni tímabundinna skráa Bifrastar**. Síðari aðgerð sem tekur við tímabundnum skrám sækir bætin úr safninu með tilvísuninni úr svarinu, sem notandinn sem stofnaði skrána. Engin almenn niðurhalsaðgerð er í stjórnandanum; biddu um beint skýrslusvar þegar þú þarft að yfirfara litla skrá. Tilvísun er ekki skjalið sjálft. Í keðju þarf að varðveita tilvísunina í niðurstöðuslóðum skrefs svo síðara skref geti notað hana; forðastu að afrita efni skjalsins í annála.
+
+Yfirfarðu skrána áður en hún er send eða notuð í tímasettri vinnslu. Vistun skýrslu sendir hana ekki til viðtakanda.
+
 ## Dæmi um fyrirspurnir
 
 Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri niðurstöðu sem þú vilt; þú þarft ekki að nefna neina tæknilega aðgerð. Yfirfarðu svarið áður en þú treystir á það.
 
+- **Sækja skýrslu sem er vistuð til síðari nota:** „Vistaðu skýrsluna Viðskiptamenn - Listi sem PDF til síðari nota. Sýndu skráarheiti, stærð og tilvísun og haltu tilvísuninni fyrir síðara skref í keðju.“
 - “Hvaða auðkenni þjónusta eru til og hafa gildin verið færð inn?”
 - “Sýndu mér vistaðar stillingar fyrir skýrsluna „Detail Trial Balance“.”
 - “Finndu skýrslurnar um bókhaldslykilinn.”

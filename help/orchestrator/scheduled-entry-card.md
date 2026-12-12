@@ -76,3 +76,7 @@ set the recipient only when it schedules a playbook for you.
 | **Schedule Now** | Recreates the job queue entry so the job is scheduled to run now. The entry must not be blocked. |
 | **Activity Log** | Shows what Bifrost Orchestrator has done with this entry, such as restarts and errors, when **Log Job Queue Activity** is selected on the setup page. |
 | **Job Queue Entry** | Opens the [Job Queue Entry Card](/help/orchestrator/job-queue-entry-card/) of the entry's job queue entry. Available only while that job queue entry exists. |
+
+## Close an unfinished card {#close-card}
+
+A new empty card closes silently. A saved entry still requires **Object ID to Run**. If it has no schedule, a confirmation asks whether to close anyway: **No** returns to editing and **Yes** closes the card. Closing does not supply a schedule or unblock the entry. Review the schedule before allowing the job to run.

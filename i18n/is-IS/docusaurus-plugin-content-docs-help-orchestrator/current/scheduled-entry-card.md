@@ -76,3 +76,7 @@ spjaldi. Aðstoðarmaður getur aðeins sett viðtakanda þegar hann tímasetur 
 | **Áætla núna** | Endurskapar vinnsluraðafærsluna svo verkið sé tímasett til keyrslu strax. Færslan má ekki vera lokuð. |
 | **Aðgerðaskrá** | Sýnir hvað Bifröst stjórnandi hefur gert við þessa færslu, svo sem endurræsingar og villur, þegar **Skrá virkni vinnsluraða** er valið á uppsetningarsíðunni. |
 | **Vinnsluraðarafærsla** | Opnar [Spjald vinnsluraðafærslu](/help/orchestrator/job-queue-entry-card/) fyrir vinnsluraðafærslu færslunnar. Aðeins í boði meðan sú vinnsluraðafærsla er til. |
+
+## Loka óloknu spjaldi {#close-card}
+
+Nýtt tómt spjald lokast án fyrirspurnar. Vistuð færsla þarf enn **Kenni hlutar til keyrslu**. Ef áætlun vantar er spurt hvort loka eigi samt: **Nei** fer aftur í breytingar og **Já** lokar spjaldinu. Lokun býr ekki til áætlun og opnar ekki færsluna. Yfirfarðu áætlunina áður en verkið fær að keyra.
