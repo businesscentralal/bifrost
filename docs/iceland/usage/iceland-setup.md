@@ -33,6 +33,41 @@ The page only says whether a credential is stored; it never shows it. The action
 Skilagrein master data (collectors, pension funds, unions, pension supplements and rehabilitation funds),
 the national registry entries and the price list.
 
+## Connection status and the price list
+
+You can also open **Bifrost Iceland Setup** from **Related** on the Bifröst overview, immediately after **Bifrost Setup**.
+The read-only connection-status line shows **Connected** only when the connection works and all required
+settings are available. **Not connected** means the connection or required secrets need attention;
+**Not connected (not an AppSource install)** is expected on a local server or a development installation.
+Use the refresh action to check the state again without revealing secret names or values.
+This connection is available only to an AppSource installation in Business Central online.
+
+**Price List** is an Origo administration page, available only in the permitted Origo production
+organisation with **BIFROST Full** or **SUPER** access. Its absence on your tenant is expected outside
+that gate. Where available, it maintains service identifiers, descriptions, units, month/year periods,
+prices including VAT, VAT percentages and blocked status. A service identifier must be unique and
+cannot be changed after creation. Use **Block** or **Unblock** to change availability. If another user
+has changed the same row, reload it before editing again; the page refuses a stale overwrite.
+
+## Nova SMS
+
+Select **Nova** as the SMS provider to display its credential status and sender settings. Use
+**Set Nova User Name** and **Set Nova Password** to store the provider's credentials, and check the
+status without reading them back. A blank Nova sender uses the user name; a supplied sender is limited
+to 11 characters. **Clear Nova Credentials** removes both stored values after confirmation.
+Sending and delivery-status checks contact Nova; a successful send response is not proof of delivery.
+Use the Mock provider for local checks, and review per-recipient delivery results after an authorised send.
+
+## Setup Mode and protected data
+
+[Setup Mode](/foundation/setup-mode/) lets an authorised administrator read and write Iceland tracking
+and history tables: PAYE and Skilagrein period entries, payroll detail, capital-tax period entries,
+late-tax claims and import headers, and Gagnaskil submissions, recipients, field values and shareholders.
+Foundation records every write. End Setup Mode when the maintenance is finished; ordinary access
+restrictions apply again. This does not open credentials: the protected Iceland setup credential field,
+Umsjá access gate, sandbox state and national registry remain closed. It does not grant service access
+or replace the payroll roles.
+
 ## Company Information
 
 ![Company Information with the Iceland fields](/img/guides/en-us/iceland-iceland-setup-company-information.png)
@@ -52,12 +87,12 @@ annual contractor statement, and enter the vendor's ten-digit kennitala in **Reg
 
 Give `BIFROST Full ori` to the people and services that use the app. The extra permission sets in the
 overview let you give single tasks, such as sending Skilagrein returns, to chosen users only.
+Payroll also uses explicit **View**, **Calculate**, **Post** and **File** roles, or their combined role.
+Assign **File** for preparing, validating and sending Gagnaskil, and **View** for reading them and
+checking their status. Do not assume an older payroll permission alone enables these tasks after upgrade.
 
 ## Example prompts
 
-- Which client type is set for each Iceland service? Explain which settings allow local tests without contacting a provider and which would need changing before such a test. Do not contact any service.
-- Is the company registration number filled in on Company Information?
-- Which vendors are marked as gagnaskil contractors?
-- Create a vendor called "Scratch Contractor" for testing, mark it as a gagnaskil contractor and give it the registration number 0000000000. Then show me the vendor so I can check the setting.
-
-Use a test company for the vendor example. Afterwards, delete the scratch vendor manually on the **Vendor Card**.
+- **Company Information:** “Is the company registration number filled in on Company Information? Do not change it.”
+- **Mark a contractor on the vendor card:** “Which vendors are marked as gagnaskil contractors? Read only.”
+- **Connection status and the price list:** “Explain why the app connection is unavailable on a local development installation and whether Price List should be available. Do not connect to any service.”

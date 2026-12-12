@@ -16,11 +16,24 @@ import, which is kept with its total and line count so you can compare it to the
 
 ![Late-tax claims list](/img/guides/en-us/iceland-tax-claims-and-registry-tax-claims.png)
 
+Before importing a Skatturinn claim file, run a preview with no writes. Check the reported claim
+date, employer, line count, total and each line's outcome. The file must have fixed-width detail lines
+and a matching trailer: amounts are whole ISK and its employer kennitala must match Company Information.
+A bad file is refused as a whole, with nothing stored. In an otherwise valid file, an unknown employee
+or a duplicate line is skipped individually; review the skipped reasons rather than importing blindly.
+
+When the preview is correct, import the file and keep the import identifier. Filter **Late-tax claims**
+by that import to reconcile its lines with the file total. Claims start **Open** and can later be
+**Deducted** or **Returned**. The list is read-only; do not try to repair an imported claim directly
+there. A staged upload is consumed even by a preview, so upload it again for the actual import.
+The [field help](/help/iceland/tax-claims/) explains each column and filter.
+
 ## Contractor payment sources
 
 Payments to vendors marked **Gagnaskil Contractor** on the vendor card are collected into the contractor
 statement. **Contractor Payment Sources** shows, for a submission, which vendor ledger entries make up
-each recipient's amount (vendor, posting date and amount in local currency).
+each recipient's amount (vendor, posting date and amount in local currency). The reported payment is gross, including VAT;
+there is no local VAT breakdown. Refunds reduce the total.
 
 1. Mark the vendor as a contractor and enter their registration number as described in
    [Set up Bifröst Iceland](/iceland/usage/iceland-setup/#mark-a-contractor-on-the-vendor-card).
@@ -44,9 +57,10 @@ environment; give access only to those who need it.
 
 ## Example prompts
 
-- Check this late-tax claim file without importing it, and tell me how many claims it holds and for whom.
-- Import the file and list the open late-tax claims with employee, amount and date.
-- Which employees have an open late-tax claim, and what is the total?
-- Is there a national registry loaded, and how many entries does it hold?
+Use a synthetic claim file and a test company before working with real payroll data.
+
+- **Tax claims (preview):** “Check this late-tax claim file without importing it. Explain the line count, total and skipped lines.”
+- **Tax claims (import):** “Import the file I have reviewed, then list the open claims from this import with employee, amount and date.”
+- **Tax claims (review):** “Which employees have open late-tax claims, and what is their total?”
 
 Next, [review an annual return](/iceland/usage/gagnaskil/) before sending it.
