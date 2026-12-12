@@ -24,8 +24,9 @@ af skatti (staðgreiðsla) og hvað það skuldar í tryggingagjald.
 - **Ein skilagrein á mánuði.** Tímabil er almanaksmánuður. Tímabilið er sótt til Skattsins með hlutföllum
   sínum og skattþrepum, og það er stofnað í Business Central sem **Opið** ef það er ekki þegar til.
 - **Ein lína á hvern launamann.** Hver lína geymir kennitölu launamannsins, laun, iðgjald í lífeyrissjóð,
-  skattþrep, persónuafslátt og staðgreiðslu, eins og launakerfið reiknaði þau. Bifröst sendir
-  fjárhæðirnar eins og þær eru skráðar; það reiknar ekki skattinn.
+  skattþrep, persónuafslátt og staðgreiðslu eins og þau eru reiknuð á launaseðlum. Bifröst reiknar
+  fjárhæðirnar úr launaforsendum og hlutföllum tímabilsins og byggir skilin úr reiknuðum línum.
+  Sjá [Reikna laun](/iceland/usage/payroll/).
 - **Samtölur úr línunum.** Samtölur skilagreinarinnar eru reiknaðar úr línunum þegar hún er send, svo þær
   stemma alltaf við þær. Tryggingagjald er fjárhæðin sem skráð er á tímabilið; þegar skilagreinin tilgreinir
   það ekki er það reiknað af hlutfallinu sem Skatturinn gaf upp fyrir tímabilið.
@@ -37,15 +38,15 @@ af skatti (staðgreiðsla) og hvað það skuldar í tryggingagjald.
 - **Netfang** í **Fyrirtækjaupplýsingum** er útfyllt. Skilagrein er ekki skilað án þess.
 - Lykilorð staðgreiðsluvefþjónustunnar er geymt á [Uppsetning Bifröst Ísland](/help/iceland/iceland-setup/)
   (**Skrá staðgreiðslu lykilorð**), fyrir umhverfi Skattsins sem valið er þar. Byrjaðu á **Prófun**.
-- Sá sem skilar, eða þjónustan sem gerir það, hefur `BIFROST Payroll ori`. Það er innifalið í
-  `BIFROST Full ori`; sjá [Heimildir](/iceland/#permissions).
+- Notandinn hefur `BIF PAYROLL VIEW ori` til að sækja tímabil og lesa kvittanir og
+  `BIF PAYROLL FILE ori` til að villuprófa, senda eða opna aftur. Sjá [Launaheimildir](/iceland/usage/payroll-access/).
 
 ## Frá tímabili til kvittunar {#from-period-to-receipt}
 
 | Skref | Hvað gerist | Staða á eftir |
 |---|---|---|
 | 1 | **Sæktu tímabilið.** Hlutföll og skattþrep Skattsins fyrir mánuðinn eru vistuð á tímabilinu. | Opið |
-| 2 | **Skráðu línurnar.** Notaðu línurnar sem þegar eru skráðar á tímabilið, eða sendu alla skilagreinina með beiðninni. Ný skilagrein kemur í stað virku línanna; þær eldri eru geymdar sem saga. | Opið |
+| 2 | **Reiknaðu og yfirfarðu launaseðla.** Bifröst endurreiknar samtölur starfsmanna og staðgreiðsluskil úr reiknuðum línum. Yfirfarðu samtölur starfsmanna, eiganda og launatengdra gjalda fyrir villuprófun. Einnig má gefa heila skilagrein reiknaða utan Bifrastar; við endurnýjun varðveitast fyrri línur sem saga. | Opið |
 | 3 | **Villuprófaðu.** Skatturinn yfirfer skilagreinina án þess að skila henni. Bifröst ber samtölur Skattsins saman við skráðu línurnar og telur upp mismun ef einhver er. Þegar Skatturinn hafnar skilagreininni skýra skilaboð hans hvers vegna, og tímabilið er áfram Opið. | Staðfest |
 | 4 | **Sendu.** Skilagreininni er skilað. Svarið ber með sér greiðsluupplýsingarnar sem Skatturinn gefur: kröfuna, OCR-tilvísun og eindaga, eða hvert á að greiða þegar engin krafa var stofnuð. | Skilað |
 | 5 | **Sæktu kvittunina.** Kvittunin er PDF-skjalið sem Skatturinn sendi til baka með skilunum, geymt á tímabilinu. | Skilað |
@@ -95,8 +96,11 @@ Engin laun ekki merkt.
 
 ## Dæmi {#worked-examples}
 
-Fjárhæðirnar hér að neðan eru til skýringar. Staðgreiðsla og tryggingagjald eru það sem launakerfið
-reiknaði fyrir mánuðinn; Bifröst sendir þær eins og þær eru skráðar.
+Þetta eru skýringardæmi um samtölur skila, ekki hlutfallatafla eða nýr útreikningur fyrir tiltekið
+tekjuár. Gert er ráð fyrir að staðgreiðsla, lífeyrir og launatengd gjöld í töflunum hafi þegar verið
+reiknuð og skráð. Dæmin sýna hvernig þær fjárhæðir fara í skilin. Við nýjan launaútreikning skal nota
+forsendur viðkomandi tímabils og telja mótframlag lífeyris með í tryggingagjaldsstofni;
+sjá [Reikna laun](/iceland/usage/payroll/).
 
 ### Eingöngu eigandi {#owner-only}
 
@@ -141,17 +145,17 @@ Sami eigandi, og einn launamaður með 300.000 kr. í laun.
 
 Heildarstaðgreiðsla er 18.199 kr. + 48.429 kr. + 44.450 kr. = 111.078 kr.
 
-## Hvað þú getur beðið aðstoðina um {#what-to-ask-your-assistant}
+## Dæmi um fyrirmæli {#example-prompts}
 
-- *„Sæktu launatímabil síðasta mánaðar hjá Skattinum.“*
-- *„Villuprófaðu staðgreiðsluskilagrein síðasta mánaðar og sýndu mér samtölurnar.“*
-- *„Sendu hana og láttu mig fá kvittunina.“*
+- **Sækja tímabilið:** „Sæktu launatímabil september 2026 og sýndu skattþrep, persónuafslátt og hlutföll tryggingagjalds.“
+- **Villuprófa skilin:** „Villuprófaðu staðgreiðsluskil september 2026 úr reiknuðum launaseðlum okkar og sýndu samtölur og mismun. Ekki senda.“
+- **Senda og sækja kvittun:** „Sendu staðfesta staðgreiðsluskilagrein september 2026 og gefðu mér geymda PDF-kvittun hennar.“
 
 ## Heimildir {#permissions}
 
-Til að skila skilagreininni þarf `BIFROST Payroll ori`, sem er innifalið í `BIFROST Full ori`. Veittu það
-sér þeim sem mega senda staðgreiðsluskil til Skattsins; sjá [Heimildir](/iceland/#permissions) á síðu
-forritsins.
+Skilaheimildum er úthlutað sérstaklega. Veittu `BIF PAYROLL FILE ori` þeim sem mega villuprófa,
+senda og opna skil aftur. Það inniheldur skoðunarheimild. `BIFROST Full ori` eitt og sér veitir ekki
+þessa aðgerð; sjá [Launaheimildir](/iceland/usage/payroll-access/).
 
 ## Gott að vita {#good-to-know}
 

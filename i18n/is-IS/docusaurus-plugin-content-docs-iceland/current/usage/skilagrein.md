@@ -1,10 +1,10 @@
 ---
-title: "Skilagrein og launaseðlar"
+title: "Skilagrein: lífeyrir, séreign og stéttarfélög"
 sidebar_position: 3
-description: "Settu upp lífeyrissjóði, stéttarfélög og innheimtuaðila fyrir Skilagrein, yfirfarðu launaseðilslínur og prentaðu launaseðil."
+description: "Yfirfarðu skil lífeyris, séreignar og félagsgjalda úr reiknuðum launum."
 ---
 
-# Skilagrein og launaseðlar
+# Skilagrein: lífeyrir, séreign og stéttarfélög
 
 Skilagrein er íslenski staðallinn fyrir greiðslu iðgjalda til lífeyrissjóða, stéttarfélaga og annarra
 sjóða í gegnum innheimtuaðila. Bifröst Ísland geymir grunngögnin fyrir hann í Business Central.
@@ -25,9 +25,21 @@ hvort lykilorð sé geymt.
 
 ## Undirbúa og senda skil {#prepare-and-send-a-return}
 
-Gakktu úr skugga um að gögn innheimtuaðila, sjóða og félaga séu í lagi og sendu síðan iðgjaldaskilin til
-innheimtuaðilans. Notaðu prófunarþjónustu hans fyrst. Aukagreiðslur sem innheimtuaðilinn biður um þarf að
-samþykkja eða hafna áður en skilunum lýkur.
+[Reiknaðu laun](/iceland/usage/payroll/) fyrst. Bifröst flokkar reiknaðan lífeyri, félagsgjöld, séreign
+og önnur sjóðsiðgjöld eftir innheimtuaðila, sjóði og tegund framlags. Hlutur starfsmanns og launagreiðanda
+er aðskilinn. Endurreikningur eða bakfærsla launa endurbyggir samtölurnar; ekki bæta sömu iðgjöldum
+handvirkt við aftur.
+
+1. Opnaðu **Launaseðilslínur** og afmarkaðu við ár og mánuð. Yfirfarðu sjóð, innheimtuaðila og
+   skiptingu framlaga á reiknuðum línum áður en sent er.
+2. Berðu þær saman við frádrætti á launaseðlum og mótframlög, þar með taldar bakfærslur. Yfirfarðu
+   innheimtuaðila, sjóð, tímabil og greiðsluupplýsingar. Lokuð innheimtutímabil hindra breytingar á
+   útreikningi og bakfærslu.
+
+Sendu yfirfarin skil til innheimtuaðila og notaðu prófunarþjónustu hans fyrst. Sendingarheimild og
+þjónustuuppsetning innheimtuaðila eru aðskildar frá launaútreikningi. Samþykktu eða hafnaðu
+aukagreiðslum sem innheimtuaðilinn skilar. Launabókun og greiðsla til lánardrottins eru aðskilin skref;
+sending skilagreinar kemur ekki í stað þeirra.
 
 ## Staðgreiðslufærslur starfsmanna {#paye-employee-entries}
 
@@ -36,21 +48,8 @@ skattstofn, frádrætti og upphæðirnar sem mynda skilin.
 
 ![Launaseðilslínur eins starfsmanns fyrir september 2026](/img/guides/is-is/iceland-skilagrein-paye-entries.png)
 
-## Prenta launaseðil {#print-a-payslip}
+## Launaseðlar {#print-a-payslip}
 
-Biddu aðstoðarmanninn að útbúa launaseðil sem PDF úr vistuðum launaseðilslínum fyrir starfsmanninn og
-tímabilið. Veldu íslensku eða ensku, opnaðu PDF-skrána og prentaðu hana úr PDF-lesaranum.
+Sjá [Launaseðlar](/iceland/usage/payslips/) um PDF og prentun.
 
-![Launaseðill fyrir september 2026](/img/guides/is-is/iceland-skilagrein-payslip.png)
-
-Launaseðillinn er útbúinn úr vistuðum launaseðilslínum og birtur á því tungumáli sem þú velur. Kennitala er
-dulin nema beðið sé um hana í heild.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-- Sýndu lífeyrissjóði, stéttarfélög og innheimtuaðila sem við getum notað á launaseðli.
-- Forskoðaðu launaseðil fyrir september 2026 fyrir starfsmann VIDR-E1 með 700.000 í mánaðarlaun. Ekki vista hann.
-- Hver yrði staðgreiðslan og hver eru útborguð laun á þessum launaseðli?
-- Gefðu mér launaseðil LS-VIDR1 sem PDF á ensku og síðan á íslensku.
-
-Næst skaltu fylgja [leiðbeiningum um staðgreiðsluskil](/iceland/payroll-withholding-return/) til að yfirfara skilin.
+Næst skaltu fylgja [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/) til að yfirfara skattaskilin.

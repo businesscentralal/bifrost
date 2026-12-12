@@ -1,15 +1,15 @@
 ---
-title: "Pension and union returns (skilagrein) and payslips"
+title: "Pension and union returns (skilagrein)"
 sidebar_position: 3
-description: "Set up pension funds, unions and collectors for Skilagrein, review payslip lines and print a payslip."
+description: "Review pension, supplementary pension and union returns built from calculated payroll."
 ---
 
-# Pension and union returns (skilagrein) and payslips
+# Pension and union returns (skilagrein)
 
 Skilagrein is the Icelandic standard for sending contributions to pension funds, unions and other
 funds through a collector. Bifröst Iceland keeps the master data for it in Business Central.
 
-## Funds, unions and collectors
+## Funds, unions and collectors {#funds-unions-and-collectors}
 
 Open **Bifrost Iceland Setup** and use the actions for **Pension Funds**, **Unions**, **Pension
 Supplements**, **Rehabilitation Funds** and **Skilagrein Collectors**. Each page has **Refresh** to
@@ -23,34 +23,32 @@ shows only whether a password is stored.
 
 ![Skilagrein collectors list](/img/guides/en-us/iceland-skilagrein-collectors.png)
 
-## Prepare and send a return
+## Prepare and send a return {#prepare-and-send-a-return}
 
-Check that the collector, fund and union data are current, then send the contribution return to the
-collector. Use the collector's test service first. Extra charges (aukagreiðslur) the collector asks for
-must be confirmed or rejected by you before the return is complete.
+[Calculate payroll](/iceland/usage/payroll/) first. Bifröst groups the calculated pension, union,
+supplementary pension and other fund contributions by collector, fund and contribution type. It keeps
+the employee and employer shares separate. Recalculating or reversing payroll rebuilds these totals;
+do not add the same contributions manually a second time.
 
-## PAYE employee entries
+1. Open **Payslip Lines** and filter to the year and month. Review the fund, collector and contribution
+   shares on the calculated lines before sending.
+2. Compare them with the payslip deductions and employer shares, including reversals. Check collector,
+   fund, period and payment details. Closed collector periods prevent calculation changes and reversal.
+
+Send the reviewed return to its collector using the collector's test service first. The sending
+permission and collector service setup are separate from calculating payroll. Confirm or reject any
+extra charges (aukagreiðslur) the collector returns. Payroll posting and vendor payment are separate
+steps; sending a contribution return does not replace them.
+
+## PAYE employee entries {#paye-employee-entries}
 
 **Payslip Lines** shows the lines of the payroll withholding (staðgreiðsla) for each employee and
 period: what is paid, the tax base, deductions and the amounts that make up the statement.
 
 ![Payslip lines of one employee for September 2026](/img/guides/en-us/iceland-skilagrein-paye-entries.png)
 
-## Print a payslip
+## Payslips {#print-a-payslip}
 
-Ask your assistant to prepare a payslip PDF from the saved payslip lines for the employee and period.
-Choose English or Icelandic, open the returned PDF and use the PDF viewer to print it.
+See [Payslips](/iceland/usage/payslips/) for the PDF and printing steps.
 
-![A payslip for September 2026](/img/guides/en-us/iceland-skilagrein-payslip.png)
-
-The payslip is prepared from the stored payslip lines and shown in the language you pick, with the
-kennitala masked unless you ask for it in full.
-
-## Example prompts
-
-- List the pension funds, unions and collectors we can use on a payslip.
-- Preview the September 2026 payslip for employee VIDR-E1 on a monthly salary of 700,000. Do not save it.
-- What would be withheld and what is the net pay on that payslip?
-- Give me the payslip LS-VIDR1 as a PDF in English, and then in Icelandic.
-
-Next, follow [Payroll withholding return](/iceland/payroll-withholding-return/) to review the return.
+Next, follow [Payroll withholding return](/iceland/payroll-withholding-return/) to review the tax return.

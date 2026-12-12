@@ -23,6 +23,10 @@ with [How Bifröst works](/documentation/how-it-works/).*
 
 ## What you can do
 
+- **Calculate and post payroll.** Preview payslips, calculate a month, change unposted lines, post and
+  reverse payslips, build pension and union returns, and prepare Launamiði and Launaframtal.
+  Start with [Calculate, post and reverse payroll](/iceland/usage/payroll/).
+
 - **Look people and companies up (Þjóðskrá).** Find a person or a company by kennitala, name or
   address, see addresses, family and company relations, roles, board members and industry
   classification, and keep a local copy of the national registry in Business Central. This uses your
@@ -52,6 +56,7 @@ with [How Bifröst works](/documentation/how-it-works/).*
 | Domain | Capabilities |
 |---|---|
 | **Iceland** | National registry lookups by kennitala, name or address and a local copy of the registry, VAT, payroll and capital income tax returns with Skatturinn, rates and indices from Seðlabanki Íslands, Skilagrein collectors, funds and contribution returns, island.is kennitala, vehicle and customs lookups, holidays, postal codes and currencies, SMS |
+| **Payroll** | Preview and calculate payslips, edit and recalculate unposted payroll, post and reverse, print payslips, build withholding and contribution returns, prepare Launamiði and export Launaframtal |
 | **Finance** | VAT statement preview per box number and the VAT settlement |
 
 ## Get it
@@ -67,12 +72,17 @@ exchange rates from Seðlabanki Íslands, the island.is lookups and the referenc
 
 ## Usage guide
 
-Step-by-step guides with screenshots:
+Step-by-step usage guides:
 
 - [Set up Bifröst Iceland](/iceland/usage/iceland-setup/)
 - [Annual returns (gagnaskil)](/iceland/usage/gagnaskil/)
-- [Pension and union returns (skilagrein) and payslips](/iceland/usage/skilagrein/)
+- [Pension and union returns (skilagrein)](/iceland/usage/skilagrein/)
 - [Tax claims, contractors and the national registry](/iceland/usage/tax-claims-and-registry/)
+
+- [Calculate, post and reverse payroll](/iceland/usage/payroll/)
+- [Payroll access](/iceland/usage/payroll-access/)
+- [Year-end payroll: Launamiði and Launaframtal](/iceland/usage/payroll-year-end/)
+- [Payslips](/iceland/usage/payslips/)
 
 ## Set it up
 
@@ -101,7 +111,7 @@ its own, so that the people who may send something to an authority are the ones 
 |---|---|---|
 | `BIFROST NatReg ori` | Loading the national registry into Business Central | No |
 | `BIFROST VAT ori` | VAT returns | Yes |
-| `BIFROST Payroll ori` | Payroll withholding returns | Yes |
+| `BIF PAYROLL VIEW ori` / `BIF PAYROLL CALC ori` / `BIF PAYROLL POST ori` / `BIF PAYROLL FILE ori` | Opt-in [payroll roles](/iceland/usage/payroll-access/) for viewing, calculating, posting/reversing and filing | No |
 | `BIFROST CapTax ori` | Capital income tax returns | No |
 | `BIFROST Collect ori` | Skilagrein contribution returns | No |
 | `BIFROST SMS ori` | SMS to Icelandic numbers | Yes |

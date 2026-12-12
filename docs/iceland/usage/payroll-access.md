@@ -1,0 +1,38 @@
+---
+title: "Payroll access"
+sidebar_position: 6
+description: "Choose who may view payroll, calculate, post, reverse and file returns."
+---
+
+# Payroll access
+
+Administrators give payroll access explicitly. **BIFROST Full** and ordinary Business Central base
+roles do not grant the payroll capabilities automatically. Assign the role that matches each person's
+work; permissions inherited through a group count too.
+
+## Choose a role {#choose-a-role}
+
+| Permission set | Work it allows |
+|---|---|
+| `BIF PAYROLL VIEW ori` | Read payroll periods and receipts, view payslip lines, print payslips and export Launaframtal. |
+| `BIF PAYROLL CALC ori` | Preview, calculate and change unposted payroll; includes VIEW. |
+| `BIF PAYROLL POST ori` | Post and reverse payslips; includes CALC and VIEW. |
+| `BIF PAYROLL FILE ori` | Validate, send and reopen withholding returns; build, validate and submit annual returns; includes VIEW. |
+| `BIF PAYROLL ALL ori` | POST and FILE together, including their inherited access. |
+
+The older `BIFROST Payroll ori` permission set alone does not grant these capabilities. Table-write
+permission alone is not a replacement for a payroll role. Other Business Central permissions needed
+for the selected accounts and journal still apply. Filing also needs the relevant service setup;
+assigning a role does not configure that service.
+
+## What a person without access sees {#without-access}
+
+Payroll operations for which the caller lacks the role are absent from the assistant's available
+operations. Trying the operation directly is refused. A person who can view payroll can print or
+export it, but cannot calculate, post or file unless separately allowed by their roles.
+
+**Payslip** and **Launaframtal** reports require payroll viewing access when run from Business Central
+as well as through the assistant. Report permission or access to **Payslip Lines** alone does not
+bypass that check. If a report is refused, ask an administrator to review the user's payroll role.
+
+Next: [calculate and post payroll](/iceland/usage/payroll/).
