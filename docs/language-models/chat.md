@@ -75,6 +75,10 @@ The chat shows only when all of the following are in place. Until then it does n
 | 3 | Assign the permission sets: `BIFROST Chat ori` and `BIFROST LLM Rd ori` to everyone who chats, and `BIFROST LLM Chat ori` as well when the model's provider is not Copilot. | Administrator |
 | 4 | On each person's Bifröst user setup, choose the model in **Language Model Code**. | Administrator, or the user |
 
+The skill on the language model card applies only to Bifröst chat inside Business Central. It is never
+sent to an outside assistant connected to Bifröst. See [What “skill” means](/faq/#terms-language-model-skill)
+for the difference from Claude Skills and the other assistants’ task features.
+
 ![Language Model Code on the Bifröst user setup, with the chat ready beside it](/img/language-models/en-us/chat-user-setup.png)
 
 After you change **Language Model Code**, close the page and open it again: the chat reads the model when the
