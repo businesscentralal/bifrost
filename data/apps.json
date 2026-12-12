@@ -19,7 +19,78 @@
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/foundation.png"
-      }
+      },
+      "whatYouNeed": [
+        {
+          "value": {
+            "en": "Bifröst MCP server address",
+            "is": "Slóð MCP-þjóns Bifröst"
+          },
+          "whose": {
+            "en": "The Bifröst service used to connect the customer's assistant",
+            "is": "Bifröst-þjónustan sem tengir aðstoðarmann viðskiptavinarins"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri Business Central"
+          },
+          "askFor": {
+            "en": "The server address shown at step 5 of the Setup Wizard. Ask your consultant if it is missing or looks wrong.",
+            "is": "Slóð þjónsins sem birtist í skrefi 5 í uppsetningarleiðsögninni. Spyrðu ráðgjafann þinn ef hana vantar eða hún virðist röng."
+          },
+          "issuerUrl": "https://docs.bifrost.origo.is/en-us/setup/consent/#what-you-get-from-the-setup-wizard"
+        },
+        {
+          "value": {
+            "en": "Organisation consent for Origo Bifrost",
+            "is": "Samþykki stofnunar fyrir Origo Bifrost"
+          },
+          "whose": {
+            "en": "The customer's Microsoft Entra organisation",
+            "is": "Microsoft Entra-stofnun viðskiptavinarins"
+          },
+          "whoAtCustomer": {
+            "en": "Global Administrator or Application Administrator",
+            "is": "Global Administrator eða Application Administrator"
+          },
+          "askFor": {
+            "en": "Review and approve the permissions using Open Authorization Page in step 5 of the Setup Wizard. Ask for completion of consent, not an administrator's credentials.",
+            "is": "Fara yfir og samþykkja heimildir með Opna heimildasíðu í skrefi 5 í uppsetningarleiðsögninni. Biddu um að samþykkið sé veitt, ekki um auðkenni stjórnandans."
+          },
+          "issuerUrl": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent"
+        },
+        {
+          "value": {
+            "en": "Connection Prompt (Environment Name, Company Id and Entra Tenant Id)",
+            "is": "Biðja um Tengingu (Heiti umhverfis, Kenni fyrirtækis og Entra leigjandakenni)"
+          },
+          "whose": {
+            "en": "The customer's selected Business Central environment and company",
+            "is": "Valið Business Central-umhverfi og fyrirtæki viðskiptavinarins"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri Business Central"
+          },
+          "askFor": {
+            "en": "The Connection Prompt from the Environment section of Bifrost Setup for each company the user should work in. Copy the generated text rather than inventing identifiers.",
+            "is": "Textann Biðja um Tengingu úr hlutanum Umhverfi á Uppsetningu Bifröst fyrir hvert fyrirtæki sem notandinn á að vinna í. Afritaðu tilbúna textann í stað þess að búa til kennin."
+          },
+          "issuerUrl": "https://docs.bifrost.origo.is/en-us/help/foundation/bifrost-setup/"
+        }
+      ],
+      "tryFirst": "Who am I in Business Central?",
+      "tryFirst_is": "Hver er ég í Business Central?",
+      "examples": {
+        "everyday": "Which customers have the highest balance due?",
+        "advanced": "Which sales orders are past their shipment date? Group them by customer, with the amount outstanding."
+      },
+      "examples_is": {
+        "everyday": "Hvaða viðskiptamenn eiga hæstu gjaldfallnu stöðuna?",
+        "advanced": "Hvaða sölupantanir eru komnar fram yfir afhendingardag? Flokkaðu þær eftir viðskiptamanni, með útistandandi upphæð."
+      },
+      "scenario": "Ask your assistant about Business Central data and prepare work within your own permissions.",
+      "scenario_is": "Spurðu aðstoðarmanninn um gögn í Business Central og undirbúðu vinnu innan þinna eigin heimilda."
     },
     {
       "appId": "f1722684-0c24-4022-a2e0-0f63154aca76",
