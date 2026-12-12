@@ -9,6 +9,9 @@ Hlutinn **Skilyrði skrefa** á spjaldinu [Bifröst keðja](/help/orchestrator/p
 
 Skref án skilyrða keyrir alltaf og það tekst þegar aðgerð þess lýkur án villu.
 
+
+Vistaðu skrefið áður en skilyrðum er bætt við. Óvistað skref sýnir tóman skilyrðahluta. Ef **Sannreyna** finnur vistaðar línur án skrefs skaltu nota [viðgerðarvalkosti keðjuspjaldsins](/help/orchestrator/playbook-card/#orphaned-rows) fyrir keyrslu. Endurnúmerun vistaðs skrefs flytur skilyrði þess og uppfærir tilvísanir; keyrslusagan helst óbreytt.
+
 ## Reitir {#fields}
 
 | Reitur | Lýsing |

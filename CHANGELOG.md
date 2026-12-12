@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Prepare Orchestrator 28.0.9 English release notes and matching English/Icelandic guidance for legacy table take-over, integer card-token expiry preparation, staged reports, playbook maintenance and unfinished schedule cards. Copy Plan retirement is reflected in current help; no new object IDs.
+
 - Add bilingual Treasury context help for card settlements and their detail card, card charge batches, lines and attempts, Verifone checkouts, and payment links (#416). Existing pages 10036250, 10036251, 10036265–10036267, 10036271 and 10036384; no new object IDs.
 - CSP docs, English and Icelandic: remove the job queue reads and the job queue troubleshooting step from the overview, listing, release notes and user scenarios, because Bifröst CSP no longer handles the job queue (Refs businesscentralal/bc-origo-bifrost-csp#80; job queue supervision is in Orchestrator). No new object IDs.
 - Add English and Icelandic session approval chapters, labelled example prompts and links from assistant connection, company setup, Setup Mode and approval field help (#409). No new object IDs.
