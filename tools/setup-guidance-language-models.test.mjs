@@ -72,3 +72,27 @@ for (const [locale, overview, card, administrator, contextField, contextWindow, 
     assert.ok(read(card).includes('**' + contextField + '**'), 'field caption must be published');
   });
 }
+
+test('revised draft covers every enabled provider and preserves the Copilot boundary in both languages', () => {
+  for (const [locale, providers, copilot, online, capability] of [
+    ['en-US', ['Copilot', 'OpenAI', 'Azure OpenAI', 'Custom LLM', 'Anthropic', 'xAI (Grok)', 'Google (Gemini)'], 'no outside key or configuration needed', 'Business Central online', 'Bifrost Copilot'],
+    ['is-IS', ['Copilot', 'OpenAI', 'Azure OpenAI', 'Sérsniðið LLM', 'Anthropic', 'xAI (Grok)', 'Google (Gemini)'], 'enginn utanaðkomandi lykill eða uppsetning nauðsynleg', 'Business Central í skýinu', 'Bifröst Copilot'],
+  ]) {
+    const packet = read(`drafts/setup-guidance/language-models/${locale}.md`);
+    const rows = packet.split('\n').filter(l => l.startsWith('| **UNCONFIRMED:**'));
+    assert.equal(rows.length, 8);
+    for (const provider of providers) assert.ok(rows.some(l => l.startsWith(`| **UNCONFIRMED:** ${provider}`)), provider);
+    const scenario = packet.split('\n').find(l => l.startsWith('| `scenario`'));
+    assert.ok(scenario.includes('Copilot'));
+    const third = packet.split('\n').find(l => l.startsWith('3. **UNCONFIRMED:**'));
+    assert.ok(third.includes(locale === 'en-US' ? 'provider and model' : 'veitanda'));
+    const row = rows[0];
+    for (const fact of [copilot, online, capability]) assert.ok(row.includes(fact), fact);
+    for (const row of rows) {
+      const cells = row.split('|').slice(1, -1).map(c => c.trim());
+      assert.equal(cells.length, 5);
+      cells.forEach(c => assert.ok(c.startsWith('**UNCONFIRMED:**')));
+      [100, 120, 100, 240].forEach((limit, i) => assert.ok(cells[i].replace('**UNCONFIRMED:** ', '').length <= limit, `${locale}: cell ${i} exceeds ${limit}`));
+    }
+  }
+});

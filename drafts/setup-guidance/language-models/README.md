@@ -7,9 +7,9 @@ Status: **UNCONFIRMED**. Separate area packet for [issue #242](https://github.co
 
 ## Scope and confirmation
 
-Providers other than Copilot. Copilot needs no outside API key.
+All seven enabled provider choices: Copilot, OpenAI, Azure OpenAI, Custom LLM, Anthropic, xAI (Grok) and Google (Gemini). Copilot requires no outside key or configuration, but still needs Business Central online and its enabled capability.
 
-Confirm or correct both languages: the 3 prerequisite rows, copyable kick-off message, three proposed prompts and four catalogue values (120/120/120/160 character limits). Every proposal is UNCONFIRMED. Missing issuer pages, contacts and lead times are not invented; ask your consultant. No customer values or credentials appear here.
+Confirm or correct both languages: the 8 prerequisite rows, copyable kick-off message, three proposed prompts and four catalogue values (120/120/120/160 character limits). Every proposal is UNCONFIRMED. Missing issuer pages, contacts and lead times are not invented; ask your consultant. No customer values or credentials appear here.
 
 ## Publication after confirmation
 
@@ -38,3 +38,9 @@ Published sources at docs main `3e90d72e0eb0c8197931fe3dfedd07735280d2d3`:
 | AC08 | BC-page-only / never-email-or-chat rule in both languages and kick-off blocks | Publish after confirmation |
 
 Issue #242 stays open until every area's confirmation and publication are complete. Foundation confirmation is closed. No AL objects or message contracts change. Proposed prompts are not execution evidence.
+
+## Scope correction, 13 December 2026
+
+This revised packet implements Gunnar’s “Any enabled model” correction and the [Architect’s clarification](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7679640951). Eight rows cover all seven providers plus the existing self-hosted Context Tokens prerequisite. Shared key/endpoint rules are retained beside the table. The setup wizard and capability prerequisites come from the published [English setup guide](../../../docs/language-models/usage/model-setup.md) and [Icelandic setup guide](../../../i18n/is-IS/docusaurus-plugin-content-docs-language-models/current/usage/model-setup.md), at staging f932237e6d0ec4d003ab163058c6b9253af0d215. Other sources remain recorded above.
+
+All revised bilingual content remains UNCONFIRMED and outside the site and catalogue. The PR asks once for confirmation of these exact eight rows, shared instructions, kick-off, prompts and catalogue values. The Architect puts that request on the Decisions page. This draft does not hold up the confirmed area publications. No provider calls were made.
