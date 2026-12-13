@@ -16,6 +16,10 @@ send the quote, and take time sheets from the first hour to posting. Field techn
 visits, travel, kilometres and parts from their own assistant, get the customer's signature and ask for
 follow-up work.
 
+:::tip[Example prompt]
+“Show the tasks and planned dates for project GUIDE-P475.”
+:::
+
 Every operation runs Business Central's own project logic, exactly as if a user did it, and the results
 appear on the standard Business Central pages: the project card, project tasks and planning lines, the
 project ledger, WIP entries, time sheets and journals.

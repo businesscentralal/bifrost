@@ -15,8 +15,18 @@ Notaðu þessar leiðbeiningar þegar áskriftargjald ræðst af mældri notkun.
 ## Flytja inn notkunargögn {#import-usage-data}
 
 1. Flyttu skrána inn fyrir valinn birgi með innflutningssniðinu sem hefur verið sett upp. Ef þú notar tengdan aðstoðarmann skaltu tilgreina birginn og afhenda skrána sem á að flytja inn.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Flyttu þessa notkunarskrá inn fyrir birginn sem ég vel og sýndu mér nýju innflutningsfærsluna.“
+   :::
+
 2. Opnaðu innflutning notkunargagna og finndu nýju færsluna. Geymdu færslunúmerið svo áframhaldandi vinnsla og endurtekning noti sama innflutning.
 3. Skoðaðu innfluttar línur, vinnslustöðu og ástæðu villna. Þótt innflutningsbeiðni takist geta einstakar línur þurft leiðréttingu.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu vinnslustöðu og villur fyrir þennan innflutning notkunargagna.“
+   :::
+
 4. Tengdu nýjar áskriftir birgis við réttar áskriftarlínur áður en næstu vinnsluskref eru keyrð. Farðu yfir tengingarnar; lík lýsing ein og sér nægir ekki.
 
 Ef vinnsla mistekst eftir að innflutningurinn hefur verið vistaður getur hann enn verið til. Skoðaðu færsluna áður en skráin er send aftur. Nýr innflutningur kemur ekki í stað þess að leiðrétta þann fyrri.
@@ -30,6 +40,10 @@ Ef vinnsla mistekst eftir að innflutningurinn hefur verið vistaður getur hann
 3. Vinnðu reikningsfærslur notkunargagnanna. Skoðaðu vinnslustöðu og villuskýringar og berðu magn, tímabil og upphæðir saman við upprunaskrána og samninginn.
 4. Leiðréttu rangar tengingar eða uppsetningu og keyrðu þau skref sem eftir eru á fyrirliggjandi innflutningi. Vinnsluskref geta vistað breytingar hvert í sínu lagi. Athugaðu því hvað er þegar búið áður en þú reynir aftur.
 
+   :::tip[Dæmi um fyrirmæli]
+   „Undirbúðu þennan innflutning fyrir reikningagerð eftir notkun og sýndu magn og reikningstímabil áður en reikningar eru stofnaðir.“
+   :::
+
 Ekki líta á innflutning sem tilbúinn til reikningagerðar eingöngu vegna þess að skráin var samþykkt. Farðu fyrst yfir reikningsfærslur notkunar og leystu villur. Ekki er hægt að vinna innflutning aftur ef honum hefur þegar verið lokað.
 
 ![Reikningar vegna notkunargagna tengdir dæmisamningi](/img/guides/is-is/subscription-billing-usage-based-billing-billing.png)
@@ -39,11 +53,3 @@ Ekki líta á innflutning sem tilbúinn til reikningagerðar eingöngu vegna þe
 Þegar vinnslu notkunarfærslnanna er lokið skaltu fylgja [Reikningstillögum og reikningum](billing.md). Farðu yfir notkunartímabil, magn, verð og upphæð á tillögunni og nýja reikningnum áður en bókað er. Geymdu upprunaskrá birgis og tilvísun í innflutninginn fyrir afstemmingu.
 
 Ef breyta þarf aðgangi eða aðgerðir vantar skaltu fara aftur í [uppsetningu](setup.md). Í [yfirlitinu](../index.md) er fjallað um aðrar aðgerðir samninga og tímabilsloka.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-Tilgreindu birgi og innflutningsfærslu áður en þú biður tengdan aðstoðarmann um aðstoð:
-
-- „Flyttu þessa notkunarskrá inn fyrir birginn sem ég vel og sýndu mér nýju innflutningsfærsluna.“
-- „Sýndu vinnslustöðu og villur fyrir þennan innflutning notkunargagna.“
-- „Undirbúðu þennan innflutning fyrir reikningagerð eftir notkun og sýndu magn og reikningstímabil áður en reikningar eru stofnaðir.“

@@ -9,6 +9,10 @@ description: "Step-by-step guides for the daily work with Bifröst Shopify: orde
 
 Step-by-step guides for the work you do with Bifröst Shopify. Set the app up first: see [Before you start](/shopify/#before-you-start). The app has no pages of its own, so you ask your assistant or integration to do the work and review the result on the Shopify Connector pages and the standard Business Central pages.
 
+:::tip[Example prompt]
+“Look at the open Shopify orders and the suggested payments for shop GUIDE and tell me what needs my attention today.”
+:::
+
 The screenshots use example records. Replace their shop, item and document numbers with your own.
 
 | Guide | Use it to |
@@ -17,14 +21,20 @@ The screenshots use example records. Replace their shop, item and document numbe
 | [Products, prices, stock and customers](/shopify/usage/catalog-and-stock/) | Keep products, prices, stock levels, locations, customers and companies aligned with the shop |
 | [Ship orders and suggest payments](/shopify/usage/fulfilment-and-payments/) | Tell Shopify what shipped and suggest the shop's payments in a cash receipt journal |
 
-## Example prompts {#example-prompts}
+:::tip[Example prompt]
+“Which Shopify orders still need a sales document?”
+:::
 
-Replace the example shop, document and batch names with your own. Follow the prerequisites above before requesting a change.
+:::tip[Example prompt]
+“Show me the products linked to shop GUIDE and their Business Central items.”
+:::
 
-- “Which Shopify orders still need a sales document?”
-- “Show me the products linked to shop GUIDE and their Business Central items.”
-- “Import new and changed orders from shop GUIDE.”
-- “Show me the suggested payments in the GUIDE cash receipt journal batch.”
-- “Look at the open Shopify orders and the suggested payments for shop GUIDE and tell me what needs my attention today.”
+:::tip[Example prompt]
+“Import new and changed orders from shop GUIDE.”
+:::
+
+:::tip[Example prompt]
+“Show me the suggested payments in the GUIDE cash receipt journal batch.”
+:::
 
 New to the app? Read the [overview](/shopify/) first. To check an installation, follow the [user scenarios](/shopify/user-scenarios/).
