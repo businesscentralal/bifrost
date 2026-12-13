@@ -56,11 +56,13 @@ Changing these switches does not create locations, transfer routes, items or jou
 the standard Business Central records the selected work requires. Check item units of measure and
 categories, posting groups and number series before creating documents.
 
-![The Inventory Setup page with its area switches](/img/guides/en-us/inventory-inventory-setup-card.png)
-
 :::tip[Example prompt]
 “Before we plan replenishment for GUIDE-474-BOX, tell me which item and location details are missing.”
 :::
+
+![The Inventory Setup page with its area switches](/img/guides/en-us/inventory-inventory-setup-card.png)
+
+After setup, ask the assistant to prepare a transfer for review before posting.
 
 :::tip[Example prompt]
 “Prepare a transfer order for two GUIDE-474-BOX from G474-EAST to G474-WEST. Show me the order and leave it unposted.”

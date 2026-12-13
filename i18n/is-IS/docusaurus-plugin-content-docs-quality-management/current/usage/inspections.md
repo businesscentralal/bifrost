@@ -77,6 +77,10 @@ Veldu leiðina sem á við:
 | Leiðrétta lokna skoðun | Biddu gæðastjóra með tilskildar heimildir um að opna hana aftur, skráðu leiðréttinguna og ljúktu henni aftur. | Samþykkt og hafnað magn, sem helst þegar skoðunin er opnuð aftur. |
 | Skrá nýja athugun á vörunum | Óskaðu eftir endurskoðun, skráðu niðurstöður á nýju útgáfuna og ljúktu henni. | **Númer endur-eftirlits**, hreinsaðar niðurstöður og nýjar sniðmátslínur. |
 
+:::tip[Dæmi um fyrirmæli]
+„Stofnaðu endur-eftirlit fyrir GUIDE-474-QI. Sýndu nýtt númer endur-eftirlits og auðar prófunarniðurstöður áður en nýjar mælingar eru skráðar.“
+:::
+
 Síðari endurskoðun kemur í veg fyrir að eldri lokin skoðun sé opnuð aftur. Endurskoðun byggir á nýjustu útgáfunni þótt þú hafir valið eldri útgáfu. Ef sú útgáfa er opin þarf hún að standast hefðbundnar athuganir við lok skoðunar áður en ný útgáfa er stofnuð.
 
 Athugaðu hvaða endurskoðun var stofnuð áður en beiðnin er endurtekin: hver heppnuð beiðni um endurskoðun stofnar aðra útgáfu. Geymdu skoðunarnúmer og **Númer endur-eftirlits** með móttökugögnum svo starfsfólk vöruhúss noti rétta niðurstöðu.
@@ -84,10 +88,6 @@ Athugaðu hvaða endurskoðun var stofnuð áður en beiðnin er endurtekin: hve
 Ef allar prófanir stóðust á aðstoðin að segja það og greina á milli prófunarniðurstaðna og magns sem var hafnað. Yfirfarðu skráðar mælingar í Business Central áður en skoðuninni er lokið.
 
 Sjá stutt yfirlit yfir ferlið í [notkunardæmunum](../user-scenarios.md).
-
-:::tip[Dæmi um fyrirmæli]
-„Stofnaðu endur-eftirlit fyrir GUIDE-474-QI. Sýndu nýtt númer endur-eftirlits og auðar prófunarniðurstöður áður en nýjar mælingar eru skráðar.“
-:::
 
 ## Dæmi um fyrirmæli {#example-prompts}
 

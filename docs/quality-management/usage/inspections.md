@@ -77,6 +77,10 @@ Choose the route that matches what happened:
 | Correct a finished inspection | Ask a quality administrator with the required permissions to reopen it, then record the correction and finish it again. | Passed and failed quantities, which reopening preserves. |
 | Record a fresh examination of the goods | Ask for a re-inspection, then record and finish the new revision. | Revision number, cleared results and new template lines. |
 
+:::tip[Example prompt]
+“Create a re-inspection of GUIDE-474-QI. Show the new revision and its empty test results before recording new measurements.”
+:::
+
 A later re-inspection prevents reopening an older finished inspection. Re-inspection starts from the latest revision even if you selected an earlier one. If that revision is open, it must pass the normal finishing checks before the new revision can be created.
 
 Check the returned revision before repeating a request: another successful re-inspection request creates another revision. Keep the inspection number and revision with the receiving paperwork so the warehouse team uses the intended result.
@@ -84,10 +88,6 @@ Check the returned revision before repeating a request: another successful re-in
 If no tests failed, the assistant should say so and distinguish the test results from the quantities classified as failed. Review the recorded measurements in Business Central before finishing the inspection.
 
 For a short walkthrough of the wider workflow, see the existing [user scenarios](../user-scenarios.md).
-
-:::tip[Example prompt]
-“Create a re-inspection of GUIDE-474-QI. Show the new revision and its empty test results before recording new measurements.”
-:::
 
 ## Example prompts
 

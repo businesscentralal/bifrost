@@ -56,11 +56,13 @@ Rofarnir stofna ekki birgðageymslur, flutningsleiðir, vörur eða bókarkeyrsl
 Business Central færslur sem verkin þurfa. Athugaðu mælieiningar og vöruflokka, bókunarflokka og
 númeraraðir áður en skjöl eru stofnuð.
 
-![Síðan Uppsetning birgða með rofum sviðanna](/img/guides/is-is/inventory-inventory-setup-card.png)
-
 :::tip[Dæmi um fyrirmæli]
 „Segðu mér hvaða upplýsingar um vöru og birgðageymslu vantar áður en við áætlum innkaup á GUIDE-474-BOX.“
 :::
+
+![Síðan Uppsetning birgða með rofum sviðanna](/img/guides/is-is/inventory-inventory-setup-card.png)
+
+Þegar uppsetningu er lokið skaltu biðja aðstoðarmanninn að undirbúa flutningspöntun til yfirferðar áður en hún er bókuð.
 
 :::tip[Dæmi um fyrirmæli]
 „Undirbúðu flutningspöntun fyrir tvö GUIDE-474-BOX úr G474-EAST í G474-WEST. Sýndu mér pöntunina og láttu hana vera óbókaða.“
