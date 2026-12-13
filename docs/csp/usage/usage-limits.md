@@ -17,7 +17,7 @@ Ask the assistant for the usage limits. The answer includes:
 - when you name a user, that user's quota and chargeable count this month.
 
 **0 means unlimited.** A user who has no Bifrost user setup is reported as quota 0 and count 0.
-The read changes nothing. It is chargeable, like the other CSP reads, and staging a change with `CSP.UsageLimit.Prepare` is chargeable too.
+The read changes nothing. It is chargeable, like the other CSP reads, and staging a change is chargeable too.
 
 ## What you can change
 

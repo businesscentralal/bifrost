@@ -17,7 +17,7 @@ Biddu aðstoðina um notkunarmörkin. Svarið inniheldur:
 - þegar notandi er nefndur, kvóta þess notanda og gjaldskyldan fjölda í þessum mánuði.
 
 **0 þýðir ótakmarkað.** Notandi án notandauppsetningar Bifrastar er sagður með kvóta 0 og fjölda 0.
-Lesturinn breytir engu. Hann er gjaldskyldur, eins og aðrir CSP-lestrar, og undirbúningur breytingar með `CSP.UsageLimit.Prepare` er einnig gjaldskyldur.
+Lesturinn breytir engu. Hann er gjaldskyldur, eins og aðrir CSP-lestrar, og undirbúningur breytingar er einnig gjaldskyldur.
 
 ## Hvað þú getur breytt
 
