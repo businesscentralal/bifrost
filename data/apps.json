@@ -101,7 +101,7 @@
       "domains": [
         "ai"
       ],
-      "foundationMinVersion": "28.0.0.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": 10035421,
       "links": {
@@ -122,7 +122,7 @@
         "documents",
         "integration"
       ],
-      "foundationMinVersion": "28.0.3.530",
+      "foundationMinVersion": "28.0.19.0",
       "status": "available",
       "setupPage": 10035135,
       "links": {
@@ -161,7 +161,7 @@
         "integration",
         "other"
       ],
-      "foundationMinVersion": "28.0.4.554",
+      "foundationMinVersion": "28.0.20.0",
       "status": "available",
       "setupPage": 10035536,
       "links": {
@@ -205,7 +205,7 @@
       "domains": [
         "inventory"
       ],
-      "foundationMinVersion": "28.0.3.530",
+      "foundationMinVersion": "28.0.19.0",
       "status": "available",
       "setupPage": 10076835,
       "links": {
@@ -265,7 +265,7 @@
       "domains": [
         "finance"
       ],
-      "foundationMinVersion": "28.0.3.530",
+      "foundationMinVersion": "28.0.11.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -305,7 +305,7 @@
       "domains": [
         "inventory"
       ],
-      "foundationMinVersion": "28.0.3.530",
+      "foundationMinVersion": "28.0.19.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -520,7 +520,7 @@
       "domains": [
         "projects"
       ],
-      "foundationMinVersion": "28.0.15.0",
+      "foundationMinVersion": "28.0.19.0",
       "status": "available",
       "setupPage": 70013500,
       "links": {
@@ -575,7 +575,7 @@
         "inventory",
         "purchasing"
       ],
-      "foundationMinVersion": "28.0.15.6",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -615,7 +615,7 @@
       "domains": [
         "inventory"
       ],
-      "foundationMinVersion": "28.0.16.1",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -656,7 +656,7 @@
       "domains": [
         "finance"
       ],
-      "foundationMinVersion": "28.0.19.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -676,7 +676,7 @@
       "domains": [
         "finance"
       ],
-      "foundationMinVersion": "28.0.19.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -696,7 +696,7 @@
       "domains": [
         "other"
       ],
-      "foundationMinVersion": "28.0.20.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "coming-soon",
       "links": {
         "appSource": null,
@@ -715,7 +715,7 @@
       "domains": [
         "inventory"
       ],
-      "foundationMinVersion": "28.0.19.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_subcontracting%7CPAPPID.a1a7e927-8beb-4ab5-b2c3-68d0f339e43b",
@@ -735,7 +735,7 @@
         "sales",
         "inventory"
       ],
-      "foundationMinVersion": "28.0.5.590",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
