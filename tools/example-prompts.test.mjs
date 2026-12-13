@@ -256,3 +256,35 @@ test('the check and --list print the text of each bottom-only prompt', (t) => {
   assert.equal(check.status, 1);
   assert.match(`${check.stdout}${check.stderr}`, /ZZT482-EXAMPLE/);
 });
+
+test('a level-one heading ends the section of an earlier step', () => {
+  const source = page(`## First\n\n${STEP}\n\n# Separate section\n\n${TIP}\n`);
+  const {stepGaps} = findGaps(source, 'en-US');
+  assert.equal(stepGaps.reduce((n, g) => n + g.missing, 0), 1);
+});
+
+test('punctuation inside a prompt value is content: different invoice numbers do not match', () => {
+  const source = page(`## Request approval\n\n${STEP}\n\n:::tip[Example prompt]\nShow invoices for invoice number ZZT482-12.34.\n:::\n\n## Example prompts\n\n- “Show invoices for invoice number ZZT482-12-34.”\n`);
+  assert.equal(findGaps(source, 'en-US').bottomOnly.length, 1);
+  const same = page(`## Request approval\n\n${STEP}\n\n:::tip[Example prompt]\nShow invoices for invoice number ZZT482-12.34.\n:::\n\n## Example prompts\n\n- “Show invoices for invoice number ZZT482-12.34.”\n`);
+  assert.equal(findGaps(same, 'en-US').bottomOnly.length, 0);
+});
+
+test('listing, user-scenarios and release-notes are exempt from the check; a guide is not', (t) => {
+  const cwd = mkdtempSync(join(tmpdir(), 'example-prompts-exempt-'));
+  t.after(() => rmSync(cwd, {recursive: true, force: true}));
+  mkdirSync(join(cwd, 'docs/demo'), {recursive: true});
+  mkdirSync(join(cwd, 'tools'), {recursive: true});
+  writeFileSync(join(cwd, 'apps.ts'), "export const apps = [{id: 'demo'}]; export const crossAppInstances = [];");
+  writeFileSync(join(cwd, 'tools/example-prompts-baseline.json'), '{}');
+  const gap = page(`## Request approval\n\n${STEP}\n`);
+  for (const name of ['listing.md', 'user-scenarios.md', 'release-notes.md']) writeFileSync(join(cwd, 'docs/demo', name), gap);
+  const script = new URL('./check-example-prompts.mjs', import.meta.url).pathname;
+  const env = {...process.env, EXAMPLE_PROMPTS_BASE_REF: 'none', GITHUB_ACTIONS: '', CI: ''};
+  const exempt = spawnSync(process.execPath, [script, '--list'], {cwd, encoding: 'utf8', env});
+  assert.equal(exempt.status, 0, exempt.stderr);
+  assert.doesNotMatch(exempt.stdout, /listing\.md|user-scenarios\.md|release-notes\.md/);
+  writeFileSync(join(cwd, 'docs/demo/guide.md'), gap);
+  const control = spawnSync(process.execPath, [script, '--list'], {cwd, encoding: 'utf8', env});
+  assert.match(control.stdout, /guide\.md/);
+});

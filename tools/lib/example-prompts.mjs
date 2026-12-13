@@ -23,7 +23,7 @@ export const STEP_PATTERNS = {
   'is-IS': /^\s*\d+[.)]\s+(?:\*\*)?(?:segðu|segið|biddu|biðjið|spyrðu|spyrjið|gefðu|gefið|láttu|látið)\s+aðstoð/i,
 };
 
-const HEADING = /^(#{2,6})\s+(.*?)\s*$/;
+const HEADING = /^(#{1,6})\s+(.*?)\s*$/;
 const ANCHOR = /\s*\{#([^}]+)\}\s*$/;
 
 /** Plain heading text: no {#anchor}, no markdown emphasis, code or links. */
@@ -144,7 +144,9 @@ export function promptKey(value) {
   return value
     .replace(/<[^>]*>/g, ' ')
     .replace(/(^|\s)>+/g, ' ')
-    .replace(/[*_`“”"'‘’„‟«».,:;!?()[\]–—-]/g, ' ')
+    .replace(/[*_`“”"'‘’„‟«»!?()[\]]/g, ' ')
+    // . , : ; and dashes are content between letters or digits (invoice ZZT482-12.34); elsewhere they are punctuation
+    .replace(/(?<![\p{L}\p{N}])[.,:;–—-]|[.,:;–—-](?![\p{L}\p{N}])/gu, ' ')
     .replace(/\s+/g, ' ')
     .trim()
     .toLowerCase();
