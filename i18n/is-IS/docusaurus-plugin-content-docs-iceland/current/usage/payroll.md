@@ -100,6 +100,13 @@ viðtakandann; fjárhæðin verður ekki sjálfkrafa að greiðslu til lánardro
 Bókun merkir launaseðilslínurnar sem bókaðar. Endurtekin beiðni bókar þær ekki aftur.
 Viðkomandi staðgreiðslu- og innheimtutímabil verða að vera opin.
 
+## Greiða útborguð laun {#pay-the-net-salaries}
+
+Eftir bókun er útborgun áfram opin á færslum hvers starfsmanns. Til að greiða hana skaltu biðja
+aðstoðarmanninn að undirbúa launagreiðsluna í gegnum **Fjárstýringu**. Sjá
+[Greiðslur og kröfur](/iceland-treasury/payments-and-claims/) og
+[Greiðslubunkar í banka](/help/iceland-treasury/bank-payment-batches/).
+
 ## Bakfæra bókaðan launaseðil {#reverse-a-posted-payslip}
 
 Opnaðu viðkomandi staðgreiðslu- og innheimtutímabil og afturkallaðu jöfnun starfsmannagreiðslna sem
@@ -126,6 +133,7 @@ fjárhæðum út fyrir samþykktar forsendur. Forskoðunin gerir ráð fyrir að
 - **Breyta óbókuðum launaseðli (endurreikna):** „Endurreiknaðu alla óbókaða launaseðla starfsmanns E0003 fyrir september 2026 úr vistuðum forsendum. Sýndu fjölda unninna seðla og seðla sem var sleppt.“
 - **Eyða útreikningi:** „Eyddu óbókuðum útreikningi PAY-SEP-03 hjá E0003 fyrir september 2026 og endurreiknaðu samtölur.“
 - **Bóka launaseðla:** „Bókaðu yfirfarinn PAY-SEP-03 hjá E0003 fyrir september 2026 í færslubók LAUN, keyrslu SEPT. Notaðu fjárhagsreikning 8710 fyrir laun, 8720 fyrir tryggingagjald, 8730 fyrir mótframlag lífeyris, 8750 fyrir aðra sjóði launagreiðanda og 8780 fyrir mótbókun hlunninda. Notaðu V-RSK fyrir staðgreiðslu og tryggingagjald, V-9100 fyrir innheimtuaðila 9100 og V-9300 fyrir innheimtuaðila 9300. Ekki greiða.“
+- **Greiða útborguð laun:** „Undirbúðu launagreiðslubunka í Fjárstýringu fyrir opna nettólaunaskuld allra starfsmanna fyrir nóvember og sýndu mér hann áður en eitthvað er sent.“
 - **Bakfæra bókaðan launaseðil:** „Bakfærðu bókaðan PAY-SEP-03 hjá E0003 fyrir september 2026 sem PAY-SEP-03R, dagsettan 30. september 2026. Sýndu niðurstöðuna.“
 
 Eyðingardæmið er valkostur við bókun; vistaðu yfirfarinn útreikning aftur áður en bókunardæminu er fylgt.

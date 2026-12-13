@@ -101,6 +101,12 @@ it does not silently treat the amount as a vendor payment. Check both employees'
 Posting marks the payslip lines as posted. Repeating the request does not post them again.
 The affected withholding and collector periods must be Open.
 
+## Pay the net salaries {#pay-the-net-salaries}
+
+After posting, the net pay stays open on each employee's entries. To pay it, ask your assistant to
+prepare the salary payment through **Treasury**. See [Payments and claims](/iceland-treasury/payments-and-claims/)
+and [Bank Payment Batches](/help/iceland-treasury/bank-payment-batches/).
+
 ## Reverse a posted payslip {#reverse-a-posted-payslip}
 
 Before reversing, reopen the affected withholding and collector periods and unapply employee payments
@@ -128,6 +134,7 @@ have already been fetched.
 - **Change an unposted payslip (recalculate):** “Recalculate all unposted payslips for employee E0003 for September 2026 from their saved inputs. Show the processed and skipped counts.”
 - **Delete a calculation:** “Delete E0003's unposted PAY-SEP-03 calculation for September 2026 and rebuild the totals.”
 - **Post payslips:** “Post E0003's reviewed PAY-SEP-03 for September 2026 in journal LAUN, batch SEPT. Use G/L 8710 for wages, 8720 for tryggingagjald, 8730 for employer pension, 8750 for other employer funds and 8780 for benefit offsets. Use V-RSK for withholding and tryggingagjald, V-9100 for collector 9100 and V-9300 for collector 9300. Do not make payments.”
+- **Pay the net salaries:** “Prepare the salary payment batch in Treasury for the open net pay of all employees for November, and show it to me before anything is sent.”
 - **Reverse a posted payslip:** “Reverse E0003's posted PAY-SEP-03 for September 2026 as PAY-SEP-03R, dated 30 September 2026. Show the result.”
 
 The delete example is an alternative to posting; save the reviewed calculation again before following
