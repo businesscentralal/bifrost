@@ -3,7 +3,7 @@
 **CONFIRMED — Gunnar staðfesti textann 5. desember 2026. Birting bíður samþykkis skjalateymis og samruna; sjá [staðfestingu](README.md#confirmation-record).**
 
 Tillögur að viðbótum við [hjálp fyrir Uppsetningu Bifröst](../../../i18n/is-IS/docusaurus-plugin-content-docs-help-foundation/current/bifrost-setup.md).
-Drögin fjalla um hefðbundna tengingu Foundation við Business Central í skýinu. Fyrir staðbundna uppsetningu skaltu spyrja ráðgjafann þinn; [samþykkisleiðbeiningarnar](../../../i18n/is-IS/docusaurus-plugin-content-docs-setup/current/company/consent.md) lýsa þeirri leið sérstaklega.
+Drögin fjalla um hefðbundna tengingu Foundation við Business Central samkvæmt [samþykkisleiðbeiningunum](../../../i18n/is-IS/docusaurus-plugin-content-docs-setup/current/company/consent.md).
 
 ## Það sem þú þarft — CONFIRMED (H1)
 
