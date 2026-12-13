@@ -18,7 +18,7 @@ samþykki sitt einu sinni.
 
 ## Það sem uppsetningarleiðsögnin gefur þér {#what-you-get-from-the-setup-wizard}
 
-Í skýinu gefur skref 5 í uppsetningarleiðsögninni þér:
+Skref 5 í uppsetningarleiðsögninni gefur þér:
 
 - **slóð Bifröst MCP-þjónsins**, sem aðstoðarmenn tengjast. Notendurnir þurfa hana í
   [Tengdu aðstoðarmanninn](/setup/connect-your-ai/), svo hafðu hana við höndina;
@@ -75,11 +75,6 @@ samstarfsaðilann þinn.
 
 Aðstoðarmenn ná þá ekki lengur í Business Central í gegnum Bifröst. Samþættingar sem kalla í Bifröst með eigin Entra
 forriti verða ekki fyrir áhrifum.
-
-## Á staðnum (on-premises) {#on-premises}
-
-Hýsti MCP-þjónninn og þetta samþykki eru fyrir Business Central í skýinu. Á staðnum vísar uppsetningarleiðsögnin þér í
-staðinn á staðbundna MCP-þjóninn, sem þú keyrir samhliða Business Central-uppsetningunni þinni. Tengdu aðstoðarmenn við hann.
 
 ## Finndu það aftur síðar {#find-it-again-later}
 
