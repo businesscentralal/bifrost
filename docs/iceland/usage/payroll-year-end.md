@@ -10,6 +10,35 @@ For the accountant preparing annual payroll reporting: use the saved payroll dat
 **launamiðar** (annual wage statements), and export **Launaframtal** for one income year.
 Check the year, employee details, calculated lines and monthly receipts before building the annual figures.
 
+## Check the payroll year {#check-the-payroll-year}
+
+Establish the income year with your assistant before using the example prompt below. Tell it to
+check the year before filing. The check reads local payroll and return records, writes nothing and
+makes no call to Skatturinn. Payroll viewing access is sufficient; it can also be run as a report in Business Central.
+
+:::tip[Example prompt]
+“Check that this payroll year adds up before we file wage statements. Show all differences; do not send or change anything.”
+:::
+
+Review all twelve months. Each month shows its return status and compares wages, withholding and
+tryggingagjald from the stored submitted receipt with the payroll totals. Validated figures are
+identified as **validated only**, not submitted. Missing or unsubmitted months, payroll without a
+receipt, receipts without payroll and differing amounts are findings to investigate.
+
+The check also compares annual totals with Launaframtal and the available Launamiði submission,
+including differences by employee and reporting box. A missing Launamiði submission is itself a
+finding. Kennitölur are masked unless the caller has payroll posting access. Signed reversal pairs
+net out. Collector months with contributions also need submission or
+[reporting by other means for the relevant fund](/iceland/usage/skilagrein/#record-delivery-by-other-means).
+Reporting one fund does not settle another fund's missing return.
+
+Investigate the reported month, employee or box before changing anything. For a payroll correction,
+reopen the affected periods, reverse a posted payslip or recalculate an unposted one as appropriate,
+then complete the corrected reporting. Follow the [payroll correction steps](/iceland/usage/payroll/#reverse-a-posted-payslip);
+local reopening alone does not withdraw a sent return. Build or rebuild the draft wage statements
+and run the check again against them. Once the differences are resolved, finish the wage statements
+and export Launaframtal. The check and the Launaframtal export share the annual reconciliation.
+
 ## Build annual wage statements {#build-annual-wage-statements}
 
 1. Tell your assistant to create and build a draft Launamiði submission for the income year.
