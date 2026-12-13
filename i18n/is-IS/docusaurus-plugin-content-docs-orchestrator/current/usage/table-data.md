@@ -21,12 +21,14 @@ Heimildirnar sem birtast lýsa aðgangi þínum; síðan veitir ekki nýjar heim
 
 ## Takmarkaðar töflur og reitir
 
+**Væntanlegt — ekki enn gefið út.** Virknin hér að neðan er fyrirhuguð í útgáfu Orchestrator á eftir 28.0.9.
+
 Sumar töflur og reitir eru takmarkaðir af Bifröst. Takmörkunin ver gögnin óháð þeim Business Central-heimildum sem þú hefur.
 
-- **Merkingar í listanum.** Takmarkaðar töflur eru merktar í listanum **Vinna með töflugögn** í dálkunum **Lestur takmarkaður** og **Skrift takmörkuð**. Ekki er hægt að opna, breyta, flytja inn eða flytja út takmarkaða töflu og aðgerðirnar **Skoða** og **Breyta** eru óvirkar fyrir hana. Kveiktu á valkostinum til að fela takmarkaðar töflur ef þú vilt ekki sjá þær í listanum.
-- **Heimildaspjald.** Spjaldið **Heimildir** sýnir **Lestur takmarkaður af Bifröst** og **Skrift takmörkuð af Bifröst** ásamt eigin les- og skrifheimild þinni í Business Central. Það sýnir ekki hver setti takmörkunina eða hvaða forrit gerði það.
-- **Takmarkaðir reitir.** Takmarkaðir reitir eru faldir. Þeir birtast hvorki í reitalistanum, töflunni né JSON- og Excel-útflutningi. Reitir sem ekki má skrifa í eru hafnaðir við vistun eða innflutning með villu fyrir hvern reit. Fjarlægðu þá reiti úr gögnunum og reyndu aftur.
-- **Útflutningur margra taflna.** Útflutningur margra taflna sleppir takmörkuðum töflum og telur þær upp í samantekt. Yfirfarðu samantektina svo þú vitir hvaða töflur vantar í útflutninginn.
+- **Merkingar í listanum.** Dálkarnir **Lestur takmarkaður** og **Skrif takmörkuð** í **Vinna með töflugögn** sýna aðskildar takmarkanir. Lestakmörkun kemur í veg fyrir að opna töfluna, breyta henni eða flytja gögn inn eða út; **Skoða** og **Breyta** eru óvirkar. Ef aðeins skrif eru takmörkuð er ekki hægt að breyta eða flytja inn, en þú getur enn skoðað töfluna og flutt hana út ef þú hefur lesheimild. Valkosturinn til að fela takmarkaðar töflur felur töflur með lestakmörkun; töflur með eingöngu skrifatakmörkun eru áfram í listanum.
+- **Heimildaspjald.** Spjaldið **Heimildir** sýnir **Lestur takmarkaður af Bifröst** og **Skrif takmörkuð af Bifröst** ásamt eigin les- og skrifheimild þinni í Business Central. Það sýnir ekki hver setti takmörkunina eða hvaða forrit gerði það.
+- **Takmarkaðir reitir.** Reitir með lestakmörkun birtast hvorki í reitalistanum, töflunni né JSON- og Excel-útflutningi. Skrifatakmörkun ein og sér felur ekki reit sem þú mátt lesa. Reitum sem ekki má skrifa í er hafnað við vistun eða innflutning með villu fyrir hvern reit. Fjarlægðu þá reiti úr gögnunum og reyndu aftur.
+- **Útflutningur margra taflna.** Útflutningur margra taflna sleppir töflum með lestakmörkun og telur þær upp í samantekt. Skrifatakmörkun ein og sér útilokar ekki töflu sem má lesa frá útflutningi. Yfirfarðu samantektina svo þú vitir hvaða töflur vantar í útflutninginn.
 - **Hvaðan takmarkanir koma.** Takmörkun kemur úr aðgangsstillingum fyrir reiti og töflur í Bifröst, eða frá öðrum uppsettum Bifröst-forritum (til dæmis launagögnum). Biddu kerfisstjóra um að breyta henni; ekki er hægt að aflétta takmörkun á þessari síðu.
 
 ## Breyta fáum völdum færslum
