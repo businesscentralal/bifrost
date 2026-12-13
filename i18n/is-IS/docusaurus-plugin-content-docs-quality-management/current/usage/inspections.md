@@ -21,7 +21,7 @@ Hafðu innkaupapöntun, tilvísun í móttöku, vöru, móttekið magn og lotu- 
 2. Gefðu aðstoðinni skjalið og línuna sem auðkenna mótteknu vörurnar. Biddu hana um að stofna gæðaskoðun fyrir þann uppruna með samþykktu sniðmáti eða uppsettum stofnunarreglum.
 
    :::tip[Dæmi um fyrirmæli]
-   „Stofnaðu gæðaskoðun fyrir línu 10000 á bókaðri innkaupamóttöku GUIDE-474-RECEIPT með sniðmáti GUIDE-474-QM. Sýndu uppruna hennar, vöru og móttekið magn.“
+   „Stofnaðu gæðaskoðun fyrir vörurnar sem voru mótteknar á bókaðri innkaupamóttöku GUIDE-474-RECEIPT með sniðmáti GUIDE-474-QM. Sýndu uppruna hennar, vöru og móttekið magn.“
    :::
 
 3. Finndu **Gæðaeftirlit** með leitinni í Business Central og opnaðu skoðunina sem aðstoðin skilaði. Berðu númer hennar, upprunaskjal, vöru, magn, birgðastað og rekjanleikaupplýsingar saman við sendinguna.
@@ -91,4 +91,4 @@ Sjá stutt yfirlit yfir ferlið í [notkunardæmunum](../user-scenarios.md).
 
 ## Dæmi um fyrirmæli {#example-prompts}
 
-- **Stofna skoðun við móttöku:** „Stofnaðu gæðaskoðun fyrir línu 10000 á bókaðri innkaupamóttöku GUIDE-474-RECEIPT með sniðmáti GUIDE-474-QM. Sýndu uppruna hennar, vöru og móttekið magn.“
+- **Stofna skoðun við móttöku:** „Stofnaðu gæðaskoðun fyrir vörurnar sem voru mótteknar á bókaðri innkaupamóttöku GUIDE-474-RECEIPT með sniðmáti GUIDE-474-QM. Sýndu uppruna hennar, vöru og móttekið magn.“

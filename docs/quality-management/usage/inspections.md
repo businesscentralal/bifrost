@@ -21,7 +21,7 @@ Have the purchase order, receipt reference, item, received quantity and any lot 
 2. Give the assistant the document and line that identify the received goods. Ask it to create a quality inspection for that source, using the agreed template or the configured generation rules.
 
    :::tip[Example prompt]
-   “Create a quality inspection for line 10000 of posted purchase receipt GUIDE-474-RECEIPT using template GUIDE-474-QM. Show its source, item and received quantity.”
+   “Create a quality inspection for the goods received on posted purchase receipt GUIDE-474-RECEIPT using template GUIDE-474-QM. Show its source, item and received quantity.”
    :::
 
 3. Find **Quality Inspections** through Business Central search and open the inspection returned by the assistant. Check its number, source document, item, quantity, location and tracking details against the delivery.
@@ -91,4 +91,4 @@ For a short walkthrough of the wider workflow, see the existing [user scenarios]
 
 ## Example prompts
 
-- **Create an inspection on receipt:** “Create a quality inspection for line 10000 of posted purchase receipt GUIDE-474-RECEIPT using template GUIDE-474-QM. Show its source, item and received quantity.”
+- **Create an inspection on receipt:** “Create a quality inspection for the goods received on posted purchase receipt GUIDE-474-RECEIPT using template GUIDE-474-QM. Show its source, item and received quantity.”
