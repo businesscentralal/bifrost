@@ -206,8 +206,8 @@
             "is": "Vélmennið sem er notað fyrir Telegram-tilkynningar fyrirtækisins"
           },
           "whoAtCustomer": {
-            "en": "Business Central administrator",
-            "is": "Kerfisstjóri"
+            "en": "Business Central administrator with BIFROST OrchSet ori",
+            "is": "Kerfisstjóri með BIFROST OrchSet ori"
           },
           "askFor": {
             "en": "Obtain the bot token from @BotFather and enter it with Set Telegram Bot Token on Bifrost Orchestrator Setup. The page shows Set or Not set, never the value.",

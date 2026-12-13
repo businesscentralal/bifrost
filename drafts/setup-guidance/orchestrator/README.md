@@ -2,6 +2,8 @@
 
 Status: **CONFIRMED** (12 December 2026). Separate area packet for [issue #242](https://github.com/businesscentralal/bifrost/issues/242), following the [10 December ruling](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7597114452).
 
+Provenance: permission set added per [Architect ruling 7682442408](https://github.com/businesscentralal/bifrost/pull/485#issuecomment-7682442408), pattern of [confirmed packets 7651895907](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7651895907).
+
 - [English confirmed packet](en-US.md)
 - [Icelandic confirmed packet](is-IS.md)
 

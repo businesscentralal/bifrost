@@ -95,7 +95,7 @@ Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Al
 
 ```text
 Við viljum Telegram-tilkynningar fyrir Bifröst stjórnanda með Foundation.
-Kerfisstjóri: fáið vélmennislykil fyrirtækisins frá @BotFather og skráið með Skrá Telegram-vélmennislykil á Uppsetning Bifröst stjórnanda.
+Kerfisstjóri með BIFROST OrchSet ori: fáið vélmennislykil fyrirtækisins frá @BotFather og skráið með Skrá Telegram-vélmennislykil á Uppsetning Bifröst stjórnanda.
 Skráið Telegram-spjallauðkenni í Bifröst-notandauppsetningu hvers viðtakanda og staðfestið að hann megi fá upplýsingar um verkið.
 Notið Uppsetningarleiðsögn Bifröst til að leyfa nauðsynlegar HTTP-beiðnir.
 Á hverri fyrirhugaðri færslu veljið Telegram í Gerð tilkynningar og yfirfarið Viðtakandi tilkynningar; ekki gera ráð fyrir að sjálfgefinn viðtakandi sé ábyrgðaraðili verksins.

@@ -94,7 +94,7 @@ The customer enters all secrets on the Business Central page. Never send secrets
 
 ```text
 We want Telegram notifications for Bifrost Orchestrator beside Foundation.
-Administrator: obtain the company bot token from @BotFather and enter it with Set Telegram Bot Token on Bifrost Orchestrator Setup.
+Administrator with BIFROST OrchSet ori: obtain the company bot token from @BotFather and enter it with Set Telegram Bot Token on Bifrost Orchestrator Setup.
 Set Telegram Chat ID in each recipient’s Bifröst user setup and verify that they may receive the job information.
 Use the Bifrost Setup Wizard to allow the required HTTP requests.
 On each intended entry choose Notification Type Telegram and verify Notification Recipient; do not assume a default recipient is the job owner.

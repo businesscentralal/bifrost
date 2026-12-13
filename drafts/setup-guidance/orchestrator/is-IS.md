@@ -10,7 +10,7 @@ Allt byggir á [skráðum birtum heimildum](README.md#source-record). Ef gildi v
 
 | Gildi | Hvers er það | Hver hjá viðskiptavini | Um hvað á að biðja | Síða útgefanda / skráð heimild |
 | --- | --- | --- | --- | --- |
-| Telegram-vélmennislykill frá @BotFather hjá Telegram | Vélmennið sem er notað fyrir Telegram-tilkynningar fyrirtækisins | Kerfisstjóri | Fáið vélmennislykilinn frá @BotFather og skráið hann með Skrá Telegram-vélmennislykil á Uppsetning Bifröst stjórnanda. Síðan sýnir Skráð eða Ekki skráð, aldrei gildið. | Birt heimild nefnir @BotFather en enga útgefandasíðu eða síðu til að sækja spjallauðkenni; spurðu ráðgjafann þinn. Ekki giska á viðtakanda. [Source](../../../i18n/is-IS/docusaurus-plugin-content-docs-orchestrator/current/index.md). |
+| Telegram-vélmennislykill frá @BotFather hjá Telegram | Vélmennið sem er notað fyrir Telegram-tilkynningar fyrirtækisins | Kerfisstjóri með BIFROST OrchSet ori | Fáið vélmennislykilinn frá @BotFather og skráið hann með Skrá Telegram-vélmennislykil á Uppsetning Bifröst stjórnanda. Síðan sýnir Skráð eða Ekki skráð, aldrei gildið. | Birt heimild nefnir @BotFather en enga útgefandasíðu eða síðu til að sækja spjallauðkenni; spurðu ráðgjafann þinn. Ekki giska á viðtakanda. [Source](../../../i18n/is-IS/docusaurus-plugin-content-docs-orchestrator/current/index.md). |
 | Telegram-spjallauðkenni fyrir hvern fyrirhugaðan viðtakanda | Fyrirhugaður viðtakandi tilkynninga | Kerfisstjóri skráir í Bifröst-notandauppsetningu hvers einstaklings; staðfestið viðtakandann | Skráið Telegram-spjallauðkenni í Ritli notandauppsetningar. Á hverri færslu undir eftirliti veljið Telegram í Gerð tilkynningar og yfirfarið Viðtakandi tilkynningar; auður viðtakandi getur orðið þitt eigið spjallauðkenni. | Birt heimild nefnir @BotFather en enga útgefandasíðu eða síðu til að sækja spjallauðkenni; spurðu ráðgjafann þinn. Ekki giska á viðtakanda. [Source](../../../i18n/is-IS/docusaurus-plugin-content-docs-orchestrator/current/index.md). |
 
 Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
@@ -19,7 +19,7 @@ Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Al
 
 ```text
 Við viljum Telegram-tilkynningar fyrir Bifröst stjórnanda með Foundation.
-Kerfisstjóri: fáið vélmennislykil fyrirtækisins frá @BotFather og skráið með Skrá Telegram-vélmennislykil á Uppsetning Bifröst stjórnanda.
+Kerfisstjóri með BIFROST OrchSet ori: fáið vélmennislykil fyrirtækisins frá @BotFather og skráið með Skrá Telegram-vélmennislykil á Uppsetning Bifröst stjórnanda.
 Skráið Telegram-spjallauðkenni í Bifröst-notandauppsetningu hvers viðtakanda og staðfestið að hann megi fá upplýsingar um verkið.
 Notið Uppsetningarleiðsögn Bifröst til að leyfa nauðsynlegar HTTP-beiðnir.
 Á hverri fyrirhugaðri færslu veljið Telegram í Gerð tilkynningar og yfirfarið Viðtakandi tilkynningar; ekki gera ráð fyrir að sjálfgefinn viðtakandi sé ábyrgðaraðili verksins.
