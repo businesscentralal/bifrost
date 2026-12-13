@@ -696,7 +696,7 @@
       "domains": [
         "other"
       ],
-      "foundationMinVersion": "28.0.20.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "coming-soon",
       "links": {
         "appSource": null,
