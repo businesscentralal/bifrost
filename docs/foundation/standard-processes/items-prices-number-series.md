@@ -21,11 +21,19 @@ Have the item, location and any variant ready. For a customer price, identify th
 
 **Physical stock** comes from item ledger entries. It does not subtract reservations or open sales orders and does not add expected purchases. Quantities are in the base unit of measure. Specify a location and variant when you need a narrower answer; without a variant selection, stock is combined across variants.
 
+:::tip[Example prompt]
+“How many units of Docs Test Item are on hand at Docs Test Location?”
+:::
+
 **Calculated availability** starts with that stock, subtracts reserved quantity and demand, and adds scheduled and planned receipts. It uses the delivery date you specify, or the Business Central work date if you do not give one. The date limits demand and supply; it does not turn the posted stock figure into a historical stock balance.
 
 The calculation includes outstanding sales orders, project planning lines, assembly components and outbound transfers as demand. Purchase orders, assembly orders and inbound transfers contribute receipts; requisition lines contribute planned receipts. When the Premium experience is enabled, service orders and production orders and components also contribute. Due dates and remaining quantities affect the result.
 
 1. Ask for physical stock and calculated availability for the same item, location and variant.
+
+   :::tip[Example prompt]
+   “Can we deliver 10 units of Docs Test Item from Docs Test Location on 10 December 2026? Explain the difference between stock on hand and availability.”
+   :::
 2. Open the item in Business Central and review its ledger entries and availability.
 3. Check the orders, reservations and planning lines behind a difference. A planned receipt is not stock already received.
 4. Recheck before promising delivery. The calculation does not reserve stock or create an order.
@@ -41,6 +49,10 @@ In this example, **Item Availability by Location** shows 20 units in stock and d
 With an eligible customer and item, Foundation uses Business Central's sales-price calculation for that customer, including the bill-to customer's pricing context. The quantity, date, variant, unit of measure, currency and applicable discounts can affect the answer. If you omit the date, the work date is used; an omitted quantity or zero is treated as one for this calculation. A negative quantity is rejected. Prices can be returned for both the base unit and a different sales unit of measure.
 
 Without a calculated customer price, Foundation can return active sales-price-list lines for **All Customers** in local currency when extended price calculation is enabled. These are general price information: the requested date and quantity do not filter them. Inspect their dates, minimum quantities and units before treating a line as applicable to a sale. If no line is available, the item-card price is returned.
+
+:::tip[Example prompt]
+“What is the price of one unit of Docs Test Item for Docs Test Customer on 10 December 2026, and does it include VAT?”
+:::
 
 1. Identify the customer, item, quantity and date for the sale.
 2. Review the returned unit, currency, discount and whether the amount includes VAT.
@@ -59,7 +71,15 @@ Make your intent explicit. **Checking** the next number does not consume or rese
 
 1. Open **No. Series** and its lines. Check the start date, starting and ending numbers, increment and last number used.
 2. Ask to check the next number for the required date. The number has not been set aside for you.
+
+   :::tip[Example prompt]
+   “Check the next number in Docs Test Numbers for 10 December 2026 without taking it.”
+   :::
 3. Only when you need to allocate a number, ask to take it. Another user may have taken the number you checked in the meantime.
+
+   :::tip[Example prompt]
+   “Take one number from Docs Test Numbers for 10 December 2026 and tell me which number was used.”
+   :::
 4. Refresh the series lines and review the result after taking a number.
 
 Taking a number does not create a document. A second take can consume another number, so after a lost response, check the series and the result before repeating the request. Manual-only series and series with no available number for the requested date cannot supply a number. Date ordering, increments and **Allow Gaps in Nos.** follow Business Central's rules.
@@ -75,16 +95,6 @@ After taking one number, both views show **DOC0001** as the last number used. Ch
 ![Number series after allocation, showing DOC0001 as the last number used.](/img/guides/en-us/items-prices-number-series-series-after.png)
 
 ![Number-series line after allocation, showing DOC0001 and the date it was used.](/img/guides/en-us/items-prices-number-series-lines-after.png)
-
-## Example prompts
-
-Replace the example names and date with your own records and delivery date. The last prompt takes a number; it does not create a document.
-
-- “How many units of Docs Test Item are on hand at Docs Test Location?”
-- “Can we deliver 10 units of Docs Test Item from Docs Test Location on 10 December 2026? Explain the difference between stock on hand and availability.”
-- “What is the price of one unit of Docs Test Item for Docs Test Customer on 10 December 2026, and does it include VAT?”
-- “Check the next number in Docs Test Numbers for 10 December 2026 without taking it.”
-- “Take one number from Docs Test Numbers for 10 December 2026 and tell me which number was used.”
 
 ## Limits and next steps
 
