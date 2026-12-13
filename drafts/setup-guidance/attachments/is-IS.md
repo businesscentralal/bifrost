@@ -23,8 +23,8 @@ Við viljum setja upp Bifröst viðhengi með Foundation. Ráðlögð geymsla: A
 Kerfisstjóri: undirbúið valinn skráareikning fyrirtækisins og heimildir hjá veitu; skráið auðkenni í reikningsuppsetningu Business Central.
 Í Uppsetning Bifröst viðhengja er notað Leiðsagnarforrit geymsluuppsetningar eða Uppsetning geymslu fyrir reikning sem er til.
 Stofnið Bifröst-geymslutengingu, veljið tengil og skráareikning, ákveðið valfrjálsa Grunnslóð og virkjið tenginguna.
-Tengiprófun staðfestir aðgengi; yfirfarið sérstaklega réttindi sem fyrirhuguð skráarverk þurfa.
-Úthlutið Bifrost Storage og þeim Foundation-heimildum sem verkið þarf.
+Aðgerðin Prófa tengingu staðfestir aðgengi; yfirfarið sérstaklega réttindi sem fyrirhuguð skráarverk þurfa.
+Úthlutið Bifröst geymsla og þeim Foundation-heimildum sem verkið þarf.
 Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
 Ef eitthvað er óljóst, spurðu ráðgjafann þinn.
 ```
@@ -42,7 +42,7 @@ Staðfest gildi; stöðumerkið er ekki hluti gildisins. Hámark 120/120/120/160
 
 ## Prófaðu þetta — CONFIRMED (H3)
 
-Spurningarnar þrjár koma úr birtri geymsluleiðbeiningu. Þær eru áfram CONFIRMED í þessum pakka; engin spurning eða lifandi tenging var prófuð í þessu verki.
+Spurningarnar þrjár koma úr birtri geymsluleiðbeiningu. Þær eru staðfestar í þessum pakka; engin spurning eða lifandi tenging var prófuð í þessu verki.
 
 1. “Hvaða skráareikninga getur þetta fyrirtæki notað?”
 2. “Er geymslutengingin virk og í hvaða möppu byrjar hún?”
