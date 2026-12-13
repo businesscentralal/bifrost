@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Extend the bilingual FAQ with the parts of Bifröst, a registry-backed business-area list, and plain-language sign-in and question-to-answer diagrams. Explain the shared tools, Language Models support for Playbooks, and ODBC as coming soon (Refs #437). No new Business Central objects or IDs.
+
+- Add a bilingual FAQ comparing Bifröst memory, system prompts, operations and skills with Claude, Microsoft 365 Copilot, ChatGPT and Grok; clarify that the Language Models skill is only for chat inside Business Central. Link both user and chat guides (#437). No new Business Central objects or IDs.
+
 - Setup Mode guide, English and Icelandic: the page now covers setting up Bifröst and the company's own data in a new, empty company (chart of accounts, posting and VAT setup, payment terms, dimensions, source codes and accounting periods), with a walkthrough and labelled example prompts. Fields that stay closed until a later Foundation change are not promised. No new object IDs. Closes #440.
 - Foundation guide to project billing in English and Icelandic: creating sales invoices and credit memos from project planning lines, with four Business Central screenshots per language and example prompts. A billable G/L Account planning line is included on the sales document; a planning line is listed as excluded only when it still has a quantity to transfer after the run. No new object IDs.
 - Project billing guide, Icelandic: the planning-lines screenshots before and after invoicing are retaken in the Icelandic Business Central client (language and region Icelandic) with fresh synthetic data (Refs core#1778). No new object IDs.
