@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Iceland payroll guide: bilingual electronic union/fund coverage, CSV/PDF contribution exports, manual reporting and reopening, and local year-end reconciliation (G1/G6, Refs #430). No new object IDs. Staging only.
+
 - Project billing guide, Icelandic (core#1778 verify-close AC02): the field caption now reads **Reikningsfærð upphæð (SGM)**, the Icelandic Business Central caption shown in the signed-off screenshot, instead of (LCY). No new object IDs.
 - Iceland payroll guides in English and Icelandic: calculation, edits, posting and reversal, calculated withholding and contribution returns, Launamiði, Launaframtal and opt-in payroll access. Move printing guidance to its own payslip page and link the guides from the overview Recommend a vendor as the receiver for withholding, tryggingagjald, pension and union lines (Refs #430). No new object IDs.
 
