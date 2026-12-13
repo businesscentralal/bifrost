@@ -14,6 +14,18 @@ Use this guide to review late-tax claims, trace contractor payments and check th
 employee, the amount, the date, the employer's kennitala and its status. Claims arrive with a file
 import, which is kept with its total and line count so you can compare it to the list.
 
+:::tip[Example prompt]
+“Check this late-tax claim file without importing it, and tell me how many claims it holds and for whom.”
+:::
+
+:::tip[Example prompt]
+“Import the file and list the open late-tax claims with employee, amount and date.”
+:::
+
+:::tip[Example prompt]
+“Which employees have an open late-tax claim, and what is the total?”
+:::
+
 ![Late-tax claims list](/img/guides/en-us/iceland-tax-claims-and-registry-tax-claims.png)
 
 ## Contractor payment sources
@@ -38,15 +50,12 @@ or company, address, family relations and the fade reason when an entry is no lo
 All** removes the local copy. The registry holds personal data and is shared by every company in the
 environment; give access only to those who need it.
 
+:::tip[Example prompt]
+“Is there a national registry loaded, and how many entries does it hold?”
+:::
+
 ![National registry entries](/img/guides/en-us/iceland-tax-claims-and-registry-registry-list.png)
 
 ![Fade reasons](/img/guides/en-us/iceland-tax-claims-and-registry-fade-reasons.png)
-
-## Example prompts
-
-- Check this late-tax claim file without importing it, and tell me how many claims it holds and for whom.
-- Import the file and list the open late-tax claims with employee, amount and date.
-- Which employees have an open late-tax claim, and what is the total?
-- Is there a national registry loaded, and how many entries does it hold?
 
 Next, [review an annual return](/iceland/usage/gagnaskil/) before sending it.

@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Iceland guides (#476), English and Icelandic: move example prompts beside their matching steps and explanations, split payslip editing choices, use invented GUIDE references, and add inline payroll-cost examples. Staging only; no new object IDs.
+
 - App catalogue (#457): `data/apps.json` `foundationMinVersion` now matches the Bifrost Foundation dependency in `app/app.json` at the AppSource-live release tag for 13 apps: Attachments 28.3.4, Inventory 28.3.4, Projects 28.1.2 and Warehouse 28.3.5 need 28.0.19.0; Orchestrator 28.0.7 needs 28.0.20.0; Subscription Billing 28.0.3 needs 28.0.11.0; Dimensions 28.0.1, Language Models 28.0.7, Manufacturing 28.0.1, Quality Management 29.0.1, Shopify 29.0.0, Subcontracting 29.0.1 and Sustainability 29.0.1 need 28.0.22.0. No other field changes. No new object IDs.
 - Project billing guide, Icelandic (core#1778 verify-close AC02): the field caption now reads **Reikningsfærð upphæð (SGM)**, the Icelandic Business Central caption shown in the signed-off screenshot, instead of (LCY). No new object IDs.
 - Iceland payroll guides in English and Icelandic: calculation, edits, posting and reversal, calculated withholding and contribution returns, Launamiði, Launaframtal and opt-in payroll access. Move printing guidance to its own payslip page and link the guides from the overview Recommend a vendor as the receiver for withholding, tryggingagjald, pension and union lines (Refs #430). No new object IDs.

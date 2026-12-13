@@ -43,13 +43,31 @@ a month, what it withheld in tax (staðgreiðsla) and what it owes in social sec
 
 ## From period to receipt {#from-period-to-receipt}
 
-| Step | What happens | Status after |
-|---|---|---|
-| 1 | **Fetch the period.** Skatturinn's rates and tax brackets for the month are stored on the period. | Open |
-| 2 | **Calculate and review payslips.** Bifröst rebuilds the employee totals and withholding return from their calculated rows. Check the employee, owner and employer-charge totals before validation. A complete externally calculated return can also be supplied; its replacement retains earlier lines as history. | Open |
-| 3 | **Validate.** Skatturinn checks the return without filing it. Bifröst compares Skatturinn's totals with the recorded lines and lists any difference. When Skatturinn refuses the return, its messages explain why and the period stays Open. | Validated |
-| 4 | **Send.** The return is filed. The answer carries the payment details Skatturinn gives: the claim, the OCR reference and the due date, or where to pay when no claim was created. | Submitted |
-| 5 | **Get the receipt.** The receipt is the PDF that Skatturinn returned with the filing, kept on the period. | Submitted |
+1. **Fetch the period.** Skatturinn's rates and tax brackets for the month are stored on the period. Status after: **Open**.
+
+   :::tip[Example prompt]
+   “Fetch the payroll period for September 2026 and show its tax brackets, personal allowance and tryggingagjald rates.”
+   :::
+
+2. **Calculate and review payslips.** Bifröst rebuilds the employee totals and withholding return from their calculated rows. Check the employee, owner and employer-charge totals before validation. A complete externally calculated return can also be supplied; its replacement retains earlier lines as history. Status after: **Open**.
+
+3. **Validate.** Skatturinn checks the return without filing it. Bifröst compares Skatturinn's totals with the recorded lines and lists any difference. When Skatturinn refuses the return, its messages explain why and the period stays Open. Status after: **Validated**.
+
+   :::tip[Example prompt]
+   “Validate the September 2026 withholding return built from our calculated payslips and show the totals and any differences. Do not submit it.”
+   :::
+
+4. **Send.** The return is filed. The answer carries the payment details Skatturinn gives: the claim, the OCR reference and the due date, or where to pay when no claim was created. Status after: **Submitted**.
+
+   :::tip[Example prompt]
+   “Submit the validated September 2026 withholding return.”
+   :::
+
+5. **Get the receipt.** The receipt is the PDF that Skatturinn returned with the filing, kept on the period. Status after: **Submitted**.
+
+   :::tip[Example prompt]
+   “Give me the stored PDF receipt for the submitted September 2026 withholding return.”
+   :::
 
 Always validate before you send. Sending a return given in the request validates it first and files
 nothing when Skatturinn refuses it.
@@ -66,7 +84,6 @@ reiknað endurgjald.** That is the owner of a business run on their own kennital
 other line is laun.
 
 | Line type | When | What is sent for the line | Where its amounts are counted |
-|---|---|---|---|
 | **Laun** | The employee's kennitala differs from the company's | The line as recorded, not marked as reiknað endurgjald | Laun in **Heildarlaun**; withheld tax in **Staðgreiðsla af launum** |
 | **Reiknað endurgjald** | The employee's kennitala is the company's | The line as recorded, marked as reiknað endurgjald | Laun in **Reiknað endurgjald**; withheld tax in **Staðgreiðsla af reiknuðu endurgjaldi** |
 
@@ -77,7 +94,6 @@ Only the mark on the line and the totals it is counted in differ.
 ## Totals {#totals}
 
 | Total | What it holds |
-|---|---|
 | **Fjöldi launamanna** | The number of lines, both types |
 | **Heildarlaun** | Laun of the laun lines only; reiknað endurgjald is not included. Taxable dagpeningar and ökutækjastyrkur are sent on each line in their own fields. |
 | **Reiknað endurgjald** | Laun of the reiknað endurgjald lines |
@@ -108,11 +124,9 @@ another month; see [Calculate payroll](/iceland/usage/payroll/).
 The owner pays themselves 400.000 kr. in the month.
 
 | Line | Type | Laun | Lífeyrissjóður | Tax bands | Staðgreiðsla |
-|---|---|---:|---:|---:|---:|
 | Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 
 | Total | Amount |
-|---|---:|
 | Fjöldi launamanna | 1 |
 | Heildarlaun | 0 kr. |
 | Reiknað endurgjald | 400.000 kr. |
@@ -129,12 +143,10 @@ Heildarlaun is zero, so Engin laun is marked although the owner was paid.
 The same owner, and one employee with 300.000 kr. in laun.
 
 | Line | Type | Laun | Lífeyrissjóður | Tax bands | Staðgreiðsla |
-|---|---|---:|---:|---:|---:|
 | Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 | Employee | Laun | 300.000 kr. | 12.000 kr. | 288.000 kr. | 18.199 kr. |
 
 | Total | Amount |
-|---|---:|
 | Fjöldi launamanna | 2 |
 | Heildarlaun | 300.000 kr. |
 | Reiknað endurgjald | 400.000 kr. |
@@ -145,12 +157,6 @@ The same owner, and one employee with 300.000 kr. in laun.
 | Engin laun | Not marked |
 
 Heildarstaðgreiðsla is 18.199 kr. + 48.430 kr. + 49.562 kr. = 116.191 kr.
-
-## Example prompts {#example-prompts}
-
-- **Fetch the period:** “Fetch the payroll period for September 2026 and show its tax brackets, personal allowance and tryggingagjald rates.”
-- **Validate the return:** “Validate the September 2026 withholding return built from our calculated payslips and show the totals and any differences. Do not submit it.”
-- **Send and get the receipt:** “Submit the validated September 2026 withholding return and give me its stored PDF receipt.”
 
 ## Permissions {#permissions}
 

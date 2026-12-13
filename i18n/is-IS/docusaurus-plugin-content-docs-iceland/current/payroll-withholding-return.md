@@ -43,13 +43,31 @@ af skatti (staðgreiðsla) og hvað það skuldar í tryggingagjald.
 
 ## Frá tímabili til kvittunar {#from-period-to-receipt}
 
-| Skref | Hvað gerist | Staða á eftir |
-|---|---|---|
-| 1 | **Sæktu tímabilið.** Hlutföll og skattþrep Skattsins fyrir mánuðinn eru vistuð á tímabilinu. | Opið |
-| 2 | **Reiknaðu og yfirfarðu launaseðla.** Bifröst endurreiknar samtölur starfsmanna og staðgreiðsluskil úr reiknuðum línum. Yfirfarðu samtölur starfsmanna, eiganda og launatengdra gjalda fyrir villuprófun. Einnig má gefa heila skilagrein reiknaða utan Bifrastar; við endurnýjun varðveitast fyrri línur sem saga. | Opið |
-| 3 | **Villuprófaðu.** Skatturinn yfirfer skilagreinina án þess að skila henni. Bifröst ber samtölur Skattsins saman við skráðu línurnar og telur upp mismun ef einhver er. Þegar Skatturinn hafnar skilagreininni skýra skilaboð hans hvers vegna, og tímabilið er áfram Opið. | Staðfest |
-| 4 | **Sendu.** Skilagreininni er skilað. Svarið ber með sér greiðsluupplýsingarnar sem Skatturinn gefur: kröfuna, OCR-tilvísun og eindaga, eða hvert á að greiða þegar engin krafa var stofnuð. | Skilað |
-| 5 | **Sæktu kvittunina.** Kvittunin er PDF-skjalið sem Skatturinn sendi til baka með skilunum, geymt á tímabilinu. | Skilað |
+1. **Sæktu tímabilið.** Hlutföll og skattþrep Skattsins fyrir mánuðinn eru vistuð á tímabilinu. Staða á eftir: **Opið**.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sæktu launatímabil september 2026 og sýndu skattþrep, persónuafslátt og hlutföll tryggingagjalds.“
+   :::
+
+2. **Reiknaðu og yfirfarðu launaseðla.** Bifröst endurreiknar samtölur starfsmanna og staðgreiðsluskil úr reiknuðum línum. Yfirfarðu samtölur starfsmanna, eiganda og launatengdra gjalda fyrir villuprófun. Einnig má gefa heila skilagrein reiknaða utan Bifrastar; við endurnýjun varðveitast fyrri línur sem saga. Staða á eftir: **Opið**.
+
+3. **Villuprófaðu.** Skatturinn yfirfer skilagreinina án þess að skila henni. Bifröst ber samtölur Skattsins saman við skráðu línurnar og telur upp mismun ef einhver er. Þegar Skatturinn hafnar skilagreininni skýra skilaboð hans hvers vegna, og tímabilið er áfram Opið. Staða á eftir: **Staðfest**.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Villuprófaðu staðgreiðsluskil september 2026 úr reiknuðum launaseðlum okkar og sýndu samtölur og mismun. Ekki senda.“
+   :::
+
+4. **Sendu.** Skilagreininni er skilað. Svarið ber með sér greiðsluupplýsingarnar sem Skatturinn gefur: kröfuna, OCR-tilvísun og eindaga, eða hvert á að greiða þegar engin krafa var stofnuð. Staða á eftir: **Skilað**.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sendu villuprófaða staðgreiðsluskilagrein september 2026.“
+   :::
+
+5. **Sæktu kvittunina.** Kvittunin er PDF-skjalið sem Skatturinn sendi til baka með skilunum, geymt á tímabilinu. Staða á eftir: **Skilað**.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu vistaða PDF-kvittun fyrir senda staðgreiðsluskilagrein september 2026.“
+   :::
 
 Villuprófaðu alltaf áður en þú sendir. Þegar skilagrein er send með beiðninni er hún villuprófuð fyrst, og
 engu er skilað ef Skatturinn hafnar henni.
@@ -67,7 +85,6 @@ reiknað endurgjald eigandans.** Það er eigandi rekstrar á eigin kennitölu s
 aðrar línur eru laun.
 
 | Gerð línu | Hvenær | Hvað er sent fyrir línuna | Hvar fjárhæðir hennar eru taldar |
-|---|---|---|---|
 | **Laun** | Kennitala launamanns er önnur en kennitala fyrirtækisins | Línan eins og hún er skráð, ekki merkt sem reiknað endurgjald | Laun í **Heildarlaunum**; staðgreiðsla í **Staðgreiðslu af launum** |
 | **Reiknað endurgjald** | Kennitala launamanns er kennitala fyrirtækisins | Línan eins og hún er skráð, merkt sem reiknað endurgjald | Laun í **Reiknuðu endurgjaldi**; staðgreiðsla í **Staðgreiðslu af reiknuðu endurgjaldi** |
 
@@ -78,7 +95,6 @@ lífeyrissjóð. Aðeins merkingin á línunni og samtölurnar sem hún telst í
 ## Samtölur {#totals}
 
 | Samtala | Hvað hún geymir |
-|---|---|
 | **Fjöldi launamanna** | Fjöldi lína, af báðum gerðum |
 | **Heildarlaun** | Laun á launalínum eingöngu; reiknað endurgjald er ekki talið með. Staðgreiðsluskyldir dagpeningar og ökutækjastyrkur eru sendir á hverri línu í eigin reitum. |
 | **Reiknað endurgjald** | Laun á línum með reiknuðu endurgjaldi |
@@ -109,11 +125,9 @@ tímabils fyrir annan mánuð; sjá [Reikna laun](/iceland/usage/payroll/).
 Eigandinn greiðir sjálfum sér 400.000 kr. í mánuðinum.
 
 | Lína | Gerð | Laun | Lífeyrissjóður | Skattþrep | Staðgreiðsla |
-|---|---|---:|---:|---:|---:|
 | Eigandi | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 
 | Samtala | Fjárhæð |
-|---|---:|
 | Fjöldi launamanna | 1 |
 | Heildarlaun | 0 kr. |
 | Reiknað endurgjald | 400.000 kr. |
@@ -130,12 +144,10 @@ Heildarlaun eru núll, svo Engin laun er merkt þótt eigandinn hafi fengið gre
 Sami eigandi, og einn launamaður með 300.000 kr. í laun.
 
 | Lína | Gerð | Laun | Lífeyrissjóður | Skattþrep | Staðgreiðsla |
-|---|---|---:|---:|---:|---:|
 | Eigandi | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 | Launamaður | Laun | 300.000 kr. | 12.000 kr. | 288.000 kr. | 18.199 kr. |
 
 | Samtala | Fjárhæð |
-|---|---:|
 | Fjöldi launamanna | 2 |
 | Heildarlaun | 300.000 kr. |
 | Reiknað endurgjald | 400.000 kr. |
@@ -146,12 +158,6 @@ Sami eigandi, og einn launamaður með 300.000 kr. í laun.
 | Engin laun | Ekki merkt |
 
 Heildarstaðgreiðsla er 18.199 kr. + 48.430 kr. + 49.562 kr. = 116.191 kr.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-- **Sækja tímabilið:** „Sæktu launatímabil september 2026 og sýndu skattþrep, persónuafslátt og hlutföll tryggingagjalds.“
-- **Villuprófa skilin:** „Villuprófaðu staðgreiðsluskil september 2026 úr reiknuðum launaseðlum okkar og sýndu samtölur og mismun. Ekki senda.“
-- **Senda og sækja kvittun:** „Sendu staðfesta staðgreiðsluskilagrein september 2026 og gefðu mér geymda PDF-kvittun hennar.“
 
 ## Heimildir {#permissions}
 
