@@ -42,6 +42,10 @@ An area switch decides whether the assistant can discover that area's operations
 It does not grant permissions or prevent an operation that is called directly. Use Business Central
 permission sets to control access.
 
+:::tip[Example prompt]
+“Show me which inventory tasks you can help with in this company.”
+:::
+
 For planning and ordering, review **Planning**, **Transfer Orders** and **Assembly**. For counting and
 stock movements, review **Physical Inventory**, **Transfer Orders**, **Reservations**, **Availability**
 and **Purchase Returns**. Turn on only the areas you intend to offer. The
@@ -53,6 +57,14 @@ the standard Business Central records the selected work requires. Check item uni
 categories, posting groups and number series before creating documents.
 
 ![The Inventory Setup page with its area switches](/img/guides/en-us/inventory-inventory-setup-card.png)
+
+:::tip[Example prompt]
+“Before we plan replenishment for GUIDE-474-BOX, tell me which item and location details are missing.”
+:::
+
+:::tip[Example prompt]
+“Prepare a transfer order for two GUIDE-474-BOX from G474-EAST to G474-WEST. Show me the order and leave it unposted.”
+:::
 
 ## Review Suggest Setup before applying it
 
@@ -75,15 +87,6 @@ yourself.
 ## Item costs and prices
 
 With Bifröst Inventory installed, **Unit Cost**, **Standard Cost**, **Last Direct Cost** and **Unit Price** cannot be changed through an ordinary item field edit. Use the cost or price operations and review the selected item and value. Standard-costed items require the revaluation process for cost changes. A card cost or price change does not replace inventory revaluation or a correction of posted entries.
-
-## Example prompts
-
-Use these with your connected assistant after setup. Replace the example item and location names
-with your own. Ask for a review before authorizing changes.
-
-- “Show me which inventory tasks you can help with in this company.”
-- “Prepare a transfer order for two DEMO-BOX from DEMO-EAST to DEMO-WEST. Show me the order and leave it unposted.”
-- “Before we plan replenishment for DEMO-BOX, tell me which item and location details are missing.”
 
 ## Next steps
 

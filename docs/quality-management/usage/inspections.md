@@ -19,7 +19,17 @@ Have the purchase order, receipt reference, item, received quantity and any lot 
 
 1. Open the purchase order and check the vendor, item, location and quantity to receive. Receive the goods through your normal purchasing or warehouse procedure. If the receipt workflow has already created an inspection, open that inspection before requesting another one.
 2. Give the assistant the document and line that identify the received goods. Ask it to create a quality inspection for that source, using the agreed template or the configured generation rules.
+
+   :::tip[Example prompt]
+   “Create a quality inspection for line 10000 of posted purchase receipt GUIDE-474-RECEIPT using template GUIDE-474-QM. Show its source, item and received quantity.”
+   :::
+
 3. Find **Quality Inspections** through Business Central search and open the inspection returned by the assistant. Check its number, source document, item, quantity, location and tracking details against the delivery.
+
+   :::tip[Example prompt]
+   “Show me the inspection results for receipt GUIDE-474-RECEIPT.”
+   :::
+
 4. Review the test lines. Confirm that the template and required measurements suit the goods before entering results.
 
 **Check:** the inspection refers to the intended delivery. Creating an inspection does not receive or post the purchase document. If no inspection can be created, ask the administrator to check the source mapping, generation rules, template and number series before retrying.
@@ -32,8 +42,23 @@ Have the purchase order, receipt reference, item, received quantity and any lot 
 
 1. Open the correct inspection revision and check that it is open.
 2. Take the measurement and ask the assistant to record it against the intended test. Use the test code shown on the inspection so that similarly named tests are not confused.
+
+   :::tip[Example prompt]
+   “Record a temperature of 20 degrees for test GUIDE-474-TEMP on inspection GUIDE-474-QI.”
+   :::
+
 3. Review the saved test value and the recalculated inspection result in Business Central. Continue with the remaining tests; a single measurement is not a substitute for the required inspection.
+
+   :::tip[Example prompt]
+   “Summarise the failed tests on inspection GUIDE-474-QI and suggest what we should check before accepting the goods.”
+   :::
+
 4. Review the passed and failed quantities, overall result and required item tracking. Ask the assistant to finish the inspection when the checks are complete.
+
+   :::tip[Example prompt]
+   “Finish inspection GUIDE-474-QI after checking its saved results, passed and failed quantities and required tracking. Show the resulting status.”
+   :::
+
 5. Read the status back in Business Central. If finishing is refused, resolve the result or tracking problem and then try again.
 
 **Check:** the inspection is finished and its result and quantities agree with your measurements. Finishing an inspection does not by itself move the goods. Follow [Separate, move or return inspected stock](./dispositions.md) for the next step.
@@ -56,14 +81,14 @@ A later re-inspection prevents reopening an older finished inspection. Re-inspec
 
 Check the returned revision before repeating a request: another successful re-inspection request creates another revision. Keep the inspection number and revision with the receiving paperwork so the warehouse team uses the intended result.
 
-## Example prompts
-
-Replace the sample receipt reference, inspection number and test code with the ones shown on your documents.
-
-- “Show me the inspection results for receipt QM59-W7.”
-- “Record a temperature of 20 degrees for test QM59-TEMP on inspection QI00000001.”
-- “Summarise the failed tests on inspection QI00000001 and suggest what we should check before accepting the goods.”
-
 If no tests failed, the assistant should say so and distinguish the test results from the quantities classified as failed. Review the recorded measurements in Business Central before finishing the inspection.
 
 For a short walkthrough of the wider workflow, see the existing [user scenarios](../user-scenarios.md).
+
+:::tip[Example prompt]
+“Create a re-inspection of GUIDE-474-QI. Show the new revision and its empty test results before recording new measurements.”
+:::
+
+## Example prompts
+
+- **Create an inspection on receipt:** “Create a quality inspection for line 10000 of posted purchase receipt GUIDE-474-RECEIPT using template GUIDE-474-QM. Show its source, item and received quantity.”

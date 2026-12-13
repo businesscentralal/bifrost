@@ -42,9 +42,18 @@ The worksheet proposes operations only from released production orders, and only
 
 1. Open the **Subcontracting Worksheet**. It shows the batch saved on Manufacturing Setup.
 2. Calculate the worksheet. Business Central clears that batch and fills it with a proposed line for each released operation at a subcontracting work center. Calculating again rebuilds those proposals. It does not add a second copy of the same line.
+
+   :::tip[Example prompt]
+   “Calculate the subcontracting worksheet for the sample work center and released production order. Tell me how many lines were proposed.”
+   :::
+
 3. Review a line before you order it. Check the item being produced, the work center and the production order operation. Reading the line changes nothing.
 4. Accept only the lines you want to order.
 5. Carry out the batch. Business Central creates the subcontracting purchase orders and removes the accepted lines. Lines you did not accept stay on the worksheet.
+
+   :::tip[Example prompt]
+   “Create purchase orders from the accepted lines in the sample subcontracting worksheet batch. Leave the other lines for review.”
+   :::
 
 Calculating also deletes other requisition lines for the same item, production order line and operation, including lines in another batch. Carry those out, or note them, before you calculate.
 
@@ -58,6 +67,10 @@ If the batch has lines and none are accepted, carry-out is refused and no purcha
 
 Ask for the dispatch list of one subcontracting purchase order. You get Microsoft's standard dispatch list as a PDF. You can attach that file to a message or store it. The product does not e-mail it for you.
 
+:::tip[Example prompt]
+“Produce the dispatch list for the sample subcontracting purchase order. Do not send it.”
+:::
+
 Producing the list this way is a read. Business Central does not archive that copy, does not log it as an interaction, and does not increase the purchase order's printed count. The layout and the fields are Microsoft's. A language you ask for applies only to that copy.
 
 The list is for one purchase order. It does not gather every order on a work center card.
@@ -65,11 +78,5 @@ The list is for one purchase order. It does not gather every order on a work cen
 Printing the same report yourself from the purchase order is ordinary Business Central printing. Archiving, the interaction log and the printed count then follow that print.
 
 ![Dispatch list for the sample subcontractor. It names the item, the quantity and the production order.](/img/guides/en-us/subcontracting-plan-and-order-dispatch-list.png)
-
-## Example prompts
-
-- Calculate the subcontracting worksheet for the sample work center and released production order. Tell me how many lines were proposed.
-- Create purchase orders from the accepted lines in the sample subcontracting worksheet batch. Leave the other lines for review.
-- Produce the dispatch list for the sample subcontracting purchase order. Do not send it.
 
 Next: [re-apply prices and correct the work in progress](./costs-and-wip.md). The [overview](/subcontracting/) lists what each step is allowed to change.
