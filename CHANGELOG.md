@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 - Project billing guide, Icelandic (core#1778 verify-close AC02): the field caption now reads **Reikningsfærð upphæð (SGM)**, the Icelandic Business Central caption shown in the signed-off screenshot, instead of (LCY). No new object IDs.
+- Iceland payroll guides in English and Icelandic: calculation, edits, posting and reversal, calculated withholding and contribution returns, Launamiði, Launaframtal and opt-in payroll access. Move printing guidance to its own payslip page and link the guides from the overview Recommend a vendor as the receiver for withholding, tryggingagjald, pension and union lines (Refs #430). No new object IDs.
 - Foundation 28.0.24 live on AppSource (confirmed by Gunnar, 13.12.2026): release notes 28.0.24 (13 December 2026, English only, from #448) and the English and Icelandic guide to changes after posting or during approval (from #426) promoted from staging; `data/versions.json` moves Bifrost Foundation to 28.0.24.922, released 2026-12-13. No new object IDs.
 
 - Extend the bilingual FAQ with the parts of Bifröst, a registry-backed business-area list, and plain-language sign-in and question-to-answer diagrams. Explain the shared tools, Language Models support for Playbooks, and ODBC as coming soon (Refs #437). No new Business Central objects or IDs.
