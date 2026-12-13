@@ -82,3 +82,32 @@ aldrei sýnd aftur. Skráðu þau hér, á spjaldi auðkenna biðlara eða í Up
   [aðstoðuðu uppsetninguna](/help/orchestrator/scheduler-setup-wizard/) aftur.
 - Telegram-vélmennislykilinn þarf aðeins þegar vinnsluraðarfærsla eða tímasett keðja notar
   tilkynningagerðina _Telegram_, eða þegar aðstoðarmaður sendir Telegram-skilaboð.
+
+Aðeins Telegram. Biðlaraauðkenni, tölvupóstur og önnur uppsetning stjórnanda eru utan þessara leiðbeininga.
+
+::what-you-need{app="orchestrator"}
+
+Birt heimild nefnir @BotFather en enga útgefandasíðu eða síðu til að sækja spjallauðkenni; spurðu ráðgjafann þinn. Ekki giska á viðtakanda.
+
+Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
+
+## Ræsingarskilaboð
+
+```text
+Við viljum Telegram-tilkynningar fyrir Bifröst stjórnanda með Foundation.
+Kerfisstjóri: fáið vélmennislykil fyrirtækisins frá @BotFather og skráið með Skrá Telegram-vélmennislykil á Uppsetning Bifröst stjórnanda.
+Skráið Telegram-spjallauðkenni í Bifröst-notandauppsetningu hvers viðtakanda og staðfestið að hann megi fá upplýsingar um verkið.
+Notið Uppsetningarleiðsögn Bifröst til að leyfa nauðsynlegar HTTP-beiðnir.
+Á hverri fyrirhugaðri færslu veljið Telegram í Gerð tilkynningar og yfirfarið Viðtakandi tilkynningar; ekki gera ráð fyrir að sjálfgefinn viðtakandi sé ábyrgðaraðili verksins.
+Aðstoðaraðgerð viðtakandans sendir raunverulega prufutilkynningu; semjið um viðtakanda og prófun áður en hún er notuð.
+Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
+Ef eitthvað er óljóst, spurðu ráðgjafann þinn.
+```
+
+## Prófaðu þetta
+
+Spurning 2 sendir raunverulega tilkynningu: staðfestið réttan viðtakanda og heimild áður en nokkuð er keyrt.
+
+1. “Er Telegram-vélmennið sett upp fyrir þetta fyrirtæki?”
+2. “Sendu mér Telegram-skilaboð sem segja: Halló frá Business Central!”
+3. “Sýndu tilkynningastillingar þessa verks undir eftirliti.”

@@ -81,3 +81,32 @@ never shown again. Enter them here, on the client credentials card, or in the Bi
   [assisted setup](/help/orchestrator/scheduler-setup-wizard/) again.
 - The Telegram bot token is needed only when an orchestrator entry or a scheduled playbook uses the
   _Telegram_ notification type, or when an assistant sends Telegram messages.
+
+Telegram only. Client credential pairs, email and other Orchestrator setup are outside this guidance.
+
+::what-you-need{app="orchestrator"}
+
+Published source names @BotFather but no issuer web page or chat-ID retrieval page; ask your consultant. Do not guess the recipient.
+
+The customer enters all secrets on the Business Central page. Never send secrets by email or chat.
+
+## Kick-off message
+
+```text
+We want Telegram notifications for Bifrost Orchestrator beside Foundation.
+Administrator: obtain the company bot token from @BotFather and enter it with Set Telegram Bot Token on Bifrost Orchestrator Setup.
+Set Telegram Chat ID in each recipient’s Bifröst user setup and verify that they may receive the job information.
+Use the Bifrost Setup Wizard to allow the required HTTP requests.
+On each intended entry choose Notification Type Telegram and verify Notification Recipient; do not assume a default recipient is the job owner.
+The recipient assistance action sends a real test notification; agree a recipient and test before using it.
+The customer enters all secrets on the Business Central page. Never send secrets by email or chat.
+If anything is unclear, ask your consultant.
+```
+
+## Try this
+
+Prompt 2 sends a real notification: confirm the intended recipient and permission before any execution.
+
+1. “Is the Telegram bot set up for this company?”
+2. “Send me a Telegram message saying: Hello from Business Central!”
+3. “Show the notification settings for this supervised job.”
