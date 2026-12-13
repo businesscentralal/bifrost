@@ -28,6 +28,8 @@ There is no separate template gallery on the card. An imported playbook supplies
 
 An **Action** step treats a false success condition as a failure. For a **Check** step it is an answer to branch on. A transform prepares data for later steps rather than writing Business Central records. Use the [steps help](/help/orchestrator/playbook-steps/), [template editor help](/help/orchestrator/playbook-template-editor/) and [request template help](/help/orchestrator/playbook-step-template-fact-box/) for the detailed controls.
 
+Each run also knows about the playbook's previous run and its last successful run: whether they succeeded and when they started and ended. A step can use this to work only on what changed since the last successful run. Use the start of that run as the cut-off, so records changed while it was working are not missed, and make the step safe to see a record twice. The first run has no previous run to compare with, so give the playbook a path that loads everything on that run.
+
 ![Request template of the selected step on the playbook card](/img/guides/en-us/orchestrator-playbooks-template-editor.png)
 
 ![Playbook steps with the second step selected](/img/guides/en-us/orchestrator-playbooks-steps.png)
