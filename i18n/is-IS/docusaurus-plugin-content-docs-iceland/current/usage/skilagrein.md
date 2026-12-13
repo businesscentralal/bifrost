@@ -107,3 +107,5 @@ skattstofn, frádrætti og upphæðirnar sem mynda skilin.
 Sjá [Launaseðlar](/iceland/usage/payslips/) um PDF og prentun.
 
 Næst skaltu fylgja [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/) til að yfirfara skattaskilin.
+
+Sjá [Dæmi um launaseðla](/iceland/usage/sample-payslips/) fyrir þrjú dæmi og fyrirmæli í réttri röð.
