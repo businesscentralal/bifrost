@@ -248,7 +248,7 @@ test('the check and --list print the text of each bottom-only prompt', (t) => {
   writeFileSync(join(cwd, 'tools/example-prompts-baseline.json'), '{}');
   writeFileSync(join(cwd, 'docs/demo/guide.md'), page(`## Request approval\n\n${STEP}\n\n${TIP}\n\n## Example prompts\n\n- “Show the invoice with number ZZT482-EXAMPLE.”\n`));
   const script = new URL('./check-example-prompts.mjs', import.meta.url).pathname;
-  const env = {...process.env, EXAMPLE_PROMPTS_BASE_REF: 'none'};
+  const env = {...process.env, EXAMPLE_PROMPTS_BASE_REF: 'none', GITHUB_ACTIONS: '', CI: ''};
   const list = spawnSync(process.execPath, [script, '--list'], {cwd, encoding: 'utf8', env});
   assert.equal(list.status, 0, list.stderr);
   assert.match(list.stdout, /guide\.md \| Example prompts \| line \d+ \| .*\| .*ZZT482-EXAMPLE/);
