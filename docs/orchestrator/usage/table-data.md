@@ -19,6 +19,18 @@ The permissions shown describe your access; the page does not grant new rights. 
 
 ![Table permissions overview](/img/guides/en-us/orchestrator-table-data-permissions.png)
 
+## Restricted tables and fields
+
+**Upcoming — not yet released.** The behavior below is planned for an Orchestrator release after 28.0.9.
+
+Some tables and fields are restricted by Bifröst. A restriction protects the data regardless of the Business Central permissions you hold.
+
+- **Marks in the list.** The **Read restricted** and **Write restricted** columns in **Table Data Management** show separate restrictions. A read restriction prevents opening, editing, importing and exporting the table; **View** and **Edit** are disabled. A write-only restriction prevents editing and importing, but you can still view and export the table if you have read permission. The option to hide restricted tables hides tables with a read restriction; tables with only a write restriction remain in the list.
+- **Permissions FactBox.** The **Permissions** FactBox shows **Read restricted by Bifröst** and **Write restricted by Bifröst** together with your own Business Central read and write permission. It does not show who set the restriction or which app set it.
+- **Restricted fields.** Read-restricted fields are hidden from the field list, the grid and JSON and Excel exports. A write-only restriction does not hide a field that you can read. Fields that cannot be written are refused when you save or import, with an error for each field. Remove those fields from your data and try again.
+- **Exporting several tables.** A multi-table export skips tables with a read restriction and lists them in a summary. A write-only restriction does not exclude a readable table from the export. Check the summary so you know which tables are missing from the export.
+- **Where restrictions come from.** A restriction comes from the Bifröst field and table access setup, or from other installed Bifröst apps (for example payroll data). To change one, ask an administrator; you cannot lift a restriction from this page.
+
 ## Edit a small selection
 
 1. Select the intended table and choose **Edit records**.
