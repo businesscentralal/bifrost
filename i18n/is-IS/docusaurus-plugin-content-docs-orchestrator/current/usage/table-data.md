@@ -42,20 +42,46 @@ Excel-forskoðunin vinnur með fyrirhugaðar línur áður en þær eru skrifað
 
 ![Excel-aðgerðir til að flytja töflufærslur út og inn](/img/guides/is-is/orchestrator-table-data-import.png)
 
-## Yfirfara vörpun við töfluafritun
+## Taka yfir eldri gögn {#take-over-legacy-data}
 
-1. Í **Bifröst keðjur** skaltu velja **Verkfæri** > **Töfluafritun - vörpun**.
-2. Opnaðu vörpunina og athugaðu upprunatöflu, viðtökutöflu og afmörkun upprunans. Afmörkunin ræður því hvaða færslur koma til greina.
-3. Veldu **Vörpun reita** og yfirfarðu hvaða upprunagildi fara í hvaða viðtökureiti. Athugaðu samsvörunarreiti og valkosti um árekstra og villur á vörpunarspjaldinu.
-4. Athugaðu hvort sannprófun reita og keyrsla stofnunar- eða breytingakveikja sé nauðsynleg fyrir fyrirhugaða virkni. Ekki slökkva á þeim eingöngu til að komast fram hjá sannprófunarvillu.
-5. Veldu **Afrita töfluggögn** aðeins eftir að vörpun og umfang hafa verið yfirfarin. Skoðaðu viðtökufærslurnar að því loknu.
+**Töfluafritun - vörpun** kemur í stað aflagðrar afritunaráætlunar og myndunar keðju úr henni. Eldri gögn áætlana haldast en gömlu aðgerðirnar gera ekkert. Vörpun skilgreinir afritunina; hún flytur engin gögn við stofnun.
 
-Afritun getur stofnað eða breytt færslum í viðtökutöflu. Vörpun er annað en sýn á upprunatöfluna. **Sýna afmörkun sem sjónarhorn** hjálpar þér að skoða valið áður en þú framkvæmir aðgerð.
+1. Í **Bifröst keðjur** skaltu velja **Verkfæri** > **Töfluafritun - vörpun**. Opnaðu þína vörpun og yfirfarðu uppruna- og viðtökutöflu, gagnaval, samsvörun, árekstra og villumeðhöndlun.
+2. Opnaðu **Reitavörpun**. Veldu viðtökureit fyrst, síðan uppruna eða fasta og umbreytingu. Yfirfarðu prófun reita og stofnunar- og breytingakveikjur með eiganda gagnanna. Haltu foreldra- og undirvörpunum saman þegar mynduð kenni þurfa að varðveita tengsl.
+3. Biddu aðstoðarmanninn um forskoðun áður en afritað er. Byrjaðu á athugun skilgreiningar og hermdu síðan afritunina. Tilraun getur prófað sannprófun án þess að halda breytingum. Skoðaðu heildarval, úrtak, fyrirhugaðar stofnanir, breytingar, slepptar línur og villur. Úrtak er ekki allt gagnavalið.
+4. Leystu úr öllum höfnunum áður en haldið er áfram. Forskoðunin skilar útgáfu vörpunar og völdum fjölda til staðfestingar. Ef skilgreining eða gagnaval breytist þarf nýja forskoðun; ekki endurnýta eldri staðfestingu.
+5. Fyrir lítið gagnaval skaltu biðja um staðfesta afritun í forgrunni. Fyrir fleiri en 5.000 línur skal nota biðröð. Yfirfarðu litla fyrstu keyrslu áður en afgangurinn er tekinn yfir.
+6. Biddu um keyrslusöguna. Skoðaðu stöðu, fjölda og villukóða; afritunin skilar ekki upprunagildum. Hægt er að halda áfram frá síðasta lokna hluta eftir rof þegar fyrri lotu er lokið. Loknir hlutar haldast vistaðir þótt síðari hluti mistakist.
+
+Afritun í biðröð keyrir sem notandinn sem sendi hana og hefur **engan uppsetningarham**. Viðtökutafla sem aðeins má skrifa í í uppsetningarham getur verið samþykkt í biðröð en keyrslan samt brugðist. Fyrir slíka töflu þarf stjórnandi að keyra afritun í forgrunni í samþykktri uppsetningarlotu. Heimildir og gagnaaðgangsreglur Bifrastar gilda áfram. Aðeins er hægt að nota eigin varpanir og keyrslusögu.
+
+![Vörpunarspjald fyrir tilbúið dæmi um yfirtöku eldri gagna](/img/guides/is-is/orchestrator-copy-mapping-release.png)
+
+## Undirbúa gildistíma kortatákna {#card-token-expiry}
+
+Við yfirtöku kortatákna þarf að útbúa gildismánuð og gildisár sem aðskilda **heiltölureiti** áður en þeim er varpað. Tilbúið dæmi **12/2030** þarf þannig þegar að vera mánuður **12** og ár **2030**. Hlutstrengur skilar texta og getur ekki skrifað beint í heiltölureit gildistíma.
+
+Yfirfarðu þessi viðtökugildi með eiganda gagnanna:
+
+| Viðtökugildi | Tilgangur vörpunar |
+| --- | --- |
+| Kenni | Mynda nýtt kenni. |
+| Þjónustuaðili | Nota samþykktan þjónustuaðila, til dæmis ValitorPay. |
+| Viðskiptamaður | Afrita tilvísun og krefjast tengds viðskiptamanns sem er til. |
+| Kortatákn | Afrita eldri tákntilvísun án þess að sýna tákngildi í samtalinu. |
+| Gildismánuður / gildisár | Afrita undirbúnu heiltölureitina tvo. |
+| Staða | Varpa eldri lokunarstöðu í **Lokað** og ólokaðri stöðu í **Virkt**. |
+| Uppruni skráningar | Merkja færslurnar sem yfirtöku eldri gagna. |
+
+Notaðu lyklasamsvörun sem varðveitir mynduð kenni og slepptu fyrirliggjandi viðtökufærslum þegar það er samþykkt yfirtökustefna. Heimildir þínar og reglur Bifrastar þurfa að leyfa skrif í viðtökutöfluna. Forskoðaðu skilgreininguna fyrst með tilbúnum gögnum; afritun hefur ekki samband við greiðsluþjónustuaðilann.
 
 ## Dæmi um fyrirspurnir
 
 Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri niðurstöðu sem þú vilt; þú þarft ekki að nefna neina tæknilega aðgerð. Yfirfarðu svarið áður en þú treystir á það.
 
+- **Taka yfir eldri gögn (forskoðun):** „Forskoðaðu töfluvörpunina LEGACY-DEMO án þess að halda neinum breytingum. Sýndu fjölda og vandamál; bíddu eftir staðfestingu minni áður en afritað er.“
+- **Taka yfir eldri gögn (keyrsla):** „Keyrðu staðfesta LEGACY-DEMO afritun núna með útgáfunni og fjöldanum sem við vorum að yfirfara. Sýndu síðan keyrslusöguna.“
+- **Taka yfir eldri gögn (saga):** „Sýndu síðustu keyrslu LEGACY-DEMO afritunar, stöðu, fjölda og vandamál.“
 - “Má ég lesa og breyta töflunni með greiðsluskilmálum?”
 - “Sýndu mér greiðsluskilmálann GUIDE-30D.”
 - “Gefðu mér afrit af þessum greiðsluskilmála áður en ég breyti einhverju.”

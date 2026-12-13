@@ -11,6 +11,12 @@ Use this guide to take a week's work from a time sheet through approval and post
 2. Check that the user has the permissions for their part of the process: recording, approval or posting. The owner and approver must be different people for the assistant's approval process.
 3. Check the **Time sheets** switch in [Projects Setup](/help/projects/projects/). Enable **Time sheet usage** too if people will record parts or other resource usage.
 
+## Reading time sheets
+
+General data readers cannot read current or archived time sheets, their lines, daily details, comments or posting entries by default. The time-sheet features remain available: an owner reads their own sheets and the named approver reads the sheets awaiting their decision, with the permissions for that role. A general read refusal is not a reason to switch to another person's resource.
+
+Where a general reader has a justified need, an administrator can open [Bifrost Field Accesses](/help/foundation/bifrost-field-accesses/), select that user and add a line for the required time-sheet table, all its fields, with **Restriction Type = None**. A whole-table line is needed; opening one field does not reopen the table. The exception applies to that user and still requires Business Central permissions. It does not allow ordinary edits to protected time-sheet fields. A rule for all tables would grant a broader exception, so use the required table only.
+
 ## Create and fill a time sheet
 
 1. Create the time sheet for the resource and week, using **Create Time Sheets** or your assistant. An administrator can create sheets for the resources and periods they manage.

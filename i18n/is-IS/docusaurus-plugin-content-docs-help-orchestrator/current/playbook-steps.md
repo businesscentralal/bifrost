@@ -25,6 +25,7 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Næsta skref (árangur)** | Skrefið sem haldið er áfram í þegar skrefið tekst. `0` lýkur keðjunni. Óvirkt eða sleppt skref heldur líka áfram hingað. |
 | **Næsta skref (misbrestur)** | Skrefið sem haldið er áfram í þegar skrefið mistekst. `0` lýkur keðjunni. |
 | **Stöðva við villu hlutar** | Stöðvar keðjuna þegar einn hlutur í ítrun mistekst, í stað þess að halda áfram með hina hlutina. |
+| **Bóka eftir skref** | Vistar skrefið strax þegar virkt (sjálfgefið). Slökktu aðeins til að hópa samhæf skref; sjá [Vista samhæf skref saman](#commit-after-step). |
 | **Óvirkt** | Keðjan sleppir skrefinu án þess að keyra það. |
 
 ## Algeng verk {#common-tasks}
@@ -46,3 +47,15 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 - **Keyrðu án tímamarka:** keyrsla sem er ræst með **Keyra núna**, samkvæmt tímaáætlun eða með því að setja hana í biðröð hefur engin tímamörk biðlara. Aðstoðarmaður eða kerfi sem ræsir keðju og bíður eftir svari getur farið yfir tímamörk fyrst; fyrir langar keyrslur ætti það að setja keðjuna í biðröð í stað þess að bíða.
 - **Öruggt að tímasetja:** úrskurðarkeðja skrifar ekkert og er því óhætt að tímasetja hana þegar þú hefur prófað hana. Keðja sem bregst við úrskurðinum bætir við eigin skrifskrefi, sem þú stýrir sérstaklega.
 - **Fyrir aðstoðarmann:** aðstoðarmaður sem er tengdur Bifröst les uppsettar aðgerðir og dæmi þeirra í beinni með `list_domains`, `describe_domains` og `describe_message_type`.
+
+## Vista samhæf skref saman {#commit-after-step}
+
+**Bóka eftir skref** er sjálfgefið virkt: hvert skref vistar breytingar sínar áður en næsta skref keyrir. Slökktu aðeins þegar samfelld samhæf **Skeyti**-skref þurfa að takast saman fyrir hvern hlut. Síðasta skref hópsins hefur stillinguna virka. Ef skref eða árangursskilyrði þess bregst eru breytingar hópsins fyrir þann hlut afturkallaðar; fyrri skref eru skráð sem afturkölluð og síðari skref sem ókeyrð. Aðrir hlutir fylgja stilltri villumeðhöndlun.
+
+Ekki má hópa bókunaraðgerðir, aðgerðir sem vista sjálfar eða aðgerðir án skilgreindra áhrifa. Skref hópsins þurfa sömu ítrun og mega ekki vera innan síðuskipts hluta. Skref þar sem **Bóka eftir skref** er óvirkt þurfa að hafa báða næsta-skrefs reiti núll; síðasta skrefið ákveður leiðir hópsins við árangur og mistök. Síðasta virka skrefið verður að vista. Veldu **Sannreyna** fyrir keyrslu og leystu úr ábendingum.
+
+## Eyða óvirkum skrefum {#delete-disabled-steps}
+
+Veldu **Eyða óvirkum skrefum** í **Skref** og yfirfarðu fjölda og skrefanúmer áður en þú staðfestir. Skilyrðum og umbreytingum þessara skrefa er eytt; keyrslusagan helst. Aðgerðin tengir gildar leiðir aftur en hafnar lykkjum og tilvísunum í niðurstöður sem yrðu fjarlægðar. Lagaðu þær tilvísanir og sannreyndu keðjuna áður en þú reynir aftur.
+
+![Staðfesting sýnir óvirka skrefið sem á að eyða](/img/guides/is-is/orchestrator-delete-disabled-release.png)

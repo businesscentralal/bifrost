@@ -43,10 +43,19 @@ The setup is shared by jobs in the company; recipients belong to individual supe
 
 ![Orchestrator setup with the Telegram bot token status](/img/guides/en-us/orchestrator-notifications-and-credentials-telegram-setup.png)
 
+## Retrieve a report saved for later use {#staged-report-output}
+
+A report normally returns its file directly. A caller or assistant can instead ask Bifröst to stage the rendered file and return a file reference, its name, format, content type and size. A file above **1 MiB (1,048,576 bytes)** is staged automatically, including when the caller asked for a direct result. Callers must handle either form of answer. A file above **25 MB** is refused and nothing is staged; narrow the report filters or split the work.
+
+The file is held in **Bifröst's staged files**. A later operation that accepts staged files retrieves the bytes from that store using the returned reference, as the user who created the file. There is no general file-download action in Orchestrator; ask for a direct report result when you need to review a small file. A reference is not the document itself. In a playbook, retain that reference in the step's result log paths so a later step can use it; avoid copying document content into logs.
+
+Review the file before sending it or using it in a scheduled routine. Staging a report does not send it to a recipient.
+
 ## Example prompts
 
 Ask your assistant in your own words. These prompts describe the business result you want; you do not need to name any technical operation. Check the answer before you rely on it.
 
+- **Retrieve a report saved for later use:** “Save the Customer - List report as a PDF for later use. Show its file name, size and reference, and keep that reference for a later playbook step.”
 - “Which client credential references exist, and have their values been entered?”
 - “Show me the saved options for the Detail Trial Balance report.”
 - “Find the reports about the chart of accounts.”
