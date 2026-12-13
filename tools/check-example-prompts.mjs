@@ -145,12 +145,17 @@ export function loadBaseBaseline(ref = resolveBaselineBaseRef()) {
   }
 }
 
+function promptSnippet(text) {
+  const flat = `${text}`.replace(/\s+/g, ' ').trim();
+  return flat.length > 160 ? `${flat.slice(0, 157)}...` : flat;
+}
+
 function main() {
   const gaps = currentGaps();
   if (process.argv.includes('--list')) {
-    for (const [key, {lines, kind, section}] of Object.entries(gaps)) {
+    for (const [key, {lines, kind, section, texts}] of Object.entries(gaps)) {
       const [locale, path] = key.split(' | ');
-      for (const line of lines) console.log(`${locale} | ${path} | ${section} | line ${line} | ${kind}`);
+      lines.forEach((line, index) => console.log(`${locale} | ${path} | ${section} | line ${line} | ${kind}${texts?.[index] ? ` | ${promptSnippet(texts[index])}` : ''}`));
     }
     return;
   }
@@ -164,11 +169,11 @@ function main() {
   const {[RULE_KEY]: rule, ...baseline} = existsSync(BASELINE) ? JSON.parse(readFileSync(BASELINE, 'utf8')) : {};
   const errors = [];
   if (existsSync(BASELINE) && rule !== RULE) errors.push(`${BASELINE}: missing "${RULE_KEY}": "${RULE}". Regenerate with --write-baseline.`);
-  for (const [key, {missing, lines, kind}] of Object.entries(gaps)) {
+  for (const [key, {missing, lines, kind, texts}] of Object.entries(gaps)) {
     const allowed = baseline[key] ?? 0;
     if (missing > allowed) {
       errors.push(kind === BOTTOM_KIND
-        ? `${key}: ${missing} prompt(s) under "Example prompts" are not also inline (lines ${lines.join(', ')}). Put each prompt in a :::tip[Example prompt] callout under its step.`
+        ? `${key}: ${missing} prompt(s) under "Example prompts" are not also inline (lines ${lines.join(', ')}: ${texts.map(promptSnippet).join(' || ')}). Put each prompt in a :::tip[Example prompt] callout under its step.`
         : `${key}: ${missing} assistant step(s) without an inline example prompt (lines ${lines.join(', ')}). Add a :::tip[Example prompt] callout (is-IS: :::tip[Dæmi um fyrirmæli]) after each step, inside its section.`);
     }
   }

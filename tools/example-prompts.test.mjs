@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import {execFileSync, spawnSync} from 'node:child_process';
-import {mkdtempSync, rmSync, writeFileSync} from 'node:fs';
+import {mkdirSync, mkdtempSync, rmSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import assert from 'node:assert/strict';
@@ -232,3 +232,27 @@ test('a readable base without a baseline remains an initial snapshot', (t) => {
   assert.equal(JSON.parse(result.stdout).status, 'absent');
 });
 
+
+test('a bottom prompt that only contains an inline prompt is still bottom-only', () => {
+  const source = page(`## Request approval\n\n${STEP}\n\n:::tip[Example prompt]\nShow unpaid invoices only.\n:::\n\n## Example prompts\n\n- “Show unpaid invoices.”\n`);
+  const {bottomOnly} = findGaps(source, 'en-US');
+  assert.deepEqual(bottomOnly.map(({text}) => text), ['“Show unpaid invoices.”']);
+});
+
+test('the check and --list print the text of each bottom-only prompt', (t) => {
+  const cwd = mkdtempSync(join(tmpdir(), 'example-prompts-cli-'));
+  t.after(() => rmSync(cwd, {recursive: true, force: true}));
+  mkdirSync(join(cwd, 'docs/demo'), {recursive: true});
+  mkdirSync(join(cwd, 'tools'), {recursive: true});
+  writeFileSync(join(cwd, 'apps.ts'), "export const apps = [{id: 'demo'}]; export const crossAppInstances = [];");
+  writeFileSync(join(cwd, 'tools/example-prompts-baseline.json'), '{}');
+  writeFileSync(join(cwd, 'docs/demo/guide.md'), page(`## Request approval\n\n${STEP}\n\n${TIP}\n\n## Example prompts\n\n- “Show the invoice with number ZZT482-EXAMPLE.”\n`));
+  const script = new URL('./check-example-prompts.mjs', import.meta.url).pathname;
+  const env = {...process.env, EXAMPLE_PROMPTS_BASE_REF: 'none'};
+  const list = spawnSync(process.execPath, [script, '--list'], {cwd, encoding: 'utf8', env});
+  assert.equal(list.status, 0, list.stderr);
+  assert.match(list.stdout, /guide\.md \| Example prompts \| line \d+ \| .*\| .*ZZT482-EXAMPLE/);
+  const check = spawnSync(process.execPath, [script], {cwd, encoding: 'utf8', env});
+  assert.equal(check.status, 1);
+  assert.match(`${check.stdout}${check.stderr}`, /ZZT482-EXAMPLE/);
+});

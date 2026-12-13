@@ -275,7 +275,7 @@ export function findGaps(source, locale) {
   const inline = callouts.map((entry) => promptKey(entry.text));
   const bottomOnly = bottom.filter((entry) => {
     const key = promptKey(entry.text);
-    return !key || !inline.some((text) => text.includes(key));
+    return !key || !inline.includes(key);
   });
   return {stepGaps: [...bySection.values()], bottomOnly};
 }
