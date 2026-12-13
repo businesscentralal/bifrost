@@ -98,8 +98,8 @@ import AskOrAct from '@site/src/components/AskOrAct';
 
 ## What the assistant remembers
 
-Assistants forget everything between chats. Bifröst gives them a memory in Business Central that they can read the
-next time:
+Your assistant may have its own memory. Bifröst keeps a separate memory in Business Central, available
+to whichever assistant you connect:
 
 - **Company memory**, shared by everyone in the company: conventions such as *Our fiscal year starts on 1 July*.
 - **User memory**, only yours: how you like things, such as *Show amounts without decimals*.
@@ -113,6 +113,9 @@ see the memories in Business Central on **Bifrost Setup › Related › Memory**
 
 Changing the company memory needs a permission your administrator gives (`BIFROST CoMem ori`). Do not put
 passwords or personal data in a memory: everyone in the company can read the company memory.
+
+See [Terms: memory, instructions and skills](/faq/#terms-company-memory) for the difference between
+Bifröst memory, your assistant’s memory, system prompts and task skills.
 
 ## Approving a new assistant
 
