@@ -19,6 +19,16 @@ Heimildirnar sem birtast lýsa aðgangi þínum; síðan veitir ekki nýjar heim
 
 ![Yfirlit yfir töfluheimildir](/img/guides/is-is/orchestrator-table-data-permissions.png)
 
+## Takmarkaðar töflur og reitir
+
+Sumar töflur og reitir eru takmarkaðir af Bifröst. Takmörkunin ver gögnin óháð þeim Business Central-heimildum sem þú hefur.
+
+- **Merkingar í listanum.** Takmarkaðar töflur eru merktar í listanum **Vinna með töflugögn** í dálkunum **Lestur takmarkaður** og **Skrift takmörkuð**. Ekki er hægt að opna, breyta, flytja inn eða flytja út takmarkaða töflu og aðgerðirnar **Skoða** og **Breyta** eru óvirkar fyrir hana. Kveiktu á valkostinum til að fela takmarkaðar töflur ef þú vilt ekki sjá þær í listanum.
+- **Heimildaspjald.** Spjaldið **Heimildir** sýnir **Lestur takmarkaður af Bifröst** og **Skrift takmörkuð af Bifröst** ásamt eigin les- og skrifheimild þinni í Business Central. Það sýnir ekki hver setti takmörkunina eða hvaða forrit gerði það.
+- **Takmarkaðir reitir.** Takmarkaðir reitir eru faldir. Þeir birtast hvorki í reitalistanum, töflunni né JSON- og Excel-útflutningi. Reitir sem ekki má skrifa í eru hafnaðir við vistun eða innflutning með villu fyrir hvern reit. Fjarlægðu þá reiti úr gögnunum og reyndu aftur.
+- **Útflutningur margra taflna.** Útflutningur margra taflna sleppir takmörkuðum töflum og telur þær upp í samantekt. Yfirfarðu samantektina svo þú vitir hvaða töflur vantar í útflutninginn.
+- **Hvaðan takmarkanir koma.** Takmörkun kemur úr aðgangsstillingum fyrir reiti og töflur í Bifröst, eða frá öðrum uppsettum Bifröst-forritum (til dæmis launagögnum). Biddu kerfisstjóra um að breyta henni; ekki er hægt að aflétta takmörkun á þessari síðu.
+
 ## Breyta fáum völdum færslum
 
 1. Veldu viðeigandi töflu og svo **Breyta færslum**.

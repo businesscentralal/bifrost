@@ -19,6 +19,16 @@ The permissions shown describe your access; the page does not grant new rights. 
 
 ![Table permissions overview](/img/guides/en-us/orchestrator-table-data-permissions.png)
 
+## Restricted tables and fields
+
+Some tables and fields are restricted by Bifröst. A restriction protects the data regardless of the Business Central permissions you hold.
+
+- **Marks in the list.** Restricted tables are marked in the **Table Data Management** list in the **Read restricted** and **Write restricted** columns. You cannot open, edit, import or export a restricted table, and the **View** and **Edit** actions are disabled for it. Turn on the option to hide restricted tables if you do not want to see them in the list.
+- **Permissions FactBox.** The **Permissions** FactBox shows **Read restricted by Bifröst** and **Write restricted by Bifröst** together with your own Business Central read and write permission. It does not show who set the restriction or which app set it.
+- **Restricted fields.** Restricted fields are hidden. They do not appear in the field list, the grid or the JSON and Excel exports. Fields that cannot be written are refused when you save or import, with an error for each field. Remove those fields from your data and try again.
+- **Exporting several tables.** A multi-table export skips restricted tables and lists them in a summary. Check the summary so you know which tables are missing from the export.
+- **Where restrictions come from.** A restriction comes from the Bifröst field and table access setup, or from other installed Bifröst apps (for example payroll data). To change one, ask an administrator; you cannot lift a restriction from this page.
+
 ## Edit a small selection
 
 1. Select the intended table and choose **Edit records**.
