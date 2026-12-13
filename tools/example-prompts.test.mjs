@@ -288,3 +288,32 @@ test('listing, user-scenarios and release-notes are exempt from the check; a gui
   const control = spawnSync(process.execPath, [script, '--list'], {cwd, encoding: 'utf8', env});
   assert.match(control.stdout, /guide\.md/);
 });
+
+for (const locale of ['en-US', 'is-IS']) {
+  const step = locale === 'en-US' ? STEP : '2. Segðu aðstoðarmanninum hvaða skjal þarf samþykki.';
+  const callout = locale === 'en-US' ? TIP : ':::tip[Dæmi um fyrirmæli]\nSendu reikning W8A299-REQ til samþykktar.\n:::';
+  for (const [name, other] of [
+    ['an indented ATX heading', ' ## Other'],
+    ['a setext level-two heading', 'Other\n-----'],
+    ['a setext level-one heading', 'Other\n=====\n'],
+  ]) {
+    test(`${name} ends the previous step's section (${locale})`, () => {
+      const source = page(`## First\n\n${step}\n\n${other}\n\n${callout}\n`);
+      assert.equal(findGaps(source, locale).stepGaps.length, 1);
+    });
+  }
+  test(`a list item followed by --- is not a heading (${locale})`, () => {
+    const source = page(`## First\n\n${step}\n---\n\n${callout}\n`);
+    assert.equal(findGaps(source, locale).stepGaps.length, 0);
+  });
+}
+
+test('literal underscores and repeated dashes in a prompt value are kept', () => {
+  const inline = (text) => page(`## Request approval\n\n${STEP}\n\n:::tip[Example prompt]\n${text}\n:::\n\n## Example prompts\n\n- “Show invoice ZZT482 12.”\n`);
+  for (const text of ['Show invoice ZZT482_12.', 'Show invoice ZZT482--12.']) {
+    assert.equal(findGaps(inline(text), 'en-US').bottomOnly.length, 1, text);
+  }
+  assert.equal(findGaps(inline('Show invoice ZZT482 12.'), 'en-US').bottomOnly.length, 0);
+  // emphasis underscores are still stripped
+  assert.equal(findGaps(inline('Show invoice _ZZT482_ 12.'), 'en-US').bottomOnly.length, 0);
+});

@@ -23,7 +23,8 @@ export const STEP_PATTERNS = {
   'is-IS': /^\s*\d+[.)]\s+(?:\*\*)?(?:segðu|segið|biddu|biðjið|spyrðu|spyrjið|gefðu|gefið|láttu|látið)\s+aðstoð/i,
 };
 
-const HEADING = /^(#{1,6})\s+(.*?)\s*$/;
+const HEADING = /^ {0,3}(#{1,6})(?:[ \t]+(.*?))?[ \t]*$/;
+const SETEXT = /^ {0,3}(=+|-+)[ \t]*$/;
 const ANCHOR = /\s*\{#([^}]+)\}\s*$/;
 
 /** Plain heading text: no {#anchor}, no markdown emphasis, code or links. */
@@ -144,9 +145,11 @@ export function promptKey(value) {
   return value
     .replace(/<[^>]*>/g, ' ')
     .replace(/(^|\s)>+/g, ' ')
-    .replace(/[*_`“”"'‘’„‟«»!?()[\]]/g, ' ')
-    // . , : ; and dashes are content between letters or digits (invoice ZZT482-12.34); elsewhere they are punctuation
-    .replace(/(?<![\p{L}\p{N}])[.,:;–—-]|[.,:;–—-](?![\p{L}\p{N}])/gu, ' ')
+    .replace(/[*`“”"'‘’„‟«»!?()[\]]/g, ' ')
+    // . , : ; _ and dashes are content between letters or digits (invoice ZZT482-12.34, ZZT482_12, ZZT482--12): a whole run
+    // between two letters/digits is kept as written; elsewhere (emphasis underscores, trailing full stop, dash bullets) it is punctuation
+    .replace(/[.,:;_–—-]+/gu, (run, offset, whole) =>
+      /[\p{L}\p{N}]/u.test(whole[offset - 1] ?? '') && /[\p{L}\p{N}]/u.test(whole[offset + run.length] ?? '') ? run : ' ')
     .replace(/\s+/g, ' ')
     .trim()
     .toLowerCase();
@@ -168,6 +171,7 @@ export function parseGuide(source, locale) {
   let heading = title(source);
   let level = 1;
   let inFence = false;
+  let previous = null; // the previous line when it is plain paragraph text (a setext heading candidate)
   let promptsLevel = 0;
   let current = null;
   let open = null; // the step still waiting for its inline callout
@@ -199,16 +203,25 @@ export function parseGuide(source, locale) {
       return;
     }
     if (inFence) return;
-    const h = line.match(HEADING);
+    // ATX heading (up to three spaces of indent) or setext heading (paragraph line + === / --- underline)
+    let h = line.match(HEADING);
+    let headingLevel = h ? h[1].length : 0;
+    let headingText = h ? (h[2] ?? '') : '';
+    const underline = !h && previous !== null ? line.match(SETEXT) : null;
+    if (underline) {
+      h = [line];
+      headingLevel = underline[1][0] === '=' ? 1 : 2;
+      headingText = previous.trim();
+    }
+    previous = line.trim() && !h && !CALLOUT_OPEN.test(line) && !CALLOUT_CLOSE.test(line) && !listItemBounds(line) ? line : null;
     if (h) {
-      const headingLevel = h[1].length;
       current = null;
       if (open && headingLevel <= open.level) open = null;
       if (promptsLevel && headingLevel <= promptsLevel) promptsLevel = 0;
-      if (isExamplePromptsHeading(h[2])) {
+      if (isExamplePromptsHeading(headingText)) {
         promptsLevel = headingLevel;
       } else if (!promptsLevel) {
-        heading = plainText(h[2]);
+        heading = plainText(headingText);
         level = headingLevel;
       }
       return;
