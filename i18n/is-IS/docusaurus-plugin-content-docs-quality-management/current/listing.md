@@ -26,7 +26,7 @@ Notaðu samþykkt eða hafnað magn til að undirbúa birgðaflutninga eða bók
 
 Kerfisstjórar geta afritað skoðunarsniðmát í nýjan kóða og tímasett stofnunarreglur flokks með einu endurteknu verki sem er stofnað í bið.
 
-Forritið krefst Business Central 29.0, Bifröst Foundation, Quality Management frá Microsoft og Business Central heimilda fyrir verkið sem unnið er. Birgðabókun breytir birgðum; farðu yfir fyrirhugað magn og áfangastað áður en þú staðfestir. Stofnun innkaupaskila, millilagerfærslu eða frágangs bókar ekki. Endurtekin beiðni sem tókst getur stofnað fleiri skoðanir, flutninga, skjöl eða afskriftir.
+Forritið krefst Business Central 29.0, Bifröst Foundation 28.0.22 eða nýrra, Quality Management 29.0 frá Microsoft og Business Central heimilda fyrir verkið sem unnið er. Birgðabókun breytir birgðum; farðu yfir fyrirhugað magn og áfangastað áður en þú staðfestir. Stofnun innkaupaskila, millilagerfærslu eða frágangs bókar ekki. Endurtekin beiðni sem tókst getur stofnað fleiri skoðanir, flutninga, skjöl eða afskriftir.
 
 ## Leitarorð {#search-keywords}
 

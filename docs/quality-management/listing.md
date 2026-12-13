@@ -26,7 +26,7 @@ Use passed or failed quantities to prepare inventory movements or post a reclass
 
 Administrators can copy an inspection template to a new code and schedule the generation rules of a group with one recurring job, created on hold.
 
-The app requires Business Central 29.0, Bifröst Foundation, Microsoft's Quality Management app and the Business Central permissions for the work being performed. Inventory posting changes stock; review the intended quantities and destination before confirming. Creating a purchase return, transfer order or put-away does not post it. Repeating a successful request can create additional inspections, movements, documents or write-offs.
+The app requires Business Central 29.0, Bifröst Foundation 28.0.22 or later, Microsoft's Quality Management app 29.0 and the Business Central permissions for the work being performed. Inventory posting changes stock; review the intended quantities and destination before confirming. Creating a purchase return, transfer order or put-away does not post it. Repeating a successful request can create additional inspections, movements, documents or write-offs.
 
 ## Search keywords
 
