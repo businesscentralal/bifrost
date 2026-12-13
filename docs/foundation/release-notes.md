@@ -10,7 +10,7 @@ description: "What changed in each version of Bifröst Foundation published on M
 
 This page is for Business Central administrators and users who want to know what changed in Bifröst Foundation. It lists the versions published on Microsoft AppSource, newest first. To see which version you have installed, open **Extension Management** in Business Central and look for **Bifrost Foundation**.
 
-## 28.0.24 — <release date, set on the submission day>
+## 28.0.24 — DATE TO BE SET ON THE SUBMISSION DAY
 
 ### Added
 - **Release approval for sales documents.** Sales documents can be released through approval in the same way as purchase documents. A sales document that needs approval is sent for approval first and is released once it is approved.
