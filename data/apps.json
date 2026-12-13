@@ -504,7 +504,7 @@
         "inventory",
         "purchasing"
       ],
-      "foundationMinVersion": "28.0.19.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
