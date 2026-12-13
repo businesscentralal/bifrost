@@ -10,6 +10,16 @@ description: "What changed in each version of Bifröst Foundation published on M
 
 This page is for Business Central administrators and users who want to know what changed in Bifröst Foundation. It lists the versions published on Microsoft AppSource, newest first. To see which version you have installed, open **Extension Management** in Business Central and look for **Bifrost Foundation**.
 
+## 28.0.24 — <release date, set on the submission day>
+
+### Added
+- **Release approval for sales documents.** Sales documents can be released through approval in the same way as purchase documents. A sales document that needs approval is sent for approval first and is released once it is approved.
+- **Reuse a prepared attachment in several e-mail drafts.** An attachment that has been prepared once, for example a PDF of a document, can be added to several drafts without preparing it again.
+- **Monthly usage for Bifröst apps.** Bifröst apps can read the company's monthly usage quota, so an app can show how much of the quota is used.
+
+### Changed
+- **Changes to records after posting or during approval.** When a change is made to a posted record, Bifröst now warns that the record is posted. During approval, a new line can no longer be inserted into a document that is waiting for approval, and the change is refused with a clear message. The check is reset for each entry, so one refused entry does not affect the next.
+
 ## 28.0.23 — 9 December 2026
 
 ### Changed
