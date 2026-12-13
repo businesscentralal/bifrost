@@ -23,6 +23,10 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
 
 ## Hvað þú getur gert {#what-you-can-do}
 
+- **Reikna og bóka laun.** Forskoðaðu launaseðla, reiknaðu mánuð, breyttu óbókuðum línum, bókaðu og
+  bakfærðu seðla, byggðu skil lífeyris og félagsgjalda og undirbúðu Launamiða og Launaframtal.
+  Byrjaðu á [Reikna, bóka og bakfæra laun](/iceland/usage/payroll/).
+
 - **Flett upp fólki og fyrirtækjum (Þjóðskrá).** Finndu einstakling eða fyrirtæki eftir kennitölu, nafni
   eða heimilisfangi, sjáðu heimilisföng, fjölskyldu- og fyrirtækjatengsl, hlutverk, stjórnarmenn og
   atvinnugreinaflokkun, og haltu staðbundnu afriti af þjóðskrá í Business Central. Þetta notar
@@ -48,6 +52,7 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
 | Lén | Svið |
 |---|---|
 | **Iceland** | Uppflettingar í þjóðskrá eftir kennitölu, nafni eða heimilisfangi og staðbundið afrit af skránni, skil á VSK, staðgreiðslu og fjármagnstekjuskatti til Skattsins, gengi og vextir Seðlabanka Íslands, innheimtuaðilar, sjóðir og skilagreinar í Skilagrein, kennitölu-, ökutækja- og tolluppflettingar á island.is, frídagar, póstnúmer og gjaldmiðlar, SMS |
+| **Laun** | Forskoða og reikna launaseðla, breyta og endurreikna óbókuð laun, bóka og bakfæra, prenta launaseðla, byggja staðgreiðslu- og iðgjaldaskil, undirbúa Launamiða og flytja út Launaframtal |
 | **Finance** | Forskoðun VSK-yfirlits eftir reitanúmeri og VSK-uppgjör |
 
 ## Sæktu forritið {#get-it}
@@ -67,8 +72,13 @@ Leiðbeiningar skref fyrir skref með skjámyndum:
 
 - [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/)
 - [Gagnaskil](/iceland/usage/gagnaskil/)
-- [Skilagrein og launaseðlar](/iceland/usage/skilagrein/)
+- [Skilagrein: lífeyrir, séreign og stéttarfélög](/iceland/usage/skilagrein/)
 - [Kröfur, verktakar og þjóðskrá](/iceland/usage/tax-claims-and-registry/)
+
+- [Reikna, bóka og bakfæra laun](/iceland/usage/payroll/)
+- [Launaheimildir](/iceland/usage/payroll-access/)
+- [Árslok launa: Launamiði og Launaframtal](/iceland/usage/payroll-year-end/)
+- [Launaseðlar](/iceland/usage/payslips/)
 
 ## Uppsetning {#set-it-up}
 
@@ -97,7 +107,7 @@ enda.
 |---|---|---|
 | `BIFROST NatReg ori` | Að hlaða þjóðskrá inn í Business Central | Nei |
 | `BIFROST VAT ori` | Skil á VSK | Já |
-| `BIFROST Payroll ori` | Skil á staðgreiðslu | Já |
+| `BIF PAYROLL VIEW ori` / `BIF PAYROLL CALC ori` / `BIF PAYROLL POST ori` / `BIF PAYROLL FILE ori` | Sérúthlutuð [launahlutverk](/iceland/usage/payroll-access/) fyrir skoðun, útreikning, bókun/bakfærslu og skil | Nei |
 | `BIFROST CapTax ori` | Skil á fjármagnstekjuskatti | Nei |
 | `BIFROST Collect ori` | Skilagreinar til innheimtuaðila | Nei |
 | `BIFROST SMS ori` | SMS í íslensk númer | Já |
