@@ -6,6 +6,7 @@
 - Iceland payroll guide: bilingual electronic union/fund coverage, CSV/PDF contribution exports, manual reporting and reopening, and local year-end reconciliation (G1/G6, Refs #430). No new object IDs. Staging only.
 
 - Project billing guide, Icelandic (core#1778 verify-close AC02): the field caption now reads **Reikningsfærð upphæð (SGM)**, the Icelandic Business Central caption shown in the signed-off screenshot, instead of (LCY). No new object IDs.
+- Add bilingual sample payslips with real report images and step-by-step payroll prompts. No new Business Central objects or IDs.
 - Iceland payroll guides in English and Icelandic: calculation, edits, posting and reversal, calculated withholding and contribution returns, Launamiði, Launaframtal and opt-in payroll access. Move printing guidance to its own payslip page and link the guides from the overview Recommend a vendor as the receiver for withholding, tryggingagjald, pension and union lines (Refs #430). No new object IDs.
 - `data/apps.json`: Bifrost CSP `foundationMinVersion` 28.0.20.0 → 28.0.22.0, matching the Foundation dependency in CSP `app/app.json` on main (#451).
 - Orchestrator table-data guide, English and Icelandic: upcoming "Restricted tables and fields" section for a release after 28.0.9, distinguishing read restrictions from write-only restrictions for table actions, field visibility and multi-table export; includes list marks, the Permissions FactBox and restriction sources (Refs orchestrator#344 AC9). No new object IDs.
