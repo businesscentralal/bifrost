@@ -21,17 +21,25 @@ Skjámyndirnar sýna dæmigögn. Notaðu eigin verslunar-, vöru- og skjalanúme
 | [Vörur, verð, birgðir og viðskiptavinir](/shopify/usage/catalog-and-stock/) | Halda vörum, verði, birgðastöðu, birgðastöðum, viðskiptavinum og fyrirtækjum í takt við verslunina |
 | [Senda pantanir og leggja til greiðslur](/shopify/usage/fulfilment-and-payments/) | Segja Shopify hvað var sent og leggja til greiðslur verslunarinnar í inngreiðslubók |
 
+Byrjaðu á pöntununum sem hafa þegar verið fluttar inn í Business Central.
+
 :::tip[Dæmi um fyrirmæli]
 „Hvaða Shopify pantanir á eftir að stofna söluskjal fyrir?“
 :::
+
+Yfirfarðu tengslin milli vara verslunarinnar og vara í Business Central.
 
 :::tip[Dæmi um fyrirmæli]
 „Sýndu mér vörurnar sem tengjast versluninni GUIDE og samsvarandi vörur í Business Central.“
 :::
 
+Þegar þú hefur yfirfarið fyrirliggjandi pantanir geturðu beðið um nýjar og breyttar pantanir verslunarinnar.
+
 :::tip[Dæmi um fyrirmæli]
 „Sæktu nýjar og breyttar pantanir úr versluninni GUIDE.“
 :::
+
+Yfirfarðu greiðslutillögurnar áður en inngreiðslubókin er bókuð.
 
 :::tip[Dæmi um fyrirmæli]
 „Sýndu mér greiðslutillögurnar í keyrslunni GUIDE í inngreiðslubókinni.“
