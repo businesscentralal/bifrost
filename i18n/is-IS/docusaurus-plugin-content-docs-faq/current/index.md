@@ -108,7 +108,7 @@ stillingum vinnusvæðis; svipuð heiti þýða ekki að stillingar eða heimild
 | Hluti | Hvað hann gerir | Hvar hann er |
 |---|---|---|
 | Gervigreindaraðstoðarmaðurinn þinn (Claude, Microsoft 365 Copilot, ChatGPT, Grok …) | Skilur spurninguna, velur hvað þarf að gera, sækir niðurstöður í gegnum Bifröst og skrifar svarið. | Hjá þjónustuveitandanum, samkvæmt samningi fyrirtækisins við hann. |
-| Bifröst-tengingin | Skráir þig inn hjá Microsoft, sendir beiðnir til Business Central og skilar svörum án þess að geyma innihaldið. | Í hýstri þjónustu Origo fyrir Business Central í skýi; staðbundin uppsetning notar staðbundna tengingu. |
+| Bifröst-tengingin | Skráir þig inn hjá Microsoft, sendir beiðnir til Business Central og skilar svörum án þess að geyma innihaldið. | Í hýstri þjónustu Origo. |
 | [Bifröst Foundation](/foundation/) | Sameiginlega gáttin: aðgerðaskrá og hjálp, heimildir, reitatakmarkanir, bókunarheimildir, notkunarmörk og skráning í **Bifröst skilaboð**. Þar eru líka fyrirtækis- og notandaminni, notandauppsetning, hópar og kerfisfyrirmæli. | Í Business Central hjá þér, með uppsetningu í hverju fyrirtæki. |
 | Viðbætur fyrir rekstrarsvið | Bæta aðgerðum og uppsetningu fyrir tiltekið rekstrarsvið við sömu skrá og fylgja sömu reglum. Núverandi heiti og tenglar eru hér fyrir neðan. | Í Business Central hjá þér, samhliða Foundation. |
 | Verkfæri þvert á rekstrarsvið | Playbooks, Scheduler, spjall, Attachments og ODBC nýtast á fleiri en einu sviði. Hvert þeirra er útskýrt hér fyrir neðan. | Í Business Central og þjónustunum sem þú stillir, eins og sýnt er hér fyrir neðan. |
@@ -139,7 +139,7 @@ Sjá [Hvernig Bifröst virkar](/documentation/how-it-works/#how-it-fits-together
 <details id="terms-sign-in">
 <summary>Hvernig virkar innskráning?</summary>
 
-1. **Einu sinni fyrir fyrirtækið, í skýi:** Microsoft Entra-kerfisstjóri samþykkir fyrirtækjaforritið
+1. **Einu sinni fyrir fyrirtækið:** Microsoft Entra-kerfisstjóri samþykkir fyrirtækjaforritið
    **Origo Bifrost**. Það leyfir hýstu tengingunni að skrá fólk inn en veitir engum aðgang eitt og sér.
    Business Central-kerfisstjóri úthlutar líka nauðsynlegum Bifröst-heimildum.
 2. **Einu sinni fyrir hvern notanda:** bættu tengingarvistfanginu við aðstoðarmanninn, skráðu þig inn með
@@ -153,8 +153,8 @@ Sjá [Hvernig Bifröst virkar](/documentation/how-it-works/#how-it-fits-together
    og **Always allow**. Byrjaðu á **Allow once** til að geta yfirfarið hverja beiðni.
 6. **Til að stöðva aðgang:** aftengdu tenginguna hjá aðstoðarmanninum. Til að stöðva aðgang fyrir allt
    fyrirtækið slekkur Entra-kerfisstjóri á fyrirtækjaforritinu eða eyðir því.
-7. **Staðbundin uppsetning:** notaðu Local MCP server í stað hýstu tengingarinnar. Samþættingar með
-   eigið Entra-forrit eru aðskildar og verða ekki fyrir áhrifum þegar þetta samþykki er afturkallað.
+
+Business Central í staðbundinni uppsetningu verður að bjóða upp á API-endapunkt sem https://bifrost.origo.is/mcp getur náð í.
 
 **Frá tengingu að fyrstu viðskiptaspurningunni:**
 
