@@ -7,6 +7,7 @@
 - Iceland payroll guides in English and Icelandic: calculation, edits, posting and reversal, calculated withholding and contribution returns, Launamiði, Launaframtal and opt-in payroll access. Move printing guidance to its own payslip page and link the guides from the overview Recommend a vendor as the receiver for withholding, tryggingagjald, pension and union lines (Refs #430). No new object IDs.
 - `data/apps.json`: Bifrost CSP `foundationMinVersion` 28.0.20.0 → 28.0.22.0, matching the Foundation dependency in CSP `app/app.json` on main (#451).
 - Orchestrator table-data guide, English and Icelandic: upcoming "Restricted tables and fields" section for a release after 28.0.9, distinguishing read restrictions from write-only restrictions for table actions, field visibility and multi-table export; includes list marks, the Permissions FactBox and restriction sources (Refs orchestrator#344 AC9). No new object IDs.
+- Add English and Icelandic context help for the nine CSP screens, linking each to its usage-guide section (#315). Existing help registration picks up the new pages automatically. No new Business Central objects or IDs.
 
 - Extend the bilingual FAQ with the parts of Bifröst, a registry-backed business-area list, and plain-language sign-in and question-to-answer diagrams. Explain the shared tools, Language Models support for Playbooks, and ODBC as coming soon (Refs #437). No new Business Central objects or IDs.
 
