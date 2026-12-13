@@ -42,6 +42,7 @@ A read returns data and writes nothing. It runs with the caller's own permission
 - **Environment:** the Business Central version and hosting, installed apps with their dependencies, companies, features and their data update status, retention policies, and licenses with the number of assigned users.
 - **Diagnostics:** active sessions, current database locks and the missing-index suggestions from Business Central. No session is stopped, no lock is released and no index is created. SQL statements and locked record values are not shown.
 - **Change requests:** the status of a prepared change request.
+- **Usage limits:** the company monthly message quota, the quota given to a new Bifrost user, and this month's chargeable message count. When you name a user, the read also returns that user's quota and count. 0 means unlimited. See [Set and read usage limits](usage/usage-limits.md).
 
 Some values are not available to an app in Business Central online, such as table sizes. The response says so instead of returning an empty value.
 
@@ -54,6 +55,7 @@ An assistant or integration can prepare these changes:
 - **User settings:** full name, contact email, language, region, time zone, profile and company.
 - **Copy from a template user:** give a user the permission sets and settings that a template user has and the user lacks.
 - **Bulk change:** several of these changes for one or more users in one request.
+- **Usage limits:** the company monthly quota, the initial-user quota, or one user's monthly quota. 0 means unlimited. A negative value is refused. The customer can still edit the same fields on the existing setup pages.
 
 Security group membership is managed in Microsoft Entra ID and is not part of the app.
 
@@ -93,7 +95,7 @@ Every event is recorded in the **CSP Change Audit**: created, validated, applied
 ## Before you start
 
 1. Follow [Set it up](/setup/) to prepare Foundation and connect your assistant or integration.
-2. Install Bifröst CSP on Business Central 28.0 or later with Bifröst Foundation 28.0.20 or later.
+2. Install Bifröst CSP on Business Central 28.0 or later with Bifröst Foundation 28.0.24 or later.
 3. Assign `BIFROST CSP ori` or `BIFROST CSPFull ori` to the support and CSP users who prepare and apply changes, and `BIFROST CSPRead ori` to anyone who only follows the requests. Users with `SUPER` for all companies need no extra set.
 4. Agree who applies changes on the customer side, and make sure they have Business Central's own permission to manage users and permissions.
 5. Try a change on a test user first, and check the result and the audit rows in Business Central.

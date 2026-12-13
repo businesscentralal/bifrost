@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- CSP usage limits (Refs businesscentralal/bc-origo-bifrost-csp#50): English and Icelandic overview, release notes and a usage guide for reading the company and user monthly quotas and this month's chargeable counts, and for staging a change that a person applies in Business Central. 0 means unlimited. The CSP foundation minimum in the app registry moves to 28.0.24.0. No new docs object IDs.
+
 - Foundation 28.0.24 live on AppSource (confirmed by Gunnar, 13.12.2026): release notes 28.0.24 (13 December 2026, English only, from #448) and the English and Icelandic guide to changes after posting or during approval (from #426) promoted from staging; `data/versions.json` moves Bifrost Foundation to 28.0.24.922, released 2026-12-13. No new object IDs.
 
 - Extend the bilingual FAQ with the parts of Bifröst, a registry-backed business-area list, and plain-language sign-in and question-to-answer diagrams. Explain the shared tools, Language Models support for Playbooks, and ODBC as coming soon (Refs #437). No new Business Central objects or IDs.
