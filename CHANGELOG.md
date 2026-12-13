@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- App catalogue (#457): `data/apps.json` `foundationMinVersion` now matches the Bifrost Foundation dependency in `app/app.json` at the AppSource-live release tag for 13 apps: Attachments 28.3.4, Inventory 28.3.4, Projects 28.1.2 and Warehouse 28.3.5 need 28.0.19.0; Orchestrator 28.0.7 needs 28.0.20.0; Subscription Billing 28.0.3 needs 28.0.11.0; Dimensions 28.0.1, Language Models 28.0.7, Manufacturing 28.0.1, Quality Management 29.0.1, Shopify 29.0.0, Subcontracting 29.0.1 and Sustainability 29.0.1 need 28.0.22.0. No other field changes. No new object IDs.
+
 - Extend the bilingual FAQ with the parts of Bifröst, a registry-backed business-area list, and plain-language sign-in and question-to-answer diagrams. Explain the shared tools, Language Models support for Playbooks, and ODBC as coming soon (Refs #437). No new Business Central objects or IDs.
 
 - Add a bilingual FAQ comparing Bifröst memory, system prompts, operations and skills with Claude, Microsoft 365 Copilot, ChatGPT and Grok; clarify that the Language Models skill is only for chat inside Business Central. Link both user and chat guides (#437). No new Business Central objects or IDs.
