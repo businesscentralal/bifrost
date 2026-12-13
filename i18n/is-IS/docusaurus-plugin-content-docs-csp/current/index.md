@@ -60,6 +60,13 @@ Aðild að öryggishópum er stýrt í Microsoft Entra ID og er ekki hluti af fo
 ## Farðu yfir og framkvæmdu breytingu {#review-and-apply-a-change}
 
 1. Aðstoðin eða samþættingin undirbýr breytinguna og gefur þér tengil á síðuna **CSP breytingarstaðfesting**.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Undirbúðu beiðni um að veita GUIDE-USER-A hlutverkið GUIDE-SALES í þessu fyrirtæki. Ég yfirfer hana í Business Central.“
+
+   :::
+
 2. Opnaðu tengilinn í Business Central. Þú finnur beiðnina líka í listanum **CSP breytingarbeiðnir** undir **Bíða ákvörðunar**.
 3. Lestu breytinguna. Veldu **Sannreyna** til að prófa hana og sjá hvert gildi fyrir og eftir, án þess að nokkru sé breytt.
 4. Veldu **Framkvæma** til að gera breytinguna, eða **Hafna** til að hafna henni. Sá sem undirbjó beiðnina getur valið **Afturkalla beiðni** á meðan hún er opin.
