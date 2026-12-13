@@ -110,6 +110,8 @@ A statement is the customer's statement of account, rendered as a PDF by Busines
 
 Check the customer, period and entries on the PDF before sharing it.
 
+![Invoice and payment entries in a customer statement PDF preview](/img/guides/en-us/customer-and-vendor-payments-statement.png)
+
 ## Permissions and confirmation
 
 Applying and unapplying post to the general ledger. The user needs permission to post in Business Central, and the general-ledger posting gate described in [Permissions](/documentation/end-customers/permissions/). Suggesting payments only adds journal lines. Posting that journal needs the same gate. Credit and sales history do not post. A statement generates a PDF without posting ledger entries.

@@ -57,6 +57,7 @@
 - Dimensions usage guides: paired English and Icelandic example prompts for correction and undo, and screenshots of entries with missing dimensions. No new objects.
 
 ### Documentation
+- Customer and vendor payments: add matching English and Icelandic statement PDF previews showing sample invoice and payment entries. No new object IDs.
 
 - Foundation process guides: labelled English and Icelandic example prompts for requesting approval, preparing an email draft, creating purchase and sales documents, and getting a posted sales invoice PDF. No new object IDs.
 

@@ -110,6 +110,8 @@ Reikningsyfirlit er yfirlit viðskiptamannsins, birt sem PDF með staðlaðri yf
 
 Athugaðu viðskiptamann, tímabil og færslur á PDF-skjalinu áður en þú deilir því.
 
+![Reikningur og greiðsla í PDF-forskoðun reikningsyfirlits viðskiptamanns](/img/guides/is-is/customer-and-vendor-payments-statement.png)
+
 ## Heimildir og staðfesting {#permissions-and-confirmation}
 
 Jöfnun og afjöfnun bóka á fjárhagsbók. Notandinn þarf heimild til að bóka í Business Central og hliðið fyrir bókun á fjárhagsbók sem lýst er í [Heimildum](/documentation/end-customers/permissions/). Tillaga að greiðslum bætir aðeins við línum í færslubók. Bókun þeirrar bókar þarf sama hlið. Lánamörk og sölusaga bóka ekki. Reikningsyfirlit útbýr PDF-skjal án þess að bóka fjárhagsfærslur.
