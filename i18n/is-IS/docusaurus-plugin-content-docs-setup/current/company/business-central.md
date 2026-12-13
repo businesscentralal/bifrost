@@ -26,8 +26,8 @@ forritsins.
 
 ![Uppsetning Bifröst áður en leiðsögnin hefur verið keyrð](/img/guides/is-is/setup-first-run.png)
 
-Leiðsögnin fer með þér í gegnum notendaleyfissamninginn, útleið HTTP fyrir öll uppsett Bifröst forrit, leyfismál og,
-í skýinu, tenginguna við Bifröst MCP-þjóninn. Í staðbundinni uppsetningu biður hún líka um auðkennin sem forritin þurfa.
+Leiðsögnin fer með þér í gegnum notendaleyfissamninginn, útleið HTTP fyrir öll uppsett Bifröst forrit, leyfismál og
+tenginguna við Bifröst MCP-þjóninn. Í staðbundinni uppsetningu biður hún líka um auðkennin sem forritin þurfa.
 **Hvert fyrirtæki keyrir hana einu sinni: þar til henni er lokið hafnar Bifröst köllum fyrir það fyrirtæki.**
 
 Í framleiðsluumhverfi í skýinu virkjar leiðsögnin prufuleyfið þegar henni lýkur, hafi Microsoft Entra leigjandinn þinn
@@ -35,7 +35,7 @@ ekki fengið það áður. Í staðbundinni uppsetningu er tengingin við leyfis
 staðfest fyrst.
 
 Leiðsögnin er í sex skrefum. Skref 1, 2, 4 og 6 eru fyrir þig. Skref 3, auðkenni, birtist aðeins í staðbundinni
-uppsetningu. Í skýinu gefur skref 5 tengilinn til að samþykkja forritið fyrir
+uppsetningu. Skref 5 gefur tengilinn til að samþykkja forritið fyrir
 [uppsetningarskref 3](/setup/consent/); þú getur lokið leiðsögninni fyrst og sent Entra-kerfisstjóranum
 tengilinn.
 

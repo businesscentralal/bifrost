@@ -106,3 +106,5 @@ period: what is paid, the tax base, deductions and the amounts that make up the 
 See [Payslips](/iceland/usage/payslips/) for the PDF and printing steps.
 
 Next, follow [Payroll withholding return](/iceland/payroll-withholding-return/) to review the tax return.
+
+See [Sample payslips](/iceland/usage/sample-payslips/) for three worked examples and step-by-step prompts.
