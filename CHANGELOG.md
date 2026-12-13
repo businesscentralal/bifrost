@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Project billing guide, Icelandic (core#1778 verify-close AC02): the field caption now reads **Reikningsfærð upphæð (SGM)**, the Icelandic Business Central caption shown in the signed-off screenshot, instead of (LCY). No new object IDs.
+
 - Extend the bilingual FAQ with the parts of Bifröst, a registry-backed business-area list, and plain-language sign-in and question-to-answer diagrams. Explain the shared tools, Language Models support for Playbooks, and ODBC as coming soon (Refs #437). No new Business Central objects or IDs.
 
 - Add a bilingual FAQ comparing Bifröst memory, system prompts, operations and skills with Claude, Microsoft 365 Copilot, ChatGPT and Grok; clarify that the Language Models skill is only for chat inside Business Central. Link both user and chat guides (#437). No new Business Central objects or IDs.
