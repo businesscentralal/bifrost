@@ -46,7 +46,7 @@ af skatti (staðgreiðsla) og hvað það skuldar í tryggingagjald.
 1. **Sæktu tímabilið.** Hlutföll og skattþrep Skattsins fyrir mánuðinn eru vistuð á tímabilinu. Staða á eftir: **Opið**.
 
    :::tip[Dæmi um fyrirmæli]
-   „Sæktu launatímabil september 2026 og sýndu skattþrep, persónuafslátt og hlutföll tryggingagjalds.“
+   „Sæktu launatímabil september 2026 og sýndu persónuafslátt og hlutföll tryggingagjalds.“
    :::
 
 2. **Reiknaðu og yfirfarðu launaseðla.** Bifröst endurreiknar samtölur starfsmanna og staðgreiðsluskil úr reiknuðum línum. Yfirfarðu samtölur starfsmanna, eiganda og launatengdra gjalda fyrir villuprófun. Einnig má gefa heila skilagrein reiknaða utan Bifrastar; við endurnýjun varðveitast fyrri línur sem saga. Staða á eftir: **Opið**.

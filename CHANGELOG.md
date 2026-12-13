@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-- Iceland guides (#476), English and Icelandic: move example prompts beside their matching steps and explanations, split payslip editing choices, use invented GUIDE references, and add inline payroll-cost examples. Staging only; no new object IDs.
+- Iceland guides (#476), English and Icelandic: move example prompts beside their matching steps and explanations, split payslip editing choices, use invented GUIDE references, and add inline payroll-cost examples. Remove unsupported local-registry count and unsent Treasury salary-batch prompts after mock verification. Staging only; no new object IDs.
 
 - App catalogue (#457): `data/apps.json` `foundationMinVersion` now matches the Bifrost Foundation dependency in `app/app.json` at the AppSource-live release tag for 13 apps: Attachments 28.3.4, Inventory 28.3.4, Projects 28.1.2 and Warehouse 28.3.5 need 28.0.19.0; Orchestrator 28.0.7 needs 28.0.20.0; Subscription Billing 28.0.3 needs 28.0.11.0; Dimensions 28.0.1, Language Models 28.0.7, Manufacturing 28.0.1, Quality Management 29.0.1, Shopify 29.0.0, Subcontracting 29.0.1 and Sustainability 29.0.1 need 28.0.22.0. No other field changes. No new object IDs.
 - Iceland payroll guide: bilingual electronic union/fund coverage, CSV/PDF contribution exports, manual reporting and reopening, and local year-end reconciliation (G1/G6, Refs #430). No new object IDs. Staging only.

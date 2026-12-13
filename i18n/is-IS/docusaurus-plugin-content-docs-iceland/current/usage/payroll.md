@@ -150,10 +150,6 @@ aðstoðarmanninn að undirbúa launagreiðsluna í gegnum **Fjárstýringu**. S
 [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/) og
 [Greiðslubunkar í banka](/help/iceland-treasury/bank-payment-batches/).
 
-:::tip[Dæmi um fyrirmæli]
-„Undirbúðu launagreiðslubunka í Fjárstýringu fyrir opna nettólaunaskuld starfsmanns GUIDE-476-EMP fyrir september 2026 og sýndu mér hann áður en eitthvað er sent.“
-:::
-
 ## Bakfæra bókaðan launaseðil {#reverse-a-posted-payslip}
 
 Opnaðu viðkomandi staðgreiðslu- og innheimtutímabil og afturkallaðu jöfnun starfsmannagreiðslna sem

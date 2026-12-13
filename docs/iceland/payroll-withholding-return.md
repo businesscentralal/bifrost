@@ -46,7 +46,7 @@ a month, what it withheld in tax (staðgreiðsla) and what it owes in social sec
 1. **Fetch the period.** Skatturinn's rates and tax brackets for the month are stored on the period. Status after: **Open**.
 
    :::tip[Example prompt]
-   “Fetch the payroll period for September 2026 and show its tax brackets, personal allowance and tryggingagjald rates.”
+   “Fetch the payroll period for September 2026 and show its personal allowance and tryggingagjald rates.”
    :::
 
 2. **Calculate and review payslips.** Bifröst rebuilds the employee totals and withholding return from their calculated rows. Check the employee, owner and employer-charge totals before validation. A complete externally calculated return can also be supplied; its replacement retains earlier lines as history. Status after: **Open**.

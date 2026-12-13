@@ -50,9 +50,7 @@ fjölskyldutengslum og ástæðu útfalls þegar færsla er ekki lengur í gildi
 staðbundna afritið. Þjóðskrá hefur persónuupplýsingar og er sameiginleg öllum fyrirtækjum í umhverfinu;
 veittu aðgang aðeins þeim sem þurfa hann.
 
-:::tip[Dæmi um fyrirmæli]
-„Er þjóðskrá innlesin og hve margar færslur eru í henni?“
-:::
+Opnaðu **Einingar þjóðskrár** í leit til að skoða staðbundna listann.
 
 ![Einingar þjóðskrár](/img/guides/is-is/iceland-tax-claims-and-registry-registry-list.png)
 

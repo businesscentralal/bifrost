@@ -150,10 +150,6 @@ After posting, the net pay stays open on each employee's entries. To pay it, ask
 prepare the salary payment through **Treasury**. See [Payments and claims](/iceland-treasury/payments-and-claims/)
 and [Bank Payment Batches](/help/iceland-treasury/bank-payment-batches/).
 
-:::tip[Example prompt]
-“Prepare the salary payment batch in Treasury for the open net pay of employee GUIDE-476-EMP for September 2026, and show it to me before anything is sent.”
-:::
-
 ## Reverse a posted payslip {#reverse-a-posted-payslip}
 
 Before reversing, reopen the affected withholding and collector periods and unapply employee payments
