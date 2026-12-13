@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- `data/apps.json`: Bifrost CSP `foundationMinVersion` 28.0.20.0 → 28.0.22.0, matching the Foundation dependency in CSP `app/app.json` on main (#451).
+
 - Extend the bilingual FAQ with the parts of Bifröst, a registry-backed business-area list, and plain-language sign-in and question-to-answer diagrams. Explain the shared tools, Language Models support for Playbooks, and ODBC as coming soon (Refs #437). No new Business Central objects or IDs.
 
 - Add a bilingual FAQ comparing Bifröst memory, system prompts, operations and skills with Claude, Microsoft 365 Copilot, ChatGPT and Grok; clarify that the Language Models skill is only for chat inside Business Central. Link both user and chat guides (#437). No new Business Central objects or IDs.
