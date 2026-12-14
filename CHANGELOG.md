@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Subscription Billing 28.0.4 and Projects 28.1.3 live on AppSource (confirmed by Gunnar, 14.12.2026): release notes for both versions (14 December 2026, English only, from #327 and #425) promoted from staging; `data/versions.json` moves Bifrost Subscription Billing to 28.0.4.81 and Bifrost Projects to 28.1.3.70, both released 2026-12-14. The app registry Foundation minimum moves to 28.0.22.0 for Subscription Billing and 28.0.23.0 for Projects, matching each released app.json. The release notes overview, in English and Icelandic, lists both versions. No new object IDs.
 - Iceland payroll guide, English and Icelandic (Refs #476): quote the four existing fjársýsluskattur example prompts. Prompt wording and tested outcomes are unchanged. Staging only; no new object IDs.
 - Iceland payroll and payroll-cost guides, English and Icelandic (Refs #476): quote eight existing example prompts and nest the bonus callouts beneath their assistant steps. Prompt wording and tested outcomes are unchanged. Staging only; no new object IDs.
 - Iceland payroll guide, English and Icelandic (Refs #430, G3): explain fjársýsluskattur liability, the RSK period rate, the employer charge, posting receiver and report outputs, with localized example prompts from merged Iceland #416/#441. Staging only. No new object IDs.
