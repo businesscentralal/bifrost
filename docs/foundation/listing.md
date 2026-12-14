@@ -66,6 +66,7 @@ custom integrations.
 - An active Microsoft Dynamics 365 Business Central environment.
 - **Free trial:** see [Business Central setup](https://docs.bifrost.origo.is/en-us/setup/company/business-central/)
   for the trial allowance and how to start it.
+- **Free trial:** see [trial setup and message allowances](/setup/business-central/).
 - For prices, contact your Business Central partner. If you are a partner, contact The App Channel.
 
 Bifrost does not replace Business Central or its extensions. It makes their data and business logic

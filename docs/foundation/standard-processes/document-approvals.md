@@ -38,7 +38,17 @@ Ask your administrator to check the following:
 
 1. Open the document and check its lines, amounts and supporting information.
 2. Tell your assistant which document needs approval and who should approve it. Make the approval order and any due date clear.
+
+   :::tip[Example prompt]
+   “Send purchase invoice GUIDE-357-APP for approval by W8A299-357-A first, then W8A299-357-FIN. Set the due date to 31 December 2026. Do not post it.”
+   :::
+
 3. If approval covers selected sales or purchase lines, identify those lines explicitly. Bifröst calculates the approval amount from those lines and adds a comment showing the portion of the document covered. Incoming-document approval does not support selecting individual lines.
+
+   :::tip[Example prompt]
+   “Send invoice W8A299-LINES for approval of lines 10000 and 20000 only, to W8A299-A.”
+   :::
+
 4. Review any confirmation request before proceeding. After the request succeeds, refresh the document: a sales or purchase document is **Pending Approval**.
 5. Open **Approval Entries** to check the assigned approvers, amounts and status. The first approval stage is open; later stages wait their turn.
 
@@ -61,17 +71,33 @@ On the **Approval Entries** page, each approval has a **Sequence No.**. Entries 
 
 **Parallel:** the two line approvers are both **Open**, for amounts of 100 and 200.
 
+:::tip[Example prompt]
+“Send invoice W8A299-PAR for approval: line 10000 to W8A299-A and line 20000 to W8A299-B at the same time.”
+:::
+
 ![Two parallel line approvals, both Open, for amounts of 100 and 200.](/img/guides/en-us/document-approvals-parallel.png)
 
 **Sequential:** one approver checks both lines, totalling 300, before finance approves the total in sequence 2.
+
+:::tip[Example prompt]
+“Send invoice W8A299-SEQ to W8A299-A for approval of both lines first, then to W8A299-FIN for approval of the total.”
+:::
 
 ![Sequential approvals: the line approver is Open and the finance approver is Created.](/img/guides/en-us/document-approvals-sequential.png)
 
 **Mixed:** the two approvers in sequence 1 are **Open** and can act at once. The approver in sequence 2 stays **Created** until sequence 1 is approved.
 
+:::tip[Example prompt]
+“Send invoice W8A299-MIX to W8A299-A for line 10000 and W8A299-B for line 20000 in parallel, then to W8A299-FIN for the total.”
+:::
+
 ![Approval Entries for a mixed request: two approvers in sequence 1 are Open and one approver in sequence 2 is Created.](/img/guides/en-us/document-approvals-routing.png)
 
 **Phone bill:** the assistant matches the phone numbers on the two lines to employees, looks up their managers, and finds the managers' approval users. Each manager receives their employee's line; finance waits for both before approving the total.
+
+:::tip[Example prompt]
+“Send phone invoice W8A299-PHONE for approval. Match each line's phone number to an employee, send the line to that employee's manager, and send the total to W8A299-FIN afterwards.”
+:::
 
 ![Phone invoice routed to the two employees' managers, with finance waiting to approve the total.](/img/guides/en-us/document-approvals-phone.png)
 
@@ -79,15 +105,27 @@ On the **Approval Entries** page, each approval has a **Sequence No.**. Entries 
 
 Open **Requests to Approve**, or ask your assistant for approvals assigned to you. Review the related document and comments before acting. An assistant's list of your assignments can include completed entries; check that an entry is **Open** before deciding on it. You only receive details for related documents you may read.
 
+:::tip[Example prompt]
+“Show me the approvals assigned to me that are still open.”
+:::
+
 ### Approve
 
 Approve the entry when the document is correct. Further approval stages can still be required. For a Bifröst request outside a standard workflow, a pending document is released once it is fully approved. **Released** means the approval process has finished; posting is a separate step. An entry owned by a standard workflow is left to that workflow.
+
+:::tip[Example prompt]
+“Approve my open approval entry for invoice W8A299-PAR.”
+:::
 
 ![Purchase invoice Released after the final approval in Requests to Approve.](/img/guides/en-us/document-approvals-released.png)
 
 ### Reject
 
 Include a comment explaining what needs correction. For a Bifröst request outside a standard workflow, rejection reopens a pending sales or purchase document and cancels the remaining open or waiting entries of that request. A pending incoming document returns to **New**. An entry owned by a standard workflow is left to that workflow. The requester can correct the document and send a new request; check the new request rather than acting on the old one.
+
+:::tip[Example prompt]
+“Reject my open approval entry for invoice W8A299-SEQ with the comment: Please confirm the service dates.”
+:::
 
 ![Approval comment asking for the service dates to be confirmed.](/img/guides/en-us/document-approvals-rejection-comment.png)
 
@@ -99,11 +137,19 @@ Delegate an open entry to another approver when someone else should handle it. T
 
 In the parallel example above, the first line belongs to W8A299-A. After delegation, W8A299-FIN is responsible for that same open entry; the second line is unchanged.
 
+:::tip[Example prompt]
+“Delegate my open approval entry for line 10000 of invoice W8A299-PAR to W8A299-FIN.”
+:::
+
 ![The first parallel approval reassigned to W8A299-FIN while both entries remain Open.](/img/guides/en-us/document-approvals-delegated.png)
 
 ### Cancel
 
 A user with **Approval Admin** can ask to cancel the document's approval request when approval is no longer needed or the document needs revision. Cancellation requires an open entry and cancels both open entries and waiting stages for the document. A pending sales or purchase document reopens; an incoming document returns to **New**. Review the cancelled entries and the document before sending another request. Existing notifications are not withdrawn by cancellation; check the entry's current status before acting on a notification.
+
+:::tip[Example prompt]
+“Cancel the approval request for invoice W8A299-PHONE.”
+:::
 
 ![Purchase invoice reopened after its approval request was cancelled.](/img/guides/en-us/document-approvals-cancelled.png)
 
@@ -112,6 +158,10 @@ A user with **Approval Admin** can ask to cancel the document's approval request
 ## Review the approval history
 
 Business Central's approval entries show the people, amounts and decisions associated with the document. The **Bifrost Approval Log** keeps the request context and the history recorded through Bifröst. Ask your assistant for the document's approval history when you need to review that context alongside its approval entries.
+
+:::tip[Example prompt]
+“Show the approval history and current approvers for invoice W8A299-PHONE.”
+:::
 
 The same follow-up applies when you use Approve or Reject on the normal Business Central pages. For a Bifröst request outside a standard workflow, Approve releases the document once it is fully approved, and Reject reopens the document and cancels the remaining entries of that request. Delegation can notify the new approver when that person's approval notifications use the Bifrost method. Entries owned by a standard workflow are left alone.
 
@@ -128,18 +178,6 @@ With the **Bifrost** notification method configured for approval notifications, 
 ![An unread approval notification in Bifrost Notes.](/img/guides/en-us/document-approvals-notes.png)
 
 For notification topics in this series, see [Notifications and email drafts in Standard processes](index.md#choose-a-process). The [notes guide](/help/foundation/bifrost-notes/) explains the inbox and read/unread actions.
-
-## Example prompts
-
-These examples use invented invoice and approver references. Replace them with your own.
-
-- **Parallel:** “Send invoice W8A299-PAR for approval: line 10000 to W8A299-A and line 20000 to W8A299-B at the same time.”
-- **Sequential:** “Send invoice W8A299-SEQ to W8A299-A for approval of both lines first, then to W8A299-FIN for approval of the total.”
-- **Mixed:** “Send invoice W8A299-MIX to W8A299-A for line 10000 and W8A299-B for line 20000 in parallel, then to W8A299-FIN for the total.”
-- **Phone bill:** “Send phone invoice W8A299-PHONE for approval. Match each line's phone number to an employee, send the line to that employee's manager, and send the total to W8A299-FIN afterwards.”
-- **Read:** “Show the approval history and current approvers for invoice W8A299-PHONE.”
-- **Cancel:** “Cancel the approval request for invoice W8A299-PHONE.”
-- **Request approval:** “Send purchase invoice GUIDE-357-APP for approval by W8A299-357-A first, then W8A299-357-FIN. Set the due date to 31 December 2026. Do not post it.”
 
 ## Limits and refusals
 

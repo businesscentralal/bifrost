@@ -24,3 +24,30 @@ Notaðu **Hreinsa upphleðslulotur** þegar hreinsa þarf yfirgefnar upphleðslu
 tímabundnum upphleðslugögnum; samræmdu notkun hennar við þá sem annast upphleðslur.
 
 Byrjaðu á [geymsluuppsetningu](/help/attachments/storage-setup/) til að stofna tengingu.
+
+Ráðlögð geymsla: **Azure Blob**. Azure File Share og SharePoint eru áfram aðrir valkostir.
+
+::what-you-need{app="attachments"}
+
+Útgefandasíða og auðkenni hvers tengils eru ekki tilgreind í birtum heimildum; spurðu ráðgjafann þinn. Sjá skráðar uppsetningarheimildir hér að neðan.
+
+Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
+
+## Ræsingarskilaboð
+
+```text
+Við viljum setja upp Bifröst viðhengi með Foundation. Ráðlögð geymsla: Azure Blob.
+Kerfisstjóri: undirbúið valinn skráareikning fyrirtækisins og heimildir hjá veitu; skráið auðkenni í reikningsuppsetningu Business Central.
+Í Uppsetning Bifröst viðhengja er notað Leiðsagnarforrit geymsluuppsetningar eða Uppsetning geymslu fyrir reikning sem er til.
+Stofnið Bifröst-geymslutengingu, veljið tengil og skráareikning, ákveðið valfrjálsa Grunnslóð og virkjið tenginguna.
+Aðgerðin Prófa tengingu staðfestir aðgengi; yfirfarið sérstaklega réttindi sem fyrirhuguð skráarverk þurfa.
+Úthlutið Bifröst geymsla og þeim Foundation-heimildum sem verkið þarf.
+Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
+Ef eitthvað er óljóst, spurðu ráðgjafann þinn.
+```
+
+## Prófaðu þetta
+
+1. “Hvaða skráareikninga getur þetta fyrirtæki notað?”
+2. “Er geymslutengingin virk og í hvaða möppu byrjar hún?”
+3. “Hvaða skrár eru þegar í þeirri tengingu?”
