@@ -39,7 +39,7 @@ Flokkur ákvarðar hvernig losun reiknings er flokkuð og reiknuð. Undirflokkur
 2. Biddu aðstoðarmanninn um að stofna eða uppfæra flokkinn og þá undirflokka sem þú vilt viðhalda. Tilgreindu núverandi kóða þegar þú uppfærir þá. Undirflokkar sem þú sleppir haldast óbreyttir.
 
    :::tip[Dæmi um fyrirmæli]
-   „Stofnaðu eða uppfærðu flokk sjálfbærnireikninga W8A362 með heitinu Guide category, losunarumfangi Scope 1, útreikningsgrunni Fuel/Electricity og CO2 skráð. Bættu við undirflokki W8A362 með heitinu Guide subcategory og CO2-losunarstuðli 2,5. Láttu aðra undirflokka óbreytta.“
+   „Stofnaðu eða uppfærðu flokk sjálfbærnireikninga GUIDE475 með heitinu Guide category, losunarumfangi Scope 1, útreikningsgrunni Fuel/Electricity og CO2 skráð. Bættu við undirflokki GUIDE475 með heitinu Guide subcategory og CO2-losunarstuðli 2,5. Láttu aðra undirflokka óbreytta.“
    :::
 
 3. Biddu um sjálfbærnireikning með númeri, skýru heiti, flokki og undirflokki. Notaðu bókunarreikning fyrir færslubókarlínur. Samtalsreikningar leggja saman aðra reikninga.
@@ -62,7 +62,7 @@ Endurtekið viðhald á sömu færslum uppfærir þær færslur. Það bókar ek
 3. Biddu aðstoðarmanninn um að stofna eða uppfæra árangursmatið og markmiðin sem þú telur upp. Tilgreindu markgildi og mælieiningu. Ef þú úthlutar ábyrgðaraðila verður viðkomandi að vera skráður sjálfbærnistjóri í Business Central.
 
    :::tip[Dæmi um fyrirmæli]
-   „Stofnaðu eða uppfærðu sjálfbærnimat W8A362 með heitinu Guide scorecard og einu markmiði, W8A362-1 með heitinu Guide goal. Grunntímabilið er 1. janúar til 31. desember 2025 og markmiðstímabilið er 1. janúar til 31. desember 2026. Notaðu mælieininguna KG, CO2-markmið upp á 80 og hafðu það aðalmarkmið.“
+   „Stofnaðu eða uppfærðu sjálfbærnimat GUIDE475 með heitinu Guide scorecard og einu markmiði, GUIDE475-1 með heitinu Guide goal. Grunntímabilið er 1. janúar til 31. desember 2025 og markmiðstímabilið er 1. janúar til 31. desember 2026. Notaðu mælieininguna KG, CO2-markmið upp á 80 og hafðu það aðalmarkmið.“
    :::
 
 4. Opnaðu **Árangursmat sjálfbærni**, veldu árangursmatið og yfirfarðu markmiðin. Athugaðu dagsetningar, markgildi og meginmarkmið áður en þú treystir á framvindutölurnar.
