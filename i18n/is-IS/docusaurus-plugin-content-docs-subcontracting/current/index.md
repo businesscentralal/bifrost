@@ -26,10 +26,6 @@ Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 - **Leiðrétta verk í vinnslu.** Settu nýtt WIP-magn fyrir útgefna framleiðslupöntun eða eina aðgerð hennar. Ein leiðréttingarfærsla er búin til fyrir mismuninn; ef magnið er þegar rétt er ekkert skrifað.
 - **Opna aftur verk í vinnslu.** Færðu lokna framleiðslupöntun aftur í útgefna stöðu með stöðubreytingu Business Central sjálfs, sem opnar aftur WIP-færslur undirverktaka á henni. Engar fjárhagsfærslur eru bókaðar.
 
-:::tip[Dæmi um fyrirmæli]
-„Sýndu línuna í undirverktakavinnublaðinu fyrir GUIDE-474-PROD, með vöru, vinnustöð og aðgerð. Breyttu engu.“
-:::
-
 ## Áður en þú byrjar {#before-you-start}
 
 1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.

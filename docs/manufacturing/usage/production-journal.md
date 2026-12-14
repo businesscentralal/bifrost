@@ -21,10 +21,6 @@ is **Released**.
 The journal for a released order contains one line for each component to consume and one for the output
 of each routing operation, with the quantities the order expects. Nothing is posted by looking.
 
-:::tip[Example prompt]
-“Show me the production journal for this released order.”
-:::
-
 ![Production Journal with one consumption line and one output line](/img/guides/en-us/manufacturing-production-journal-lines.png)
 
 ## Preview the posting
@@ -32,10 +28,6 @@ of each routing operation, with the quantities the order expects. Nothing is pos
 The preview shows what the posting would create, such as item ledger entries and the related G/L
 entries, and keeps nothing: after the preview the ledgers are as they were. Use it to check quantities
 and cost before you post.
-
-:::tip[Example prompt]
-“Preview posting that journal and tell me whether it would succeed. Do not post it.”
-:::
 
 ![Posting Preview with the entries the posting would create](/img/guides/en-us/manufacturing-production-journal-preview.png)
 
@@ -55,10 +47,6 @@ setup, then run the preview again. Two rules apply:
 If posting fails, the work is rolled back as a whole. Fix the item, setup or entry named in the
 Business Central message and try again.
 
-:::tip[Example prompt]
-“What would stop me from finishing this order? Change nothing.”
-:::
-
 ## Check the result
 
 Open **Item Ledger Entries** for the item: the output appears as a positive entry and the consumption as
@@ -75,3 +63,11 @@ A wrong posting is corrected as a whole, never line by line:
 3. The reversing entry is posted and points back to the original, so the correction is traceable.
 
 The same permission and rollback rules apply as for posting.
+
+## Example prompts
+
+Ask your assistant, connected to Bifröst, in ordinary language:
+
+- Show me the production journal for this released order.
+- Preview posting that journal and tell me whether it would succeed. Do not post it.
+- What would stop me from finishing this order? Change nothing.

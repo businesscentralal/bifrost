@@ -41,10 +41,6 @@ gerir alltaf.
 
 Tímasettu föstu skrefin úr eigin sjálfvirkni og sinntu aðeins undantekningunum.
 
-:::tip[Dæmi um fyrirmæli]
-„Sýndu íhluti og áætlaðan kostnað framleiðslupöntunar GUIDE-474-PROD áður en við gefum hana út. Breyttu engu.“
-:::
-
 ## Getu
 
 | Svið | Geta |

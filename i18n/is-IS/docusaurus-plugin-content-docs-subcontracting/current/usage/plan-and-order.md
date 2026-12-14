@@ -42,18 +42,9 @@ Vinnublaðið stingur aðeins upp á aðgerðum af útgefnum framleiðslupöntun
 
 1. Opnaðu **undirverktakavinnublaðið**. Það sýnir hópinn sem er vistaður á framleiðsluuppsetningunni.
 2. Reiknaðu vinnublaðið. Business Central tæmir þann hóp og fyllir hann með fyrirhugaðri línu fyrir hverja útgefna aðgerð á vinnustöð undirverktaka. Ef þú reiknar aftur eru tillögurnar byggðar upp á ný. Sama lína bætist ekki við í annað sinn.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Reiknaðu undirverktakavinnublaðið fyrir sýnishornsvinnustöðina og útgefnu sýnishornsframleiðslupöntunina. Segðu mér hversu margar línur voru lagðar til.“
-   :::
-
 3. Farðu yfir línu áður en þú pantar. Athugaðu vöruna sem er framleidd, vinnustöðina og aðgerð framleiðslupöntunarinnar. Þegar línan er lesin breytist ekkert.
 4. Samþykktu aðeins línurnar sem þú vilt panta.
 5. Framkvæmdu hópinn. Business Central býr til innkaupapantanir undirverktaka og fjarlægir samþykktu línurnar. Línur sem þú samþykktir ekki verða eftir á vinnublaðinu.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Búðu til innkaupapantanir úr samþykktu línunum í sýnishornshópi undirverktakavinnublaðsins. Skildu hinar línurnar eftir til yfirferðar.“
-   :::
 
 Útreikningurinn eyðir líka öðrum beiðnalínum fyrir sömu vöru, sömu línu framleiðslupöntunar og sömu aðgerð, líka línum í öðrum hópi. Framkvæmdu þær, eða skráðu þær hjá þér, áður en þú reiknar.
 
@@ -67,10 +58,6 @@ Ef hópurinn hefur línur en engin þeirra er samþykkt er framkvæmdinni hafna�
 
 Biddu um afhendingarlista einnar innkaupapöntunar undirverktaka. Þú færð staðlaðan afhendingarlista Microsoft sem PDF-skrá. Þú getur hengt skrána við skilaboð eða geymt hana. Forritið sendir hana ekki í tölvupósti fyrir þig.
 
-:::tip[Dæmi um fyrirmæli]
-„Útbúðu afhendingarlistann fyrir innkaupapöntun sýnishornsundirverktakans. Ekki senda hann.“
-:::
-
 Að útbúa listann á þennan hátt er lestur. Business Central setur það eintak ekki í skjalasafn, skráir það ekki sem samskipti og hækkar ekki talningu prentaðra eintaka á innkaupapöntuninni. Útlit og reitir eru frá Microsoft. Tungumál sem þú biður um gildir aðeins fyrir það eintak.
 
 Listinn er fyrir eina innkaupapöntun. Hann safnar ekki öllum pöntunum á spjaldi vinnustöðvar.
@@ -78,5 +65,11 @@ Listinn er fyrir eina innkaupapöntun. Hann safnar ekki öllum pöntunum á spja
 Ef þú prentar sömu skýrslu sjálfur af innkaupapöntuninni er það venjuleg prentun í Business Central. Skjalasafn, samskiptaskráning og talning prentaðra eintaka fylgja þá þeirri prentun.
 
 ![Afhendingarlisti fyrir sýnishornsundirverktakann með vöru, magni og framleiðslupöntun.](/img/guides/is-is/subcontracting-plan-and-order-dispatch-list.png)
+
+## Dæmi um fyrirmæli
+
+- Reiknaðu undirverktakavinnublaðið fyrir sýnishornsvinnustöðina og útgefnu sýnishornsframleiðslupöntunina. Segðu mér hversu margar línur voru lagðar til.
+- Búðu til innkaupapantanir úr samþykktu línunum í sýnishornshópi undirverktakavinnublaðsins. Skildu hinar línurnar eftir til yfirferðar.
+- Útbúðu afhendingarlistann fyrir innkaupapöntun sýnishornsundirverktakans. Ekki senda hann.
 
 Næst: [beittu verðum aftur og leiðréttu verk í vinnslu](./costs-and-wip.md). [Yfirlitið](/subcontracting/) segir hvað hvert skref má breyta.

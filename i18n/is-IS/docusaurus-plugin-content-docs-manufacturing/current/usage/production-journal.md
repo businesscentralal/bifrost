@@ -21,10 +21,6 @@ pöntunin er **Released**.
 Bókin fyrir útgefna pöntun inniheldur eina línu fyrir hvern íhlut sem á að nota og eina fyrir afköst hverrar
 aðgerðar í vinnsluleiðinni, með því magni sem pöntunin gerir ráð fyrir. Ekkert er bókað með því að skoða.
 
-:::tip[Dæmi um fyrirmæli]
-„Sýndu mér framleiðslubókina fyrir þessa útgefnu pöntun.“
-:::
-
 ![Framleiðslubók með einni notkunarlínu og einni afkastalínu](/img/guides/is-is/manufacturing-production-journal-lines.png)
 
 ## Forskoða bókunina
@@ -32,10 +28,6 @@ aðgerðar í vinnsluleiðinni, með því magni sem pöntunin gerir ráð fyrir
 Forskoðunin sýnir hvað bókunin myndi búa til, svo sem birgðafærslur og tengdar fjárhagsfærslur, og heldur
 engu eftir: að forskoðun lokinni eru höfuðbækurnar eins og áður. Notaðu hana til að athuga magn og kostnað
 áður en þú bókar.
-
-:::tip[Dæmi um fyrirmæli]
-„Forskoðaðu bókunina og segðu mér hvort hún gengi upp. Ekki bóka.“
-:::
 
 ![Forskoðun bókunar með færslunum sem bókunin myndi búa til](/img/guides/is-is/manufacturing-production-journal-preview.png)
 
@@ -54,10 +46,6 @@ forskoðunina aftur. Tvær reglur gilda:
 Ef bókun mistekst er öll vinnan dregin til baka. Leiðréttu vöruna, uppsetninguna eða færsluna sem skilaboð
 Business Central nefna og reyndu aftur.
 
-:::tip[Dæmi um fyrirmæli]
-„Hvað myndi stöðva mig í að ljúka þessari pöntun? Breyttu engu.“
-:::
-
 ## Athuga niðurstöðuna
 
 Opnaðu **Item Ledger Entries** fyrir vöruna: afköstin birtast sem jákvæð færsla og notkunin sem neikvæð, hvort tveggja
@@ -74,3 +62,11 @@ Röng bókun er leiðrétt í heild, aldrei línu fyrir línu:
 3. Bakfærslan er bókuð og vísar á upprunalegu færsluna, svo leiðréttingin er rekjanleg.
 
 Sömu heimildar- og afturköllunarreglur gilda og um bókun.
+
+## Dæmi um fyrirmæli
+
+Þú getur beðið aðstoðarmanninn þinn, tengdan við Bifröst, um þetta með venjulegu máli:
+
+- Sýndu mér framleiðslubókina fyrir þessa útgefnu pöntun.
+- Forskoðaðu bókunina og segðu mér hvort hún gengi upp. Ekki bóka.
+- Hvað myndi stöðva mig í að ljúka þessari pöntun? Breyttu engu.

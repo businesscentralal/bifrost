@@ -22,10 +22,6 @@ Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 - **Flutt skoðaðar vörur** miðað við samþykkt eða hafnað magn, til dæmis á birgðastað eða í hólf fyrir sóttkví. Eftir aðferð er flutningsvinna undirbúin eða endurflokkun bókuð.
 - **Stofnað innkaupaskilapöntun** fyrir hafnað magn úr innkaupaskoðun. Skilapöntunin er stofnuð óbókuð til yfirferðar.
 
-:::tip[Dæmi um fyrirmæli]
-„Sýndu stöðu, prófunarniðurstöður og samþykkt og hafnað magn í gæðaeftirliti GUIDE-474-QI. Ekki flytja birgðir.“
-:::
-
 ## Áður en þú byrjar {#before-you-start}
 
 1. Fylgdu [Settu það upp](/setup/) til að undirbúa Foundation og tengja aðstoðina eða samþættinguna.

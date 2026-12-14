@@ -27,11 +27,6 @@ ofan á aðalheimildarsafnið.
 2. Biddu um framleiðslupantanir fyrir sölupöntunina. Þú velur aðra af tveimur leiðum:
    - **Ein pöntun fyrir hverja sölulínu**, hver tengd sinni línu.
    - **Ein pöntun fyrir alla sölupöntunina**, með eina pöntunarlínu fyrir hverja sölulínu.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Stofnaðu eina fastákveðna framleiðslupöntun fyrir hverja sölulínu á útgefinni sölupöntun GUIDE-474-SALES. Sýndu pantanirnar og tengsl þeirra við sölulínurnar.“
-   :::
-
 3. Pantanirnar eru stofnaðar sem **Fastákveðnar** og teknar frá fyrir sölulínurnar, þannig að eftirspurn og
    framboð haldast tengd.
 
@@ -44,19 +39,11 @@ pöntunina og hún birtist á **Firm Planned Prod. Order**.
 
 Þú getur líka stofnað framleiðslupöntun fyrir vöru beint, án sölupöntunar.
 
-:::tip[Dæmi um fyrirmæli]
-„Stofnaðu fastákveðna framleiðslupöntun fyrir fimm stykki af vörunni sem heitir GUIDE-474-FRAME, með skiladegi 31. mars 2027.“
-:::
-
 ## Endurnýja pöntunina og athuga framboð
 
 **Endurnýjun** reiknar pöntunarlínur, íhluti úr framleiðsluefnislistanum og aðgerðir úr vinnsluleiðinni.
 Endurnýjun er hafnað þegar framleiðsluefnislistinn eða vinnsluleiðin er ekki **Vottuð**, og skilaboðin segja
 hvort og hvers vegna.
-
-:::tip[Dæmi um fyrirmæli]
-„Endurnýjaðu þessa fastákveðnu pöntun og segðu mér íhlutinn og dagsetningarnar.“
-:::
 
 Pöntun sem var stofnuð út frá sölupöntun er tekin frá fyrir sölulínuna. Ef þú endurnýjar hana með **Lines**
 valkostinum á er því hafnað með skilaboðunum *Reserved Qty. (Base) must be equal to '0'* í pöntunarlínunni.
@@ -65,10 +52,6 @@ Endurnýjaðu hana með **Lines** af, þannig að aðeins vinnsluleið og íhlut
 ![Íhlutir framleiðslupöntunar eftir endurnýjun, með íhlutnum úr framleiðsluefnislistanum](/img/guides/is-is/manufacturing-production-orders-refreshed.png)
 
 Athugaðu tvennt áður en þú gefur pöntunina út:
-
-:::tip[Dæmi um fyrirmæli]
-„Vantar eitthvað af íhlutum, og hvað á pöntunin að kosta?“
-:::
 
 - **Framboð íhluta** sýnir hvað vantar, að teknu tilliti til úttekta, svo þú sérð skort áður en framleiðsla hefst.
 - **Tölfræði** sýnir áætlaðan kostnað og magn pöntunarinnar.
@@ -79,10 +62,6 @@ Athugaðu tvennt áður en þú gefur pöntunina út:
 stöðubreyting Business Central keyrir, með afhendingaraðferðum íhluta og vinnustöðva eins og venjulega.
 Fastákveðin pöntun fer í Útgefna; útgefin pöntun fer ekki aftur til baka. Business Central gefur útgefnu
 pöntuninni númer úr eigin númeraröð, svo númerið sem þú sást á fastákveðnu pöntuninni breytist.
-
-:::tip[Dæmi um fyrirmæli]
-„Íhlutinn vantar á lager. Á ég að gefa pöntunina út í dag eða bíða þar til hann er kominn inn? Ekki ljúka pöntuninni.“
-:::
 
 ![Útgefin framleiðslupöntun með pöntunarlínu](/img/guides/is-is/manufacturing-production-orders-released.png)
 
@@ -122,3 +101,12 @@ sem vantaði, og engar færslur eru bókaðar við enduropnunina sjálfa. Enduro
 ## Stöðu- og lokareitir
 
 Stöðu-, loka- og enduropnunaraðgerðir framleiðslupöntunar viðhalda **Staða**, **Lokið dags.** og **Enduropnað**. Ekki er hægt að stilla þessa reiti með venjulegri breytingu í gegnum aðstoðarmann. Ljúktu viðeigandi framleiðsluferli og yfirfarðu stöðuna og færslurnar sem verða til; breyting á stöðureit kemur ekki í stað þess að ljúka pöntun eða enduropna hana.
+
+## Dæmi um fyrirmæli
+
+Þú getur beðið aðstoðarmanninn þinn, tengdan við Bifröst, um þetta með venjulegu máli:
+
+- Stofnaðu fastákveðna framleiðslupöntun fyrir fimm stykki af vörunni sem heitir W13 Assembled Frame, með skiladegi 31. mars 2027.
+- Endurnýjaðu þessa fastákveðnu pöntun og segðu mér íhlutinn og dagsetningarnar.
+- Vantar eitthvað af íhlutum, og hvað á pöntunin að kosta?
+- Íhlutinn vantar á lager. Á ég að gefa pöntunina út í dag eða bíða þar til hann er kominn inn? Ekki ljúka pöntuninni.

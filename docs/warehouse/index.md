@@ -34,10 +34,6 @@ and put-aways, their registered and posted documents, and bin contents.
 - **Print documents (coming in an upcoming release).** Get a warehouse pick, put-away, movement, receipt, shipment or posted document as a
   PDF through the warehouse report selection, without changing the print count.
 
-:::tip[Example prompt]
-“Show the bin contents for GUIDE-474-BOX at location G474-WH and explain which quantities are available to pick.”
-:::
-
 ## Capabilities
 
 | Domain | Capabilities |

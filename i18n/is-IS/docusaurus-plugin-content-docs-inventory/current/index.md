@@ -51,10 +51,6 @@ samsetningarpöntunum, vörubókum, vörufærslum og vöruspjaldinu.
   með sjálfgefnum eigindum þeirra, lestu eigindir vöru, gefðu henni eigindagildi og skilgreindu nýjar
   eigindir með valgildum sínum.
 
-:::tip[Dæmi um fyrirmæli]
-„Sýndu áætlað framboð GUIDE-474-BOX í G474-EAST í mars 2027, með eftirspurn og væntu framboði.“
-:::
-
 ## Svið {#capabilities}
 
 | Lén | Svið |

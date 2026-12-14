@@ -13,15 +13,6 @@ Staðlaðar vöruhúsasíður í skjámyndunum sýna ensk reita- og aðgerðahei
 
 1. Opnaðu útgefna **Sölupöntun** (**Sales Order**) og veldu **Stofna vöruhúsaafhendingu** (**Create Whse. Shipment**). Einnig má stofna **Vöruhúsaafhendingu** (**Warehouse Shipment**) og velja pöntunina með **Sækja upprunaskjöl** (**Get Source Documents**).
 2. Athugaðu birgðageymslu, afhendingarhólf, vöru, mælieiningu, upprunapöntun og óafgreitt magn.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Settu ytra skjalanúmer á vöruhúsaafhendingu GUIDE-474-SHIP sem GUIDE-474-OUT. Ekki bóka afhendinguna.“
-   :::
-
-   :::tip[Dæmi um fyrirmæli]
-   „Sýndu mér vöruhúsaafhendingu GUIDE-474-SHIP, vörurnar á henni, tínt magn og magnið sem á að afhenda.“
-   :::
-
 3. Veldu **Stofna tínslu** (**Create Pick**). Farðu yfir valkosti, þar á meðal magn til afgreiðslu, áður en þú staðfestir. Business Central athugar tiltækar birgðir og reglur birgðageymslunnar.
 
 ![Vöruhúsaafhending fyrir tilbúna sölupöntun](/img/guides/is-is/warehouse-pick-and-ship-shipment.png)
@@ -40,11 +31,6 @@ Ef ekki er hægt að stofna tínslu skaltu athuga hvort birgðir séu tiltækar 
 ## Bóka og athuga afhendinguna
 
 1. Farðu aftur í **Vöruhúsaafhendingu** (**Warehouse Shipment**) og athugaðu **Tínt magn** (**Qty. Picked**) og **Magn til afhendingar** (**Qty. to Ship**). Í birgðageymslu sem krefst tínslu má aðeins afhenda magn sem hefur verið tínt.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Lestu vöruhúsaafhendingu GUIDE-474-SHIP. Hversu margar einingar eru valdar til afhendingar og hversu margar yrðu eftir að henni lokinni? Ekki bóka afhendinguna.“
-   :::
-
 2. Ef aðeins hluti er afhentur skaltu skrá magnið sem fer í raun og athuga allar aðrar línur. Láttu afganginn standa óafgreiddan.
 3. Athugaðu bókunardagsetningu og vörurakningu og veldu **Forskoða bókun** (**Preview Posting**) áður en bókað er.
 4. Veldu **Bóka afhendingu** (**Post Shipment**) og viðeigandi bókunarvalkost. **Afhenda** (**Ship**) skráir afhendinguna; **Afhenda og reikningsfæra** (**Ship and Invoice**) reikningsfærir einnig sölupöntunina og krefst viðeigandi heimilda og fullbúinnar reikningsuppsetningar.
@@ -53,5 +39,13 @@ Ef ekki er hægt að stofna tínslu skaltu athuga hvort birgðir séu tiltækar 
 ![Bókuð vöruhúsaafhending með tilbúinni vöru og afhentu magni](/img/guides/is-is/warehouse-pick-and-ship-posted.png)
 
 Bókun breytir birgðum og upprunapöntun. Skoðaðu bókuð skjöl áður en aðgerð er endurtekin eftir rof. Ef aðeins hluti pöntunarinnar var afhentur skaltu halda áfram með óafgreidda magnið.
+
+## Dæmi um fyrirspurnir {#example-prompts}
+
+Biddu aðstoðarmanninn þinn með eigin orðum. Skiptu út númerum birgðageymslu og skjala í dæmunum fyrir þín eigin. Athugaðu rétta færslu áður en þú biður um breytingu. Dæmin nota opið, óbókað skjal.
+
+- “Sýndu mér vöruhúsaafhendingu BIFT150-S, vörurnar á henni, tínt magn og magnið sem á að afhenda.”
+- “Settu ytra skjalanúmer á vöruhúsaafhendingu BIFT150-S sem BIFT-OUT-01. Ekki bóka afhendinguna.”
+- “Lestu vöruhúsaafhendingu BIFT150-S. Hversu margar einingar eru valdar til afhendingar og hversu margar yrðu eftir að henni lokinni? Ekki bóka afhendinguna.”
 
 Farðu aftur í [Taka á móti og ganga frá](./receive-and-put-away.md), [uppsetningu vöruhúss](./warehouse-setup.md) eða á [yfirlit vöruhúss](/warehouse/).

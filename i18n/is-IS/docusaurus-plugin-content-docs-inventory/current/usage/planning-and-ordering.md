@@ -24,11 +24,6 @@ en þú reiknar. Nýr útreikningur getur skipt út tillögum innan þess afmör
 1. Leitaðu að **Áætlunarvinnublöð** og veldu keyrsluna sem þú ætlar að nota.
 2. Veldu **Reikna endurgerðaráætlun** til að gera nýja áætlun eða **Reikna nettóbreytingaráætlun**
    þegar það hentar ferlinu. Veldu tímabil og afmarkaðu vörur og birgðageymslur. Keyrðu útreikninginn.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Reiknaðu endurpöntunarþörf fyrir GUIDE-474-BOX í G474-EAST næsta mánuð í áætlunarkeyrslunni G474PLAN. Sýndu mér tillögurnar áður en þú stofnar pantanir.“
-   :::
-
 3. Yfirfarðu vöru, birgðageymslu, magn, mælieiningu og gjalddaga í hverri tillögu. Lestu viðvaranir
    og **Aðgerðaboð**, sem geta lagt til nýja pöntun eða breytingu á fyrirliggjandi birgðapöntun.
 4. Athugaðu endurpöntunarkerfið og birgi eða uppruna flutnings. Berðu tillöguna saman við eftirspurn,
@@ -43,10 +38,6 @@ velja **Reikna áætlun**. Yfirfarðu dagsetningar og afmörkun áður en þú r
 hverja línu eins og lýst er hér að ofan. Innkaupa- og áætlunarvinnublöð nota aðskildar keyrslur.
 Segðu aðstoðarmanninum á hvoru þeirra þú ætlar að vinna.
 
-:::tip[Dæmi um fyrirmæli]
-„Sýndu mér innkaupa- og flutningstillögur í innkaupakeyrslunni G474REQ, með magni og gjalddögum. Ekki framkvæma þær strax.“
-:::
-
 ## Framkvæmdu valdar aðgerðir
 
 1. Merktu **Samþykkja aðgerðaboð** aðeins á þeim línum sem þú hefur yfirfarið og ætlar að framkvæma.
@@ -56,11 +47,6 @@ Segðu aðstoðarmanninum á hvoru þeirra þú ætlar að vinna.
    flutningstillögur stofna flutningspantanir. Ef áætlunarvinnublaðið leggur til samsetningu skaltu
    yfirfara valkostina og uppskriftina áður en samsetningarpöntun er stofnuð.
 4. Keyrðu aðgerðina einu sinni fyrir yfirfarið val og skráðu númer skjalanna sem verða til.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Stofnaðu innkaupapantanir úr tillögunum sem ég samþykkti í G474REQ. Sýndu mér nýju pöntunarnúmerin og láttu pantanirnar vera óbókaðar.“
-   :::
-
 5. Opnaðu skjölin og yfirfarðu línurnar. Ef villa kemur upp skaltu skoða vinnublaðið og skjöl sem
    þegar hafa verið stofnuð áður en þú reynir aftur, svo sama þörf verði ekki pöntuð tvisvar.
 
@@ -77,16 +63,26 @@ og framkvæma á venjulegu áætlunarvinnublaði í stað þess að láta stofna
 | **Flutningspöntun** | Uppruna- og ákvörðunarbirgðageymsla, flutningsbirgðageymsla eða val um beinan flutning, vara, magn og sendingar- og móttökudagsetningar. Fylgdu [skrefum fyrir flutninga](stock-counts-and-moves.md#transfer-stock-between-locations) þegar allt er tilbúið. |
 | **Samsetningarpöntun** | Fullunnin vara og magn, birgðageymsla, gjalddagi, íhlutamagn og framboð. Yfirfarðu notkun íhluta og frálag áður en þú losar eða bókar. |
 
-:::tip[Dæmi um fyrirmæli]
-„Yfirfarðu samsetningartillöguna fyrir GUIDE-474-KIT og segðu mér hvort íhlutirnir séu tiltækir áður en við stofnum samsetningarpöntun.“
-:::
-
 Fylgdu venjulegu samþykktarferli við innkaup, sendingu, móttöku og bókun.
 Ef aðstoðarmaður bókar skaltu yfirfara tillögu hans og samþykkja það skref sérstaklega.
 
 ![Innkaupapöntun sem var stofnuð úr tillögu á innkaupatillögublaði](/img/guides/is-is/inventory-planning-and-ordering-purchase-order.png)
 
 ![Óbókuð flutningspöntun fyrir prófunarbirgðir](/img/guides/is-is/inventory-planning-and-ordering-transfer-order.png)
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Skiptu út dæmigerðum vörum, birgðageymslum og keyrslum fyrir þín eigin gögn. Tilgreindu ákveðnar
+dagsetningar þegar þú notar dæmin.
+
+- „Reiknaðu endurpöntunarþörf fyrir DEMO-BOX í DEMO-EAST næsta mánuð í áætlunarkeyrslunni DEMOPLAN.
+  Sýndu mér tillögurnar áður en þú stofnar pantanir.“
+- „Sýndu mér innkaupa- og flutningstillögur í innkaupakeyrslunni DEMOREQ, með magni og gjalddögum.
+  Ekki framkvæma þær strax.“
+- „Stofnaðu innkaupapantanir úr tillögunum sem ég samþykkti í DEMOREQ. Sýndu mér nýju
+  pöntunarnúmerin og láttu pantanirnar vera óbókaðar.“
+- „Yfirfarðu samsetningartillöguna fyrir DEMO-KIT og segðu mér hvort íhlutirnir séu tiltækir áður
+  en við stofnum samsetningarpöntun.“
 
 ## Næstu skref
 
