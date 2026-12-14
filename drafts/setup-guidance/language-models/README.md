@@ -13,7 +13,7 @@ Gunnar confirmed both languages as written: the 8 prerequisite rows, copyable ki
 
 ## Publication scope
 
-This packet remains at its existing source path outside the Docusaurus content roots. Publication is a separate #242 slice: add the confirmed rows to catalogue `whatYouNeed`, render them on [EN setup](../../../help/language-models/language-models-setup.md) and [is-IS setup](../../../i18n/is-IS/docusaurus-plugin-content-docs-help-language-models/current/language-models-setup.md), and add the kick-off block, three Try this prompts and secrets instruction to both pages. Populate paired catalogue fields then. This amendment records confirmation and removes the pending markers; it does not change the live catalogue or setup pages.
+This publication slice copies the confirmed eight rows into catalogue `whatYouNeed` and renders them on [EN setup](../../../help/language-models/language-models-setup.md) and [is-IS setup](../../../i18n/is-IS/docusaurus-plugin-content-docs-help-language-models/current/language-models-setup.md). Both pages include the shared key/endpoint instructions, copyable kick-off, three Try this prompts and secrets instruction. Paired catalogue values use the confirmed wording. The packet remains here as the confirmation record. Publication targets staging; public promotion follows a reviewed promote PR.
 
 ## Source record
 
@@ -27,15 +27,15 @@ Published sources at docs main `3e90d72e0eb0c8197931fe3dfedd07735280d2d3`:
 
 ## #242 acceptance matrix
 
-| AC | This confirmed packet slice | Remaining |
+| AC | This publication slice | Remaining |
 | --- | --- | --- |
-| AC01 | Standard five-column prerequisite table, confirmed | Publish through catalogue whatYouNeed |
-| AC02 / AC03 | Three prompts and a fenced kick-off, confirmed | Publish |
-| AC04 | Reuses optional catalogue schema and limits already on main | Publish paired values |
-| AC05 | EN/is-IS; uses published captions | Confirmed; publish paired text |
-| AC06 | Sources recorded; no invented issuer/contact/lead time | Exact text confirmed; publish |
-| AC07 | Check outputs recorded on this PR | Context-help against app main source at publication, as ruled; repeat changed-page checks |
-| AC08 | BC-page-only / never-email-or-chat rule in both languages and kick-off blocks | Publish |
+| AC01 | Standard five-column prerequisite table, confirmed | Implemented in the catalogue and both setup pages |
+| AC02 / AC03 | Three prompts and a fenced kick-off, confirmed | Implemented on both setup pages |
+| AC04 | Reuses optional catalogue schema and limits already on main | Implemented with confirmed paired values |
+| AC05 | EN/is-IS; uses published captions | Confirmed paired text published |
+| AC06 | Sources recorded; no invented issuer/contact/lead time | Exact confirmed wording retained |
+| AC07 | Check outputs recorded on this PR | Scoped context-help against app main source and documentation checks recorded in PR Current state |
+| AC08 | BC-page-only / never-email-or-chat rule in both languages and kick-off blocks | Implemented on both setup pages |
 
 Issue #242 stays open until every area's confirmation and publication are complete. Foundation confirmation is closed. No AL objects or message contracts change. The prompts are not execution evidence.
 

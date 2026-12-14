@@ -110,7 +110,165 @@
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/language-models.png"
-      }
+      },
+      "whatYouNeed": [
+        {
+          "value": {
+            "en": "Copilot — no outside key or configuration needed",
+            "is": "Copilot — enginn utanaðkomandi lykill eða uppsetning nauðsynleg"
+          },
+          "whose": {
+            "en": "Microsoft-managed resources",
+            "is": "Auðlindir sem Microsoft rekur"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri"
+          },
+          "askFor": {
+            "en": "No outside key or configuration needed. Requires Business Central online and an enabled Bifrost Copilot capability. Use Initialize Copilot in the setup wizard and check capability status.",
+            "is": "Enginn utanaðkomandi lykill eða uppsetning nauðsynleg. Krefst Business Central í skýinu og virkrar Bifröst Copilot getu. Veljið Frumstilla Copilot í leiðsögninni og athugið stöðu getu."
+          }
+        },
+        {
+          "value": {
+            "en": "OpenAI API key and Model",
+            "is": "OpenAI: API-lykill og Líkan"
+          },
+          "whose": {
+            "en": "The customer’s company, or the individual user for a personal key",
+            "is": "Fyrirtæki viðskiptavinarins, eða notandinn fyrir persónulegan lykil"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator; each user for a personal key",
+            "is": "Kerfisstjóri; hver notandi fyrir persónulegan lykil"
+          },
+          "askFor": {
+            "en": "Ask for the API key and intended Model. Keep the fixed Base URL default. Use Get API Key; enter a shared or personal key on the model card. If unclear, ask your consultant.",
+            "is": "Biðjið um API-lykil og fyrirhugað Líkan. Haldið sjálfgildi fastra Grunnslóða. Notið Sækja API-lykil; skráið sameiginlegan eða persónulegan lykil á spjaldinu. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        },
+        {
+          "value": {
+            "en": "Azure OpenAI API key, Base URL, Chat Path, Models Path and Model",
+            "is": "Azure OpenAI: API-lykill, Grunnslóð, Spjallslóð, Líkanaslóð og Líkan"
+          },
+          "whose": {
+            "en": "The customer’s company, or the individual user for a personal key",
+            "is": "Fyrirtæki viðskiptavinarins, eða notandinn fyrir persónulegan lykil"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator; each user for a personal key",
+            "is": "Kerfisstjóri; hver notandi fyrir persónulegan lykil"
+          },
+          "askFor": {
+            "en": "Ask for the key, your own Base URL, endpoint paths where needed and intended Model. Blank Chat Path uses /v1/chat/completions; blank Models Path uses /v1/models. If unclear, ask your consultant.",
+            "is": "Biðjið um lykil, eigin Grunnslóð, endapunktaslóðir eftir þörfum og Líkan. Auð Spjallslóð notar /v1/chat/completions; auð Líkanaslóð notar /v1/models. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        },
+        {
+          "value": {
+            "en": "Custom LLM API key, Base URL, Chat Path, Models Path and Model",
+            "is": "Sérsniðið LLM: API-lykill, Grunnslóð, Spjallslóð, Líkanaslóð og Líkan"
+          },
+          "whose": {
+            "en": "The customer’s company, or the individual user for a personal key",
+            "is": "Fyrirtæki viðskiptavinarins, eða notandinn fyrir persónulegan lykil"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator; each user for a personal key",
+            "is": "Kerfisstjóri; hver notandi fyrir persónulegan lykil"
+          },
+          "askFor": {
+            "en": "Ask for the key, your own Base URL, endpoint paths where needed and intended Model. Blank Chat Path uses /v1/chat/completions; blank Models Path uses /v1/models. If unclear, ask your consultant.",
+            "is": "Biðjið um lykil, eigin Grunnslóð, endapunktaslóðir eftir þörfum og Líkan. Auð Spjallslóð notar /v1/chat/completions; auð Líkanaslóð notar /v1/models. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        },
+        {
+          "value": {
+            "en": "Anthropic API key and Model",
+            "is": "Anthropic: API-lykill og Líkan"
+          },
+          "whose": {
+            "en": "The customer’s company, or the individual user for a personal key",
+            "is": "Fyrirtæki viðskiptavinarins, eða notandinn fyrir persónulegan lykil"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator; each user for a personal key",
+            "is": "Kerfisstjóri; hver notandi fyrir persónulegan lykil"
+          },
+          "askFor": {
+            "en": "Ask for the API key and intended Model. Keep the fixed Base URL default. Use Get API Key; enter a shared or personal key on the model card. If unclear, ask your consultant.",
+            "is": "Biðjið um API-lykil og fyrirhugað Líkan. Haldið sjálfgildi fastra Grunnslóða. Notið Sækja API-lykil; skráið sameiginlegan eða persónulegan lykil á spjaldinu. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        },
+        {
+          "value": {
+            "en": "xAI (Grok) API key and Model",
+            "is": "xAI (Grok): API-lykill og Líkan"
+          },
+          "whose": {
+            "en": "The customer’s company, or the individual user for a personal key",
+            "is": "Fyrirtæki viðskiptavinarins, eða notandinn fyrir persónulegan lykil"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator; each user for a personal key",
+            "is": "Kerfisstjóri; hver notandi fyrir persónulegan lykil"
+          },
+          "askFor": {
+            "en": "Ask for the API key and intended Model. Keep the fixed Base URL default. Use Get API Key; enter a shared or personal key on the model card. If unclear, ask your consultant.",
+            "is": "Biðjið um API-lykil og fyrirhugað Líkan. Haldið sjálfgildi fastra Grunnslóða. Notið Sækja API-lykil; skráið sameiginlegan eða persónulegan lykil á spjaldinu. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        },
+        {
+          "value": {
+            "en": "Google (Gemini) API key and Model",
+            "is": "Google (Gemini): API-lykill og Líkan"
+          },
+          "whose": {
+            "en": "The customer’s company, or the individual user for a personal key",
+            "is": "Fyrirtæki viðskiptavinarins, eða notandinn fyrir persónulegan lykil"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator; each user for a personal key",
+            "is": "Kerfisstjóri; hver notandi fyrir persónulegan lykil"
+          },
+          "askFor": {
+            "en": "Ask for the API key and intended Model. Keep the fixed Base URL default. Use Get API Key; enter a shared or personal key on the model card. If unclear, ask your consultant.",
+            "is": "Biðjið um API-lykil og fyrirhugað Líkan. Haldið sjálfgildi fastra Grunnslóða. Notið Sækja API-lykil; skráið sameiginlegan eða persónulegan lykil á spjaldinu. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        },
+        {
+          "value": {
+            "en": "Context Tokens for a self-hosted model",
+            "is": "Samhengistákn fyrir sjálfhýst líkan"
+          },
+          "whose": {
+            "en": "The customer’s hosted model",
+            "is": "Hýst líkan viðskiptavinarins"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri"
+          },
+          "askFor": {
+            "en": "Ask for the model’s context window in tokens; set Context Tokens to that value on the model card. If unclear, ask your consultant.",
+            "is": "Biðjið um samhengisglugga líkansins í tókum; stillið Samhengistákn á það gildi á líkanaspjaldinu. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        }
+      ],
+      "tryFirst": "Review the selected provider and its prerequisites before assigning the model to users.",
+      "examples": {
+        "everyday": "Chat with the model selected on your Bifröst user setup.",
+        "advanced": "Let a routine ask a model a question within the running user’s permissions."
+      },
+      "scenario": "Choose any enabled language model provider for Business Central, including Copilot, and a skill for each model.",
+      "tryFirst_is": "Yfirfarðu valda veitu og forsendur hennar áður en notendum er úthlutað líkani.",
+      "examples_is": {
+        "everyday": "Spjallaðu við líkanið sem er valið í Bifröst-notandauppsetningu.",
+        "advanced": "Láttu sjálfvirkt ferli spyrja líkan spurningar innan heimilda notandans sem keyrir það."
+      },
+      "scenario_is": "Veldu hvaða virka mállíkanaveitu sem er fyrir Business Central, þar á meðal Copilot, og hæfni fyrir hvert líkan."
     },
     {
       "appId": "672df32a-a0c5-4a22-b591-0efa38023e95",
