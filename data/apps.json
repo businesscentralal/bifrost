@@ -194,7 +194,57 @@
           },
           "minCount": 1
         }
-      ]
+      ],
+      "whatYouNeed": [
+        {
+          "value": {
+            "en": "Telegram Bot Token, from Telegram’s @BotFather",
+            "is": "Telegram-vélmennislykill frá @BotFather hjá Telegram"
+          },
+          "whose": {
+            "en": "The bot used for the customer company’s Telegram notifications",
+            "is": "Vélmennið sem er notað fyrir Telegram-tilkynningar fyrirtækisins"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator with BIFROST OrchSet ori",
+            "is": "Kerfisstjóri með BIFROST OrchSet ori"
+          },
+          "askFor": {
+            "en": "Obtain the bot token from @BotFather and enter it with Set Telegram Bot Token on Bifrost Orchestrator Setup. The page shows Set or Not set, never the value.",
+            "is": "Fáið vélmennislykilinn frá @BotFather og skráið hann með Skrá Telegram-vélmennislykil á Uppsetning Bifröst stjórnanda. Síðan sýnir Skráð eða Ekki skráð, aldrei gildið."
+          }
+        },
+        {
+          "value": {
+            "en": "Telegram Chat ID for each intended recipient",
+            "is": "Telegram-spjallauðkenni fyrir hvern fyrirhugaðan viðtakanda"
+          },
+          "whose": {
+            "en": "The intended notification recipient",
+            "is": "Fyrirhugaður viðtakandi tilkynninga"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator sets each person’s Bifröst user setup; verify the recipient",
+            "is": "Kerfisstjóri skráir í Bifröst-notandauppsetningu hvers einstaklings; staðfestið viðtakandann"
+          },
+          "askFor": {
+            "en": "Enter Telegram Chat ID in the User Setup Editor. On each supervised entry choose Notification Type Telegram and verify Notification Recipient; a blank recipient can default to your own chat ID.",
+            "is": "Skráið Telegram-spjallauðkenni í Ritli notandauppsetningar. Á hverri færslu undir eftirliti veljið Telegram í Gerð tilkynningar og yfirfarið Viðtakandi tilkynningar; auður viðtakandi getur orðið þitt eigið spjallauðkenni."
+          }
+        }
+      ],
+      "tryFirst": "Check whether the Telegram bot is set up before enabling a job’s notifications.",
+      "examples": {
+        "everyday": "Receive a Telegram notification when a supervised job fails or restarts.",
+        "advanced": "Check each supervised entry’s Telegram recipient before enabling notifications."
+      },
+      "scenario": "Add Telegram notifications to supervised Business Central jobs using the company bot and each recipient’s chat ID.",
+      "tryFirst_is": "Athugaðu hvort Telegram-vélmennið sé sett upp áður en tilkynningar verks eru virkjaðar.",
+      "examples_is": {
+        "everyday": "Fáðu Telegram-tilkynningu þegar verk undir eftirliti bilar eða er endurræst.",
+        "advanced": "Yfirfarðu Telegram-viðtakanda hverrar færslu undir eftirliti áður en tilkynningar eru virkjaðar."
+      },
+      "scenario_is": "Bættu Telegram-tilkynningum við verk í Business Central með vélmenni fyrirtækisins og spjallauðkenni hvers viðtakanda."
     },
     {
       "appId": "02701c94-c962-4825-92c7-ef9f70311a2b",
