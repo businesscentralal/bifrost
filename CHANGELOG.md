@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 - Project billing guide, Icelandic (core#1778 verify-close AC02): the field caption now reads **Reikningsfærð upphæð (SGM)**, the Icelandic Business Central caption shown in the signed-off screenshot, instead of (LCY). Main promotion of #462. No new object IDs.
+- FAQ, setup guides, Foundation drafts and wizard help (English and Icelandic): describe the shared hosted connector and organisation consent; remove the Local MCP customer path and add only the required on-premises API sentence to the FAQ (#490). Licensing and trial guidance is preserved. No new object IDs.
 
 - Foundation 28.0.24 live on AppSource (confirmed by Gunnar, 13.12.2026): release notes 28.0.24 (13 December 2026, English only, from #448) and the English and Icelandic guide to changes after posting or during approval (from #426) promoted from staging; `data/versions.json` moves Bifrost Foundation to 28.0.24.922, released 2026-12-13. No new object IDs.
 
