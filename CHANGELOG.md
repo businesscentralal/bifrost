@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Foundation and documentation guides, English and Icelandic: move example prompts inline beside their steps, remove duplicate bottom sections and retire 72 converted-page baseline entries (Refs #472). Correct the sample budget reference and link existing trial setup guidance. No new object IDs.
+
 - Bifrost Orchestrator: publish confirmed bilingual setup prerequisites, kick-off, three prompts and catalogue guidance (Refs #242). No new object IDs.
 - FAQ, setup guides, Foundation drafts and wizard help (English and Icelandic): describe the shared hosted connector and organisation consent; remove the Local MCP customer path and add only the required on-premises API sentence to the FAQ (#490). Licensing and trial guidance is preserved. No new object IDs.
 - CSP usage limits (Refs businesscentralal/bc-origo-bifrost-csp#50): English and Icelandic overview, release notes and a usage guide for reading the company and user monthly quotas and this month's chargeable counts, and for staging a change that a person applies in Business Central. 0 means unlimited. The CSP foundation minimum in the app registry moves to 28.0.24.0. No new docs object IDs.
