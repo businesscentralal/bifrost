@@ -79,19 +79,32 @@ The illustrations use synthetic setup records. The source is blocked, no working
 ## Validate and test
 
 1. When configuration is ready, make sure the source is not **Blocked** and choose **Validate setup** on its card.
+
+   :::tip[Example prompt]
+
+   “Is the GUIDE-STOCK source read-only, and is it blocked?”
+
+   :::
+
 2. Resolve the first missing or invalid setting reported, then repeat. Validation checks the saved setup; it does not contact Azure or open a database connection.
 3. Ask the assistant or integration to test the selected source connection. A successful test identifies the database system and driver. The source card can also show detected database information.
+
+   :::tip[Example prompt]
+
+   “Test the connection to the GUIDE-STOCK source and tell me which driver and database system answered.”
+
+   :::
+
 4. Request the schema, then a small read against approved test data. Check the returned columns, row limits and whether the result is complete.
+
+   :::tip[Example prompt]
+
+   “After testing the GUIDE-STOCK source, tell me whether it looks like a Business Central database and which companies it lists.”
+
+   :::
+
 5. Remove the temporary data and files created for the test. If access fails, follow [Read data and troubleshooting](read-data.md).
 
 **Blocked** prevents use of a source during maintenance. Stop the service before rotating credentials, update both sides together, then restart and test before restoring access.
 
 Next: [Read data from a source](read-data.md).
-
-## Example prompts
-
-Type these to your assistant once ODBC is set up. Replace the source description with the one your administrator gave you.
-
-- "Is the warehouse stock source read-only, and is it blocked?"
-- "Test the connection to the warehouse stock source and tell me which driver and database system answered."
-- "After testing the warehouse stock source, tell me whether it looks like a Business Central database and which companies it lists."
