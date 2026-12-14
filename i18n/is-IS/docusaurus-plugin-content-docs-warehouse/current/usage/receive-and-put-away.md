@@ -13,8 +13,23 @@ Staðlaðar vöruhúsasíður í skjámyndunum sýna ensk reita- og aðgerðahei
 
 1. Opnaðu útgefna **Innkaupapöntun** (**Purchase Order**) og veldu **Stofna vöruhúsamóttöku** (**Create Whse. Receipt**). Einnig má stofna **Vöruhúsamóttöku** (**Warehouse Receipt**) og velja útgefna pöntun með **Sækja upprunaskjöl** (**Get Source Documents**).
 2. Athugaðu birgðageymslu, móttökuhólf, vöru, mælieiningu og upprunapöntun á móttökunni.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu mér vöruhúsamóttöku GUIDE-474-RECEIPT, vörurnar á henni, móttekið magn og magn sem enn á eftir að taka á móti.“
+   :::
+
 3. Stilltu **Magn til móttöku** (**Qty. to Receive**) á það magn sem barst í raun. Ef aðeins hluti kom skaltu taka á móti honum og láta afganginn standa óafgreiddan. Athugaðu einnig aðrar línur áður en bókað er.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Lestu vöruhúsamóttöku GUIDE-474-RECEIPT og segðu mér hversu margar einingar yrðu eftir ef við tækjum á móti magninu sem nú er valið. Ekki bóka móttökuna.“
+   :::
+
 4. Skráðu áskilin lotu- eða raðnúmer. Athugaðu bókunardagsetningu og kröfur upprunaskjalsins.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Settu sendingarnúmer lánardrottins á vöruhúsamóttöku GUIDE-474-RECEIPT sem GUIDE-474-DEL. Ekki bóka móttökuna.“
+   :::
+
 5. Veldu **Forskoða bókun** (**Preview Posting**) til að skoða niðurstöðuna og síðan **Bóka móttöku** (**Post Receipt**) þegar móttakan er rétt. Forskoðun bókar ekki móttökuna. Bókun uppfærir móttekið magn og stofnar bókaða móttöku.
 
 ![Vöruhúsamóttaka með tilbúinni vöru og magni til móttöku](/img/guides/is-is/warehouse-receive-and-put-away-receipt.png)
@@ -42,14 +57,6 @@ Við millilöndun eru mótteknar vörur færðar að þörf fyrir afhendingu í 
 4. Færðu og skráðu millilöndunarmagnið samkvæmt línunum. Millilöndun afhendir ekki vörurnar og reikningsfærir ekki viðskiptavininn.
 
 ![Millilöndunartækifæri fyrir tilbúna móttöku](/img/guides/is-is/warehouse-receive-and-put-away-cross-dock.png)
-
-## Dæmi um fyrirspurnir {#example-prompts}
-
-Biddu aðstoðarmanninn þinn með eigin orðum. Skiptu út númerum birgðageymslu og skjala í dæmunum fyrir þín eigin. Athugaðu rétta færslu áður en þú biður um breytingu. Dæmin nota opið, óbókað skjal.
-
-- “Sýndu mér vöruhúsamóttöku BIFT150-R, vörurnar á henni, móttekið magn og magn sem enn á eftir að taka á móti.”
-- “Settu sendingarnúmer lánardrottins á vöruhúsamóttöku BIFT150-R sem BIFT-DEL-01. Ekki bóka móttökuna.”
-- “Lestu vöruhúsamóttöku BIFT150-R og segðu mér hversu margar einingar yrðu eftir ef við tækjum á móti magninu sem nú er valið. Ekki bóka móttökuna.”
 
 ## Athuga niðurstöðuna
 

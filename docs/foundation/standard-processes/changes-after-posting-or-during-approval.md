@@ -11,6 +11,10 @@ Use this reference when a due date, description or payment detail needs correcti
 
 Bifröst saves changes to these entries in the same way as Business Central's own entry editing. Changing an entry does not change its posted amount, account or posting date. Read the entry again after a change: a successful request does not mean that every requested field was stored. Business Central can leave other fields unchanged or refuse their validation. From Foundation 28.0.24, the assistant reports a requested field that Business Central did not keep on a posted entry and explains the appropriate correction. For dimensions, use [dimension correction in Bifröst Dimensions](/dimensions/usage/correct-dimensions/); for amounts or accounts, use a correcting entry, credit memo or reversal as appropriate. Read the entry again even when no warning is shown.
 
+:::tip[Example prompt]
+“On the posted G/L entry that I select, change Global Dimension 1 Code to ADM and show me the stored value. If the dimension was not stored, explain how to correct it through Bifröst Dimensions.”
+:::
+
 | Entry | What to check |
 |---|---|
 | Customer ledger entry | Due dates, discounts, payment details and application fields below require an **Open** entry. **On Hold** and **Description** can also change on a closed entry. |
@@ -25,9 +29,17 @@ While the entry is open, customer and vendor entries support **Due Date**, **Pmt
 
 Customer entries additionally support **Your Reference** and **Direct Debit Mandate ID** while open. **On Hold**, **Description**, **Exported to Payment File**, **Promised Pay Date** and **Dispute Status** do not have that open-entry condition. The equivalent vendor details without the open-entry condition are **On Hold**, **Description**, **Exported to Payment File**, **Creditor No.** and **Dispute Status**. Change payment-export indicators only as part of the payment process, after checking what has actually been exported.
 
+:::tip[Example prompt]
+“Put the open vendor entry for GUIDE369-VINV on hold with On Hold set to REV, and show me the result.”
+:::
+
 On vendor entries, **Payment Reference**, **Recipient Bank Account** and **Remit-to Code** are closed to ordinary assistant edits by default to protect against redirected payments. An administrator can open the relevant field for the intended user on **Field Access Overview**, after checking the request. Opening access does not remove the open-entry condition or other validation.
 
 **Applies-to ID** and **Amount to Apply** on customer and vendor entries are allowed by the change log write guard by default. Other field changes still need the company's configured access. A due date on a closed entry cannot be changed this way; first review whether the payment application needs correction. Do not assume that a closed entry has been updated merely because the request completed.
+
+:::tip[Example prompt]
+“On the closed customer entry that I select, change Due Date to 15 January 2027. If Business Central refuses it, leave the entry unchanged and explain what I must review about the payment application first.”
+:::
 
 ### Employee details
 
@@ -53,6 +65,10 @@ From Foundation 28.0.24, the assistant also reports a requested field that Busin
 
 These updates do not replace the posted lines, amounts, customer or vendor. Correct or cancel an invoice through the relevant [sales](sales-documents.md) or [purchase](purchase-documents.md) process, using a credit memo where appropriate. Payment updates can also update the associated ledger entry; review both the posted invoice and its entry afterwards.
 
+:::tip[Example prompt]
+“On posted sales invoice GUIDE369-SINV, change Payment Reference to GUIDE369-REF and show me the saved reference.”
+:::
+
 ## Other posted entries and lines
 
 Do not request a plain edit of item, value, bank account, fixed asset, project or detailed ledger entries, or of posted document lines. Choose the correction that preserves the accounting history: a correcting entry, reversal, credit memo, [bank reconciliation](bank-reconciliation.md) or [dimension correction](/dimensions/usage/correct-dimensions/). Access to a field alone does not make a direct change the right accounting correction.
@@ -71,6 +87,18 @@ Bifröst can change selected details while a document is **Pending Approval** or
 | Reopen with an open approval request | Cancel the request first. Rejection also reopens a document in a Bifröst approval request outside a standard workflow. A pending document without an open request can be reopened directly. | Follow the [document approval process](document-approvals.md); a standard workflow controls its own follow-up. |
 
 A refused edit leaves the requested change unsaved. Read the reason and refresh the document before choosing the next step. With Bifröst Projects installed, project links on purchase lines are maintained through the [project purchasing process](/projects/usage/projects-and-planning/), rather than by an ordinary field edit.
+
+:::tip[Example prompt]
+“On the purchase invoice for Guide Test Vendor that I select, change the first line's Description to Service as agreed. Keep it in approval and leave the amounts unchanged. Show the saved description.”
+:::
+
+:::tip[Example prompt]
+“On that purchase invoice in approval, change the first line's Direct Unit Cost from 100 to 110. If approval prevents it, leave the invoice unchanged and explain what I must do before changing the amount.”
+:::
+
+:::tip[Example prompt]
+“On the purchase invoice in approval that I select, add a G/L account line using account 6110, quantity 1 and Direct Unit Cost 100. If approval prevents it, leave the invoice unchanged and explain what I must do before adding the line.”
+:::
 
 ## Field access and company configuration
 
@@ -95,25 +123,12 @@ The app's own process owns its status, posting and link fields. Use its guide fo
 
 1. Select the entry or document and check its number, status and current value. For an entry, check whether it is open; for an approval, check whether a request is still open.
 2. Tell your assistant which record and field to change and give the new value. Keep accounting corrections separate from changes to descriptions or payment details.
+
+   :::tip[Example prompt]
+   “For the open customer invoice GUIDE369-CINV, change Due Date to 15 January 2027 and show me the stored due date.”
+   :::
+
 3. Refresh the Business Central page and read the stored value. Review related ledger entries where relevant. If the result includes a warning or refusal, follow its guidance before retrying.
-
-## Example prompts {#example-prompts}
-
-Use your own selected records in place of these invented references. The purchase examples refer to the same invoice and line.
-
-- **Make and verify a change (customer due date):** “For the open customer invoice GUIDE369-CINV, change Due Date to 15 January 2027 and show me the stored due date.”
-- **Make and verify a change (vendor on hold):** “Put the open vendor entry for GUIDE369-VINV on hold with On Hold set to REV, and show me the result.”
-- **Make and verify a change (description in approval):** “On the purchase invoice for Guide Test Vendor that I select, change the first line's Description to Service as agreed. Keep it in approval and leave the amounts unchanged. Show the saved description.”
-- **Make and verify a change (refused amount):** “On that purchase invoice in approval, change the first line's Direct Unit Cost from 100 to 110. If approval prevents it, leave the invoice unchanged and explain what I must do before changing the amount.”
-- **Make and verify a change (posted payment reference):** “On posted sales invoice GUIDE369-SINV, change Payment Reference to GUIDE369-REF and show me the saved reference.”
-
-- **Add a line in approval (refused):** “On the purchase invoice in approval that I select, add a G/L account line using account 6110, quantity 1 and Direct Unit Cost 100. If approval prevents it, leave the invoice unchanged and explain what I must do before adding the line.”
-- **Change a posted dimension (not stored):** “On the posted G/L entry that I select, change Global Dimension 1 Code to ADM and show me the stored value. If the dimension was not stored, explain how to correct it through Bifröst Dimensions.”
-- **Change a closed entry's due date (refused):** “On the closed customer entry that I select, change Due Date to 15 January 2027. If Business Central refuses it, leave the entry unchanged and explain what I must review about the payment application first.”
-
-The new line is refused before it is saved: cancel the approval request, or reopen a released document, before adding it. The posted dimension is not stored by an ordinary edit; use dimension correction in Bifröst Dimensions. Business Central refuses the due date change on the closed customer entry; review the payment application before deciding on a correction. Replace the example account and dimension with valid values in your company.
-
-For the amount example, the change is refused while the invoice is in approval. Cancel the approval request, review the revised amount and send a new approval request before continuing; do not treat the earlier approval as approval of a new amount.
 
 ## Next step
 

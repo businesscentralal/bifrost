@@ -26,6 +26,10 @@ The [usage guide](./usage/plan-and-order.md) walks through the same work on the 
 - **Adjust subcontracting WIP.** Set a new WIP quantity for a released production order or one of its operations. One adjustment entry is created for the difference; when the quantity is already right, nothing is written.
 - **Reopen subcontracting WIP.** Move a finished production order back to Released through Business Central's own status change, which reopens its subcontracting WIP entries. No ledger entries are posted.
 
+:::tip[Example prompt]
+“Show the subcontracting worksheet line for GUIDE-474-PROD, including its item, work center and operation. Change nothing.”
+:::
+
 ## Before you start
 
 1. Follow [Set it up](/setup/) to prepare Foundation and connect your assistant or integration.

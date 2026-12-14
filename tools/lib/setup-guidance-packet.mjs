@@ -35,18 +35,20 @@ export function catalogueValues(markdown) {
   return values;
 }
 
-export function packetErrors(markdown, locale) {
+export function packetErrors(markdown, locale, {confirmed = false} = {}) {
   const errors = [];
   const required = REQUIRED[locale];
   if (!required) {
     errors.push(`unknown locale ${locale}`);
     return errors;
   }
-  if (!markdown.includes('UNCONFIRMED')) errors.push('missing UNCONFIRMED marker');
+  if (confirmed) {
+    if (!/\bCONFIRMED\b/.test(markdown) || markdown.includes('UNCONFIRMED')) errors.push('missing confirmation or conflicting draft status');
+  } else if (!markdown.includes('UNCONFIRMED')) errors.push('missing UNCONFIRMED marker');
   for (const phrase of required) {
     if (!markdown.includes(phrase)) errors.push(`missing: ${phrase}`);
   }
-  const prompts = markdown.match(/^\d+\. \*\*UNCONFIRMED:\*\*/gm) || [];
+  const prompts = markdown.match(confirmed ? /^\d+\. /gm : /^\d+\. \*\*UNCONFIRMED:\*\*/gm) || [];
   if (prompts.length !== 3) errors.push(`Try this count is ${prompts.length}, expected 3`);
   const values = catalogueValues(markdown);
   for (const [field, limit] of Object.entries(CATALOGUE_LIMITS)) {
