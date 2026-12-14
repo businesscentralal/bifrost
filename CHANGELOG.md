@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Move Inventory, Warehouse, Manufacturing, Subcontracting and Quality Management example prompts inline in English and Icelandic, including missing assistant-step examples and overview examples (#474). No new object IDs.
+
 - Project billing guide, Icelandic (core#1778 verify-close AC02): the field caption now reads **Reikningsfærð upphæð (SGM)**, the Icelandic Business Central caption shown in the signed-off screenshot, instead of (LCY). Main promotion of #462. No new object IDs.
 - FAQ, setup guides, Foundation drafts and wizard help (English and Icelandic): describe the shared hosted connector and organisation consent; remove the Local MCP customer path and add only the required on-premises API sentence to the FAQ (#490). Licensing and trial guidance is preserved. No new object IDs.
 
