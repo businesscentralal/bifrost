@@ -58,6 +58,10 @@ Ef bókun tekst ekki skaltu leiðrétta villuna í færslubókinni áður en þ�
 
 ## Breytingar í gegnum tímaskýrsluferlið
 
+Á opinni línu á eigin tímaskýrslu, sem má breyta, ræður valið um gjaldfærslu því hvort stundirnar séu reikningshæfar. Valið kemur fram í niðurstöðunni svo hægt sé að yfirfara það fyrir innsendingu. Innsendum, samþykktum og að fullu eða hluta bókuðum línum er ekki hægt að breyta með skráningu á eigin tímaskýrslu.
+
+Þegar stundum á fyrirliggjandi línu, sem má breyta, er breytt sérstaklega og samtalan verður núll hverfur línan ásamt daglegum upplýsingum hennar. Núllstunda lína verður því ekki eftir á tímaskýrslunni. Breyting á gjaldfærslu einni og sér fjarlægir ekki línuna.
+
 Tímaskýrsluaðgerðir viðhalda hausum, línum og daglegum upplýsingum tímaskýrslna, en ekki venjulegar færslubreytingar. Notaðu viðeigandi ferli fyrir sendingu, samþykki, höfnun, enduropnun, bókun eða geymslu til að breyta stöðu þeirra.
 
 Notkun tímaskýrslna hefur einnig eigið ferli: sending, samþykki, höfnun, flutningur, skráning og bakfærsla viðhalda stöðu, magni og tengingum við færslubækur eða bókaðar færslur. Venjuleg reitabreyting getur ekki breytt notkunarstöðu eða þessum tengingum. Yfirfarðu notkunina og allar bókaðar færslur áður en haldið er áfram.

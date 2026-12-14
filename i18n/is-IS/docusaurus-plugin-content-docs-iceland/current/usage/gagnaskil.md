@@ -21,6 +21,10 @@ bifreiðahlunnindi.
 Opnaðu **Gagnaskil**. Hver færsla sýnir tekjuár, tegund miða, kennitölu greiðanda og stöðu (Drög, Staðfest,
 Sent, Samþykkt, Hafnað eða Leiðrétt).
 
+:::tip[Dæmi um fyrirmæli]
+„Sýndu mér drög að lífeyrissjóðsmiða fyrir 2025 og hver er á honum.“
+:::
+
 ![Listi gagnaskila með drögum að lífeyrissjóðsmiða](/img/guides/is-is/iceland-gagnaskil-submissions.png)
 
 Opnaðu færslu til að sjá nánari upplýsingar, hvenær og hver staðfesti og sendi, og villutexta ef skilum var
@@ -38,6 +42,14 @@ Business Central sem gildið kom úr. Fyrir miða úr öðru kerfi notarðu **Le
 yfirfer línurnar áður en skilin eru búin til.
 
 ![Reitir á drögunum](/img/guides/is-is/iceland-gagnaskil-field-values.png)
+
+:::tip[Dæmi um fyrirmæli]
+„Á þessum drögum, hvaða fjárhæð er lífeyrisgreiðslan og er hún í heilum krónum?“
+:::
+
+:::tip[Dæmi um fyrirmæli]
+„Búðu til drög að lífeyrissjóðsmiða fyrir 2025 út frá innlestrarlínum. Ekki senda þau.“
+:::
 
 ## Hluthafar, arður, bifreiðar og stofnfé {#shareholders-dividends-car-data-and-co-op-capital}
 
@@ -58,9 +70,3 @@ yfirfer línurnar áður en skilin eru búin til.
 Yfirfarðu skilin, staðfestu þau og sendu þau síðan. Byrjaðu á **prófunarumhverfi** Skattsins í
 **Uppsetning Bifröst Ísland**. Eftir sendingu eru staða og kvittun frá Skattinum geymd á skilunum; ef þeim
 er hafnað kemur ástæðan fram. Samþykkt skil eru leiðrétt með nýjum skilum sem vísa í þau fyrri.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-- Sýndu mér drög að lífeyrissjóðsmiða fyrir 2025 og hver er á honum.
-- Búðu til drög að lífeyrissjóðsmiða fyrir 2025 út frá innlestrarlínum. Ekki senda þau.
-- Á þessum drögum, hvaða fjárhæð er lífeyrisgreiðslan og er hún í heilum krónum?
