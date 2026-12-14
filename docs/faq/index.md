@@ -106,7 +106,7 @@ a similar name does not mean that the settings or permissions are shared.
 | Part | What it does | Where it sits |
 |---|---|---|
 | Your AI assistant (Claude, Microsoft 365 Copilot, ChatGPT, Grok …) | Understands your question, chooses what to do, asks Bifröst for the results and writes the answer. | The provider's service, under your organisation's agreement with them. |
-| Bifröst connector | Signs you in with Microsoft, passes requests to Business Central and returns answers without keeping their contents. | Origo's hosted service for Business Central online; on-premises uses the local connector. |
+| Bifröst connector | Signs you in with Microsoft, passes requests to Business Central and returns answers without keeping their contents. | Origo's hosted service. |
 | [Bifröst Foundation](/foundation/) | The shared gate: the operation catalogue and help, permissions, field restrictions, posting gates, usage limits and logs in **Bifrost Messages**. It also holds company and user memory, user setup, groups and system prompts. | Your Business Central, with setup in each company. |
 | Business-area apps | Add operations and setup for an area of your business to the same catalogue, under the same rules. The current names and links are listed below. | Your Business Central, alongside Foundation. |
 | Horizontal tools | Work across business areas: Playbooks, Scheduler, Chat, Attachments and ODBC. Each is explained below. | Business Central and the services you configure, as shown below. |
@@ -137,7 +137,7 @@ See [How Bifröst works](/documentation/how-it-works/#how-it-fits-together) for 
 <details id="terms-sign-in">
 <summary>How does signing in work?</summary>
 
-1. **Once per organisation, online:** a Microsoft Entra administrator consents to the **Origo Bifrost**
+1. **Once per organisation:** a Microsoft Entra administrator consents to the **Origo Bifrost**
    enterprise application. This lets the hosted connector sign people in; it gives nobody access by
    itself. A Business Central administrator also gives users the required Bifröst permissions.
 2. **Once per user:** add the connector address to your assistant, sign in with your own Microsoft work
@@ -150,8 +150,8 @@ See [How Bifröst works](/documentation/how-it-works/#how-it-fits-together) for 
    **Always allow**; start with **Allow once** so you can check each request.
 6. **To stop access:** disconnect the connector in your assistant. To stop access for the organisation,
    an Entra administrator disables or deletes the enterprise application.
-7. **On-premises:** use the Local MCP server instead of the hosted connector. Integrations with their
-   own Entra application are separate and are not affected by withdrawing this consent.
+
+On-premises Business Central must expose an API endpoint that https://bifrost.origo.is/mcp can reach.
 
 **From connecting to your first business question:**
 

@@ -10,6 +10,31 @@ Fyrir bókara sem undirbýr árleg launaskil: notaðu vistuð launagögn til að
 út **Launaframtal** fyrir eitt tekjuár. Yfirfarðu árið, starfsmannaupplýsingar, reiknaðar línur og
 mánaðarlegar kvittanir áður en árstölurnar eru byggðar.
 
+## Athuga launaárið {#check-the-payroll-year}
+
+Ákveddu með aðstoðarmanninum hvaða tekjuár er til skoðunar áður en dæmið hér að neðan er notað.
+Biddu hann að athuga árið áður en skilað er. Athugunin les staðbundin launa- og skilagögn, skrifar
+ekkert og kallar ekki á þjónustu Skattsins. Skoðunarheimild launa nægir; einnig má keyra hana sem skýrslu í Business Central.
+
+Yfirfarðu alla tólf mánuðina. Hver mánuður sýnir stöðu skila og ber laun, staðgreiðslu og
+tryggingagjald á geymdri skilakvittun saman við launasamtölur. Villuprófaðar fjárhæðir eru merktar
+sem **aðeins villuprófaðar**, ekki innsendar. Mánuðir sem vantar eða hefur ekki verið skilað,
+laun án kvittunar, kvittanir án launa og fjárhæðamismunur eru frávik sem þarf að rannsaka.
+
+Athugunin ber einnig árstölur saman við Launaframtal og tiltæk launamiðaskil, þar á meðal frávik
+eftir starfsmanni og reit. Vanti launamiðaskil er það sjálfstætt frávik. Kennitölur eru huldar nema
+notandinn hafi heimild til launabókunar. Bakfærslupör með gagnstæðum formerkjum jafnast út.
+Innheimtutímabil með iðgjöldum þurfa einnig innsendingu eða
+[skil með öðrum hætti fyrir viðkomandi sjóð](/iceland/usage/skilagrein/#record-delivery-by-other-means).
+Skil eins sjóðs ljúka ekki óloknum skilum annars sjóðs.
+
+Rannsakaðu tilgreindan mánuð, starfsmann eða reit áður en einhverju er breytt. Við launaleiðréttingu
+þarf að opna viðkomandi tímabil aftur, bakfæra bókaðan launaseðil eða endurreikna óbókaðan eftir því
+sem við á og ljúka síðan leiðréttum skilum. Fylgdu [leiðbeiningum um launaleiðréttingu](/iceland/usage/payroll/#reverse-a-posted-payslip);
+enduropnun í kerfinu ein afturkallar ekki send skil. Byggðu eða endurbyggðu drög að launamiðum og
+keyrðu athugunina aftur gegn þeim. Þegar frávik hafa verið leyst má ljúka launamiðum og flytja út
+Launaframtal. Athugunin og útflutningur Launaframtals nota sömu ársafstemmingu.
+
 ## Byggja launamiða {#build-annual-wage-statements}
 
 1. Biddu aðstoðarmanninn að stofna og byggja drög að launamiðaskilum fyrir tekjuárið.
@@ -45,6 +70,8 @@ greiðandi sé fjársýsluskattsskyldur og leiðréttingu á stofni ef við á. 
 aðeins starfsmannasundurliðunina; samtölur greiðanda ná áfram yfir allan greiðandann.
 
 ## Dæmi um fyrirmæli {#example-prompts}
+
+- **Athuga launaárið:** „Athugaðu hvort þetta launaár stemmi áður en við skilum launamiðum. Sýndu öll frávik; ekki senda neitt eða breyta neinu.“
 
 - **Byggja launamiða:** „Stofnaðu drög að launamiðaskilum fyrir tekjuárið 2026 og byggðu þau úr launagögnum okkar. Sýndu viðtakendur og villuprófaðu staðbundið. Ekki senda.“
 - **Flytja út Launaframtal:** „Flyttu út Launaframtal fyrir tekjuárið 2026 sem Excel. Greiðandi er ekki fjársýsluskattsskyldur og engin stofnleiðrétting er til staðar. Sýndu afstemmingarvillur. Ekki skila neinu.“
