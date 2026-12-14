@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Bifrost Language Models: promote the confirmed bilingual setup guidance for all seven enabled providers and self-hosted Context Tokens from staging (#509): eight catalogue rows, copyable kick-off, three prompts and paired overview values (Refs #242). No new object IDs.
+
 - Carry forward the reviewed bilingual Foundation listing link to the canonical trial guidance, removing the inherited structure warning. No new object IDs.
 
 - Bifrost Orchestrator: promote confirmed bilingual setup prerequisites, kick-off, three prompts and catalogue guidance from staging to the public documentation (Refs #242). No new object IDs.
