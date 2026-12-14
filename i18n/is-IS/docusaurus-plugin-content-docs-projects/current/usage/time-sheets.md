@@ -20,18 +20,47 @@ Ef almennur gagnalesari hefur réttmæta þörf getur kerfisstjóri opnað [Reit
 ## Stofna og fylla út tímaskýrslu
 
 1. Stofnaðu tímaskýrslu fyrir forðann og vikuna með aðgerðinni **Stofna tímaskýrslur** eða aðstoðarmanninum. Kerfisstjóri getur stofnað skýrslur fyrir forða og tímabil sem hann hefur umsjón með.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Stofnaðu tímaskýrslu fyrir forða GUIDE-TECH fyrir vikuna sem hefst 7. desember 2026.“
+   :::
+
 2. Opnaðu tímaskýrsluna og yfirfarðu forða og dagsetningar.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu tímaskýrslu tæknimanns GUIDE-TECH fyrir vikuna 7. desember 2026 og stöðu hverrar línu.“
+   :::
+
 3. Bættu við vinnulínum, með verkefni og verkhluta þar sem við á. Skráðu stundir á rétta daga eða biddu aðstoðarmanninn um að skrá þær.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Skráðu fjórar klukkustundir í skoðun fyrir forða GUIDE-TECH á verkefni GUIDE-P475, verkhluta 1100, þann 7. desember 2026. Hafðu línuna opna.“
+   :::
+
 4. Yfirfarðu lýsingar og samtölur. Þegar síðasta tímaskýrsla er afrituð skaltu yfirfara stundirnar sérstaklega í stað þess að gera ráð fyrir sömu vinnu og í síðustu viku.
 5. Sendu fullgerðar línur til samþykktar. Í gegnum aðstoðarmann getur aðeins eigandi tímaskýrslunnar sent línur hennar inn.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sendu tímaskýrslulínuna mína vegna skoðunar á verkefni GUIDE-P475, verkhluta 1100, þann 7. desember 2026 til samþykktar.“
+   :::
 
 ![Tímaskýrsla með innsendri skoðun og opinni heimsókn á bryggju](/img/guides/is-is/projects-time-sheets-time-sheet.png)
 
 ## Samþykkja eða hafna
 
 1. Sem skráður samþykkjandi opnar þú tímaskýrslurnar sem bíða ákvörðunar eða biður aðstoðarmanninn um að sýna þær.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu innsendar tímaskýrslulínur fyrir forða GUIDE-TECH fyrir vikuna sem hefst 7. desember 2026 sem ég má samþykkja.“
+   :::
+
 2. Yfirfarðu vinnu, dagsetningar og stundir. Samþykktu línurnar sem eru réttar.
 3. Hafnaðu línu sem þarf að leiðrétta og gefðu eigandanum skýra ástæðu. Eigandinn les athugasemdirnar, leiðréttir vinnuna og sendir inn aftur.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Eigandi og samþykkjandi tímaskýrslunnar eru sami aðilinn. Hvaða línur bíða samþykktar og hvers vegna á aðstoðarmaðurinn ekki að samþykkja þær?“
+   :::
+
 4. Athugaðu stöðuna áður en lengra er haldið. Innsending er ekki samþykkt og samþykkt bókar ekki vinnuna.
 
 ![Tímaskýrsla stjórnanda fyrir sömu viku, með innsendri línu og opinni línu](/img/guides/is-is/projects-time-sheets-approval.png)
@@ -39,6 +68,10 @@ Ef almennur gagnalesari hefur réttmæta þörf getur kerfisstjóri opnað [Reit
 ## Fylgja eftir notkunarlínum
 
 Vörur, kílómetrar og önnur forðanotkun eru skráð sérstaklega frá vinnustundum. Biddu aðstoðarmanninn um að skrá vöru eða forða, magn og dagsetningu á tímaskýrsluna. Fyrir vörur úr bíl þarf fyrst að [setja upp staðsetningu tæknimanns](field-service.md).
+
+:::tip[Dæmi um fyrirmæli]
+„Skráðu tvær einingar af vöru GUIDE-PART á tímaskýrsluna mína fyrir verkefni GUIDE-P475, verkhluta 1100, þann 7. desember 2026.“
+:::
 
 1. Sem eigandi yfirferðu notkunina og sendir hana inn.
 2. Sem skráður samþykkjandi yfirferðu hana og samþykkir eða hafnar. Eigandinn getur ekki samþykkt eigin notkun.
@@ -65,14 +98,6 @@ Ef bókun tekst ekki skaltu leiðrétta villuna í færslubókinni áður en þ�
 Tímaskýrsluaðgerðir viðhalda hausum, línum og daglegum upplýsingum tímaskýrslna, en ekki venjulegar færslubreytingar. Notaðu viðeigandi ferli fyrir sendingu, samþykki, höfnun, enduropnun, bókun eða geymslu til að breyta stöðu þeirra.
 
 Notkun tímaskýrslna hefur einnig eigið ferli: sending, samþykki, höfnun, flutningur, skráning og bakfærsla viðhalda stöðu, magni og tengingum við færslubækur eða bókaðar færslur. Venjuleg reitabreyting getur ekki breytt notkunarstöðu eða þessum tengingum. Yfirfarðu notkunina og allar bókaðar færslur áður en haldið er áfram.
-
-## Dæmi um fyrirspurnir
-
-Eigandi og samþykkjandi þurfa að vera sitt hvor aðilinn áður en aðstoðarmaðurinn getur samþykkt línu. Dæmin voru prófuð með gervitæknimanni.
-
-- Sýndu tímaskýrslu tæknimanns B140TECH fyrir vikuna 7. desember 2026 og stöðu hverrar línu.
-- Skráðu fjórar klukkustundir í vettvangsskoðun fyrir tæknimann B140TECH á verkefni B140, verkhluta 1100, og sendu línuna inn.
-- Eigandi og samþykkjandi tímaskýrslunnar eru sami aðilinn. Hvaða línur bíða samþykktar og hvers vegna á aðstoðarmaðurinn ekki að samþykkja þær?
 
 ## Næstu skref
 
