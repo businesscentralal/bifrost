@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Move Inventory, Warehouse, Manufacturing, Subcontracting and Quality Management example prompts inline in English and Icelandic, including missing assistant-step examples and overview examples (#474). No new object IDs.
 - Foundation and documentation guides, English and Icelandic: move example prompts inline beside their steps, remove duplicate bottom sections and retire 72 converted-page baseline entries (Refs #472). Correct the sample budget reference and link existing trial setup guidance. No new object IDs.
 
 - Bifrost Orchestrator: publish confirmed bilingual setup prerequisites, kick-off, three prompts and catalogue guidance (Refs #242). No new object IDs.
