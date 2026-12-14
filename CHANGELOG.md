@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Language Models: publish the confirmed bilingual setup prerequisites for all seven enabled providers and self-hosted Context Tokens, shared key/endpoint instructions, kick-off, three prompts and catalogue guidance (Refs #242). No new object IDs.
+
 - Iceland payroll, English and Icelandic: explain optional agreed-bonus accrual, rounding, payment and release, posting accounts and balances in Payroll cost (G7 partial follow-up, Refs #430). No new object IDs. Staging only.
 - Projects 28.1.3 release notes: date the AppSource submission as 14 December 2026 on staging (Refs #424). AppSource-live catalogue values remain unchanged. No new object IDs.
 
