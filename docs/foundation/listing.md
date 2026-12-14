@@ -64,8 +64,7 @@ custom integrations.
 ### Requirements and pricing
 
 - An active Microsoft Dynamics 365 Business Central environment.
-- **Free trial:** when the setup wizard is finished in a production environment, Bifrost starts a trial of
-  1,000 user messages and 1,000 app registration messages, once per Microsoft Entra tenant.
+- **Free trial:** see [trial setup and message allowances](/setup/business-central/).
 - For prices, contact your Business Central partner. If you are a partner, contact The App Channel.
 
 Bifrost does not replace Business Central or its extensions. It makes their data and business logic
