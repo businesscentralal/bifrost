@@ -26,7 +26,7 @@ The apps are Business Central extensions from Microsoft AppSource. Each one has 
 
 | App | Latest version | Released |
 | --- | --- | --- |
-| [Bifröst Foundation](/foundation/release-notes/) | 28.0.23 | 9 December 2026 |
+| [Bifröst Foundation](/foundation/release-notes/) | 28.0.24 | 13 December 2026 |
 | [Bifröst Language Models](/language-models/release-notes/) | 28.0.7 | 9 December 2026 |
 | [Bifröst Attachments](/attachments/release-notes/) | 28.3.4 | 1 December 2026 |
 | [Bifröst Inventory](/inventory/release-notes/) | 28.3.4 | 1 December 2026 |
@@ -42,7 +42,7 @@ The apps are Business Central extensions from Microsoft AppSource. Each one has 
 | [Bifröst Shopify](/shopify/release-notes/) | 29.0.0 | 10 December 2026 |
 | [Bifröst Service Management](/service-management/release-notes/) | 28.0.0 | 30 November 2026 |
 | [Bifröst Sustainability](/sustainability/release-notes/) | 29.0.1 | 10 December 2026 |
-| [Bifröst Dimensions](/dimensions/release-notes/) | 28.0.0 | 7 December 2026 |
+| [Bifröst Dimensions](/dimensions/release-notes/) | 28.0.1 | 10 December 2026 |
 | [Bifröst CSP](/csp/release-notes/) | Not released yet | |
 | [Bifröst Subcontracting](/subcontracting/release-notes/) | 29.0.1 | 10 December 2026 |
 

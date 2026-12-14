@@ -10,6 +10,12 @@ description: "Customer-facing changes in Bifröst CSP."
 
 These notes help administrators, support staff and CSP partners review what the app changes. To check your installed version, open **Extension Management** in Business Central.
 
+## Unreleased
+
+- Read the company monthly quota, the initial-user quota and this month's chargeable count, and, when a user is named, that user's quota and count. 0 means unlimited.
+- Stage a change to one or more of those quotas. Nothing changes until a person applies the request on the **CSP Change Confirmation** page. A negative value is refused. Applying writes through the existing Foundation quota fields. See [Set and read usage limits](usage/usage-limits.md).
+- The app requires Bifröst Foundation 28.0.24 or later.
+
 ## 28.0.0 — date set at release
 
 ### Initial capabilities
@@ -24,4 +30,4 @@ These notes help administrators, support staff and CSP partners review what the 
 - Separate permission sets: `BIFROST CSP ori`, `BIFROST CSPFull ori` and the read-only `BIFROST CSPRead ori`, not included in Foundation's roles.
 - English and Icelandic guidance.
 
-The app requires Business Central 28.0 or later and Bifröst Foundation 28.0.20.
+The app requires Business Central 28.0 or later and Bifröst Foundation 28.0.24.
