@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Iceland payroll and payroll-cost guides, English and Icelandic (Refs #476): quote eight existing example prompts and nest the bonus callouts beneath their assistant steps. Prompt wording and tested outcomes are unchanged. Staging only; no new object IDs.
 - Language Models: publish the confirmed bilingual setup prerequisites for all seven enabled providers and self-hosted Context Tokens, shared key/endpoint instructions, kick-off, three prompts and catalogue guidance (Refs #242). No new object IDs.
 
 - Iceland payroll, English and Icelandic: explain optional agreed-bonus accrual, rounding, payment and release, posting accounts and balances in Payroll cost (G7 partial follow-up, Refs #430). No new object IDs. Staging only.
@@ -20,6 +21,7 @@
 - Foundation 28.0.24 live on AppSource (confirmed by Gunnar, 13.12.2026): release notes 28.0.24 (13 December 2026, English only, from #448) and the English and Icelandic guide to changes after posting or during approval (from #426) promoted from staging; `data/versions.json` moves Bifrost Foundation to 28.0.24.922, released 2026-12-13. No new object IDs.
 - Images signed off by Gunnar on 12.12.2026: the eight project-billing screenshots (en-US and is-IS). The project billing guide's invoice and credit memo prompts carry section labels. No new object IDs.
 - Promoted from staging (12.12.2026): labelled example prompts on the Foundation journals, year-end and exchange rates, and fixed assets and deferrals guides, and on the Sustainability journals and emissions-and-goals guides, English and Icelandic; the known-gap baseline drops the 30 filled entries. The process overview links Setup Mode. No new object IDs.
+- Move example prompts next to the relevant steps in the Dimensions, Projects, Service Management, Shopify, Subscription Billing and Sustainability guides, in English and Icelandic (#475). Add missing prompts and use invented references. No new object IDs.
 - Iceland: publish confirmed bilingual setup guidance on staging, with seven catalogue prerequisites and a fact-preserving Skatturinn split (Refs #242). No new object IDs; main promotion waits for the Iceland release go.
 - Bifrost Attachments: publish confirmed bilingual setup prerequisites, kick-off, three prompts and catalogue guidance (Refs #242). No new object IDs.
 - Iceland guides (#476), English and Icelandic: move example prompts beside their matching steps and explanations, split payslip editing choices, use invented GUIDE references, and add inline payroll-cost examples. Remove unsupported local-registry count and unsent Treasury salary-batch prompts after mock verification. Retire the 32 converted-page inline-prompt baseline entries. Staging only; no new object IDs.

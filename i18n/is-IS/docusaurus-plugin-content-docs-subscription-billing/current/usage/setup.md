@@ -11,6 +11,10 @@ Settu upp **Subscription Billing** frá Microsoft og **Bifröst Foundation**, s�
 
 Í uppsetningu áskriftarsamninga þarf að vera skráð að minnsta kosti ein númeraröð fyrir áskriftir, viðskiptamannasamninga eða lánardrottnasamninga. Ef allar þrjár eru auðar birtast áskriftaraðgerðir ekki í fyrirtækinu. Ef þær eru allar hreinsaðar hverfa aðgerðirnar aftur.
 
+:::tip[Dæmi um fyrirmæli]
+„Athugaðu hvort áskriftareikningagerð sé tiltæk í þessu fyrirtæki.“
+:::
+
 ## Keyra leiðsögn um uppsetningu {#run-the-assisted-setup}
 
 1. Opnaðu **Uppsetning með hjálp** og veldu **Setja upp Bifröst áskriftareikningagerð**. Einnig er hægt að hefja leiðsögnina í hluta áskriftareikningagerðar á síðunni **Bifröst**.
@@ -28,19 +32,19 @@ Veldu **Sýna aðgerðir** í upphafsskrefinu. Lestu lýsingu aðgerðarinnar se
 
 Listinn sýnir uppsettar aðgerðir. Samningslínur, reikningstillögur, reikningar og niðurstöður notkunarvinnslu eru skoðaðar á stöðluðu síðum áskriftareikningagerðar Microsoft.
 
+:::tip[Dæmi um fyrirmæli]
+„Sýndu mér áskriftarsamninga viðskiptamannsins sem ég vel.“
+:::
+
 ![Lýsingar reikningaaðgerða á aðgerðasíðunni](/img/guides/is-is/subscription-billing-setup-operations.png)
 
 ## Gjaldmiðill samnings
 
 Ekki er hægt að breyta **Gjaldmiðilskóði** á áskriftarsamningum viðskiptamanna og lánardrottna með venjulegri breytingu í gegnum aðstoðarmann. Breyttu gjaldmiðlinum á spjaldi áskriftarsamnings í Business Central, þar sem hægt er að skrá og yfirfara gengið. Gengisuppfærsla í gegnum Bifröst endurreiknar samningslínur í þeim gjaldmiðli sem fyrir er; hún velur ekki annan gjaldmiðil samnings. Yfirfarðu upphæðir samningsins og línanna eftir breytinguna.
 
-## Dæmi um fyrirmæli {#example-prompts}
-
-Biddu tengdan aðstoðarmann um aðstoð:
-
-- „Athugaðu hvort áskriftareikningagerð sé tiltæk í þessu fyrirtæki.“
-- „Sýndu mér áskriftarsamninga viðskiptamannsins sem ég vel.“
-- „Sýndu reikningsáætlun áskriftarsamningsins sem ég vel án þess að breyta honum.“
+:::tip[Dæmi um fyrirmæli]
+„Sýndu reikningsáætlun áskriftarsamningsins sem ég vel án þess að breyta honum.“
+:::
 
 ## Næstu skref {#next-steps}
 
