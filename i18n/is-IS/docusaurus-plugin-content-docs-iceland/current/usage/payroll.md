@@ -159,6 +159,38 @@ lagðar saman. Tryggingagjaldsstofn inniheldur mótframlag launagreiðanda í sa
 Skattskyld hlunnindi hækka viðeigandi stofna en verða ekki að útborguðum launum: skráðu þau einu sinni
 með fjárhæð sem er ekki neikvæð.
 
+## Fjársýsluskattur {#financial-activities-tax}
+
+Taktu fjársýsluskatt með í launaútreikningi fyrir starfsmenn fjármálafyrirtækis sem er
+fjársýsluskattsskylt. Hlutfallið kemur frá Skattinum með forsendunum sem eru vistaðar á
+launatímabilinu; þú sendir ekki sérstakt hlutfall með útreikningnum. Ef hlutfall vantar á tímabilið
+er útreikningnum hafnað. Ljúktu við [forsendur tímabilsins](#before-you-start) áður en reynt er aftur.
+
+1. Biddu aðstoðarmanninn að taka fjársýsluskatt með fyrir starfsmanninn og nota yfirfarnar launaforsendur.
+
+   :::tip[Dæmi um fyrirmæli]
+   Reiknaðu septemberlaun fyrir E0003 með fjársýsluskatti. Notaðu yfirfarnar forsendur og sýndu gjald launagreiðanda. Ekki bóka.
+   :::
+
+2. Yfirfarðu launatengdu línuna **Fjársýsluskattur**. Stofninn er laun og hlunnindi sem eru skráð
+   í Laun; gjaldið er sá stofn margfaldaður með hlutfalli tímabilsins, námundað í heilar krónur.
+   Stofninn birtist einnig sem upplýsingalína. Gjaldið hækkar launakostnað launagreiðanda og
+   lækkar ekki útborgun starfsmanns eða fer í annan útreikningsstofn.
+3. Til að skoða vistaða fjárhæð skaltu biðja aðstoðarmanninn um launakostnað starfsmannsins fyrir mánuðinn.
+
+   :::tip[Dæmi um fyrirmæli]
+   Sýndu launakostnað E0003 fyrir september, þar á meðal fjársýsluskatt, og sýndu gjaldið aðskilið frá tryggingagjaldi.
+   :::
+
+[Launakostnaður](/iceland/usage/payroll-cost/) sýnir fjársýsluskatt sérstaklega.
+[Launaseðillinn](/iceland/usage/payslips/) sýnir gjaldið þegar gjöld launagreiðanda eru sýnd.
+Fyrir [bókun](#post-payslips) þarf eigin kostnaðarreikning og viðtakanda fyrir gjaldið. Við mælum
+með lánardrottni svo hægt sé að greiða skuldina síðar; fjárhagsreikningur er áfram valkostur.
+
+Mánaðarlegt [staðgreiðsluskil](/iceland/payroll-withholding-return/) inniheldur reiknaða fjárhæð.
+Árlegt [Launaframtal](/iceland/usage/payroll-year-end/#export-launaframtal) inniheldur viðeigandi **stofnreiti**, ekki
+sérstakan reit fyrir þetta reiknaða gjald.
+
 ## Reikna mánuðinn {#calculate-the-month}
 
 1. Biddu aðstoðarmanninn að vista yfirfarinn útreikning fyrir valinn starfsmann eða starfsmannahóp.

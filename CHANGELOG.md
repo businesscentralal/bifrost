@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 - Iceland payroll and payroll-cost guides, English and Icelandic (Refs #476): quote eight existing example prompts and nest the bonus callouts beneath their assistant steps. Prompt wording and tested outcomes are unchanged. Staging only; no new object IDs.
+- Iceland payroll guide, English and Icelandic (Refs #430, G3): explain fjársýsluskattur liability, the RSK period rate, the employer charge, posting receiver and report outputs, with localized example prompts from merged Iceland #416/#441. Staging only. No new object IDs.
 - Iceland vacation-accrual usage guide, English and Icelandic (#468): seniority steps, state-employee transfer exceptions (30-day transfer limit, 60-day total balance), hours and liability, employer cost, revaluation, year-start, opening balances and termination, with inline assistant examples. Staging only pending Gunnar's Iceland release go. No new object IDs.
 
 - Iceland payroll, English and Icelandic: explain optional agreed-bonus accrual, rounding, payment and release, posting accounts and balances in Payroll cost (G7 partial follow-up, Refs #430). No new object IDs. Staging only.
@@ -180,6 +181,7 @@
 
 ### Changed
 
+- FAQ, new *Certification* section with *Is Origo certified for information security (ISO/IEC 27001)?*, in English and Icelandic: BSI certificate IS 80473 (ISO/IEC 27001:2022), scope, dates, and a download link to the certificate PDF at `static/certificates/Origo-ISO-27001-IS-80473.pdf`.
 - Microsoft 365 Copilot setup, *For the administrator*, in English and Icelandic: the agent package `.zip` is now a clear **Download the agent package (.zip)** button in step 1, with a note to keep the file as it is, and step 2 points back to the downloaded file instead of repeating the link. The file address is unchanged.
 - `data/versions.json`: Bifrost Foundation 28.0.22.896, live on AppSource (confirmed by Gunnar, 07.12.2026). 28.0.21 was never on AppSource.
 - FAQ, *Has Bifröst been penetration tested?*, in English and Icelandic: names Syndis ehf., the white-box test (OWASP Top 10 for web and AI applications), that no severe vulnerabilities were found. Gives the test dates (3 to 9 November 2026), the retest (26 November 2026) and the date of the Syndis attestation (30 November 2026). The letter itself is not published.
