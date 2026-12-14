@@ -11,8 +11,23 @@ Before you start, complete [Warehouse setup](./warehouse-setup.md). Use a releas
 
 1. Open the released **Purchase Order** and choose **Create Whse. Receipt**. Alternatively, create a **Warehouse Receipt** and use **Get Source Documents** to select the released order.
 2. Check the location, receiving bin, item, unit of measure and source order on the receipt.
+
+   :::tip[Example prompt]
+   “Show me warehouse receipt GUIDE-474-RECEIPT, including its items, quantities received and quantities still outstanding.”
+   :::
+
 3. Set **Qty. to Receive** to the quantity that actually arrived. For a partial delivery, receive only that quantity and leave the rest outstanding. Check other lines too before posting.
+
+   :::tip[Example prompt]
+   “Read warehouse receipt GUIDE-474-RECEIPT and tell me how many units would remain outstanding if we received the quantity currently selected. Do not post it.”
+   :::
+
 4. Enter any required lot or serial numbers. Check the posting date and source-document requirements.
+
+   :::tip[Example prompt]
+   “Set the vendor shipment number on warehouse receipt GUIDE-474-RECEIPT to GUIDE-474-DEL. Leave the receipt unposted.”
+   :::
+
 5. Use **Preview Posting** to inspect the result, then **Post Receipt** when the receipt is correct. Preview does not post the receipt. Posting updates received quantities and creates the posted receipt.
 
 ![Warehouse receipt with a synthetic item and quantity to receive](/img/guides/en-us/warehouse-receive-and-put-away-receipt.png)
@@ -40,14 +55,6 @@ Cross-docking sends received goods toward an outbound requirement rather than no
 4. Move and register the cross-dock quantities as instructed by those lines. Cross-docking does not itself ship the goods or invoice the customer.
 
 ![Cross-dock opportunities for the synthetic receipt](/img/guides/en-us/warehouse-receive-and-put-away-cross-dock.png)
-
-## Example prompts
-
-Ask your assistant in your own words. Replace the example location and document numbers with your own. Check the target record before requesting a change. These examples use an open, unposted document.
-
-- “Show me warehouse receipt BIFT150-R, including its items, quantities received and quantities still outstanding.”
-- “Set the vendor shipment number on warehouse receipt BIFT150-R to BIFT-DEL-01. Leave the receipt unposted.”
-- “Read warehouse receipt BIFT150-R and tell me how many units would remain outstanding if we received the quantity currently selected. Do not post it.”
 
 ## Check the result
 

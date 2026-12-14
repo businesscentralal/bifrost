@@ -23,21 +23,27 @@ The setup guide does not create locations or bins. Ask your warehouse supervisor
 
 1. Open **Locations** and open the location card for your warehouse.
 2. On **Warehouse**, check **Require Receive** and **Require Shipment** if you will use warehouse receipts and shipments.
+
+   :::tip[Example prompt]
+   “Show me the receiving, put-away, picking and shipping settings for warehouse location G474-WH.”
+   :::
+
 3. Check **Require Put-away** and **Require Pick** if goods must be put away and picked before shipping. **Directed Put-away and Pick** is for the advanced warehouse workflow and requires the corresponding bin setup.
 4. If bins are mandatory, set up the receiving, storage and shipping bins that your workflow needs. Cross-docking also needs the relevant location, bin and item settings.
+
+   :::tip[Example prompt]
+   “Create an empty bin called G474-A at warehouse location G474-WH, with the description Training shelf.”
+   :::
+
 5. Set up **Warehouse Employees** for the people working at this location. Confirm the item units of measure, source-document posting setup and number series before starting.
 
 ![Warehouse settings on a synthetic location card](/img/guides/en-us/warehouse-warehouse-setup-location.png)
 
+:::tip[Example prompt]
+“Check the settings for warehouse location G474-WH and explain which documents we need between receiving goods and shipping them.”
+:::
+
 Use a released purchase order for receiving and a released sales order for shipping. The steps below assume a location that requires receipts, put-aways, picks and shipments; a simpler location uses a different document flow.
-
-## Example prompts
-
-Ask your assistant in your own words. Replace the example location and document numbers with your own. Check the target record before requesting a change. The bin example assumes a location without directed put-away and pick, where A-01 does not yet exist.
-
-- “Show me the receiving, put-away, picking and shipping settings for warehouse location BIFT150.”
-- “Create an empty bin called A-01 at warehouse location BIFT150, with the description Training shelf.”
-- “Check the settings for warehouse location BIFT150 and explain which documents we need between receiving goods and shipping them.”
 
 ## Next step
 
