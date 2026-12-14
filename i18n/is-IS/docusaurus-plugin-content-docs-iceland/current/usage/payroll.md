@@ -30,6 +30,112 @@ Lífeyrissjóðir og stéttarfélög verða að vera í [Skilagrein-listunum](/i
 Yfirfarðu númer sjóða og innheimtuaðila og skráningarupplýsingar þeirra. Sjóði án kennitölu er hafnað.
 Sjá [Launaheimildir](/iceland/usage/payroll-access/) um nauðsynleg hlutverk.
 
+## Geyma launaupplýsingar hvers starfsmanns {#employee-payroll-details}
+
+Upplýsingar sem haldast eins milli mánaða, svo sem laun, starfshlutfall, lífeyrissjóður og hlutföll,
+séreign, stéttarfélag og félagsgjöld, hlutfall persónuafsláttar og útborgunarreikningur, má geyma á
+starfsmanninum í stöðluðum **trúnaðarupplýsingum** Business Central. Hver upplýsing hefur sinn
+trúnaðarkóða.
+
+### Stofna launakóðana {#create-the-payroll-codes}
+
+![Skrefið Laun í uppsetningarleiðsögn Bifröst Ísland](/img/guides/is-is/iceland-payroll-wizard-payroll.png)
+
+1. Leitaðu að **Uppsetning tenginga Bifröst Ísland** og veldu **Áfram** þar til þú kemur að skrefinu
+   **Laun**. Sjá [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/) um fyrri skrefin.
+2. Kveiktu á **Virkja laun?**. Skrefið sýnir tillögur að kóðum með lýsingu, sniði gildis og dæmi.
+   Hreinsaðu **Taka með** fyrir kóða sem þú vilt ekki og breyttu tillögu að lýsingu ef þarf.
+   **Þegar til** merkir kóða sem fyrirtækið á þegar; fyrirliggjandi kóðum og lýsingum þeirra er haldið.
+3. Veldu **Áfram** og **Ljúka**. Bifröst stofnar valda kóða sem vantar og kveikir á launavernd. Ef
+   slökkt er á **Virkja laun?** síðar slokknar launaverndin; kóðum og gildum er ekki eytt.
+
+Þú getur líka stofnað kóðana í gegnum aðstoðarmanninn:
+
+1. Biddu aðstoðarmanninn að setja upp trúnaðarkóða launa. Hann sýnir fyrst hve marga kóða vantar og
+   telur þá upp, án þess að stofna neitt.
+
+   :::tip[Dæmi um fyrirmæli]
+   Settu upp trúnaðarkóða launa. Sýndu mér fyrst hverjir vantar.
+   :::
+
+2. Staðfestu fjöldann. Aðstoðarmaðurinn stofnar aðeins kóðana sem vantar. Ef annar notandi hefur
+   stofnað kóða í millitíðinni er ekkert stofnað og aðstoðarmaðurinn sýnir listann aftur. Þessi leið
+   kveikir ekki á launavernd; notaðu skrefið í uppsetningarleiðsögninni til þess.
+
+Nýir kóðar fá lýsingu á tungumáli notandans sem stofnar þá. Til að stofna kóða þarf heimildasafnið
+**BIF PAYROLL CALC ori**.
+
+### Launakóðarnir {#the-payroll-codes}
+
+| Kóði | Lýsing | Gildi |
+|---|---|---|
+| PAY-LAUN | Laun, yfirvinna, hlunnindi og álag | listi, eins og dæmið í leiðsögninni |
+| PAY-FRADR | Fastur frádráttur og kröfur | listi, eins og dæmið í leiðsögninni |
+| PAY-AVINN | Áunnar uppbætur og losun þeirra | listi, eins og dæmið í leiðsögninni |
+| PAY-HLUTF | Starfshlutfall | tala 0–100, til dæmis `100` |
+| PAY-ISAT | Atvinnugreinanúmer | 5 tölustafir innan gæsalappa, til dæmis `"62010"` |
+| PAY-ISTARF | Starfsnúmer | 4 tölustafir innan gæsalappa, til dæmis `"2512"` |
+| PAY-FRA | Upphaf ráðningar | dagsetning innan gæsalappa, til dæmis `"2026-01-01"` |
+| PAY-TIL | Lok ráðningar | dagsetning innan gæsalappa |
+| PAY-SJOD | Sjómannadagar | heiltala 0–31 |
+| PAY-TRYGG | Flokkur tryggingagjalds | `"General"` eða `"Seamen"` |
+| PAY-REIKN | Reiknað endurgjald | `true` eða `false` |
+| PAY-FJAR | Fjársýsluskattur | `true` eða `false` |
+| PAY-ROUND | Námundun | `"krona"` |
+| PAY-BANKI | Útborgunarreikningur | kóði bankareiknings innan gæsalappa, til dæmis `"BANK-1"` |
+| PAY-AFSL | Hlutfall, flutningur og makafrádráttur persónuafsláttar | samsett gildi, eins og dæmið í leiðsögninni |
+| PAY-LIFMK | Mörk frádráttar lífeyrisiðgjalda | samsett gildi, eins og dæmið í leiðsögninni |
+| PAY-ALDUR | Aldursmörk lífeyris | samsett gildi, eins og dæmið í leiðsögninni |
+| PAY-LIFE | Lífeyrissjóður, séreign og starfsendurhæfing | samsett gildi, eins og dæmið í leiðsögninni |
+| PAY-FELAG | Stéttarfélag, félagsgjöld og sjóðir atvinnurekanda | samsett gildi, eins og dæmið í leiðsögninni |
+| PAY-ORLOF | Orlofsprósenta, aðferð og bankareikningur | samsett gildi, eins og dæmið í leiðsögninni |
+| PAY-SKJAL | Númer launaskjals | texti innan gæsalappa |
+| PAY-BOKDT | Bókunardagur launa | dagsetning innan gæsalappa |
+| PAY-GRDDT | Greiðsludagur launa | dagsetning innan gæsalappa |
+| ORL-YEAR | Fyrsti mánuður orlofsárs | mánuður 1–12 |
+| ORL-METHOD | Aðferð ávinnslu | `"days"` eða `"pay"` |
+| ORL-DAYS | Orlofsdagar á ári | dagar, 24–30 |
+| ORL-DAYH | Klukkustundir á orlofsdag | klukkustundir |
+| ORL-PCT | Starfshlutfall orlofs | yfir 0, að hámarki 100 |
+| ORL-FRAC | Hlutfall orlofstímabils | yfir 0, að hámarki 1 |
+| ORL-RATE | Taxti orlofstíma | krónur á klukkustund |
+| ORL-SAL | Mánaðarleg dagvinnulaun | krónur |
+| ORL-DIV | Deilitala dagvinnu | klukkustundir, til dæmis `167.94` |
+| ORL-ERMOD | Aðferð launatengdra gjalda | `"payslip"`, `"percent"` eða `"none"` |
+| ORL-ERPCT | Hlutfall launatengdra gjalda | prósenta, 0 eða meira |
+| ORL-REV | Endurmat orlofsskuldbindingar | `"monthly"` eða `"yearEnd"` |
+| ORL-END | Mánuður endurmats | mánuður 1–12 |
+| ORL-TAKEN | Teknir orlofstímar | klukkustundir, 0 eða meira |
+| ORL-NEG | Heimila neikvæða orlofsstöðu | `true` eða `false` |
+| ORL-OPEN | Upphafsstaða orlofstíma | klukkustundir, 0 eða meira |
+| ORL-POST | Bóka upphafsskuldbindingu | `true` eða `false` |
+| ORL-CARRY | Yfirfærðir orlofstímar | klukkustundir, 0 eða meira |
+| ORL-LAPSE | Niðurfelldir orlofstímar | klukkustundir, 0 eða meira |
+| ORL-TERM | Gera upp orlof við starfslok | `true` eða `false` |
+
+Fyrir lista eða samsett gildi skaltu afrita dæmið sem kóðinn sýnir í skrefinu **Laun** í
+leiðsögninni og breyta tölunum.
+
+### Skrá gildi starfsmanns {#enter-employee-values}
+
+1. Opnaðu starfsmannaspjaldið og veldu **Trúnaðarupplýsingar**.
+2. Bættu við línu fyrir hvern kóða sem þú notar og skráðu gildið í **Lýsing**. Gildi sem er lengra en
+   ein lína heldur áfram í næstu línu með sama kóða; línurnar eru lesnar í röð og skeyttar saman.
+
+Aðstoðarmaðurinn getur enn ekki vistað né lesið þessi gildi starfsmanna: Business Central heldur þeim
+lokuðum fyrir honum. Skráðu þau á starfsmannaspjaldið og gefðu aðstoðarmanninum tölurnar með hverri
+beiðni um útreikning eins og lýst er í [Áður en þú byrjar](#before-you-start).
+
+### Hver má sjá og breyta upplýsingunum {#who-can-see-payroll-details}
+
+Þegar laun eru virk þarf **BIF PAYROLL VIEW ori** eða **BIF PAYROLL CALC ori** til að lesa
+trúnaðarupplýsingar starfsmanns, og **BIF PAYROLL CALC ori** til að breyta þeim eða launakóðunum.
+Notendur þurfa einnig staðlaðar heimildir Business Central fyrir trúnaðarupplýsingar; staðlaða
+heimildasafninu **Confidential - Edit** er ekki hægt að úthluta í Business Central á netinu. Notanda
+án launaheimildasafnanna er synjað þegar hann opnar **Trúnaðarupplýsingar** og honum sagt hvaða
+heimildasafn hann á að biðja um. Töflusýn bilanagreiningar, aðrar viðbætur og útflutningur
+stillingapakka geta farið fram hjá þessari lesvernd. Sjá [Launaheimildir](/iceland/usage/payroll-access/).
+
 ## Forskoða launaseðil {#preview-a-payslip}
 
 1. Biddu aðstoðarmanninn um forskoðun án vistunar og tilgreindu starfsmann, mánuð og reikniforsendur.
