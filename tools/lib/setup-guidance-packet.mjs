@@ -1,5 +1,5 @@
 /**
- * Checks an off-site setup-guidance draft (#242).
+ * Checks an off-site setup-guidance packet (#242).
  * Catalogue limits match the 5 December 2026 ruling: 120 / 160.
  * The status marker is not part of the proposed value.
  */
@@ -35,18 +35,28 @@ export function catalogueValues(markdown) {
   return values;
 }
 
-export function packetErrors(markdown, locale) {
+export function packetErrors(markdown, locale, status = 'UNCONFIRMED') {
   const errors = [];
   const required = REQUIRED[locale];
   if (!required) {
     errors.push(`unknown locale ${locale}`);
     return errors;
   }
-  if (!markdown.includes('UNCONFIRMED')) errors.push('missing UNCONFIRMED marker');
+  if (!['UNCONFIRMED', 'CONFIRMED'].includes(status)) {
+    errors.push(`unknown packet status ${status}`);
+    return errors;
+  }
+  if (status === 'CONFIRMED') {
+    if (!markdown.includes('**CONFIRMED —')) errors.push('missing CONFIRMED marker');
+    if (/UNCONFIRMED|\bdraft\b|\bdrög\b/i.test(markdown)) errors.push('confirmed packet contains pending markers');
+    for (const line of markdown.split('\n').filter((line) => line.startsWith('| `'))) {
+      if (!line.includes('| CONFIRMED |')) errors.push('catalogue value is not CONFIRMED');
+    }
+  } else if (!markdown.includes('UNCONFIRMED')) errors.push('missing UNCONFIRMED marker');
   for (const phrase of required) {
     if (!markdown.includes(phrase)) errors.push(`missing: ${phrase}`);
   }
-  const prompts = markdown.match(/^\d+\. \*\*UNCONFIRMED:\*\*/gm) || [];
+  const prompts = markdown.match(status === 'CONFIRMED' ? /^\d+\. [“„]/gm : /^\d+\. \*\*UNCONFIRMED:\*\*/gm) || [];
   if (prompts.length !== 3) errors.push(`Try this count is ${prompts.length}, expected 3`);
   const values = catalogueValues(markdown);
   for (const [field, limit] of Object.entries(CATALOGUE_LIMITS)) {
