@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Iceland vacation-accrual usage guide, English and Icelandic (#468): seniority steps, state-employee transfer exceptions (30-day transfer limit, 60-day total balance), hours and liability, employer cost, revaluation, year-start, opening balances and termination, with inline assistant examples. Staging only pending Gunnar's Iceland release go. No new object IDs.
+
 - Iceland payroll guide, English and Icelandic (Refs #430 AC7b, from merged Iceland #405 at Iceland main 11041fd): store each employee's payroll details in Employee Confidential Information, the 43 payroll confidential codes (23 payroll and 20 vacation-hour codes), the Payroll step of the setup wizard with one screenshot per language (awaiting Gunnar's sign-off), the assistant route for creating the codes with a tested prompt, the current limit that the assistant cannot store or read employee values, and who can see and change them. Staging only. No new object IDs.
 - Move Inventory, Warehouse, Manufacturing, Subcontracting and Quality Management example prompts inline in English and Icelandic, including missing assistant-step examples and overview examples (#474). No new object IDs.
 - Foundation and documentation guides, English and Icelandic: move example prompts inline beside their steps, remove duplicate bottom sections and retire 72 converted-page baseline entries (Refs #472). Correct the sample budget reference and link existing trial setup guidance. No new object IDs.

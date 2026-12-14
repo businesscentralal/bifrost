@@ -139,6 +139,9 @@ the payroll permission sets is refused when opening **Confidential Information**
 permission set to ask for. Troubleshooting table views, other extensions and configuration-package
 export can bypass this read protection. See [Payroll access](/iceland/usage/payroll-access/).
 
+For vacation entitlement, hours and liability, see
+[Accrue vacation hours and liability](/iceland/usage/vacation-accrual/).
+
 ## Preview a payslip {#preview-a-payslip}
 
 1. Tell your assistant the employee, month and calculation inputs, and request a preview without saving.
