@@ -9,7 +9,11 @@ Notaðu þessa yfirlitssíðu þegar leiðrétta þarf eindaga, lýsingu eða gr
 
 ## Viðskiptafærslur
 
-Bifröst vistar breytingar á þessum færslum á sama hátt og þegar færslum er breytt í Business Central. Breytingin breytir ekki bókaðri upphæð, reikningi eða bókunardagsetningu. Lestu færsluna aftur að lokinni breytingu: þótt beiðni takist er ekki víst að allir umbeðnir reitir hafi verið vistaðir. Business Central getur látið aðra reiti standa óbreytta eða hafnað gildum þeirra.
+Bifröst vistar breytingar á þessum færslum á sama hátt og þegar færslum er breytt í Business Central. Breytingin breytir ekki bókaðri upphæð, reikningi eða bókunardagsetningu. Lestu færsluna aftur að lokinni breytingu: þótt beiðni takist er ekki víst að allir umbeðnir reitir hafi verið vistaðir. Business Central getur látið aðra reiti standa óbreytta eða hafnað gildum þeirra. Frá Foundation 28.0.24 greinir aðstoðarmaðurinn frá umbeðnum reit sem Business Central vistaði ekki á bókaðri færslu og bendir á viðeigandi leiðréttingu. Fyrir víddir skaltu nota [víddaleiðréttingu í Bifröst Dimensions](/dimensions/usage/correct-dimensions/); fyrir upphæðir eða reikninga skaltu nota leiðréttingarfærslu, kreditreikning eða bakfærslu eftir því sem við á. Lestu færsluna áfram aftur þótt engin viðvörun birtist.
+
+:::tip[Dæmi um fyrirmæli]
+„Á bókuðu fjárhagsfærslunni sem ég vel skaltu breyta Kóði altækrar víddar 1 í ADM og sýna mér vistað gildi. Ef víddin var ekki vistuð skaltu útskýra hvernig á að leiðrétta hana með Bifröst Dimensions.“
+:::
 
 | Færsla | Það sem þarf að athuga |
 |---|---|
@@ -25,9 +29,17 @@ Meðan færslan er opin má breyta **Eindagi**, **Dagsetning greiðsluafsláttar
 
 Á opnum viðskiptamannafærslum má einnig breyta **Tilvísun notanda**, **Kenni umboðs með beinni skuldfærslu**. Reitirnir **Í bið**, **Lýsing**, **Flutt út í greiðsluskrá**, **Lofaður greiðsludagur**, **Ágreiningsstaða** hafa ekki þetta skilyrði um opna færslu. Samsvarandi reitir lánardrottnafærslu án skilyrðisins eru **Í bið**, **Lýsing**, **Flutt út í greiðsluskrá**, **Númer lánveitanda**, **Staða ágreinings**. Breyttu útflutningsmerkingum greiðslna aðeins sem hluta af greiðsluferlinu, eftir að hafa athugað hvað hefur verið flutt út.
 
+:::tip[Dæmi um fyrirmæli]
+„Settu opnu lánardrottnafærsluna fyrir GUIDE369-VINV í bið með gildinu REV í Í bið og sýndu mér niðurstöðuna.“
+:::
+
 Á lánardrottnafærslum eru **Greiðslutilvísun**, **Bankareikningur viðtakanda**, **Greiðslukóði** sjálfgefið lokaðir fyrir venjulegum breytingum í gegnum aðstoðarmann til að verjast því að greiðslum sé beint annað. Stjórnandi getur opnað viðeigandi reit fyrir tiltekinn notanda á síðunni **Yfirlit reitaaðgangs Bifröst**, eftir að hafa yfirfarið beiðnina. Að opna aðgang fellir ekki niður skilyrðið um opna færslu eða aðrar villuprófanir.
 
 Reitirnir **Kenni jöfnunar** og **Upphæð til jöfnunar** á viðskiptamanna- og lánardrottnafærslum eru sjálfgefið undanþegnir breytingaskrárvernd. Aðrar breytingar þurfa áfram að samræmast aðgangsstillingum fyrirtækisins. Ekki er hægt að breyta eindaga lokaðrar færslu með þessum hætti; athugaðu fyrst hvort leiðrétta þurfi jöfnun greiðslunnar. Ekki gera ráð fyrir að lokuð færsla hafi breyst þótt beiðninni sé lokið.
+
+:::tip[Dæmi um fyrirmæli]
+„Á lokuðu viðskiptamannafærslunni sem ég vel skaltu breyta eindaga í 15. janúar 2027. Ef Business Central hafnar því skaltu láta færsluna standa óbreytta og útskýra hvað ég þarf fyrst að yfirfara í jöfnun greiðslunnar.“
+:::
 
 ### Upplýsingar starfsmanna
 
@@ -49,7 +61,13 @@ Reitirnir **Kenni jöfnunar** og **Upphæð til jöfnunar** á viðskiptamanna- 
 | Þjónustureikningur | **Kóði greiðslumáta**, **Greiðslutilvísun**, **Bankareikningskóði fyrirtækisins** |
 | Þjónustuafhending | **Kóði afhendingarmáta**, **Flutningsaðilakóði** |
 
+Frá Foundation 28.0.24 greinir aðstoðarmaðurinn einnig frá umbeðnum reit sem Business Central vistaði ekki á bókuðu skjali. Leiðréttu víddir með [Bifröst Dimensions](/dimensions/usage/correct-dimensions/); leiðréttu upphæðir eða reikninga með leiðréttingarfærslu, kreditreikningi eða bakfærslu eftir því sem við á. Lestu bókaða skjalið aftur til að staðfesta vistuð gildi.
+
 Þessar uppfærslur skipta ekki út bókuðum línum, upphæðum, viðskiptamanni eða lánardrottni. Leiðréttu eða ógiltu reikning í viðeigandi [söluferli](sales-documents.md) eða [innkaupaferli](purchase-documents.md), með kreditreikningi eftir því sem við á. Uppfærsla greiðsluupplýsinga getur einnig uppfært tengda viðskiptafærslu; yfirfarðu bæði bókaða reikninginn og færsluna á eftir.
+
+:::tip[Dæmi um fyrirmæli]
+„Á bókaða sölureikningnum GUIDE369-SINV skaltu breyta Greiðslutilvísun í GUIDE369-REF og sýna mér vistaða tilvísun.“
+:::
 
 ## Aðrar bókaðar færslur og línur
 
@@ -64,11 +82,23 @@ Bifröst getur breytt tilteknum upplýsingum meðan skjal er í stöðunni **Bí
 | **Bíður samþykkis**: haus | Reitum sem halda **Upphæð með VSK** og **Reikn.færist á viðskm.** á söluskjali eða **Greiðist lánardr. nr.** á innkaupaskjali óbreyttum. | Afturkallaðu samþykktarbeiðnina áður en þú breytir upphæð eða viðskiptamanni/lánardrottni; yfirfarðu síðan og óskaðu aftur eftir samþykki. |
 | **Bíður samþykkis**: lína | Reitum sem halda bæði **Línuupphæð** og **Upphæð með VSK** óbreyttum. Þetta getur náð til **Lýsing**, vídda, dagsetninga eða annars fjárhagsreiknings í **Nr.** | Haltu samþykktum gildum óbreyttum eða afturkallaðu beiðnina áður en þeim er breytt. |
 | **Útgefið**: haus og línur | Sömu skilyrði um upphæð og viðskiptamann/lánardrottin gilda. Á línu þurfa **Nr.**, **Magn**, **Ein.verð** á söluskjali eða **Innk.verð** á innkaupaskjali, **Línuafsl.%**, **Afsl.upphæð línu** og **Mælieiningarkóði** einnig að vera óbreytt. | Enduropnaðu skjalið áður en þú breytir þessum viðskiptaupplýsingum og yfirfarðu það síðan aftur. |
-| Bæta við línu | Aðeins þegar staða skjalsins er **Opið**. | Afturkallaðu samþykktarbeiðnina eða enduropnaðu útgefna skjalið áður en línu er bætt við. |
+| Bæta við línu | Aðeins þegar staða skjalsins er **Opið**. Frá Foundation 28.0.24 hafnar aðstoðarmaðurinn nýrri línu á skjali í samþykktarferli eða útgefnu skjali áður en nokkuð er vistað. | Afturkallaðu samþykktarbeiðnina eða enduropnaðu útgefna skjalið áður en línu er bætt við. |
 | Gefa út skjal með opna samþykktarbeiðni | Ljúktu samþykktarferlinu. Síðasta samþykki gefur skjalið út þar sem samþykktarferlið gerir ráð fyrir því. | Ekki reyna að gefa skjalið út fram hjá opinni beiðni. |
 | Enduropna skjal með opna samþykktarbeiðni | Afturkallaðu beiðnina fyrst. Höfnun enduropnar einnig skjal í samþykktarbeiðni Bifröst utan hefðbundins verkflæðis. Skjal sem bíður samþykkis en hefur enga opna beiðni má enduropna beint. | Fylgdu [samþykktarferli skjala](document-approvals.md); hefðbundið verkflæði sér sjálft um framhaldið. |
 
 Þegar breytingu er hafnað er hún ekki vistuð. Lestu ástæðuna og endurnýjaðu skjalið áður en þú velur næsta skref. Þegar Bifröst Projects er uppsett er verktengingum innkaupalína viðhaldið í gegnum [verkinnkaupaferlið](/projects/usage/projects-and-planning/), en ekki með venjulegri reitabreytingu.
+
+:::tip[Dæmi um fyrirmæli]
+„Á innkaupareikningnum fyrir Guide Test Vendor sem ég vel skaltu breyta Lýsing í fyrstu línu í Þjónusta samkvæmt samningi. Haltu reikningnum í samþykktarferli og upphæðum óbreyttum. Sýndu vistaða lýsingu.“
+:::
+
+:::tip[Dæmi um fyrirmæli]
+„Á sama innkaupareikningi í samþykktarferli skaltu breyta Innk.verð í fyrstu línu úr 100 í 110. Ef samþykktarferlið kemur í veg fyrir það skaltu láta reikninginn standa óbreyttan og útskýra hvað ég þarf að gera áður en upphæðinni er breytt.“
+:::
+
+:::tip[Dæmi um fyrirmæli]
+„Á innkaupareikningnum í samþykktarferli sem ég vel skaltu bæta við fjárhagsreikningslínu með reikningi 6110, magni 1 og innkaupsverði 100. Ef samþykktarferlið kemur í veg fyrir það skaltu láta reikninginn standa óbreyttan og útskýra hvað ég þarf að gera áður en línunni er bætt við.“
+:::
 
 ## Reitaaðgangur og grunnstillingar fyrirtækis
 
@@ -93,19 +123,12 @@ Ferli hvers forrits sér um stöðu-, bókunar- og tengireiti þess. Notaðu lei
 
 1. Veldu færsluna eða skjalið og athugaðu númer, stöðu og núverandi gildi. Athugaðu hvort færsla sé opin; fyrir samþykki skaltu athuga hvort beiðni sé enn opin.
 2. Segðu aðstoðarmanninum hvaða færslu og reit á að breyta og gefðu nýja gildið. Haltu bókhaldsleiðréttingum aðskildum frá breytingum á lýsingum eða greiðsluupplýsingum.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Á opna viðskiptamannareikningnum GUIDE369-CINV skaltu breyta Eindagi í 15. janúar 2027 og sýna mér vistaðan eindaga.“
+   :::
+
 3. Endurnýjaðu síðuna í Business Central og lestu vistað gildi. Yfirfarðu tengdar viðskiptafærslur eftir því sem við á. Ef niðurstaðan inniheldur viðvörun eða höfnun skaltu fylgja leiðbeiningunum áður en þú reynir aftur.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-Notaðu þínar eigin valdar færslur í stað þessara tilbúnu tilvísana. Innkaupadæmin vísa til sama reiknings og sömu línu.
-
-- **Gerðu breytingu og staðfestu hana (eindagi viðskiptamanns):** „Á opna viðskiptamannareikningnum GUIDE369-CINV skaltu breyta Eindagi í 15. janúar 2027 og sýna mér vistaðan eindaga.“
-- **Gerðu breytingu og staðfestu hana (lánardrottnafærsla í bið):** „Settu opnu lánardrottnafærsluna fyrir GUIDE369-VINV í bið með gildinu REV í Í bið og sýndu mér niðurstöðuna.“
-- **Gerðu breytingu og staðfestu hana (lýsing í samþykktarferli):** „Á innkaupareikningnum fyrir Guide Test Vendor sem ég vel skaltu breyta Lýsing í fyrstu línu í Þjónusta samkvæmt samningi. Haltu reikningnum í samþykktarferli og upphæðum óbreyttum. Sýndu vistaða lýsingu.“
-- **Gerðu breytingu og staðfestu hana (upphæð hafnað):** „Á sama innkaupareikningi í samþykktarferli skaltu breyta Innk.verð í fyrstu línu úr 100 í 110. Ef samþykktarferlið kemur í veg fyrir það skaltu láta reikninginn standa óbreyttan og útskýra hvað ég þarf að gera áður en upphæðinni er breytt.“
-- **Gerðu breytingu og staðfestu hana (greiðslutilvísun bókaðs reiknings):** „Á bókaða sölureikningnum GUIDE369-SINV skaltu breyta Greiðslutilvísun í GUIDE369-REF og sýna mér vistaða tilvísun.“
-
-Í dæminu um upphæð er breytingunni hafnað meðan reikningurinn er í samþykktarferli. Afturkallaðu samþykktarbeiðnina, yfirfarðu nýju upphæðina og sendu nýja samþykktarbeiðni áður en haldið er áfram; fyrra samþykki gildir ekki sem samþykki fyrir nýrri upphæð.
 
 ## Næsta skref
 

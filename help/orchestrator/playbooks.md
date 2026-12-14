@@ -5,7 +5,7 @@ sidebar_label: "Bifrost Playbooks"
 sidebar_position: 9
 ---
 
-Open **Bifröst > Related > Bifrost Orchestrator Setup** to configure Orchestrator. The action follows **Bifrost Setup**. **Bifrost Playbooks** and **Tools** follow it; Tools contains **Playbook Execution Log**, **Table Data**, **Table Data Worksheet**, **Copy Tables Mapping** and **Copy Plans**. **Bifrost Setup > Apps** retains the setup entry; playbooks and tools are now on **Bifröst**.
+Open **Bifröst > Related > Bifrost Orchestrator Setup** to configure Orchestrator. The action follows **Bifrost Setup**. **Bifrost Playbooks** and **Tools** follow it; Tools contains **Playbook Execution Log**, **Table Data**, **Table Data Worksheet**, **Copy Tables Mapping**. **Bifrost Setup > Apps** retains the setup entry; playbooks and tools are now on **Bifröst**.
 
 A **playbook** is a routine that Bifrost Orchestrator runs step by step. Each step either calls a Bifröst
 operation in Business Central or transforms data locally. The result of a step can fill in the input
@@ -32,3 +32,5 @@ To prepare data in a **Transform** step, add mappings in [Transform Fields](/hel
 | Action | Description |
 | --- | --- |
 | **Execution Log** | Opens the [Playbook Execution Log](/help/orchestrator/playbook-instances/) filtered to the selected playbook. |
+
+Copy Plan is retired. Its navigation and playbook generator are removed; existing data stays and its old actions do nothing. Use [Copy Table Mapping for legacy take-over](/orchestrator/usage/table-data/#take-over-legacy-data).

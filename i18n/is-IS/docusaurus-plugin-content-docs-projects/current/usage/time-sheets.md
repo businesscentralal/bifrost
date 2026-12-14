@@ -11,6 +11,12 @@ sidebar_position: 2
 2. Athugaðu að hver notandi hafi réttindi fyrir sinn þátt: skráningu, samþykkt eða bókun. Eigandi og samþykkjandi þurfa að vera sitt hvor aðilinn þegar samþykkt fer fram í gegnum aðstoðarmann.
 3. Athugaðu rofann **Tímaskýrslur** í [Uppsetningu verkefna](/help/projects/projects/). Virkjaðu einnig **Notkun á tímaskýrslum** ef skrá á vörur eða aðra forðanotkun.
 
+## Lestur tímaskýrslna
+
+Almennar gagnalestraraðgerðir geta sjálfgefið ekki lesið núverandi tímaskýrslur eða tímaskýrslur í safni, línur þeirra, daglegar upplýsingar, athugasemdir eða bókunarfærslur. Tímaskýrsluaðgerðirnar eru áfram tiltækar: eigandi les eigin skýrslur og skráður samþykkjandi les skýrslurnar sem bíða ákvörðunar hans, með réttindum fyrir það hlutverk. Höfnun á almennum lestri er ekki ástæða til að velja forða annars aðila.
+
+Ef almennur gagnalesari hefur réttmæta þörf getur kerfisstjóri opnað [Reitaaðganga Bifröst](/help/foundation/bifrost-field-accesses/), valið notandann og bætt við línu fyrir viðeigandi tímaskýrslutöflu, alla reiti hennar, með **Tegund takmarkana = Engin**. Línan þarf að ná til allrar töflunnar; opnun á einum reit opnar ekki töfluna aftur. Undanþágan gildir fyrir þann notanda og krefst áfram réttinda í Business Central. Hún leyfir ekki venjulegar breytingar á vörðum tímaskýrslureitum. Regla fyrir allar töflur veitir víðtækari undanþágu, svo takmarkaðu hana við nauðsynlega töflu.
+
 ## Stofna og fylla út tímaskýrslu
 
 1. Stofnaðu tímaskýrslu fyrir forðann og vikuna með aðgerðinni **Stofna tímaskýrslur** eða aðstoðarmanninum. Kerfisstjóri getur stofnað skýrslur fyrir forða og tímabil sem hann hefur umsjón með.

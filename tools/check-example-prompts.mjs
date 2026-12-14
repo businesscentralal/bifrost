@@ -1,17 +1,20 @@
 #!/usr/bin/env node
 /**
- * Fails when a usage guide has a "Tell your assistant…" / "Ask the assistant…" step without a matching
- * labelled prompt under "Example prompts", in en-US or is-IS (rule and matching: tools/lib/example-prompts.mjs).
+ * Fails when a usage guide has a "Tell your assistant…" / "Ask the assistant…" step without an inline example
+ * prompt callout (`:::tip[Example prompt]` / `:::tip[Dæmi um fyrirmæli]`) under it, or a bottom "Example
+ * prompts" section whose prompts are not also inline, in en-US or is-IS (rule and matching: tools/lib/example-prompts.mjs).
  *
  * Usage guides are every page of an app's docs instance except its listing, user scenarios and release
- * notes. Gaps that existed when the rule came in (10.12.2026) are listed in
- * tools/example-prompts-baseline.json and are being filled by worker issues. The check fails on a new
+ * notes. Gaps that existed when the inline rule came in (13.12.2026) are listed in
+ * tools/example-prompts-baseline.json (one list: steps without an inline prompt per section, and a
+ * "(bottom-only prompts)" count per page) and are being filled by worker issues. The check fails on a new
  * gap, on a page with more gaps than its baseline entry, and on a baseline entry that is now (partly)
  * filled, so the list only shrinks: remove or lower the entry in the same pull request. It also fails
  * when the baseline gains an entry or raises an allowance compared with the base branch copy.
  *
  *   npm run check:example-prompts
- *   node tools/check-example-prompts.mjs --list       print every current gap
+ *   node tools/check-example-prompts.mjs --list              print every current gap (page, section, line, kind)
+ *   node tools/check-example-prompts.mjs --write-baseline    write today's gaps to the baseline
  */
 import {execFileSync} from 'node:child_process';
 import {existsSync, readFileSync, readdirSync, realpathSync, statSync, writeFileSync} from 'node:fs';
@@ -20,6 +23,13 @@ import {fileURLToPath} from 'node:url';
 import {baselineGrowthViolations, findGaps} from './lib/example-prompts.mjs';
 
 const BASELINE = 'tools/example-prompts-baseline.json';
+// Marker in the baseline file for the rule it was written under. A base copy without it is the old
+// label-matching list: its keys are folded into this one, so it is not a previous list to grow from.
+const RULE_KEY = '_rule';
+const RULE = 'inline-callout-2026-12-13';
+const STEP_KIND = 'step without inline prompt';
+const BOTTOM_KIND = 'bottom-only prompt';
+const BOTTOM_SECTION = '(bottom-only prompts)';
 const NOT_GUIDES = new Set(['listing.md', 'user-scenarios.md', 'release-notes.md']);
 
 function appIds() {
@@ -47,8 +57,18 @@ export function currentGaps() {
     for (const [locale, root] of roots) {
       for (const file of markdownFiles(root)) {
         const path = relative('.', file).replace(/\\/g, '/');
-        for (const gap of findGaps(readFileSync(file, 'utf8'), locale)) {
-          gaps[`${locale} | ${path} | ${gap.heading}`] = {missing: gap.steps - gap.prompts, lines: gap.lines};
+        const {stepGaps, bottomOnly} = findGaps(readFileSync(file, 'utf8'), locale);
+        for (const gap of stepGaps) {
+          gaps[`${locale} | ${path} | ${gap.heading}`] = {missing: gap.missing, lines: gap.lines, kind: STEP_KIND, section: gap.heading};
+        }
+        if (bottomOnly.length) {
+          gaps[`${locale} | ${path} | ${BOTTOM_SECTION}`] = {
+            missing: bottomOnly.length,
+            lines: bottomOnly.map((entry) => entry.line),
+            kind: BOTTOM_KIND,
+            section: 'Example prompts',
+            texts: bottomOnly.map((entry) => entry.text),
+          };
         }
       }
     }
@@ -68,13 +88,13 @@ function refExists(ref) {
 /** Base branch for the shrink-only check. EXAMPLE_PROMPTS_BASE_REF overrides discovery. */
 export function resolveBaselineBaseRef() {
   if (process.env.EXAMPLE_PROMPTS_BASE_REF) return process.env.EXAMPLE_PROMPTS_BASE_REF;
-  const name = process.env.GITHUB_BASE_REF;
-  const candidates = [];
-  if (name) candidates.push(`origin/${name}`, name);
-  candidates.push('origin/staging', 'staging');
-  for (const ref of candidates) if (refExists(ref)) return ref;
+  const isPullRequest = Boolean(process.env.GITHUB_BASE_REF) || process.env.GITHUB_EVENT_NAME === 'pull_request';
+  const name = isPullRequest ? process.env.GITHUB_BASE_REF : process.env.GITHUB_REF_NAME;
+  if (name) {
+    for (const ref of [`origin/${name}`, name]) if (refExists(ref)) return ref;
+  }
   // actions/checkout on pull_request leaves HEAD as the merge commit; parent 1 is the base tip.
-  if (process.env.GITHUB_EVENT_NAME === 'pull_request') {
+  if (isPullRequest) {
     try {
       const line = execFileSync('git', ['rev-list', '--parents', '-n', '1', 'HEAD'], {
         encoding: 'utf8',
@@ -86,13 +106,24 @@ export function resolveBaselineBaseRef() {
       /* not a merge checkout */
     }
   }
+  if (!isPullRequest && !name && process.env.GITHUB_ACTIONS !== 'true') {
+    try {
+      const upstream = execFileSync('git', ['rev-parse', '--abbrev-ref', '--symbolic-full-name', '@{upstream}'], {
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'pipe'],
+      }).trim();
+      if (refExists(upstream)) return upstream;
+    } catch {
+      /* no local upstream */
+    }
+  }
   return null;
 }
 
 /**
  * Read the base branch's baseline. status `absent` means the commit exists and the file does not
- * (the initial snapshot). status `unreadable` means the revision could not be read; callers compare
- * with nothing rather than pass silently.
+ * (the initial snapshot). status `unreadable` means the revision could not be read; CI fails
+ * explicitly, while local checks compare with nothing rather than pass silently.
  */
 export function loadBaseBaseline(ref = resolveBaselineBaseRef()) {
   if (!ref || !refExists(ref)) {
@@ -114,25 +145,36 @@ export function loadBaseBaseline(ref = resolveBaselineBaseRef()) {
   }
 }
 
+function promptSnippet(text) {
+  const flat = `${text}`.replace(/\s+/g, ' ').trim();
+  return flat.length > 160 ? `${flat.slice(0, 157)}...` : flat;
+}
+
 function main() {
   const gaps = currentGaps();
   if (process.argv.includes('--list')) {
-    for (const [key, {missing, lines}] of Object.entries(gaps)) console.log(`${key} | missing ${missing} (lines ${lines.join(', ')})`);
+    for (const [key, {lines, kind, section, texts}] of Object.entries(gaps)) {
+      const [locale, path] = key.split(' | ');
+      lines.forEach((line, index) => console.log(`${locale} | ${path} | ${section} | line ${line} | ${kind}${texts?.[index] ? ` | ${promptSnippet(texts[index])}` : ''}`));
+    }
     return;
   }
   if (process.argv.includes('--write-baseline')) {
-    const out = Object.fromEntries(Object.entries(gaps).map(([key, {missing}]) => [key, missing]));
+    const out = {[RULE_KEY]: RULE, ...Object.fromEntries(Object.entries(gaps).map(([key, {missing}]) => [key, missing]))};
     writeFileSync(BASELINE, `${JSON.stringify(out, null, 2)}\n`);
-    console.log(`Wrote ${Object.keys(out).length} entries to ${BASELINE}.`);
+    console.log(`Wrote ${Object.keys(out).length - 1} entries to ${BASELINE}.`);
     return;
   }
 
-  const baseline = existsSync(BASELINE) ? JSON.parse(readFileSync(BASELINE, 'utf8')) : {};
+  const {[RULE_KEY]: rule, ...baseline} = existsSync(BASELINE) ? JSON.parse(readFileSync(BASELINE, 'utf8')) : {};
   const errors = [];
-  for (const [key, {missing, lines}] of Object.entries(gaps)) {
+  if (existsSync(BASELINE) && rule !== RULE) errors.push(`${BASELINE}: missing "${RULE_KEY}": "${RULE}". Regenerate with --write-baseline.`);
+  for (const [key, {missing, lines, kind, texts}] of Object.entries(gaps)) {
     const allowed = baseline[key] ?? 0;
     if (missing > allowed) {
-      errors.push(`${key}: ${missing} assistant step(s) without a matching example prompt (lines ${lines.join(', ')}). Add a prompt under "Example prompts" whose bold label contains the section heading.`);
+      errors.push(kind === BOTTOM_KIND
+        ? `${key}: ${missing} prompt(s) under "Example prompts" are not also inline (lines ${lines.join(', ')}: ${texts.map(promptSnippet).join(' || ')}). Put each prompt in a :::tip[Example prompt] callout under its step.`
+        : `${key}: ${missing} assistant step(s) without an inline example prompt (lines ${lines.join(', ')}). Add a :::tip[Example prompt] callout (is-IS: :::tip[Dæmi um fyrirmæli]) after each step, inside its section.`);
     }
   }
   for (const [key, allowed] of Object.entries(baseline)) {
@@ -141,11 +183,22 @@ function main() {
       errors.push(`${key}: baseline allows ${allowed} gap(s) but ${missing} remain. Lower or remove the entry in ${BASELINE}.`);
     }
   }
-  const baseLoad = loadBaseBaseline();
+  let baseLoad = loadBaseBaseline();
+  if (baseLoad.status === 'ok' && baseLoad.baseline[RULE_KEY] !== RULE) {
+    baseLoad = {status: 'absent', ref: baseLoad.ref, baseline: {}, detail: 'base copy was written under the previous label-matching rule'};
+  } else if (baseLoad.status === 'ok') {
+    const {[RULE_KEY]: ignored, ...entries} = baseLoad.baseline;
+    baseLoad = {...baseLoad, baseline: entries};
+  }
   if (baseLoad.status === 'absent') {
-    console.log(`check-example-prompts: no ${BASELINE} on ${baseLoad.ref}. Comparing with nothing: this is the initial baseline, not a gain against a previous list.`);
+    console.log(`check-example-prompts: ${baseLoad.ref}:${BASELINE} is absent or from the previous label-matching rule. Comparing with nothing: this is the initial inline-rule baseline, not a gain against a previous list.`);
   } else if (baseLoad.status === 'unreadable') {
-    console.log(`check-example-prompts: base copy cannot be read (${baseLoad.ref}: ${baseLoad.detail}). Comparing with nothing.`);
+    const detail = `base copy cannot be read (${baseLoad.ref}: ${baseLoad.detail})`;
+    if (process.env.GITHUB_ACTIONS === 'true') {
+      errors.push(`${detail}. Set EXAMPLE_PROMPTS_BASE_REF or fetch the branch being built or targeted.`);
+    } else {
+      console.log(`check-example-prompts: ${detail}. Comparing with nothing.`);
+    }
   } else {
     console.log(`check-example-prompts: baseline compared with ${baseLoad.ref}:${BASELINE} (${Object.keys(baseLoad.baseline).length} prior entries).`);
   }

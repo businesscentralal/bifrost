@@ -3,6 +3,8 @@ id: session-source-approval
 title: "Samþykkja uppruna setu"
 ---
 
+Fylgdu [Samþykktu setu aðstoðarmannsins](/foundation/session-approval/) fyrir skref, heimildir og úrlausn vandamála.
+
 **Samþykkja uppruna setu** biður þig um að samþykkja uppruna skilaboða - til dæmis
 gervigreindaraðstoðarmann eða samþættingu - áður en hann má senda Bifröst-skilaboð sem notandinn þinn.
 Þegar notandauppsetningin þín krefst samþykkis er skilaboðum frá uppruna sem þú hefur ekki samþykkt

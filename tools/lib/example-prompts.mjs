@@ -1,17 +1,20 @@
 /**
- * Rule (Gunnar, 10.12.2026; bifrost-support DOCUMENTATION-RULES.md): every step in a usage guide that
- * tells the reader to ask the assistant ("Tell your assistant…", "Ask the assistant…") has a matching
- * prompt under "Example prompts". The prompt's bold label names the step: it contains the heading of
- * the section the step is in, so a reader can match them.
+ * Rule (Gunnar, 13.12.2026; bifrost-support DOCUMENTATION-RULES.md, supersedes the 10.12.2026 bottom-list rule):
+ * every step in a usage guide that tells the reader to ask the assistant ("Tell your assistant…",
+ * "Ask the assistant…") is followed, inline, by an example prompt in a callout:
  *
  *   ## Request approval
  *   2. Tell your assistant which document needs approval and who should approve it.
- *   …
- *   ## Example prompts
- *   - **Request approval:** “Send invoice W8A299-REQ to W8A299-A for approval by 15 January.”
  *
- * A section with two such steps needs two prompts whose labels contain its heading, for example
- * "Request approval (selected lines)". Same rule in is-IS, with the Icelandic heading in the label.
+ *      :::tip[Example prompt]
+ *      Send invoice W8A299-REQ to W8A299-A for approval by 15 January.
+ *      :::
+ *
+ * The callout title is "Example prompt" (en-US) or "Dæmi um fyrirmæli" (is-IS). It must come after the step,
+ * inside the step's section (before the next assistant step and before the next heading of the same or a
+ * higher level), may be indented inside the list item, and must contain text. Two steps in a section need
+ * two callouts. A bottom "Example prompts" section may stay as a recap, but every prompt in it must also
+ * appear inline; a prompt that exists only at the bottom is a gap.
  */
 
 /** A numbered step that tells the reader to make a request of the assistant. */
@@ -20,7 +23,8 @@ export const STEP_PATTERNS = {
   'is-IS': /^\s*\d+[.)]\s+(?:\*\*)?(?:segðu|segið|biddu|biðjið|spyrðu|spyrjið|gefðu|gefið|láttu|látið)\s+aðstoð/i,
 };
 
-const HEADING = /^(#{2,6})\s+(.*?)\s*$/;
+const HEADING = /^ {0,3}(#{1,6})(?:[ \t]+(.*?))?[ \t]*$/;
+const SETEXT = /^ {0,3}(=+|-+)[ \t]*$/;
 const ANCHOR = /\s*\{#([^}]+)\}\s*$/;
 
 /** Plain heading text: no {#anchor}, no markdown emphasis, code or links. */
@@ -131,20 +135,67 @@ function promptContinuation(line, item) {
   return 'keep';
 }
 
+/** Inline callout titles: `:::tip[Example prompt]` (en-US), `:::tip[Dæmi um fyrirmæli]` (is-IS). */
+export const CALLOUT_TITLES = {'en-US': 'example prompt', 'is-IS': 'dæmi um fyrirmæli'};
+const CALLOUT_OPEN = /^\s*:::+\s*tip\s*\[([^\]]*)\]\s*$/i;
+const CALLOUT_CLOSE = /^\s*:::+\s*$/;
+
+/** Prompt text for comparison: no quotes, blockquote marks, emphasis or punctuation; lower case. */
+export function promptKey(value) {
+  return value
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/(^|\s)>+/g, ' ')
+    .replace(/[*`“”"'‘’„‟«»!?()[\]]/g, ' ')
+    // . , : ; _ and dashes are content between letters or digits (invoice ZZT482-12.34, ZZT482_12, ZZT482--12): a whole run
+    // between two letters/digits is kept as written; elsewhere (emphasis underscores, trailing full stop, dash bullets) it is punctuation
+    .replace(/[.,:;_–—-]+/gu, (run, offset, whole) =>
+      /[\p{L}\p{N}]/u.test(whole[offset - 1] ?? '') && /[\p{L}\p{N}]/u.test(whole[offset + run.length] ?? '') ? run : ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+}
+
+/**
+ * Reads one page. Returns
+ *   steps:   [{heading, level, line, text, filled}]  assistant steps; `filled` when an inline callout covers it
+ *   callouts:[{line, text}]                          inline example-prompt callouts that carry prompt text
+ *   bottom:  [{label, text, line}]                   prompts (list items) under the bottom Example prompts section
+ */
 export function parseGuide(source, locale) {
   const pattern = STEP_PATTERNS[locale];
   if (!pattern) throw new Error(`Unknown locale ${locale}`);
   const lines = source.split(/\r?\n/);
   const steps = [];
-  const labels = [];
+  const callouts = [];
+  const bottom = [];
   let heading = title(source);
+  let level = 1;
   let inFence = false;
+  let previous = null; // the previous line when it is plain paragraph text (a setext heading candidate)
   let promptsLevel = 0;
   let current = null;
+  let open = null; // the step still waiting for its inline callout
+  let callout = null; // {line, parts, matches} while inside a callout
   let inFrontMatter = lines[0] === '---';
+  const finishCallout = () => {
+    const text = callout.parts.join(' ').trim();
+    if (callout.matches && hasPromptText(text)) {
+      callouts.push({line: callout.line, text});
+      if (open) {
+        open.filled = true;
+        open = null;
+      }
+    }
+    callout = null;
+  };
   lines.forEach((line, index) => {
     if (inFrontMatter) {
       if (index > 0 && line === '---') inFrontMatter = false;
+      return;
+    }
+    if (callout) {
+      if (CALLOUT_CLOSE.test(line)) finishCallout();
+      else callout.parts.push(line);
       return;
     }
     if (/^\s*(```|~~~)/.test(line)) {
@@ -152,29 +203,43 @@ export function parseGuide(source, locale) {
       return;
     }
     if (inFence) return;
-    const h = line.match(HEADING);
+    // ATX heading (up to three spaces of indent) or setext heading (paragraph line + === / --- underline)
+    let h = line.match(HEADING);
+    let headingLevel = h ? h[1].length : 0;
+    let headingText = h ? (h[2] ?? '') : '';
+    const underline = !h && previous !== null ? line.match(SETEXT) : null;
+    if (underline) {
+      h = [line];
+      headingLevel = underline[1][0] === '=' ? 1 : 2;
+      headingText = previous.trim();
+    }
+    previous = line.trim() && !h && !CALLOUT_OPEN.test(line) && !CALLOUT_CLOSE.test(line) && !listItemBounds(line) ? line : null;
     if (h) {
-      const level = h[1].length;
       current = null;
-      if (promptsLevel && level <= promptsLevel) promptsLevel = 0;
-      if (isExamplePromptsHeading(h[2])) {
-        promptsLevel = level;
+      if (open && headingLevel <= open.level) open = null;
+      if (promptsLevel && headingLevel <= promptsLevel) promptsLevel = 0;
+      if (isExamplePromptsHeading(headingText)) {
+        promptsLevel = headingLevel;
       } else if (!promptsLevel) {
-        heading = plainText(h[2]);
+        heading = plainText(headingText);
+        level = headingLevel;
       }
       return;
     }
     if (promptsLevel) {
-      const label = line.match(/^([ \t]*)[-*+]\s+\*\*(.+?)\*\*(.*)$/);
-      if (label) {
-        const bounds = listItemBounds(line);
+      const bounds = listItemBounds(line);
+      if (bounds && !(current && bounds.markerColumn >= current.contentColumn)) {
+        // Every list item is a prompt; an optional bold label ("**Request approval:**") is not part of its text.
+        const rest = line.slice(bounds.contentColumn > line.length ? line.length : line.search(/\S/)).replace(/^(?:[-*+]|\d{1,9}[.)])\s*/, '');
+        const label = rest.match(/^\*\*(.+?)\*\*(.*)$/);
         current = {
-          label: plainText(label[2].replace(/:\s*$/, '')),
-          body: label[3],
-          contentColumn: bounds ? bounds.contentColumn : label[1].length + 2,
+          label: label ? plainText(label[1].replace(/:\s*$/, '')) : '',
+          body: label ? label[2] : rest,
+          line: index + 1,
+          contentColumn: bounds.contentColumn,
           pendingBlank: false,
         };
-        labels.push(current);
+        bottom.push(current);
       } else if (current) {
         const decision = promptContinuation(line, current);
         if (decision === 'blank') current.pendingBlank = true;
@@ -186,34 +251,48 @@ export function parseGuide(source, locale) {
       }
       return;
     }
-    if (pattern.test(line)) steps.push({heading, line: index + 1, text: line.trim()});
+    const opening = line.match(CALLOUT_OPEN);
+    if (opening) {
+      callout = {line: index + 1, parts: [], matches: opening[1].trim().toLowerCase() === CALLOUT_TITLES[locale]};
+      return;
+    }
+    if (pattern.test(line)) {
+      // The next assistant step ends the previous step's reach.
+      open = {heading, level, line: index + 1, text: line.trim(), filled: false};
+      steps.push(open);
+    }
   });
-  // A labelled entry is a prompt only when text follows the label inside that
-  // item (same bullet, a lazy paragraph, or a continuation indented to the
-  // content column). A bare label is not one.
-  return {steps, labels: labels.filter((entry) => hasPromptText(entry.body)).map((entry) => entry.label)};
+  if (callout) finishCallout();
+  // An entry is a prompt only when text follows its label inside that item.
+  return {
+    steps,
+    callouts,
+    bottom: bottom
+      .filter((entry) => hasPromptText(entry.body))
+      .map((entry) => ({label: entry.label, text: entry.body.trim(), line: entry.line})),
+  };
 }
 
 /**
- * The sections of a page whose assistant steps lack a matching prompt.
- * Returns [{heading, steps, prompts, lines}] with steps > prompts.
+ * The gaps of one page:
+ *   stepGaps:   [{heading, missing, lines}]  assistant steps without an inline callout, per section
+ *   bottomOnly: [{label, text, line}]        bottom Example prompts entries that no inline callout repeats
  */
 export function findGaps(source, locale) {
-  const {steps, labels} = parseGuide(source, locale);
+  const {steps, callouts, bottom} = parseGuide(source, locale);
   const bySection = new Map();
-  for (const step of steps) {
-    const entry = bySection.get(step.heading) ?? {heading: step.heading, steps: 0, lines: []};
-    entry.steps += 1;
+  for (const step of steps.filter((entry) => !entry.filled)) {
+    const entry = bySection.get(step.heading) ?? {heading: step.heading, missing: 0, lines: []};
+    entry.missing += 1;
     entry.lines.push(step.line);
     bySection.set(step.heading, entry);
   }
-  const gaps = [];
-  for (const entry of bySection.values()) {
-    const wanted = normalize(entry.heading);
-    const prompts = labels.filter((label) => wanted && normalize(label).includes(wanted)).length;
-    if (prompts < entry.steps) gaps.push({...entry, prompts});
-  }
-  return gaps;
+  const inline = callouts.map((entry) => promptKey(entry.text));
+  const bottomOnly = bottom.filter((entry) => {
+    const key = promptKey(entry.text);
+    return !key || !inline.includes(key);
+  });
+  return {stepGaps: [...bySection.values()], bottomOnly};
 }
 
 /**

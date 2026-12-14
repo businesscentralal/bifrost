@@ -7,6 +7,10 @@ This guide is for administrators connecting an approved external database. When 
 
 Use **Search** (Alt+Q) to open the pages named below. You can also open **Bifrost ODBC Setup** from the **Bifröst** page to reach **ODBC Sources**.
 
+## Example prompts {#example-prompts}
+
+Type these to your assistant once ODBC is set up. **GUIDE-STOCK** is an invented source code for approved demonstration data. Replace it with your administrator's source code. For the last prompt, also choose the demonstration company and item table confirmed by the preceding step. Never put a connection string or key in a prompt.
+
 ## Sources {#sources}
 
 A source is a saved connection in Business Central to an approved external database. Its **Code** and **Description** tell users which database to choose. The administrator selects the connection route, limits the reads and can block the source without deleting its setup. Open **ODBC Sources** to compare sources, then open a source card to maintain its settings.
@@ -25,6 +29,12 @@ A source is a saved connection in Business Central to an approved external datab
 The row cap applies before the result is delivered. Even a few rows can need a temporary file if their contents are large. Conversely, many short rows can fit directly in the answer. The optional **Blob container** handles transfers to and from the agent; it is separate from temporary results held in Business Central. See [Read data from a source](read-data.md) for retrieving results and checking whether a result is complete.
 
 1. Ask the assistant whether the approved source is read-only or blocked before using it.
+
+   :::tip[Example prompt]
+
+   "For source GUIDE-STOCK, tell me whether it is read-only or blocked."
+
+   :::
 
 ## Prepare Azure Relay {#prepare-azure-relay}
 
@@ -95,9 +105,37 @@ The illustrations use synthetic setup records. The source is blocked, no working
 1. When configuration is ready, clear **Blocked** and choose **Validate setup** on the source card.
 2. Resolve the first missing or invalid setting reported, then repeat. Validation checks the saved source, relay connection and required credentials, including the selected container's credential. It does not contact Azure or open a database connection. A successful validation is not a successful connection test.
 3. Ask the assistant to test the selected source connection and report the database system and driver that answered.
+
+   :::tip[Example prompt]
+
+   "Test the connection to source GUIDE-STOCK and tell me which database system and driver answered."
+
+   :::
+
 4. Ask the assistant to describe the database information from that test. Review **Database detection** on the source card using the table below.
+
+   :::tip[Example prompt]
+
+   "For source GUIDE-STOCK, summarize the database information saved by the connection test: database kind, platform version, database role, text sorting and character set, detection time and companies. Say when a value is unknown."
+
+   :::
+
 5. Ask the assistant to list the tables and columns in the approved source before choosing what to read.
+
+   :::tip[Example prompt]
+
+   "Show me the tables and columns in source GUIDE-STOCK so I can choose the approved demonstration company's item table. Do not read its rows yet."
+
+   :::
+
 6. Ask the assistant for no more than two item numbers from the approved demonstration data, and whether more rows may match. Check the columns and any indication that the result is incomplete.
+
+   :::tip[Example prompt]
+
+   "From the demonstration company's item table we just identified in source GUIDE-STOCK, read no more than two item numbers, ordered by item number. Tell me whether more matching rows may exist."
+
+   :::
+
 7. Remove temporary files created for the test. If access fails, follow [Read data and troubleshooting](read-data.md).
 
 ### Database detection {#database-detection}
@@ -118,13 +156,3 @@ The source card shows information saved by the last connection test or database 
 Block the source during maintenance. Have the administrator coordinate credential changes on both sides, then validate and test before restoring access.
 
 Next: [Read data from a source](read-data.md).
-
-## Example prompts {#example-prompts}
-
-Type these to your assistant once ODBC is set up. **GUIDE-STOCK** is an invented source code for approved demonstration data. Replace it with your administrator's source code. For the last prompt, also choose the demonstration company and item table confirmed by the preceding step. Never put a connection string or key in a prompt.
-
-- **Sources:** "For source GUIDE-STOCK, tell me whether it is read-only or blocked."
-- **Validate and test — connection:** "Test the connection to source GUIDE-STOCK and tell me which database system and driver answered."
-- **Validate and test — database detection:** "For source GUIDE-STOCK, summarize the database information saved by the connection test: database kind, platform version, database role, text sorting and character set, detection time and companies. Say when a value is unknown."
-- **Validate and test — tables and columns:** "Show me the tables and columns in source GUIDE-STOCK so I can choose the approved demonstration company's item table. Do not read its rows yet."
-- **Validate and test — small read:** "From the demonstration company's item table we just identified in source GUIDE-STOCK, read no more than two item numbers, ordered by item number. Tell me whether more matching rows may exist."

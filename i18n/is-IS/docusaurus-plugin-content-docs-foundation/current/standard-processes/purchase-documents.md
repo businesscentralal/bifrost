@@ -8,22 +8,27 @@ description: "Útbúðu innkaupaskjöl með aðstoðarmanni, yfirfarðu og bóka
 
 Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-after-posting-or-during-approval.md) áður en þú biður um breytingu á bókuðum eða samþykktum upplýsingum.
 
-## Dæmi um fyrirmæli {#example-prompts}
-
-Notaðu heiti lánardrottins og vöru úr þínu fyrirtæki í stað dæmaheitanna. Síðari beiðnirnar vísa til pöntunarinnar sem var stofnuð í þeirri fyrstu.
-
-- “Stofnaðu innkaupapöntun á Docs Test Vendor fyrir tvö stykki af Prófunarvöru á einingarkostnaðinum 10 í staðbundnum gjaldmiðli. Ekki bóka pöntunina.”
-- “Sýndu mér línurnar og heildarfjárhæð með VSK á innkaupapöntuninni sem þú varst að stofna.”
-- “Okkur vantar þrjú stykki af Prófunarvöru. Berðu það saman við pöntunina og segðu mér hversu mörg stykki þarf að panta til viðbótar. Láttu pöntunina standa óbreytta.”
-- **Stofna og breyta:** „Stofnaðu innkaupapöntun á lánardrottin GUIDE-357-V fyrir tvö stykki af vöru GUIDE-357-I á einingarkostnaðinum 10 í staðbundnum gjaldmiðli. Ekki bóka pöntunina.“
-
 ## Stofna og breyta
 
 1. Gakktu úr skugga um að lánardrottinn og vörur eða reikningar séu til og heimilt sé að nota þau við innkaup. Stjórnandi þarf að undirbúa viðeigandi bókunarflokka, VSK-bókunargrunn og númeraraðir skjala í **Innkaupagrunnur**.
 2. Veldu tegund skjals. Notaðu innkaupatilboð til að skrá tilboð lánardrottins, standandi innkaupapöntun fyrir magn sem á að panta í áföngum, innkaupapöntun fyrir vörur sem taka á á móti og innkaupareikning til að skrá reikning lánardrottins. Notaðu innkaupakreditreikning eða vöruskilapöntun vegna inneignar eða vöruskila.
 3. Biddu aðstoðarmanninn að stofna skjalið fyrir lánardrottin með nauðsynlegum línum. Tilgreindu magn og, eftir þörfum, einingarkostnað, afslátt, birgðageymslu, mælieiningu og áætlaða móttökudaga. Business Central sækir sjálfgefin gildi lánardrottins.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Stofnaðu innkaupapöntun á lánardrottin GUIDE-357-V fyrir tvö stykki af vöru GUIDE-357-I á einingarkostnaðinum 10 í staðbundnum gjaldmiðli. Ekki bóka pöntunina.“
+   :::
+
 4. Opnaðu skjalið í Business Central. Yfirfarðu lánardrottin, dagsetningar, gjaldmiðil, víddir, magn, kostnað og VSK. Athugaðu reiknings- eða kreditreikningsnúmer lánardrottins áður en bókað er.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu mér línurnar og heildarfjárhæð með VSK á innkaupapöntuninni sem þú varst að stofna.“
+   :::
+
 5. Tilgreindu fyrirliggjandi skjal þegar þú biður um breytingar. Ef þú biður aftur um að stofna skjal verður til annað skjal; það fyrra er ekki uppfært.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Breyttu magninu á innkaupapöntun GUIDE-472-PO í þrjú stykki. Stofnaðu ekki nýja pöntun.“
+   :::
 
 Hægt er að stofna skjal með haus einum saman, en það þarf línur áður en það er gefið út eða bókað. Þegar aðstoðarmaðurinn stofnar skjal með línum kemur ógild lína í veg fyrir alla stofnunina. Skoðaðu villuna áður en þú reynir aftur.
 
@@ -31,11 +36,19 @@ Hægt er að stofna skjal með haus einum saman, en það þarf línur áður en
 
 Aðgerðin **Gefa út** breytir stöðu tilbúins skjals í **Útgefið**. Veldu **Enduropna** áður en þú breytir viðskiptaupplýsingum sem krefjast opins skjals; staðan verður þá **Opið**. Takmarkaðar breytingar sem lýst er á tengdu yfirlitssíðunni þurfa ekki enduropnun. Opin samþykktarbeiðni kemur í veg fyrir þessar aðgerðir. Ljúktu fyrst samþykktarferlinu eða afturkallaðu beiðnina samkvæmt verklagi fyrirtækisins. Útgáfa kemur ekki í stað nauðsynlegs samþykkis.
 
+:::tip[Dæmi um fyrirmæli]
+„Gefðu út innkaupapöntun GUIDE-472-PO og segðu mér hver staðan er.“
+:::
+
 Notaðu **Tölfræði** til að skoða fjárhæðir, afslætti, VSK og magn án þess að breyta skjalinu. Tölfræði sýnir samtölur; forskoðun bókunar sýnir færslurnar sem bókun myndi stofna.
 
 ### Afrita skjal
 
 Biddu aðstoðarmanninn að afrita fyrirliggjandi innkaupaskjal í nýtt óbókað skjal eða bæta línum þess við fyrirliggjandi opið skjal. Veldu hvort afrita eigi hausinn og hvort endurreikna eigi línurnar samkvæmt gildandi reglum Business Central.
+
+:::tip[Dæmi um fyrirmæli]
+„Afritaðu innkaupapöntun GUIDE-472-PO í nýtt óbókað skjal, afritaðu hausinn og endurreiknaðu línurnar. Láttu upprunalegu pöntunina standa óbreytta.“
+:::
 
 Upprunalega skjalið helst óbreytt. Aðeins má afrita haus í tómt skjal og ekki má afrita skjal yfir sjálft sig. Afritun bætir við línum; hún kemur ekki í stað fyrirliggjandi lína. Yfirfarðu lánardrottin, dagsetningar, verð, afslætti, VSK og víddir áður en skjalið er gefið út eða bókað.
 
@@ -44,14 +57,28 @@ Upprunalega skjalið helst óbreytt. Aðeins má afrita haus í tómt skjal og e
 - **Úr innkaupatilboði:** **Búa til pöntun** stofnar innkaupapöntun með línum tilboðsins og eyðir tilboðinu. Haltu áfram með nýja pöntunarnúmerið.
 - **Úr standandi innkaupapöntun:** stilltu **Magn til móttöku** fyrir það magn sem á að panta og veldu síðan **Búa til pöntun**. Aðeins línur með jákvætt magn til móttöku eru teknar með. Standandi pöntunin heldur sér og magn til móttöku verður núll á línunum sem voru teknar með. Stilltu magnið aftur fyrir næstu pöntun. Móttekið magn hækkar þegar tekið er á móti vörunum á nýju pöntuninni.
 
+:::tip[Dæmi um fyrirmæli]
+„Búðu til innkaupapöntun úr innkaupatilboði GUIDE-472-Q og segðu mér nýja pöntunarnúmerið.“
+:::
+
 Hvorug aðgerðin bókar pöntunina. Breyta þarf innkaupatilboði eða standandi innkaupapöntun í innkaupapöntun áður en hægt er að bóka eða forskoða bókun.
 
 ## Forskoða og bóka
 
 1. Yfirfarðu skjalið og veldu **Forskoða bókun**. Forskoðunin sýnir færslurnar sem myndu verða til en bakfærir keyrsluna: engin bókuð skjöl verða til og hausinn breytist ekki. Eitthvað verður að vera til bókunar á línunum.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu mér forskoðun bókunar fyrir innkaupareikning GUIDE-472-PI og dragðu saman færslurnar. Ekki bóka.“
+   :::
+
 2. Leystu úr því ef uppsetningu vantar, lánardrottinn eða vara er lokuð, víddir eru rangar eða dagsetning er utan leyfilegs tímabils. Árangursrík forskoðun merkir ekki að skjalið hafi verið samþykkt í verkflæði.
 3. Ljúktu nauðsynlegu samþykktarferli og gefðu skjalið út. Yfirfarðu magnið sem á að taka á móti, reikningsfæra eða skila.
 4. Staðfestu skjalið og fyrirhugaða bókun áður en þú biður aðstoðarmanninn að bóka. Á innkaupapöntun velurðu hvort taka eigi á móti vörum, reikningsfæra eða hvort tveggja. Á vöruskilapöntun velurðu hvort senda eigi vörurnar til baka, kreditfæra eða hvort tveggja. Ef hvorugur þátturinn er tilgreindur fer niðurstaðan eftir bókunarstillingum skjalsins; ekki ganga út frá ákveðnu sjálfgefnu vali.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Bókaðu innkaupapöntun GUIDE-472-PO: taktu á móti vörunum og reikningsfærðu þær.“
+   :::
+
 5. Opnaðu bókuðu skjölin og skoðaðu lánardrottnafærsluna fyrir reikning eða kreditreikning. Svar aðstoðarmannsins tilgreinir bókaðan reikning eða kreditreikning. Fyrir innkaupapöntun eða vöruskilapöntun tilgreinir það einnig móttöku eða vöruskilasendingu þegar sá hluti er bókaður. Notaðu leit að færslum í Business Central til að skoða tengd skjöl og færslur.
 
 Vefbiðlarinn biður um staðfestingu áður en reikningurinn er bókaður. Yfirfarðu skjalið og fyrirhuguð áhrif áður en þú staðfestir.
@@ -67,6 +94,10 @@ Bókaðir reikningar og kreditreikningar eru bókhaldsgögn. Við leiðréttingu
 | Afturkalla bókaðan innkaupareikning | Innkaupakreditreikningur er bókaður og jafnaður við reikninginn sem er merktur afturkallaður. Ekkert nýtt óbókað skjal verður til. |
 | Leiðrétta bókaðan innkaupareikning | Reikningurinn er afturkallaður með bókuðum kreditreikningi og nýr óbókaður innkaupareikningur er afritaður úr honum. Yfirfarðu, breyttu og fáðu nýja reikninginn samþykktan áður en þú bókar hann sérstaklega. |
 | Afturkalla bókaðan innkaupakreditreikning | Innkaupareikningur er bókaður til að jafna kreditreikninginn út og kreditreikningurinn er merktur afturkallaður. Ekkert nýtt óbókað skjal verður til. Þetta er aðeins hægt fyrir kreditreikning sem sjálfur afturkallaði bókaðan innkaupareikning. |
+
+:::tip[Dæmi um fyrirmæli]
+„Leiðréttu bókaða innkaupareikninginn GUIDE-472-PI og segðu mér númer nýja óbókaða reikningsins.“
+:::
 
 Við afturköllun eða leiðréttingu reiknings má hann hvorki vera þegar afturkallaður né greiddur og Business Central verður að heimila aðgerðina. Athugaðu lánardrottin, vörur, jafnanir og opið bókunartímabil. Kreditreikningurinn sem afturkallar reikninginn er raunveruleg bókun.
 

@@ -11,6 +11,13 @@ Hér lærirðu að setja valdar vinnsluraðafærslur undir eftirlit Bifröst, st
 1. Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning Bifröst stjórnanda** undir **Forrit**.
 2. Ef eftirlitið hefur ekki verið sett upp skaltu keyra [aðstoðuðu uppsetninguna](/help/orchestrator/scheduler-setup-wizard/). Veldu flokk stjórnunarvinnsluraðarinnar og ljúktu leiðsögninni.
 3. Farðu aftur á uppsetningarsíðuna og skoðaðu **Staða vinnsluraðara**. Veldu stöðuna til að skoða stjórnunarvinnsluraðafærsluna ef hún er ekki í gangi.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Er vinnsluraðastjórinn í gangi og hversu mörg verk eru undir eftirliti?“
+
+   :::
+
 4. Veldu **Skrá virkni vinnsluraða** ef þú þarft að rekja eftirlit og endurræsingar.
 
 Stjórnunarvinnsluröðin fylgist með þeim færslum sem þú bætir við. Aðrar vinnsluraðir fyrirtækisins fara ekki sjálfkrafa undir eftirlit. Í [hjálp uppsetningarsíðunnar](/help/orchestrator/orchestrator-setup/) er farið yfir stillingarnar.
@@ -37,6 +44,13 @@ Stjórnunarvinnsluröðin fylgist með þeim færslum sem þú bætir við. Aðr
 1. Á uppsetningarsíðu stjórnandans skaltu velja **Endurtekningarsniðmát** og stofna sniðmát með kóða og lýsingu sem segir til hvers það er.
 2. Veldu tímabelti, vikudaga og tímabil dagsins. Stilltu bil milli keyrslna eða dagsetningarreglu næstu keyrslu eftir þörfum verksins.
 3. Farðu aftur í færsluna undir eftirliti og veldu sniðmátið í **Kóði endurtekningarsniðmáts**.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Sýndu mér endurtekningarsniðmátin sem ég get notað fyrir verk undir eftirliti.“
+
+   :::
+
 4. Yfirfarðu áætlun færslunnar áður en þú opnar hana fyrir keyrslu.
 
 Sniðmátið geymir endurnýtanlega áætlun, ekki afrit af verkinu. Sjá reitina á [Endurtekningarsniðmáti vinnsluraða](/help/orchestrator/recurring-template/) og listann [Endurtekningarsniðmát vinnsluraða](/help/orchestrator/recurring-templates/).
@@ -46,19 +60,18 @@ Sniðmátið geymir endurnýtanlega áætlun, ekki afrit af verkinu. Sjá reitin
 ## Bregðast við villu og láta ábyrgðaraðila vita
 
 1. Opnaðu færsluna undir eftirliti og skoðaðu villufjölda frá síðustu vel heppnuðu keyrslu og **Endurprófunarreglur**.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða verk undir eftirliti hafa mistekist frá því þau heppnuðust síðast?“
+
+   :::
+
 2. Veldu **Gerð tilkynningar** og, þegar þess er krafist, **Viðtakandi tilkynningar**. Yfirfarðu viðtakandann: þangað fara upplýsingar um verkið.
 3. Opnaðu **Aðgerðaskrá** til að skoða aðgerðir stjórnandans, ef virkniskráning er virk. Opnaðu **Vinnsluraðarafærsla** til að skoða stöðu verksins og villuupplýsingar þess.
 4. Leystu orsök villunnar áður en þú reynir aftur. **Endurtímasetja** fjarlægir núverandi vinnsluraðafærslu svo stjórnandinn stofni hana aftur í næstu yfirferð. **Áætla núna** endurstofnar hana til keyrslu strax. Hvorug aðgerðin er tiltæk meðan færslan er lokuð.
 5. Veldu **Keyra einu sinni (forgrunni)** aðeins þegar þú ætlar að keyra verkið strax. Aðgerðin keyrir afrit einu sinni og getur breytt viðskiptagögnum.
 
 **Endurræsa vinnsluröð** á uppsetningarsíðunni endurræsir stjórnunarvinnsluröðina; hún endurtímasetur ekki eitt tiltekið verk. Tölvupóstur og Telegram þurfa sérstaka uppsetningu. Haltu áfram í [tilkynningar og auðkenni](./notifications-and-credentials.md).
-
-## Dæmi um fyrirspurnir
-
-Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri niðurstöðu sem þú vilt; þú þarft ekki að nefna neina tæknilega aðgerð. Yfirfarðu svarið áður en þú treystir á það.
-
-- “Er vinnsluraðastjórinn í gangi og hversu mörg verk eru undir eftirliti?”
-- “Hvaða verk undir eftirliti hafa mistekist frá því þau heppnuðust síðast?”
-- “Sýndu mér endurtekningarsniðmátin sem ég get notað fyrir verk undir eftirliti.”
 
 Næst: [búa til og keyra keðjur](./playbooks.md) og nota sama eftirlit til að skoða tímasettar keyrslur þeirra.

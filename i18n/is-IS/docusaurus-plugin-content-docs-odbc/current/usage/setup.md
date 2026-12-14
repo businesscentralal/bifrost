@@ -7,6 +7,10 @@ sidebar_position: 1
 
 Notaðu **Leit** (Alt+Q) til að opna síðurnar hér að neðan. Einnig má velja **Uppsetning Bifröst ODBC** á síðunni **Bifröst** til að opna **ODBC-uppsprettur**.
 
+## Dæmi um fyrirmæli {#example-prompts}
+
+Sláðu þetta inn hjá aðstoðarmanninum þegar ODBC hefur verið sett upp. **GUIDE-STOCK** er tilbúinn uppsprettukóði fyrir samþykkt sýnigögn. Skiptu honum út fyrir kóða uppsprettunnar frá kerfisstjóra. Í síðustu fyrirmælunum skaltu einnig velja sýnifyrirtækið og vörutöfluna sem voru staðfest í skrefinu á undan. Settu aldrei tengistreng eða lykil í fyrirmæli.
+
 ## Uppsprettur {#sources}
 
 Uppspretta er vistuð tenging í Business Central við samþykktan ytri gagnagrunn. **Kóði** og **Lýsing** segja notendum hvaða gagnagrunn þeir velja. Kerfisstjóri velur tengileið, takmarkar lestur og getur læst uppsprettunni án þess að eyða uppsetningunni. Opnaðu **ODBC-uppsprettur** til að bera saman uppsprettur og síðan spjald uppsprettu til að viðhalda stillingum hennar.
@@ -25,6 +29,12 @@ Uppspretta er vistuð tenging í Business Central við samþykktan ytri gagnagru
 Hámark lína gildir áður en niðurstaðan er afhent. Jafnvel fáar línur geta þurft tímabundna skrá ef innihald þeirra er stórt. Margar stuttar línur geta aftur á móti rúmast beint í svarinu. Valkvæður **Blob-gámur** sér um sendingar til og frá miðlaranum og er aðskilinn frá tímabundnum niðurstöðum í Business Central. Sjá [Lesa gögn úr uppsprettu](read-data.md) um sókn niðurstaðna og hvernig athuga má hvort þær séu tæmandi.
 
 1. Biddu aðstoðarmanninn um að athuga hvort samþykkta uppsprettan sé eingöngu til lestrar eða læst áður en hún er notuð.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   "Segðu mér hvort uppsprettan GUIDE-STOCK sé eingöngu til lestrar eða læst."
+
+   :::
 
 ## Undirbúa Azure Relay {#prepare-azure-relay}
 
@@ -95,9 +105,37 @@ Skjámyndirnar nota tilbúnar uppsetningarfærslur. Uppsprettan er læst, engar 
 1. Þegar stillingar eru tilbúnar skaltu taka hakið af **Læst** og velja **Sannreyna uppsetningu** á spjaldi uppsprettunnar.
 2. Leiðréttu fyrsta atriðið sem vantar eða er rangt og endurtaktu. Sannprófun athugar vistaða uppsprettu, relay-tengingu og nauðsynleg aðgangsgildi, þar á meðal aðgangsgildi valins gáms. Hún tengist hvorki Azure né gagnagrunninum. Sannprófun sem tekst jafngildir ekki tengiprófun sem tekst.
 3. Biddu aðstoðarmanninn um að prófa tengingu við valda uppsprettu og segja hvaða gagnagrunnskerfi og rekill svaraði.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   "Prófaðu tenginguna við uppsprettuna GUIDE-STOCK og segðu mér hvaða gagnagrunnskerfi og rekill svaraði."
+
+   :::
+
 4. Biddu aðstoðarmanninn um að lýsa gagnagrunnsupplýsingunum úr prófuninni. Skoðaðu **Greiningu gagnagrunns** á spjaldi uppsprettunnar með hliðsjón af töflunni hér að neðan.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   "Taktu saman gagnagrunnsupplýsingarnar sem voru vistaðar við tengiprófun á uppsprettunni GUIDE-STOCK: tegund gagnagrunns, útgáfu kerfis, hlutverk gagnagrunns, röðun texta og stafasett, greiningartíma og fyrirtæki. Segðu til ef gildi er óþekkt."
+
+   :::
+
 5. Biddu aðstoðarmanninn um að sýna töflur og dálka samþykktu uppsprettunnar áður en þú velur hvað á að lesa.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   "Sýndu mér töflur og dálka í uppsprettunni GUIDE-STOCK svo ég geti valið vörutöflu samþykkta sýnifyrirtækisins. Ekki lesa línur hennar strax."
+
+   :::
+
 6. Biddu aðstoðarmanninn um að lesa í mesta lagi tvö vörunúmer úr samþykktum sýnigögnum og segja hvort fleiri línur geti passað við skilyrðin. Athugaðu dálkana og hvort merkt sé að niðurstaðan sé ekki tæmandi.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   "Lestu í mesta lagi tvö vörunúmer, í röð eftir vörunúmeri, úr vörutöflu sýnifyrirtækisins sem við vorum að finna í uppsprettunni GUIDE-STOCK. Segðu mér hvort fleiri línur geti passað við skilyrðin."
+
+   :::
+
 7. Fjarlægðu tímabundnar skrár sem voru búnar til við prófunina. Ef aðgangur bregst skaltu fylgja [lestri gagna og úrræðaleit](read-data.md).
 
 ### Greining gagnagrunns {#database-detection}
@@ -118,13 +156,3 @@ Spjald uppsprettunnar sýnir upplýsingar sem voru vistaðar við síðustu teng
 Læstu uppsprettunni við viðhald. Fáðu kerfisstjóra til að samræma breytingar á aðgangsupplýsingum á báðum stöðum, sannreyndu síðan og prófaðu áður en aðgangur er opnaður á ný.
 
 Næst: [Lesa gögn úr uppsprettu](read-data.md).
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-Sláðu þetta inn hjá aðstoðarmanninum þegar ODBC hefur verið sett upp. **GUIDE-STOCK** er tilbúinn uppsprettukóði fyrir samþykkt sýnigögn. Skiptu honum út fyrir kóða uppsprettunnar frá kerfisstjóra. Í síðustu fyrirmælunum skaltu einnig velja sýnifyrirtækið og vörutöfluna sem voru staðfest í skrefinu á undan. Settu aldrei tengistreng eða lykil í fyrirmæli.
-
-- **Uppsprettur:** "Segðu mér hvort uppsprettan GUIDE-STOCK sé eingöngu til lestrar eða læst."
-- **Sannreyna og prófa — tenging:** "Prófaðu tenginguna við uppsprettuna GUIDE-STOCK og segðu mér hvaða gagnagrunnskerfi og rekill svaraði."
-- **Sannreyna og prófa — greining gagnagrunns:** "Taktu saman gagnagrunnsupplýsingarnar sem voru vistaðar við tengiprófun á uppsprettunni GUIDE-STOCK: tegund gagnagrunns, útgáfu kerfis, hlutverk gagnagrunns, röðun texta og stafasett, greiningartíma og fyrirtæki. Segðu til ef gildi er óþekkt."
-- **Sannreyna og prófa — töflur og dálkar:** "Sýndu mér töflur og dálka í uppsprettunni GUIDE-STOCK svo ég geti valið vörutöflu samþykkta sýnifyrirtækisins. Ekki lesa línur hennar strax."
-- **Sannreyna og prófa — lítill lestur:** "Lestu í mesta lagi tvö vörunúmer, í röð eftir vörunúmeri, úr vörutöflu sýnifyrirtækisins sem við vorum að finna í uppsprettunni GUIDE-STOCK. Segðu mér hvort fleiri línur geti passað við skilyrðin."
