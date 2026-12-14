@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Carry forward the reviewed bilingual Foundation listing link to the canonical trial guidance, removing the inherited structure warning. No new object IDs.
+
+- Bifrost Orchestrator: promote confirmed bilingual setup prerequisites, kick-off, three prompts and catalogue guidance from staging to the public documentation (Refs #242). No new object IDs.
+
 - Subscription Billing 28.0.4 and Projects 28.1.3 live on AppSource (confirmed by Gunnar, 14.12.2026): release notes for both versions (14 December 2026, English only, from #327 and #425) promoted from staging; `data/versions.json` moves Bifrost Subscription Billing to 28.0.4.81 and Bifrost Projects to 28.1.3.70, both released 2026-12-14. The app registry Foundation minimum moves to 28.0.22.0 for Subscription Billing and 28.0.23.0 for Projects, matching each released app.json. The release notes overview, in English and Icelandic, lists both versions. No new object IDs.
 
 - Move Inventory, Warehouse, Manufacturing, Subcontracting and Quality Management example prompts inline in English and Icelandic, including missing assistant-step examples and overview examples (#474). No new object IDs.
