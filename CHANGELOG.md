@@ -3,8 +3,11 @@
 ## [Unreleased]
 
 - Iceland payroll, English and Icelandic: explain optional agreed-bonus accrual, rounding, payment and release, posting accounts and balances in Payroll cost (G7 partial follow-up, Refs #430). No new object IDs. Staging only.
+- Projects 28.1.3 release notes: date the AppSource submission as 14 December 2026 on staging (Refs #424). AppSource-live catalogue values remain unchanged. No new object IDs.
 
 - Iceland payroll guide, English and Icelandic (Refs #430 AC7b, from merged Iceland #405 at Iceland main 11041fd): store each employee's payroll details in Employee Confidential Information, the 43 payroll confidential codes (23 payroll and 20 vacation-hour codes), the Payroll step of the setup wizard with one screenshot per language (awaiting Gunnar's sign-off), the assistant route for creating the codes with a tested prompt, the current limit that the assistant cannot store or read employee values, and who can see and change them. Staging only. No new object IDs.
+- Projects time-sheet usage guide, English and Icelandic: explain chargeability, protected line states and the removal of an eligible existing line after an explicit zero-total hours correction (Refs #424). Existing assistant steps and example prompts are unchanged. No new object IDs.
+
 - Move Inventory, Warehouse, Manufacturing, Subcontracting and Quality Management example prompts inline in English and Icelandic, including missing assistant-step examples and overview examples (#474). No new object IDs.
 - Foundation and documentation guides, English and Icelandic: move example prompts inline beside their steps, remove duplicate bottom sections and retire 72 converted-page baseline entries (Refs #472). Correct the sample budget reference and link existing trial setup guidance. No new object IDs.
 
@@ -16,6 +19,7 @@
 - Promoted from staging (12.12.2026): labelled example prompts on the Foundation journals, year-end and exchange rates, and fixed assets and deferrals guides, and on the Sustainability journals and emissions-and-goals guides, English and Icelandic; the known-gap baseline drops the 30 filled entries. The process overview links Setup Mode. No new object IDs.
 - Iceland: publish confirmed bilingual setup guidance on staging, with seven catalogue prerequisites and a fact-preserving Skatturinn split (Refs #242). No new object IDs; main promotion waits for the Iceland release go.
 - Bifrost Attachments: publish confirmed bilingual setup prerequisites, kick-off, three prompts and catalogue guidance (Refs #242). No new object IDs.
+- Iceland guides (#476), English and Icelandic: move example prompts beside their matching steps and explanations, split payslip editing choices, use invented GUIDE references, and add inline payroll-cost examples. Remove unsupported local-registry count and unsent Treasury salary-batch prompts after mock verification. Retire the 32 converted-page inline-prompt baseline entries. Staging only; no new object IDs.
 - Move example prompts beside the relevant steps in the Attachments, CSP, Language Models, ODBC and Orchestrator guides, in English and Icelandic. No new object IDs.
 
 - App catalogue (#457): `data/apps.json` `foundationMinVersion` now matches the Bifrost Foundation dependency in `app/app.json` at the AppSource-live release tag for 13 apps: Attachments 28.3.4, Inventory 28.3.4, Projects 28.1.2 and Warehouse 28.3.5 need 28.0.19.0; Orchestrator 28.0.7 needs 28.0.20.0; Subscription Billing 28.0.3 needs 28.0.11.0; Dimensions 28.0.1, Language Models 28.0.7, Manufacturing 28.0.1, Quality Management 29.0.1, Shopify 29.0.0, Subcontracting 29.0.1 and Sustainability 29.0.1 need 28.0.22.0. No other field changes. No new object IDs.

@@ -8,6 +8,10 @@ description: "See what a payroll month cost, check that it ties out to the stað
 
 After a payroll month is calculated, **Payroll cost** is the employer's overview of that month. Open the report from search, or ask the assistant for the month.
 
+:::tip[Example prompt]
+“Show payroll cost for September 2026 by employee as an Excel workbook. Include unposted payslips.”
+:::
+
 The report has two views, and grand totals on both:
 
 - **By employee.** One row each: gross, benefits, employee pension and supplementary pension, union dues, other deductions, withholding, net pay, employer pension and supplementary pension, the rehabilitation fund (VIRK), union funds, social security contribution (tryggingagjald) and the total employer cost. Financial activity tax stays zero until that charge is stored on the payroll rows.
@@ -20,6 +24,10 @@ You can limit the views to some employees. The reconciliation always covers the 
 ## Does the month tie out?
 
 The report compares three things and shows the difference:
+
+:::tip[Example prompt]
+“Does September 2026 payroll reconcile with the withholding return and collector totals? Show every difference.”
+:::
 
 - Withholding against the staðgreiðsla return for the month.
 - Social security contribution against the amount stored on the payroll period and against the figure from Skatturinn.
@@ -50,15 +58,3 @@ Show E0003's December payroll cost and the accrued bonus amounts and balances by
 ## Who can open it
 
 People who may view payroll can open the report. The kennitala stays masked unless the person may also post payroll.
-
-## Tell your assistant
-
-Tell the assistant which payroll year you mean before using these September examples.
-
-**Show the payroll cost for September by employee**
-
-The assistant returns the two views and the file for that month.
-
-**Does September's payroll tie out to the staðgreiðsla return?**
-
-The assistant reads the reconciliation. A zero difference is Reconciled. A difference is listed.
