@@ -1,19 +1,13 @@
 # Bifrost Attachments setup guidance: confirmation packet
 
-Status: **UNCONFIRMED**. Separate area packet for [issue #242](https://github.com/businesscentralal/bifrost/issues/242), following the [10 December ruling](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7597114452).
+Status: **CONFIRMED** (12 December 2026). Separate area packet for [issue #242](https://github.com/businesscentralal/bifrost/issues/242), following the [10 December ruling](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7597114452).
 
-- [English proposal](en-US.md)
-- [Icelandic proposal](is-IS.md)
+- [English confirmed packet](en-US.md)
+- [Icelandic confirmed packet](is-IS.md)
 
-## Scope and confirmation
+## Confirmation and publication
 
-File accounts and storage connections. Storage recommendation: **Confirm**; Gunnar chooses it when confirming this packet. No provider is recommended here.
-
-Confirm or correct both languages: the 3 prerequisite rows, copyable kick-off message, three proposed prompts and four catalogue values (120/120/120/160 character limits). Every proposal is UNCONFIRMED. Missing issuer pages, contacts and lead times are not invented; ask your consultant. No customer values or credentials appear here.
-
-## Publication after confirmation
-
-Keep this directory outside the Docusaurus content roots and keep all proposals out of `data/apps.json`. Only after Gunnar confirms this area: add confirmed rows to catalogue `whatYouNeed`, render them on [EN setup](../../../help/attachments/attachments-setup.md) and [is-IS setup](../../../i18n/is-IS/docusaurus-plugin-content-docs-help-attachments/current/attachments-setup.md), and add the kick-off block, three Try this prompts and secrets instruction to both pages. Populate paired catalogue fields then. This PR does not publish the packet.
+Gunnar [confirmed this area on 12 December](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7651895907). The [13 December ruling](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7679640951) authorizes its own staging publication PR. This change publishes the paired catalogue values and rows, kick-off, three prompts and secrets instruction on both setup help pages. Public promotion follows through a reviewed promote PR. No provider call or customer data is involved.
 
 ## Source record
 
@@ -28,14 +22,13 @@ Published sources at docs main `3e90d72e0eb0c8197931fe3dfedd07735280d2d3`:
 
 ## #242 acceptance matrix
 
-| AC | This draft slice | Remaining |
+| AC | This area | Remaining issue scope |
 | --- | --- | --- |
-| AC01 | Standard five-column prerequisite table, UNCONFIRMED | Confirm and publish through catalogue whatYouNeed |
-| AC02 / AC03 | Three prompts and a fenced kick-off, UNCONFIRMED | Confirm and publish |
-| AC04 | Reuses optional catalogue schema and limits already on main | Add paired values after confirmation |
-| AC05 | EN/is-IS; uses published captions | Wording confirmation |
-| AC06 | Sources recorded; no invented issuer/contact/lead time | Gunnar confirms exact text |
-| AC07 | Check outputs recorded on this PR | Context-help against app main source at publication, as ruled; repeat changed-page checks |
-| AC08 | BC-page-only / never-email-or-chat rule in both languages and kick-off blocks | Publish after confirmation |
+| AC01 | Implemented: confirmed catalogue rows and shared renderer in both setup pages | Other eligible areas and held releases |
+| AC02 / AC03 | Implemented: three confirmed prompts at the end and copyable kick-off | Other areas |
+| AC04 | Already present: schema/validator; paired values populated | Other areas |
+| AC05 / AC06 | Implemented: confirmed EN/is-IS text and published captions; unknown issuer pages remain ask your consultant | Other areas |
+| AC07 | Verification recorded in the PR Current state, including changed-page context help | Review/receipt and promotion |
+| AC08 | Implemented: customer enters secrets in BC, never email/chat | Other areas |
 
-Issue #242 stays open until every area's confirmation and publication are complete. Foundation confirmation is closed. No AL objects or message contracts change. Proposed prompts are not execution evidence.
+Issue #242 stays open. No AL objects, object IDs or message contracts change. Prompts are guidance, not execution evidence.
