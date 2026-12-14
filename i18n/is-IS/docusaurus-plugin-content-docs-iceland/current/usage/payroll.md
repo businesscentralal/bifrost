@@ -59,7 +59,7 @@ trúnaðarkóða.
    telur þá upp, án þess að stofna neitt.
 
    :::tip[Dæmi um fyrirmæli]
-   Settu upp trúnaðarkóða launa. Sýndu mér fyrst hverjir vantar.
+   „Settu upp trúnaðarkóða launa. Sýndu mér fyrst hverjir vantar.“
    :::
 
 2. Staðfestu fjöldann. Aðstoðarmaðurinn stofnar aðeins kóðana sem vantar. Ef annar notandi hefur
@@ -187,9 +187,9 @@ afslætti maka óbreyttum. Ef fyrri seðli er breytt þarf einnig að endurreikn
    uppbótarkóða allt árið, til dæmis **DESEMBERUPPBOT** fyrir desemberuppbót eða
    **ORLOFSUPPBOT** fyrir orlofsuppbót.
 
-:::tip[Dæmi um fyrirmæli]
-Safnaðu desemberuppbót upp á 106.000 kr. yfir tólf mánuði fyrir E0003. Taktu ávinnslu janúar með í launaútreikningnum og sýndu áunna fjárhæð og stöðu. Ekki bóka.
-:::
+   :::tip[Dæmi um fyrirmæli]
+   „Safnaðu desemberuppbót upp á 106.000 kr. yfir tólf mánuði fyrir E0003. Taktu ávinnslu janúar með í launaútreikningnum og sýndu áunna fjárhæð og stöðu. Ekki bóka.“
+   :::
 
 Þetta er valfrjálst. Notaðu ávinnslu þegar þú vilt dreifa kostnaði við samningsbundna uppbót á þá
 mánuði sem hún ávinnst. Fjárhæð og tímabil koma úr samningnum; Bifröst velur þau ekki.
@@ -204,11 +204,12 @@ verði samþykkt ársfjárhæð, án þess að safna umfram hana. Fyrir 106.000 
 1. Biddu aðstoðarann að taka uppbótina með sem venjuleg laun í greiðslumánuðinum, í þá stofna skatts,
    lífeyris, félagsgjalda og annarra gjalda sem samningurinn kveður á um, og leysa upp áunna stöðu
    sama uppbótarkóða.
-2. Farðu yfir greidda fjárhæð, uppleysta stöðu, mismun þeirra og eftirstöðvar áður en þú bókar.
 
-:::tip[Dæmi um fyrirmæli]
-Greiddu desemberuppbót E0003 upp á 106.000 kr. og leystu upp áunna stöðu hennar. Notaðu sama uppbótarkóða og venjulega launastofna. Sýndu greiðslu, upplausn, mismun og eftirstöðvar áður en bókað er.
-:::
+   :::tip[Dæmi um fyrirmæli]
+   „Greiddu desemberuppbót E0003 upp á 106.000 kr. og leystu upp áunna stöðu hennar. Notaðu sama uppbótarkóða og venjulega launastofna. Sýndu greiðslu, upplausn, mismun og eftirstöðvar áður en bókað er.“
+   :::
+
+2. Farðu yfir greidda fjárhæð, uppleysta stöðu, mismun þeirra og eftirstöðvar áður en þú bókar.
 
 Upplausnin notar stöðuna sem hefur áunnist fyrir starfsmanninn og uppbótarkóðann á árinu. Bakfærðir
 launaseðlar eru undanskildir og upplausn lækkar stöðuna ekki niður fyrir núll. Mismunur á greiddri

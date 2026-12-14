@@ -62,7 +62,7 @@ You can create the codes through your assistant instead:
    missing and lists them, without creating anything.
 
    :::tip[Example prompt]
-   Set up the payroll confidential codes. Show me which are missing first.
+   “Set up the payroll confidential codes. Show me which are missing first.”
    :::
 
 2. Confirm the number. The assistant creates only the missing codes. If another user created codes in the
@@ -190,9 +190,9 @@ Establish the payroll year and use the calculation inputs you have already revie
    bonus code throughout the year, for example **DESEMBERUPPBOT** for desemberuppbót or
    **ORLOFSUPPBOT** for orlofsuppbót.
 
-:::tip[Example prompt]
-Accrue desemberuppbót of 106,000 kr. over twelve months for E0003. Include January's installment in the payroll calculation and show the accrued amount and balance. Do not post.
-:::
+   :::tip[Example prompt]
+   “Accrue desemberuppbót of 106,000 kr. over twelve months for E0003. Include January's installment in the payroll calculation and show the accrued amount and balance. Do not post.”
+   :::
 
 This is optional. Use it when you want to recognise an agreed bonus cost over the months in which
 it is earned. The agreement supplies the amount and period; Bifröst does not choose them.
@@ -207,11 +207,12 @@ installments, the first eleven are 8,833 kr. and the last is 8,837 kr.
 1. Tell your assistant to include the bonus as ordinary earnings in the paying month, with the tax,
    pension, union and other bases required by the agreement, and to release the accrued balance
    for the same bonus code.
-2. Review the amount paid, the balance released, their difference and the remaining balance before posting.
 
-:::tip[Example prompt]
-Pay E0003's December desemberuppbót of 106,000 kr. and release its accrued balance. Use the same bonus code and the normal wage bases. Show the payment, release, difference and remaining balance before posting.
-:::
+   :::tip[Example prompt]
+   “Pay E0003's December desemberuppbót of 106,000 kr. and release its accrued balance. Use the same bonus code and the normal wage bases. Show the payment, release, difference and remaining balance before posting.”
+   :::
+
+2. Review the amount paid, the balance released, their difference and the remaining balance before posting.
 
 The release uses the balance accrued for that employee and bonus code in the year. Reversed payslips
 are excluded, and release does not take the balance below zero. A difference between the amount paid

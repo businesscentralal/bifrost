@@ -11,6 +11,10 @@ description: "Finndu bókaðar færslur og bókuð skjöl eftir víddum, forsko�
 
 Bifröst víddir gerir fjármálateymum kleift að leiðrétta víddir á bókuðum færslum og bókuðum skjölum í Business Central úr aðstoð eða samþættingu. Finndu færslurnar sem á að leiðrétta, forskoðaðu leiðréttinguna með víddareglum Business Central, framkvæmdu hana með leiðréttingarskrá og afturkallaðu hana ef þarf. Aðeins víddirnar breytast: fjárhæðir, dagsetningar og reikningar haldast eins og þau voru bókuð.
 
+:::tip[Dæmi um fyrirmæli]
+„Sýndu uppsetningu víddaleiðréttinga fyrir þetta fyrirtæki: hvort ástæða sé áskilin, hvaða víddir séu lokaðar og hvenær leiðréttingar keyri í bakgrunni.“
+:::
+
 Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).
 
 ## Notkunarleiðbeiningar {#usage-guide}
