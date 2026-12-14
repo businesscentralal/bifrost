@@ -42,6 +42,10 @@ Rofi fyrir svið ræður því hvort aðstoðarmaðurinn sér aðgerðir þess s
 Hann veitir ekki heimildir og kemur ekki í veg fyrir aðgerð sem er kölluð beint.
 Stýrðu aðgangi með heimildasamstæðum Business Central.
 
+:::tip[Dæmi um fyrirmæli]
+„Sýndu mér hvaða birgðaverk þú getur hjálpað mér með í þessu fyrirtæki.“
+:::
+
 Fyrir áætlanir og pantanir skaltu fara yfir **Áætlun**, **Flutningspantanir** og **Samsetning**.
 Fyrir talningar og birgðahreyfingar skaltu fara yfir **Birgðatalning**, **Flutningspantanir**,
 **Frátektir**, **Framboð** og **Innkaupaskil**. Virkjaðu þau svið sem þú ætlar að bjóða upp á.
@@ -52,7 +56,17 @@ Rofarnir stofna ekki birgðageymslur, flutningsleiðir, vörur eða bókarkeyrsl
 Business Central færslur sem verkin þurfa. Athugaðu mælieiningar og vöruflokka, bókunarflokka og
 númeraraðir áður en skjöl eru stofnuð.
 
+:::tip[Dæmi um fyrirmæli]
+„Segðu mér hvaða upplýsingar um vöru og birgðageymslu vantar áður en við áætlum innkaup á GUIDE-474-BOX.“
+:::
+
 ![Síðan Uppsetning birgða með rofum sviðanna](/img/guides/is-is/inventory-inventory-setup-card.png)
+
+Þegar uppsetningu er lokið skaltu biðja aðstoðarmanninn að undirbúa flutningspöntun til yfirferðar áður en hún er bókuð.
+
+:::tip[Dæmi um fyrirmæli]
+„Undirbúðu flutningspöntun fyrir tvö GUIDE-474-BOX úr G474-EAST í G474-WEST. Sýndu mér pöntunina og láttu hana vera óbókaða.“
+:::
 
 ## Yfirfarðu tillöguna áður en þú samþykkir hana
 
@@ -76,15 +90,6 @@ skaltu taka hakið úr reitnum sjálf.
 ## Vörukostnaður og verð
 
 Þegar Bifröst Inventory er uppsett er ekki hægt að breyta **Kostn.verð**, **Staðlað kostn.verð**, **Síðasta innk.verð** og **Ein.verð** með venjulegri reitabreytingu á vöru. Notaðu kostnaðar- eða verðaðgerðir og yfirfarðu valda vöru og gildi. Kostnaðarbreytingar á vörum með staðalkostnað fara í gegnum endurmatsferlið. Breyting á kostnaði eða verði vöruspjalds kemur ekki í stað birgðaendurmats eða leiðréttingar bókaðra færslna.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-Notaðu þessi dæmi með tengdum aðstoðarmanni eftir uppsetningu. Skiptu út vöru- og geymsluheitum
-fyrir þín eigin. Biddu um yfirferð áður en þú heimilar breytingar.
-
-- „Sýndu mér hvaða birgðaverk þú getur hjálpað mér með í þessu fyrirtæki.“
-- „Undirbúðu flutningspöntun fyrir tvö DEMO-BOX úr DEMO-EAST í DEMO-WEST. Sýndu mér pöntunina og láttu hana vera óbókaða.“
-- „Segðu mér hvaða upplýsingar um vöru og birgðageymslu vantar áður en við áætlum innkaup á DEMO-BOX.“
 
 ## Næstu skref
 

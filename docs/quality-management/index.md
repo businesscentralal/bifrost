@@ -22,6 +22,10 @@ An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start
 - **Move inspected goods** using the passed or failed quantity, for example to a quarantine location or bin. Depending on the method, prepare movement work or post a reclassification.
 - **Create a purchase return order** for a failed quantity from a purchase inspection. The return order is created unposted for review.
 
+:::tip[Example prompt]
+“Show the status, test results and passed and failed quantities for inspection GUIDE-474-QI. Do not move any stock.”
+:::
+
 ## Before you start
 
 1. Follow [Set it up](/setup/) to prepare Foundation and connect your assistant or integration.

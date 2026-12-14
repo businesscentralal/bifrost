@@ -42,6 +42,10 @@ It runs Business Central's own manufacturing logic. The results appear in the st
 
 Schedule the routine steps from your own automation and deal only with the exceptions.
 
+:::tip[Example prompt]
+“Show the components and expected costs of production order GUIDE-474-PROD before we release it. Change nothing.”
+:::
+
 ## Capabilities
 
 | Domain | Capabilities |
