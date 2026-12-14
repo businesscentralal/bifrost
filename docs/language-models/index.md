@@ -54,6 +54,12 @@ additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start wi
 In a conversation, the assistant uses the capabilities of every installed Bifröst app: what it can read
 and do is what Foundation and the other apps provide.
 
+:::tip[Example prompt]
+
+“Which language models are set up in Business Central, and which one is the default?”
+
+:::
+
 ## Let a routine ask a question {#ask}
 
 A routine can do more than ask for one answer: it can ask a question and let the model find the answer in

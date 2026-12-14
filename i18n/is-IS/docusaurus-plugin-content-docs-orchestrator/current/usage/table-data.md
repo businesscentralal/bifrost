@@ -10,6 +10,13 @@ Hér lærirðu að skoða töfluheimildir og gera afmarkaðar breytingar á fær
 
 1. Opnaðu **Bifröst keðjur** og veldu **Verkfæri** > **Töflugögn**. Þá opnast **Vinna með töflugögn**. Aðgerðin **Vinnublað töflugagna** opnar vinnublað fyrir eina töflu.
 2. Finndu töfluna eftir heiti. Veldu hana og skoðaðu les- og skrifheimildir undir **Heimildir**.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Má ég lesa og breyta töflunni með greiðsluskilmálum?“
+
+   :::
+
 3. Veldu fyrst **Skoða færslur** til að athuga hvort rétt gögn hafi verið valin.
 4. Fyrir breytingar eða útflutning skaltu þrengja valið með stofnunar- eða breytingardagsetningum þegar það á við. Aðgerðir fyrir afmarkaðar færslur bjóða frekari afmörkun.
 
@@ -35,7 +42,21 @@ Sumar töflur og reitir eru takmarkaðir af Bifröst. Takmörkunin ver gögnin �
 
 1. Veldu viðeigandi töflu og svo **Breyta færslum**.
 2. Yfirfarðu afmörkunina sem býðst áður en ritillinn opnast. Athugaðu lykilreiti svo þú getir þekkt hverja færslu.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Sýndu mér greiðsluskilmálann GUIDE-30D.“
+
+   :::
+
 3. Breyttu aðeins þeim gildum sem á að breyta og eru breytanleg. Ekki er hægt að breyta skrifvörðum reitum hér.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Breyttu lýsingu greiðsluskilmálans GUIDE-30D í „Nettó 30 dagar“.“
+
+   :::
+
 4. Lokaðu ritlinum og skoðaðu sömu færslur á venjulegri síðu þeirra í Business Central.
 
 Vistuð breyting breytir færslunum sjálfum. Notaðu ekki töfluritil í stað þess að bóka skjöl eða fylgja því viðskiptaferli sem á gögnin.
@@ -45,6 +66,13 @@ Vistuð breyting breytir færslunum sjálfum. Notaðu ekki töfluritil í stað 
 ## Undirbúa og yfirfara innflutning
 
 1. Flyttu fyrst út lítið úrval úr réttri töflu. Undir **JSON Snið** eða **Excel snið** skaltu velja **Flytja út færslur** eða **Flytja út afmarkaðar færslur**, eftir því sem við á.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Gefðu mér afrit af þessum greiðsluskilmála áður en ég breyti einhverju.“
+
+   :::
+
 2. Undirbúðu innflutninginn út frá uppbyggingu útfluttu skrárinnar. Athugaðu lykla, dagsetningar og gildi. Hafðu aðeins með þær færslur sem á að breyta.
 3. Veldu réttu töfluna aftur og síðan innflutningsaðgerð fyrir viðkomandi skráarsnið. Við afmarkaðan innflutning skaltu yfirfara valið áður en þú heldur áfram.
 4. Fyrir Excel skaltu yfirfara reitaval og forskoðunina **Flytja inn töflu**. Leiðréttu ógild gildi áður en þú samþykkir innflutninginn. Ef lína er fjarlægð úr forskoðuninni fer hún úr fyrirhuguðum innflutningi, ekki úr viðtökutöflunni.
@@ -61,9 +89,29 @@ Excel-forskoðunin vinnur með fyrirhugaðar línur áður en þær eru skrifað
 1. Í **Bifröst keðjur** skaltu velja **Verkfæri** > **Töfluafritun - vörpun**. Opnaðu þína vörpun og yfirfarðu uppruna- og viðtökutöflu, gagnaval, samsvörun, árekstra og villumeðhöndlun.
 2. Opnaðu **Reitavörpun**. Veldu viðtökureit fyrst, síðan uppruna eða fasta og umbreytingu. Yfirfarðu prófun reita og stofnunar- og breytingakveikjur með eiganda gagnanna. Haltu foreldra- og undirvörpunum saman þegar mynduð kenni þurfa að varðveita tengsl.
 3. Biddu aðstoðarmanninn um forskoðun áður en afritað er. Byrjaðu á athugun skilgreiningar og hermdu síðan afritunina. Tilraun getur prófað sannprófun án þess að halda breytingum. Skoðaðu heildarval, úrtak, fyrirhugaðar stofnanir, breytingar, slepptar línur og villur. Úrtak er ekki allt gagnavalið.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Forskoðaðu töfluvörpunina GUIDE-LEGACY án þess að halda neinum breytingum. Sýndu fjölda og vandamál; bíddu eftir staðfestingu minni áður en afritað er.“
+
+   :::
+
 4. Leystu úr öllum höfnunum áður en haldið er áfram. Forskoðunin skilar útgáfu vörpunar og völdum fjölda til staðfestingar. Ef skilgreining eða gagnaval breytist þarf nýja forskoðun; ekki endurnýta eldri staðfestingu.
 5. Fyrir lítið gagnaval skaltu biðja um staðfesta afritun í forgrunni. Fyrir fleiri en 5.000 línur skal nota biðröð. Yfirfarðu litla fyrstu keyrslu áður en afgangurinn er tekinn yfir.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Keyrðu staðfesta GUIDE-LEGACY afritun núna með útgáfunni og fjöldanum sem við vorum að yfirfara. Sýndu síðan keyrslusöguna.“
+
+   :::
+
 6. Biddu um keyrslusöguna. Skoðaðu stöðu, fjölda og villukóða; afritunin skilar ekki upprunagildum. Hægt er að halda áfram frá síðasta lokna hluta eftir rof þegar fyrri lotu er lokið. Loknir hlutar haldast vistaðir þótt síðari hluti mistakist.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Sýndu síðustu keyrslu GUIDE-LEGACY afritunar, stöðu, fjölda og vandamál.“
+
+   :::
 
 Afritun í biðröð keyrir sem notandinn sem sendi hana og hefur **engan uppsetningarham**. Viðtökutafla sem aðeins má skrifa í í uppsetningarham getur verið samþykkt í biðröð en keyrslan samt brugðist. Fyrir slíka töflu þarf stjórnandi að keyra afritun í forgrunni í samþykktri uppsetningarlotu. Heimildir og gagnaaðgangsreglur Bifrastar gilda áfram. Aðeins er hægt að nota eigin varpanir og keyrslusögu.
 
@@ -86,17 +134,5 @@ Yfirfarðu þessi viðtökugildi með eiganda gagnanna:
 | Uppruni skráningar | Merkja færslurnar sem yfirtöku eldri gagna. |
 
 Notaðu lyklasamsvörun sem varðveitir mynduð kenni og slepptu fyrirliggjandi viðtökufærslum þegar það er samþykkt yfirtökustefna. Heimildir þínar og reglur Bifrastar þurfa að leyfa skrif í viðtökutöfluna. Forskoðaðu skilgreininguna fyrst með tilbúnum gögnum; afritun hefur ekki samband við greiðsluþjónustuaðilann.
-
-## Dæmi um fyrirspurnir
-
-Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri niðurstöðu sem þú vilt; þú þarft ekki að nefna neina tæknilega aðgerð. Yfirfarðu svarið áður en þú treystir á það.
-
-- **Taka yfir eldri gögn (forskoðun):** „Forskoðaðu töfluvörpunina LEGACY-DEMO án þess að halda neinum breytingum. Sýndu fjölda og vandamál; bíddu eftir staðfestingu minni áður en afritað er.“
-- **Taka yfir eldri gögn (keyrsla):** „Keyrðu staðfesta LEGACY-DEMO afritun núna með útgáfunni og fjöldanum sem við vorum að yfirfara. Sýndu síðan keyrslusöguna.“
-- **Taka yfir eldri gögn (saga):** „Sýndu síðustu keyrslu LEGACY-DEMO afritunar, stöðu, fjölda og vandamál.“
-- “Má ég lesa og breyta töflunni með greiðsluskilmálum?”
-- “Sýndu mér greiðsluskilmálann GUIDE-30D.”
-- “Gefðu mér afrit af þessum greiðsluskilmála áður en ég breyti einhverju.”
-- “Breyttu lýsingu greiðsluskilmálans GUIDE-30D í „Nettó 30 dagar“.”
 
 Næst: [búa til keðju](./playbooks.md), eftir að gagnavinnslan sjálf hefur verið yfirfarin. Aðrar aðgerðir stjórnandans eru á [yfirlitssíðunni](/orchestrator/) og í [hjálp keðjulistans](/help/orchestrator/playbooks/).

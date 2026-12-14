@@ -48,8 +48,29 @@ See [Step Conditions](/help/orchestrator/playbook-conditions/) for comparison op
 ## Run once and read the result
 
 1. Check the steps, input and intended data changes. **Run Now** executes the routine; it is not a preview of the whole playbook.
+
+   :::tip[Example prompt]
+
+   “Check whether the playbook GUIDE-STATUS is safe to run.”
+
+   :::
+
 2. Choose **Run Now**. Review **Last Run** on each step and **Last Execution** on the card.
+
+   :::tip[Example prompt]
+
+   “Run the status check playbook now and tell me how many steps ran.”
+
+   :::
+
 3. Choose **Execution Log** and open the run. Check its status, start and end times, and error information.
+
+   :::tip[Example prompt]
+
+   “Show me how the last run of that playbook went and whether any step failed.”
+
+   :::
+
 4. In the instance card's step logs, find the first failed step. Inspect its input, result and any confirmation outcome before deciding to rerun.
 5. Check the affected Business Central records as well. A later failure does not imply that earlier committed changes were undone.
 
@@ -63,17 +84,15 @@ See [execution log](/help/orchestrator/playbook-instances/), [instance card](/he
 
 1. On the playbook card, choose **Schedule** once the manual result is correct.
 2. Select a recurring template and check the category, retry policy and notification choices in [Schedule Playbook](/help/orchestrator/schedule-playbook/), then confirm.
+
+   :::tip[Example prompt]
+
+   “Schedule it to run every weekday between 08:00 and 17:00 using the weekday schedule.”
+
+   :::
+
 3. The card now shows **Scheduled**. Choose **Orchestrator Entry** to inspect or change the schedule; the Schedule action is disabled while a schedule already exists.
 4. Follow [job queue supervision](./job-queue-supervision.md) to review retries, notifications and the underlying job queue entry.
-
-## Example prompts
-
-Ask your assistant in your own words. These prompts describe the business result you want; you do not need to name any technical operation. Check the answer before you rely on it.
-
-- “Check whether the playbook GUIDE-STATUS is safe to run.”
-- “Run the status check playbook now and tell me how many steps ran.”
-- “Schedule it to run every weekday between 08:00 and 17:00 using the weekday schedule.”
-- “Show me how the last run of that playbook went and whether any step failed.”
 
 A scheduled run uses the permissions of its job queue user. If the routine needs report options or notifications, prepare [report presets and notification setup](./notifications-and-credentials.md) for that user before scheduling it.
 

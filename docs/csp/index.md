@@ -62,6 +62,13 @@ Security group membership is managed in Microsoft Entra ID and is not part of th
 ## Review and apply a change
 
 1. The assistant or integration prepares the change and gives you the link to the **CSP Change Confirmation** page.
+
+   :::tip[Example prompt]
+
+   “Prepare a request to give GUIDE-USER-A the GUIDE-SALES role in this company. I will review it in Business Central.”
+
+   :::
+
 2. Open the link in Business Central. You can also find the request in the **CSP Change Requests** list under **Waiting for a Decision**.
 3. Read the change. Choose **Validate** to check it and see each value before and after, without changing anything.
 4. Choose **Apply** to make the change, or **Reject** to turn it down. The person who prepared the request can choose **Cancel Request** while it is open.

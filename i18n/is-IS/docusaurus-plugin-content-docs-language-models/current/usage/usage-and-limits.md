@@ -25,9 +25,22 @@ Settu upp [mállíkan](/language-models/usage/model-setup/). Úthlutaðu `BIFROS
 
 1. Opnaðu mállíkanaspjald og veldu **Notkunarskrá** til að sjá köll þess, eða leitaðu að **Notkunarskrá mállíkana** til að skoða sögu fyrirtækisins.
 2. Síaðu eftir dagsetningu, mállíkani, notanda eða uppruna kalls. Athugaðu hvort kallið tókst og skoðaðu villuupplýsingar áður en þú túlkar táknafjöldann.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hversu mörg köll gerðum við í mállíkön í desember og hve mörg þeirra mistókust?“
+
+   :::
+
 3. Skoðaðu inntaks- og úttakstákn ásamt táknum úr skyndiminni eða röksemdafærslutáknum þegar veitandinn skilar þeim. Tákn eru textabrotin sem líkanið vinnur með.
 4. Athugaðu hvort notkun vanti. Vöntun notkunarupplýsinga staðfestir ekki að kall hafi verið ókeypis. Misheppnuð köll hafa engin skráð tákn.
 5. Berðu aðeins saman kostnað í sama gjaldmiðli. Mánaðarsamtöl spjaldsins innihalda bæði nákvæmar kallfærslur og þjöppuð dagsamtöl fyrir mállíkanið og valinn notkunargjaldmiðil.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða mállíkan notaði flest tókn í desember og hvað kostaði það?“
+
+   :::
 
 ![Notkunarskrá mállíkana með dæmaköllum](/img/guides/is-is/lm-usage-log.png)
 
@@ -35,15 +48,34 @@ Settu upp [mállíkan](/language-models/usage/model-setup/). Úthlutaðu `BIFROS
 
 Notkunarfærslur geyma upplýsingar um köll en ekki kvaðningar, svör, skráainnihald eða API-lykla. Aðgerðin **Leiðbeiningar um notkun** á skránni útskýrir einnig skráningu og þjöppun.
 
+:::tip[Dæmi um fyrirmæli]
+
+„Taktu saman stutt yfirlit yfir notkun hvers mállíkans í desember sem ég get sent fjármálastjóranum.“
+
+:::
+
 ## Stilla og keyra þjöppun {#configure-and-run-compression}
 
 Þjöppun kemur í stað eldri nákvæmra kallfærslna með dagsamtölum. Ákveddu hversu nákvæma sögu fyrirtækið þarf áður en þú keyrir hana.
 
 1. Veldu **Uppsetning þjöppunar** á **Notkunarskrá mállíkana** eða leitaðu að **Uppsetning mállíkananotkunar**.
 2. Stilltu **Þjappa eftir daga**. Sjálfgefið gildi er 30 dagar og lágmarkið er einn dagur.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hversu lengi geymum við nákvæma notkun áður en henni er þjappað í dagsamtölur?“
+
+   :::
+
 3. Ákveddu hvort kveikja eigi á **Geyma notanda í dagsamtölum**. Sjálfgefið er slökkt, þannig að dagsamtöl geyma ekki auðkenni notanda. Ef kveikt er á reitnum haldast samtöl eftir notanda.
 4. Farðu aftur í skrána og veldu **Þjappa notkun** þegar þú ert tilbúin(n) að skipta eldri nákvæmum færslum út fyrir dagsamtöl.
 5. Veldu **Dagsamtöl** til að skoða niðurstöðuna á **Dagleg mállíkananotkun**. Berðu saman dagsetningu, mállíkan, gjaldmiðil, fjölda kalla og fjölda villna ásamt tákna- og kostnaðarsamtölum.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Sýndu mér daglega notkun í október eftir mállíkönum.“
+
+   :::
 
 ![Uppsetning mállíkananotkunar með þjöppunarstillingum](/img/guides/is-is/lm-usage-setup.png)
 
@@ -61,16 +93,6 @@ Biddu stjórnanda Business Central um að tímasetja þjöppun í verkröð ef h
 4. Láttu þjöppun keyra á undan varðveislu ef þú vilt halda dagsamtölum eftir að varðveislutíma nákvæmrar sögu lýkur.
 
 Varðveisla eyðir útrunnum færslum. Þjöppun varðveitir fyrst samtöl þeirra. Fyrirliggjandi varðveislustillingum er haldið þegar forritið finnur reglur sem hafa þegar verið settar upp.
-
-## Dæmi um kvaðningar {#example-prompts}
-
-Þú getur til dæmis beðið gervigreindaraðstoðarmanninn þinn, sem er tengdur við Bifröst:
-
-- „Hversu mörg köll gerðum við í mállíkön í desember og hve mörg þeirra mistókust?“
-- „Hvaða mállíkan notaði flest tókn í desember og hvað kostaði það?“
-- „Sýndu mér daglega notkun í október eftir mállíkönum.“
-- „Hversu lengi geymum við nákvæma notkun áður en henni er þjappað í dagsamtölur?“
-- „Taktu saman stutt yfirlit yfir notkun hvers mállíkans í desember sem ég get sent fjármálastjóranum.“
 
 Aðstoðarmaðurinn les notkunarfærslurnar. Þjöppunarstillingum breytirðu í **Uppsetningu mállíkananotkunar**, nema stjórnandi leyfi reitina í skrifvörn breytingaskrár.
 
