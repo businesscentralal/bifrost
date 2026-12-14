@@ -365,16 +365,16 @@
         }
       ],
       "tryFirst": "Review the selected file account, connection status and base path before using files.",
+      "tryFirst_is": "Yfirfarðu valinn skráareikning, stöðu tengingar og grunnslóð áður en skrár eru notaðar.",
       "examples": {
         "everyday": "Find the files already in a storage connection.",
         "advanced": "Use a storage connection for document attachments and data exchange."
       },
-      "scenario": "Connect Business Central file accounts to assistants and routines for stored attachments, imports and exports.",
-      "tryFirst_is": "Yfirfarðu valinn skráareikning, stöðu tengingar og grunnslóð áður en skrár eru notaðar.",
       "examples_is": {
         "everyday": "Finndu skrár sem eru þegar í geymslutengingu.",
         "advanced": "Notaðu geymslutengingu fyrir viðhengi skjala og gagnaskipti."
       },
+      "scenario": "Connect Business Central file accounts to assistants and routines for stored attachments, imports and exports.",
       "scenario_is": "Tengdu skráareikninga Business Central við aðstoðarmenn og ferli fyrir geymd viðhengi, innflutning og útflutning."
     },
     {
@@ -460,16 +460,16 @@
         }
       ],
       "tryFirst": "Check whether the Telegram bot is set up before enabling a job’s notifications.",
+      "tryFirst_is": "Athugaðu hvort Telegram-vélmennið sé sett upp áður en tilkynningar verks eru virkjaðar.",
       "examples": {
         "everyday": "Receive a Telegram notification when a supervised job fails or restarts.",
         "advanced": "Check each supervised entry’s Telegram recipient before enabling notifications."
       },
-      "scenario": "Add Telegram notifications to supervised Business Central jobs using the company bot and each recipient’s chat ID.",
-      "tryFirst_is": "Athugaðu hvort Telegram-vélmennið sé sett upp áður en tilkynningar verks eru virkjaðar.",
       "examples_is": {
         "everyday": "Fáðu Telegram-tilkynningu þegar verk undir eftirliti bilar eða er endurræst.",
         "advanced": "Yfirfarðu Telegram-viðtakanda hverrar færslu undir eftirliti áður en tilkynningar eru virkjaðar."
       },
+      "scenario": "Add Telegram notifications to supervised Business Central jobs using the company bot and each recipient’s chat ID.",
       "scenario_is": "Bættu Telegram-tilkynningum við verk í Business Central með vélmenni fyrirtækisins og spjallauðkenni hvers viðtakanda."
     },
     {
@@ -541,7 +541,7 @@
       "domains": [
         "finance"
       ],
-      "foundationMinVersion": "28.0.11.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -936,7 +936,7 @@
       "domains": [
         "projects"
       ],
-      "foundationMinVersion": "28.0.19.0",
+      "foundationMinVersion": "28.0.23.0",
       "status": "available",
       "setupPage": 70013500,
       "links": {

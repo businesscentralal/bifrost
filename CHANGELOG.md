@@ -38,6 +38,19 @@
 - `data/apps.json`: Bifrost CSP `foundationMinVersion` 28.0.20.0 → 28.0.22.0, matching the Foundation dependency in CSP `app/app.json` on main (#451).
 - Orchestrator table-data guide, English and Icelandic: upcoming "Restricted tables and fields" section for a release after 28.0.9, distinguishing read restrictions from write-only restrictions for table actions, field visibility and multi-table export; includes list marks, the Permissions FactBox and restriction sources (Refs orchestrator#344 AC9). No new object IDs.
 - Add English and Icelandic context help for the nine CSP screens, linking each to its usage-guide section (#315). Existing help registration picks up the new pages automatically. No new Business Central objects or IDs.
+- Carry forward the reviewed bilingual Foundation listing link to the canonical trial guidance, removing the inherited structure warning. No new object IDs.
+
+- Bifrost Orchestrator: promote confirmed bilingual setup prerequisites, kick-off, three prompts and catalogue guidance from staging to the public documentation (Refs #242). No new object IDs.
+- Bifrost Attachments: promote confirmed bilingual setup prerequisites, kick-off, three prompts and catalogue guidance from staging to the public documentation (Refs #242). No new object IDs.
+
+- Subscription Billing 28.0.4 and Projects 28.1.3 live on AppSource (confirmed by Gunnar, 14.12.2026): release notes for both versions (14 December 2026, English only, from #327 and #425) promoted from staging; `data/versions.json` moves Bifrost Subscription Billing to 28.0.4.81 and Bifrost Projects to 28.1.3.70, both released 2026-12-14. The app registry Foundation minimum moves to 28.0.22.0 for Subscription Billing and 28.0.23.0 for Projects, matching each released app.json. The release notes overview, in English and Icelandic, lists both versions. No new object IDs.
+
+- Move Inventory, Warehouse, Manufacturing, Subcontracting and Quality Management example prompts inline in English and Icelandic, including missing assistant-step examples and overview examples (#474). No new object IDs.
+- App catalogue (#457): `data/apps.json` `foundationMinVersion` now matches the Bifrost Foundation dependency in `app/app.json` at the AppSource-live release tag for 13 apps: Attachments 28.3.4, Inventory 28.3.4, Projects 28.1.2 and Warehouse 28.3.5 need 28.0.19.0; Orchestrator 28.0.7 needs 28.0.20.0; Subscription Billing 28.0.3 needs 28.0.11.0; Dimensions 28.0.1, Language Models 28.0.7, Manufacturing 28.0.1, Quality Management 29.0.1, Shopify 29.0.0, Subcontracting 29.0.1 and Sustainability 29.0.1 need 28.0.22.0. No other field changes. No new object IDs.
+
+- Project billing guide, Icelandic (core#1778 verify-close AC02): the field caption now reads **Reikningsfærð upphæð (SGM)**, the Icelandic Business Central caption shown in the signed-off screenshot, instead of (LCY). Main promotion of #462. No new object IDs.
+- FAQ, setup guides, Foundation drafts and wizard help (English and Icelandic): describe the shared hosted connector and organisation consent; remove the Local MCP customer path and add only the required on-premises API sentence to the FAQ (#490). Licensing and trial guidance is preserved. No new object IDs.
+
 - Foundation 28.0.24 live on AppSource (confirmed by Gunnar, 13.12.2026): release notes 28.0.24 (13 December 2026, English only, from #448) and the English and Icelandic guide to changes after posting or during approval (from #426) promoted from staging; `data/versions.json` moves Bifrost Foundation to 28.0.24.922, released 2026-12-13. No new object IDs.
 
 - Extend the bilingual FAQ with the parts of Bifröst, a registry-backed business-area list, and plain-language sign-in and question-to-answer diagrams. Explain the shared tools, Language Models support for Playbooks, and ODBC as coming soon (Refs #437). No new Business Central objects or IDs.

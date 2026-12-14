@@ -68,10 +68,6 @@ Kreditreikningurinn sýnir magnið sem jákvæða tölu, því skjalið sjálft 
 
 Þegar þú hefur bókað reikninginn og kreditreikninginn skaltu opna **Áætlunarlínur verks** aftur. **Reikningsfærð upphæð (SGM)** sýnir reikningsfærðu upphæðina fyrir hverja línu og kreditfærslan birtist sem neikvæð upphæð.
 
-:::tip[Dæmi um fyrirmæli]
-„Bókaðu reikninginn sem þú stofnaðir og sýndu mér síðan reikningsfærðu upphæðina á verkinu.“
-:::
-
 ![Áætlunarlínur verksins eftir bókun, með reikningsfærðum upphæðum útfylltum.](/img/guides/is-is/project-billing-project-invoiced.png)
 
 Aðstoðarmaðurinn telur einnig upp áætlunarlínur sem ekki var hægt að setja á skjalið, ásamt ástæðu. Reikningshæf lína fyrir **fjárhagsreikning** fer á söluskjalið með hinum reikningshæfu línunum. Lína er aðeins talin upp þegar hún hefur enn magn til að færa á reikning eftir keyrsluna. Ef stofnuð lína hefur engan VSK-vörubókunarflokk færðu viðvörun sem nefnir skjalið og línuna; stilltu flokkinn áður en bókað er.
