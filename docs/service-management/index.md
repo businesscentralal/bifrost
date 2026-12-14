@@ -11,6 +11,10 @@ description: "Service orders, allocation, posting, loaners, service quotes and s
 
 Bifröst Service Management lets service teams run Business Central's Service Management from an assistant or integration: release and reopen service orders, allocate resources, convert quotes, post and undo service work, lend loaner equipment and run service contract billing. It uses the standard Service Management logic of Business Central, so the results appear on the standard service pages.
 
+:::tip[Example prompt]
+“Summarize service quote W8A299-SQ1 and the work requested.”
+:::
+
 An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start with [How Bifröst works](/documentation/how-it-works/).
 
 ## What you can do

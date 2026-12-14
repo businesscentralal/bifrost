@@ -11,6 +11,10 @@ Install Microsoft’s **Subscription Billing** app and **Bifröst Foundation**, 
 
 In **Subscription Contract Setup**, set at least one of the subscription, customer contract or vendor contract number series. Without any of these number series, the Subscription operations are hidden in this company. Clearing all three hides them again.
 
+:::tip[Example prompt]
+“Check whether Subscription Billing is available in this company.”
+:::
+
 ## Run the assisted setup
 
 1. Open **Assisted Setup** and choose **Set up Bifrost Subscription Billing**. You can also start it from the Subscription Billing section on the **Bifröst** page.
@@ -28,19 +32,19 @@ Open **Show operations** from the welcome step. Read the description of the oper
 
 The operations list describes what is installed. Contract lines, proposals, invoices and usage results are reviewed on Microsoft’s standard Subscription Billing pages.
 
+:::tip[Example prompt]
+“Show me the subscription contracts for the customer I select.”
+:::
+
 ![Descriptions of billing operations on the operations page](/img/guides/en-us/subscription-billing-setup-operations.png)
 
 ## Contract currency
 
 **Currency Code** on customer and vendor subscription contracts cannot be changed through an ordinary assistant edit. Change the currency on the subscription contract card in Business Central, where you can enter and review the exchange rate. Updating exchange rates through Bifröst recalculates the contract lines in their existing currency; it does not select a different contract currency. Review the contract and line amounts after the change.
 
-## Example prompts
-
-Ask your connected assistant:
-
-- “Check whether Subscription Billing is available in this company.”
-- “Show me the subscription contracts for the customer I select.”
-- “Show the billing schedule for the subscription contract I select without changing it.”
+:::tip[Example prompt]
+“Show the billing schedule for the subscription contract I select without changing it.”
+:::
 
 ## Next steps
 

@@ -20,13 +20,31 @@ Import the orders of one Shopify shop, turn an order into a sales document and c
 
 Before you create the sales document, **Return and Refund Processing** on the shop must be a setting other than **Auto Create Credit Memo**. See [When the shop creates credit memos automatically](#auto-credit-memos).
 
+:::tip[Example prompt]
+“Which imported orders from shop GUIDE have no sales document yet, and which of them have refunds?”
+:::
+
 1. Ask for the new and changed orders of the shop. A later request fetches only what changed since the last one.
+
+   :::tip[Example prompt]
+   “Import new and changed orders from shop GUIDE.”
+   :::
+
 2. Open the **Shopify Orders** page of the Shopify Connector. The imported orders are listed with their Shopify order number, customer and status.
 3. Open an order to review its lines, amounts and addresses on the order card.
 4. Ask for the sales document of that order. The answer tells you whether a sales order or a sales invoice was created, and its status: Open, Released, Pending Approval or Pending Prepayment.
+
+   :::tip[Example prompt]
+   “Create the sales document for Shopify order GUIDE-1001 and tell me its number and status.”
+   :::
+
 5. Open the sales order or invoice in Business Central and continue as usual: release, ship, post.
 
 An order that already has a sales document is not created again; the answer says so. An order or a shop that cannot be found, and a shop that is not enabled, are refused before anything changes.
+
+:::tip[Example prompt]
+“Look at the orders imported today from shop GUIDE and tell me which ones I should deal with first, and why.”
+:::
 
 ![Two imported Shopify orders in the orders list (mocked connector result)](/img/guides/en-us/shopify-orders-list.png)
 
@@ -42,6 +60,11 @@ This needs the opposite setting: **Return and Refund Processing** on the shop mu
 
 1. Open the order on the **Shopify Orders** page and check that the refund is imported.
 2. Ask for the credit memo of that refund.
+
+   :::tip[Example prompt]
+   “Create a sales credit memo for the refund on Shopify order GUIDE-1002. Do not post it.”
+   :::
+
 3. Open the new sales credit memo in Business Central, review it and post it yourself. The app does not post it for you.
 
 A second request for the same refund reports that it is already processed.
@@ -56,15 +79,5 @@ When **Return and Refund Processing** on the shop is **Auto Create Credit Memo**
 
 - Importing orders can keep the orders saved before a later failure. Review what arrived and run the import again for what is still missing.
 - Your own permissions apply, together with the Microsoft Shopify permissions for the documents you touch.
-
-## Example prompts {#example-prompts}
-
-Replace the example shop, document and batch names with your own. Follow the prerequisites above before requesting a change.
-
-- “Which imported orders from shop GUIDE have no sales document yet, and which of them have refunds?”
-- “Import new and changed orders from shop GUIDE.”
-- “Create the sales document for Shopify order GUIDE-1001 and tell me its number and status.”
-- “Create a sales credit memo for the refund on Shopify order GUIDE-1002. Do not post it.”
-- “Look at the orders imported today from shop GUIDE and tell me which ones I should deal with first, and why.”
 
 Next: [Products, prices, stock and customers](/shopify/usage/catalog-and-stock/).
