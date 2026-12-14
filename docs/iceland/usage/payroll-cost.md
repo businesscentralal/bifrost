@@ -52,7 +52,7 @@ They come from stored accrual lines, not a new calculation. For the workflow, se
 Tell your assistant which employee, payroll year and month to inspect.
 
 :::tip[Example prompt]
-Show E0003's December payroll cost and the accrued bonus amounts and balances by bonus code.
+“Show E0003's December payroll cost and the accrued bonus amounts and balances by bonus code.”
 :::
 
 ## Who can open it
