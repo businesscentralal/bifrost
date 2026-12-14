@@ -179,6 +179,7 @@
 
 ### Changed
 
+- FAQ, new *Certification* section with *Is Origo certified for information security (ISO/IEC 27001)?*, in English and Icelandic: BSI certificate IS 80473 (ISO/IEC 27001:2022), scope, dates, and a download link to the certificate PDF at `static/certificates/Origo-ISO-27001-IS-80473.pdf`.
 - Microsoft 365 Copilot setup, *For the administrator*, in English and Icelandic: the agent package `.zip` is now a clear **Download the agent package (.zip)** button in step 1, with a note to keep the file as it is, and step 2 points back to the downloaded file instead of repeating the link. The file address is unchanged.
 - `data/versions.json`: Bifrost Foundation 28.0.22.896, live on AppSource (confirmed by Gunnar, 07.12.2026). 28.0.21 was never on AppSource.
 - FAQ, *Has Bifröst been penetration tested?*, in English and Icelandic: names Syndis ehf., the white-box test (OWASP Top 10 for web and AI applications), that no severe vulnerabilities were found. Gives the test dates (3 to 9 November 2026), the retest (26 November 2026) and the date of the Syndis attestation (30 November 2026). The letter itself is not published.
