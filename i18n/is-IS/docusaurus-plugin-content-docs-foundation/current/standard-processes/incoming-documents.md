@@ -22,7 +22,19 @@ Sjá [Vefslóðir á móttekið skjal](/help/foundation/incoming-document-urls/)
 
 Biddu aðstoðarmanninn að stofna móttekið skjal úr skrá, til dæmis birgjareikning á PDF-sniði. Aðstoðarmaðurinn stofnar skjalið og skráin verður aðalviðhengi þess. Biddu hann að bæta fleiri skrám við sama skjal þegar skjalið er í mörgum hlutum. Vefslóðir sem þegar tengjast skjalinu birtast sérstaklega á spjaldinu.
 
+:::tip[Dæmi um fyrirmæli]
+„Stofnaðu móttekið skjal úr meðfylgjandi reikningsskrá.“
+:::
+
+:::tip[Dæmi um fyrirmæli]
+„Bættu fylgiskránni við þetta móttekna skjal.“
+:::
+
 Yfirfarðu niðurstöðuna á síðunni **Skjöl á innleið**. Opnaðu skjalið og athugaðu lýsingu, viðhengi og tengdar vefslóðir ef þær eru til staðar.
+
+:::tip[Dæmi um fyrirmæli]
+„Sýndu mér þetta móttekna skjal og viðhengi þess.“
+:::
 
 ![Skjöl á innleið með nýja skjalinu og yfirliti yfir aðalviðhengi og stuðningsviðhengi.](/img/guides/is-is/incoming-documents-list.png)
 
@@ -35,6 +47,10 @@ Yfirfarðu niðurstöðuna á síðunni **Skjöl á innleið**. Opnaðu skjalið
 
 Biddu aðstoðarmanninn að vinna skjalið. Business Central stofnar þá innkaupareikning, innkaupakreditreikning eða færslulínu, eins og aðgerðin **Stofna skjal** á spjaldinu. Aðstoðarmaðurinn hafnar skjali sem er þegar tengt öðru skjali eða hefur verið bókað. Nýja innkaupaskjalið er hvorki gefið út né bókað í þessu skrefi.
 
+:::tip[Dæmi um fyrirmæli]
+„Vinndu þetta móttekna skjal og stofnaðu innkaupaskjalið úr því. Ekki gefa það út eða bóka það.“
+:::
+
 Ef villa kemur upp við vinnslu skaltu fyrst athuga hvort innkaupaskjal eða færslulína hafi verið stofnuð og fylgja tenglinum á móttekna skjalinu. Niðurstaða sem Business Central hefur þegar vistað helst þótt síðara skref mistakist. Ef vinnslu lýkur án þess að tilætlað skjal verði til skaltu yfirfara skilaboðin á móttekna skjalinu, leiðrétta uppsetninguna eða skjalið og reyna aftur eftir að þú hefur athugað niðurstöðuna.
 
 ![Óbókaður innkaupareikningur sem var stofnaður úr skjali á innleið, með tilbúnum lánardrottni, þjónustulínu og upprunalegu viðhengi.](/img/guides/is-is/incoming-documents-purchase.png)
@@ -42,6 +58,14 @@ Ef villa kemur upp við vinnslu skaltu fyrst athuga hvort innkaupaskjal eða fæ
 ## Velja aðalviðhengi {#choose-the-main-attachment}
 
 Fyrsta viðhengi skjals er aðalviðhengi þess, og það er skráin sem Business Central les þegar skjalið er unnið. Þegar skjal hefur tvö viðhengi eða fleiri geturðu beðið aðstoðarmanninn að gera annað viðhengi að aðalviðhengi. Foundation endurnúmerar viðhengin þannig að valda viðhengið verður það fyrsta og hin fylgja í fyrri röð. Að minnsta kosti tvö viðhengi þarf.
+
+:::tip[Dæmi um fyrirmæli]
+„Skoðaðu skrárnar á þessu móttekna skjali og útskýrðu hvaða skrá verður lesin við vinnslu.“
+:::
+
+:::tip[Dæmi um fyrirmæli]
+„Gerðu fylgiskrána að aðalviðhengi þessa móttekna skjals.“
+:::
 
 ![Aðalviðhengið fyrir breytingu er reikningsskráin; fylgiskráin er stuðningsviðhengi.](/img/guides/is-is/incoming-documents-main-before.png)
 
@@ -52,13 +76,3 @@ Fyrsta viðhengi skjals er aðalviðhengi þess, og það er skráin sem Busines
 - Listinn og spjaldið **Skjöl á innleið**: skjalið, staða þess, viðhengi og tengdar vefslóðir.
 - **Innkaupareikningar**, **Innkaupakreditreikningar** eða færslubókin: skjalið sem vinnslan stofnaði. Móttekna skjalið sýnir tengil á það.
 - **Aðalviðhengi** og **Stuðningsviðhengi** á spjaldinu: röð viðhengja eftir að aðalviðhengi er breytt.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-Vísaðu í móttekna skjalið sem þú ert að vinna með og láttu nauðsynlegar skrár fylgja. Yfirfarðu aðalviðhengið áður en þú lætur vinna skjalið.
-
-- „Stofnaðu móttekið skjal úr meðfylgjandi reikningsskrá.“
-- „Bættu fylgiskránni við þetta móttekna skjal.“
-- „Sýndu mér þetta móttekna skjal og viðhengi þess.“
-- „Gerðu fylgiskrána að aðalviðhengi þessa móttekna skjals.“
-- „Skoðaðu skrárnar á þessu móttekna skjali og útskýrðu hvaða skrá verður lesin við vinnslu.“
