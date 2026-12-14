@@ -18,7 +18,7 @@ to it, your organisation gives its consent once.
 
 ## What you get from the setup wizard
 
-Online, step 5 of the setup wizard gives you:
+Step 5 of the setup wizard gives you:
 
 - **the Bifröst MCP server address**, which assistants connect to. Your users need it in
   [Connect your assistant](/setup/connect-your-ai/), so keep it at hand;
@@ -73,12 +73,6 @@ In the Microsoft Entra admin center, open **Enterprise applications**, choose *O
 
 Assistants can then no longer reach Business Central through Bifröst. Integrations that call Bifröst with their own
 Entra application are not affected.
-
-## On-premises
-
-The hosted MCP server and this consent are for Business Central online. On-premises, the setup wizard points you to
-the Local MCP server instead, which you run alongside your Business Central installation; your Business Central
-partner can set it up. Connect assistants to that.
 
 ## Find it again later
 

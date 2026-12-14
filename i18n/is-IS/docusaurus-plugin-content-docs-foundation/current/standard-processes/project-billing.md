@@ -17,7 +17,7 @@ Dæmin nota verk sem heitir **Docs Test Project** og viðskiptamann sem heitir *
 4. Athugaðu bókunarflokka viðskiptamannsins og VSK-vörubókunarflokk á línunum, og að númeraraðir séu til fyrir sölureikninga og kreditreikninga.
 5. Fáðu [aðgangsréttindi](/documentation/end-customers/permissions/) hjá stjórnanda til að bóka verkefnavinnu. Þau þarf til að stofna söluskjalið.
 
-Opnaðu **Áætlunarlínur verks** fyrir verkið og berðu saman magn, línuupphæðir og **Reikningsfærð upphæð (LCY)** við það sem þú býst við að reikningsfæra.
+Opnaðu **Áætlunarlínur verks** fyrir verkið og berðu saman magn, línuupphæðir og **Reikningsfærð upphæð (SGM)** við það sem þú býst við að reikningsfæra.
 
 ![Áætlunarlínur verksins Docs Test Project með magni, línuupphæðum og reikningsfærðri upphæð 0,00.](/img/guides/is-is/project-billing-planning-lines.png)
 
@@ -46,7 +46,7 @@ Kreditreikningurinn sýnir magnið sem jákvæða tölu, því skjalið sjálft 
 
 ## Yfirfarðu niðurstöðuna
 
-Þegar þú hefur bókað reikninginn og kreditreikninginn skaltu opna **Áætlunarlínur verks** aftur. **Reikningsfærð upphæð (LCY)** sýnir reikningsfærðu upphæðina fyrir hverja línu og kreditfærslan birtist sem neikvæð upphæð.
+Þegar þú hefur bókað reikninginn og kreditreikninginn skaltu opna **Áætlunarlínur verks** aftur. **Reikningsfærð upphæð (SGM)** sýnir reikningsfærðu upphæðina fyrir hverja línu og kreditfærslan birtist sem neikvæð upphæð.
 
 ![Áætlunarlínur verksins eftir bókun, með reikningsfærðum upphæðum útfylltum.](/img/guides/is-is/project-billing-project-invoiced.png)
 

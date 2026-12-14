@@ -1,15 +1,15 @@
 ---
-title: "Pension and union returns (skilagrein) and payslips"
+title: "Pension and union returns (skilagrein)"
 sidebar_position: 3
-description: "Set up pension funds, unions and collectors for Skilagrein, review payslip lines and print a payslip."
+description: "Review pension, supplementary pension and union returns built from calculated payroll."
 ---
 
-# Pension and union returns (skilagrein) and payslips
+# Pension and union returns (skilagrein)
 
 Skilagrein is the Icelandic standard for sending contributions to pension funds, unions and other
 funds through a collector. Bifröst Iceland keeps the master data for it in Business Central.
 
-## Funds, unions and collectors
+## Funds, unions and collectors {#funds-unions-and-collectors}
 
 Open **Bifrost Iceland Setup** and use the actions for **Pension Funds**, **Unions**, **Pension
 Supplements**, **Rehabilitation Funds** and **Skilagrein Collectors**. Each page has **Refresh** to
@@ -23,34 +23,88 @@ shows only whether a password is stored.
 
 ![Skilagrein collectors list](/img/guides/en-us/iceland-skilagrein-collectors.png)
 
-## Prepare and send a return
+## Prepare and send a return {#prepare-and-send-a-return}
 
-Check that the collector, fund and union data are current, then send the contribution return to the
-collector. Use the collector's test service first. Extra charges (aukagreiðslur) the collector asks for
-must be confirmed or rejected by you before the return is complete.
+[Calculate payroll](/iceland/usage/payroll/) first. Bifröst groups the calculated pension, union,
+supplementary pension and other fund contributions by collector, fund and contribution type. It keeps
+the employee and employer shares separate. Recalculating or reversing payroll rebuilds these totals;
+do not add the same contributions manually a second time.
 
-## PAYE employee entries
+1. Open **Payslip Lines** and filter to the year and month. Review the fund, collector and contribution
+   shares on the calculated lines before sending.
+2. Compare them with the payslip deductions and employer shares, including reversals. Check collector,
+   fund, period and payment details. Closed collector periods prevent calculation changes and reversal.
+
+Send the reviewed return to its collector using the collector's test service first. The sending
+permission and collector service setup are separate from calculating payroll. Confirm or reject any
+extra charges (aukagreiðslur) the collector returns. Payroll posting and vendor payment are separate
+steps; sending a contribution return does not replace them.
+
+## Check electronic coverage {#check-electronic-coverage}
+
+Before using the examples below, establish the payroll year with your assistant. The September
+examples refer to that year; replace the sample union and collector numbers with your own.
+
+Tell your assistant to check which unions and funds used in the month can receive an electronic
+contribution return. The result identifies their collectors and distinguishes an inactive web service
+from a fund missing from the service's list. A fund already reported by other means remains visible,
+but is no longer marked as missing. This check does not send a return.
+
+## Export an uncovered fund's report {#export-an-uncovered-funds-report}
+
+Tell your assistant the year, month, collector and union or fund, and request **CSV** or **PDF**.
+For a fund missing from the service's list, also supply its name. The report uses the stored
+contribution rows and shows employee numbers and names, employment ratios, contribution bases,
+employee and employer shares, salary codes and totals. It includes the company, fund and period.
+Kennitölur are masked unless the caller has payroll posting access.
+
+Review the report and arrange delivery by the method agreed with that fund. Exporting creates a
+file; it does not send it or pay anyone. An electronic send to an inactive collector is refused and
+directs you to this export instead. You can also run the contribution report in Business Central.
+
+## Record delivery by other means {#record-delivery-by-other-means}
+
+After delivering the report outside the collector service, tell your assistant to mark that single
+fund's month as reported by other means. Confirm the selected fund and month. Export alone does not
+set this status, and reporting one fund does not mark the collector's other funds as reported.
+
+This status locks calculation, posting and reversal for the collector month. It also satisfies that
+fund's reporting check in the [year-end reconciliation](/iceland/usage/payroll-year-end/#check-the-payroll-year).
+
+## Reopen a manually reported month {#reopen-a-manually-reported-month}
+
+Tell your assistant to reopen the selected fund's manually reported month before correcting payroll.
+Other funds keep their own status; another closed fund can still prevent the correction. Reopening
+locally does not withdraw the report you already delivered. Arrange corrected reporting with the fund.
+
+## Pay the contributions {#pay-the-contributions}
+
+We recommend a **vendor** as the withholding, pension and union receiver when
+[posting payroll](/iceland/usage/payroll/#post-payslips). Its open balance can be paid through the existing
+[Treasury payment flow](/iceland-treasury/payments-and-claims/). A G/L account is also supported, but
+does not leave an open vendor payable. Exporting or marking a report as delivered is separate from payment.
+
+Payroll viewing access permits coverage checks and exports. Payroll filing access permits marking
+manual delivery and reopening it. See [Payroll access](/iceland/usage/payroll-access/).
+
+## Example prompts {#example-prompts}
+
+- **Check electronic coverage:** “Which unions and funds used in September cannot receive an electronic contribution return?”
+- **Export an uncovered fund's report:** “Make the September contribution report for union 9201 through collector 1006 as PDF and CSV. Do not send it.”
+- **Record delivery by other means:** “Mark union 9201's September report through collector 1006 as reported by other means. I have delivered it outside the collector service.”
+- **Reopen a manually reported month:** “Reopen union 9201's manually reported September month through collector 1006 so we can correct payroll.”
+
+## PAYE employee entries {#paye-employee-entries}
 
 **Payslip Lines** shows the lines of the payroll withholding (staðgreiðsla) for each employee and
 period: what is paid, the tax base, deductions and the amounts that make up the statement.
 
 ![Payslip lines of one employee for September 2026](/img/guides/en-us/iceland-skilagrein-paye-entries.png)
 
-## Print a payslip
+## Payslips {#print-a-payslip}
 
-Ask your assistant to prepare a payslip PDF from the saved payslip lines for the employee and period.
-Choose English or Icelandic, open the returned PDF and use the PDF viewer to print it.
+See [Payslips](/iceland/usage/payslips/) for the PDF and printing steps.
 
-![A payslip for September 2026](/img/guides/en-us/iceland-skilagrein-payslip.png)
+Next, follow [Payroll withholding return](/iceland/payroll-withholding-return/) to review the tax return.
 
-The payslip is prepared from the stored payslip lines and shown in the language you pick, with the
-kennitala masked unless you ask for it in full.
-
-## Example prompts
-
-- List the pension funds, unions and collectors we can use on a payslip.
-- Preview the September 2026 payslip for employee VIDR-E1 on a monthly salary of 700,000. Do not save it.
-- What would be withheld and what is the net pay on that payslip?
-- Give me the payslip LS-VIDR1 as a PDF in English, and then in Icelandic.
-
-Next, follow [Payroll withholding return](/iceland/payroll-withholding-return/) to review the return.
+See [Sample payslips](/iceland/usage/sample-payslips/) for three worked examples and step-by-step prompts.
