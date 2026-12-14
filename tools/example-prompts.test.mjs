@@ -1,102 +1,103 @@
 import {test} from 'node:test';
 import {execFileSync, spawnSync} from 'node:child_process';
-import {mkdtempSync, rmSync, writeFileSync} from 'node:fs';
+import {mkdirSync, mkdtempSync, rmSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import assert from 'node:assert/strict';
 import {baselineGrowthErrors, baselineGrowthViolations, findGaps, parseGuide} from './lib/example-prompts.mjs';
 
 const page = (body) => `---\ntitle: "Document approvals"\n---\n\n${body}`;
+const STEP = '2. Tell your assistant which document needs approval.';
+const TIP = ':::tip[Example prompt]\nSend invoice W8A299-REQ for approval.\n:::';
+const stepGaps = (source, locale = 'en-US') => findGaps(source, locale).stepGaps.map(({heading, missing}) => ({heading, missing}));
 
-test('a "Tell your assistant" step without a prompt is a gap', () => {
-  const source = page('## Request approval\n\n1. Open the document.\n2. Tell your assistant which document needs approval.\n\n## Example prompts\n\n- **Read:** “Show the approval history.”\n');
-  assert.deepEqual(findGaps(source, 'en-US').map(({heading, steps, prompts, lines}) => ({heading, steps, prompts, lines})), [
-    {heading: 'Request approval', steps: 1, prompts: 0, lines: [8]},
-  ]);
+test('inline callout under the step passes', () => {
+  assert.deepEqual(stepGaps(page(`## Request approval\n\n${STEP}\n\n${TIP}\n`)), []);
 });
 
-test('a prompt whose label names the section heading matches the step', () => {
-  const source = page('## Request approval {#request-approval}\n\n2. Tell your assistant which document needs approval.\n\n## Example prompts {#example-prompts}\n\n- **Request approval:** “Send invoice W8A299-REQ to W8A299-A for approval.”\n');
-  assert.deepEqual(findGaps(source, 'en-US'), []);
+test('a step without a callout is a gap with its line', () => {
+  const gaps = findGaps(page(`## Request approval\n\n1. Open the document.\n${STEP}\n`), 'en-US').stepGaps;
+  assert.deepEqual(gaps, [{heading: 'Request approval', missing: 1, lines: [8]}]);
 });
 
-test('two steps in one section need two labelled prompts', () => {
-  const source = page('## Correct entries\n\n1. Ask your assistant to find the entries.\n2. Ask the assistant to preview the change.\n\n## Example prompts\n\n- **Correct entries (find):** “Find entries for 2026 without DEPARTMENT.”\n');
-  const [gap] = findGaps(source, 'en-US');
-  assert.equal(gap.steps, 2);
-  assert.equal(gap.prompts, 1);
+test('a callout before the step fails', () => {
+  assert.deepEqual(stepGaps(page(`## Request approval\n\n${TIP}\n\n${STEP}\n`)), [{heading: 'Request approval', missing: 1}]);
 });
 
-test('Ask and Give steps count; other steps and steps inside code fences do not', () => {
-  const source = page('## Steps\n\n1. Give the assistant the batch name.\n2. Review the lines.\n\n```\n3. Ask the assistant to post.\n```\n');
-  assert.equal(parseGuide(source, 'en-US').steps.length, 1);
+test('a callout in a later section fails', () => {
+  assert.deepEqual(stepGaps(page(`## Request approval\n\n${STEP}\n\n## Other\n\n${TIP}\n`)), [{heading: 'Request approval', missing: 1}]);
+  assert.deepEqual(stepGaps(page(`### Request approval\n\n${STEP}\n\n### Other\n\n${TIP}\n`)), [{heading: 'Request approval', missing: 1}]);
 });
 
-test('steps under the Example prompts heading are not steps', () => {
-  const source = page('## Example prompts\n\n1. Ask the assistant to list the batches.\n');
-  assert.deepEqual(findGaps(source, 'en-US'), []);
+test('a callout in a deeper subsection still belongs to the step', () => {
+  assert.deepEqual(stepGaps(page(`## Request approval\n\n${STEP}\n\n### Details\n\n${TIP}\n`)), []);
 });
 
-test('is-IS: Icelandic steps match prompts labelled with the Icelandic heading', () => {
-  const gap = page('## Óska eftir samþykki {#request-approval}\n\n2. Segðu aðstoðarmanninum hvaða skjal þarf samþykki.\n3. Biddu aðstoðina að sýna stöðuna.\n\n## Dæmi um fyrirmæli {#example-prompts}\n\n- **Óska eftir samþykki:** „Sendu reikning W8A299-REQ til samþykkis.“\n');
-  const [entry] = findGaps(gap, 'is-IS');
-  assert.equal(entry.heading, 'Óska eftir samþykki');
-  assert.equal(entry.steps, 2);
-  assert.equal(entry.prompts, 1);
-  const filled = gap.replace('\n- **Óska', '\n- **Óska eftir samþykki (staða):** „Sýndu stöðu samþykktar á W8A299-REQ.“\n- **Óska');
-  assert.deepEqual(findGaps(filled, 'is-IS'), []);
+test('a callout after the next step fails for the first step', () => {
+  const source = page(`## Request approval\n\n${STEP}\n3. Ask the assistant to show the status.\n\n${TIP}\n`);
+  const [gap] = findGaps(source, 'en-US').stepGaps;
+  assert.equal(gap.missing, 1);
+  assert.deepEqual(gap.lines, [7]);
+});
+
+test('two steps in a section need two callouts, one under each', () => {
+  const second = '3. Ask the assistant to show the status.';
+  const one = page(`## Request approval\n\n${STEP}\n\n${TIP}\n${second}\n`);
+  assert.deepEqual(stepGaps(one), [{heading: 'Request approval', missing: 1}]);
+  const two = page(`## Request approval\n\n${STEP}\n\n${TIP}\n\n${second}\n\n:::tip[Example prompt]\nShow the approval status of W8A299-REQ.\n:::\n`);
+  assert.deepEqual(stepGaps(two), []);
+});
+
+test('an indented callout inside a list item passes', () => {
+  const source = page(`## Request approval\n\n1. Open the document.\n${STEP}\n\n   :::tip[Example prompt]\n   Send invoice W8A299-REQ for approval.\n   :::\n\n3. Review the result.\n`);
+  assert.deepEqual(stepGaps(source), []);
+});
+
+test('a callout without prompt text fails', () => {
+  assert.deepEqual(stepGaps(page(`## Request approval\n\n${STEP}\n\n:::tip[Example prompt]\n  \n:::\n`)), [{heading: 'Request approval', missing: 1}]);
+  assert.deepEqual(stepGaps(page(`## Request approval\n\n${STEP}\n\n:::tip[Example prompt]\n<br />\n:::\n`)), [{heading: 'Request approval', missing: 1}]);
+});
+
+test('a tip with another title does not count', () => {
+  assert.deepEqual(stepGaps(page(`## Request approval\n\n${STEP}\n\n:::tip[Hint]\nSend invoice W8A299-REQ.\n:::\n`)), [{heading: 'Request approval', missing: 1}]);
+});
+
+test('is-IS: the Icelandic callout title passes, the English title does not', () => {
+  const step = '2. Segðu aðstoðarmanninum hvaða skjal þarf samþykki.';
+  const ok = page(`## Óska eftir samþykki\n\n${step}\n\n:::tip[Dæmi um fyrirmæli]\nSendu reikning W8A299-REQ til samþykkis.\n:::\n`);
+  assert.deepEqual(stepGaps(ok, 'is-IS'), []);
+  const wrong = ok.replace('Dæmi um fyrirmæli', 'Example prompt');
+  assert.deepEqual(stepGaps(wrong, 'is-IS'), [{heading: 'Óska eftir samþykki', missing: 1}]);
+  assert.deepEqual(stepGaps(page(`## Request approval\n\n${STEP}\n\n:::tip[Dæmi um fyrirmæli]\nSend it.\n:::\n`)), [{heading: 'Request approval', missing: 1}]);
+});
+
+test('steps in code fences and under the bottom Example prompts heading are not steps', () => {
+  assert.equal(parseGuide(page('## Steps\n\n```\n3. Ask the assistant to post.\n```\n\n## Example prompts\n\n1. Ask the assistant to list the batches.\n'), 'en-US').steps.length, 0);
+});
+
+test('a bottom-only prompt is flagged with its text and line', () => {
+  const source = page(`## Request approval\n\n${STEP}\n\n${TIP}\n\n## Example prompts\n\n- “Send invoice W8A299-REQ for approval.”\n- **Read:** “Show the approval history.”\n`);
+  const {stepGaps: steps, bottomOnly} = findGaps(source, 'en-US');
+  assert.deepEqual(steps, []);
+  assert.deepEqual(bottomOnly.map(({text, line}) => ({text, line})), [{text: '“Show the approval history.”', line: 16}]);
+});
+
+test('a bottom recap that repeats every inline prompt passes', () => {
+  const source = page(`## Request approval\n\n${STEP}\n\n${TIP}\n\n## Example prompts {#example-prompts}\n\n- “Send invoice W8A299-REQ for approval.”\n- **Request approval:** “Send invoice W8A299-REQ for approval.”\n`);
+  assert.deepEqual(findGaps(source, 'en-US'), {stepGaps: [], bottomOnly: []});
+});
+
+test('is-IS: a bottom-only prompt under Dæmi um fyrirmæli is flagged', () => {
+  const source = page('## Óska eftir samþykki\n\n## Dæmi um fyrirmæli\n\n- „Sendu reikning W8A299-REQ til samþykkis.“\n');
+  assert.equal(findGaps(source, 'is-IS').bottomOnly.length, 1);
+});
+
+test('a bottom section without prompt text has no bottom-only prompt', () => {
+  assert.deepEqual(findGaps(page('## Example prompts\n\n- **Label:**\n\nNext paragraph.\n'), 'en-US').bottomOnly, []);
 });
 
 test('a step before any heading uses the page title', () => {
-  const source = page('1. Tell your assistant what to approve.\n\n## Example prompts\n\n- **Document approvals:** “Send invoice W8A299-1 for approval.”\n');
-  assert.deepEqual(findGaps(source, 'en-US'), []);
-});
-
-test('en-US: a label-only bullet is not a prompt; same-line and quoted/indented prompts are', () => {
-  const head = '## Request approval\n\n1. Tell your assistant which document needs approval.\n\n## Example prompts\n\n';
-  assert.equal(findGaps(page(`${head}- **Request approval:**\n`), 'en-US')[0].prompts, 0);
-  assert.equal(findGaps(page(`${head}- **Request approval**\n\n- **Other:** text\n`), 'en-US')[0].prompts, 0);
-  assert.deepEqual(findGaps(page(`${head}- **Request approval:** "Send invoice W8A299-REQ for approval."\n`), 'en-US'), []);
-  assert.deepEqual(findGaps(page(`${head}- **Request approval:**\n  > Send invoice W8A299-REQ for approval.\n`), 'en-US'), []);
-  assert.deepEqual(findGaps(page(`${head}- **Request approval:**\n  Send invoice W8A299-REQ for approval.\n`), 'en-US'), []);
-  assert.deepEqual(findGaps(page(`${head}- **Request approval:**\n  - Send invoice W8A299-REQ for approval.\n`), 'en-US'), []);
-  assert.deepEqual(findGaps(page(`${head}- **Request approval:**\nSend invoice W8A299-REQ for approval.\n`), 'en-US'), []);
-});
-
-test('en-US: a sibling bullet or a following paragraph does not fill an empty label', () => {
-  const head = '## Request approval\n\n1. Tell your assistant which document needs approval.\n\n## Example prompts\n\n';
-  const sibling = page(`${head}- **Request approval:**\n- This guide is for internal use.\n`);
-  assert.equal(findGaps(sibling, 'en-US')[0].prompts, 0);
-  const paragraph = page(`${head}- **Request approval:**\n\nThis guide is for internal use.\n`);
-  assert.equal(findGaps(paragraph, 'en-US')[0].prompts, 0);
-  // CommonMark: one space of indentation is still below the content column.
-  const oneSpaceSibling = page(`${head}- **Request approval:**\n - This guide is for internal use.\n`);
-  assert.equal(findGaps(oneSpaceSibling, 'en-US')[0].prompts, 0);
-  const oneSpaceParagraph = page(`${head}- **Request approval:**\n\n This guide is for internal use.\n`);
-  assert.equal(findGaps(oneSpaceParagraph, 'en-US')[0].prompts, 0);
-});
-
-test('is-IS: a label-only bullet is not a prompt; same-line and quoted/indented prompts are', () => {
-  const head = '## Óska eftir samþykki\n\n1. Segðu aðstoðarmanninum hvaða skjal þarf samþykki.\n\n## Dæmi um fyrirmæli\n\n';
-  assert.equal(findGaps(page(`${head}- **Óska eftir samþykki:**\n`), 'is-IS')[0].prompts, 0);
-  assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:** „Sendu reikning W8A299-REQ til samþykkis.“\n`), 'is-IS'), []);
-  assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:**\n  > Sendu reikning W8A299-REQ til samþykkis.\n`), 'is-IS'), []);
-  assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:**\n  Sendu reikning W8A299-REQ til samþykkis.\n`), 'is-IS'), []);
-  assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:**\n  - Sendu reikning W8A299-REQ til samþykkis.\n`), 'is-IS'), []);
-  assert.deepEqual(findGaps(page(`${head}- **Óska eftir samþykki:**\nSendu reikning W8A299-REQ til samþykkis.\n`), 'is-IS'), []);
-});
-
-test('is-IS: a sibling bullet or a following paragraph does not fill an empty label', () => {
-  const head = '## Óska eftir samþykki\n\n1. Segðu aðstoðarmanninum hvaða skjal þarf samþykki.\n\n## Dæmi um fyrirmæli\n\n';
-  const sibling = page(`${head}- **Óska eftir samþykki:**\n- Þessi leiðbeining er til innri notkunar.\n`);
-  assert.equal(findGaps(sibling, 'is-IS')[0].prompts, 0);
-  const paragraph = page(`${head}- **Óska eftir samþykki:**\n\nÞessi leiðbeining er til innri notkunar.\n`);
-  assert.equal(findGaps(paragraph, 'is-IS')[0].prompts, 0);
-  // CommonMark: one space of indentation is still below the content column.
-  const oneSpaceSibling = page(`${head}- **Óska eftir samþykki:**\n - Þessi leiðbeining er til innri notkunar.\n`);
-  assert.equal(findGaps(oneSpaceSibling, 'is-IS')[0].prompts, 0);
-  const oneSpaceParagraph = page(`${head}- **Óska eftir samþykki:**\n\n Þessi leiðbeining er til innri notkunar.\n`);
-  assert.equal(findGaps(oneSpaceParagraph, 'is-IS')[0].prompts, 0);
+  assert.deepEqual(findGaps(page(`${STEP}\n`), 'en-US').stepGaps.map(({heading}) => heading), ['Document approvals']);
 });
 
 const prior = {
@@ -231,21 +232,88 @@ test('a readable base without a baseline remains an initial snapshot', (t) => {
   assert.equal(JSON.parse(result.stdout).status, 'absent');
 });
 
-test('en-US: one prompt cannot satisfy two sections whose headings overlap', () => {
-  const source = page('## Review\n\n1. Ask the assistant to review the entries.\n\n## Final review\n\n1. Ask the assistant to run the final review.\n\n## Example prompts\n\n- **Final review:** “Run the final review.”\n');
-  assert.deepEqual(findGaps(source, 'en-US').map(({heading, steps, prompts}) => ({heading, steps, prompts})), [
-    {heading: 'Review', steps: 1, prompts: 0},
-  ]);
+
+test('a bottom prompt that only contains an inline prompt is still bottom-only', () => {
+  const source = page(`## Request approval\n\n${STEP}\n\n:::tip[Example prompt]\nShow unpaid invoices only.\n:::\n\n## Example prompts\n\n- “Show unpaid invoices.”\n`);
+  const {bottomOnly} = findGaps(source, 'en-US');
+  assert.deepEqual(bottomOnly.map(({text}) => text), ['“Show unpaid invoices.”']);
 });
 
-test('is-IS: one prompt cannot satisfy two sections whose headings overlap', () => {
-  const source = page('## Yfirferð\n\n1. Biddu aðstoðina að yfirfara færslurnar.\n\n## Lokaúttekt og yfirferð\n\n1. Biddu aðstoðina að gera lokayfirferð.\n\n## Dæmi um fyrirmæli\n\n- **Lokaúttekt og yfirferð:** „Gerðu lokayfirferð.“\n');
-  assert.deepEqual(findGaps(source, 'is-IS').map(({heading, steps, prompts}) => ({heading, steps, prompts})), [
-    {heading: 'Yfirferð', steps: 1, prompts: 0},
-  ]);
+test('the check and --list print the text of each bottom-only prompt', (t) => {
+  const cwd = mkdtempSync(join(tmpdir(), 'example-prompts-cli-'));
+  t.after(() => rmSync(cwd, {recursive: true, force: true}));
+  mkdirSync(join(cwd, 'docs/demo'), {recursive: true});
+  mkdirSync(join(cwd, 'tools'), {recursive: true});
+  writeFileSync(join(cwd, 'apps.ts'), "export const apps = [{id: 'demo'}]; export const crossAppInstances = [];");
+  writeFileSync(join(cwd, 'tools/example-prompts-baseline.json'), '{}');
+  writeFileSync(join(cwd, 'docs/demo/guide.md'), page(`## Request approval\n\n${STEP}\n\n${TIP}\n\n## Example prompts\n\n- “Show the invoice with number ZZT482-EXAMPLE.”\n`));
+  const script = new URL('./check-example-prompts.mjs', import.meta.url).pathname;
+  const env = {...process.env, EXAMPLE_PROMPTS_BASE_REF: 'none', GITHUB_ACTIONS: '', CI: ''};
+  const list = spawnSync(process.execPath, [script, '--list'], {cwd, encoding: 'utf8', env});
+  assert.equal(list.status, 0, list.stderr);
+  assert.match(list.stdout, /guide\.md \| Example prompts \| line \d+ \| .*\| .*ZZT482-EXAMPLE/);
+  const check = spawnSync(process.execPath, [script], {cwd, encoding: 'utf8', env});
+  assert.equal(check.status, 1);
+  assert.match(`${check.stdout}${check.stderr}`, /ZZT482-EXAMPLE/);
 });
 
-test('overlapping headings each pass with their own prompt', () => {
-  const source = page('## Review\n\n1. Ask the assistant to review the entries.\n\n## Final review\n\n1. Ask the assistant to run the final review.\n\n## Example prompts\n\n- **Review:** “Review the entries.”\n- **Final review:** “Run the final review.”\n');
-  assert.deepEqual(findGaps(source, 'en-US'), []);
+test('a level-one heading ends the section of an earlier step', () => {
+  const source = page(`## First\n\n${STEP}\n\n# Separate section\n\n${TIP}\n`);
+  const {stepGaps} = findGaps(source, 'en-US');
+  assert.equal(stepGaps.reduce((n, g) => n + g.missing, 0), 1);
+});
+
+test('punctuation inside a prompt value is content: different invoice numbers do not match', () => {
+  const source = page(`## Request approval\n\n${STEP}\n\n:::tip[Example prompt]\nShow invoices for invoice number ZZT482-12.34.\n:::\n\n## Example prompts\n\n- “Show invoices for invoice number ZZT482-12-34.”\n`);
+  assert.equal(findGaps(source, 'en-US').bottomOnly.length, 1);
+  const same = page(`## Request approval\n\n${STEP}\n\n:::tip[Example prompt]\nShow invoices for invoice number ZZT482-12.34.\n:::\n\n## Example prompts\n\n- “Show invoices for invoice number ZZT482-12.34.”\n`);
+  assert.equal(findGaps(same, 'en-US').bottomOnly.length, 0);
+});
+
+test('listing, user-scenarios and release-notes are exempt from the check; a guide is not', (t) => {
+  const cwd = mkdtempSync(join(tmpdir(), 'example-prompts-exempt-'));
+  t.after(() => rmSync(cwd, {recursive: true, force: true}));
+  mkdirSync(join(cwd, 'docs/demo'), {recursive: true});
+  mkdirSync(join(cwd, 'tools'), {recursive: true});
+  writeFileSync(join(cwd, 'apps.ts'), "export const apps = [{id: 'demo'}]; export const crossAppInstances = [];");
+  writeFileSync(join(cwd, 'tools/example-prompts-baseline.json'), '{}');
+  const gap = page(`## Request approval\n\n${STEP}\n`);
+  for (const name of ['listing.md', 'user-scenarios.md', 'release-notes.md']) writeFileSync(join(cwd, 'docs/demo', name), gap);
+  const script = new URL('./check-example-prompts.mjs', import.meta.url).pathname;
+  const env = {...process.env, EXAMPLE_PROMPTS_BASE_REF: 'none', GITHUB_ACTIONS: '', CI: ''};
+  const exempt = spawnSync(process.execPath, [script, '--list'], {cwd, encoding: 'utf8', env});
+  assert.equal(exempt.status, 0, exempt.stderr);
+  assert.doesNotMatch(exempt.stdout, /listing\.md|user-scenarios\.md|release-notes\.md/);
+  writeFileSync(join(cwd, 'docs/demo/guide.md'), gap);
+  const control = spawnSync(process.execPath, [script, '--list'], {cwd, encoding: 'utf8', env});
+  assert.match(control.stdout, /guide\.md/);
+});
+
+for (const locale of ['en-US', 'is-IS']) {
+  const step = locale === 'en-US' ? STEP : '2. Segðu aðstoðarmanninum hvaða skjal þarf samþykki.';
+  const callout = locale === 'en-US' ? TIP : ':::tip[Dæmi um fyrirmæli]\nSendu reikning W8A299-REQ til samþykktar.\n:::';
+  for (const [name, other] of [
+    ['an indented ATX heading', ' ## Other'],
+    ['a setext level-two heading', 'Other\n-----'],
+    ['a setext level-one heading', 'Other\n=====\n'],
+  ]) {
+    test(`${name} ends the previous step's section (${locale})`, () => {
+      const source = page(`## First\n\n${step}\n\n${other}\n\n${callout}\n`);
+      assert.equal(findGaps(source, locale).stepGaps.length, 1);
+    });
+  }
+  test(`a list item followed by --- is not a heading (${locale})`, () => {
+    const source = page(`## First\n\n${step}\n---\n\n${callout}\n`);
+    assert.equal(findGaps(source, locale).stepGaps.length, 0);
+  });
+}
+
+test('literal underscores and repeated dashes in a prompt value are kept', () => {
+  const inline = (text) => page(`## Request approval\n\n${STEP}\n\n:::tip[Example prompt]\n${text}\n:::\n\n## Example prompts\n\n- “Show invoice ZZT482 12.”\n`);
+  for (const text of ['Show invoice ZZT482_12.', 'Show invoice ZZT482--12.']) {
+    assert.equal(findGaps(inline(text), 'en-US').bottomOnly.length, 1, text);
+  }
+  assert.equal(findGaps(inline('Show invoice ZZT482 12.'), 'en-US').bottomOnly.length, 0);
+  // emphasis underscores are still stripped
+  assert.equal(findGaps(inline('Show invoice _ZZT482_ 12.'), 'en-US').bottomOnly.length, 0);
 });
