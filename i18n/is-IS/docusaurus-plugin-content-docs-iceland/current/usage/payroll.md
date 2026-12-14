@@ -1,0 +1,279 @@
+---
+title: "Reikna, bóka og bakfæra laun"
+sidebar_position: 5
+description: "Undirbúðu launamánuð, breyttu óbókuðum launaseðli, bókaðu hann og bakfærðu bókaðan seðil."
+---
+
+# Reikna, bóka og bakfæra laun
+
+Fyrir launafulltrúa: Bifröst reiknar launaseðla, vistar línur þeirra og byggir mánaðarskilin úr þeim.
+Útreikningur og bókun eru aðskildar ákvarðanir. Byrjaðu á forskoðun, yfirfarðu fjárhæðirnar og vistaðu
+síðan og bókaðu þá launaseðla sem þú hefur samþykkt.
+
+Dæmin nota tilbúinn starfsmann **GUIDE-476-EMP** og skjal **GUIDE-476-SEP**.
+Stofnaðu eigin prófunargögn og skiptu sýnireikningum, sjóðsnúmerum og fjárhæðum út fyrir samþykktar forsendur.
+Forsendur tímabilsins þurfa þegar að vera tiltækar.
+
+## Áður en þú byrjar {#before-you-start}
+
+Veldu starfsmenn eftir **Nr. starfsmanns** eða nafni. Kennitalan er lesin úr **Kennitala** á
+starfsmannaspjaldinu; ekki þarf að setja hana í fyrirmælin. Starfsmenn verða að vera virkir,
+án persónuverndarlokunar og með bókunarflokk starfsmanns.
+
+Launatímabilið verður að vera **Opið**. Sæktu skattþrep, mánaðarlegan persónuafslátt og hlutföll
+tryggingagjalds áður en reiknað er. Bifröst notar forsendurnar á tímabilinu og fyllir ekki í hlutföll
+sem vantar. Sjá [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/).
+
+Gefðu aðstoðarmanninum forsendur þessa útreiknings: laun og hlunnindi, dagsetningar, starfshlutfall,
+starf, hlutdeild í persónuafslætti og yfirfærðan afslátt eða afslátt maka, lífeyrissjóði og hlutföll
+starfsmanns og launagreiðanda, séreign og félagsgjöld. Tilgreindu einnig frádráttarmörk og aldursmörk.
+Forsendurnar fylgja beiðninni; engar launauppsetningartöflur gefa hlutföll starfsmanns eða bókunarval.
+Hægt er að endurnýta vistaðar forsendur þegar óbókuðum launaseðli er breytt.
+
+Lífeyrissjóðir og stéttarfélög verða að vera í [Skilagrein-listunum](/iceland/usage/skilagrein/).
+Yfirfarðu númer sjóða og innheimtuaðila og skráningarupplýsingar þeirra. Sjóði án kennitölu er hafnað.
+Sjá [Launaheimildir](/iceland/usage/payroll-access/) um nauðsynleg hlutverk.
+
+## Geyma launaupplýsingar hvers starfsmanns {#employee-payroll-details}
+
+Upplýsingar sem haldast eins milli mánaða, svo sem laun, starfshlutfall, lífeyrissjóður og hlutföll,
+séreign, stéttarfélag og félagsgjöld, hlutfall persónuafsláttar og útborgunarreikningur, má geyma á
+starfsmanninum í stöðluðum **trúnaðarupplýsingum** Business Central. Hver upplýsing hefur sinn
+trúnaðarkóða.
+
+### Stofna launakóðana {#create-the-payroll-codes}
+
+![Skrefið Laun í uppsetningarleiðsögn Bifröst Ísland](/img/guides/is-is/iceland-payroll-wizard-payroll.png)
+
+1. Leitaðu að **Uppsetning tenginga Bifröst Ísland** og veldu **Áfram** þar til þú kemur að skrefinu
+   **Laun**. Sjá [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/) um fyrri skrefin.
+2. Kveiktu á **Virkja laun?**. Skrefið sýnir tillögur að kóðum með lýsingu, sniði gildis og dæmi.
+   Hreinsaðu **Taka með** fyrir kóða sem þú vilt ekki og breyttu tillögu að lýsingu ef þarf.
+   **Þegar til** merkir kóða sem fyrirtækið á þegar; fyrirliggjandi kóðum og lýsingum þeirra er haldið.
+3. Veldu **Áfram** og **Ljúka**. Bifröst stofnar valda kóða sem vantar og kveikir á launavernd. Ef
+   slökkt er á **Virkja laun?** síðar slokknar launaverndin; kóðum og gildum er ekki eytt.
+
+Þú getur líka stofnað kóðana í gegnum aðstoðarmanninn:
+
+1. Biddu aðstoðarmanninn að setja upp trúnaðarkóða launa. Hann sýnir fyrst hve marga kóða vantar og
+   telur þá upp, án þess að stofna neitt.
+
+   :::tip[Dæmi um fyrirmæli]
+   Settu upp trúnaðarkóða launa. Sýndu mér fyrst hverjir vantar.
+   :::
+
+2. Staðfestu fjöldann. Aðstoðarmaðurinn stofnar aðeins kóðana sem vantar. Ef annar notandi hefur
+   stofnað kóða í millitíðinni er ekkert stofnað og aðstoðarmaðurinn sýnir listann aftur. Þessi leið
+   kveikir ekki á launavernd; notaðu skrefið í uppsetningarleiðsögninni til þess.
+
+Nýir kóðar fá lýsingu á tungumáli notandans sem stofnar þá. Til að stofna kóða þarf heimildasafnið
+**BIF PAYROLL CALC ori**.
+
+### Launakóðarnir {#the-payroll-codes}
+
+| Kóði | Lýsing | Gildi |
+|---|---|---|
+| PAY-LAUN | Laun, yfirvinna, hlunnindi og álag | listi, eins og dæmið í leiðsögninni |
+| PAY-FRADR | Fastur frádráttur og kröfur | listi, eins og dæmið í leiðsögninni |
+| PAY-AVINN | Áunnar uppbætur og losun þeirra | listi, eins og dæmið í leiðsögninni |
+| PAY-HLUTF | Starfshlutfall | tala 0–100, til dæmis `100` |
+| PAY-ISAT | Atvinnugreinanúmer | 5 tölustafir innan gæsalappa, til dæmis `"62010"` |
+| PAY-ISTARF | Starfsnúmer | 4 tölustafir innan gæsalappa, til dæmis `"2512"` |
+| PAY-FRA | Upphaf ráðningar | dagsetning innan gæsalappa, til dæmis `"2026-01-01"` |
+| PAY-TIL | Lok ráðningar | dagsetning innan gæsalappa |
+| PAY-SJOD | Sjómannadagar | heiltala 0–31 |
+| PAY-TRYGG | Flokkur tryggingagjalds | `"General"` eða `"Seamen"` |
+| PAY-REIKN | Reiknað endurgjald | `true` eða `false` |
+| PAY-FJAR | Fjársýsluskattur | `true` eða `false` |
+| PAY-ROUND | Námundun | `"krona"` |
+| PAY-BANKI | Útborgunarreikningur | kóði bankareiknings innan gæsalappa, til dæmis `"BANK-1"` |
+| PAY-AFSL | Hlutfall, flutningur og makafrádráttur persónuafsláttar | samsett gildi, eins og dæmið í leiðsögninni |
+| PAY-LIFMK | Mörk frádráttar lífeyrisiðgjalda | samsett gildi, eins og dæmið í leiðsögninni |
+| PAY-ALDUR | Aldursmörk lífeyris | samsett gildi, eins og dæmið í leiðsögninni |
+| PAY-LIFE | Lífeyrissjóður, séreign og starfsendurhæfing | samsett gildi, eins og dæmið í leiðsögninni |
+| PAY-FELAG | Stéttarfélag, félagsgjöld og sjóðir atvinnurekanda | samsett gildi, eins og dæmið í leiðsögninni |
+| PAY-ORLOF | Orlofsprósenta, aðferð og bankareikningur | samsett gildi, eins og dæmið í leiðsögninni |
+| PAY-SKJAL | Númer launaskjals | texti innan gæsalappa |
+| PAY-BOKDT | Bókunardagur launa | dagsetning innan gæsalappa |
+| PAY-GRDDT | Greiðsludagur launa | dagsetning innan gæsalappa |
+| ORL-YEAR | Fyrsti mánuður orlofsárs | mánuður 1–12 |
+| ORL-METHOD | Aðferð ávinnslu | `"days"` eða `"pay"` |
+| ORL-DAYS | Orlofsdagar á ári | dagar, 24–30 |
+| ORL-DAYH | Klukkustundir á orlofsdag | klukkustundir |
+| ORL-PCT | Starfshlutfall orlofs | yfir 0, að hámarki 100 |
+| ORL-FRAC | Hlutfall orlofstímabils | yfir 0, að hámarki 1 |
+| ORL-RATE | Taxti orlofstíma | krónur á klukkustund |
+| ORL-SAL | Mánaðarleg dagvinnulaun | krónur |
+| ORL-DIV | Deilitala dagvinnu | klukkustundir, til dæmis `167.94` |
+| ORL-ERMOD | Aðferð launatengdra gjalda | `"payslip"`, `"percent"` eða `"none"` |
+| ORL-ERPCT | Hlutfall launatengdra gjalda | prósenta, 0 eða meira |
+| ORL-REV | Endurmat orlofsskuldbindingar | `"monthly"` eða `"yearEnd"` |
+| ORL-END | Mánuður endurmats | mánuður 1–12 |
+| ORL-TAKEN | Teknir orlofstímar | klukkustundir, 0 eða meira |
+| ORL-NEG | Heimila neikvæða orlofsstöðu | `true` eða `false` |
+| ORL-OPEN | Upphafsstaða orlofstíma | klukkustundir, 0 eða meira |
+| ORL-POST | Bóka upphafsskuldbindingu | `true` eða `false` |
+| ORL-CARRY | Yfirfærðir orlofstímar | klukkustundir, 0 eða meira |
+| ORL-LAPSE | Niðurfelldir orlofstímar | klukkustundir, 0 eða meira |
+| ORL-TERM | Gera upp orlof við starfslok | `true` eða `false` |
+
+Fyrir lista eða samsett gildi skaltu afrita dæmið sem kóðinn sýnir í skrefinu **Laun** í
+leiðsögninni og breyta tölunum.
+
+### Skrá gildi starfsmanns {#enter-employee-values}
+
+1. Opnaðu starfsmannaspjaldið og veldu **Trúnaðarupplýsingar**.
+2. Bættu við línu fyrir hvern kóða sem þú notar og skráðu gildið í **Lýsing**. Gildi sem er lengra en
+   ein lína heldur áfram í næstu línu með sama kóða; línurnar eru lesnar í röð og skeyttar saman.
+
+Aðstoðarmaðurinn getur enn ekki vistað né lesið þessi gildi starfsmanna: Business Central heldur þeim
+lokuðum fyrir honum. Skráðu þau á starfsmannaspjaldið og gefðu aðstoðarmanninum tölurnar með hverri
+beiðni um útreikning eins og lýst er í [Áður en þú byrjar](#before-you-start).
+
+### Hver má sjá og breyta upplýsingunum {#who-can-see-payroll-details}
+
+Þegar laun eru virk þarf **BIF PAYROLL VIEW ori** eða **BIF PAYROLL CALC ori** til að lesa
+trúnaðarupplýsingar starfsmanns, og **BIF PAYROLL CALC ori** til að breyta þeim eða launakóðunum.
+Notendur þurfa einnig staðlaðar heimildir Business Central fyrir trúnaðarupplýsingar; staðlaða
+heimildasafninu **Confidential - Edit** er ekki hægt að úthluta í Business Central á netinu. Notanda
+án launaheimildasafnanna er synjað þegar hann opnar **Trúnaðarupplýsingar** og honum sagt hvaða
+heimildasafn hann á að biðja um. Töflusýn bilanagreiningar, aðrar viðbætur og útflutningur
+stillingapakka geta farið fram hjá þessari lesvernd. Sjá [Launaheimildir](/iceland/usage/payroll-access/).
+
+## Forskoða launaseðil {#preview-a-payslip}
+
+1. Biddu aðstoðarmanninn um forskoðun án vistunar og tilgreindu starfsmann, mánuð og reikniforsendur.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Forskoðaðu september 2026 fyrir starfsmann GUIDE-476-EMP, skjal GUIDE-476-SEP, bókunardag 30. september og greiðsludag 1. október. Atvinnugrein 62010, starf 2512 og útborgunarreikningur GUIDE-BANK. Mánaðarlaun 700.000 kr.; fullt starf; 100% persónuafsláttur án yfirfærðs afsláttar eða afsláttar maka. Lífeyrissjóður 9101 hjá innheimtuaðila 9100: starfsmaður 4%, launagreiðandi 11,5%; séreignarsjóður 9301 hjá innheimtuaðila 9300: starfsmaður 4%, launagreiðandi 2%. Stéttarfélag 9201 hjá innheimtuaðila 9100: félagsgjöld 0,7%. Frádráttarmörk lífeyris 4% samtrygging og 4% séreign; aldursmörk 16–70. Notaðu skattþrep og afslátt tímabilsins. Engin orlofsuppsöfnun. Ekki vista.“
+   :::
+
+2. Yfirfarðu heildarlaun, skattstofn, lífeyri, félagsgjöld, persónuafslátt, staðgreiðslu,
+   launatengd gjöld og útborgun. Forskoðun skilar útreikningi án þess að vista seðla eða bóka færslur.
+
+Fjárhæðir eru námundaðar í heilar krónur. Skattur er námundaður í hverju þrepi áður en fjárhæðir eru
+lagðar saman. Tryggingagjaldsstofn inniheldur mótframlag launagreiðanda í samtryggingu og séreign.
+Skattskyld hlunnindi hækka viðeigandi stofna en verða ekki að útborguðum launum: skráðu þau einu sinni
+með fjárhæð sem er ekki neikvæð.
+
+## Reikna mánuðinn {#calculate-the-month}
+
+1. Biddu aðstoðarmanninn að vista yfirfarinn útreikning fyrir valinn starfsmann eða starfsmannahóp.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Vistaðu yfirfarinn útreikning september 2026 fyrir GUIDE-476-EMP sem GUIDE-476-SEP með sömu forsendum. Ekki bóka.“
+   :::
+
+2. Yfirfarðu **Launaseðilslínur**, afmarkaðar eftir ári, mánuði og starfsmanni. Vistun endurreiknar
+   einnig staðgreiðslu og skil til innheimtuaðila úr línunum; hún sendir ekkert og bókar ekkert.
+
+Hver starfsmaður kemur einu sinni fyrir í hverri reiknibeiðni. Hægt er að reikna mánuð fyrir marga
+starfsmenn; yfirfarðu fjöldann sem skilað er og seðla sem var sleppt. Endurreikningur sama skjals og
+bókunardagsetningar skiptir út línunum í stað þess að bæta þeim við aftur.
+
+Seinni launaseðill sama starfsmanns í sama mánuði notar uppsafnaðan skattstofn, dregur frá þegar
+reiknaða staðgreiðslu og notar einn mánaðarlegan persónuafslátt. Haltu hlutdeild, yfirfærðum afslætti og
+afslætti maka óbreyttum. Ef fyrri seðli er breytt þarf einnig að endurreikna þann seinni.
+
+## Breyta óbókuðum launaseðli {#change-an-unposted-payslip}
+
+1. Biddu aðstoðarmanninn að bæta uppbótarlínu við óbókaða launaseðilinn. Yfirfarðu endurreiknaðar samtölur.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Bættu 10.000 kr. launauppbót við óbókaðan GUIDE-476-SEP hjá GUIDE-476-EMP, með sömu meðferð skatts, lífeyris, félagsgjalda og tryggingagjalds og mánaðarlaunin. Endurreiknaðu samtölur.“
+   :::
+
+2. Biddu aðstoðarmanninn að breyta uppbótarlínunni. Yfirfarðu endurreiknaðar samtölur.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Breyttu uppbótinni á GUIDE-476-SEP hjá GUIDE-476-EMP í 15.000 kr.; haltu öðrum forsendum og endurreiknaðu.“
+   :::
+
+3. Biddu aðstoðarmanninn að fjarlægja uppbótarlínuna. Yfirfarðu endurreiknaðar samtölur.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Fjarlægðu uppbótina af GUIDE-476-SEP hjá GUIDE-476-EMP og endurreiknaðu.“
+   :::
+
+4. Biddu aðstoðarmanninn að endurreikna gjaldgenga óbókaða launaseðla úr vistuðum forsendum.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Endurreiknaðu alla óbókaða launaseðla starfsmanns GUIDE-476-EMP fyrir september 2026 úr vistuðum forsendum. Sýndu fjölda unninna seðla og seðla sem var sleppt.“
+   :::
+
+Línur halda auðkenni sínu við breytingar. Breyting á einum reit heldur öðrum óbreyttum. Viðbót á línu
+sem er þegar til er hafnað nema sérstaklega sé beðið um að uppfæra hana. Við fulla endurnýjun þurfa
+allar forsendur að fylgja aftur. Skjalanúmer og bókunardagsetning haldast föst við breytingu á seðli.
+Að minnsta kosti ein tekju- eða hlunnindalína verður að vera eftir; eyðing alls útreiknings er sérstakt val.
+Ekki er hægt að breyta bókuðum eða bakfærðum seðli. Lokuð staðgreiðslu- eða innheimtutímabil hindra einnig breytingar.
+
+## Eyða útreikningi {#delete-a-calculation}
+
+1. Biddu aðstoðarmanninn að eyða tilgreindum óbókuðum útreikningi eftir að þú hefur staðfest númerið.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Eyddu óbókuðum útreikningi GUIDE-476-SEP hjá GUIDE-476-EMP fyrir september 2026 og endurreiknaðu samtölur.“
+   :::
+
+Þetta fjarlægir vistaðan útreikning og endurreiknar viðkomandi samtölur. Það bakfærir ekki bókun.
+Notaðu bakfærsluferlið hér fyrir neðan fyrir bókaðan launaseðil.
+
+## Bóka launaseðla {#post-payslips}
+
+Veldu færslubókarsnið og keyrslu, kostnaðarreikninga í fjárhag og viðtakendur fyrir þessa bókun.
+Tilgreindu reikninga fyrir laun, tryggingagjald, mótframlag lífeyris, aðra sjóði launagreiðanda og
+mótbókun hlunninda eftir þörfum. Þetta val fylgir hverri bókunarbeiðni en kemur ekki úr
+launauppsetningartöflum. Færslubókarkeyrslan verður að vera tóm.
+
+Fyrir staðgreiðslu, tryggingagjald, lífeyrissjóði og stéttarfélög mælum við með **lánardrottni** sem
+viðtakanda. Aðeins opna stöðu lánardrottins er síðar hægt að greiða í greiðslubunka í Bifröst Iceland Treasury.
+Fjárhagsreikningur virkar líka sem viðtakandi, en þá birtist fjárhæðin ekki sem opin skuld.
+
+1. Biddu aðstoðarmanninn að bóka yfirfarin skjalanúmer með völdum færslubókum, reikningum og viðtakendum.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Bókaðu yfirfarinn GUIDE-476-SEP hjá GUIDE-476-EMP fyrir september 2026 í færslubók LAUN, keyrslu SEPT. Notaðu fjárhagsreikning 8710 fyrir laun, 8720 fyrir tryggingagjald, 8730 fyrir mótframlag lífeyris, 8750 fyrir aðra sjóði launagreiðanda og 8780 fyrir mótbókun hlunninda. Notaðu GUIDE-RSK fyrir staðgreiðslu og tryggingagjald, GUIDE-9100 fyrir innheimtuaðila 9100 og GUIDE-9300 fyrir innheimtuaðila 9300. Ekki greiða.“
+   :::
+
+2. Yfirfarðu fjárhagsfærslur, lánardrottnafærslur og **Starfsmannafærslur**. Útborgun er færð á starfsmanninn.
+
+Annar frádráttur þarf eigin viðtakanda. Krafa þriðja aðila getur bókast á lánardrottin með sömu
+kennitölu og kröfuhafinn á frádrættinum. Kröfu- og greiðandatilvísanir fylgja yfir í skjals- og
+greiðslutilvísanir lánardrottnafærslunnar. Greiddu skuldina með venjulegu ferli fyrir **Greiðslur til
+lánardrottna**; launabókun greiðir ekki lánardrottni og kallar ekki á innheimtuaðila.
+
+Starfsmaður getur einnig tekið við frádrætti. Tilgreindu þann starfsmann sem viðtakanda og, þegar
+fyrirframgreiðsla er jöfnuð, skjalið sem á að jafna við. Bifröst stofnar starfsmannafærslu fyrir
+viðtakandann; fjárhæðin verður ekki sjálfkrafa að greiðslu til lánardrottins. Yfirfarðu færslur beggja starfsmanna.
+
+Bókun merkir launaseðilslínurnar sem bókaðar. Endurtekin beiðni bókar þær ekki aftur.
+Viðkomandi staðgreiðslu- og innheimtutímabil verða að vera opin.
+
+## Greiða útborguð laun {#pay-the-net-salaries}
+
+Eftir bókun er útborgun áfram opin á færslum hvers starfsmanns. Til að greiða hana skaltu biðja
+aðstoðarmanninn að undirbúa launagreiðsluna í gegnum **Fjárstýringu**. Sjá
+[Greiðslur og kröfur](/iceland-treasury/payments-and-claims/) og
+[Greiðslubunkar í banka](/help/iceland-treasury/bank-payment-batches/).
+
+## Bakfæra bókaðan launaseðil {#reverse-a-posted-payslip}
+
+Opnaðu viðkomandi staðgreiðslu- og innheimtutímabil og afturkallaðu jöfnun starfsmannagreiðslna sem
+hindra bakfærslu. Seðillinn verður að vera bókaður og ekki þegar bakfærður.
+
+1. Biddu aðstoðarmanninn að bakfæra upprunalega seðilinn með nýju skjalanúmeri og bakfærsludagsetningu.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Bakfærðu bókaðan GUIDE-476-SEP hjá GUIDE-476-EMP fyrir september 2026 sem GUIDE-476-SEPR, dagsettan 30. september 2026. Sýndu niðurstöðuna.“
+   :::
+
+2. Yfirfarðu tengdan neikvæðan seðil, bakfærðar færslur og endurreiknaðar samtölur skila.
+
+Neikvæði seðillinn jafnar upprunalegar launafjárhæðir. Business Central bakfærir bókhaldsfærsluna á
+upprunalegri bókunardagsetningu og skjalanúmeri; dagsetningin sem þú gefur gildir fyrir neikvæða
+seðilinn. Misheppnuð bakfærsla gengur til baka. Að opna skil staðbundið aftur afturkallar ekki skil
+sem hafa verið send yfirvaldi. Reiknaðu leiðréttan launaseðil eftir bakfærslu ef þörf er á.
+
+Eyðingardæmið er valkostur við bókun; vistaðu yfirfarinn útreikning aftur áður en bókunardæminu er fylgt.
+Næst: [staðgreiðsluskil](/iceland/payroll-withholding-return/), [Skilagrein](/iceland/usage/skilagrein/),
+[árslok launa](/iceland/usage/payroll-year-end/) og [prentun launaseðla](/iceland/usage/payslips/).

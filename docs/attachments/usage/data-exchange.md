@@ -11,17 +11,50 @@ Ask your administrator for **Bifrost Data Exchange** and the Business Central pe
 
 Use a new sample file and a separate test definition for the first run. Match its format, encoding, columns and mappings to the file. Import processing can write business data, so check the target before running it.
 
+:::tip[Example prompt]
+
+“Which data exchange definitions does this company already have?”
+
+:::
+
 ## Export or import a definition
 
 1. Open **Data Exchange Definitions** and select the definition you want to reuse.
 2. Open its card and review the file settings, line definitions, columns and field mappings.
+
+   :::tip[Example prompt]
+
+   “Show the PEPPOL invoice definition: its file type, line definitions and mappings.”
+
+   :::
+
 3. Use the standard export action to save the definition as XML, or ask an authorised assistant to export it to the chosen destination.
+
+   :::tip[Example prompt]
+
+   “Export the data exchange definition GUIDE-EXCHANGE to GUIDE-TEST as guide-definition.xml. Do not replace an existing file.”
+
+   :::
+
 4. To import, select XML exported as a Business Central data exchange definition. Choose the import action or have an authorised assistant import the file.
+
+   :::tip[Example prompt]
+
+   “Import guide-definition.xml from GUIDE-TEST as a data exchange definition. Stop if its code already exists.”
+
+   :::
+
 5. Check the resulting definition, its code and mappings before using it. If a definition with that code already exists, decide deliberately whether to replace it; keep a copy of the current definition first.
 
 A definition file describes the processing setup. It is different from the business data file you will import with that setup.
 
 The demo company already includes a PEPPOL invoice definition. Open **Data Exchange Definitions** and review the file type, the line definitions and the mappings before you use it. The list in the picture is filtered to those PEPPOL definitions.
+
+:::tip[Example prompt]
+
+“Is there a definition for SEPA bank statements?”
+
+:::
 
 ![Data exchange definitions filtered to the PEPPOL definitions](/img/guides/en-us/attachments-data-exchange-definition-list.png)
 
@@ -31,7 +64,21 @@ The demo company already includes a PEPPOL invoice definition. Open **Data Excha
 
 1. Select the import definition and the new source file. For a stored file, check the connection and relative path.
 2. Decide whether to create the data exchange entry for inspection or also run its processing. Have the assistant or approved routine perform the selected operation.
+
+   :::tip[Example prompt]
+
+   “Create a data exchange entry for guide-rates.csv in GUIDE-TEST using GUIDE-EXCHANGE, without processing it.”
+
+   :::
+
 3. Read the result and note the entry number. Inspect the entry's file name and definition, and review its fields or processing result.
+
+   :::tip[Example prompt]
+
+   “Are there any data exchange entries yet?”
+
+   :::
+
 4. If processing was deferred, review the entry before requesting processing. If processing fails, read the reported problem and check the definition, mapping and source file before retrying.
 5. Check the resulting business records as well as the entry. An entry being created is not, by itself, proof that its processing completed.
 
@@ -58,15 +105,6 @@ A payment export checked for this guide wrote a SEPA credit-transfer file to the
 ## Changes to incoming documents
 
 With Bifröst Attachments installed, **Data Exchange Type** is set through the incoming document and attachment operations, rather than by an ordinary field edit. Choose the appropriate processing operation for the file and review its result. An incoming document that is already posted or linked to a document cannot be processed again. A document in approval has no additional Bifröst editing rule: Business Central decides whether its current status permits the change.
-
-## Example prompts
-
-Ask in plain language.
-
-- Which data exchange definitions does this company already have?
-- Show the PEPPOL invoice definition: its file type, line definitions and mappings.
-- Is there a definition for SEPA bank statements?
-- Are there any data exchange entries yet?
 
 ## Next step
 

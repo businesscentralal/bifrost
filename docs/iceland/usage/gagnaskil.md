@@ -43,6 +43,10 @@ be built again: start a fresh draft, or use the correction flow after sending.
 Open **Gagnaskil**. Every submission shows its tax year, statement type, payer kennitala and status
 (Draft, Validated, Submitted, Accepted, Refused or Corrected).
 
+:::tip[Example prompt]
+“Show me the draft pension-fund return for 2025 and who is on it.”
+:::
+
 ![The Gagnaskil list with a draft pension-fund return](/img/guides/en-us/iceland-gagnaskil-submissions.png)
 
 Open a submission to see its details, the time and user of validation and sending, and the error text of a
@@ -58,6 +62,14 @@ employee, vendor, customer, contact, shareholder or an imported line.
 **Field values** hold the value of each field of the statement for each recipient. **Show source** opens
 the Business Central record the value came from. For statements that come from another system, use
 **Import CSV** on the import lines and review the lines before you build the submission.
+
+:::tip[Example prompt]
+“On that draft, which amount is the pension payment, and is it a whole number of krónur?”
+:::
+
+:::tip[Example prompt]
+“Prepare a draft pension-fund return for 2025 from the import lines. Do not send it.”
+:::
 
 ![Field values on the draft return](/img/guides/en-us/iceland-gagnaskil-field-values.png)
 
@@ -107,11 +119,3 @@ A correction is a new **Draft** referring to a **Submitted**, **Accepted** or **
 It can copy the submission or correct one recipient. Review and rebuild the correction as appropriate
 for its source, then validate and send it. The original stays unchanged; creating the correction does
 not by itself change the original's status to **Corrected**.
-
-## Example prompts
-
-Use a test company and replace the year with the year of your own reviewed import lines.
-
-- **Prepare a submission:** “Prepare a draft pension-fund return for 2025 from the import lines. Do not validate with a provider or send it.”
-- **Prepare a submission (review):** “Show me that draft pension-fund return and its recipients.”
-- **Understand a field or a refusal:** “On that draft, explain the pension payment field, its RSK box and source, and whether it needs whole krónur.”

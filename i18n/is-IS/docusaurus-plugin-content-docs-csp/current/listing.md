@@ -10,7 +10,7 @@ description: "Lýsing á Bifröst CSP fyrir Business Central á markaðstorgi."
 
 ## Samantekt í leitarniðurstöðum {#search-result-summary}
 
-Lestu notendur, heimildir og umhverfið og undirbúðu breytingar á notendum og heimildum sem einstaklingur framkvæmir í Business Central.
+Lestu notendur, heimildir, umhverfið og mánaðarleg notkunarmörk og undirbúðu breytingar á notendum, heimildum og notkunarmörkum sem einstaklingur framkvæmir í Business Central.
 
 ## Samantekt tilboðs {#offer-summary}
 
@@ -20,7 +20,7 @@ Bifröst CSP tengir aðstoð eða samþættingu við stoðþjónustu og CSP-vinn
 
 Starfsfólk stoðþjónustu, CSP-samstarfsaðilar og stjórnendur hjá viðskiptavininum geta svarað spurningum eins og „af hverju getur þessi notandi ekki opnað síðuna?“ eða „hver læsir þessari töflu?“ án þess að breyta nokkru. Lestur skilar virkum heimildum notanda og hvaðan hver heimild kemur, umhverfinu og viðbótum þess, fyrirtækjum, eiginleikum, varðveislureglum, áskriftarleiðum, virkum lotum, gagnagrunnslæsingum og tillögum um vantandi vísa.
 
-Hver breyting er sett í bið. Aðstoðin eða samþættingin undirbýr breytingarbeiðni, til dæmis um að bæta við heimildasetti, gera notanda óvirkan, breyta stillingum notanda eða afrita fyrirmyndarnotanda, og fær tengil. Einstaklingur opnar tengilinn í Business Central, sannreynir breytinguna til að sjá hvert gildi fyrir og eftir og framkvæmir hana eða hafnar henni. Breytingin keyrir með heimildum þess einstaklings.
+Hver breyting er sett í bið. Aðstoðin eða samþættingin undirbýr breytingarbeiðni, til dæmis um að bæta við heimildasetti, gera notanda óvirkan, breyta stillingum notanda, afrita fyrirmyndarnotanda eða setja mánaðarleg notkunarmörk, og fær tengil. Einstaklingur opnar tengilinn í Business Central, sannreynir breytinguna til að sjá hvert gildi fyrir og eftir og framkvæmir hana eða hafnar henni. Breytingin keyrir með heimildum þess einstaklings.
 
 Aðeins stoðþjónustu- og CSP-notendur geta notað forritið: notendur með CSP-heimildasett forritsins eða með `SUPER` fyrir öll fyrirtæki. Beiðni rennur út eftir 60 mínútur, má framkvæma einu sinni og er hafnað ef notandinn eða heimildirnar breyttust eftir að hún var undirbúin. Veiting á `SUPER` eða `SECURITY` sýnir viðvörun, afritun fyrirmyndarnotanda sem myndi veita þau krefst annars einstaklings og síðasti `SUPER` notandinn er varinn. Hver atburður er skráður í breytingarskrá. Forritið stýrir ekki umhverfum í stjórnborði Business Central og samþykkir ekki viðskiptagögn, bókanir eða yfirlit.
 

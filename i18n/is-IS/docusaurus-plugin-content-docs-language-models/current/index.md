@@ -54,6 +54,12 @@ viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 Í samtali notar aðstoðarmaðurinn svið allra uppsettra Bifröst-forrita: það sem hann getur lesið og gert
 er það sem Foundation og hin forritin bjóða.
 
+:::tip[Dæmi um fyrirmæli]
+
+„Hvaða mállíkön eru sett upp í Business Central og hvert þeirra er sjálfgefið?“
+
+:::
+
 ## Láttu sjálfvirkt ferli spyrja spurningar {#ask}
 
 Sjálfvirkt ferli getur gert meira en að biðja um eitt svar: það getur spurt spurningar og látið líkanið

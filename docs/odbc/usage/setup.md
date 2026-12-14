@@ -7,6 +7,29 @@ This guide is for administrators connecting an approved external database. When 
 
 Use **Search** (Alt+Q) to open the pages named below. You can also open **Bifrost ODBC Setup** from the **Bifröst** page to reach **ODBC Sources**.
 
+## Local SQL Agent
+
+Bifröst ODBC needs the Local SQL Agent. It is a Windows service that your administrator installs beside the database. The agent connects outwards to Azure Relay, so the database needs no inbound access from the internet.
+
+Minimum agent versions:
+
+- Local SQL Agent 1.0.53 or later for sources that use a connection string or a database alias.
+- Local SQL Agent 1.0.57 or later to identify Business Central 29 databases correctly.
+
+### Download and verify the agent
+
+- [Download the installer package (LocalSQLAgent.zip)](https://origopublic.blob.core.windows.net/runtime/local-sql-agent/latest/LocalSQLAgent.zip).
+- [Download the SHA-256 checksum (LocalSQLAgent.zip.sha256)](https://origopublic.blob.core.windows.net/runtime/local-sql-agent/latest/LocalSQLAgent.zip.sha256).
+- [Check the latest version (version.txt)](https://origopublic.blob.core.windows.net/runtime/local-sql-agent/latest/version.txt). This file shows the latest agent version.
+
+Before installing, run this PowerShell command in the folder containing the downloaded package:
+
+```powershell
+Get-FileHash .\LocalSQLAgent.zip -Algorithm SHA256
+```
+
+Compare the returned hash with the published value in `LocalSQLAgent.zip.sha256`. Install only if they match. The section **Install the local agent** below describes the installation.
+
 ## Prepare Azure Relay
 
 Ask your Azure administrator to provision a hybrid connection, with separate Send access for Business Central and Listen access for the local agent. The agent needs outbound encrypted access to Azure Relay. The administrator supplies the non-secret connection details and provides credentials through your approved secure channel.
@@ -68,19 +91,32 @@ The illustrations use synthetic setup records. The source is blocked, no working
 ## Validate and test
 
 1. When configuration is ready, make sure the source is not **Blocked** and choose **Validate setup** on its card.
+
+   :::tip[Example prompt]
+
+   “Is the GUIDE-STOCK source read-only, and is it blocked?”
+
+   :::
+
 2. Resolve the first missing or invalid setting reported, then repeat. Validation checks the saved setup; it does not contact Azure or open a database connection.
 3. Ask the assistant or integration to test the selected source connection. A successful test identifies the database system and driver. The source card can also show detected database information.
+
+   :::tip[Example prompt]
+
+   “Test the connection to the GUIDE-STOCK source and tell me which driver and database system answered.”
+
+   :::
+
 4. Request the schema, then a small read against approved test data. Check the returned columns, row limits and whether the result is complete.
+
+   :::tip[Example prompt]
+
+   “After testing the GUIDE-STOCK source, tell me whether it looks like a Business Central database and which companies it lists.”
+
+   :::
+
 5. Remove the temporary data and files created for the test. If access fails, follow [Read data and troubleshooting](read-data.md).
 
 **Blocked** prevents use of a source during maintenance. Stop the service before rotating credentials, update both sides together, then restart and test before restoring access.
 
 Next: [Read data from a source](read-data.md).
-
-## Example prompts
-
-Type these to your assistant once ODBC is set up. Replace the source description with the one your administrator gave you.
-
-- "Is the warehouse stock source read-only, and is it blocked?"
-- "Test the connection to the warehouse stock source and tell me which driver and database system answered."
-- "After testing the warehouse stock source, tell me whether it looks like a Business Central database and which companies it lists."

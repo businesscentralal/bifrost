@@ -14,6 +14,20 @@ Hér lærirðu að yfirfara kröfur vanskilaskatts, rekja verktakagreiðslur og 
 upphæð, dagsetningu, kennitölu launagreiðanda og stöðu. Kröfur berast með skráarinnlestri sem er geymdur
 með heildarupphæð og línufjölda svo hægt sé að bera hann saman við listann.
 
+Notaðu tilbúna kröfuskrá og prófunarfyrirtæki áður en þú vinnur með raunveruleg launagögn.
+
+:::tip[Dæmi um fyrirmæli]
+„Athugaðu þessa kröfuskrá vanskilaskatts án þess að lesa hana inn og segðu mér hve margar kröfur eru í henni og fyrir hverja.“
+:::
+
+:::tip[Dæmi um fyrirmæli]
+„Lestu skrána inn og sýndu opnar kröfur vanskilaskatts með starfsmanni, fjárhæð og dagsetningu.“
+:::
+
+:::tip[Dæmi um fyrirmæli]
+„Hvaða starfsmenn eru með opna kröfu vanskilaskatts og hver er heildarfjárhæðin?“
+:::
+
 ![Listi krafna vanskilaskatts](/img/guides/is-is/iceland-tax-claims-and-registry-tax-claims.png)
 
 Prófaðu innlestur kröfuskrár frá Skattinum án skrifa áður en þú flytur hana inn. Yfirfarðu dagsetningu,
@@ -53,16 +67,10 @@ fjölskyldutengslum og ástæðu útfalls þegar færsla er ekki lengur í gildi
 staðbundna afritið. Þjóðskrá hefur persónuupplýsingar og er sameiginleg öllum fyrirtækjum í umhverfinu;
 veittu aðgang aðeins þeim sem þurfa hann.
 
+Opnaðu **Einingar þjóðskrár** í leit til að skoða staðbundna listann.
+
 ![Einingar þjóðskrár](/img/guides/is-is/iceland-tax-claims-and-registry-registry-list.png)
 
 ![Ástæður útfalls](/img/guides/is-is/iceland-tax-claims-and-registry-fade-reasons.png)
 
-## Dæmi um fyrirmæli {#example-prompts}
-
-Notaðu tilbúna kröfuskrá og prófunarfyrirtæki áður en þú vinnur með raunveruleg launagögn.
-
-- **Kröfur vanskilaskatts (forskoðun):** „Athugaðu þessa vanskilaskattskrá án innlesturs. Útskýrðu línufjölda, samtölu og línur sem er sleppt.“
-- **Kröfur vanskilaskatts (innlestur):** „Lestu inn skrána sem ég hef yfirfarið og sýndu síðan opnar kröfur úr þessum innlestri með starfsmanni, fjárhæð og dagsetningu.“
-- **Kröfur vanskilaskatts (yfirferð):** „Hvaða starfsmenn eru með opnar vanskilaskattskröfur og hver er samtalan?“
-
-Næst skaltu [yfirfara gagnaskil](/iceland/usage/gagnaskil/) áður en þú sendir þau.
+Næst skaltu [yfirfara gagnaskilin](/iceland/usage/gagnaskil/) áður en þú sendir þau.

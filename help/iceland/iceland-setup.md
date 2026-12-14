@@ -96,3 +96,36 @@ The status never shows secret names or values.
 - The request log masks the content of calls to Umsjá, Skatturinn and Skilagrein. Turning on
   **Request Debug Mode** in Bifrost Setup keeps it in full while you troubleshoot; turn it off again
   afterwards.
+
+The Business Central administrator installs Bifrost Iceland beside Foundation, allows outgoing HTTP requests in the Bifrost Setup Wizard, and enters credentials on **Bifrost Iceland Setup**. The accountant or administrator checks **Registration No.** on **Company Information** and the Skilagrein collector passwords. Start with Skatturinn **Test**. If a value is missing, ask your consultant.
+
+Seðlabanki Íslands rates, island.is lookups and the Icelandic reference data need no outside credential. Source: [Get it](/iceland/#get-it).
+
+::what-you-need{app="iceland"}
+
+Skatturinn Test and Live each have their own passwords. Start with **Test**. The kennitala is **Registration No.** on **Company Information**, not a password on this page. When the capital income tax password is not stored, the payroll password is used.
+
+Issuer page not named in the published guides; ask your consultant. Documented source: [Bifrost Iceland Setup](https://docs.bifrost.origo.is/en-us/help/iceland/iceland-setup/)
+
+The customer enters any required secret on the Business Central page, using the **Set** actions. Never send secrets by email or chat. The page only reports **Stored** or **Not set**.
+
+## Kick-off message
+
+```text
+We want to set up Bifrost Iceland in a Business Central sandbox first, beside Foundation.
+Business Central administrator: allow outgoing HTTP requests for the app in the Bifrost Setup Wizard. Nothing reaches an outside service until those requests are allowed.
+Business Central administrator: on Bifrost Iceland Setup, set Skatturinn Client Type to Test, enter the Umsjá Licence, and enter the Umsjá and Síminn magnSMS credentials with the Set actions. Enter the Síminn Default Sender ID if SMS will be used.
+Accountant or administrator: set Registration No. on Company Information to the company's kennitala. For each Skilagrein collector we send to, enter that collector's web service password on Skilagrein Collectors.
+Business Central administrator: assign the permission sets named in the Iceland overview to the people who may load the national registry, send returns or send SMS.
+Start with Skatturinn Test. Switch to Live only after a return has been checked from start to finish.
+The customer enters any required secret on the Business Central page. Never send secrets by email or chat.
+If a setup value is missing or unclear, ask your consultant.
+```
+
+## Try this
+
+Connect the assistant to the intended sandbox company first. Do not send a live return while **Skatturinn Client Type** is still being checked.
+
+1. “Which Skatturinn client type is this company using?” Confirm the answer is **Test** before anyone files. Source: [Set it up](/iceland/#set-it-up).
+2. “Look this company up in the national registry by its kennitala.” Use the kennitala already stored on Company Information; do not paste one into chat. Source: [What you can do](/iceland/#what-you-can-do).
+3. “Fetch the payroll withholding periods and their status.” Review the status before a return is submitted. Source: [What you can do](/iceland/#what-you-can-do).

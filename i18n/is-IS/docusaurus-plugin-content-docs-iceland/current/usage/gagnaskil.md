@@ -44,6 +44,10 @@ leiðréttingarferlið eftir sendingu.
 Opnaðu **Gagnaskil**. Hver færsla sýnir tekjuár, tegund miða, kennitölu greiðanda og stöðu (Drög, Staðfest,
 Sent, Samþykkt, Hafnað eða Leiðrétt).
 
+:::tip[Dæmi um fyrirmæli]
+„Sýndu mér drög að lífeyrissjóðsmiða fyrir 2025 og hver er á honum.“
+:::
+
 ![Listi gagnaskila með drögum að lífeyrissjóðsmiða](/img/guides/is-is/iceland-gagnaskil-submissions.png)
 
 Opnaðu færslu til að sjá nánari upplýsingar, hvenær og hver staðfesti og sendi, og villutexta ef skilum var
@@ -61,6 +65,14 @@ Business Central sem gildið kom úr. Fyrir miða úr öðru kerfi notarðu **Le
 yfirfer línurnar áður en skilin eru búin til.
 
 ![Reitir á drögunum](/img/guides/is-is/iceland-gagnaskil-field-values.png)
+
+:::tip[Dæmi um fyrirmæli]
+„Á þessum drögum, hvaða fjárhæð er lífeyrisgreiðslan og er hún í heilum krónum?“
+:::
+
+:::tip[Dæmi um fyrirmæli]
+„Búðu til drög að lífeyrissjóðsmiða fyrir 2025 út frá innlestrarlínum. Ekki senda þau.“
+:::
 
 ## Hluthafar, arður, bifreiðar og stofnfé {#shareholders-dividends-car-data-and-co-op-capital}
 
@@ -107,11 +119,3 @@ Leiðrétting er ný **Drög** sem vísa í upprunaleg skil í stöðunni **Sent
 Hún getur afritað skilin eða leiðrétt einn móttakanda. Yfirfarðu og endurbyggðu eftir því sem við á
 fyrir upprunann, villuprófaðu og sendu. Upprunalegu skilin haldast óbreytt; stofnun leiðréttingar
 færir þau ekki sjálfkrafa í stöðuna **Leiðrétt**.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-Notaðu prófunarfyrirtæki og skiptu árinu út fyrir ár eigin yfirfarinna innlestrarlína.
-
-- **Undirbúa skil:** „Búðu til drög að lífeyrissjóðsmiða fyrir 2025 úr innlestrarlínum. Ekki villuprófa hjá þjónustuveitu eða senda.“
-- **Undirbúa skil (yfirferð):** „Sýndu mér þessi drög að lífeyrissjóðsmiða og móttakendur þeirra.“
-- **Skilja reit eða villu:** „Útskýrðu reit lífeyrisgreiðslu á þessum drögum, reit RSK og uppruna, og hvort hann þurfi heilar krónur.“

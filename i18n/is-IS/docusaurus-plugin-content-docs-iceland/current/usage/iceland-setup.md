@@ -34,6 +34,10 @@ Gagnatorg. Síðan segir aðeins hvort innskráningarupplýsingar séu geymdar e
 síðunni opna grunngögn Skilagreinar (innheimtuaðila, lífeyrissjóði, stéttarfélög, lífeyrisauka og
 endurhæfingarsjóði), einingar þjóðskrár og verðskrána.
 
+:::tip[Dæmi um fyrirmæli]
+„Hvaða tegund biðlara er stillt fyrir hverja íslenska þjónustu? Útskýrðu hvaða stillingar leyfa staðbundnar prófanir án þess að hafa samband við þjónustuaðila og hverju þyrfti að breyta áður en slík prófun hefst. Ekki hafa samband við neina þjónustu.“
+:::
+
 ## Tengistaða og verðskrá {#connection-status-and-the-price-list}
 
 Einnig má opna **Uppsetningu Bifröst Ísland** úr **Tengt** valmynd á yfirlitssíðu Bifröst, strax á eftir **Uppsetning Bifröst**. Lesreiturinn **Lykilhirsla** sýnir **Tengt** aðeins þegar forritið nær í hirsluna og öll
@@ -48,6 +52,10 @@ Staðbundnar uppsetningar og þróunaruppsetningar lesa ekki lykilhirslu forrits
 VSK, VSK-prósenta og lokun. Þjónustuauðkenni þarf að vera einkvæmt og því má ekki breyta eftir stofnun.
 Veldu **Loka** eða **Opna** til að breyta aðgengi. Ef annar notandi hefur breytt línunni þarftu að lesa
 hana aftur áður en þú breytir; síðan hafnar yfirskrift á úreltri línu.
+
+:::tip[Dæmi um fyrirmæli]
+„Útskýrðu hvers vegna lykilhirsla er ótengd í staðbundinni þróunaruppsetningu og hvort Verðskrá eigi að vera tiltæk. Ekki tengjast þjónustuveitu.“
+:::
 
 ## Nova SMS {#nova-sms}
 
@@ -76,6 +84,10 @@ hömlur taka þá aftur gildi. Innskráningarupplýsingar opnast ekki: varinn in
 Skatturinn les kennitölu fyrirtækisins úr reitnum **Kennitala fyrirtækis** í **Stofngögnum**. Gakktu úr skugga um
 að hún sé skráð áður en þú sendir nokkuð.
 
+:::tip[Dæmi um fyrirmæli]
+„Er kennitala fyrirtækisins útfyllt í upplýsingum um fyrirtæki?“
+:::
+
 ## Merkja verktaka á lánardrottnaspjaldi {#mark-a-contractor-on-the-vendor-card}
 
 ![Lánardrottnaspjald með stillingu fyrir verktaka](/img/guides/is-is/iceland-iceland-setup-vendor-contractor.png)
@@ -83,6 +95,14 @@ að hún sé skráð áður en þú sendir nokkuð.
 Á **lánardrottnaspjaldi** kveikir þú á **Verktaki í gagnaskilum** fyrir lánardrottna sem greiðslur til eru
 tilkynntar í árlegu verktakamiðanum, og skráir tíu stafa kennitölu lánardrottins. Sjá
 [Kröfur, verktakar og þjóðskrá](/iceland/usage/tax-claims-and-registry/).
+
+:::tip[Dæmi um fyrirmæli]
+„Hvaða lánardrottnar eru merktir sem verktakar í gagnaskilum?“
+:::
+
+:::tip[Dæmi um fyrirmæli]
+„Stofnaðu lánardrottin sem heitir 'GUIDE-476 Verktaki' til prófunar, merktu hann sem verktaka í gagnaskilum og skráðu kennitöluna 0000000000. Sýndu mér síðan lánardrottininn svo ég geti athugað stillinguna.“
+:::
 
 ## Heimildir {#permissions}
 
@@ -93,8 +113,4 @@ Laun nota einnig sérstök hlutverk fyrir **Skoðun**, **Útreikning**, **Bókun
 sameinað hlutverk. Úthlutaðu **Skilum** fyrir undirbúning, villuprófun og sendingu gagnaskila, og
 **Skoðun** fyrir lestur og stöðuathugun. Eldri launaheimild nægir ekki ein og sér eftir uppfærslu.
 
-## Dæmi um fyrirmæli {#example-prompts}
-
-- **Upplýsingar um fyrirtæki:** „Er skráningarnúmer fyrirtækisins útfyllt í Fyrirtækjaupplýsingum? Ekki breyta því.“
-- **Merkja verktaka á lánardrottnaspjaldi:** „Hvaða lánardrottnar eru merktir sem verktakar gagnaskila? Aðeins lesa.“
-- **Tengistaða og verðskrá:** „Útskýrðu hvers vegna lykilhirsla er ótengd í staðbundinni þróunaruppsetningu og hvort Verðskrá eigi að vera tiltæk. Ekki tengjast þjónustuveitu.“
+Notaðu prófunarfyrirtæki fyrir lánardrottinsdæmið. Eyddu GUIDE-476 Verktaka síðan handvirkt á **lánardrottnaspjaldinu**.

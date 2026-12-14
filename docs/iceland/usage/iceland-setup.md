@@ -33,6 +33,10 @@ The page only says whether a credential is stored; it never shows it. The action
 Skilagrein master data (collectors, pension funds, unions, pension supplements and rehabilitation funds),
 the national registry entries and the price list.
 
+:::tip[Example prompt]
+“Which client type is set for each Iceland service? Explain which settings allow local tests without contacting a provider and which would need changing before such a test. Do not contact any service.”
+:::
+
 ## Connection status and the price list
 
 You can also open **Bifrost Iceland Setup** from **Related** on the Bifröst overview, immediately after **Bifrost Setup**.
@@ -48,6 +52,10 @@ that gate. Where available, it maintains service identifiers, descriptions, unit
 prices including VAT, VAT percentages and blocked status. A service identifier must be unique and
 cannot be changed after creation. Use **Block** or **Unblock** to change availability. If another user
 has changed the same row, reload it before editing again; the page refuses a stale overwrite.
+
+:::tip[Example prompt]
+“Explain why the app connection is unavailable on a local development installation and whether Price List should be available. Do not connect to any service.”
+:::
 
 ## Nova SMS
 
@@ -75,6 +83,10 @@ or replace the payroll roles.
 Skatturinn reads the company's kennitala from **Registration No.** on **Company Information**. Check that
 it holds the kennitala before you send anything.
 
+:::tip[Example prompt]
+“Is the company registration number filled in on Company Information?”
+:::
+
 ## Mark a contractor on the vendor card
 
 ![Vendor card with the contractor setting](/img/guides/en-us/iceland-iceland-setup-vendor-contractor.png)
@@ -82,6 +94,14 @@ it holds the kennitala before you send anything.
 On the **Vendor Card**, turn on **Gagnaskil Contractor** for vendors whose payments are reported in the
 annual contractor statement, and enter the vendor's ten-digit kennitala in **Registration No.** See
 [Tax claims, contractors and the national registry](/iceland/usage/tax-claims-and-registry/).
+
+:::tip[Example prompt]
+“Which vendors are marked as gagnaskil contractors?”
+:::
+
+:::tip[Example prompt]
+“Create a vendor called 'GUIDE-476 Contractor' for testing, mark it as a gagnaskil contractor and give it the registration number 0000000000. Then show me the vendor so I can check the setting.”
+:::
 
 ## Permissions
 
@@ -91,8 +111,6 @@ Payroll also uses explicit **View**, **Calculate**, **Post** and **File** roles,
 Assign **File** for preparing, validating and sending Gagnaskil, and **View** for reading them and
 checking their status. Do not assume an older payroll permission alone enables these tasks after upgrade.
 
-## Example prompts
 
-- **Company Information:** “Is the company registration number filled in on Company Information? Do not change it.”
-- **Mark a contractor on the vendor card:** “Which vendors are marked as gagnaskil contractors? Read only.”
-- **Connection status and the price list:** “Explain why the app connection is unavailable on a local development installation and whether Price List should be available. Do not connect to any service.”
+
+Use a test company for the vendor example. Afterwards, delete GUIDE-476 Contractor manually on the **Vendor Card**.
