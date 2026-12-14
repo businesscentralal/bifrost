@@ -7,6 +7,17 @@ sidebar_position: 1
 
 Notaðu **Leit** (Alt+Q) til að opna síðurnar hér að neðan. Einnig má velja **Uppsetning Bifröst ODBC** á síðunni **Bifröst** til að opna **ODBC-uppsprettur**.
 
+## Local SQL Agent
+
+Bifröst ODBC þarf miðlarann Local SQL Agent. Hann er Windows-þjónusta sem kerfisstjórinn þinn setur upp við hlið gagnagrunnsins. Miðlarinn tengist út á við til Azure Relay, svo gagnagrunnurinn þarf engan aðgang inn frá internetinu.
+
+Lágmarksútgáfur miðlarans:
+
+- Local SQL Agent 1.0.53 eða nýrri fyrir uppsprettur sem nota tengistreng eða gagnagrunnsalias.
+- Local SQL Agent 1.0.57 eða nýrri til að greina Business Central 29 gagnagrunna rétt.
+
+Fáðu uppsetningarpakkann hjá Origo eða innleiðingaraðila. Uppsetningunni er lýst í kaflanum **Setja upp staðbundna miðlarann** hér að neðan.
+
 ## Undirbúa Azure Relay
 
 Fáðu Azure-kerfisstjóra til að stofna hybrid-tengingu með aðskildum sendiaðgangi fyrir Business Central og hlustunaraðgangi fyrir staðbundna miðlarann. Miðlarinn þarf dulkóðaðan aðgang út á við að Azure Relay. Kerfisstjórinn afhendir sýnilegar tengiupplýsingar og sendir aðgangsupplýsingar um samþykkta örugga leið.

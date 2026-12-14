@@ -7,6 +7,17 @@ This guide is for administrators connecting an approved external database. When 
 
 Use **Search** (Alt+Q) to open the pages named below. You can also open **Bifrost ODBC Setup** from the **Bifröst** page to reach **ODBC Sources**.
 
+## Local SQL Agent
+
+Bifröst ODBC needs the Local SQL Agent. It is a Windows service that your administrator installs beside the database. The agent connects outwards to Azure Relay, so the database needs no inbound access from the internet.
+
+Minimum agent versions:
+
+- Local SQL Agent 1.0.53 or later for sources that use a connection string or a database alias.
+- Local SQL Agent 1.0.57 or later to identify Business Central 29 databases correctly.
+
+Get the installation package from Origo or your implementation partner. The section **Install the local agent** below describes the installation.
+
 ## Prepare Azure Relay
 
 Ask your Azure administrator to provision a hybrid connection, with separate Send access for Business Central and Listen access for the local agent. The agent needs outbound encrypted access to Azure Relay. The administrator supplies the non-secret connection details and provides credentials through your approved secure channel.
