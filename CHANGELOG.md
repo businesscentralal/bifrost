@@ -2,7 +2,11 @@
 
 ## [Unreleased]
 
+- Projects 28.1.3 release notes: date the AppSource submission as 14 December 2026 on staging (Refs #424). AppSource-live catalogue values remain unchanged. No new object IDs.
+
 - Iceland payroll guide, English and Icelandic (Refs #430 AC7b, from merged Iceland #405 at Iceland main 11041fd): store each employee's payroll details in Employee Confidential Information, the 43 payroll confidential codes (23 payroll and 20 vacation-hour codes), the Payroll step of the setup wizard with one screenshot per language (awaiting Gunnar's sign-off), the assistant route for creating the codes with a tested prompt, the current limit that the assistant cannot store or read employee values, and who can see and change them. Staging only. No new object IDs.
+- Projects time-sheet usage guide, English and Icelandic: explain chargeability, protected line states and the removal of an eligible existing line after an explicit zero-total hours correction (Refs #424). Existing assistant steps and example prompts are unchanged. No new object IDs.
+
 - Move Inventory, Warehouse, Manufacturing, Subcontracting and Quality Management example prompts inline in English and Icelandic, including missing assistant-step examples and overview examples (#474). No new object IDs.
 - Foundation and documentation guides, English and Icelandic: move example prompts inline beside their steps, remove duplicate bottom sections and retire 72 converted-page baseline entries (Refs #472). Correct the sample budget reference and link existing trial setup guidance. No new object IDs.
 
