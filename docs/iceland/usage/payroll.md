@@ -164,6 +164,49 @@ A later payslip for the same employee and month uses the cumulative tax base, su
 withheld, and uses one monthly allowance. Keep the allowance share, carry-in and spouse transfer
 consistent. If an earlier payslip changes, recalculate the later one too.
 
+## Accrue an agreed bonus {#accrue-an-agreed-bonus}
+
+Establish the payroll year and use the calculation inputs you have already reviewed.
+
+1. Agree the bonus, the employee, the annual amount and the number of installments before calculating payroll.
+2. Tell your assistant to include that month's accrual with the employee's calculation. Use the same
+   bonus code throughout the year, for example **DESEMBERUPPBOT** for desemberuppbót or
+   **ORLOFSUPPBOT** for orlofsuppbót.
+
+:::tip[Example prompt]
+Accrue desemberuppbót of 106,000 kr. over twelve months for E0003. Include January's installment in the payroll calculation and show the accrued amount and balance. Do not post.
+:::
+
+This is optional. Use it when you want to recognise an agreed bonus cost over the months in which
+it is earned. The agreement supplies the amount and period; Bifröst does not choose them.
+An accrual is outside net pay and all tax, pension, union and holiday-pay bases. It is not a bonus payment.
+
+The monthly amount is rounded to whole krónur. The final installment takes the remainder so the
+schedule totals the agreed annual amount, without accruing more. For 106,000 kr. over twelve
+installments, the first eleven are 8,833 kr. and the last is 8,837 kr.
+
+### Pay the bonus and release its accrual {#pay-and-release-a-bonus}
+
+1. Tell your assistant to include the bonus as ordinary earnings in the paying month, with the tax,
+   pension, union and other bases required by the agreement, and to release the accrued balance
+   for the same bonus code.
+2. Review the amount paid, the balance released, their difference and the remaining balance before posting.
+
+:::tip[Example prompt]
+Pay E0003's December desemberuppbót of 106,000 kr. and release its accrued balance. Use the same bonus code and the normal wage bases. Show the payment, release, difference and remaining balance before posting.
+:::
+
+The release uses the balance accrued for that employee and bonus code in the year. Reversed payslips
+are excluded, and release does not take the balance below zero. A difference between the amount paid
+and the amount released is allowed and shown; investigate it rather than assuming the two match.
+Recalculate later payslips if an earlier calculation changes.
+
+For [posting](#post-payslips), provide a liability G/L account for each bonus code. Accrual and release
+post wage expense against that liability. An employee-ledger route is also available when chosen in
+the calculation. A missing liability account for a G/L accrual prevents posting; nothing is created.
+Reversing the payslip reverses its accrual posting too.
+See [accrued bonus balances in Payroll cost](/iceland/usage/payroll-cost/#accrued-bonus-balances).
+
 ## Change an unposted payslip {#change-an-unposted-payslip}
 
 1. Tell your assistant which payslip and line to add, change or remove. Review the recalculated totals.

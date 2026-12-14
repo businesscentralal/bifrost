@@ -161,6 +161,49 @@ Seinni launaseðill sama starfsmanns í sama mánuði notar uppsafnaðan skattst
 reiknaða staðgreiðslu og notar einn mánaðarlegan persónuafslátt. Haltu hlutdeild, yfirfærðum afslætti og
 afslætti maka óbreyttum. Ef fyrri seðli er breytt þarf einnig að endurreikna þann seinni.
 
+## Safna áunninni samningsbundinni uppbót {#accrue-an-agreed-bonus}
+
+Ákveddu launaárið og notaðu þær forsendur útreiknings sem þú hefur þegar yfirfarið.
+
+1. Ákveddu uppbótina, starfsmanninn, ársfjárhæðina og fjölda ávinnsluskipta áður en laun eru reiknuð.
+2. Biddu aðstoðarann að taka ávinnslu mánaðarins með í útreikningi starfsmannsins. Notaðu sama
+   uppbótarkóða allt árið, til dæmis **DESEMBERUPPBOT** fyrir desemberuppbót eða
+   **ORLOFSUPPBOT** fyrir orlofsuppbót.
+
+:::tip[Dæmi um fyrirmæli]
+Safnaðu desemberuppbót upp á 106.000 kr. yfir tólf mánuði fyrir E0003. Taktu ávinnslu janúar með í launaútreikningnum og sýndu áunna fjárhæð og stöðu. Ekki bóka.
+:::
+
+Þetta er valfrjálst. Notaðu ávinnslu þegar þú vilt dreifa kostnaði við samningsbundna uppbót á þá
+mánuði sem hún ávinnst. Fjárhæð og tímabil koma úr samningnum; Bifröst velur þau ekki.
+Ávinnsla er utan útborgunar og allra stofna skatts, lífeyris, félagsgjalda og orlofs. Hún er ekki greiðsla uppbótar.
+
+Mánaðarleg fjárhæð er námunduð í heilar krónur. Síðasta ávinnslan tekur afganginn svo samtalan
+verði samþykkt ársfjárhæð, án þess að safna umfram hana. Fyrir 106.000 kr. yfir tólf
+ávinnsluskipti eru fyrstu ellefu 8.833 kr. og það síðasta 8.837 kr.
+
+### Greiða uppbót og leysa upp áunna stöðu {#pay-and-release-a-bonus}
+
+1. Biddu aðstoðarann að taka uppbótina með sem venjuleg laun í greiðslumánuðinum, í þá stofna skatts,
+   lífeyris, félagsgjalda og annarra gjalda sem samningurinn kveður á um, og leysa upp áunna stöðu
+   sama uppbótarkóða.
+2. Farðu yfir greidda fjárhæð, uppleysta stöðu, mismun þeirra og eftirstöðvar áður en þú bókar.
+
+:::tip[Dæmi um fyrirmæli]
+Greiddu desemberuppbót E0003 upp á 106.000 kr. og leystu upp áunna stöðu hennar. Notaðu sama uppbótarkóða og venjulega launastofna. Sýndu greiðslu, upplausn, mismun og eftirstöðvar áður en bókað er.
+:::
+
+Upplausnin notar stöðuna sem hefur áunnist fyrir starfsmanninn og uppbótarkóðann á árinu. Bakfærðir
+launaseðlar eru undanskildir og upplausn lækkar stöðuna ekki niður fyrir núll. Mismunur á greiddri
+fjárhæð og upplausn er leyfður og sýndur; kannaðu hann í stað þess að gera ráð fyrir að fjárhæðirnar stemmi.
+Endurreiknaðu síðari launaseðla ef eldri útreikningur breytist.
+
+Við [bókun](#post-payslips) þarf skuldareikning í fjárhag fyrir hvern uppbótarkóða. Ávinnsla og
+upplausn bókast sem launakostnaður á móti þeirri skuld. Einnig má nota starfsmannafærslur þegar sú leið
+hefur verið valin í útreikningnum. Ef skuldareikning vantar fyrir ávinnslu í fjárhag stöðvast bókun;
+ekkert er stofnað. Bakfærsla launaseðils bakfærir líka bókaða ávinnslu hans.
+Sjá [áunna uppbótarstöðu í Launakostnaði](/iceland/usage/payroll-cost/#accrued-bonus-balances).
+
 ## Breyta óbókuðum launaseðli {#change-an-unposted-payslip}
 
 1. Biddu aðstoðarmanninn að bæta við, breyta eða fjarlægja tilgreinda línu á tilteknum seðli. Yfirfarðu nýjar samtölur.

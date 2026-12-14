@@ -33,6 +33,19 @@ For posted lines the report shows the receiver: a vendor or a G/L account.
 
 Prefer a vendor. A G/L account is not an open payable, and only an open vendor balance can later be paid in a Treasury payment batch. The report does not force a vendor. Posting still accepts a G/L account.
 
+## Accrued bonus balances {#accrued-bonus-balances}
+
+The employee view also shows each agreed bonus code, the amount accrued in the month and the
+balance at month end. These are information figures, separate from the report's employer-cost total.
+They come from stored accrual lines, not a new calculation. For the workflow, see
+[accrue an agreed bonus](/iceland/usage/payroll/#accrue-an-agreed-bonus).
+
+Tell your assistant which employee, payroll year and month to inspect.
+
+:::tip[Example prompt]
+Show E0003's December payroll cost and the accrued bonus amounts and balances by bonus code.
+:::
+
 ## Who can open it
 
 People who may view payroll can open the report. The kennitala stays masked unless the person may also post payroll.
