@@ -4,6 +4,7 @@
 
 - Iceland payroll and payroll-cost guides, English and Icelandic (Refs #476): quote eight existing example prompts and nest the bonus callouts beneath their assistant steps. Prompt wording and tested outcomes are unchanged. Staging only; no new object IDs.
 - Iceland payroll guide, English and Icelandic (Refs #430, G3): explain fjársýsluskattur liability, the RSK period rate, the employer charge, posting receiver and report outputs, with localized example prompts from merged Iceland #416/#441. Staging only. No new object IDs.
+- Language Models: publish the confirmed bilingual setup prerequisites for all seven enabled providers and self-hosted Context Tokens, shared key/endpoint instructions, kick-off, three prompts and catalogue guidance (Refs #242). No new object IDs.
 
 - Iceland payroll, English and Icelandic: explain optional agreed-bonus accrual, rounding, payment and release, posting accounts and balances in Payroll cost (G7 partial follow-up, Refs #430). No new object IDs. Staging only.
 - Projects 28.1.3 release notes: date the AppSource submission as 14 December 2026 on staging (Refs #424). AppSource-live catalogue values remain unchanged. No new object IDs.

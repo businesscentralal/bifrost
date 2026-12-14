@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {packetErrors} from './lib/setup-guidance-packet.mjs';
+import {catalogueValues, packetErrors} from './lib/setup-guidance-packet.mjs';
 const read = (p) => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
 
 test('confirmed-packet validation rejects missing confirmation and pending markers', () => {
@@ -31,7 +31,7 @@ test('confirmed-packet validation retains required sections, prompts, secrets ru
   }
 });
 
-test('confirmed language-models packet is complete in both locales and remains unpublished', () => {
+test('confirmed language-models packet is complete in both locales and published verbatim', () => {
   for (const locale of ['en-US', 'is-IS']) {
     const packet = read('drafts/setup-guidance/language-models/' + locale + '.md');
     assert.deepEqual(packetErrors(packet, locale, {confirmed: true}), []);
@@ -44,12 +44,34 @@ test('confirmed language-models packet is complete in both locales and remains u
   }
   const app = JSON.parse(read('data/apps.json')).apps.find((app) => app.name === 'Bifrost Language Models');
   assert.ok(app);
-  for (const field of ['tryFirst', 'tryFirst_is', 'examples', 'examples_is', 'scenario', 'scenario_is', 'whatYouNeed']) {
-    assert.equal(app[field], undefined, field);
-  }
-  for (const page of ['help/language-models/language-models-setup.md', 'i18n/is-IS/docusaurus-plugin-content-docs-help-language-models/current/language-models-setup.md']) {
-    assert.equal(read(page).includes('UNCONFIRMED'), false);
-    assert.equal(read(page).includes(':::what-you-need'), false);
+  assert.equal(app.whatYouNeed.length, 8);
+  for (const [locale, lang, suffix, pagePath] of [
+    ['en-US', 'en', '', 'help/language-models/language-models-setup.md'],
+    ['is-IS', 'is', '_is', 'i18n/is-IS/docusaurus-plugin-content-docs-help-language-models/current/language-models-setup.md'],
+  ]) {
+    const packet = read(`drafts/setup-guidance/language-models/${locale}.md`);
+    const page = read(pagePath);
+    const rows = packet.split('\n').filter(line => line.startsWith('| ')).slice(2, 10)
+      .map(line => line.split('|').slice(1, -1).map(cell => cell.trim()));
+    for (const [i, row] of rows.entries()) {
+      for (const [j, field] of ['value', 'whose', 'whoAtCustomer', 'askFor'].entries()) {
+        assert.equal(app.whatYouNeed[i][field][lang], row[j], `${locale}: row ${i} ${field}`);
+      }
+    }
+    const values = catalogueValues(packet);
+    assert.equal(app['tryFirst' + suffix], values.tryFirst);
+    assert.equal(app['scenario' + suffix], values.scenario);
+    for (const kind of ['everyday', 'advanced']) {
+      assert.equal(app['examples' + suffix][kind], values['examples.' + kind]);
+    }
+    assert.equal(page.includes('UNCONFIRMED'), false);
+    assert.equal(page.split('::what-you-need{app="language-models"}').length, 2);
+    assert.ok(page.includes(packet.match(/```text\n[\s\S]*?\n```/)[0]), 'copyable kick-off must match confirmation');
+    const prompts = packet.match(/^[123]\. .*$/gm);
+    assert.equal(prompts.length, 3);
+    assert.ok(page.trimEnd().endsWith(prompts.join('\n')), 'three confirmed prompts must end the page');
+    const shared = packet.split('\n\n').find(paragraph => paragraph.startsWith(lang === 'en' ? 'For providers other than Copilot' : 'Fyrir aðrar veitur en Copilot'));
+    assert.ok(page.includes(shared.split(' [Source]')[0]), 'shared key and endpoint instructions must be preserved');
   }
 });
 
