@@ -1,7 +1,7 @@
 ---
 id: user-scenarios
 title: "AppSource user scenarios"
-sidebar_label: "User scenarios"
+sidebar_label: "Notkunarsviðsmyndir"
 sidebar_position: 8
 description: "The scenarios Microsoft's validation team executes to certify this extension for AppSource."
 ---

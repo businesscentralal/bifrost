@@ -8,6 +8,8 @@ description: "Apply and unapply customer and vendor entries, suggest vendor paym
 
 Ask the assistant to apply a payment to an invoice, undo that application, fill a payment journal with suggested vendor payments, or read a customer's credit, sales history or statement. Business Central posts the application and prints the statement. Bifröst checks the request first, asks you to confirm before an application or an unapply is posted, and rolls the attempt back when a check fails.
 
+Before requesting an edit of posted or approved details, see [what can be changed after posting or during approval](changes-after-posting-or-during-approval.md).
+
 ## What you can do
 
 - **Apply** open customer entries to each other, or open vendor entries to each other, and post the application to reduce or clear their remaining amounts.
@@ -24,6 +26,10 @@ Have a customer or vendor with posted invoices and payments, an existing payment
 ## Applying entries
 
 You name the open entry that applies (a payment or a credit memo) and the open entries it applies to (invoices or other entries of the opposite sign). They must belong to the same customer, or the same vendor.
+
+:::tip[Example prompt]
+“Apply the payment of 500 from Docs Test Customer to their invoice for 500.”
+:::
 
 Before anything is written, Bifröst checks every named entry:
 
@@ -53,6 +59,10 @@ The pictured **Post Application** dialog belongs to the manual Business Central 
 
 Unapply undoes a posted application so the entries are open again. You name the ledger entry and, when you need a specific application, the detailed ledger entry of that application. If you do not name a detailed entry, the last application on the ledger entry is the one that is undone.
 
+:::tip[Example prompt]
+“Undo the last application on that customer payment so I can correct it.”
+:::
+
 - A detailed entry you name must be an application of that ledger entry, and it must be the last one Business Central can unapply. An earlier application is refused. It is not replaced by the last one.
 - If that application sits in a transaction that also holds another application, nothing is unapplied. Business Central would unapply the whole transaction.
 - The check runs before anything is posted.
@@ -72,6 +82,10 @@ You choose:
 - Whether to find payment discounts, and whether vendors are taken in priority order.
 - A balancing account, either a G/L account or a bank account. Send both the type and the number, or neither. The account must exist and must not be blocked.
 - A starting document number, when the batch has no number series.
+
+:::tip[Example prompt]
+“Suggest payments due by the end of this month for Docs Test Vendor in my payment journal. Leave the journal unposted.”
+:::
 
 The suggestion adds lines and posts nothing. You get the lines that were created and their total. Review them on the payment journal page: accounts, vendors, dates, amounts, dimensions and document numbers. Remove or change lines before anyone posts. Posting the journal is a separate step. Follow [Prepare and revise journals](./journal-preparation.md) for checks, preview and posting.
 
@@ -94,6 +108,10 @@ The numbers come from the customer and from open sales orders:
 
 The customer card shows the credit limit and the balance. Remaining credit is the calculated figure above. It is not a separate field on the card.
 
+:::tip[Example prompt]
+“How much credit does Docs Test Customer have left, including their outstanding orders?”
+:::
+
 ![The customer card with a credit limit and the open balance](/img/guides/en-us/customer-and-vendor-payments-credit-limit.png)
 
 ### Sales history
@@ -102,11 +120,21 @@ Sales history lists what one customer was invoiced in a date range. It reads ite
 
 The start date is required. The end date defaults to today. The whole matching list is returned, so a shorter date range is how you keep it small. A start date after the end date is refused.
 
+:::tip[Example prompt]
+“Show me which items Docs Test Customer was invoiced between 1 January 2027 and 31 January 2027.”
+:::
+
 ### Statements
 
 A statement is the customer's statement of account, rendered as a PDF by Business Central's Standard Statement report. The default period is the last 30 days through today. You can set the start and the end; the start has to be on or before the end. Entries are selected by due date unless you ask for posting date.
 
 Check the customer, period and entries on the PDF before sharing it.
+
+:::tip[Example prompt]
+“Prepare a statement for Docs Test Customer for this month for me to review.”
+:::
+
+![Invoice and payment entries in a customer statement PDF preview](/img/guides/en-us/customer-and-vendor-payments-statement.png)
 
 ## Permissions and confirmation
 
@@ -115,13 +143,3 @@ Applying and unapplying post to the general ledger. The user needs permission to
 Before an application is posted, you confirm. The confirmation counts the ledger entries that will be applied. Before an unapply is posted, you confirm again, and that confirmation counts the detailed application entries that will be unapplied. The posting gate is checked as part of that confirmation. Nothing is posted until you confirm.
 
 If a request is refused, read the reason, fix the entries or the amount, and try again. Do not assume that part of the application was posted.
-
-## Example prompts
-
-Use your own customer, vendor and journal names in place of these examples. Review the assistant's proposed entries, amounts and dates before you confirm an application.
-
-- “Apply the payment of 500 from Docs Test Customer to their invoice for 500.”
-- “Undo the last application on that customer payment so I can correct it.”
-- “Suggest payments due by the end of this month for Docs Test Vendor in my payment journal. Leave the journal unposted.”
-- “How much credit does Docs Test Customer have left, including their outstanding orders?”
-- “Prepare a statement for Docs Test Customer for this month for me to review.”

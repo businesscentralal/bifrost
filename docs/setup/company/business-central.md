@@ -26,7 +26,7 @@ on Bifrost Setup and described in that app's help.
 ![Bifrost Setup before the wizard has run](/img/guides/en-us/setup-first-run.png)
 
 The wizard takes you through the license agreement, outbound HTTP for every installed Bifröst
-app, licensing, and, online, the connection to the Bifröst MCP server. On-premises it also asks for the
+app, licensing, and the connection to the Bifröst MCP server. On-premises it also asks for the
 credentials the apps need.
 **Every company runs it once: until it is finished, Bifröst refuses calls for that company.**
 
@@ -35,7 +35,7 @@ not had one yet. On-premises,
 the connection to the licensing service is verified first.
 
 The wizard has six steps. Steps 1, 2, 4 and 6 are for you. Step 3, credentials, appears only
-on-premises. Online, wizard step 5 gives the consent link for [setup step 3](/setup/consent/); you can
+on-premises. Wizard step 5 gives the consent link for [setup step 3](/setup/consent/); you can
 finish the wizard first and send the link to your Entra administrator.
 
 The agreement is approved, and the trial started, only when you choose **Finish**, so you can go back and forth with
@@ -119,6 +119,6 @@ approval is the safer choice when people may connect assistants you have not cho
 
 ![A user's Bifröst setup](/img/guides/en-us/user-setup-card.png)
 
-See [Approve session source](/help/foundation/session-source-approval/).
+Follow [Approve your assistant's session](/foundation/session-approval/) for the steps, or open the [approval page field help](/help/foundation/session-source-approval/).
 
 **Next:** [Step 3: Consent once for your organisation](/setup/consent/)

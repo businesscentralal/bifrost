@@ -24,6 +24,11 @@ top of the main one.
 2. Ask for production orders for the sales order. You choose one of two ways:
    - **One order per sales line**, each linked to its line.
    - **One order for the whole sales order**, with one order line per sales line.
+
+   :::tip[Example prompt]
+   “Create one firm planned production order per sales line for released sales order GUIDE-474-SALES. Show the resulting orders and their links to the sales lines.”
+   :::
+
 3. The orders are created as **Firm Planned** and reserved against the sales lines, so the demand and
    the supply stay connected.
 
@@ -36,11 +41,19 @@ the same. A message names the new order, and it is on the **Firm Planned Prod. O
 
 You can also create a production order for an item directly, without a sales order.
 
+:::tip[Example prompt]
+“Create a firm planned production order for 5 of the item named GUIDE-474-FRAME, due 31 March 2027.”
+:::
+
 ## Refresh the order and check availability
 
 **Refresh** calculates the order lines, the components from the production BOM and the operations from
 the routing. A refresh is refused when the production BOM or the routing used is not **Certified**,
 and the message says which one and why.
+
+:::tip[Example prompt]
+“Refresh that firm planned order and tell me its component and its dates.”
+:::
 
 An order that was created from a sales order is reserved against the sales line. Refreshing it with the
 **Lines** option on is refused with the message *Reserved Qty. (Base) must be equal to '0'* in the order line.
@@ -49,6 +62,10 @@ Refresh it with **Lines** off, so only the routing and the components are calcul
 ![Prod. Order Components of the refreshed order, with the component taken from the production BOM](/img/guides/en-us/manufacturing-production-orders-refreshed.png)
 
 Before you release the order, check two things:
+
+:::tip[Example prompt]
+“Is any component short, and what is the order expected to cost?”
+:::
 
 - **Component availability** shows what is missing, reservations included, so you see a shortage
   before production starts.
@@ -60,6 +77,10 @@ Moving the order to **Released** makes it available on the shop floor and lets y
 output. Business Central's standard status change runs, with the flushing methods of the components
 and work centers as usual. A firm planned order moves to Released; a released order cannot move back. Business Central gives the
 released order a number from its own number series, so the number you saw on the firm planned order changes.
+
+:::tip[Example prompt]
+“The component is not in stock. Should I release the order today or wait until it arrives? Do not finish the order.”
+:::
 
 ![Released Production Order with its order line](/img/guides/en-us/manufacturing-production-orders-released.png)
 
@@ -97,11 +118,6 @@ when:
 After you have posted what was missing, finish the order again. Continue with
 [Post consumption and output](./production-journal.md).
 
-## Example prompts
+## Status and completion fields
 
-Ask your assistant, connected to Bifröst, in ordinary language:
-
-- Create a firm planned production order for 5 of the item named W13 Assembled Frame, due 31 March 2027.
-- Refresh that firm planned order and tell me its component and its dates.
-- Is any component short, and what is the order expected to cost?
-- The component is not in stock. Should I release the order today or wait until it arrives? Do not finish the order.
+**Status**, **Finished Date** and **Reopened** are maintained by the production order status, finish and reopen operations. An ordinary assistant edit cannot set these fields. Complete the relevant production process and review the resulting status and entries; changing a status field is not a substitute for finishing or reopening the order.

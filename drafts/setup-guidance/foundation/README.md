@@ -1,6 +1,6 @@
 # Foundation setup guidance: confirmation packet
 
-Status: **CONFIRMED, awaiting docs approval and merge**. [Gunnar confirmed this packet on 5 December 2026](https://github.com/businesscentralal/bifrost/pull/278#issuecomment-7444199227). The [6 December superseding ruling](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7457491781) settles the former question; do not ask it again. Part of [issue #242](https://github.com/businesscentralal/bifrost/issues/242), following the [per-area draft ruling](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7440768676).
+Status: **CONFIRMED and published** on the Foundation setup help pages and in the catalogue. [Gunnar confirmed this packet on 5 December 2026](https://github.com/businesscentralal/bifrost/pull/278#issuecomment-7444199227). The [6 December superseding ruling](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7457491781) settles the former question; do not ask it again. Part of [issue #242](https://github.com/businesscentralal/bifrost/issues/242), following the [per-area draft ruling](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7440768676).
 
 - [English proposal](en-US.md)
 - [Icelandic proposal](is-IS.md)
@@ -9,7 +9,7 @@ Status: **CONFIRMED, awaiting docs approval and merge**. [Gunnar confirmed this 
 
 Gunnar confirmed H1 (the values table and who obtains each value), H2 (the kick-off message), H3 (the three prompts), both sets of catalogue values, and the wording in both languages: “ok to publish as drafted”. The guidance wording is unchanged. Confirmation comes from that decision, rather than from the existing help used as its source.
 
-Foundation is marked `available` in the existing app catalogue. This packet names no other Bifröst app. It covers the standard online user connection; the on-premises path remains a link to the existing guide and “ask your consultant”. No issuer, named customer contact, lead time or provider credential has been invented.
+Foundation is marked `available` in the existing app catalogue. This packet names no other Bifröst app. It covers the standard user connection through the hosted connector and the existing consent guide. No issuer, named customer contact, lead time or provider credential has been invented.
 
 The first table includes a consent step and generated connection details, rather than claiming Foundation needs an external provider secret. The Connection Prompt uses the captions from the current bilingual setup help; the confirmed packet retains those captions.
 
@@ -33,7 +33,7 @@ The draft is based on the repository's published main tree at `50f54a504a5e699cd
 | Proposed content | Existing source, English | Icelandic source |
 | --- | --- | --- |
 | Customer roles and company setup | [Setup overview](../../../docs/setup/index.md) | [Uppsetning](../../../i18n/is-IS/docusaurus-plugin-content-docs-setup/current/index.md) |
-| MCP address, consent, Entra administrator roles, issuer link and on-premises boundary | [Consent](../../../docs/setup/company/consent.md) | [Samþykki](../../../i18n/is-IS/docusaurus-plugin-content-docs-setup/current/company/consent.md) |
+| MCP address, consent, Entra administrator roles, issuer link and shared connection steps | [Consent](../../../docs/setup/company/consent.md) | [Samþykki](../../../i18n/is-IS/docusaurus-plugin-content-docs-setup/current/company/consent.md) |
 | Standard delegated connection, with no customer-supplied client secret | [Connect your assistant](../../../docs/setup/users/connect-your-ai.md) | [Tengdu aðstoðarmanninn](../../../i18n/is-IS/docusaurus-plugin-content-docs-setup/current/users/connect-your-ai.md) |
 | Connection Prompt and BC captions | [Bifrost Setup](../../../help/foundation/bifrost-setup.md) | [Uppsetning Bifröst](../../../i18n/is-IS/docusaurus-plugin-content-docs-help-foundation/current/bifrost-setup.md) |
 | User invitation and first connection check | [Invite users](../../../docs/setup/company/first-call.md), [first question](../../../docs/setup/users/first-question.md) | [Boð til notenda](../../../i18n/is-IS/docusaurus-plugin-content-docs-setup/current/company/first-call.md), [fyrsta spurning](../../../i18n/is-IS/docusaurus-plugin-content-docs-setup/current/users/first-question.md) |

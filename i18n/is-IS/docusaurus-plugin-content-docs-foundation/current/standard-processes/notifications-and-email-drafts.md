@@ -37,9 +37,17 @@ Sjá almennar aðgangskröfur í [Heimildum](/documentation/end-customers/permis
 ## Lestu samþykktartilkynningu {#read-an-approval-notification}
 
 1. Opnaðu **Tilkynningar Bifröst** frá tilkynningum Bifröst í Business Central. Listinn sýnir tilkynningar sem beint er til þín, þær nýjustu efst.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu mér ólesnar samþykktartilkynningar.“
+   :::
 2. Veldu samþykktartilkynninguna og opnaðu **Tilkynningaspjald Bifröst** til að lesa efni, sendanda og meginmál.
 3. Veldu **Sýna tengda færslu** á listanum eða spjaldinu til að opna tengda skjalið. Yfirfarðu núverandi stöðu þess og upplýsingar um samþykkt áður en þú bregst við.
 4. Veldu **Merkja sem lesið** þegar þú hefur brugðist við tilkynningunni eða **Merkja sem ólesið** til að minna þig á hana síðar.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Merktu samþykktartilkynninguna fyrir þessa sölupöntun sem lesna.“
+   :::
 
 ![Tilkynningar Bifröst sýnir tvær samþykktartilkynningar með tilbúnum prófunargögnum; notandakenni eru hulin.](/img/guides/is-is/notifications-and-email-drafts-notes.png)
 
@@ -50,6 +58,10 @@ Sjá almennar aðgangskröfur í [Heimildum](/documentation/end-customers/permis
 ### Haltu samtalinu áfram {#continue-the-conversation}
 
 Biddu aðstoðarmanninn um að lesa samtalið eða senda svar í sama þræði. Taktu fram hvaða tilkynningu þú átt við og hver eigi að fá svarið. Aðgangur að samtalinu fer eftir þátttöku þinni og heimildum.
+
+:::tip[Dæmi um fyrirmæli]
+„Svaraðu í sama samtali: Ég mun yfirfara pöntunina í dag.“
+:::
 
 Á tilkynningalistanum og tilkynningaspjaldinu er engin **Svara**-aðgerð. Svar stofnar nýja tilkynningu í Bifröst. Það sendir ekki tölvupóst og afgreiðir ekki samþykktarbeiðnina.
 
@@ -71,6 +83,10 @@ Athugaðu fyrst tilkynningaaðferð, tegund og tímaáætlun fyrir viðtakandann
 
 1. Fáðu stjórnanda til að setja upp tölvupóstsreikning í Business Central fyrir viðeigandi sviðsmynd tölvupósts. Athugaðu aðgang að **Úthólfi tölvupósts** og heimild til að nota reikninginn.
 2. Biddu aðstoðarmanninn um að útbúa drög og tilgreindu viðtakendur, efnislínu, texta og viðhengi. Taktu fram að þú viljir yfirfara drögin áður en þau eru send.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Útbúðu tölvupóst til customer@example.invalid með efninu ‘GUIDE-357: yfirfara pöntunarstaðfestingu’ og textanum ‘Vinsamlegast yfirfarðu pöntunarstaðfestinguna.’ Vistaðu hann sem drög sem ég get yfirfarið áður en hann er sendur.“
+   :::
 3. Opnaðu tengilinn á drögin sem þú fékkst eða opnaðu **Úthólf tölvupósts** og finndu drögin eftir efnislínu.
 4. Opnaðu drögin. Yfirfarðu **Frá**, **Til**, **Afrit**, **Falið afrit**, **Efni**, **Skilaboð** og viðhengi. Leiðréttu það sem á ekki að fara með sendingunni.
 5. Veldu **Senda tölvupóst** í Business Central þegar efni og viðtakendur hafa verið yfirfarin. Annars geturðu geymt skilaboðin áfram sem drög.
@@ -82,15 +98,6 @@ Athugaðu fyrst tilkynningaaðferð, tegund og tímaáætlun fyrir viðtakandann
 Undirbúningurinn vistar drög í úthólfinu en sendir þau ekki. Sviðsmynd tölvupósts ræður hvaða uppsetti reikningur er notaður. Ef enginn viðeigandi reikningur er til skaltu biðja stjórnanda um að laga tölvupóstsuppsetninguna.
 
 Ef undirbúningur virðist mistakast eða beiðni rennur út á tíma skaltu athuga úthólfið áður en þú biður aftur um sömu drög. Endurtekin beiðni getur stofnað önnur drög.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-Tilgreindu þær tilkynningar og skjöl sem þú ert að vinna með. Staðfestu viðtakandann áður en þú lætur útbúa tölvupóst og taktu fram að þú viljir yfirfara drögin.
-
-- „Sýndu mér ólesnar samþykktartilkynningar.“
-- „Merktu samþykktartilkynninguna fyrir þessa sölupöntun sem lesna.“
-- „Svaraðu í sama samtali: Ég mun yfirfara pöntunina í dag.“
-- „Útbúðu tölvupóst til customer@example.invalid með efninu ‘Docs Test: review order confirmation’ og textanum ‘Vinsamlegast yfirfarðu pöntunarstaðfestinguna.’ Vistaðu hann sem drög sem ég get yfirfarið.“
 
 ## Tengdar leiðbeiningar {#related-guidance}
 

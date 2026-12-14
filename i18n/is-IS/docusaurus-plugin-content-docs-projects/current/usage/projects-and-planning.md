@@ -49,6 +49,10 @@ Dagsetningin birtist einnig á sölukreditreikningum sem tengjast verkefni. Sjá
 
 Þótt slökkt sé á sviði eyðast verkefnisgögnin ekki og réttindi Business Central gilda áfram. Kerfisstjóri getur valið **Setja upp Bifröst verkefni** til að fara saman yfir uppsetninguna.
 
+## Verktengingar innkaupalína
+
+Þegar Bifröst Projects er uppsett viðhalda verkinnkaupaaðgerðir **Verkefni nr.**, **Verkefnahluti nr.**, **Gerð verklínu** og **Nr. verkáætlunarlínu** á innkaupalínum. Venjuleg reitabreyting getur ekki breytt þessum tengingum, heldur ekki á skjali í samþykktarferli. Notaðu verkinnkaupaferlið og yfirfarðu innkaupalínuna og tenginguna við áætlun saman.
+
 ## Dæmi um fyrirspurnir
 
 Þessi dæmi voru prófuð á gerviverkefni um skoðun bryggju. Notaðu þinn eigin viðskiptavin, verkefni og dagsetningar.

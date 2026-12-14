@@ -8,9 +8,37 @@ This guide is for people using an assistant or integration to read external data
 ## Make a bounded request
 
 1. Ask which ODBC sources are available. Choose the source by its code and description; a listed source may still be blocked or incomplete.
+
+   :::tip[Example prompt]
+
+   “Which external databases can you read for me, and is any of them blocked?”
+
+   :::
+
 2. Test the chosen connection if its state is uncertain. Ask for the tables and columns before choosing what to read.
+
+   :::tip[Example prompt]
+
+   “Show me the tables and columns in the GUIDE-STOCK database before you read anything.”
+
+   :::
+
 3. Name the required columns and filter, and ask for a small number of rows. Use parameterized filters through the assistant or integration rather than concatenating user input into a query.
+
+   :::tip[Example prompt]
+
+   “Read the id column for the first two rows of the table in the GUIDE-STOCK database.”
+
+   :::
+
 4. Check column names, units and dates against the source's meaning. The returned data belongs to the external database; it is not automatically a Business Central record.
+
+   :::tip[Example prompt]
+
+   “Read two rows from the GUIDE-STOCK stock table, list the ids and tell me whether that is the full list.”
+
+   :::
+
 5. Check whether the result was truncated. A row limit can return only part of the matching data. Refine the filter or ask for another bounded read before drawing a conclusion.
 
 ## Small and large results {#small-and-large-results}
@@ -24,6 +52,14 @@ A small result comes back in the assistant's answer. A larger result, or one you
 Some results are too large even for a file. The assistant then reports that the result cannot be returned. Narrow the filter, choose fewer columns or split the request into smaller reads.
 
 The file reference is temporary. Only the person who ran the read can use it, in the same company. It is used up when a later step consumes it, so it cannot be opened a second time, and an unused reference is removed by the regular clean-up of temporary files in Business Central. Ask for the data again if you need it later. Do not treat the reference as an archive. The optional Azure transport container is separate from temporary results held by Business Central.
+
+   :::tip[Example prompt]
+
+   “Read a couple of rows from the GUIDE-STOCK stock table. Could there be more matching rows than you showed me? Tell me what I should do next.”
+
+   :::
+
+Large results may be returned as a temporary file reference. Have the assistant or integration retrieve it through the installed facilities. Do not treat that reference as a permanent archive. The optional Azure transport container is separate from temporary results held by Business Central.
 
 Assistants can inspect source setup, test a connection, read metadata and run read-only queries. Changing the source's **Read only** setting does not give an assistant write access.
 
@@ -52,6 +88,9 @@ For other databases nothing is converted, even when you ask for it: a BLOB colum
 | Previously detected information is stale | Test the connection again after a configuration change. Review the refreshed database information on the source card. |
 
 Share the source code, time and safe error summary with your administrator. Keep passwords, connection strings, keys and query results containing personal data out of support requests.
+
+Next: administrators can review [Set up ODBC sources](setup.md); users can refine their question and repeat a small read.
+
 
 Next: administrators can review [Set up ODBC sources](setup.md); users can refine their question and repeat a small read, or [use ODBC data in playbooks](use-in-playbooks.md).
 

@@ -49,6 +49,10 @@ The date also appears on project-related sales credit memos. See [Time Sheet Dat
 
 Turning a group off does not delete the project's records or replace Business Central permissions. An administrator can use **Set up Bifrost Projects** to review the setup together.
 
+## Project links on purchase lines
+
+With Bifröst Projects installed, **Project No.**, **Project Task No.**, **Project Line Type** and **Project Planning Line No.** on purchase lines are maintained through the project purchasing operations. A plain field edit cannot change those links, including on a document in approval. Use the project purchasing process and review the resulting purchase line and planning link together.
+
 ## Example prompts
 
 These examples were checked on a synthetic dock-inspection project. Use your own customer, project and dates.

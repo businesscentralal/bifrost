@@ -64,6 +64,12 @@ On a sales order, select the document before asking about its lines. On General 
 
 ![Chat via Bifrost on General Ledger Entries, beside the selected December entry](/img/guides/en-us/language-models-chat-gl-entries.png)
 
+:::tip[Example prompt]
+
+“Is anything on this order short in stock?”
+
+:::
+
 ## Before you start {#before-you-start}
 
 The chat shows only when all of the following are in place. Until then it does not appear on the pages above.
@@ -74,6 +80,10 @@ The chat shows only when all of the following are in place. Until then it does n
 | 2 | Give the model a way to answer. For OpenAI, Azure OpenAI, Anthropic, Google Gemini, xAI or a model of your own: an API key, either a shared key for the company or a personal key per user, entered on the model's card. For Copilot: no key, see below. | Administrator, or each user for a personal key |
 | 3 | Assign the permission sets: `BIFROST Chat ori` and `BIFROST LLM Rd ori` to everyone who chats, and `BIFROST LLM Chat ori` as well when the model's provider is not Copilot. | Administrator |
 | 4 | On each person's Bifröst user setup, choose the model in **Language Model Code**. | Administrator, or the user |
+
+The skill on the language model card applies only to Bifröst chat inside Business Central. It is never
+sent to an outside assistant connected to Bifröst. See [What “skill” means](/faq/#terms-language-model-skill)
+for the difference from Claude Skills and the other assistants’ task features.
 
 ![Language Model Code on the Bifröst user setup, with the chat ready beside it](/img/language-models/en-us/chat-user-setup.png)
 
@@ -94,13 +104,34 @@ Type in the box at the bottom of the chat and choose **Send**, or press Enter.
 
 - **The record is the context.** The chat tells the assistant which record you are on, so *"What is the
   balance of this customer, and how much of it is overdue?"* needs no customer number.
+
+  :::tip[Example prompt]
+
+  “What is the balance of this customer, and how much of it is overdue?”
+
+  :::
+
 - **It reads live data.** The assistant uses Bifröst's operations as tools: it finds records, counts and
   totals them, and follows a document to its entries. One question can take several steps; the chat shows that
   it is working until the answer comes.
+
+  :::tip[Example prompt]
+
+  “Summarise these entries by account and tell me which account moved the most.”
+
+  :::
+
 - **It works as you.** Every read and every change is made with your own Business Central permissions and
   within Bifröst's protections, and each one is logged on **Bifrost Messages** like any other Bifröst call.
 - **It asks before it writes.** Before the assistant creates or changes a record, it says what it is about to
   do and waits for you to confirm.
+
+  :::tip[Example prompt]
+
+  “Add a comment line to this order saying the customer asked for delivery on Friday.”
+
+  :::
+
 - **It answers in your language**, the language of your Business Central session.
 - **It can remember.** Ask it to remember a preference and it keeps it for your next conversations. It also
   reads what has been stored for the whole company.
@@ -108,22 +139,19 @@ Type in the box at the bottom of the chat and choose **Send**, or press Enter.
 Good questions name what you want to know and about what: *"Which of this customer's invoices are overdue,
 oldest first?"*, *"Is anything on this order short in stock?"*, *"Summarise these entries by account."*
 
-## Example prompts {#example-prompts}
-
-Type these in the chat on the page named in brackets, or adapt them to your own records:
-
-- **Read** (customer card): "What is the balance of this customer, and how much of it is overdue?"
-- **Read** (sales order): "Is anything on this order short in stock?"
-- **Action** (sales order): "Add a comment line to this order saying the customer asked for delivery on Friday." The assistant says what it is about to write and waits for you to confirm.
-- **Reasoning** (G/L entries): "Summarise these entries by account and tell me which account moved the most."
-- **Reasoning** (customer card): "Which of this customer's invoices should I chase first, and why?"
-
 ## Answers you can trust {#answers-you-can-trust}
 
 - **Figures come from data read in this turn.** The assistant is told never to state a business figure it has
   not read. If an answer still contains figures that it has not read from Business Central in this turn,
   Bifröst sends the answer back once and asks the model to check the figures with a tool, or to say that it
   cannot check them.
+
+  :::tip[Example prompt]
+
+  “Which of this customer's invoices should I chase first, and why?”
+
+  :::
+
 - **The current question is always sent.** A model can take in only so much at once: its context window,
   set in **Context Tokens** on the language model card. In a long conversation, Bifröst leaves out the oldest
   exchanges first and shortens very large data it has read, so that the conversation fits. Your current

@@ -23,6 +23,8 @@ https://bifrost.origo.is/mcp
 
 ## Claude {#claude}
 
+Fyrsta viðskiptabeiðnin gæti krafist samþykkis í Business Central. Fylgdu [Samþykktu setu aðstoðarmannsins](/foundation/session-approval/) ef það gerist; þetta er sérstakt skref til viðbótar við innskráningu og leyfi til að nota verkfæri.
+
 Í Claude heitir tengingin **Bifröst Origo**. Skrefin eru þau sömu á vefnum og í
 [Claude Desktop](https://claude.ai/download). Hjálp Claude lýsir þeim í
 [Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
@@ -65,6 +67,8 @@ https://bifrost.origo.is/mcp
 </details>
 
 ## Microsoft 365 Copilot {#microsoft-copilot}
+
+Fyrsta viðskiptabeiðnin gæti krafist samþykkis í Business Central. Fylgdu [Samþykktu setu aðstoðarmannsins](/foundation/session-approval/) ef það gerist; þetta er sérstakt skref til viðbótar við innskráningu og leyfi til að nota verkfæri.
 
 Bifröst er fulltrúi (agent) í Microsoft 365 Copilot, í prófun: spurðu Origo hvort hann sé í boði fyrir fyrirtækið þitt. Kerfisstjóri birtir hann einu sinni fyrir fyrirtækið; eftir það bætir hver notandi honum við og skráir
 sig inn sem hann sjálfur.
@@ -164,6 +168,8 @@ við þannig: sjá [Aðrir aðstoðarmenn](#other-assistants). Hvort það er h�
 fyrirtækisins; spurðu kerfisstjórann.
 
 ## Aðrir aðstoðarmenn {#other-assistants}
+
+Fyrsta viðskiptabeiðnin gæti krafist samþykkis í Business Central. Fylgdu [Samþykktu setu aðstoðarmannsins](/foundation/session-approval/) ef það gerist; þetta er sérstakt skref til viðbótar við innskráningu og leyfi til að nota verkfæri.
 
 Skrefin fylgja sama mynstri og fyrir Claude: bættu tengingunni við, skráðu þig inn, kveiktu á henni, leyfðu verkfæri
 hennar, spurðu.
