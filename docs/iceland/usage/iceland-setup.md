@@ -33,12 +33,20 @@ The page only says whether a credential is stored; it never shows it. The action
 Skilagrein master data (collectors, pension funds, unions, pension supplements and rehabilitation funds),
 the national registry entries and the price list.
 
+:::tip[Example prompt]
+“Which client type is set for each Iceland service? Explain which settings allow local tests without contacting a provider and which would need changing before such a test. Do not contact any service.”
+:::
+
 ## Company Information
 
 ![Company Information with the Iceland fields](/img/guides/en-us/iceland-iceland-setup-company-information.png)
 
 Skatturinn reads the company's kennitala from **Registration No.** on **Company Information**. Check that
 it holds the kennitala before you send anything.
+
+:::tip[Example prompt]
+“Is the company registration number filled in on Company Information?”
+:::
 
 ## Mark a contractor on the vendor card
 
@@ -48,16 +56,17 @@ On the **Vendor Card**, turn on **Gagnaskil Contractor** for vendors whose payme
 annual contractor statement, and enter the vendor's ten-digit kennitala in **Registration No.** See
 [Tax claims, contractors and the national registry](/iceland/usage/tax-claims-and-registry/).
 
+:::tip[Example prompt]
+“Which vendors are marked as gagnaskil contractors?”
+:::
+
+:::tip[Example prompt]
+“Create a vendor called 'GUIDE-476 Contractor' for testing, mark it as a gagnaskil contractor and give it the registration number 0000000000. Then show me the vendor so I can check the setting.”
+:::
+
 ## Permissions
 
 Give `BIFROST Full ori` to the people and services that use the app. The extra permission sets in the
 overview let you give single tasks, such as sending Skilagrein returns, to chosen users only.
 
-## Example prompts
-
-- Which client type is set for each Iceland service? Explain which settings allow local tests without contacting a provider and which would need changing before such a test. Do not contact any service.
-- Is the company registration number filled in on Company Information?
-- Which vendors are marked as gagnaskil contractors?
-- Create a vendor called "Scratch Contractor" for testing, mark it as a gagnaskil contractor and give it the registration number 0000000000. Then show me the vendor so I can check the setting.
-
-Use a test company for the vendor example. Afterwards, delete the scratch vendor manually on the **Vendor Card**.
+Use a test company for the vendor example. Afterwards, delete GUIDE-476 Contractor manually on the **Vendor Card**.

@@ -5,7 +5,7 @@ sidebar_position: 1
 
 This guide is for administrators connecting an approved external database. When finished, you will have a source that an assistant can read within the access and limits you chose.
 
-Use **Search** (Alt+Q) to open the pages named below. You can also open **Bifrost ODBC Setup** from the **BifrÃ¶st** page to reach **ODBC Sources**.
+Use **Search** (Alt+Q) to open the pages named below. You can also open **Bifrost ODBC Setup** from the **Bifröst** page to reach **ODBC Sources**.
 
 ## Example prompts {#example-prompts}
 
@@ -38,7 +38,7 @@ The row cap applies before the result is delivered. Even a few rows can need a t
 
 ## Local SQL Agent
 
-BifrÃ¶st ODBC needs the Local SQL Agent. It is a Windows service that your administrator installs beside the database. The agent connects outwards to Azure Relay, so the database needs no inbound access from the internet.
+Bifröst ODBC needs the Local SQL Agent. It is a Windows service that your administrator installs beside the database. The agent connects outwards to Azure Relay, so the database needs no inbound access from the internet.
 
 Minimum agent versions:
 
