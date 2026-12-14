@@ -452,3 +452,22 @@ aðferð 3.–9. nóvember 2026. Prófið náði yfir OWASP Top 10 fyrir vef- og
 - **Staðfesting:** Syndis gaf út staðfestingarbréf dagsett 30. nóvember 2026.
 
 </details>
+
+## Vottun {#certification}
+
+<details id="iso-27001">
+<summary>Er Origo með vottun í upplýsingaöryggi (ISO/IEC 27001)?</summary>
+
+Já. BSI hefur vottað stjórnkerfi Origo fyrir upplýsingaöryggi samkvæmt ISO/IEC 27001:2022
+(vottorð nr. IS 80473). Gildissviðið nær til allra viðskiptaferla, þjónustu og reksturs innan Origo,
+þar á meðal hugbúnaðar og stafrænna lausna.
+
+- **Skráð frá:** 20. október 2004.
+- **Gildistími:** í gildi frá 31. desember 2025 og rennur út 30. desember 2028.
+- **Síðasta endurskoðun:** 30. nóvember 2026.
+
+Vottorðið á við stjórnkerfi Origo fyrir upplýsingaöryggi, ekki einstakar vörur eða þjónustu.
+[Sækja vottorðið (PDF, á ensku)](/certificates/Origo-ISO-27001-IS-80473.pdf).
+Hægt er að sannreyna útprentað afrit á [www.bsigroup.com/ClientDirectory](https://www.bsigroup.com/ClientDirectory).
+
+</details>
