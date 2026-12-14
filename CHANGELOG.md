@@ -4,6 +4,7 @@
 
 - Iceland payroll guide, English and Icelandic (Refs #430, G3): explain fjársýsluskattur liability, the RSK period rate, the employer charge, posting receiver and report outputs, with localized example prompts from merged Iceland #416/#441. Staging only. No new object IDs.
 
+- Iceland payroll, English and Icelandic: explain optional agreed-bonus accrual, rounding, payment and release, posting accounts and balances in Payroll cost (G7 partial follow-up, Refs #430). No new object IDs. Staging only.
 - Projects 28.1.3 release notes: date the AppSource submission as 14 December 2026 on staging (Refs #424). AppSource-live catalogue values remain unchanged. No new object IDs.
 
 - Iceland payroll guide, English and Icelandic (Refs #430 AC7b, from merged Iceland #405 at Iceland main 11041fd): store each employee's payroll details in Employee Confidential Information, the 43 payroll confidential codes (23 payroll and 20 vacation-hour codes), the Payroll step of the setup wizard with one screenshot per language (awaiting Gunnar's sign-off), the assistant route for creating the codes with a tested prompt, the current limit that the assistant cannot store or read employee values, and who can see and change them. Staging only. No new object IDs.
@@ -14,6 +15,7 @@
 
 - Bifrost Orchestrator: publish confirmed bilingual setup prerequisites, kick-off, three prompts and catalogue guidance (Refs #242). No new object IDs.
 - FAQ, setup guides, Foundation drafts and wizard help (English and Icelandic): describe the shared hosted connector and organisation consent; remove the Local MCP customer path and add only the required on-premises API sentence to the FAQ (#490). Licensing and trial guidance is preserved. No new object IDs.
+- Language Models: revise the unpublished bilingual setup packet for all seven enabled providers, including Copilot prerequisites (Refs #242). Gunnar confirmed the English and Icelandic wording on 14 December 2026; pending markers removed. No catalogue or site publication. No new object IDs.
 - CSP usage limits (Refs businesscentralal/bc-origo-bifrost-csp#50): English and Icelandic overview, release notes and a usage guide for reading the company and user monthly quotas and this month's chargeable counts, and for staging a change that a person applies in Business Central. 0 means unlimited. The CSP foundation minimum in the app registry moves to 28.0.24.0. No new docs object IDs.
 - Foundation 28.0.24 live on AppSource (confirmed by Gunnar, 13.12.2026): release notes 28.0.24 (13 December 2026, English only, from #448) and the English and Icelandic guide to changes after posting or during approval (from #426) promoted from staging; `data/versions.json` moves Bifrost Foundation to 28.0.24.922, released 2026-12-13. No new object IDs.
 - Images signed off by Gunnar on 12.12.2026: the eight project-billing screenshots (en-US and is-IS). The project billing guide's invoice and credit memo prompts carry section labels. No new object IDs.

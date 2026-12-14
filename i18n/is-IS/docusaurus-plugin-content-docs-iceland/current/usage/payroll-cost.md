@@ -41,6 +41,20 @@ Fyrir bókaðar línur sýnir skýrslan viðtakandann: lánardrottin eða fjárh
 
 Veldu helst lánardrottin. Fjárhagsreikningur er ekki opin skuld og aðeins opna stöðu lánardrottins er hægt að greiða síðar með greiðslubunka í Bifröst Ísland Fjárstýringu. Skýrslan krefst ekki lánardrottins. Við bókun má enn nota fjárhagsreikning.
 
+## Áunnin uppbótarstaða {#accrued-bonus-balances}
+
+Yfirlitið eftir starfsmanni sýnir líka hvern samningsbundinn uppbótarkóða, nettóbreytingu ávinnslu
+mánaðarins (ný ávinnsla að frádreginni upplausn) og stöðu í lok mánaðar. Upplausn getur gert
+mánaðarbreytinguna neikvæða. Þetta eru upplýsingatölur, aðskildar frá heildarlaunakostnaði skýrslunnar.
+Þær koma úr vistuðum ávinnslulínum, ekki nýjum útreikningi. Sjá ferlið í
+[safna áunninni samningsbundinni uppbót](/iceland/usage/payroll/#accrue-an-agreed-bonus).
+
+Segðu aðstoðaranum hvaða starfsmann, launaár og mánuð á að skoða.
+
+:::tip[Dæmi um fyrirmæli]
+Sýndu launakostnað E0003 í desember og áunnar uppbótarfjárhæðir og stöður eftir uppbótarkóða.
+:::
+
 ## Hver má opna hana
 
 Þeir sem mega skoða laun geta opnað skýrsluna. Kennitalan er dulbúin nema viðkomandi megi einnig bóka laun.
