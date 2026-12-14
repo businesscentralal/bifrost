@@ -48,8 +48,29 @@ Hver keyrsla veit líka af fyrri keyrslu keðjunnar og síðustu vel heppnuðu k
 ## Keyra einu sinni og skoða niðurstöðuna
 
 1. Yfirfarðu skref, inntak og fyrirhugaðar gagnabreytingar. **Keyra núna** framkvæmir keðjuna; aðgerðin er ekki forskoðun á allri keðjunni.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Athugaðu hvort keðjan GUIDE-STATUS sé óhætt að keyra.“
+
+   :::
+
 2. Veldu **Keyra núna**. Skoðaðu **Síðasta keyrsla** fyrir hvert skref og **Síðasta keyrsla** í upplýsingareit spjaldsins.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Keyrðu stöðuathugunarkeðjuna núna og segðu mér hversu mörg skref voru keyrð.“
+
+   :::
+
 3. Veldu **Keyrsluskrá** og opnaðu keyrsluna. Athugaðu stöðu, upphafs- og lokatíma og villuupplýsingar.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Sýndu mér hvernig síðasta keyrsla keðjunnar gekk og hvort eitthvert skref mistókst.“
+
+   :::
+
 4. Finndu fyrsta misheppnaða skrefið í skrefaskrá keyrsluspjaldsins. Skoðaðu inntak, niðurstöðu og niðurstöðu staðfestingar áður en þú ákveður að keyra aftur.
 5. Skoðaðu líka viðkomandi færslur í Business Central. Villa síðar í keðjunni merkir ekki að fyrri staðfestar breytingar hafi verið afturkallaðar.
 
@@ -63,17 +84,15 @@ Sjá [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/), [keyrsluspja
 
 1. Þegar niðurstaða handvirkrar keyrslu er rétt skaltu velja **Tímasetja** á keðjuspjaldinu.
 2. Veldu endurtekningarsniðmát og yfirfarðu flokk, endurprófunarreglur og tilkynningar í [Tímasetja keðju](/help/orchestrator/schedule-playbook/) og staðfestu.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Tímasettu hana á hverjum virkum degi milli 08:00 og 17:00 með virkra daga áætluninni.“
+
+   :::
+
 3. Nú sést á spjaldinu að keðjan er tímasett. Veldu **Vinnsluraðarstjórafærsla** til að skoða eða breyta áætluninni. Ekki er hægt að velja Tímasetja meðan áætlun er þegar til.
 4. Fylgdu [leiðbeiningum um eftirlit með vinnsluröðum](./job-queue-supervision.md) til að skoða endurkeyrslur, tilkynningar og vinnsluraðafærsluna sjálfa.
-
-## Dæmi um fyrirspurnir
-
-Biddu aðstoðarmanninn þinn með eigin orðum. Fyrirspurnirnar lýsa þeirri niðurstöðu sem þú vilt; þú þarft ekki að nefna neina tæknilega aðgerð. Yfirfarðu svarið áður en þú treystir á það.
-
-- “Athugaðu hvort keðjan GUIDE-STATUS sé óhætt að keyra.”
-- “Keyrðu stöðuathugunarkeðjuna núna og segðu mér hversu mörg skref voru keyrð.”
-- “Tímasettu hana á hverjum virkum degi milli 08:00 og 17:00 með virkra daga áætluninni.”
-- “Sýndu mér hvernig síðasta keyrsla keðjunnar gekk og hvort eitthvert skref mistókst.”
 
 Tímasett keyrsla notar heimildir notandans sem keyrir vinnsluröðina. Ef keðjan þarf skýrslustillingar eða tilkynningar skaltu undirbúa [forstillingar og tilkynningar](./notifications-and-credentials.md) fyrir þann notanda áður en hún er tímasett.
 
