@@ -84,6 +84,7 @@ reiknað endurgjald.** That is the owner of a business run on their own kennital
 other line is laun.
 
 | Line type | When | What is sent for the line | Where its amounts are counted |
+|---|---|---|---|
 | **Laun** | The employee's kennitala differs from the company's | The line as recorded, not marked as reiknað endurgjald | Laun in **Heildarlaun**; withheld tax in **Staðgreiðsla af launum** |
 | **Reiknað endurgjald** | The employee's kennitala is the company's | The line as recorded, marked as reiknað endurgjald | Laun in **Reiknað endurgjald**; withheld tax in **Staðgreiðsla af reiknuðu endurgjaldi** |
 
@@ -94,6 +95,7 @@ Only the mark on the line and the totals it is counted in differ.
 ## Totals {#totals}
 
 | Total | What it holds |
+|---|---|
 | **Fjöldi launamanna** | The number of lines, both types |
 | **Heildarlaun** | Laun of the laun lines only; reiknað endurgjald is not included. Taxable dagpeningar and ökutækjastyrkur are sent on each line in their own fields. |
 | **Reiknað endurgjald** | Laun of the reiknað endurgjald lines |
@@ -124,9 +126,11 @@ another month; see [Calculate payroll](/iceland/usage/payroll/).
 The owner pays themselves 400.000 kr. in the month.
 
 | Line | Type | Laun | Lífeyrissjóður | Tax bands | Staðgreiðsla |
+|---|---|---:|---:|---:|---:|
 | Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 
 | Total | Amount |
+|---|---:|
 | Fjöldi launamanna | 1 |
 | Heildarlaun | 0 kr. |
 | Reiknað endurgjald | 400.000 kr. |
@@ -143,10 +147,12 @@ Heildarlaun is zero, so Engin laun is marked although the owner was paid.
 The same owner, and one employee with 300.000 kr. in laun.
 
 | Line | Type | Laun | Lífeyrissjóður | Tax bands | Staðgreiðsla |
+|---|---|---:|---:|---:|---:|
 | Owner | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 | Employee | Laun | 300.000 kr. | 12.000 kr. | 288.000 kr. | 18.199 kr. |
 
 | Total | Amount |
+|---|---:|
 | Fjöldi launamanna | 2 |
 | Heildarlaun | 300.000 kr. |
 | Reiknað endurgjald | 400.000 kr. |

@@ -85,6 +85,7 @@ reiknað endurgjald eigandans.** Það er eigandi rekstrar á eigin kennitölu s
 aðrar línur eru laun.
 
 | Gerð línu | Hvenær | Hvað er sent fyrir línuna | Hvar fjárhæðir hennar eru taldar |
+|---|---|---|---|
 | **Laun** | Kennitala launamanns er önnur en kennitala fyrirtækisins | Línan eins og hún er skráð, ekki merkt sem reiknað endurgjald | Laun í **Heildarlaunum**; staðgreiðsla í **Staðgreiðslu af launum** |
 | **Reiknað endurgjald** | Kennitala launamanns er kennitala fyrirtækisins | Línan eins og hún er skráð, merkt sem reiknað endurgjald | Laun í **Reiknuðu endurgjaldi**; staðgreiðsla í **Staðgreiðslu af reiknuðu endurgjaldi** |
 
@@ -95,6 +96,7 @@ lífeyrissjóð. Aðeins merkingin á línunni og samtölurnar sem hún telst í
 ## Samtölur {#totals}
 
 | Samtala | Hvað hún geymir |
+|---|---|
 | **Fjöldi launamanna** | Fjöldi lína, af báðum gerðum |
 | **Heildarlaun** | Laun á launalínum eingöngu; reiknað endurgjald er ekki talið með. Staðgreiðsluskyldir dagpeningar og ökutækjastyrkur eru sendir á hverri línu í eigin reitum. |
 | **Reiknað endurgjald** | Laun á línum með reiknuðu endurgjaldi |
@@ -125,9 +127,11 @@ tímabils fyrir annan mánuð; sjá [Reikna laun](/iceland/usage/payroll/).
 Eigandinn greiðir sjálfum sér 400.000 kr. í mánuðinum.
 
 | Lína | Gerð | Laun | Lífeyrissjóður | Skattþrep | Staðgreiðsla |
+|---|---|---:|---:|---:|---:|
 | Eigandi | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 
 | Samtala | Fjárhæð |
+|---|---:|
 | Fjöldi launamanna | 1 |
 | Heildarlaun | 0 kr. |
 | Reiknað endurgjald | 400.000 kr. |
@@ -144,10 +148,12 @@ Heildarlaun eru núll, svo Engin laun er merkt þótt eigandinn hafi fengið gre
 Sami eigandi, og einn launamaður með 300.000 kr. í laun.
 
 | Lína | Gerð | Laun | Lífeyrissjóður | Skattþrep | Staðgreiðsla |
+|---|---|---:|---:|---:|---:|
 | Eigandi | Reiknað endurgjald | 400.000 kr. | 16.000 kr. | 384.000 kr. | 48.430 kr. |
 | Launamaður | Laun | 300.000 kr. | 12.000 kr. | 288.000 kr. | 18.199 kr. |
 
 | Samtala | Fjárhæð |
+|---|---:|
 | Fjöldi launamanna | 2 |
 | Heildarlaun | 300.000 kr. |
 | Reiknað endurgjald | 400.000 kr. |
