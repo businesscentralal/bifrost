@@ -61,10 +61,6 @@ assistant to request approval, then approve it on the usual approval page. **Whi
 needs manual approval**, even for users whose Session Approval policy is Automatic, and only a source you approve
 during the window gets setup access. Earlier approvals do not carry over.
 
-:::tip[Example prompt]
-“Request approval for this assistant session and give me the link to approve it in Business Central.”
-:::
-
 When you open the wizard while Setup Mode is already on, it shows **Active Until** and **Remaining Time**:
 
 ![The wizard while Setup Mode is on](/img/guides/en-us/setup-mode-wizard-confirm.png)
@@ -98,17 +94,9 @@ and Setup Mode does not change it.
 - Permission sets, posting gates, source approval, the Terms of Use, license and quota checks, read restrictions, Data
   Sensitivity and explicit Field Access rows. Setup Mode does not relax them.
 
-:::tip[Example prompt]
-“Which setup can you change in this session while Setup Mode is on, and which tables stay closed?”
-:::
-
 ## While it is on
 
 The Web Client shows the company window. An assistant reports **its own session’s access**: until you approve that source during the window, it has no Setup Mode access even when the company window is open.
-
-:::tip[Example prompt]
-“Does this session have Setup Mode access, and when does that access end?”
-:::
 
 - **License FactBox.** The Setup Mode line on the **License** FactBox shows **Active until** and the end time; otherwise it shows **Not active**.
 - **Banner.** An approved assistant is told that Bifröst is in setup until the end time and that all new sessions require approval.
@@ -117,10 +105,6 @@ The Web Client shows the company window. An assistant reports **its own session�
 - **Other Bifröst apps.** Installed apps may allow changes to their own setup while the approved session has Setup Mode access. Their scope is shown in the wizard. You still start and end the company window in Bifrost Setup.
 
 ![The License FactBox while Setup Mode is on](/img/guides/en-us/setup-mode-banner-active.png)
-
-:::tip[Example prompt]
-“I have started Setup Mode. Ask me to approve this session, then create a retention period called SETUP-90D-EN with a length of 90 days. Do not apply a retention policy or delete records.”
-:::
 
 ![The example retention periods created while Setup Mode is on](/img/guides/en-us/setup-mode-setup-page-open-while-active.png)
 
@@ -143,29 +127,9 @@ Use this when the company has no chart of accounts yet and you want the assistan
 2. Install Bifröst if it is not already installed, then open **Bifrost Setup**.
 3. Choose **Actions › Start Setup Mode…** and finish the wizard. The steps are [above](#turn-it-on-with-the-wizard).
 4. Approve the assistant's session on the approval page. While Setup Mode is on, every new session needs that approval.
-5. Ask the assistant for one piece of setup at a time, starting with the chart of accounts.
-
-   :::tip[Example prompt]
-   “Setup Mode is on and I have approved this session. This is a new, empty company. Create a chart of accounts for a small Icelandic service company: balance sheet and income statement accounts with headings and totals. Show me the list before you create it.”
-   :::
-
-6. Next, ask for the posting groups and VAT setup.
-
-   :::tip[Example prompt]
-   “Create the general business and product posting groups, the general posting setup and the VAT posting setup for 24% and 11% VAT, using the accounts you just created.”
-   :::
-
-7. Then ask for payment terms and a dimension.
-
-   :::tip[Example prompt]
-   “Create payment terms of 14 and 30 days, and a DEPARTMENT dimension with values ADMIN and SALES.”
-   :::
-
-8. Finally, ask the assistant to check the setup and post one test journal line that is then reversed.
-
-   :::tip[Example prompt]
-   “Check the setup is complete enough to post, then post one test journal line and reverse it.”
-   :::
+5. Ask the assistant for one piece of setup at a time, in the order of the labelled examples [below](#example-prompts):
+   the chart of accounts, then posting groups and VAT setup, then payment terms and a dimension, then one test journal
+   line that is posted and reversed.
 
 The examples use a small Icelandic service company, with 24% and 11% VAT, and invented codes (`DEPARTMENT`, `ADMIN`,
 `SALES`). Show the list and wait for a yes before the assistant creates the accounts.
@@ -184,14 +148,22 @@ The examples use a small Icelandic service company, with 24% and 11% VAT, and in
 
 ![The error when the Duration is more than 8 hours](/img/guides/en-us/setup-mode-refusal-points-to-setup-mode.png)
 
-:::tip[Example prompt]
-“You were refused a setup change. Check this session's approval and Setup Mode access, then explain what I should do next.”
-:::
-
 ## Setup Mode and forcing a write
 
 Some guards can also be overridden for a single write by a developer. Bifröst never asks you to do that. Setup Mode is
 the recommended path: it is limited to a company and a time, needs your approval of each source, and is logged.
+
+## Example prompts
+
+Ask your connected AI assistant in plain language. For every example, first start Setup Mode and approve the session when asked. The company-setup examples belong to [Set up a new, empty company](#set-up-a-new-empty-company). The retention example uses an unused code and creates a retention period without applying a policy or deleting records.
+
+- **Set up a new, empty company (chart of accounts):** “Setup Mode is on and I have approved this session. This is a new, empty company. Create a chart of accounts for a small Icelandic service company: balance sheet and income statement accounts with headings and totals. Show me the list before you create it.”
+- **Set up a new, empty company (posting and VAT):** “Create the general business and product posting groups, the general posting setup and the VAT posting setup for 24% and 11% VAT, using the accounts you just created.”
+- **Set up a new, empty company (payment terms and dimension):** “Create payment terms of 14 and 30 days, and a DEPARTMENT dimension with values ADMIN and SALES.”
+- **Set up a new, empty company (test posting):** “Check the setup is complete enough to post, then post one test journal line and reverse it.”
+- **While it is on:** “Does this session have Setup Mode access, and when does that access end?”
+- **While it is on (retention period):** “I have started Setup Mode. Ask me to approve this session, then create a retention period called SETUP-90D-EN with a length of 90 days. Do not apply a retention policy or delete records.”
+- **When it says no:** “You were refused a setup change. Check this session's approval and Setup Mode access, then explain what I should do next.”
 
 ## Next step
 

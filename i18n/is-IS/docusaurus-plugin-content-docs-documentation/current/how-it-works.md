@@ -31,11 +31,6 @@ Með Bifröst vinnur gervigreindaraðstoðarmaðurinn þinn verkið í Business 
 2. **Þú sérð bókun áður en hún er bókuð.** Fulltrúinn getur forskoðað bókun: færslurnar sem hún myndi búa til,
    án þess að bóka neitt. Og fulltrúi bókar aðeins fyrir notanda sem þú hefur opnað bókunarhliðið fyrir, jafnvel þótt sá
    notandi megi bóka í Business Central.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Sýndu mér færslurnar sem bókun sölupöntunar W8A299-SO-1001 myndi stofna, án þess að bóka neitt.“
-   :::
-
 3. **Þú ákveður hvað fulltrúar mega snerta.** Ofan á eigin heimildir hvers notanda geturðu falið reiti fyrir
    fulltrúum, krafist þess að hver reitur sem fulltrúi breytir sé rakinn í breytingaskránni, sett mánaðarleg mörk á hvern
    notanda og fyrir fyrirtækið, og séð hvert kall í þínu eigin Business Central. Sjá
@@ -64,10 +59,6 @@ Aðgerðunum er skipt í **lén**, til dæmis Customer, Sales eða Item. Til dæ
 - **Forrit** er það sem þú setur upp. Það bætir við lénum, eða fleiri aðgerðum í lén sem er til: Foundation kemur með
   hefðbundin lén Business Central (sjá [hvað Foundation nær yfir](/foundation/#capabilities)), og hvert annað forrit
   bætir við sínum.
-
-:::tip[Dæmi um fyrirmæli]
-„Hvaða lén hefurðu hér og hvaða aðgerðir get ég notað í léninu Customer?“
-:::
 
 ```mermaid
 flowchart LR
@@ -101,9 +92,7 @@ heimildir og leyfi, og skráir hvert kall. Allt annað í fjölskyldunni eru for
 
 ## Hvað gerist þegar þú spyrð {#what-happens-when-you-ask}
 
-:::tip[Dæmi um fyrirmæli]
-„Hve mikið af vöru W8A299-ITEM-1 getum við enn lofað í þessari viku, og hvar er það?“
-:::
+> „Hve mikið af vöru 1896-S getum við enn lofað í þessari viku, og hvar er það?"
 
 1. **Fulltrúinn leitar** í skránni með þínum orðum og fær stuttan lista af möguleikum.
 2. **Hann velur** eftir einnar línu lýsingum þeirra. Framboðsaðgerðin skilar útreiknuðu framboði eftir birgðageymslu,
@@ -115,9 +104,7 @@ heimildir og leyfi, og skráir hvert kall. Allt annað í fjölskyldunni eru for
 
 Breyting gengur eins fyrir sig, með einni öryggisráðstöfun til viðbótar: fulltrúinn getur skoðað áður en hann gerir.
 
-:::tip[Dæmi um fyrirmæli]
-„Breyttu tilboði W8A299-SQ-1042 í pöntun og sýndu mér hvað bókun hennar myndi gera.“
-:::
+> „Breyttu tilboði SQ-1042 í pöntun og sýndu mér hvað bókun hennar myndi gera."
 
 Fulltrúinn breytir tilboðinu í pöntun og forskoðar síðan bókunina, sem sýnir færslurnar sem bókunin myndi stofna **án þess
 að bóka nokkuð**. Þú sérð niðurstöðuna áður en nokkuð er bókað, og hvort fulltrúinn má yfirleitt bóka ræðst af heimildum
@@ -162,10 +149,6 @@ fyrir það, og það er mikið:
 Þegar engin aðgerð er til fyrir verk getur aðstoðarmaðurinn ekki unnið það í gegnum Bifröst, og hann ætti að segja það.
 Það eru mörk þess sem er uppsett, ekki villa.
 
-:::tip[Dæmi um fyrirmæli]
-„Geturðu stofnað og gefið út innkaupapöntun fyrir lánardrottin W8A299-V01 hér, eða geturðu aðeins lesið innkaupagögn?“
-:::
-
 ### Hvert forrit færir mörkin {#every-app-moves-the-edge}
 
 Aðgerðir koma úr forritum, og þær sameinast allar í sömu skrá, á bak við sömu heimildir og sama annál. Önnur Bifröst
@@ -177,12 +160,7 @@ Aðstoðarmaðurinn sameinar aðgerðir úr mismunandi forritum í einu samtali.
 
 **Vantar eitthvað?**
 
-1. Spurðu aðstoðarmanninn hvað hann geti gert hér. Hann telur upp það sem uppsetningin þín hefur.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Hvað geturðu gert hér?“
-   :::
-
+1. Spurðu aðstoðarmanninn: *„Hvað geturðu gert hér?"* Hann telur upp það sem uppsetningin þín hefur.
 2. Skoðaðu [forritalistann](/apps/): það gæti verið í forriti sem þú hefur ekki sett upp enn.
 3. Ef ekki, spurðu Business Central samstarfsaðilann þinn. Það er hægt að smíða það,
    annaðhvort sem nýtt forrit eða sem fleiri aðgerðir í forriti sem er til.

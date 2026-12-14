@@ -32,11 +32,6 @@ With Bifröst, your AI assistant does the work in Business Central, under your c
 2. **You see a posting before it is posted.** The agent can preview a posting: the entries it would
    create, without posting anything. And an agent posts only for a user you have opened the posting gate
    for, even if that user may post in Business Central.
-
-   :::tip[Example prompt]
-   “Show me the entries that posting sales order W8A299-SO-1001 would create, without posting anything.”
-   :::
-
 3. **You decide what agents may touch.** On top of each user's own permissions, you can hide fields from
    agents, require that every field an agent changes is traced in the change log, set a monthly limit per
    user and for the company, and see every call in your own Business Central. See
@@ -65,10 +60,6 @@ The operations are grouped into **domains**, such as Customer, Sales or Item. Fo
 - **An app** is what you install. It adds domains, or more operations to a domain that exists:
   Foundation brings the standard Business Central ones (see [what Foundation covers](/foundation/#capabilities)),
   and each other app adds its own.
-
-:::tip[Example prompt]
-“Which domains do you have here, and which operations can you use in the Customer domain?”
-:::
 
 ```mermaid
 flowchart LR
@@ -103,9 +94,7 @@ that are available.
 
 ## What happens when you ask
 
-:::tip[Example prompt]
-“How many of item W8A299-ITEM-1 can we still promise this week, and where are they?”
-:::
+> "How many of item 1896-S can we still promise this week, and where are they?"
 
 1. **The agent searches** the catalogue in your words and gets a short list of candidates.
 2. **It chooses** by their one-line descriptions. The availability operation returns calculated
@@ -117,9 +106,7 @@ that are available.
 
 A change works the same way, with one more safeguard: the agent can look before it acts.
 
-:::tip[Example prompt]
-“Turn quote W8A299-SQ-1042 into an order and show me what posting it would do.”
-:::
+> "Turn quote SQ-1042 into an order and show me what posting it would do."
 
 The agent turns the quote into an order, then previews the posting, which shows the entries
 posting would create **without posting anything**. You see the result before anything is posted,
@@ -165,10 +152,6 @@ has been built for it, and that is a lot:
 When there is no operation for a task, the assistant cannot do it through Bifröst, and it should
 say so. That is the edge of what is installed, not a fault.
 
-:::tip[Example prompt]
-“Can you create and release a purchase order for vendor W8A299-V01 here, or can you only read purchase data?”
-:::
-
 ### Every app moves the edge
 
 Operations come from apps, and they all join the same catalogue, behind the same permissions and
@@ -180,12 +163,7 @@ The assistant combines operations from different apps in one conversation.
 
 **Missing something?**
 
-1. Ask the assistant what it can do here. It lists what your installation has.
-
-   :::tip[Example prompt]
-   “What can you do here?”
-   :::
-
+1. Ask the assistant: *"What can you do here?"* It lists what your installation has.
 2. Look in the [app list](/apps/): it may be in an app you have not installed yet.
 3. If not, ask your Business Central partner. It can be built,
    either as a new app or as more operations in an app that exists.

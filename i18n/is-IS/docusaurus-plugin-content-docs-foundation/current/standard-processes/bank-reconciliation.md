@@ -20,46 +20,24 @@ Biddu aðstoðarmanninn að undirbúa og jafna bankaafstemmingu með Bifröst Fo
 
 Biddu aðstoðarmanninn að hefja bankaafstemmingu fyrir bankareikninginn og gefðu honum dagsetningu yfirlitsins. Bifröst endurnýtir opna afstemmingu reikningsins aðeins ef hún hefur engar yfirlitslínur; annars er ný afstemming stofnuð. Línur eru síðan fluttar inn ef innflutningssnið bankayfirlits er tilgreint.
 
-:::tip[Dæmi um fyrirmæli]
-„Hefjaðu bankaafstemmingu fyrir bankareikninginn DOCSBANK með dagsetningu yfirlits 31. janúar 2027.“
-:::
-
 Opnaðu **Afstemming bankareikninga** í Business Central og athugaðu reikning, yfirlitsnúmer og dagsetningu. Þetta ferli er fyrir **Bankaafstemmingu**, ekki **Greiðslujöfnun**.
 
 ![Afstemming sem var stofnuð fyrir prufubankareikninginn Docs Test Bank](/img/guides/is-is/bank-reconciliation-list.png)
 
 Opnaðu afstemminguna. Berðu yfirlitslínur, viðskiptadagsetningar og fjárhæðir saman við bankayfirlitið og færðu inn **Lokastöðu yfirlits**. Gefðu aðstoðarmanninum dagsetningu yfirlitsins þótt tóm afstemming sé endurnýtt: ef dagsetningu er sleppt verður fyrri dagsetning auð.
 
-:::tip[Dæmi um fyrirmæli]
-„Sýndu mér opna afstemmingu fyrir DOCSBANK og línurnar á yfirlitinu.“
-:::
-
 ![Yfirlitslínur áður en þær eru jafnaðar við bankareikningsfærslur](/img/guides/is-is/bank-reconciliation-lines.png)
 
 ## Jafna færslur og yfirfara mismun {#match-and-review-differences}
 
 1. Biddu um sjálfvirka jöfnun. Bifröst notar jöfnunarreglur Business Central til að bera yfirlitslínur saman við bankareikningsfærslur.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Jafnaðu yfirlitslínurnar á yfirliti 1 fyrir DOCSBANK sjálfvirkt og sýndu mér hvaða línur eru enn ójafnaðar.“
-   :::
-
 2. Yfirfarðu báðar hliðar afstemmingarinnar. Athugaðu jafnaða fjárhæð, fjölda jafnaðra færslna og mismun; ekki gera ráð fyrir að allar línur hafi jafnast.
 3. Ef lína er ójöfnuð skaltu skoða dagsetningu, lýsingu, fjárhæð og fylgigögn. Segðu aðstoðarmanninum nákvæmlega hvaða yfirlitslína og bankafærsla eiga saman þegar tengslin liggja fyrir.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Berðu ójöfnuðu yfirlitslínuna saman við ójöfnuðu bankafærsluna. Útskýrðu muninn á lýsingunum áður en þú jafnar þær.“
-   :::
-
 4. Endurnýjaðu síðuna og yfirfarðu niðurstöðuna. Þú getur bætt við jöfnunum án þess að byrja afstemminguna upp á nýtt.
 
 ![Yfirlitið eftir sjálfvirka jöfnun](/img/guides/is-is/bank-reconciliation-automatic.png)
 
 Með skýrri tilvísun má jafna eina línu við eina eða fleiri færslur, eða fleiri línur við eina færslu. Þegar jafna á margar línur við margar færslur skaltu gefa aðstoðarmanninum raðaðan lista af pörum. Færslurnar verða að tilheyra bankareikningnum og vera tiltækar til jöfnunar. Ef niðurstaðan er önnur en þú bjóst við skaltu athuga valdar línur og færslur áður en þú heldur áfram.
-
-:::tip[Dæmi um fyrirmæli]
-„Jafnaðu innborganirnar að fjárhæð 100 og 200 á yfirliti 1 fyrir DOCSBANK við samsvarandi bankafærslur og sýndu mér síðan hvað er enn ójafnað.“
-:::
 
 ![Eitt par til viðbótar jafnað samkvæmt skýrri tilvísun](/img/guides/is-is/bank-reconciliation-manual.png)
 
@@ -67,19 +45,11 @@ Með skýrri tilvísun má jafna eina línu við eina eða fleiri færslur, eða
 
 Biddu aðstoðarmanninn að endurstilla jöfnun á valinni afstemmingu ef þú þarft að byrja jöfnunina aftur. Tengingar eru fjarlægðar og mismunur línanna kemur aftur fram; yfirlitslínur og bankafærslur haldast. Yfirfarðu síðuna og jafnaðu aftur áður en þú bókar.
 
-:::tip[Dæmi um fyrirmæli]
-„Endurstilltu alla jöfnun á yfirliti 1 fyrir DOCSBANK svo ég geti yfirfarið línurnar aftur.“
-:::
-
 ![Eftir endurstillingu lítur afstemmingin út eins og fyrir jöfnun](/img/guides/is-is/bank-reconciliation-lines.png)
 
 ## Yfirfara staðfestingu og bóka {#review-confirmation-and-post}
 
 Bókun er óafturkræf. Yfirfarðu dagsetningu yfirlits, lokastöðu, jafnaðar færslur og eftirstandandi mismun áður en þú biður aðstoðarmanninn að bóka. Mismunur sem á að bóka þarf gildan mótreikning.
-
-:::tip[Dæmi um fyrirmæli]
-„Athugaðu hvort hægt sé að bóka yfirlit 1 fyrir DOCSBANK og sýndu mér staðfestinguna áður en þú bókar.“
-:::
 
 Bifröst biður sjálfgefið um staðfestingu. Þar koma fram bankareikningur, yfirlit og fjöldi **yfirlitslína**, þar með taldar ójafnaðar línur. Yfirfarðu umfangið áður en þú staðfestir. Ef línufjöldinn breytist skaltu yfirfara nýju staðfestinguna áður en þú heldur áfram. Stjórnandi stillir kröfu um staðfestingu í uppsetningu Bifrastar.
 
@@ -109,6 +79,16 @@ Eftir bókun skaltu opna **Bankareikningsyfirlit** bankareikningsins og velja yf
 Þú getur yfirfarið vinnu aðstoðarmannsins í **Bifröst skilaboðum**. Ef beiðni rennur út á tíma eða niðurstaðan er óljós skaltu athuga yfirlitið og færslurnar áður en þú biður aftur um bókun.
 
 ![Staða vinnslu, tilvísanir í yfirlit og tungumál í Bifröst skilaboðum](/img/guides/is-is/bank-reconciliation-messages.png)
+
+## Dæmi um beiðnir {#example-prompts}
+
+- „Sýndu mér opna afstemmingu fyrir DOCSBANK og línurnar á yfirlitinu.“
+- „Jafnaðu innborganirnar að fjárhæð 100 og 200 á yfirliti 1 fyrir DOCSBANK við samsvarandi bankafærslur og sýndu mér síðan hvað er enn ójafnað.“
+- „Berðu ójöfnuðu yfirlitslínuna saman við ójöfnuðu bankafærsluna. Útskýrðu muninn á lýsingunum áður en þú jafnar þær.“
+- „Endurstilltu alla jöfnun á yfirliti 1 fyrir DOCSBANK svo ég geti yfirfarið línurnar aftur.“
+- „Athugaðu hvort hægt sé að bóka yfirlit 1 fyrir DOCSBANK og sýndu mér staðfestinguna áður en þú bókar.“
+
+Notaðu tilvísanir í þinn eigin bankareikning og yfirlit. Yfirfarðu jöfnunartillögu aðstoðarmannsins eða staðfestingu bókunar áður en þú heimilar framkvæmdina.
 
 ## Tengd verkefni {#related-work}
 

@@ -21,19 +21,11 @@ Hafðu vöruna, birgðageymsluna og afbrigðið á hreinu. Til að fá verð fyr
 
 **Raunbirgðir** eru fengnar úr vörufærslum. Frátekið magn og opnar sölupantanir eru ekki dregin frá og væntanleg innkaup bætast ekki við. Magnið er í grunneiningu vörunnar. Tilgreindu birgðageymslu og afbrigði ef þú vilt afmarka niðurstöðuna. Sé ekkert afbrigði valið eru birgðir afbrigðanna lagðar saman.
 
-:::tip[Dæmi um fyrirmæli]
-„Hversu mikið er til af Docs Test Item í birgðageymslunni Docs Test Location?“
-:::
-
 **Reiknað framboð** tekur mið af þessum birgðum, dregur frá frátekið magn og eftirspurn og bætir við væntanlegum og áætluðum móttökum. Miðað er við afhendingardaginn sem þú tilgreinir eða vinnudagsetninguna í Business Central ef enginn dagur er gefinn upp. Dagsetningin afmarkar eftirspurn og móttökur; hún breytir ekki bókuðum birgðum í birgðastöðu á liðnum degi.
 
 Eftirstöðvar sölupantana, áætlunarlínur verka, íhlutir samsetningar og millifærslur frá birgðageymslu teljast til eftirspurnar. Innkaupapantanir, samsetningarpantanir og millifærslur til birgðageymslu teljast til væntanlegra móttaka. Línur á innkaupatillögum teljast til áætlaðra móttaka. Þegar Premium-notendaupplifun er virk er einnig tekið tillit til þjónustupantana, framleiðslupantana og framleiðsluíhluta. Dagsetningar og eftirstöðvar magns hafa áhrif á niðurstöðuna.
 
 1. Biddu um raunbirgðir og reiknað framboð fyrir sömu vöru, birgðageymslu og afbrigði.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Getum við afhent 10 einingar af Docs Test Item úr Docs Test Location 10. desember 2026? Útskýrðu muninn á birgðum og tiltæku magni.“
-   :::
 2. Opnaðu vöruna í Business Central og yfirfarðu vörufærslur og framboð.
 3. Skoðaðu pantanir, frátektir og áætlunarlínur sem skýra mismuninn. Áætluð móttaka er ekki vara sem er þegar komin á lager.
 4. Athugaðu stöðuna aftur áður en þú lofar afhendingu. Útreikningurinn tekur hvorki frá birgðir né stofnar pöntun.
@@ -49,10 +41,6 @@ Birgðageymslur í flutningi eru undanskildar. Birgðir án birgðageymslukóða
 Þegar viðskiptamaður og vara uppfylla skilyrðin notar Foundation söluverðsútreikning Business Central fyrir viðskiptamanninn. Þar er einnig tekið mið af þeim viðskiptamanni sem reikningurinn er stílaður á. Magn, dagsetning, afbrigði, mælieining, gjaldmiðill og afslættir geta haft áhrif á niðurstöðuna. Sé engin dagsetning gefin upp er vinnudagsetningin notuð. Sé magn ekki gefið upp eða núll er reiknað fyrir eina einingu. Neikvæðu magni er hafnað. Niðurstaðan getur innihaldið verð bæði fyrir grunneiningu og aðra sölueiningu.
 
 Ef ekki fæst reiknað verð fyrir viðskiptamann getur Foundation skilað virkum söluverðlistalínum fyrir **Alla viðskiptamenn** í staðbundnum gjaldmiðli, þegar auknir verðútreikningar eru virkir. Þetta eru almennar verðupplýsingar. Dagsetning og magn fyrirspurnarinnar afmarka ekki þessar línur. Athugaðu dagsetningar, lágmarksmagn og mælieiningar áður en þú notar línu sem verðgrundvöll sölu. Finnist engin lína er verðið á vöruspjaldinu notað.
-
-:::tip[Dæmi um fyrirmæli]
-„Hvað kostar ein eining af Docs Test Item fyrir Docs Test Customer 10. desember 2026 og er verðið með VSK?“
-:::
 
 1. Tilgreindu viðskiptamann, vöru, magn og dagsetningu sölunnar.
 2. Yfirfarðu mælieiningu, gjaldmiðil og afslátt og hvort verðið sé með VSK.
@@ -71,15 +59,7 @@ Taktu skýrt fram hvað þú vilt gera. Að **skoða** næsta númer notar það
 
 1. Opnaðu **Númeraröð** og línur raðarinnar. Athugaðu upphafsdagsetningu, upphafs- og lokanúmer, aukningu og síðasta númer sem var notað.
 2. Biddu um að skoða næsta númer fyrir viðkomandi dagsetningu. Númerið er ekki tekið frá fyrir þig.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Skoðaðu næsta númer í númeraröðinni Docs Test Numbers fyrir 10. desember 2026 án þess að taka það.“
-   :::
 3. Biddu aðeins um að taka númer þegar þú þarft að úthluta því. Annar notandi gæti þá þegar hafa tekið númerið sem þú sást áður.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Taktu eitt númer úr númeraröðinni Docs Test Numbers fyrir 10. desember 2026 og segðu mér hvaða númer var notað.“
-   :::
 4. Endurnýjaðu línur númeraraðarinnar og yfirfarðu niðurstöðuna eftir að númer hefur verið tekið.
 
 Að taka númer stofnar ekki skjal. Ef þú tekur númer aftur getur annað númer verið notað. Ef svarið berst ekki skaltu því skoða númeraröðina og niðurstöðuna áður en þú endurtekur beiðnina. Ekki er hægt að sækja númer úr röð sem leyfir eingöngu handvirk númer eða hefur ekkert tiltækt númer fyrir viðkomandi dagsetningu. Dagsetningaröð, aukning og heimild til bila í númerum fylgja reglum Business Central.
@@ -95,6 +75,16 @@ Eftir að eitt númer hefur verið tekið sýna báðar síðurnar **DOC0001** s
 ![Númeraröð eftir úthlutun, þar sem DOC0001 er síðasta notaða númerið.](/img/guides/is-is/items-prices-number-series-series-after.png)
 
 ![Númeraraðarlína eftir úthlutun, með DOC0001 og dagsetningunni þegar það var tekið.](/img/guides/is-is/items-prices-number-series-lines-after.png)
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Skiptu dæmaheitunum og dagsetningunni út fyrir þín eigin gögn og afhendingardag. Síðustu fyrirmælin taka númer úr röðinni en stofna ekki skjal.
+
+- „Hversu mikið er til af Docs Test Item í birgðageymslunni Docs Test Location?“
+- „Getum við afhent 10 einingar af Docs Test Item úr Docs Test Location 10. desember 2026? Útskýrðu muninn á birgðum og tiltæku magni.“
+- „Hvað kostar ein eining af Docs Test Item fyrir Docs Test Customer 10. desember 2026 og er verðið með VSK?“
+- „Skoðaðu næsta númer í númeraröðinni Docs Test Numbers fyrir 10. desember 2026 án þess að taka það.“
+- „Taktu eitt númer úr númeraröðinni Docs Test Numbers fyrir 10. desember 2026 og segðu mér hvaða númer var notað.“
 
 ## Takmarkanir og næstu skref {#limits-and-next-steps}
 

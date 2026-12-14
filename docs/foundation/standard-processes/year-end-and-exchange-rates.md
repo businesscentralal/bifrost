@@ -21,25 +21,11 @@ Have a general journal batch ready under a non-recurring template, with a number
 
 For exchange rate adjustment, check the currencies, dated exchange rates and gain and loss accounts. Have foreign-currency entries to adjust and check the posting groups used by the selected customers and vendors. Choose the currencies and account groups to include. Adjusting G/L accounts requires an additional reporting currency; leave that part out when your company has none. VAT entries are handled separately.
 
-:::tip[Example prompt]
-“Show the exchange rates for currency D1776FX dated 1 and 7 December 2026.”
-:::
-
 ## Create the closing lines
 
 1. Ask the assistant to check the fiscal year and the destination journal batch with you.
-
-   :::tip[Example prompt]
-   “Check whether fiscal year 2200 is ready for year-end close. Look at its accounting periods and the posted entries for account D1776INC, explain what is missing, and leave the books unchanged.”
-   :::
-
 2. Agree on the retained earnings account, document number, description and dimensions for this close. A document number can come from the batch's number series; a closing description is supplied if you leave it unspecified.
 3. Ask it to prepare the closing lines. The fiscal year, batch, account and required dimensions are checked before the close runs.
-
-   :::tip[Example prompt]
-   “Prepare year-end closing lines for fiscal year 2200 in general journal batch W8A356YE on the GENERAL template. Use retained earnings account W8A356-RE, document number W8A356-YE and no dimensions. Do not post them.”
-   :::
-
 4. Open the destination **General Journal** and review the lines created for the closing date. The assistant reports the created lines and their count. Preparing them does not post them.
 5. Preview and post the journal as a separate step after reviewing the accounts, amounts and dimensions. See [Prepare and revise journals](./journal-preparation.md).
 
@@ -51,10 +37,6 @@ The dimensions agreed for this run determine how balances are grouped. Every dim
 
 A saved report choice is therefore not a substitute for agreeing on dimensions with the assistant. Review the dimensions on the closing lines before posting.
 
-:::tip[Example prompt]
-“Which dimensions do the G/L accounts require for the close of fiscal year 2200? List them and do not prepare any lines.”
-:::
-
 ![Saved report dimension D1776 remains selected after the assistant prepares the close.](/img/guides/en-us/year-end-and-exchange-rates-dimensions.png)
 
 In this example, the assistant prepares the close without dimension grouping. The saved report choice remains **D1776** afterwards; it does not set the choice for the assistant’s run.
@@ -62,17 +44,7 @@ In this example, the assistant prepares the close without dimension grouping. Th
 ## Preview an exchange rate adjustment
 
 1. Ask the assistant to read back the proposed ending date, posting date, document number, description, currency selection and account groups before running the adjustment.
-
-   :::tip[Example prompt]
-   “Read back the ending date, posting date, document number, description, currencies and account groups for an exchange rate adjustment of customers and vendors in currency W8A356FX as of 31 December 2026.”
-   :::
-
 2. Ask for a preview. Review the proposed entries and the debit and credit totals. The preview rolls back its work and leaves no posted adjustment.
-
-   :::tip[Example prompt]
-   “Preview an exchange rate adjustment for bank accounts in D1776FX as of 7 December 2026, using that posting date and document D1776-PROMPT. Leave customers, vendors, employees and G/L accounts out, summarise the debit and credit totals, and do not post.”
-   :::
-
 3. If the result is unexpected, check exchange rates and posting setup, change the selection and preview again.
 
 The currency selection limits the currency-specific adjustment. The G/L account part has its own scope and setup requirements. Dimensions come from the source entries rather than a new dimension choice for the adjustment.
@@ -85,21 +57,30 @@ If there is nothing to adjust, that is a successful result with no entries, rath
 
 After reviewing the preview, explicitly ask to post. When confirmation is required, Bifröst first tells the assistant how many currency accounts it would adjust, in the language of the request, and posts nothing. This is a count of accounts, not a count of entries or the amount to be posted.
 
-:::tip[Example prompt]
-“Post the exchange rate adjustment for currency W8A356FX that I just previewed.”
-:::
-
 Review that summary and confirm the same number so the assistant can send the request again. Bifröst recounts the accounts before posting. If the number has changed, the run is refused again and nothing changes; review the new summary and confirm again. A preview never needs this confirmation and does not authorize a later posted run.
-
-:::tip[Example prompt]
-“I confirm that the adjustment covers 4 currency accounts. Go ahead and post it.”
-:::
 
 After posting, review the new **G/L Register**, its entry range and the currency totals reported by the assistant. Use **Exchange Rate Adjmt. Registers** to inspect the adjustment record. When no new entries were needed, there is no new G/L register to open.
 
 ![Posted exchange rate adjustment for the synthetic currency in the adjustment register.](/img/guides/en-us/year-end-and-exchange-rates-posted-adjustment.png)
 
 Posting changes the books. Review the result before starting another run; do not repeat a completed posting simply because you want to see its entries again.
+
+## Example prompts
+
+These examples use synthetic accounts and a synthetic currency. Replace the year, accounts, currency and dates with the values you want to review.
+
+> Check whether fiscal year 2200 is ready for year-end close. Look at its accounting periods and the posted entries for account D1776INC, explain what is missing, and leave the books unchanged.
+
+> Show the exchange rates for currency D1776FX dated 1 and 7 December 2026.
+
+> Preview an exchange rate adjustment for bank accounts in D1776FX as of 7 December 2026, using that posting date and document D1776-PROMPT. Leave customers, vendors, employees and G/L accounts out, summarise the debit and credit totals, and do not post.
+
+The first prompt checks readiness without preparing closing lines. The second reads dated rates. The third previews an adjustment without posting; review the totals before asking for a posted run.
+
+Prompts for the individual steps:
+
+- **Create the closing lines:** “Prepare year-end closing lines for fiscal year 2200 in general journal batch W8A356YE on the GENERAL template. Use retained earnings account W8A356-RE, document number W8A356-YE and no dimensions. Do not post them.”
+- **Preview an exchange rate adjustment:** “Read back the ending date, posting date, document number, description, currencies and account groups for an exchange rate adjustment of customers and vendors in currency W8A356FX as of 31 December 2026. Then preview it and summarise the debit and credit totals without posting.”
 
 ## When the process refuses to continue
 

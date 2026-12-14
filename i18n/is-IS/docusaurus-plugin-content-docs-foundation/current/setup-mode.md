@@ -64,10 +64,6 @@ aðstoðarmann að óska eftir samþykki og samþykktu hann síðan á venjulegu
 virkur þarf handvirkt samþykki fyrir allar nýjar setur**, jafnvel hjá notendum sem eru með samþykkisstefnuna Sjálfvirkt, og
 aðeins upprunar sem þú samþykkir á meðan glugginn er opinn fá uppsetningaraðgang. Fyrri samþykki flytjast ekki yfir.
 
-:::tip[Dæmi um fyrirmæli]
-„Óskaðu eftir samþykki fyrir þessa setu aðstoðarmannsins og gefðu mér tengil til að samþykkja hana í Business Central.“
-:::
-
 Þegar þú opnar leiðsögnina á meðan uppsetningarhamur er þegar virkur sýnir hún **Virkur til** og **Tími eftir**:
 
 ![Leiðsögnin á meðan uppsetningarhamur er virkur](/img/guides/is-is/setup-mode-wizard-confirm.png)
@@ -103,17 +99,9 @@ Business Central í skýinu getur áfram neitað töflu sem er bundin við stað
 - Heimildasamstæður, bókunarhlið, samþykki upprunans, notkunarskilmálar, leyfis- og kvótaathuganir, lestrartakmarkanir,
   gagnanæmi og skýrar færslur reitaaðgangs. Uppsetningarhamur slakar ekki á þeim.
 
-:::tip[Dæmi um fyrirmæli]
-„Hvaða uppsetningu geturðu breytt í þessari setu á meðan uppsetningarhamur er virkur og hvaða töflur eru áfram lokaðar?“
-:::
-
 ## Á meðan hann er virkur {#while-it-is-on}
 
 Vefbiðlarinn sýnir stöðu fyrirtækisins. Aðstoðarmaðurinn tilkynnir **aðgang eigin setu**: þar til þú samþykkir upprunann á meðan glugginn er opinn hefur setan ekki aðgang í uppsetningarhami, jafnvel þótt hamurinn sé virkur fyrir fyrirtækið.
-
-:::tip[Dæmi um fyrirmæli]
-„Hefur þessi seta aðgang í uppsetningarham og hvenær lýkur þeim aðgangi?“
-:::
 
 - **Leyfisglugginn.** Línan Uppsetningarhamur í glugganum **Leyfi** sýnir **Virkur til** og lokatímann, annars **Óvirkur**.
 - **Borði.** Samþykktum aðstoðarmanni er sagt að Bifröst sé í uppsetningu til lokatímans og að allar nýjar setur þurfi samþykki.
@@ -122,10 +110,6 @@ Vefbiðlarinn sýnir stöðu fyrirtækisins. Aðstoðarmaðurinn tilkynnir **að
 - **Önnur Bifröst-forrit.** Uppsett forrit geta leyft breytingar á eigin uppsetningu á meðan samþykkt seta hefur aðgang í uppsetningarhami. Umfang þeirra kemur fram í leiðsögninni. Þú byrjar og lýkur uppsetningarham áfram í Uppsetningu Bifröst.
 
 ![Leyfisglugginn á meðan uppsetningarhamur er virkur](/img/guides/is-is/setup-mode-banner-active.png)
-
-:::tip[Dæmi um fyrirmæli]
-„Ég hef hafið uppsetningarham. Biddu mig um að samþykkja þessa setu og stofnaðu síðan 90 daga varðveislutímabil með kóðanum SETUP-90D-IS. Ekki virkja varðveislustefnu eða eyða færslum.“
-:::
 
 ![Varðveislutímabil dæmisins sem voru stofnuð í uppsetningarhami](/img/guides/is-is/setup-mode-setup-page-open-while-active.png)
 
@@ -148,29 +132,9 @@ Notaðu þetta þegar fyrirtækið hefur engan reikningslykil og þú vilt að a
 2. Settu upp Bifröst ef það er ekki þegar uppsett og opnaðu síðan **Uppsetning Bifröst**.
 3. Veldu **Aðgerðir › Hefja uppsetningarham…** og ljúktu leiðsögninni. Skrefin eru [hér að ofan](#turn-it-on-with-the-wizard).
 4. Samþykktu setu aðstoðarmannsins á samþykktarsíðunni. Á meðan uppsetningarhamur er virkur þarf hver ný seta það samþykki.
-5. Biddu aðstoðarmanninn um einn hluta uppsetningar í einu, fyrst reikningslykilinn.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Uppsetningarhamur er virkur og ég hef samþykkt þessa setu. Þetta er nýtt, tómt fyrirtæki. Stofnaðu reikningslykil fyrir lítið íslenskt þjónustufyrirtæki: efnahags- og rekstrarreikninga með fyrirsögnum og samtölum. Sýndu mér listann áður en þú stofnar hann.“
-   :::
-
-6. Biddu næst um bókunarhópa og VSK-uppsetningu.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Stofnaðu almenna viðskipta- og vörubókunarhópa, almenna bókunaruppsetningu og VSK-bókunaruppsetningu fyrir 24% og 11% VSK og notaðu reikningana sem þú varst að stofna.“
-   :::
-
-7. Biddu síðan um greiðsluskilmála og vídd.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Stofnaðu greiðsluskilmála með 14 og 30 dögum og víddina DEPARTMENT með gildunum ADMIN og SALES.“
-   :::
-
-8. Biddu að lokum aðstoðarmanninn að athuga uppsetninguna og bóka eina prufulínu í færslubók sem er síðan bakfærð.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Athugaðu hvort uppsetningin nægi til að bóka, bókaðu síðan eina prufulínu í færslubók og bakfærðu hana.“
-   :::
+5. Biddu aðstoðarmanninn um einn hluta uppsetningar í einu, í þeirri röð sem merktu dæmin [hér að neðan](#example-prompts)
+   sýna: reikningslykilinn, síðan bókunarhópa og VSK-uppsetningu, síðan greiðsluskilmála og vídd, og að lokum eina prufulínu
+   í færslubók sem er bókuð og bakfærð.
 
 Dæmin nota lítið íslenskt þjónustufyrirtæki, með 24% og 11% VSK, og tilbúna kóða (`DEPARTMENT`, `ADMIN`, `SALES`). Sýndu
 listann og bíddu eftir jái áður en aðstoðarmaðurinn stofnar reikningana.
@@ -189,14 +153,22 @@ listann og bíddu eftir jái áður en aðstoðarmaðurinn stofnar reikningana.
 
 ![Villan þegar tímalengd er yfir 8 klukkustundir](/img/guides/is-is/setup-mode-refusal-points-to-setup-mode.png)
 
-:::tip[Dæmi um fyrirmæli]
-„Þér var neitað um uppsetningarbreytingu. Athugaðu samþykki þessarar setu og aðgang hennar í uppsetningarham og útskýrðu hvað ég ætti að gera næst.“
-:::
-
 ## Uppsetningarhamur og þvinguð skrif {#setup-mode-and-forcing-a-write}
 
 Hægt er að sniðganga sumar varnir fyrir ein skrif í einu, en það gera þróunaraðilar. Bifröst biður þig aldrei um það.
 Uppsetningarhamur er ráðlagða leiðin: hann er bundinn við fyrirtæki og tíma, þú samþykkir hvern uppruna og allt er skráð.
+
+## Dæmi um fyrirspurnir {#example-prompts}
+
+Biddu tengdan gervigreindaraðstoðarmann um verkið á venjulegu máli. Fyrir hvert dæmi skaltu fyrst hefja uppsetningarham og samþykkja setuna þegar þess er óskað. Dæmin um uppsetningu fyrirtækisins heyra undir [Settu upp nýtt, tómt fyrirtæki](#set-up-a-new-empty-company). Dæmið um varðveislu notar ónotaðan kóða og stofnar varðveislutímabil án þess að virkja varðveislustefnu eða eyða færslum.
+
+- **Settu upp nýtt, tómt fyrirtæki (reikningslykill):** „Uppsetningarhamur er virkur og ég hef samþykkt þessa setu. Þetta er nýtt, tómt fyrirtæki. Stofnaðu reikningslykil fyrir lítið íslenskt þjónustufyrirtæki: efnahags- og rekstrarreikninga með fyrirsögnum og samtölum. Sýndu mér listann áður en þú stofnar hann.“
+- **Settu upp nýtt, tómt fyrirtæki (bókun og VSK):** „Stofnaðu almenna viðskipta- og vörubókunarhópa, almenna bókunaruppsetningu og VSK-bókunaruppsetningu fyrir 24% og 11% VSK og notaðu reikningana sem þú varst að stofna.“
+- **Settu upp nýtt, tómt fyrirtæki (greiðsluskilmálar og vídd):** „Stofnaðu greiðsluskilmála með 14 og 30 dögum og víddina DEPARTMENT með gildunum ADMIN og SALES.“
+- **Settu upp nýtt, tómt fyrirtæki (prufubókun):** „Athugaðu hvort uppsetningin nægi til að bóka, bókaðu síðan eina prufulínu í færslubók og bakfærðu hana.“
+- **Á meðan hann er virkur:** „Hefur þessi seta aðgang í uppsetningarhami og hvenær lýkur þeim aðgangi?“
+- **Á meðan hann er virkur (varðveislutímabil):** „Ég hef hafið uppsetningarham. Biddu mig um að samþykkja þessa setu og stofnaðu síðan 90 daga varðveislutímabil með kóðanum SETUP-90D-IS. Ekki virkja varðveislustefnu eða eyða færslum.“
+- **Þegar svarið er nei:** „Þér var neitað um uppsetningarbreytingu. Athugaðu samþykki þessarar setu og aðgang hennar í uppsetningarhami og útskýrðu hvað ég ætti að gera næst.“
 
 ## Næsta skref {#next-step}
 

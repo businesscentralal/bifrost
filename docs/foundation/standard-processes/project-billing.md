@@ -24,23 +24,8 @@ Open **Project Planning Lines** for the project and compare quantities, line amo
 ## Create an invoice
 
 1. Tell the assistant which project to invoice. Name a task or a range of tasks if only part of the project should be billed.
-
-   :::tip[Example prompt]
-   “Invoice the billable work on project Docs Test Project, task 1000, and tell me the invoice number and the total.”
-   :::
-
 2. Choose whether you want one invoice for the whole project (the default) or one invoice for each task.
-
-   :::tip[Example prompt]
-   “Create one invoice for each task on project Docs Test Project.”
-   :::
-
 3. Give a posting date or an invoice date if they should differ from today's date. Without them, the work date is used for both.
-
-   :::tip[Example prompt]
-   “Invoice project Docs Test Project with posting date 15 December 2026 and invoice date 31 December 2026.”
-   :::
-
 4. The assistant returns, for each invoice, the document number, customer, number of lines, amount and amount including VAT. Open each invoice in Business Central.
 
 The invoice is open. It is not released and not posted. The planning lines' quantity moves from **Qty. to Transfer to Invoice** to the invoice, so asking again does not bill the same lines twice.
@@ -53,11 +38,6 @@ Review the customer, descriptions, quantities, prices and VAT before you release
 
 1. Prepare the planning lines to credit. They must be contract lines with a negative quantity and a negative quantity to transfer. To credit a positive line that was already invoiced, cancel or correct the posted invoice instead; see [Sales documents](./sales-documents.md#cancel-or-correct-a-posted-document).
 2. Tell the assistant which project, and which tasks, to credit. As with an invoice, you can ask for one credit memo for the project or one for each task.
-
-   :::tip[Example prompt]
-   “Create a credit memo for the agreed credit on task 2000 of project Docs Test Project.”
-   :::
-
 3. Open the credit memo that the assistant reports and check customer, quantities, prices and VAT. It is open and not posted.
 
 The credit memo shows the quantity as a positive number, because the document itself is the credit.
@@ -68,17 +48,9 @@ The credit memo shows the quantity as a positive number, because the document it
 
 After you post the invoice and the credit memo, open **Project Planning Lines** again. **Invoiced Amount (LCY)** shows the billed amount for each line, and the credit appears as a negative amount.
 
-:::tip[Example prompt]
-“Post the invoice you created and show me the invoiced amount on the project afterwards.”
-:::
-
 ![The project planning lines after posting, with the invoiced amounts filled in.](/img/guides/en-us/project-billing-project-invoiced.png)
 
 The assistant also lists planning lines that could not be put on the document, with the reason. A billable **G/L Account** line is included on the sales document with the other billable lines. A line is listed only when it still has a quantity to transfer after the run. If a created line has no VAT product posting group, you get a warning naming the document and line; set the group before posting.
-
-:::tip[Example prompt]
-“Which planning lines on project Docs Test Project could not be put on the invoice, and why?”
-:::
 
 ## When a request is refused
 
@@ -92,6 +64,16 @@ Nothing is created when a request is refused. The message names what to fix:
 | The request was interrupted by a temporary lock. | Wait a few seconds and send the same request again. |
 
 Business Central can also refuse for its own reasons, such as a missing bill-to customer or number series. Fix the setup and ask again.
+
+## Example prompts
+
+Name the project and the tasks you mean. The names below are examples.
+
+- **Create an invoice:** “Invoice the billable work on project Docs Test Project, task 1000, and tell me the invoice number and the total.”
+- “Create one invoice for each task on project Docs Test Project.”
+- **Create a credit memo:** “Create a credit memo for the agreed credit on task 2000 of project Docs Test Project.”
+- “Which planning lines on project Docs Test Project could not be put on the invoice, and why?”
+- “Post the invoice you created and show me the invoiced amount on the project afterwards.”
 
 ## Next steps
 

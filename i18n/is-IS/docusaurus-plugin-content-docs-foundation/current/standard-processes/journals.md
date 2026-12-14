@@ -10,10 +10,6 @@ Notaðu þetta verklag þegar aðstoðarmaður undirbýr færslubókarlínur og 
 
 1. Stofnaðu bókarsniðmát og sérstakan bókarkeyrsluflokk í Business Central. Haltu þessari vinnu aðskildri frá línum annarra notenda.
 2. Gefðu aðstoðarmanninum upp sniðmát og flokk, bókunardagsetningu, fylgiskjalsnúmer og reikninga, vörur, verk eða forða sem á að nota.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Bættu línu að fjárhæð 150,00 við flokkinn W8A356 í sniðmátinu GENERAL fyrir reikning W8A356-EXP með mótreikningi W8A356-BAL, bókunardegi 10. desember 2026 og fylgiskjalsnúmerinu W8A356-1. Ekki bóka hana.“
-   :::
 3. Yfirfarðu stofnaðar línur í **Almennum færslubókum**, **Birgðabókum**, **Verkbókum** eða **Forðabókum**. Athugaðu magn, fjárhæðir, mótreikninga og víddir eftir því sem við á.
 
 Stofnun bætir línum við fyrirliggjandi bókarkeyrsluflokk. Hún stofnar ekki flokkinn og bókar ekkert. Business Central gefur nýjum línum venjuleg sjálfgefin gildi. Bifröst sannreynir háða reiti í fastri röð þannig að athugun reikninga, dagsetninga og fjárhæða fylgi reglum færslubókarinnar. Yfirfarðu niðurstöðuna í stað þess að gera ráð fyrir að öll sjálfgefin gildi séu rétt fyrir þessa vinnu.
@@ -40,10 +36,6 @@ Sjá [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) o
 ## Villuleita og leiðrétta línurnar {#check-and-correct-the-lines}
 
 1. Biddu aðstoðarmanninn að villuleita tilgreindan bókarkeyrsluflokk áður en bókað er.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Villuleitaðu flokkinn W8A356 í sniðmátinu GENERAL og teldu upp allar villur og viðvaranir með línu og fylgiskjalsnúmeri.“
-   :::
 2. Lestu niðurstöðuna, villurnar og viðvaranirnar. Yfirfarðu viðkomandi línur á færslubókarsíðunni.
 3. Leiðréttu orsökina, svo sem reikning sem vantar, ógilda bókunardagsetningu, ófullkomna uppsetningu eða fylgiskjal sem stemmir ekki. Almenn færslubókarlína með mótreikning jafnar sig sjálf. Að öðrum kosti þurfa tengdar línur að stemma.
 4. Villuleitaðu flokkinn aftur. Leystu villurnar og yfirfarðu viðvaranir áður en lengra er haldið.
@@ -57,10 +49,6 @@ Villuprófun bókar ekki línurnar. Þegar línuprófanir almennu færslubókari
 ## Forskoða færslurnar {#preview-the-ledger-entries}
 
 1. Biddu um forskoðun bókunar fyrir almenna færslubók, birgðabók eða verkbók.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Villuleitaðu flokkinn W8A356 í sniðmátinu GENERAL. Ef allt er í lagi, forskoðaðu bókunina og dragðu saman hvaða reikningar hreyfast og um hvaða fjárhæðir.“
-   :::
 2. Yfirfarðu fyrirhugaðar færslur og samtölur. Í vefbiðlaranum skaltu nota **Forskoða bókun** til að skoða samsvarandi forskoðunarsíður og opna færslurnar.
 3. Leiðréttu óvænta reikninga, dagsetningar, fjárhæðir, magn eða víddir. Villuleitaðu og forskoðaðu síðan aftur.
 
@@ -70,10 +58,6 @@ Forskoðun keyrir bókun Business Central í forskoðunarham og afturkallar hana
 
 1. Yfirfarðu villuleitaðan flokk og forskoðun hans, þar sem hún er í boði.
 2. Biddu aðstoðarmanninn að bóka þann flokk. Ef staðfestingar er krafist skaltu yfirfara valið og fjöldann áður en þú staðfestir.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Bókaðu flokkinn W8A356 í sniðmátinu GENERAL þegar ég hef staðfest línufjöldann. Segðu mér síðan númer fjárhagsskráningarinnar og hvaða reikningar og fjárhæðir voru bókaðir.“
-   :::
 3. Lestu niðurstöðuna, þar á meðal bókunarsamtölur og upplýsingar um skráningu eftir því sem við á.
 4. Endurnýjaðu færslubókina og opnaðu skráninguna og færslurnar í Business Central. Berðu fylgiskjöl og fjárhæðir saman við það sem þú yfirfórst.
 
@@ -92,10 +76,6 @@ Bókaðar línur venjulegra færslubóka fara úr flokknum. Í forðabók án n�
 
 1. Fylgdu [Undirbúa og yfirfara færslubækur](./journal-preparation.md#prepare-the-batch) til að fjarlægja valdar línur eða allar línur valinna fylgiskjalsnúmera í almennri færslubók, birgðabók eða verkbók.
 2. Ef fylgiskjölin sem eftir standa þurfa ný númer skaltu biðja um endurnúmerun Business Central. Númeraröð þarf að vera á flokknum fyrir þessa aðgerð.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Endurnúmeraðu fylgiskjölin sem eftir eru í flokknum W8A356 í sniðmátinu GENERAL og segðu mér nýju fylgiskjalsnúmerin.“
-   :::
 3. Endurnýjaðu flokkinn og notaðu núverandi fylgiskjalsnúmer úr niðurstöðunni. Villuleitaðu og forskoðaðu línurnar sem eftir standa áður en bókað er.
 
 Óska má eftir eyðingu og endurnúmerun saman. Ef breyting mistekst er hún öll afturkölluð. Endurnúmerun breytir fylgiskjalsnúmerum en ekki línunúmerum og fylgir reglum Business Central um flokkun fylgiskjala. Hún bókar ekki færslubókina og er ekki leið til að breyta hvaða reit sem er í línum.
@@ -105,10 +85,6 @@ Bókaðar línur venjulegra færslubóka fara úr flokknum. Í forðabók án n�
 1. Finndu upprunalega **Fjárhagsskráningu** eða færslu og yfirfarðu allar færslurnar sem hún nær til. Í **Fjárhagsskráningum** eða **Fjárhagsfærslum** skaltu nota bakfærsluaðgerðina til að yfirfara **Bakfæra færslur**.
 2. Athugaðu að bókunartímabilið sé opið og að heimilt sé að bakfæra færslurnar. Jöfnun og aðrar takmarkanir Business Central geta komið í veg fyrir það.
 3. Biddu aðstoðarmanninn að bakfæra valda skráningu eða færslu. Yfirfarðu valið og fjöldann áður en þú staðfestir.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Finndu fjárhagsskráninguna sem bókaði fylgiskjal W8A356-1, sýndu mér færslurnar í henni og bakfærðu alla skráninguna þegar ég hef staðfest fjöldann.“
-   :::
 4. Yfirfarðu bakfærsluupplýsingar upprunalegu færslna og nýju bakfærslurnar og skráninguna. Svar bakfærslunnar tilgreinir upprunalega valið. Lestu skráningarnar til að finna nýstofnaðar bakfærslur.
 
 Bakfærsla skráningar nær yfir allar færslur í þeirri skráningu. Bakfærsla eftir færslunúmeri nær yfir færslur sem deila því færslunúmeri. Business Central stofnar bakfærslur og merkir upprunalegu færslurnar sem bakfærðar. Það eyðir ekki upprunalegu bókuninni. Ekki er hægt að bakfæra sama val aftur með sömu aðgerð.
@@ -122,8 +98,17 @@ Bakfærsla skráningar nær yfir allar færslur í þeirri skráningu. Bakfærsl
 
 Ítrekunarbókun vinnur úr línum með bókunardagsetningu á eða fyrir valinn dag sem eru ekki útrunnar. Framtíðarlínur og útrunnar línur haldast óbreyttar. Bókaðar línur haldast í bókinni og færast á næstu bókunardagsetningu samkvæmt ítrekunartíðni. Breytilegar aðferðir og stöðuaðferðir núllstilla fjárhæðina samkvæmt reglum Business Central.
 
-:::tip[Dæmi um fyrirmæli]
-„Bókaðu ítrekunarbókina W8A356-REC í sniðmátinu RECURRING til og með 31. desember 2026 þegar ég hef staðfest línufjöldann. Segðu mér síðan fjárhagsskráninguna, næstu bókunardagsetningar og útrunnar línur.“
-:::
-
 Yfirfarðu fjárhagsskráninguna, næstu bókunardagsetningar og útrunnar línur í svarinu. Endurnýjaðu **Ítrekunarbækur** fyrir næstu keyrslu svo ekki sé litið á línurnar sem eftir eru sem óbókaðan venjulegan flokk.
+
+## Dæmi um fyrirmæli {#example-prompts}
+
+Biddu um verkið í venjulegu máli og nefndu sniðmátið og bókarkeyrsluflokkinn sem þú undirbjóst. Nöfnin hér að neðan eru dæmi. Bókun og bakfærsla bíða þar til þú staðfestir valið sem lýst er.
+
+- Sýndu mér línurnar í flokknum D295 í sniðmátinu GENERAL. Ég þarf fylgiskjalsnúmer, reikninga, fjárhæðir og hvort fylgiskjalið stemmi.
+- Villuleitaðu flokkinn D295. Ef allt er í lagi, forskoðaðu bókunina og dragðu saman hvaða reikningar hreyfast og um hvaða fjárhæðir.
+- Bókaðu flokkinn D295 þegar ég hef staðfest. Segðu mér númer fjárhagsskráningarinnar og hvað var bókað.
+- Skoðaðu þessa fjárhagsskráningu, dragðu saman debet og kredit og bakfærðu hana í heild ef færslurnar eru enn gjaldgengar og tímabilið er opið.
+- **Undirbúa færslubókina:** “Bættu línu að fjárhæð 150,00 við flokkinn W8A356 í sniðmátinu GENERAL fyrir reikning W8A356-EXP með mótreikningi W8A356-BAL, bókunardegi 10. desember 2026 og fylgiskjalsnúmerinu W8A356-1. Ekki bóka hana.”
+- **Villuleita og leiðrétta línurnar:** “Villuleitaðu flokkinn W8A356 í sniðmátinu GENERAL og telðu upp allar villur og viðvaranir með línu og fylgiskjalsnúmeri.”
+- **Staðfesta bókun og yfirfara skráningu:** “Bókaðu flokkinn W8A356 í sniðmátinu GENERAL þegar ég hef staðfest línufjöldann. Segðu mér síðan númer fjárhagsskráningarinnar og hvaða reikningar og fjárhæðir voru bókaðir.”
+- **Bakfæra gjaldgenga fjárhagsbókun:** “Finndu fjárhagsskráninguna sem bókaði fylgiskjal W8A356-1, sýndu mér færslurnar í henni og bakfærðu alla skráninguna þegar ég hef staðfest fjöldann.”
