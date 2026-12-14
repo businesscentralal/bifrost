@@ -15,6 +15,12 @@ ODBC er staðall fyrir gagnagrunnstengingar. ODBC-rekill gerir miðlaranum kleif
 
 Skoða lista yfir uppsettar uppsprettur, prófa tengingu, skoða töflur og dálka og sækja takmarkaðan fjölda lína. Aðstoðarmenn hafa eingöngu lesaðgang. Forritið breytir ekki ytri gögnum í færslur í Business Central og bókar ekki skjöl.
 
+:::tip[Dæmi um fyrirmæli]
+
+„Hvaða ytri gagnagrunna getur þú lesið fyrir mig og er einhver þeirra læstur?“
+
+:::
+
 Gagnagrunnsnotandinn verður einnig að hafa eingöngu lesheimildir að þeim gögnum sem á að nota. Ákveðið hvaða töflur og dálka megi lesa áður en aðstoðarmaður er tengdur.
 
 ## Forsendur
@@ -25,6 +31,12 @@ Gagnagrunnsnotandinn verður einnig að hafa eingöngu lesheimildir að þeim g�
 - Azure Relay tenging. Valkvæður lokaður Azure Blob-gámur flytur stærri beiðnir og niðurstöður milli íhlutanna.
 - Ábyrgðaraðili fyrir Windows-þjónustuna, gagnagrunnsaðgang og Azure-tilföng.
 
+:::tip[Dæmi um fyrirmæli]
+
+„Athugaðu hvort þú náir sambandi við GUIDE-STOCK gagnagrunninn og segðu mér á hvaða gagnagrunnskerfi hann keyrir.“
+
+:::
+
 ## Notkunarleiðbeiningar
 
 1. [Setja upp ODBC-uppsprettur](usage/setup.md): undirbúa tengingu, setja upp miðlara og sannreyna uppsprettu.
@@ -32,10 +44,8 @@ Gagnagrunnsnotandinn verður einnig að hafa eingöngu lesheimildir að þeim g�
 
 Ertu að byrja með Bifröst? Fylgdu fyrst [uppsetningu fyrir fyrirtækið](/setup/business-central/).
 
-## Dæmi um fyrirspurnir
+:::tip[Dæmi um fyrirmæli]
 
-Sláðu þetta inn hjá aðstoðarmanninum þegar ODBC hefur verið sett upp. Skiptu út lýsingu uppsprettunnar fyrir þá sem kerfisstjórinn gaf þér.
+„Lestu nokkrar línur úr GUIDE-STOCK gagnagrunninum og segðu mér hvort ég sjái öll gögnin eða aðeins hluta þeirra.“
 
-- "Hvaða ytri gagnagrunna getur þú lesið fyrir mig og er einhver þeirra læstur?"
-- "Athugaðu hvort þú náir sambandi við birgðagagnagrunninn og segðu mér á hvaða gagnagrunnskerfi hann keyrir."
-- "Lestu nokkrar línur úr birgðagagnagrunninum og segðu mér hvort ég sjái öll gögnin eða aðeins hluta þeirra."
+:::

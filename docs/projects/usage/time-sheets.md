@@ -91,6 +91,10 @@ If posting fails, correct the reported journal problem before trying again. Do n
 
 ## Changes through the time sheet process
 
+For an eligible open line on your own time sheet, the chargeable choice controls whether the hours are billable. The result includes that choice so you can check it before submission. Submitted, approved and fully or partially posted lines cannot be corrected through the own-time-sheet entry process.
+
+An explicit hours correction that leaves an eligible existing line with a total of zero removes that line and its daily details. It does not leave a zero-hour line on the sheet. Changing only the chargeable choice does not remove the line.
+
 Time sheet headers, lines and daily details are maintained through the time sheet operations, rather than by ordinary record edits. Use the corresponding submission, approval, rejection, reopening, posting or archiving process to change their state.
 
 Time sheet usage also has its own process: submission, approval, rejection, transfer, registration and reversal maintain its status, quantities and links to journals or posted entries. A plain edit cannot change the usage state or those managed links. Review the resulting usage and any posted entries before the next step.

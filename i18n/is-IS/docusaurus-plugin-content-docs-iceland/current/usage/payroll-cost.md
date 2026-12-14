@@ -6,7 +6,11 @@ description: "Sjáðu hvað launamánuður kostaði, hvort hann stemmir við sta
 
 # Launakostnaður mánaðar
 
-Þegar launamánuður hefur verið reiknaður er **Launakostnaður** yfirlit vinnuveitanda yfir mánuðinn. Opnaðu skýrsluna úr leit, eða biddu aðstoðarinn um mánuðinn.
+Þegar launamánuður hefur verið reiknaður er **Launakostnaður** yfirlit vinnuveitanda yfir mánuðinn. Opnaðu skýrsluna úr leit, eða biddu aðstoðarmanninn um mánuðinn.
+
+:::tip[Dæmi um fyrirmæli]
+„Sýndu launakostnað september 2026 eftir starfsmanni í Excel-vinnubók. Taktu óbókaða launaseðla með.“
+:::
 
 Skýrslan hefur tvö yfirlit og heildarsamtölur á báðum:
 
@@ -20,6 +24,10 @@ Tölurnar koma eingöngu úr launalínum sem þegar eru vistaðar fyrir mánuði
 ## Stemmir mánuðurinn?
 
 Skýrslan ber þrennt saman og sýnir frávikið:
+
+:::tip[Dæmi um fyrirmæli]
+„Stemma laun september 2026 við staðgreiðsluskil og samtölur innheimtuaðila? Sýndu allan mismun.“
+:::
 
 - Staðgreiðslu á móti staðgreiðsluskili mánaðarins.
 - Tryggingagjald á móti fjárhæðinni sem er vistuð á launatímabilinu og á móti tölunni frá Skattinum.
@@ -36,15 +44,3 @@ Veldu helst lánardrottin. Fjárhagsreikningur er ekki opin skuld og aðeins opn
 ## Hver má opna hana
 
 Þeir sem mega skoða laun geta opnað skýrsluna. Kennitalan er dulbúin nema viðkomandi megi einnig bóka laun.
-
-## Segðu aðstoðinni
-
-Segðu aðstoðinni við hvaða launaár þú átt áður en þú notar þessi septemberdæmi.
-
-**Sýndu launakostnað septembermánaðar eftir starfsmanni**
-
-Aðstoðin skilar báðum yfirlitum og skránni fyrir mánuðinn.
-
-**Stemmast laun septembermánaðar við staðgreiðsluskil?**
-
-Aðstoðin les afstemminguna. Núllfrávik er Stemmir. Frávik er talið.

@@ -10,6 +10,13 @@ Use this guide to inspect table permissions and make controlled changes to selec
 
 1. Open **Bifrost Playbooks**, then **Tools** > **Table Data**. This opens **Table Data Management**. The separate **Table Data Worksheet** action opens the single-table worksheet.
 2. Find the table by its name. Select it and review the **Permissions** part for read and write access.
+
+   :::tip[Example prompt]
+
+   “Am I allowed to read and change the payment terms table?”
+
+   :::
+
 3. Use **View records** first to check that you have selected the right data.
 4. For editing or export, narrow the selection with the created or modified date filters when appropriate. The filtered actions let you supply further record filters.
 
@@ -35,7 +42,21 @@ Some tables and fields are restricted by Bifröst. A restriction protects the da
 
 1. Select the intended table and choose **Edit records**.
 2. Review the offered selection filters before opening the editor. Check the key fields so you can identify each record.
+
+   :::tip[Example prompt]
+
+   “Show me the payment term GUIDE-30D.”
+
+   :::
+
 3. Change only the intended editable values. Read-only fields cannot be edited here.
+
+   :::tip[Example prompt]
+
+   “Change the description of payment term GUIDE-30D to “Net 30 days”.”
+
+   :::
+
 4. Close the editor and check the same records through their normal Business Central page.
 
 Saving an edit changes the underlying records. Do not use table editing as a substitute for posting documents or the business process that owns the data.
@@ -45,6 +66,13 @@ Saving an edit changes the underlying records. Do not use table editing as a sub
 ## Prepare and review an import
 
 1. Export a small selection from the intended table first. Under **JSON Format** or **Excel Format**, choose **Export Records** or **Export Filtered Records** as appropriate.
+
+   :::tip[Example prompt]
+
+   “Give me a copy of that payment term before I change anything.”
+
+   :::
+
 2. Prepare the import using the exported structure and check keys, dates and values. Include only the records you intend to change.
 3. Select the intended table again and choose the import action for that file format. For a filtered import, review the selection before continuing.
 4. For Excel, review the field choices and the **Import Table** preview. Correct invalid values before accepting the import. Removing a line from this preview removes it from the proposed import, not from the target table.
@@ -61,9 +89,29 @@ The Excel preview works on the proposed rows before they are written. JSON impor
 1. From **Bifrost Playbooks**, choose **Tools** > **Copy Tables Mapping**. Open your mapping and review the source and destination tables, source selection, matching strategy, conflict choices and error handling.
 2. Open **Field Mapping**. Select each destination field first, then its source or constant and any transformation. Check validation and insert/modify trigger choices with the table owner. Keep parent and child mappings together when generated keys must preserve relationships.
 3. Tell your assistant to preview the mapping before copying. Start with the schema check, then simulate the proposed copy. A trial can test validation without retaining changes. Review the total selection, evaluated sample, proposed inserts, changes, skips and failures. A sample is not the whole selection.
+
+   :::tip[Example prompt]
+
+   “Preview the GUIDE-LEGACY table mapping without keeping any changes. Show the counts and any problems; wait for my confirmation before copying.”
+
+   :::
+
 4. Correct every refusal before proceeding. Preview gives the mapping revision and selected count for confirmation. If the definition or selection changes, preview again; do not reuse an old confirmation.
 5. For a small selection, ask the assistant to run the confirmed copy in the foreground. For more than 5,000 rows, queue it. Review the first small run before taking over the remaining data.
+
+   :::tip[Example prompt]
+
+   “Run the confirmed GUIDE-LEGACY copy now using the revision and count we just reviewed. Then show its run history.”
+
+   :::
+
 6. Ask for the run history. Check status, counts and issue codes; copying does not return source values. An interrupted run can resume from the last completed batch once the previous session has ended. Earlier completed batches remain saved if a later batch fails.
+
+   :::tip[Example prompt]
+
+   “Show the last run of the GUIDE-LEGACY copy, its status, counts and any problems.”
+
+   :::
 
 A queued copy runs as its submitting user and has **no Setup Mode**. A destination that is writable only in Setup Mode can be accepted into the queue and still fail when the job runs. For such a destination, an administrator must use the foreground copy in an approved Setup Mode session. Permissions and Bifröst's data-access rules still apply. You can use only your own mappings and run history.
 
@@ -86,17 +134,5 @@ Review these destination values with the data owner:
 | Registration source | Mark the records as a legacy take-over. |
 
 Use key matching that preserves generated identifiers and skip existing target records when that is the agreed take-over policy. The destination must allow writes under your permissions and Bifröst's rules. Preview the definition using synthetic data first; a copy does not contact the payment provider.
-
-## Example prompts
-
-Ask your assistant in your own words. These prompts describe the business result you want; you do not need to name any technical operation. Check the answer before you rely on it.
-
-- **Take over legacy data (preview):** “Preview the LEGACY-DEMO table mapping without keeping any changes. Show the counts and any problems; wait for my confirmation before copying.”
-- **Take over legacy data (run):** “Run the confirmed LEGACY-DEMO copy now using the revision and count we just reviewed. Then show its run history.”
-- **Take over legacy data (history):** “Show the last run of the LEGACY-DEMO copy, its status, counts and any problems.”
-- “Am I allowed to read and change the payment terms table?”
-- “Show me the payment term GUIDE-30D.”
-- “Give me a copy of that payment term before I change anything.”
-- “Change the description of payment term GUIDE-30D to “Net 30 days”.”
 
 Next: [build a playbook](./playbooks.md) only after the individual data operation has been reviewed. For the other Orchestrator tools, return to the [overview](/orchestrator/) or [playbook list help](/help/orchestrator/playbooks/).
