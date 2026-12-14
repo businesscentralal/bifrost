@@ -42,6 +42,7 @@ Lestur skilar gögnum og skrifar ekkert. Hann keyrir með heimildum þess sem ka
 - **Umhverfi:** útgáfa Business Central og hýsing, uppsettar viðbætur og hvaða viðbætur þær eru háðar, fyrirtæki, eiginleikar og staða gagnauppfærslu, varðveislureglur og áskriftarleiðir með fjölda úthlutaðra notenda.
 - **Bilanagreining:** virkar lotur, núverandi gagnagrunnslæsingar og tillögur Business Central um vantandi vísa. Engin lota er stöðvuð, engri læsingu er sleppt og enginn vísir er stofnaður. SQL-fyrirspurnir og gildi læstra gagna eru ekki sýnd.
 - **Breytingarbeiðnir:** staða undirbúinnar breytingarbeiðni.
+- **Notkunarmörk:** mánaðarlegur skilaboðakvóti fyrirtækis, kvótinn sem nýr Bifröst-notandi fær, og gjaldskyldur fjöldi skilaboða í þessum mánuði. Þegar notandi er nefndur skilar lesturinn líka kvóta og fjölda þess notanda. 0 þýðir ótakmarkað. Sjá [Setja og lesa notkunarmörk](usage/usage-limits.md).
 
 Sum gildi eru ekki aðgengileg forriti í Business Central á netinu, til dæmis töflustærðir. Svarið segir það í stað þess að skila tómu gildi.
 
@@ -54,6 +55,7 @@ Aðstoð eða samþætting getur undirbúið þessar breytingar:
 - **Stillingar notanda:** fullt nafn, netfang tengiliðar, tungumál, svæði, tímabelti, notandasnið og fyrirtæki.
 - **Afrita frá fyrirmyndarnotanda:** gefa notanda þau heimildasett og stillingar sem fyrirmyndarnotandinn hefur og notandann vantar.
 - **Magnbreyting:** nokkrar þessara breytinga fyrir einn eða fleiri notendur í einni beiðni.
+- **Notkunarmörk:** mánaðarlegur kvóti fyrirtækis, upphafskvóti notanda, eða mánaðarlegur kvóti eins notanda. 0 þýðir ótakmarkað. Neikvæðu gildi er hafnað. Viðskiptavinurinn getur enn breytt sömu reitum á núverandi uppsetningarsíðum.
 
 Aðild að öryggishópum er stýrt í Microsoft Entra ID og er ekki hluti af forritinu.
 
@@ -100,7 +102,7 @@ Hver atburður er skráður í **CSP breytingarskrá**: stofnuð, sannreynd, fra
 ## Áður en þú byrjar {#before-you-start}
 
 1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.
-2. Settu upp Bifröst CSP á Business Central 28.0 eða nýrra með Bifröst Foundation 28.0.20 eða nýrra.
+2. Settu upp Bifröst CSP á Business Central 28.0 eða nýrra með Bifröst Foundation 28.0.24 eða nýrra.
 3. Úthlutaðu `BIFROST CSP ori` eða `BIFROST CSPFull ori` til stoðþjónustu- og CSP-notenda sem undirbúa og framkvæma breytingar, og `BIFROST CSPRead ori` til þeirra sem fylgjast aðeins með beiðnunum. Notendur með `SUPER` fyrir öll fyrirtæki þurfa ekkert viðbótarsett.
 4. Ákveðið hver framkvæmir breytingar hjá viðskiptavininum og gangið úr skugga um að hann hafi heimild Business Central sjálfs til að stýra notendum og heimildum.
 5. Prófaðu breytingu á prófunarnotanda fyrst og skoðaðu niðurstöðuna og línurnar í breytingarskránni í Business Central.

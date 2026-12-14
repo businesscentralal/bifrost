@@ -691,12 +691,12 @@
       "appId": "8f42bceb-ae75-4611-b786-3775d870a86c",
       "name": "Bifrost CSP",
       "publisher": "Origo",
-      "summary": "For support and CSP users: read users, permissions and the environment directly, and prepare user and permission changes that a person reviews and applies in Business Central.",
-      "summary_is": "Fyrir stoðþjónustu- og CSP-notendur: lestu notendur, heimildir og umhverfið beint og undirbúðu breytingar á notendum og heimildum sem einstaklingur fer yfir og framkvæmir í Business Central.",
+      "summary": "For support and CSP users: read users, permissions, the environment and monthly usage limits, and prepare user, permission and usage-limit changes that a person reviews and applies in BC.",
+      "summary_is": "Fyrir stoðþjónustu- og CSP-notendur: lestu notendur, heimildir, umhverfi og mánaðarleg notkunarmörk og undirbúðu breytingar sem einstaklingur fer yfir og framkvæmir í Business Central.",
       "domains": [
         "other"
       ],
-      "foundationMinVersion": "28.0.22.0",
+      "foundationMinVersion": "28.0.24.0",
       "status": "coming-soon",
       "links": {
         "appSource": null,
