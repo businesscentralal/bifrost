@@ -39,6 +39,7 @@
 - `data/apps.json`: Bifrost CSP `foundationMinVersion` 28.0.20.0 → 28.0.22.0, matching the Foundation dependency in CSP `app/app.json` on main (#451).
 - Orchestrator table-data guide, English and Icelandic: upcoming "Restricted tables and fields" section for a release after 28.0.9, distinguishing read restrictions from write-only restrictions for table actions, field visibility and multi-table export; includes list marks, the Permissions FactBox and restriction sources (Refs orchestrator#344 AC9). No new object IDs.
 - Add English and Icelandic context help for the nine CSP screens, linking each to its usage-guide section (#315). Existing help registration picks up the new pages automatically. No new Business Central objects or IDs.
+- Bifrost Language Models: promote the confirmed bilingual setup guidance for all seven enabled providers and self-hosted Context Tokens from staging (#509): eight catalogue rows, copyable kick-off, three prompts and paired overview values (Refs #242). No new object IDs.
 - Carry forward the reviewed bilingual Foundation listing link to the canonical trial guidance, removing the inherited structure warning. No new object IDs.
 
 - Bifrost Orchestrator: promote confirmed bilingual setup prerequisites, kick-off, three prompts and catalogue guidance from staging to the public documentation (Refs #242). No new object IDs.

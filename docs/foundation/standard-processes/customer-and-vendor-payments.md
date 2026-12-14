@@ -130,10 +130,6 @@ A statement is the customer's statement of account, rendered as a PDF by Busines
 
 Check the customer, period and entries on the PDF before sharing it.
 
-:::tip[Example prompt]
-“Prepare a statement for Docs Test Customer for this month for me to review.”
-:::
-
 ![Invoice and payment entries in a customer statement PDF preview](/img/guides/en-us/customer-and-vendor-payments-statement.png)
 
 ## Permissions and confirmation

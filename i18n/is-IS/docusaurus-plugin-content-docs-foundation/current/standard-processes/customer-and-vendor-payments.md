@@ -130,10 +130,6 @@ Reikningsyfirlit er yfirlit viðskiptamannsins, birt sem PDF með staðlaðri yf
 
 Athugaðu viðskiptamann, tímabil og færslur á PDF-skjalinu áður en þú deilir því.
 
-:::tip[Dæmi um fyrirmæli]
-„Útbúðu reikningsyfirlit fyrir Docs Test Customer fyrir þennan mánuð svo ég geti farið yfir það.“
-:::
-
 ![Reikningur og greiðsla í PDF-forskoðun reikningsyfirlits viðskiptamanns](/img/guides/is-is/customer-and-vendor-payments-statement.png)
 
 ## Heimildir og staðfesting {#permissions-and-confirmation}

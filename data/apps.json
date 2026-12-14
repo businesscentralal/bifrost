@@ -258,16 +258,16 @@
         }
       ],
       "tryFirst": "Review the selected provider and its prerequisites before assigning the model to users.",
+      "tryFirst_is": "Yfirfarðu valda veitu og forsendur hennar áður en notendum er úthlutað líkani.",
       "examples": {
         "everyday": "Chat with the model selected on your Bifröst user setup.",
         "advanced": "Let a routine ask a model a question within the running user’s permissions."
       },
-      "scenario": "Choose any enabled language model provider for Business Central, including Copilot, and a skill for each model.",
-      "tryFirst_is": "Yfirfarðu valda veitu og forsendur hennar áður en notendum er úthlutað líkani.",
       "examples_is": {
         "everyday": "Spjallaðu við líkanið sem er valið í Bifröst-notandauppsetningu.",
         "advanced": "Láttu sjálfvirkt ferli spyrja líkan spurningar innan heimilda notandans sem keyrir það."
       },
+      "scenario": "Choose any enabled language model provider for Business Central, including Copilot, and a skill for each model.",
       "scenario_is": "Veldu hvaða virka mállíkanaveitu sem er fyrir Business Central, þar á meðal Copilot, og hæfni fyrir hvert líkan."
     },
     {
