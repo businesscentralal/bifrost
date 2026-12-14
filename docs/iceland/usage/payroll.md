@@ -159,6 +159,38 @@ are added. The tryggingagjald base includes the employer's mandatory and supplem
 A taxable non-cash benefit increases the relevant bases without becoming cash pay: represent it once,
 with a nonnegative benefit amount.
 
+## Financial activities tax (fjársýsluskattur) {#financial-activities-tax}
+
+For employees of a financial undertaking that is liable for fjársýsluskattur, include it when
+calculating payroll. The rate comes from Skatturinn with the figures stored on the payroll period;
+you do not supply a separate rate in the calculation. If the period has no rate, the calculation
+is refused. Complete the [period prerequisites](#before-you-start) before trying again.
+
+1. Tell your assistant to include fjársýsluskattur for the employee, using the reviewed payroll inputs.
+
+   :::tip[Example prompt]
+   Calculate September payroll for E0003 with fjársýsluskattur. Use the reviewed inputs and show the employer charge. Do not post.
+   :::
+
+2. Review the **Fjársýsluskattur** employer-contribution line. Its base is the wages and benefits
+   reported as Laun; the charge is that base multiplied by the period's rate, rounded to whole
+   krónur. The base also appears as an information line. The charge increases employer cost and
+   does not reduce the employee's net pay or enter another calculation base.
+3. To inspect the saved amount, ask your assistant for the employee's payroll cost for that month.
+
+   :::tip[Example prompt]
+   Show E0003's payroll cost for September, including fjársýsluskattur, and show that charge separately from tryggingagjald.
+   :::
+
+[Payroll cost](/iceland/usage/payroll-cost/) shows fjársýsluskattur separately. The
+[payslip](/iceland/usage/payslips/) shows the charge when employer contributions are shown.
+Before [posting](#post-payslips), provide its own expense account and receiver. We recommend a
+vendor so the payable balance can be paid later; a G/L receiver remains an option.
+
+The monthly [withholding return](/iceland/payroll-withholding-return/) includes the calculated
+amount. The annual [Launaframtal](/iceland/usage/payroll-year-end/#export-launaframtal) contains the relevant **base** boxes,
+not an additional box for this calculated charge.
+
 ## Calculate the month {#calculate-the-month}
 
 1. Tell your assistant to save the reviewed calculation for the selected employee or list of employees.

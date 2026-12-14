@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Iceland payroll guide, English and Icelandic (Refs #430, G3): explain fjársýsluskattur liability, the RSK period rate, the employer charge, posting receiver and report outputs, with localized example prompts from merged Iceland #416/#441. Staging only. No new object IDs.
+
 - Projects 28.1.3 release notes: date the AppSource submission as 14 December 2026 on staging (Refs #424). AppSource-live catalogue values remain unchanged. No new object IDs.
 
 - Iceland payroll guide, English and Icelandic (Refs #430 AC7b, from merged Iceland #405 at Iceland main 11041fd): store each employee's payroll details in Employee Confidential Information, the 43 payroll confidential codes (23 payroll and 20 vacation-hour codes), the Payroll step of the setup wizard with one screenshot per language (awaiting Gunnar's sign-off), the assistant route for creating the codes with a tested prompt, the current limit that the assistant cannot store or read employee values, and who can see and change them. Staging only. No new object IDs.
