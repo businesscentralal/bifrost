@@ -16,7 +16,19 @@ Minimum agent versions:
 - Local SQL Agent 1.0.53 or later for sources that use a connection string or a database alias.
 - Local SQL Agent 1.0.57 or later to identify Business Central 29 databases correctly.
 
-Get the installation package from Origo or your implementation partner. The section **Install the local agent** below describes the installation.
+### Download and verify the agent
+
+- [Download the installer package (LocalSQLAgent.zip)](https://origopublic.blob.core.windows.net/runtime/local-sql-agent/latest/LocalSQLAgent.zip).
+- [Download the SHA-256 checksum (LocalSQLAgent.zip.sha256)](https://origopublic.blob.core.windows.net/runtime/local-sql-agent/latest/LocalSQLAgent.zip.sha256).
+- [Check the latest version (version.txt)](https://origopublic.blob.core.windows.net/runtime/local-sql-agent/latest/version.txt). This file shows the latest agent version.
+
+Before installing, run this PowerShell command in the folder containing the downloaded package:
+
+```powershell
+Get-FileHash .\LocalSQLAgent.zip -Algorithm SHA256
+```
+
+Compare the returned hash with the published value in `LocalSQLAgent.zip.sha256`. Install only if they match. The section **Install the local agent** below describes the installation.
 
 ## Prepare Azure Relay
 
