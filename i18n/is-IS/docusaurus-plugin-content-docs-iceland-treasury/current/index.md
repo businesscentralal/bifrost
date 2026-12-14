@@ -161,6 +161,7 @@ API-lykil í banka án þeirrar samstæðu.
 ## Næstu skref {#next-steps}
 
 - [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/): hvernig greiðslu og kröfu er fylgt eftir
+- [Notkunarleiðbeiningar](/iceland-treasury/usage/): innfærsla yfirlits, kortagreiðslur og greiðsluhlekkir, færslur fyrirtækjakorta
 - [Arion banki](/iceland-treasury/banks/arion/) · [Íslandsbanki](/iceland-treasury/banks/islandsbanki/) · [Kvika banki](/iceland-treasury/banks/kvika/) · [Landsbankinn](/iceland-treasury/banks/landsbankinn/) · [Sparisjóðir](/iceland-treasury/banks/sparisjodir/)
 - Innheimtufyrirtæki: [Gjaldskil](/iceland-treasury/agencies/gjaldskil/) · [InKasso](/iceland-treasury/agencies/inkasso/)
 - [Notendasviðsmyndir fyrir AppSource](/iceland-treasury/user-scenarios/) · [Texti AppSource-skráningar](/iceland-treasury/listing/)

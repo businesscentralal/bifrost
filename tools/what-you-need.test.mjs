@@ -8,7 +8,7 @@ import remarkParse from 'remark-parse';
 import remarkDirective from 'remark-directive';
 import remarkGfm from 'remark-gfm';
 import remarkStringify from 'remark-stringify';
-import {whatYouNeedErrors, remarkWhatYouNeed, pageErrors, langForPath, ownerRouteForPath} from './lib/what-you-need.mjs';
+import {whatYouNeedErrors, remarkWhatYouNeed, pageErrors, langForPath, ownerRouteForPath, localizeIssuerUrl} from './lib/what-you-need.mjs';
 
 const schema = JSON.parse(readFileSync(new URL('../data/apps.schema.json', import.meta.url), 'utf8'));
 const ajv = new Ajv2020({allErrors: true, strict: true});
@@ -191,4 +191,12 @@ test('language from the file path or the build locale', () => {
   assert.equal(langForPath('/r/i18n/is-IS/docusaurus-plugin-content-docs-help-warehouse/current/a.md', undefined), 'is');
   assert.equal(langForPath('/r/help/warehouse/a.md', 'is-IS'), 'is');
   assert.equal(langForPath('/r/help/warehouse/a.md', 'en-US'), 'en');
+});
+
+test('AC05 render: Bifröst docs links are localized in is-IS only; other hosts unchanged', () => {
+  const b = 'https://docs.bifrost.origo.is/en-us/help/foundation/bifrost-setup/';
+  assert.equal(localizeIssuerUrl(b, 'is'), 'https://docs.bifrost.origo.is/is-is/help/foundation/bifrost-setup/');
+  assert.equal(localizeIssuerUrl(b, 'en'), b);
+  const m = 'https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent';
+  assert.equal(localizeIssuerUrl(m, 'is'), m);
 });

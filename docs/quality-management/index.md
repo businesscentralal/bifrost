@@ -41,6 +41,10 @@ Each of these works on the passed or failed quantity of one inspection, or a par
 - **Copy an inspection template** to a new template code, with all its lines and result conditions. An existing template is never changed.
 - **Schedule the generation rules** of a schedule group with one recurring job queue entry. The job is created on hold unless you ask for it to be activated.
 
+:::tip[Example prompt]
+“Show the status, test results and passed and failed quantities for inspection GUIDE-474-QI. Do not move any stock.”
+:::
+
 ## Before you start
 
 1. Follow [Set it up](/setup/) to prepare Foundation and connect your assistant or integration.

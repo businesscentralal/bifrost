@@ -1,6 +1,6 @@
 ---
 title: "Prepare and revise journals"
-sidebar_position: 2
+sidebar_position: 1
 description: "Prepare general, item and project journals, remove unwanted lines and review document numbering before posting."
 ---
 
@@ -23,10 +23,10 @@ Use this workflow when an assistant prepares a general, item or project journal 
 | Item journal | Items, locations, quantities, entry types and document groups. |
 | Project journal | Project and task, line type, resource or item, quantity and document groups. |
 
-A payment journal filled with suggested vendor payments is reviewed on the payment journal page before anyone posts it. See [Customer and vendor payments](./standard-processes/customer-and-vendor-payments.md).
+A payment journal filled with suggested vendor payments is reviewed on the payment journal page before anyone posts it. See [Customer and vendor payments](./customer-and-vendor-payments.md).
 
 Removing or renumbering lines does not post the journal and is not a way to change arbitrary line fields. Business Central permissions and journal rules still apply. If a revision is rejected, review the error and the batch before retrying; do not assume that only part of the requested revision succeeded.
 
 The operations available to your assistant depend on the installed app. Ask it to read the environment's live catalogue and help before preparing a request. See [How it works](/documentation/how-it-works/) and [Permissions](/documentation/end-customers/permissions/).
 
-After posting entries to a bank account, [reconcile the bank account](./standard-processes/bank-reconciliation.md) against its statement.
+After posting entries to a bank account, [reconcile the bank account](./bank-reconciliation.md) against its statement.

@@ -41,6 +41,10 @@ Hver þessara aðgerða vinnur með samþykkt eða hafnað magn einnar skoðunar
 - **Afritað skoðunarsniðmát** í nýjan sniðmátskóða með öllum línum þess og niðurstöðuskilyrðum. Fyrirliggjandi sniðmáti er aldrei breytt.
 - **Tímasett stofnunarreglur** eins tímaáætlunarflokks með einni endurtekinni verkbiðraðarfærslu. Færslan er stofnuð í bið nema þú biðjir um að hún sé virkjuð.
 
+:::tip[Dæmi um fyrirmæli]
+„Sýndu stöðu, prófunarniðurstöður og samþykkt og hafnað magn í gæðaeftirliti GUIDE-474-QI. Ekki flytja birgðir.“
+:::
+
 ## Áður en þú byrjar {#before-you-start}
 
 1. Fylgdu [Settu það upp](/setup/) til að undirbúa Foundation og tengja aðstoðina eða samþættinguna.

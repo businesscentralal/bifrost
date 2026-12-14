@@ -1,7 +1,7 @@
 ---
 id: index
 title: "Bifröst Subscription Billing"
-sidebar_label: "Overview"
+sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
 description: "Áskriftarreikningagerð Microsoft gerð aðgengileg utan frá — samningar, reikningskeyrsla, notkunargögn, frestanir og yfirfærsla."

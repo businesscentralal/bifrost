@@ -30,6 +30,10 @@ The operations list describes what is installed. Contract lines, proposals, invo
 
 ![Descriptions of billing operations on the operations page](/img/guides/en-us/subscription-billing-setup-operations.png)
 
+## Contract currency
+
+**Currency Code** on customer and vendor subscription contracts cannot be changed through an ordinary assistant edit. Change the currency on the subscription contract card in Business Central, where you can enter and review the exchange rate. Updating exchange rates through Bifröst recalculates the contract lines in their existing currency; it does not select a different contract currency. Review the contract and line amounts after the change.
+
 ## Example prompts
 
 Ask your connected assistant:

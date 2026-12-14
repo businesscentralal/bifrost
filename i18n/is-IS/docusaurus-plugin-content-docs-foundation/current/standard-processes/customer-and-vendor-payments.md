@@ -8,6 +8,8 @@ description: "Jafna og afjafna færslur viðskiptamanna og lánardrottna, leggja
 
 Biddu aðstoðarmanninn að jafna greiðslu á móti reikningi, afjafna þá jöfnun, fylla greiðslubók með tillögu að lánardrottnagreiðslum, eða lesa lánamörk, sölusögu eða reikningsyfirlit viðskiptamanns. Business Central bókar jöfnunina og prentar yfirlitið. Bifröst athugar beiðnina fyrst, biður um staðfestingu áður en jöfnun eða afjöfnun er bókuð, og bakfærir tilraunina ef athugun mistekst.
 
+Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-after-posting-or-during-approval.md) áður en þú biður um breytingu á bókuðum eða samþykktum upplýsingum.
+
 ## Hvað er hægt að gera {#what-you-can-do}
 
 - **Jafna** opnar færslur viðskiptamanns hverja við aðra, eða opnar færslur lánardrottins hverja við aðra, og bóka jöfnunina þannig að eftirstöðvar þeirra lækki eða verði núll.
@@ -24,6 +26,10 @@ Hafa þarf viðskiptamann eða lánardrottin með bókuðum reikningum og greið
 ## Jafna færslur {#applying-entries}
 
 Þú nefnir opnu færsluna sem jafnar (greiðslu eða kreditreikning) og opnu færslurnar sem jafnað er við (reikninga eða aðrar færslur með öfugu formerki). Þær verða að tilheyra sama viðskiptamanni, eða sama lánardrottni.
+
+:::tip[Dæmi um fyrirmæli]
+„Jafnaðu greiðsluna að fjárhæð 500 frá Docs Test Customer á móti reikningi viðskiptamannsins að fjárhæð 500.“
+:::
 
 Áður en eitthvað er skrifað athugar Bifröst hverja nefnda færslu:
 
@@ -53,6 +59,10 @@ Myndin sýnir gluggann **Bóka jöfnun** sem birtist þegar aðgerðin er framkv
 
 Afjöfnun ógildir bókaða jöfnun svo færslurnar verði opnar aftur. Þú nefnir færsluna og, þegar þú þarft tiltekna jöfnun, sundurliðuðu færsluna fyrir þá jöfnun. Ef þú nefnir ekki sundurliðaða færslu er síðasta jöfnun færslunnar sú sem er ógilt.
 
+:::tip[Dæmi um fyrirmæli]
+„Afturkallaðu síðustu jöfnun á þessari greiðslu viðskiptamanns svo ég geti leiðrétt hana.“
+:::
+
 - Sundurliðuð færsla sem þú nefnir verður að vera jöfnun þeirrar færslu og hún verður að vera sú síðasta sem Business Central getur afjafnað. Eldri jöfnun er hafnað. Síðasta jöfnunin er ekki valin í hennar stað.
 - Ef sama bókun inniheldur fleiri jafnanir er beiðninni hafnað, því Business Central myndi afjafna þær allar saman.
 - Athugunin keyrir áður en eitthvað er bókað.
@@ -73,7 +83,11 @@ Tillaga að lánardrottnagreiðslum fyllir greiðslubókarkeyrslu sem er þegar 
 - Mótreikning, annað hvort fjárhagsreikning eða bankareikning. Sendu bæði gerðina og númerið, eða hvorugt. Reikningurinn verður að vera til og má ekki vera lokaður.
 - Fyrsta fylgiskjalsnúmer, þegar keyrslan hefur enga númeraröð.
 
-Tillagan bætir við línum og bókar ekkert. Þú færð línurnar sem urðu til og heildarupphæð þeirra. Yfirfarðu þær á greiðslubókarsíðunni: reikninga, lánardrottna, dagsetningar, fjárhæðir, víddir og fylgiskjalsnúmer. Fjarlægðu eða breyttu línum áður en einhver bókar. Bókun bókarinnar er sérstakt skref. Fylgdu [Undirbúa og yfirfara færslubækur](../journal-preparation.md) fyrir villuprófun, forskoðun og bókun.
+:::tip[Dæmi um fyrirmæli]
+„Gerðu tillögu að greiðslum til Docs Test Vendor með gjalddaga fyrir lok þessa mánaðar í greiðslubókinni minni. Ekki bóka bókina.“
+:::
+
+Tillagan bætir við línum og bókar ekkert. Þú færð línurnar sem urðu til og heildarupphæð þeirra. Yfirfarðu þær á greiðslubókarsíðunni: reikninga, lánardrottna, dagsetningar, fjárhæðir, víddir og fylgiskjalsnúmer. Fjarlægðu eða breyttu línum áður en einhver bókar. Bókun bókarinnar er sérstakt skref. Fylgdu [Undirbúa og yfirfara færslubækur](./journal-preparation.md) fyrir villuprófun, forskoðun og bókun.
 
 Beiðninni er hafnað áður en skýrslan keyrir ef keyrslan er ekki greiðslubók, mótreikningur er lokaður eða fylgiskjalsnúmer vantar þegar engin númeraröð er á keyrslunni. Fjárhagsreikningur sem notaður er sem mótreikningur verður einnig að leyfa beina bókun.
 
@@ -94,6 +108,10 @@ Tölurnar koma af viðskiptamanninum og af opnum sölupöntunum:
 
 Viðskiptamannaspjaldið sýnir lánamörkin í reitnum **Hámarksskuld (SGM)** og stöðuna í reitnum **Staða (SGM)**. Eftirstöðvar lánsheimildar eru útreikningurinn hér að ofan. Þær eru ekki sérstakur reitur á spjaldinu.
 
+:::tip[Dæmi um fyrirmæli]
+„Hversu mikið svigrúm hefur Docs Test Customer innan lánamarksins þegar tekið hefur verið tillit til útistandandi pantana?“
+:::
+
 ![Viðskiptamannaspjald með lánamörkum og opinni stöðu](/img/guides/is-is/customer-and-vendor-payments-credit-limit.png)
 
 ### Sölusaga {#sales-history}
@@ -102,11 +120,21 @@ Sölusaga sýnir hvaða vörur einum viðskiptamanni voru reikningsfærðar á t
 
 Upphafsdagsetning er nauðsynleg. Lokadagsetning er í dag ef henni er sleppt. Öllum listanum sem passar er skilað, svo styttra tímabil er leiðin til að halda honum litlum. Upphafsdagsetningu sem er á eftir lokadagsetningu er hafnað.
 
+:::tip[Dæmi um fyrirmæli]
+„Sýndu mér hvaða vörur Docs Test Customer fékk reikningsfærðar frá 1. janúar 2027 til 31. janúar 2027.“
+:::
+
 ### Reikningsyfirlit {#statements}
 
 Reikningsyfirlit er yfirlit viðskiptamannsins, birt sem PDF með staðlaðri yfirlitsskýrslu Business Central. Sjálfgefið tímabil er síðustu 30 dagarnir fram til dagsins í dag. Þú getur stillt upphaf og lok. Upphafið verður að vera sama dag eða á undan lokinu. Færslur eru valdar eftir gjalddaga nema þú biðjir um bókunardagsetningu.
 
 Athugaðu viðskiptamann, tímabil og færslur á PDF-skjalinu áður en þú deilir því.
+
+:::tip[Dæmi um fyrirmæli]
+„Útbúðu reikningsyfirlit fyrir Docs Test Customer fyrir þennan mánuð svo ég geti farið yfir það.“
+:::
+
+![Reikningur og greiðsla í PDF-forskoðun reikningsyfirlits viðskiptamanns](/img/guides/is-is/customer-and-vendor-payments-statement.png)
 
 ## Heimildir og staðfesting {#permissions-and-confirmation}
 
@@ -115,13 +143,3 @@ Jöfnun og afjöfnun bóka á fjárhagsbók. Notandinn þarf heimild til að bó
 Áður en jöfnun er bókuð staðfestir þú. Staðfestingin telur færslurnar sem verða jafnaðar. Áður en afjöfnun er bókuð staðfestir þú aftur og sú staðfesting telur sundurliðuðu jöfnunarfærslurnar sem verða afjafnaðar. Bókunarhliðið er athugað sem hluti af þeirri staðfestingu. Ekkert er bókað fyrr en þú staðfestir.
 
 Ef beiðni er hafnað skaltu lesa ástæðuna, laga færslurnar eða upphæðina og reyna aftur. Ekki gera ráð fyrir að hluti jöfnunarinnar hafi verið bókaður.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-Settu heiti eigin viðskiptamanns, lánardrottins og bókar í stað heitanna í dæmunum. Farðu yfir færslurnar, fjárhæðirnar og dagsetningarnar sem aðstoðarmaðurinn leggur til áður en þú staðfestir jöfnun.
-
-- „Jafnaðu greiðsluna að fjárhæð 500 frá Docs Test Customer á móti reikningi viðskiptamannsins að fjárhæð 500.“
-- „Afturkallaðu síðustu jöfnun á þessari greiðslu viðskiptamanns svo ég geti leiðrétt hana.“
-- „Gerðu tillögu að greiðslum til Docs Test Vendor með gjalddaga fyrir lok þessa mánaðar í greiðslubókinni minni. Ekki bóka bókina.“
-- „Hversu mikið svigrúm hefur Docs Test Customer innan lánamarksins þegar tekið hefur verið tillit til útistandandi pantana?“
-- „Útbúðu reikningsyfirlit fyrir Docs Test Customer fyrir þennan mánuð svo ég geti farið yfir það.“

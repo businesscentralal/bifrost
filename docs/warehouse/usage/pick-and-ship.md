@@ -11,6 +11,15 @@ Complete [Warehouse setup](./warehouse-setup.md) and [receive and put away](./re
 
 1. Open the released **Sales Order** and choose **Create Whse. Shipment**. Alternatively, create a **Warehouse Shipment** and choose **Get Source Documents** to select the order.
 2. Check the location, shipping bin, item, unit of measure, source order and outstanding quantity.
+
+   :::tip[Example prompt]
+   “Set the external document number on warehouse shipment GUIDE-474-SHIP to GUIDE-474-OUT. Leave the shipment unposted.”
+   :::
+
+   :::tip[Example prompt]
+   “Show me warehouse shipment GUIDE-474-SHIP, including its items, picked quantities and quantities selected to ship.”
+   :::
+
 3. Choose **Create Pick**. Review the options, including the quantity to handle, before confirming. Business Central checks availability and the location's warehouse rules.
 
 ![Warehouse shipment for a synthetic sales order](/img/guides/en-us/warehouse-pick-and-ship-shipment.png)
@@ -29,6 +38,11 @@ If no pick can be created, check that stock is available in an eligible bin and 
 ## Post and verify the shipment
 
 1. Return to the **Warehouse Shipment** and review **Qty. Picked** and **Qty. to Ship**. At a location requiring picks, only ship quantities that have been picked.
+
+   :::tip[Example prompt]
+   “Read warehouse shipment GUIDE-474-SHIP. How many units are selected to ship, and how many would remain outstanding afterwards? Do not post it.”
+   :::
+
 2. For a partial shipment, enter the quantity actually leaving and check every other line. Leave the balance outstanding.
 3. Check the posting date and item tracking, and use **Preview Posting** before committing.
 4. Choose **Post Shipment** and the appropriate posting option. **Ship** records the shipment; **Ship and Invoice** also invoices the sales order and requires the corresponding permissions and complete invoicing setup.
@@ -38,12 +52,12 @@ If no pick can be created, check that stock is available in an eligible bin and 
 
 Posting changes inventory and the source order. Review the posted documents before repeating an operation after an interruption. If only part of the order shipped, continue from the remaining outstanding quantity.
 
-## Example prompts
+## Print a warehouse document as PDF
 
-Ask your assistant in your own words. Replace the example location and document numbers with your own. Check the target record before requesting a change. These examples use an open, unposted document.
+This function is coming in an upcoming release of the warehouse app and is not available in the current version. Once released, you can get one warehouse pick, put-away, movement, inventory pick, inventory put-away, inventory movement, warehouse receipt, warehouse shipment, posted receipt or posted shipment as a PDF (base64) from the print function. It uses the first report of the warehouse report selection in Business Central, in the language of your call. The print count (**No. Printed**) stays as it was, and with the standard Business Central reports nothing is saved. A custom report or report extension that writes data of its own may still save it, so check such reports before you rely on this.
 
-- “Show me warehouse shipment BIFT150-S, including its items, picked quantities and quantities selected to ship.”
-- “Set the external document number on warehouse shipment BIFT150-S to BIFT-OUT-01. Leave the shipment unposted.”
-- “Read warehouse shipment BIFT150-S. How many units are selected to ship, and how many would remain outstanding afterwards? Do not post it.”
+- You need the Bifröst read set (**BIFROST Whse - Read ori**) and read access to the document.
+- A pick, put-away or movement (also the inventory ones) also needs write access (insert, modify and delete) on Warehouse Activity Header from your own Business Central warehouse role, because Business Central's reports count prints. Without it the request is refused and nothing is rendered. The Bifröst permission sets never grant that access.
+- Registered activities are not printed.
 
 Return to [Receive and put away](./receive-and-put-away.md), [Warehouse setup](./warehouse-setup.md) or the [Warehouse overview](/warehouse/).

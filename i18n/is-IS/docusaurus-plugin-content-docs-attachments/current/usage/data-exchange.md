@@ -55,6 +55,10 @@ Greiðsluútflutningur sem var prófaður fyrir þessar leiðbeiningar skrifaði
 
 ![Skráning kreditmillifærslu eftir að staðbundin SEPA-skrá var stofnuð](/img/guides/is-is/attachments-credit-transfer.png)
 
+## Breytingar á innsendum skjölum
+
+Þegar Bifröst Attachments er uppsett er **Gerð gagnaskipta** stillt í gegnum aðgerðir innsendra skjala og viðhengja, en ekki með venjulegri reitabreytingu. Veldu rétta úrvinnsluaðgerð fyrir skrána og yfirfarðu niðurstöðuna. Ekki er hægt að vinna aftur úr innsendu skjali sem hefur þegar verið bókað eða tengt við skjal. Engin viðbótarregla Bifröst gildir um breytingar á innsendu skjali í samþykktarferli: Business Central ræður hvort núverandi staða leyfir breytinguna.
+
 ## Dæmi um fyrirspurnir {#example-prompts}
 
 Spyrðu í venjulegu máli.

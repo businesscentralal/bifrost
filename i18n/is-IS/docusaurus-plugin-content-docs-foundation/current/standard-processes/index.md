@@ -22,7 +22,7 @@ Foundation notar viðskiptareglur Business Central við framkvæmd verkanna. Ni�
 | Færslubækur | Undirbúa og yfirfara línur, athuga þær og óska eftir bókun. | Bókarkeyrsluna og færslurnar sem verða til við bókun. |
 | Ársuppgjör og gengisleiðréttingar | Undirbúa lokunarfærslur og leiðrétta gengi. | Færslubók með lokunarfærslum og færslur sem verða til við gengisleiðréttingu. |
 | Eignir, frestanir, fjárhagsáætlanir og fjárhagsskýrslur | Undirbúa eignafærslur, vinna með frestunaráætlanir og fjárhagsáætlanir og reikna fjárhagsskýrslur. | Viðkomandi færslubók, áætlun eða niðurstöðu skýrslu. |
-| Reikningagerð vegna verka | Útbúa sölureikninga eða kreditreikninga úr áætlunarlínum verks. | Áætlunarlínur verks og söluskjalið sem verður til. |
+| [Reikningagerð vegna verka](./project-billing.md) | Útbúa sölureikninga eða kreditreikninga úr áætlunarlínum verks. | Áætlunarlínur verks og söluskjalið sem verður til. |
 | Innkomin skjöl | Stofna innkomin skjöl og vinna með viðhengi þeirra og tengla á fylgigögn. | Spjald innkomins skjals og viðhengi þess. |
 | [Framboð vara, verð og númeraraðir](./items-prices-number-series.md) | Athuga framboð og verð og sækja skjalsnúmer. | Framboð vöru, viðeigandi verð og númeraröð. |
 
@@ -39,12 +39,15 @@ Greiðslutillaga sendir ekki greiðslu í banka. Til þess bær einstaklingur yf
 ## Leiðbeiningar um ferli {#process-guides}
 
 - [Tilkynningar og drög að tölvupósti](./notifications-and-email-drafts.md): Taktu við samþykktartilkynningum og yfirfarðu tölvupóstsdrög áður en þú sendir.
-- [Undirbúa og yfirfara færslubækur](../journal-preparation.md): undirbúa línur í almennri færslubók, birgðabók og verkbók, breyta bókarkeyrslu og yfirfara fyrir bókun.
+- [Undirbúa og yfirfara færslubækur](./journal-preparation.md): undirbúa línur í almennri færslubók, birgðabók og verkbók, breyta bókarkeyrslu og yfirfara fyrir bókun.
 - [Greiðslur og jöfnun viðskiptamanna og lánardrottna](customer-and-vendor-payments.md): jafna og afjafna færslur, leggja til lánardrottnagreiðslur og skoða lánamörk, sölusögu og reikningsyfirlit.
 - [Skjöl á innleið](./incoming-documents.md): halda viðhengjum og tengdum vefslóðum saman, stofna innkaupaskjal og velja aðalviðhengi.
 - [Framboð vara, verð og númeraraðir](./items-prices-number-series.md): athuga birgðastöðu og framboð, yfirfara söluverð og greina á milli þess að skoða númer og taka það.
 - [Fastafjármunir, frestanir, áætlanir og fjárhagsskýrslur](./fixed-assets-deferrals-budgets-reports.md): undirbúa eignafærslubækur og yfirfara frestunaráætlanir, fjárhagsáætlanir og niðurstöður skýrslna.
+- [Reikningagerð vegna verka](./project-billing.md): stofna sölureikninga eða kreditreikninga úr reikningshæfum áætlunarlínum og yfirfara þá áður en bókað er.
 
 Taflan hér að ofan sýnir öll ferlin. Leiðbeiningar eru tengdar héðan þegar þær eru til. Þar til þá gilda yfirferðarskrefin á þessari síðu.
+
+Ef aðstoðarmaðurinn hafnar uppsetningarbreytingu og bendir á uppsetningarham getur stjórnandi Bifröst kveikt tímabundið á [uppsetningarhami](../setup-mode.md).
 
 Um aðgang og uppsetningu er fjallað í [Heimildum](/documentation/end-customers/permissions/) og [Uppsetningu](/setup/). Í [Hvernig það virkar](/documentation/how-it-works/) er lýst hvernig aðstoðarmaður finnur þær aðgerðir sem eru í boði í umhverfinu þínu.

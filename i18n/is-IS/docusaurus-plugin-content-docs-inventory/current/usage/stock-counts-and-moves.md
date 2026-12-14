@@ -20,6 +20,11 @@ Yfirfarðu pöntunina og skráningarnar saman þegar þú skoðar mismuninn.
 1. Leitaðu að **Birgðatalningarpantanir** og stofnaðu pöntun. Veldu bókunardagsetningu og lýsingu.
 2. Veldu **Reikna línur** og afmarkaðu vörur og birgðageymslur sem á að telja. Yfirfarðu vænt magn
    og gættu þess að sömu birgðir séu ekki taldar á fleiri en einni pöntun.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Undirbúðu birgðatalningu fyrir GUIDE-474-BOX í G474-EAST og sýndu mér vænt magn. Ekki bóka hana.“
+   :::
+
 3. Stofnaðu **Birgðatalningarskráningu** úr pöntuninni fyrir valdar línur. Opnaðu skráninguna og færðu
    inn talið magn fyrir hverja vöru, birgðageymslu og hólf. Skráðu sérstaklega núll ef ekkert fannst
    og fylltu út nauðsynlegar rakningarupplýsingar.
@@ -41,6 +46,11 @@ Ef ekki er hægt að ljúka pöntun skaltu athuga óskráðar línur og óloknar
    flutningsbirgðageymslu eða val um beinan flutning og sendingar- og móttökudagsetningar.
 2. Yfirfarðu vörulínur, magn, mælieiningar, hólf og nauðsynlega rakningu. Athugaðu tiltækt magn í
    upprunabirgðageymslu og losaðu pöntunina þegar hún er tilbúin.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu mér vörur og magn á flutningnum GUIDE-474-TRANSFER og útskýrðu hvað á eftir að senda og móttaka.“
+   :::
+
 3. Yfirfarðu bókunarskrefið. Þegar notuð er flutningsbirgðageymsla skaltu bóka **Senda** fyrir magnið
    sem fer frá upprunageymslu og síðar **Móttaka** fyrir magnið sem kemur í ákvörðunargeymslu.
    Athugaðu **Magn til sendingar** og **Magn til móttöku** þegar aðeins hluti er fluttur.
@@ -62,6 +72,11 @@ Athugaðu birgðageymslur og vöruhúsakröfur áður en þú notar hana til að
    fyrir **Frátekt**.
 2. Yfirfarðu fyrirliggjandi frátektarfærslur og framboðið sem þær vísa í. Athugaðu vöru, afbrigði,
    birgðageymslu, dagsetningar og magn í sömu mælieiningu.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu mér frátektir fyrir GUIDE-474-BOX í G474-EAST og hvaða framboð mætir sölupöntuninni minni.“
+   :::
+
 3. Ef taka þarf frá skaltu velja framboðið eða **Taka frá sjálfvirkt** þar sem það er í boði.
    Staðfestu frátekið magn á skjalalínunni og í **Frátektarfærslum**.
 4. Notaðu **Pöntunarrakning** til að sjá hvaða framboð mætir eftirspurninni. Framboð og pöntunarrakning
@@ -69,6 +84,10 @@ Athugaðu birgðageymslur og vöruhúsakröfur áður en þú notar hana til að
 5. Athugaðu framboð vöru eftir tímabilum og umbeðinn afhendingardag áður en viðskiptavini er lofað
    magni. Skoðaðu væntar móttökur ásamt núverandi birgðum. Notaðu **Afhendingarloforð** þar sem það
    er í boði til að meta dagsetningu út frá tiltæku eða mögulegu framboði.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Athugaðu hvort hægt sé að lofa fimm GUIDE-474-BOX úr G474-EAST næsta föstudag, að teknu tilliti til væntra móttaka.“
+   :::
 
 Ef ekki er hægt að taka frá skaltu athuga birgðageymslu og afbrigði, eldri frátektir og
 framboðsdagsetningar. Ekki afturkalla frátekt fyrir aðra eftirspurn án þess að kanna áhrifin á þá pöntun.
@@ -82,26 +101,24 @@ framboðsdagsetningar. Ekki afturkalla frátekt fyrir aðra eftirspurn án þess
 | Skila vörum til birgja | Stofnaðu **Innkaupaskilapöntun** fyrir birginn. Notaðu stöðluðu aðgerðina til að sækja bókaðar skjalalínur til bakfærslu og veldu upphaflega móttöku eða reikning og skilamagn. Athugaðu bakfærslu kostnaðar, vörurakningu og **Magn til sendingar**. Yfirfarðu skilasendingu og kredit eftir bókun. |
 | Taka við skilum frá viðskiptavini | Stofnaðu **Söluskilapöntun** fyrir viðskiptavininn. Sæktu bókaðar skjalalínur til bakfærslu og athugaðu upphaflega sendingu eða reikning, skilaástæðu, móttökubirgðageymslu, magn, verð og rakningu. Yfirfarðu **Magn til móttöku** áður en þú bókar og athugaðu síðan bókaða skilamóttöku og kredit. |
 
+:::tip[Dæmi um fyrirmæli]
+„Undirbúðu innkaupaskil fyrir tvö GUIDE-474-BOX úr móttökunni sem ég vel. Sýndu mér upprunalegu móttökuna og skilamagnið áður en bókað er.“
+:::
+
 Skilapöntun heldur utan um vöruflutning en kreditreikningur um fjárhagslega leiðréttingu.
 Veldu skjal og bókunarvalkosti eftir því hvort vörur eru á ferð, hvort hreyfingin hafi þegar verið
 skráð og hvort veita eigi kredit. Tengdu við upphaflegar bókaðar færslur þegar kostnaður er bakfærður.
 Söluskil eru staðlað verk í Business Central. Birgðarofarnir bæta ekki við sérstöku sviði fyrir söluskil.
 
+:::tip[Dæmi um fyrirmæli]
+„Sýndu mér línurnar á söluskilunum GUIDE-474-RETURN og hvað á eftir að móttaka og kreditfæra.“
+:::
+
 ![Söluskilapöntun áður en hún er móttekin](/img/guides/is-is/inventory-stock-counts-and-moves-sales-return-order.png)
 
-## Dæmi um fyrirmæli {#example-prompts}
+## Breytingar á frátektum
 
-Skiptu út dæmigerðum tilvísunum fyrir þín eigin gögn. Yfirfarðu skjal sem aðstoðarmaðurinn undirbýr
-áður en þú biður hann um að ljúka því eða bóka.
-
-- „Undirbúðu birgðatalningu fyrir DEMO-BOX í DEMO-EAST og sýndu mér vænt magn. Ekki bóka hana.“
-- „Sýndu mér vörur og magn á flutningnum DEMO-TRANSFER og útskýrðu hvað á eftir að senda og móttaka.“
-- „Sýndu mér frátektir fyrir DEMO-BOX í DEMO-EAST og hvaða framboð mætir sölupöntuninni minni.“
-- „Athugaðu hvort hægt sé að lofa fimm DEMO-BOX úr DEMO-EAST næsta föstudag, að teknu tilliti til
-  væntra móttaka.“
-- „Undirbúðu innkaupaskil fyrir tvö DEMO-BOX úr móttökunni sem ég vel. Sýndu mér upprunalegu
-  móttökuna og skilamagnið áður en bókað er.“
-- „Sýndu mér línurnar á söluskilunum DEMO-RETURN og hvað á eftir að móttaka og kreditfæra.“
+Frátektaraðgerðir viðhalda frátektum, en ekki venjulegar breytingar á frátektarfærslum. Notaðu viðeigandi frátektar- eða afturköllunarferli og yfirfarðu síðan bæði eftirspurnina og birgðirnar sem teknar eru frá. Ekki yfirskrifa frátektarfærslu til að breyta magni eða rakningartengingu.
 
 ## Næstu skref
 

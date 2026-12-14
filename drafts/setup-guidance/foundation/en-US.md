@@ -3,7 +3,7 @@
 **CONFIRMED — Gunnar approved this text on 5 December 2026. Publication follows docs approval and merge; see the [confirmation record](README.md#confirmation-record).**
 
 Proposed additions to [Bifrost Setup help](../../../help/foundation/bifrost-setup.md).
-This draft covers Foundation's standard Business Central online connection. For an on-premises installation, ask your consultant; the existing [consent guide](../../../docs/setup/company/consent.md#on-premises) describes the separate path.
+This draft covers Foundation's standard Business Central connection, following the existing [consent guide](../../../docs/setup/company/consent.md).
 
 ## What you need — CONFIRMED (H1)
 

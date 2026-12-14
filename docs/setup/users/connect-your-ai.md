@@ -23,6 +23,8 @@ Business Central.
 
 ## Claude
 
+Your first business request may require approval in Business Central. If it does, follow [Approve your assistant's session](/foundation/session-approval/); this is a separate step from signing in and allowing tools.
+
 In Claude, the connector is called **Bifröst Origo**. The steps are the same on the web and in
 [Claude Desktop](https://claude.ai/download). Claude's own help describes them in
 [Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp).
@@ -67,6 +69,8 @@ In Claude, the connector is called **Bifröst Origo**. The steps are the same on
 </details>
 
 ## Microsoft 365 Copilot {#microsoft-copilot}
+
+Your first business request may require approval in Business Central. If it does, follow [Approve your assistant's session](/foundation/session-approval/); this is a separate step from signing in and allowing tools.
 
 Bifröst is an agent in Microsoft 365 Copilot, in a pilot: ask Origo whether it is available for your organisation. An administrator publishes it once for the organisation; after that, each user adds it and signs in as
 themselves.
@@ -166,6 +170,8 @@ see [Other assistants](#other-assistants). Whether it can depends on your plan a
 your administrator.
 
 ## Other assistants
+
+Your first business request may require approval in Business Central. If it does, follow [Approve your assistant's session](/foundation/session-approval/); this is a separate step from signing in and allowing tools.
 
 The steps follow the same pattern as for Claude: add the connector, sign in, turn it on, approve
 its tools, ask.
