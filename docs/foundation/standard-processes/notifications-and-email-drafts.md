@@ -37,9 +37,17 @@ For general access requirements, see [Permissions](/documentation/end-customers/
 ## Read an approval notification
 
 1. Open **Bifrost Notes** from the Bifröst notification entry point in Business Central. The list shows notifications addressed to you, newest first.
+
+   :::tip[Example prompt]
+   “Show my unread approval notifications.”
+   :::
 2. Select the approval notification and open **Bifrost Note Card** to read its subject, sender and body.
 3. Choose **Show Related Record** on the list or card to open the linked document. Review its current status and approval details before acting.
 4. Choose **Mark as Read** when you have dealt with the notification, or **Mark as Unread** to flag it for later.
+
+   :::tip[Example prompt]
+   “Mark the approval notification for this sales order as read.”
+   :::
 
 ![Bifrost Notes lists two synthetic approval notifications; test-user identifiers are masked.](/img/guides/en-us/notifications-and-email-drafts-notes.png)
 
@@ -50,6 +58,10 @@ Reading a notification, opening its card or marking it as read does not approve 
 ### Continue the conversation
 
 Ask your assistant to read the conversation or send a reply in the same thread. State which notification you mean and who should receive the reply. Access to a conversation depends on your participation and permissions.
+
+:::tip[Example prompt]
+“Reply in the same conversation: I will review the order today.”
+:::
 
 The Notes list and Note Card do not have a **Reply** action. A reply is a new Bifröst note; it does not send email or decide the approval request.
 
@@ -71,6 +83,10 @@ For each successfully delivered notification, Business Central records a sent no
 
 1. Have an administrator set up an email account in Business Central for the relevant email scenario. Check access to **Email Outbox** and permission to use the account.
 2. Ask your assistant to prepare a draft, specifying the recipients, subject, message and any attachments. Make clear that you want to review it before sending.
+
+   :::tip[Example prompt]
+   “Prepare an email to customer@example.invalid with subject ‘GUIDE-357: review order confirmation’ and text ‘Please review the order confirmation.’ Save it as a draft for me to review before sending.”
+   :::
 3. Open the returned draft link, or open **Email Outbox** and locate the draft by its subject.
 4. Open the draft. Review the sender account, **To**, **Cc**, **Bcc**, subject, body and attachments. Correct anything that should not be sent.
 5. Choose **Send email** in Business Central only when you are satisfied with the content and recipients. Otherwise, keep the message as a draft.
@@ -82,16 +98,6 @@ For each successfully delivered notification, Business Central records a sent no
 Preparing the draft saves it in the outbox; it does not send it. The email scenario determines which configured account the draft uses. If there is no suitable account, ask the administrator to correct the email setup.
 
 If preparation appears to fail or times out, check the outbox before asking for the same draft again. Repeating a request can create another draft.
-
-## Example prompts
-
-Use your own notification and document details. Before preparing an email, confirm the intended recipient and ask to review the draft.
-
-- “Show my unread approval notifications.”
-- “Mark the approval notification for this sales order as read.”
-- “Reply in the same conversation: I will review the order today.”
-- “Prepare an email to customer@example.invalid with subject ‘Docs Test: review order confirmation’ and text ‘Please review the order confirmation.’ Save it as a draft for me to review.”
-- **Prepare and review an email draft:** “Prepare an email to customer@example.invalid with subject “GUIDE-357: review order confirmation” and body “Please review the order confirmation.” Save it as a draft for me to review before sending.”
 
 ## Related guidance
 

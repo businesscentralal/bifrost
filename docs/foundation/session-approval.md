@@ -30,6 +30,11 @@ Help requests, Bifröst's own help and memory requests do not need approval. Bif
 ## Check whether this session is approved {#check-session}
 
 1. Ask your assistant whether this session is approved in the company you are using.
+
+   :::tip[Example prompt]
+   “Check whether this assistant session is approved in the Business Central company we are using.”
+   :::
+
 2. If it is waiting for approval, follow the steps below. Check the company before approving.
 
 The assistant checks approval again from time to time. An approval made in the browser can be picked up without reconnecting the assistant.
@@ -37,6 +42,11 @@ The assistant checks approval again from time to time. An approval made in the b
 ## Request approval and open the link {#request-approval}
 
 1. Ask your assistant to request approval for this session and give you the approval link.
+
+   :::tip[Example prompt]
+   “Request approval for this assistant session and give me the link to approve it in Business Central.”
+   :::
+
 2. Open the link in the Business Central Web Client. Use the same user and company as the assistant.
 3. On **Approve Session Source**, check **Session Source**. If **Caller** is shown, check that AI host too. Approve only a source you recognise and trust.
 4. Optionally enter a **Description** that explains why you trust it.
@@ -47,6 +57,11 @@ The assistant checks approval again from time to time. An approval made in the b
 ## Retry after approving {#retry-after-approving}
 
 1. Ask your assistant to check approval again and repeat the request that was stopped.
+
+   :::tip[Example prompt]
+   “I have approved this session in Business Central. Check approval again and repeat the request that was stopped.”
+   :::
+
 2. Check the result. Approval permits the session to proceed; it does not grant extra data access or permission to post documents.
 
 ## Who may approve a session? {#who-may-approve}
@@ -57,6 +72,10 @@ The assistant checks approval again from time to time. An approval made in the b
 | `BIFROST SrcApAdm ori` | Administrative session approval permission. |
 
 Each user approves their own sessions through the approval page: it shows the signed-in user's sources. An administrator can help with permissions and callers; the page does not offer a way to select another user's source. See [Permission sets and gates](/documentation/end-customers/permissions/) before assigning access.
+
+:::tip[Example prompt]
+“Can I approve my own assistant session in this company, or do I need an administrator to do it?”
+:::
 
 ## Allow a caller {#allow-caller}
 
@@ -81,6 +100,11 @@ This affects all sources approved under that caller, not just your session. Busi
 ## Explain why a request was stopped {#explain-stopped-request}
 
 1. Ask your assistant to explain why the request was stopped and what you need to do next.
+
+   :::tip[Example prompt]
+   “Explain why my last request was stopped and what I need to do next. If it needs session approval, give me the approval link.”
+   :::
+
 2. Use the message and the table below to choose the next step.
 
 | Symptom | What to do |
@@ -93,10 +117,3 @@ This affects all sources approved under that caller, not just your session. Busi
 | An Automatic user is asked to approve, or an earlier approval no longer gives setup access. | Check whether Setup Mode is active. Approve the source during the current window for setup work. |
 | The Caller field is missing. | The source may have no recorded caller. Check Session Source; do not assume which AI host was recorded. |
 | Help works but a business request is stopped. | Help does not require session approval. Check approval for the business request. |
-
-## Example prompts {#example-prompts}
-
-- **Check whether this session is approved:** “Check whether this assistant session is approved in the Business Central company we are using.”
-- **Request approval and open the link:** “Request approval for this assistant session and give me the link to approve it in Business Central.”
-- **Retry after approving:** “I have approved this session in Business Central. Check approval again and repeat the request that was stopped.”
-- **Explain why a request was stopped:** “Explain why my last request was stopped and what I need to do next. If it needs session approval, give me the approval link.”
