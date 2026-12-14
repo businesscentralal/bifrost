@@ -11,6 +11,10 @@ description: "Emissions, sustainability accounts, scorecards and sustainability 
 
 Bifröst Sustainability lets finance and sustainability teams use Microsoft's Sustainability app in Business Central from an assistant or integration: read emissions and account balances, maintain accounts, categories and goals, and prepare, check, preview and post sustainability journals. It uses the standard Sustainability logic of Business Central, so the results appear on the standard Sustainability pages.
 
+:::tip[Example prompt]
+“Show the balance and net change for sustainability account GUIDE475 for December 2026.”
+:::
+
 An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start with [How Bifröst works](/documentation/how-it-works/).
 
 ## What you can do
