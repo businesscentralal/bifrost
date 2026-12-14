@@ -30,6 +30,11 @@ Hjálparbeiðnir, eigin hjálp Bifröst og minnisbeiðnir þurfa ekki samþykki.
 ## Athugaðu hvort setan sé samþykkt {#check-session}
 
 1. Biddu aðstoðarmanninn að athuga hvort þessi seta sé samþykkt í fyrirtækinu sem þú ert að nota.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Athugaðu hvort þessi seta aðstoðarmannsins sé samþykkt í Business Central fyrirtækinu sem við erum að nota.“
+   :::
+
 2. Ef hún bíður samþykkis fylgirðu skrefunum hér að neðan. Athugaðu fyrirtækið áður en þú samþykkir.
 
 Aðstoðarmaðurinn athugar samþykki aftur öðru hverju. Samþykki sem þú veitir í vafranum getur því skilað sér án þess að tengja aðstoðarmanninn aftur.
@@ -37,6 +42,11 @@ Aðstoðarmaðurinn athugar samþykki aftur öðru hverju. Samþykki sem þú ve
 ## Biddu um samþykki og opnaðu tengilinn {#request-approval}
 
 1. Biddu aðstoðarmanninn að óska eftir samþykki fyrir þessa setu og gefa þér samþykkistengilinn.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Óskaðu eftir samþykki fyrir þessa setu aðstoðarmannsins og gefðu mér tengil til að samþykkja hana í Business Central.“
+   :::
+
 2. Opnaðu tengilinn í vefbiðlara Business Central. Notaðu sama notanda og fyrirtæki og aðstoðarmaðurinn.
 3. Á síðunni **Samþykkja uppruna setu** skaltu athuga **Uppruni setu**. Ef **Kallari** birtist skaltu einnig athuga það gervigreindarforrit. Samþykktu aðeins uppruna sem þú þekkir og treystir.
 4. Þú getur bætt við **Lýsingu** sem skýrir hvers vegna þú treystir honum.
@@ -47,6 +57,11 @@ Aðstoðarmaðurinn athugar samþykki aftur öðru hverju. Samþykki sem þú ve
 ## Reyndu aftur eftir samþykki {#retry-after-approving}
 
 1. Biddu aðstoðarmanninn að athuga samþykki aftur og endurtaka beiðnina sem var stöðvuð.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Ég hef samþykkt þessa setu í Business Central. Athugaðu samþykkið aftur og endurtaktu beiðnina sem var stöðvuð.“
+   :::
+
 2. Athugaðu niðurstöðuna. Samþykkið leyfir setunni að halda áfram; það veitir ekki aukinn gagnaaðgang eða heimild til að bóka skjöl.
 
 ## Hver má samþykkja setu? {#who-may-approve}
@@ -57,6 +72,10 @@ Aðstoðarmaðurinn athugar samþykki aftur öðru hverju. Samþykki sem þú ve
 | `BIFROST SrcApAdm ori` | Stjórnunarheimild fyrir samþykki setu. |
 
 Hver notandi samþykkir sínar eigin setur á samþykkissíðunni: hún sýnir uppruna innskráða notandans. Stjórnandi getur aðstoðað með heimildir og kallara; síðan býður ekki upp á að velja uppruna annars notanda. Sjá [Heimildasöfn og hlið](/documentation/end-customers/permissions/) áður en aðgangi er úthlutað.
+
+:::tip[Dæmi um fyrirmæli]
+„Má ég samþykkja mína eigin setu aðstoðarmannsins í þessu fyrirtæki, eða þarf stjórnandi að gera það?“
+:::
 
 ## Leyfðu kallara {#allow-caller}
 
@@ -81,6 +100,11 @@ Meðan fyrirtækið er í **Uppsetningarham** þarf hver ný seta handvirkt sam�
 ## Fáðu skýringu á stöðvaðri beiðni {#explain-stopped-request}
 
 1. Biddu aðstoðarmanninn að útskýra hvers vegna beiðnin var stöðvuð og hvað þú þarft að gera næst.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Útskýrðu hvers vegna síðasta beiðnin mín var stöðvuð og hvað ég þarf að gera næst. Ef hún þarf samþykki setu skaltu gefa mér samþykkistengilinn.“
+   :::
+
 2. Notaðu skilaboðin og töfluna hér að neðan til að velja næsta skref.
 
 | Einkenni | Hvað á að gera |
@@ -93,10 +117,3 @@ Meðan fyrirtækið er í **Uppsetningarham** þarf hver ný seta handvirkt sam�
 | Notandi með sjálfvirkt samþykki er beðinn um samþykki eða eldra samþykki veitir ekki lengur uppsetningaraðgang. | Athugaðu hvort uppsetningarhamur sé virkur. Samþykktu upprunann á núverandi tímabili fyrir uppsetningarvinnu. |
 | Reiturinn Kallari birtist ekki. | Uppruninn gæti verið án skráðs kallara. Athugaðu Uppruni setu; ekki álykta hvaða gervigreindarforrit var skráð. |
 | Hjálp virkar en viðskiptabeiðni er stöðvuð. | Hjálp krefst ekki samþykkis setu. Athugaðu samþykki fyrir viðskiptabeiðnina. |
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-- **Athugaðu hvort setan sé samþykkt:** „Athugaðu hvort þessi seta aðstoðarmannsins sé samþykkt í Business Central fyrirtækinu sem við erum að nota.“
-- **Biddu um samþykki og opnaðu tengilinn:** „Óskaðu eftir samþykki fyrir þessa setu aðstoðarmannsins og gefðu mér tengil til að samþykkja hana í Business Central.“
-- **Reyndu aftur eftir samþykki:** „Ég hef samþykkt þessa setu í Business Central. Athugaðu samþykkið aftur og endurtaktu beiðnina sem var stöðvuð.“
-- **Fáðu skýringu á stöðvaðri beiðni:** „Útskýrðu hvers vegna síðasta beiðnin mín var stöðvuð og hvað ég þarf að gera næst. Ef hún þarf samþykki setu skaltu gefa mér samþykkistengilinn.“

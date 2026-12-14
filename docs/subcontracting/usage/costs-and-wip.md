@@ -18,6 +18,11 @@ Use this when the subcontractor's price has changed and you do not want to refre
 
 1. Open the released, firm planned or planned production order and note the costs on the subcontracting operations of its routing.
 2. Re-apply the subcontractor price list to that order. Say how many subcontracting operations you expect to change.
+
+   :::tip[Example prompt]
+   “Re-apply the subcontractor prices to the sample released production order. I expect one subcontracting operation; show its costs afterwards.”
+   :::
+
 3. Open the routing again and check the costs.
 
 If the number of subcontracting operations is not the number you named, nothing changes. An operation with no usable price keeps the cost it already has. Every operation is updated together: if pricing fails on one, none of them change. A finished production order is refused. Running the step again when the prices, the quantities, the exchange rates and the work date are unchanged leaves the costs as they are.
@@ -35,6 +40,11 @@ Use this when the quantity Business Central holds as WIP at the subcontractor is
 
 1. Open the subcontracting WIP entries for the production order and note the current quantity.
 2. Set the quantity you want for the order, or for one operation.
+
+   :::tip[Example prompt]
+   “Set the subcontracting work in progress on the sample released production order to four units. Apply this only to its single subcontracting operation.”
+   :::
+
 3. Business Central adds one adjustment entry for the difference. It does not change the entries already there. If the quantity is already the one you named, nothing is written.
 
 The new quantity cannot be negative, and it cannot be higher than the production order line quantity. The request has to match exactly one WIP quantity. If several quantities match, narrow it to one operation, one location or the in-transit quantity, and try again. Nothing is written until it matches one.
@@ -50,16 +60,15 @@ Use this when a finished production order still has subcontracting WIP that shou
 
 1. Open the finished production order. It must have posted output: Business Central refuses to reopen an order that was finished without output.
 2. Change its status back to Released. Business Central reopens the subcontracting WIP entries as part of that status change. No ledger entries are posted.
+
+   :::tip[Example prompt]
+   “Reopen the subcontracting work in progress on the sample finished production order and check that the order is released again.”
+   :::
+
 3. Check the order status and the WIP entries.
 
 The status change moves the production order and the records Business Central moves with it. It is not a repair of the WIP entries alone. An order that has no WIP can still be changed back to Released. When an assistant does this, it does not open the released production order page afterwards.
 
 Doing it again finds no finished order and changes nothing. Reopening the same order from Bifröst Manufacturing also reopens this WIP.
-
-## Example prompts
-
-- Re-apply the subcontractor prices to the sample released production order. I expect one subcontracting operation; show its costs afterwards.
-- Set the subcontracting work in progress on the sample released production order to four units. Apply this only to its single subcontracting operation.
-- Reopen the subcontracting work in progress on the sample finished production order and check that the order is released again.
 
 Next: the [overview](/subcontracting/) sums up what each change writes, and [plan, order and dispatch](./plan-and-order.md) is the path that creates the purchase order.

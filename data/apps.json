@@ -149,7 +149,75 @@
             "is": "Viðhengi móttekinna skjala: {count}"
           }
         }
-      ]
+      ],
+      "whatYouNeed": [
+        {
+          "value": {
+            "en": "A file account for the selected connector, and provider access details",
+            "is": "Skráareikningur fyrir valinn tengil og aðgangsupplýsingar veitunnar"
+          },
+          "whose": {
+            "en": "The customer’s company account and storage",
+            "is": "Fyrirtækisreikningur og geymsla viðskiptavinarins"
+          },
+          "whoAtCustomer": {
+            "en": "Administrator prepares the connector and enters the account details",
+            "is": "Kerfisstjóri undirbýr tengilinn og skráir reikningsupplýsingar"
+          },
+          "askFor": {
+            "en": "Use Storage Setup Wizard, or review existing accounts with Storage Setup. The connector’s pages determine required credentials. The published guides name Azure Blob, Azure File Share and SharePoint; ask your consultant which fits.",
+            "is": "Notið Leiðsagnarforrit geymsluuppsetningar eða skoðið reikninga með Uppsetning geymslu. Síður tengilsins ráða hvaða auðkenni þarf. Birtu leiðbeiningarnar nefna Azure Blob, Azure File Share og SharePoint; spurðu ráðgjafann þinn hvað hentar."
+          }
+        },
+        {
+          "value": {
+            "en": "Provider permissions and intended company folder",
+            "is": "Heimildir hjá veitu og fyrirhuguð fyrirtækismappa"
+          },
+          "whose": {
+            "en": "The customer’s selected account and storage",
+            "is": "Valinn reikningur og geymsla viðskiptavinarins"
+          },
+          "whoAtCustomer": {
+            "en": "Administrator, with the people responsible for the files",
+            "is": "Kerfisstjóri, með þeim sem bera ábyrgð á skránum"
+          },
+          "askFor": {
+            "en": "Agree who may read, replace or remove files and set rights on the file account and at the provider. Base Path is a path prefix, not an access boundary.",
+            "is": "Ákveðið hver má lesa, skipta út eða fjarlægja skrár og stillið réttindi á skráareikningi og hjá veitu. Grunnslóð er forskeyti slóðar, ekki aðgangsmörk."
+          }
+        },
+        {
+          "value": {
+            "en": "Connector, File Account Name and optional Base Path",
+            "is": "Tengill, Heiti skráareiknings og valfrjáls Grunnslóð"
+          },
+          "whose": {
+            "en": "The company’s registered file account and chosen folder",
+            "is": "Skráður reikningur fyrirtækisins og valin mappa"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri"
+          },
+          "askFor": {
+            "en": "Choose Connector, then Select File Account on the connection card. Set Base Path if needed, enable the connection and Test Connection. If the connector changes, select the account again.",
+            "is": "Veljið Tengill og svo Velja skráareikning á tengispjaldinu. Stillið Grunnslóð ef þarf, virkjið tenginguna og prófið hana. Ef tengli er breytt þarf að velja reikning aftur."
+          }
+        }
+      ],
+      "tryFirst": "Review the selected file account, connection status and base path before using files.",
+      "examples": {
+        "everyday": "Find the files already in a storage connection.",
+        "advanced": "Use a storage connection for document attachments and data exchange."
+      },
+      "scenario": "Connect Business Central file accounts to assistants and routines for stored attachments, imports and exports.",
+      "tryFirst_is": "Yfirfarðu valinn skráareikning, stöðu tengingar og grunnslóð áður en skrár eru notaðar.",
+      "examples_is": {
+        "everyday": "Finndu skrár sem eru þegar í geymslutengingu.",
+        "advanced": "Notaðu geymslutengingu fyrir viðhengi skjala og gagnaskipti."
+      },
+      "scenario_is": "Tengdu skráareikninga Business Central við aðstoðarmenn og ferli fyrir geymd viðhengi, innflutning og útflutning."
     },
     {
       "appId": "7da3f512-5c19-47cd-bbe4-4c2bc713f1db",
@@ -194,7 +262,57 @@
           },
           "minCount": 1
         }
-      ]
+      ],
+      "whatYouNeed": [
+        {
+          "value": {
+            "en": "Telegram Bot Token, from Telegram’s @BotFather",
+            "is": "Telegram-vélmennislykill frá @BotFather hjá Telegram"
+          },
+          "whose": {
+            "en": "The bot used for the customer company’s Telegram notifications",
+            "is": "Vélmennið sem er notað fyrir Telegram-tilkynningar fyrirtækisins"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator with BIFROST OrchSet ori",
+            "is": "Kerfisstjóri með BIFROST OrchSet ori"
+          },
+          "askFor": {
+            "en": "Obtain the bot token from @BotFather and enter it with Set Telegram Bot Token on Bifrost Orchestrator Setup. The page shows Set or Not set, never the value.",
+            "is": "Fáið vélmennislykilinn frá @BotFather og skráið hann með Skrá Telegram-vélmennislykil á Uppsetning Bifröst stjórnanda. Síðan sýnir Skráð eða Ekki skráð, aldrei gildið."
+          }
+        },
+        {
+          "value": {
+            "en": "Telegram Chat ID for each intended recipient",
+            "is": "Telegram-spjallauðkenni fyrir hvern fyrirhugaðan viðtakanda"
+          },
+          "whose": {
+            "en": "The intended notification recipient",
+            "is": "Fyrirhugaður viðtakandi tilkynninga"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator sets each person’s Bifröst user setup; verify the recipient",
+            "is": "Kerfisstjóri skráir í Bifröst-notandauppsetningu hvers einstaklings; staðfestið viðtakandann"
+          },
+          "askFor": {
+            "en": "Enter Telegram Chat ID in the User Setup Editor. On each supervised entry choose Notification Type Telegram and verify Notification Recipient; a blank recipient can default to your own chat ID.",
+            "is": "Skráið Telegram-spjallauðkenni í Ritli notandauppsetningar. Á hverri færslu undir eftirliti veljið Telegram í Gerð tilkynningar og yfirfarið Viðtakandi tilkynningar; auður viðtakandi getur orðið þitt eigið spjallauðkenni."
+          }
+        }
+      ],
+      "tryFirst": "Check whether the Telegram bot is set up before enabling a job’s notifications.",
+      "examples": {
+        "everyday": "Receive a Telegram notification when a supervised job fails or restarts.",
+        "advanced": "Check each supervised entry’s Telegram recipient before enabling notifications."
+      },
+      "scenario": "Add Telegram notifications to supervised Business Central jobs using the company bot and each recipient’s chat ID.",
+      "tryFirst_is": "Athugaðu hvort Telegram-vélmennið sé sett upp áður en tilkynningar verks eru virkjaðar.",
+      "examples_is": {
+        "everyday": "Fáðu Telegram-tilkynningu þegar verk undir eftirliti bilar eða er endurræst.",
+        "advanced": "Yfirfarðu Telegram-viðtakanda hverrar færslu undir eftirliti áður en tilkynningar eru virkjaðar."
+      },
+      "scenario_is": "Bættu Telegram-tilkynningum við verk í Business Central með vélmenni fyrirtækisins og spjallauðkenni hvers viðtakanda."
     },
     {
       "appId": "02701c94-c962-4825-92c7-ef9f70311a2b",
@@ -425,7 +543,147 @@
             "is": "Lánardrottnar á Íslandi: {count}"
           }
         }
-      ]
+      ],
+      "whatYouNeed": [
+        {
+          "value": {
+            "en": "Umsjá Licence",
+            "is": "Leyfisnúmer Umsjár"
+          },
+          "whose": {
+            "en": "The customer's Umsjá license. Umsjá delivers the national registry (Þjóðskrá).",
+            "is": "Umsjárleyfi viðskiptavinarins. Umsjá afhendir þjóðskrá (Þjóðskrá Íslands)."
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri Business Central"
+          },
+          "askFor": {
+            "en": "The license number entered in Licence. Ask for the number, not for someone else's credentials.",
+            "is": "Leyfisnúmerið sem er skráð í Leyfisnúmer. Biddu um númerið, ekki um innskráningu annars aðila."
+          }
+        },
+        {
+          "value": {
+            "en": "Umsjá user name and password",
+            "is": "Notandanafn og lykilorð Umsjár"
+          },
+          "whose": {
+            "en": "The customer's Umsjá sign-in",
+            "is": "Innskráning viðskiptavinarins hjá Umsjá"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri Business Central"
+          },
+          "askFor": {
+            "en": "Enter them with Set User Name and Set Password on Bifrost Iceland Setup. Do not ask for them to be sent by email or chat.",
+            "is": "Skráðu þau með Skrá notandanafn og Skrá lykilorð á Uppsetningu Bifröst Ísland. Ekki biðja um að þau séu send í tölvupósti eða spjalli."
+          }
+        },
+        {
+          "value": {
+            "en": "Síminn magnSMS user name, password and Síminn Default Sender ID",
+            "is": "Notandanafn og lykilorð Símans magnSMS og Sjálfgefið sendandanúmer Símans"
+          },
+          "whose": {
+            "en": "The customer's Síminn magnSMS account. Síminn is the SMS gateway of this version.",
+            "is": "magnSMS-reikningur viðskiptavinarins hjá Símanum. Síminn er SMS-gátt þessarar útgáfu."
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri Business Central"
+          },
+          "askFor": {
+            "en": "The magnSMS user name and password, entered with Set Síminn User Name and Set Síminn Password, and the sender shown when a message names none (up to 11 characters).",
+            "is": "Notandanafn og lykilorð magnSMS, skráð með Skrá notandanafn Símans og Skrá lykilorð Símans, og sendandinn sem birtist þegar skilaboð nefna engan (að hámarki 11 stafir)."
+          }
+        },
+        {
+          "value": {
+            "en": "Skatturinn VAT Password (virðisaukaskattur)",
+            "is": "VSK lykilorð Skattsins (virðisaukaskattur)"
+          },
+          "whose": {
+            "en": "Skatturinn (the Directorate of Internal Revenue, RSK). Test and Live each have their own passwords.",
+            "is": "Skatturinn (Ríkisskattstjóri, RSK). Prófun og Raun hafa hvort sitt lykilorð."
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri Business Central"
+          },
+          "askFor": {
+            "en": "The VAT Password for the environment chosen in Skatturinn Client Type, entered with Set VAT Password.",
+            "is": "VSK lykilorð fyrir umhverfið sem valið er í Tegund biðlara Skattsins, skráð með Skrá VSK lykilorð."
+          }
+        },
+        {
+          "value": {
+            "en": "Skatturinn Payroll Password (staðgreiðsla)",
+            "is": "Staðgreiðslu lykilorð Skattsins (staðgreiðsla)"
+          },
+          "whose": {
+            "en": "Skatturinn (the Directorate of Internal Revenue, RSK). Test and Live each have their own passwords.",
+            "is": "Skatturinn (Ríkisskattstjóri, RSK). Prófun og Raun hafa hvort sitt lykilorð."
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri Business Central"
+          },
+          "askFor": {
+            "en": "The Payroll Password for the environment chosen in Skatturinn Client Type, entered with Set Payroll Password.",
+            "is": "Staðgreiðslu lykilorð fyrir umhverfið sem valið er í Tegund biðlara Skattsins, skráð með Skrá staðgreiðslu lykilorð."
+          }
+        },
+        {
+          "value": {
+            "en": "Skatturinn Capital Income Tax Password (fjármagnstekjuskattur)",
+            "is": "Lykilorð fjármagnstekjuskatts hjá Skattinum (fjármagnstekjuskattur)"
+          },
+          "whose": {
+            "en": "Skatturinn (the Directorate of Internal Revenue, RSK). Test and Live each have their own passwords.",
+            "is": "Skatturinn (Ríkisskattstjóri, RSK). Prófun og Raun hafa hvort sitt lykilorð."
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri Business Central"
+          },
+          "askFor": {
+            "en": "The Capital Income Tax Password for the environment chosen in Skatturinn Client Type, entered with Set Capital Income Tax Password.",
+            "is": "Lykilorð fjármagnstekjuskatts fyrir umhverfið sem valið er í Tegund biðlara Skattsins, skráð með Skrá lykilorð fjármagnstekjuskatts."
+          }
+        },
+        {
+          "value": {
+            "en": "Skilagrein collector web service password",
+            "is": "Lykilorð vefþjónustu innheimtuaðila í Skilagrein"
+          },
+          "whose": {
+            "en": "Each Skilagrein collector the company sends to",
+            "is": "Hver innheimtuaðili sem fyrirtækið sendir til"
+          },
+          "whoAtCustomer": {
+            "en": "Accountant or administrator",
+            "is": "Bókari eða kerfisstjóri"
+          },
+          "askFor": {
+            "en": "One password per collector, entered with Set Web Service Password on Skilagrein Collectors.",
+            "is": "Eitt lykilorð á hvern innheimtuaðila, skráð með Skrá lykilorð vefþjónustu á Innheimtuaðilum."
+          }
+        }
+      ],
+      "tryFirst": "Start with Skatturinn Test and check a return before you switch to Live.",
+      "examples": {
+        "everyday": "Look a company up in the national registry by its kennitala.",
+        "advanced": "Fetch the payroll withholding periods and their status before you submit."
+      },
+      "scenario": "Use the Icelandic services you already deal with from Business Central: the registry, tax returns, rates, Skilagrein and SMS.",
+      "tryFirst_is": "Byrjaðu á prófunarumhverfi Skattsins og athugaðu skil áður en þú ferð í Raun.",
+      "examples_is": {
+        "everyday": "Flettu fyrirtæki upp í þjóðskrá eftir kennitölu.",
+        "advanced": "Sæktu tímabil staðgreiðslu og stöðu þeirra áður en þú sendir skil."
+      },
+      "scenario_is": "Notaðu íslensku þjónustuna sem þú átt þegar í samskiptum við úr Business Central: þjóðskrá, skattframtöl, gengi, Skilagrein og SMS."
     },
     {
       "appId": "54d53040-b92f-4745-8980-89573b6b0463",

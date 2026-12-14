@@ -25,21 +25,27 @@ Leiðsögnin stofnar ekki birgðageymslur eða hólf. Umsjónarmaður vöruhúss
 
 1. Opnaðu **Birgðageymslur** (**Locations**) og spjald birgðageymslunnar.
 2. Undir **Vöruhús** (**Warehouse**) skaltu athuga **Krefjast móttöku** (**Require Receive**) og **Krefjast afhendingar** (**Require Shipment**) ef nota á vöruhúsamóttökur og vöruhúsaafhendingar.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu mér stillingar birgðageymslu G474-WH fyrir móttöku, frágang, tínslu og afhendingu.“
+   :::
+
 3. Athugaðu **Krefjast frágangs** (**Require Put-away**) og **Krefjast tínslu** (**Require Pick**) ef ganga þarf frá vörum og tína þær áður en þær eru afhentar. **Beinn frágangur og tínsla** (**Directed Put-away and Pick**) er fyrir ítarlegri vöruhúsavinnslu og krefst samsvarandi hólfauppsetningar.
 4. Ef hólf eru áskilin skaltu setja upp móttökuhólf, geymsluhólf og afhendingarhólf eftir þörfum. Millilöndun krefst einnig viðeigandi stillinga birgðageymslu, hólfa og vara.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Stofnaðu tómt hólf G474-A í birgðageymslu G474-WH með lýsingunni Æfingahilla.“
+   :::
+
 5. Settu upp **Starfsmenn vöruhúss** (**Warehouse Employees**) fyrir þá sem vinna í birgðageymslunni. Athugaðu mælieiningar vara, bókunaruppsetningu upprunaskjala og númeraraðir áður en hafist er handa.
 
 ![Vöruhúsastillingar á spjaldi tilbúinnar birgðageymslu](/img/guides/is-is/warehouse-warehouse-setup-location.png)
 
+:::tip[Dæmi um fyrirmæli]
+„Skoðaðu stillingar birgðageymslu G474-WH og útskýrðu hvaða skjöl við þurfum frá móttöku vara þar til þær eru afhentar.“
+:::
+
 Notaðu útgefna innkaupapöntun fyrir móttöku og útgefna sölupöntun fyrir afhendingu. Næstu leiðbeiningar miðast við birgðageymslu sem krefst móttöku, frágangs, tínslu og afhendingar. Einfaldari uppsetning notar annað skjalaferli.
-
-## Dæmi um fyrirspurnir {#example-prompts}
-
-Biddu aðstoðarmanninn þinn með eigin orðum. Skiptu út númerum birgðageymslu og skjala í dæmunum fyrir þín eigin. Athugaðu rétta færslu áður en þú biður um breytingu. Hólfadæmið gerir ráð fyrir birgðageymslu án stýrðs frágangs og tínslu þar sem hólf A-01 er ekki enn til.
-
-- “Sýndu mér stillingar birgðageymslu BIFT150 fyrir móttöku, frágang, tínslu og afhendingu.”
-- “Stofnaðu tómt hólf A-01 í birgðageymslu BIFT150 með lýsingunni Æfingahilla.”
-- “Skoðaðu stillingar birgðageymslu BIFT150 og útskýrðu hvaða skjöl við þurfum frá móttöku vara þar til þær eru afhentar.”
 
 ## Næsta skref
 

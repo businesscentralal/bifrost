@@ -7,11 +7,8 @@ const read = (p) => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
 test('confirmed-packet validation rejects missing confirmation and pending markers', () => {
   for (const locale of ['en-US', 'is-IS']) {
     const packet = read(`drafts/setup-guidance/language-models/${locale}.md`);
-    assert.ok(packetErrors(packet.replace('**CONFIRMED —', '**Status —'), locale, 'CONFIRMED').includes('missing CONFIRMED marker'));
-    for (const marker of ['UNCONFIRMED', 'draft', 'drög']) {
-      assert.ok(packetErrors(packet + '\n' + marker, locale, 'CONFIRMED').includes('confirmed packet contains pending markers'));
-    }
-    assert.ok(packetErrors(packet.replace('| CONFIRMED |', '| Pending |'), locale, 'CONFIRMED').includes('catalogue value is not CONFIRMED'));
+    assert.ok(packetErrors(packet.replaceAll('CONFIRMED', ''), locale, {confirmed: true}).includes('missing confirmation or conflicting draft status'));
+    assert.ok(packetErrors(packet + '\nUNCONFIRMED', locale, {confirmed: true}).includes('missing confirmation or conflicting draft status'));
     assert.ok(packetErrors(packet, locale).includes('missing UNCONFIRMED marker'), 'draft checks remain the default for other packets');
   }
 });
@@ -23,21 +20,26 @@ test('confirmed-packet validation retains required sections, prompts, secrets ru
   ]) {
     const packet = read(`drafts/setup-guidance/language-models/${locale}.md`);
     for (const phrase of [heading, secrets]) {
-      assert.ok(packetErrors(packet.replaceAll(phrase, ''), locale, 'CONFIRMED').includes('missing: ' + phrase));
+      assert.ok(packetErrors(packet.replaceAll(phrase, ''), locale, {confirmed: true}).includes('missing: ' + phrase));
     }
-    assert.ok(packetErrors(packet.replace(/^3\. .*$/m, ''), locale, 'CONFIRMED').includes('Try this count is 2, expected 3'));
+    assert.ok(packetErrors(packet.replace(/^3\. .*$/m, ''), locale, {confirmed: true}).includes('Try this count is 2, expected 3'));
     const tooLong = packet.replace(/(\| `tryFirst` \| CONFIRMED \| )[^|]+/, '$1' + 'A'.repeat(121) + ' ');
-    assert.ok(packetErrors(tooLong, locale, 'CONFIRMED').includes('tryFirst is 121 characters; limit is 120'));
-    assert.ok(packetErrors(packet.replace(/^\| `scenario`.*$/m, ''), locale, 'CONFIRMED').includes('missing catalogue value scenario'));
+    assert.ok(packetErrors(tooLong, locale, {confirmed: true}).includes('tryFirst is 121 characters; limit is 120'));
+    assert.ok(packetErrors(packet.replace(/^\| `scenario`.*$/m, ''), locale, {confirmed: true}).includes('missing catalogue value scenario'));
     const blank = packet.replace(/(\| `scenario` \| CONFIRMED \| )[^|]+/, '$1 ');
-    assert.ok(packetErrors(blank, locale, 'CONFIRMED').includes('scenario is blank'));
+    assert.ok(packetErrors(blank, locale, {confirmed: true}).includes('scenario is blank'));
   }
 });
 
 test('confirmed language-models packet is complete in both locales and remains unpublished', () => {
   for (const locale of ['en-US', 'is-IS']) {
     const packet = read('drafts/setup-guidance/language-models/' + locale + '.md');
-    assert.deepEqual(packetErrors(packet, locale, 'CONFIRMED'), []);
+    assert.deepEqual(packetErrors(packet, locale, {confirmed: true}), []);
+    assert.doesNotMatch(packet, /\b(?:UNCONFIRMED|draft|drög)\b/i, 'pending status markers must be removed');
+    assert.ok(packet.includes('**CONFIRMED —'));
+    for (const line of packet.split('\n').filter(line => line.startsWith('| `'))) {
+      assert.ok(line.includes('| CONFIRMED |'), 'catalogue value must be confirmed');
+    }
     assert.ok(packet.includes('https://github.com/businesscentralal/bifrost/pull/488#issuecomment-7697066056'));
   }
   const app = JSON.parse(read('data/apps.json')).apps.find((app) => app.name === 'Bifrost Language Models');

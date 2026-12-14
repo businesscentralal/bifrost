@@ -34,6 +34,12 @@ Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu inngangi
 3. Fylgdu skrefum tengilsins til að gefa reikningnum heiti og stilla hann. Stjórnandi færir inn aðgangsupplýsingar veitandans; þær eiga ekki heima í samtali við aðstoðarmann.
 4. Ljúktu leiðsögninni. Veldu **Uppsetning geymslu** og staðfestu að skráði reikningurinn birtist.
 
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða skráareikninga getur þetta fyrirtæki notað?“
+
+   :::
+
 Tengillinn ræður hvaða stillingar og athuganir reikningurinn þarf. Ef tenging tekst ekki skaltu leiðrétta reikningsstillingar og heimildir hjá veitandanum áður en þú stofnar Bifröst tengingu.
 
 ![Upphafssíða leiðsagnarforrits fyrir skráareikninga áður en tengill er valinn](/img/guides/is-is/attachments-storage-setup-wizard-welcome.png)
@@ -47,7 +53,20 @@ Síðurnar á eftir þessari upphafssíðu tilheyra tenglinum sem þú velur. Þ
 3. Veldu **Tengill** og notaðu síðan **Velja skráareikning** til að velja skráða reikninginn. Athugaðu **Heiti skráareiknings** áður en þú heldur áfram.
 4. Færðu inn **Grunnslóð** ef vinnan á að hefjast í tiltekinni möppu. Notaðu slóðir miðað við þá staðsetningu þegar þú biður aðstoðarmann eða verkferli að vinna með skrár.
 5. Kveiktu á **Virk** og veldu **Prófa tengingu**.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Er geymslutengingin virk og í hvaða möppu byrjar hún?“
+
+   :::
+
 6. Ef prófun mistekst skaltu athuga valinn reikning, tengil og aðgang hjá veitanda. Prófaðu aftur eftir leiðréttingu áður en tengingin er notuð í verkferli.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða skrár eru þegar í tengingunni?“
+
+   :::
 
 **Heiti skráareiknings** fyllist út þegar þú notar **Velja skráareikning**; ekki er hægt að slá heitið beint inn. Þegar þú velur annan tengil hreinsast valinn skráareikningur. Veldu reikninginn aftur áður en þú prófar tenginguna.
 
@@ -65,20 +84,17 @@ Myndirnar nota fyrirtækisbundinn sýnishornsreikning. Heiti tengilsins fer efti
 
 **Grunnslóð** er slóðarforskeyti. Stilltu einnig aðgangsheimildir á skráareikningnum og hjá veitandanum. Heppnuð tengiprófun kemur ekki í stað þess að athuga hvort reikningurinn hafi heimildir fyrir þeirri skráaraðgerð sem á að framkvæma.
 
+:::tip[Dæmi um fyrirmæli]
+
+„Hvað gerist ef ég bið um möppu utan tengingarinnar?“
+
+:::
+
 Myndirnar hér að ofan nota skráðan skráareikning. Skráa-, viðhengja- og greiðsluskrárdæmin síðar í þessum kafla voru prófuð á sérstökum prófunarbakenda sem þarf engin skilríki. Tengingin á myndinni notar **Geymslutegund** **Prófunargeymsla**, autt **Heiti skráareiknings**, **Grunnslóð** og hakið **Virk**. Þessi prófunargeymsla heldur skránum í fyrirtækinu og sendir enga beiðni til veitanda. Myndin sýnir uppsetningu til prófunar; notaðu skráðan skráareikning í rekstri. Lifandi tenging þarf eftir sem áður skráareikning fyrir Azure Blob, Azure File Share eða SharePoint.
 
 ![Prófunarbakendi án skilríkja: geymslutegundin Prófunargeymsla, grunnslóðin guides og enginn skráareikningur](/img/guides/is-is/attachments-storage-mock-card.png)
 
 Sjá nánar [geymslutengingar](/help/attachments/storage-setup/), [tengingarspjaldið](/help/attachments/storage-card/) og [val á skráareikningi](/help/attachments/storage-account-lookup/).
-
-## Dæmi um fyrirspurnir {#example-prompts}
-
-Spyrðu í venjulegu máli.
-
-- Hvaða skráareikninga getur þetta fyrirtæki notað?
-- Er geymslutengingin virk og í hvaða möppu byrjar hún?
-- Hvaða skrár eru þegar í tengingunni?
-- Hvað gerist ef ég bið um möppu utan tengingarinnar?
 
 ## Næsta skref {#next-step}
 
