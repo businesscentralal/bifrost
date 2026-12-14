@@ -34,12 +34,20 @@ Gagnatorg. Síðan segir aðeins hvort innskráningarupplýsingar séu geymdar e
 síðunni opna grunngögn Skilagreinar (innheimtuaðila, lífeyrissjóði, stéttarfélög, lífeyrisauka og
 endurhæfingarsjóði), einingar þjóðskrár og verðskrána.
 
+:::tip[Dæmi um fyrirmæli]
+„Hvaða tegund biðlara er stillt fyrir hverja íslenska þjónustu? Útskýrðu hvaða stillingar leyfa staðbundnar prófanir án þess að hafa samband við þjónustuaðila og hverju þyrfti að breyta áður en slík prófun hefst. Ekki hafa samband við neina þjónustu.“
+:::
+
 ## Upplýsingar um fyrirtæki {#company-information}
 
 ![Upplýsingar um fyrirtæki með íslensku reitunum](/img/guides/is-is/iceland-iceland-setup-company-information.png)
 
 Skatturinn les kennitölu fyrirtækisins úr reitnum **Kennitala fyrirtækis** í **Stofngögnum**. Gakktu úr skugga um
 að hún sé skráð áður en þú sendir nokkuð.
+
+:::tip[Dæmi um fyrirmæli]
+„Er kennitala fyrirtækisins útfyllt í upplýsingum um fyrirtæki?“
+:::
 
 ## Merkja verktaka á lánardrottnaspjaldi {#mark-a-contractor-on-the-vendor-card}
 
@@ -49,16 +57,17 @@ að hún sé skráð áður en þú sendir nokkuð.
 tilkynntar í árlegu verktakamiðanum, og skráir tíu stafa kennitölu lánardrottins. Sjá
 [Kröfur, verktakar og þjóðskrá](/iceland/usage/tax-claims-and-registry/).
 
+:::tip[Dæmi um fyrirmæli]
+„Hvaða lánardrottnar eru merktir sem verktakar í gagnaskilum?“
+:::
+
+:::tip[Dæmi um fyrirmæli]
+„Stofnaðu lánardrottin sem heitir 'GUIDE-476 Verktaki' til prófunar, merktu hann sem verktaka í gagnaskilum og skráðu kennitöluna 0000000000. Sýndu mér síðan lánardrottininn svo ég geti athugað stillinguna.“
+:::
+
 ## Heimildir {#permissions}
 
 Gefðu `BIFROST Full ori` þeim notendum og þjónustum sem nota forritið. Aukaheimildirnar í yfirlitinu gera
 þér kleift að veita einstök verk, til dæmis sendingu skilagreina, völdum notendum.
 
-## Dæmi um fyrirmæli {#example-prompts}
-
-- Hvaða tegund biðlara er stillt fyrir hverja íslenska þjónustu? Útskýrðu hvaða stillingar leyfa staðbundnar prófanir án þess að hafa samband við þjónustuaðila og hverju þyrfti að breyta áður en slík prófun hefst. Ekki hafa samband við neina þjónustu.
-- Er kennitala fyrirtækisins útfyllt í upplýsingum um fyrirtæki?
-- Hvaða lánardrottnar eru merktir sem verktakar í gagnaskilum?
-- Stofnaðu lánardrottin sem heitir „Scratch Contractor“ til prófunar, merktu hann sem verktaka í gagnaskilum og skráðu kennitöluna 0000000000. Sýndu mér síðan lánardrottininn svo ég geti athugað stillinguna.
-
-Notaðu prófunarfyrirtæki fyrir dæmið um lánardrottin. Eyddu prófunarlánardrottninum síðan handvirkt á **lánardrottnaspjaldinu**.
+Notaðu prófunarfyrirtæki fyrir lánardrottinsdæmið. Eyddu GUIDE-476 Verktaka síðan handvirkt á **lánardrottnaspjaldinu**.
