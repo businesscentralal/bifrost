@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Projects time-sheet usage guide, English and Icelandic: explain chargeability, protected line states and the removal of an eligible existing line after an explicit zero-total hours correction (Refs #424). Existing assistant steps and example prompts are unchanged. No new object IDs.
+
 - Move Inventory, Warehouse, Manufacturing, Subcontracting and Quality Management example prompts inline in English and Icelandic, including missing assistant-step examples and overview examples (#474). No new object IDs.
 - Foundation and documentation guides, English and Icelandic: move example prompts inline beside their steps, remove duplicate bottom sections and retire 72 converted-page baseline entries (Refs #472). Correct the sample budget reference and link existing trial setup guidance. No new object IDs.
 
