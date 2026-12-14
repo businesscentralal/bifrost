@@ -50,6 +50,10 @@ item ledger entries and the item card.
   categories with their default attributes, read an item's attributes, give it attribute values and
   define new attributes with their options.
 
+:::tip[Example prompt]
+“Show the projected availability of GUIDE-474-BOX at G474-EAST for March 2027, including demand and incoming supply.”
+:::
+
 ## Capabilities
 
 | Domain | Capabilities |
