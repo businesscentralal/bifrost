@@ -166,7 +166,7 @@ er útreikningnum hafnað. Ljúktu við [forsendur tímabilsins](#before-you-sta
 1. Biddu aðstoðarmanninn að taka fjársýsluskatt með fyrir starfsmanninn og nota yfirfarnar launaforsendur.
 
    :::tip[Dæmi um fyrirmæli]
-   Reiknaðu septemberlaun fyrir E0003 með fjársýsluskatti. Notaðu yfirfarnar forsendur og sýndu gjald launagreiðanda. Ekki bóka.
+   „Reiknaðu septemberlaun fyrir E0003 með fjársýsluskatti. Notaðu yfirfarnar forsendur og sýndu gjald launagreiðanda. Ekki bóka.“
    :::
 
 2. Yfirfarðu launatengdu línuna **Fjársýsluskattur**. Stofninn er laun og hlunnindi sem eru skráð
@@ -176,7 +176,7 @@ er útreikningnum hafnað. Ljúktu við [forsendur tímabilsins](#before-you-sta
 3. Til að skoða vistaða fjárhæð skaltu biðja aðstoðarmanninn um launakostnað starfsmannsins fyrir mánuðinn.
 
    :::tip[Dæmi um fyrirmæli]
-   Sýndu launakostnað E0003 fyrir september, þar á meðal fjársýsluskatt, og sýndu gjaldið aðskilið frá tryggingagjaldi.
+   „Sýndu launakostnað E0003 fyrir september, þar á meðal fjársýsluskatt, og sýndu gjaldið aðskilið frá tryggingagjaldi.“
    :::
 
 [Launakostnaður](/iceland/usage/payroll-cost/) sýnir fjársýsluskatt sérstaklega.
