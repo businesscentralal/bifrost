@@ -169,7 +169,7 @@ is refused. Complete the [period prerequisites](#before-you-start) before trying
 1. Tell your assistant to include fjársýsluskattur for the employee, using the reviewed payroll inputs.
 
    :::tip[Example prompt]
-   Calculate September payroll for E0003 with fjársýsluskattur. Use the reviewed inputs and show the employer charge. Do not post.
+   “Calculate September payroll for E0003 with fjársýsluskattur. Use the reviewed inputs and show the employer charge. Do not post.”
    :::
 
 2. Review the **Fjársýsluskattur** employer-contribution line. Its base is the wages and benefits
@@ -179,7 +179,7 @@ is refused. Complete the [period prerequisites](#before-you-start) before trying
 3. To inspect the saved amount, ask your assistant for the employee's payroll cost for that month.
 
    :::tip[Example prompt]
-   Show E0003's payroll cost for September, including fjársýsluskattur, and show that charge separately from tryggingagjald.
+   “Show E0003's payroll cost for September, including fjársýsluskattur, and show that charge separately from tryggingagjald.”
    :::
 
 [Payroll cost](/iceland/usage/payroll-cost/) shows fjársýsluskattur separately. The
