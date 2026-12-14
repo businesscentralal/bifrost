@@ -35,8 +35,9 @@ Prefer a vendor. A G/L account is not an open payable, and only an open vendor b
 
 ## Accrued bonus balances {#accrued-bonus-balances}
 
-The employee view also shows each agreed bonus code, the amount accrued in the month and the
-balance at month end. These are information figures, separate from the report's employer-cost total.
+The employee view also shows each agreed bonus code, the net accrual movement in the month
+(new accrual less releases) and the balance at month end. A release can make the monthly movement
+negative. These are information figures, separate from the report's employer-cost total.
 They come from stored accrual lines, not a new calculation. For the workflow, see
 [accrue an agreed bonus](/iceland/usage/payroll/#accrue-an-agreed-bonus).
 

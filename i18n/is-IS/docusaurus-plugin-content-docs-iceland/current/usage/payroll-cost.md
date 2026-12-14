@@ -35,8 +35,9 @@ Veldu helst lánardrottin. Fjárhagsreikningur er ekki opin skuld og aðeins opn
 
 ## Áunnin uppbótarstaða {#accrued-bonus-balances}
 
-Yfirlitið eftir starfsmanni sýnir líka hvern samningsbundinn uppbótarkóða, áunna fjárhæð mánaðarins
-og stöðu í lok mánaðar. Þetta eru upplýsingatölur, aðskildar frá heildarlaunakostnaði skýrslunnar.
+Yfirlitið eftir starfsmanni sýnir líka hvern samningsbundinn uppbótarkóða, nettóbreytingu ávinnslu
+mánaðarins (ný ávinnsla að frádreginni upplausn) og stöðu í lok mánaðar. Upplausn getur gert
+mánaðarbreytinguna neikvæða. Þetta eru upplýsingatölur, aðskildar frá heildarlaunakostnaði skýrslunnar.
 Þær koma úr vistuðum ávinnslulínum, ekki nýjum útreikningi. Sjá ferlið í
 [safna áunninni samningsbundinni uppbót](/iceland/usage/payroll/#accrue-an-agreed-bonus).
 
