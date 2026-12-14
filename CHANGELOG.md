@@ -17,6 +17,7 @@
 - `data/apps.json`: Bifrost CSP `foundationMinVersion` 28.0.20.0 → 28.0.22.0, matching the Foundation dependency in CSP `app/app.json` on main (#451).
 - Orchestrator table-data guide, English and Icelandic: upcoming "Restricted tables and fields" section for a release after 28.0.9, distinguishing read restrictions from write-only restrictions for table actions, field visibility and multi-table export; includes list marks, the Permissions FactBox and restriction sources (Refs orchestrator#344 AC9). No new object IDs.
 - Add English and Icelandic context help for the nine CSP screens, linking each to its usage-guide section (#315). Existing help registration picks up the new pages automatically. No new Business Central objects or IDs.
+- Foundation 28.0.24 live on AppSource (confirmed by Gunnar, 13.12.2026): release notes 28.0.24 (13 December 2026, English only, from #448) and the English and Icelandic guide to changes after posting or during approval (from #426) promoted from staging; `data/versions.json` moves Bifrost Foundation to 28.0.24.922, released 2026-12-13. No new object IDs.
 
 - Extend the bilingual FAQ with the parts of Bifröst, a registry-backed business-area list, and plain-language sign-in and question-to-answer diagrams. Explain the shared tools, Language Models support for Playbooks, and ODBC as coming soon (Refs #437). No new Business Central objects or IDs.
 
@@ -30,6 +31,12 @@
 - Add bilingual Treasury context help for card settlements and their detail card, card charge batches, lines and attempts, Verifone checkouts, and payment links (#416). Existing pages 10036250, 10036251, 10036265–10036267, 10036271 and 10036384; no new object IDs.
 - CSP docs, English and Icelandic: remove the job queue reads and the job queue troubleshooting step from the overview, listing, release notes and user scenarios, because Bifröst CSP no longer handles the job queue (Refs businesscentralal/bc-origo-bifrost-csp#80; job queue supervision is in Orchestrator). No new object IDs.
 - Add English and Icelandic session approval chapters, labelled example prompts and links from assistant connection, company setup, Setup Mode and approval field help (#409). No new object IDs.
+- Foundation guide to project billing in English and Icelandic: creating sales invoices and credit memos from project planning lines, with four Business Central screenshots per language and example prompts. A billable G/L Account planning line is included on the sales document; a planning line is listed as excluded only when it still has a quantity to transfer after the run. No new object IDs.
+- Project billing guide, Icelandic: the planning-lines screenshots before and after invoicing are retaken in the Icelandic Business Central client (language and region Icelandic) with fresh synthetic data (Refs core#1778). No new object IDs.
+- Images signed off by Gunnar on 12.12.2026: the eight project-billing screenshots (en-US and is-IS). The project billing guide's invoice and credit memo prompts carry section labels. No new object IDs.
+- Added a bilingual Foundation reference for ledger and posted-document edits, approval and released-document limits, and field access, with tested example prompts and links from the four related process guides.
+- Added app-specific guidance for attachment fields, service and production state, project links and time sheets, inventory costs and reservations, and subscription contract currency. No Business Central objects or IDs added.
+- Promoted from staging (12.12.2026): labelled example prompts on the Foundation journals, year-end and exchange rates, and fixed assets and deferrals guides, and on the Sustainability journals and emissions-and-goals guides, English and Icelandic; the known-gap baseline drops the 30 filled entries. The process overview links Setup Mode. No new object IDs.
 - Session approval guide, English and Icelandic (#409, promoted from #411): explain approval policies, the approval steps, permissions, callers, Setup Mode, withdrawal limits and troubleshooting, with example prompts and links from assistant connection, company setup and field help. Icelandic approval options use the app captions. No new object IDs.
 
 - Home page app cards in English and Icelandic use the registry logo, matching the catalogue, with the app-ID image as a fallback when no logo is set. Fixes the missing ODBC image without changing any image files (#373, promoted from #377). No new object IDs.
@@ -52,12 +59,9 @@
 
 - Dimensions usage guides, English and Icelandic: every assistant step now has a labelled example prompt (the bold label contains the section heading). The known-gap baseline drops those twelve entries. No new object IDs.
 
-- Project billing guide, Icelandic: the planning-lines screenshots before and after invoicing are retaken in the Icelandic Business Central client (language and region Icelandic) with fresh synthetic data (Refs core#1778). No new object IDs.
 - Service Management service-orders guide: labelled example prompts for converting the quote, releasing, previewing posting, lending and receiving a loaner and previewing a price adjustment, in English and Icelandic; the filled gaps leave tools/example-prompts-baseline.json (#359). No new object IDs.
 - Icelandic site: the Terms of Use sidebar label reads Notkunarskilmálar, the "Products your app works with" heading is Vörur sem forritið vinnur með on five listing pages, the Listing and User scenarios sidebar labels are Icelandic, and the MCP release notes sidebar label is Icelandic while its release-note content stays in English (English unchanged; Iceland DocEx and Iceland Treasury untouched). No new object IDs.
 - Replace the Subscription Billing placeholder tiles for CSP, Dimensions, Manufacturing, Quality Management, Service Management, Shopify, Subcontracting and Sustainability with their own app labels. Restore the template-made ODBC tile and its catalogue logo reference. Shared by English and Icelandic catalogue and home-page cards (#344). No new objects.
-- Added a bilingual Foundation reference for ledger and posted-document edits, approval and released-document limits, and field access, with tested example prompts and links from the four related process guides.
-- Added app-specific guidance for attachment fields, service and production state, project links and time sheets, inventory costs and reservations, and subscription contract currency. No Business Central objects or IDs added.
 - Home page app cards in English and Icelandic use the registry logo, matching the catalogue, with the app-ID image as a fallback when no logo is set. Fixes the missing ODBC image without changing any image files. No new object IDs.
 
 - `npm run build` now also runs the link check, structure check, locale-path unit tests and the rendered cross-locale link check, so the main deploy build fails on a link to the other locale (apps-page docs buttons, issue #334). No new object IDs.
@@ -77,7 +81,6 @@
 
 - Foundation process guides: labelled English and Icelandic example prompts for requesting approval, preparing an email draft, creating purchase and sales documents, and getting a posted sales invoice PDF. No new object IDs.
 
-- Foundation guide to project billing in English and Icelandic: creating sales invoices and credit memos from project planning lines, with four Business Central screenshots per language and example prompts. A billable G/L Account planning line is included on the sales document; a planning line is listed as excluded only when it still has a quantity to transfer after the run. No new object IDs.
 - Attachments usage guide: align Icelandic heading anchors with English, clarify the illustrated verification connection and crop screenshots to the relevant page content. No objects added.
 
 - Attachments usage guide (English and Icelandic): the file, attachment, incoming-document and payment-file examples were checked on the credential-free test backend (Storage Type Mock). It keeps files in the company without a file account or a provider call, and it is not a production setup. Screenshots of that storage card, a stored document attachment, an incoming document and a credit transfer register. No objects added.
