@@ -34,6 +34,10 @@ innihaldi hólfa.
 - **Afhent vörur.** Stofnaðu vöruhúsaafhendingar úr útgefnum sölupöntunum og millifærslupöntunum,
   forskoðaðu bókunina og bókaðu afhendinguna, með eða án þess að reikningsfæra sölupöntunina.
 
+:::tip[Dæmi um fyrirmæli]
+„Sýndu innihald hólfa fyrir GUIDE-474-BOX í birgðageymslu G474-WH og útskýrðu hvaða magn er tiltækt til tínslu.“
+:::
+
 ## Svið {#capabilities}
 
 | Lén | Svið |
