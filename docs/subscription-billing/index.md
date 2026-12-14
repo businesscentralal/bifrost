@@ -13,6 +13,10 @@ description: "Microsoft's Subscription Billing app made callable — contracts, 
 an integration, a scheduled routine or an assistant do the work that sits behind the action buttons
 in Microsoft's **Subscription Billing** app.
 
+:::tip[Example prompt]
+“Show the customer subscription contracts for customer GUIDE-C475 without changing them.”
+:::
+
 It runs Microsoft's own Subscription Billing logic. Where Microsoft offers a step only behind a page,
 the app carries Microsoft's code for that step. The results appear in the standard Subscription
 Billing pages, so you review them where you always do.

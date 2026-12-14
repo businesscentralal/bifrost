@@ -52,7 +52,7 @@ mánaðarbreytinguna neikvæða. Þetta eru upplýsingatölur, aðskildar frá h
 Segðu aðstoðaranum hvaða starfsmann, launaár og mánuð á að skoða.
 
 :::tip[Dæmi um fyrirmæli]
-Sýndu launakostnað E0003 í desember og áunnar uppbótarfjárhæðir og stöður eftir uppbótarkóða.
+„Sýndu launakostnað E0003 í desember og áunnar uppbótarfjárhæðir og stöður eftir uppbótarkóða.“
 :::
 
 ## Hver má opna hana

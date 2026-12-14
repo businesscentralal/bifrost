@@ -13,6 +13,10 @@ description: "Áskriftarreikningagerð Microsoft gerð aðgengileg utan frá —
 Billing gerir samþættingu, tímasettu ferli eða aðstoð kleift að vinna verkin sem búa á bak við
 aðgerðahnappana í forriti Microsoft, **Subscription Billing**.
 
+:::tip[Dæmi um fyrirmæli]
+„Sýndu áskriftarsamninga viðskiptamanns GUIDE-C475 án þess að breyta þeim.“
+:::
+
 Það keyrir eigin rökfræði Microsoft í Subscription Billing. Þar sem Microsoft býður skref aðeins á
 bak við síðu fylgir forritinu kóði Microsoft fyrir það skref. Niðurstöðurnar birtast á stöðluðu
 síðum Subscription Billing, svo þú ferð yfir þær þar sem þú ert vanur.
