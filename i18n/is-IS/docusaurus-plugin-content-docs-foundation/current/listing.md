@@ -63,8 +63,7 @@ störfum, án þess að smíða eigin samþættingar.
 ### Kröfur og verð {#requirements-and-pricing}
 
 - Virkt Microsoft Dynamics 365 Business Central-umhverfi.
-- **Prufutímabil án endurgjalds:** þegar uppsetningarleiðsögninni er lokið í raunumhverfi hefst prufutímabil með
-  1.000 notandaskilaboðum og 1.000 skilaboðum skráðra forrita, einu sinni fyrir hvern Microsoft Entra-leigjanda.
+- **Prufuleyfi án endurgjalds:** sjá [uppsetningu prufuleyfis og skilaboðakvóta](/setup/business-central/).
 - Hafðu samband við Business Central-samstarfsaðilann þinn um verð. Ef þú ert samstarfsaðili, hafðu samband við The
   App Channel.
 

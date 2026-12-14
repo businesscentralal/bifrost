@@ -89,7 +89,7 @@ Start with a named budget and the dimensions you need. Bifröst can create or up
 - **Copy a budget.** Choose an existing target budget and copy from another budget or from general ledger entries. You can adjust dates, apply an amount factor and choose rounding. This adds entries to the target; it does not replace its existing entries. A failed copy leaves the target unchanged.
 
   :::tip[Example prompt]
-  “Copy the DOC1777W3 budget into the existing budget DOC1777W3-NEXT with all amounts multiplied by 1.1.”
+  “Copy the DOC1777W3 budget into the existing budget DOC1777NXT with all amounts multiplied by 1.1.”
   :::
 
 - **Compare budget and actuals.** Select the budget, account range, dates and dimensions. The result compares budget amounts with actual net changes by account and period, in local currency. The difference is actual minus budget; a percentage is unavailable when the budget amount is zero. Review the sign and account type before deciding whether a difference is favorable.
@@ -101,7 +101,7 @@ Start with a named budget and the dimensions you need. Bifröst can create or up
 - **Export and import.** The assistant can export budget entries as structured data and import them into an existing target budget. This workflow is not an Excel or CSV import. Read every page of an export before transferring it. An import creates new entries, including when the source already has entry numbers, so repeating a successful import adds the amounts again. Use dimensions valid in the receiving company; a failed import saves no rows.
 
   :::tip[Example prompt]
-  “Export the entries of the DOC1777W3 budget and import them into the existing budget DOC1777W3-NEXT. Show me how many entries were created.”
+  “Export the entries of the DOC1777W3 budget and import them into the existing budget DOC1777NXT. Show me how many entries were created.”
   :::
 
 

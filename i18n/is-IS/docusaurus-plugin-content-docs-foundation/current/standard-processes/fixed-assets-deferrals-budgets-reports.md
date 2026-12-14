@@ -89,7 +89,7 @@ Byrjaðu á nafngreindri áætlun og þeim víddum sem þú þarft. Bifröst get
 - **Afrita áætlun.** Veldu markáætlun sem er til og afritaðu úr annarri áætlun eða úr fjárhagsfærslum. Hægt er að breyta dagsetningum, margfalda fjárhæðir með stuðli og velja námundun. Nýjum færslum er bætt við markáætlunina; þær koma ekki í stað eldri færslna. Ef afritun mistekst er markáætlunin óbreytt.
 
   :::tip[Dæmi um fyrirmæli]
-  „Afritaðu fjárhagsáætlun DOC1777W3 í áætlunina DOC1777W3-NEXT sem er þegar til og margfaldaðu allar fjárhæðir með 1,1.“
+  „Afritaðu fjárhagsáætlun DOC1777W3 í áætlunina DOC1777NXT sem er þegar til og margfaldaðu allar fjárhæðir með 1,1.“
   :::
 
 - **Bera saman áætlun og rauntölur.** Veldu áætlun, reikningabil, dagsetningar og víddir. Niðurstaðan ber saman áætlaðar fjárhæðir og raunbreytingar eftir reikningi og tímabili, í staðbundnum gjaldmiðli. Frávik er rauntala að frádreginni áætlun; prósentuhlutfall er ekki reiknað þegar áætluð fjárhæð er núll. Athugaðu formerki og tegund reiknings áður en þú metur hvort frávik sé hagstætt.
@@ -101,7 +101,7 @@ Byrjaðu á nafngreindri áætlun og þeim víddum sem þú þarft. Bifröst get
 - **Flytja út og inn.** Aðstoðarmaðurinn getur flutt áætlunarfærslur út sem skipulögð gögn og inn í markáætlun sem er til. Þetta ferli er ekki Excel- eða CSV-innflutningur. Lesa þarf allar síður útflutnings áður en gögnin eru flutt. Innflutningur stofnar nýjar færslur þótt upprunagögnin hafi færslunúmer. Ef vel heppnaður innflutningur er endurtekinn bætast fjárhæðirnar því við aftur. Notaðu víddir sem gilda í móttökufyrirtækinu; ef innflutningur mistekst er engin lína vistuð.
 
   :::tip[Dæmi um fyrirmæli]
-  „Fluttu út færslur fjárhagsáætlunar DOC1777W3 og inn í áætlunina DOC1777W3-NEXT sem er þegar til. Sýndu mér hversu margar færslur urðu til.“
+  „Fluttu út færslur fjárhagsáætlunar DOC1777W3 og inn í áætlunina DOC1777NXT sem er þegar til. Sýndu mér hversu margar færslur urðu til.“
   :::
 
 
