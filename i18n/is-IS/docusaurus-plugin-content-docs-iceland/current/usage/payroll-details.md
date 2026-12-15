@@ -35,7 +35,7 @@ Starfsmaðurinn verður að vera til, virkur og án persónuverndarlokunar, með
 | Upplýsingar á þínu máli | Hvar þær finnast | Dæmi |
 |---|---|---|
 | Upphafs- eða lokadagur ráðningar og aðferð við hlutföllun hluta mánaðar | Ráðningarsamningur og starfslokasamkomulag | Upphaf 1. febrúar 2024; enginn lokadagur eða hluti mánaðar í þessu dæmi |
-| Vikulaun eða hálfsmánaðarlaun og hvaða greiðsla mánaðarins er reiknuð | Launadagatal og fyrri launaseðill | Tilgreindu aðra vikugreiðsluna; haltu forsendum persónuafsláttar mánaðarins samræmdum |
+| Vikulaun eða laun á tveggja vikna fresti og hvaða greiðsla mánaðarins er reiknuð | Launadagatal og fyrri launaseðill | Tilgreindu aðra vikugreiðsluna; haltu forsendum persónuafsláttar mánaðarins samræmdum |
 | Aldursmörk lífeyrisiðgjalda | Viðeigandi sjóðsreglur og launaforsendur | 16–70 ára í þessu dæmi |
 | Yfirfærður persónuafsláttur maka | Skattkortaupplýsingar starfsmanns | Engin yfirfærsla í þessu dæmi |
 | Séreignarsjóður, innheimtuaðili, hlutur starfsmanns og hlutfall eða föst fjárhæð launagreiðanda | Samningur starfsmanns og vefur sjóðsins | Sjóður 9301, innheimtuaðili 9300; starfsmaður 4%, launagreiðandi 2% |
