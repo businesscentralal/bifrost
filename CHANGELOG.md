@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- CI fix (main red at 7b19f42, run 49676176067): `tools/check-public-names.mjs` treats an empty `GITHUB_BASE_REF` (set by GitHub on push events) as unset, so pushes to `main`/`staging` read the public-names baseline from the pushed branch instead of the invalid ref `origin/`; regression test added. No new object IDs.
+
 - Promote the bilingual public-name guard and non-held Orchestrator/licensing wording from staging (Refs #370), including the reviewed Orchestrator API notices from #538. Preserve discovery entry points and the generic reply envelope. Held Iceland, DocEx and Treasury pages stay unchanged. No new object IDs.
 
 - Foundation and documentation guides, English and Icelandic: promote the reviewed inline example prompts from staging (#484): prompts sit beside their steps, duplicate bottom sections are removed and the 72 converted-page baseline entries are retired from the main baseline (Refs #472). Includes the corrected sample budget reference and the trial setup guidance link. No new object IDs.
