@@ -24,7 +24,7 @@ eru byggð. Skilin reikna ekki laun sem vantar og búa ekki til innlesnar fjárh
 | Hlutafjármiði | **Hluthafaskrá** fyrir eign í árslok og fjárhagsfærslur tengds lánardrottins á arðs- og staðgreiðslureikningum í **Uppsetningu arðs**. |
 | Stofnfjármiði | **Stofnfjárfærslur** fyrir tekjuárið og þessa tegund miða. |
 | Stofnsjóðsmiði | **Stofnfjárfærslur** fyrir tekjuárið og þessa tegund miða; hafðu þær aðskildar frá stofnfjármiðum. |
-| Almannaheillafélög | Viðskiptamannafærslur fyrir bókunarflokk gjafa sem valinn er í uppsetningu Íslands; kennitala þarf að vera á viðskiptamanni. |
+| Almannaheillafélög | Viðskiptamannafærslur fyrir **Bókunarflokk gefenda (almannaheillafélög)** sem valinn er í uppsetningu Íslands (falinn sjálfgefið; sérsníddu síðuna til að birta hann; hafðu hann auðan ef fyrirtækið er ekki á almannaheillaskrá). Kennitala þarf að vera á viðskiptamanni. |
 | Lífeyrissjóðir | **Innlestrarlínur gagnaskila** fyrir tegund og ár. Iðgjaldalínur þurfa einnig kennitölu og númer sjóðs. |
 | Sveitarfélög | Innlestrarlínur fyrir tegund og ár. |
 | Tryggingafélög | Innlestrarlínur fyrir tegund og ár. |

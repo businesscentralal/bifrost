@@ -27,8 +27,8 @@ once per company. The [overview](/iceland/) lists what each service needs from y
 ![The Iceland Setup page](/img/guides/en-us/iceland-iceland-setup-iceland-setup.png)
 
 Open **Bifrost Iceland Setup**. It has one section for each service: Umsjá (license number),
-SMS (provider and sender), Skatturinn (test or live environment and the passwords for VAT, payroll and
-capital income tax), Skilagrein (collector passwords), yearly statements (gagnaskil) and Já Gagnatorg.
+SMS (provider and sender), Skatturinn (test or live environment, the passwords for VAT, payroll and
+capital income tax, and the **Assessed-tax return e-mail** in the **Assessed taxes and municipal tax** group), Skilagrein (collector passwords), yearly statements (gagnaskil) and Já Gagnatorg.
 The page only says whether a credential is stored; it never shows it. The actions on the page open the
 Skilagrein master data (collectors, pension funds, unions, pension supplements and rehabilitation funds),
 the national registry entries and the price list.
@@ -36,6 +36,10 @@ the national registry entries and the price list.
 :::tip[Example prompt]
 “Which client type is set for each Iceland service? Explain which settings allow local tests without contacting a provider and which would need changing before such a test. Do not contact any service.”
 :::
+
+## Donor customer posting group (public-benefit entities)
+
+**Donor customer posting group (public-benefit entities)** selects the customer posting group whose invoices and credit memos are gifts to your public-benefit entity (almannaheillafélag). The almannaheillafélög statement sums them per donor and year. The field is hidden by default; show it by personalizing **Bifrost Iceland Setup**. Leave it empty if the company is not on the almannaheillaskrá.
 
 ## Connection status and the price list
 
@@ -70,7 +74,7 @@ Use the Mock provider for local checks, and review per-recipient delivery result
 
 [Setup Mode](/foundation/setup-mode/) lets an authorised administrator read and write Iceland tracking
 and history tables: PAYE and Skilagrein period entries, payroll detail, capital-tax period entries,
-late-tax claims and import headers, and Gagnaskil submissions, recipients, field values and shareholders.
+assessed-tax and municipal-tax claims and import headers, and Gagnaskil submissions, recipients, field values and shareholders.
 Foundation records every write. End Setup Mode when the maintenance is finished; ordinary access
 restrictions apply again. This does not open credentials: the protected Iceland setup credential field,
 Umsjá access gate, sandbox state and national registry remain closed. It does not grant service access
