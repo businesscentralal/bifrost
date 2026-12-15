@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Promote inline example prompts (#483) from staging for the Attachments, CSP, Language Models, ODBC and Orchestrator guides, English and Icelandic (Refs #473). Staging-only sections and their prompts stay on staging; the known-gap baseline drops the 40 filled entries. No new object IDs.
+
 - Service Management 28.0.1 live on AppSource (confirmed by Gunnar, 15.12.2026): `data/versions.json` moves Bifrost Service Management to 28.0.1.31, the app registry Foundation minimum to 28.0.22.0 to match the released app.json, and the release notes overview lists 28.0.1 in English and Icelandic. No new object IDs.
 
 - Bifrost Language Models: promote the confirmed bilingual setup guidance for all seven enabled providers and self-hosted Context Tokens from staging (#509): eight catalogue rows, copyable kick-off, three prompts and paired overview values (Refs #242). No new object IDs.

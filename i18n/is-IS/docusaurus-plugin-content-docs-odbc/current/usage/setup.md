@@ -68,19 +68,32 @@ Skjámyndirnar nota tilbúnar uppsetningarfærslur. Uppsprettan er læst, engar 
 ## Sannreyna og prófa
 
 1. Þegar stillingar eru tilbúnar skaltu ganga úr skugga um að uppsprettan sé ekki **Læst** og velja **Sannreyna uppsetningu** á spjaldinu.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Er GUIDE-STOCK uppsprettan eingöngu til lestrar og er hún læst?“
+
+   :::
+
 2. Leiðréttu fyrsta atriðið sem vantar eða er rangt og endurtaktu. Sannprófun athugar vistaða uppsetningu en tengist hvorki Azure né gagnagrunninum.
 3. Biddu aðstoðarmann eða samþættingu um að prófa tengingu við valda uppsprettu. Tengiprófun sem tekst auðkennir gagnagrunnskerfi og rekil. Spjald uppsprettunnar getur einnig sýnt greindar upplýsingar um gagnagrunninn.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Prófaðu tenginguna við GUIDE-STOCK uppsprettuna og segðu mér hvaða rekill og hvaða gagnagrunnskerfi svaraði.“
+
+   :::
+
 4. Sæktu lýsigögn og síðan lítið gagnasafn úr samþykktum prófunargögnum. Athugaðu dálka, hámark lína og hvort niðurstaðan sé tæmandi.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Segðu mér eftir prófunina hvort GUIDE-STOCK uppsprettan líti út eins og Business Central gagnagrunnur og hvaða fyrirtæki hún sýnir.“
+
+   :::
+
 5. Fjarlægðu tímabundin gögn og skrár sem voru búin til við prófunina. Ef aðgangur bregst skaltu fylgja [lestri gagna og úrræðaleit](read-data.md).
 
 **Læst** kemur í veg fyrir notkun uppsprettu meðan á viðhaldi stendur. Stöðvaðu þjónustuna áður en aðgangsupplýsingar eru endurnýjaðar, uppfærðu báða hluta og ræstu síðan aftur. Prófaðu tenginguna áður en aðgangur er opnaður á ný.
 
 Næst: [Lesa gögn úr uppsprettu](read-data.md).
-
-## Dæmi um fyrirspurnir
-
-Sláðu þetta inn hjá aðstoðarmanninum þegar ODBC hefur verið sett upp. Skiptu út lýsingu uppsprettunnar fyrir þá sem kerfisstjórinn gaf þér.
-
-- "Er birgðauppsprettan eingöngu til lestrar og er hún læst?"
-- "Prófaðu tenginguna við birgðauppsprettuna og segðu mér hvaða rekill og hvaða gagnagrunnskerfi svaraði."
-- "Segðu mér eftir prófunina hvort birgðauppsprettan líti út eins og Business Central gagnagrunnur og hvaða fyrirtæki hún sýnir."

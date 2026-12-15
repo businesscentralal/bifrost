@@ -10,6 +10,13 @@ Use this guide to inspect table permissions and make controlled changes to selec
 
 1. Open **Bifrost Playbooks**, then **Tools** > **Table Data**. This opens **Table Data Management**. The separate **Table Data Worksheet** action opens the single-table worksheet.
 2. Find the table by its name. Select it and review the **Permissions** part for read and write access.
+
+   :::tip[Example prompt]
+
+   “Am I allowed to read and change the payment terms table?”
+
+   :::
+
 3. Use **View records** first to check that you have selected the right data.
 4. For editing or export, narrow the selection with the created or modified date filters when appropriate. The filtered actions let you supply further record filters.
 
@@ -23,7 +30,21 @@ The permissions shown describe your access; the page does not grant new rights. 
 
 1. Select the intended table and choose **Edit records**.
 2. Review the offered selection filters before opening the editor. Check the key fields so you can identify each record.
+
+   :::tip[Example prompt]
+
+   “Show me the payment term GUIDE-30D.”
+
+   :::
+
 3. Change only the intended editable values. Read-only fields cannot be edited here.
+
+   :::tip[Example prompt]
+
+   “Change the description of payment term GUIDE-30D to “Net 30 days”.”
+
+   :::
+
 4. Close the editor and check the same records through their normal Business Central page.
 
 Saving an edit changes the underlying records. Do not use table editing as a substitute for posting documents or the business process that owns the data.
@@ -33,6 +54,13 @@ Saving an edit changes the underlying records. Do not use table editing as a sub
 ## Prepare and review an import
 
 1. Export a small selection from the intended table first. Under **JSON Format** or **Excel Format**, choose **Export Records** or **Export Filtered Records** as appropriate.
+
+   :::tip[Example prompt]
+
+   “Give me a copy of that payment term before I change anything.”
+
+   :::
+
 2. Prepare the import using the exported structure and check keys, dates and values. Include only the records you intend to change.
 3. Select the intended table again and choose the import action for that file format. For a filtered import, review the selection before continuing.
 4. For Excel, review the field choices and the **Import Table** preview. Correct invalid values before accepting the import. Removing a line from this preview removes it from the proposed import, not from the target table.
@@ -52,13 +80,5 @@ The Excel preview works on the proposed rows before they are written. JSON impor
 
 Copying can insert or change destination records. A mapping is different from a view of the source table. **Show Filter as View** helps you inspect its selection before you act.
 
-## Example prompts
-
-Ask your assistant in your own words. These prompts describe the business result you want; you do not need to name any technical operation. Check the answer before you rely on it.
-
-- “Am I allowed to read and change the payment terms table?”
-- “Show me the payment term GUIDE-30D.”
-- “Give me a copy of that payment term before I change anything.”
-- “Change the description of payment term GUIDE-30D to “Net 30 days”.”
 
 Next: [build a playbook](./playbooks.md) only after the individual data operation has been reviewed. For the other Orchestrator tools, return to the [overview](/orchestrator/) or [playbook list help](/help/orchestrator/playbooks/).

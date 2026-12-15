@@ -64,6 +64,12 @@ Veldu sölupöntunina áður en þú spyrð um línur hennar. Í fjárhagsfærsl
 
 ![Spjalla með Bifröst við fjárhagsfærslur, við hliðina á valinni desemberfærslu](/img/guides/is-is/language-models-chat-gl-entries.png)
 
+:::tip[Dæmi um fyrirmæli]
+
+„Vantar eitthvað á lager fyrir þessa pöntun?“
+
+:::
+
 ## Áður en þú byrjar {#before-you-start}
 
 Spjallið birtist aðeins þegar allt eftirfarandi er til staðar. Fram að því sést það ekki á síðunum hér fyrir
@@ -99,13 +105,34 @@ Skrifaðu í reitinn neðst í spjallinu og veldu **Senda**, eða ýttu á Enter
 
 - **Færslan er samhengið.** Spjallið segir aðstoðarmanninum hvaða færslu þú ert á, svo *„Hver er staða þessa
   viðskiptamanns og hve mikið af henni er gjaldfallið?“* þarf ekkert viðskiptamannsnúmer.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Hver er staða þessa viðskiptamanns og hversu mikið af henni er gjaldfallið?“
+
+  :::
+
 - **Hann les lifandi gögn.** Aðstoðarmaðurinn notar aðgerðir Bifröst sem verkfæri: hann finnur færslur, telur
   þær og leggur saman og rekur skjal til færslna þess. Ein spurning getur tekið nokkur skref; spjallið sýnir að
   hann er að vinna þar til svarið kemur.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Taktu þessar færslur saman eftir reikningum og segðu mér hvaða reikningur hreyfðist mest.“
+
+  :::
+
 - **Hann vinnur sem þú.** Hver lestur og hver breyting er gerð með þínum eigin heimildum í Business Central og
   innan varna Bifröst, og hvert kall er skráð á **Bifröst skilaboð** eins og öll önnur köll í Bifröst.
 - **Hann spyr áður en hann skrifar.** Áður en aðstoðarmaðurinn stofnar eða breytir færslu segir hann hvað hann
   ætlar að gera og bíður eftir staðfestingu frá þér.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Bættu athugasemdarlínu við þessa pöntun um að viðskiptamaðurinn hafi beðið um afhendingu á föstudag.“
+
+  :::
+
 - **Hann svarar á þínu tungumáli**, tungumáli Business Central-setunnar þinnar.
 - **Hann getur munað.** Biddu hann að muna eitthvað og hann geymir það fyrir næstu samtöl. Hann les líka það sem
   hefur verið geymt fyrir allt fyrirtækið.
@@ -114,22 +141,19 @@ Góð spurning segir hvað þú vilt vita og um hvað: *„Hvaða reikningar þe
 elstu fyrst?“*, *„Vantar eitthvað á lager fyrir þessa pöntun?“*, *„Taktu þessar færslur saman eftir
 reikningum.“*
 
-## Dæmi um kvaðningar {#example-prompts}
-
-Skrifaðu þetta í spjallið á síðunni sem nefnd er í sviga, eða lagaðu það að þínum eigin færslum:
-
-- **Lesa** (viðskiptamannaspjald): „Hver er staða þessa viðskiptamanns og hversu mikið af henni er gjaldfallið?“
-- **Lesa** (sölupöntun): „Vantar eitthvað á lager fyrir þessa pöntun?“
-- **Aðgerð** (sölupöntun): „Bættu athugasemdarlínu við þessa pöntun um að viðskiptamaðurinn hafi beðið um afhendingu á föstudag.“ Aðstoðarmaðurinn segir hvað hann ætlar að skrifa og bíður eftir staðfestingu þinni.
-- **Rökstuðningur** (sundurliðun fjárhagsfærslna): „Taktu þessar færslur saman eftir reikningum og segðu mér hvaða reikningur hreyfðist mest.“
-- **Rökstuðningur** (viðskiptamannaspjald): „Hvaða reikninga þessa viðskiptamanns ætti ég að innheimta fyrst og hvers vegna?“
-
 ## Svör sem þú getur treyst {#answers-you-can-trust}
 
 - **Tölur koma úr gögnum sem lesin voru í þessari umferð.** Aðstoðarmanninum er sagt að nefna aldrei
   viðskiptatölu sem hann hefur ekki lesið. Ef svar inniheldur samt tölur sem hann hefur ekki lesið úr Business
   Central í þessari umferð sendir Bifröst svarið einu sinni til baka og biður líkanið að sannreyna tölurnar með
   verkfæri eða segja að það geti það ekki.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Hvaða reikninga þessa viðskiptamanns ætti ég að innheimta fyrst og hvers vegna?“
+
+  :::
+
 - **Núverandi spurning er alltaf send.** Líkan getur aðeins tekið við ákveðnu magni í einu, samhengisglugga
   sínum, sem er stilltur í **Samhengistákn** á spjaldi mállíkansins. Í löngu samtali sleppir Bifröst elstu
   samskiptunum fyrst og styttir mjög stór gögn sem hafa verið lesin, svo samtalið komist fyrir. Núverandi
