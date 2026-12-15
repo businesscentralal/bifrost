@@ -1,6 +1,6 @@
 ---
 title: "Launakostnaður mánaðar"
-sidebar_position: 5
+sidebar_position: 7
 description: "Sjáðu hvað launamánuður kostaði, hvort hann stemmir við staðgreiðsluskil og hvert staðgreiðslan fór."
 ---
 

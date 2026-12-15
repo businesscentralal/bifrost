@@ -2,7 +2,7 @@
 id: payroll-withholding-return
 title: "Staðgreiðsluskilagrein"
 sidebar_label: "Staðgreiðsluskilagrein"
-sidebar_position: 2
+sidebar_position: 3
 sidebar_custom_props:
   top: true
 description: "Hvernig Bifröst Ísland skilar mánaðarlegri staðgreiðsluskilagrein til Skattsins: laun og reiknað endurgjald, samtölur, Engin laun, villuprófun, kvittun og tvö dæmi."

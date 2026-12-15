@@ -1,6 +1,6 @@
 ---
 title: "Gagnaskil"
-sidebar_position: 2
+sidebar_position: 12
 description: "Undirbúðu, yfirfarðu og sendu árleg gagnaskil til Skattsins: móttakendur, reiti, innlestrarlínur, hluthafa og arð, bifreiðagögn og stofnfé."
 ---
 

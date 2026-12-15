@@ -1,6 +1,6 @@
 ---
 title: "Payroll cost for a month"
-sidebar_position: 5
+sidebar_position: 7
 description: "See what a payroll month cost, check that it ties out to the staðgreiðsla return, and see where withholdings went."
 ---
 

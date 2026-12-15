@@ -21,6 +21,21 @@ var sent, hverjum og hvaða svar kom.
 *Viðbótarforrit ofan á [Bifröst Foundation](/foundation/), fyrir fyrirtæki á Íslandi. Nýr í Bifröst?
 Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
 
+## Veldu verkefni {#usage-guide}
+
+Fylgdu launamánuðinum í þessari röð. Hlutverkið lýsir starfi viðkomandi; kerfisstjóri veitir
+[launaheimildir](/iceland/usage/payroll-access/) til að skoða, reikna, bóka eða skila.
+
+| Ég vil… | Byrjaðu hér | Hver þarf þetta? |
+| --- | --- | --- |
+| Setja upp laun | [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/), síðan [launaheimildir](/iceland/usage/payroll-access/) | Launafulltrúi með kerfisstjóra Business Central |
+| Vinna launamánuð | [Reikna, yfirfara og bóka](/iceland/usage/payroll/), [launaseðlar og PDF](/iceland/usage/payslips/), síðan [launakostnaður](/iceland/usage/payroll-cost/) | Launafulltrúi; bókari við bókun og afstemmingu |
+| Afgreiða sérstakt tilvik | [Orlofstímar og orlofsskuldbinding](/iceland/usage/vacation-accrual/), [breyta óbókuðum launaseðli](/iceland/usage/payroll/#change-an-unposted-payslip) eða [bakfæra bókaðan seðil](/iceland/usage/payroll/#reverse-a-posted-payslip) | Launafulltrúi; bókari við bakfærslu |
+| Skila fyrir mánuðinn | [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/) og [skil lífeyris og félagsgjalda](/iceland/usage/skilagrein/) | Launafulltrúi eða bókari með skilaheimild |
+| Ganga frá launaárinu | [Athuga árið og flytja út Launaframtal](/iceland/usage/payroll-year-end/) | Launafulltrúi og bókari |
+| Senda árleg skil | [Byggja launamiða](/iceland/usage/payroll-year-end/#build-annual-wage-statements), síðan [gagnaskil](/iceland/usage/gagnaskil/) | Launafulltrúi eða bókari með skilaheimild |
+| Fletta upp einstaklingi eða fyrirtæki | [Kröfur, verktakar og þjóðskrá](/iceland/usage/tax-claims-and-registry/) | Bókari með aðgang að viðkomandi þjónustu |
+
 ## Hvað þú getur gert {#what-you-can-do}
 
 - **Reikna og bóka laun.** Forskoðaðu launaseðla, reiknaðu mánuð, breyttu óbókuðum línum, bókaðu og
@@ -66,22 +81,6 @@ Sumar þjónustur krefjast eigin samnings: leyfis fyrir Umsjá, lykilorða vefþ
 lykilorðs fyrir hvern innheimtuaðila hjá Skilagrein og reiknings hjá Símanum fyrir SMS. Gengi frá
 Seðlabanka Íslands, uppflettingar á island.is og viðmiðunargögnin krefjast einskis slíks.
 
-## Notkunarleiðbeiningar {#usage-guide}
-
-Leiðbeiningar skref fyrir skref með skjámyndum:
-
-- [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/)
-- [Gagnaskil](/iceland/usage/gagnaskil/)
-- [Skilagrein: lífeyrir, séreign og stéttarfélög](/iceland/usage/skilagrein/)
-- [Kröfur, verktakar og þjóðskrá](/iceland/usage/tax-claims-and-registry/)
-- [Launakostnaður mánaðar](/iceland/usage/payroll-cost/)
-
-- [Reikna, bóka og bakfæra laun](/iceland/usage/payroll/)
-- [Reikna orlofstíma og orlofsskuldbindingu](/iceland/usage/vacation-accrual/)
-- [Launaheimildir](/iceland/usage/payroll-access/)
-- [Árslok launa: Launamiði og Launaframtal](/iceland/usage/payroll-year-end/)
-- [Launaseðlar](/iceland/usage/payslips/)
-
 ## Uppsetning {#set-it-up}
 
 | Skref | Hvað | Hver |
@@ -91,7 +90,7 @@ Leiðbeiningar skref fyrir skref með skjámyndum:
 | 3 | Opnaðu **Uppsetning Bifröst Ísland** (úr **Uppsetning Bifröst**), veldu **Prófun** eða **Raun** hjá Skattinum, sláðu inn Umsjár-leyfisnúmerið og sendandanúmer Símans. | Kerfisstjóri Business Central |
 | 4 | Gakktu úr skugga um að **Kennitala** í **Fyrirtækjaupplýsingum** sé kennitala fyrirtækisins. Skatturinn les hana þaðan. | Bókari eða kerfisstjóri |
 | 5 | Fyrir Skilagrein: opnaðu **Innheimtuaðilar** og skráðu lykilorð vefþjónustu hvers innheimtuaðila sem þú sendir til. | Bókari eða kerfisstjóri |
-| 6 | Veittu þeim sem kalla á forritið `BIFROST Full ori`, og heimildasöfnin hér að neðan þeim sem mega gera meira. | Kerfisstjóri Business Central |
+| 6 | Veittu aðgang eftir verkefnum hvers og eins; sjá [Launaheimildir](/iceland/usage/payroll-access/). | Kerfisstjóri Business Central |
 
 Hjálp uppsetningarsíðunnar segir nánar frá: [Uppsetning Bifröst Ísland](/help/iceland/iceland-setup/).
 Á eftir fylgja [Innheimtuaðilar skilagreinar](/help/iceland/iceland-skilagrein/) og
@@ -102,18 +101,9 @@ enda.
 
 ## Heimildir {#permissions}
 
-`BIFROST Full ori` fær íslensku hlutina þegar forritið er sett upp. Sum verk má líka veita sér, svo að
-þeir sem mega senda eitthvað til yfirvalda séu þeir sem þú velur:
-
-| Heimildasafn | Fyrir | Í `BIFROST Full ori` |
-|---|---|---|
-| `BIFROST NatReg ori` | Að hlaða þjóðskrá inn í Business Central | Nei |
-| `BIFROST VAT ori` | Skil á VSK | Já |
-| `BIF PAYROLL VIEW ori` / `BIF PAYROLL CALC ori` / `BIF PAYROLL POST ori` / `BIF PAYROLL FILE ori` | Sérúthlutuð [launahlutverk](/iceland/usage/payroll-access/) fyrir skoðun, útreikning, bókun/bakfærslu og skil | Nei |
-| `BIFROST CapTax ori` | Skil á fjármagnstekjuskatti | Nei |
-| `BIFROST Collect ori` | Skilagreinar til innheimtuaðila | Nei |
-| `BIFROST SMS ori` | SMS í íslensk númer | Já |
-| `BIFROST SMS Fgn ori` | SMS í erlend númer | Já |
+Biddu kerfisstjóra Business Central um aðgang sem hentar verkefninu. Skoðun, útreikningur, bókun og
+skil launa eru aðskilin ábyrgðarsvið; sjá [Launaheimildir](/iceland/usage/payroll-access/).
+Aðgangur að skattþjónustu, þjóðskrá og SMS fer einnig eftir þjónustunni sem þér er úthlutað.
 
 ## Gott að vita {#good-to-know}
 
@@ -134,6 +124,3 @@ enda.
   biðröðinni.
 - **Skilin eru á þinni ábyrgð.** Yfirfarðu það sem þú sendir til Skattsins og Skilagreinar, og notaðu
   prófunarumhverfið fyrst.
-- **Skilaboðategundir.** Aðgerðirnar sem þetta forrit bætir við eru taldar upp með öllum hinum af
-  MCP-verkfærunum (`list_domains`, `describe_domains`, `describe_message_type`) og á síðunni
-  **Bifrost Message Types**, og hver þeirra útskýrir sig sjálf í gegnum `Help.Implementation.Get`.

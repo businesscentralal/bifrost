@@ -1,6 +1,6 @@
 ---
 title: "Tax claims, contractors and the national registry"
-sidebar_position: 4
+sidebar_position: 13
 description: "Review assessed-tax and municipal-tax claims, see which payments are reported for contractors and use the national registry entries and fade reasons."
 ---
 

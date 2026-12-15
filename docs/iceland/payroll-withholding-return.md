@@ -2,7 +2,7 @@
 id: payroll-withholding-return
 title: "Payroll withholding return (Staðgreiðsluskilagrein)"
 sidebar_label: "Payroll withholding return"
-sidebar_position: 2
+sidebar_position: 3
 sidebar_custom_props:
   top: true
 description: "How Bifröst Iceland files the monthly payroll withholding return with Skatturinn: laun and reiknað endurgjald, the totals, Engin laun, validation, the receipt and two worked examples."

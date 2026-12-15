@@ -1,6 +1,6 @@
 ---
 title: "Pension and union returns (skilagrein)"
-sidebar_position: 3
+sidebar_position: 10
 description: "Review pension, supplementary pension and union returns built from calculated payroll."
 ---
 
@@ -50,6 +50,10 @@ contribution return. The result identifies their collectors and distinguishes an
 from a fund missing from the service's list. A fund already reported by other means remains visible,
 but is no longer marked as missing. This check does not send a return.
 
+
+:::tip[Example prompt]
+“Which unions and funds used in September 2026 cannot receive an electronic contribution return?”
+:::
 ## Export an uncovered fund's report {#export-an-uncovered-funds-report}
 
 Tell your assistant the year, month, collector and union or fund, and request **CSV** or **PDF**.
@@ -57,6 +61,10 @@ For a fund missing from the service's list, also supply its name. The report use
 contribution rows and shows employee numbers and names, employment ratios, contribution bases,
 employee and employer shares, salary codes and totals. It includes the company, fund and period.
 Kennitölur are masked unless the caller has payroll posting access.
+
+:::tip[Example prompt]
+“Make the September 2026 contribution report for union 9201 through collector 9100 as PDF and CSV. Do not send it.”
+:::
 
 Review the report and arrange delivery by the method agreed with that fund. Exporting creates a
 file; it does not send it or pay anyone. An electronic send to an inactive collector is refused and
@@ -68,6 +76,10 @@ After delivering the report outside the collector service, tell your assistant t
 fund's month as reported by other means. Confirm the selected fund and month. Export alone does not
 set this status, and reporting one fund does not mark the collector's other funds as reported.
 
+:::tip[Example prompt]
+“Mark union 9201's September 2026 report through collector 9100 as reported by other means. I have delivered it outside the collector service.”
+:::
+
 This status locks calculation, posting and reversal for the collector month. It also satisfies that
 fund's reporting check in the [year-end reconciliation](/iceland/usage/payroll-year-end/#check-the-payroll-year).
 
@@ -77,6 +89,10 @@ Tell your assistant to reopen the selected fund's manually reported month before
 Other funds keep their own status; another closed fund can still prevent the correction. Reopening
 locally does not withdraw the report you already delivered. Arrange corrected reporting with the fund.
 
+
+:::tip[Example prompt]
+“Reopen union 9201's manually reported September 2026 month through collector 9100 so we can correct payroll.”
+:::
 ## Pay the contributions {#pay-the-contributions}
 
 We recommend a **vendor** as the withholding, pension and union receiver when
@@ -86,13 +102,6 @@ does not leave an open vendor payable. Exporting or marking a report as delivere
 
 Payroll viewing access permits coverage checks and exports. Payroll filing access permits marking
 manual delivery and reopening it. See [Payroll access](/iceland/usage/payroll-access/).
-
-## Example prompts {#example-prompts}
-
-- **Check electronic coverage:** “Which unions and funds used in September cannot receive an electronic contribution return?”
-- **Export an uncovered fund's report:** “Make the September contribution report for union 9201 through collector 1006 as PDF and CSV. Do not send it.”
-- **Record delivery by other means:** “Mark union 9201's September report through collector 1006 as reported by other means. I have delivered it outside the collector service.”
-- **Reopen a manually reported month:** “Reopen union 9201's manually reported September month through collector 1006 so we can correct payroll.”
 
 ## PAYE employee entries {#paye-employee-entries}
 
@@ -107,4 +116,4 @@ See [Payslips](/iceland/usage/payslips/) for the PDF and printing steps.
 
 Next, follow [Payroll withholding return](/iceland/payroll-withholding-return/) to review the tax return.
 
-See [Sample payslips](/iceland/usage/sample-payslips/) for three worked examples and step-by-step prompts.
+See [Sample payslips](/iceland/usage/payslips/) for three worked examples and step-by-step prompts.

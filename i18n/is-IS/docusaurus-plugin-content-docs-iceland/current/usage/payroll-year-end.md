@@ -1,6 +1,6 @@
 ---
 title: "Árslok launa: Launamiði og Launaframtal"
-sidebar_position: 7
+sidebar_position: 11
 description: "Byggðu launamiða úr launum og fluttu út vinnubók fyrir eitt tekjuár."
 ---
 

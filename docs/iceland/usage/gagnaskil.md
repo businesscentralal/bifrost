@@ -1,6 +1,6 @@
 ---
 title: "Annual returns (gagnaskil)"
-sidebar_position: 2
+sidebar_position: 12
 description: "Prepare, review and send annual statements to Skatturinn: recipients, field values, import lines, shareholders and dividends, car benefit data and co-op capital."
 ---
 

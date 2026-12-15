@@ -1,6 +1,6 @@
 ---
 title: "Year-end payroll: Launamiði and Launaframtal"
-sidebar_position: 7
+sidebar_position: 11
 description: "Build annual wage statements from payroll and export an income-year workbook."
 ---
 

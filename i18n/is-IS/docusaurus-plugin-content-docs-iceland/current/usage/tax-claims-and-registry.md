@@ -1,6 +1,6 @@
 ---
 title: "Kröfur, verktakar og þjóðskrá"
-sidebar_position: 4
+sidebar_position: 13
 description: "Yfirfarðu kröfur þinggjalda og útsvars, sjáðu hvaða greiðslur eru tilkynntar fyrir verktaka og notaðu einingar þjóðskrár og ástæður útfalls."
 ---
 

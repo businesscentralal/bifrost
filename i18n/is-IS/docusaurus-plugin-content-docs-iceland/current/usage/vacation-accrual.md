@@ -1,6 +1,6 @@
 ---
 title: "Reikna orlofstíma og orlofsskuldbindingu"
-sidebar_position: 3.5
+sidebar_position: 8
 description: "Veldu orlofsrétt starfsmanns, reiknaðu áunna tíma og skuldbindingu og meðhöndlaðu orlofstöku, yfirfærslu og starfslok."
 ---
 
