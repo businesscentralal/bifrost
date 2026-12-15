@@ -141,10 +141,10 @@ figures.
    “Read the confidential payroll details for employee GUIDE-476-EMP and use the payroll code definitions to match the values to the calculation inputs. If the read is refused, ask me for the values. Check the dates and document number with me before previewing September 2026. Only calculate if you have payroll calculation permission; do not save a payslip.”
    :::
 
-2. If the read is refused, supply the values when the assistant asks. **Foundation 28.0.24 refuses
-   these reads for every user**, including users with VIEW or CALC. The same Iceland version permits
-   reads with VIEW or CALC when the next Foundation version lets Iceland's payroll permissions decide;
-   this does not raise Iceland's minimum Foundation version. Do not retry with a forced request.
+2. Whether the assistant can read an employee's confidential payroll details depends on the installed
+   Bifröst Foundation as well as the user's payroll permissions. In some installations the read is
+   refused for every user, including users with VIEW or CALC. If the read is refused, supply the values
+   when the assistant asks. Do not retry with a forced request.
 3. Review the values and confirm the period's dates and document number. Supply any missing inputs
    listed in [Before you start](#before-you-start). The assistant passes the read or supplied values
    to the calculation; the calculation itself does not fetch the confidential rows.

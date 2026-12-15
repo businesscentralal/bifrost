@@ -139,10 +139,10 @@ leiðsögninni og breyta tölunum.
    „Lestu trúnaðarupplýsingar launa fyrir starfsmann GUIDE-476-EMP og notaðu skilgreiningar launakóðanna til að tengja gildin við reikniforsendur. Ef lestri er hafnað skaltu biðja mig um gildin. Staðfestu dagsetningar og skjalnúmer við mig áður en þú forskoðar september 2026. Reiknaðu aðeins ef þú hefur launaútreikningsheimild; ekki vista launaseðil.“
    :::
 
-2. Ef lestri er hafnað skaltu gefa gildin þegar aðstoðarmaðurinn biður um þau. **Foundation 28.0.24
-   hafnar þessum lestri fyrir alla notendur**, líka notendur með VIEW eða CALC. Sama útgáfa Íslands
-   leyfir lestur með VIEW eða CALC þegar næsta Foundation-útgáfa lætur launaheimildir Íslands ráða;
-   þetta hækkar ekki lágmarksútgáfu Foundation sem Ísland krefst. Ekki reyna aftur með þvingaðri beiðni.
+2. Hvort aðstoðarmaðurinn getur lesið trúnaðarupplýsingar launa fyrir starfsmann fer bæði eftir
+   uppsettri Bifröst Foundation-útgáfu og launaheimildum notandans. Í sumum uppsetningum er lestri
+   hafnað fyrir alla notendur, líka notendur með VIEW eða CALC. Ef lestri er hafnað skaltu gefa gildin
+   þegar aðstoðarmaðurinn biður um þau. Ekki reyna aftur með þvingaðri beiðni.
 3. Yfirfarðu gildin og staðfestu dagsetningar og skjalnúmer tímabilsins. Gefðu þær forsendur sem
    vantar samkvæmt [Áður en þú byrjar](#before-you-start). Aðstoðarmaðurinn sendir lesin eða uppgefin
    gildi í útreikninginn; útreikningurinn sækir ekki sjálfur trúnaðarlínurnar.
