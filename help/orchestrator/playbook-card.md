@@ -73,9 +73,9 @@ A **Message** step builds its request from the template shown in the **Request T
 For a **Transform** step, the same template supplies the input to its field mappings.
 A template can use values the run has collected so far with an **@ path**:
 
-- `@10.customerNo` is a value kept from the answer of step 10.
-- `@_sys.today`, `@_sys.workDate`, `@_sys.thisMonthStart`, `@_sys.companyName` and `@_sys.userId`
-  are values every run provides: dates, the company and the user who runs it.
+- A reference to an earlier step can reuse a value from its answer, such as the customer number.
+- Every run also provides today's date, the work date, the first day of this month, the company name
+  and the identity of the user who runs it.
 - When a JSON value is only an @ path, the value keeps its type (a number, an object or a list). When
   the @ path sits inside other text, the value is written into the text.
 
