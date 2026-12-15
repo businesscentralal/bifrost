@@ -39,7 +39,8 @@ Landsbankanum, hvað þú setur upp og hvað þú sérð í Business Central á 
 ## Hvað þú setur upp {#what-you-set-up}
 
 1. **Samning við Landsbankann** um vefþjónusturnar sem þú notar, með notandanafni og lykilorði,
-   biðlaraskírteini (`.pfx`-skjali með eigin lykilorði) og API-lykli.
+   biðlaraskírteini (`.pfx`-skjali með eigin lykilorði) og API-lykli. Þú stofnar API-lykilinn í
+   netbankanum; sjá [Sækja API-lykil](#get-the-api-key).
 2. **Línu Landsbankans í [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)**:
    hafðu hana virka, skráðu notandanafn fyrirtækisins og notaðu svo **Skrá lykilorð fyrirtækis**, **Skrá
    skírteini** og **Skrá API-lykil**. **Leyndarmál** sýnir **Fullskráð** þegar allt er vistað.
@@ -56,6 +57,33 @@ Landsbankanum, hvað þú setur upp og hvað þú sérð í Business Central á 
    kröfuhafans er lesin af síðunni **Stofngögn**.
 6. **Heimildir.** Úthlutaðu [heimildasamstæðunum](/iceland-treasury/#permissions) fyrir það sem hver
    notandi má gera.
+
+### Sækja API-lykil {#get-the-api-key}
+
+API-lykillinn tilheyrir *kerfisaðgangi* sem þú stofnar í netbanka fyrirtækja hjá Landsbankanum. Til þess
+þarf notanda sem má stýra aðgangi þar.
+
+1. Opnaðu **Aðgangsstýring** í netbankanum og síðan **Kerfisaðgangar**.
+2. Veldu **Stofna nýjan kerfisaðgang**. Gefðu honum heiti og lýsingu sem segja til hvers hann er, til
+   dæmis *Bifröst*.
+3. Veittu honum heimild fyrir þær þjónustur og aðgerðir sem þú ætlar að nota úr Bifröst, og ekki aðrar:
+   til dæmis reikninga og yfirlit, greiðslur, kröfur, kort, verðbréf eða rafræn skjöl. Bankinn hafnar
+   þjónustu sem vantar heimild fyrir, þótt allt sé rétt sett upp í Business Central.
+4. Vistaðu og afritaðu API-lykil kerfisaðgangsins. Farðu með hann eins og lykilorð: ekki senda hann í
+   tölvupósti eða geyma hann í skjali.
+
+![Kerfisaðgangar í netbanka Landsbankans og hnappurinn sem stofnar nýjan](/img/guides/is-is/iceland-treasury-landsbankinn-system-access.png)
+
+Skráðu svo lykilinn í Business Central:
+
+1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og veldu línuna **Landsbankinn**.
+2. Veldu **Aðgerðir** > **Leyndarmál** > **Skrá API-lykil** og límdu lykilinn inn. Hann er vistaður í
+   varinni geymslu og er ekki sýndur aftur.
+3. Athugaðu að **Leyndarmál** á línunni sýni **Fullskráð**. Til þess þarf lykilorð fyrirtækis og skírteini líka að vera skráð.
+
+![Skrá API-lykil undir Aðgerðir og Leyndarmál í uppsetningunni](/img/guides/is-is/iceland-treasury-landsbankinn-api-key.png)
+
+Ef þú byrjar að nota nýja þjónustu síðar skaltu bæta heimildinni við sama kerfisaðgang í netbankanum.
 
 ## Hvað þú sérð í Business Central {#what-you-see-in-business-central}
 
