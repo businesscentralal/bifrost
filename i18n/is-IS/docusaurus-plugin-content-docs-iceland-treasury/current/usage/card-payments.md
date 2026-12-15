@@ -46,6 +46,8 @@ Opnaðu **viðskiptamannaspjaldið** og veldu **Kortalyklar**. **Kortalyklar vi�
 stafi hvers korts, kortategund, gildistíma, stöðu og tilvísun. **Bæta við korti** bætir við korti. Kort
 sem þjónustuaðilinn skilar aldrei gildistíma fyrir er merkt **Gildistími óþekktur** og er ekki talið útrunnið.
 
+![Kortalyklar viðskiptamanns opnaðir af viðskiptamannaspjaldinu](/img/guides/is-is/iceland-treasury-card-payments-tokens.png)
+
 ## Sendu greiðsluhlekk fyrir bókaðan sölureikning
 
 Áður en fyrsti hlekkurinn er stofnaður setur samstarfsaðili þinn í Business Central upp tenginguna við Teya, þar á meðal
@@ -62,6 +64,8 @@ auðkenni verslunar hjá Teya fyrst.
 Hlekkur hefur stöðuna Opin, Greidd, Upphæð víkur frá, Afturkölluð eða Útrunnin. **Upphæð víkur frá** þýðir að þjónustuaðilinn staðfesti
 aðra upphæð en hlekkurinn var gerður fyrir; starfsmaður ákveður hvað er gert. Aðeins síðustu fjórir stafir kortsins eru geymdir.
 
+![Greiðsluhlekkir með opnum hlekk](/img/guides/is-is/iceland-treasury-card-payments-links.png)
+
 ![Bókaður sölureikningur með aðgerðum greiðsluhlekks](/img/guides/is-is/iceland-treasury-card-payments-invoice.png)
 
 ## Kortakeyrslur og uppgjör
@@ -70,6 +74,8 @@ aðra upphæð en hlekkurinn var gerður fyrir; starfsmaður ákveður hvað er 
   veldu **Línur** til að sjá línur hóps.
 - **Kortauppgjör** sýnir uppgjör sem færsluhirðirinn skilar; veldu **Spjald** til að opna eitt
   með línum og gjöldum.
+
+![Kortakeyrsluhópar með drögum að keyrslu](/img/guides/is-is/iceland-treasury-card-payments-batches.png)
 
 ![Kortauppgjör með línum og gjöldum](/img/guides/is-is/iceland-treasury-card-payments-settlement.png)
 
