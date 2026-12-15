@@ -20,24 +20,46 @@ Ask your assistant to prepare and match a bank account reconciliation through Bi
 
 Ask your assistant to start a bank reconciliation for the bank account and give it the statement date. Bifröst reuses an open reconciliation for that account only when it has no statement lines; otherwise it creates a new one. It then imports lines if a statement-import format is configured.
 
+:::tip[Example prompt]
+“Start a bank reconciliation for bank account DOCSBANK with statement date 31 January 2027.”
+:::
+
 Open **Bank Account Reconciliations** in Business Central and check the account, statement number and date. This workflow handles **Bank Reconciliation**, rather than **Payment Application**.
 
 ![The reconciliation created for Docs Test Bank](/img/guides/en-us/bank-reconciliation-list.png)
 
 Open the reconciliation. Check the statement lines, transaction dates and amounts against your bank statement, and enter the **Statement Ending Balance**. Give the assistant a statement date even when reusing an empty reconciliation: leaving it out clears the previous date.
 
+:::tip[Example prompt]
+“Show me the open reconciliation for DOCSBANK and list its statement lines.”
+:::
+
 ![Statement lines before matching to bank account ledger entries](/img/guides/en-us/bank-reconciliation-lines.png)
 
 ## Match and review differences
 
 1. Ask for automatic matching. Bifröst uses Business Central's matching rules to compare the statement lines with bank account ledger entries.
+
+   :::tip[Example prompt]
+   “Match the statement lines on DOCSBANK statement 1 automatically and show me which lines are still unmatched.”
+   :::
+
 2. Review both sides of the reconciliation. Check the **Applied Amount**, **Applied Entries** and **Difference**, rather than assuming that every line was matched.
 3. For an unmatched line, inspect the date, description, amount and supporting information. Tell the assistant exactly which statement line and bank entry belong together when the relationship is clear.
+
+   :::tip[Example prompt]
+   “Compare the remaining statement line with the unmatched bank entry. Explain the difference in their descriptions before matching them.”
+   :::
+
 4. Refresh the page and review the result. You can add further matches without restarting the reconciliation.
 
 ![The statement after automatic matching](/img/guides/en-us/bank-reconciliation-automatic.png)
 
 Explicit matching can connect one line with one or several entries, or several lines with one entry. When matching several lines with several entries, give the assistant an ordered list of pairs. The entries must belong to the bank account and be available for matching. If the result differs from what you expected, check the selected lines and entries before continuing.
+
+:::tip[Example prompt]
+“Match the receipts for 100 and 200 on DOCSBANK statement 1 to the corresponding bank entries, then show me what remains unmatched.”
+:::
 
 ![One additional pair matched explicitly](/img/guides/en-us/bank-reconciliation-manual.png)
 
@@ -45,11 +67,19 @@ Explicit matching can connect one line with one or several entries, or several l
 
 Ask the assistant to reset the matches on the selected reconciliation if you need to start matching again. This removes its match relationships and restores the line differences; it keeps the statement lines and bank entries. Review the page, then match again before posting.
 
+:::tip[Example prompt]
+“Reset all matches on DOCSBANK statement 1 so I can review the lines again.”
+:::
+
 ![After a reset, the reconciliation looks as it did before matching](/img/guides/en-us/bank-reconciliation-lines.png)
 
 ## Review confirmation and post
 
 Posting is irreversible. Review the statement date, ending balance, matched entries and remaining differences before asking the assistant to post. A difference that must be posted needs a valid offsetting account.
+
+:::tip[Example prompt]
+“Check DOCSBANK statement 1 for posting and show me the confirmation before you post it.”
+:::
 
 Bifröst asks for confirmation by default. The confirmation identifies the bank account and statement and counts the **statement lines**, including unmatched lines. Review that scope before confirming. If the line count changes, inspect the new confirmation before proceeding. An administrator controls the confirmation requirement in Bifrost Setup.
 
@@ -79,16 +109,6 @@ After posting, open the bank account's **Bank Account Statements** and select th
 You can review the assistant's work in **Bifrost Messages**. If a request times out or its result is unclear, check the statement and ledger entries before requesting posting again.
 
 ![Processing status, statement references and language in Bifrost Messages](/img/guides/en-us/bank-reconciliation-messages.png)
-
-## Example prompts
-
-- “Show me the open reconciliation for DOCSBANK and list its statement lines.”
-- “Match the receipts for 100 and 200 on DOCSBANK statement 1 to the corresponding bank entries, then show me what remains unmatched.”
-- “Compare the remaining statement line with the unmatched bank entry. Explain the difference in their descriptions before matching them.”
-- “Reset all matches on DOCSBANK statement 1 so I can review the lines again.”
-- “Check DOCSBANK statement 1 for posting and show me the confirmation before you post it.”
-
-Use your own bank account and statement references. Review the assistant's proposed match or posting confirmation before authorizing it.
 
 ## Related work
 
