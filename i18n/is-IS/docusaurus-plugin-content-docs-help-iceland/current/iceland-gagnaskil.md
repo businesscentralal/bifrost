@@ -28,8 +28,11 @@ Fyrir verktakamiða er algeng uppspretta summa **Upphæðar** + **VSK-upphæðar
 
 ## Breyta drögum
 
-Gildi send fyrir móttakanda eða haus miðans bætast við eða koma í stað þeirra sem fyrir eru; móttakanda eða
-gildi sem merkt er til eyðingar er eytt og annað helst óbreytt. Heill listi kemur í stað alls. Einn ógildur
+Móttakandi sem þú sendir kemur í heilu lagi í stað móttakandans sem er skráður, svo sendu heilan lista gilda
+fyrir hann: gildi sem þú sleppir er fjarlægt. Móttakendur sem þú sendir ekki haldast óbreyttir og hægt er að
+eyða móttakanda. Gildi á haus miðans eru öðruvísi: haus gildi sem þú sendir bætist við eða kemur í stað þess
+sem er skráð, haus gildi sem merkt er til eyðingar er fjarlægt og önnur haus gildi haldast óbreytt. Heill
+listi móttakenda kemur í stað allra móttakenda. Einn ógildur
 móttakandi hafnar allri beiðninni og ekkert er skráð. Samtölur sem hægt er að reikna eru alltaf reiknaðar.
 Breyting á miða í stöðunni **Staðfest villulaust** færir hann aftur í **Drög**; sendum miða er ekki hægt að
 breyta. Leiðréttu hann með nýjum drögum sem vísa í upprunalegu skilin.

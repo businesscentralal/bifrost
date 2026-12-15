@@ -32,9 +32,11 @@ G/L entries on the contractor-cost account for the tax year.
 
 ## Edit a draft
 
-Values sent for a recipient or for the statement header are added or replace the stored ones; a
-recipient or value marked for deletion is removed and the rest stays as it is. A complete list replaces
-everything. One invalid recipient refuses the whole request and nothing is written. Totals that can be
+A recipient you send replaces the stored recipient as a whole, so send the complete list of values
+that recipient should have: a value you leave out is removed. Recipients you do not send stay as they are,
+and a recipient can be removed. Values on the statement header are different: a header value you send is
+added or replaces the stored one, a header value marked for deletion is removed and the other header
+values stay as they are. A complete list of recipients replaces all recipients. One invalid recipient refuses the whole request and nothing is written. Totals that can be
 calculated are always calculated. Changing a **Validated** statement returns it to **Draft**; a sent
 statement cannot be changed. Correct it with a new draft referring to the original.
 
