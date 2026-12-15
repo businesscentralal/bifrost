@@ -151,8 +151,15 @@ export can bypass this read protection. See [Payroll access](/iceland/usage/payr
    “Preview September 2026 for employee GUIDE-476-EMP, document GUIDE-476-SEP, posting date 30 September and payment date 1 October. Industry 62010, occupation 2512 and payout account GUIDE-BANK. Monthly wage 700,000 kr.; full employment; 100% personal allowance with no carry-in or spouse transfer. Pension fund 9101 via collector 9100: employee 4%, employer 11.5%; supplementary fund 9301 via collector 9300: employee 4%, employer 2%. Union 9201 via collector 9100: dues 0.7%. Pension deduction limits 4% mandatory and 4% supplementary; ages 16–70. Use the period's tax brackets and allowance. No holiday accrual. Do not save.”
    :::
 
-2. Check gross pay, tax base, pension, union deductions, personal allowance, withholding, employer
-   charges and net pay. Preview returns the calculation without writing payslips or posting entries.
+2. Check the short summary. For each employee the calculation changes, the assistant shows the
+   earnings, deductions and employer cost totals, net pay, withholding and what changed. Preview
+   returns the calculation without writing payslips or posting entries.
+3. Ask your assistant for every line of the preview when you need to check gross pay, tax base,
+   pension, union deductions, personal allowance and employer charges line by line.
+
+   :::tip[Example prompt]
+   “Show the same September 2026 preview for GUIDE-476-EMP again with every payslip line. Do not save.”
+   :::
 
 Amounts are rounded to whole krónur. Tax is rounded separately for each bracket before the amounts
 are added. The tryggingagjald base includes the employer's mandatory and supplementary pension shares.
@@ -172,7 +179,9 @@ is refused. Complete the [period prerequisites](#before-you-start) before trying
    “Calculate September payroll for E0003 with fjársýsluskattur. Use the reviewed inputs and show the employer charge. Do not post.”
    :::
 
-2. Review the **Fjársýsluskattur** employer-contribution line. Its base is the wages and benefits
+2. Review the **Fjársýsluskattur** employer-contribution line on the
+   [saved payslip](#review-saved-payslips); the calculation summary includes it only in the employer
+   cost total. Its base is the wages and benefits
    reported as Laun; the charge is that base multiplied by the period's rate, rounded to whole
    krónur. The base also appears as an information line. The charge increases employer cost and
    does not reduce the employee's net pay or enter another calculation base.
@@ -199,8 +208,12 @@ not an additional box for this calculated charge.
    “Save the reviewed September 2026 calculation for GUIDE-476-EMP as GUIDE-476-SEP with the same inputs. Do not post it.”
    :::
 
-2. Review **Payslip Lines**, filtered by year, month and employee. Saving also rebuilds the withholding
-   and collector return amounts from the calculated lines; it does not send or post anything.
+2. Review the short summary. Only the employees whose payslips changed appear, each with the
+   earnings, deductions and employer cost totals, net pay, withholding and what changed: lines
+   added, changed or removed, and net pay before and after. Saving also rebuilds the withholding and
+   collector return amounts from the calculated lines; it does not send or post anything.
+3. To see every saved line, [review the saved payslips](#review-saved-payslips) or open
+   **Payslip Lines**, filtered by year, month and employee.
 
 Each employee appears once in a calculation request. A month can be calculated for several employees;
 review the returned count and any skipped payslips. Recalculating the same document and posting date
@@ -209,6 +222,35 @@ replaces its rows instead of adding them again.
 A later payslip for the same employee and month uses the cumulative tax base, subtracts tax already
 withheld, and uses one monthly allowance. Keep the allowance share, carry-in and spouse transfer
 consistent. If an earlier payslip changes, recalculate the later one too.
+
+## Review saved payslips {#review-saved-payslips}
+
+The calculation summary leaves out the payslip lines. To check every line, ask for the saved
+payslips. You can read them for a month, an employee, a payslip number or a status (unposted,
+posted or reversed). Reading them changes nothing.
+
+1. Ask your assistant to show the employee's saved payslips for the month with every line.
+
+   :::tip[Example prompt]
+   “Show GUIDE-476-EMP's saved payslips for September 2026 with every line, and the earnings, deductions, employer cost, withholding and net pay totals.”
+   :::
+
+2. Ask your assistant for one payslip by its number when you already know it.
+
+   :::tip[Example prompt]
+   “Show saved payslip GUIDE-476-SEP with every line.”
+   :::
+
+3. Ask your assistant for the month's unposted payslips before you post them.
+
+   :::tip[Example prompt]
+   “Show all unposted saved payslips for September 2026 with their net pay and withholding.”
+   :::
+
+Each line shows its description and amount, the base and percentage where they apply, and the
+pension fund, union or collector it belongs to. A claimant's kennitala is masked. The answer
+contains only the employees you are allowed to see; for a month with many employees the assistant
+reads the payslips in batches. To print or send a payslip, use [Payslips](/iceland/usage/payslips/).
 
 ## Accrue an agreed bonus {#accrue-an-agreed-bonus}
 
