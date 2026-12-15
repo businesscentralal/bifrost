@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Service Management 28.0.1 live on AppSource (confirmed by Gunnar, 15.12.2026): `data/versions.json` moves Bifrost Service Management to 28.0.1.31, the app registry Foundation minimum to 28.0.22.0 to match the released app.json, and the release notes overview lists 28.0.1 in English and Icelandic. No new object IDs.
+
 - Iceland usage and help pages, English and Icelandic (Closes #519): tax claims now say "Þinggjöld og útsvar" / "Assessed taxes and municipal tax" (field, group, permission set) and the donor customer posting group (public-benefit entities) is documented as hidden by default and optional. Staging only; no new object IDs.
 - Iceland payroll and sample payslips guides, English and Icelandic (Closes #467): the calculation result is a short summary of the changed employees (totals, net pay, withholding, what changed); new "Review saved payslips" section with three labelled prompts (month and employee, payslip number, unposted) and a full-lines preview prompt, from merged Iceland #426/#427. Sample calculation prompts ask for the short summary. Staging only; no new object IDs.
 - Subscription Billing 28.0.4 and Projects 28.1.3 live on AppSource (confirmed by Gunnar, 14.12.2026): release notes for both versions (14 December 2026, English only, from #327 and #425) promoted from staging; `data/versions.json` moves Bifrost Subscription Billing to 28.0.4.81 and Bifrost Projects to 28.1.3.70, both released 2026-12-14. The app registry Foundation minimum moves to 28.0.22.0 for Subscription Billing and 28.0.23.0 for Projects, matching each released app.json. The release notes overview, in English and Icelandic, lists both versions. No new object IDs.
