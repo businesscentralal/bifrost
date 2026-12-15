@@ -24,7 +24,7 @@ building a draft; the statement does not calculate missing payroll or invent imp
 | Share capital and dividends (hlutafjármiði) | **Shareholder Register** for year-end holdings and the linked vendor's G/L entries on the dividend and withholding accounts in **Dividend Setup**. |
 | Capital contributions (stofnfjármiði) | **Co-op Capital Entries** for the tax year and the matching statement type. |
 | Co-operative fund (stofnsjóðsmiði) | **Co-op Capital Entries** for the tax year and this statement type; keep these separate from capital contributions. |
-| Public benefit associations (almannaheillafélög) | Customer ledger entries for the gift customer posting group selected in Iceland Setup; customers need a kennitala. |
+| Public benefit associations (almannaheillafélög) | Customer ledger entries for the **Donor customer posting group (public-benefit entities)** selected in Iceland Setup (hidden by default; personalize the page to show it; leave it empty if the company is not on the almannaheillaskrá). Customers need a kennitala. |
 | Pension funds (lífeyrissjóðir) | **Gagnaskil Import Lines** for this type and year. Pension contribution rows also need the fund kennitala and number. |
 | Municipalities (sveitarfélög) | Import lines for this type and year. |
 | Insurance companies (tryggingafélög) | Import lines for this type and year. |

@@ -28,8 +28,8 @@ gera einu sinni fyrir hvert fyrirtæki. Í [yfirlitinu](/iceland/) kemur fram hv
 ![Síðan Uppsetning Bifröst Ísland](/img/guides/is-is/iceland-iceland-setup-iceland-setup.png)
 
 Opnaðu **Uppsetning Bifröst Ísland**. Hún er með einn hluta fyrir hverja þjónustu: Umsjá (leyfisnúmer),
-SMS (þjónustuaðili og sendandi), Skatturinn (prófunar- eða raunumhverfi og lykilorð fyrir VSK,
-staðgreiðslu og fjármagnstekjuskatt), Skilagrein (lykilorð innheimtuaðila), ársskil (gagnaskil) og Já
+SMS (þjónustuaðili og sendandi), Skatturinn (prófunar- eða raunumhverfi, lykilorð fyrir VSK,
+staðgreiðslu og fjármagnstekjuskatt og **Netfang skilagreinar þinggjalda og útsvars** í hópnum **Þinggjöld og útsvar**), Skilagrein (lykilorð innheimtuaðila), ársskil (gagnaskil) og Já
 Gagnatorg. Síðan segir aðeins hvort innskráningarupplýsingar séu geymdar en sýnir þær aldrei. Aðgerðir á
 síðunni opna grunngögn Skilagreinar (innheimtuaðila, lífeyrissjóði, stéttarfélög, lífeyrisauka og
 endurhæfingarsjóði), einingar þjóðskrár og verðskrána.
@@ -37,6 +37,10 @@ endurhæfingarsjóði), einingar þjóðskrár og verðskrána.
 :::tip[Dæmi um fyrirmæli]
 „Hvaða tegund biðlara er stillt fyrir hverja íslenska þjónustu? Útskýrðu hvaða stillingar leyfa staðbundnar prófanir án þess að hafa samband við þjónustuaðila og hverju þyrfti að breyta áður en slík prófun hefst. Ekki hafa samband við neina þjónustu.“
 :::
+
+## Bókunarflokkur gefenda (almannaheillafélög) {#donor-posting-group}
+
+Reiturinn **Bókunarflokkur gefenda (almannaheillafélög)** velur viðskiptamannabókunarflokkinn þar sem reikningar og kreditreikningar eru gjafir til almannaheillafélagsins. Yfirlit almannaheillafélaga leggur þá saman á gefanda og ár. Reiturinn er falinn sjálfgefið; birtu hann með því að sérsníða **Uppsetning Bifröst Ísland**. Hafðu reitinn auðan ef fyrirtækið er ekki á almannaheillaskrá.
 
 ## Tengistaða og verðskrá {#connection-status-and-the-price-list}
 
@@ -71,7 +75,7 @@ heimila sendingu.
 
 [Uppsetningarhamur](/foundation/setup-mode/) heimilar viðurkenndum stjórnanda lestur og skrif í
 rakningar- og sögutöflur Íslands: staðgreiðslu- og skilagreinarfærslur tímabila, launasundurliðun,
-tímabilsfærslur fjármagnstekjuskatts, vanskilaskattskröfur og innlestrarhausa, og gagnaskil, móttakendur,
+tímabilsfærslur fjármagnstekjuskatts, kröfur þinggjalda og útsvars og innlestrarhausa, og gagnaskil, móttakendur,
 reiti og hluthafa. Foundation skráir öll skrif. Ljúktu uppsetningarham að viðhaldi loknu; venjulegar
 hömlur taka þá aftur gildi. Innskráningarupplýsingar opnast ekki: varinn innskráningarreitur uppsetningar
 Íslands, aðgangshlið Umsjár, sandkassastaða og þjóðskrá haldast lokuð. Hamurinn veitir ekki aðgang að
