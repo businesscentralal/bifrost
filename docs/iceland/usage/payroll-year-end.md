@@ -39,6 +39,10 @@ local reopening alone does not withdraw a sent return. Build or rebuild the draf
 and run the check again against them. Once the differences are resolved, finish the wage statements
 and export Launaframtal. The check and the Launaframtal export share the annual reconciliation.
 
+![Year-end check showing months with missing receipts](/img/iceland/payroll-guide/en-us/year-end.png)
+
+The demonstration company has no submitted monthly receipts; these findings need resolution before filing.
+
 ## Build annual wage statements {#build-annual-wage-statements}
 
 1. Tell your assistant to create and build a draft Launamiði submission for the income year.
@@ -85,3 +89,7 @@ An employee filter limits the employee breakdown only; the payer totals still co
 
 See [Payroll access](/iceland/usage/payroll-access/) for viewing and filing roles, and
 [Payroll withholding return](/iceland/payroll-withholding-return/) for the monthly totals.
+
+![First page of the Launaframtal PDF showing the annual boxes](/img/iceland/payroll-guide/en-us/launaframtal.png)
+
+A PDF view of the same annual figures. Review the reconciliation findings as well as these totals.

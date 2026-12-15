@@ -49,6 +49,8 @@ a month, what it withheld in tax (staðgreiðsla) and what it owes in social sec
    “Fetch the payroll period for September 2026 and show its personal allowance and tryggingagjald rates.”
    :::
 
+   ![Stored withholding period and its rates in the demonstration company](/img/iceland/payroll-guide/en-us/withholding-period.png)
+
 2. **Calculate and review payslips.** Bifröst rebuilds the employee totals and withholding return from their calculated rows. Check the employee, owner and employer-charge totals before validation. A complete externally calculated return can also be supplied; its replacement retains earlier lines as history. Status after: **Open**.
 
 3. **Validate.** Skatturinn checks the return without filing it. Bifröst compares Skatturinn's totals with the recorded lines and lists any difference. When Skatturinn refuses the return, its messages explain why and the period stays Open. Status after: **Validated**.

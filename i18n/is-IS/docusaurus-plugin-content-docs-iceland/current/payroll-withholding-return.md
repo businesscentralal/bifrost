@@ -49,6 +49,8 @@ af skatti (staðgreiðsla) og hvað það skuldar í tryggingagjald.
    „Sæktu launatímabil september 2026 og sýndu persónuafslátt og hlutföll tryggingagjalds.“
    :::
 
+   ![Vistað staðgreiðslutímabil og hlutföll þess í sýndarfyrirtækinu](/img/iceland/payroll-guide/is-is/withholding-period.png)
+
 2. **Reiknaðu og yfirfarðu launaseðla.** Bifröst endurreiknar samtölur starfsmanna og staðgreiðsluskil úr reiknuðum línum. Yfirfarðu samtölur starfsmanna, eiganda og launatengdra gjalda fyrir villuprófun. Einnig má gefa heila skilagrein reiknaða utan Bifrastar; við endurnýjun varðveitast fyrri línur sem saga. Staða á eftir: **Opið**.
 
 3. **Villuprófaðu.** Skatturinn yfirfer skilagreinina án þess að skila henni. Bifröst ber samtölur Skattsins saman við skráðu línurnar og telur upp mismun ef einhver er. Þegar Skatturinn hafnar skilagreininni skýra skilaboð hans hvers vegna, og tímabilið er áfram Opið. Staða á eftir: **Staðfest**.

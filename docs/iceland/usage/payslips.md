@@ -10,6 +10,8 @@ Use this guide to check a payslip before giving it to an employee, and to reques
 as a PDF. The examples use fictitious employees and September 2026 figures. They illustrate payroll
 calculations; use the rates and employee agreements that apply to your own payroll.
 
+Payroll viewing access is required; see [Payroll access](/iceland/usage/payroll-access/).
+
 ## Read a payslip
 
 The payslip identifies the company, document, employee, period, payment date and payout account.
@@ -38,6 +40,10 @@ After a calculation the assistant shows a short summary of the changed payslips:
 withholding and what changed. To read every saved line without opening a PDF, ask for the
 [saved payslips](/iceland/usage/payroll/#review-saved-payslips).
 
+![First page of a draft payslip, with masked kennitala](/img/iceland/payroll-guide/en-us/payslip.png)
+
+This separate demonstration draft illustrates the report layout.
+
 ## Print a payslip {#print-a-payslip}
 
 1. Tell your assistant which saved payslip to prepare as a PDF and which language to use.
@@ -59,12 +65,13 @@ withholding and what changed. To read every saved line without opening a PDF, as
    attached. An employee without an email address is reported as skipped; creating a draft sends
    nothing.
 
+![Payslip Lines and the Print payslips and Payroll cost actions](/img/iceland/payroll-guide/en-us/payslip-lines.png)
+
 ## Before trying the samples {#before-the-samples}
 
-Use the following prompts in order for each sample. These employees, funds, collectors, bank
-accounts and posting accounts must already be set up in a demonstration company. The three
-employees have no earlier payroll in this example year. Review before confirming a post; posting
-creates ledger entries.
+Use the following prompts in order for each sample. Set up the employees, funds, collectors and
+payout accounts in a demonstration company first. The three employees have no earlier payroll in
+this example year. Review the saved payslip before posting it.
 
 For these examples, use September 2026, posting date 30 September and payment date 1 October.
 The demonstration tax bands are 31.49% up to 498,122 kr., 37.99% from there up to 1,398,450 kr.
@@ -103,28 +110,20 @@ year-to-date gross pay, withholding and pension are 749,577 kr., 157,114 kr. and
    “Open the saved September 2026 payslip PDF BIFT431-S9 for employee BIFT-431-1, including salary 700,000 kr., overtime 45,000 kr., holiday pay 4,577 kr., both pension shares, supplementary pension, union dues 5,247 kr., withholding 157,114 kr., allowance 72,492 kr. and net pay 527,250 kr. Check year-to-date gross pay 749,577 kr., withholding 157,114 kr. and pension 29,983 kr.”
    :::
 
-4. Post only the reviewed payslip.
+4. Open the saved payslip PDF.
 
    :::tip[Example prompt]
-   “Post the reviewed September 2026 payslip BIFT431-S9 for employee BIFT-431-1. Use journal BIFT431, batch SAMPLES; wages expense 8710, social charge expense 8720, pension expense 8730 and other employer funds expense 8750. Pay tax and social charges to vendor BIFT-431-TAX, collector 9100 to vendor BIFT-431-PEN and collector 9300 to vendor BIFT-431-SUP. Post exactly this one payslip.”
+   “Give me the saved September 2026 payslip BIFT431-S9 for employee BIFT-431-1 as a PDF in English. Keep the kennitala masked.”
    :::
 
-5. Open the posted payslip PDF.
-
-   :::tip[Example prompt]
-   “Give me the posted September 2026 payslip BIFT431-S9 for employee BIFT-431-1 as a PDF in English. Keep the kennitala masked.”
-   :::
-
-## Deductions and an employee receiver
+## Additional employee deduction {#deductions-and-an-employee-receiver}
 
 Employee **BIFT-431-2**, *Example Deductions*, earns 500,000 kr. The employee pays 4% pension, 2%
 supplementary pension, 0.7% union dues and a further 2,000 kr. deduction. Withholding is 75,511 kr.
 and net pay is **388,989 kr.**
 
-The additional deduction is assigned to **this employee's own balance**. A different employee
-cannot receive it. If it settles an existing advance, identify that advance when posting. Without
-an advance to apply to, the deduction creates an open credit on the employee's account. This
-sample illustrates that open credit; it does not claim that an advance has been settled.
+The payslip shows the additional 2,000 kr. deduction separately from pension, union dues and tax.
+It reduces the net pay by 2,000 kr. The payslip alone does not show whether an advance has been settled.
 
 ![Payslip with pension, union and an employee deduction: net pay 388,989 kr.](/img/iceland/payslips/en-us/employee-deduction.png)
 
@@ -146,16 +145,10 @@ sample illustrates that open credit; it does not claim that an advance has been 
    “Open the saved September 2026 payslip PDF BIFT431-E2 for employee BIFT-431-2. Check pension 20,000 kr., supplementary pension 10,000 kr., union dues 3,500 kr., the further deduction 2,000 kr., withholding 75,511 kr. and net pay 388,989 kr.”
    :::
 
-4. Post only the reviewed payslip.
+4. Open the saved payslip PDF.
 
    :::tip[Example prompt]
-   “Post the reviewed September 2026 payslip BIFT431-E2 for employee BIFT-431-2. Use journal BIFT431, batch SAMPLES, and the same expense accounts and collector vendors as the monthly salary example. Assign the 2,000 kr. deduction to employee BIFT-431-2's own balance, without applying it to an advance. Post exactly this one payslip.”
-   :::
-
-5. Open the posted payslip PDF.
-
-   :::tip[Example prompt]
-   “Give me the posted September 2026 payslip BIFT431-E2 for employee BIFT-431-2 as a PDF in English. Keep the kennitala masked.”
+   “Give me the saved September 2026 payslip BIFT431-E2 for employee BIFT-431-2 as a PDF in English. Keep the kennitala masked.”
    :::
 
 ## Vehicle benefit
@@ -184,16 +177,10 @@ is 173,217 kr. and net pay is **493,883 kr.** The benefit is not an extra cash p
    “Open the saved September 2026 payslip PDF BIFT431-S6 for employee BIFT-431-3. Check cash wages 700,000 kr., benefit 60,000 kr., pension 28,000 kr., union dues 4,900 kr., withholding 173,217 kr. and net pay 493,883 kr.”
    :::
 
-4. Post only the reviewed payslip.
+4. Open the saved payslip PDF.
 
    :::tip[Example prompt]
-   “Post the reviewed September 2026 payslip BIFT431-S6 for employee BIFT-431-3. Use journal BIFT431, batch SAMPLES, the same expense accounts and collector vendor as the monthly salary example, and benefit offset account BIFT431-OFF. Post exactly this one payslip.”
-   :::
-
-5. Open the posted payslip PDF.
-
-   :::tip[Example prompt]
-   “Give me the posted September 2026 payslip BIFT431-S6 for employee BIFT-431-3 as a PDF in English. Keep the kennitala masked.”
+   “Give me the saved September 2026 payslip BIFT431-S6 for employee BIFT-431-3 as a PDF in English. Keep the kennitala masked.”
    :::
 
 ## PDFs for the whole month {#pdfs-for-the-whole-month}

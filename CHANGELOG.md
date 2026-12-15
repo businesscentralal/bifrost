@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-- Iceland guide: order tasks and roles, combine payslips and samples, and place contribution-return prompts beside their steps in English and Icelandic (Refs #533). No new object IDs. Staging only.
+- Iceland guide: order tasks and roles, combine payslips and samples, add fourteen bilingual workflow screenshots, and place contribution-return prompts beside their steps in English and Icelandic (Refs #533). No new object IDs. Staging only.
 
 - Iceland usage and help pages, English and Icelandic (Closes #519): tax claims now say "Þinggjöld og útsvar" / "Assessed taxes and municipal tax" (field, group, permission set) and the donor customer posting group (public-benefit entities) is documented as hidden by default and optional. Staging only; no new object IDs.
 - Iceland payroll and sample payslips guides, English and Icelandic (Closes #467): the calculation result is a short summary of the changed employees (totals, net pay, withholding, what changed); new "Review saved payslips" section with three labelled prompts (month and employee, payslip number, unposted) and a full-lines preview prompt, from merged Iceland #426/#427. Sample calculation prompts ask for the short summary. Staging only; no new object IDs.

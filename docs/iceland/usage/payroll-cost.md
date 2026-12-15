@@ -21,6 +21,8 @@ The figures come only from the payroll rows already stored for the month. The re
 
 You can limit the views to some employees. The reconciliation always covers the whole month.
 
+![Payroll cost for an unposted demonstration payslip](/img/iceland/payroll-guide/en-us/cost.png)
+
 ## Does the month tie out?
 
 The report compares three things and shows the difference:

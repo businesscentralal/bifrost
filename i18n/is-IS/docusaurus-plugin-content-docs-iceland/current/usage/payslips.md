@@ -10,6 +10,8 @@ Notaðu þessa leiðbeiningu til að yfirfara launaseðil áður en hann er afhe
 seðil sem PDF-skjal. Dæmin nota tilbúna starfsmenn og fjárhæðir fyrir september 2026. Þau sýna
 launaútreikninga; notaðu þær forsendur og ráðningarsamninga sem gilda um þína launavinnslu.
 
+Skoðunarheimild launa er nauðsynleg; sjá [Launaheimildir](/iceland/usage/payroll-access/).
+
 ## Lestu launaseðil
 
 Á launaseðlinum koma fram fyrirtæki, fylgiskjal, starfsmaður, tímabil, greiðsludagur og
@@ -38,6 +40,10 @@ Eftir útreikning sýnir aðstoðarmaðurinn stutta samantekt um seðlana sem br
 útborgun, staðgreiðslu og hvað breyttist. Til að lesa allar vistaðar línur án þess að opna PDF-skjal
 skaltu biðja um [vistaða launaseðla](/iceland/usage/payroll/#review-saved-payslips).
 
+![Fyrsta síða draga að launaseðli með falinni kennitölu](/img/iceland/payroll-guide/is-is/payslip.png)
+
+Þessi sjálfstæðu sýnidæmisdrög sýna uppsetningu skýrslunnar.
+
 ## Prenta launaseðil {#print-a-payslip}
 
 1. Biddu aðstoðarmanninn að útbúa tiltekinn vistaðan launaseðil sem PDF á því tungumáli sem þú velur.
@@ -60,12 +66,13 @@ Fylgdu [Reikna, bóka og bakfæra laun](/iceland/usage/payroll/) um útreikning 
 5. Yfirfarðu skjölin áður en þú afhendir þau. Einnig má biðja um ósend tölvupóstsdrög með hverjum
    launaseðli í viðhengi. Starfsmaður án netfangs er skráður sem slepptur; ekkert er sent við gerð draga.
 
+![Launaseðilslínur og aðgerðirnar Prenta launaseðla og Launakostnaður](/img/iceland/payroll-guide/is-is/payslip-lines.png)
+
 ## Áður en dæmin eru prófuð {#before-the-samples}
 
-Notaðu eftirfarandi fyrirmæli í röð fyrir hvert dæmi. Þessir starfsmenn, sjóðir, innheimtuaðilar,
-bankareikningar og bókunarreikningar þurfa þegar að vera uppsettir í sýnifyrirtæki. Starfsmennirnir
-þrír eru ekki með fyrri laun á þessu dæmaári. Yfirfarðu áður en þú staðfestir bókun; hún stofnar
-fjárhagsfærslur.
+Notaðu eftirfarandi fyrirmæli í röð fyrir hvert dæmi. Settu starfsmenn, sjóði, innheimtuaðila og
+útborgunarreikninga fyrst upp í sýnifyrirtæki. Starfsmennirnir þrír eru ekki með fyrri laun á þessu
+dæmiári. Farðu yfir vistaðan launaseðil áður en hann er bókaður.
 
 Í dæmunum er notaður september 2026, bókunardagur 30. september og greiðsludagur 1. október.
 Skattþrep dæmanna eru 31,49% að 498.122 kr., 37,99% þaðan að 1.398.450 kr. og 46,29% umfram það;
@@ -104,28 +111,20 @@ er 86.201 kr. og í séreign 14.992 kr. Staðgreiðslustofn er 689.611 kr.; sta�
    „Opnaðu PDF-skjal vistaðs launaseðils BIFT431-S9 fyrir september 2026 og starfsmann BIFT-431-1, með mánaðarlaunum 700.000 kr., yfirvinnu 45.000 kr., orlofi 4.577 kr., báðum hlutum lífeyris, séreign, félagsgjaldi 5.247 kr., staðgreiðslu 157.114 kr., persónuafslætti 72.492 kr. og útborgun 527.250 kr. Athugaðu laun 749.577 kr., staðgreiðslu 157.114 kr. og lífeyri 29.983 kr. frá áramótum.“
    :::
 
-4. Bókaðu aðeins yfirfarinn launaseðil.
+4. Opnaðu PDF-skjal vistaðs launaseðils.
 
    :::tip[Dæmi um fyrirmæli]
-   „Bókaðu yfirfarinn launaseðil BIFT431-S9 fyrir september 2026 og starfsmann BIFT-431-1. Notaðu færslubók BIFT431, keyrslu SAMPLES; launakostnað 8710, tryggingagjaldskostnað 8720, lífeyriskostnað 8730 og önnur sjóðsframlög vinnuveitanda 8750. Færðu staðgreiðslu og tryggingagjald á lánardrottin BIFT-431-TAX, innheimtuaðila 9100 á lánardrottin BIFT-431-PEN og innheimtuaðila 9300 á lánardrottin BIFT-431-SUP. Bókaðu nákvæmlega þennan eina launaseðil.“
+   „Gefðu mér vistaðan launaseðil BIFT431-S9 fyrir september 2026 og starfsmann BIFT-431-1 sem PDF-skjal á íslensku. Hafðu kennitöluna hulda að hluta.“
    :::
 
-5. Opnaðu PDF-skjal bókaðs launaseðils.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Gefðu mér bókaðan launaseðil BIFT431-S9 fyrir september 2026 og starfsmann BIFT-431-1 sem PDF-skjal á íslensku. Hafðu kennitöluna hulda að hluta.“
-   :::
-
-## Frádráttur og starfsmaður sem viðtakandi
+## Viðbótarfrádráttur starfsmanns {#frádráttur-og-starfsmaður-sem-viðtakandi}
 
 Starfsmaður **BIFT-431-2**, *Example Deductions*, er með 500.000 kr. í laun. Starfsmaður greiðir 4% í
 lífeyrissjóð, 2% í séreign, 0,7% í stéttarfélagsgjald og 2.000 kr. til viðbótar í frádrátt.
 Staðgreiðsla er 75.511 kr. og útborguð laun **388.989 kr.**
 
-Viðbótarfrádrátturinn færist á **eigin stöðu þessa starfsmanns**. Annar starfsmaður getur ekki
-verið viðtakandi hans. Ef hann jafnar fyrirframgreiðslu þarf að tilgreina þá greiðslu við bókun.
-Án fyrirframgreiðslu til jöfnunar myndast opin kreditfærsla á starfsmannareikningnum. Þetta dæmi
-sýnir slíka opna kreditfærslu; það sýnir ekki jöfnun fyrirframgreiðslu.
+Launaseðillinn sýnir 2.000 kr. viðbótarfrádráttinn aðskilinn frá lífeyri, félagsgjaldi og skatti.
+Hann lækkar útborguð laun um 2.000 kr. Launaseðillinn einn sýnir ekki hvort fyrirframgreiðsla hafi verið jöfnuð.
 
 ![Launaseðill með lífeyri, stéttarfélagsgjaldi og frádrætti á starfsmann: útborgað 388.989 kr.](/img/iceland/payslips/is-is/employee-deduction.png)
 
@@ -147,16 +146,10 @@ sýnir slíka opna kreditfærslu; það sýnir ekki jöfnun fyrirframgreiðslu.
    „Opnaðu PDF-skjal vistaðs launaseðils BIFT431-E2 fyrir september 2026 og starfsmann BIFT-431-2. Athugaðu lífeyri 20.000 kr., séreign 10.000 kr., stéttarfélagsgjald 3.500 kr., viðbótarfrádrátt 2.000 kr., staðgreiðslu 75.511 kr. og útborgun 388.989 kr.“
    :::
 
-4. Bókaðu aðeins yfirfarinn launaseðil.
+4. Opnaðu PDF-skjal vistaðs launaseðils.
 
    :::tip[Dæmi um fyrirmæli]
-   „Bókaðu yfirfarinn launaseðil BIFT431-E2 fyrir september 2026 og starfsmann BIFT-431-2. Notaðu færslubók BIFT431, keyrslu SAMPLES og sömu kostnaðarreikninga og lánardrottna innheimtuaðila og í mánaðarlaunadæminu. Færðu 2.000 kr. frádráttinn á eigin stöðu starfsmanns BIFT-431-2, án jöfnunar við fyrirframgreiðslu. Bókaðu nákvæmlega þennan eina launaseðil.“
-   :::
-
-5. Opnaðu PDF-skjal bókaðs launaseðils.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Gefðu mér bókaðan launaseðil BIFT431-E2 fyrir september 2026 og starfsmann BIFT-431-2 sem PDF-skjal á íslensku. Hafðu kennitöluna hulda að hluta.“
+   „Gefðu mér vistaðan launaseðil BIFT431-E2 fyrir september 2026 og starfsmann BIFT-431-2 sem PDF-skjal á íslensku. Hafðu kennitöluna hulda að hluta.“
    :::
 
 ## Bifreiðahlunnindi
@@ -185,16 +178,10 @@ Staðgreiðsla er 173.217 kr. og útborguð laun **493.883 kr.** Hlunnindin eru 
    „Opnaðu PDF-skjal vistaðs launaseðils BIFT431-S6 fyrir september 2026 og starfsmann BIFT-431-3. Athugaðu peningalaun 700.000 kr., hlunnindi 60.000 kr., lífeyri 28.000 kr., stéttarfélagsgjald 4.900 kr., staðgreiðslu 173.217 kr. og útborgun 493.883 kr.“
    :::
 
-4. Bókaðu aðeins yfirfarinn launaseðil.
+4. Opnaðu PDF-skjal vistaðs launaseðils.
 
    :::tip[Dæmi um fyrirmæli]
-   „Bókaðu yfirfarinn launaseðil BIFT431-S6 fyrir september 2026 og starfsmann BIFT-431-3. Notaðu færslubók BIFT431, keyrslu SAMPLES, sömu kostnaðarreikninga og lánardrottin innheimtuaðila og í mánaðarlaunadæminu og mótreikning hlunninda BIFT431-OFF. Bókaðu nákvæmlega þennan eina launaseðil.“
-   :::
-
-5. Opnaðu PDF-skjal bókaðs launaseðils.
-
-   :::tip[Dæmi um fyrirmæli]
-   „Gefðu mér bókaðan launaseðil BIFT431-S6 fyrir september 2026 og starfsmann BIFT-431-3 sem PDF-skjal á íslensku. Hafðu kennitöluna hulda að hluta.“
+   „Gefðu mér vistaðan launaseðil BIFT431-S6 fyrir september 2026 og starfsmann BIFT-431-3 sem PDF-skjal á íslensku. Hafðu kennitöluna hulda að hluta.“
    :::
 
 ## PDF-skjöl fyrir allan mánuðinn {#pdfs-for-the-whole-month}

@@ -50,10 +50,10 @@ contribution return. The result identifies their collectors and distinguishes an
 from a fund missing from the service's list. A fund already reported by other means remains visible,
 but is no longer marked as missing. This check does not send a return.
 
-
 :::tip[Example prompt]
 “Which unions and funds used in September 2026 cannot receive an electronic contribution return?”
 :::
+
 ## Export an uncovered fund's report {#export-an-uncovered-funds-report}
 
 Tell your assistant the year, month, collector and union or fund, and request **CSV** or **PDF**.
@@ -89,10 +89,10 @@ Tell your assistant to reopen the selected fund's manually reported month before
 Other funds keep their own status; another closed fund can still prevent the correction. Reopening
 locally does not withdraw the report you already delivered. Arrange corrected reporting with the fund.
 
-
 :::tip[Example prompt]
 “Reopen union 9201's manually reported September 2026 month through collector 9100 so we can correct payroll.”
 :::
+
 ## Pay the contributions {#pay-the-contributions}
 
 We recommend a **vendor** as the withholding, pension and union receiver when

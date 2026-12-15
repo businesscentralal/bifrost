@@ -129,6 +129,9 @@ figures.
 2. Add a line for each code you use and enter the value in **Description**. A value longer than one line
    continues on the next line with the same code; the lines are read in order and joined.
 
+
+![Confidential Information with fictitious salary and employment-percentage values](/img/iceland/payroll-guide/en-us/confidential-information.png)
+
 Your assistant cannot yet store or read these employee values: Business Central keeps them closed to
 it. Enter them on the employee card, and give the assistant the figures with each calculation request
 as described in [Before you start](#before-you-start).

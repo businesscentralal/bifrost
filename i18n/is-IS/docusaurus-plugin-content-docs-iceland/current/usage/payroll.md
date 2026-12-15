@@ -126,6 +126,9 @@ leiðsögninni og breyta tölunum.
 2. Bættu við línu fyrir hvern kóða sem þú notar og skráðu gildið í **Lýsing**. Gildi sem er lengra en
    ein lína heldur áfram í næstu línu með sama kóða; línurnar eru lesnar í röð og skeyttar saman.
 
+
+![Trúnaðarupplýsingar með tilbúnum launum og starfshlutfalli](/img/iceland/payroll-guide/is-is/confidential-information.png)
+
 Aðstoðarmaðurinn getur enn ekki vistað né lesið þessi gildi starfsmanna: Business Central heldur þeim
 lokuðum fyrir honum. Skráðu þau á starfsmannaspjaldið og gefðu aðstoðarmanninum tölurnar með hverri
 beiðni um útreikning eins og lýst er í [Áður en þú byrjar](#before-you-start).

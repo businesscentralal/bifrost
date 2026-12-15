@@ -51,10 +51,10 @@ skilagrein. Niðurstaðan sýnir innheimtuaðila og greinir á milli óvirkrar v
 vantar á lista þjónustunnar. Sjóður sem þegar hefur fengið skil með öðrum hætti er áfram sýnilegur,
 en er ekki lengur merktur með ólokin skil. Athugunin sendir enga skilagrein.
 
-
 :::tip[Dæmi um fyrirmæli]
 „Hvaða stéttarfélög og sjóðir sem eru notuð í september 2026 geta ekki tekið við rafrænni skilagrein?“
 :::
+
 ## Flytja út skýrslu fyrir sjóð án rafrænna skila {#export-an-uncovered-funds-report}
 
 Segðu aðstoðarmanninum ár, mánuð, innheimtuaðila og stéttarfélag eða sjóð og biddu um **CSV** eða
@@ -90,10 +90,10 @@ Biddu aðstoðarmanninn að opna aftur mánuð valins sjóðs sem var skilað me
 eru leiðrétt. Aðrir sjóðir halda eigin stöðu; annar lokaður sjóður getur enn hindrað leiðréttinguna.
 Enduropnun í kerfinu afturkallar ekki skýrslu sem þegar var afhent. Semdu um leiðrétt skil við sjóðinn.
 
-
 :::tip[Dæmi um fyrirmæli]
 „Opnaðu aftur september 2026mánuð stéttarfélags 9201 hjá innheimtuaðila 9100 sem var skilað með öðrum hætti svo við getum leiðrétt laun.“
 :::
+
 ## Greiða iðgjöld {#pay-the-contributions}
 
 Við mælum með **lánardrottni** sem móttakanda staðgreiðslu, lífeyris og félagsgjalda við

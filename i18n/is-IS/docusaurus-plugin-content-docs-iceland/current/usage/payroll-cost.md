@@ -21,6 +21,8 @@ Tölurnar koma eingöngu úr launalínum sem þegar eru vistaðar fyrir mánuði
 
 Þú getur afmarkað yfirlitin við suma starfsmenn. Afstemmingin nær alltaf yfir allan mánuðinn.
 
+![Launakostnaður óbókaðs sýnilaunaseðils](/img/iceland/payroll-guide/is-is/cost.png)
+
 ## Stemmir mánuðurinn?
 
 Skýrslan ber þrennt saman og sýnir frávikið:
