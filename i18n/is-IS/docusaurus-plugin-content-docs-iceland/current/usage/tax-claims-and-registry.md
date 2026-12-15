@@ -14,6 +14,8 @@ Hér lærirðu að yfirfara kröfur vanskilaskatts, rekja verktakagreiðslur og 
 upphæð, dagsetningu, kennitölu launagreiðanda og stöðu. Kröfur berast með skráarinnlestri sem er geymdur
 með heildarupphæð og línufjölda svo hægt sé að bera hann saman við listann.
 
+Notaðu tilbúna kröfuskrá og prófunarfyrirtæki áður en þú vinnur með raunveruleg launagögn.
+
 :::tip[Dæmi um fyrirmæli]
 „Athugaðu þessa kröfuskrá vanskilaskatts án þess að lesa hana inn og segðu mér hve margar kröfur eru í henni og fyrir hverja.“
 :::
@@ -27,6 +29,18 @@ með heildarupphæð og línufjölda svo hægt sé að bera hann saman við list
 :::
 
 ![Listi krafna vanskilaskatts](/img/guides/is-is/iceland-tax-claims-and-registry-tax-claims.png)
+
+Prófaðu innlestur kröfuskrár frá Skattinum án skrifa áður en þú flytur hana inn. Yfirfarðu dagsetningu,
+launagreiðanda, línufjölda, samtölu og niðurstöðu hverrar línu. Skráin þarf línur með fastri breidd og
+samsvarandi lokalínu: fjárhæðir eru heilar krónur og kennitala launagreiðanda þarf að passa við
+Fyrirtækjaupplýsingar. Ógildri skrá er hafnað í heild án vistunar. Í annars gildri skrá er línu fyrir
+óþekktan starfsmann eða tvítekinni línu sleppt sérstaklega; yfirfarðu ástæður þess áður en þú heldur áfram.
+
+Þegar forskoðun er rétt flyturðu skrána inn og geymir innlestrarauðkennið. Síaðu **Vanskilaskattskröfur**
+eftir því til að stemma línur af við samtölu skrárinnar. Ný krafa er **Opin** og getur síðar orðið
+**Dregin frá** eða **Skilað**. Listinn er skrifvarinn; leiðréttu ekki innlesna kröfu beint þar.
+Skrá í tímabundinni skráageymslu er notuð einu sinni, einnig við forskoðun; hlaða þarf henni upp aftur
+fyrir eiginlegan innlestur. [Reitahjálpin](/help/iceland/tax-claims/) útskýrir dálka og síur.
 
 ## Uppruni verktakagreiðslna {#contractor-payment-sources}
 
@@ -42,6 +56,9 @@ hvers móttakanda (lánardrottinn, bókunardagur og upphæð í SGM).
    lánardrottin, bókunardag og greidda fjárhæð saman við heildarfjárhæð móttakandans.
 
 ![Uppruni greiðslna á drögum að verktakamiða](/img/guides/is-is/iceland-tax-claims-and-registry-contractor-payment-sources.png)
+
+Greiðslufjárhæð miðans er brúttó, með VSK; engin staðbundin VSK-sundurliðun fylgir.
+Endurgreiðslur lækka samtöluna.
 
 ## Þjóðskrá og ástæður útfalls {#the-national-registry-and-fade-reasons}
 

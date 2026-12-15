@@ -38,6 +38,45 @@ endurhæfingarsjóði), einingar þjóðskrár og verðskrána.
 „Hvaða tegund biðlara er stillt fyrir hverja íslenska þjónustu? Útskýrðu hvaða stillingar leyfa staðbundnar prófanir án þess að hafa samband við þjónustuaðila og hverju þyrfti að breyta áður en slík prófun hefst. Ekki hafa samband við neina þjónustu.“
 :::
 
+## Tengistaða og verðskrá {#connection-status-and-the-price-list}
+
+Einnig má opna **Uppsetningu Bifröst Ísland** úr **Tengt** valmynd á yfirlitssíðu Bifröst, strax á eftir **Uppsetning Bifröst**. Lesreiturinn **Lykilhirsla** sýnir **Tengt** aðeins þegar forritið nær í hirsluna og öll
+nauðsynleg leyndarmál eru til. **Ótengt** merkir að athuga þurfi tengingu eða leyndarmál;
+**Ótengt (ekki AppSource-uppsetning)** er eðlilegt á staðbundnum þjóni eða þróunaruppsetningu.
+**Endurnýja lykilhirslu** athugar stöðuna aftur án þess að sýna heiti eða gildi leyndarmála.
+Staðbundnar uppsetningar og þróunaruppsetningar lesa ekki lykilhirslu forritsins.
+
+**Verðskrá** er stjórnunarsíða Origo sem er aðeins aðgengileg í heimiluðu framleiðsluumhverfi Origo með
+**BIFROST Full** eða **SUPER** aðgangi. Utan þeirra skilyrða er eðlilegt að aðgerðin sjáist ekki.
+Þar sem hún er tiltæk eru skráð þjónustuauðkenni, lýsingar, einingar, mánaðar- eða árstímabil, verð með
+VSK, VSK-prósenta og lokun. Þjónustuauðkenni þarf að vera einkvæmt og því má ekki breyta eftir stofnun.
+Veldu **Loka** eða **Opna** til að breyta aðgengi. Ef annar notandi hefur breytt línunni þarftu að lesa
+hana aftur áður en þú breytir; síðan hafnar yfirskrift á úreltri línu.
+
+:::tip[Dæmi um fyrirmæli]
+„Útskýrðu hvers vegna lykilhirsla er ótengd í staðbundinni þróunaruppsetningu og hvort Verðskrá eigi að vera tiltæk. Ekki tengjast þjónustuveitu.“
+:::
+
+## Nova SMS {#nova-sms}
+
+Veldu **Nova** sem SMS-veitu til að sjá stöðu innskráningarupplýsinga og sendandastillingar. Notaðu
+**Skrá notandanafn Nova** og **Skrá lykilorð Nova** til að vista upplýsingarnar og athugaðu stöðuna án
+þess að lesa gildin aftur. Auður sendandi notar notandanafnið; skráður sendandi má vera allt að 11 stafir.
+**Hreinsa innskráningarupplýsingar Nova** fjarlægir bæði gildin eftir staðfestingu.
+Sending og stöðuathugun hafa samband við Nova; árangursrík sendingarsvörun staðfestir ekki afhendingu.
+Notaðu hermiveitu við staðbundnar athuganir og yfirfarðu afhendingarstöðu hvers móttakanda eftir
+heimila sendingu.
+
+## Uppsetningarhamur og varin gögn {#setup-mode-and-protected-data}
+
+[Uppsetningarhamur](/foundation/setup-mode/) heimilar viðurkenndum stjórnanda lestur og skrif í
+rakningar- og sögutöflur Íslands: staðgreiðslu- og skilagreinarfærslur tímabila, launasundurliðun,
+tímabilsfærslur fjármagnstekjuskatts, vanskilaskattskröfur og innlestrarhausa, og gagnaskil, móttakendur,
+reiti og hluthafa. Foundation skráir öll skrif. Ljúktu uppsetningarham að viðhaldi loknu; venjulegar
+hömlur taka þá aftur gildi. Innskráningarupplýsingar opnast ekki: varinn innskráningarreitur uppsetningar
+Íslands, aðgangshlið Umsjár, sandkassastaða og þjóðskrá haldast lokuð. Hamurinn veitir ekki aðgang að
+þjónustuveitum og kemur ekki í stað launahlutverka.
+
 ## Upplýsingar um fyrirtæki {#company-information}
 
 ![Upplýsingar um fyrirtæki með íslensku reitunum](/img/guides/is-is/iceland-iceland-setup-company-information.png)
@@ -69,5 +108,9 @@ tilkynntar í árlegu verktakamiðanum, og skráir tíu stafa kennitölu lánard
 
 Gefðu `BIFROST Full ori` þeim notendum og þjónustum sem nota forritið. Aukaheimildirnar í yfirlitinu gera
 þér kleift að veita einstök verk, til dæmis sendingu skilagreina, völdum notendum.
+
+Laun nota einnig sérstök hlutverk fyrir **Skoðun**, **Útreikning**, **Bókun** og **Skil**, eða
+sameinað hlutverk. Úthlutaðu **Skilum** fyrir undirbúning, villuprófun og sendingu gagnaskila, og
+**Skoðun** fyrir lestur og stöðuathugun. Eldri launaheimild nægir ekki ein og sér eftir uppfærslu.
 
 Notaðu prófunarfyrirtæki fyrir lánardrottinsdæmið. Eyddu GUIDE-476 Verktaka síðan handvirkt á **lánardrottnaspjaldinu**.
