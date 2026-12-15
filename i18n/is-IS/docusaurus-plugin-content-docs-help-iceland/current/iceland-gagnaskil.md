@@ -1,47 +1,41 @@
 ---
 id: iceland-gagnaskil
-title: "Gagnaskil: hluthafar og uppsetning arðs"
+title: "Gagnaskil: gögn send með beiðni"
 sidebar_position: 6
 ---
 
-Þessar síður halda utan um hluthafa og uppruna arðs fyrir árlegan hlutafjármiða. Opnaðu
-**Hluthafaskrá (hlutafjármiði)** í Business Central. **Uppsetning arðs** opnar reikningana sem notaðir
-eru til að byggja fjárhæð arðs og staðgreiðslu.
+Fyrir 11 af 13 tegundum árlegra miða eru gögnin send með beiðninni um að búa til drög í stað þess að
+vera byggð úr síðum í Business Central. Síðurnar **Hluthafaskrá**, **Uppsetning arðs**,
+**Innlestrarlínur gagnaskila**, **Færslur stofnfjár** og **Uppruni verktakagreiðslna** eru ekki lengur
+notaðar. Launamiði og bifreiðahlunnindi eru áfram byggð úr launagögnum og **Bifreiðagögnum**.
 
-## Hluthafaskrá
+## Tegundirnar
 
-Hafðu eina línu fyrir hverja kennitölu hluthafa og tekjuár. Yfirfarðu stöðu í árslok áður en þú byggir
-miðann; breyting á upprunagögnum endurbyggir ekki vistuð drög sjálfkrafa.
+Verktakamiði, fjármagnstekjumiði, hlutafjármiði, stofnfjármiði, stofnsjóðsmiði, almannaheillafélög,
+lífeyrissjóðir, sveitarfélög, tryggingafélög, TR-miði og atvinnuleysisbætur.
 
-| Reitur | Hvað á að skrá eða athuga |
+## Hvað móttakandi geymir
+
+| Hluti | Hvað á að senda eða athuga |
 | --- | --- |
-| **Tekjuár** | Árið sem eignarhlutur í árslok tilheyrir, frá 2000 til 2100. |
-| **Kennitala** | Tíu stafa kennitala hluthafans. |
-| **Nafn** | Nafn hluthafans. |
-| **Fjöldi hluta** | Hlutir í árslok, aðeins til upplýsingar; er ekki sent til Skattsins. |
-| **Nafnverð hlutafjár í árslok** | Nafnverð í heilum krónum, núll eða hærra. |
-| **Jöfnunarhlutabréf** | Nafnverð jöfnunarhlutabréfa útgefinna á árinu, í heilum krónum, núll eða hærra. |
-| **Arður skattlagður sem laun** | Sá hluti sem skattlagður er sem laun, skráður handvirkt í heilum krónum, núll eða hærra. |
-| **Lánardrottinsnr.** | Lánardrottinn sem arðgreiðslur hluthafans eru bókaðar á. Smiðurinn notar tenginguna til að finna fjárhagsfjárhæðir. |
+| **Kennitala** | Tíu stafir með gildri vartölu. Einn móttakandi á hverja kennitölu; erlendur aðili án kennitölu notar staðgengilskennitöluna og sína eigin línu. |
+| **Nafn** | Nafn móttakanda. Of langur texti er hafnaður, aldrei styttur. |
+| **Gildi** | Reitir miðans fyrir þennan móttakanda, í heilum krónum þar sem reiturinn er fjárhæð. |
+| **Athugasemd** | Valfrjáls, á hvert gildi: hvaðan fjárhæðin kemur, til dæmis fjárhagsreikningur og fjöldi færslna. Hún birtist í **Reitum** og er ekki send til Skattsins. |
 
-## Uppsetning arðs
+Fyrir verktakamiða er algeng uppspretta summa **Upphæðar** + **VSK-upphæðar** fjárhagsfærslna verktakans
+á reikningi verktakakostnaðar fyrir tekjuárið.
 
-| Reitur | Hvað smiðurinn les |
-| --- | --- |
-| **Fjárhagsreikningur arðs** | Bókunarreikningur arðs. Debetstaða tengds lánardrottins hluthafa á tekjuárinu verður arðsfjárhæð. |
-| **Fjárhagsreikningur staðgreiðslu** | Bókunarreikningur staðgreiðslu af arði. Kreditstaða lánardrottins á árinu verður staðgreiðslufjárhæð. |
+## Breyta drögum
 
-Val reiknings bókar ekki arð og reiknar ekki fjárhagsfærslur sem vantar. Athugaðu reikninga,
-lánardrottinstengingu og ár ef byggð fjárhæð vantar eða er óvænt. Eignarhlutir og handskráður arður
-skattlagður sem laun koma úr skránni; arður og staðgreiðsla koma úr fjárhag.
+Gildi send fyrir móttakanda eða haus miðans bætast við eða koma í stað þeirra sem fyrir eru; móttakanda eða
+gildi sem merkt er til eyðingar er eytt og annað helst óbreytt. Heill listi kemur í stað alls. Einn ógildur
+móttakandi hafnar allri beiðninni og ekkert er skráð. Samtölur sem hægt er að reikna eru alltaf reiknaðar.
+Breyting á miða í stöðunni **Staðfest villulaust** færir hann aftur í **Drög**; sendum miða er ekki hægt að
+breyta. Leiðréttu hann með nýjum drögum sem vísa í upprunalegu skilin.
 
 ## Yfirfara niðurstöðuna
 
-Opnaðu drög í **Gagnaskilum**, berðu **Móttakendur** og **Reiti** saman við skrána og fjárhag og veldu
-**Sýna uppruna** þar sem upprunatenging er til. Reitaskýringar tilgreina reit RSK, merkingu, einingu,
-leyfð gildi, formerki og uppruna í Business Central. Höfnun í villuprófun nefnir móttekið gildi, vænt
-gildi og næsta skref; leiðréttu upprunann og villuprófaðu aftur.
-
-Send skil eru leiðrétt með nýjum drögum sem vísa í þau fyrri. Yfirfarðu fjölda móttakenda og staðfestu
-áður en gagnaskil eru send. Sjá [Gagnaskil](/iceland/usage/gagnaskil/) fyrir allar 13 tegundir miða,
-smiði þeirra, stöðuferli og leiðréttingar.
+Í **Gagnaskilum** opnarðu drögin og berð **Móttakendur** og **Reiti**, með athugasemdum, saman við
+upprunagögnin. Síðurnar eru aðeins til lestrar. Sjá [Gagnaskil](/iceland/usage/gagnaskil/) um allar 13
+tegundir miða, stöðuferlið og leiðréttingar.
