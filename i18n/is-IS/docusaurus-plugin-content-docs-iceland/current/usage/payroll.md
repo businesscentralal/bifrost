@@ -126,19 +126,43 @@ leiðsögninni og breyta tölunum.
 2. Bættu við línu fyrir hvern kóða sem þú notar og skráðu gildið í **Lýsing**. Gildi sem er lengra en
    ein lína heldur áfram í næstu línu með sama kóða; línurnar eru lesnar í röð og skeyttar saman.
 
-Aðstoðarmaðurinn getur enn ekki vistað né lesið þessi gildi starfsmanna: Business Central heldur þeim
-lokuðum fyrir honum. Skráðu þau á starfsmannaspjaldið og gefðu aðstoðarmanninum tölurnar með hverri
-beiðni um útreikning eins og lýst er í [Áður en þú byrjar](#before-you-start).
+### Nota upplýsingarnar í útreikningi {#use-employee-values}
+
+1. Biddu aðstoðarmanninn um að lesa **Trúnaðarupplýsingar** fyrir valið **Nr. starfsmanns** áður en
+   reiknað er. Lestur krefst **BIF PAYROLL VIEW ori** eða **BIF PAYROLL CALC ori**, auk staðlaðra
+   lesheimilda Business Central. Aðstoðarmaðurinn sameinar brot úr **Lýsing** í hækkandi
+   **Línunr.** röð fyrir hvern kóða og notar síðan fyrirliggjandi kóðaskilgreiningar til að tengja
+   hvern kóða við viðeigandi reikniforsendu. Sjá [Launakóðarnir](#the-payroll-codes) og dæmin í
+   uppsetningarleiðsögninni.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Lestu trúnaðarupplýsingar launa fyrir starfsmann GUIDE-476-EMP og notaðu skilgreiningar launakóðanna til að tengja gildin við reikniforsendur. Ef lestri er hafnað skaltu biðja mig um gildin. Staðfestu dagsetningar og skjalnúmer við mig áður en þú forskoðar september 2026. Reiknaðu aðeins ef þú hefur launaútreikningsheimild; ekki vista launaseðil.“
+   :::
+
+2. Hvort aðstoðarmaðurinn getur lesið trúnaðarupplýsingar launa fyrir starfsmann fer bæði eftir
+   uppsettri Bifröst Foundation-útgáfu og launaheimildum notandans. Í sumum uppsetningum er lestri
+   hafnað fyrir alla notendur, líka notendur með VIEW eða CALC. Ef lestri er hafnað skaltu gefa gildin
+   þegar aðstoðarmaðurinn biður um þau. Ekki reyna aftur með þvingaðri beiðni.
+3. Yfirfarðu gildin og staðfestu dagsetningar og skjalnúmer tímabilsins. Gefðu þær forsendur sem
+   vantar samkvæmt [Áður en þú byrjar](#before-you-start). Aðstoðarmaðurinn sendir lesin eða uppgefin
+   gildi í útreikninginn; útreikningurinn sækir ekki sjálfur trúnaðarlínurnar.
+4. Biddu um [forskoðun](#preview-a-payslip). Útreikningur krefst **BIF PAYROLL CALC ori**. Lestur
+   með VIEW veitir ekki útreikningsheimild: tilraun til útreiknings með VIEW eitt og sér er hafnað
+   og enginn launaseðill er stofnaður.
 
 ### Hver má sjá og breyta upplýsingunum {#who-can-see-payroll-details}
 
 Þegar laun eru virk þarf **BIF PAYROLL VIEW ori** eða **BIF PAYROLL CALC ori** til að lesa
-trúnaðarupplýsingar starfsmanns, og **BIF PAYROLL CALC ori** til að breyta þeim eða launakóðunum.
+trúnaðarupplýsingar starfsmanns, og **BIF PAYROLL CALC ori** til að breyta þeim eða launakóðunum,
+líka við þvingaða breytingu.
 Notendur þurfa einnig staðlaðar heimildir Business Central fyrir trúnaðarupplýsingar; staðlaða
 heimildasafninu **Confidential - Edit** er ekki hægt að úthluta í Business Central á netinu. Notanda
 án launaheimildasafnanna er synjað þegar hann opnar **Trúnaðarupplýsingar** og honum sagt hvaða
 heimildasafn hann á að biðja um. Töflusýn bilanagreiningar, aðrar viðbætur og útflutningur
 stillingapakka geta farið fram hjá þessari lesvernd. Sjá [Launaheimildir](/iceland/usage/payroll-access/).
+
+Um orlofsrétt, tíma og skuldbindingu, sjá
+[Reikna orlofstíma og orlofsskuldbindingu](/iceland/usage/vacation-accrual/).
 
 ## Forskoða launaseðil {#preview-a-payslip}
 

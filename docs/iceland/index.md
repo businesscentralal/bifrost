@@ -81,6 +81,7 @@ Step-by-step usage guides:
 - [Payroll cost for a month](/iceland/usage/payroll-cost/)
 
 - [Calculate, post and reverse payroll](/iceland/usage/payroll/)
+- [Accrue vacation hours and liability](/iceland/usage/vacation-accrual/)
 - [Payroll access](/iceland/usage/payroll-access/)
 - [Year-end payroll: Launamiði and Launaframtal](/iceland/usage/payroll-year-end/)
 - [Payslips](/iceland/usage/payslips/)
