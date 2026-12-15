@@ -51,7 +51,7 @@ Starfsmaðurinn verður að vera til, virkur og án persónuverndarlokunar, með
 | Reiknað endurgjald eða fjársýsluskattur | Skattaleg staða vinnuveitanda og fyrirmæli bókara | Hvorugt á við í þessu dæmi |
 | Launatafla, flokkur og aukafjárhæð innheimtuaðila | Fyrirmæli innheimtuaðila og kjarasamningur | Gefðu upp kóðana þegar innheimtuaðilinn krefst þeirra |
 
-Við bókun gefur bókarinn sérstaklega upp launafærslubók, kostnaðarreikninga og viðtakendur. Sjá [bókun launaseðla](/iceland/usage/payroll/#post-payslips). Útreikningurinn námundar í heilar krónur.
+Fyrir færslubókina gefur bókarinn upp launafærslubók, kostnaðarreikninga og viðtakendur. Þetta þarf til að útbúa færslubók úr bókaða launaseðlinum; bókun launaseðilsins sjálfs læsir aðeins launagögnunum. Sjá [bókun launaseðla](/iceland/usage/payroll/#post-payslips). Útreikningurinn námundar í heilar krónur.
 
 ## Heildarfyrirmæli fyrir nýjan starfsmann {#new-employee}
 
@@ -95,6 +95,6 @@ Laun, starfshlutfall, lífeyrir, stéttarfélag, hlutfall persónuafsláttar og 
 | Tímabil lokað | Yfirfarðu hvers vegna staðgreiðslu- eða innheimtutímabil er lokað. Fylgdu samþykktu ferli við enduropnun; hún afturkallar ekki skil sem hafa þegar verið send. |
 | Sjóðsnúmer eða skráningu vantar | Athugaðu númer sjóðs og innheimtuaðila í sjóðalistanum og skráningarupplýsingar sjóðsins. Gefðu aftur upp samþykktan sjóð og hlutföll. |
 | Yfirfærðan persónuafslátt vantar | Tilgreindu ónýtta fjárhæð sérstaklega, líka þegar hún er núll. Hún verður að vera núll í janúar og má ekki vera neikvæð. |
-| Þegar bókað | Lestu bókaða launaseðilinn. Ekki breyta honum eða skrifa yfir hann; notaðu [bakfærsluferlið](/iceland/usage/payroll/#reverse-a-posted-payslip) þegar leiðrétting hefur verið samþykkt. |
+| Þegar bókað | Lestu bókaða launaseðilinn. Ekki breyta honum eða skrifa yfir hann; notaðu [bakfærsluferlið](/iceland/usage/payroll/#reverse-a-posted-payslip) þegar leiðrétting hefur verið samþykkt. Bakfærðu launaseðilinn og bakfærðu færslubókina sérstaklega með hefðbundinni bakfærsluaðgerð. |
 
 Höfnun er ekki heppnaður útreikningur. Lestu skýringuna, leiðréttu upplýsingar eða forsendur og yfirfarðu niðurstöðuna aftur áður en haldið er áfram.

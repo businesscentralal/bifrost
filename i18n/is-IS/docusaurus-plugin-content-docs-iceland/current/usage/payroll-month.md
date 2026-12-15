@@ -19,6 +19,8 @@ Launafulltrúinn undirbýr og yfirfer útreikninginn, bókarinn bókar samþykkt
 
 **Þú ættir að sjá:** starfsmanninn og þær uppsetningarupplýsingar sem aðstoðarmaðurinn má lesa, eða skýra höfnun ef aðgangur er ekki heimill. **Áður en haldið er áfram:** yfirfarðu starfsmannaspjaldið, númer sjóða og innheimtuaðila, skráningarupplýsingar og aðgang þinn. Kennitala starfsmanns á heima í **Kennitala** á spjaldinu; notaðu númer starfsmanns eða nafn í fyrirmælum. Gefðu aðstoðarmanninum [launaforsendurnar](/iceland/usage/payroll-details/); þessi athugun sækir þær ekki sjálfkrafa.
 
+![Starfsmannaspjald tilbúna starfsmannsins GUIDE-531-EMP með nafni og númeri, án launafjárhæða](/img/guides/is-is/iceland-payroll-month-employee.png)
+
 ## 2. Sæktu forsendur mánaðarins
 
 :::tip[Dæmi um fyrirmæli]
@@ -70,15 +72,13 @@ Gefðu aðstoðarmanninum allar forsendur af upplýsingasíðunni. Þær þurfa 
 
 **Þú ættir að sjá:** vistaðan óbókaðan launaseðil og allar línur hans. Yfirfarðu starfsmann og fylgiskjal í svari aðstoðarmannsins. Þú getur líka opnað **Launaseðilslínur** til að skoða vistaðar línur mánaðarins. **Áður en haldið er áfram:** berðu línurnar saman við forskoðun og samþykkta tímaskráningu. Leiðréttu óbókaðan launaseðil áður en hann er bókaður. Sjá [yfirferð vistaðra launaseðla](/iceland/usage/payroll/#review-saved-payslips) og [breytingu á óbókuðum launaseðli](/iceland/usage/payroll/#change-an-unposted-payslip).
 
-## 6. Bókaðu samþykktan launaseðil
+## 6. Bókaðu samþykktan launaseðil og færslubók
 
-Bókarinn gefur upp samþykkta launafærslubók, kostnaðarreikninga og viðtakendur skatta, lífeyris- og sjóðagjalda. Þessar bókhaldsforsendur eru aðskildar frá útreikningsforsendunum.
+1. Bókaðu samþykktan launaseðil. Það læsir launaseðlinum en breytir engu í bókhaldinu.
+2. Aðstoðarmaðurinn útbýr launafærslubók úr bókaða launaseðlinum með reikningum og viðtakendum sem bókarinn velur.
+3. Bókarinn yfirfer færslubókina og bókar hana sérstaklega.
 
-:::tip[Dæmi um fyrirmæli]
-„Bókaðu eina yfirfarna launaseðilinn GUIDE-531-SEP fyrir GUIDE-531-EMP í september 2026 með launafærslubókinni, kostnaðarreikningunum og viðtakendunum sem ég hef samþykkt. Sýndu niðurstöðu bókunar og opna útborgunarfærslu starfsmannsins.“
-:::
-
-**Þú ættir að sjá:** bókaðar launaseðilslínur, bókhaldsfærslur og opna stöðu starfsmanns að fjárhæð **527.250 kr.** **Áður en haldið er áfram:** yfirfarðu niðurstöðu bókunar og viðtakendur. Ekki er hægt að breyta bókuðum launaseðli; leiðrétting krefst bakfærslu. Bókun greiðir engum. Sjá [bókun launaseðla](/iceland/usage/payroll/#post-payslips).
+**Þú ættir að sjá:** læstan launaseðil og síðan færslubók til yfirferðar. Bókhaldsfærslur og opin staða starfsmanns að fjárhæð **527.250 kr.** verða ekki til fyrr en færslubókin er bókuð. **Áður en haldið er áfram:** yfirfarðu reikninga, viðtakendur og fjárhæðir færslubókarinnar. Leiðrétting á bókuðum launaseðli krefst bakfærslu launaseðilsins og sérstakrar bakfærslu færslubókarinnar með hefðbundinni bakfærsluaðgerð. Bókun greiðir engum. Sjá [bókun launaseðla](/iceland/usage/payroll/#post-payslips).
 
 ## 7. Útbúðu launaseðil á PDF
 
@@ -90,7 +90,7 @@ Bókarinn gefur upp samþykkta launafærslubók, kostnaðarreikninga og viðtake
 
 ## 8. Greiddu útborguð laun
 
-Eftir bókun standa útborguð laun opin á starfsmannafærslunum. Færðu þetta skref til **Treasury-aðstoðarmannsins**:
+Eftir bókun færslubókarinnar standa útborguð laun opin á starfsmannafærslunum. Færðu þetta skref til **Treasury-aðstoðarmannsins**:
 
 :::tip[Dæmi um fyrirmæli]
 „Undirbúðu launagreiðslubunkann í Treasury fyrir GUIDE-531-EMP í september 2026 og sýndu mér hann áður en nokkuð er sent.“

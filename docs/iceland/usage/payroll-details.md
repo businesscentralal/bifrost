@@ -51,7 +51,7 @@ The employee must exist, be active and not privacy blocked, with a valid **Socia
 | Reiknað endurgjald or financial activities tax | Employer's tax status and accountant's instructions | Neither applies in this example |
 | Collector's salary table, category and extra amount | Collector's instructions and collective agreement | Supply the codes when that collector requires them |
 
-For posting, the bookkeeper separately supplies the payroll journal, expense accounts and receivers. See [posting payslips](/iceland/usage/payroll/#post-payslips). Whole-króna rounding applies to the calculation.
+For the journal, the bookkeeper supplies the payroll journal, expense accounts and receivers. These are needed to prepare the journal from the posted payslip; posting the payslip itself only locks payroll data. See [posting payslips](/iceland/usage/payroll/#post-payslips). Whole-króna rounding applies to the calculation.
 
 ## A complete prompt for a new employee {#new-employee}
 
@@ -95,6 +95,6 @@ Salary, employment percentage, pension, union, allowance share and payout accoun
 | Closed period | Review why the withholding or collector period is closed. Follow the approved reopening procedure; reopening does not withdraw a return already sent. |
 | Missing fund number or registration | Check fund and collector numbers in the fund list, and the fund's registration details. Supply the agreed fund and percentages again. |
 | Missing carried-in allowance | State the unused amount explicitly, including zero. It must be zero in January and cannot be negative. |
-| Already posted | Read the posted payslip. Do not edit or overwrite it; use the [reversal procedure](/iceland/usage/payroll/#reverse-a-posted-payslip) when correction is approved. |
+| Already posted | Read the posted payslip. Do not edit or overwrite it; use the [reversal procedure](/iceland/usage/payroll/#reverse-a-posted-payslip) when correction is approved. Reverse the payslip, and separately reverse the journal through the standard reversal function. |
 
 A refusal is not a successful calculation. Read its explanation, correct the input or prerequisite, and review the result again before continuing.

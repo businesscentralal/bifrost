@@ -70,15 +70,13 @@ Give the assistant the complete inputs from the details page. Every new calculat
 
 **You should see:** the stored unposted payslip and its full lines. Check the employee and document in the assistant's response. You can also open **Payslip Lines** to inspect the stored lines for the month. **Before continuing:** compare the lines with the preview and approved time record. Correct an unposted payslip before posting. See [reviewing saved payslips](/iceland/usage/payroll/#review-saved-payslips) and [changing an unposted payslip](/iceland/usage/payroll/#change-an-unposted-payslip).
 
-## 6. Post the approved payslip
+## 6. Post the approved payslip and journal
 
-The bookkeeper supplies the approved payroll journal, expense accounts and receivers for tax, pension and fund amounts. These accounting choices are separate from the calculation inputs.
+1. Post the approved payslip. This locks the payslip; it changes nothing in the accounts.
+2. The assistant prepares the payroll journal from the posted payslip, using the accounts and receivers the bookkeeper chooses.
+3. The bookkeeper checks the journal and posts it separately.
 
-:::tip[Example prompt]
-“Post the one reviewed September 2026 payslip GUIDE-531-SEP for GUIDE-531-EMP using the payroll journal, expense accounts and receivers I have approved. Show the posting result and the employee's open net-pay entry.”
-:::
-
-**You should see:** posted payslip lines, accounting entries and an open employee balance for **527,250 kr.** **Before continuing:** check the posting result and receivers. A posted payslip cannot be edited; correction needs the reversal procedure. Posting does not pay anyone. See [posting payslips](/iceland/usage/payroll/#post-payslips).
+**You should see:** a locked payslip, followed by a journal to review. Only posting the journal creates the accounting entries and an open employee balance for **527,250 kr.** **Before continuing:** check the journal's accounts, receivers and amounts. Correcting a posted payslip requires reversing the payslip and, separately, reversing the journal through the standard reversal function. Posting does not pay anyone. See [posting payslips](/iceland/usage/payroll/#post-payslips).
 
 ## 7. Produce the payslip PDF
 
@@ -90,7 +88,7 @@ The bookkeeper supplies the approved payroll journal, expense accounts and recei
 
 ## 8. Pay the net salaries
 
-After posting, net pay stays open on the employee's entries. Hand this step to the **Treasury assistant**:
+After the journal is posted, net pay stays open on the employee's entries. Hand this step to the **Treasury assistant**:
 
 :::tip[Example prompt]
 “Prepare the salary payment batch in Treasury for September 2026 for GUIDE-531-EMP and show it to me before anything is sent.”
