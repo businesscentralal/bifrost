@@ -2,8 +2,10 @@
 
 ## [Unreleased]
 
+- Iceland setup help and usage guide, English and Icelandic (iceland#457 AC6, release tracker iceland#404): read-only **Payroll Enabled** / **Laun virk** on Bifrost Iceland Setup, the **Set up payroll** / **Setja upp laun** shortcut to the Payroll step, the separate **Iceland Setup Wizard** and **Bifrost Setup Wizard** actions, CALC-only changes, cancel and turn-off behaviour, and protection versus calculation, with 1033 and 1039 captures from Iceland PR #461 (d5042de). Staging only; no new object IDs.
 - Bifröst page help, English and Icelandic (Refs OrigoSoftwareSolutions/bc-origo-bifrost-core#1878): describe the regrouped action bar (Dashboards, the Bifrost Messages split button, Setup, Tools, Licence, Apps, Connectors). Staging only; no new object IDs.
 - Service Management 28.0.1 live on AppSource (confirmed by Gunnar, 15.12.2026): `data/versions.json` moves Bifrost Service Management to 28.0.1.31, the app registry Foundation minimum to 28.0.22.0 to match the released app.json, and the release notes overview lists 28.0.1 in English and Icelandic. No new object IDs.
+- Iceland payroll guide, English and Icelandic (Closes #536): selected-employee confidential-read recipe, code-to-input mapping, Foundation 28.0.24 supplied-value fallback, VIEW versus CALC calculation rights and CALC-only forced changes. Existing read-protection limits retained. Staging only; no new object IDs.
 - Iceland payroll month and calculation-details guides, English and Icelandic (Closes #531): one consistent worked example, input checklists, recurring details and common refusals. Staging only; no new object IDs.
 
 - Iceland usage and help pages, English and Icelandic (Closes #519): tax claims now say "Þinggjöld og útsvar" / "Assessed taxes and municipal tax" (field, group, permission set) and the donor customer posting group (public-benefit entities) is documented as hidden by default and optional. Staging only; no new object IDs.

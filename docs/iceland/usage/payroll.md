@@ -129,16 +129,36 @@ figures.
 2. Add a line for each code you use and enter the value in **Description**. A value longer than one line
    continues on the next line with the same code; the lines are read in order and joined.
 
-Your assistant cannot yet store or read these employee values: Business Central keeps them closed to
-it. Enter them on the employee card, and give the assistant the figures with each calculation request
-as described in [Before you start](#before-you-start).
+### Use the details in a calculation {#use-employee-values}
+
+1. Ask your assistant to read **Confidential Information** for the selected **Employee No.** before
+   calculating. Reading needs **BIF PAYROLL VIEW ori** or **BIF PAYROLL CALC ori**, plus standard
+   Business Central read permissions. The assistant joins the **Description** fragments in ascending
+   **Line No.** order for each code, then uses the established code definitions to match each code to
+   its calculation input. See [The payroll codes](#the-payroll-codes) and the examples in the wizard.
+
+   :::tip[Example prompt]
+   “Read the confidential payroll details for employee GUIDE-476-EMP and use the payroll code definitions to match the values to the calculation inputs. If the read is refused, ask me for the values. Check the dates and document number with me before previewing September 2026. Only calculate if you have payroll calculation permission; do not save a payslip.”
+   :::
+
+2. Whether the assistant can read an employee's confidential payroll details depends on the installed
+   Bifröst Foundation as well as the user's payroll permissions. In some installations the read is
+   refused for every user, including users with VIEW or CALC. If the read is refused, supply the values
+   when the assistant asks. Do not retry with a forced request.
+3. Review the values and confirm the period's dates and document number. Supply any missing inputs
+   listed in [Before you start](#before-you-start). The assistant passes the read or supplied values
+   to the calculation; the calculation itself does not fetch the confidential rows.
+4. Ask for a [preview](#preview-a-payslip). Calculation needs **BIF PAYROLL CALC ori**. Reading with
+   VIEW grants no calculation rights: a VIEW-only calculation attempt is refused and creates no
+   payslip.
 
 ### Who can see and change the details {#who-can-see-payroll-details}
 
 When payroll is enabled, reading an employee's confidential information needs **BIF PAYROLL VIEW ori**
 or **BIF PAYROLL CALC ori**, and changing it, or changing the payroll codes, needs **BIF PAYROLL CALC
-ori**. Users also need the standard Business Central permissions for confidential information; the
-standard **Confidential - Edit** set cannot be assigned in Business Central online. A user without
+ori**, including a forced change. Users also need the standard Business Central permissions for
+confidential information; the standard **Confidential - Edit** set cannot be assigned in Business
+Central online. A user without
 the payroll permission sets is refused when opening **Confidential Information** and is told which
 permission set to ask for. Troubleshooting table views, other extensions and configuration-package
 export can bypass this read protection. See [Payroll access](/iceland/usage/payroll-access/).
