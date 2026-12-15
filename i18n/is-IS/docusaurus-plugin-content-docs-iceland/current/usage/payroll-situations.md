@@ -183,6 +183,10 @@ Ef staðgreiðsluskil mánaðarins hafa þegar verið send er tímabilinu læst 
 tímabilið fyrst, bakfærðu svo, reiknaðu, bókaðu og sendu skilin aftur. Að opna tímabilið hér dregur ekki
 til baka skil sem þegar hafa verið send.
 
+Bókun og bakfærsla launaseðils breyta aðeins launagögnunum. Þær búa hvorki til færslubók né bakfæra hana.
+Leiðréttu bókhaldið sérstaklega: bakfærðu upprunalegu launafærslurnar með bakfærsluaðgerð Business
+Central sjálfs og láttu aðstoðarmanninn búa til nýja færslubók fyrir leiðrétta seðilinn.
+
 1. Opnaðu mánuðinn ef skil hans hafa verið send.
 
    :::tip[Dæmi um fyrirmæli]
@@ -201,14 +205,18 @@ til baka skil sem þegar hafa verið send.
    „Reiknaðu september 2026 aftur fyrir GUIDE-532-RAISE sem GUIDE-532-SEP2 með nýjum mánaðarlaunum 630.000 kr. Sýndu stuttu samantektina, vistaðu svo og bókaðu.“
    :::
 
-4. Sendu september-skilin aftur.
+4. Leiðréttu bókhaldið. Bakfærðu færslur upprunalega seðilsins með bakfærsluaðgerð Business Central
+   sjálfs og láttu aðstoðarmanninn búa til nýja færslubók út frá leiðrétta seðlinum.
+
+5. Sendu september-skilin aftur.
 
    :::tip[Dæmi um fyrirmæli]
    „Sendu staðgreiðsluskil september 2026 aftur.“
    :::
 
 **Væntanleg niðurstaða:** tengdur neikvæður seðill jafnar upprunalega seðilinn, leiðrétti seðillinn ber
-nýju launin og endurreiknuð skil sýna aðeins leiðréttu tölurnar.
+nýju launin og endurreiknuð skil sýna aðeins leiðréttu tölurnar. Fjárhagurinn breytist aðeins með
+færslunum sem þú bakfærir og býrð til í skrefi 4.
 
 **Útreiknað dæmi:** 5 % hækkun úr 600.000 kr. í 630.000 kr. fyrir september 2026.
 

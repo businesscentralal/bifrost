@@ -187,6 +187,10 @@ If the withholding return for that month has already been sent, the period is lo
 is refused. Reopen the period first, then reverse, calculate, post and send the return again. Reopening
 locally does not withdraw the return already sent.
 
+Posting and reversing a payslip change only the payroll data. They do not make or reverse a journal.
+Correct the accounting separately: reverse the original payroll journal with Business Central's own
+reverse function, and have your assistant make a new journal for the corrected payslip.
+
 1. Reopen the month if its return has been sent.
 
    :::tip[Example prompt]
@@ -205,14 +209,18 @@ locally does not withdraw the return already sent.
    “Calculate September 2026 for GUIDE-532-RAISE again as GUIDE-532-SEP2 with the new monthly salary of 630,000 kr. Show the short summary, then save and post it.”
    :::
 
-4. Send the September return again.
+4. Correct the accounting. Reverse the journal of the original payslip with Business Central's own
+   reverse function, and have your assistant make a new journal from the corrected payslip.
+
+5. Send the September return again.
 
    :::tip[Example prompt]
    “Send the September 2026 withholding return again.”
    :::
 
 **Expected result:** the original payslip is netted by a linked negative payslip, the corrected payslip
-carries the new salary, and the rebuilt return shows only the corrected figures.
+carries the new salary, and the rebuilt return shows only the corrected figures. The general ledger
+changes only through the journals you reverse and make in step 4.
 
 **Worked example:** a 5% raise from 600,000 kr. to 630,000 kr. for September 2026.
 
