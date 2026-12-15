@@ -131,10 +131,6 @@ figures.
 
 ![Confidential Information with fictitious salary and employment-percentage values](/img/iceland/payroll-guide/en-us/confidential-information.png)
 
-Your assistant cannot yet store or read these employee values: Business Central keeps them closed to
-it. Enter them on the employee card, and give the assistant the figures with each calculation request
-as described in [Before you start](#before-you-start).
-
 ### Use the details in a calculation {#use-employee-values}
 
 1. Ask your assistant to read **Confidential Information** for the selected **Employee No.** before

@@ -1,5 +1,6 @@
 ---
 title: "A payroll month from start to finish"
+sidebar_position: 4
 description: "Follow one employee through a payroll month, from the inputs and preview to posting, returns and the cost check."
 ---
 

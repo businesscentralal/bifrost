@@ -117,4 +117,4 @@ Sjá [Launaseðlar](/iceland/usage/payslips/) um PDF og prentun.
 
 Næst skaltu fylgja [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/) til að yfirfara skattaskilin.
 
-Sjá [Dæmi um launaseðla](/iceland/usage/payslips/) fyrir þrjú dæmi og fyrirmæli í réttri röð.
+Sjá [Launaseðlar](/iceland/usage/payslips/) fyrir þrjú dæmi og fyrirmæli í réttri röð.

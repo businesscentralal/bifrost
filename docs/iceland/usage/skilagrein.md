@@ -116,4 +116,4 @@ See [Payslips](/iceland/usage/payslips/) for the PDF and printing steps.
 
 Next, follow [Payroll withholding return](/iceland/payroll-withholding-return/) to review the tax return.
 
-See [Sample payslips](/iceland/usage/payslips/) for three worked examples and step-by-step prompts.
+See [Payslips](/iceland/usage/payslips/) for three worked examples and step-by-step prompts.

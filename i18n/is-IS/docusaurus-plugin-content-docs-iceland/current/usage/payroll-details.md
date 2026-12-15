@@ -1,5 +1,6 @@
 ---
 title: "Hvaða upplýsingar þarf launaaðstoðarmaðurinn?"
+sidebar_position: 3
 description: "Taktu saman forsendur hvers útreiknings, geymdu reglulegar upplýsingar og leystu úr algengum höfnunum."
 ---
 

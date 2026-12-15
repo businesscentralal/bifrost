@@ -1,5 +1,6 @@
 ---
 title: "Launamánuður frá upphafi til enda"
+sidebar_position: 4
 description: "Fylgdu einum starfsmanni í gegnum launamánuð, frá forsendum og forskoðun til bókunar, skila og yfirferðar kostnaðar."
 ---
 
