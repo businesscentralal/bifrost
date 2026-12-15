@@ -30,7 +30,6 @@ Finndu hana með því að leita að *Gagnaskil* í Business Central. Listinn og
 | **Almennt** | Færslunúmer, tekjuár, tegund skila, kennitala greiðanda, staða og skilin sem þessi leiðrétta. |
 | **RSK** | Sendingarnúmer eða kvittun frá RSK, hver staðfesti og sendi skilin og hvenær, tilvísun í útprentunarskrá og villutexti hafnaðra skila. |
 | **Móttakendur** | Móttakendur skilanna. |
-| **Verktakagreiðslur** | Uppruni verktakagreiðslna. Birtist aðeins á verktakamiðum. |
 | **Reitir** | Reitagildi skilanna. |
 
 ## Aðgerðir
@@ -42,5 +41,5 @@ Finndu hana með því að leita að *Gagnaskil* í Business Central. Listinn og
 ## Gott að vita
 
 - Send skil eru leiðrétt með nýjum drögum sem vísa í upprunalegu skilin.
-- Upprunagögn eru undirbúin í [innlestrarlínum gagnaskila](/help/iceland/gagnaskil-import-lines/), [bifreiðagögnum](/help/iceland/gagnaskil-car-data/), [stofnfé og stofnsjóði](/help/iceland/coop-capital-entries/) og [uppsetningu hluthafa og arðs](/help/iceland/iceland-gagnaskil/).
-- Sjá [Árleg skil](/iceland/usage/gagnaskil/) fyrir allar tegundir skila, smíði og leiðréttingar.
+- Upplýsingar um bifreiðar eru skráðar í [bifreiðagögnum](/help/iceland/gagnaskil-car-data/).
+- Sjá [Árleg skil](/iceland/usage/gagnaskil/) fyrir allar tegundir skila og leiðréttingar.

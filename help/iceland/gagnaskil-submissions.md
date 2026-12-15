@@ -31,7 +31,6 @@ by Bifröst.
 | **General** | Entry number, tax year, statement type, payer kennitala, status and the submission this one corrects. |
 | **RSK** | The sending id or receipt from RSK, who validated and sent the submission and when, the print file reference and the error text of a refused submission. |
 | **Recipients** | The recipients of the statement. |
-| **Contractor payments** | The contractor payment sources. Shown only on contractor statements. |
 | **Field values** | The field values of the statement. |
 
 ## Actions
@@ -43,5 +42,5 @@ by Bifröst.
 ## Good to know
 
 - A sent statement is corrected with a new draft that refers to the original.
-- Source data is prepared on [Gagnaskil Import Lines](/help/iceland/gagnaskil-import-lines/), [Car Benefit Data](/help/iceland/gagnaskil-car-data/), [Co-operative capital](/help/iceland/coop-capital-entries/) and the [shareholder and dividend setup](/help/iceland/iceland-gagnaskil/).
-- See [Annual returns](/iceland/usage/gagnaskil/) for all statement types, builders and corrections.
+- Details of company cars are kept on [Car Benefit Data](/help/iceland/gagnaskil-car-data/).
+- See [Annual returns](/iceland/usage/gagnaskil/) for all statement types and corrections.
