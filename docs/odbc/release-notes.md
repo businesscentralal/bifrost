@@ -16,6 +16,7 @@ This is the first release of Bifröst ODBC.
 
 ### Added
 
+- A query result with too much text for the safety check is refused in full; nothing from it is returned or stored, and you can retry with fewer rows or columns, omit long text columns, or split the query by a key or date.
 - Your AI assistant or integration can read an approved external database alongside Business Central: list the sources you have set up, test a connection, look at tables and columns, and read a limited set of rows.
 - Reading is read-only. Every request asks the database for read-only access, a query that would change data is refused before it is sent, and each read stops at the row limit and time limit you set on the source.
 - The database stays behind the Local SQL Agent, a Windows service your administrator installs beside the database. Business Central reaches the agent through Azure Relay, and the agent only connects outwards. An optional private Azure Blob container carries larger requests and results.
