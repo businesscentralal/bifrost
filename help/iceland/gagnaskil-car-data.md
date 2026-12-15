@@ -5,10 +5,12 @@ sidebar_position: 8
 ---
 
 **Car Benefit Data** (bifreiðagögn) holds the details of company cars that employees use privately. It is
-for the payroll accountant who prepares the car benefit information of the annual wage statements.
+for the payroll accountant who prepares the separate car benefits statement (bifreiðahlunnindi). It is not used by
+the annual wage statement, which takes its vehicle details from the payroll entries.
 
 Find it by searching for *Car Benefit Data* in Business Central. Enter one row per car and employee for
-a tax year. The data supplements the payslip lines when the statements are built on the **Gagnaskil** page.
+a tax year. The car benefits statement is built through the Bifröst assistant workflow, not on the **Gagnaskil** page, which is
+read-only. Open **Gagnaskil** afterwards to review the result.
 
 ## Fields
 

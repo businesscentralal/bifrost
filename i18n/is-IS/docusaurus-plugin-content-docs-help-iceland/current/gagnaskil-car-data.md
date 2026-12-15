@@ -5,10 +5,12 @@ sidebar_position: 8
 ---
 
 **Bifreiðagögn** geyma upplýsingar um bifreiðar fyrirtækisins sem starfsmenn nota í einkaþágu. Síðan er fyrir
-launafulltrúa sem undirbýr bifreiðahlunnindi árlegra launamiða.
+launafulltrúa sem undirbýr sérstakt skil á bifreiðahlunnindum. Síðan er ekki notuð fyrir árlegan launamiða, sem sækir
+upplýsingar um bifreiðar í launafærslur.
 
 Finndu hana með því að leita að *Bifreiðagögn* í Business Central. Skráðu eina línu fyrir hverja bifreið og
-starfsmann á tekjuári. Gögnin bæta við launaseðilslínurnar þegar skilin eru byggð á síðunni **Gagnaskil**.
+starfsmann á tekjuári. Skil bifreiðahlunninda eru byggð með vinnuferli Bifröst-aðstoðarmannsins, ekki á síðunni **Gagnaskil**, sem er
+skrifvarin. Opnaðu **Gagnaskil** á eftir til að yfirfara niðurstöðuna.
 
 ## Reitir
 
