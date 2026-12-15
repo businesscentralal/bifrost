@@ -248,9 +248,8 @@ vistuðu launaseðlana. Þú getur lesið þá eftir mánuði, starfsmanni, núm
 Hver lína sýnir lýsingu og fjárhæð, stofn og hlutfall þar sem við á og þann lífeyrissjóð,
 stéttarfélag eða innheimtuaðila sem hún tilheyrir. Kennitala kröfuhafa er falin. Svarið inniheldur
 aðeins þá starfsmenn sem þú hefur heimild til að sjá; ef starfsmenn mánaðarins eru margir les
-aðstoðarmaðurinn seðlana í skömmtum. Til að sjá forsendurnar sem seðillinn var reiknaður út frá
-skaltu biðja um vistaðar forsendur hans með launaseðlinum. Til að prenta eða senda launaseðil skaltu
-nota [Launaseðla](/iceland/usage/payslips/).
+aðstoðarmaðurinn seðlana í skömmtum. Til að prenta eða senda launaseðil skaltu nota
+[Launaseðla](/iceland/usage/payslips/).
 
 ## Safna áunninni samningsbundinni uppbót {#accrue-an-agreed-bonus}
 

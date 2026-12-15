@@ -250,8 +250,7 @@ posted or reversed). Reading them changes nothing.
 Each line shows its description and amount, the base and percentage where they apply, and the
 pension fund, union or collector it belongs to. A claimant's kennitala is masked. The answer
 contains only the employees you are allowed to see; for a month with many employees the assistant
-reads the payslips in batches. To see the inputs a payslip was calculated from, ask for its saved
-inputs together with the payslip. To print or send a payslip, use [Payslips](/iceland/usage/payslips/).
+reads the payslips in batches. To print or send a payslip, use [Payslips](/iceland/usage/payslips/).
 
 ## Accrue an agreed bonus {#accrue-an-agreed-bonus}
 
