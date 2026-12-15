@@ -51,6 +51,17 @@ Stórar niðurstöður geta komið sem tilvísun í tímabundna skrá. Láttu a�
 
 Aðstoðarmenn geta skoðað uppsetningu uppsprettu, prófað tengingu, lesið lýsigögn og keyrt lesfyrirspurnir. Breyting á **Eingöngu lestur** veitir aðstoðarmanni ekki skrifaðgang.
 
+## Þegar niðurstaða inniheldur of mikinn texta
+
+Þú gætir séð: „Niðurstaða fyrirspurnarinnar inniheldur of mikinn texta til að hægt sé að leita að vistuðum leyndarmálum innan tímamarka.“ Bifröst hafnar allri niðurstöðunni þegar öryggisathugunin nær ekki að ljúka í tæka tíð. Ekkert úr þeirri niðurstöðu er skilað eða vistað. Myndir og önnur tvíundargildi af venjulegri stærð verða ekki fyrir áhrifum.
+
+Minnkaðu umfang fyrirspurnarinnar og reyndu aftur:
+
+- Biddu um færri línur.
+- Veldu færri dálka.
+- Slepptu dálkum sem innihalda langan texta.
+- Skiptu fyrirspurninni í minni hluta eftir lykli eða dagsetningu.
+
 ## Úrræðaleit
 
 | Það sem birtist | Hvað á að athuga |
