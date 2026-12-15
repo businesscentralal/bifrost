@@ -3,7 +3,7 @@ id: bifrost
 title: "Bifröst"
 ---
 
-Síðan **Bifröst** gefur daglegt yfirlit yfir Bifröst í núverandi fyrirtæki. Hér sérðu virkni, tengiupplýsingar, kvótanotkun og leyfisstöðu og getur síðan opnað skilaboðin eða annálana sem þarf að skoða. Finndu **Bifröst** í leitinni. Til að breyta stillingum opnarðu [Uppsetningu Bifröst](/help/foundation/bifrost-setup/) úr **Tengt**.
+Síðan **Bifröst** gefur daglegt yfirlit yfir Bifröst í núverandi fyrirtæki. Hér sérðu virkni, tengiupplýsingar, kvótanotkun og leyfisstöðu og getur síðan opnað skilaboðin eða annálana sem þarf að skoða. Finndu **Bifröst** í leitinni. Til að breyta stillingum opnarðu [Uppsetningu Bifröst](/help/foundation/bifrost-setup/) úr **Uppsetning**.
 
 ## Tenging {#connection}
 
@@ -36,12 +36,22 @@ Síðan **Bifröst** gefur daglegt yfirlit yfir Bifröst í núverandi fyrirtæk
 
 Fyrirtækiskvótinn og staða notendapottsins eru ólík takmörk. Sjá [Hvernig mánaðarkvótar eru taldir](/licensing/license-types/#how-monthly-quotas-are-counted) áður en þú breytir kvóta.
 
-## Vöktun og Tengt {#monitoring-and-related}
+## Aðgerðir {#monitoring-and-related}
 
-Veldu **Bifröst skilaboð** til að skoða biðröðina, **Annáll beiðna** til að rannsaka útleiðarbeiðnir eða **Skilaboðagerðir** til að sjá [hvaða aðgerðir eru virkar fyrir þig](/help/foundation/bifrost-message-types/). Upplýsingaspjöldin [Virk bakgrunnsverkefni](/help/foundation/active-tasks-fact-box/) og [Bakgrunnslotur](/help/foundation/bg-sessions-fact-box/) hjálpa þér að fylgjast með vinnslu.
+Aðgerðastikan flokkar aðgerðirnar eftir verkefnum, í þessari röð:
 
-**Tengt** opnar Uppsetningu Bifröst og vöktunarsíður eins og **Eyðingarannál**, ásamt minni fyrirtækis, notandaminni, þýðingum og samþættingu. Uppsett Bifröst-forrit geta bætt eigin uppsetningar- og vinnusíðum hér við. Færslurnar sem þú sérð fara eftir uppsettum forritum og heimildum þínum.
+| Færsla | Hvað hún opnar |
+| --- | --- |
+| **Mælaborð** | [Mælaborð Bifröst](/help/foundation/bifrost-dashboards/). |
+| **Bifröst skilaboð** | Skiptur hnappur. Veldu hnappinn sjálfan til að skoða biðröðina í [Bifröst skilaboðum](/help/foundation/bifrost-messages/). Veldu örina fyrir **Annál beiðna** til að rannsaka útleiðarbeiðnir, **Skilaboðagerðir** til að sjá [hvaða aðgerðir eru virkar fyrir þig](/help/foundation/bifrost-message-types/) og **Eyðingarannál**. |
+| **Uppsetning** | [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Uppsett Bifröst-forrit bæta eigin uppsetningarsíðum við þennan flokk. |
+| **Verkfæri** | **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst** og **Samþætting Bifröst**. |
+| **Leyfi** | **Tengingastaða**, **Leyfisnotkun** og síður fyrir umsjón samstarfsaðila og viðskiptavina, fyrir leyfisstjórnendur. |
+| **Forrit** | **Finna forrit** opnar listann [Forrit Bifröst](/help/foundation/bifrost-apps/). |
+| **Tengingar** | Tenglar sem hjálpa þér að finna Bifröst í verslun aðstoðarmannsins. |
 
-Leyfisstjórnendur í AppSource-uppsetningu Business Central á netinu geta notað **Tengingastöðu** og **Leyfisnotkun**. **Finna forrit** opnar listann [Forrit Bifröst](/help/foundation/bifrost-apps/). Tenglar í forritaverslanir hjálpa þér að finna Bifröst í verslun aðstoðarmannsins þegar þeir eru tiltækir.
+**Tengt** sýnir sömu síður: Uppsetning Bifröst og uppsetningarsíður uppsettra forrita eru í flokknum **Uppsetning**, og minni, þýðingar og samþætting í flokknum **Verkfæri**. Þú sérð aðeins færslurnar sem eiga við uppsetninguna þína og heimildir. **Leyfi** birtist leyfisstjórnendum í AppSource-uppsetningu Business Central á netinu og **Tengingar** þegar tenglar í forritaverslanir eru tiltækir.
+
+Upplýsingaspjöldin [Virk bakgrunnsverkefni](/help/foundation/active-tasks-fact-box/) og [Bakgrunnslotur](/help/foundation/bg-sessions-fact-box/) hjálpa þér að fylgjast með vinnslu.
 
 Til að rannsaka vandamál byrjarðu á vísi misheppnaðra beiðna eða viðeigandi skilaboðum og skoðar síðan annálsupplýsingar áður en þú breytir uppsetningu.
