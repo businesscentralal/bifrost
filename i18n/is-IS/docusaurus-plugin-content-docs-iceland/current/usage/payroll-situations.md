@@ -286,3 +286,5 @@ nýttur persónuafsláttur 102.492 kr., staðgreiðsla 211.599 kr., útborguð l
 Launakóðarnir **PAY-TIDNI** (launatíðni) og **PAY-FJARV** (fjarvistir með launameðferð) geyma þessi gildi í
 trúnaðarupplýsingum starfsmannsins. Eins og með hina kóðana skráirðu þau á starfsmannaspjaldið og gefur
 aðstoðarmanninum tölurnar með beiðninni. Sjá [Launakóðarnir](/iceland/usage/payroll/#the-payroll-codes).
+
+![Trúnaðarupplýsingar með línunum PAY-TIDNI og PAY-FJARV](/img/guides/is-is/iceland-payroll-situations-confidential.png)

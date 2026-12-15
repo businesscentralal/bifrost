@@ -291,3 +291,5 @@ The payroll codes **PAY-TIDNI** (pay frequency) and **PAY-FJARV** (absences with
 these values in the employee's confidential information. As with the other codes, enter them on the
 employee card and give the assistant the figures with the request. See
 [The payroll codes](/iceland/usage/payroll/#the-payroll-codes).
+
+![Confidential information with the PAY-TIDNI and PAY-FJARV rows](/img/guides/en-us/iceland-payroll-situations-confidential.png)
