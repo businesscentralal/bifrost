@@ -22,7 +22,19 @@ See [Incoming Document Urls](/help/foundation/incoming-document-urls/) for the f
 
 Ask the assistant to create an incoming document from a file, for example a supplier invoice as a PDF. The assistant creates the document, and the file becomes its main attachment. Ask it to add more files to the same document when a document consists of several parts. Supporting web addresses already linked to the document appear separately on the card.
 
+:::tip[Example prompt]
+“Create an incoming document from the attached invoice file.”
+:::
+
+:::tip[Example prompt]
+“Add the supporting file to this incoming document.”
+:::
+
 Review the result on the **Incoming Documents** page. Open the document and check the description, the attachments and, if present, the supporting web addresses.
+
+:::tip[Example prompt]
+“Show me this incoming document and its attachments.”
+:::
 
 ![Incoming Documents filtered to the new document, with the main and supporting attachments in the overview.](/img/guides/en-us/incoming-documents-list.png)
 
@@ -35,6 +47,10 @@ Before you ask the assistant to process the document, check the setup it relies 
 
 Ask the assistant to process the document. Business Central then creates a purchase invoice, a purchase credit memo or a journal line, the same as the **Create Document** action on the card. The assistant refuses a document that is already linked to a document or that has been posted. The new purchase document is not released or posted by this step.
 
+:::tip[Example prompt]
+“Process this incoming document and create the purchase document from it. Do not release or post it.”
+:::
+
 If processing reports an error, first check whether a purchase document or journal line was created and follow the link from the incoming document. A result already saved by Business Central remains even if a later step fails. If processing finishes without creating the intended document, review the messages on the incoming document, correct the setup or the document, and try again only after checking the result.
 
 ![Unposted purchase invoice created from the incoming document, with the synthetic vendor, service line and original attachment.](/img/guides/en-us/incoming-documents-purchase.png)
@@ -42,6 +58,14 @@ If processing reports an error, first check whether a purchase document or journ
 ## Choose the main attachment
 
 The first attachment of a document is its main attachment, and it is the file Business Central reads when it processes the document. When a document has two or more attachments you can ask the assistant to make another attachment the main one. Foundation renumbers the attachments so that the chosen attachment becomes the first one and the others follow in their previous order. At least two attachments are needed.
+
+:::tip[Example prompt]
+“Check the files on this incoming document and explain which one will be read when it is processed.”
+:::
+
+:::tip[Example prompt]
+“Make the supporting file the main attachment of this incoming document.”
+:::
 
 ![Before choosing a different main attachment: invoice file as main and supporting file below.](/img/guides/en-us/incoming-documents-main-before.png)
 
@@ -52,13 +76,3 @@ The first attachment of a document is its main attachment, and it is the file Bu
 - **Incoming Documents** list and card: the document, its status, its attachments and its supporting web addresses.
 - **Purchase Invoices**, **Purchase Credit Memos** or the journal: the document created by processing. The incoming document shows a link to it.
 - **Main Attachment** and **Supporting Attachments** on the card: the order of the attachments after you change the main attachment.
-
-## Example prompts
-
-Use the incoming document you are working on and attach the files the assistant needs. Review the main attachment before processing.
-
-- “Create an incoming document from the attached invoice file.”
-- “Add the supporting file to this incoming document.”
-- “Show me this incoming document and its attachments.”
-- “Make the supporting file the main attachment of this incoming document.”
-- “Check the files on this incoming document and explain which one will be read when it is processed.”
