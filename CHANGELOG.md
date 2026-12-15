@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Foundation and documentation guides, English and Icelandic: promote the reviewed inline example prompts from staging (#484): prompts sit beside their steps, duplicate bottom sections are removed and the 72 converted-page baseline entries are retired from the main baseline (Refs #472). Includes the corrected sample budget reference and the trial setup guidance link. No new object IDs.
+
 - Bifrost Language Models: promote the confirmed bilingual setup guidance for all seven enabled providers and self-hosted Context Tokens from staging (#509): eight catalogue rows, copyable kick-off, three prompts and paired overview values (Refs #242). No new object IDs.
 
 - Carry forward the reviewed bilingual Foundation listing link to the canonical trial guidance, removing the inherited structure warning. No new object IDs.
