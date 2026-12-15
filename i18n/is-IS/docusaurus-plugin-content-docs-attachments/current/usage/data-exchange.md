@@ -84,6 +84,42 @@ Fyrirtækið í dæminu er þegar með skilgreiningu fyrir PEPPOL-reikning. Opna
 
 Fyrir innkomið skjal skaltu fyrst velja viðeigandi tegund gagnaskipta og aðalviðhengi. Viðhengið má vera vistað í gegnum tengingu; sjá [viðhengi innkominna skjala](stored-attachments.md).
 
+Ef fjarlægja á upprunaskrána úr geymslu eftir innflutning skaltu gera það sem síðasta skref; sjá [breyta geymslunni síðast](files-in-routines.md#change-storage-last).
+
+## Vinna úr færslunni strax eða síðar {#process-the-entry-now-or-later}
+
+Vinnslan vistar eigin breytingar jafnóðum. Þegar verkferli keyrir innflutninginn í hópi skrefa sem verða öll að takast eða öll að ganga til baka er beiðni um að vinna strax úr færslunni því hafnað áður en nokkuð er skrifað. Þetta gildir um innflutning á skrá úr geymslu, um skrá sem send er með beiðninni og um frágang upphleðslu í hlutum yfir í gagnaskiptafærslu.
+
+Veldu frekar eitt af þessu:
+
+1. Flyttu skrána inn án þess að vinna úr henni og vinndu úr færslunni í sérstöku skrefi eftir að hópnum er lokið.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Flyttu guide-rates.csv úr GUIDE-TEST inn með GUIDE-EXCHANGE án þess að vinna úr henni. Vinndu síðan úr nýju færslunni í sérstöku skrefi.“
+
+   :::
+
+2. Afritaðu gögnin með **Töfluafritun - vörpun** í Bifröst Orchestrator; sjá [taka yfir eldri gögn](/orchestrator/usage/table-data/#take-over-legacy-data).
+
+Upphleðsla í hlutum sem var hafnað er áfram opin með hlutunum sínum, svo hægt er að ljúka sömu upphleðslu aftur. Utan slíks hóps virkar vinnsla strax eins og áður.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Ljúktu aftur upphleðslunni á guide-large.csv sem var hafnað yfir í GUIDE-EXCHANGE, í þetta sinn án þess að vinna úr færslunni.“
+
+:::
+
+## Skráarstærð og minni {#file-size-and-memory}
+
+Haltu þessum mörkum aðskildum; þau eru ekki ein mörk:
+
+- Skrá sem send er inni í sjálfri innflutningsbeiðninni má vera í mesta lagi 1 MiB. Vistaðu stærri skrá fyrst í geymslu eða hlaððu henni upp í hlutum.
+- Hver önnur stök beiðni sem ber skráarinnihald, og afritun skráar úr geymslu í tímabundna geymslu, má vera í mesta lagi 240 MiB.
+- Upphleðsla í hlutum hefur 2 GiB hámark í vörunni. Það hámark er ekki stærð sem hefur verið mæld fyrir innflutning á skrá úr geymslu.
+
+Innflutningur á skrá úr geymslu les alla skrána inn í minni. Ef lesturinn mistekst verður engin færsla til og ekkert er stytt án þess að það komi fram. Skráalistinn sýnir ekki skráarstærðir, svo athugaðu mjög stóra skrá í geymslureikningnum áður en þú flytur hana inn.
+
 ## Útflutningur og greiðslubækur {#exports-and-payment-journals}
 
 Fyrir almennan gagnaútflutning skaltu velja útflutningsskilgreiningu, færslurnar sem á að flytja út og nýja áfangaskrá. Keyrðu samþykkta aðgerð og skoðaðu síðan úttakið í völdum geymslureikningi.
@@ -102,7 +138,7 @@ Greiðsluútflutningur sem var prófaður fyrir þessar leiðbeiningar skrifaði
 
 ![Skráning kreditmillifærslu eftir að staðbundin SEPA-skrá var stofnuð](/img/guides/is-is/attachments-credit-transfer.png)
 
-## Breytingar á innsendum skjölum
+## Breytingar á innsendum skjölum {#changes-to-incoming-documents}
 
 Þegar Bifröst Attachments er uppsett er **Gerð gagnaskipta** stillt í gegnum aðgerðir innsendra skjala og viðhengja, en ekki með venjulegri reitabreytingu. Veldu rétta úrvinnsluaðgerð fyrir skrána og yfirfarðu niðurstöðuna. Ekki er hægt að vinna aftur úr innsendu skjali sem hefur þegar verið bókað eða tengt við skjal. Engin viðbótarregla Bifröst gildir um breytingar á innsendu skjali í samþykktarferli: Business Central ræður hvort núverandi staða leyfir breytinguna.
 
