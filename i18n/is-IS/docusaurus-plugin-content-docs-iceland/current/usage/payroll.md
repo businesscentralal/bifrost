@@ -140,6 +140,9 @@ heimildasafninu **Confidential - Edit** er ekki hægt að úthluta í Business C
 heimildasafn hann á að biðja um. Töflusýn bilanagreiningar, aðrar viðbætur og útflutningur
 stillingapakka geta farið fram hjá þessari lesvernd. Sjá [Launaheimildir](/iceland/usage/payroll-access/).
 
+Um orlofsrétt, tíma og skuldbindingu, sjá
+[Reikna orlofstíma og orlofsskuldbindingu](/iceland/usage/vacation-accrual/).
+
 ## Forskoða launaseðil {#preview-a-payslip}
 
 1. Biddu aðstoðarmanninn um forskoðun án vistunar og tilgreindu starfsmann, mánuð og reikniforsendur.

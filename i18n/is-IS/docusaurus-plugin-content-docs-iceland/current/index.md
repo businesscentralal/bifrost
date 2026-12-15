@@ -77,6 +77,7 @@ Leiðbeiningar skref fyrir skref með skjámyndum:
 - [Launakostnaður mánaðar](/iceland/usage/payroll-cost/)
 
 - [Reikna, bóka og bakfæra laun](/iceland/usage/payroll/)
+- [Reikna orlofstíma og orlofsskuldbindingu](/iceland/usage/vacation-accrual/)
 - [Launaheimildir](/iceland/usage/payroll-access/)
 - [Árslok launa: Launamiði og Launaframtal](/iceland/usage/payroll-year-end/)
 - [Launaseðlar](/iceland/usage/payslips/)
