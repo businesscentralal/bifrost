@@ -1052,7 +1052,7 @@
         "sales",
         "inventory"
       ],
-      "foundationMinVersion": "28.0.11.669",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
