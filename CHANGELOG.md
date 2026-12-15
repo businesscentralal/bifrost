@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Iceland Treasury, Landsbankinn page, English and Icelandic: how to create a system access in the online bank, give it permissions, and store its API key in Business Central, with screenshots supplied by Gunnar (company and user names masked). Staging only. No new object IDs.
 - Service Management 28.0.1 live on AppSource (confirmed by Gunnar, 15.12.2026): `data/versions.json` moves Bifrost Service Management to 28.0.1.31, the app registry Foundation minimum to 28.0.22.0 to match the released app.json, and the release notes overview lists 28.0.1 in English and Icelandic. No new object IDs.
 
 - Iceland usage and help pages, English and Icelandic (Closes #519): tax claims now say "Þinggjöld og útsvar" / "Assessed taxes and municipal tax" (field, group, permission set) and the donor customer posting group (public-benefit entities) is documented as hidden by default and optional. Staging only; no new object IDs.
