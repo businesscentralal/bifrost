@@ -113,7 +113,19 @@ Excel-forskoðunin vinnur með fyrirhugaðar línur áður en þær eru skrifað
 
    :::
 
-Afritun í biðröð keyrir sem notandinn sem sendi hana og hefur **engan uppsetningarham**. Viðtökutafla sem aðeins má skrifa í í uppsetningarham getur verið samþykkt í biðröð en keyrslan samt brugðist. Fyrir slíka töflu þarf stjórnandi að keyra afritun í forgrunni í samþykktri uppsetningarlotu. Heimildir og gagnaaðgangsreglur Bifrastar gilda áfram. Aðeins er hægt að nota eigin varpanir og keyrslusögu.
+Afritun í biðröð keyrir sem notandinn sem sendi hana og hefur **engan uppsetningarham**. Viðtökutafla sem aðeins má skrifa í í uppsetningarham getur verið samþykkt í biðröð en keyrslan samt brugðist. Fyrir slíka töflu þarf stjórnandi að biðja aðstoðarmanninn um að keyra afritun í forgrunni í samþykktri uppsetningarlotu. Aðeins er hægt að nota eigin varpanir og keyrslusögu.
+
+### Aðgangsheimildir og varðar töflur {#copy-permissions}
+
+Afritun fylgir sömu reglum og þegar þú vinnur sjálf(ur) í Business Central:
+
+- **Þínar eigin aðgangsheimildir gilda.** Afritunin les og skrifar aðeins það sem aðgangsheimildir þínar í Business Central leyfa. Hún veitir þér engan aðgang sem þú hefur ekki þegar og gagnaaðgangsreglur Bifrastar gilda áfram.
+- **Öryggis- og uppsetningartöflur eru aldrei viðtökutöflur.** Miðlægur listi yfir töflur fyrir öryggi, aðgangsheimildir, leyfi, innskráningu, gáttir og geymslu leyndarmála má ekki vera viðtökutafla, sama hver keyrir afritunina. Á listanum eru gáttir Iceland og Treasury. Treasury Card Token, Card Token Import og DocEx Credential Id eru áfram leyfilegar viðtökutöflur þegar aðgangsheimildir þínar leyfa það.
+- **Vörðum afmörkunum er hafnað.** Afmörkun eða röðun á uppruna má ekki nota reit sem þú mátt ekki lesa. Vörpun með slíkri afmörkun er hafnað áður en nokkuð er afritað. Það nægir ekki að fjarlægja afmörkunina ef vörpunin afritar enn varða reiti; þá þarf stjórnanda, eins og lýst er hér á eftir.
+- **Takmörkuðu vali er hafnað og ekkert er skrifað.** Ef færslurnar sem þú velur á síðunni innihalda varinn uppruna eða viðtökutöflu sem þú mátt ekki skrifa í er allri afritunni hafnað áður en nokkur færsla er skrifuð. Engin hlutaafritun á sér stað.
+- **Takmarkaðar varpanir krefjast stjórnanda í uppsetningarham.** Stjórnandi getur beðið aðstoðarmanninn um að keyra afritun í forgrunni í samþykktri uppsetningarlotu. Afritun í biðröð er hafnað fyrir slíka vörpun og bakgrunnsverk athuga takmarkanir aftur áður en afritað er.
+
+Niðurstöður og keyrslusaga sýna fjölda og auðkenni uppsetningar og keyrslna en aldrei gildi uppruna- eða viðtökufærslna.
 
 ![Vörpunarspjald fyrir tilbúið dæmi um yfirtöku eldri gagna](/img/guides/is-is/orchestrator-copy-mapping-release.png)
 

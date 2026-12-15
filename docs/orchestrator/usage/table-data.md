@@ -113,7 +113,19 @@ The Excel preview works on the proposed rows before they are written. JSON impor
 
    :::
 
-A queued copy runs as its submitting user and has **no Setup Mode**. A destination that is writable only in Setup Mode can be accepted into the queue and still fail when the job runs. For such a destination, an administrator must use the foreground copy in an approved Setup Mode session. Permissions and Bifröst's data-access rules still apply. You can use only your own mappings and run history.
+A queued copy runs as its submitting user and has **no Setup Mode**. A destination that is writable only in Setup Mode can be accepted into the queue and still fail when the job runs. For such a destination, an administrator must ask the assistant to run the copy in the foreground in an approved Setup Mode session. You can use only your own mappings and run history.
+
+### Permissions and protected tables {#copy-permissions}
+
+A copy follows the same rules as working in Business Central yourself:
+
+- **Your own permissions apply.** The copy reads and writes only what your Business Central permissions allow. It cannot give you access you do not already have, and Bifröst's data-access rules still apply.
+- **Security and configuration tables are never a copy target.** A central list of tables for security, permissions, licensing, sign-in, gates and secret storage cannot be a destination, whoever runs the copy. The list includes the Iceland and Treasury gates. Treasury Card Token, Card Token Import and DocEx Credential Id remain valid destinations when your permissions allow them.
+- **Protected filters are refused.** A source filter or sort order cannot use a field you are not allowed to read. A mapping with such a filter is refused before anything is copied. Removing the filter is not enough if the mapping still copies protected fields; it then needs an administrator, as described below.
+- **Restricted selections are refused and nothing is written.** If the rows you select on the page include a protected source or a destination you are not allowed to write, the whole copy is refused before any record is written. There is no partial copy.
+- **Restricted mappings need an administrator in Setup Mode.** An administrator can ask the assistant to run the copy in the foreground in an approved Setup Mode session. A queued copy is refused for such a mapping, and background jobs check the restrictions again before copying.
+
+Results and run history show counts and identifiers for the configuration and the runs, never the values of source or destination rows.
 
 ![Mapping card for the synthetic legacy take-over example](/img/guides/en-us/orchestrator-copy-mapping-release.png)
 
