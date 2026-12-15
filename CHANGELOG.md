@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Remove technical operation-field examples from public Orchestrator help and Icelandic licensing guidance; preserve live discovery entry points and the generic reply envelope. Describe the held payroll revaluation choice in business terms on staging only. Add a public-name guard for bilingual source and rendered HTML, with regression tests and a shrinking held-app baseline (Refs #370). No new object IDs.
+
 - Restore the reviewed inline customer-statement prompts in English and Icelandic and the Icelandic project-posting prompt lost during staging merges (Refs #472). Prompt wording is unchanged. No new object IDs.
 
 - Iceland setup help and usage guide, English and Icelandic (iceland#457 AC6, release tracker iceland#404): read-only **Payroll Enabled** / **Laun virk** on Bifrost Iceland Setup, the **Set up payroll** / **Setja upp laun** shortcut to the Payroll step, the separate **Iceland Setup Wizard** and **Bifrost Setup Wizard** actions, CALC-only changes, cancel and turn-off behaviour, and protection versus calculation, with 1033 and 1039 captures from Iceland PR #461 (d5042de). Staging only; no new object IDs.
