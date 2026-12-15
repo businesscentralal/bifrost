@@ -39,7 +39,8 @@ what you set up, and what you see in Business Central afterwards.
 ## What you set up
 
 1. **An agreement with Landsbankinn** for the web services you use, with a user name and password, a
-   client certificate (a `.pfx` file with its own password) and an API key.
+   client certificate (a `.pfx` file with its own password) and an API key. You create the API key
+   yourself in the online bank; see [Get the API key](#get-the-api-key).
 2. **The Landsbankinn row on [Bifrost Iceland Treasury Setup](/help/iceland-treasury/treasury-setup/)**:
    leave it enabled, enter the company user name, then use **Set Company Password**, **Set Certificate**
    and **Set API Key**. **Secrets** shows **Complete** when all are stored.
@@ -55,6 +56,32 @@ what you set up, and what you see in Business Central afterwards.
    kennitala is read from **Company Information**.
 6. **Permissions.** Assign the [permission sets](/iceland-treasury/#permissions) for what each user may
    do.
+
+### Get the API key
+
+The API key belongs to a *system access* (*kerfisaðgangur*) that you create in Landsbankinn's online bank
+for companies. You need a user there who may manage access. The online bank is shown in Icelandic.
+
+1. In the online bank, open **Aðgangsstýring** (access control) and then **Kerfisaðgangar** (system
+   accesses).
+2. Choose **Stofna nýjan kerfisaðgang** (create a new system access). Give it a name and a description
+   that say what it is for, for example *Bifröst*.
+3. Give it permission for the services and actions you will use from Bifröst, and nothing else: for
+   example accounts and statements, payments, claims, cards, securities or electronic documents. A
+   service without permission is refused by the bank, even when everything is set up in Business Central.
+4. Save, and copy the API key of the system access. Treat it like a password: do not send it by e-mail or
+   keep it in a document.
+
+![System accesses in Landsbankinn's online bank, with the button that creates a new one](/img/guides/en-us/iceland-treasury-landsbankinn-system-access.png)
+
+Then store the key in Business Central:
+
+1. Open **Bifrost Iceland Treasury Setup** and select the **Landsbankinn** row.
+2. Choose **Actions** > **Secrets** > **Set API Key** and paste the key. It is stored in protected storage
+   and is not shown again.
+3. Check that **Secrets** on the row shows **Complete**, which also needs the company password and the certificate.
+
+If you start using a new service later, add the permission to the same system access in the online bank.
 
 ## What you see in Business Central
 
