@@ -48,6 +48,13 @@ income tax returns.
 | **VAT Password** | Whether the password of the VAT (virðisaukaskattur) web service is stored. The kennitala is read from **Registration No.** on **Company Information**, not from this page. |
 | **Payroll Password** | Whether the password of the payroll withholding (staðgreiðsla) web service is stored. |
 | **Capital Income Tax Password** | Whether the capital income tax (fjármagnstekjuskattur) password is stored. When it is not, the payroll password is used instead. |
+| **Assessed-tax return e-mail** | The address a later assessed-tax and municipal-tax return file is sent to, in the **Assessed taxes and municipal tax** group. It defaults to the tax office mailbox and can be changed. |
+
+## Donor customer posting group
+
+| Field | Description |
+| --- | --- |
+| **Donor customer posting group (public-benefit entities)** | The customer posting group whose invoices and credit memos are gifts to your public-benefit entity. The almannaheillafélög statement sums them per donor and year. Hidden by default: personalize the page to show it. Leave it empty if the company is not on the almannaheillaskrá. |
 
 ## Skilagrein
 
