@@ -11,17 +11,50 @@ Fáðu **Bifröst gagnaskipti** og nauðsynlegar Business Central heimildir fyri
 
 Notaðu nýja tilraunaskrá og sérstaka prófunarskilgreiningu í fyrstu keyrslu. Láttu snið, stafakóðun, dálka og varpanir passa við skrána. Innflutningsvinnsla getur skrifað viðskiptagögn, svo athugaðu áfangastaðinn áður en hún er keyrð.
 
+:::tip[Dæmi um fyrirmæli]
+
+„Hvaða skilgreiningar gagnaskipta eru þegar til í fyrirtækinu?“
+
+:::
+
 ## Flytja skilgreiningu út eða inn {#export-or-import-a-definition}
 
 1. Opnaðu skilgreiningar gagnaskipta og veldu skilgreininguna sem þú vilt endurnýta.
 2. Opnaðu spjaldið og farðu yfir skráarstillingar, línuskilgreiningar, dálka og reitavarpanir.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Sýndu skilgreininguna fyrir PEPPOL-reikning: skráartegund, línuskilgreiningar og vörpun.“
+
+   :::
+
 3. Notaðu venjulega útflutningsaðgerð til að vista skilgreininguna sem XML eða biddu aðstoðarmann með viðeigandi heimildir að flytja hana á valinn áfangastað.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Flyttu gagnaskiptaskilgreininguna GUIDE-EXCHANGE út í GUIDE-TEST sem guide-definition.xml. Ekki skrifa yfir skrá sem er til.“
+
+   :::
+
 4. Við innflutning skaltu velja XML sem flutt var út sem skilgreining gagnaskipta í Business Central. Veldu innflutningsaðgerðina eða láttu aðstoðarmann með viðeigandi heimildir flytja skrána inn.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Flyttu guide-definition.xml úr GUIDE-TEST inn sem gagnaskiptaskilgreiningu. Stöðvaðu ef kóðinn er þegar til.“
+
+   :::
+
 5. Athugaðu skilgreininguna sem varð til, kóða hennar og varpanir áður en hún er notuð. Ef skilgreining með sama kóða er þegar til skaltu taka meðvitaða ákvörðun um að skipta henni út; geymdu fyrst afrit af núverandi skilgreiningu.
 
 Skilgreiningarskrá lýsir vinnsluuppsetningunni. Hún er ekki sama skrá og viðskiptagögnin sem þú flytur síðar inn með þeirri uppsetningu.
 
 Fyrirtækið í dæminu er þegar með skilgreiningu fyrir PEPPOL-reikning. Opnaðu **Skilgreiningar gagnaskipta** og farðu yfir skráargerð, línuskilgreiningar og vörpun áður en þú notar hana. Listinn á myndinni er síaður á þessar PEPPOL-skilgreiningar.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Er til skilgreining fyrir SEPA-reikningsyfirlit?“
+
+:::
 
 ![Skilgreiningar gagnaskipta, síaðar á PEPPOL-skilgreiningar](/img/guides/is-is/attachments-data-exchange-definition-list.png)
 
@@ -31,11 +64,61 @@ Fyrirtækið í dæminu er þegar með skilgreiningu fyrir PEPPOL-reikning. Opna
 
 1. Veldu innflutningsskilgreiningu og nýju upprunaskrána. Fyrir skrá í geymslu skaltu athuga tenginguna og afstæða slóð.
 2. Ákveddu hvort eingöngu eigi að stofna gagnaskiptafærslu til yfirferðar eða einnig keyra vinnsluna. Láttu aðstoðarmann eða samþykkt verkferli framkvæma valda aðgerð.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Stofnaðu gagnaskiptafærslu fyrir guide-rates.csv í GUIDE-TEST með GUIDE-EXCHANGE, án þess að vinna úr henni.“
+
+   :::
+
 3. Lestu niðurstöðuna og skráðu færslunúmerið. Athugaðu skráarheiti og skilgreiningu færslunnar og skoðaðu reiti hennar eða niðurstöðu vinnslu.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Eru einhverjar gagnaskiptafærslur til?“
+
+   :::
+
 4. Ef vinnslu var frestað skaltu fara yfir færsluna áður en þú biður um vinnslu. Ef vinnsla mistekst skaltu lesa vandamálið sem kom fram og athuga skilgreiningu, vörpun og upprunaskrá áður en þú reynir aftur.
 5. Athugaðu viðskiptafærslurnar sem urðu til ásamt gagnaskiptafærslunni. Stofnun færslu ein og sér sannar ekki að vinnslu hennar hafi lokið.
 
 Fyrir innkomið skjal skaltu fyrst velja viðeigandi tegund gagnaskipta og aðalviðhengi. Viðhengið má vera vistað í gegnum tengingu; sjá [viðhengi innkominna skjala](stored-attachments.md).
+
+Ef fjarlægja á upprunaskrána úr geymslu eftir innflutning skaltu gera það sem síðasta skref; sjá [breyta geymslunni síðast](files-in-routines.md#change-storage-last).
+
+## Vinna úr færslunni strax eða síðar {#process-the-entry-now-or-later}
+
+Vinnslan vistar eigin breytingar jafnóðum. Þegar verkferli keyrir innflutninginn í hópi skrefa sem verða öll að takast eða öll að ganga til baka er beiðni um að vinna strax úr færslunni því hafnað áður en nokkuð er skrifað. Þetta gildir um innflutning á skrá úr geymslu, um skrá sem send er með beiðninni og um frágang upphleðslu í hlutum yfir í gagnaskiptafærslu.
+
+Veldu frekar eitt af þessu:
+
+1. Flyttu skrána inn án þess að vinna úr henni og vinndu úr færslunni í sérstöku skrefi eftir að hópnum er lokið.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Flyttu guide-rates.csv úr GUIDE-TEST inn með GUIDE-EXCHANGE án þess að vinna úr henni. Vinndu síðan úr nýju færslunni í sérstöku skrefi.“
+
+   :::
+
+2. Afritaðu gögnin með **Töfluafritun - vörpun** í Bifröst Orchestrator; sjá [taka yfir eldri gögn](/orchestrator/usage/table-data/#take-over-legacy-data).
+
+Upphleðsla í hlutum sem var hafnað er áfram opin með hlutunum sínum, svo hægt er að ljúka sömu upphleðslu aftur. Utan slíks hóps virkar vinnsla strax eins og áður.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Ljúktu aftur upphleðslunni á guide-large.csv sem var hafnað yfir í GUIDE-EXCHANGE, í þetta sinn án þess að vinna úr færslunni.“
+
+:::
+
+## Skráarstærð og minni {#file-size-and-memory}
+
+Haltu þessum mörkum aðskildum; þau eru ekki ein mörk:
+
+- Skrá sem send er inni í sjálfri innflutningsbeiðninni má vera í mesta lagi 1 MiB. Vistaðu stærri skrá fyrst í geymslu eða hlaððu henni upp í hlutum.
+- Hver önnur stök beiðni sem ber skráarinnihald, og afritun skráar úr geymslu í tímabundna geymslu, má vera í mesta lagi 240 MiB.
+- Upphleðsla í hlutum hefur 2 GiB hámark í vörunni. Það hámark er ekki stærð sem hefur verið mæld fyrir innflutning á skrá úr geymslu.
+
+Innflutningur á skrá úr geymslu les alla skrána inn í minni. Ef lesturinn mistekst verður engin færsla til og ekkert er stytt án þess að það komi fram. Skráalistinn sýnir ekki skráarstærðir, svo athugaðu mjög stóra skrá í geymslureikningnum áður en þú flytur hana inn.
 
 ## Útflutningur og greiðslubækur {#exports-and-payment-journals}
 
@@ -55,18 +138,9 @@ Greiðsluútflutningur sem var prófaður fyrir þessar leiðbeiningar skrifaði
 
 ![Skráning kreditmillifærslu eftir að staðbundin SEPA-skrá var stofnuð](/img/guides/is-is/attachments-credit-transfer.png)
 
-## Breytingar á innsendum skjölum
+## Breytingar á innsendum skjölum {#changes-to-incoming-documents}
 
 Þegar Bifröst Attachments er uppsett er **Gerð gagnaskipta** stillt í gegnum aðgerðir innsendra skjala og viðhengja, en ekki með venjulegri reitabreytingu. Veldu rétta úrvinnsluaðgerð fyrir skrána og yfirfarðu niðurstöðuna. Ekki er hægt að vinna aftur úr innsendu skjali sem hefur þegar verið bókað eða tengt við skjal. Engin viðbótarregla Bifröst gildir um breytingar á innsendu skjali í samþykktarferli: Business Central ræður hvort núverandi staða leyfir breytinguna.
-
-## Dæmi um fyrirspurnir {#example-prompts}
-
-Spyrðu í venjulegu máli.
-
-- Hvaða skilgreiningar gagnaskipta eru þegar til í fyrirtækinu?
-- Sýndu skilgreininguna fyrir PEPPOL-reikning: skráartegund, línuskilgreiningar og vörpun.
-- Er til skilgreining fyrir SEPA-reikningsyfirlit?
-- Eru einhverjar gagnaskiptafærslur til?
 
 ## Næsta skref {#next-step}
 

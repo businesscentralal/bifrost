@@ -6,7 +6,11 @@ description: "Sjáðu hvað launamánuður kostaði, hvort hann stemmir við sta
 
 # Launakostnaður mánaðar
 
-Þegar launamánuður hefur verið reiknaður er **Launakostnaður** yfirlit vinnuveitanda yfir mánuðinn. Opnaðu skýrsluna úr leit, eða biddu aðstoðarinn um mánuðinn.
+Þegar launamánuður hefur verið reiknaður er **Launakostnaður** yfirlit vinnuveitanda yfir mánuðinn. Opnaðu skýrsluna úr leit, eða biddu aðstoðarmanninn um mánuðinn.
+
+:::tip[Dæmi um fyrirmæli]
+„Sýndu launakostnað september 2026 eftir starfsmanni í Excel-vinnubók. Taktu óbókaða launaseðla með.“
+:::
 
 Skýrslan hefur tvö yfirlit og heildarsamtölur á báðum:
 
@@ -21,6 +25,10 @@ Tölurnar koma eingöngu úr launalínum sem þegar eru vistaðar fyrir mánuði
 
 Skýrslan ber þrennt saman og sýnir frávikið:
 
+:::tip[Dæmi um fyrirmæli]
+„Stemma laun september 2026 við staðgreiðsluskil og samtölur innheimtuaðila? Sýndu allan mismun.“
+:::
+
 - Staðgreiðslu á móti staðgreiðsluskili mánaðarins.
 - Tryggingagjald á móti fjárhæðinni sem er vistuð á launatímabilinu og á móti tölunni frá Skattinum.
 - Fyrir hvern innheimtuaðila, lífeyris-, félags- og sjóðslínur á móti heildum skilagreinar, bæði hlut starfsmanns og hlut launagreiðanda.
@@ -33,18 +41,20 @@ Fyrir bókaðar línur sýnir skýrslan viðtakandann: lánardrottin eða fjárh
 
 Veldu helst lánardrottin. Fjárhagsreikningur er ekki opin skuld og aðeins opna stöðu lánardrottins er hægt að greiða síðar með greiðslubunka í Bifröst Ísland Fjárstýringu. Skýrslan krefst ekki lánardrottins. Við bókun má enn nota fjárhagsreikning.
 
+## Áunnin uppbótarstaða {#accrued-bonus-balances}
+
+Yfirlitið eftir starfsmanni sýnir líka hvern samningsbundinn uppbótarkóða, nettóbreytingu ávinnslu
+mánaðarins (ný ávinnsla að frádreginni upplausn) og stöðu í lok mánaðar. Upplausn getur gert
+mánaðarbreytinguna neikvæða. Þetta eru upplýsingatölur, aðskildar frá heildarlaunakostnaði skýrslunnar.
+Þær koma úr vistuðum ávinnslulínum, ekki nýjum útreikningi. Sjá ferlið í
+[safna áunninni samningsbundinni uppbót](/iceland/usage/payroll/#accrue-an-agreed-bonus).
+
+Segðu aðstoðaranum hvaða starfsmann, launaár og mánuð á að skoða.
+
+:::tip[Dæmi um fyrirmæli]
+„Sýndu launakostnað E0003 í desember og áunnar uppbótarfjárhæðir og stöður eftir uppbótarkóða.“
+:::
+
 ## Hver má opna hana
 
 Þeir sem mega skoða laun geta opnað skýrsluna. Kennitalan er dulbúin nema viðkomandi megi einnig bóka laun.
-
-## Segðu aðstoðinni
-
-Segðu aðstoðinni við hvaða launaár þú átt áður en þú notar þessi septemberdæmi.
-
-**Sýndu launakostnað septembermánaðar eftir starfsmanni**
-
-Aðstoðin skilar báðum yfirlitum og skránni fyrir mánuðinn.
-
-**Stemmast laun septembermánaðar við staðgreiðsluskil?**
-
-Aðstoðin les afstemminguna. Núllfrávik er Stemmir. Frávik er talið.

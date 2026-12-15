@@ -29,6 +29,12 @@ Nánar er fjallað um þetta í hjálp fyrir [uppsetningu viðhengja](/help/atta
 [geymslutengingar](/help/attachments/storage-setup/) og
 [tengingarspjaldið](/help/attachments/storage-card/).
 
+:::tip[Dæmi um fyrirmæli]
+
+„Hvaða geymslutengingar eru tiltækar fyrir sýnishornsviðhengi?“
+
+:::
+
 ## Heimildir og ábyrgð
 
 Stjórnandi úthlutar **Bifröst geymsla** fyrir geymsluaðgerðir og **Bifröst gagnaskipti** fyrir

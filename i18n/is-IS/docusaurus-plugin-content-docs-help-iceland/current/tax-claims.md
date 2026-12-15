@@ -1,14 +1,14 @@
 ---
 id: tax-claims
-title: "Kröfur vanskilaskatts"
+title: "Kröfur þinggjalda og útsvars"
 sidebar_position: 4
 ---
 
-**Kröfur vanskilaskatts** sýnir kröfulínur vanskilaskatts sem voru lesnar inn úr kröfuskrá frá
+**Kröfur þinggjalda og útsvars** sýnir kröfulínur þinggjalda og útsvars sem voru lesnar inn úr kröfuskrá frá
 Skattinum. Hver lína er krafa á laun eins starfsmanns. Síðan er fyrir launafulltrúa sem fer yfir hvaða
 kröfur bíða frádráttar.
 
-Finndu hana með því að leita að *Kröfur vanskilaskatts* í Business Central. Síðan er aðeins til lestrar: hér er
+Finndu hana með því að leita að *Kröfur þinggjalda og útsvars* í Business Central. Síðan er aðeins til lestrar: hér er
 ekki hægt að stofna, breyta eða eyða línum. Línur verða til þegar kröfuskrá er lesin inn í gegnum Bifröst
 og launakeyrslan merkir þær síðar dregnar frá eða skilað.
 
@@ -42,5 +42,5 @@ og launakeyrslan merkir þær síðar dregnar frá eða skilað.
   launagreiðanda passar ekki við skráningarnúmerið í fyrirtækjaupplýsingum.
 - Í skrá sem er samþykkt er línu fyrir óþekktan starfsmann og línu sem var þegar lesin inn sleppt, einni
   í einu; hinar línurnar eru skrifaðar.
-- Til að lesa kröfurnar þarf heimildasafnið `BIFROST TaxClaim ori`; sjá
+- Til að lesa kröfurnar þarf heimildasafnið **Bifröst Ísland - Kröfur þinggjalda og útsvars** (`BIFROST TaxClaim ori`); sjá
   [Heimildir](/iceland/#permissions).

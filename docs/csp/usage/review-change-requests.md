@@ -12,6 +12,13 @@ checks it and chooses **Apply**. This page is for that person.
 
 - **The requester** is a support or CSP user. The assistant prepares the change for them and returns a
   link to the request. The requester can follow the request and cancel it while it is open.
+
+  :::tip[Example prompt]
+
+  “Prepare a change that gives the user GUIDE-USER-A the permission set for sales orders in this company. I will apply it myself.”
+
+  :::
+
 - **The person who applies** is usually an administrator on the customer side. They need `BIFROST CSP ori`,
   `BIFROST CSPFull ori` or `SUPER` for all companies, and Business Central's own permission for the change,
   for example to manage users and permissions.
@@ -23,6 +30,13 @@ See [How access works](../index.md#how-access-works) for the permission sets.
 ## Open the request
 
 1. Open the link from the assistant. It opens the **CSP Change Confirmation** page for that request.
+
+   :::tip[Example prompt]
+
+   “Disable the user GUIDE-TEMP and give me the link to the change request.”
+
+   :::
+
 2. Or search for **CSP Change Requests**. Choose **Waiting for a Decision** to see the requests that still
    need an answer, **My Requests** to see the ones you prepared, or **All Requests**.
 3. Select a request. The **Preview** part shows the lines of the change: what is changed and the value
@@ -47,6 +61,12 @@ appears when the change needs extra care, for example when it adds `SUPER` or `S
    **Reject** to turn it down.
 
 Only the requester can choose **Cancel Request**, and only while the request is open.
+
+:::tip[Example prompt]
+
+“Cancel the change request for GUIDE-TEMP; we no longer need it.”
+
+:::
 
 ### Changes that need a typed confirmation
 
@@ -89,18 +109,22 @@ The status of the request shows the outcome:
 ## Follow up on open requests
 
 - Open **CSP Change Requests** and choose **Waiting for a Decision** to see what is still open.
+
+  :::tip[Example prompt]
+
+  “Which change requests are still waiting for a decision?”
+
+  :::
+
 - Requesters choose **My Requests** to see the status of their own requests and the **Result**.
+
+  :::tip[Example prompt]
+
+  “What happened to the change request you prepared for GUIDE-USER-A this morning?”
+
+  :::
+
 - An expired or failed request cannot be reopened. Ask the requester to prepare it again.
-
-## Example prompts
-
-A support or CSP user can ask their connected assistant, for example:
-
-- “Prepare a change that gives the user DEMO-ANNA the permission set for sales orders in this company. I will apply it myself.”
-- “Disable the user DEMO-TEMP and give me the link to the change request.”
-- “Which change requests are still waiting for a decision?”
-- “What happened to the change request you prepared for DEMO-ANNA this morning?”
-- “Cancel the change request for DEMO-TEMP; we no longer need it.”
 
 The assistant prepares and reads requests. Only a person in Business Central can apply them.
 

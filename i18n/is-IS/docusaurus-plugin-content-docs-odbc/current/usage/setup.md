@@ -7,6 +7,29 @@ sidebar_position: 1
 
 Notaðu **Leit** (Alt+Q) til að opna síðurnar hér að neðan. Einnig má velja **Uppsetning Bifröst ODBC** á síðunni **Bifröst** til að opna **ODBC-uppsprettur**.
 
+## Local SQL Agent
+
+Bifröst ODBC þarf miðlarann Local SQL Agent. Hann er Windows-þjónusta sem kerfisstjórinn þinn setur upp við hlið gagnagrunnsins. Miðlarinn tengist út á við til Azure Relay, svo gagnagrunnurinn þarf engan aðgang inn frá internetinu.
+
+Lágmarksútgáfur miðlarans:
+
+- Local SQL Agent 1.0.53 eða nýrri fyrir uppsprettur sem nota tengistreng eða gagnagrunnsalias.
+- Local SQL Agent 1.0.57 eða nýrri til að greina Business Central 29 gagnagrunna rétt.
+
+### Sækja og staðfesta miðlarann
+
+- [Sækja uppsetningarpakkann (LocalSQLAgent.zip)](https://origopublic.blob.core.windows.net/runtime/local-sql-agent/latest/LocalSQLAgent.zip).
+- [Sækja SHA-256 gátsummuna (LocalSQLAgent.zip.sha256)](https://origopublic.blob.core.windows.net/runtime/local-sql-agent/latest/LocalSQLAgent.zip.sha256).
+- [Skoða nýjustu útgáfuna (version.txt)](https://origopublic.blob.core.windows.net/runtime/local-sql-agent/latest/version.txt). Skráin sýnir nýjustu útgáfu miðlarans.
+
+Áður en þú setur pakkann upp skaltu keyra þessa PowerShell-skipun í möppunni sem inniheldur pakkann sem þú sóttir:
+
+```powershell
+Get-FileHash .\LocalSQLAgent.zip -Algorithm SHA256
+```
+
+Berðu gátsummuna úr skipuninni saman við birta gildið í `LocalSQLAgent.zip.sha256`. Settu pakkann aðeins upp ef gildin eru eins. Uppsetningunni er lýst í kaflanum **Setja upp staðbundna miðlarann** hér að neðan.
+
 ## Undirbúa Azure Relay
 
 Fáðu Azure-kerfisstjóra til að stofna hybrid-tengingu með aðskildum sendiaðgangi fyrir Business Central og hlustunaraðgangi fyrir staðbundna miðlarann. Miðlarinn þarf dulkóðaðan aðgang út á við að Azure Relay. Kerfisstjórinn afhendir sýnilegar tengiupplýsingar og sendir aðgangsupplýsingar um samþykkta örugga leið.
@@ -68,19 +91,32 @@ Skjámyndirnar nota tilbúnar uppsetningarfærslur. Uppsprettan er læst, engar 
 ## Sannreyna og prófa
 
 1. Þegar stillingar eru tilbúnar skaltu ganga úr skugga um að uppsprettan sé ekki **Læst** og velja **Sannreyna uppsetningu** á spjaldinu.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Er GUIDE-STOCK uppsprettan eingöngu til lestrar og er hún læst?“
+
+   :::
+
 2. Leiðréttu fyrsta atriðið sem vantar eða er rangt og endurtaktu. Sannprófun athugar vistaða uppsetningu en tengist hvorki Azure né gagnagrunninum.
 3. Biddu aðstoðarmann eða samþættingu um að prófa tengingu við valda uppsprettu. Tengiprófun sem tekst auðkennir gagnagrunnskerfi og rekil. Spjald uppsprettunnar getur einnig sýnt greindar upplýsingar um gagnagrunninn.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Prófaðu tenginguna við GUIDE-STOCK uppsprettuna og segðu mér hvaða rekill og hvaða gagnagrunnskerfi svaraði.“
+
+   :::
+
 4. Sæktu lýsigögn og síðan lítið gagnasafn úr samþykktum prófunargögnum. Athugaðu dálka, hámark lína og hvort niðurstaðan sé tæmandi.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Segðu mér eftir prófunina hvort GUIDE-STOCK uppsprettan líti út eins og Business Central gagnagrunnur og hvaða fyrirtæki hún sýnir.“
+
+   :::
+
 5. Fjarlægðu tímabundin gögn og skrár sem voru búin til við prófunina. Ef aðgangur bregst skaltu fylgja [lestri gagna og úrræðaleit](read-data.md).
 
 **Læst** kemur í veg fyrir notkun uppsprettu meðan á viðhaldi stendur. Stöðvaðu þjónustuna áður en aðgangsupplýsingar eru endurnýjaðar, uppfærðu báða hluta og ræstu síðan aftur. Prófaðu tenginguna áður en aðgangur er opnaður á ný.
 
 Næst: [Lesa gögn úr uppsprettu](read-data.md).
-
-## Dæmi um fyrirspurnir
-
-Sláðu þetta inn hjá aðstoðarmanninum þegar ODBC hefur verið sett upp. Skiptu út lýsingu uppsprettunnar fyrir þá sem kerfisstjórinn gaf þér.
-
-- "Er birgðauppsprettan eingöngu til lestrar og er hún læst?"
-- "Prófaðu tenginguna við birgðauppsprettuna og segðu mér hvaða rekill og hvaða gagnagrunnskerfi svaraði."
-- "Segðu mér eftir prófunina hvort birgðauppsprettan líti út eins og Business Central gagnagrunnur og hvaða fyrirtæki hún sýnir."

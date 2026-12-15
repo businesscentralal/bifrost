@@ -10,6 +10,48 @@ description: "What changed in each version of Bifröst Iceland published on Micr
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Iceland published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.1.3 — DATE
+
+Not yet available on Microsoft AppSource.
+
+### Added
+
+- Calculate payroll, review the stored payslip lines, post the salary and deductions, and reverse a
+  complete posted payslip when its periods and settlements allow it. Reversal restores the related
+  balances and keeps a link to the original. Payslips can be produced as PDFs, together or per employee.
+- Prepare and review monthly PAYE (staðgreiðsla) and Skilagrein returns from payroll, then validate,
+  send and read receipts. Annual wage statements (launamiðar) use the year's payroll detail and can be
+  checked against the monthly withholding totals. Prepare the annual payroll return (Launaframtal).
+- Build and send all 13 Gagnaskil statement types, including contractor payments, car benefits,
+  capital income, share capital and dividends, co-operative capital, gifts and institutional imports.
+  Shareholder and dividend setup, source tracing, field explanations and more useful validation errors
+  help you review the figures. Corrections are new drafts linked to the original; Gagnaskil sending
+  requires confirmation.
+- Preview and import late-tax claim files, review skipped or duplicate lines, and list the claims
+  waiting to be deducted.
+- Select Nova for SMS, store its credentials through protected setup actions and review delivery
+  results per recipient.
+
+### Changed
+
+- Payroll access is explicitly assigned through View, Calculate, Post and File roles, with a combined
+  role for all four. Existing users need the relevant roles after upgrading: filing access for sending,
+  validating and reopening returns; viewing access for reading them. Gagnaskil preparation and filing
+  need File access, while reading and checking status need View access.
+- Iceland Setup is available from the Bifröst Related menu. It shows app connection status and
+  offers a refresh action. The Price List page is restricted to the permitted Origo production
+  organisation. Setup Mode opens the supported tracking and history tables for logged maintenance;
+  credentials and other protected stores stay closed.
+- Existing VAT and capital-tax submissions, PAYE sending and reopening, collector sending and
+  extra-payment confirmation, SMS sending and deletion of VAT test data are described as writes,
+  rather than irreversible operations. Their actual effects and correction or resend options still
+  matter. Posting the VAT settlement remains irreversible.
+- Requires Bifröst Foundation **28.0.22** or later.
+
+### Removed
+
+- The unreleased Auðkenni authentication integration and its setup controls.
+
 ## 28.1.2 — 31 October 2026
 
 ### Fixed

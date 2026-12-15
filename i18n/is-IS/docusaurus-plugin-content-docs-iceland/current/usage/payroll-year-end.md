@@ -16,6 +16,10 @@ mánaðarlegar kvittanir áður en árstölurnar eru byggðar.
 Biddu hann að athuga árið áður en skilað er. Athugunin les staðbundin launa- og skilagögn, skrifar
 ekkert og kallar ekki á þjónustu Skattsins. Skoðunarheimild launa nægir; einnig má keyra hana sem skýrslu í Business Central.
 
+:::tip[Dæmi um fyrirmæli]
+„Athugaðu hvort þetta launaár stemmi áður en við skilum launamiðum. Sýndu öll frávik; ekki senda neitt eða breyta neinu.“
+:::
+
 Yfirfarðu alla tólf mánuðina. Hver mánuður sýnir stöðu skila og ber laun, staðgreiðslu og
 tryggingagjald á geymdri skilakvittun saman við launasamtölur. Villuprófaðar fjárhæðir eru merktar
 sem **aðeins villuprófaðar**, ekki innsendar. Mánuðir sem vantar eða hefur ekki verið skilað,
@@ -38,6 +42,11 @@ Launaframtal. Athugunin og útflutningur Launaframtals nota sömu ársafstemming
 ## Byggja launamiða {#build-annual-wage-statements}
 
 1. Biddu aðstoðarmanninn að stofna og byggja drög að launamiðaskilum fyrir tekjuárið.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Stofnaðu drög að launamiðaskilum fyrir tekjuárið 2026 og byggðu þau úr launagögnum okkar. Sýndu viðtakendur og villuprófaðu staðbundið. Ekki senda.“
+   :::
+
 2. Yfirfarðu viðtakendur og fjárhæðir og villuprófaðu síðan staðbundið áður en sent er. Byggingin sjálf
    sendir ekkert til Skattsins. Sjá [Árleg gagnaskil](/iceland/usage/gagnaskil/) um sendingu og leiðréttingar.
 
@@ -61,6 +70,11 @@ Leiðréttu útreikning og byggðu drögin aftur ef upplýsingar vantar.
 ## Flytja út Launaframtal {#export-launaframtal}
 
 1. Biddu aðstoðarmanninn um Excel-vinnubók fyrir tilgreint tekjuár.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Flyttu út Launaframtal fyrir tekjuárið 2026 sem Excel. Greiðandi er ekki fjársýsluskattsskyldur og engin stofnleiðrétting er til staðar. Sýndu afstemmingarvillur. Ekki skila neinu.“
+   :::
+
 2. Yfirfarðu reiti Launaframtals, mánaðarfjárhæðir Rekstrarreiknings og sundurliðun starfsmanna.
    Yfirfarðu afstemmingarvillur í vinnubókinni áður en hún er afhent bókara.
 
@@ -68,13 +82,6 @@ Vinnubókin les launagögn en skilar ekki framtali. Mótframlag lífeyris fer í
 tryggingagjald og önnur launatengd gjöld launagreiðanda fara í eigin samtölur. Tilgreindu hvort
 greiðandi sé fjársýsluskattsskyldur og leiðréttingu á stofni ef við á. Afmörkun við starfsmann þrengir
 aðeins starfsmannasundurliðunina; samtölur greiðanda ná áfram yfir allan greiðandann.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-- **Athuga launaárið:** „Athugaðu hvort þetta launaár stemmi áður en við skilum launamiðum. Sýndu öll frávik; ekki senda neitt eða breyta neinu.“
-
-- **Byggja launamiða:** „Stofnaðu drög að launamiðaskilum fyrir tekjuárið 2026 og byggðu þau úr launagögnum okkar. Sýndu viðtakendur og villuprófaðu staðbundið. Ekki senda.“
-- **Flytja út Launaframtal:** „Flyttu út Launaframtal fyrir tekjuárið 2026 sem Excel. Greiðandi er ekki fjársýsluskattsskyldur og engin stofnleiðrétting er til staðar. Sýndu afstemmingarvillur. Ekki skila neinu.“
 
 Sjá [Launaheimildir](/iceland/usage/payroll-access/) um skoðunar- og skilaheimildir og
 [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/) um mánaðarsamtölur.

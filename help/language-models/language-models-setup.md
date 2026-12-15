@@ -83,3 +83,34 @@ requests are not allowed for the extension.
 5. On each person's [Bifröst user setup](/help/foundation/bifrost-user-setup-editor/), choose the
    **Language Model Code** they chat with.
 6. Open a customer, item or sales document and ask a question in **Chat via Bifrost**.
+
+Any enabled model: Copilot, OpenAI, Azure OpenAI, Custom LLM, Anthropic, xAI (Grok) and Google (Gemini). None is not an enabled provider.
+
+::what-you-need{app="language-models"}
+
+Use Get API Key on the selected model; no fixed issuer URL is named. Ask your consultant. [Source](/help/language-models/bifrost-lang-model-card/).
+
+The published model-card help describes the self-hosted setup and Context Tokens. [Source](/help/language-models/bifrost-lang-model-card/).
+
+For providers other than Copilot, enter a key with Set Shared API Key (BIFROST ChatSvc ori) or Set Personal API Key. A personal key takes priority over the shared key. The card shows only whether a key is stored. For Azure OpenAI and Custom LLM, enter your own Base URL; provider defaults apply where documented. Leave Model empty for the provider default, or select an intended model. Base URL, Chat Path and Models Path are changed in Business Central, not by an AI agent. [Source](/help/language-models/bifrost-lang-model-card/).
+
+The customer enters all secrets on the Business Central page. Never send secrets by email or chat.
+
+## Kick-off message
+
+```text
+We want to set up Bifrost Language Models beside Foundation for any enabled model provider, including Copilot.
+Business Central administrator with BIFROST LLM ori to create and change language models: choose the provider and skill, for providers other than Copilot obtain the required key and any custom endpoint details, and allow HTTP requests through the Bifrost Setup Wizard.
+For Copilot: no outside key or configuration is needed; use Business Central online, enable Bifrost Copilot and check its status with Initialize Copilot in the wizard.
+For other providers, administrator with BIFROST ChatSvc ori: enter the shared key, or let each user enter a personal key, on the language model card.
+Assign BIFROST Chat ori and BIFROST LLM Rd ori to everyone who chats, plus BIFROST LLM Chat ori for providers other than Copilot, and select their model on Bifröst user setup.
+The model card provides Test Connection and Try It; agree any provider test before running it.
+The customer enters all secrets on the Business Central page. Never send secrets by email or chat.
+If anything is unclear, ask your consultant.
+```
+
+## Try this
+
+1. “Which language model is selected on my Bifröst user setup?”
+2. “What skill is configured for this language model?”
+3. “Which provider and model does our finance assistant use?”

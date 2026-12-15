@@ -13,10 +13,11 @@ sjá [Launaheimildir](/iceland/usage/payroll-access/).
 ## Prenta launaseðil {#print-a-payslip}
 
 1. Biddu aðstoðarmanninn að útbúa tiltekinn vistaðan launaseðil sem PDF á því tungumáli sem þú velur.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Gefðu mér vistaðan launaseðil GUIDE-476-SEP hjá GUIDE-476-EMP sem PDF á íslensku.“
+   :::
+
 2. Opnaðu skrána, yfirfarðu starfsmann, tímabil og fjárhæðir og prentaðu úr PDF-lesaranum.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-- **Prenta launaseðil:** „Gefðu mér vistaðan launaseðil PAY-SEP-03 hjá E0003 sem PDF á íslensku.“
 
 Fylgdu [Reikna, bóka og bakfæra laun](/iceland/usage/payroll/) um útreikning og bókun.
