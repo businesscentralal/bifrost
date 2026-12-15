@@ -16,6 +16,10 @@ Establish the income year with your assistant before using the example prompt be
 check the year before filing. The check reads local payroll and return records, writes nothing and
 makes no call to Skatturinn. Payroll viewing access is sufficient; it can also be run as a report in Business Central.
 
+:::tip[Example prompt]
+“Check that this payroll year adds up before we file wage statements. Show all differences; do not send or change anything.”
+:::
+
 Review all twelve months. Each month shows its return status and compares wages, withholding and
 tryggingagjald from the stored submitted receipt with the payroll totals. Validated figures are
 identified as **validated only**, not submitted. Missing or unsubmitted months, payroll without a
@@ -38,6 +42,11 @@ and export Launaframtal. The check and the Launaframtal export share the annual 
 ## Build annual wage statements {#build-annual-wage-statements}
 
 1. Tell your assistant to create and build a draft Launamiði submission for the income year.
+
+   :::tip[Example prompt]
+   “Create a draft Launamiði submission for income year 2026 and build it from our payroll data. Show the recipients and locally validate it. Do not submit it.”
+   :::
+
 2. Review the recipients and amounts, then validate locally before submitting. The build itself does
    not send anything to Skatturinn. Follow [Annual returns](/iceland/usage/gagnaskil/) for submission and corrections.
 
@@ -61,6 +70,11 @@ Correct the calculation and rebuild the draft if details are missing.
 ## Export Launaframtal {#export-launaframtal}
 
 1. Tell your assistant which income year to export as an Excel workbook.
+
+   :::tip[Example prompt]
+   “Export Launaframtal for income year 2026 as Excel. The payer is not liable to fjársýsluskattur and has no base correction. Show any reconciliation errors. Do not file anything.”
+   :::
+
 2. Check the Launaframtal boxes, the monthly Rekstrarreikningur figures and the employee breakdown.
    Review any reconciliation errors in the workbook before handing it to the accountant.
 
@@ -68,13 +82,6 @@ The workbook reads payroll data and does not file a return. Employer pension con
 pension totals; tryggingagjald and other employer wage-related charges feed their own totals. State
 whether the payer is liable to fjársýsluskattur and any correction to its base when applicable.
 An employee filter limits the employee breakdown only; the payer totals still cover the whole payer.
-
-## Example prompts {#example-prompts}
-
-- **Check the payroll year:** “Check that this payroll year adds up before we file wage statements. Show all differences; do not send or change anything.”
-
-- **Build annual wage statements:** “Create a draft Launamiði submission for income year 2026 and build it from our payroll data. Show the recipients and locally validate it. Do not submit it.”
-- **Export Launaframtal:** “Export Launaframtal for income year 2026 as Excel. The payer is not liable to fjársýsluskattur and has no base correction. Show any reconciliation errors. Do not file anything.”
 
 See [Payroll access](/iceland/usage/payroll-access/) for viewing and filing roles, and
 [Payroll withholding return](/iceland/payroll-withholding-return/) for the monthly totals.

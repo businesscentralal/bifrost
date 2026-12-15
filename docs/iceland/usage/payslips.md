@@ -13,10 +13,11 @@ open the returned PDF and use its viewer to print. Payroll viewing access is req
 ## Print a payslip {#print-a-payslip}
 
 1. Tell your assistant which saved payslip to prepare as a PDF and which language to use.
+
+   :::tip[Example prompt]
+   “Give me GUIDE-476-EMP's saved payslip GUIDE-476-SEP as a PDF in English.”
+   :::
+
 2. Open the returned file, check the employee, period and amounts, then print from the PDF viewer.
-
-## Example prompts {#example-prompts}
-
-- **Print a payslip:** “Give me E0003's saved payslip PAY-SEP-03 as a PDF in English.”
 
 For calculation and posting, follow [Calculate, post and reverse payroll](/iceland/usage/payroll/).

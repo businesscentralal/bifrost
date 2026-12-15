@@ -16,6 +16,10 @@ Bifröst verkefnum getur aðstoðarmaður, áætlanakerfi eða samþætting stof
 heimsóknir, ferðir, kílómetra og vörur í eigin aðstoðarmanni, fá undirskrift viðskiptavinarins og biðja
 um eftirfylgni.
 
+:::tip[Dæmi um fyrirmæli]
+„Sýndu verkhluta og áætlaðar dagsetningar fyrir verkefni GUIDE-P475.“
+:::
+
 Hver aðgerð keyrir eigin verkefnarökfræði Business Central, nákvæmlega eins og ef notandi ynni verkið, og
 niðurstöðurnar birtast á stöðluðum síðum Business Central: verkefnisspjaldinu, verkhlutum og
 áætlunarlínum, verkefnisfærslum, VÍV-færslum, tímaskýrslum og færslubókum.

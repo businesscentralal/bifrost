@@ -28,11 +28,58 @@ gera einu sinni fyrir hvert fyrirtæki. Í [yfirlitinu](/iceland/) kemur fram hv
 ![Síðan Uppsetning Bifröst Ísland](/img/guides/is-is/iceland-iceland-setup-iceland-setup.png)
 
 Opnaðu **Uppsetning Bifröst Ísland**. Hún er með einn hluta fyrir hverja þjónustu: Umsjá (leyfisnúmer),
-SMS (þjónustuaðili og sendandi), Skatturinn (prófunar- eða raunumhverfi og lykilorð fyrir VSK,
-staðgreiðslu og fjármagnstekjuskatt), Skilagrein (lykilorð innheimtuaðila), ársskil (gagnaskil) og Já
+SMS (þjónustuaðili og sendandi), Skatturinn (prófunar- eða raunumhverfi, lykilorð fyrir VSK,
+staðgreiðslu og fjármagnstekjuskatt og **Netfang skilagreinar þinggjalda og útsvars** í hópnum **Þinggjöld og útsvar**), Skilagrein (lykilorð innheimtuaðila), ársskil (gagnaskil) og Já
 Gagnatorg. Síðan segir aðeins hvort innskráningarupplýsingar séu geymdar en sýnir þær aldrei. Aðgerðir á
 síðunni opna grunngögn Skilagreinar (innheimtuaðila, lífeyrissjóði, stéttarfélög, lífeyrisauka og
 endurhæfingarsjóði), einingar þjóðskrár og verðskrána.
+
+:::tip[Dæmi um fyrirmæli]
+„Hvaða tegund biðlara er stillt fyrir hverja íslenska þjónustu? Útskýrðu hvaða stillingar leyfa staðbundnar prófanir án þess að hafa samband við þjónustuaðila og hverju þyrfti að breyta áður en slík prófun hefst. Ekki hafa samband við neina þjónustu.“
+:::
+
+## Bókunarflokkur gefenda (almannaheillafélög) {#donor-posting-group}
+
+Reiturinn **Bókunarflokkur gefenda (almannaheillafélög)** velur viðskiptamannabókunarflokkinn þar sem reikningar og kreditreikningar eru gjafir til almannaheillafélagsins. Yfirlit almannaheillafélaga leggur þá saman á gefanda og ár. Reiturinn er falinn sjálfgefið; birtu hann með því að sérsníða **Uppsetning Bifröst Ísland**. Hafðu reitinn auðan ef fyrirtækið er ekki á almannaheillaskrá.
+
+## Tengistaða og verðskrá {#connection-status-and-the-price-list}
+
+Einnig má opna **Uppsetningu Bifröst Ísland** úr **Tengt** valmynd á yfirlitssíðu Bifröst, strax á eftir **Uppsetning Bifröst**. Lesreiturinn **Lykilhirsla** sýnir **Tengt** aðeins þegar forritið nær í hirsluna og öll
+nauðsynleg leyndarmál eru til. **Ótengt** merkir að athuga þurfi tengingu eða leyndarmál;
+**Ótengt (ekki AppSource-uppsetning)** er eðlilegt á staðbundnum þjóni eða þróunaruppsetningu.
+**Endurnýja lykilhirslu** athugar stöðuna aftur án þess að sýna heiti eða gildi leyndarmála.
+Staðbundnar uppsetningar og þróunaruppsetningar lesa ekki lykilhirslu forritsins.
+
+**Verðskrá** er stjórnunarsíða Origo sem er aðeins aðgengileg í heimiluðu framleiðsluumhverfi Origo með
+**BIFROST Full** eða **SUPER** aðgangi. Utan þeirra skilyrða er eðlilegt að aðgerðin sjáist ekki.
+Þar sem hún er tiltæk eru skráð þjónustuauðkenni, lýsingar, einingar, mánaðar- eða árstímabil, verð með
+VSK, VSK-prósenta og lokun. Þjónustuauðkenni þarf að vera einkvæmt og því má ekki breyta eftir stofnun.
+Veldu **Loka** eða **Opna** til að breyta aðgengi. Ef annar notandi hefur breytt línunni þarftu að lesa
+hana aftur áður en þú breytir; síðan hafnar yfirskrift á úreltri línu.
+
+:::tip[Dæmi um fyrirmæli]
+„Útskýrðu hvers vegna lykilhirsla er ótengd í staðbundinni þróunaruppsetningu og hvort Verðskrá eigi að vera tiltæk. Ekki tengjast þjónustuveitu.“
+:::
+
+## Nova SMS {#nova-sms}
+
+Veldu **Nova** sem SMS-veitu til að sjá stöðu innskráningarupplýsinga og sendandastillingar. Notaðu
+**Skrá notandanafn Nova** og **Skrá lykilorð Nova** til að vista upplýsingarnar og athugaðu stöðuna án
+þess að lesa gildin aftur. Auður sendandi notar notandanafnið; skráður sendandi má vera allt að 11 stafir.
+**Hreinsa innskráningarupplýsingar Nova** fjarlægir bæði gildin eftir staðfestingu.
+Sending og stöðuathugun hafa samband við Nova; árangursrík sendingarsvörun staðfestir ekki afhendingu.
+Notaðu hermiveitu við staðbundnar athuganir og yfirfarðu afhendingarstöðu hvers móttakanda eftir
+heimila sendingu.
+
+## Uppsetningarhamur og varin gögn {#setup-mode-and-protected-data}
+
+[Uppsetningarhamur](/foundation/setup-mode/) heimilar viðurkenndum stjórnanda lestur og skrif í
+rakningar- og sögutöflur Íslands: staðgreiðslu- og skilagreinarfærslur tímabila, launasundurliðun,
+tímabilsfærslur fjármagnstekjuskatts, kröfur þinggjalda og útsvars og innlestrarhausa, og gagnaskil, móttakendur,
+reiti og hluthafa. Foundation skráir öll skrif. Ljúktu uppsetningarham að viðhaldi loknu; venjulegar
+hömlur taka þá aftur gildi. Innskráningarupplýsingar opnast ekki: varinn innskráningarreitur uppsetningar
+Íslands, aðgangshlið Umsjár, sandkassastaða og þjóðskrá haldast lokuð. Hamurinn veitir ekki aðgang að
+þjónustuveitum og kemur ekki í stað launahlutverka.
 
 ## Upplýsingar um fyrirtæki {#company-information}
 
@@ -40,6 +87,10 @@ endurhæfingarsjóði), einingar þjóðskrár og verðskrána.
 
 Skatturinn les kennitölu fyrirtækisins úr reitnum **Kennitala fyrirtækis** í **Stofngögnum**. Gakktu úr skugga um
 að hún sé skráð áður en þú sendir nokkuð.
+
+:::tip[Dæmi um fyrirmæli]
+„Er kennitala fyrirtækisins útfyllt í upplýsingum um fyrirtæki?“
+:::
 
 ## Merkja verktaka á lánardrottnaspjaldi {#mark-a-contractor-on-the-vendor-card}
 
@@ -49,16 +100,21 @@ að hún sé skráð áður en þú sendir nokkuð.
 tilkynntar í árlegu verktakamiðanum, og skráir tíu stafa kennitölu lánardrottins. Sjá
 [Kröfur, verktakar og þjóðskrá](/iceland/usage/tax-claims-and-registry/).
 
+:::tip[Dæmi um fyrirmæli]
+„Hvaða lánardrottnar eru merktir sem verktakar í gagnaskilum?“
+:::
+
+:::tip[Dæmi um fyrirmæli]
+„Stofnaðu lánardrottin sem heitir 'GUIDE-476 Verktaki' til prófunar, merktu hann sem verktaka í gagnaskilum og skráðu kennitöluna 0000000000. Sýndu mér síðan lánardrottininn svo ég geti athugað stillinguna.“
+:::
+
 ## Heimildir {#permissions}
 
 Gefðu `BIFROST Full ori` þeim notendum og þjónustum sem nota forritið. Aukaheimildirnar í yfirlitinu gera
 þér kleift að veita einstök verk, til dæmis sendingu skilagreina, völdum notendum.
 
-## Dæmi um fyrirmæli {#example-prompts}
+Laun nota einnig sérstök hlutverk fyrir **Skoðun**, **Útreikning**, **Bókun** og **Skil**, eða
+sameinað hlutverk. Úthlutaðu **Skilum** fyrir undirbúning, villuprófun og sendingu gagnaskila, og
+**Skoðun** fyrir lestur og stöðuathugun. Eldri launaheimild nægir ekki ein og sér eftir uppfærslu.
 
-- Hvaða tegund biðlara er stillt fyrir hverja íslenska þjónustu? Útskýrðu hvaða stillingar leyfa staðbundnar prófanir án þess að hafa samband við þjónustuaðila og hverju þyrfti að breyta áður en slík prófun hefst. Ekki hafa samband við neina þjónustu.
-- Er kennitala fyrirtækisins útfyllt í upplýsingum um fyrirtæki?
-- Hvaða lánardrottnar eru merktir sem verktakar í gagnaskilum?
-- Stofnaðu lánardrottin sem heitir „Scratch Contractor“ til prófunar, merktu hann sem verktaka í gagnaskilum og skráðu kennitöluna 0000000000. Sýndu mér síðan lánardrottininn svo ég geti athugað stillinguna.
-
-Notaðu prófunarfyrirtæki fyrir dæmið um lánardrottin. Eyddu prófunarlánardrottninum síðan handvirkt á **lánardrottnaspjaldinu**.
+Notaðu prófunarfyrirtæki fyrir lánardrottinsdæmið. Eyddu GUIDE-476 Verktaka síðan handvirkt á **lánardrottnaspjaldinu**.

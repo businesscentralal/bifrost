@@ -73,6 +73,17 @@ When the source is a NAV or Business Central database, notes and other text are 
 
 For other databases nothing is converted, even when you ask for it: a BLOB column comes back as stored. Only binary columns are converted; ordinary text columns come back as they are in every database.
 
+## When a result contains too much text
+
+You may see: “The query result has too much text to check for stored secrets within the time limit.” Bifröst refuses the whole result when the safety check cannot finish in time. Nothing from that result is returned or stored. Images and other binary values of normal size are not affected.
+
+Make the request smaller, then try again:
+
+- Request fewer rows.
+- Choose fewer columns.
+- Leave out columns containing long text.
+- Split the query into smaller parts by a key or date.
+
 ## Troubleshooting
 
 | What you see | What to check |
@@ -90,7 +101,6 @@ For other databases nothing is converted, even when you ask for it: a BLOB colum
 Share the source code, time and safe error summary with your administrator. Keep passwords, connection strings, keys and query results containing personal data out of support requests.
 
 Next: administrators can review [Set up ODBC sources](setup.md); users can refine their question and repeat a small read.
-
 
 Next: administrators can review [Set up ODBC sources](setup.md); users can refine their question and repeat a small read, or [use ODBC data in playbooks](use-in-playbooks.md).
 

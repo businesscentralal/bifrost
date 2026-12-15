@@ -10,6 +10,10 @@ For the payroll officer: Bifröst calculates payslips, stores their lines and bu
 from them. Calculation and posting are separate decisions. Start with a preview, check the figures,
 then save and post the payslips you have approved.
 
+These examples use invented employee **GUIDE-476-EMP** and document **GUIDE-476-SEP**.
+Create your own test records and replace sample accounts, fund numbers and amounts with approved inputs.
+The period rates must already be available.
+
 ## Before you start {#before-you-start}
 
 Select the employees by **Employee No.** or name. Their kennitala is read from **Social Security No.**
@@ -58,7 +62,7 @@ You can create the codes through your assistant instead:
    missing and lists them, without creating anything.
 
    :::tip[Example prompt]
-   Set up the payroll confidential codes. Show me which are missing first.
+   “Set up the payroll confidential codes. Show me which are missing first.”
    :::
 
 2. Confirm the number. The assistant creates only the missing codes. If another user created codes in the
@@ -139,22 +143,80 @@ the payroll permission sets is refused when opening **Confidential Information**
 permission set to ask for. Troubleshooting table views, other extensions and configuration-package
 export can bypass this read protection. See [Payroll access](/iceland/usage/payroll-access/).
 
+For vacation entitlement, hours and liability, see
+[Accrue vacation hours and liability](/iceland/usage/vacation-accrual/).
+
 ## Preview a payslip {#preview-a-payslip}
 
 1. Tell your assistant the employee, month and calculation inputs, and request a preview without saving.
-2. Check gross pay, tax base, pension, union deductions, personal allowance, withholding, employer
-   charges and net pay. Preview returns the calculation without writing payslips or posting entries.
+
+   :::tip[Example prompt]
+   “Preview September 2026 for employee GUIDE-476-EMP, document GUIDE-476-SEP, posting date 30 September and payment date 1 October. Industry 62010, occupation 2512 and payout account GUIDE-BANK. Monthly wage 700,000 kr.; full employment; 100% personal allowance with no carry-in or spouse transfer. Pension fund 9101 via collector 9100: employee 4%, employer 11.5%; supplementary fund 9301 via collector 9300: employee 4%, employer 2%. Union 9201 via collector 9100: dues 0.7%. Pension deduction limits 4% mandatory and 4% supplementary; ages 16–70. Use the period's tax brackets and allowance. No holiday accrual. Do not save.”
+   :::
+
+2. Check the short summary. For each employee the calculation changes, the assistant shows the
+   earnings, deductions and employer cost totals, net pay, withholding and what changed. Preview
+   returns the calculation without writing payslips or posting entries.
+3. Ask your assistant for every line of the preview when you need to check gross pay, tax base,
+   pension, union deductions, personal allowance and employer charges line by line.
+
+   :::tip[Example prompt]
+   “Show the same September 2026 preview for GUIDE-476-EMP again with every payslip line. Do not save.”
+   :::
 
 Amounts are rounded to whole krónur. Tax is rounded separately for each bracket before the amounts
 are added. The tryggingagjald base includes the employer's mandatory and supplementary pension shares.
 A taxable non-cash benefit increases the relevant bases without becoming cash pay: represent it once,
 with a nonnegative benefit amount.
 
+## Financial activities tax (fjársýsluskattur) {#financial-activities-tax}
+
+For employees of a financial undertaking that is liable for fjársýsluskattur, include it when
+calculating payroll. The rate comes from Skatturinn with the figures stored on the payroll period;
+you do not supply a separate rate in the calculation. If the period has no rate, the calculation
+is refused. Complete the [period prerequisites](#before-you-start) before trying again.
+
+1. Tell your assistant to include fjársýsluskattur for the employee, using the reviewed payroll inputs.
+
+   :::tip[Example prompt]
+   “Calculate September payroll for E0003 with fjársýsluskattur. Use the reviewed inputs and show the employer charge. Do not post.”
+   :::
+
+2. Review the **Fjársýsluskattur** employer-contribution line on the
+   [saved payslip](#review-saved-payslips); the calculation summary includes it only in the employer
+   cost total. Its base is the wages and benefits
+   reported as Laun; the charge is that base multiplied by the period's rate, rounded to whole
+   krónur. The base also appears as an information line. The charge increases employer cost and
+   does not reduce the employee's net pay or enter another calculation base.
+3. To inspect the saved amount, ask your assistant for the employee's payroll cost for that month.
+
+   :::tip[Example prompt]
+   “Show E0003's payroll cost for September, including fjársýsluskattur, and show that charge separately from tryggingagjald.”
+   :::
+
+[Payroll cost](/iceland/usage/payroll-cost/) shows fjársýsluskattur separately. The
+[payslip](/iceland/usage/payslips/) shows the charge when employer contributions are shown.
+Before [posting](#post-payslips), provide its own expense account and receiver. We recommend a
+vendor so the payable balance can be paid later; a G/L receiver remains an option.
+
+The monthly [withholding return](/iceland/payroll-withholding-return/) includes the calculated
+amount. The annual [Launaframtal](/iceland/usage/payroll-year-end/#export-launaframtal) contains the relevant **base** boxes,
+not an additional box for this calculated charge.
+
 ## Calculate the month {#calculate-the-month}
 
 1. Tell your assistant to save the reviewed calculation for the selected employee or list of employees.
-2. Review **Payslip Lines**, filtered by year, month and employee. Saving also rebuilds the withholding
-   and collector return amounts from the calculated lines; it does not send or post anything.
+
+   :::tip[Example prompt]
+   “Save the reviewed September 2026 calculation for GUIDE-476-EMP as GUIDE-476-SEP with the same inputs. Do not post it.”
+   :::
+
+2. Review the short summary. Only the employees whose payslips changed appear, each with the
+   earnings, deductions and employer cost totals, net pay, withholding and what changed: lines
+   added, changed or removed, and net pay before and after. Saving also rebuilds the withholding and
+   collector return amounts from the calculated lines; it does not send or post anything.
+3. To see every saved line, [review the saved payslips](#review-saved-payslips) or open
+   **Payslip Lines**, filtered by year, month and employee.
 
 Each employee appears once in a calculation request. A month can be calculated for several employees;
 review the returned count and any skipped payslips. Recalculating the same document and posting date
@@ -164,11 +226,104 @@ A later payslip for the same employee and month uses the cumulative tax base, su
 withheld, and uses one monthly allowance. Keep the allowance share, carry-in and spouse transfer
 consistent. If an earlier payslip changes, recalculate the later one too.
 
+## Review saved payslips {#review-saved-payslips}
+
+The calculation summary leaves out the payslip lines. To check every line, ask for the saved
+payslips. You can read them for a month, an employee, a payslip number or a status (unposted,
+posted or reversed). Reading them changes nothing.
+
+1. Ask your assistant to show the employee's saved payslips for the month with every line.
+
+   :::tip[Example prompt]
+   “Show GUIDE-476-EMP's saved payslips for September 2026 with every line, and the earnings, deductions, employer cost, withholding and net pay totals.”
+   :::
+
+2. Ask your assistant for one payslip by its number when you already know it.
+
+   :::tip[Example prompt]
+   “Show saved payslip GUIDE-476-SEP with every line.”
+   :::
+
+3. Ask your assistant for the month's unposted payslips before you post them.
+
+   :::tip[Example prompt]
+   “Show all unposted saved payslips for September 2026 with their net pay and withholding.”
+   :::
+
+Each line shows its description and amount, the base and percentage where they apply, and the
+pension fund, union or collector it belongs to. A claimant's kennitala is masked. The answer
+contains only the employees you are allowed to see; for a month with many employees the assistant
+reads the payslips in batches. To print or send a payslip, use [Payslips](/iceland/usage/payslips/).
+
+## Accrue an agreed bonus {#accrue-an-agreed-bonus}
+
+Establish the payroll year and use the calculation inputs you have already reviewed.
+
+1. Agree the bonus, the employee, the annual amount and the number of installments before calculating payroll.
+2. Tell your assistant to include that month's accrual with the employee's calculation. Use the same
+   bonus code throughout the year, for example **DESEMBERUPPBOT** for desemberuppbót or
+   **ORLOFSUPPBOT** for orlofsuppbót.
+
+   :::tip[Example prompt]
+   “Accrue desemberuppbót of 106,000 kr. over twelve months for E0003. Include January's installment in the payroll calculation and show the accrued amount and balance. Do not post.”
+   :::
+
+This is optional. Use it when you want to recognise an agreed bonus cost over the months in which
+it is earned. The agreement supplies the amount and period; Bifröst does not choose them.
+An accrual is outside net pay and all tax, pension, union and holiday-pay bases. It is not a bonus payment.
+
+The monthly amount is rounded to whole krónur. The final installment takes the remainder so the
+schedule totals the agreed annual amount, without accruing more. For 106,000 kr. over twelve
+installments, the first eleven are 8,833 kr. and the last is 8,837 kr.
+
+### Pay the bonus and release its accrual {#pay-and-release-a-bonus}
+
+1. Tell your assistant to include the bonus as ordinary earnings in the paying month, with the tax,
+   pension, union and other bases required by the agreement, and to release the accrued balance
+   for the same bonus code.
+
+   :::tip[Example prompt]
+   “Pay E0003's December desemberuppbót of 106,000 kr. and release its accrued balance. Use the same bonus code and the normal wage bases. Show the payment, release, difference and remaining balance before posting.”
+   :::
+
+2. Review the amount paid, the balance released, their difference and the remaining balance before posting.
+
+The release uses the balance accrued for that employee and bonus code in the year. Reversed payslips
+are excluded, and release does not take the balance below zero. A difference between the amount paid
+and the amount released is allowed and shown; investigate it rather than assuming the two match.
+Recalculate later payslips if an earlier calculation changes.
+
+For [posting](#post-payslips), provide a liability G/L account for each bonus code. Accrual and release
+post wage expense against that liability. An employee-ledger route is also available when chosen in
+the calculation. A missing liability account for a G/L accrual prevents posting; nothing is created.
+Reversing the payslip reverses its accrual posting too.
+See [accrued bonus balances in Payroll cost](/iceland/usage/payroll-cost/#accrued-bonus-balances).
+
 ## Change an unposted payslip {#change-an-unposted-payslip}
 
-1. Tell your assistant which payslip and line to add, change or remove. Review the recalculated totals.
-2. Tell your assistant to recalculate the saved payslip, or all eligible unposted payslips in the month,
-   when the stored inputs are the ones you want to keep.
+1. Tell your assistant which bonus line to add to the unposted payslip. Review the recalculated totals.
+
+   :::tip[Example prompt]
+   “Add a 10,000 kr. wage bonus to GUIDE-476-EMP's unposted GUIDE-476-SEP, with the same tax, pension, union and tryggingagjald treatment as the monthly wage. Recalculate the totals.”
+   :::
+
+2. Tell your assistant which bonus line to change. Review the recalculated totals.
+
+   :::tip[Example prompt]
+   “Change that bonus on GUIDE-476-EMP's GUIDE-476-SEP to 15,000 kr.; keep the other inputs and recalculate.”
+   :::
+
+3. Tell your assistant which bonus line to remove. Review the recalculated totals.
+
+   :::tip[Example prompt]
+   “Remove the bonus from GUIDE-476-EMP's GUIDE-476-SEP and recalculate.”
+   :::
+
+4. Tell your assistant to recalculate eligible unposted payslips from the stored inputs.
+
+   :::tip[Example prompt]
+   “Recalculate all unposted payslips for employee GUIDE-476-EMP for September 2026 from their saved inputs. Show the processed and skipped counts.”
+   :::
 
 Lines keep their identity across changes. Changing one field keeps the others. Adding a line that
 already exists is refused unless you explicitly ask to update it. A full replacement needs all the
@@ -179,6 +334,10 @@ Posted or reversed payslips cannot be edited. Closed withholding or collector pe
 ## Delete a calculation {#delete-a-calculation}
 
 1. Tell your assistant to delete the specified unposted calculation after you have confirmed its number.
+
+   :::tip[Example prompt]
+   “Delete GUIDE-476-EMP's unposted GUIDE-476-SEP calculation for September 2026 and rebuild the totals.”
+   :::
 
 This removes its stored calculation and rebuilds the affected totals. It does not reverse a posting.
 Use the reversal process below for a posted payslip.
@@ -195,6 +354,11 @@ receiver. Only an open vendor balance can later be paid through a Bifröst Icela
 also works as the receiver, but then the amount does not appear as an open payable.
 
 1. Tell your assistant to post the reviewed document numbers with the chosen journal, accounts and receivers.
+
+   :::tip[Example prompt]
+   “Post GUIDE-476-EMP's reviewed GUIDE-476-SEP for September 2026 in journal LAUN, batch SEPT. Use G/L 8710 for wages, 8720 for tryggingagjald, 8730 for employer pension, 8750 for other employer funds and 8780 for benefit offsets. Use GUIDE-RSK for withholding and tryggingagjald, GUIDE-9100 for collector 9100 and GUIDE-9300 for collector 9300. Do not make payments.”
+   :::
+
 2. Review the G/L, Vendor Ledger and **Employee Ledger Entries**. Net pay is recorded for the employee.
 
 Other deductions need their own receiver. A third-party claim can be posted to a vendor whose
@@ -221,29 +385,17 @@ Before reversing, reopen the affected withholding and collector periods and unap
 that prevent reversal. The payslip must be posted and not already reversed.
 
 1. Tell your assistant the original payslip, a new reversal document number and the reversal date.
+
+   :::tip[Example prompt]
+   “Reverse GUIDE-476-EMP's posted GUIDE-476-SEP for September 2026 as GUIDE-476-SEPR, dated 30 September 2026. Show the result.”
+   :::
+
 2. Review the linked negative payslip, reversed ledger entries and rebuilt return totals.
 
 The negative payslip nets the original payroll figures. Business Central reverses the accounting
 transaction at its original posting date and document number; the date you give dates the negative
 payslip. A failed reversal rolls back its changes. Reopening a return locally does not withdraw a
 return already sent to an authority. After reversal, calculate a corrected payslip if needed.
-
-## Example prompts {#example-prompts}
-
-These examples use fictitious employee **E0003** and a September 2026 calculation. Replace the sample
-accounts, fund numbers and amounts with your approved inputs. The preview assumes the period's rates
-have already been fetched.
-
-- **Preview a payslip:** “Preview September 2026 for employee E0003, document PAY-SEP-03, posting date 30 September and payment date 1 October. Industry 62010, occupation 2512 and payout account BANK-1. Monthly wage 700,000 kr.; full employment; 100% personal allowance with no carry-in or spouse transfer. Pension fund 9101 via collector 9100: employee 4%, employer 11.5%; supplementary fund 9301 via collector 9300: employee 4%, employer 2%. Union 9201 via collector 9100: dues 0.7%. Pension deduction limits 4% mandatory and 4% supplementary; ages 16–70. Use the period's tax brackets and allowance. No holiday accrual. Do not save.”
-- **Calculate the month:** “Save the reviewed September 2026 calculation for E0003 as PAY-SEP-03 with the same inputs. Do not post it.”
-- **Change an unposted payslip (add):** “Add a 10,000 kr. wage bonus to E0003's unposted PAY-SEP-03, with the same tax, pension, union and tryggingagjald treatment as the monthly wage. Recalculate the totals.”
-- **Change an unposted payslip (change):** “Change that bonus on E0003's PAY-SEP-03 to 15,000 kr.; keep the other inputs and recalculate.”
-- **Change an unposted payslip (remove):** “Remove the bonus from E0003's PAY-SEP-03 and recalculate.”
-- **Change an unposted payslip (recalculate):** “Recalculate all unposted payslips for employee E0003 for September 2026 from their saved inputs. Show the processed and skipped counts.”
-- **Delete a calculation:** “Delete E0003's unposted PAY-SEP-03 calculation for September 2026 and rebuild the totals.”
-- **Post payslips:** “Post E0003's reviewed PAY-SEP-03 for September 2026 in journal LAUN, batch SEPT. Use G/L 8710 for wages, 8720 for tryggingagjald, 8730 for employer pension, 8750 for other employer funds and 8780 for benefit offsets. Use V-RSK for withholding and tryggingagjald, V-9100 for collector 9100 and V-9300 for collector 9300. Do not make payments.”
-- **Pay the net salaries:** “Prepare the salary payment batch in Treasury for the open net pay of all employees for November, and show it to me before anything is sent.”
-- **Reverse a posted payslip:** “Reverse E0003's posted PAY-SEP-03 for September 2026 as PAY-SEP-03R, dated 30 September 2026. Show the result.”
 
 The delete example is an alternative to posting; save the reviewed calculation again before following
 the posting example. Next: [monthly withholding](/iceland/payroll-withholding-return/),

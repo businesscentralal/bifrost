@@ -11,6 +11,10 @@ description: "Shopify pantanir, vörur, viðskiptavinir, verð, birgðir og send
 
 **Tengdu Shopify verslun við aðstoðina sem þú notar nú þegar.** Bifröst Shopify lætur aðstoð, tímasett ferli eða samþættingu vinna Shopify verkin sem sitja á versluninni í Business Central: sækja pantanir, vörur og viðskiptavini, stofna söluskjalið og kreditnótuna og senda verð, birgðir og sendingar til baka í Shopify.
 
+:::tip[Dæmi um fyrirmæli]
+„Hvaða innfluttu pantanir úr verslun GUIDE eru enn án söluskjals?“
+:::
+
 Það keyrir rökfræði **Shopify Connector** frá Microsoft. Niðurstöðurnar birtast á síðum tengilsins fyrir verslun, pantanir, vörur og viðskiptavini og á hefðbundnum sölu- og birgðasíðum, svo þú ferð yfir þær þar sem þú ert vanur.
 
 *Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
