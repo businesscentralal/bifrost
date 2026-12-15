@@ -10,7 +10,7 @@ Skilagrein is on this one page.
 
 Open it from the list of installed apps on [Bifrost Setup](/help/foundation/bifrost-setup/). There is one setup record per company. The **Bifrost Iceland Connector Setup**
 guide, started from **Assisted Setup**, shows the choices of this page step by step (the client types, the
-Umsjá license and the sender ID), so this page describes it too. The guide takes no passwords: enter them
+Umsjá license, the sender ID and payroll), so this page describes it too. The guide takes no passwords: enter them
 here or in the Bifrost Setup Wizard.
 
 Credentials are never shown. Each **Set** action opens a masked dialog, the value goes straight to
@@ -18,6 +18,28 @@ protected storage, and the page only reports whether a value is **Stored** or **
 requests for the app, and the credentials of every Bifröst app, are also managed in the
 [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/). Nothing reaches an outside service until
 HTTP requests are allowed there.
+
+## Payroll
+
+| Field | Description |
+| --- | --- |
+| **Payroll Enabled** | Read-only. Shows the stored choice: whether employee confidential information is protected by the payroll permission sets. It does not grant access, and payroll can be calculated without it. Change it with **Set up payroll**. |
+
+**Set up payroll** opens the **Bifrost Iceland Connector Setup** wizard directly at its Payroll step.
+Turn **Enable payroll?** on or off, review the proposed payroll codes, then choose **Next** and
+**Finish**. The page shows the new value when the wizard closes.
+
+- Only a user with **BIF PAYROLL CALC ori** can change the setting. Without it, **Finish** is refused
+  and nothing is saved: neither the setting nor any code.
+- Turning it on creates only the selected codes that are missing. Existing codes and their
+  descriptions are kept.
+- **Cancel**, or closing the wizard before **Finish**, changes neither the setting nor the codes.
+- Turning it off keeps the codes and the information already stored on employees.
+- The shortcut does not change the connector settings of the steps it skips. If you choose **Back**
+  and change the connector clients, those changes are saved when you leave that step with **Next**,
+  as in the whole wizard, even if **Finish** is refused later.
+
+See [Payroll](/iceland/usage/payroll/) for what the protection covers.
 
 ## Umsjá
 
@@ -75,7 +97,9 @@ Password** on the collector; see [Skilagrein Collectors](/help/iceland/iceland-s
 | **Clear Skatturinn Passwords** | Removes the stored VAT, payroll and capital income tax passwords of the chosen environment. |
 | **App Secrets** | Opens [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/) filtered to this app, to see which credentials are stored, when they were entered and by whom. |
 | Refresh secure connection status | Checks the secure connection again and updates its status. |
-| **Setup Wizard** | Opens the Bifrost Setup Wizard. |
+| **Bifrost Setup Wizard** | Opens the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), shared by all Bifröst apps: outgoing HTTP requests and the credentials of every app. |
+| **Iceland Setup Wizard** | Opens the **Bifrost Iceland Connector Setup** wizard at its first step: the connector clients and payroll. |
+| **Set up payroll** | Opens the **Bifrost Iceland Connector Setup** wizard at its Payroll step; see [Payroll](#payroll). |
 | **Skilagrein Collectors** | Opens the list of collectors. |
 | **National Registry Entries** | Shown when the Umsjá client is enabled. Opens the local copy of the national registry; see [National Registry Entries](/help/iceland/iceland-umsja-registry/). |
 
