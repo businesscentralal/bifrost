@@ -3,7 +3,7 @@
 ## [Unreleased]
 
 - Service Management 28.0.1 live on AppSource (confirmed by Gunnar, 15.12.2026): `data/versions.json` moves Bifrost Service Management to 28.0.1.31, the app registry Foundation minimum to 28.0.22.0 to match the released app.json, and the release notes overview lists 28.0.1 in English and Icelandic. No new object IDs.
-- Iceland guide: order tasks and roles, combine payslips and samples, add fourteen bilingual workflow screenshots, and place contribution-return prompts beside their steps in English and Icelandic (Refs #533). No new object IDs. Staging only.
+- Iceland guide: order tasks and roles, combine payslips and samples, add fourteen bilingual workflow screenshots, refresh all six sample payslip images against the golden 2026 calculations, and place contribution-return prompts beside their steps in English and Icelandic (Refs #533). No new object IDs. Staging only.
 - Iceland payroll guide, English and Icelandic (Closes #536): selected-employee confidential-read recipe, code-to-input mapping, Foundation 28.0.24 supplied-value fallback, VIEW versus CALC calculation rights and CALC-only forced changes. Existing read-protection limits retained. Staging only; no new object IDs.
 - Iceland payroll month and calculation-details guides, English and Icelandic (Closes #531): one consistent worked example, input checklists, recurring details and common refusals. Staging only; no new object IDs.
 
