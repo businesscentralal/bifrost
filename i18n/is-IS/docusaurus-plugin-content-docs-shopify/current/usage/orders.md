@@ -20,13 +20,31 @@ Sæktu pantanir einnar Shopify verslunar, breyttu pöntun í söluskjal og stofn
 
 Áður en þú stofnar söluskjalið þarf **Vinnsla á skilum og endurgreiðslu** á versluninni að vera annað gildi en **Stofna kreditnótu sjálfkrafa** (Auto Create Credit Memo). Sjá [Þegar verslunin stofnar kreditnótur sjálfkrafa](#auto-credit-memos).
 
+:::tip[Dæmi um fyrirmæli]
+„Hvaða innfluttu pantanir úr versluninni GUIDE eru án söluskjals og hverjar þeirra eru með endurgreiðslur?“
+:::
+
 1. Biddu um nýjar og breyttar pantanir verslunarinnar. Seinni beiðni sækir aðeins það sem breyttist frá þeirri síðustu.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sæktu nýjar og breyttar pantanir úr versluninni GUIDE.“
+   :::
+
 2. Opnaðu síðuna **Shopify-pantanir** í Shopify Connector. Innfluttu pantanirnar birtast með Shopify pöntunarnúmeri, viðskiptavini og stöðu.
 3. Opnaðu pöntun til að fara yfir línur, upphæðir og heimilisföng á spjaldi pöntunarinnar.
 4. Biddu um söluskjal fyrir pöntunina. Svarið segir hvort sölupöntun eða sölureikningur var stofnaður og stöðu hans. Svarið notar ensku gildin Open, Released, Pending Approval eða Pending Prepayment; á spjaldi skjalsins heita fyrstu tvö **Opið** og **Útgefið**.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Stofnaðu söluskjal fyrir Shopify pöntun GUIDE-1001 og segðu mér númer þess og stöðu.“
+   :::
+
 5. Opnaðu sölupöntunina eða reikninginn í Business Central og haltu áfram eins og venjulega: gefa út, senda, bóka.
 
 Pöntun sem þegar hefur söluskjal er ekki stofnuð aftur; svarið segir frá því. Pöntun eða verslun sem finnst ekki, og verslun sem er ekki virk, er hafnað áður en nokkru er breytt.
+
+:::tip[Dæmi um fyrirmæli]
+„Skoðaðu pantanirnar sem voru sóttar í dag úr versluninni GUIDE og segðu mér hverjar ég ætti að sinna fyrst og hvers vegna.“
+:::
 
 ![Tvær innfluttar Shopify-pantanir í lista (niðurstaða með prufutengli)](/img/guides/is-is/shopify-orders-list.png)
 
@@ -42,6 +60,11 @@ Hér þarf öfuga stillingu: **Vinnsla á skilum og endurgreiðslu** á versluni
 
 1. Opnaðu pöntunina á síðunni **Shopify-pantanir** og athugaðu að endurgreiðslan sé sótt.
 2. Biddu um kreditnótu þeirrar endurgreiðslu.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Stofnaðu sölukreditnótu fyrir endurgreiðsluna á Shopify pöntun GUIDE-1002. Ekki bóka hana.“
+   :::
+
 3. Opnaðu nýju sölukreditnótuna í Business Central, farðu yfir hana og bókaðu hana sjálfur. Forritið bókar hana ekki fyrir þig.
 
 Seinni beiðni fyrir sömu endurgreiðslu segir að hún hafi þegar verið afgreidd.
@@ -56,15 +79,5 @@ Seinni beiðni fyrir sömu endurgreiðslu segir að hún hafi þegar verið afgr
 
 - Innflutningur pantana getur skilið eftir pantanir sem voru vistaðar áður en seinni villa kom. Farðu yfir það sem kom og sæktu aftur fyrir það sem enn vantar.
 - Eigin heimildir þínar gilda, ásamt Microsoft Shopify heimildum fyrir skjölin sem þú snertir.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-Skiptu dæmunum um verslun, skjal og keyrslu út fyrir eigin nöfn og númer. Uppfylltu forsendurnar hér að ofan áður en þú biður um breytingu.
-
-- “Hvaða innfluttu pantanir úr versluninni GUIDE eru án söluskjals og hverjar þeirra eru með endurgreiðslur?”
-- “Sæktu nýjar og breyttar pantanir úr versluninni GUIDE.”
-- “Stofnaðu söluskjal fyrir Shopify pöntun GUIDE-1001 og segðu mér númer þess og stöðu.”
-- “Stofnaðu sölukreditnótu fyrir endurgreiðsluna á Shopify pöntun GUIDE-1002. Ekki bóka hana.”
-- “Skoðaðu pantanirnar sem voru sóttar í dag úr versluninni GUIDE og segðu mér hverjar ég ætti að sinna fyrst og hvers vegna.”
 
 Næst: [Vörur, verð, birgðir og viðskiptavinir](/shopify/usage/catalog-and-stock/).

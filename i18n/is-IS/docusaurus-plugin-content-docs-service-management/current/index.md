@@ -11,6 +11,10 @@ description: "Þjónustupantanir, úthlutun, bókun, lánsbúnaður, þjónustut
 
 Bifröst þjónustustjórnun gerir þjónustuteymum kleift að keyra þjónustustjórnun Business Central úr aðstoð eða samþættingu: gefa út og opna aftur þjónustupantanir, úthluta forða, breyta tilboðum í pantanir, bóka og afturkalla þjónustuvinnu, lána lánsbúnað og keyra reikningagerð þjónustusamninga. Hún notar staðlaða þjónustustjórnunarrökfræði Business Central, svo niðurstöðurnar birtast á stöðluðum þjónustusíðum.
 
+:::tip[Dæmi um fyrirmæli]
+„Taktu saman þjónustutilboð W8A299-SQ1 og vinnuna sem beðið er um.“
+:::
+
 Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).
 
 ## Hvað þú getur gert {#what-you-can-do}
