@@ -29,7 +29,7 @@ Fylgdu launamánuðinum í þessari röð. Hlutverkið lýsir starfi viðkomandi
 | Ég vil… | Byrjaðu hér | Hver þarf þetta? |
 | --- | --- | --- |
 | Setja upp laun | [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/), síðan [launaheimildir](/iceland/usage/payroll-access/) | Launafulltrúi með kerfisstjóra Business Central |
-| Vinna launamánuð | [Reikna, yfirfara og bóka launaseðla](/iceland/usage/payroll/), síðan stofna og bóka færslubók. Skoða [launaseðla og PDF](/iceland/usage/payslips/), síðan [launakostnaður](/iceland/usage/payroll-cost/) | Launafulltrúi; bókari við bókun og afstemmingu |
+| Vinna launamánuð | [Safna forsendum útreiknings](/iceland/usage/payroll-details/), síðan [fylgja launamánuðinum](/iceland/usage/payroll-month/): reikna, yfirfara og bóka launaseðla, síðan stofna og bóka færslubók. Skoða [launaseðla og PDF](/iceland/usage/payslips/) og [launakostnað](/iceland/usage/payroll-cost/) | Launafulltrúi; bókari við bókun og afstemmingu |
 | Afgreiða sérstakt tilvik | [Orlofstímar og orlofsskuldbinding](/iceland/usage/vacation-accrual/), [breyta óbókuðum launaseðli](/iceland/usage/payroll/#change-an-unposted-payslip) eða [bakfæra bókaðan seðil](/iceland/usage/payroll/#reverse-a-posted-payslip) | Launafulltrúi; bókari við bakfærslu |
 | Skila fyrir mánuðinn | [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/) og [skil lífeyris og félagsgjalda](/iceland/usage/skilagrein/) | Launafulltrúi eða bókari með skilaheimild |
 | Ganga frá launaárinu | [Athuga árið og flytja út Launaframtal](/iceland/usage/payroll-year-end/) | Launafulltrúi og bókari |

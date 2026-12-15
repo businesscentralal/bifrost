@@ -29,7 +29,7 @@ Follow the payroll month in this order. The role describes the person's work; an
 | I want to… | Start here | Who needs it |
 | --- | --- | --- |
 | Set up payroll | [Set up Bifröst Iceland](/iceland/usage/iceland-setup/), then [payroll access](/iceland/usage/payroll-access/) | Payroll officer with a Business Central administrator |
-| Run a payroll month | [Calculate, review and post the payslips](/iceland/usage/payroll/), then create and post the journal. Review [payslips and PDFs](/iceland/usage/payslips/), then [payroll cost](/iceland/usage/payroll-cost/) | Payroll officer; bookkeeper for posting and reconciliation |
+| Run a payroll month | [Gather the calculation inputs](/iceland/usage/payroll-details/), then [follow the payroll month](/iceland/usage/payroll-month/): calculate, review and post the payslips, then create and post the journal. Review [payslips and PDFs](/iceland/usage/payslips/) and [payroll cost](/iceland/usage/payroll-cost/) | Payroll officer; bookkeeper for posting and reconciliation |
 | Handle a special case | [Vacation hours and liability](/iceland/usage/vacation-accrual/), [change an unposted payslip](/iceland/usage/payroll/#change-an-unposted-payslip) or [reverse a posted payslip](/iceland/usage/payroll/#reverse-a-posted-payslip) | Payroll officer; bookkeeper for a reversal |
 | File monthly returns | [Payroll withholding return](/iceland/payroll-withholding-return/) and [pension and union returns](/iceland/usage/skilagrein/) | Payroll officer or bookkeeper with filing access |
 | Close the payroll year | [Check the year and export Launaframtal](/iceland/usage/payroll-year-end/) | Payroll officer and bookkeeper |
