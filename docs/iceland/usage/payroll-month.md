@@ -68,7 +68,7 @@ Give the assistant the complete inputs from the details page. Every new calculat
 “Show GUIDE-531-EMP's saved September 2026 payslip GUIDE-531-SEP with every line, its status, withholding, net pay and employer cost.”
 :::
 
-**You should see:** the stored unposted payslip and its full lines. You can also open **Payslip Lines** and filter to this employee and month. **Before continuing:** compare the lines with the preview and approved time record. Correct an unposted payslip before posting. See [reviewing saved payslips](/iceland/usage/payroll/#review-saved-payslips) and [changing an unposted payslip](/iceland/usage/payroll/#change-an-unposted-payslip).
+**You should see:** the stored unposted payslip and its full lines. Check the employee and document in the assistant's response. You can also open **Payslip Lines** to inspect the stored lines for the month. **Before continuing:** compare the lines with the preview and approved time record. Correct an unposted payslip before posting. See [reviewing saved payslips](/iceland/usage/payroll/#review-saved-payslips) and [changing an unposted payslip](/iceland/usage/payroll/#change-an-unposted-payslip).
 
 ## 6. Post the approved payslip
 

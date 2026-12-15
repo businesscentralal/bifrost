@@ -68,7 +68,7 @@ Gefðu aðstoðarmanninum allar forsendur af upplýsingasíðunni. Þær þurfa 
 „Sýndu vistaðan launaseðil GUIDE-531-SEP fyrir GUIDE-531-EMP í september 2026, með öllum línum, stöðu, staðgreiðslu, útborgun og launakostnaði.“
 :::
 
-**Þú ættir að sjá:** vistaðan óbókaðan launaseðil og allar línur hans. Þú getur líka opnað **Launaseðilslínur** og síað á starfsmanninn og mánuðinn. **Áður en haldið er áfram:** berðu línurnar saman við forskoðun og samþykkta tímaskráningu. Leiðréttu óbókaðan launaseðil áður en hann er bókaður. Sjá [yfirferð vistaðra launaseðla](/iceland/usage/payroll/#review-saved-payslips) og [breytingu á óbókuðum launaseðli](/iceland/usage/payroll/#change-an-unposted-payslip).
+**Þú ættir að sjá:** vistaðan óbókaðan launaseðil og allar línur hans. Yfirfarðu starfsmann og fylgiskjal í svari aðstoðarmannsins. Þú getur líka opnað **Launaseðilslínur** til að skoða vistaðar línur mánaðarins. **Áður en haldið er áfram:** berðu línurnar saman við forskoðun og samþykkta tímaskráningu. Leiðréttu óbókaðan launaseðil áður en hann er bókaður. Sjá [yfirferð vistaðra launaseðla](/iceland/usage/payroll/#review-saved-payslips) og [breytingu á óbókuðum launaseðli](/iceland/usage/payroll/#change-an-unposted-payslip).
 
 ## 6. Bókaðu samþykktan launaseðil
 
