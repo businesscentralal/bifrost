@@ -125,6 +125,8 @@ A copy follows the same rules as working in Business Central yourself:
 - **Restricted selections are refused and nothing is written.** If the rows you select on the page include a protected source or a destination you are not allowed to write, the whole copy is refused before any record is written. There is no partial copy.
 - **Restricted mappings need an administrator in Setup Mode.** An administrator can ask the assistant to run the copy in the foreground in an approved Setup Mode session. A queued copy is refused for such a mapping, and background jobs check the restrictions again before copying.
 
+![Copy Table Data refused with nothing written because the selected mapping reads a protected table](/img/guides/en-us/orchestrator-copy-restricted-refusal.png)
+
 Results and run history show counts and identifiers for the configuration and the runs, never the values of source or destination rows.
 
 ![Mapping card for the synthetic legacy take-over example](/img/guides/en-us/orchestrator-copy-mapping-release.png)
