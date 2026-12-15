@@ -1,0 +1,145 @@
+---
+title: "A payroll month from start to finish"
+description: "Follow one employee through a payroll month, from the inputs and preview to posting, returns and the cost check."
+---
+
+# A payroll month from start to finish
+
+For the payroll officer and bookkeeper: this guide follows invented employee **GUIDE-531-EMP** through **September 2026**, with payslip **GUIDE-531-SEP**. It uses a worked example, not recommended pay terms. Replace the example with your employee's agreed terms and approved accounts.
+
+The employee has a monthly salary of **700,000 kr.**, plus **10 overtime hours at 4,500 kr.** Holiday pay is **10.17% of the overtime only**, paid with the wages. There are no earlier payslips in the example year. The [complete calculation prompt](/iceland/usage/payroll-details/#new-employee) supplies the remaining details.
+
+## 1. Check roles and setup
+
+The payroll officer prepares and checks the calculation; the bookkeeper posts approved payslips; a person with filing access sends the returns. One person may have more than one role. An administrator assigns the [payroll permissions](/iceland/usage/payroll-access/) and completes [Iceland setup](/iceland/usage/iceland-setup/).
+
+:::tip[Example prompt]
+“Check that GUIDE-531-EMP is ready for September 2026 payroll: active employee, employment dates, Employee Posting Group, payout account BANK-1, pension funds and union. Show what is missing before calculating anything.”
+:::
+
+**You should see:** the employee and the setup details the assistant is allowed to read, or a clear refusal for inaccessible information. **Before continuing:** check the employee card, fund and collector numbers, registrations, and your access. The employee's kennitala belongs in **Social Security No.** on the card; use the employee number or name in prompts. Give the assistant the [pay details](/iceland/usage/payroll-details/); a readiness check does not supply them automatically.
+
+## 2. Fetch the month's figures
+
+:::tip[Example prompt]
+“Fetch the payroll period for September 2026 and show its status, tax brackets, monthly personal allowance and tryggingagjald rates.”
+:::
+
+**You should see:** an **Open** period with its figures. In this example the monthly allowance is **72,492 kr.** and the general tryggingagjald rate is **6.35%**. **Before continuing:** check the year, month and complete brackets. Missing figures stop calculation; the assistant must not invent them. See [fetching a withholding period](/iceland/payroll-withholding-return/#from-period-to-receipt).
+
+## 3. Preview without saving
+
+Give the assistant the complete inputs from the details page. Every new calculation needs them, even if you have kept them in Confidential Information.
+
+:::tip[Example prompt]
+“Using the complete September 2026 inputs I just gave you, preview GUIDE-531-EMP's payslip GUIDE-531-SEP. Show every payslip line and the totals. Do not save or post.”
+:::
+
+**You should see:** a preview with the following amounts, in whole krónur. Nothing is saved or posted.
+
+| Check | kr. |
+|---|---:|
+| Monthly salary | 700,000 |
+| Overtime: 10 × 4,500 | 45,000 |
+| Holiday pay on overtime | 4,577 |
+| Gross pay and pension base | 749,577 |
+| Employee pension, 4% | 29,983 |
+| Employee supplementary pension, 4% | 29,983 |
+| Tax base after those deductions | 689,611 |
+| Tax before personal allowance | 229,606 |
+| Personal allowance used | 72,492 |
+| Withholding | 157,114 |
+| Union dues, 0.7% | 5,247 |
+| **Net pay** | **527,250** |
+
+**Before continuing:** check the hours, rate and holiday-pay base. The salary is outside that holiday-pay base; the overtime is inside it. Holiday pay of 4,576.50 kr. rounds to 4,577 kr. Tax is rounded within each bracket. See [previewing a payslip](/iceland/usage/payroll/#preview-a-payslip).
+
+## 4. Save the reviewed calculation
+
+:::tip[Example prompt]
+“Save the reviewed September 2026 calculation for GUIDE-531-EMP as GUIDE-531-SEP, with the same complete inputs, posting date 30 September and payment date 1 October. Confirm that this is one payslip. Do not post.”
+:::
+
+**You should see:** a short summary for the changed employee, including totals, withholding, net pay and what changed. The saved lines also rebuild the withholding and collector totals. **Before continuing:** check the employee, document, dates and net pay of **527,250 kr.** Saving sends no return and posts no entries. See [saving the calculation](/iceland/usage/payroll/#calculate-the-month).
+
+## 5. Review the saved payslip
+
+:::tip[Example prompt]
+“Show GUIDE-531-EMP's saved September 2026 payslip GUIDE-531-SEP with every line, its status, withholding, net pay and employer cost.”
+:::
+
+**You should see:** the stored unposted payslip and its full lines. You can also open **Payslip Lines** and filter to this employee and month. **Before continuing:** compare the lines with the preview and approved time record. Correct an unposted payslip before posting. See [reviewing saved payslips](/iceland/usage/payroll/#review-saved-payslips) and [changing an unposted payslip](/iceland/usage/payroll/#change-an-unposted-payslip).
+
+## 6. Post the approved payslip
+
+The bookkeeper supplies the approved payroll journal, expense accounts and receivers for tax, pension and fund amounts. These accounting choices are separate from the calculation inputs.
+
+:::tip[Example prompt]
+“Post the one reviewed September 2026 payslip GUIDE-531-SEP for GUIDE-531-EMP using the payroll journal, expense accounts and receivers I have approved. Show the posting result and the employee's open net-pay entry.”
+:::
+
+**You should see:** posted payslip lines, accounting entries and an open employee balance for **527,250 kr.** **Before continuing:** check the posting result and receivers. A posted payslip cannot be edited; correction needs the reversal procedure. Posting does not pay anyone. See [posting payslips](/iceland/usage/payroll/#post-payslips).
+
+## 7. Produce the payslip PDF
+
+:::tip[Example prompt]
+“Create the September 2026 payslip PDF for GUIDE-531-EMP, document GUIDE-531-SEP, showing the employer contributions too.”
+:::
+
+**You should see:** a PDF with the employee, dates, earnings, deductions and **527,250 kr.** net pay. With no earlier payslips, year-to-date gross is **749,577 kr.**, withholding **157,114 kr.** and pension **29,983 kr.** **Before continuing:** check the PDF against the stored lines and make it available only to the intended recipient. Creating a PDF does not email it. See [payslips](/iceland/usage/payslips/).
+
+## 8. Pay the net salaries
+
+After posting, net pay stays open on the employee's entries. Hand this step to the **Treasury assistant**:
+
+:::tip[Example prompt]
+“Prepare the salary payment batch in Treasury for September 2026 for GUIDE-531-EMP and show it to me before anything is sent.”
+:::
+
+See [Payments and claims](/iceland-treasury/payments-and-claims/) and [Bank Payment Batches](/help/iceland-treasury/bank-payment-batches/).
+
+## 9. Validate the withholding return
+
+:::tip[Example prompt]
+“Validate the September 2026 withholding return built from the calculated payslips. Show its totals and any differences. Do not submit it.”
+:::
+
+**You should see:** the validation result and comparison with the saved payroll. For this one-employee month, withholding is **157,114 kr.** and tryggingagjald is **54,024 kr.** **Before continuing:** resolve every reported difference and check the company's filing details. A refused return remains open. See [withholding validation](/iceland/payroll-withholding-return/#from-period-to-receipt).
+
+## 10. Send the withholding return
+
+:::tip[Example prompt]
+“Submit the validated September 2026 withholding return and show the result, payment details and stored receipt.”
+:::
+
+**You should see:** the submission result and the response and receipt supplied by Skatturinn. **Before continuing:** check that the month was accepted; filing a return is separate from paying its claim. Keep the receipt. See [sending and reading the receipt](/iceland/payroll-withholding-return/#from-period-to-receipt).
+
+## 11. Send the pension and union returns
+
+:::tip[Example prompt]
+“Send the reviewed September 2026 contribution returns for collectors 9100 and 9300. Show each result and any extra charge that needs a decision.”
+:::
+
+**You should see:** a result for each collector, with employee and employer shares kept separate. **Before sending:** compare the fund numbers, collectors and contributions with the saved payslip. Afterwards, check each response and decide any extra charge explicitly. Sending these returns does not pay the collectors. See [pension and union returns](/iceland/usage/skilagrein/#prepare-and-send-a-return).
+
+## 12. Check payroll cost
+
+:::tip[Example prompt]
+“Show September 2026 payroll cost for GUIDE-531-EMP and reconcile the whole month against the withholding return and collector totals. Show every difference.”
+:::
+
+**You should see:** the cost from stored payroll rows, not a new calculation.
+
+| Employer cost | kr. |
+|---|---:|
+| Gross pay | 749,577 |
+| Employer pension | 86,201 |
+| Employer supplementary pension | 14,992 |
+| Rehabilitation fund (VIRK) | 750 |
+| Sickness fund | 7,496 |
+| Holiday-home fund | 1,874 |
+| Vocational training fund | 2,249 |
+| Tryggingagjald | 54,024 |
+| **Total employer cost** | **917,163** |
+
+**Before closing the month:** investigate any reconciliation difference. An employee filter limits the cost view; the reconciliation still covers the whole month. See [payroll cost](/iceland/usage/payroll-cost/). If a step is refused, use [the refusal checklist](/iceland/usage/payroll-details/#when-the-assistant-is-refused).
