@@ -30,10 +30,10 @@ Amounts are in whole krónur. Your own figures depend on your period rates and i
 
 ## Absence: sick days and unpaid leave {#absence}
 
-The calculation itself does not read absence registrations. Your assistant reads them for you, from the
-employee's **Employee Absence** entries or from the **PAY-FJARV** row in the employee's confidential
-information, or you tell it the days and how they are paid. The assistant then passes them on to the
-calculation.
+The calculation itself does not read absence registrations. Your assistant reads the employee's
+**Employee Absence** entries for the month, or you tell it the days and how they are paid. The assistant
+then passes them on to the calculation. You can keep the absences in the employee's **PAY-FJARV** row,
+but the assistant cannot yet read confidential rows, so give it the days from that row with the request.
 
 For each absence, give the cause, the dates, the quantity, the unit (days or hours), the rate per unit
 and how it is paid:
@@ -139,8 +139,9 @@ allowance is used and 5,882 kr. is shown as unused.
 
 ## Weekly and biweekly pay {#weekly-and-biweekly-pay}
 
-Employees paid every week or every second week get one payslip per pay period. Store the frequency in
-the employee's **PAY-TIDNI** row (monthly, weekly or biweekly) or tell the assistant.
+Employees paid every week or every second week get one payslip per pay period. You can keep the frequency
+in the employee's **PAY-TIDNI** row (monthly, weekly or biweekly); tell the assistant the frequency with
+the request.
 
 Tax is worked out on the month to date. Each payslip uses the full monthly tax brackets and the full
 monthly personal allowance: the tax on all pay so far in the month, less the tax already withheld on
@@ -252,7 +253,7 @@ on the salary only.
 
 For a seaman, set the tryggingagjald class to **Seamen** and give the days at sea in the month. The
 employer pays tryggingagjald at the seamen's rate; the employee's tax is calculated as usual. You can
-store both in the employee's **PAY-TRYGG** and **PAY-SJOD** rows.
+keep both in the employee's **PAY-TRYGG** and **PAY-SJOD** rows and give them with the request.
 
 1. Tell your assistant the class and the days at sea.
 
@@ -269,8 +270,8 @@ tryggingagjald 70,245 kr. on a base of 1,003,500 kr.
 ## Spouse's personal allowance {#spouses-personal-allowance}
 
 An employee can use part of the spouse's unused personal allowance. Give the amount transferred from
-the spouse for the month; it is added to the employee's own allowance. Store it with the employee's
-allowance share in the **PAY-AFSL** row or tell the assistant.
+the spouse for the month; it is added to the employee's own allowance. You can keep it with the
+employee's allowance share in the **PAY-AFSL** row; give the amount with the request.
 
 1. Tell your assistant the amount from the spouse.
 
@@ -287,5 +288,6 @@ allowance used 102,492 kr., withholding 211,599 kr., net pay 693,751 kr.
 ## Store the frequency and absences {#store-frequency-and-absences}
 
 The payroll codes **PAY-TIDNI** (pay frequency) and **PAY-FJARV** (absences with pay treatment) hold
-these values in the employee's confidential information. See
+these values in the employee's confidential information. As with the other codes, enter them on the
+employee card and give the assistant the figures with the request. See
 [The payroll codes](/iceland/usage/payroll/#the-payroll-codes).

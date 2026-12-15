@@ -30,9 +30,10 @@ Fjárhæðir eru í heilum krónum. Þínar tölur ráðast af forsendum tímabi
 
 ## Fjarvistir: veikindadagar og launalaust leyfi {#absence}
 
-Útreikningurinn sjálfur les ekki fjarvistaskráningar. Aðstoðarmaðurinn les þær fyrir þig, úr
-**fjarvistum starfsmanns** eða úr línunni **PAY-FJARV** í trúnaðarupplýsingum starfsmannsins, eða þú
-segir honum dagana og hvernig þeir eru greiddir. Aðstoðarmaðurinn sendir þær svo áfram í útreikninginn.
+Útreikningurinn sjálfur les ekki fjarvistaskráningar. Aðstoðarmaðurinn les **fjarvistir starfsmanns**
+fyrir mánuðinn, eða þú segir honum dagana og hvernig þeir eru greiddir. Aðstoðarmaðurinn sendir þær svo
+áfram í útreikninginn. Þú getur geymt fjarvistirnar í línunni **PAY-FJARV** hjá starfsmanninum, en
+aðstoðarmaðurinn getur enn ekki lesið trúnaðarlínur, svo gefðu honum dagana úr þeirri línu með beiðninni.
 
 Fyrir hverja fjarvist gefurðu ástæðu, dagsetningar, magn, einingu (dagar eða klukkustundir), taxta á
 einingu og hvernig hún er greidd:
@@ -135,9 +136,9 @@ persónuafslætti er nýtt og 5.882 kr. eru sýndar sem ónýttar.
 
 ## Vikulaun og hálfsmánaðarlaun {#weekly-and-biweekly-pay}
 
-Starfsmenn sem fá greitt vikulega eða aðra hverja viku fá einn launaseðil á hvert launatímabil. Geymdu
-tíðnina í línunni **PAY-TIDNI** hjá starfsmanninum (monthly, weekly eða biweekly) eða segðu
-aðstoðarmanninum hana.
+Starfsmenn sem fá greitt vikulega eða aðra hverja viku fá einn launaseðil á hvert launatímabil. Þú getur
+geymt tíðnina í línunni **PAY-TIDNI** hjá starfsmanninum (monthly, weekly eða biweekly); segðu
+aðstoðarmanninum tíðnina með beiðninni.
 
 Skatturinn er reiknaður af mánuðinum til þessa. Hver seðill notar full mánaðarleg skattþrep og fullan
 mánaðarlegan persónuafslátt: skatt af öllum launum mánaðarins hingað til, að frádreginni staðgreiðslu
@@ -248,7 +249,7 @@ er aðeins reiknað af laununum.
 
 Fyrir sjómann seturðu flokk tryggingagjalds á **Seamen** og gefur sjómannadaga mánaðarins.
 Launagreiðandinn greiðir tryggingagjald á taxta sjómanna; skattur starfsmannsins er reiknaður eins og
-venjulega. Hvort tveggja má geyma í línunum **PAY-TRYGG** og **PAY-SJOD** hjá starfsmanninum.
+venjulega. Hvort tveggja má geyma í línunum **PAY-TRYGG** og **PAY-SJOD** hjá starfsmanninum og gefa með beiðninni.
 
 1. Segðu aðstoðarmanninum flokkinn og sjómannadagana.
 
@@ -265,8 +266,8 @@ sjómanna.
 ## Persónuafsláttur maka {#spouses-personal-allowance}
 
 Starfsmaður getur nýtt hluta af ónýttum persónuafslætti maka. Gefðu fjárhæðina sem flyst frá maka í
-mánuðinum; henni er bætt við eigin persónuafslátt starfsmannsins. Geymdu hana með hlutfalli
-persónuafsláttar í línunni **PAY-AFSL** eða segðu aðstoðarmanninum hana.
+mánuðinum; henni er bætt við eigin persónuafslátt starfsmannsins. Þú getur geymt hana með
+hlutfalli persónuafsláttar í línunni **PAY-AFSL**; gefðu fjárhæðina með beiðninni.
 
 1. Segðu aðstoðarmanninum fjárhæðina frá maka.
 
@@ -283,4 +284,5 @@ nýttur persónuafsláttur 102.492 kr., staðgreiðsla 211.599 kr., útborguð l
 ## Geyma tíðni og fjarvistir {#store-frequency-and-absences}
 
 Launakóðarnir **PAY-TIDNI** (launatíðni) og **PAY-FJARV** (fjarvistir með launameðferð) geyma þessi gildi í
-trúnaðarupplýsingum starfsmannsins. Sjá [Launakóðarnir](/iceland/usage/payroll/#the-payroll-codes).
+trúnaðarupplýsingum starfsmannsins. Eins og með hina kóðana skráirðu þau á starfsmannaspjaldið og gefur
+aðstoðarmanninum tölurnar með beiðninni. Sjá [Launakóðarnir](/iceland/usage/payroll/#the-payroll-codes).
