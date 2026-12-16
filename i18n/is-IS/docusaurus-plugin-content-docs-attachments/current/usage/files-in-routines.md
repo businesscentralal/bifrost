@@ -9,11 +9,30 @@ Aðstoðarmaður eða verkferli getur notað uppsetta geymslutengingu til að bi
 
 [Stofnaðu tengingu og prófaðu hana](storage-setup.md). Ákveddu kóða tengingarinnar, möppuna og vænta niðurstöðu með þeim sem ber ábyrgð á skránum. Tiltækar aðgerðir fara eftir uppsettum forritum, tengli og heimildum þínum; skoðaðu lifandi aðgerðaskrá með aðstoðarmanninum.
 
+:::tip[Dæmi um fyrirmæli]
+
+„Hvaða skráareikninga getur þetta fyrirtæki notað?“
+
+:::
+
 Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga ekki heima í samtalinu eða skilgreiningu verkferlisins. Stjórnandi sér um þær á skráareikningnum.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Er geymslutengingin virk og í hvaða möppu byrjar hún?“
+
+:::
 
 ## Keyra lítið skráaverkefni {#run-a-small-file-task}
 
 1. Veldu tenginguna og biddu aðstoðarmanninn að birta skrár í fyrirhugaðri möppu.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða skrár eru í tengingunni?“
+
+   :::
+
 2. Athugaðu skráarheitin áður en þú velur skrá til að lesa eða færa.
 3. Fyrir nýja skrá skaltu tilgreina áfangastað og innihald eða upphlaðna skrá sem á að vista. Notaðu nýtt skráarheiti í fyrstu keyrslu.
 4. Farðu yfir fyrirhugaða breytingu áður en þú heimilar að skipt sé út, fært eða eytt. Skýrt samþykki þarf til að skipta út skrá sem er þegar til; skrá sem tengist viðhengi á að meðhöndla í gegnum viðhengjaferlið.
@@ -21,6 +40,12 @@ Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga
 6. Birtu skráalistann á áfangastað aftur og athugaðu skrána sjálfa í geymslureikningnum. Eftir flutning skaltu athuga bæði upprunalega staðinn og áfangastaðinn. Opnaðu eða sæktu niðurstöðuna til að sannreyna innihaldið.
 
 **Grunnslóð** tengingarinnar bætist við skráarslóðir. Notaðu afstæðar slóðir innan fyrirhugaðrar möppu og fáðu stjórnanda til að stilla heimildir hjá veitanda. Breytingar á slóð koma ekki í stað aðgangsstýringar reiknings.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Hvað gerist ef ég bið um möppu utan tengingarinnar?“
+
+:::
 
 Kveiktu á tengingunni og settu grunnslóð áður en verkferli notar hana. Myndin sýnir fyrirtækisbundinn sýnishornsreikning sem byrjar í möppunni guides. Skráaskrifin sem voru prófuð fyrir þessar leiðbeiningar notuðu prófunarbakendann án skilríkja í [uppsetningu geymslu](storage-setup.md). Sá bakendi er til sannprófunar án skilríkja. Hann er ekki uppsetning fyrir rekstur.
 
@@ -31,15 +56,6 @@ Kveiktu á tengingunni og settu grunnslóð áður en verkferli notar hana. Mynd
 Óvirk tenging, óaðgengilegur reikningur, skrá sem vantar eða ónógar heimildir geta stöðvað aðgerð. Skoðaðu niðurstöðuna og viðeigandi færslu í beiðnaskrá Bifröst og leiðréttu síðan orsökina. Ef niðurstaðan er óljós skaltu skoða skráalistann áður en þú reynir aftur svo að lokið verk sé ekki endurtekið.
 
 Fyrir skrár sem tengjast færslu í Business Central skaltu nota [viðhengjaferlið](stored-attachments.md). Fyrir skipulagðan inn- og útflutning skaltu nota [gagnaskipti](data-exchange.md).
-
-## Dæmi um fyrirspurnir {#example-prompts}
-
-Spyrðu í venjulegu máli.
-
-- Hvaða skráareikninga getur þetta fyrirtæki notað?
-- Er geymslutengingin virk og í hvaða möppu byrjar hún?
-- Hvaða skrár eru í tengingunni?
-- Hvað gerist ef ég bið um möppu utan tengingarinnar?
 
 ## Næsta skref {#next-step}
 

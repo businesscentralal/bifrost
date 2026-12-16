@@ -12,6 +12,13 @@ athugar hana og velur **Framkvæma**. Þessi síða er fyrir þann einstakling.
 
 - **Beiðandinn** er stoðþjónustu- eða CSP-notandi. Aðstoðin undirbýr breytinguna fyrir hann og skilar
   tengli á beiðnina. Beiðandinn getur fylgst með beiðninni og afturkallað hana meðan hún er opin.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Undirbúðu breytingu sem gefur notandanum GUIDE-USER-A heimildasettið fyrir sölupantanir í þessu fyrirtæki. Ég framkvæmi hana sjálfur.“
+
+  :::
+
 - **Sá sem framkvæmir** er yfirleitt stjórnandi hjá viðskiptavininum. Hann þarf `BIFROST CSP ori`,
   `BIFROST CSPFull ori` eða `SUPER` fyrir öll fyrirtæki, og heimild Business Central sjálfs fyrir
   breytingunni, til dæmis til að stýra notendum og heimildum.
@@ -23,6 +30,13 @@ Sjá [Hvernig aðgangur virkar](../index.md#how-access-works) um heimildasettin.
 ## Opnaðu beiðnina {#open-the-request}
 
 1. Opnaðu tengilinn frá aðstoðinni. Hann opnar síðuna **CSP breytingarstaðfesting** fyrir beiðnina.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Gerðu notandann GUIDE-TEMP óvirkan og sendu mér tengilinn á breytingarbeiðnina.“
+
+   :::
+
 2. Eða leitaðu að **CSP breytingarbeiðnir**. Veldu **Bíða ákvörðunar** til að sjá beiðnir sem bíða svars,
    **Mínar beiðnir** til að sjá þær sem þú undirbjóst, eða **Allar beiðnir**.
 3. Veldu beiðni. Hlutinn **Forskoðun** sýnir línur breytingarinnar: hverju er breytt og gildið fyrir og
@@ -48,6 +62,12 @@ eða `SECURITY`.
    **Hafna** til að hafna henni.
 
 Aðeins beiðandinn getur valið **Afturkalla beiðni**, og aðeins meðan beiðnin er opin.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Afturkallaðu breytingarbeiðnina fyrir GUIDE-TEMP, við þurfum hana ekki lengur.“
+
+:::
 
 ### Breytingar sem þarf að staðfesta með texta {#changes-that-need-a-typed-confirmation}
 
@@ -91,18 +111,22 @@ Staða beiðninnar sýnir niðurstöðuna:
 ## Fylgstu með opnum beiðnum {#follow-up-on-open-requests}
 
 - Opnaðu **CSP breytingarbeiðnir** og veldu **Bíða ákvörðunar** til að sjá hvað er enn opið.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Hvaða breytingarbeiðnir bíða enn ákvörðunar?“
+
+  :::
+
 - Beiðendur velja **Mínar beiðnir** til að sjá stöðu eigin beiðna og **Niðurstaða**.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Hvað varð um breytingarbeiðnina sem þú undirbjóst fyrir GUIDE-USER-A í morgun?“
+
+  :::
+
 - Ekki er hægt að opna aftur útrunna eða mistekna beiðni. Biddu beiðandann að undirbúa hana aftur.
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-Stoðþjónustu- eða CSP-notandi getur til dæmis beðið tengdu aðstoðina sína um þetta:
-
-- „Undirbúðu breytingu sem gefur notandanum DEMO-ANNA heimildasettið fyrir sölupantanir í þessu fyrirtæki. Ég framkvæmi hana sjálfur.“
-- „Gerðu notandann DEMO-TEMP óvirkan og sendu mér tengilinn á breytingarbeiðnina.“
-- „Hvaða breytingarbeiðnir bíða enn ákvörðunar?“
-- „Hvað varð um breytingarbeiðnina sem þú undirbjóst fyrir DEMO-ANNA í morgun?“
-- „Afturkallaðu breytingarbeiðnina fyrir DEMO-TEMP, við þurfum hana ekki lengur.“
 
 Aðstoðin undirbýr og les beiðnir. Aðeins einstaklingur í Business Central getur framkvæmt þær.
 

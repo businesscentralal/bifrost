@@ -11,6 +11,13 @@ Use this guide to put selected job queue entries under Bifröst supervision, giv
 1. Open **Bifrost Setup**, then **Bifrost Orchestrator Setup** in **Apps**.
 2. If supervision has not been set up, run the [assisted setup](/help/orchestrator/scheduler-setup-wizard/). Choose the management job queue category and finish the wizard.
 3. Return to the setup page. Check **Job Queue Orchestrator Status**. Open the status to inspect the management job queue entry if it is not running.
+
+   :::tip[Example prompt]
+
+   “Is the job scheduler running, and how many jobs are under supervision?”
+
+   :::
+
 4. Enable **Log Job Queue Activity** if you need an activity history of supervision and restarts.
 
 The management job monitors the entries you add. It does not make every job in the company supervised. The [setup help](/help/orchestrator/orchestrator-setup/) explains each setting.
@@ -37,6 +44,13 @@ The [standard entry card](/help/orchestrator/job-queue-entry-card/) shows whethe
 1. On Orchestrator Setup, choose **Recurring Templates**, then create a template with a code and a useful description.
 2. Select the time zone, weekdays and time window. Set the interval between runs or the next-run date formula to suit the job.
 3. Return to the supervised entry and select **Recurring Template Code**.
+
+   :::tip[Example prompt]
+
+   “Show me the recurring schedules I can reuse for supervised jobs.”
+
+   :::
+
 4. Review the entry's resulting schedule before making it available to run.
 
 A template is a reusable schedule, not a copy of the job itself. See [Recurring Template](/help/orchestrator/recurring-template/) for the schedule fields and [Recurring Templates](/help/orchestrator/recurring-templates/) for the list.
@@ -46,19 +60,18 @@ A template is a reusable schedule, not a copy of the job itself. See [Recurring 
 ## Retry a failed job and notify its owner
 
 1. Open the supervised entry and review **Errors Since Last Success** and **Retry Policy**.
+
+   :::tip[Example prompt]
+
+   “Which supervised jobs have failed since they last succeeded?”
+
+   :::
+
 2. Set **Notification Type** and, when required, **Notification Recipient**. Check the recipient carefully: this is where job information is sent.
 3. Open **Activity Log** to see the supervisor's actions, if activity logging is enabled. Open **Job Queue Entry** to inspect the job's own status and error information.
 4. Correct the cause of the failure before you retry. **Reschedule** removes the existing job queue entry so the supervisor can recreate it on its next pass. **Schedule Now** recreates it for an immediate run. Neither action is available while the supervised entry is blocked.
 5. Use **Run once (foreground)** only when you intend to execute the job immediately. It runs a copy once and can change business data.
 
 **Restart Job Queue** on setup restarts the management job; it is different from rescheduling one supervised job. E-mail and Telegram need their own setup: continue with [notifications and credentials](./notifications-and-credentials.md).
-
-## Example prompts
-
-Ask your assistant in your own words. These prompts describe the business result you want; you do not need to name any technical operation. Check the answer before you rely on it.
-
-- “Is the job scheduler running, and how many jobs are under supervision?”
-- “Which supervised jobs have failed since they last succeeded?”
-- “Show me the recurring schedules I can reuse for supervised jobs.”
 
 Next: [build and run playbooks](./playbooks.md), then use the same supervision tools to review their scheduled runs.
