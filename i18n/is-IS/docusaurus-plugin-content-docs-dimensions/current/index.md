@@ -37,7 +37,7 @@ Forritið vinnur á bókuðum færslum, til dæmis fjárhags-, viðskiptamanna-,
 ## Áður en þú byrjar {#before-you-start}
 
 1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.
-2. Settu upp Bifröst víddir á Business Central 28.0 eða nýrri með Bifröst Foundation 28.0.19 eða nýrri. Það er enginn sérstakur rofi.
+2. Settu upp Bifröst víddir á Business Central 28.0 eða nýrri með Bifröst Foundation 28.0.22 eða nýrri. Það er enginn sérstakur rofi.
 3. Biddu kerfisstjórann um heimildirnar sem þú þarft:
    - `BIFROST DIMRead ori` finnur færslur, forskoðar leiðréttingar og les leiðréttingarsöguna og uppsetninguna. Það getur engu breytt.
    - `BIFROST DIMFull ori` bætir við framkvæmd og afturköllun leiðréttinga og breytingum á uppsetningu.

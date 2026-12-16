@@ -37,7 +37,7 @@ The app works on posted ledger entries, such as G/L, customer, vendor, bank acco
 ## Before you start
 
 1. Follow [Set it up](/setup/) to prepare Foundation and connect your assistant or integration.
-2. Install Bifröst Dimensions on Business Central 28.0 or later with Bifröst Foundation 28.0.19 or later. There is no separate switch.
+2. Install Bifröst Dimensions on Business Central 28.0 or later with Bifröst Foundation 28.0.22 or later. There is no separate switch.
 3. Ask your administrator for the permissions you need:
    - `BIFROST DIMRead ori` finds entries, previews corrections and reads the correction history and the setup. It cannot change anything.
    - `BIFROST DIMFull ori` adds running and undoing corrections and changing the setup.

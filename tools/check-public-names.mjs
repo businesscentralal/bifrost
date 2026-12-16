@@ -180,8 +180,8 @@ export function baselineErrors(current, baseline, base = null) {
 }
 export function resolveBaselineBaseRef() {
   if (process.env.PUBLIC_NAMES_BASE_REF) return process.env.PUBLIC_NAMES_BASE_REF;
-  const name = process.env.GITHUB_BASE_REF ?? process.env.GITHUB_REF_NAME ?? 'staging';
-  for (const ref of [`origin/${name}`, name]) {
+  // GitHub sets GITHUB_BASE_REF to an empty string on push events, so empty values must fall through.
+  const name = process.env.GITHUB_BASE_REF || process.env.GITHUB_REF_NAME || 'staging';  for (const ref of [`origin/${name}`, name]) {
     try { execFileSync('git', ['rev-parse', '--verify', `${ref}^{commit}`], {cwd: ROOT, stdio: 'ignore'}); return ref; } catch { /* try next ref */ }
   }
   // A shallow PR merge checkout may have neither remote branch: parent 1 is its base.

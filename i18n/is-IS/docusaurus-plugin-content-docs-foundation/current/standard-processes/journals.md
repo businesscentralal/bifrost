@@ -54,6 +54,10 @@ Sjá [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) o
 
 Villuprófun bókar ekki línurnar. Þegar línuprófanir almennu færslubókarinnar standast er einnig keyrð prófun bókarkeyrslunnar í Business Central. Villulaus niðurstaða lýsir núverandi stöðu. Síðari breytingar geta enn komið í veg fyrir bókun.
 
+### Reikningsnúmer birgja á færslubókarlínum
+
+Samþætting getur sent reikningsnúmer birgjans sem **Utanaðkomandi skjalsnúmer** á hverja almenna færslubókarlínu. Þegar kveikt er á **Utanaðkomandi skjalsnr. skylda** í fjárhagsuppsetningu finnur villuprófun færslubókar línur þar sem númerið vantar og línur þar sem sama númer er notað oftar en einu sinni fyrir sama lánardrottin, og tilkynnir þær sem villur svo hægt sé að leiðrétta þær áður en bókað er. Við bókun flyst númerið á **Lánardrottnafærslu** svo hægt sé að tengja færsluna við reikning birgjans.
+
 ## Forskoða færslurnar {#preview-the-ledger-entries}
 
 1. Biddu um forskoðun bókunar fyrir almenna færslubók, birgðabók eða verkbók.

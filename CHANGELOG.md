@@ -1,9 +1,19 @@
 # Changelog
 
 ## [Unreleased]
+- Docs requirement corrections (Refs #556): Dimensions index states Foundation 28.0.22 in English and Icelandic; Quality Management 29.0.0 release note (English only) states Foundation 28.0.19.0, Quality Management 29.0.0.0 and Business Central 29; Shopify index and listing require Business Central 29 in English and Icelandic. No new object IDs.
 
 - Iceland annual-return guide and help, English and Icelandic (Refs #535): explain the eleven supplied-data returns, contractor G/L reconciliation, recipient edits and source notes with bilingual draft and note screenshots; retire obsolete setup guidance and help URL with a bilingual redirect. Staging only; no new object IDs.
 - Remove technical operation-field examples from public Orchestrator help and Icelandic licensing guidance; preserve live discovery entry points and the generic reply envelope. Describe the held payroll revaluation choice in business terms on staging only. Add a public-name guard for bilingual source and rendered HTML, with regression tests and a shrinking held-app baseline (Refs #370). No new object IDs.
+
+- CI fix (main red at 7b19f42, run 49676176067): `tools/check-public-names.mjs` treats an empty `GITHUB_BASE_REF` (set by GitHub on push events) as unset, so pushes to `main`/`staging` read the public-names baseline from the pushed branch instead of the invalid ref `origin/`; regression test added. No new object IDs.
+
+- Promote the bilingual public-name guard and non-held Orchestrator/licensing wording from staging (Refs #370), including the reviewed Orchestrator API notices from #538. Preserve discovery entry points and the generic reply envelope. Held Iceland, DocEx and Treasury pages stay unchanged. No new object IDs.
+
+- Foundation and documentation guides, English and Icelandic: promote the reviewed inline example prompts from staging (#484): prompts sit beside their steps, duplicate bottom sections are removed and the 72 converted-page baseline entries are retired from the main baseline (Refs #472). Includes the corrected sample budget reference and the trial setup guidance link. No new object IDs.
+- Service Management 28.0.1 live on AppSource (confirmed by Gunnar, 15.12.2026): `data/versions.json` moves Bifrost Service Management to 28.0.1.31, the app registry Foundation minimum to 28.0.22.0 to match the released app.json, and the release notes overview lists 28.0.1 in English and Icelandic. No new object IDs.
+
+- Bifrost Language Models: promote the confirmed bilingual setup guidance for all seven enabled providers and self-hosted Context Tokens from staging (#509): eight catalogue rows, copyable kick-off, three prompts and paired overview values (Refs #242). No new object IDs.
 
 - Restore the reviewed inline customer-statement prompts in English and Icelandic and the Icelandic project-posting prompt lost during staging merges (Refs #472). Prompt wording is unchanged. No new object IDs.
 

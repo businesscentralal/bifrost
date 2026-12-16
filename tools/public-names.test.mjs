@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
-import {mkdtempSync, mkdirSync, rmSync, writeFileSync} from 'node:fs';
+import {spawnSync} from 'node:child_process';import {mkdtempSync, mkdirSync, rmSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {baselineErrors, countHits, findPublicNames, htmlReaderContent, sourceReaderContent} from './check-public-names.mjs';
@@ -133,4 +133,20 @@ test('rendered named and numeric entities cannot hide an identifier', () => {
 test('separate visual blocks and syntax-highlighted lines do not invent dotted names', () => {
   assert.deepEqual(hits(htmlReaderContent('<button>October.</button><button>Agent</button>')), []);
   assert.deepEqual(hits(htmlReaderContent('<pre><code class="language-text"><div class="token-line"><span>Azure Blob.</span><br></div><div class="token-line"><span>Administrator: set it up.</span><br></div></code></pre>')), []);
+});
+
+test('push events with an empty GITHUB_BASE_REF use the pushed branch as the baseline base', () => {
+  const checkerUrl = new URL('./check-public-names.mjs', import.meta.url).href;
+  const resolve = env => {
+    const result = spawnSync(process.execPath, ['--input-type=module', '-e', `import {resolveBaselineBaseRef} from ${JSON.stringify(checkerUrl)}; console.log(JSON.stringify(resolveBaselineBaseRef()));`], {
+      encoding: 'utf8',
+      env: {...process.env, PUBLIC_NAMES_BASE_REF: '', GITHUB_ACTIONS: 'true', GITHUB_EVENT_NAME: '', GITHUB_BASE_REF: '', GITHUB_REF_NAME: '', ...env},
+    });
+    assert.equal(result.status, 0, result.stderr);
+    return JSON.parse(result.stdout);
+  };
+  for (const name of ['main', 'staging']) {
+    assert.ok([`origin/${name}`, name].includes(resolve({GITHUB_EVENT_NAME: 'push', GITHUB_BASE_REF: '', GITHUB_REF_NAME: name})), `push to ${name}`);
+  }
+  assert.ok(['origin/staging', 'staging'].includes(resolve({GITHUB_BASE_REF: '', GITHUB_REF_NAME: ''})), 'empty env falls back to staging');
 });
