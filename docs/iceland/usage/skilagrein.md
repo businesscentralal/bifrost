@@ -13,7 +13,8 @@ funds through a collector. Bifröst Iceland keeps the master data for it in Busi
 
 Open **Bifrost Iceland Setup** and use the actions for **Pension Funds**, **Unions**, **Pension
 Supplements**, **Rehabilitation Funds** and **Skilagrein Collectors**. Each page has **Refresh** to
-bring the current list from the collector service. On **Skilagrein Collectors**, **Set Web Service
+bring the current list from the public lists of the central Skilagrein service (api.skilagrein.is). The
+old XML files are no longer read, and there is no fallback to them. On **Skilagrein Collectors**, **Set Web Service
 Password** stores the password of a collector, **Clear Web Service Password** removes it, and the page
 shows only whether a password is stored.
 
@@ -22,6 +23,27 @@ shows only whether a password is stored.
 ![Skilagrein unions list](/img/guides/en-us/iceland-skilagrein-unions.png)
 
 ![Skilagrein collectors list](/img/guides/en-us/iceland-skilagrein-collectors.png)
+
+The collectors page has three columns for the new version of Skilagrein:
+
+- **Accepts New Version** shows whether the collector has opened for the new version.
+- **Discovery Endpoint** is the address of the collector for the new version. An empty address means
+  the collector still takes returns as XML only.
+- **Expires At** is the date the central service gives for the collector entry, when it gives one.
+
+If the central lists cannot be read or are invalid (for example empty, incomplete or with a duplicate
+number), the lookup stops with a clear message and a next step. Bifröst never shows a short or empty
+list instead. Try **Refresh** again later; if it keeps failing, contact support.
+
+## Entry types of the new version {#entry-types-of-the-new-version}
+
+Ask your assistant to list the entry types of the new version of Skilagrein. For each type you get the
+code, the description and who pays (employee or employer), with the old one-letter code where there is
+one. The types K2, M2 and T2 have no old code. Returns sent as XML keep using the old codes.
+
+:::tip[Example prompt]
+“List the Skilagrein entry types of the new version and show which ones have an old one-letter code.”
+:::
 
 ## Prepare and send a return {#prepare-and-send-a-return}
 
