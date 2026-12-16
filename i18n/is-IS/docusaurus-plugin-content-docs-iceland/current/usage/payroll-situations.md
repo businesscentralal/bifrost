@@ -226,6 +226,8 @@ færslunum sem þú bakfærir og býrð til í skrefi 4.
 | Bakfærsla | −600.000 | −113.953 | −457.847 |
 | Leiðréttur | 630.000 | 124.894 | 475.496 |
 
+![Launaseðilslínur septemberlauna: upprunalega línan 600.000 kr. er merkt bakfærð, bakfærslan er −600.000 kr. og leiðrétta línan er 630.000 kr.](/img/guides/is-is/iceland-payroll-situations-reversed.png)
+
 ## Dagpeningar og ökutækjastyrkur með staðgreiðslu {#per-diem-and-car-allowance}
 
 Dagpeningar og ökutækjastyrkur sem staðgreiðsla er tekin af eru sérstakar launalínur. Gefðu dagpeninga
