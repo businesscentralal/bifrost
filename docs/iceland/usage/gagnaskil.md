@@ -1,7 +1,7 @@
 ---
 title: "Annual returns (gagnaskil)"
 sidebar_position: 12
-description: "Prepare, review and send annual statements to Skatturinn: recipients, field values, import lines, shareholders and dividends, car benefit data and co-op capital."
+description: "Prepare, review and send annual statements to Skatturinn: recipients, field values and notes, supplied data for 11 statement types, and car benefit data."
 ---
 
 # Annual returns (gagnaskil)
@@ -12,31 +12,33 @@ Each one is kept in Business Central as a submission with its recipients and the
 
 ## What can be submitted
 
-The app builds and sends these 13 statement types. Choose the tax year and review the source before
-building a draft; the statement does not calculate missing payroll or invent imported amounts.
+The app prepares and sends these 13 statement types. Two are built from Business Central data; for the
+other 11 the assistant collects the data in Business Central, shows it to you and sends it with the build
+request. Choose the tax year and review the data before you build a draft.
 
-| Statement | Where the builder gets its values |
+| Statement | Where the values come from |
 | --- | --- |
-| Wage statement (launamiði) | The year's payroll detail and its statement-box assignments. Reversed payroll is excluded. Check annual withholding against validated or submitted monthly PAYE returns. |
-| Contractor payments (verktakamiði) | Payments and refunds to vendors marked **Gagnaskil Contractor**, by posting date; reversed entries are excluded. The draft retains its payment sources. |
-| Car benefits (bifreiðahlunnindi) | **Car Benefit Data**: the recipient, vehicle and use during the tax year. Review these inputs before building. |
-| Capital income (fjármagnstekjumiði) | The year's capital income tax return lines, grouped by recipient kennitala. Correct invalid source lines before rebuilding. |
-| Share capital and dividends (hlutafjármiði) | **Shareholder Register** for year-end holdings and the linked vendor's G/L entries on the dividend and withholding accounts in **Dividend Setup**. |
-| Capital contributions (stofnfjármiði) | **Co-op Capital Entries** for the tax year and the matching statement type. |
-| Co-operative fund (stofnsjóðsmiði) | **Co-op Capital Entries** for the tax year and this statement type; keep these separate from capital contributions. |
-| Public benefit associations (almannaheillafélög) | Customer ledger entries for the **Donor customer posting group (public-benefit entities)** selected in Iceland Setup (hidden by default; personalize the page to show it; leave it empty if the company is not on the almannaheillaskrá). Customers need a kennitala. |
-| Pension funds (lífeyrissjóðir) | **Gagnaskil Import Lines** for this type and year. Pension contribution rows also need the fund kennitala and number. |
-| Municipalities (sveitarfélög) | Import lines for this type and year. |
-| Insurance companies (tryggingafélög) | Import lines for this type and year. |
-| Social insurance (TR-miði) | Import lines for this type and year. |
-| Unemployment benefits (atvinnuleysisbætur) | Import lines for this type and year. |
+| Wage statement (launamiði) | Built from the year's payroll detail and its statement-box assignments. Reversed payroll is excluded. Check annual withholding against validated or submitted monthly PAYE returns. |
+| Car benefits (bifreiðahlunnindi) | Built from **Car Benefit Data**: the recipient, vehicle and use during the tax year. Review these inputs before building. |
+| Contractor payments (verktakamiði) | Supplied: one amount per contractor. A common source is the sum of **Amount** + **VAT Amount** of the contractor's G/L entries on the contractor-cost account for the year. |
+| Capital income (fjármagnstekjumiði) | Supplied: interest, withholding and balances per recipient. |
+| Share capital and dividends (hlutafjármiði) | Supplied: share capital, bonus shares, dividends and withholding per shareholder. |
+| Capital contributions (stofnfjármiði) | Supplied: capital contributions, revaluation, dividends and withholding per member. |
+| Co-operative fund (stofnsjóðsmiði) | Supplied: fund amounts, interest and withholding per member. |
+| Public benefit associations (almannaheillafélög) | Supplied: one gift amount per donor. |
+| Pension funds (lífeyrissjóðir) | Supplied: pension payments and withholding per recipient. |
+| Municipalities (sveitarfélög) | Supplied: assistance, grants and housing benefits per recipient. |
+| Insurance companies (tryggingafélög) | Supplied: taxable and non-taxable payments and withholding per recipient. |
+| Social insurance (TR-miði) | Supplied: taxable and tax-free payments and withholding per recipient. |
+| Unemployment benefits (atvinnuleysisbætur) | Supplied: benefits and pension-fund contributions per recipient. |
 
-For the five imported types, enter worksheet lines or use **Import CSV**. Each row identifies the
-recipient kennitala, name, statement field and amount; fund details and a description follow when
-needed. Amounts must be whole krónur. The builder groups lines by recipient and statement field, with
-separate repeated pension-fund groups. An unknown amount field, missing fund details or no matching
-lines stops the build; fix the import lines first. An already populated ordinary import draft cannot
-be built again: start a fresh draft, or use the correction flow after sending.
+For the 11 supplied types, each recipient has a kennitala, a name and the values of the statement fields,
+each with an optional note that says where the amount came from. Amounts must be whole krónur. There is one
+recipient per kennitala; a foreign party without a kennitala uses the placeholder kennitala and its own
+line. The assistant can add, change or remove recipients and statement-level values on a draft, or replace
+the whole list. One invalid recipient stops the whole request and nothing is written. Totals that can be
+calculated, such as the number of recipients and summed amounts, are always calculated. Ask for the field
+list of a type to see what each field means before you collect the data.
 
 ## Prepare a submission
 
@@ -59,40 +61,29 @@ employee, vendor, customer, contact, shareholder or an imported line.
 
 ![Recipients on the draft return](/img/guides/en-us/iceland-gagnaskil-recipients.png)
 
-**Field values** hold the value of each field of the statement for each recipient. **Show source** opens
-the Business Central record the value came from. For statements that come from another system, use
-**Import CSV** on the import lines and review the lines before you build the submission.
+**Field values** hold the value of each field of the statement for each recipient, with the note that
+says where a supplied amount came from. **Show source** opens the Business Central record the value came
+from when there is one. The pages are read-only; changes go through the assistant.
 
 :::tip[Example prompt]
 “On that draft, which amount is the pension payment, and is it a whole number of krónur?”
 :::
 
 :::tip[Example prompt]
-“Prepare a draft pension-fund return for 2025 from the import lines. Do not send it.”
+“Prepare a draft contractor statement for 2026 from the G/L entries on account 4110, show me the recipients and amounts, and do not send it.”
 :::
 
 ![Field values on the draft return](/img/guides/en-us/iceland-gagnaskil-field-values.png)
 
-## Shareholders, dividends, car data and co-op capital
-
-- **Shareholder Register** and **Dividend Setup** hold the shareholders, their share capital and bonus
-  shares, and the G/L accounts used for dividends and their withholding.
-
-![The shareholder register](/img/guides/en-us/iceland-gagnaskil-shareholders.png)
-
-![Dividend setup](/img/guides/en-us/iceland-gagnaskil-dividend-setup.png)
+## Car data
 
 - **Car Benefit Data** holds the cars and their use for the car benefit statement.
 
 ![Car benefit data](/img/guides/en-us/iceland-gagnaskil-car-data.png)
-- Co-op capital entries feed the co-op capital statement.
 
-For each shareholder and year, enter a ten-digit **Kennitala**, name, year-end nominal share value,
-bonus shares and any dividend taxed as wages. **Share Count** is for information and is not sent.
-Link **Vendor No.** to the vendor used for dividend postings. In **Dividend Setup**, select posting
-accounts: the dividend account's debit balance and the withholding account's credit balance for that
-vendor and year become the statement amounts. These are read from the ledger; entering holdings does
-not create dividend postings. See [Gagnaskil field help](/help/iceland/iceland-gagnaskil/).
+The share capital, co-op capital, contractor, donation and imported statements no longer have their own
+pages in Business Central. Their data is supplied with the build request; see
+[Gagnaskil supplied data](/help/iceland/iceland-gagnaskil/).
 
 ## Understand a field or a refusal
 
@@ -106,7 +97,7 @@ filled with an unrelated amount.
 ## Review and send
 
 Review recipients and field values before validation. Local validation moves a draft to **Validated**;
-a validated draft can return to **Draft** for changes. The assistant's validation also checks with
+a validated draft returns to **Draft** when it is changed. The assistant's validation also checks with
 Skatturinn without sending or changing the stored status. Use the Skatturinn **Test** environment for
 a planned service test; local checks use **Mock** and do not contact a service.
 
@@ -116,6 +107,6 @@ sent; it is followed by **Accepted** or **Refused**, whose error text explains t
 recorded status before retrying an uncertain send.
 
 A correction is a new **Draft** referring to a **Submitted**, **Accepted** or **Refused** original.
-It can copy the submission or correct one recipient. Review and rebuild the correction as appropriate
-for its source, then validate and send it. The original stays unchanged; creating the correction does
+It can copy the submission or correct one recipient. Edit the correction the same way as a draft, then
+validate and send it. The original stays unchanged; creating the correction does
 not by itself change the original's status to **Corrected**.

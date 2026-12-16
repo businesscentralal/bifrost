@@ -95,6 +95,10 @@ with the agency as the bank.
 - [Bank Claim Payments](/help/iceland-treasury/bank-claim-payments/): every payment the banks and agencies reported.
 - The [Customer Ledger Entry Details FactBox](/help/iceland-treasury/customer-ledger-factbox/).
 
+![Bank Claims](/img/guides/en-us/iceland-treasury-payments-and-claims-claims.png)
+
+![Customer Ledger Entries with the claim in the details FactBox](/img/guides/en-us/iceland-treasury-payments-and-claims-ledger.png)
+
 ## Posting
 
 The tracking pages have fields for posting in Business Central: document number, posting date,
