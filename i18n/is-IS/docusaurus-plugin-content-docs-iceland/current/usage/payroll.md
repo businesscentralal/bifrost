@@ -377,6 +377,8 @@ Staðgreiðslu- og innheimtutímabil verða að vera opin. Bókaðan launaseðil
 
 2. Yfirfarðu línur launaseðilsins. Þær eru bókaðar og bókhaldið er óbreytt.
 
+   ![Bókaðar launaseðilslínur, afmarkaðar við bókuð og óbakfærð laun](/img/iceland/payroll-guide/is-is/posted-payslip-lines.png)
+
 ## Útbúa færslubók úr launaseðlunum {#make-the-journal}
 
 Þegar launaseðlarnir eru bókaðir les aðstoðarmaðurinn þá og útbýr eina jafnaða færslubók. Þú yfirferð hana og bókar hana með venjulegri bókun færslubókar í Business Central. Laun bóka ekki færslubókina og geyma hana ekki.
@@ -406,6 +408,10 @@ Fyrir staðgreiðslu, tryggingagjald, lífeyri, stéttarfélög og aðrar fjárh
    :::
 
    ![Óbókuð færslubók, jöfnuð, áður en hún er bókuð](/img/iceland/payroll-guide/is-is/unposted-journal.png)
+
+   Sýnidæmið notar skuldareikninga í fjárhag fyrir frádrátt og launatengd gjöld og starfsmannareikning
+   fyrir útborguð laun. **Staða alls** í færslubókinni er núll. Reikningar og bunki eru aðrir en í
+   dæminu um fyrirmæli; veldu eigin yfirfarna reikninga og viðtakendur.
 
 3. Biddu aðstoðarmanninn að bóka yfirfarna færslubók. Þetta er venjuleg bókun færslubókar. Hún breytir ekki launaseðlinum.
 

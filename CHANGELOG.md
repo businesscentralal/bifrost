@@ -1,7 +1,7 @@
 # Changelog
 
 ## [Unreleased]
-- Iceland payroll guide, English and Icelandic (Refs #543): posting a payslip locks payroll data and writes nothing to the accounts; the assistant makes the journal afterwards, including a draft-line check and a posted-ledger check; payslip reversal and journal reversal are separate, including an unposted draft. The situations page waits for #537. Staging only; no new object IDs.
+- Iceland payroll guide, English and Icelandic (Refs #543): posting a payslip locks payroll data and writes nothing to the accounts; the assistant makes the journal afterwards, including a draft-line check and a posted-ledger check; payslip reversal and journal reversal are separate, including an unposted draft. Includes posted payslip lines and balanced draft-journal screenshots in both languages. The situations page waits for #537. Staging only; no new object IDs.
 
 - Docs requirement corrections (Refs #556): Dimensions index states Foundation 28.0.22 in English and Icelandic; Quality Management 29.0.0 release note (English only) states Foundation 28.0.19.0, Quality Management 29.0.0.0 and Business Central 29; Shopify index and listing require Business Central 29 in English and Icelandic. No new object IDs.
 

@@ -376,6 +376,8 @@ The withholding and collector periods must be open. A posted payslip can no long
 
 2. Review the payslip lines. They are posted, and the accounts are unchanged.
 
+   ![Posted payslip lines, filtered to posted and unreversed payroll](/img/iceland/payroll-guide/en-us/posted-payslip-lines.png)
+
 ## Make the journal from the payslips {#make-the-journal}
 
 After the payslips are posted, the assistant reads them and makes one balanced general journal. You check it, then post it with Business Central's ordinary journal posting. Payroll does not post the journal and does not remember it.
@@ -405,6 +407,10 @@ Before any line is added, the assistant reviews two places. It looks for the pay
    :::
 
    ![Unposted journal, balanced, before it is posted](/img/iceland/payroll-guide/en-us/unposted-journal.png)
+
+   The demonstration journal uses G/L liability accounts for the deductions and employer charges,
+   and an employee account for net pay. Its **Total Balance** is zero. The accounts and batch differ
+   from the example prompt; choose your own reviewed accounts and receivers.
 
 3. Tell your assistant to post the reviewed journal. This is ordinary journal posting. It does not change the payslip.
 
