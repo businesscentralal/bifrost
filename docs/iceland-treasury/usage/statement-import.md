@@ -22,8 +22,8 @@ adds what it needs on top of the standard Business Central import.
 1. Open **Bank Acc. Reconciliations** and choose the bank account.
 2. Choose **Import Bank Statement**. Business Central fetches the statement from the bank with the account's
    import format.
-3. Read the summary that opens after the import. For the savings banks (*Sparisjóðir*) the **Statement
-   Import Summary** page shows:
+3. After the import, choose **Show summary** in the notification to open the summary. For the savings banks
+   (*Sparisjóðir*) the **Statement Import Summary** page shows:
    - **Result**: the bank account, the statement number and how many reconciliation lines were created.
    - **Warning**: for example when the starting balance calculated from the first line does not match.
    - **Balances**: the calculated starting and ending balance, the balance the bank reported, the available
@@ -37,7 +37,7 @@ adds what it needs on top of the standard Business Central import.
 
 ![Statement Import Summary](/img/guides/en-us/iceland-treasury-statement-import-summary.png)
 
-*The image shows the layout of the summary only. The figures appear after a real bank import, so the fields are empty here.*
+*Example: statement SUMMARY276 created three reconciliation lines for bank account LBIUI01. The Result section identifies the account and statement and shows how many lines were imported.*
 
 ![Bank Acc. Reconciliation](/img/guides/en-us/iceland-treasury-statement-import-reconciliation.png)
 
