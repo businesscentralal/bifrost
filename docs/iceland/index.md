@@ -77,7 +77,7 @@ Step-by-step usage guides:
 - [Set up Bifröst Iceland](/iceland/usage/iceland-setup/)
 - [Annual returns (gagnaskil)](/iceland/usage/gagnaskil/)
 - [Pension and union returns (skilagrein)](/iceland/usage/skilagrein/)
-- [Tax claims, contractors and the national registry](/iceland/usage/tax-claims-and-registry/)
+- [Tax claims and the national registry](/iceland/usage/tax-claims-and-registry/)
 - [Payroll cost for a month](/iceland/usage/payroll-cost/)
 
 - [Calculate, post and reverse payroll](/iceland/usage/payroll/)

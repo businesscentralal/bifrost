@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Iceland annual-return guide and help, English and Icelandic (Refs #535): explain the eleven supplied-data returns, contractor G/L reconciliation, recipient edits and source notes with bilingual draft and note screenshots; retire obsolete setup guidance and help URL with a bilingual redirect. Staging only; no new object IDs.
 - CI fix (main red at 7b19f42, run 49676176067): `tools/check-public-names.mjs` treats an empty `GITHUB_BASE_REF` (set by GitHub on push events) as unset, so pushes to `main`/`staging` read the public-names baseline from the pushed branch instead of the invalid ref `origin/`; regression test added. No new object IDs.
 
 - Promote the bilingual public-name guard and non-held Orchestrator/licensing wording from staging (Refs #370), including the reviewed Orchestrator API notices from #538. Preserve discovery entry points and the generic reply envelope. Held Iceland, DocEx and Treasury pages stay unchanged. No new object IDs.
@@ -10,10 +11,12 @@
 - Service Management 28.0.1 live on AppSource (confirmed by Gunnar, 15.12.2026): `data/versions.json` moves Bifrost Service Management to 28.0.1.31, the app registry Foundation minimum to 28.0.22.0 to match the released app.json, and the release notes overview lists 28.0.1 in English and Icelandic. No new object IDs.
 
 - Bifrost Language Models: promote the confirmed bilingual setup guidance for all seven enabled providers and self-hosted Context Tokens from staging (#509): eight catalogue rows, copyable kick-off, three prompts and paired overview values (Refs #242). No new object IDs.
+
 - Restore the reviewed inline customer-statement prompts in English and Icelandic and the Icelandic project-posting prompt lost during staging merges (Refs #472). Prompt wording is unchanged. No new object IDs.
 
 - Iceland setup help and usage guide, English and Icelandic (iceland#457 AC6, release tracker iceland#404): read-only **Payroll Enabled** / **Laun virk** on Bifrost Iceland Setup, the **Set up payroll** / **Setja upp laun** shortcut to the Payroll step, the separate **Iceland Setup Wizard** and **Bifrost Setup Wizard** actions, CALC-only changes, cancel and turn-off behaviour, and protection versus calculation, with 1033 and 1039 captures from Iceland PR #461 (d5042de). Staging only; no new object IDs.
 - Iceland Treasury, Landsbankinn page, English and Icelandic: how to create a system access in the online bank, give it permissions, and store its API key in Business Central, with screenshots supplied by Gunnar (company and user names masked). Staging only. No new object IDs.
+- Bifröst page help, English and Icelandic (Refs OrigoSoftwareSolutions/bc-origo-bifrost-core#1878): describe the regrouped action bar (Dashboards, the Bifrost Messages split button, Setup, Tools, Licence, Apps, Connectors). Staging only; no new object IDs.
 - Iceland Gagnaskil usage and help pages, English and Icelandic (Refs OrigoSoftwareSolutions/bc-origo-bifrost-iceland#453): the 11 non-payroll statement types take their data from the build request (recipients, values, notes; add, change, delete, replace all); Shareholder Register, Dividend Setup, import lines, co-op capital and contractor source pages are gone; Verktakamiði G/L recipe (Amount + VAT Amount). Staging only; no new object IDs.
 - Service Management 28.0.1 live on AppSource (confirmed by Gunnar, 15.12.2026): `data/versions.json` moves Bifrost Service Management to 28.0.1.31, the app registry Foundation minimum to 28.0.22.0 to match the released app.json, and the release notes overview lists 28.0.1 in English and Icelandic. No new object IDs.
 - Iceland payroll guide, English and Icelandic (Closes #536): selected-employee confidential-read recipe, code-to-input mapping, Foundation 28.0.24 supplied-value fallback, VIEW versus CALC calculation rights and CALC-only forced changes. Existing read-protection limits retained. Staging only; no new object IDs.
