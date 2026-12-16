@@ -1,6 +1,6 @@
 ---
 title: "Accrue vacation hours and liability"
-sidebar_position: 3.5
+sidebar_position: 8
 description: "Choose the employee's vacation entitlement, accrue hours, value the liability and handle leave taken, year-end transfers and termination."
 ---
 

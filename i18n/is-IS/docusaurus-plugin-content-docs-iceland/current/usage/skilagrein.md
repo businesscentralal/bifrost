@@ -1,6 +1,6 @@
 ---
 title: "Skilagrein: lífeyrir, séreign og stéttarfélög"
-sidebar_position: 3
+sidebar_position: 10
 description: "Yfirfarðu skil lífeyris, séreignar og félagsgjalda úr reiknuðum launum."
 ---
 
@@ -51,6 +51,10 @@ skilagrein. Niðurstaðan sýnir innheimtuaðila og greinir á milli óvirkrar v
 vantar á lista þjónustunnar. Sjóður sem þegar hefur fengið skil með öðrum hætti er áfram sýnilegur,
 en er ekki lengur merktur með ólokin skil. Athugunin sendir enga skilagrein.
 
+:::tip[Dæmi um fyrirmæli]
+„Hvaða stéttarfélög og sjóðir sem eru notuð í september 2026 geta ekki tekið við rafrænni skilagrein?“
+:::
+
 ## Flytja út skýrslu fyrir sjóð án rafrænna skila {#export-an-uncovered-funds-report}
 
 Segðu aðstoðarmanninum ár, mánuð, innheimtuaðila og stéttarfélag eða sjóð og biddu um **CSV** eða
@@ -58,6 +62,10 @@ Segðu aðstoðarmanninum ár, mánuð, innheimtuaðila og stéttarfélag eða s
 framlagsfærslur og sýnir starfsmannanúmer og nöfn, starfshlutföll, iðgjaldastofna, hluta starfsmanns
 og launagreiðanda, launakóða og samtölur. Fyrirtæki, sjóður og tímabil koma einnig fram.
 Kennitölur eru huldar nema notandinn hafi heimild til launabókunar.
+
+:::tip[Dæmi um fyrirmæli]
+„Búðu til skilagrein september 2026 fyrir stéttarfélag 9201 hjá innheimtuaðila 9100 sem PDF og CSV. Ekki senda hana.“
+:::
 
 Yfirfarðu skýrsluna og afhentu hana eftir þeirri leið sem samið hefur verið um við sjóðinn.
 Útflutningur býr til skrá; hann sendir hana ekki og greiðir engum. Rafræn sending til óvirks
@@ -69,6 +77,10 @@ Eftir afhendingu utan þjónustu innheimtuaðila skaltu biðja aðstoðarmanninn
 sjóðs sem skilað með öðrum hætti. Staðfestu valinn sjóð og mánuð. Útflutningur einn setur ekki þessa
 stöðu og skil eins sjóðs merkja ekki aðra sjóði sama innheimtuaðila sem skilaða.
 
+:::tip[Dæmi um fyrirmæli]
+„Merktu september 2026skil stéttarfélags 9201 hjá innheimtuaðila 9100 sem skilað með öðrum hætti. Ég hef afhent skýrsluna utan þjónustu innheimtuaðila.“
+:::
+
 Þessi staða læsir útreikningi, bókun og bakfærslu fyrir mánuð innheimtuaðilans. Hún uppfyllir einnig
 skilaskoðun þessa sjóðs í [árslokaafstemmingu](/iceland/usage/payroll-year-end/#check-the-payroll-year).
 
@@ -77,6 +89,10 @@ skilaskoðun þessa sjóðs í [árslokaafstemmingu](/iceland/usage/payroll-year
 Biddu aðstoðarmanninn að opna aftur mánuð valins sjóðs sem var skilað með öðrum hætti áður en laun
 eru leiðrétt. Aðrir sjóðir halda eigin stöðu; annar lokaður sjóður getur enn hindrað leiðréttinguna.
 Enduropnun í kerfinu afturkallar ekki skýrslu sem þegar var afhent. Semdu um leiðrétt skil við sjóðinn.
+
+:::tip[Dæmi um fyrirmæli]
+„Opnaðu aftur september 2026mánuð stéttarfélags 9201 hjá innheimtuaðila 9100 sem var skilað með öðrum hætti svo við getum leiðrétt laun.“
+:::
 
 ## Greiða iðgjöld {#pay-the-contributions}
 
@@ -87,13 +103,6 @@ en þá myndast ekki opin skuld við lánardrottin. Útflutningur og skráning a
 
 Skoðunarheimild launa veitir aðgang að athugun rafrænna skila og útflutningi. Skilaheimild launa
 veitir aðgang að skráningu skila með öðrum hætti og enduropnun. Sjá [Launaheimildir](/iceland/usage/payroll-access/).
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-- **Athuga rafræn skil:** „Hvaða stéttarfélög og sjóðir sem eru notuð í september geta ekki tekið við rafrænni skilagrein?“
-- **Flytja út skýrslu fyrir sjóð án rafrænna skila:** „Búðu til skilagrein september fyrir stéttarfélag 9201 hjá innheimtuaðila 1006 sem PDF og CSV. Ekki senda hana.“
-- **Skrá skil með öðrum hætti:** „Merktu septemberskil stéttarfélags 9201 hjá innheimtuaðila 1006 sem skilað með öðrum hætti. Ég hef afhent skýrsluna utan þjónustu innheimtuaðila.“
-- **Opna aftur mánuð sem var skilað með öðrum hætti:** „Opnaðu aftur septembermánuð stéttarfélags 9201 hjá innheimtuaðila 1006 sem var skilað með öðrum hætti svo við getum leiðrétt laun.“
 
 ## Staðgreiðslufærslur starfsmanna {#paye-employee-entries}
 
@@ -108,4 +117,4 @@ Sjá [Launaseðlar](/iceland/usage/payslips/) um PDF og prentun.
 
 Næst skaltu fylgja [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/) til að yfirfara skattaskilin.
 
-Sjá [Dæmi um launaseðla](/iceland/usage/sample-payslips/) fyrir þrjú dæmi og fyrirmæli í réttri röð.
+Sjá [Launaseðlar](/iceland/usage/payslips/) fyrir þrjú dæmi og fyrirmæli í réttri röð.

@@ -1,6 +1,6 @@
 ---
 title: "Payroll cost for a month"
-sidebar_position: 5
+sidebar_position: 7
 description: "See what a payroll month cost, check that it ties out to the staðgreiðsla return, and see where withholdings went."
 ---
 
@@ -20,6 +20,8 @@ The report has two views, and grand totals on both:
 The figures come only from the payroll rows already stored for the month. The report does not recalculate them. A reversed payslip and its reversal both stay in, so they net to zero. A payslip that is calculated but not yet posted is shown and marked. You can leave unposted payslips out of the views. They stay in the reconciliation either way.
 
 You can limit the views to some employees. The reconciliation always covers the whole month.
+
+![Payroll cost for an unposted demonstration payslip](/img/iceland/payroll-guide/en-us/cost.png)
 
 ## Does the month tie out?
 

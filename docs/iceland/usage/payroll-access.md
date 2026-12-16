@@ -1,6 +1,6 @@
 ---
 title: "Payroll access"
-sidebar_position: 6
+sidebar_position: 2
 description: "Choose who may view payroll, calculate, post, reverse and file returns."
 ---
 

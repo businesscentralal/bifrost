@@ -126,6 +126,8 @@ leiðsögninni og breyta tölunum.
 2. Bættu við línu fyrir hvern kóða sem þú notar og skráðu gildið í **Lýsing**. Gildi sem er lengra en
    ein lína heldur áfram í næstu línu með sama kóða; línurnar eru lesnar í röð og skeyttar saman.
 
+![Trúnaðarupplýsingar með tilbúnum launum og starfshlutfalli](/img/iceland/payroll-guide/is-is/confidential-information.png)
+
 ### Nota upplýsingarnar í útreikningi {#use-employee-values}
 
 1. Biddu aðstoðarmanninn um að lesa **Trúnaðarupplýsingar** fyrir valið **Nr. starfsmanns** áður en

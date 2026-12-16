@@ -1,6 +1,6 @@
 ---
 title: "Kröfur og þjóðskrá"
-sidebar_position: 4
+sidebar_position: 13
 description: "Yfirfarðu kröfur þinggjalda og útsvars, notaðu einingar þjóðskrár og ástæður útfalls."
 ---
 

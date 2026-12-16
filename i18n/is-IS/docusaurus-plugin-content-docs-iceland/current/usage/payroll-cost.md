@@ -1,6 +1,6 @@
 ---
 title: "Launakostnaður mánaðar"
-sidebar_position: 5
+sidebar_position: 7
 description: "Sjáðu hvað launamánuður kostaði, hvort hann stemmir við staðgreiðsluskil og hvert staðgreiðslan fór."
 ---
 
@@ -20,6 +20,8 @@ Skýrslan hefur tvö yfirlit og heildarsamtölur á báðum:
 Tölurnar koma eingöngu úr launalínum sem þegar eru vistaðar fyrir mánuðinn. Skýrslan reiknar þær ekki upp á nýtt. Bakfærður launaseðill og bakfærslan hans haldast bæði inni svo þeir netta í núll. Launaseðill sem er reiknaður en ekki enn bókaður er sýndur og merktur. Þú getur látið óbókaða seðla falla úr yfirlitunum. Þeir haldast í afstemmingunni hvort heldur.
 
 Þú getur afmarkað yfirlitin við suma starfsmenn. Afstemmingin nær alltaf yfir allan mánuðinn.
+
+![Launakostnaður óbókaðs sýnilaunaseðils](/img/iceland/payroll-guide/is-is/cost.png)
 
 ## Stemmir mánuðurinn?
 

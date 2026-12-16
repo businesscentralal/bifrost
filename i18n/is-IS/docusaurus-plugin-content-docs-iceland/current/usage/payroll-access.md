@@ -1,6 +1,6 @@
 ---
 title: "Launaheimildir"
-sidebar_position: 6
+sidebar_position: 2
 description: "Veldu hverjir mega skoða laun, reikna, bóka, bakfæra og skila."
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Tax claims and the national registry"
-sidebar_position: 4
+sidebar_position: 13
 description: "Review assessed-tax and municipal-tax claims, use the national registry entries and fade reasons."
 ---
 

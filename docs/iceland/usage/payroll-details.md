@@ -1,5 +1,6 @@
 ---
 title: "What to tell your payroll assistant"
+sidebar_position: 3
 description: "Gather the details the assistant needs for each calculation, keep recurring values, and resolve common refusals."
 ---
 

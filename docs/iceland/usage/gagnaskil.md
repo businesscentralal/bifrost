@@ -1,6 +1,6 @@
 ---
 title: "Annual returns (gagnaskil)"
-sidebar_position: 2
+sidebar_position: 12
 description: "Prepare annual returns with the assistant: collect and review recipients, save supplied values and source notes, and correct a draft."
 ---
 

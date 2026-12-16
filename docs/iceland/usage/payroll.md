@@ -129,6 +129,8 @@ figures.
 2. Add a line for each code you use and enter the value in **Description**. A value longer than one line
    continues on the next line with the same code; the lines are read in order and joined.
 
+![Confidential Information with fictitious salary and employment-percentage values](/img/iceland/payroll-guide/en-us/confidential-information.png)
+
 ### Use the details in a calculation {#use-employee-values}
 
 1. Ask your assistant to read **Confidential Information** for the selected **Employee No.** before

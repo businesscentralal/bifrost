@@ -1,6 +1,6 @@
 ---
 title: "Gagnaskil"
-sidebar_position: 2
+sidebar_position: 12
 description: "Undirbúðu gagnaskil með aðstoðarmanninum: safnaðu og yfirfarðu móttakendur, vistaðu gildi og athugasemdir um uppruna og leiðréttu drög."
 ---
 
