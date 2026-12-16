@@ -54,6 +54,10 @@ See [Permission sets and gates](/documentation/end-customers/permissions/) and [
 
 Check does not post the lines. The general journal check includes a native batch validation after the line checks succeed. A successful check describes the current state; subsequent changes can still prevent posting.
 
+### Supplier invoice numbers on general journal lines
+
+An integration can send the supplier's invoice number as **External Document No.** on each general journal line. When **Ext. Doc. No. Mandatory** is on in the general ledger setup, the journal check finds lines where the number is missing and lines where the same number is used more than once for the same vendor, and reports them as errors so that you can correct them before posting. When the batch is posted, the number is carried to the **Vendor Ledger Entry**, so that you can match the entry to the supplier's invoice.
+
 ## Preview the ledger entries
 
 1. Ask for a posting preview of the general, item or project journal batch.
