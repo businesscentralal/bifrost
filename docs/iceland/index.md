@@ -34,7 +34,7 @@ Follow the payroll month in this order. The role describes the person's work; an
 | File monthly returns | [Payroll withholding return](/iceland/payroll-withholding-return/) and [pension and union returns](/iceland/usage/skilagrein/) | Payroll officer or bookkeeper with filing access |
 | Close the payroll year | [Check the year and export Launaframtal](/iceland/usage/payroll-year-end/) | Payroll officer and bookkeeper |
 | Send annual returns | [Build annual wage statements](/iceland/usage/payroll-year-end/#build-annual-wage-statements), then [annual returns](/iceland/usage/gagnaskil/) | Payroll officer or bookkeeper with filing access |
-| Look up a person or company | [Tax claims, contractors and the national registry](/iceland/usage/tax-claims-and-registry/) | Bookkeeper with access to the relevant service |
+| Look up a person or company | [Tax claims and the national registry](/iceland/usage/tax-claims-and-registry/) | Bookkeeper with access to the relevant service |
 
 ## What you can do
 
@@ -84,22 +84,6 @@ contact your Business Central partner.
 Some services need an agreement of their own: a license for Umsjá, web service passwords from
 Skatturinn, a password for each Skilagrein collector and an account with Síminn for SMS. The
 exchange rates from Seðlabanki Íslands, the island.is lookups and the reference data need none.
-
-## Usage guide
-
-Step-by-step usage guides:
-
-- [Set up Bifröst Iceland](/iceland/usage/iceland-setup/)
-- [Annual returns (gagnaskil)](/iceland/usage/gagnaskil/)
-- [Pension and union returns (skilagrein)](/iceland/usage/skilagrein/)
-- [Tax claims and the national registry](/iceland/usage/tax-claims-and-registry/)
-- [Payroll cost for a month](/iceland/usage/payroll-cost/)
-
-- [Calculate, post and reverse payroll](/iceland/usage/payroll/)
-- [Accrue vacation hours and liability](/iceland/usage/vacation-accrual/)
-- [Payroll access](/iceland/usage/payroll-access/)
-- [Year-end payroll: Launamiði and Launaframtal](/iceland/usage/payroll-year-end/)
-- [Payslips](/iceland/usage/payslips/)
 
 ## Set it up
 

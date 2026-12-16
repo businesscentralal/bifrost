@@ -1,7 +1,7 @@
 ---
 title: "Annual returns (gagnaskil)"
 sidebar_position: 12
-description: "Prepare, review and send annual statements to Skatturinn: recipients, field values and notes, supplied data for 11 statement types, and car benefit data."
+description: "Prepare annual returns with the assistant: collect and review recipients, save supplied values and source notes, and correct a draft."
 ---
 
 # Annual returns (gagnaskil)

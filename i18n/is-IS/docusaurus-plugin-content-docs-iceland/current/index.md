@@ -34,7 +34,7 @@ Fylgdu launamánuðinum í þessari röð. Hlutverkið lýsir starfi viðkomandi
 | Skila fyrir mánuðinn | [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/) og [skil lífeyris og félagsgjalda](/iceland/usage/skilagrein/) | Launafulltrúi eða bókari með skilaheimild |
 | Ganga frá launaárinu | [Athuga árið og flytja út Launaframtal](/iceland/usage/payroll-year-end/) | Launafulltrúi og bókari |
 | Senda árleg skil | [Byggja launamiða](/iceland/usage/payroll-year-end/#build-annual-wage-statements), síðan [gagnaskil](/iceland/usage/gagnaskil/) | Launafulltrúi eða bókari með skilaheimild |
-| Fletta upp einstaklingi eða fyrirtæki | [Kröfur, verktakar og þjóðskrá](/iceland/usage/tax-claims-and-registry/) | Bókari með aðgang að viðkomandi þjónustu |
+| Fletta upp einstaklingi eða fyrirtæki | [Kröfur og þjóðskrá](/iceland/usage/tax-claims-and-registry/) | Bókari með aðgang að viðkomandi þjónustu |
 
 ## Hvað þú getur gert {#what-you-can-do}
 
@@ -80,22 +80,6 @@ nýrra. Hafðu samband við Business Central samstarfsaðilann þinn varðandi v
 Sumar þjónustur krefjast eigin samnings: leyfis fyrir Umsjá, lykilorða vefþjónusta frá Skattinum,
 lykilorðs fyrir hvern innheimtuaðila hjá Skilagrein og reiknings hjá Símanum fyrir SMS. Gengi frá
 Seðlabanka Íslands, uppflettingar á island.is og viðmiðunargögnin krefjast einskis slíks.
-
-## Notkunarleiðbeiningar {#usage-guide}
-
-Leiðbeiningar skref fyrir skref með skjámyndum:
-
-- [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/)
-- [Gagnaskil](/iceland/usage/gagnaskil/)
-- [Skilagrein: lífeyrir, séreign og stéttarfélög](/iceland/usage/skilagrein/)
-- [Kröfur og þjóðskrá](/iceland/usage/tax-claims-and-registry/)
-- [Launakostnaður mánaðar](/iceland/usage/payroll-cost/)
-
-- [Reikna, bóka og bakfæra laun](/iceland/usage/payroll/)
-- [Reikna orlofstíma og orlofsskuldbindingu](/iceland/usage/vacation-accrual/)
-- [Launaheimildir](/iceland/usage/payroll-access/)
-- [Árslok launa: Launamiði og Launaframtal](/iceland/usage/payroll-year-end/)
-- [Launaseðlar](/iceland/usage/payslips/)
 
 ## Uppsetning {#set-it-up}
 
