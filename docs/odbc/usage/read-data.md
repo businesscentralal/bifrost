@@ -51,6 +51,17 @@ Large results may be returned as a temporary file reference. Have the assistant 
 
 Assistants can inspect source setup, test a connection, read metadata and run read-only queries. Changing the source's **Read only** setting does not give an assistant write access.
 
+## When a result contains too much text
+
+You may see: “The query result has too much text to check for stored secrets within the time limit.” Bifröst refuses the whole result when the safety check cannot finish in time. Nothing from that result is returned or stored. Images and other binary values of normal size are not affected.
+
+Make the request smaller, then try again:
+
+- Request fewer rows.
+- Choose fewer columns.
+- Leave out columns containing long text.
+- Split the query into smaller parts by a key or date.
+
 ## Troubleshooting
 
 | What you see | What to check |

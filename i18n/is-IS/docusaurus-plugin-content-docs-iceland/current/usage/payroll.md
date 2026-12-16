@@ -126,19 +126,43 @@ leiðsögninni og breyta tölunum.
 2. Bættu við línu fyrir hvern kóða sem þú notar og skráðu gildið í **Lýsing**. Gildi sem er lengra en
    ein lína heldur áfram í næstu línu með sama kóða; línurnar eru lesnar í röð og skeyttar saman.
 
-Aðstoðarmaðurinn getur enn ekki vistað né lesið þessi gildi starfsmanna: Business Central heldur þeim
-lokuðum fyrir honum. Skráðu þau á starfsmannaspjaldið og gefðu aðstoðarmanninum tölurnar með hverri
-beiðni um útreikning eins og lýst er í [Áður en þú byrjar](#before-you-start).
+### Nota upplýsingarnar í útreikningi {#use-employee-values}
+
+1. Biddu aðstoðarmanninn um að lesa **Trúnaðarupplýsingar** fyrir valið **Nr. starfsmanns** áður en
+   reiknað er. Lestur krefst **BIF PAYROLL VIEW ori** eða **BIF PAYROLL CALC ori**, auk staðlaðra
+   lesheimilda Business Central. Aðstoðarmaðurinn sameinar brot úr **Lýsing** í hækkandi
+   **Línunr.** röð fyrir hvern kóða og notar síðan fyrirliggjandi kóðaskilgreiningar til að tengja
+   hvern kóða við viðeigandi reikniforsendu. Sjá [Launakóðarnir](#the-payroll-codes) og dæmin í
+   uppsetningarleiðsögninni.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Lestu trúnaðarupplýsingar launa fyrir starfsmann GUIDE-476-EMP og notaðu skilgreiningar launakóðanna til að tengja gildin við reikniforsendur. Ef lestri er hafnað skaltu biðja mig um gildin. Staðfestu dagsetningar og skjalnúmer við mig áður en þú forskoðar september 2026. Reiknaðu aðeins ef þú hefur launaútreikningsheimild; ekki vista launaseðil.“
+   :::
+
+2. Hvort aðstoðarmaðurinn getur lesið trúnaðarupplýsingar launa fyrir starfsmann fer bæði eftir
+   uppsettri Bifröst Foundation-útgáfu og launaheimildum notandans. Í sumum uppsetningum er lestri
+   hafnað fyrir alla notendur, líka notendur með VIEW eða CALC. Ef lestri er hafnað skaltu gefa gildin
+   þegar aðstoðarmaðurinn biður um þau. Ekki reyna aftur með þvingaðri beiðni.
+3. Yfirfarðu gildin og staðfestu dagsetningar og skjalnúmer tímabilsins. Gefðu þær forsendur sem
+   vantar samkvæmt [Áður en þú byrjar](#before-you-start). Aðstoðarmaðurinn sendir lesin eða uppgefin
+   gildi í útreikninginn; útreikningurinn sækir ekki sjálfur trúnaðarlínurnar.
+4. Biddu um [forskoðun](#preview-a-payslip). Útreikningur krefst **BIF PAYROLL CALC ori**. Lestur
+   með VIEW veitir ekki útreikningsheimild: tilraun til útreiknings með VIEW eitt og sér er hafnað
+   og enginn launaseðill er stofnaður.
 
 ### Hver má sjá og breyta upplýsingunum {#who-can-see-payroll-details}
 
 Þegar laun eru virk þarf **BIF PAYROLL VIEW ori** eða **BIF PAYROLL CALC ori** til að lesa
-trúnaðarupplýsingar starfsmanns, og **BIF PAYROLL CALC ori** til að breyta þeim eða launakóðunum.
+trúnaðarupplýsingar starfsmanns, og **BIF PAYROLL CALC ori** til að breyta þeim eða launakóðunum,
+líka við þvingaða breytingu.
 Notendur þurfa einnig staðlaðar heimildir Business Central fyrir trúnaðarupplýsingar; staðlaða
 heimildasafninu **Confidential - Edit** er ekki hægt að úthluta í Business Central á netinu. Notanda
 án launaheimildasafnanna er synjað þegar hann opnar **Trúnaðarupplýsingar** og honum sagt hvaða
 heimildasafn hann á að biðja um. Töflusýn bilanagreiningar, aðrar viðbætur og útflutningur
 stillingapakka geta farið fram hjá þessari lesvernd. Sjá [Launaheimildir](/iceland/usage/payroll-access/).
+
+Um orlofsrétt, tíma og skuldbindingu, sjá
+[Reikna orlofstíma og orlofsskuldbindingu](/iceland/usage/vacation-accrual/).
 
 ## Forskoða launaseðil {#preview-a-payslip}
 
@@ -148,8 +172,15 @@ stillingapakka geta farið fram hjá þessari lesvernd. Sjá [Launaheimildir](/i
    „Forskoðaðu september 2026 fyrir starfsmann GUIDE-476-EMP, skjal GUIDE-476-SEP, bókunardag 30. september og greiðsludag 1. október. Atvinnugrein 62010, starf 2512 og útborgunarreikningur GUIDE-BANK. Mánaðarlaun 700.000 kr.; fullt starf; 100% persónuafsláttur án yfirfærðs afsláttar eða afsláttar maka. Lífeyrissjóður 9101 hjá innheimtuaðila 9100: starfsmaður 4%, launagreiðandi 11,5%; séreignarsjóður 9301 hjá innheimtuaðila 9300: starfsmaður 4%, launagreiðandi 2%. Stéttarfélag 9201 hjá innheimtuaðila 9100: félagsgjöld 0,7%. Frádráttarmörk lífeyris 4% samtrygging og 4% séreign; aldursmörk 16–70. Notaðu skattþrep og afslátt tímabilsins. Engin orlofsuppsöfnun. Ekki vista.“
    :::
 
-2. Yfirfarðu heildarlaun, skattstofn, lífeyri, félagsgjöld, persónuafslátt, staðgreiðslu,
-   launatengd gjöld og útborgun. Forskoðun skilar útreikningi án þess að vista seðla eða bóka færslur.
+2. Yfirfarðu stuttu samantektina. Fyrir hvern starfsmann sem útreikningurinn breytir sýnir
+   aðstoðarmaðurinn samtölur tekna, frádráttar og launakostnaðar launagreiðanda, útborgun,
+   staðgreiðslu og hvað breyttist. Forskoðun skilar útreikningi án þess að vista seðla eða bóka færslur.
+3. Biddu aðstoðarmanninn um allar línur forskoðunarinnar þegar þú þarft að yfirfara heildarlaun,
+   skattstofn, lífeyri, félagsgjöld, persónuafslátt og launatengd gjöld línu fyrir línu.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu sömu forskoðun september 2026 fyrir GUIDE-476-EMP aftur með öllum línum launaseðilsins. Ekki vista.“
+   :::
 
 Fjárhæðir eru námundaðar í heilar krónur. Skattur er námundaður í hverju þrepi áður en fjárhæðir eru
 lagðar saman. Tryggingagjaldsstofn inniheldur mótframlag launagreiðanda í samtryggingu og séreign.
@@ -169,7 +200,9 @@ er útreikningnum hafnað. Ljúktu við [forsendur tímabilsins](#before-you-sta
    „Reiknaðu septemberlaun fyrir E0003 með fjársýsluskatti. Notaðu yfirfarnar forsendur og sýndu gjald launagreiðanda. Ekki bóka.“
    :::
 
-2. Yfirfarðu launatengdu línuna **Fjársýsluskattur**. Stofninn er laun og hlunnindi sem eru skráð
+2. Yfirfarðu launatengdu línuna **Fjársýsluskattur** á
+   [vistaða launaseðlinum](#review-saved-payslips); samantekt útreikningsins sýnir hana aðeins innan
+   samtölu launakostnaðar. Stofninn er laun og hlunnindi sem eru skráð
    í Laun; gjaldið er sá stofn margfaldaður með hlutfalli tímabilsins, námundað í heilar krónur.
    Stofninn birtist einnig sem upplýsingalína. Gjaldið hækkar launakostnað launagreiðanda og
    lækkar ekki útborgun starfsmanns eða fer í annan útreikningsstofn.
@@ -196,8 +229,13 @@ sérstakan reit fyrir þetta reiknaða gjald.
    „Vistaðu yfirfarinn útreikning september 2026 fyrir GUIDE-476-EMP sem GUIDE-476-SEP með sömu forsendum. Ekki bóka.“
    :::
 
-2. Yfirfarðu **Launaseðilslínur**, afmarkaðar eftir ári, mánuði og starfsmanni. Vistun endurreiknar
-   einnig staðgreiðslu og skil til innheimtuaðila úr línunum; hún sendir ekkert og bókar ekkert.
+2. Yfirfarðu stuttu samantektina. Aðeins starfsmenn sem seðlar breyttust hjá birtast, hver með
+   samtölur tekna, frádráttar og launakostnaðar launagreiðanda, útborgun, staðgreiðslu og hvað
+   breyttist: línur sem bættust við, breyttust eða voru fjarlægðar og útborgun fyrir og eftir.
+   Vistun endurreiknar einnig staðgreiðslu og skil til innheimtuaðila úr línunum; hún sendir ekkert
+   og bókar ekkert.
+3. Til að sjá allar vistaðar línur skaltu [skoða vistaða launaseðla](#review-saved-payslips) eða opna
+   **Launaseðilslínur**, afmarkaðar eftir ári, mánuði og starfsmanni.
 
 Hver starfsmaður kemur einu sinni fyrir í hverri reiknibeiðni. Hægt er að reikna mánuð fyrir marga
 starfsmenn; yfirfarðu fjöldann sem skilað er og seðla sem var sleppt. Endurreikningur sama skjals og
@@ -206,6 +244,36 @@ bókunardagsetningar skiptir út línunum í stað þess að bæta þeim við af
 Seinni launaseðill sama starfsmanns í sama mánuði notar uppsafnaðan skattstofn, dregur frá þegar
 reiknaða staðgreiðslu og notar einn mánaðarlegan persónuafslátt. Haltu hlutdeild, yfirfærðum afslætti og
 afslætti maka óbreyttum. Ef fyrri seðli er breytt þarf einnig að endurreikna þann seinni.
+
+## Skoða vistaða launaseðla {#review-saved-payslips}
+
+Samantekt útreiknings sýnir ekki línur launaseðilsins. Til að yfirfara hverja línu skaltu biðja um
+vistuðu launaseðlana. Þú getur lesið þá eftir mánuði, starfsmanni, númeri launaseðils eða stöðu
+(óbókaðir, bókaðir eða bakfærðir). Lesturinn breytir engu.
+
+1. Biddu aðstoðarmanninn að sýna vistaða launaseðla starfsmannsins fyrir mánuðinn með öllum línum.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu vistaða launaseðla GUIDE-476-EMP fyrir september 2026 með öllum línum og samtölum tekna, frádráttar, launakostnaðar, staðgreiðslu og útborgunar.“
+   :::
+
+2. Biddu aðstoðarmanninn um einn launaseðil eftir númeri þegar þú veist það.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu vistaðan launaseðil GUIDE-476-SEP með öllum línum.“
+   :::
+
+3. Biddu aðstoðarmanninn um óbókaða launaseðla mánaðarins áður en þú bókar þá.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu alla óbókaða vistaða launaseðla fyrir september 2026 með útborgun og staðgreiðslu.“
+   :::
+
+Hver lína sýnir lýsingu og fjárhæð, stofn og hlutfall þar sem við á og þann lífeyrissjóð,
+stéttarfélag eða innheimtuaðila sem hún tilheyrir. Kennitala kröfuhafa er falin. Svarið inniheldur
+aðeins þá starfsmenn sem þú hefur heimild til að sjá; ef starfsmenn mánaðarins eru margir les
+aðstoðarmaðurinn seðlana í skömmtum. Til að prenta eða senda launaseðil skaltu nota
+[Launaseðla](/iceland/usage/payslips/).
 
 ## Safna áunninni samningsbundinni uppbót {#accrue-an-agreed-bonus}
 

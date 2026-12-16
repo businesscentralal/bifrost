@@ -13,7 +13,7 @@ Gunnar confirmed both languages as written: the 8 prerequisite rows, copyable ki
 
 ## Publication scope
 
-This publication slice copies the confirmed eight rows into catalogue `whatYouNeed` and renders them on [EN setup](../../../help/language-models/language-models-setup.md) and [is-IS setup](../../../i18n/is-IS/docusaurus-plugin-content-docs-help-language-models/current/language-models-setup.md). Both pages include the shared key/endpoint instructions, copyable kick-off, three Try this prompts and secrets instruction. Paired catalogue values use the confirmed wording. The packet remains here as the confirmation record. Publication targets staging; public promotion follows a reviewed promote PR.
+This publication slice copies the confirmed eight rows into catalogue `whatYouNeed` and renders them on [EN setup](../../../help/language-models/language-models-setup.md) and [is-IS setup](../../../i18n/is-IS/docusaurus-plugin-content-docs-help-language-models/current/language-models-setup.md). Both pages include the shared key/endpoint instructions, copyable kick-off, three Try this prompts and secrets instruction. Paired catalogue values use the confirmed wording. The packet remains here as the confirmation record. This main promotion carries the reviewed staging publication from [#509](https://github.com/businesscentralal/bifrost/pull/509) at `04bb53e21c9db452b7ad8b1780306038692cb311`. The confirmed packet and both published pages retain that exact wording.
 
 ## Source record
 

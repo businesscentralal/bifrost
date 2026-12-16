@@ -73,10 +73,11 @@ Leiðbeiningar skref fyrir skref með skjámyndum:
 - [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/)
 - [Gagnaskil](/iceland/usage/gagnaskil/)
 - [Skilagrein: lífeyrir, séreign og stéttarfélög](/iceland/usage/skilagrein/)
-- [Kröfur, verktakar og þjóðskrá](/iceland/usage/tax-claims-and-registry/)
+- [Kröfur og þjóðskrá](/iceland/usage/tax-claims-and-registry/)
 - [Launakostnaður mánaðar](/iceland/usage/payroll-cost/)
 
 - [Reikna, bóka og bakfæra laun](/iceland/usage/payroll/)
+- [Reikna orlofstíma og orlofsskuldbindingu](/iceland/usage/vacation-accrual/)
 - [Launaheimildir](/iceland/usage/payroll-access/)
 - [Árslok launa: Launamiði og Launaframtal](/iceland/usage/payroll-year-end/)
 - [Launaseðlar](/iceland/usage/payslips/)

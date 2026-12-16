@@ -258,16 +258,16 @@
         }
       ],
       "tryFirst": "Review the selected provider and its prerequisites before assigning the model to users.",
+      "tryFirst_is": "Yfirfarðu valda veitu og forsendur hennar áður en notendum er úthlutað líkani.",
       "examples": {
         "everyday": "Chat with the model selected on your Bifröst user setup.",
         "advanced": "Let a routine ask a model a question within the running user’s permissions."
       },
-      "scenario": "Choose any enabled language model provider for Business Central, including Copilot, and a skill for each model.",
-      "tryFirst_is": "Yfirfarðu valda veitu og forsendur hennar áður en notendum er úthlutað líkani.",
       "examples_is": {
         "everyday": "Spjallaðu við líkanið sem er valið í Bifröst-notandauppsetningu.",
         "advanced": "Láttu sjálfvirkt ferli spyrja líkan spurningar innan heimilda notandans sem keyrir það."
       },
+      "scenario": "Choose any enabled language model provider for Business Central, including Copilot, and a skill for each model.",
       "scenario_is": "Veldu hvaða virka mállíkanaveitu sem er fyrir Business Central, þar á meðal Copilot, og hæfni fyrir hvert líkan."
     },
     {
@@ -365,16 +365,16 @@
         }
       ],
       "tryFirst": "Review the selected file account, connection status and base path before using files.",
+      "tryFirst_is": "Yfirfarðu valinn skráareikning, stöðu tengingar og grunnslóð áður en skrár eru notaðar.",
       "examples": {
         "everyday": "Find the files already in a storage connection.",
         "advanced": "Use a storage connection for document attachments and data exchange."
       },
-      "scenario": "Connect Business Central file accounts to assistants and routines for stored attachments, imports and exports.",
-      "tryFirst_is": "Yfirfarðu valinn skráareikning, stöðu tengingar og grunnslóð áður en skrár eru notaðar.",
       "examples_is": {
         "everyday": "Finndu skrár sem eru þegar í geymslutengingu.",
         "advanced": "Notaðu geymslutengingu fyrir viðhengi skjala og gagnaskipti."
       },
+      "scenario": "Connect Business Central file accounts to assistants and routines for stored attachments, imports and exports.",
       "scenario_is": "Tengdu skráareikninga Business Central við aðstoðarmenn og ferli fyrir geymd viðhengi, innflutning og útflutning."
     },
     {
@@ -460,16 +460,16 @@
         }
       ],
       "tryFirst": "Check whether the Telegram bot is set up before enabling a job’s notifications.",
+      "tryFirst_is": "Athugaðu hvort Telegram-vélmennið sé sett upp áður en tilkynningar verks eru virkjaðar.",
       "examples": {
         "everyday": "Receive a Telegram notification when a supervised job fails or restarts.",
         "advanced": "Check each supervised entry’s Telegram recipient before enabling notifications."
       },
-      "scenario": "Add Telegram notifications to supervised Business Central jobs using the company bot and each recipient’s chat ID.",
-      "tryFirst_is": "Athugaðu hvort Telegram-vélmennið sé sett upp áður en tilkynningar verks eru virkjaðar.",
       "examples_is": {
         "everyday": "Fáðu Telegram-tilkynningu þegar verk undir eftirliti bilar eða er endurræst.",
         "advanced": "Yfirfarðu Telegram-viðtakanda hverrar færslu undir eftirliti áður en tilkynningar eru virkjaðar."
       },
+      "scenario": "Add Telegram notifications to supervised Business Central jobs using the company bot and each recipient’s chat ID.",
       "scenario_is": "Bættu Telegram-tilkynningum við verk í Business Central með vélmenni fyrirtækisins og spjallauðkenni hvers viðtakanda."
     },
     {
@@ -541,7 +541,7 @@
       "domains": [
         "finance"
       ],
-      "foundationMinVersion": "28.0.11.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -936,7 +936,7 @@
       "domains": [
         "projects"
       ],
-      "foundationMinVersion": "28.0.19.0",
+      "foundationMinVersion": "28.0.23.0",
       "status": "available",
       "setupPage": 70013500,
       "links": {
@@ -985,8 +985,8 @@
       "appId": "d3ca6790-e2c1-44c1-a026-fd75a3f5b52d",
       "name": "Bifrost Quality Management",
       "publisher": "Origo",
-      "summary": "Create and complete quality inspections, record test results, arrange re-inspections and handle inspected inventory through Microsoft Quality Management.",
-      "summary_is": "Stofnaðu og ljúktu gæðaskoðunum, skráðu prófunarniðurstöður, stofnaðu endurskoðanir og ráðstafaðu skoðuðum birgðum með Quality Management frá Microsoft.",
+      "summary": "Create, find and complete quality inspections, record test results and pictures, print quality reports, arrange re-inspections and handle inspected inventory through Microsoft Quality Management.",
+      "summary_is": "Stofnaðu, finndu og ljúktu gæðaskoðunum, skráðu prófunarniðurstöður og myndir, prentaðu gæðaskýrslur, stofnaðu endurskoðanir og ráðstafaðu skoðuðum birgðum með Quality Management frá Microsoft.",
       "domains": [
         "inventory",
         "purchasing"
@@ -1052,7 +1052,7 @@
         "sales",
         "inventory"
       ],
-      "foundationMinVersion": "28.0.11.669",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
