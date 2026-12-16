@@ -1,7 +1,7 @@
 ---
 title: "Gagnaskil"
 sidebar_position: 2
-description: "Undirbúðu, yfirfarðu og sendu árleg gagnaskil til Skattsins: móttakendur, reiti, innlestrarlínur, hluthafa og arð, bifreiðagögn og stofnfé."
+description: "Undirbúðu, yfirfarðu og sendu árleg gagnaskil til Skattsins: móttakendur, reiti og athugasemdir, gögn send með beiðni fyrir 11 tegundir miða og bifreiðagögn."
 ---
 
 # Gagnaskil
@@ -12,32 +12,33 @@ skilafærsla með móttakendum og gildum hvers reits.
 
 ## Hvað má senda {#what-can-be-submitted}
 
-Forritið byggir og sendir þessar 13 tegundir miða. Veldu tekjuár og yfirfarðu upprunagögn áður en drög
-eru byggð. Skilin reikna ekki laun sem vantar og búa ekki til innlesnar fjárhæðir.
+Appið undirbýr og sendir þessar 13 tegundir miða. Tvær eru byggðar úr gögnum í Business Central; fyrir hinar
+11 safnar aðstoðarmaðurinn gögnunum í Business Central, sýnir þér þau og sendir þau með beiðninni um að búa
+til drög. Veldu tekjuár og farðu yfir gögnin áður en þú býrð til drög.
 
-| Tegund miða | Hvaðan smiðurinn sækir gögn |
+| Miði | Hvaðan gildin koma |
 | --- | --- |
-| Launamiði | Launasundurliðun ársins og tengingar hennar við reiti launamiða. Bakfærð laun eru undanskilin. Berðu árlega staðgreiðslu saman við villuprófuð eða send mánaðarskil. |
-| Verktakamiði | Greiðslur og endurgreiðslur til lánardrottna merktra **Verktaki gagnaskila**, eftir bókunardagsetningu; bakfærðar færslur eru undanskildar. Upprunafærslur greiðslna fylgja drögunum. |
-| Bifreiðahlunnindi | **Bifreiðagögn**: móttakandi, bifreið og notkun á tekjuárinu. Yfirfarðu gögnin áður en þú byggir miðann. |
-| Fjármagnstekjumiði | Línur fjármagnstekjuskattsskila ársins, lagðar saman eftir kennitölu móttakanda. Leiðréttu ógildar upprunalínur áður en þú byggir aftur. |
-| Hlutafjármiði | **Hluthafaskrá** fyrir eign í árslok og fjárhagsfærslur tengds lánardrottins á arðs- og staðgreiðslureikningum í **Uppsetningu arðs**. |
-| Stofnfjármiði | **Stofnfjárfærslur** fyrir tekjuárið og þessa tegund miða. |
-| Stofnsjóðsmiði | **Stofnfjárfærslur** fyrir tekjuárið og þessa tegund miða; hafðu þær aðskildar frá stofnfjármiðum. |
-| Almannaheillafélög | Viðskiptamannafærslur fyrir **Bókunarflokk gefenda (almannaheillafélög)** sem valinn er í uppsetningu Íslands (falinn sjálfgefið; sérsníddu síðuna til að birta hann; hafðu hann auðan ef fyrirtækið er ekki á almannaheillaskrá). Kennitala þarf að vera á viðskiptamanni. |
-| Lífeyrissjóðir | **Innlestrarlínur gagnaskila** fyrir tegund og ár. Iðgjaldalínur þurfa einnig kennitölu og númer sjóðs. |
-| Sveitarfélög | Innlestrarlínur fyrir tegund og ár. |
-| Tryggingafélög | Innlestrarlínur fyrir tegund og ár. |
-| TR-miði | Innlestrarlínur fyrir tegund og ár. |
-| Atvinnuleysisbætur | Innlestrarlínur fyrir tegund og ár. |
+| Launamiði | Byggður úr launagögnum ársins og tengingum þeirra við reiti miðans. Bakfærð laun eru undanskilin. Berðu staðgreiðslu ársins saman við staðfestar eða sendar mánaðarskýrslur. |
+| Bifreiðahlunnindi | Byggð úr **Bifreiðagögnum**: móttakanda, bifreið og notkun á tekjuárinu. Farðu yfir þau áður en þú byggir. |
+| Verktakamiði | Gögn send með beiðni: ein fjárhæð á hvern verktaka. Algeng uppspretta er summa **Upphæðar** + **VSK-upphæðar** fjárhagsfærslna verktakans á reikningi verktakakostnaðar fyrir árið. |
+| Fjármagnstekjumiði | Gögn send með beiðni: vextir, staðgreiðsla og eftirstöðvar á hvern móttakanda. |
+| Hlutafjármiði | Gögn send með beiðni: hlutafé, jöfnunarhlutabréf, arður og staðgreiðsla á hvern hluthafa. |
+| Stofnfjármiði | Gögn send með beiðni: stofnfé, endurmat, arður og staðgreiðsla á hvern stofnfjáreiganda. |
+| Stofnsjóðsmiði | Gögn send með beiðni: fjárhæðir í stofnsjóði, vextir og staðgreiðsla á hvern félagsmann. |
+| Almannaheillafélög | Gögn send með beiðni: ein gjafafjárhæð á hvern gefanda. |
+| Lífeyrissjóðir | Gögn send með beiðni: lífeyrisgreiðslur og staðgreiðsla á hvern móttakanda. |
+| Sveitarfélög | Gögn send með beiðni: aðstoð, styrkir og húsaleigubætur á hvern móttakanda. |
+| Tryggingafélög | Gögn send með beiðni: skattskyldar og óskattskyldar greiðslur og staðgreiðsla á hvern móttakanda. |
+| TR-miði | Gögn send með beiðni: skattskyldar og skattfrjálsar greiðslur og staðgreiðsla á hvern móttakanda. |
+| Atvinnuleysisbætur | Gögn send með beiðni: bætur og iðgjöld í lífeyrissjóði á hvern móttakanda. |
 
-Fyrir síðustu fimm tegundirnar skráirðu línur á vinnublaði eða velur **Lesa inn CSV**. Hver lína
-inniheldur kennitölu móttakanda, nafn, reit miðans og fjárhæð; sjóðsupplýsingar og lýsing fylgja þegar
-þeirra er þörf. Fjárhæðir verða að vera í heilum krónum. Smiðurinn leggur saman eftir móttakanda og
-reit, með aðskildum endurteknum hópum fyrir lífeyrissjóði. Óþekktur fjárhæðarreitur, sjóðsupplýsingar
-sem vantar eða engar viðeigandi línur stöðva byggingu. Leiðréttu innlestrarlínurnar fyrst. Venjuleg drög
-úr innlestri sem hafa þegar móttakendur má ekki byggja aftur: stofnaðu ný drög eða notaðu
-leiðréttingarferlið eftir sendingu.
+Fyrir tegundirnar 11 hefur hver móttakandi kennitölu, nafn og gildi reita miðans, hvert með valfrjálsri
+athugasemd um hvaðan fjárhæðin kemur. Fjárhæðir eru í heilum krónum. Einn móttakandi er á hverja kennitölu;
+erlendur aðili án kennitölu notar staðgengilskennitöluna og sína eigin línu. Aðstoðarmaðurinn getur bætt við,
+breytt eða eytt móttakendum og gildum á haus miðans í drögum, eða skipt út öllum listanum. Einn ógildur
+móttakandi stöðvar alla beiðnina og ekkert er skráð. Samtölur sem hægt er að reikna, svo sem fjöldi
+móttakenda og summur fjárhæða, eru alltaf reiknaðar. Biddu um reitalista tegundarinnar til að sjá hvað hver
+reitur merkir áður en þú safnar gögnunum.
 
 ## Undirbúa skil {#prepare-a-submission}
 
@@ -60,9 +61,9 @@ starfsmanni, lánardrottni, viðskiptamanni, tengilið, hluthafa eða innlesinni
 
 ![Móttakendur á drögunum](/img/guides/is-is/iceland-gagnaskil-recipients.png)
 
-**Reitir** geyma gildi hvers reits miðans fyrir hvern móttakanda. **Sýna uppruna** opnar færsluna í
-Business Central sem gildið kom úr. Fyrir miða úr öðru kerfi notarðu **Lesa inn CSV** á innlestrarlínum og
-yfirfer línurnar áður en skilin eru búin til.
+**Reitir** geyma gildi hvers reits miðans fyrir hvern móttakanda, með athugasemdinni um hvaðan fjárhæð sem
+var send kemur. **Sýna uppruna** opnar færsluna í Business Central sem gildið kom úr þegar hún er til.
+Síðurnar eru aðeins til lestrar; breytingar fara í gegnum aðstoðarmanninn.
 
 ![Reitir á drögunum](/img/guides/is-is/iceland-gagnaskil-field-values.png)
 
@@ -71,29 +72,17 @@ yfirfer línurnar áður en skilin eru búin til.
 :::
 
 :::tip[Dæmi um fyrirmæli]
-„Búðu til drög að lífeyrissjóðsmiða fyrir 2025 út frá innlestrarlínum. Ekki senda þau.“
+„Búðu til drög að verktakamiða fyrir 2026 út frá fjárhagsfærslum á reikningi 4110, sýndu mér móttakendur og fjárhæðir og ekki senda þau.“
 :::
 
-## Hluthafar, arður, bifreiðar og stofnfé {#shareholders-dividends-car-data-and-co-op-capital}
-
-- **Hluthafaskrá (hlutafjármiði)** og **Uppsetning arðs** geyma hluthafa, hlutafé og jöfnunarhlutabréf
-  og fjárhagsreikningana fyrir arð og staðgreiðslu af honum.
-
-![Hluthafaskráin](/img/guides/is-is/iceland-gagnaskil-shareholders.png)
-
-![Uppsetning arðs](/img/guides/is-is/iceland-gagnaskil-dividend-setup.png)
+## Bifreiðagögn {#car-data}
 
 - **Bifreiðagögn** geyma bifreiðar og notkun þeirra fyrir bifreiðahlunnindamiðann.
 
 ![Bifreiðagögn](/img/guides/is-is/iceland-gagnaskil-car-data.png)
-- Færslur stofnfjár renna í stofnfjármiðann.
 
-Skráðu tíu stafa **Kennitölu**, nafn, nafnverð hlutafjár í árslok, jöfnunarhlutabréf og arð skattlagðan
-sem laun fyrir hvern hluthafa og ár. **Fjöldi hluta** er til upplýsingar og er ekki sendur. Tengdu
-**Lánardrottinsnr.** við lánardrottin arðgreiðslna. Í **Uppsetningu arðs** velurðu bókunarreikninga:
-debetstaða arðsreiknings og kreditstaða staðgreiðslureiknings fyrir lánardrottin og ár verða fjárhæðir
-miðans. Þær eru lesnar úr fjárhag; skráning eignarhluta bókar ekki arð. Sjá
-[reitahjálp gagnaskila](/help/iceland/iceland-gagnaskil/).
+Hlutafjár-, stofnfjár-, verktaka-, gjafa- og innlesnu miðarnir hafa ekki lengur eigin síður í Business
+Central. Gögn þeirra eru send með beiðninni; sjá [gögn send með gagnaskilum](/help/iceland/iceland-gagnaskil/).
 
 ## Skilja reit eða villu {#understand-a-field-or-a-refusal}
 
@@ -106,7 +95,7 @@ villuprófaðu aftur. Bættu við skyldureit sem vantar í stað þess að nota 
 ## Yfirfara og senda {#review-and-send}
 
 Yfirfarðu móttakendur og reiti fyrir villuprófun. Staðbundin villuprófun færir drög í **Staðfest
-villulaust**; staðfest drög má færa aftur í **Drög** til breytinga. Villuprófun aðstoðarmannsins
+villulaust**; staðfest drög fara aftur í **Drög** þegar þeim er breytt. Villuprófun aðstoðarmannsins
 athugar einnig hjá Skattinum án sendingar eða breytingar á vistaðri stöðu. Notaðu **Prófunarumhverfi**
 Skattsins við skipulagða þjónustuprófun; staðbundnar athuganir nota **Hermingu** án þjónustukalla.
 
@@ -116,6 +105,5 @@ hafi farið fram; síðan kemur **Samþykkt** eða **Hafnað**, með villutexta 
 Athugaðu vistaða stöðu áður en þú reynir aftur eftir óvissa sendingu.
 
 Leiðrétting er ný **Drög** sem vísa í upprunaleg skil í stöðunni **Sent**, **Samþykkt** eða **Hafnað**.
-Hún getur afritað skilin eða leiðrétt einn móttakanda. Yfirfarðu og endurbyggðu eftir því sem við á
-fyrir upprunann, villuprófaðu og sendu. Upprunalegu skilin haldast óbreytt; stofnun leiðréttingar
+Hún getur afritað skilin eða leiðrétt einn móttakanda. Breyttu leiðréttingunni eins og drögum, villuprófaðu og sendu. Upprunalegu skilin haldast óbreytt; stofnun leiðréttingar
 færir þau ekki sjálfkrafa í stöðuna **Leiðrétt**.
