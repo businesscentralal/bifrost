@@ -2,10 +2,13 @@
 
 ## [Unreleased]
 
+- Iceland annual-return guide and help, English and Icelandic (Refs #535): explain the eleven supplied-data returns, contractor G/L reconciliation, recipient edits and source notes with bilingual draft and note screenshots; retire obsolete setup guidance and help URL with a bilingual redirect. Staging only; no new object IDs.
+
 - Restore the reviewed inline customer-statement prompts in English and Icelandic and the Icelandic project-posting prompt lost during staging merges (Refs #472). Prompt wording is unchanged. No new object IDs.
 
 - Iceland setup help and usage guide, English and Icelandic (iceland#457 AC6, release tracker iceland#404): read-only **Payroll Enabled** / **Laun virk** on Bifrost Iceland Setup, the **Set up payroll** / **Setja upp laun** shortcut to the Payroll step, the separate **Iceland Setup Wizard** and **Bifrost Setup Wizard** actions, CALC-only changes, cancel and turn-off behaviour, and protection versus calculation, with 1033 and 1039 captures from Iceland PR #461 (d5042de). Staging only; no new object IDs.
 - Iceland Treasury, Landsbankinn page, English and Icelandic: how to create a system access in the online bank, give it permissions, and store its API key in Business Central, with screenshots supplied by Gunnar (company and user names masked). Staging only. No new object IDs.
+- Bifröst page help, English and Icelandic (Refs OrigoSoftwareSolutions/bc-origo-bifrost-core#1878): describe the regrouped action bar (Dashboards, the Bifrost Messages split button, Setup, Tools, Licence, Apps, Connectors). Staging only; no new object IDs.
 - Iceland Gagnaskil usage and help pages, English and Icelandic (Refs OrigoSoftwareSolutions/bc-origo-bifrost-iceland#453): the 11 non-payroll statement types take their data from the build request (recipients, values, notes; add, change, delete, replace all); Shareholder Register, Dividend Setup, import lines, co-op capital and contractor source pages are gone; Verktakamiði G/L recipe (Amount + VAT Amount). Staging only; no new object IDs.
 - Service Management 28.0.1 live on AppSource (confirmed by Gunnar, 15.12.2026): `data/versions.json` moves Bifrost Service Management to 28.0.1.31, the app registry Foundation minimum to 28.0.22.0 to match the released app.json, and the release notes overview lists 28.0.1 in English and Icelandic. No new object IDs.
 - Iceland guide: order tasks and roles, combine payslips and samples, add fourteen bilingual workflow screenshots, refresh all six sample payslip images against the golden 2026 calculations, and place contribution-return prompts beside their steps in English and Icelandic (Refs #533). No new object IDs. Staging only.

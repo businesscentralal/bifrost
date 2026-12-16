@@ -81,6 +81,22 @@ Sumar þjónustur krefjast eigin samnings: leyfis fyrir Umsjá, lykilorða vefþ
 lykilorðs fyrir hvern innheimtuaðila hjá Skilagrein og reiknings hjá Símanum fyrir SMS. Gengi frá
 Seðlabanka Íslands, uppflettingar á island.is og viðmiðunargögnin krefjast einskis slíks.
 
+## Notkunarleiðbeiningar {#usage-guide}
+
+Leiðbeiningar skref fyrir skref með skjámyndum:
+
+- [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/)
+- [Gagnaskil](/iceland/usage/gagnaskil/)
+- [Skilagrein: lífeyrir, séreign og stéttarfélög](/iceland/usage/skilagrein/)
+- [Kröfur og þjóðskrá](/iceland/usage/tax-claims-and-registry/)
+- [Launakostnaður mánaðar](/iceland/usage/payroll-cost/)
+
+- [Reikna, bóka og bakfæra laun](/iceland/usage/payroll/)
+- [Reikna orlofstíma og orlofsskuldbindingu](/iceland/usage/vacation-accrual/)
+- [Launaheimildir](/iceland/usage/payroll-access/)
+- [Árslok launa: Launamiði og Launaframtal](/iceland/usage/payroll-year-end/)
+- [Launaseðlar](/iceland/usage/payslips/)
+
 ## Uppsetning {#set-it-up}
 
 | Skref | Hvað | Hver |
