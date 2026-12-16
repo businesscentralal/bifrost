@@ -73,12 +73,6 @@ fjármagnstekjuskatti.
 | **Lykilorð fjármagnstekjuskatts** | Hvort lykilorð fjármagnstekjuskatts er geymt. Sé það ekki geymt er staðgreiðslu lykilorðið notað í staðinn. |
 | **Netfang skilagreinar þinggjalda og útsvars** | Netfangið sem síðari skilaskrá þinggjalda og útsvars er send á, í hópnum **Þinggjöld og útsvar**. Sjálfgefið er pósthólf ríkisskattstjóra og því má breyta. |
 
-## Bókunarflokkur gefenda {#donor-posting-group}
-
-| Reitur | Lýsing |
-| --- | --- |
-| **Bókunarflokkur gefenda (almannaheillafélög)** | Viðskiptamannabókunarflokkurinn þar sem reikningar og kreditreikningar eru gjafir til almannaheillafélagsins. Yfirlit almannaheillafélaga leggur þá saman á gefanda og ár. Falinn sjálfgefið: sérsníddu síðuna til að birta hann. Hafðu hann auðan ef fyrirtækið er ekki á almannaheillaskrá. |
-
 ## Skilagrein {#skilagrein}
 
 | Reitur | Lýsing |

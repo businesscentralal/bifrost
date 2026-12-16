@@ -1,112 +1,206 @@
 ---
 title: "Annual returns (gagnaskil)"
 sidebar_position: 2
-description: "Prepare, review and send annual statements to Skatturinn: recipients, field values and notes, supplied data for 11 statement types, and car benefit data."
+description: "Prepare annual returns with the assistant: collect and review recipients, save supplied values and source notes, and correct a draft."
 ---
 
 # Annual returns (gagnaskil)
 
-Gagnaskil are the annual statements sent to Skatturinn, such as wage statements (launamiði), contractor
-statements (verktakamiði), capital income, share and dividend statements and car benefit statements.
-Each one is kept in Business Central as a submission with its recipients and the values for each field.
+Prepare the year's statements with the assistant, review each recipient and amount, then validate before sending to Skatturinn. A bookkeeper prepares the figures; the payroll **File** role is needed to prepare, validate and send returns, and **View** to read them. See [Payroll access](/iceland/usage/payroll-access/).
 
-## What can be submitted
+## Choose how to prepare the return
 
-The app prepares and sends these 13 statement types. Two are built from Business Central data; for the
-other 11 the assistant collects the data in Business Central, shows it to you and sends it with the build
-request. Choose the tax year and review the data before you build a draft.
-
-| Statement | Where the values come from |
+| Built from payroll and car data | Check before building |
 | --- | --- |
-| Wage statement (launamiði) | Built from the year's payroll detail and its statement-box assignments. Reversed payroll is excluded. Check annual withholding against validated or submitted monthly PAYE returns. |
-| Car benefits (bifreiðahlunnindi) | Built from **Car Benefit Data**: the recipient, vehicle and use during the tax year. Review these inputs before building. |
-| Contractor payments (verktakamiði) | Supplied: one amount per contractor. A common source is the sum of **Amount** + **VAT Amount** of the contractor's G/L entries on the contractor-cost account for the year. |
-| Capital income (fjármagnstekjumiði) | Supplied: interest, withholding and balances per recipient. |
-| Share capital and dividends (hlutafjármiði) | Supplied: share capital, bonus shares, dividends and withholding per shareholder. |
-| Capital contributions (stofnfjármiði) | Supplied: capital contributions, revaluation, dividends and withholding per member. |
-| Co-operative fund (stofnsjóðsmiði) | Supplied: fund amounts, interest and withholding per member. |
-| Public benefit associations (almannaheillafélög) | Supplied: one gift amount per donor. |
-| Pension funds (lífeyrissjóðir) | Supplied: pension payments and withholding per recipient. |
-| Municipalities (sveitarfélög) | Supplied: assistance, grants and housing benefits per recipient. |
-| Insurance companies (tryggingafélög) | Supplied: taxable and non-taxable payments and withholding per recipient. |
-| Social insurance (TR-miði) | Supplied: taxable and tax-free payments and withholding per recipient. |
-| Unemployment benefits (atvinnuleysisbætur) | Supplied: benefits and pension-fund contributions per recipient. |
+| Wage statement (launamiði) | The year's payslips, payroll detail and statement-box assignments. Reversed payroll is excluded. Compare annual withholding with validated or submitted monthly PAYE returns. |
+| Car benefits (bifreiðahlunnindi) | **Car Benefit Data**: recipient, vehicle and use during the tax year. Review these inputs before building. |
 
-For the 11 supplied types, each recipient has a kennitala, a name and the values of the statement fields,
-each with an optional note that says where the amount came from. Amounts must be whole krónur. There is one
-recipient per kennitala; a foreign party without a kennitala uses the placeholder kennitala and its own
-line. The assistant can add, change or remove recipients and statement-level values on a draft, or replace
-the whole list. One invalid recipient stops the whole request and nothing is written. Totals that can be
-calculated, such as the number of recipients and summed amounts, are always calculated. Ask for the field
-list of a type to see what each field means before you collect the data.
+The other **eleven types use data you supply with the assistant**. The assistant finds the relevant entries or reads the list you provide, explains the fields and shows the complete proposed recipient list before saving. You choose the tax year and confirm the figures. Preparing a draft does not send it.
 
-## Prepare a submission
+For each recipient, supply a kennitala, name and the values required for that statement. Amounts are whole krónur. Use one recipient per kennitala. For a foreign recipient without a kennitala, ask the assistant for the supported placeholder and keep each foreign recipient on a separate line.
 
-Open **Gagnaskil**. Every submission shows its tax year, statement type, payer kennitala and status
-(Draft, Validated, Submitted, Accepted, Refused or Corrected).
+## Collect the data for the eleven supplied types
 
-:::tip[Example prompt]
-“Show me the draft pension-fund return for 2025 and who is on it.”
-:::
+1. Agree the tax year, source accounts and relevant documents with the assistant.
+2. Ask it to explain the required statement fields, including any payer-level information, and identify missing data.
+3. Review the proposed list, totals and exceptions before asking it to save a draft. If one recipient is invalid, the whole request is refused and nothing is saved.
 
-![The Gagnaskil list with a draft pension-fund return](/img/guides/en-us/iceland-gagnaskil-submissions.png)
+The sources below are starting points: which accounts contain the figures depends on your bookkeeping. A G/L total alone may not identify the recipient. Supply a reconciled supporting list when Business Central does not hold that detail. Each example asks for a preview first; after checking it, ask the assistant to save exactly the approved list as a draft.
 
-Open a submission to see its details, the time and user of validation and sending, and the error text of a
-refused one.
+### Contractor statement (verktakamiði)
 
-![A draft pension-fund submission](/img/guides/en-us/iceland-gagnaskil-submission.png)
+| Data needed | Usual source |
+| --- | --- |
+| Contractor kennitala, name and annual gross amount | **G/L Entries** on the contractor-cost accounts you choose, with the vendor identified on each entry; **Registration No.** on the vendor supplies the kennitala. |
 
-A submission has **Recipients**, one line for each person or company the statement is about, linked to an
-employee, vendor, customer, contact, shareholder or an imported line.
-
-![Recipients on the draft return](/img/guides/en-us/iceland-gagnaskil-recipients.png)
-
-**Field values** hold the value of each field of the statement for each recipient, with the note that
-says where a supplied amount came from. **Show source** opens the Business Central record the value came
-from when there is one. The pages are read-only; changes go through the assistant.
+1. Select the G/L accounts that contain contractor costs. Filter **Posting Date** to the tax year, rather than choosing entries by payment date. Exclude reversed and closing entries.
+2. For each entry, add **Amount** + **VAT Amount**, for **every VAT type**. Keep the signs when summing; reconcile credits and corrections with the source entries.
+3. Use the vendor identified by the entry's source information. Group by the vendor's kennitala from **Registration No.**; do not guess a vendor from a description.
+4. Review entries without a vendor separately. Establish the recipient from supporting documents or correct the source through the normal bookkeeping process. Review vendors without a kennitala and fill the correct **Registration No.** before preparing their recipient lines.
+5. Compare the recipient totals and unresolved exceptions with the selected accounts. Resolve exceptions before sending. Keep the account, period and entry references in a note beside each value.
 
 :::tip[Example prompt]
-“On that draft, which amount is the pension payment, and is it a whole number of krónur?”
+“Prepare a preview of the 2026 contractor statement from G/L account 4110. Use Posting Date and add Amount + VAT Amount for every VAT type. Identify the vendor from each entry and use its Registration No. as the kennitala. Show recipients, totals, entries without a vendor and vendors without a kennitala before saving anything. Do not send it.”
 :::
+
+### Capital income (fjármagnstekjur)
+
+| Data needed | Usual source |
+| --- | --- |
+| Recipient, interest, withholding and reportable balances | Interest and withholding G/L entries, bank reconciliation and the recipient-level interest calculation or account statement. |
 
 :::tip[Example prompt]
-“Prepare a draft contractor statement for 2026 from the G/L entries on account 4110, show me the recipients and amounts, and do not send it.”
+“Use our reconciled 2026 interest list and the interest and withholding accounts to prepare a capital-income preview. Show each recipient, interest, tax and balance, explain any missing fields, and let me review the list before you save a draft.”
 :::
 
-![Field values on the draft return](/img/guides/en-us/iceland-gagnaskil-field-values.png)
+### Share capital statement (hlutafjármiði)
 
-## Car data
+| Data needed | Usual source |
+| --- | --- |
+| Shareholder kennitala and name, share capital, bonus shares, dividends and withholding | Equity, dividend and withholding G/L accounts, supported by the approved ownership and dividend calculations supplied by the company. |
 
-- **Car Benefit Data** holds the cars and their use for the car benefit statement.
+:::tip[Example prompt]
+“Use the approved 2026 ownership and dividend list, and reconcile it with the equity, dividend and withholding entries. Show each shareholder's capital, bonus shares, dividend and tax before saving the share-capital draft.”
+:::
 
-![Car benefit data](/img/guides/en-us/iceland-gagnaskil-car-data.png)
+### Capital contribution statement (stofnfjármiði)
 
-The share capital, co-op capital, contractor, donation and imported statements no longer have their own
-pages in Business Central. Their data is supplied with the build request; see
-[Gagnaskil supplied data](/help/iceland/iceland-gagnaskil/).
+| Data needed | Usual source |
+| --- | --- |
+| Member, contribution, revaluation, dividend and withholding | Capital and revaluation G/L entries and the member-level capital calculation supplied by the company. |
 
-## Understand a field or a refusal
+:::tip[Example prompt]
+“Prepare a 2026 capital-contribution preview from our reconciled member list. Show each member's contribution, revaluation, dividend and withholding, and the supporting accounts. Wait for my review before saving.”
+:::
 
-The assistant can explain a statement field's meaning, RSK box, unit, allowed values, sign and Business
-Central source. Read this explanation before entering a value. A validation error identifies the field,
-its RSK box, the received value, what is expected and the next step. For example, an amount that must
-be whole krónur cannot contain decimals; a kennitala can also fail its check digit. Correct the named
-source or recipient field, then validate again. A missing mandatory field must be added, rather than
-filled with an unrelated amount.
+### Co-operative fund statement (stofnsjóðsmiði)
 
-## Review and send
+| Data needed | Usual source |
+| --- | --- |
+| Member, fund amounts, interest and withholding | Fund, interest and withholding G/L accounts and the supporting member balances. |
 
-Review recipients and field values before validation. Local validation moves a draft to **Validated**;
-a validated draft returns to **Draft** when it is changed. The assistant's validation also checks with
-Skatturinn without sending or changing the stored status. Use the Skatturinn **Test** environment for
-a planned service test; local checks use **Mock** and do not contact a service.
+:::tip[Example prompt]
+“Compare our 2026 member fund balances and interest calculation with the fund and withholding accounts. Show the proposed co-operative-fund recipients and values before saving a draft.”
+:::
 
-Sending revalidates the submission. Review the recipient count and explicitly confirm before the
-assistant sends Gagnaskil. The submission keeps its sending identifier and receipt. **Submitted** means
-sent; it is followed by **Accepted** or **Refused**, whose error text explains the refusal. Check the
-recorded status before retrying an uncertain send.
+### Public benefit associations (almannaheillafélög)
 
-A correction is a new **Draft** referring to a **Submitted**, **Accepted** or **Refused** original.
-It can copy the submission or correct one recipient. Edit the correction the same way as a draft, then
-validate and send it. The original stays unchanged; creating the correction does
-not by itself change the original's status to **Corrected**.
+| Data needed | Usual source |
+| --- | --- |
+| Donor kennitala and name, qualifying gift amount | Donation G/L entries, customer entries and receipts that identify the donor and distinguish gifts from sales. Review credits and refunds. |
+
+:::tip[Example prompt]
+“Use the reconciled 2026 gift list and donation receipts to prepare the public-benefit return. Separate sales and refunded gifts, show each donor and qualifying amount, and wait for my review before saving.”
+:::
+
+### Pension funds (lífeyrissjóðir)
+
+| Data needed | Usual source |
+| --- | --- |
+| Recipient, pension payments and withholding | Pension-payment and withholding G/L accounts, supported by recipient payment statements. |
+
+:::tip[Example prompt]
+“Prepare a 2026 pension-fund preview from our recipient payment statements. Reconcile pension payments and withholding with the ledger and show the list before saving a draft.”
+:::
+
+### Municipalities (sveitarfélög)
+
+| Data needed | Usual source |
+| --- | --- |
+| Recipient, assistance, grants and housing benefits | Assistance and grant expense accounts, payment entries and the municipality's recipient breakdown. |
+
+:::tip[Example prompt]
+“Use our 2026 recipient breakdown to preview the municipality return. Separate assistance, grants and housing benefits, reconcile the expense accounts, and show all recipients before saving.”
+:::
+
+### Insurance companies (tryggingafélög)
+
+| Data needed | Usual source |
+| --- | --- |
+| Recipient, taxable and non-taxable payments, withholding | Claims-payment and withholding accounts and the insurer's payment breakdown identifying the tax treatment. |
+
+:::tip[Example prompt]
+“Prepare a 2026 insurance-return preview from the reconciled claims list. Show taxable payments, non-taxable payments and withholding for each recipient, with source notes. Let me review it before saving.”
+:::
+
+### Social insurance statement (TR-miði)
+
+| Data needed | Usual source |
+| --- | --- |
+| Recipient, taxable and tax-free payments, withholding | Benefit-payment and withholding accounts and the recipient-level benefit calculation. |
+
+:::tip[Example prompt]
+“Preview the 2026 social-insurance return using our reconciled benefit list. Show taxable and tax-free payments and withholding per recipient, and wait for my review before saving.”
+:::
+
+### Unemployment benefits (atvinnuleysisbætur)
+
+| Data needed | Usual source |
+| --- | --- |
+| Recipient, benefits and pension-fund contributions | Benefit and pension-contribution G/L accounts and the recipient payment and contribution breakdown. |
+
+:::tip[Example prompt]
+“Use our reconciled 2026 unemployment-benefit list to show each recipient's benefits and pension contributions. Compare the totals with the ledger, explain missing fields and show the list before saving a draft.”
+:::
+
+## Review the saved draft and its notes
+
+1. Search for **Gagnaskil** and open the draft for the year and type you prepared.
+2. Compare **Recipients** with the approved list.
+3. In **Field values**, check each amount and its **Note**. Ask the assistant to include the source account, period and entry references, or the name of the supporting list. Notes are optional, stored per value and are **not sent to Skatturinn**.
+
+The list, card, recipients and field values are read-only. Changes go through the assistant. **Show source** opens a linked Business Central record when a field value has one; a supplied value's note does not itself create that link. See [Gagnaskil submissions](/help/iceland/gagnaskil-submissions/) for the page fields.
+
+:::tip[Example prompt]
+“Show the saved contractor draft and the source note for each amount. Compare the recipients and totals with the list I approved; do not send it.”
+:::
+
+## Change a draft
+
+| Change | What happens |
+| --- | --- |
+| Add a recipient | Existing recipients stay. |
+| Change a recipient | The recipient's entire set of values is replaced. Include every value and note that should remain; an omitted value is removed. Other recipients stay. |
+| Delete a recipient | Only the selected recipient is removed. |
+| Replace the whole list | All old recipients are replaced by the complete approved list. An empty list removes all recipients. |
+| Delete a draft | The draft and its recipients and values are removed. Check the entry number first. |
+
+### Add a recipient
+
+:::tip[Example prompt]
+“Add GUIDE-535 B from the approved list to this contractor draft, with 200 krónur and the note 'Synthetic contractor list, 2026'. Keep the existing recipients and show the result.”
+:::
+
+### Change a recipient
+
+:::tip[Example prompt]
+“Change GUIDE-535 B's contractor amount on this draft to 250 krónur. Keep its name, kennitala and source note, include all its other values that should remain, and leave the other recipients unchanged.”
+:::
+
+### Delete a recipient
+
+:::tip[Example prompt]
+“Remove GUIDE-535 B from this contractor draft. Keep the other recipients and show the remaining list.”
+:::
+
+### Replace the whole list
+
+:::tip[Example prompt]
+“Replace every recipient on this contractor draft with the complete approved list I supplied. Show which recipients will be removed and the new total before saving the replacement.”
+:::
+
+### Delete a draft
+
+:::tip[Example prompt]
+“Show the entry number, year and type of the synthetic GUIDE-535 draft. After I confirm that entry, delete the draft and all its recipients and values.”
+:::
+
+A change to a **Validated** return moves it back to **Draft**: validate it again. A sent return cannot be edited. Correct it with a **new draft** linked to the **Submitted**, **Accepted** or **Refused** original. Creating that correction leaves the original unchanged and does not by itself mark it **Corrected**.
+
+## Validate and send
+
+1. Resolve missing kennitölur, missing required fields and invalid values. A refusal names the field and explains what must change. Do not replace a missing required value with an unrelated amount.
+2. Review recipients, totals and source notes, then validate. Local validation can mark the return **Validated**. Validation through the assistant also contacts Skatturinn's validation service; it does not send the return or change the stored status.
+3. Give explicit confirmation before sending. Sending validates again and stores the sending identifier and receipt. Check the recorded status before retrying an uncertain send: **Submitted** is followed by **Accepted** or **Refused**.
+
+For local tests use **Mock**, which does not contact a provider. Skatturinn **Test** still contacts an external service. Keep the synthetic examples in a test company and delete their drafts after reviewing them.

@@ -1,7 +1,7 @@
 ---
 title: "Set up Bifröst Iceland"
 sidebar_position: 1
-description: "Run the Bifröst Iceland setup wizard, open Iceland Setup, check Company Information and mark contractors on the vendor card."
+description: "Run the Bifröst Iceland setup wizard, open Iceland Setup, check Company Information."
 ---
 
 # Set up Bifröst Iceland
@@ -79,10 +79,6 @@ payroll is set with the payroll permission sets; see [Payroll](/iceland/usage/pa
 “Is payroll protection turned on for this company? Tell me only the Payroll Enabled value on Iceland Setup; do not change it.”
 :::
 
-## Donor customer posting group (public-benefit entities)
-
-**Donor customer posting group (public-benefit entities)** selects the customer posting group whose invoices and credit memos are gifts to your public-benefit entity (almannaheillafélag). The almannaheillafélög statement sums them per donor and year. The field is hidden by default; show it by personalizing **Bifrost Iceland Setup**. Leave it empty if the company is not on the almannaheillaskrá.
-
 ## Connection status and the price list
 
 You can also open **Bifrost Iceland Setup** from **Related** on the Bifröst overview, immediately after **Bifrost Setup**.
@@ -116,7 +112,7 @@ Use the Mock provider for local checks, and review per-recipient delivery result
 
 [Setup Mode](/foundation/setup-mode/) lets an authorised administrator read and write Iceland tracking
 and history tables: PAYE and Skilagrein period entries, payroll detail, capital-tax period entries,
-assessed-tax and municipal-tax claims and import headers, and Gagnaskil submissions, recipients, field values and shareholders.
+assessed-tax and municipal-tax claims and import headers, and Gagnaskil submissions, recipients, field values.
 Foundation records every write. End Setup Mode when the maintenance is finished; ordinary access
 restrictions apply again. This does not open credentials: the protected Iceland setup credential field,
 Umsjá access gate, sandbox state and national registry remain closed. It does not grant service access
@@ -133,22 +129,6 @@ it holds the kennitala before you send anything.
 “Is the company registration number filled in on Company Information?”
 :::
 
-## Mark a contractor on the vendor card
-
-![Vendor card with the contractor setting](/img/guides/en-us/iceland-iceland-setup-vendor-contractor.png)
-
-On the **Vendor Card**, turn on **Gagnaskil Contractor** for vendors whose payments are reported in the
-annual contractor statement, and enter the vendor's ten-digit kennitala in **Registration No.** See
-[Tax claims, contractors and the national registry](/iceland/usage/tax-claims-and-registry/).
-
-:::tip[Example prompt]
-“Which vendors are marked as gagnaskil contractors?”
-:::
-
-:::tip[Example prompt]
-“Create a vendor called 'GUIDE-476 Contractor' for testing, mark it as a gagnaskil contractor and give it the registration number 0000000000. Then show me the vendor so I can check the setting.”
-:::
-
 ## Permissions
 
 Give `BIFROST Full ori` to the people and services that use the app. The extra permission sets in the
@@ -156,7 +136,3 @@ overview let you give single tasks, such as sending Skilagrein returns, to chose
 Payroll also uses explicit **View**, **Calculate**, **Post** and **File** roles, or their combined role.
 Assign **File** for preparing, validating and sending Gagnaskil, and **View** for reading them and
 checking their status. Do not assume an older payroll permission alone enables these tasks after upgrade.
-
-
-
-Use a test company for the vendor example. Afterwards, delete GUIDE-476 Contractor manually on the **Vendor Card**.
