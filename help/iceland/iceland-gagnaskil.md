@@ -1,47 +1,47 @@
 ---
 id: iceland-gagnaskil
-title: "Gagnaskil: shareholders and dividend setup"
+title: "Gagnaskil: supplied data"
 sidebar_position: 6
 ---
 
-These pages prepare the shareholder and dividend sources of an annual share capital statement
-(hlutafjármiði). Open **Shareholder Register (Hlutafjármiði)** in Business Central; **Dividend Setup**
-opens the accounts used to build its dividend and withholding amounts.
+For 11 of the 13 annual statement types the data is supplied with the build request instead of being
+built from pages in Business Central. The **Shareholder Register**, **Dividend Setup**, **Gagnaskil
+Import Lines**, **Co-op Capital Entries** and **Contractor Payment Sources** pages are no longer used.
+The wage statement (launamiði) and car benefits (bifreiðahlunnindi) are still built from payroll and
+**Car Benefit Data**.
 
-## Shareholder Register
+## The supplied types
 
-Keep one row per shareholder kennitala and tax year. Review the year-end position before building the
-statement; a later source change does not by itself rebuild an existing draft.
+Contractor payments (verktakamiði), capital income (fjármagnstekjumiði), share capital and dividends
+(hlutafjármiði), capital contributions (stofnfjármiði), co-operative fund (stofnsjóðsmiði), public
+benefit associations (almannaheillafélög), pension funds (lífeyrissjóðir), municipalities
+(sveitarfélög), insurance companies (tryggingafélög), social insurance (TR-miði) and unemployment
+benefits (atvinnuleysisbætur).
 
-| Field | What to enter or check |
+## What a recipient holds
+
+| Part | What to supply or check |
 | --- | --- |
-| **Tax Year** | The year to which the year-end holding belongs, from 2000 to 2100. |
-| **Kennitala** | The shareholder's ten-digit kennitala. |
-| **Name** | The shareholder's name. |
-| **Share Count** | Shares held at year end, for information only; not sent to Skatturinn. |
-| **Nominal Value at Year End** | The nominal share value at year end, in whole ISK, zero or more. |
-| **Bonus Shares** | Nominal value of bonus shares issued during the year, in whole ISK, zero or more. |
-| **Dividend Taxed as Wages** | The portion taxed as wages, entered manually in whole ISK, zero or more. |
-| **Vendor No.** | The vendor used in the shareholder's dividend postings. The builder uses this link to find the ledger amounts. |
+| **Kennitala** | Ten digits with a valid check digit. One recipient per kennitala; a foreign party without a kennitala uses the placeholder kennitala and its own line. |
+| **Name** | The recipient's name. Text that is too long is refused, never cut. |
+| **Values** | The statement fields for this recipient, in whole krónur where the field is an amount. |
+| **Note** | Optional, per value: where the amount came from, for example the G/L account and the number of entries. It is shown on **Field Values** and is not sent to Skatturinn. |
 
-## Dividend Setup
+For contractor payments, a common source is the sum of **Amount** + **VAT Amount** of the contractor's
+G/L entries on the contractor-cost account for the tax year.
 
-| Field | What the builder reads |
-| --- | --- |
-| **Dividend G/L Account No.** | A posting account for dividends. Its debit balance for the linked shareholder vendor and tax year becomes the dividend amount. |
-| **Withholding G/L Account No.** | A posting account for withholding on dividends. Its credit balance for that vendor and year becomes the withholding amount. |
+## Edit a draft
 
-Selecting an account does not post a dividend or calculate missing ledger entries. Check the accounts,
-vendor link and year when a built amount is missing or unexpected. Holdings and the manually entered
-wage-taxed portion come from the register; dividends and withholding come from the ledger.
+A recipient you send replaces the stored recipient as a whole, so send the complete list of values
+that recipient should have: a value you leave out is removed. Recipients you do not send stay as they are,
+and a recipient can be removed. Values on the statement header are different: a header value you send is
+added or replaces the stored one, a header value marked for deletion is removed and the other header
+values stay as they are. A complete list of recipients replaces all recipients. One invalid recipient refuses the whole request and nothing is written. Totals that can be
+calculated are always calculated. Changing a **Validated** statement returns it to **Draft**; a sent
+statement cannot be changed. Correct it with a new draft referring to the original.
 
 ## Review the result
 
-On **Gagnaskil**, open the draft, compare **Recipients** and **Field Values** to the register and ledger,
-and use **Show Source** where a source link is available. Field explanations identify the RSK box,
-meaning, unit, allowed values, sign and Business Central source. A validation refusal names the received
-value, expected value and next step; correct that source and validate again.
-
-A sent statement is corrected with a new draft referring to the original. Review the recipient count
-and confirm before sending Gagnaskil. See [Annual returns](/iceland/usage/gagnaskil/) for all 13 statement
-types, their builders, status flow and corrections.
+On **Gagnaskil**, open the draft and compare **Recipients** and **Field Values**, including the notes,
+with the source data. The pages are read-only. See [Annual returns](/iceland/usage/gagnaskil/) for all
+13 statement types, the status flow and corrections.
