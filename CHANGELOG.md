@@ -1,11 +1,14 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland payroll and annual returns (Refs OrigoSoftwareSolutions/bc-origo-bifrost-iceland#476), English and Icelandic: the two pension fund numbers (skilagrein.is and Skatturinn), wage statements marked J for pre-filling with N on request, recipient name from the employee, and Skatturinn refusals returned as not valid with masked errors.
 - Iceland payroll guide, English and Icelandic (Refs #543): posting a payslip locks payroll data and writes nothing to the accounts; the assistant makes the journal afterwards, including a draft-line check and a posted-ledger check; payslip reversal and journal reversal are separate, including an unposted draft. Includes posted payslip lines and balanced draft-journal screenshots in both languages. The situations page waits for #537. Staging only; no new object IDs.
 
 - Docs requirement corrections (Refs #556): Dimensions index states Foundation 28.0.22 in English and Icelandic; Quality Management 29.0.0 release note (English only) states Foundation 28.0.19.0, Quality Management 29.0.0.0 and Business Central 29; Shopify index and listing require Business Central 29 in English and Icelandic. No new object IDs.
 
 - Iceland annual-return guide and help, English and Icelandic (Refs #535): explain the eleven supplied-data returns, contractor G/L reconciliation, recipient edits and source notes with bilingual draft and note screenshots; retire obsolete setup guidance and help URL with a bilingual redirect. Staging only; no new object IDs.
+- Remove technical operation-field examples from public Orchestrator help and Icelandic licensing guidance; preserve live discovery entry points and the generic reply envelope. Describe the held payroll revaluation choice in business terms on staging only. Add a public-name guard for bilingual source and rendered HTML, with regression tests and a shrinking held-app baseline (Refs #370). No new object IDs.
+
 - CI fix (main red at 7b19f42, run 49676176067): `tools/check-public-names.mjs` treats an empty `GITHUB_BASE_REF` (set by GitHub on push events) as unset, so pushes to `main`/`staging` read the public-names baseline from the pushed branch instead of the invalid ref `origin/`; regression test added. No new object IDs.
 
 - Promote the bilingual public-name guard and non-held Orchestrator/licensing wording from staging (Refs #370), including the reviewed Orchestrator API notices from #538. Preserve discovery entry points and the generic reply envelope. Held Iceland, DocEx and Treasury pages stay unchanged. No new object IDs.

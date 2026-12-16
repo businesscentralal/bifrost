@@ -12,7 +12,7 @@ Prepare the year's statements with the assistant, review each recipient and amou
 
 | Built from payroll and car data | Check before building |
 | --- | --- |
-| Wage statement (launamiði) | The year's payslips, payroll detail and statement-box assignments. Reversed payroll is excluded. Compare annual withholding with validated or submitted monthly PAYE returns. |
+| Wage statement (launamiði) | The year's payslips, payroll detail and statement-box assignments. Reversed payroll is excluded. Compare annual withholding with validated or submitted monthly PAYE returns. Each pension line needs Skatturinn's fund number, not the skilagrein.is number; the build refuses a wage slip without it and names the payslip and the fund. The recipient's name comes from the employee card. New wage statements and corrections are marked for pre-filling the tax return (J); ask for N only when the statements must not pre-fill it. |
 | Car benefits (bifreiðahlunnindi) | **Car Benefit Data**: recipient, vehicle and use during the tax year. Review these inputs before building. |
 
 The other **eleven types use data you supply with the assistant**. The assistant finds the relevant entries or reads the list you provide, explains the fields and shows the complete proposed recipient list before saving. You choose the tax year and confirm the figures. Preparing a draft does not send it.
@@ -208,7 +208,7 @@ A change to a **Validated** return moves it back to **Draft**: validate it again
 ## Validate and send
 
 1. Resolve missing kennitölur, missing required fields and invalid values. A refusal names the field and explains what must change. Do not replace a missing required value with an unrelated amount.
-2. Review recipients, totals and source notes, then validate. Local validation can mark the return **Validated**. Validation through the assistant also contacts Skatturinn's validation service; it does not send the return or change the stored status.
+2. Review recipients, totals and source notes, then validate. Local validation can mark the return **Validated**. Validation through the assistant also contacts Skatturinn's validation service; it does not send the return or change the stored status. When Skatturinn refuses the return, the answer says it is not valid and lists each error with its field and recipient where Skatturinn gives them; kennitölur are masked. Correct the draft and validate again. Only a missing or broken answer from Skatturinn is reported as a connection error.
 3. Give explicit confirmation before sending. Sending validates again and stores the sending identifier and receipt. Check the recorded status before retrying an uncertain send: **Submitted** is followed by **Accepted** or **Refused**.
 
 For local tests use **Mock**, which does not contact a provider. Skatturinn **Test** still contacts an external service. Keep the synthetic examples in a test company and delete their drafts after reviewing them.
