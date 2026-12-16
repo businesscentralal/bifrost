@@ -97,7 +97,7 @@ The Excel preview works on the proposed rows before they are written. JSON impor
    :::
 
 4. Correct every refusal before proceeding. Preview gives the mapping revision and selected count for confirmation. If the definition or selection changes, preview again; do not reuse an old confirmation.
-5. For a small selection, ask the assistant to run the confirmed copy in the foreground. For more than 5,000 rows, queue it, but only with Setup Mode off and only an open mapping; a restricted mapping is refused (see the note below). Review the first small run before taking over the remaining data.
+5. For a small selection, ask the assistant to run the confirmed copy in the foreground. For more than 5,000 rows, there are two routes. For an open mapping with Setup Mode off, queue it. For a restricted mapping, or with Setup Mode on, filter the source to at most 5,000 rows, preview that slice again, and run it in the foreground (see the note below). Review the first small run before taking over the remaining data.
 
    :::tip[Example prompt]
 
@@ -113,7 +113,7 @@ The Excel preview works on the proposed rows before they are written. JSON impor
 
    :::
 
-A queued copy runs as its submitting user and has **no Setup Mode**. A queued copy is refused while Setup Mode is on, even for an open mapping: run it in the foreground, or turn Setup Mode off first. With Setup Mode off, only open mappings can be queued; a mapping that is restricted, for example one whose destination is writable only in Setup Mode, is refused instead of being accepted and failing later. The job checks the restrictions again when it starts. For a restricted mapping, an administrator must ask the assistant to run the copy in the foreground in an approved Setup Mode session. You can use only your own mappings and run history.
+A queued copy runs as its submitting user and has **no Setup Mode**. Queueing is only for open mappings with Setup Mode off. A queued copy is refused while Setup Mode is on, even for an open mapping, and a restricted mapping (for example one whose destination is writable only in Setup Mode) is refused instead of being accepted and failing later. The job checks the restrictions again when it starts. For a large restricted mapping, or when Setup Mode is on, take the data over in slices of at most 5,000 rows: filter the source to one slice, preview that slice again and review the new count, then ask the assistant to run it in the foreground in an approved Setup Mode session with the fresh confirmation. Then filter the next slice and repeat until all the data is copied. A confirmation from an earlier slice cannot be reused. You can use only your own mappings and run history.
 
 ### Permissions and protected tables {#copy-permissions}
 
@@ -123,7 +123,7 @@ A copy follows the same rules as working in Business Central yourself:
 - **Security and configuration tables are never a copy target.** A central list of tables for security, permissions, licensing, sign-in, gates and secret storage cannot be a destination, whoever runs the copy. The list includes the Iceland and Treasury gates. Treasury Card Token, Card Token Import and DocEx Credential Id remain valid destinations when your permissions allow them.
 - **Protected filters are refused.** A source filter or sort order cannot use a field you are not allowed to read. A mapping with such a filter is refused before anything is copied. Removing the filter is not enough if the mapping still copies protected fields; it then needs an administrator, as described below.
 - **Restricted selections are refused and nothing is written.** If the rows you select on the page include a protected source or a destination you are not allowed to write, the whole copy is refused before any record is written. There is no partial copy.
-- **Restricted mappings need an administrator in Setup Mode.** An administrator can ask the assistant to run the copy in the foreground in an approved Setup Mode session. A queued copy is refused for such a mapping, and with Setup Mode on no copy can be queued at all, not even an open mapping. Queued jobs check the restrictions again when they start.
+- **Restricted mappings need an administrator in Setup Mode.** An administrator can ask the assistant to run the copy in the foreground in an approved Setup Mode session. For more than 5,000 rows, filter the source to at most 5,000 rows, preview that slice again, run it with the fresh confirmation, and repeat for each slice. A queued copy is refused for such a mapping, and with Setup Mode on no copy can be queued at all, not even an open mapping. Queued jobs check the restrictions again when they start.
 
 ![Copy Table Data refused with nothing written because the selected mapping reads a protected table](/img/guides/en-us/orchestrator-copy-restricted-refusal.png)
 
