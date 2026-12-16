@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-- Iceland annual-return guide and help, English and Icelandic (Refs #535): explain the eleven supplied-data returns, contractor G/L reconciliation, recipient edits and source notes; retire obsolete setup guidance and help URL with a bilingual redirect. Staging only; no new object IDs.
+- Iceland annual-return guide and help, English and Icelandic (Refs #535): explain the eleven supplied-data returns, contractor G/L reconciliation, recipient edits and source notes with bilingual draft and note screenshots; retire obsolete setup guidance and help URL with a bilingual redirect. Staging only; no new object IDs.
 
 - Restore the reviewed inline customer-statement prompts in English and Icelandic and the Icelandic project-posting prompt lost during staging merges (Refs #472). Prompt wording is unchanged. No new object IDs.
 

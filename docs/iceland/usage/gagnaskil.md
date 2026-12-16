@@ -149,6 +149,14 @@ The sources below are starting points: which accounts contain the figures depend
 2. Compare **Recipients** with the approved list.
 3. In **Field values**, check each amount and its **Note**. Ask the assistant to include the source account, period and entry references, or the name of the supporting list. Notes are optional, stored per value and are **not sent to Skatturinn**.
 
+![Synthetic contractor draft with the two supplied recipients GUIDE-535 A and B](/img/guides/en-us/iceland-gagnaskil-supplied-draft.png)
+
+The synthetic draft shows the two recipients from the approved list.
+
+![Field values showing the source note for contractor amounts: G/L account 4110, tax year 2026 and entries 1–2](/img/guides/en-us/iceland-gagnaskil-source-note.png)
+
+The **Note** identifies the account, year and source entries behind the supplied amount. These are synthetic examples.
+
 The list, card, recipients and field values are read-only. Changes go through the assistant. **Show source** opens a linked Business Central record when a field value has one; a supplied value's note does not itself create that link. See [Gagnaskil submissions](/help/iceland/gagnaskil-submissions/) for the page fields.
 
 :::tip[Example prompt]

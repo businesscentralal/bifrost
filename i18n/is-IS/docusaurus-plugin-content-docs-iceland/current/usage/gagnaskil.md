@@ -149,6 +149,14 @@ Uppruninn hér að neðan er viðmið: það fer eftir bókhaldinu hvaða reikni
 2. Berðu **Móttakendur** saman við samþykkta listann.
 3. Í **Reitum** skaltu athuga hverja fjárhæð og **Athugasemd** hennar. Biddu aðstoðarmanninn að skrá upprunareikning, tímabil og færslutilvísanir eða heiti fylgilistans. Athugasemdir eru valfrjálsar, vistaðar við hvert gildi og **ekki sendar til Skattsins**.
 
+![Tilbúin verktakadrög með móttakendunum GUIDE-535 A og B af innsendum lista](/img/guides/is-is/iceland-gagnaskil-supplied-draft.png)
+
+Í tilbúnu drögunum eru tveir móttakendur af samþykktum lista.
+
+![Reitir með athugasemd um uppruna verktakafjárhæða: fjárhagsreikningur 4110, tekjuárið 2026 og færslur 1–2](/img/guides/is-is/iceland-gagnaskil-source-note.png)
+
+**Athugasemdin** tilgreinir reikning, ár og upprunafærslur á bak við innsenda fjárhæð. Gögnin í dæmunum eru tilbúin.
+
 Listinn, spjaldið, móttakendur og reitir eru skrifvarin. Breytingar fara í gegnum aðstoðarmanninn. **Sýna uppruna** opnar tengda Business Central færslu þegar gildið hefur slíka tengingu; athugasemd við innsent gildi býr ekki sjálf til tenginguna. Sjá [Gagnaskil](/help/iceland/gagnaskil-submissions/) fyrir reiti síðunnar.
 
 :::tip[Dæmi um fyrirmæli]
