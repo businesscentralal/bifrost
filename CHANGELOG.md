@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Fix the site build on main: the public-name check reads the pushed branch when `GITHUB_BASE_REF` is empty (from #554, Refs #370).
+
 - Promote the bilingual public-name guard and non-held Orchestrator/licensing wording from staging (Refs #370), including the reviewed Orchestrator API notices from #538. Preserve discovery entry points and the generic reply envelope. Held Iceland, DocEx and Treasury pages stay unchanged. No new object IDs.
 - Promote inline example prompts (#483) from staging for the Attachments, CSP, Language Models, ODBC and Orchestrator guides, English and Icelandic (Refs #473). Staging-only sections and their prompts stay on staging; the known-gap baseline drops the 40 filled entries. No new object IDs.
 
