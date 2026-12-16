@@ -203,12 +203,12 @@ Listinn, spjaldið, móttakendur og reitir eru skrifvarin. Breytingar fara í ge
 „Sýndu færslunúmer, ár og tegund tilbúnu GUIDE-535 draganna. Eftir að ég staðfesti þá færslu skaltu eyða drögunum og öllum móttakendum og gildum þeirra.“
 :::
 
-Breyting á **Sannprófuðum** skilum færir þau aftur í **Drög**: sannprófaðu þau aftur. Ekki er hægt að breyta sendum skilum. Leiðréttu þau með **nýjum drögum** sem vísa á upprunaleg skil með stöðuna **Sent**, **Samþykkt** eða **Hafnað**. Að stofna leiðréttinguna lætur frumritið óbreytt og merkir það ekki sjálfkrafa **Leiðrétt**.
+Breyting á skilum með stöðuna **Staðfest villulaust** færir þau aftur í **Drög**: sannprófaðu þau aftur. Ekki er hægt að breyta sendum skilum. Leiðréttu þau með **nýjum drögum** sem vísa á upprunaleg skil með stöðuna **Sent**, **Samþykkt** eða **Hafnað**. Að stofna leiðréttinguna lætur frumritið óbreytt og merkir það ekki sjálfkrafa **Leiðrétt**.
 
 ## Sannprófa og senda {#validate-and-send}
 
 1. Leystu úr kennitölum sem vantar, skyldureitum sem vantar og ógildum gildum. Höfnun nefnir reitinn og útskýrir hvað þarf að breyta. Ekki fylla skyldureit sem vantar með ótengdri fjárhæð.
-2. Yfirfarðu móttakendur, samtölur og athugasemdir um uppruna og sannprófaðu síðan. Staðbundin sannprófun getur merkt skil **Sannprófuð**. Sannprófun í gegnum aðstoðarmanninn hefur einnig samband við sannprófunarþjónustu Skattsins; hún sendir ekki skilin og breytir ekki vistaðri stöðu.
+2. Yfirfarðu móttakendur, samtölur og athugasemdir um uppruna og sannprófaðu síðan. Staðbundin sannprófun getur merkt skil **Staðfest villulaust**. Sannprófun í gegnum aðstoðarmanninn hefur einnig samband við sannprófunarþjónustu Skattsins; hún sendir ekki skilin og breytir ekki vistaðri stöðu.
 3. Gefðu skýra staðfestingu áður en sent er. Sending sannprófar aftur og vistar sendingarauðkenni og kvittun. Athugaðu skráða stöðu áður en óviss sending er endurtekin: **Sent** er fylgt eftir með **Samþykkt** eða **Hafnað**.
 
 Notaðu **Prófunarhermun** fyrir staðbundnar prófanir; það hefur ekki samband við þjónustuaðila. **Prófun** hjá Skattinum hefur samt samband við ytri þjónustu. Haltu tilbúnu dæmunum í prófunarfyrirtæki og eyddu drögunum eftir yfirferð.
