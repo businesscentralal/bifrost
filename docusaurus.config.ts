@@ -121,6 +121,7 @@ const routeIdRenames: Array<[fromPrefix: string, toPrefix: string]> = [
 ];
 
 const slugRenames: Array<{from: string; to: string}> = [
+  {from: '/help/iceland/iceland-gagnaskil', to: '/help/iceland/gagnaskil-submissions'},
   // Licensing, Terms of Use and Privacy moved out of Foundation into their own section.
   {from: '/foundation/eula', to: '/licensing/eula'},
   {from: '/foundation/privacy', to: '/licensing/privacy'},

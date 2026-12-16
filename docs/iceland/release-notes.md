@@ -22,11 +22,14 @@ Not yet available on Microsoft AppSource.
 - Prepare and review monthly PAYE (staðgreiðsla) and Skilagrein returns from payroll, then validate,
   send and read receipts. Annual wage statements (launamiðar) use the year's payroll detail and can be
   checked against the monthly withholding totals. Prepare the annual payroll return (Launaframtal).
-- Build and send all 13 Gagnaskil statement types, including contractor payments, car benefits,
-  capital income, share capital and dividends, co-operative capital, gifts and institutional imports.
-  Shareholder and dividend setup, source tracing, field explanations and more useful validation errors
-  help you review the figures. Corrections are new drafts linked to the original; Gagnaskil sending
-  requires confirmation.
+- Prepare all 13 Gagnaskil statement types: wage statements, car benefits, contractor payments,
+  capital income, share capital and dividends, capital contributions, co-operative fund, public
+  benefit associations, pension funds, municipalities, insurance companies, social insurance and
+  unemployment benefits. Wage statements and car benefits use payroll and car data. For the other
+  eleven, the assistant collects the data with you and saves the recipients and values you approve.
+  Source notes and field explanations help you review the figures. Add, change or remove recipients
+  while preparing a draft; a change requires validation again. Correct a sent return with a new
+  draft linked to the original. Sending requires confirmation.
 - Preview and import late-tax claim files, review skipped or duplicate lines, and list the claims
   waiting to be deducted.
 - Select Nova for SMS, store its credentials through protected setup actions and review delivery
