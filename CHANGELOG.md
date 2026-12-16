@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland payroll counts, funds and tested example, English and Icelandic (Refs OrigoSoftwareSolutions/bc-origo-bifrost-iceland#479, #488 at 22fe9d2): new page on the count confirmed before posting, reversing and sending, funds used in the month versus all funds, a tested calculation prompt with prerequisites; payroll access gains a role-by-task table and the Foundation-version note for confidential details. No message types, parameter names or JSON.
 - Iceland payroll and annual returns (Refs OrigoSoftwareSolutions/bc-origo-bifrost-iceland#476), English and Icelandic: the two pension fund numbers (skilagrein.is and Skatturinn), wage statements marked J for pre-filling with N on request, recipient name from the employee, and Skatturinn refusals returned as not valid with masked errors.
 
 - Docs requirement corrections (Refs #556): Dimensions index states Foundation 28.0.22 in English and Icelandic; Quality Management 29.0.0 release note (English only) states Foundation 28.0.19.0, Quality Management 29.0.0.0 and Business Central 29; Shopify index and listing require Business Central 29 in English and Icelandic. No new object IDs.
