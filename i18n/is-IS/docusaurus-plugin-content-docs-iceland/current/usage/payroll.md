@@ -107,7 +107,7 @@ Nýir kóðar fá lýsingu á tungumáli notandans sem stofnar þá. Til að sto
 | ORL-DIV | Deilitala dagvinnu | klukkustundir, til dæmis `167.94` |
 | ORL-ERMOD | Aðferð launatengdra gjalda | `"payslip"`, `"percent"` eða `"none"` |
 | ORL-ERPCT | Hlutfall launatengdra gjalda | prósenta, 0 eða meira |
-| ORL-REV | Endurmat orlofsskuldbindingar | `"monthly"` eða `"yearEnd"` |
+| ORL-REV | Endurmat orlofsskuldbindingar | mánaðarlega eða við árslok |
 | ORL-END | Mánuður endurmats | mánuður 1–12 |
 | ORL-TAKEN | Teknir orlofstímar | klukkustundir, 0 eða meira |
 | ORL-NEG | Heimila neikvæða orlofsstöðu | `true` eða `false` |

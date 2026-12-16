@@ -110,7 +110,7 @@ the **BIF PAYROLL CALC ori** permission set.
 | ORL-DIV | Day-work divisor | hours, for example `167.94` |
 | ORL-ERMOD | Employer cost mode | `"payslip"`, `"percent"` or `"none"` |
 | ORL-ERPCT | Employer cost percent | percent, 0 or more |
-| ORL-REV | Liability revaluation | `"monthly"` or `"yearEnd"` |
+| ORL-REV | Liability revaluation | monthly or at year end |
 | ORL-END | Revaluation month | month 1–12 |
 | ORL-TAKEN | Vacation hours taken | hours, 0 or more |
 | ORL-NEG | Allow negative vacation hours | `true` or `false` |
