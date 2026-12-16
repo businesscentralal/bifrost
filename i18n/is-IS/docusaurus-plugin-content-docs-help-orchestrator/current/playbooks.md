@@ -5,7 +5,7 @@ sidebar_label: "Bifröst keðjur"
 sidebar_position: 9
 ---
 
-Opnaðu **Bifröst > Tengt > Uppsetning Bifröst stjórnanda** til að stilla stjórnandann. Aðgerðin er á eftir **Uppsetning Bifröst**. Þar á eftir eru **Bifröst keðjur** og **Verkfæri**, með **Keyrsluskrá keðju**, **Töflugögn**, **Vinnublað töflugagna**, **Töfluafritun - vörpun** og **Afritunaráætlanir**. **Uppsetning Bifröst > Forrit** heldur uppsetningaraðgerðinni; keðjur og verkfæri eru nú á síðunni **Bifröst**.
+Opnaðu **Bifröst > Tengt > Uppsetning Bifröst stjórnanda** til að stilla stjórnandann. Aðgerðin er á eftir **Uppsetning Bifröst**. Þar á eftir eru **Bifröst keðjur** og **Verkfæri**, með **Keyrsluskrá keðju**, **Töflugögn**, **Vinnublað töflugagna**, **Töfluafritun - vörpun**. **Uppsetning Bifröst > Forrit** heldur uppsetningaraðgerðinni; keðjur og verkfæri eru nú á síðunni **Bifröst**.
 
 **Keðja** er fast ferli sem Bifröst stjórnandi keyrir skref fyrir skref. Hvert skref kallar á eina
 Bifröst-aðgerð í Business Central, og svar skrefs getur fyllt út beiðni síðara skrefs, verið endurtekið
@@ -30,3 +30,5 @@ línu, til að vinna á spjaldinu [Bifröst keðja](/help/orchestrator/playbook-
 | Aðgerð | Lýsing |
 | --- | --- |
 | **Keyrsluskrá** | Opnar [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/) síaða á valda keðju. |
+
+Afritunaráætlun hefur verið aflögð. Leiðsögn í hana og myndun keðju hafa verið fjarlægðar; eldri gögn haldast og gömlu aðgerðirnar gera ekkert. Notaðu [töfluvörpun fyrir yfirtöku eldri gagna](/orchestrator/usage/table-data/#take-over-legacy-data).

@@ -25,9 +25,22 @@ Set up a [language model](/language-models/usage/model-setup/). To read usage, a
 
 1. Open a language model card and choose **Usage log** to see its calls, or search for **LLM Usage Log** to review the company history.
 2. Filter by date, language model, user or invocation source. Check **Success** and the error information before interpreting token counts.
+
+   :::tip[Example prompt]
+
+   “How many language model calls did we make in December, and how many of them failed?”
+
+   :::
+
 3. Review input and output tokens, and cached or reasoning tokens where the provider reports them. Tokens are the pieces of text the model processes.
 4. Check **Usage Not Reported**. Missing usage is not proof that a call was free. Failed calls have zero recorded tokens.
 5. Compare costs only within the same currency. The card's monthly totals include both detailed calls and compressed daily history for that model and the selected usage currency.
+
+   :::tip[Example prompt]
+
+   “Which language model used the most tokens in December, and what did it cost?”
+
+   :::
 
 ![LLM Usage Log with example calls](/img/guides/en-us/lm-usage-log.png)
 
@@ -35,15 +48,34 @@ Under **Usage and pricing** on the language model card, the administrator record
 
 Usage records hold call metadata, not prompts, answers, file contents or API keys. The **Usage guide** action on the log also explains how accounting and compression work.
 
+:::tip[Example prompt]
+
+“Prepare a short December usage summary per language model that I can send to the finance manager.”
+
+:::
+
 ## Configure and run compression
 
 Compression replaces older detailed calls with daily totals. Decide how much detail your company needs before running it.
 
 1. On **LLM Usage Log**, choose **Compression setup**, or search for **LLM Usage Setup**.
 2. Set **Compress After Days**. The default is 30 days and the minimum is one day.
+
+   :::tip[Example prompt]
+
+   “How long do we keep detailed usage before it is compressed into daily totals?”
+
+   :::
+
 3. Decide whether to turn on **Keep User in Daily Totals**. It is off by default, so compressed totals do not retain the user's identity. Turning it on keeps user-level totals.
 4. Return to the log and choose **Compress usage** when you are ready to replace older detail with daily totals.
 5. Choose **Daily totals** to review the result on **LLM Daily Usage**. Compare the date, model, currency, call count and error count, as well as token and cost totals.
+
+   :::tip[Example prompt]
+
+   “Show the daily usage totals for October by language model.”
+
+   :::
 
 ![LLM Usage Setup with compression settings](/img/guides/en-us/lm-usage-setup.png)
 
@@ -61,16 +93,6 @@ For regular processing, ask your Business Central administrator to schedule comp
 4. Arrange compression before retention if you want to retain daily totals after the detailed history expires.
 
 Retention deletes expired records; compression first preserves their totals. Existing retention choices are kept when the app finds policies already configured.
-
-## Example prompts
-
-Ask your AI assistant, connected to Bifröst, for example:
-
-- "How many language model calls did we make in December, and how many of them failed?"
-- "Which language model used the most tokens in December, and what did it cost?"
-- "Show the daily usage totals for October by language model."
-- "How long do we keep detailed usage before it is compressed into daily totals?"
-- "Prepare a short December usage summary per language model that I can send to the finance manager."
 
 The assistant reads the usage records. Changing the compression settings is done on **LLM Usage Setup**, unless your administrator allows those fields in the change log write guard.
 

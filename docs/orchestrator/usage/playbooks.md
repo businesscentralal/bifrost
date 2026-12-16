@@ -28,6 +28,8 @@ There is no separate template gallery on the card. An imported playbook supplies
 
 An **Action** step treats a false success condition as a failure. For a **Check** step it is an answer to branch on. A transform prepares data for later steps rather than writing Business Central records. Use the [steps help](/help/orchestrator/playbook-steps/), [template editor help](/help/orchestrator/playbook-template-editor/) and [request template help](/help/orchestrator/playbook-step-template-fact-box/) for the detailed controls.
 
+Each run also knows about the playbook's previous run and its last successful run: whether they succeeded and when they started and ended. A step can use this to work only on what changed since the last successful run. Use the start of that run as the cut-off, so records changed while it was working are not missed, and make the step safe to see a record twice. The first run has no previous run to compare with, so give the playbook a path that loads everything on that run.
+
 ![Request template of the selected step on the playbook card](/img/guides/en-us/orchestrator-playbooks-template-editor.png)
 
 ![Playbook steps with the second step selected](/img/guides/en-us/orchestrator-playbooks-steps.png)
@@ -46,8 +48,29 @@ See [Step Conditions](/help/orchestrator/playbook-conditions/) for comparison op
 ## Run once and read the result
 
 1. Check the steps, input and intended data changes. **Run Now** executes the routine; it is not a preview of the whole playbook.
+
+   :::tip[Example prompt]
+
+   “Check whether the playbook GUIDE-STATUS is safe to run.”
+
+   :::
+
 2. Choose **Run Now**. Review **Last Run** on each step and **Last Execution** on the card.
+
+   :::tip[Example prompt]
+
+   “Run the status check playbook now and tell me how many steps ran.”
+
+   :::
+
 3. Choose **Execution Log** and open the run. Check its status, start and end times, and error information.
+
+   :::tip[Example prompt]
+
+   “Show me how the last run of that playbook went and whether any step failed.”
+
+   :::
+
 4. In the instance card's step logs, find the first failed step. Inspect its input, result and any confirmation outcome before deciding to rerun.
 5. Check the affected Business Central records as well. A later failure does not imply that earlier committed changes were undone.
 
@@ -61,16 +84,22 @@ See [execution log](/help/orchestrator/playbook-instances/), [instance card](/he
 
 1. On the playbook card, choose **Schedule** once the manual result is correct.
 2. Select a recurring template and check the category, retry policy and notification choices in [Schedule Playbook](/help/orchestrator/schedule-playbook/), then confirm.
+
+   :::tip[Example prompt]
+
+   “Schedule it to run every weekday between 08:00 and 17:00 using the weekday schedule.”
+
+   :::
+
 3. The card now shows **Scheduled**. Choose **Orchestrator Entry** to inspect or change the schedule; the Schedule action is disabled while a schedule already exists.
 4. Follow [job queue supervision](./job-queue-supervision.md) to review retries, notifications and the underlying job queue entry.
 
-## Example prompts
-
-Ask your assistant in your own words. These prompts describe the business result you want; you do not need to name any technical operation. Check the answer before you rely on it.
-
-- “Check whether the playbook GUIDE-STATUS is safe to run.”
-- “Run the status check playbook now and tell me how many steps ran.”
-- “Schedule it to run every weekday between 08:00 and 17:00 using the weekday schedule.”
-- “Show me how the last run of that playbook went and whether any step failed.”
-
 A scheduled run uses the permissions of its job queue user. If the routine needs report options or notifications, prepare [report presets and notification setup](./notifications-and-credentials.md) for that user before scheduling it.
+
+## Maintain a playbook before its next run {#maintain-playbook}
+
+Keep **Commit After Step** on unless compatible steps must save or roll back together for each item. Review the [grouping restrictions](/help/orchestrator/playbook-steps/#commit-after-step), then verify the playbook before running it.
+
+Use **Delete Disabled Steps** only after reviewing the confirmation's step numbers. Resolve references to their results first. For older conditions or field transforms with no step, use **Verify**, then **Remove orphaned rows** on the card. When adding a step offers **Attach them** or **Delete them**, review the old rows before choosing. See [repair saved rows](/help/orchestrator/playbook-card/#orphaned-rows). Run history is retained.
+
+To pause a scheduled playbook, ask an administrator to block its **Scheduled Entry** on the entry card. Unblock it to resume, after reviewing its schedule. To retire it, keep it blocked and review the scheduling definition before removing anything; deleting the playbook alone is not the pause control.

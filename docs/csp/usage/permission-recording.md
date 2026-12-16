@@ -14,8 +14,20 @@ Ask the assistant why the user cannot open the page or run the task. It reads th
 permissions for that object in the company and shows where each right comes from: a permission set, a
 security group, an inherent permission or the user's license. The read changes nothing.
 
+:::tip[Example prompt]
+
+“Why can’t GUIDE-USER-A open the vendor list in this company?”
+
+:::
+
 If one permission set is clearly missing, ask the assistant to prepare a change that adds it. If it is not
 clear which objects the task touches, record the task.
+
+:::tip[Example prompt]
+
+“Prepare a request to give GUIDE-USER-A the purchasing permission set that we just identified as missing. Do not apply it.”
+
+:::
 
 ## Record what permissions a task needs
 
@@ -24,6 +36,13 @@ in their own session and company.
 
 1. The support or CSP user asks the assistant to prepare a recording for the user, with a short
    description of the task. The recording is created with status **Requested**.
+
+   :::tip[Example prompt]
+
+   “GUIDE-USER-A cannot post sales invoices. Prepare a recording so she can show us the task.”
+
+   :::
+
 2. The assistant returns a link to the recording. The user opens it, which opens the
    **CSP Permission Recording** page for that recording. The page shows
    the **Task**, **Company** and **Status**, and a short guidance text.
@@ -31,6 +50,13 @@ in their own session and company.
    to the page and chooses **Stop recording** (status **Recorded**).
 4. **Recorded Permissions** lists every object the task used, with the read, insert, modify, delete and
    execute permission the task needed (None, Direct or Indirect). **Recorded Objects** shows how many.
+
+   :::tip[Example prompt]
+
+   “What did my recording find, and is any access missing?”
+
+   :::
+
 5. Choose **Prepare proposal**. Business Central compares the recording with the user's current permissions
    and prepares one change request: a new permission set with what is missing, and its assignment to the
    user. The confirmation page opens,
@@ -53,10 +79,23 @@ Sometimes a user needs a permission set only for a short task, for example while
 
 1. The support or CSP user asks the assistant to prepare time-bound access: the permission set, the end
    time, a reason and, if you have one, a ticket reference. A reminder before the end is optional.
+
+   :::tip[Example prompt]
+
+   “Give GUIDE-USER-A the purchasing permission set until 5 pm tomorrow for support case GUIDE-CASE.”
+
+   :::
+
 2. The person who applies reviews the request. By applying it, they also approve that the access is
    removed automatically at the end time.
 3. **CSP Elevated Access** lists the grants: **Status**, **Role ID** (the permission set), **Company Name**, **Expires At**,
    **Reason**, **Ticket Reference**, who granted it and when.
+
+   :::tip[Example prompt]
+
+   “Who has elevated access right now, and when does it end?”
+
+   :::
 
 ![The active demo grant and its end time on CSP Elevated Access](/img/guides/en-us/csp-permission-recording-elevated-access.png)
 
@@ -71,14 +110,11 @@ To give more time, ask for an extension with a later end time. To end the access
 Both are change requests. If the automatic removal cannot run, for example because the user is the last
 enabled user with `SUPER`, **Finding** says why, and the access stays until someone acts.
 
-## Example prompts
+:::tip[Example prompt]
 
-- “Why can’t DEMO-ANNA open the vendor list in this company?”
-- “DEMO-ANNA cannot post sales invoices. Prepare a recording so she can show us the task.”
-- “What did my recording find, and is any access missing?”
-- “Give DEMO-ANNA the purchasing permission set until 5 pm tomorrow for support case DEMO-42.”
-- “Who has elevated access right now, and when does it end?”
-- “End DEMO-ANNA’s elevated access now.”
+“End GUIDE-USER-A’s elevated access now.”
+
+:::
 
 ## Next steps
 

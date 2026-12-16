@@ -11,17 +11,50 @@ Ask your administrator for **Bifrost Data Exchange** and the Business Central pe
 
 Use a new sample file and a separate test definition for the first run. Match its format, encoding, columns and mappings to the file. Import processing can write business data, so check the target before running it.
 
+:::tip[Example prompt]
+
+“Which data exchange definitions does this company already have?”
+
+:::
+
 ## Export or import a definition
 
 1. Open **Data Exchange Definitions** and select the definition you want to reuse.
 2. Open its card and review the file settings, line definitions, columns and field mappings.
+
+   :::tip[Example prompt]
+
+   “Show the PEPPOL invoice definition: its file type, line definitions and mappings.”
+
+   :::
+
 3. Use the standard export action to save the definition as XML, or ask an authorised assistant to export it to the chosen destination.
+
+   :::tip[Example prompt]
+
+   “Export the data exchange definition GUIDE-EXCHANGE to GUIDE-TEST as guide-definition.xml. Do not replace an existing file.”
+
+   :::
+
 4. To import, select XML exported as a Business Central data exchange definition. Choose the import action or have an authorised assistant import the file.
+
+   :::tip[Example prompt]
+
+   “Import guide-definition.xml from GUIDE-TEST as a data exchange definition. Stop if its code already exists.”
+
+   :::
+
 5. Check the resulting definition, its code and mappings before using it. If a definition with that code already exists, decide deliberately whether to replace it; keep a copy of the current definition first.
 
 A definition file describes the processing setup. It is different from the business data file you will import with that setup.
 
 The demo company already includes a PEPPOL invoice definition. Open **Data Exchange Definitions** and review the file type, the line definitions and the mappings before you use it. The list in the picture is filtered to those PEPPOL definitions.
+
+:::tip[Example prompt]
+
+“Is there a definition for SEPA bank statements?”
+
+:::
 
 ![Data exchange definitions filtered to the PEPPOL definitions](/img/guides/en-us/attachments-data-exchange-definition-list.png)
 
@@ -31,11 +64,61 @@ The demo company already includes a PEPPOL invoice definition. Open **Data Excha
 
 1. Select the import definition and the new source file. For a stored file, check the connection and relative path.
 2. Decide whether to create the data exchange entry for inspection or also run its processing. Have the assistant or approved routine perform the selected operation.
+
+   :::tip[Example prompt]
+
+   “Create a data exchange entry for guide-rates.csv in GUIDE-TEST using GUIDE-EXCHANGE, without processing it.”
+
+   :::
+
 3. Read the result and note the entry number. Inspect the entry's file name and definition, and review its fields or processing result.
+
+   :::tip[Example prompt]
+
+   “Are there any data exchange entries yet?”
+
+   :::
+
 4. If processing was deferred, review the entry before requesting processing. If processing fails, read the reported problem and check the definition, mapping and source file before retrying.
 5. Check the resulting business records as well as the entry. An entry being created is not, by itself, proof that its processing completed.
 
 For an incoming document, select the appropriate data exchange type and main attachment first. The attachment may be stored through a connection; see [incoming document attachments](stored-attachments.md#incoming-document-attachments).
+
+To remove the source file from storage after an import, do it as the last step; see [change storage last](files-in-routines.md#change-storage-last).
+
+## Process the entry now or later
+
+Processing saves its own work as it runs. When a routine runs the import in a group of steps that must succeed or fail together, a request to process the entry right away is therefore refused before anything is written. This applies to importing a stored file, to a file sent with the request, and to finishing an upload in parts into a data exchange entry.
+
+Choose one of these instead:
+
+1. Import the file without processing it, and process the entry as a separate step after the group has finished.
+
+   :::tip[Example prompt]
+
+   “Import guide-rates.csv from GUIDE-TEST with GUIDE-EXCHANGE without processing it. Then process the new entry as a separate step.”
+
+   :::
+
+2. Copy the data with a **Copy Tables Mapping** in Bifröst Orchestrator; see [take over legacy data](/orchestrator/usage/table-data/#take-over-legacy-data).
+
+An upload in parts that was refused stays open with its parts, so the same upload can be finished again. Outside such a group, processing right away works as before.
+
+:::tip[Example prompt]
+
+“Finish the refused upload of guide-large.csv into GUIDE-EXCHANGE again, this time without processing the entry.”
+
+:::
+
+## File size and memory
+
+Keep these limits apart; they are not one limit:
+
+- A file sent inside the import request itself can be at most 1 MiB. Save a larger file in storage first, or upload it in parts.
+- Any other single request that carries file content, and copying a stored file to temporary storage, can be at most 240 MiB.
+- An upload in parts has a product ceiling of 2 GiB. That ceiling is not a size that has been measured for importing a stored file.
+
+Importing a stored file reads the whole file into memory. If the read fails, no entry is created and nothing is silently cut off. The file list does not show file sizes, so check a very large file in the storage account before you import it.
 
 ## Exports and payment journals
 
@@ -58,15 +141,6 @@ A payment export checked for this guide wrote a SEPA credit-transfer file to the
 ## Changes to incoming documents
 
 With Bifröst Attachments installed, **Data Exchange Type** is set through the incoming document and attachment operations, rather than by an ordinary field edit. Choose the appropriate processing operation for the file and review its result. An incoming document that is already posted or linked to a document cannot be processed again. A document in approval has no additional Bifröst editing rule: Business Central decides whether its current status permits the change.
-
-## Example prompts
-
-Ask in plain language.
-
-- Which data exchange definitions does this company already have?
-- Show the PEPPOL invoice definition: its file type, line definitions and mappings.
-- Is there a definition for SEPA bank statements?
-- Are there any data exchange entries yet?
 
 ## Next step
 
