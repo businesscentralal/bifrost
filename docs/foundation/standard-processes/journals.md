@@ -14,7 +14,8 @@ Use this guide when an assistant prepares journal entries and you need to check 
    :::tip[Example prompt]
    “Add a 150.00 line to general journal batch W8A356 on the GENERAL template for account W8A356-EXP with balancing account W8A356-BAL, posting date 10 December 2026 and document number W8A356-1. Do not post it.”
    :::
-3. Review the created lines in **General Journals**, **Item Journals**, **Project Journals** or **Resource Journals**. Check quantities, amounts, balancing accounts and dimensions as appropriate.
+3. A general journal line can carry the supplier's invoice date as its document date. The due date and the payment discount date are then calculated from that date under the payment terms, not from the posting date. State the posting date before the document date, because changing a line's posting date resets its document date.
+4. Review the created lines in **General Journals**, **Item Journals**, **Project Journals** or **Resource Journals**. Check quantities, amounts, balancing accounts and dimensions as appropriate.
 
 Creation adds lines to an existing batch. It does not create the batch or post anything. Business Central supplies the usual defaults for new lines; Bifröst validates dependent fields in a fixed order so that account, date and amount validation follows the journal's rules. Review the result rather than assuming that every default is the one you intended.
 
