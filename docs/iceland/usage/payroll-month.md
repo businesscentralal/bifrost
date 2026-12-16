@@ -73,11 +73,25 @@ Give the assistant the complete inputs from the details page. Every new calculat
 
 ## 6. Post the approved payslip and journal
 
-1. Post the approved payslip. This locks the payslip; it changes nothing in the accounts.
-2. The assistant prepares the payroll journal from the posted payslip, using the accounts and receivers the bookkeeper chooses.
-3. The bookkeeper checks the journal and posts it separately.
+1. Tell your assistant to post the approved payslip. This locks the payslip; it changes nothing in the accounts.
 
-**You should see:** a locked payslip, followed by a journal to review. Only posting the journal creates the accounting entries and an open employee balance for **527,250 kr.** **Before continuing:** check the journal's accounts, receivers and amounts. Correcting a posted payslip requires reversing the payslip and, separately, reversing the journal through the standard reversal function. Posting does not pay anyone. See [posting payslips](/iceland/usage/payroll/#post-payslips).
+   :::tip[Example prompt]
+   “Post GUIDE-531-EMP's reviewed payslip GUIDE-531-SEP for September 2026. Lock the payslip only. Do not create or post a journal, and do not make a payment.”
+   :::
+
+2. Tell your assistant to prepare the payroll journal from the posted payslip, using the accounts and receivers the bookkeeper chooses. If the document number is already in the posted ledger or in the chosen batch, the assistant stops and shows those entries.
+
+   :::tip[Example prompt]
+   “From the posted payslip GUIDE-531-SEP, make a balanced general journal in template LAUN, batch SEPT. Before you add lines, look for document GUIDE-531-SEP in posted general ledger entries and in draft lines of that batch. If either already has it, stop and show those entries; do not add, change or renumber them. Use the accounts and vendor receivers I name for wages, tryggingagjald, pension, unions and other deductions. Use the payslip document number and its posting date. Show the journal and confirm debits equal credits. Do not post it. Net pay on the journal must be 527,250 kr.”
+   :::
+
+3. Tell your assistant to show the journal, then post it after you have checked it. Posting the journal is separate from the payslip.
+
+   :::tip[Example prompt]
+   “Show the unposted journal lines for document GUIDE-531-SEP in journal LAUN, batch SEPT, including the 527,250 kr. net pay and whether debits equal credits. After I confirm, post that journal. Do not change the payslip.”
+   :::
+
+**You should see:** a locked payslip, followed by a balanced journal to review. Only posting the journal creates the accounting entries and an open employee balance for **527,250 kr.** **Before continuing:** check the journal's accounts, receivers and amounts. If no journal was made, there is no accounting reversal. If the journal is still unposted, correct or remove its obsolete draft lines before a replacement journal is made, and never post an obsolete draft just to reverse it. If the journal is posted, reverse it separately with Business Central's standard reverse function. Neither reversal checks the other. Posting does not pay anyone. See [posting payslips](/iceland/usage/payroll/#post-payslips) and [corrections](/iceland/usage/payroll/#reverse-a-posted-payslip).
 
 ## 7. Produce the payslip PDF
 

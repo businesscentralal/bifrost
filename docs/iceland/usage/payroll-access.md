@@ -21,8 +21,9 @@ work; permissions inherited through a group count too.
 | `BIF PAYROLL ALL ori` | POST and FILE together, including their inherited access. |
 
 The older `BIFROST Payroll ori` permission set alone does not grant these capabilities. Table-write
-permission alone is not a replacement for a payroll role. Other Business Central permissions needed
-for the selected accounts and journal still apply. Filing also needs the relevant service setup;
+permission alone is not a replacement for a payroll role. The Post role posts and reverses payslips only.
+It does not grant permission to make or post a general journal. The person who makes and posts the journal
+needs Business Central's own journal permissions for the accounts and batches they use. Filing also needs the relevant service setup;
 assigning a role does not configure that service.
 
 ## What a person without access sees {#without-access}

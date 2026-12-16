@@ -117,7 +117,7 @@ at once. Year-end revaluation is the alternative.
    :::
 
 Compare the opening hours, hours earned, hours taken and closing hours. Review the employee and
-employer shares of the liability before [posting payroll](/iceland/usage/payroll/#post-payslips).
+employer shares of the liability before the assistant [makes the journal](/iceland/usage/payroll/#make-the-journal).
 If an earlier calculation changes, recalculate from that document forward so later balances follow it.
 
 ## Start the vacation year
@@ -150,7 +150,9 @@ general public-sector rule. Keep track of transferred leave so it is used within
    :::
 
 Use an opening balance only before the employee has vacation-hour movements. Reconcile it to the
-old payroll system and the general ledger. An opening balance already in the accounts must not
+old payroll system and the general ledger. A carry-forward makes no journal line. Whether an opening
+balance that is not already in the accounts goes into the journal is the bookkeeper's choice when the
+journal is made. Payroll does not store that choice. An opening balance already in the accounts must not
 create the same liability a second time.
 
 ## Settle vacation at termination

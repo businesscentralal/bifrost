@@ -37,8 +37,8 @@ do not add the same contributions manually a second time.
 
 Send the reviewed return to its collector using the collector's test service first. The sending
 permission and collector service setup are separate from calculating payroll. Confirm or reject any
-extra charges (aukagreiðslur) the collector returns. Payroll posting and vendor payment are separate
-steps; sending a contribution return does not replace them.
+extra charges (aukagreiðslur) the collector returns. Making the journal, posting that journal and paying the vendor are separate
+steps; sending a contribution return does not replace them. Posting a payslip writes nothing to the accounts.
 
 ## Check electronic coverage {#check-electronic-coverage}
 
@@ -96,7 +96,7 @@ locally does not withdraw the report you already delivered. Arrange corrected re
 ## Pay the contributions {#pay-the-contributions}
 
 We recommend a **vendor** as the withholding, pension and union receiver when
-[posting payroll](/iceland/usage/payroll/#post-payslips). Its open balance can be paid through the existing
+the assistant [makes the payroll journal](/iceland/usage/payroll/#make-the-journal). Its open balance can be paid through the existing
 [Treasury payment flow](/iceland-treasury/payments-and-claims/). A G/L account is also supported, but
 does not leave an open vendor payable. Exporting or marking a report as delivered is separate from payment.
 

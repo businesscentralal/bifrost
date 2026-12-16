@@ -34,7 +34,8 @@ Skil eins sjóðs ljúka ekki óloknum skilum annars sjóðs.
 
 Rannsakaðu tilgreindan mánuð, starfsmann eða reit áður en einhverju er breytt. Við launaleiðréttingu
 þarf að opna viðkomandi tímabil aftur, bakfæra bókaðan launaseðil eða endurreikna óbókaðan eftir því
-sem við á og ljúka síðan leiðréttum skilum. Fylgdu [leiðbeiningum um launaleiðréttingu](/iceland/usage/payroll/#reverse-a-posted-payslip);
+sem við á og bakfæra eða hreinsa færslubókina sérstaklega. Hvorug bakfærslan athugar hina.
+Ljúktu síðan leiðréttum skilum. Fylgdu [leiðbeiningum um launaleiðréttingu](/iceland/usage/payroll/#reverse-a-posted-payslip);
 enduropnun í kerfinu ein afturkallar ekki send skil. Byggðu eða endurbyggðu drög að launamiðum og
 keyrðu athugunina aftur gegn þeim. Þegar frávik hafa verið leyst má ljúka launamiðum og flytja út
 Launaframtal. Athugunin og útflutningur Launaframtals nota sömu ársafstemmingu.

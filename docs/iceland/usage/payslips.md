@@ -71,7 +71,7 @@ This separate demonstration draft illustrates the report layout.
 
 Use the following prompts in order for each sample. Set up the employees, funds, collectors and
 payout accounts in a demonstration company first. The three employees have no earlier payroll in
-this example year. Review the saved payslip before posting it.
+this example year. Review the saved payslip before posting it. Posting a sample payslip locks it and writes nothing to the accounts. The journal is the later step on [Calculate, post and reverse payroll](/iceland/usage/payroll/#make-the-journal).
 
 For these examples, use September 2026, posting date 30 September and payment date 1 October.
 The demonstration tax bands are 31.49% up to 498,122 kr., 37.99% from there up to 1,398,450 kr.
@@ -116,6 +116,12 @@ year-to-date gross pay, withholding and pension are 749,577 kr., 157,114 kr. and
    “Give me the saved September 2026 payslip BIFT431-S9 for employee BIFT-431-1 as a PDF in English. Keep the kennitala masked.”
    :::
 
+5. Tell your assistant to post the reviewed payslip. This locks it. It does not make the journal.
+
+   :::tip[Example prompt]
+   “Post the reviewed September 2026 payslip BIFT431-S9 for employee BIFT-431-1. Lock the payslip only. Do not create a journal and do not make a payment. Net pay stays 527,250 kr.”
+   :::
+
 ## Additional employee deduction {#deductions-and-an-employee-receiver}
 
 Employee **BIFT-431-2**, *Example Deductions*, earns 500,000 kr. The employee pays 4% pension, 2%
@@ -123,7 +129,7 @@ supplementary pension, 0.7% union dues and a further 2,000 kr. deduction. Withho
 and net pay is **388,989 kr.**
 
 The payslip shows the additional 2,000 kr. deduction separately from pension, union dues and tax.
-It reduces the net pay by 2,000 kr. The payslip alone does not show whether an advance has been settled.
+It reduces the net pay by 2,000 kr. The payslip alone does not show whether an advance has been settled. The deduction is payroll data. When the assistant makes the journal, the bookkeeper can name this employee as the receiver and, for an advance, the document to apply. The payslip does not create that entry and does not settle the advance.
 
 ![Payslip with pension, union and an employee deduction: net pay 388,989 kr.](/img/iceland/payslips/en-us/employee-deduction.png)
 
@@ -149,6 +155,12 @@ It reduces the net pay by 2,000 kr. The payslip alone does not show whether an a
 
    :::tip[Example prompt]
    “Give me the saved September 2026 payslip BIFT431-E2 for employee BIFT-431-2 as a PDF in English. Keep the kennitala masked.”
+   :::
+
+5. Tell your assistant to post the reviewed payslip. This locks it. It does not make the journal.
+
+   :::tip[Example prompt]
+   “Post the reviewed September 2026 payslip BIFT431-E2 for employee BIFT-431-2. Lock the payslip only. Do not create a journal and do not make a payment. Net pay stays 388,989 kr.”
    :::
 
 ## Vehicle benefit
@@ -181,6 +193,12 @@ is 173,217 kr. and net pay is **493,883 kr.** The benefit is not an extra cash p
 
    :::tip[Example prompt]
    “Give me the saved September 2026 payslip BIFT431-S6 for employee BIFT-431-3 as a PDF in English. Keep the kennitala masked.”
+   :::
+
+5. Tell your assistant to post the reviewed payslip. This locks it. It does not make the journal.
+
+   :::tip[Example prompt]
+   “Post the reviewed September 2026 payslip BIFT431-S6 for employee BIFT-431-3. Lock the payslip only. Do not create a journal and do not make a payment. Net pay stays 493,883 kr.”
    :::
 
 ## PDFs for the whole month {#pdfs-for-the-whole-month}
