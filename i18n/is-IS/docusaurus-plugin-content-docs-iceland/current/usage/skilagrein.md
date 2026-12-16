@@ -73,7 +73,7 @@ Septemberdæmin eiga við það ár; skiptu sýninúmerum stéttarfélags og inn
 Biddu aðstoðarmanninn að athuga hvaða stéttarfélög og sjóðir mánaðarins geta tekið við rafrænni
 skilagrein. Niðurstaðan sýnir innheimtuaðila og greinir á milli óvirkrar vefþjónustu og sjóðs sem
 vantar á lista þjónustunnar. Sjóður sem þegar hefur fengið skil með öðrum hætti er áfram sýnilegur,
-en er ekki lengur merktur með ólokin skil. Athugunin sendir enga skilagrein.
+en er ekki lengur merktur með ólokin skil. Athugunin sendir enga skilagrein. Sjálfgefið sýnir hún aðeins sjóði sem voru notaðir í mánuðinum; biddu um alla sjóði til að sjá allan listann. Sjá [Fjöldi, sjóðir og prófað dæmi í launum](/iceland/usage/payroll-confirmations/#funds-used-in-the-month).
 
 :::tip[Dæmi um fyrirmæli]
 „Hvaða stéttarfélög og sjóðir sem eru notuð í september 2026 geta ekki tekið við rafrænni skilagrein?“

@@ -70,7 +70,7 @@ examples refer to that year; replace the sample union and collector numbers with
 Tell your assistant to check which unions and funds used in the month can receive an electronic
 contribution return. The result identifies their collectors and distinguishes an inactive web service
 from a fund missing from the service's list. A fund already reported by other means remains visible,
-but is no longer marked as missing. This check does not send a return.
+but is no longer marked as missing. This check does not send a return. By default it lists only the funds used in the month; ask for all funds to see the complete list. See [Payroll counts, funds and a tested example](/iceland/usage/payroll-confirmations/#funds-used-in-the-month).
 
 :::tip[Example prompt]
 “Which unions and funds used in September 2026 cannot receive an electronic contribution return?”
