@@ -12,7 +12,7 @@ Undirbúðu miðana fyrir árið með aðstoðarmanninum, yfirfarðu hvern mótt
 
 | Byggt á launum og bifreiðagögnum | Athuga áður en drög eru gerð |
 | --- | --- |
-| Launamiði | Launaseðlar ársins, launafærslur og tenging þeirra við reiti miðans. Bakfærðum launum er sleppt. Berðu árlega staðgreiðslu saman við sannprófaðar eða sendar mánaðarskilagreinar staðgreiðslu. |
+| Launamiði | Launaseðlar ársins, launafærslur og tenging þeirra við reiti miðans. Bakfærðum launum er sleppt. Berðu árlega staðgreiðslu saman við sannprófaðar eða sendar mánaðarskilagreinar staðgreiðslu. Hver lífeyrislína þarf númer sjóðsins hjá Skattinum, ekki númer skilagrein.is; útbúningin hafnar launamiða án þess og nefnir launaseðilinn og sjóðinn. Nafn móttakanda kemur af starfsmannaspjaldinu. Nýir launamiðar og leiðréttingar eru merktir til forskráningar á skattframtal (J); biddu aðeins um N ef miðarnir eiga ekki að forskrást. |
 | Bifreiðahlunnindi | **Bifreiðagögn**: móttakandi, bifreið og notkun á tekjuárinu. Yfirfarðu gögnin áður en drög eru gerð. |
 
 Hinar **ellefu tegundirnar nota gögn sem þú leggur fram með aðstoðarmanninum**. Hann finnur viðeigandi færslur eða les listann sem þú afhendir, útskýrir reitina og sýnir allan fyrirhugaðan móttakendalista áður en hann vistar. Þú velur tekjuárið og staðfestir tölurnar. Að búa til drög sendir þau ekki.
@@ -208,7 +208,7 @@ Breyting á skilum með stöðuna **Staðfest villulaust** færir þau aftur í 
 ## Sannprófa og senda {#validate-and-send}
 
 1. Leystu úr kennitölum sem vantar, skyldureitum sem vantar og ógildum gildum. Höfnun nefnir reitinn og útskýrir hvað þarf að breyta. Ekki fylla skyldureit sem vantar með ótengdri fjárhæð.
-2. Yfirfarðu móttakendur, samtölur og athugasemdir um uppruna og sannprófaðu síðan. Staðbundin sannprófun getur merkt skil **Staðfest villulaust**. Sannprófun í gegnum aðstoðarmanninn hefur einnig samband við sannprófunarþjónustu Skattsins; hún sendir ekki skilin og breytir ekki vistaðri stöðu.
+2. Yfirfarðu móttakendur, samtölur og athugasemdir um uppruna og sannprófaðu síðan. Staðbundin sannprófun getur merkt skil **Staðfest villulaust**. Sannprófun í gegnum aðstoðarmanninn hefur einnig samband við sannprófunarþjónustu Skattsins; hún sendir ekki skilin og breytir ekki vistaðri stöðu. Ef Skatturinn hafnar skilunum segir svarið að þau séu ekki gild og telur upp hverja villu með reit og móttakanda þar sem Skatturinn gefur þau; kennitölur eru faldar. Leiðréttu drögin og sannprófaðu aftur. Aðeins svar sem vantar eða er gallað frá Skattinum er tilkynnt sem tengivilla.
 3. Gefðu skýra staðfestingu áður en sent er. Sending sannprófar aftur og vistar sendingarauðkenni og kvittun. Athugaðu skráða stöðu áður en óviss sending er endurtekin: **Sent** er fylgt eftir með **Samþykkt** eða **Hafnað**.
 
 Notaðu **Prófunarhermun** fyrir staðbundnar prófanir; það hefur ekki samband við þjónustuaðila. **Prófun** hjá Skattinum hefur samt samband við ytri þjónustu. Haltu tilbúnu dæmunum í prófunarfyrirtæki og eyddu drögunum eftir yfirferð.
