@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Docs requirement corrections (Refs #556): Dimensions index states Foundation 28.0.22 in English and Icelandic; Quality Management 29.0.0 release note (English only) states Foundation 28.0.19.0, Quality Management 29.0.0.0 and Business Central 29; Shopify index and listing require Business Central 29 in English and Icelandic. No new object IDs.
 
 - Iceland payroll guide, English and Icelandic (Refs #476): quote the four existing fjársýsluskattur example prompts. Prompt wording and tested outcomes are unchanged. Staging only; no new object IDs.
 - Iceland payroll and payroll-cost guides, English and Icelandic (Refs #476): quote eight existing example prompts and nest the bonus callouts beneath their assistant steps. Prompt wording and tested outcomes are unchanged. Staging only; no new object IDs.

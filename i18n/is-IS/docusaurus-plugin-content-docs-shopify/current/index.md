@@ -58,6 +58,6 @@ Forritið hefur engar eigin síður. Farðu yfir verslun, pantanir, vörur og vi
 
 ## Sækja forritið {#get-it}
 
-Settu upp **Bifrost Shopify** við hlið Bifröst Foundation og **Shopify Connector** frá Microsoft. Business Central samstarfsaðilinn þinn setur það upp. Það þarf Business Central Essentials eða Premium, útgáfu 28, með Shopify Connector uppsettum og verslun tengda. Varðandi verð, hafðu samband við Business Central samstarfsaðilann þinn.
+Settu upp **Bifrost Shopify** við hlið Bifröst Foundation og **Shopify Connector** frá Microsoft. Business Central samstarfsaðilinn þinn setur það upp. Það þarf Business Central Essentials eða Premium, útgáfu 29, með Shopify Connector uppsettum og verslun tengda. Varðandi verð, hafðu samband við Business Central samstarfsaðilann þinn.
 
 Næst: fylgdu [notkunarleiðbeiningunum](./usage/index.md) eða [notkunardæmunum](./user-scenarios.md).
