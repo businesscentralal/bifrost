@@ -230,7 +230,7 @@ changes only through the journals you reverse and make in step 4.
 | Reversal | −600,000 | −113,953 | −457,847 |
 | Corrected | 630,000 | 124,894 | 475,496 |
 
-![Payslip lines of the September salary: the original 600,000 kr. line is marked reversed, the reversal is −600,000 kr. and the corrected line is 630,000 kr.](/img/guides/en-us/iceland-payroll-situations-reversed.png)
+![Payslip lines of the September salary: the original line is 600,000 kr., the −600,000 kr. reversal is marked Reversed and the corrected line is 630,000 kr.](/img/guides/en-us/iceland-payroll-situations-reversed.png)
 
 ## Per diem and car allowance with withholding {#per-diem-and-car-allowance}
 
