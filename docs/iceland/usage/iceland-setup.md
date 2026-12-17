@@ -118,6 +118,17 @@ restrictions apply again. This does not open credentials: the protected Iceland 
 Umsjá access gate, sandbox state and national registry remain closed. It does not grant service access
 or replace the payroll roles.
 
+Setup Mode also opens employee confidential information, the **Confidential** codes and each employee's
+**Confidential Information** lines, to an approved setup source, also when **Payroll Enabled** is on and the
+administrator has no payroll role. The usual Business Central table permissions still apply. Pages, the
+confidential information report and direct changes in the client keep the payroll protection. The payroll
+permission gates, the **Payroll Enabled** switch, and payroll calculation, posting and reversal still need
+the payroll roles.
+
+Gagnaskil submissions, recipients and field values open in Setup Mode for reading only. They are still
+written only through Gagnaskil management, as in [Annual returns](/iceland/usage/gagnaskil/), also while Setup
+Mode is on.
+
 ## Company Information
 
 ![Company Information with the Iceland fields](/img/guides/en-us/iceland-iceland-setup-company-information.png)

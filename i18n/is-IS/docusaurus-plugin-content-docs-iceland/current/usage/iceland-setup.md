@@ -119,6 +119,16 @@ hömlur taka þá aftur gildi. Innskráningarupplýsingar opnast ekki: varinn in
 Íslands, aðgangshlið Umsjár, sandkassastaða og þjóðskrá haldast lokuð. Hamurinn veitir ekki aðgang að
 þjónustuveitum og kemur ekki í stað launahlutverka.
 
+Uppsetningarhamur opnar einnig trúnaðarupplýsingar starfsmanna, trúnaðarkóða og línur trúnaðarupplýsinga
+hvers starfsmanns, fyrir samþykkta uppsetningaruppsprettu, einnig þegar **Laun virk** er kveikt og stjórnandinn
+hefur ekkert launahlutverk. Venjulegar töfluheimildir Business Central gilda áfram. Síður, skýrslan um
+trúnaðarupplýsingar og beinar breytingar í biðlaranum halda launaverndinni. Heimildahlið launa, rofinn
+**Laun virk** og útreikningur, bókun og bakfærsla launa krefjast áfram launahlutverka.
+
+Gagnaskil, móttakendur og reitir þeirra opnast í uppsetningarham aðeins til lestrar. Þau eru áfram
+aðeins skrifuð í gegnum umsýslu gagnaskila, eins og í [Árleg gagnaskil](/iceland/usage/gagnaskil/), einnig á meðan
+kveikt er á uppsetningarham.
+
 ## Upplýsingar um fyrirtæki {#company-information}
 
 ![Upplýsingar um fyrirtæki með íslensku reitunum](/img/guides/is-is/iceland-iceland-setup-company-information.png)
