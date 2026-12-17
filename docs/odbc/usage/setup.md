@@ -117,7 +117,6 @@ A source can use a connection string stored in Business Central or a saved conne
 
 See the [source card](/help/odbc/odbc-source/) for settings and the [source list](/help/odbc/odbc-sources/) for navigation.
 
-![ODBC source card showing a blocked synthetic source and its limits](/img/guides/en-us/odbc-setup-source-card.png)
 
 ![Enter Secret dialog with masked illustration input](/img/guides/en-us/odbc-setup-secret-entry.png)
 

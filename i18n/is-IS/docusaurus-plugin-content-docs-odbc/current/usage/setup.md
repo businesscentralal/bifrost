@@ -117,7 +117,6 @@ Uppspretta getur notað tengistreng sem er vistaður í Business Central eða vi
 
 Sjá stillingar á [spjaldi uppsprettu](/help/odbc/odbc-source/) og yfirlit á [lista yfir uppsprettur](/help/odbc/odbc-sources/).
 
-![Spjald ODBC-uppsprettu með læstri tilbúinni uppsprettu og takmörkunum hennar](/img/guides/is-is/odbc-setup-source-card.png)
 
 ![Svarglugginn Setja inn leyndarmál með földum sýniinnslætti](/img/guides/is-is/odbc-setup-secret-entry.png)
 
