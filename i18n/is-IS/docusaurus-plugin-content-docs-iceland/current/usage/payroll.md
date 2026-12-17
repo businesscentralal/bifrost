@@ -96,6 +96,8 @@ Nýir kóðar fá lýsingu á tungumáli notandans sem stofnar þá. Til að sto
 | PAY-SKJAL | Númer launaskjals | texti innan gæsalappa |
 | PAY-BOKDT | Bókunardagur launa | dagsetning innan gæsalappa |
 | PAY-GRDDT | Greiðsludagur launa | dagsetning innan gæsalappa |
+| PAY-TIDNI | Launatíðni | `"monthly"`, `"weekly"` eða `"biweekly"` |
+| PAY-FJARV | Fjarvistir með launameðferð | listi, eins og dæmið í leiðsögninni |
 | ORL-YEAR | Fyrsti mánuður orlofsárs | mánuður 1–12 |
 | ORL-METHOD | Aðferð ávinnslu | `"days"` eða `"pay"` |
 | ORL-DAYS | Orlofsdagar á ári | dagar, 24–30 |
