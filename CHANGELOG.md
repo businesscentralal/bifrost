@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+
+- Orchestrator 28.0.9 documentation (Closes #489): remove obsolete client-credential instructions and screenshots from English and Icelandic guides; preserve the usage URL and mark both credential help routes retired. Explain scheduling-session and background-user ownership, due-time recreation and upgrade deletion in the English release note. Preserve report presets and Telegram guidance. Staging only; no new object IDs.
 - Iceland Skilagrein guide, English and Icelandic (Refs #566, source OrigoSoftwareSolutions/bc-origo-bifrost-iceland#484, PR #489 at fdb5247): central lists from api.skilagrein.is without XML fallback, new collector columns, lookup failure message and entry types of the new version. No message type names.
 - Iceland payroll counts, funds and tested example, English and Icelandic (Refs OrigoSoftwareSolutions/bc-origo-bifrost-iceland#479, #488 at 22fe9d2): new page on the count confirmed before posting, reversing and sending, funds used in the month versus all funds, a tested calculation prompt with prerequisites; payroll access gains a role-by-task table and the Foundation-version note for confidential details. No message types, parameter names or JSON.
 - Iceland payroll and annual returns (Refs OrigoSoftwareSolutions/bc-origo-bifrost-iceland#476), English and Icelandic: the two pension fund numbers (skilagrein.is and Skatturinn), wage statements marked J for pre-filling with N on request, recipient name from the employee, and Skatturinn refusals returned as not valid with masked errors.
