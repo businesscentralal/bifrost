@@ -125,6 +125,10 @@ hefur ekkert launahlutverk. Venjulegar töfluheimildir Business Central gilda á
 trúnaðarupplýsingar og beinar breytingar í biðlaranum halda launaverndinni. Heimildahlið launa, rofinn
 **Laun virk** og útreikningur, bókun og bakfærsla launa krefjast áfram launahlutverka.
 
+Gagnaskil, móttakendur og reitir þeirra opnast í uppsetningarham aðeins til lestrar. Þau eru áfram
+aðeins skrifuð í gegnum umsýslu gagnaskila, eins og í [Árleg gagnaskil](/iceland/usage/gagnaskil/), einnig á meðan
+kveikt er á uppsetningarham.
+
 ## Upplýsingar um fyrirtæki {#company-information}
 
 ![Upplýsingar um fyrirtæki með íslensku reitunum](/img/guides/is-is/iceland-iceland-setup-company-information.png)

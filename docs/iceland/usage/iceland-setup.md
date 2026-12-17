@@ -125,6 +125,10 @@ confidential information report and direct changes in the client keep the payrol
 permission gates, the **Payroll Enabled** switch, and payroll calculation, posting and reversal still need
 the payroll roles.
 
+Gagnaskil submissions, recipients and field values open in Setup Mode for reading only. They are still
+written only through Gagnaskil management, as in [Annual returns](/iceland/usage/gagnaskil/), also while Setup
+Mode is on.
+
 ## Company Information
 
 ![Company Information with the Iceland fields](/img/guides/en-us/iceland-iceland-setup-company-information.png)
