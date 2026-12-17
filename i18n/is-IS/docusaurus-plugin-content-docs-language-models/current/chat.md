@@ -75,6 +75,8 @@ Veldu sölupöntunina áður en þú spyrð um línur hennar. Í fjárhagsfærsl
 Spjallið birtist aðeins þegar allt eftirfarandi er til staðar. Fram að því sést það ekki á síðunum hér fyrir
 ofan.
 
+**Væntanlegt — ekki enn gefið út.** Mállíkan á Bifröst hópnum og á sjálfgefna hópnum er fyrirhugað í Bifröst mállíkönum 28.0.8. Fram að þeirri útgáfu notar spjallið aðeins **Kóða mállíkans** í notandauppsetningu Bifröst hjá hverjum og einum.
+
 | Skref | Hvað | Hver |
 |---|---|---|
 | 1 | Settu upp mállíkan: kóða, veitu og hæfni, leiðbeiningarnar sem eru sendar með hverju spjalli. Sjá [Uppsetning Bifröst mállíkana](/help/language-models/language-models-setup/) og [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/). | Kerfisstjóri |
@@ -168,7 +170,7 @@ reikningum.“*
 | Það sem þú sérð | Hvað þú gerir |
 |---|---|
 | Spjallið birtist ekki á síðu | Eitt skrefanna í [Áður en þú byrjar](#before-you-start) vantar: heimildasamstæðu, **Kóða mállíkans** í notandauppsetningu þinni eða lykil fyrir líkanið. Opnaðu notandauppsetningu Bifröst: þar birtist spjallið alltaf. Það segist vera óvirkt þegar ekkert líkan er valið og biður um lykil þegar líkanið hefur engan. |
-| *Spjalla með Bifröst er óvirkt. Úthlutaðu mállíkani með veitanda í Bifröst notandauppsetningu eða á Bifröst hópnum þínum til að virkja spjall.* | Veldu **Kóða mállíkans** í notandauppsetningu Bifröst eða á Bifröst hópnum þínum (eða sjálfgefna hópnum), lokaðu síðunni og opnaðu hana aftur. Ef kóði er þegar valinn skaltu spyrja kerfisstjórann hvort líkanið hafi veitu. |
+| *Spjalla með Bifröst er óvirkt. Úthlutaðu mállíkani með veitanda í Bifröst notandauppsetningu eða á Bifröst hópnum þínum til að virkja spjall.* | Veldu **Kóða mállíkans** í notandauppsetningu Bifröst eða á Bifröst hópnum þínum (eða sjálfgefna hópnum), lokaðu síðunni og opnaðu hana aftur. Fyrir Bifröst mállíkön 28.0.8 nefna skilaboðin aðeins notandauppsetninguna og aðeins hún gildir. Ef kóði er þegar valinn skaltu spyrja kerfisstjórann hvort líkanið hafi veitu. |
 | *Copilot er ekki virkjað fyrir Bifröst spjall. Biddu kerfisstjóra um að virkja það á síðunni Copilot og eiginleikar fulltrúa.* | Kerfisstjóri kveikir á **Bifröst Copilot** á síðunni **Copilot og eiginleikar fulltrúa**. Copilot er aðeins í boði í Business Central á netinu. |
 | *LLM API skilaði stöðu 401* eða *403* | Veitan hafnaði API-lyklinum. Kerfisstjórinn skráir sameiginlega lykilinn aftur, eða þú skráir persónulega lykilinn þinn aftur, á spjaldi mállíkansins og velur svo **Prófa tengingu**. |
 | *LLM API skilaði stöðu 429* | Hámark eða kvóti veitunnar fyrir lykilinn er uppurinn. Bíddu og reyndu aftur, eða hækkaðu hámarkið hjá veitunni. |

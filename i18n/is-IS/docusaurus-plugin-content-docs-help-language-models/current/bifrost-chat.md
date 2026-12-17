@@ -37,6 +37,8 @@ slá inn númerið. Þegar þú ferð í aðra færslu fylgir spjallið henni.
 Spjallið birtist aðeins þegar allt þetta er til staðar. Ef eitthvað vantar birtist það ekki og engin
 villuboð koma, nema í notandauppsetningu Bifröst hjá þér: þar birtist spjallið alltaf og segir þegar það er óvirkt.
 
+**Væntanlegt — ekki enn gefið út.** Mállíkan á Bifröst hópnum og á sjálfgefna hópnum er fyrirhugað í Bifröst mállíkönum 28.0.8. Fram að þeirri útgáfu notar spjallið aðeins **Kóða mállíkans** í notandauppsetningu Bifröst hjá hverjum og einum.
+
 | Skilyrði | Hver sér um það |
 | --- | --- |
 | Heimildasamstæðan `BIFROST Chat ori`, ásamt `BIFROST LLM Rd ori`, og `BIFROST LLM Chat ori` fyrir aðra veitu en Copilot | Kerfisstjórinn þinn |
