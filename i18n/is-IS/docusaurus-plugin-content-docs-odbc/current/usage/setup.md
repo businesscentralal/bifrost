@@ -90,6 +90,8 @@ Lokaður Azure Blob-gámur getur flutt stærri gögn. Azure-kerfisstjóri þarf 
 
 **Geymslureikningur** auðkennir Azure-reikninginn og **Gámur** geymslusvæðið innan hans. Veldu **SAS-tóki** eða **Aðgangslykill reiknings** í **Auðkenningartegund** eftir því hvaða aðgangsgildi kerfisstjórinn afhenti. **Lykill til** staðfestir að leyndarmál hafi verið vistað, ekki að aðgangur hafi verið prófaður.
 
+**Ef Blob-lestur mistekst:** opnaðu **Viðbótastjórnun**, veldu **System Application**, síðan **Setja upp** og kveiktu á **Leyfa HttpClient-beiðnir**; kveiktu svo á því fyrir ODBC-forritið. Athugaðu síðan útleiðandi aðgang, DNS og TLS fyrir blob-þjónustuna og reyndu aftur. Forritið breytir aldrei stillingunni.
+
 Sjá [ODBC blob-gámar](/help/odbc/odbc-blob-containers/) og [spjald blob-gáms](/help/odbc/odbc-blob-container/).
 
 ![ODBC blob-gámar með nýjum tilbúnum gámi](/img/guides/is-is/odbc-setup-blob-containers.png)
