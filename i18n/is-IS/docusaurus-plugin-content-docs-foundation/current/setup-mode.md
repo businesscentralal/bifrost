@@ -84,6 +84,12 @@ aðeins upprunar sem þú samþykkir á meðan glugginn er opinn fá uppsetninga
 - **Varðveisla og viðkvæmni:** uppsetning varðveislureglna, varðveislutímabil, gagnanæmi, Næmi reita og uppsetning reitavöktunar.
 - **Kerfi:** færslur verkraðaskrár, setur, atburðaáskriftir, tímasett verk og afkastasnið.
 - **Uppsetning Bifröst:** hópar, reitaaðgangur, undanþágur breytingaskrárverndar, uppsetning eyðinga, minni og mælaborð.
+- **Notendur, aðeins lestur:** samþykktur uppruni getur lesið lista notenda til að finna þá á meðan hann setur upp
+  notandauppsetningu, samþykktir, sölumenn eða Bifröst-hópa. Aðeins þessir reitir eru sendir: öryggisauðkenni notanda,
+  notandanafn, fullt nafn, staða, gildistími, leyfistegund, auðkenningarnetfang, netfang tengiliðar og auðkenni forrits.
+  Aldrei er hægt að stofna, breyta eða eyða notendum á þennan hátt og aðrir reitir notanda, svo sem Windows-aðgangur og
+  lykilorðsstillingar, eru aldrei sendir. Skýr færsla reitaaðgangs getur áfram falið einn þessara reita fyrir notanda.
+  Sá sem kallar þarf einnig lesheimild á notendur í Business Central.
 - **Uppsetningargögn fyrirtækisins:** reikningslykillinn, almennir viðskipta- og vörubókunarhópar, almenn bókunaruppsetning,
   VSK-viðskipta- og vörubókunarhópar, VSK-bókunaruppsetning, greiðsluskilmálar, víddir og víddargildi, upprunakóðar og
   reikningstímabil.
@@ -97,7 +103,8 @@ Business Central í skýinu getur áfram neitað töflu sem er bundin við stað
 **Það sem er áfram lokað:**
 
 - Vistuð leyndarmál og innskráningarreiti er hvorki hægt að lesa né skrifa, í neinum ham.
-- **Uppsetning Bifröst**, notendauppsetning Bifröst, notendur, aðgangsstýring og aðrar öryggistöflur.
+- **Uppsetning Bifröst**, notendauppsetning Bifröst, aðgangsstýring og aðrar öryggistöflur. Notendur eru áfram lokaðir
+  fyrir skrif; utan uppsetningarhams eru þeir einnig lokaðir fyrir lestur.
 - Þín eigin færsla í eiginleikum notanda, þinn eigin aðgangur og hópur sem á við um þig: uppruni getur ekki veitt sjálfum sér
   meiri aðgang.
 - Heimildasamstæður, bókunarhlið, samþykki upprunans, notkunarskilmálar, leyfis- og kvótaathuganir, lestrartakmarkanir,

@@ -80,6 +80,12 @@ While Setup Mode is on, an approved source can read and change these groups of s
 - **Retention and sensitivity:** Retention Policy Setup, retention periods, Data Sensitivity, Field Sensitivity and Field Monitoring Setup.
 - **System:** Job Queue Log Entry, sessions, event subscriptions, scheduled tasks and performance profiles.
 - **Bifröst setup:** groups, Field Access, guard exceptions, Delete Setup, memory and dashboards.
+- **Users, read only:** an approved source can read the list of users, to find them while it sets up user setup,
+  approvals, salespeople or Bifröst groups. Only these fields are returned: User Security ID, User Name, Full Name, State,
+  Expiry Date, License Type, Authentication Email, Contact Email and Application ID. Users can never be created, changed
+  or deleted this way, and the other user fields, such as the Windows account and password settings, are never returned.
+  An explicit Field Access row can still hide one of these fields from a user. The caller also needs read permission on
+  users in Business Central.
 - **Company setup data:** the chart of accounts, general business and product posting groups, general posting setup,
   VAT business and product posting groups, VAT posting setup, payment terms, dimensions and dimension values, source
   codes, and accounting periods.
@@ -93,7 +99,8 @@ and Setup Mode does not change it.
 **What stays closed:**
 
 - Stored secrets and sign-in fields can neither be read nor written, in any mode.
-- **Bifrost Setup**, Bifrost User Setup, users, access control and the other security tables.
+- **Bifrost Setup**, Bifrost User Setup, access control and the other security tables. Users stay closed for writes;
+  outside Setup Mode they are closed for reads too.
 - Your own User Property row, your own access and any group that applies to you: a source cannot grant itself more access.
 - Permission sets, posting gates, source approval, the Terms of Use, license and quota checks, read restrictions, Data
   Sensitivity and explicit Field Access rows. Setup Mode does not relax them.
