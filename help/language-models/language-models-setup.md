@@ -19,7 +19,7 @@ xAI or Google Gemini) and carries the skill: the instructions sent with every ch
 | Field | Description |
 | --- | --- |
 | **Language Models** | How many language models are set up in this company. Choose the number to open the [language model list](/help/language-models/bifrost-lang-model-list/). |
-| **Default Language Model** | The model a routine uses when it asks for an answer without naming a model, and the person who runs it has no model on their Bifröst user setup. Shows `(none)` when no model is the default. The chat does not use it: each person chats with the model on their own user setup. From Bifröst Language Models 28.0.8 (upcoming, not yet released) a person without their own model chats with the model on their Bifröst group, otherwise the one on the default group; the chat still never uses the Default Language Model. |
+| **Default Language Model** | The model a routine uses when it asks for an answer without naming a model and no other model applies. Up to Bifröst Language Models 28.0.7 that means the person who runs it has no model on their Bifröst user setup. From 28.0.8 (upcoming, not yet released) the routine first tries the model on the person's own user setup, then the one on their Bifröst group, then the one on the default group, and uses the Default Language Model only when none of them has a model. Shows `(none)` when no model is the default. The chat does not use it: up to 28.0.7 each person chats with the model on their own user setup; from 28.0.8 a person without their own model chats with the model on their Bifröst group, otherwise the one on the default group. |
 
 ## MCP Tool Server
 
