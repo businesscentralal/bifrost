@@ -75,6 +75,12 @@ While Setup Mode is on, an approved source can read and change these groups of s
 
 - **Change Log:** Change Log Setup with its tables and fields. Change Log entries can be added.
 - **Identity and personalization:** User Property (not secret fields) and User Personalization.
+- **Employee personal data:** employee relatives and alternative addresses can be read, created and changed. On Employee,
+  this includes birth date, social security number, union code and membership number, gender, bank branch and account
+  numbers, IBAN and SWIFT code, plus Employee fields hidden by Data Sensitivity. On Resource, only Social Security No.
+  is added to the readable fields. Data Sensitivity still hides other Resource fields. The assistant can read back the
+  values it changes. Explicit Field Access restrictions, hard restrictions and Business Central permissions still apply;
+  deletion rules are unchanged. Read the personal-data disclosure in step 1 before starting the window.
 - **Media:** Tenant Media, Media and the related media tables, and Record Links.
 - **Endpoints and services:** the connection and service setup tables, such as Doc. Exch. Service Setup, OCR Service Setup, the Dataverse connections and Web Services.
 - **Retention and sensitivity:** Retention Policy Setup, retention periods, Data Sensitivity, Field Sensitivity and Field Monitoring Setup.
@@ -102,8 +108,10 @@ and Setup Mode does not change it.
 - **Bifrost Setup**, Bifrost User Setup, access control and the other security tables. Users stay closed for writes;
   outside Setup Mode they are closed for reads too.
 - Your own User Property row, your own access and any group that applies to you: a source cannot grant itself more access.
-- Permission sets, posting gates, source approval, the Terms of Use, license and quota checks, read restrictions, Data
-  Sensitivity and explicit Field Access rows. Setup Mode does not relax them.
+- Permission sets, posting gates, source approval, the Terms of Use, license and quota checks, and explicit Field Access
+  rows. Read restrictions and Data Sensitivity remain enforced outside the employee scope above. Setup Mode does not
+  grant Business Central permissions. Confidential employee information and Icelandic payroll data are outside
+  Foundation's employee scope; any access provided by another app follows that app's own rules.
 
 :::tip[Example prompt]
 “Which setup can you change in this session while Setup Mode is on, and which tables stay closed?”
