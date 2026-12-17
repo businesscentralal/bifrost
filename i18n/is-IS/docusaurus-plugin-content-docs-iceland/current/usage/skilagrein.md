@@ -13,7 +13,8 @@ sjóða í gegnum innheimtuaðila. Bifröst Ísland geymir grunngögnin fyrir ha
 
 Opnaðu **Uppsetning Bifröst Ísland** og notaðu aðgerðirnar **Lífeyrissjóðir**, **Stéttarfélög**,
 **Lífeyrisaukar**, **Endurhæfingarsjóðir** og **Innheimtuaðilar**. Á hverri síðu er **Endurnýja** sem sækir
-núverandi lista frá þjónustu innheimtuaðila. Á **Innheimtuaðilar skilagreinar** geymir **Skrá lykilorð
+núverandi lista frá opinberum listum miðlægrar þjónustu Skilagreinar (api.skilagrein.is). Gömlu
+XML-skrárnar eru ekki lengur lesnar og engin varaleið er í þær. Á **Innheimtuaðilar skilagreinar** geymir **Skrá lykilorð
 vefþjónustu** lykilorð innheimtuaðila og **Eyða lykilorði vefþjónustu** fjarlægir það; síðan sýnir aðeins
 hvort lykilorð sé geymt.
 
@@ -22,6 +23,29 @@ hvort lykilorð sé geymt.
 ![Listi stéttarfélaga í skilagrein](/img/guides/is-is/iceland-skilagrein-unions.png)
 
 ![Listi innheimtuaðila í skilagrein](/img/guides/is-is/iceland-skilagrein-collectors.png)
+
+Á síðunni um innheimtuaðila eru þrír dálkar fyrir nýju útgáfu Skilagreinar:
+
+- **Tekur við nýrri útgáfu** sýnir hvort innheimtuaðilinn hafi opnað fyrir nýju útgáfuna.
+- **Uppflettislóð** er slóð innheimtuaðilans fyrir nýju útgáfuna. Tóm slóð þýðir að innheimtuaðilinn
+  tekur enn eingöngu við skilagreinum sem XML.
+- **Rennur út** er dagsetningin sem miðlæga þjónustan gefur upp fyrir færslu innheimtuaðilans, ef hún
+  gefur upp dagsetningu.
+
+Ef ekki tekst að lesa miðlægu listana eða þeir eru ógildir (til dæmis tómir, ófullkomnir eða með tvítekið
+númer) stöðvast uppflettingin með skýrum skilaboðum og næsta skrefi. Bifröst sýnir aldrei stuttan eða
+tóman lista í staðinn. Reyndu **Endurnýja** aftur síðar; ef það mistekst áfram skaltu hafa samband við þjónustuver.
+
+## Færslutegundir nýju útgáfunnar {#entry-types-of-the-new-version}
+
+Biddu aðstoðarmanninn þinn um að telja upp færslutegundir nýju útgáfu Skilagreinar. Fyrir hverja tegund
+færðu kóða, lýsingu og hver greiðir (starfsmaður eða launagreiðandi), ásamt gamla eins stafs kóðanum
+þar sem hann er til. Tegundirnar K2, M2 og T2 eiga engan gamlan kóða. Skilagreinar sem sendar eru sem XML
+nota áfram gömlu kóðana.
+
+:::tip[Dæmi um fyrirmæli]
+“Teldu upp færslutegundir nýju útgáfu Skilagreinar og sýndu hverjar eiga gamlan eins stafs kóða.”
+:::
 
 ## Undirbúa og senda skil {#prepare-and-send-a-return}
 
