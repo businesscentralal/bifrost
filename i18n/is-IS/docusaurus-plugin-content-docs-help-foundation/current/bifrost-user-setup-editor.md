@@ -52,6 +52,10 @@ Eigin texti á markdown-sniði sem gefur gervigreindinni viðbótarleiðbeininga
 forrit sem býður upp á spjall, svo sem [Bifröst mállíkön](/language-models/), hefur verið sett upp og stillt. Notaðu hann til að laga hegðun gervigreindarinnar að notandanum, bæta við
 samhengi fyrirtækisins eða takmarka svör við tiltekin svið.
 
+Textinn vistast sjálfkrafa skömmu eftir að þú hættir að skrifa og einnig þegar þú yfirgefur reitinn, lokar síðunni eða ferð á annan notanda. Bendillinn, valið og skrunstaðan haldast óbreytt meðan vistað er og texti sem þú slærð inn er aldrei leystur af hólmi með eldri vistaðri útgáfu. Drög sem ekki tókst að vista haldast í ritlinum. **Virkur uppruni leiðbeininga** sýnir Notandi, Hópur eða Sjálfgefið.
+
+![Ritill kerfisleiðbeininga með upplýsingareitnum Forskoðun notandauppsetningar](/img/help/foundation/bifrost-user-setup-editor-1039.png)
+
 Upplýsingareiturinn [Forskoðun notandauppsetningar](/help/foundation/bifrost-user-setup-fact-box/) sýnir gjaldskyld skilaboð notandans í þessum og síðasta mánuði og heiti tengdu færslnanna.
 
 ## Sjá einnig {#see-also}

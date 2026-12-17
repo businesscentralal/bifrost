@@ -52,6 +52,10 @@ You can add, change and delete the user's rules directly on the card. A new rule
 
 A custom markdown text that gives the AI additional instructions in chat conversations, when an app that provides a chat, such as [Bifröst Language Models](/language-models/), is installed and set up. Use this to tailor the AI's behavior, add company-specific context, or restrict responses to certain domains.
 
+The text is saved automatically a moment after you stop typing, and also when you leave the field, close the page or move to another user. Your cursor, selection and scroll position stay where they are while it saves, and text you type is never replaced by an older saved version. A draft that could not be saved stays in the editor. **Effective Prompt Source** shows User, Group or Default.
+
+![System Prompt editor with the User Setup Preview FactBox](/img/help/foundation/bifrost-user-setup-editor-1033.png)
+
 The [User Setup Preview](/help/foundation/bifrost-user-setup-fact-box/) FactBox shows this user's chargeable messages this month and last month, and the names of the linked records.
 
 ## See Also
