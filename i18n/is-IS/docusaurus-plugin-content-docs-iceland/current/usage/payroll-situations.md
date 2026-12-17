@@ -184,8 +184,11 @@ tímabilið fyrst, bakfærðu svo, reiknaðu, bókaðu og sendu skilin aftur. A�
 til baka skil sem þegar hafa verið send.
 
 Bókun og bakfærsla launaseðils breyta aðeins launagögnunum. Þær búa hvorki til færslubók né bakfæra hana.
-Leiðréttu bókhaldið sérstaklega: bakfærðu upprunalegu launafærslurnar með bakfærsluaðgerð Business
-Central sjálfs og láttu aðstoðarmanninn búa til nýja færslubók fyrir leiðrétta seðilinn.
+Leiðréttu bókhaldið sérstaklega. Hvorki bakfærsla launaseðils né bakfærsla fjárhagsfærslna athugar hina.
+Ef engin færslubók var gerð er ekkert að bakfæra í bókhaldinu. Ef hún er enn óbókuð yfirferðu og
+leiðréttir eða fjarlægir úreltar dröglínur í venjulegu Business Central áður en ný færslubók er gerð;
+aldrei bóka úrelt drög aðeins til að bakfæra þau. Ef hún er bókuð bakfærirðu hana með bakfærsluaðgerð
+Business Central sjálfs. Láttu svo aðstoðarmanninn búa til nýja færslubók úr leiðrétta seðlinum.
 
 1. Opnaðu mánuðinn ef skil hans hafa verið send.
 
@@ -196,19 +199,52 @@ Central sjálfs og láttu aðstoðarmanninn búa til nýja færslubók fyrir lei
 2. Bakfærðu bókaða seðilinn.
 
    :::tip[Dæmi um fyrirmæli]
-   „Bakfærðu bókaðan launaseðil GUIDE-532-SEP hjá GUIDE-532-RAISE fyrir september 2026 sem GUIDE-532-SEPR, dagsettan 30. september 2026.“
+   „Bakfærðu bókaðan launaseðil GUIDE-532-SEP hjá GUIDE-532-RAISE fyrir september 2026 sem GUIDE-532-SEPR, dagsettan 30. september 2026. Bakfærðu aðeins launaseðilinn; ekki breyta neinni færslubók.“
    :::
 
 3. Reiknaðu og vistaðu leiðrétta seðilinn með nýju laununum og bókaðu hann.
 
    :::tip[Dæmi um fyrirmæli]
-   „Reiknaðu september 2026 aftur fyrir GUIDE-532-RAISE sem GUIDE-532-SEP2 með nýjum mánaðarlaunum 630.000 kr. Sýndu stuttu samantektina, vistaðu svo og bókaðu.“
+   „Reiknaðu september 2026 aftur fyrir GUIDE-532-RAISE sem GUIDE-532-SEP2 með nýjum mánaðarlaunum 630.000 kr. Sýndu stuttu samantektina, vistaðu svo og bókaðu aðeins launaseðilinn. Ekki stofna eða bóka færslubók.“
    :::
 
-4. Leiðréttu bókhaldið. Bakfærðu færslur upprunalega seðilsins með bakfærsluaðgerð Business Central
-   sjálfs og láttu aðstoðarmanninn búa til nýja færslubók út frá leiðrétta seðlinum.
+4. Farðu með upprunalegu færslubókina eftir stöðu hennar. Ef engin var gerð heldurðu áfram í skref 5.
+   Ef hún er óbókuð yfirferðu dröglínurnar og leiðréttir eða fjarlægir úreltar línur fyrst.
 
-5. Sendu september-skilin aftur.
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu óbókaðar línur fyrir GUIDE-532-SEP í færslubók LAUN, keyrslu SEPT. Ekki bóka þær. Ég mun leiðrétta eða fjarlægja þessar úreltu dröglínur áður en ný færslubók er gerð.“
+   :::
+
+   Ef hún er bókuð bakfærirðu bókhaldið sérstaklega.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Bakfærðu bókaðar fjárhagsfærslur fyrir skjal GUIDE-532-SEP með bakfærsluaðgerð Business Central sjálfs. Ekki breyta launaseðlunum.“
+   :::
+
+5. Veldu færslubók, keyrslu, reikninga og viðtakendur eins og lýst er í [Útbúa færslubók úr
+   launaseðlunum](/iceland/usage/payroll/#make-the-journal). Dæmið notar skuldareikninga í fjárhag;
+   veldu frekar lánardrottna sem viðtakendur fyrir fjárhæðir sem þú greiðir síðar í gegnum Treasury.
+   Biddu aðstoðarmanninn að útbúa leiðréttu færslubókina úr vistaða bókaða seðlinum og athuga hvort
+   bókaðar færslur eða dröglínur séu þegar til áður en hann bætir nokkru við.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Útbúðu færslubók úr bókuðum launaseðli GUIDE-532-SEP2 í færslubók LAUN, keyrslu SEPT. Leitaðu fyrst að skjali GUIDE-532-SEP2 í bókuðum fjárhagsfærslum og í dröglínum LAUN, keyrslu SEPT. Ef annar hvor staðurinn hefur samsvörun skaltu stöðva og sýna þær færslur; ekki bæta við, skipta út eða endurnúmera. Að öðrum kosti skaltu nota fjárhagsreikning 8710 fyrir laun, 8720 fyrir launatengd gjöld, starfsmann GUIDE-532-RAISE fyrir útborguð laun, fjárhagsreikning 5810 fyrir staðgreiðslu og 5830 fyrir lífeyri, stéttarfélag og aðrar skuldbindingar. Notaðu skjalanúmer seðilsins og bókunardagsetningu hans. Ekki bóka færslubókina eða greiða.“
+   :::
+
+6. Sýndu leiðréttu færslubókina og berðu reikninga, viðtakendur og fjárhæðir saman við leiðrétta
+   seðilinn. Staðfestu að debet jafnist á við kredit áður en þú samþykkir hana.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu óbókaða færslubók fyrir GUIDE-532-SEP2 í LAUN, keyrslu SEPT, með reikningum, viðtakendum, fjárhæðum, samtölu debets og samtölu kredits. Berðu hana saman við vistaða bókaða seðilinn. Ekki bóka hana.“
+   :::
+
+7. Bókaðu aðeins færslubókina sem þú hefur yfirfarið og samþykkt.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Bókaðu yfirfarna færslubók LAUN, keyrslu SEPT, fyrir GUIDE-532-SEP2. Ekki breyta launaseðlunum eða greiða.“
+   :::
+
+8. Sendu september-skilin aftur.
 
    :::tip[Dæmi um fyrirmæli]
    „Sendu staðgreiðsluskil september 2026 aftur.“
@@ -216,7 +252,7 @@ Central sjálfs og láttu aðstoðarmanninn búa til nýja færslubók fyrir lei
 
 **Væntanleg niðurstaða:** tengdur neikvæður seðill jafnar upprunalega seðilinn, leiðrétti seðillinn ber
 nýju launin og endurreiknuð skil sýna aðeins leiðréttu tölurnar. Fjárhagurinn breytist aðeins með
-færslunum sem þú bakfærir og býrð til í skrefi 4.
+sérstakri bakfærslu fjárhagsfærslna og bókun færslubókar í skrefum 4–7.
 
 **Útreiknað dæmi:** 5 % hækkun úr 600.000 kr. í 630.000 kr. fyrir september 2026.
 
