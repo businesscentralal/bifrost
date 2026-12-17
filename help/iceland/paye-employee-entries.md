@@ -6,7 +6,7 @@ sidebar_position: 5
 
 **Payslip Lines** shows the payslip lines of the payroll: one row for each earning, benefit, deduction,
 tax, employer contribution or other amount on an employee's payslip in a payroll month. It is for the
-payroll accountant who checks a calculation before payslips are printed and the period is posted.
+payroll accountant who checks a calculation before payslips are printed and the payslips are posted. Posting a payslip locks the lines. It does not write to the accounts.
 
 Find it by searching for *Payslip Lines* in Business Central. The page is read-only: the lines are written when
 the payroll is calculated, and you cannot create, change or delete them here. Lines are sorted by year,
@@ -18,7 +18,7 @@ month, employee row and the order they have on the payslip.
 | --- | --- |
 | **Year** | The payroll year. |
 | **Month** | The payroll month. |
-| **Claimant** | The recipient of a third-party deduction. |
+| **Claimant** | Who a third-party deduction belongs to on the payslip. The accounting receiver is chosen later, when the journal is made. |
 | **Claimant Kennitala** | The claimant's kennitala, used to filter deductions. |
 | **Claim Reference** | The reference supplied by the claimant. |
 | **Payer Reference** | The reference supplied by the payer. |

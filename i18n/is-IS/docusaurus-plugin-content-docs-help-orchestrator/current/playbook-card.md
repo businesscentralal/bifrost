@@ -55,9 +55,9 @@ Sjá [Skilyrði skrefa](/help/orchestrator/playbook-conditions/) um alla dálka.
 Hvert skref sendir beiðni sem er byggð á sniðmáti beiðni þess, sem er sýnt í upplýsingareitnum
 **Sniðmát beiðni**. Sniðmát getur notað gildi sem keyrslan hefur safnað með **@-slóð**:
 
-- `@10.customerNo` er gildi sem var geymt úr svari skrefs 10.
-- `@_sys.today`, `@_sys.workDate`, `@_sys.thisMonthStart`, `@_sys.companyName` og `@_sys.userId` eru
-  gildi sem hver keyrsla leggur til: dagsetningar, fyrirtækið og notandinn sem keyrir.
+- Tilvísun í fyrra skref getur endurnýtt gildi úr svari þess, til dæmis númer viðskiptamanns.
+- Hver keyrsla veitir einnig daginn í dag, vinnudagsetningu, fyrsta dag mánaðarins, heiti fyrirtækisins
+  og auðkenni notandans sem keyrir hana.
 - Þegar JSON-gildi er aðeins @-slóð heldur gildið tegund sinni (tala, hlutur eða listi). Þegar @-slóðin
   er inni í öðrum texta er gildið skrifað inn í textann.
 

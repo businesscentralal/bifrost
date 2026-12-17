@@ -1,6 +1,6 @@
 ---
 title: "Payroll access"
-sidebar_position: 6
+sidebar_position: 2
 description: "Choose who may view payroll, calculate, post, reverse and file returns."
 ---
 
@@ -21,9 +21,25 @@ work; permissions inherited through a group count too.
 | `BIF PAYROLL ALL ori` | POST and FILE together, including their inherited access. |
 
 The older `BIFROST Payroll ori` permission set alone does not grant these capabilities. Table-write
-permission alone is not a replacement for a payroll role. Other Business Central permissions needed
-for the selected accounts and journal still apply. Filing also needs the relevant service setup;
+permission alone is not a replacement for a payroll role. The Post role posts and reverses payslips only.
+It does not grant permission to make or post a general journal. The person who makes and posts the journal
+needs Business Central's own journal permissions for the accounts and batches they use. Filing also needs the relevant service setup;
 assigning a role does not configure that service.
+
+## Which role for which task {#which-role-for-which-task}
+
+Use the permission-set names exactly as they appear in Business Central; they are not renamed.
+
+| Task | Role to assign |
+|---|---|
+| View periods and payslips, print, export, run a coverage check | `BIF PAYROLL VIEW ori` |
+| Read an employee's **Confidential Information** through the assistant | `BIF PAYROLL VIEW ori` or `BIF PAYROLL CALC ori`, with standard read permission, and a Foundation version that allows it |
+| Preview or calculate; change confidential payroll details or the payroll codes | `BIF PAYROLL CALC ori` |
+| Post or reverse payslips | `BIF PAYROLL POST ori` |
+| Send or reopen withholding returns, annual returns, mark manual delivery | `BIF PAYROLL FILE ori` |
+| Post and file | `BIF PAYROLL ALL ori` |
+
+Each role includes the ones below it: POST includes CALC, CALC and FILE include VIEW, and ALL is POST plus FILE. Whether the assistant can read confidential details also depends on the installed Foundation version: version 28.0.24 refuses every user and version 28.0.26 allows a user with VIEW or CALC. See [Payroll counts, funds and a tested example](/iceland/usage/payroll-confirmations/#confidential-and-versions).
 
 ## What a person without access sees {#without-access}
 

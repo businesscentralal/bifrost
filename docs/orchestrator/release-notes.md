@@ -22,6 +22,7 @@ This version is not yet available on Microsoft AppSource.
 
 ### Changed
 
+- **Client credentials for scheduled jobs are removed.** The upgrade deletes the stored client IDs and client secrets. Scheduling, restarting and rescheduling now run inside Business Central in the caller’s session. Background jobs keep the configured job queue user, or use the user who enqueued them if no user is configured. The management job recreates a missing job queue entry only once its earliest start date and time is reached.
 - **Copy Plan is retired.** Its navigation and playbook generator are gone. Existing data stays, and its retained actions do nothing. Use [Copy Table Mapping](/orchestrator/usage/table-data/#take-over-legacy-data) instead.
 - The five Orchestrator API pages are deprecated and will be removed in a later version.
 - **Commit After Step** controls when playbook changes are saved. It is on by default. Turning it off groups compatible operation steps so changes for an item are saved together or rolled back together. Operations that post or save independently cannot join such a group.
@@ -115,11 +116,11 @@ This version is not yet available on Microsoft AppSource.
 ### Fixed
 
 - A schedule that has never run now runs in its first allowed slot. A daily schedule keeps its next configured start time when a run is delayed past midnight, and applying a recurring template keeps the existing job instead of replacing it. Changing the starting time keeps the reference time in step.
-- Playbook references to a record's primary key, such as `@_current.primaryKey.No_`, are checked before a step runs. A reference that points nowhere fails the step with a clear message instead of sending the reference text. The check also warns when a primary key field is read from the wrong place.
+- Playbook references to a record's primary key are checked before a step runs. A reference that points nowhere fails the step with a clear message instead of sending the reference text. The check also warns when a primary key field is read from the wrong place.
 - A whole-value reference keeps the type of its source. A number-like code such as `1001` stays text and is no longer sent as a number.
 - The **Exists** condition is false for a missing value, an empty text, an empty list and an empty object, so a missing chat id no longer counts as present. Numbers and the values `0` and `false` still exist.
 - A failed step always has an error text. A step that gets an error answer shows it, and a success condition that does not hold names what it expected and what it got. A failed run names the first step that failed, in the language of the run.
-- The text shown for a forEach item that was skipped because an earlier step failed is translated into Icelandic.
+- The text shown for an item in a repeating step that was skipped because an earlier step failed is translated into Icelandic.
 - A playbook check no longer warns about the envelope keys that an operation accepts, such as the expected count, the subject or strict mode.
 - A transform step shows a blank operation in the log instead of `0`, and the operation left on a transform step can be cleared. The check names the step to clear.
 - The step log shows the error text of every refused call, including a call that needed confirmation.

@@ -1,14 +1,15 @@
 ---
 title: "Calculate, post and reverse payroll"
 sidebar_position: 5
-description: "Prepare a payroll month, change an unposted payslip, post it and reverse a posted payslip."
+description: "Prepare a payroll month, post approved payslips, then let the assistant make the journal and reverse each part separately."
 ---
 
 # Calculate, post and reverse payroll
 
-For the payroll officer: Bifröst calculates payslips, stores their lines and builds the monthly returns
-from them. Calculation and posting are separate decisions. Start with a preview, check the figures,
-then save and post the payslips you have approved.
+For the payroll officer and the bookkeeper: Bifröst calculates payslips, stores their lines and builds the monthly returns
+from them. Calculation, posting a payslip and the accounting journal are separate decisions. Start with a preview, check the figures,
+then save the payslips you have approved. Posting a payslip locks it and changes nothing in the accounts. The assistant then makes
+the journal from those payslips. You check the journal and post it. Reversing a payslip does not reverse the journal.
 
 These examples use invented employee **GUIDE-476-EMP** and document **GUIDE-476-SEP**.
 Create your own test records and replace sample accounts, fund numbers and amounts with approved inputs.
@@ -99,6 +100,8 @@ the **BIF PAYROLL CALC ori** permission set.
 | PAY-SKJAL | Payroll document number | text in quotes |
 | PAY-BOKDT | Payroll posting date | date in quotes |
 | PAY-GRDDT | Payroll payment date | date in quotes |
+| PAY-TIDNI | Pay frequency | `"monthly"`, `"weekly"` or `"biweekly"` |
+| PAY-FJARV | Absences with pay treatment | list, as in the wizard example |
 | ORL-YEAR | Vacation-year first month | month 1–12 |
 | ORL-METHOD | Earning method | `"days"` or `"pay"` |
 | ORL-DAYS | Annual vacation days | days, 24–30 |
@@ -110,7 +113,7 @@ the **BIF PAYROLL CALC ori** permission set.
 | ORL-DIV | Day-work divisor | hours, for example `167.94` |
 | ORL-ERMOD | Employer cost mode | `"payslip"`, `"percent"` or `"none"` |
 | ORL-ERPCT | Employer cost percent | percent, 0 or more |
-| ORL-REV | Liability revaluation | `"monthly"` or `"yearEnd"` |
+| ORL-REV | Liability revaluation | monthly or at year end |
 | ORL-END | Revaluation month | month 1–12 |
 | ORL-TAKEN | Vacation hours taken | hours, 0 or more |
 | ORL-NEG | Allow negative vacation hours | `true` or `false` |
@@ -129,16 +132,38 @@ figures.
 2. Add a line for each code you use and enter the value in **Description**. A value longer than one line
    continues on the next line with the same code; the lines are read in order and joined.
 
-Your assistant cannot yet store or read these employee values: Business Central keeps them closed to
-it. Enter them on the employee card, and give the assistant the figures with each calculation request
-as described in [Before you start](#before-you-start).
+![Confidential Information with fictitious salary and employment-percentage values](/img/iceland/payroll-guide/en-us/confidential-information.png)
+
+### Use the details in a calculation {#use-employee-values}
+
+1. Ask your assistant to read **Confidential Information** for the selected **Employee No.** before
+   calculating. Reading needs **BIF PAYROLL VIEW ori** or **BIF PAYROLL CALC ori**, plus standard
+   Business Central read permissions. The assistant joins the **Description** fragments in ascending
+   **Line No.** order for each code, then uses the established code definitions to match each code to
+   its calculation input. See [The payroll codes](#the-payroll-codes) and the examples in the wizard.
+
+   :::tip[Example prompt]
+   “Read the confidential payroll details for employee GUIDE-476-EMP and use the payroll code definitions to match the values to the calculation inputs. If the read is refused, ask me for the values. Check the dates and document number with me before previewing September 2026. Only calculate if you have payroll calculation permission; do not save a payslip.”
+   :::
+
+2. Whether the assistant can read an employee's confidential payroll details depends on the installed
+   Bifröst Foundation as well as the user's payroll permissions. In some installations the read is
+   refused for every user, including users with VIEW or CALC. If the read is refused, supply the values
+   when the assistant asks. Do not retry with a forced request.
+3. Review the values and confirm the period's dates and document number. Supply any missing inputs
+   listed in [Before you start](#before-you-start). The assistant passes the read or supplied values
+   to the calculation; the calculation itself does not fetch the confidential rows.
+4. Ask for a [preview](#preview-a-payslip). Calculation needs **BIF PAYROLL CALC ori**. Reading with
+   VIEW grants no calculation rights: a VIEW-only calculation attempt is refused and creates no
+   payslip.
 
 ### Who can see and change the details {#who-can-see-payroll-details}
 
 When payroll is enabled, reading an employee's confidential information needs **BIF PAYROLL VIEW ori**
 or **BIF PAYROLL CALC ori**, and changing it, or changing the payroll codes, needs **BIF PAYROLL CALC
-ori**. Users also need the standard Business Central permissions for confidential information; the
-standard **Confidential - Edit** set cannot be assigned in Business Central online. A user without
+ori**, including a forced change. Users also need the standard Business Central permissions for
+confidential information; the standard **Confidential - Edit** set cannot be assigned in Business
+Central online. A user without
 the payroll permission sets is refused when opening **Confidential Information** and is told which
 permission set to ask for. Troubleshooting table views, other extensions and configuration-package
 export can bypass this read protection. See [Payroll access](/iceland/usage/payroll-access/).
@@ -196,8 +221,8 @@ is refused. Complete the [period prerequisites](#before-you-start) before trying
 
 [Payroll cost](/iceland/usage/payroll-cost/) shows fjársýsluskattur separately. The
 [payslip](/iceland/usage/payslips/) shows the charge when employer contributions are shown.
-Before [posting](#post-payslips), provide its own expense account and receiver. We recommend a
-vendor so the payable balance can be paid later; a G/L receiver remains an option.
+Posting the payslip does not choose an account. When the assistant [makes the journal](#make-the-journal), give fjársýsluskattur its own expense account and a receiver. We recommend a
+vendor so the payable can be paid later from Treasury; a G/L account remains an option.
 
 The monthly [withholding return](/iceland/payroll-withholding-return/) includes the calculated
 amount. The annual [Launaframtal](/iceland/usage/payroll-year-end/#export-launaframtal) contains the relevant **base** boxes,
@@ -293,10 +318,7 @@ are excluded, and release does not take the balance below zero. A difference bet
 and the amount released is allowed and shown; investigate it rather than assuming the two match.
 Recalculate later payslips if an earlier calculation changes.
 
-For [posting](#post-payslips), provide a liability G/L account for each bonus code. Accrual and release
-post wage expense against that liability. An employee-ledger route is also available when chosen in
-the calculation. A missing liability account for a G/L accrual prevents posting; nothing is created.
-Reversing the payslip reverses its accrual posting too.
+The accrual stays on the payslip. When the assistant [makes the journal](#make-the-journal), give each bonus code a liability account. Accrual and release become wage expense against that liability. A carry-forward makes no journal line. Whether an opening balance goes in the journal is the bookkeeper's choice. Reversing the payslip does not reverse that journal.
 See [accrued bonus balances in Payroll cost](/iceland/usage/payroll-cost/#accrued-bonus-balances).
 
 ## Change an unposted payslip {#change-an-unposted-payslip}
@@ -344,60 +366,98 @@ Use the reversal process below for a posted payslip.
 
 ## Post payslips {#post-payslips}
 
-Choose the journal template and batch, expense G/L accounts, and receivers for this posting. Supply
-accounts for wages, tryggingagjald, employer pension, other employer funds and benefit offsets as
-needed. These choices are supplied with each posting request, not taken from payroll setup tables.
-The journal batch must be empty.
+Posting locks the payslips you have approved. It changes nothing in the accounts: no journal, no general ledger entries and no vendor or employee entries. Payroll stores no journal number and does not check whether a journal exists. The accounts and receivers are chosen in the next section, when the assistant makes the journal.
 
-For the withholding tax, tryggingagjald, pension and union lines we recommend a **vendor** as the
-receiver. Only an open vendor balance can later be paid through a Bifröst Iceland Treasury payment batch. A G/L account
-also works as the receiver, but then the amount does not appear as an open payable.
+The withholding and collector periods must be open. A posted payslip can no longer be changed or deleted by a calculation. Repeating the request does not post the same payslip again.
 
-1. Tell your assistant to post the reviewed document numbers with the chosen journal, accounts and receivers.
+1. Tell your assistant to post the reviewed payslips and to leave the accounts alone.
 
    :::tip[Example prompt]
-   “Post GUIDE-476-EMP's reviewed GUIDE-476-SEP for September 2026 in journal LAUN, batch SEPT. Use G/L 8710 for wages, 8720 for tryggingagjald, 8730 for employer pension, 8750 for other employer funds and 8780 for benefit offsets. Use GUIDE-RSK for withholding and tryggingagjald, GUIDE-9100 for collector 9100 and GUIDE-9300 for collector 9300. Do not make payments.”
+   “Post GUIDE-476-EMP's reviewed payslip GUIDE-476-SEP for September 2026. Lock the payslip only. Do not create or post a journal, and do not make a payment.”
    :::
 
-2. Review the G/L, Vendor Ledger and **Employee Ledger Entries**. Net pay is recorded for the employee.
+2. Review the payslip lines. They are posted, and the accounts are unchanged.
 
-Other deductions need their own receiver. A third-party claim can be posted to a vendor whose
-registration number matches the claimant on the deduction. The claim and payer references carry into
-the vendor entry's document/payment references. Pay that payable through the normal **Vendor Payment**
-process; payroll posting does not pay the vendor or call the collector.
+   ![Posted payslip lines, filtered to posted and unreversed payroll](/img/iceland/payroll-guide/en-us/posted-payslip-lines.png)
 
-An employee can also receive a deduction. Specify that employee as the receiver and, when applying an
-advance, the document it should apply to. Bifröst creates an employee ledger entry for that receiver;
-it does not silently treat the amount as a vendor payment. Check both employees' entries.
+## Make the journal from the payslips {#make-the-journal}
 
-Posting marks the payslip lines as posted. Repeating the request does not post them again.
-The affected withholding and collector periods must be Open.
+After the payslips are posted, the assistant reads them and makes one balanced general journal. You check it, then post it with Business Central's ordinary journal posting. Payroll does not post the journal and does not remember it.
+
+The bookkeeper decides:
+
+- the expense accounts for wages, tryggingagjald, employer pension, other employer funds, benefit offsets and fjársýsluskattur
+- the receivers for withholding tax, tryggingagjald, pension, unions, claimants and other deductions
+- the liability accounts for bonus accruals and vacation
+- whether an opening vacation or accrual balance goes in the journal; a carry-forward makes no journal line
+- the journal and the batch
+
+For withholding tax, tryggingagjald, pension, unions and other amounts that will be paid later, we recommend a **vendor** as the receiver. Only an open vendor balance can later be paid through a Bifröst Iceland Treasury payment batch. A G/L account also works, but then the amount does not appear as an open payable.
+
+Before any line is added, the assistant reviews two places. It looks for the payslip document number in posted general ledger entries. It also looks in the chosen journal and batch for existing draft lines with that document number. If either place already has a match, the assistant stops and shows those entries so you can reconcile them. It does not append, replace or renumber them. These are review steps for the assistant. They are not a uniqueness guarantee enforced by payroll.
+
+1. Tell your assistant to make the journal from the posted payslip, and to stop if the document number is already there.
+
+   :::tip[Example prompt]
+   “From the posted payslip GUIDE-476-SEP, make a general journal in template LAUN, batch SEPT. Before you add lines, look for document GUIDE-476-SEP in posted general ledger entries and in draft lines of LAUN batch SEPT. If either already has that document, stop and show those entries. Do not add, change or renumber them. Otherwise use G/L 8710 for wages, 8720 for tryggingagjald, 8730 for employer pension, 8750 for other employer funds and 8780 for benefit offsets. Use vendor GUIDE-RSK for withholding and tryggingagjald, GUIDE-9100 for collector 9100 and GUIDE-9300 for collector 9300. Use the payslip document number and its posting date. Show the journal and confirm debits equal credits. Do not post it.”
+   :::
+
+2. Tell your assistant to show the journal before you post it.
+
+   :::tip[Example prompt]
+   “Show the unposted journal lines for document GUIDE-476-SEP in journal LAUN, batch SEPT, with the accounts, amounts and whether debits equal credits.”
+   :::
+
+   ![Unposted journal, balanced, before it is posted](/img/iceland/payroll-guide/en-us/unposted-journal.png)
+
+   The demonstration journal uses G/L liability accounts for the deductions and employer charges,
+   and an employee account for net pay. Its **Total Balance** is zero. The accounts and batch differ
+   from the example prompt; choose your own reviewed accounts and receivers.
+
+3. Tell your assistant to post the reviewed journal. This is ordinary journal posting. It does not change the payslip.
+
+   :::tip[Example prompt]
+   “Post the reviewed journal LAUN, batch SEPT, for document GUIDE-476-SEP. Do not change the payslip.”
+   :::
+
+Other deductions need their own receiver. A third-party claim can use a vendor whose registration number matches the claimant. The claim and payer references belong on that vendor entry. Pay the payable through the normal **Vendor Payment** process. Making the journal does not pay the vendor or call the collector.
+
+An employee can also receive a deduction. Name that employee as the receiver and, when applying an advance, the document it should apply to. The journal creates the employee entry for that receiver. It does not silently treat the amount as a vendor payment. Check both employees' entries. The payslip itself only reduces net pay. It does not settle the advance.
 
 ## Pay the net salaries {#pay-the-net-salaries}
 
-After posting, the net pay stays open on each employee's entries. To pay it, ask your assistant to
-prepare the salary payment through **Treasury**. See [Payments and claims](/iceland-treasury/payments-and-claims/)
-and [Bank Payment Batches](/help/iceland-treasury/bank-payment-batches/).
+The open employee balance for net pay comes from the posted journal, not from posting the payslip. After the journal is posted, ask your assistant to prepare the salary payment through **Treasury**. See [Payments and claims](/iceland-treasury/payments-and-claims/) and [Bank Payment Batches](/help/iceland-treasury/bank-payment-batches/).
 
-## Reverse a posted payslip {#reverse-a-posted-payslip}
+## Correct a payslip and its journal {#reverse-a-posted-payslip}
 
-Before reversing, reopen the affected withholding and collector periods and unapply employee payments
-that prevent reversal. The payslip must be posted and not already reversed.
+Correcting payroll and correcting the accounts are two steps. Neither checks the other. Reverse the payslip in payroll. Deal with the journal separately, in whichever of these three states it is in.
 
-1. Tell your assistant the original payslip, a new reversal document number and the reversal date.
+If no journal was made, there is no accounting reversal.
+
+If the journal was made but is not yet posted, find it and review it. Correct or remove its obsolete draft lines in standard Business Central before the replacement journal is made. Never post an obsolete draft just to reverse it.
+
+If the journal is posted, reverse it separately with Business Central's standard reverse function.
+
+Before reversing the payslip, reopen a withholding or collector period that has been filed. The payslip must be posted and not already reversed. The reversal does not look at the general ledger, so a journal that is missing, still a draft, posted or already reversed never blocks it.
+
+1. Tell your assistant to reverse the payslip only.
 
    :::tip[Example prompt]
-   “Reverse GUIDE-476-EMP's posted GUIDE-476-SEP for September 2026 as GUIDE-476-SEPR, dated 30 September 2026. Show the result.”
+   “Reverse GUIDE-476-EMP's posted payslip GUIDE-476-SEP for September 2026 as GUIDE-476-SEPR, dated 30 September 2026. Reverse the payslip only. Do not reverse or change any journal. Show the result.”
    :::
 
-2. Review the linked negative payslip, reversed ledger entries and rebuilt return totals.
+2. Review the linked negative payslip and the rebuilt return totals. The negative payslip nets the original payroll figures. The date you give dates the negative payslip. It does not reverse accounting entries.
 
-The negative payslip nets the original payroll figures. Business Central reverses the accounting
-transaction at its original posting date and document number; the date you give dates the negative
-payslip. A failed reversal rolls back its changes. Reopening a return locally does not withdraw a
-return already sent to an authority. After reversal, calculate a corrected payslip if needed.
+3. Tell your assistant what to do with the journal, matching the state it is in.
 
-The delete example is an alternative to posting; save the reviewed calculation again before following
-the posting example. Next: [monthly withholding](/iceland/payroll-withholding-return/),
-[Skilagrein](/iceland/usage/skilagrein/), [year-end payroll](/iceland/usage/payroll-year-end/) and
-[printing payslips](/iceland/usage/payslips/).
+   :::tip[Example prompt]
+   “The journal for GUIDE-476-SEP in LAUN, batch SEPT is still unposted and the payslip has been reversed. Show those draft lines. Do not post them. I will correct or remove the obsolete lines before a replacement journal is made.”
+   :::
+
+   :::tip[Example prompt]
+   “Reverse the posted general ledger entries for document GUIDE-476-SEP with Business Central's standard reverse function. Do not change the payslip.”
+   :::
+
+A failed payslip reversal rolls back its payroll changes. Reopening a return locally does not withdraw a return already sent to an authority. After the reversal, calculate a corrected payslip if needed, post that payslip, and then make a new journal.
+
+The delete example is an alternative to posting a payslip. Save the reviewed calculation again before following the posting example. Next: [monthly withholding](/iceland/payroll-withholding-return/), [Skilagrein](/iceland/usage/skilagrein/), [year-end payroll](/iceland/usage/payroll-year-end/) and [printing payslips](/iceland/usage/payslips/).

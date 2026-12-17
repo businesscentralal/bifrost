@@ -92,7 +92,7 @@ viðskiptavinir samstarfsaðila.
   viðvörun. Þegar vikmörkin eru líka uppurin er potturinn tæmdur.
 - **Lokun.** Tæmdur pottur hafnar köllum með villunni um uppurinn kvóta - nema leyfissamningur
   leigjandans kveði á um að potturinn skuli halda áfram. Þá halda köllin áfram, eru áfram talin og
-  skila áfram viðvöruninni. Gildandi stilling birtist sem `blockOnMissingQuota` í leyfisstöðunni.
+  skila áfram viðvöruninni. Leyfisstaðan sýnir hvort lokað er fyrir köll þegar kvótinn er uppurinn.
 
 ## Áskrift {#subscription}
 

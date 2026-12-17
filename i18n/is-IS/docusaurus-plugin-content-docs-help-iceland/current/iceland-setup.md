@@ -10,7 +10,7 @@ og Skilagrein er á þessari einu síðu.
 
 Opnaðu hana úr lista uppsettra forrita á [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Ein uppsetningarfærsla er til fyrir hvert fyrirtæki.
 Leiðsögnin **Uppsetning tenginga Bifröst Ísland**, sem ræst er úr **Uppsetning með hjálp**, sýnir
-valkosti þessarar síðu skref fyrir skref (gerðir biðlara, Umsjár-leyfið og sendandanúmerið), svo þessi
+valkosti þessarar síðu skref fyrir skref (gerðir biðlara, Umsjár-leyfið, sendandanúmerið og laun), svo þessi
 síða lýsir henni líka. Leiðsögnin tekur ekki við lykilorðum: sláðu þau inn hér eða í Uppsetningarleiðsögn
 Bifröst.
 
@@ -19,6 +19,28 @@ verndaða geymslu og síðan segir aðeins hvort gildi er **Geymt** eða **Ekki 
 HTTP-beiðnir forritsins, og innskráningarupplýsingar allra Bifröst forrita, eru einnig stjórnað í
 [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Ekkert fer til utanaðkomandi
 þjónustu fyrr en HTTP-beiðnir eru leyfðar þar.
+
+## Laun {#payroll}
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Laun virk** | Aðeins til lestrar. Sýnir geymt val: hvort trúnaðarupplýsingar starfsmanna eru varðar af launaheimildasöfnunum. Stillingin veitir engan aðgang og hægt er að reikna laun án hennar. Breyttu henni með **Setja upp laun**. |
+
+**Setja upp laun** opnar leiðsögnina **Uppsetning tenginga Bifröst Ísland** beint á launaskrefinu.
+Kveiktu eða slökktu á **Virkja laun?**, farðu yfir tillögur að launakóðum og veldu síðan **Áfram** og
+**Ljúka**. Síðan sýnir nýja gildið þegar leiðsögninni er lokað.
+
+- Aðeins notandi með **BIF PAYROLL CALC ori** getur breytt stillingunni. Án þess er **Ljúka** hafnað og
+  ekkert vistað: hvorki stillingin né kóðar.
+- Þegar kveikt er á henni eru aðeins stofnaðir valdir kóðar sem vantar. Fyrirliggjandi kóðum og lýsingum
+  þeirra er haldið.
+- **Hætta við**, eða að loka leiðsögninni fyrir **Ljúka**, breytir hvorki stillingunni né kóðunum.
+- Þegar slökkt er á henni haldast kóðarnir og upplýsingarnar sem þegar eru skráðar á starfsmenn.
+- Flýtileiðin breytir ekki tengistillingum skrefanna sem hún hoppar yfir. Ef þú velur **Til baka** og
+  breytir biðlurum tenginga vistast þær breytingar þegar þú ferð úr því skrefi með **Áfram**, eins og í
+  allri leiðsögninni, jafnvel þótt **Ljúka** sé hafnað síðar.
+
+Sjá [Laun](/iceland/usage/payroll/) um hvað verndin nær til.
 
 ## Umsjá {#umsja}
 
@@ -51,12 +73,6 @@ fjármagnstekjuskatti.
 | **Lykilorð fjármagnstekjuskatts** | Hvort lykilorð fjármagnstekjuskatts er geymt. Sé það ekki geymt er staðgreiðslu lykilorðið notað í staðinn. |
 | **Netfang skilagreinar þinggjalda og útsvars** | Netfangið sem síðari skilaskrá þinggjalda og útsvars er send á, í hópnum **Þinggjöld og útsvar**. Sjálfgefið er pósthólf ríkisskattstjóra og því má breyta. |
 
-## Bókunarflokkur gefenda {#donor-posting-group}
-
-| Reitur | Lýsing |
-| --- | --- |
-| **Bókunarflokkur gefenda (almannaheillafélög)** | Viðskiptamannabókunarflokkurinn þar sem reikningar og kreditreikningar eru gjafir til almannaheillafélagsins. Yfirlit almannaheillafélaga leggur þá saman á gefanda og ár. Falinn sjálfgefið: sérsníddu síðuna til að birta hann. Hafðu hann auðan ef fyrirtækið er ekki á almannaheillaskrá. |
-
 ## Skilagrein {#skilagrein}
 
 | Reitur | Lýsing |
@@ -76,7 +92,9 @@ Hver innheimtuaðili hefur sitt eigið lykilorð fyrir vefþjónustu. Opnaðu **
 | **Skrá VSK lykilorð**, **Skrá staðgreiðslu lykilorð**, **Skrá lykilorð fjármagnstekjuskatts** | Sláðu inn lykilorð viðkomandi þjónustu Skattsins fyrir umhverfið sem valið er í **Tegund biðlara Skattsins**. |
 | **Hreinsa lykilorð Skattsins** | Fjarlægir geymd lykilorð virðisaukaskatts, staðgreiðslu og fjármagnstekjuskatts valda umhverfisins. |
 | **Leyndarmál forrits** | Opnar [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/) síuð á þetta forrit, til að sjá hvaða innskráningarupplýsingar eru geymdar, hvenær þær voru færðar inn og af hverjum. |
-| **Uppsetningarleiðsögn** | Opnar Uppsetningarleiðsögn Bifröst. |
+| **Uppsetningarleiðsögn Bifröst** | Opnar [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/), sameiginlega öllum Bifröst forritum: útsendar HTTP-beiðnir og innskráningarupplýsingar allra forrita. |
+| **Uppsetningarleiðsögn Íslands** | Opnar leiðsögnina **Uppsetning tenginga Bifröst Ísland** á fyrsta skrefi: biðlarar tenginga og laun. |
+| **Setja upp laun** | Opnar leiðsögnina **Uppsetning tenginga Bifröst Ísland** á launaskrefinu; sjá [Laun](#payroll). |
 | **Innheimtuaðilar** | Opnar lista innheimtuaðila. |
 | **Einingar þjóðskrár** | Birtist þegar biðlari Umsjár er virkur. Opnar staðbundið afrit af þjóðskrá; sjá [Einingar þjóðskrár](/help/iceland/iceland-umsja-registry/). |
 

@@ -1,6 +1,6 @@
 ---
 title: "Árslok launa: Launamiði og Launaframtal"
-sidebar_position: 7
+sidebar_position: 11
 description: "Byggðu launamiða úr launum og fluttu út vinnubók fyrir eitt tekjuár."
 ---
 
@@ -34,10 +34,15 @@ Skil eins sjóðs ljúka ekki óloknum skilum annars sjóðs.
 
 Rannsakaðu tilgreindan mánuð, starfsmann eða reit áður en einhverju er breytt. Við launaleiðréttingu
 þarf að opna viðkomandi tímabil aftur, bakfæra bókaðan launaseðil eða endurreikna óbókaðan eftir því
-sem við á og ljúka síðan leiðréttum skilum. Fylgdu [leiðbeiningum um launaleiðréttingu](/iceland/usage/payroll/#reverse-a-posted-payslip);
+sem við á og bakfæra eða hreinsa færslubókina sérstaklega. Hvorug bakfærslan athugar hina.
+Ljúktu síðan leiðréttum skilum. Fylgdu [leiðbeiningum um launaleiðréttingu](/iceland/usage/payroll/#reverse-a-posted-payslip);
 enduropnun í kerfinu ein afturkallar ekki send skil. Byggðu eða endurbyggðu drög að launamiðum og
 keyrðu athugunina aftur gegn þeim. Þegar frávik hafa verið leyst má ljúka launamiðum og flytja út
 Launaframtal. Athugunin og útflutningur Launaframtals nota sömu ársafstemmingu.
+
+![Áramótaathugun sýnir mánuði sem vantar kvittanir fyrir](/img/iceland/payroll-guide/is-is/year-end.png)
+
+Sýndarfyrirtækið hefur engar kvittanir fyrir innsendum mánaðarskilum; leysa þarf þessi frávik áður en skilað er.
 
 ## Byggja launamiða {#build-annual-wage-statements}
 
@@ -85,3 +90,7 @@ aðeins starfsmannasundurliðunina; samtölur greiðanda ná áfram yfir allan g
 
 Sjá [Launaheimildir](/iceland/usage/payroll-access/) um skoðunar- og skilaheimildir og
 [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/) um mánaðarsamtölur.
+
+![Fyrsta síða Launaframtals á PDF sýnir ársreiti](/img/iceland/payroll-guide/is-is/launaframtal.png)
+
+PDF-yfirlit sömu árstölna. Farðu einnig yfir frávik í afstemmingu, ekki aðeins þessar samtölur.
