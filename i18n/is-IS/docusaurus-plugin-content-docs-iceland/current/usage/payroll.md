@@ -1,14 +1,15 @@
 ---
 title: "Reikna, bóka og bakfæra laun"
 sidebar_position: 5
-description: "Undirbúðu launamánuð, breyttu óbókuðum launaseðli, bókaðu hann og bakfærðu bókaðan seðil."
+description: "Undirbúðu launamánuð, bókaðu samþykkta launaseðla, láttu aðstoðarmanninn útbúa færslubókina og bakfærðu hvorn hlut fyrir sig."
 ---
 
 # Reikna, bóka og bakfæra laun
 
-Fyrir launafulltrúa: Bifröst reiknar launaseðla, vistar línur þeirra og byggir mánaðarskilin úr þeim.
-Útreikningur og bókun eru aðskildar ákvarðanir. Byrjaðu á forskoðun, yfirfarðu fjárhæðirnar og vistaðu
-síðan og bókaðu þá launaseðla sem þú hefur samþykkt.
+Fyrir launafulltrúa og bókara: Bifröst reiknar launaseðla, vistar línur þeirra og byggir mánaðarskilin úr þeim.
+Útreikningur, bókun launaseðils og færslubók bókhaldsins eru aðskildar ákvarðanir. Byrjaðu á forskoðun, yfirfarðu fjárhæðirnar og vistaðu
+þá launaseðla sem þú hefur samþykkt. Bókun launaseðils læsir honum og breytir engu í bókhaldinu. Aðstoðarmaðurinn útbýr
+síðan færslubókina úr þessum launaseðlum. Þú yfirferð færslubókina og bókar hana. Bakfærsla launaseðils bakfærir ekki færslubókina.
 
 Dæmin nota tilbúinn starfsmann **GUIDE-476-EMP** og skjal **GUIDE-476-SEP**.
 Stofnaðu eigin prófunargögn og skiptu sýnireikningum, sjóðsnúmerum og fjárhæðum út fyrir samþykktar forsendur.
@@ -218,8 +219,8 @@ er útreikningnum hafnað. Ljúktu við [forsendur tímabilsins](#before-you-sta
 
 [Launakostnaður](/iceland/usage/payroll-cost/) sýnir fjársýsluskatt sérstaklega.
 [Launaseðillinn](/iceland/usage/payslips/) sýnir gjaldið þegar gjöld launagreiðanda eru sýnd.
-Fyrir [bókun](#post-payslips) þarf eigin kostnaðarreikning og viðtakanda fyrir gjaldið. Við mælum
-með lánardrottni svo hægt sé að greiða skuldina síðar; fjárhagsreikningur er áfram valkostur.
+Bókun launaseðilsins velur engan reikning. Þegar aðstoðarmaðurinn [útbýr færslubókina](#make-the-journal) skaltu gefa fjársýsluskatti eigin kostnaðarreikning og viðtakanda. Við mælum
+með lánardrottni svo hægt sé að greiða skuldina síðar úr Fjárstýringu; fjárhagsreikningur er áfram valkostur.
 
 Mánaðarlegt [staðgreiðsluskil](/iceland/payroll-withholding-return/) inniheldur reiknaða fjárhæð.
 Árlegt [Launaframtal](/iceland/usage/payroll-year-end/#export-launaframtal) inniheldur viðeigandi **stofnreiti**, ekki
@@ -317,10 +318,8 @@ launaseðlar eru undanskildir og upplausn lækkar stöðuna ekki niður fyrir n�
 fjárhæð og upplausn er leyfður og sýndur; kannaðu hann í stað þess að gera ráð fyrir að fjárhæðirnar stemmi.
 Endurreiknaðu síðari launaseðla ef eldri útreikningur breytist.
 
-Við [bókun](#post-payslips) þarf skuldareikning í fjárhag fyrir hvern uppbótarkóða. Ávinnsla og
-upplausn bókast sem launakostnaður á móti þeirri skuld. Einnig má nota starfsmannafærslur þegar sú leið
-hefur verið valin í útreikningnum. Ef skuldareikning vantar fyrir ávinnslu í fjárhag stöðvast bókun;
-ekkert er stofnað. Bakfærsla launaseðils bakfærir líka bókaða ávinnslu hans.
+Ávinnslan helst á launaseðlinum. Þegar aðstoðarmaðurinn [útbýr færslubókina](#make-the-journal) skaltu gefa hverjum uppbótarkóða skuldareikning. Ávinnsla og
+upplausn verða launakostnaður á móti þeirri skuld. Yfirfærsla myndar enga færslubókarlínu. Hvort upphafsstaða fer í færslubókina er ákvörðun bókarans. Bakfærsla launaseðils bakfærir ekki þá færslubók.
 Sjá [áunna uppbótarstöðu í Launakostnaði](/iceland/usage/payroll-cost/#accrued-bonus-balances).
 
 ## Breyta óbókuðum launaseðli {#change-an-unposted-payslip}
@@ -368,60 +367,98 @@ Notaðu bakfærsluferlið hér fyrir neðan fyrir bókaðan launaseðil.
 
 ## Bóka launaseðla {#post-payslips}
 
-Veldu færslubókarsnið og keyrslu, kostnaðarreikninga í fjárhag og viðtakendur fyrir þessa bókun.
-Tilgreindu reikninga fyrir laun, tryggingagjald, mótframlag lífeyris, aðra sjóði launagreiðanda og
-mótbókun hlunninda eftir þörfum. Þetta val fylgir hverri bókunarbeiðni en kemur ekki úr
-launauppsetningartöflum. Færslubókarkeyrslan verður að vera tóm.
+Bókun læsir launaseðlunum sem þú hefur samþykkt. Hún breytir engu í bókhaldinu: engin færslubók, engar fjárhagsfærslur og engar færslur lánardrottna eða starfsmanna. Laun halda engu færslubókarnúmeri og athuga ekki hvort færslubók sé til. Reikningar og viðtakendur eru valdir í næsta kafla, þegar aðstoðarmaðurinn útbýr færslubókina.
 
-Fyrir staðgreiðslu, tryggingagjald, lífeyrissjóði og stéttarfélög mælum við með **lánardrottni** sem
-viðtakanda. Aðeins opna stöðu lánardrottins er síðar hægt að greiða í greiðslubunka í Bifröst Iceland Treasury.
-Fjárhagsreikningur virkar líka sem viðtakandi, en þá birtist fjárhæðin ekki sem opin skuld.
+Staðgreiðslu- og innheimtutímabil verða að vera opin. Bókaðan launaseðil er ekki lengur hægt að breyta eða eyða með útreikningi. Endurtekin beiðni bókar sama seðil ekki aftur.
 
-1. Biddu aðstoðarmanninn að bóka yfirfarin skjalanúmer með völdum færslubókum, reikningum og viðtakendum.
+1. Biddu aðstoðarmanninn að bóka yfirfarna launaseðla og láta bókhaldið ósnert.
 
    :::tip[Dæmi um fyrirmæli]
-   „Bókaðu yfirfarinn GUIDE-476-SEP hjá GUIDE-476-EMP fyrir september 2026 í færslubók LAUN, keyrslu SEPT. Notaðu fjárhagsreikning 8710 fyrir laun, 8720 fyrir tryggingagjald, 8730 fyrir mótframlag lífeyris, 8750 fyrir aðra sjóði launagreiðanda og 8780 fyrir mótbókun hlunninda. Notaðu GUIDE-RSK fyrir staðgreiðslu og tryggingagjald, GUIDE-9100 fyrir innheimtuaðila 9100 og GUIDE-9300 fyrir innheimtuaðila 9300. Ekki greiða.“
+   „Bókaðu yfirfarinn launaseðil GUIDE-476-SEP hjá GUIDE-476-EMP fyrir september 2026. Læstu aðeins launaseðlinum. Ekki stofna eða bóka færslubók og ekki greiða.“
    :::
 
-2. Yfirfarðu fjárhagsfærslur, lánardrottnafærslur og **Starfsmannafærslur**. Útborgun er færð á starfsmanninn.
+2. Yfirfarðu línur launaseðilsins. Þær eru bókaðar og bókhaldið er óbreytt.
 
-Annar frádráttur þarf eigin viðtakanda. Krafa þriðja aðila getur bókast á lánardrottin með sömu
-kennitölu og kröfuhafinn á frádrættinum. Kröfu- og greiðandatilvísanir fylgja yfir í skjals- og
-greiðslutilvísanir lánardrottnafærslunnar. Greiddu skuldina með venjulegu ferli fyrir **Greiðslur til
-lánardrottna**; launabókun greiðir ekki lánardrottni og kallar ekki á innheimtuaðila.
+   ![Bókaðar launaseðilslínur, afmarkaðar við bókuð og óbakfærð laun](/img/iceland/payroll-guide/is-is/posted-payslip-lines.png)
 
-Starfsmaður getur einnig tekið við frádrætti. Tilgreindu þann starfsmann sem viðtakanda og, þegar
-fyrirframgreiðsla er jöfnuð, skjalið sem á að jafna við. Bifröst stofnar starfsmannafærslu fyrir
-viðtakandann; fjárhæðin verður ekki sjálfkrafa að greiðslu til lánardrottins. Yfirfarðu færslur beggja starfsmanna.
+## Útbúa færslubók úr launaseðlunum {#make-the-journal}
 
-Bókun merkir launaseðilslínurnar sem bókaðar. Endurtekin beiðni bókar þær ekki aftur.
-Viðkomandi staðgreiðslu- og innheimtutímabil verða að vera opin.
+Þegar launaseðlarnir eru bókaðir les aðstoðarmaðurinn þá og útbýr eina jafnaða færslubók. Þú yfirferð hana og bókar hana með venjulegri bókun færslubókar í Business Central. Laun bóka ekki færslubókina og geyma hana ekki.
+
+Bókarinn ákveður:
+
+- kostnaðarreikninga fyrir laun, tryggingagjald, mótframlag lífeyris, aðra sjóði launagreiðanda, mótbókun hlunninda og fjársýsluskatt
+- viðtakendur fyrir staðgreiðslu, tryggingagjald, lífeyri, stéttarfélög, kröfuhafa og annan frádrátt
+- skuldareikninga fyrir ávinnslu uppbóta og orlof
+- hvort upphafsstaða orlofs eða ávinnslu fer í færslubókina; yfirfærsla myndar enga línu
+- færslubókina og keyrsluna
+
+Fyrir staðgreiðslu, tryggingagjald, lífeyri, stéttarfélög og aðrar fjárhæðir sem greiddar eru síðar mælum við með **lánardrottni** sem viðtakanda. Aðeins opna stöðu lánardrottins er síðar hægt að greiða í greiðslubunka í Bifröst Iceland Treasury. Fjárhagsreikningur virkar líka, en þá birtist fjárhæðin ekki sem opin skuld.
+
+Áður en línum er bætt við fer aðstoðarmaðurinn yfir tvo staði. Hann leitar að skjalanúmeri launaseðilsins í bókuðum fjárhagsfærslum. Hann leitar líka í valinni færslubók og keyrslu að dröglínum með sama skjalanúmeri. Ef annar hvor staðurinn er þegar með samsvörun stöðvar aðstoðarmaðurinn og sýnir þær færslur svo þú getir stemmt þær af. Hann bætir ekki við, skiptir ekki út og endurnúmerar ekki. Þetta er yfirferð aðstoðarmannsins. Hún er ekki sérstaða sem launakerfið framfylgir.
+
+1. Biddu aðstoðarmanninn að útbúa færslubókina úr bókaða launaseðlinum og stöðva ef skjalanúmerið er þegar til.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Út frá bókuðum launaseðli GUIDE-476-SEP skaltu útbúa færslubók í sniði LAUN, keyrslu SEPT. Áður en þú bætir við línum skaltu leita að skjali GUIDE-476-SEP í bókuðum fjárhagsfærslum og í dröglínum keyrslu SEPT í LAUN. Ef annar hvor staðurinn er þegar með skjalið skaltu stöðva og sýna þær færslur. Ekki bæta við, breyta eða endurnúmera. Að öðrum kosti skaltu nota fjárhagsreikning 8710 fyrir laun, 8720 fyrir tryggingagjald, 8730 fyrir mótframlag lífeyris, 8750 fyrir aðra sjóði launagreiðanda og 8780 fyrir mótbókun hlunninda. Notaðu lánardrottin GUIDE-RSK fyrir staðgreiðslu og tryggingagjald, GUIDE-9100 fyrir innheimtuaðila 9100 og GUIDE-9300 fyrir innheimtuaðila 9300. Notaðu skjalanúmer launaseðilsins og bókunardagsetningu hans. Sýndu færslubókina og staðfestu að debet jafnist á við kredit. Ekki bóka hana.“
+   :::
+
+2. Biddu aðstoðarmanninn að sýna færslubókina áður en þú bókar hana.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu óbókaðar færslubókarlínur fyrir skjal GUIDE-476-SEP í færslubók LAUN, keyrslu SEPT, með reikningum, fjárhæðum og hvort debet jafnist á við kredit.“
+   :::
+
+   ![Óbókuð færslubók, jöfnuð, áður en hún er bókuð](/img/iceland/payroll-guide/is-is/unposted-journal.png)
+
+   Sýnidæmið notar skuldareikninga í fjárhag fyrir frádrátt og launatengd gjöld og starfsmannareikning
+   fyrir útborguð laun. **Staða alls** í færslubókinni er núll. Reikningar og bunki eru aðrir en í
+   dæminu um fyrirmæli; veldu eigin yfirfarna reikninga og viðtakendur.
+
+3. Biddu aðstoðarmanninn að bóka yfirfarna færslubók. Þetta er venjuleg bókun færslubókar. Hún breytir ekki launaseðlinum.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Bókaðu yfirfarna færslubók LAUN, keyrslu SEPT, fyrir skjal GUIDE-476-SEP. Ekki breyta launaseðlinum.“
+   :::
+
+Annar frádráttur þarf eigin viðtakanda. Krafa þriðja aðila getur notað lánardrottin með sömu kennitölu og kröfuhafinn. Kröfu- og greiðandatilvísanir eiga heima á færslu lánardrottinsins. Greiddu skuldina með venjulegu ferli fyrir **Greiðslur til lánardrottna**. Gerð færslubókarinnar greiðir ekki lánardrottni og kallar ekki á innheimtuaðila.
+
+Starfsmaður getur einnig tekið við frádrætti. Nefndu þann starfsmann sem viðtakanda og, þegar fyrirframgreiðsla er jöfnuð, skjalið sem á að jafna við. Færslubókin stofnar starfsmannafærslu fyrir viðtakandann. Hún gerir fjárhæðina ekki sjálfkrafa að greiðslu til lánardrottins. Yfirfarðu færslur beggja starfsmanna. Launaseðillinn sjálfur lækkar aðeins útborgun. Hann jafnar ekki fyrirframgreiðsluna.
 
 ## Greiða útborguð laun {#pay-the-net-salaries}
 
-Eftir bókun er útborgun áfram opin á færslum hvers starfsmanns. Til að greiða hana skaltu biðja
-aðstoðarmanninn að undirbúa launagreiðsluna í gegnum **Fjárstýringu**. Sjá
-[Greiðslur og kröfur](/iceland-treasury/payments-and-claims/) og
-[Greiðslubunkar í banka](/help/iceland-treasury/bank-payment-batches/).
+Opin staða starfsmanns fyrir útborgun kemur úr bókaðri færslubók, ekki úr bókun launaseðilsins. Eftir að færslubókin er bókuð skaltu biðja aðstoðarmanninn að undirbúa launagreiðsluna í gegnum **Fjárstýringu**. Sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/) og [Greiðslubunkar í banka](/help/iceland-treasury/bank-payment-batches/).
 
-## Bakfæra bókaðan launaseðil {#reverse-a-posted-payslip}
+## Leiðrétta launaseðil og færslubók {#reverse-a-posted-payslip}
 
-Opnaðu viðkomandi staðgreiðslu- og innheimtutímabil og afturkallaðu jöfnun starfsmannagreiðslna sem
-hindra bakfærslu. Seðillinn verður að vera bókaður og ekki þegar bakfærður.
+Leiðrétting launa og leiðrétting bókhalds eru tvö skref. Hvorugt athugar hitt. Bakfærðu launaseðilinn í launum. Farðu með færslubókina sérstaklega, eftir því í hvaða af þessum þremur stöðum hún er.
 
-1. Biddu aðstoðarmanninn að bakfæra upprunalega seðilinn með nýju skjalanúmeri og bakfærsludagsetningu.
+Ef engin færslubók var útbúin er engin bakfærsla í bókhaldi.
+
+Ef færslubók var útbúin en er ekki enn bókuð skaltu finna hana og yfirfara. Leiðréttu eða fjarlægðu úreltar dröglínur hennar í venjulegu Business Central áður en ný færslubók er útbúin. Aldrei bóka úrelt drög bara til að bakfæra þau.
+
+Ef færslubókin er bókuð skaltu bakfæra hana sérstaklega með hefðbundinni bakfærsluaðgerð Business Central.
+
+Áður en launaseðill er bakfærður skaltu opna aftur staðgreiðslu- eða innheimtutímabil sem hefur verið skilað. Seðillinn verður að vera bókaður og ekki þegar bakfærður. Bakfærslan lítur ekki á fjárhaginn, svo færslubók sem vantar, er enn í drögum, er bókuð eða þegar bakfærð hindrar hana aldrei.
+
+1. Biddu aðstoðarmanninn að bakfæra aðeins launaseðilinn.
 
    :::tip[Dæmi um fyrirmæli]
-   „Bakfærðu bókaðan GUIDE-476-SEP hjá GUIDE-476-EMP fyrir september 2026 sem GUIDE-476-SEPR, dagsettan 30. september 2026. Sýndu niðurstöðuna.“
+   „Bakfærðu bókaðan launaseðil GUIDE-476-SEP hjá GUIDE-476-EMP fyrir september 2026 sem GUIDE-476-SEPR, dagsettan 30. september 2026. Bakfærðu aðeins launaseðilinn. Ekki bakfæra eða breyta færslubók. Sýndu niðurstöðuna.“
    :::
 
-2. Yfirfarðu tengdan neikvæðan seðil, bakfærðar færslur og endurreiknaðar samtölur skila.
+2. Yfirfarðu tengdan neikvæðan seðil og endurreiknaðar samtölur skila. Neikvæði seðillinn jafnar upprunalegar launafjárhæðir. Dagsetningin sem þú gefur gildir fyrir neikvæða seðilinn. Hún bakfærir ekki bókhaldsfærslur.
 
-Neikvæði seðillinn jafnar upprunalegar launafjárhæðir. Business Central bakfærir bókhaldsfærsluna á
-upprunalegri bókunardagsetningu og skjalanúmeri; dagsetningin sem þú gefur gildir fyrir neikvæða
-seðilinn. Misheppnuð bakfærsla gengur til baka. Að opna skil staðbundið aftur afturkallar ekki skil
-sem hafa verið send yfirvaldi. Reiknaðu leiðréttan launaseðil eftir bakfærslu ef þörf er á.
+3. Biddu aðstoðarmanninn að fara með færslubókina eftir stöðunni sem hún er í.
 
-Eyðingardæmið er valkostur við bókun; vistaðu yfirfarinn útreikning aftur áður en bókunardæminu er fylgt.
-Næst: [staðgreiðsluskil](/iceland/payroll-withholding-return/), [Skilagrein](/iceland/usage/skilagrein/),
-[árslok launa](/iceland/usage/payroll-year-end/) og [prentun launaseðla](/iceland/usage/payslips/).
+   :::tip[Dæmi um fyrirmæli]
+   „Færslubók GUIDE-476-SEP í LAUN, keyrslu SEPT, er enn óbókuð og launaseðillinn hefur verið bakfærður. Sýndu dröglínurnar. Ekki bóka þær. Ég leiðrétti eða fjarlægi úreltu línurnar áður en ný færslubók er útbúin.“
+   :::
+
+   :::tip[Dæmi um fyrirmæli]
+   „Bakfærðu bókaðar fjárhagsfærslur skjals GUIDE-476-SEP með hefðbundinni bakfærsluaðgerð Business Central. Ekki breyta launaseðlinum.“
+   :::
+
+Misheppnuð bakfærsla launaseðils gengur til baka í launagögnunum. Að opna skil staðbundið aftur afturkallar ekki skil sem hafa verið send yfirvaldi. Eftir bakfærslu skaltu reikna leiðréttan launaseðil ef þörf er á, bóka þann seðil og útbúa síðan nýja færslubók.
+
+Eyðingardæmið er valkostur við bókun launaseðils. Vistaðu yfirfarinn útreikning aftur áður en bókunardæminu er fylgt. Næst: [staðgreiðsluskil](/iceland/payroll-withholding-return/), [Skilagrein](/iceland/usage/skilagrein/), [árslok launa](/iceland/usage/payroll-year-end/) og [prentun launaseðla](/iceland/usage/payslips/).

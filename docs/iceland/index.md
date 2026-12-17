@@ -38,8 +38,9 @@ Follow the payroll month in this order. The role describes the person's work; an
 
 ## What you can do
 
-- **Calculate and post payroll.** Preview payslips, calculate a month, change unposted lines, post and
-  reverse payslips, build pension and union returns, and prepare Launamiði and Launaframtal.
+- **Calculate and post payroll.** Preview payslips, calculate a month, change unposted lines, post
+  payslips without writing to the accounts, let the assistant make the journal, and reverse the
+  payslip and the journal separately. Build pension and union returns, and prepare Launamiði and Launaframtal.
   Start with [Calculate, post and reverse payroll](/iceland/usage/payroll/).
 
 - **Look people and companies up (Þjóðskrá).** Find a person or a company by kennitala, name or
@@ -71,7 +72,7 @@ Follow the payroll month in this order. The role describes the person's work; an
 | Domain | Capabilities |
 |---|---|
 | **Iceland** | National registry lookups by kennitala, name or address and a local copy of the registry, VAT, payroll and capital income tax returns with Skatturinn, rates and indices from Seðlabanki Íslands, Skilagrein collectors, funds and contribution returns, island.is kennitala, vehicle and customs lookups, holidays, postal codes and currencies, SMS |
-| **Payroll** | Preview and calculate payslips, edit and recalculate unposted payroll, post and reverse, print payslips, build withholding and contribution returns, prepare Launamiði and export Launaframtal |
+| **Payroll** | Preview and calculate payslips, edit and recalculate unposted payroll, post payslips without writing to the accounts, make and post the journal, reverse each separately, print payslips, build withholding and contribution returns, prepare Launamiði and export Launaframtal |
 | **Finance** | VAT statement preview per box number and the VAT settlement |
 
 ## Get it

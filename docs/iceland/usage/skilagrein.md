@@ -167,6 +167,11 @@ The earlier operation that built and sent a contribution return in a single step
 nothing and answers with guidance to build, read, validate and submit instead. Update assistant
 instructions, scripts or integrations that used it.
 
+Some collectors answer with an extra charge (aukagreiðsla) to confirm or reject; see
+**Passwords and extra amounts** above. Making the journal, posting that journal and paying the
+vendor are separate steps; sending a contribution return does not replace them. Posting a payslip
+writes nothing to the accounts.
+
 ## Check electronic coverage {#check-electronic-coverage}
 
 Before using the examples below, establish the payroll year with your assistant. The September
@@ -223,7 +228,7 @@ locally does not withdraw the report you already delivered. Arrange corrected re
 ## Pay the contributions {#pay-the-contributions}
 
 We recommend a **vendor** as the withholding, pension and union receiver when
-[posting payroll](/iceland/usage/payroll/#post-payslips). Its open balance can be paid through the existing
+the assistant [makes the payroll journal](/iceland/usage/payroll/#make-the-journal). Its open balance can be paid through the existing
 [Treasury payment flow](/iceland-treasury/payments-and-claims/). A G/L account is also supported, but
 does not leave an open vendor payable. Exporting or marking a report as delivered is separate from payment.
 

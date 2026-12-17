@@ -12,7 +12,7 @@ Fyrir launafulltrúa, bókara og kerfisstjóra. Síðan lýsir fjöldanum sem a�
 
 ## Staðfestu fjöldann áður en þú bókar eða bakfærir {#confirm-the-count}
 
-Bókun og bakfærsla breyta launagögnum sem hafa áhrif á bókhald. Aðstoðarmaðurinn segir því fyrst hversu mörgu hann ætlar að breyta og biður þig að staðfesta töluna.
+Bókun og bakfærsla breyta aðeins launagögnum; þær skrifa hvorki í bókhaldið né bakfæra það. Aðstoðarmaðurinn segir fyrst hversu mörgum launaseðlum hann ætlar að breyta og biður þig að staðfesta töluna.
 
 | Aðgerð | Hvað er talið |
 |---|---|
@@ -23,7 +23,7 @@ Bókun og bakfærsla breyta launagögnum sem hafa áhrif á bókhald. Aðstoðar
 Ef þú sleppir fjöldanum er engu breytt. Aðstoðarmaðurinn segir þér töluna og hvað hún telur og biður þig að staðfesta hana. Ef gefin er tala sem er röng er beiðninni hafnað, engu breytt og svarið sýnir töluna sem barst og töluna sem var vænst. Röng tala fyrir staðgreiðsluskilagrein er hafnað áður en nokkuð er skráð eða sent; ef engin tala er gefin þarf skilagreinin enga aukastaðfestingu, eins og áður. Beiðni sem er ógild af öðrum ástæðum, til dæmis óþekkt eða þegar bókað skjal, heldur sinni eigin höfnun.
 
 :::tip[Dæmi um fyrirmæli]
-„Ég vil bóka yfirförnu launaseðlana GUIDE-479-A og GUIDE-479-B fyrir september 2026 í færslubók LAUN, hóp SEPT. Segðu mér hversu marga mismunandi launaseðla þetta bókar og bíddu eftir staðfestingu minni áður en þú breytir nokkru.“
+„Ég vil bóka yfirförnu launaseðlana GUIDE-479-A og GUIDE-479-B fyrir september 2026. Læstu aðeins launaseðlunum; ekki stofna eða bóka færslubók. Segðu mér hversu marga mismunandi launaseðla þetta bókar og bíddu eftir staðfestingu minni áður en þú breytir nokkru.“
 :::
 
 :::tip[Dæmi um fyrirmæli]

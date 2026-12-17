@@ -34,7 +34,8 @@ Reporting one fund does not settle another fund's missing return.
 
 Investigate the reported month, employee or box before changing anything. For a payroll correction,
 reopen the affected periods, reverse a posted payslip or recalculate an unposted one as appropriate,
-then complete the corrected reporting. Follow the [payroll correction steps](/iceland/usage/payroll/#reverse-a-posted-payslip);
+and reverse or clear the journal separately. Neither reversal checks the other.
+Then complete the corrected reporting. Follow the [payroll correction steps](/iceland/usage/payroll/#reverse-a-posted-payslip);
 local reopening alone does not withdraw a sent return. Build or rebuild the draft wage statements
 and run the check again against them. Once the differences are resolved, finish the wage statements
 and export Launaframtal. The check and the Launaframtal export share the annual reconciliation.

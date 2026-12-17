@@ -1,29 +1,10 @@
 ---
-title: "Credentials, report presets and notifications"
+title: "Report presets and notifications"
 sidebar_position: 4
-description: "Prepare client credentials, save personal report options and configure job notifications."
+description: "Save personal report options and configure job notifications."
 ---
 
-Use this guide to prepare the settings a supervised job or playbook needs: a client credential reference, saved report options and notification recipients. Ask an administrator to handle credentials and notification setup; prepare report presets as the user who will run the report.
-
-## Prepare a client credential reference
-
-1. Open **Bifrost Orchestrator Setup**, then **Client Credentials**.
-2. Create a record with a code and a description of its purpose. Open its card.
-3. An authorised administrator uses **Set Client ID** and **Set Client Secret** to enter the values issued for the service. Do not put the values in the description or in a screenshot.
-4. Check that both status fields show **Set**. The card shows whether values have been entered, not the values themselves.
-
-   :::tip[Example prompt]
-
-   “Which client credential references exist, and have their values been entered?”
-
-   :::
-
-5. Select the record in **Client Credentials Code** on the supervised entry that needs it.
-
-Creating the reference alone does not configure a working connection. See [Client Credentials](/help/orchestrator/credentials-list/) and [Client Credentials Card](/help/orchestrator/credentials-card/). Changing credentials can affect every job that uses the reference.
-
-![Client credential references with their status](/img/guides/en-us/orchestrator-notifications-and-credentials-credentials-list.png)
+Use this guide to prepare the settings a supervised job or playbook needs: saved report options and notification recipients. Ask an administrator to handle notification setup; prepare report presets as the user who will run the report.
 
 ## Save report filters and options
 

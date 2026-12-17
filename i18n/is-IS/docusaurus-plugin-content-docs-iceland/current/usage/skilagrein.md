@@ -171,6 +171,9 @@ Fyrri aðgerðin sem bjó til og sendi skilagrein í einu skrefi er úrelt. Hún
 með leiðbeiningum um að búa til, lesa, athuga og senda í staðinn. Uppfærðu fyrirmæli aðstoðarmanna,
 skriftur eða samþættingar sem notuðu hana.
 
+Gerð færslubókar, bókun hennar og greiðsla til lánardrottins eru aðskilin skref; sending
+skilagreinar kemur ekki í stað þeirra. Bókun launaseðils skrifar ekkert í bókhaldið.
+
 ## Athuga rafræn skil {#check-electronic-coverage}
 
 Áður en dæmin hér að neðan eru notuð þarf aðstoðarmaðurinn að vita hvaða launaár er til skoðunar.
@@ -226,8 +229,8 @@ Enduropnun í kerfinu afturkallar ekki skýrslu sem þegar var afhent. Semdu um 
 
 ## Greiða iðgjöld {#pay-the-contributions}
 
-Við mælum með **lánardrottni** sem móttakanda staðgreiðslu, lífeyris og félagsgjalda við
-[launabókun](/iceland/usage/payroll/#post-payslips). Opna stöðu hans má greiða með núverandi
+Við mælum með **lánardrottni** sem móttakanda staðgreiðslu, lífeyris og félagsgjalda þegar
+aðstoðarmaðurinn [útbýr launafærslubókina](/iceland/usage/payroll/#make-the-journal). Opna stöðu hans má greiða með núverandi
 [greiðsluferli Fjárstýringar](/iceland-treasury/payments-and-claims/). Einnig má nota fjárhagsreikning,
 en þá myndast ekki opin skuld við lánardrottin. Útflutningur og skráning afhendingar eru aðskilin frá greiðslu.
 

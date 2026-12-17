@@ -117,7 +117,7 @@ skuldbindingu eldri stöðu strax. Endurmat í árslok er hinn kosturinn.
    :::
 
 Berðu saman upphafstíma, áunna tíma, tekna tíma og lokastöðu. Yfirfarðu launahluta og launatengd
-gjöld í skuldbindingunni fyrir [bókun launa](/iceland/usage/payroll/#post-payslips).
+gjöld í skuldbindingunni áður en aðstoðarmaðurinn [útbýr færslubókina](/iceland/usage/payroll/#make-the-journal).
 Ef eldri útreikningur breytist skaltu endurreikna frá þeim launaseðli áfram svo síðari stöður fylgi.
 
 ## Hefja orlofsárið
@@ -150,7 +150,9 @@ með yfirfærðu orlofi svo það sé tekið innan þess árs sem það er flutt
    :::
 
 Notaðu upphafsstöðu aðeins áður en orlofstímahreyfingar eru til fyrir starfsmanninn. Stemdu hana af
-við fyrra launakerfi og fjárhag. Upphafsstaða sem þegar er í bókhaldi má ekki mynda sömu skuldbindingu
+við fyrra launakerfi og fjárhag. Yfirfærsla myndar enga færslubókarlínu. Hvort upphafsstaða sem er ekki
+þegar í bókhaldi fer í færslubókina er ákvörðun bókarans þegar færslubókin er útbúin. Laun geyma ekki það val.
+Upphafsstaða sem þegar er í bókhaldi má ekki mynda sömu skuldbindingu
 öðru sinni.
 
 ## Gera upp orlof við starfslok
