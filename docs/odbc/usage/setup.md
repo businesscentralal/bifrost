@@ -90,6 +90,8 @@ A private Azure Blob container can carry larger transport payloads. The Azure ad
 
 **Storage account** identifies the Azure account and **Container** identifies the storage area within it. Choose **SAS token** or **Account key** under **Authentication type** to match the credential the administrator supplied. **Has key** confirms that a secret was saved, not that access has been tested.
 
+**If a Blob read fails:** open **Extension Management**, choose **System Application**, then **Configure**, and turn on **Allow HttpClient Requests**; then turn it on for the ODBC app. After that check outbound access, DNS and TLS for the blob service, then retry. The app never changes the setting.
+
 See [ODBC Blob Containers](/help/odbc/odbc-blob-containers/) and the [container card](/help/odbc/odbc-blob-container/).
 
 ![ODBC Blob Containers with a newly created synthetic container](/img/guides/en-us/odbc-setup-blob-containers.png)
