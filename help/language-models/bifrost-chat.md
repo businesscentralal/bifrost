@@ -39,7 +39,7 @@ no error message, except on your Bifröst user setup: there the chat always show
 | Requirement | Who sees to it |
 | --- | --- |
 | The `BIFROST Chat ori` permission set, with `BIFROST LLM Rd ori`, and `BIFROST LLM Chat ori` for any provider other than Copilot | Your administrator |
-| A language model chosen in **Language Model Code** on your Bifröst user setup | Your administrator, or you |
+| A language model chosen in **Language Model Code** on your Bifröst user setup, on your Bifröst group or on the default group (your own code wins) | Your administrator, or you |
 | A model that can answer: an API key for its provider (shared, or your own), or Copilot turned on | Your administrator, or you |
 
 ## How it answers

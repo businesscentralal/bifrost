@@ -40,7 +40,7 @@ villuboð koma, nema í notandauppsetningu Bifröst hjá þér: þar birtist spj
 | Skilyrði | Hver sér um það |
 | --- | --- |
 | Heimildasamstæðan `BIFROST Chat ori`, ásamt `BIFROST LLM Rd ori`, og `BIFROST LLM Chat ori` fyrir aðra veitu en Copilot | Kerfisstjórinn þinn |
-| Mállíkan valið í **Kóði mállíkans** í notandauppsetningu Bifröst hjá þér | Kerfisstjórinn þinn, eða þú |
+| Mállíkan valið í **Kóði mállíkans** í notandauppsetningu Bifröst hjá þér, á hópnum þínum eða á sjálfgefna hópnum (þinn eigin kóði gildir fremur) | Kerfisstjórinn þinn, eða þú |
 | Líkan sem getur svarað: API-lykill fyrir veitu þess (sameiginlegur eða þinn eigin), eða kveikt á Copilot | Kerfisstjórinn þinn, eða þú |
 
 ## Hvernig hann svarar {#how-it-answers}
