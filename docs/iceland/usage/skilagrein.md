@@ -57,10 +57,115 @@ do not add the same contributions manually a second time.
 2. Compare them with the payslip deductions and employer shares, including reversals. Check collector,
    fund, period and payment details. Closed collector periods prevent calculation changes and reversal.
 
-Send the reviewed return to its collector using the collector's test service first. The sending
-permission and collector service setup are separate from calculating payroll. Confirm or reject any
-extra charges (aukagreiðslur) the collector returns. Payroll posting and vendor payment are separate
-steps; sending a contribution return does not replace them.
+A contribution return goes to its collector in four separate steps: build a draft, read it, validate it
+and submit it. Only the last step contacts the collector. Use the collector's test service first. The
+sending permission and the collector service setup are separate from calculating payroll.
+
+### Build a draft {#build-a-draft}
+
+Tell your assistant the month and, if you want, the collectors. Leave the collectors out to build a draft
+for every collector used in the month's payroll. Each collector gets its own draft. Building sends
+nothing. If the month has no payroll lines for a collector, no draft is made for it.
+
+:::tip[Example prompt]
+“Build the September 2026 contribution return drafts for collectors 9100 and 9300 from payroll. Do not send anything.”
+:::
+
+Reversed payslips do not contribute to a draft. Contributions you enter yourself, instead of taking them
+from payroll, make a separate draft for the company's own employer; control sums per fund that differ from
+the lines are refused.
+
+### Read people and totals {#read-people-and-totals}
+
+Ask your assistant to show the draft: the people, each fund and the employee and employer totals,
+with its status and next step. Kennitölur are masked unless you have payroll access. Compare the totals
+with **Payslip Lines** before you go on.
+
+:::tip[Example prompt]
+“Show the September 2026 contribution return draft for collector 9100 with each person, fund and the employee and employer totals.”
+:::
+
+### Validate the draft {#validate-the-draft}
+
+Tell your assistant to validate the draft. Bifröst runs every check it can make and lists all errors
+at once: missing people, the same person twice for a fund, an unknown fund, and missing company
+registration number or name. Validation sends nothing.
+
+:::tip[Example prompt]
+“Validate the September 2026 contribution return draft for collector 9100 and list every error.”
+:::
+
+Validation is a local check, not the collector's approval. Only the collector's answer to the submitted
+return tells you whether it was accepted.
+
+A payroll line whose union or fund code is not a number cannot be reported to the collector. Validation
+names the payslip entry, the line and the code. Correct the code, recalculate the month and build the draft
+again.
+
+### Submit one draft {#submit-one-draft}
+
+When the draft is correct, tell your assistant to submit that one draft. Bifröst validates it again, stores
+its transaction ID and then sends it. One request submits one return.
+
+:::tip[Example prompt]
+“Submit the validated September 2026 contribution return draft for collector 9100 and show the collector's answer.”
+:::
+
+The answer is one of these:
+
+| Outcome | What to do |
+| --- | --- |
+| **Accepted** or **accepted with comments** | Read any comments and keep the collector's reference. The same return is never sent twice: submitting it again only reports that it was already submitted. |
+| **Rejected** | The rejection stays in the history. Correct the cause and build a new draft. |
+| **Unknown** | The connection failed or the answer could not be read. See below. |
+
+### When the outcome is unknown {#when-the-outcome-is-unknown}
+
+An unknown outcome means the collector may or may not have received the return. Bifröst never sends it
+again by itself, and it will not build or submit a new return for that collector and month while the
+outcome is unknown.
+
+1. Ask the collector first whether it received the return.
+2. If it did not, tell your assistant to reopen the unknown submission, giving the collector, the month
+   and the transaction ID. Reopening is possible 15 minutes after the attempt at the earliest, because
+   the call may still be running before then. It needs the same permission as submitting.
+
+   :::tip[Example prompt]
+   “The collector 9100 confirmed it did not receive our September 2026 contribution return. Reopen the unknown submission with transaction ID W8A299-TX-0001 as a new draft.”
+   :::
+
+3. Validate and submit the new draft. The unknown attempt is kept in the history; it is not deleted.
+
+### Accepted returns and payroll corrections {#accepted-returns-and-payroll-corrections}
+
+Once a collector has accepted the payroll return for a month, Bifröst does not build that collector's
+month again. If payroll for that month is reversed or corrected afterwards, contact the collector to
+correct the accepted return; a correction is not sent automatically. For collectors that take returns as
+XML, checking and reversing a return at the collector are not available either.
+
+### Passwords and extra amounts {#passwords-and-extra-amounts}
+
+A stored password is needed only for a collector whose web service requires authentication. Store it on
+**Skilagrein Collectors** before you submit; without it the submission is refused and nothing is sent.
+Other collectors need no password. A password is never part of the request itself. The collector user name
+is the company's registration number unless you give another.
+
+Some collectors answer with an extra amount (aukagreiðsla) to confirm or reject. Bifröst offers the
+confirmation only when the collector's submission address has a known confirmation address; otherwise
+contact the collector.
+
+:::tip[Example prompt]
+“Show the extra amount collector 9100 returned for September 2026 and confirm it.”
+:::
+
+Payroll posting and vendor payment are separate steps; submitting a contribution return does not replace
+them.
+
+### Earlier one-step sending {#earlier-one-step-sending}
+
+The earlier operation that built and sent a contribution return in a single step is obsolete. It now sends
+nothing and answers with guidance to build, read, validate and submit instead. Update assistant
+instructions, scripts or integrations that used it.
 
 ## Check electronic coverage {#check-electronic-coverage}
 
@@ -124,6 +229,9 @@ does not leave an open vendor payable. Exporting or marking a report as delivere
 
 Payroll viewing access permits coverage checks and exports. Payroll filing access permits marking
 manual delivery and reopening it. See [Payroll access](/iceland/usage/payroll-access/).
+
+Building, validating, submitting and reopening contribution returns need `BIFROST Collect ori`; see
+[Permissions](/iceland/#permissions).
 
 ## PAYE employee entries {#paye-employee-entries}
 

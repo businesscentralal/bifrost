@@ -118,10 +118,10 @@ Sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/) og [Bankagr
 ## 11. Sendu lífeyris- og stéttarfélagsskilagreinar
 
 :::tip[Dæmi um fyrirmæli]
-„Sendu yfirfarnar skilagreinar september 2026 til innheimtuaðila 9100 og 9300. Sýndu niðurstöðu hvorrar sendingar og allar aukagreiðslur sem þarf að taka afstöðu til.“
+„Búðu til og athugaðu uppköst að iðgjaldaskilagreinum september 2026 fyrir innheimtuaðila 9100 og 9300 úr launum og sendu síðan hvert það sem ég samþykki. Sýndu niðurstöðu hvorrar sendingar og allar aukagreiðslur sem þarf að taka afstöðu til.“
 :::
 
-**Þú ættir að sjá:** niðurstöðu fyrir hvern innheimtuaðila, þar sem hlutir starfsmanns og launagreiðanda eru aðskildir. **Fyrir sendingu:** berðu sjóðsnúmer, innheimtuaðila og iðgjöld saman við vistaðan launaseðil. Yfirfarðu síðan hvert svar og taktu sérstaklega afstöðu til aukagreiðslna. Sending skilagreina greiðir ekki innheimtuaðilum. Sjá [lífeyris- og stéttarfélagsskilagreinar](/iceland/usage/skilagrein/#prepare-and-send-a-return).
+**Þú ættir að sjá:** niðurstöðu fyrir hvern innheimtuaðila, þar sem hlutir starfsmanns og launagreiðanda eru aðskildir. **Fyrir sendingu:** lestu hvert uppkast og berðu sjóðsnúmer, innheimtuaðila og iðgjöld saman við vistaðan launaseðil; athugun er ekki samþykki innheimtuaðilans. Ef niðurstaða er óþekkt skaltu spyrja innheimtuaðilann áður en nokkuð er sent aftur. Yfirfarðu síðan hvert svar og taktu sérstaklega afstöðu til aukagreiðslna. Sending skilagreina greiðir ekki innheimtuaðilum. Sjá [lífeyris- og stéttarfélagsskilagreinar](/iceland/usage/skilagrein/#prepare-and-send-a-return).
 
 ## 12. Yfirfarðu launakostnað
 
