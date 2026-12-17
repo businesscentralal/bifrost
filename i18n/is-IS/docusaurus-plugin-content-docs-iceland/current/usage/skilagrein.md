@@ -62,8 +62,8 @@ handvirkt við aftur.
 
 Sendu yfirfarin skil til innheimtuaðila og notaðu prófunarþjónustu hans fyrst. Sendingarheimild og
 þjónustuuppsetning innheimtuaðila eru aðskildar frá launaútreikningi. Samþykktu eða hafnaðu
-aukagreiðslum sem innheimtuaðilinn skilar. Launabókun og greiðsla til lánardrottins eru aðskilin skref;
-sending skilagreinar kemur ekki í stað þeirra.
+aukagreiðslum sem innheimtuaðilinn skilar. Gerð færslubókar, bókun hennar og greiðsla til lánardrottins eru aðskilin skref;
+sending skilagreinar kemur ekki í stað þeirra. Bókun launaseðils skrifar ekkert í bókhaldið.
 
 ## Athuga rafræn skil {#check-electronic-coverage}
 
@@ -120,8 +120,8 @@ Enduropnun í kerfinu afturkallar ekki skýrslu sem þegar var afhent. Semdu um 
 
 ## Greiða iðgjöld {#pay-the-contributions}
 
-Við mælum með **lánardrottni** sem móttakanda staðgreiðslu, lífeyris og félagsgjalda við
-[launabókun](/iceland/usage/payroll/#post-payslips). Opna stöðu hans má greiða með núverandi
+Við mælum með **lánardrottni** sem móttakanda staðgreiðslu, lífeyris og félagsgjalda þegar
+aðstoðarmaðurinn [útbýr launafærslubókina](/iceland/usage/payroll/#make-the-journal). Opna stöðu hans má greiða með núverandi
 [greiðsluferli Fjárstýringar](/iceland-treasury/payments-and-claims/). Einnig má nota fjárhagsreikning,
 en þá myndast ekki opin skuld við lánardrottin. Útflutningur og skráning afhendingar eru aðskilin frá greiðslu.
 

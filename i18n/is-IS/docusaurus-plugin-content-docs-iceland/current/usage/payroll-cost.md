@@ -39,9 +39,7 @@ Núllfrávik er **Stemmir**. Hvert frávik er talið á eigin línu.
 
 ## Hvert staðgreiðslan fór
 
-Fyrir bókaðar línur sýnir skýrslan viðtakandann: lánardrottin eða fjárhagsreikning.
-
-Veldu helst lánardrottin. Fjárhagsreikningur er ekki opin skuld og aðeins opna stöðu lánardrottins er hægt að greiða síðar með greiðslubunka í Bifröst Ísland Fjárstýringu. Skýrslan krefst ekki lánardrottins. Við bókun má enn nota fjárhagsreikning.
+Skýrslan sýnir engan viðtakanda. Laun geyma ekki hvert fjárhæð var bókuð og lesa ekki færslubók til að finna það. Bókarinn velur viðtakendur þegar aðstoðarmaðurinn [útbýr færslubókina](/iceland/usage/payroll/#make-the-journal). Notaðu lánardrottin þegar fjárhæðin á að greiðast síðar úr Fjárstýringu. Fjárhagsreikningur skilur ekki eftir opna skuld.
 
 ## Áunnin uppbótarstaða {#accrued-bonus-balances}
 

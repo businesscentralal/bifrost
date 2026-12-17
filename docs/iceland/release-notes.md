@@ -16,9 +16,11 @@ Not yet available on Microsoft AppSource.
 
 ### Added
 
-- Calculate payroll, review the stored payslip lines, post the salary and deductions, and reverse a
-  complete posted payslip when its periods and settlements allow it. Reversal restores the related
-  balances and keeps a link to the original. Payslips can be produced as PDFs, together or per employee.
+- Calculate payroll and review the stored payslip lines. Posting an approved payslip locks it and
+  writes nothing to the accounts. The assistant then makes the journal from those payslips; you check
+  it and post it with Business Central's own journal posting. Reverse a posted payslip in payroll only,
+  when its periods allow it. Reverse a posted journal separately with Business Central's standard
+  reverse function. One does not check the other. Payslips can be produced as PDFs, together or per employee.
 - Prepare and review monthly PAYE (staðgreiðsla) and Skilagrein returns from payroll, then validate,
   send and read receipts. Annual wage statements (launamiðar) use the year's payroll detail and can be
   checked against the monthly withholding totals. Prepare the annual payroll return (Launaframtal).

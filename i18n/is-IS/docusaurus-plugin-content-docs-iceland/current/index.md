@@ -38,8 +38,9 @@ Fylgdu launamánuðinum í þessari röð. Hlutverkið lýsir starfi viðkomandi
 
 ## Hvað þú getur gert {#what-you-can-do}
 
-- **Reikna og bóka laun.** Forskoðaðu launaseðla, reiknaðu mánuð, breyttu óbókuðum línum, bókaðu og
-  bakfærðu seðla, byggðu skil lífeyris og félagsgjalda og undirbúðu Launamiða og Launaframtal.
+- **Reikna og bóka laun.** Forskoðaðu launaseðla, reiknaðu mánuð, breyttu óbókuðum línum, bókaðu
+  launaseðla án þess að skrifa í bókhaldið, láttu aðstoðarmanninn útbúa færslubókina og bakfærðu
+  launaseðilinn og færslubókina sitt í hvoru lagi. Byggðu skil lífeyris og félagsgjalda og undirbúðu Launamiða og Launaframtal.
   Byrjaðu á [Reikna, bóka og bakfæra laun](/iceland/usage/payroll/).
 
 - **Flett upp fólki og fyrirtækjum (Þjóðskrá).** Finndu einstakling eða fyrirtæki eftir kennitölu, nafni
@@ -67,7 +68,7 @@ Fylgdu launamánuðinum í þessari röð. Hlutverkið lýsir starfi viðkomandi
 | Lén | Svið |
 |---|---|
 | **Iceland** | Uppflettingar í þjóðskrá eftir kennitölu, nafni eða heimilisfangi og staðbundið afrit af skránni, skil á VSK, staðgreiðslu og fjármagnstekjuskatti til Skattsins, gengi og vextir Seðlabanka Íslands, innheimtuaðilar, sjóðir og skilagreinar í Skilagrein, kennitölu-, ökutækja- og tolluppflettingar á island.is, frídagar, póstnúmer og gjaldmiðlar, SMS |
-| **Laun** | Forskoða og reikna launaseðla, breyta og endurreikna óbókuð laun, bóka og bakfæra, prenta launaseðla, byggja staðgreiðslu- og iðgjaldaskil, undirbúa Launamiða og flytja út Launaframtal |
+| **Laun** | Forskoða og reikna launaseðla, breyta og endurreikna óbókuð laun, bóka launaseðla án þess að skrifa í bókhaldið, útbúa og bóka færslubók, bakfæra hvort um sig, prenta launaseðla, byggja staðgreiðslu- og iðgjaldaskil, undirbúa Launamiða og flytja út Launaframtal |
 | **Finance** | Forskoðun VSK-yfirlits eftir reitanúmeri og VSK-uppgjör |
 
 ## Sæktu forritið {#get-it}

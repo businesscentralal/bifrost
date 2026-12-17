@@ -21,8 +21,9 @@ heimildir sem erfast frá hópi gilda einnig.
 | `BIF PAYROLL ALL ori` | POST og FILE saman, ásamt erfðum heimildum þeirra. |
 
 Eldra heimildasafnið `BIFROST Payroll ori` veitir eitt og sér ekki þessar aðgerðir. Skrifheimild á
-töflu kemur ekki í stað launahlutverks. Aðrar nauðsynlegar heimildir Business Central fyrir valda
-reikninga og færslubók gilda áfram. Skil þurfa einnig viðeigandi þjónustuuppsetningu;
+töflu kemur ekki í stað launahlutverks. Hlutverkið Post bókar og bakfærir aðeins launaseðla.
+Það veitir ekki heimild til að útbúa eða bóka færslubók. Sá sem útbýr og bókar færslubókina
+þarf eigin færslubókarheimildir Business Central fyrir reikningana og keyrslurnar sem hann notar. Skil þurfa einnig viðeigandi þjónustuuppsetningu;
 úthlutun hlutverks setur þjónustuna ekki upp.
 
 ## Hvaða hlutverk fyrir hvaða verk {#which-role-for-which-task}

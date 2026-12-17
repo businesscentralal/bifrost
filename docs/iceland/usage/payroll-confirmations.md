@@ -12,7 +12,7 @@ All names and amounts below are invented. Use your own records and approved figu
 
 ## Confirm the count before posting or reversing {#confirm-the-count}
 
-Posting and reversing change accounting-relevant payroll data, so your assistant first states how many items it is about to change and asks you to confirm that number.
+Posting and reversing change payroll data only; they do not write to or reverse the accounts. Your assistant first states how many payslips it is about to change and asks you to confirm that number.
 
 | Action | What is counted |
 |---|---|
@@ -23,7 +23,7 @@ Posting and reversing change accounting-relevant payroll data, so your assistant
 If you leave the count out, nothing is changed. Your assistant tells you the number and what it counts, and asks you to confirm it. If a number is given and it is wrong, the request is refused, nothing is changed, and the answer shows the number it received and the number it expected. For a withholding return, a wrong number is refused before anything is recorded or sent; when no number is given the return needs no extra confirmation, as before. A request that is invalid for another reason, for example an unknown or already posted document, keeps its own refusal.
 
 :::tip[Example prompt]
-“I want to post the reviewed payslips GUIDE-479-A and GUIDE-479-B for September 2026 in journal LAUN, batch SEPT. Tell me how many different payslips this will post and wait for my confirmation before changing anything.”
+“I want to post the reviewed payslips GUIDE-479-A and GUIDE-479-B for September 2026. Lock the payslips only; do not create or post a journal. Tell me how many different payslips this will post and wait for my confirmation before changing anything.”
 :::
 
 :::tip[Example prompt]

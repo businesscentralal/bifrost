@@ -188,8 +188,11 @@ is refused. Reopen the period first, then reverse, calculate, post and send the 
 locally does not withdraw the return already sent.
 
 Posting and reversing a payslip change only the payroll data. They do not make or reverse a journal.
-Correct the accounting separately: reverse the original payroll journal with Business Central's own
-reverse function, and have your assistant make a new journal for the corrected payslip.
+Correct the accounting separately. Neither the payslip reversal nor the journal reversal checks the
+other. If no journal was made, there is nothing to reverse in the accounts. If it is still unposted,
+review and correct or remove its obsolete draft lines in standard Business Central before making the
+replacement; never post an obsolete draft just to reverse it. If it is posted, reverse it with Business
+Central's own reverse function. Then have your assistant make a new journal from the corrected payslip.
 
 1. Reopen the month if its return has been sent.
 
@@ -200,19 +203,52 @@ reverse function, and have your assistant make a new journal for the corrected p
 2. Reverse the posted payslip.
 
    :::tip[Example prompt]
-   “Reverse GUIDE-532-RAISE's posted payslip GUIDE-532-SEP for September 2026 as GUIDE-532-SEPR, dated 30 September 2026.”
+   “Reverse GUIDE-532-RAISE's posted payslip GUIDE-532-SEP for September 2026 as GUIDE-532-SEPR, dated 30 September 2026. Reverse the payslip only; do not change any journal.”
    :::
 
 3. Calculate and save the corrected payslip with the new salary, then post it.
 
    :::tip[Example prompt]
-   “Calculate September 2026 for GUIDE-532-RAISE again as GUIDE-532-SEP2 with the new monthly salary of 630,000 kr. Show the short summary, then save and post it.”
+   “Calculate September 2026 for GUIDE-532-RAISE again as GUIDE-532-SEP2 with the new monthly salary of 630,000 kr. Show the short summary, then save and post the payslip only. Do not create or post a journal.”
    :::
 
-4. Correct the accounting. Reverse the journal of the original payslip with Business Central's own
-   reverse function, and have your assistant make a new journal from the corrected payslip.
+4. Deal with the original journal according to its state. If none was made, continue to step 5.
+   If it is unposted, review its draft lines and correct or remove the obsolete lines first.
 
-5. Send the September return again.
+   :::tip[Example prompt]
+   “Show the unposted lines for GUIDE-532-SEP in journal LAUN, batch SEPT. Do not post them. I will correct or remove these obsolete draft lines before the replacement journal is made.”
+   :::
+
+   If it is posted, reverse the accounting separately.
+
+   :::tip[Example prompt]
+   “Reverse the posted general ledger entries for document GUIDE-532-SEP with Business Central's standard reverse function. Do not change the payslips.”
+   :::
+
+5. Choose the journal, batch, accounts and receivers as explained in [Make the journal from the
+   payslips](/iceland/usage/payroll/#make-the-journal). This example uses G/L liability accounts;
+   choose vendor receivers instead for amounts you will later pay through Treasury.
+   Ask the assistant to make the corrected journal from the stored posted payslip, with a check for
+   existing posted entries and draft lines before it adds anything.
+
+   :::tip[Example prompt]
+   “Make a journal from posted payslip GUIDE-532-SEP2 in journal LAUN, batch SEPT. First look for document GUIDE-532-SEP2 in posted general ledger entries and in draft lines of LAUN, batch SEPT. If either has a match, stop and show those entries; do not append, replace or renumber them. Otherwise use G/L 8710 for wages, 8720 for employer charges, Employee GUIDE-532-RAISE for net pay, G/L 5810 for withholding and G/L 5830 for pension, union and other obligations. Use the payslip's document number and posting date. Do not post the journal or make a payment.”
+   :::
+
+6. Show the corrected journal and check the accounts, receivers and amounts against the corrected
+   payslip. Confirm that debits equal credits before approving it.
+
+   :::tip[Example prompt]
+   “Show the unposted journal for GUIDE-532-SEP2 in LAUN, batch SEPT, with accounts, receivers, amounts, total debits and total credits. Compare it with the stored posted payslip. Do not post it.”
+   :::
+
+7. Post only the journal you have reviewed and approved.
+
+   :::tip[Example prompt]
+   “Post the reviewed journal LAUN, batch SEPT, for GUIDE-532-SEP2. Do not change the payslips or make a payment.”
+   :::
+
+8. Send the September return again.
 
    :::tip[Example prompt]
    “Send the September 2026 withholding return again.”
@@ -220,7 +256,7 @@ reverse function, and have your assistant make a new journal for the corrected p
 
 **Expected result:** the original payslip is netted by a linked negative payslip, the corrected payslip
 carries the new salary, and the rebuilt return shows only the corrected figures. The general ledger
-changes only through the journals you reverse and make in step 4.
+changes only through the separate accounting reversal and journal posting in steps 4–7.
 
 **Worked example:** a 5% raise from 600,000 kr. to 630,000 kr. for September 2026.
 
