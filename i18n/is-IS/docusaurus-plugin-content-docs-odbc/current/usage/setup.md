@@ -113,8 +113,7 @@ Uppspretta getur notað tengistreng sem er vistaður í Business Central eða vi
 4. Ef notaður er tengistrengur skaltu hafa **Gagnagrunnsalias** autt og velja **Setja tengistreng**. Færðu tengistreng eða DSN frá kerfisstjóra inn í falda reitinn og staðfestu. **Tengistrengur til** sýnir að gildi sé vistað en staðfestir ekki að tengingin virki.
 5. Ef notuð er vistuð tenging á miðlaranum skaltu færa nákvæmt heiti hennar í **Gagnagrunnsalias**. Tengistrengur sem er vistaður á uppsprettunni er ekki notaður meðan alias er útfyllt.
 6. Fyrir báðar leiðir skaltu velja **Setja dulkóðunarlykil miðlara** og færa samsvarandi lykil frá kerfisstjóra inn í falda reitinn. Hann verndar tengiupplýsingarnar sem eru sendar til miðlarans og er ekki sýndur aftur.
-7. **Setja AES-lykil**, **AES-lykill til** og **AES-upphafsvigur** tilheyra eldri dulkóðunaruppsetningu. Núverandi staðbundni miðlari notar þau ekki. Þau koma ekki í stað **Setja dulkóðunarlykil miðlara**, heldur ekki þegar tengistrengur er notaður.
-8. Notaðu eingöngu sérstaka falda reitinn fyrir leyndarmál. Sjá [Setja inn leyndarmál](/help/odbc/odbc-secret-entry/). Haltu tengistrengjum og lyklum utan spjalls, skjámynda og þjónustubeiðna.
+7. Notaðu eingöngu sérstaka falda reitinn fyrir leyndarmál. Sjá [Setja inn leyndarmál](/help/odbc/odbc-secret-entry/). Haltu tengistrengjum og lyklum utan spjalls, skjámynda og þjónustubeiðna.
 
 Sjá stillingar á [spjaldi uppsprettu](/help/odbc/odbc-source/) og yfirlit á [lista yfir uppsprettur](/help/odbc/odbc-sources/).
 
@@ -127,7 +126,7 @@ Skjámyndirnar nota tilbúnar uppsetningarfærslur. Uppsprettan er læst, engar 
 ## Sannreyna og prófa {#validate-and-test}
 
 1. Þegar stillingar eru tilbúnar skaltu taka hakið af **Læst** og velja **Sannreyna uppsetningu** á spjaldi uppsprettunnar.
-2. Leiðréttu fyrsta atriðið sem vantar eða er rangt og endurtaktu. Sannprófun athugar vistaða uppsprettu, relay-tengingu og nauðsynleg aðgangsgildi, þar á meðal aðgangsgildi valins gáms. Hún tengist hvorki Azure né gagnagrunninum. Sannprófun sem tekst jafngildir ekki tengiprófun sem tekst.
+2. Leiðréttu fyrsta atriðið sem vantar eða er rangt og endurtaktu. Aðgerðin athugar vistaða uppsprettu, relay-tengingu og nauðsynleg aðgangsgildi, þar á meðal aðgangsgildi valins gáms. Þegar þær athuganir standast prófar hún tenginguna í gegnum staðbundna miðlarann og uppfærir greiningarreiti gagnagrunns. Ef tenging mistekst birtast leiðbeiningar um hvað þarf að athuga næst.
 3. Biddu aðstoðarmanninn um að prófa tengingu við valda uppsprettu og segja hvaða gagnagrunnskerfi og rekill svaraði.
 
    :::tip[Dæmi um fyrirmæli]

@@ -113,8 +113,7 @@ A source can use a connection string stored in Business Central or a saved conne
 4. For a connection string, leave **Database alias** empty and choose **Set connection string**. Enter the administrator-supplied connection string or DSN in the masked dialog and confirm. **Has connection string** shows that a value is stored; it does not prove the connection works.
 5. For a saved connection on the agent, fill in **Database alias** with its exact name. A connection string stored on the source is not used while an alias is set.
 6. For either choice, use **Set agent encryption key** to enter the matching key from the administrator in the masked dialog. It protects the connection details sent to the agent and is not shown again.
-7. **Set AES key**, **Has AES key** and **AES vector** relate to the older encryption setup. The current local agent does not use them. They do not replace **Set agent encryption key**, including when using a connection string.
-8. Use only the dedicated masked dialog for secret values. See [Enter Secret](/help/odbc/odbc-secret-entry/). Keep connection strings and keys out of chat, screenshots and support requests.
+7. Use only the dedicated masked dialog for secret values. See [Enter Secret](/help/odbc/odbc-secret-entry/). Keep connection strings and keys out of chat, screenshots and support requests.
 
 See the [source card](/help/odbc/odbc-source/) for settings and the [source list](/help/odbc/odbc-sources/) for navigation.
 
@@ -127,7 +126,7 @@ The illustrations use synthetic setup records. The source is blocked, no working
 ## Validate and test {#validate-and-test}
 
 1. When configuration is ready, clear **Blocked** and choose **Validate setup** on the source card.
-2. Resolve the first missing or invalid setting reported, then repeat. Validation checks the saved source, relay connection and required credentials, including the selected container's credential. It does not contact Azure or open a database connection. A successful validation is not a successful connection test.
+2. Resolve the first missing or invalid setting reported, then repeat. The action checks the saved source, relay connection and required credentials, including the selected container's credential. When those checks pass, it tests the connection through the local agent and refreshes the database detection fields. A connection failure is reported with guidance on what to check next.
 3. Ask the assistant to test the selected source connection and report the database system and driver that answered.
 
    :::tip[Example prompt]
