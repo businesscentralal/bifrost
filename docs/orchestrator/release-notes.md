@@ -22,6 +22,7 @@ This version is not yet available on Microsoft AppSource.
 
 ### Changed
 
+- **Client credentials for scheduled jobs are removed.** The upgrade deletes the stored client IDs and client secrets. Scheduling, restarting and rescheduling now run inside Business Central in the caller’s session. Background jobs keep the configured job queue user, or use the user who enqueued them if no user is configured. The management job recreates a missing job queue entry only once its earliest start date and time is reached.
 - **Copy Plan is retired.** Its navigation and playbook generator are gone. Existing data stays, and its retained actions do nothing. Use [Copy Table Mapping](/orchestrator/usage/table-data/#take-over-legacy-data) instead.
 - The five Orchestrator API pages are deprecated and will be removed in a later version.
 - **Commit After Step** controls when playbook changes are saved. It is on by default. Turning it off groups compatible operation steps so changes for an item are saved together or rolled back together. Operations that post or save independently cannot join such a group.

@@ -1,29 +1,10 @@
 ---
-title: "Auðkenni, skýrsluforstillingar og tilkynningar"
+title: "Skýrsluforstillingar og tilkynningar"
 sidebar_position: 4
-description: "Undirbúa auðkenni biðlara, vista eigin skýrsluvalkosti og stilla tilkynningar vinnsluraða."
+description: "Vista eigin skýrsluvalkosti og stilla tilkynningar vinnsluraða."
 ---
 
-Hér lærirðu að undirbúa það sem verk undir eftirliti eða keðja þarf: tilvísun í auðkenni biðlara, vistaða skýrsluvalkosti og viðtakendur tilkynninga. Fáðu kerfisstjóra til að sjá um auðkenni og uppsetningu tilkynninga. Vistaðu skýrsluforstillingar sem sá notandi sem á að keyra skýrsluna.
-
-## Undirbúa tilvísun í auðkenni biðlara
-
-1. Opnaðu **Uppsetning Bifröst stjórnanda** og veldu **Auðkenni biðlara**.
-2. Stofnaðu færslu með kóða og lýsingu á tilgangi hennar. Opnaðu spjaldið.
-3. Kerfisstjóri með viðeigandi heimildir velur **Skrá auðkenni biðlara** og **Skrá leyniorð biðlara** til að skrá gildin sem þjónustan gaf út. Ekki setja gildin í lýsinguna eða skjámynd.
-4. Athugaðu að báðir stöðureitir sýni **Skráð**. Spjaldið sýnir hvort gildi hafi verið skráð, ekki gildin sjálf.
-
-   :::tip[Dæmi um fyrirmæli]
-
-   „Hvaða auðkenni þjónusta eru til og hafa gildin verið færð inn?“
-
-   :::
-
-5. Veldu færsluna í **Kóði biðlaraauðkenningar** á þeirri færslu undir eftirliti sem þarf hana.
-
-Það að stofna tilvísunina eitt og sér setur ekki upp virka tengingu. Sjá [Auðkenni biðlara](/help/orchestrator/credentials-list/) og [Spjald auðkenni biðlara](/help/orchestrator/credentials-card/). Breytt auðkenni geta haft áhrif á öll verk sem nota tilvísunina.
-
-![Auðkenni þjónusta með stöðu þeirra](/img/guides/is-is/orchestrator-notifications-and-credentials-credentials-list.png)
+Hér lærirðu að undirbúa það sem verk undir eftirliti eða keðja þarf: vistaða skýrsluvalkosti og viðtakendur tilkynninga. Fáðu kerfisstjóra til að sjá um uppsetningu tilkynninga. Vistaðu skýrsluforstillingar sem sá notandi sem á að keyra skýrsluna.
 
 ## Vista afmarkanir og valkosti skýrslu
 
