@@ -7,7 +7,7 @@ sidebar_label: "Overview"
 
 Bifröst ODBC lets an assistant or integration read an approved external database alongside Business Central. Administrators define the available sources and their limits. The database stays behind a local Windows agent; Business Central reaches that agent through Azure Relay.
 
-**Coming soon.** Ask your administrator or implementation partner about availability.
+**Coming soon.**
 
 ODBC is a database connection standard. An ODBC driver lets the local agent communicate with the chosen database. A DSN is a saved configuration for that driver.
 
