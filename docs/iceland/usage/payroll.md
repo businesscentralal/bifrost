@@ -100,6 +100,8 @@ the **BIF PAYROLL CALC ori** permission set.
 | PAY-SKJAL | Payroll document number | text in quotes |
 | PAY-BOKDT | Payroll posting date | date in quotes |
 | PAY-GRDDT | Payroll payment date | date in quotes |
+| PAY-TIDNI | Pay frequency | `"monthly"`, `"weekly"` or `"biweekly"` |
+| PAY-FJARV | Absences with pay treatment | list, as in the wizard example |
 | ORL-YEAR | Vacation-year first month | month 1–12 |
 | ORL-METHOD | Earning method | `"days"` or `"pay"` |
 | ORL-DAYS | Annual vacation days | days, 24–30 |
