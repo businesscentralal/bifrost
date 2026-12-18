@@ -10,7 +10,7 @@ description: "What changed in each version of Bifröst CSP published on Microsof
 
 These notes help administrators, support staff and CSP partners review what the app changes. They list the versions published on Microsoft AppSource, newest first. To check your installed version, open **Extension Management** in Business Central and look for **Bifrost CSP**.
 
-## 28.0.1 — date set at submission
+## 28.0.1 — 18 December 2026
 
 The first version of Bifröst CSP on Microsoft AppSource.
 
