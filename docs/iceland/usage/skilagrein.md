@@ -58,8 +58,11 @@ do not add the same contributions manually a second time.
    fund, period and payment details. Closed collector periods prevent calculation changes and reversal.
 
 A contribution return goes to its collector in four separate steps: build a draft, read it, validate it
-and submit it. Only the last step contacts the collector. Use the collector's test service first. The
-sending permission and the collector service setup are separate from calculating payroll.
+and submit it. Only the last step contacts the collector. The sending permission and the collector
+service setup are separate from calculating payroll.
+
+For the examples below, ask your assistant to select the test app's simulated collector first. Use only
+that simulator for the examples; never send them to a real collector.
 
 ### Build a draft {#build-a-draft}
 
@@ -73,7 +76,8 @@ nothing. If the month has no payroll lines for a collector, no draft is made for
 
 Reversed payslips do not contribute to a draft. Contributions you enter yourself, instead of taking them
 from payroll, make a separate draft for the company's own employer; control sums per fund that differ from
-the lines are refused.
+the lines are refused. Each manually entered return keeps its own draft, even for the same collector
+and month; building another does not replace it.
 
 ### Read people and totals {#read-people-and-totals}
 
@@ -135,6 +139,7 @@ outcome is unknown.
    :::
 
 3. Validate and submit the new draft. The unknown attempt is kept in the history; it is not deleted.
+   Any other open drafts for that collector and month stay unchanged and are listed in the answer.
 
 ### Accepted returns and payroll corrections {#accepted-returns-and-payroll-corrections}
 
@@ -167,10 +172,8 @@ The earlier operation that built and sent a contribution return in a single step
 nothing and answers with guidance to build, read, validate and submit instead. Update assistant
 instructions, scripts or integrations that used it.
 
-Some collectors answer with an extra charge (aukagreiðsla) to confirm or reject; see
-**Passwords and extra amounts** above. Making the journal, posting that journal and paying the
-vendor are separate steps; sending a contribution return does not replace them. Posting a payslip
-writes nothing to the accounts.
+Making the journal, posting that journal and paying the vendor are separate steps; sending a
+contribution return does not replace them. Posting a payslip writes nothing to the accounts.
 
 ## Check electronic coverage {#check-electronic-coverage}
 

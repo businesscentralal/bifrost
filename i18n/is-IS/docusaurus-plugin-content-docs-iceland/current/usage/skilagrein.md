@@ -61,8 +61,11 @@ handvirkt við aftur.
    útreikningi og bakfærslu.
 
 Skilagrein fer til innheimtuaðila í fjórum aðskildum skrefum: búa til uppkast, lesa það, athuga það og
-senda það. Aðeins síðasta skrefið hefur samband við innheimtuaðilann. Notaðu prófunarþjónustu hans fyrst.
-Sendingarheimild og þjónustuuppsetning innheimtuaðila eru aðskildar frá launaútreikningi.
+senda það. Aðeins síðasta skrefið hefur samband við innheimtuaðilann. Sendingarheimild og þjónustuuppsetning
+innheimtuaðila eru aðskildar frá launaútreikningi.
+
+Fyrir dæmin hér að neðan skaltu fyrst biðja aðstoðarmanninn að velja hermi innheimtuaðila í prófunarappinu.
+Notaðu aðeins þann hermi fyrir dæmin; sendu þau aldrei til raunverulegs innheimtuaðila.
 
 ### Búa til uppkast {#build-a-draft}
 
@@ -77,7 +80,8 @@ ekkert uppkast til fyrir hann.
 
 Bakfærðir launaseðlar telja ekki með í uppkasti. Iðgjöld sem þú slærð inn sjálfur, í stað þess að taka
 þau úr launum, mynda sérstakt uppkast fyrir launagreiðandann sem er þetta fyrirtæki; samtölum á sjóð sem
-víkja frá línunum er hafnað.
+víkja frá línunum er hafnað. Hver handskráð skilagrein heldur sínu eigin uppkasti, jafnvel fyrir sama
+innheimtuaðila og mánuð; nýtt uppkast kemur ekki í stað þess.
 
 ### Lesa einstaklinga og samtölur {#read-people-and-totals}
 
@@ -139,6 +143,7 @@ mánuð á meðan niðurstaðan er óþekkt.
    :::
 
 3. Athugaðu og sendu nýja uppkastið. Óþekkta tilraunin er varðveitt í ferlinum; henni er ekki eytt.
+   Önnur opin uppköst fyrir þann innheimtuaðila og mánuð haldast óbreytt og eru talin upp í svarinu.
 
 ### Samþykkt skil og leiðrétting launa {#accepted-returns-and-payroll-corrections}
 
