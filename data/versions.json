@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-18",
   "apps": [
     {
       "appId": "7505e808-6e52-4b96-a328-82573391297a",
@@ -163,6 +163,16 @@
       "releaseNotes": "https://docs.bifrost.origo.is/en-us/sustainability/release-notes",
       "brief": "Bifrost Sustainability - emissions and sustainability journals",
       "description": "Bifrost Sustainability: read emissions, maintain sustainability data and post sustainability journals from an assistant or integration."
+    },
+    {
+      "appId": "8f42bceb-ae75-4611-b786-3775d870a86c",
+      "name": "Bifrost CSP",
+      "version": "28.0.1.49",
+      "released": "2026-12-18",
+      "releaseNotes": "https://docs.bifrost.origo.is/en-us/csp/release-notes",
+      "appSourceUrl": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_csp%7CPAPPID.8f42bceb-ae75-4611-b786-3775d870a86c",
+      "brief": "Bifrost CSP - support and CSP message types, with approvals",
+      "description": "Bifröst message types for partner support and Microsoft Cloud Solution Provider (CSP) work in Business Central, including the approval steps that support and CSP requests need. A prepared change is confirmed on the CSP Change Confirmation page, opened from a link."
     }
   ]
 }
