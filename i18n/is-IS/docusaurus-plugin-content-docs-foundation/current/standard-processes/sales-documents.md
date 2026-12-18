@@ -31,14 +31,27 @@ Dæmin hér nota viðskiptamanninn **Docs Test Customer** og vöruna **Docs Test
 | Söluskilapöntun | Undirbúa móttöku og kreditfærslu vegna skila. |
 
 1. Segðu aðstoðarmanninum hvaða tegund skjals á að stofna, fyrir hvaða viðskiptamann og með hvaða línum. Taktu fram magn og þau verð eða afslætti sem eiga að koma í stað sjálfgefinna gilda.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Stofnaðu sölureikning á viðskiptamann GUIDE-357-C með tveimur stykkjum af vöru GUIDE-357-I á einingarverðinu 20 í staðbundnum gjaldmiðli. Ekki bóka reikninginn.“
+   :::
+
 2. Opnaðu skjalið í Business Central. Sjálfgefin gildi viðskiptamanns fylla meðal annars út aðsetur, greiðsluskilmála, gjaldmiðil og víddir. Athugaðu að þau eigi við þessa sölu.
 3. Yfirfarðu vöru eða reikning, magn, mælieiningu, verð, afslátt og bókunarflokka á hverri línu. Gildi sem er sleppt heldur sjálfgefnu gildi Business Central.
 4. Bættu við eða breyttu öðrum upplýsingum í haus og línum meðan skjalið er opið. Stilltu **Verð með VSK** áður en þú bætir við línum ef hægt er; breyting síðar endurreiknar fyrirliggjandi línur.
 5. Biddu um tölfræði skjalsins og berðu saman fjárhæðir, afslætti og VSK. Tölfræðin inniheldur einnig magn, þyngd og rúmmál, en ekki framlegð eða hagnað.
 
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu mér tölfræði sölureiknings GUIDE-472-SI og berðu fjárhæðir, afslætti og VSK saman við skjalið.“
+   :::
+
 Stofnun skjals með línum tekst í einni aðgerð eða gengur öll til baka ef lína veldur villu. Síðari breytingar eru sjálfstæðar aðgerðir: misheppnuð breyting afturkallar ekki skjal sem tókst að stofna áður.
 
 Ef svar aðstoðarmannsins berst ekki skaltu athuga hvort skjalið sé þegar til áður en þú biður aftur um stofnun. Endurtekin beiðni getur stofnað annað skjal. **Númer utanaðkomandi skjals** hjálpar við leit en kemur ekki í veg fyrir tvítekningu.
+
+:::tip[Dæmi um fyrirmæli]
+„Hvaða sölupantanir fyrir Docs Test Customer eru enn opnar?“
+:::
 
 
 ![Sölupöntun fyrir Docs Test Customer með línu fyrir Docs Test Item.](/img/guides/is-is/sales-documents-created.png)
@@ -55,9 +68,21 @@ Ef svar aðstoðarmannsins berst ekki skaltu athuga hvort skjalið sé þegar ti
 
 Gefðu skjalið út þegar upplýsingarnar eru tilbúnar. Opin samþykktarbeiðni kemur í veg fyrir útgáfu, enduropnun og bókun í gegnum aðstoðarmanninn. Ljúktu fyrst við samþykktina eða afturkallaðu beiðnina. Samþykki síðasta samþykkjanda gefur skjalið yfirleitt út. Ekki er hægt að gefa út skjal án lína.
 
+:::tip[Dæmi um fyrirmæli]
+„Gefðu út sölupöntun GUIDE-472-SO og segðu mér hver staðan er.“
+:::
+
 Enduropnaðu útgefið skjal áður en þú breytir viðskiptaupplýsingum sem krefjast opins skjals. Gerðu breytingarnar og yfirfarðu það aftur. Takmarkaðar breytingar sem lýst er á tengdu yfirlitssíðunni þurfa ekki enduropnun. Ekki er hægt að gefa aftur út skjal sem er þegar útgefið eða enduropna skjal sem er þegar opið.
 
 Við afritun skaltu tilgreina bæði upprunaskjal og fyrirhugað markskjal. Fyrirliggjandi línur haldast og afrituðum línum er bætt við. Ekki er hægt að afrita haus inn á markskjal sem hefur þegar línur eða afrita skjal inn á sjálft sig. Athugaðu viðskiptamann, gjaldmiðil, víddir og magn á niðurstöðunni. Endurtekin beiðni getur bætt sömu línum við aftur eða stofnað annað skjal.
+
+:::tip[Dæmi um fyrirmæli]
+„Afritaðu sölutilboð GUIDE-472-SQ í nýja sölupöntun og segðu mér númer nýja skjalsins.“
+:::
+
+:::tip[Dæmi um fyrirmæli]
+„Stofnaðu sölupöntun úr sölutilboði GUIDE-472-SQ.“
+:::
 
 
 ![Dæmi um sölupöntun með stöðuna Útgefið.](/img/guides/is-is/sales-documents-released.png)
@@ -71,9 +96,19 @@ Við afritun skaltu tilgreina bæði upprunaskjal og fyrirhugað markskjal. Fyri
 ## Forskoðaðu bókun og bókaðu síðan
 
 1. Biddu um forskoðun bókunar á sölupöntun, sölureikningi, sölukreditreikningi eða söluskilapöntun. Tilboð og standandi pantanir þurfa fyrst að verða að pöntun eða öðru skjali sem hægt er að bóka.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sýndu mér hvað gerist við að bóka þennan reikning áður en ég bóka hann.“
+   :::
+
 2. Yfirfarðu **Forskoðun bókunar** í Business Central og opnaðu viðeigandi færslutegundir, þar á meðal forskoðun fjárhagsfærslna. Athugaðu fjárhæðir, VSK og viðskiptamanna- eða birgðafærslur. Skjalanúmer í forskoðun eru tímabundin; þetta eru ekki bókuð skjöl.
 3. Leystu úr villum. Árangursrík forskoðun merkir ekki að samþykktarferli sé lokið. Hún bókar ekkert og tekur ekki raunverulegt númer úr númeraröð.
 4. Taktu fram hvort á að afhenda, reikningsfæra, taka við skilavörum eða kreditfæra. Fyrir pöntun eða skilapöntun skaltu tilgreina samsetninguna skýrt í stað þess að reiða þig á fyrirliggjandi bókunarval skjalsins.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Afhentu og reikningsfærðu sölupöntun GUIDE-472-SO.“
+   :::
+
 5. Yfirfarðu staðfestingarbeiðni aðstoðarmannsins áður en þú heimilar bókun. Athugaðu að hún eigi við rétt skjal og umfang. Bókun stofnar færslur og verður ekki afturkölluð með því að opna skjalið aftur.
 6. Opnaðu öll bókuð skjöl sem urðu til og yfirfarðu færslurnar. Fyrir reikning eða kreditreikning skaltu einnig skoða viðskiptamannafærsluna.
 
@@ -110,6 +145,11 @@ Bókunarvalið á myndinni er í Business Central. Þegar þú vinnur í gegnum 
 
 1. Opnaðu bókaða skjalið og athugaðu að þú hafir valið réttan viðskiptamann og færslu.
 2. Veldu afturköllun ef ekki hefði átt að bóka reikninginn, eða leiðréttingu ef annar reikningur á að koma í hans stað.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Stofnaðu kreditreikning sem leiðréttir síðasta bókaða reikninginn fyrir Docs Test Customer.“
+   :::
+
 3. Yfirfarðu og samþykktu staðfestingarbeiðnina. Afturköllun og leiðrétting stofna bókaðar færslur; þær eyða ekki upprunalegu viðskiptunum.
 4. Fylgdu upplýsingum um afturköllun yfir á tengda leiðréttingarskjalið. Athugaðu reitinn **Hætt við** og viðskiptamannafærslur.
 5. Eftir leiðréttingu skaltu opna nýju reikningsdrögin. Leiðréttu upplýsingarnar áður en þú biður um nýja forskoðun bókunar.
@@ -133,6 +173,11 @@ Business Central þarf að heimila aðgerðina: reikningurinn má ekki þegar ve
 
 1. Finndu bókaða reikninginn, kreditreikninginn, söluafhendinguna eða skilamóttökuna.
 2. Biddu aðstoðarmanninn um PDF-skjal þess.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sæktu PDF-skjal fyrir bókaða sölureikninginn GUIDE-357-PDF svo ég geti yfirfarið skjalnúmer, viðskiptamann, línur og heildarfjárhæðir áður en ég deili því.“
+   :::
+
 3. Opnaðu PDF-skjalið og yfirfarðu skjalanúmer, viðskiptamann, línur og samtölur áður en þú deilir því.
 
 Business Central notar skýrsluna sem er valin fyrir viðkomandi skjal og viðskiptamann. Ef engin viðeigandi skýrsla er uppsett þarf fyrst að laga skýrsluvalið. Gerð PDF-skjals getur hækkað teljarann **Prentað** á bókaða skjalinu. Önnur skýrsla getur hagað sér öðruvísi. Teljarinn sannar ekki að tölvupóstur hafi borist viðskiptamanni. Skýrslusniðið getur verið á öðru tungumáli en viðmót Business Central. Athugaðu tungumál PDF-skjalsins áður en þú deilir því.
@@ -151,6 +196,11 @@ Business Central notar skýrsluna sem er valin fyrir viðkomandi skjal og viðsk
 1. Opnaðu viðskiptamannaspjaldið og athugaðu **Forstillingu skjalasendingar**.
 2. Opnaðu forstillinguna. Fyrir sjálfvirka tölvupóstsendingu skaltu velja **Tölvupóstur: Já (nota sjálfgefnar stillingar)**. Athugaðu allar virkar sendingarleiðir: skjalið fer eftir þeim öllum, ekki aðeins með tölvupósti.
 3. Athugaðu tölvupóstfang viðskiptamanns, uppsettan tölvupóstreikning og skýrsluval áður en þú biður um sendingu bókaðs reiknings eða kreditreiknings.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Sendu bókaða sölureikninginn GUIDE-472-SI í tölvupósti til viðskiptamannsins með forstillingu skjalasendingar viðskiptamannsins.“
+   :::
+
 4. Yfirfarðu niðurstöðuna og skoðaðu eftir þörfum úthólf tölvupósts eða sendan tölvupóst í Business Central.
 
 Ef forstillingu vantar, hún vistar á disk eða biður um tölvupóststillingar er beiðninni hafnað áður en sending hefst. Ef tölvupóstuppsetningu vantar þarf að laga hana áður en hægt er að senda tölvupóst. Prentun er falin Business Central og getur mistekist ef uppsetningin hentar ekki.
@@ -163,18 +213,6 @@ Ekki senda aftur eingöngu vegna þess að svar aðstoðarmannsins barst ekki: �
 ![Viðskiptamannaspjald með forstillingu skjalasendingar fyrir Docs Test Email Profile.](/img/guides/is-is/sales-documents-customer-profile.png)
 
 ![Forstilling skjalasendingar með tölvupósti með sjálfgefnum stillingum og öðrum sendingarleiðum óvirkum.](/img/guides/is-is/sales-documents-sending-profile.png)
-
-## Dæmi um fyrirmæli {#example-prompts}
-
-Spyrðu í venjulegu máli.
-
-- Stofnaðu sölureikning fyrir Docs Test Customer með tveimur Docs Test Item og sýndu mér heildarupphæðina.
-- Hvaða sölupantanir fyrir Docs Test Customer eru enn opnar?
-- Sýndu mér hvað gerist við að bóka þennan reikning áður en ég bóka hann.
-- Stofnaðu kreditreikning sem leiðréttir síðasta bókaða reikninginn fyrir Docs Test Customer.
-- Sendu mér bókaða reikninginn sem PDF-skjal.
-- **Stofnaðu söluskjal og breyttu því:** „Stofnaðu sölureikning á viðskiptamann GUIDE-357-C með tveimur stykkjum af vöru GUIDE-357-I á einingarverðinu 20 í staðbundnum gjaldmiðli. Ekki bóka reikninginn.“
-- **Sæktu PDF-skjal:** „Sæktu PDF-skjal fyrir bókaða sölureikninginn GUIDE-357-PDF svo ég geti yfirfarið skjalnúmer, viðskiptamann, línur og heildarfjárhæðir áður en ég deili því.“
 
 ## Athugaðu réttindi og takmarkanir
 

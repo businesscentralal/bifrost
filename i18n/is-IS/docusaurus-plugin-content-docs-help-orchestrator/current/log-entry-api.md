@@ -1,22 +1,10 @@
 ---
 id: log-entry-api
-title: "Kladdafærslur vinnsluraða API"
-sidebar_label: "Kladdafærslur vinnsluraða API"
+title: "Kladdafærslur vinnsluraða API (úrelt)"
+sidebar_label: "Kladdafærslur vinnsluraða API (úrelt)"
 sidebar_position: 21
 ---
 
-**Kladdafærslur vinnsluraða API** veitir samþættingum óbreytanlega sýn á kladda vinnsluraða í fyrirtækinu, svo ytra tól geti kannað hvernig fyrri keyrslur enduðu og hvers vegna verk mistókst. Það hefur enga síðu í Business Central og notendur opna það ekki.
+Þetta API er úrelt og verður fjarlægt í síðari útgáfu. Ekki taka það í notkun í nýjum samþættingum.
 
-Það er eitt af [API vinnsluraðara](/help/orchestrator/scheduled-entry-api/) og er birt á `/api/origo/jobQueueOrchestrator/v1.0/queueLogEntries`.
-
-## Reitir {#fields}
-
-| Reitur | Lýsing |
-| --- | --- |
-| `id` | Auðkenni vinnsluraðafærslunnar sem keyrði. Notaðu það til að para kladdafærslur við [Vinnsluraðafærslur API](/help/orchestrator/entries-api/). |
-| `entryNo` | Númer kladdafærslunnar. |
-| `startDateTime`, `endDateTime` | Hvenær keyrslan hófst og hvenær henni lauk. |
-| `userID` | Notandinn sem keyrslan fór fram sem. |
-| `status` | Hvernig keyrslan endaði, til dæmis Tókst eða Villa. |
-| `errorMessage` | Villan sem keyrslan skilaði, ef einhver. |
-| `errorMessageRegisterId` | Auðkenni villuboðaskrár keyrslunnar, þegar Business Central geymdi ítarlegar villur. |
+Til að vinna með vinnsluraðarann úr ytra tóli skaltu nota aðgang að Orchestrator í gegnum Bifröst Foundation í staðinn.

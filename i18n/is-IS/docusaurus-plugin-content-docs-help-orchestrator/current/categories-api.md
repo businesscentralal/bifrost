@@ -1,17 +1,10 @@
 ---
 id: categories-api
-title: "Flokkar vinnsluraða"
-sidebar_label: "Flokkar vinnsluraða"
+title: "Flokkar vinnsluraða (úrelt)"
+sidebar_label: "Flokkar vinnsluraða (úrelt)"
 sidebar_position: 22
 ---
 
-API-ið **Flokkar vinnsluraða** veitir samþættingum aðgang að vinnsluraðaflokkum fyrirtækisins. Flokkur hópar saman vinnsluraðafærslur og Business Central keyrir aðeins eina færslu hvers flokks í einu. Samþætting notar API-ið til að lesa flokkana, til dæmis til að velja flokk fyrir nýtt verk, og getur líka stofnað þá eða breytt þeim. Það hefur enga síðu í Business Central og notendur opna það ekki.
+Þetta API er úrelt og verður fjarlægt í síðari útgáfu. Ekki taka það í notkun í nýjum samþættingum.
 
-Það er eitt af [API vinnsluraðara](/help/orchestrator/scheduled-entry-api/) og er birt á `/api/origo/jobQueueOrchestrator/v1.0/queueCategories`.
-
-## Reitir {#fields}
-
-| Reitur | Lýsing |
-| --- | --- |
-| `code` | Kóði flokksins, mest 10 stafir. |
-| `description` | Lýsing flokksins, mest 30 stafir. |
+Til að vinna með vinnsluraðarann úr ytra tóli skaltu nota aðgang að Orchestrator í gegnum Bifröst Foundation í staðinn.
