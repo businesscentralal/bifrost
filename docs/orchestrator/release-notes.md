@@ -28,7 +28,8 @@ This version is not yet available on Microsoft AppSource.
 - **Commit After Step** controls when playbook changes are saved. It is on by default. Turning it off groups compatible operation steps so changes for an item are saved together or rolled back together. Operations that post or save independently cannot join such a group.
 - **Copy Fields Mapping** now uses the same field rules as assistant-authored mappings, including constant values, validation choices and value translations. Existing definitions are converted on upgrade.
 - Assistants can see whether Orchestrator setup is ready and which setup step is still needed. Scheduling guidance directs an administrator to the entry card to pause, resume or retire scheduled playbooks.
-- Bifröst Orchestrator now needs Bifröst Foundation 28.0.23 or later.
+- On **Bifröst**, **Bifrost Orchestrator Setup** is under **Setup** in the menu bar, and **Bifrost Playbooks** and the Orchestrator tools are under **Tools**.
+- Bifröst Orchestrator now needs Bifröst Foundation 28.0.26 or later.
 
 ### Fixed
 
