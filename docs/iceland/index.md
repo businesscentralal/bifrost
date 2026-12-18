@@ -21,7 +21,27 @@ can see what was sent, to whom and with what answer.
 *An additional app on [Bifröst Foundation](/foundation/), for companies in Iceland. New to Bifröst? Start
 with [How Bifröst works](/documentation/how-it-works/).*
 
+## Choose your task {#usage-guide}
+
+Follow the payroll month in this order. The role describes the person's work; an administrator grants
+[payroll access](/iceland/usage/payroll-access/) for viewing, calculating, posting or filing.
+
+| I want to… | Start here | Who needs it |
+| --- | --- | --- |
+| Set up payroll | [Set up Bifröst Iceland](/iceland/usage/iceland-setup/), then [payroll access](/iceland/usage/payroll-access/) | Payroll officer with a Business Central administrator |
+| Run a payroll month | [Gather the calculation inputs](/iceland/usage/payroll-details/), then [follow the payroll month](/iceland/usage/payroll-month/): calculate, review and post the payslips, then create and post the journal. Review [payslips and PDFs](/iceland/usage/payslips/) and [payroll cost](/iceland/usage/payroll-cost/) | Payroll officer; bookkeeper for posting and reconciliation |
+| Handle a special case | [Vacation hours and liability](/iceland/usage/vacation-accrual/), [change an unposted payslip](/iceland/usage/payroll/#change-an-unposted-payslip) or [reverse a posted payslip](/iceland/usage/payroll/#reverse-a-posted-payslip) | Payroll officer; bookkeeper for a reversal |
+| File monthly returns | [Payroll withholding return](/iceland/payroll-withholding-return/) and [pension and union returns](/iceland/usage/skilagrein/) | Payroll officer or bookkeeper with filing access |
+| Close the payroll year | [Check the year and export Launaframtal](/iceland/usage/payroll-year-end/) | Payroll officer and bookkeeper |
+| Send annual returns | [Build annual wage statements](/iceland/usage/payroll-year-end/#build-annual-wage-statements), then [annual returns](/iceland/usage/gagnaskil/) | Payroll officer or bookkeeper with filing access |
+| Look up a person or company | [Tax claims and the national registry](/iceland/usage/tax-claims-and-registry/) | Bookkeeper with access to the relevant service |
+
 ## What you can do
+
+- **Calculate and post payroll.** Preview payslips, calculate a month, change unposted lines, post
+  payslips without writing to the accounts, let the assistant make the journal, and reverse the
+  payslip and the journal separately. Build pension and union returns, and prepare Launamiði and Launaframtal.
+  Start with [Calculate, post and reverse payroll](/iceland/usage/payroll/).
 
 - **Look people and companies up (Þjóðskrá).** Find a person or a company by kennitala, name or
   address, see addresses, family and company relations, roles, board members and industry
@@ -39,7 +59,7 @@ with [How Bifröst works](/documentation/how-it-works/).*
   (dráttarvextir), the consumer price index, the exchange rate index and the central bank's economic
   data.
 - **Send contributions through Skilagrein.** Read the collectors, pension funds, unions and
-  rehabilitation funds, send a contribution return to a collector and confirm or reject extra charges
+  rehabilitation funds, build, check and submit a contribution return to a collector and confirm or reject extra charges
   (aukagreiðslur).
 - **Check details on island.is.** Validate a kennitala, look a vehicle up by plate number or vehicle
   identification number and work with customs tariffs.
@@ -52,6 +72,7 @@ with [How Bifröst works](/documentation/how-it-works/).*
 | Domain | Capabilities |
 |---|---|
 | **Iceland** | National registry lookups by kennitala, name or address and a local copy of the registry, VAT, payroll and capital income tax returns with Skatturinn, rates and indices from Seðlabanki Íslands, Skilagrein collectors, funds and contribution returns, island.is kennitala, vehicle and customs lookups, holidays, postal codes and currencies, SMS |
+| **Payroll** | Preview and calculate payslips, edit and recalculate unposted payroll, post payslips without writing to the accounts, make and post the journal, reverse each separately, print payslips, build withholding and contribution returns, prepare Launamiði and export Launaframtal |
 | **Finance** | VAT statement preview per box number and the VAT settlement |
 
 ## Get it
@@ -74,7 +95,7 @@ exchange rates from Seðlabanki Íslands, the island.is lookups and the referenc
 | 3 | Open **Bifrost Iceland Setup** (from **Bifrost Setup**), choose Skatturinn **Test** or **Live**, enter the Umsjá license number and the Síminn sender ID. | Business Central administrator |
 | 4 | Make sure **Registration No.** on **Company Information** holds the company's kennitala. Skatturinn reads it from there. | Accountant or administrator |
 | 5 | For Skilagrein, open **Skilagrein Collectors** and set the web service password of each collector you send to. | Accountant or administrator |
-| 6 | Give the people and services that call the app `BIFROST Full ori`, and the extra permission sets below to those who may do more. | Business Central administrator |
+| 6 | Assign access for each person’s tasks; see [Payroll access](/iceland/usage/payroll-access/). | Business Central administrator |
 
 The help of the setup page has the details: [Bifrost Iceland Setup](/help/iceland/iceland-setup/). It
 is followed by [Skilagrein Collectors](/help/iceland/iceland-skilagrein/) and
@@ -85,18 +106,9 @@ from start to finish.
 
 ## Permissions
 
-`BIFROST Full ori` gets the Iceland objects when the app is installed. Some work can also be given on
-its own, so that the people who may send something to an authority are the ones you chose:
-
-| Permission set | For | Included in `BIFROST Full ori` |
-|---|---|---|
-| `BIFROST NatReg ori` | Loading the national registry into Business Central | No |
-| `BIFROST VAT ori` | VAT returns | Yes |
-| `BIFROST Payroll ori` | Payroll withholding returns | Yes |
-| `BIFROST CapTax ori` | Capital income tax returns | No |
-| `BIFROST Collect ori` | Skilagrein contribution returns | No |
-| `BIFROST SMS ori` | SMS to Icelandic numbers | Yes |
-| `BIFROST SMS Fgn ori` | SMS to numbers abroad | Yes |
+Ask your Business Central administrator for the access your task needs. Payroll viewing, calculation,
+posting and filing are separate responsibilities; see [Payroll access](/iceland/usage/payroll-access/).
+Access to tax services, the national registry and SMS also depends on the services assigned to you.
 
 ## Good to know
 
@@ -116,6 +128,3 @@ its own, so that the people who may send something to an authority are the ones 
   direct call. Follow its result in the queue.
 - **Returns are your responsibility.** Check what you send to Skatturinn and Skilagrein, and use the
   test environment first.
-- **Message types.** The operations this app adds are listed with all the others by the MCP tools
-  (`list_domains`, `describe_domains`, `describe_message_type`) and on the **Bifrost Message Types**
-  page, and each explains itself through `Help.Implementation.Get`.

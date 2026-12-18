@@ -13,6 +13,9 @@ Business Central og eigin kerfisleiðbeiningar.
 | --- | --- |
 | **Notandi** | Notandinn sem þú breytir uppsetningu fyrir. |
 | **Hópkóði** | Hópur þessa notanda eða forrits. Tómt gildi notar sjálfgefinn hóp. Aðeins notandi sem má breyta hópum getur breytt honum. |
+| **Tungumálakóði** | Valfrjáls. Þitt eigið tungumál fyrir Bifröst-skilaboð. Það er notað á undan tungumáli hópsins þíns og gildir þegar beiðni tilgreinir ekkert tungumál. Hafðu reitinn auðan til að nota tungumál hópsins. Sjá [Hvaða tungumál er notað](/help/foundation/bifrost-groups/#which-language-is-used). |
+| **Virkt tungumál** | Lesskráð. Tungumálið sem Bifröst notar fyrir þennan notanda þegar beiðni tilgreinir ekkert, til dæmis enska (Bandaríkin) (1033). |
+| **Virkur uppruni tungumáls** | Lesskráð. Hvaðan virka tungumálið kemur: **Notandi**, **Hópur**, **Sjálfgefinn hópur**, **Bifrost-uppsetning**, **Upplýsingar um fyrirtæki** eða **Innbyggt**. |
 | **Er með reitaaðgangsfærslu** | Lesskráð. Hvort notandinn hefur eigin línur í reitaaðgangi. Eigin línur koma í stað allra reitaaðgangsreglna hópsins. |
 | **Virkur uppruni leiðbeininga** | Lesskráð. Hvort kerfisleiðbeiningarnar koma frá notandanum, hópi notandans eða sjálfgefna hópnum. |
 | **Gjaldfærslutegund** | Lesskráð. Sem hvað skilaboð þessa notanda eru gjaldfærð: **Notandi**, **Forritsskráning**, **Innri**, **Sýniumhverfi** eða **Þjónustuaðili**. Ákvörðuð þegar notandinn er settur upp og uppfærð með **Samstilla** á síðunni Uppsetning Bifröst og með daglegu notkunarsamstillingunni. Notandi samstarfsaðila með framselda heimild er **Þjónustuaðili** á öllum leyfistegundum; annars eru aðeins **Notandi** og **Forritsskráning** notuð á prufuleyfi. Sjá [Gjaldfærslutegundir í áskrift](/licensing/license-types/#charge-types). |
@@ -51,6 +54,10 @@ Hlutinn **Reitaaðgangur** sýnir eigin [reitaaðgangsreglur Bifröst](/help/fou
 Eigin texti á markdown-sniði sem gefur gervigreindinni viðbótarleiðbeiningar í spjalli, þegar
 forrit sem býður upp á spjall, svo sem [Bifröst mállíkön](/language-models/), hefur verið sett upp og stillt. Notaðu hann til að laga hegðun gervigreindarinnar að notandanum, bæta við
 samhengi fyrirtækisins eða takmarka svör við tiltekin svið.
+
+Textinn vistast sjálfkrafa skömmu eftir að þú hættir að skrifa og einnig þegar þú yfirgefur reitinn, lokar síðunni eða ferð á annan notanda. Bendillinn, valið og skrunstaðan haldast óbreytt meðan vistað er og texti sem þú slærð inn er aldrei leystur af hólmi með eldri vistaðri útgáfu. Drög sem ekki tókst að vista haldast í ritlinum. **Virkur uppruni leiðbeininga** sýnir Notandi, Hópur eða Sjálfgefið.
+
+![Ritill kerfisleiðbeininga með upplýsingareitnum Forskoðun notandauppsetningar](/img/help/foundation/bifrost-user-setup-editor-1039.png)
 
 Upplýsingareiturinn [Forskoðun notandauppsetningar](/help/foundation/bifrost-user-setup-fact-box/) sýnir gjaldskyld skilaboð notandans í þessum og síðasta mánuði og heiti tengdu færslnanna.
 

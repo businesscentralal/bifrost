@@ -32,3 +32,5 @@ To prepare data in a **Transform** step, add mappings in [Transform Fields](/hel
 | Action | Description |
 | --- | --- |
 | **Execution Log** | Opens the [Playbook Execution Log](/help/orchestrator/playbook-instances/) filtered to the selected playbook. |
+
+Copy Plan is retired. Its navigation and playbook generator are removed; existing data stays and its old actions do nothing. Use [Copy Table Mapping for legacy take-over](/orchestrator/usage/table-data/#take-over-legacy-data).

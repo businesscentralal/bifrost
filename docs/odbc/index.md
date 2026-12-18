@@ -7,7 +7,7 @@ sidebar_label: "Overview"
 
 Bifröst ODBC lets an assistant or integration read an approved external database alongside Business Central. Administrators define the available sources and their limits. The database stays behind a local Windows agent; Business Central reaches that agent through Azure Relay.
 
-**Coming soon.** Ask your administrator or implementation partner about availability.
+**Coming soon.**
 
 ODBC is a database connection standard. An ODBC driver lets the local agent communicate with the chosen database. A DSN is a saved configuration for that driver.
 
@@ -41,6 +41,7 @@ The database account must also have read-only permissions on the intended data. 
 
 1. [Set up ODBC sources](usage/setup.md): prepare the connection, install the agent and validate the source.
 2. [Read data from a source](usage/read-data.md): choose the right source, request data and check incomplete results.
+3. [Use ODBC data in playbooks](usage/use-in-playbooks.md): read rows in a playbook step and pass them on.
 
 New to Bifröst? Follow [the company setup guide](/setup/business-central/) first.
 

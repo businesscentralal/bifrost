@@ -22,12 +22,13 @@ Hvert gjaldskylt kall kostar nákvæmlega ein skilaboð, óháð því hvað þa
 - uppgötvun og sjálfslýsing - listinn yfir skilaboðategundir, samningur tegundar, hver er ég;
 - lestur og skrif minnisfærslna;
 - meðhöndlun setu, t.d. samþykkt á uppruna setu;
-- innkomin vefkrókaköll;
 - lestur breytingasögu og endurheimt gilda í reitum.
 
 Þau eru aðeins gjaldfrjáls þegar þau tilheyra Bifröst-forriti frá Origo. Skilaboðategund sem annar
 útgefandi bætir við er gjaldskyld hvað sem hún gerir. Gjaldfrjáls köll krefjast samt samþykkts
 notendaleyfissamnings - sjá [Fyrir fyrsta kallið](#before-the-first-call).
+
+Innkomin vefkrókaköll eru ekki gjaldfrjáls. Vel heppnaður innkominn vefkrókur telst eitt gjaldskylt skilaboð og lýtur leyfis- og kvótahliðum. Þegar hlið hafnar kallinu inniheldur svar vefkróksins `acknowledged: false`. Sjá [core PR #1913](https://github.com/OrigoSoftwareSolutions/bc-origo-bifrost-core/pull/1913) (mál #1912).
 
 ### Tveir pottar {#two-pools}
 

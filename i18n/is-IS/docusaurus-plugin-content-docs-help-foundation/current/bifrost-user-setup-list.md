@@ -6,8 +6,8 @@ title: "Bifröst notandauppsetning"
 Síðan **Bifröst notandauppsetning** sýnir uppsetningu Bifröst fyrir hvern notanda: hópinn sem notandinn
 tilheyrir, hvaðan kerfisleiðbeiningar notandans koma og sem hvað skilaboð hans eru gjaldfærð. Opnaðu línu til
 að breyta henni í [Ritli notandauppsetningar](/help/foundation/bifrost-user-setup-editor/). Upplýsingareiturinn
-[Forskoðun notandauppsetningar](/help/foundation/bifrost-user-setup-fact-box/) sýnir kerfisleiðbeiningar,
-notkun Bifröst og tengdar færslur valins notanda.
+[Forskoðun notandauppsetningar](/help/foundation/bifrost-user-setup-fact-box/) sýnir notkun Bifröst og tengdar færslur
+valins notanda. Hann sýnir ekki kerfisleiðbeiningarnar; dálkurinn **Virkur uppruni leiðbeininga** sýnir hvaðan þær koma.
 
 ## Reitir {#fields}
 
