@@ -5,7 +5,7 @@ sidebar_label: "Bifrost Orchestrator Setup"
 sidebar_position: 17
 ---
 
-Open **Bifröst > Setup > Bifrost Orchestrator Setup** to configure Orchestrator. The action follows **Bifrost Setup**. **Bifröst > Tools** holds **Bifrost Playbooks** and the Orchestrator tools: **Playbook Execution Log**, **Table Data**, **Table Data Worksheet** and **Copy Tables Mapping**. Both groups are in the menu bar and under **Related**. **Bifrost Setup > Apps** retains the setup entry; playbooks and tools are on **Bifröst**.
+Open **Bifröst > Setup > Bifrost Orchestrator Setup** to configure Orchestrator (the **Setup** button on the menu bar, or **Related > Setup > Other**). The action follows **Bifrost Setup**, and **Bifrost Playbooks** follows it. **Playbook Execution Log** sits with **Request Log**: it is on the **Bifrost Messages** button on the menu bar. **Table Data** and **Copy Tables Mapping** are in the **Tools** group of **Bifröst**, next to Company Memory, User Memory, Translations and Integration; use the **Tools** button on the menu bar. **Table Data Worksheet** is hidden on the Bifröst page, because **Table Data** replaces it. If you need the worksheet, open **Bifrost Playbooks**, then **Related > Tools > Table Data Worksheet**. **Bifrost Setup > Apps** retains the setup entry.
 
 **Bifrost Orchestrator Setup** is the setup page of Bifrost Orchestrator, for the administrator who sets
 the app up. It holds the settings of the management job queue entry that monitors and restarts the
