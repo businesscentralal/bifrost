@@ -14,10 +14,10 @@ description: "The marketplace listing copy for this extension: offer name, summa
 Bifrost Iceland DocEx
 
 ## Search Result Summary (max 50 chars) {#search-result-summary-max-50-chars}
-Rafrænir reikningar um Advania og Unimaze
+Rafrænir reikningar um Advania, Unimaze og Centara
 
 ## Offer Summary (max 100 chars) {#offer-summary-max-100-chars}
-Sendu og taktu á móti rafrænum Peppol-reikningum í Business Central um Advania og Unimaze.
+Sendu og taktu á móti rafrænum Peppol-reikningum í Business Central um Advania, Unimaze og Centara.
 
 ## Search Keywords {#search-keywords}
 1. Rafrænn reikningur
@@ -73,7 +73,7 @@ https://docs.bifrost.origo.is/is-is/licensing/eula/
 
 **Bifrost Iceland DocEx** gerir aðstoðinni þinni, samþættingum og tímasettum keyrslum kleift að senda og
 taka á móti rafrænum reikningum í Business Central. Forritið tengir Business Central við skjalaskiptanet
-Advania og Unimaze á Íslandi, á Peppol BIS 3.0 sniði.
+Advania, Unimaze og Centara á Íslandi, á Peppol BIS 3.0 sniði.
 
 ### Hvað það gerir {#what-it-does}
 
@@ -111,5 +111,5 @@ heimildum notandans í Business Central og er skráð í fyrirtækinu.
 - Microsoft Dynamics 365 Business Central 28.0 eða nýrra (Essentials eða Premium), fyrir fyrirtæki á
   Íslandi
 - Bifrost Foundation (fáanlegt sér á AppSource)
-- Samningur við Advania eða Unimaze um skjalaskipti
+- Samningur við Advania, Unimaze eða Centara um skjalaskipti
 - Hafðu samband við Business Central samstarfsaðilann þinn varðandi verð

@@ -16,13 +16,14 @@ uppsetning er til fyrir hvert fyrirtæki; hún verður til þegar síðan er opn
 
 ![Uppsetning skjalaskipta með flokkunum Advania og Unimaze, þar sem umhverfið er Framleiðsla og innskráningarupplýsingar eru ekki skráðar, og staða öruggrar tengingar sýnir að ekki er tengt í þróunaruppsetningu](/img/iceland-docex/is-is/docex-setup.png)
 
-Hvert net hefur eigin flokk með reit fyrir umhverfi og stöðunni **Innskráningarupplýsingar**, sem ekki er
-hægt að breyta.
+Hvert net hefur eigin flokk með reit fyrir umhverfi og stöðunni **Innskráningarupplýsingar** (hjá Centara
+**Biðlaraauðkenni**), sem ekki er hægt að breyta.
 
 | Flokkur | Reitir |
 | --- | --- |
 | **Advania** | **Advania umhverfi** (Framleiðsla eða Prófun), **Advania notandanafn fyrir vefviðmót**, **Innskráningarupplýsingar** |
 | **Unimaze** | **Unimaze umhverfi** (Framleiðsla eða Prófun), **Innskráningarupplýsingar** |
+| **Centara** | **Centara umhverfi** (Raunumhverfi eða Sandkassi), **Biðlaraauðkenni** |
 
 - **Umhverfi** ræður hvaða þjónusta er kölluð. Innskráningarupplýsingar eru geymdar fyrir hvert net
   **og** hvert umhverfi, svo prófunarupplýsingar eru aldrei notaðar í kalli á framleiðsluumhverfi. Þegar þú skiptir um
@@ -41,6 +42,7 @@ glugga; það er geymt í leyndarmálageymslu Bifröst og birtist aldrei aftur.
 | --- | --- |
 | Advania | Notandanafn og lykilorð vefþjónustunotandans hjá Advania. |
 | Unimaze | Notandanafn og lykilorð. Til að skrá þig inn með API lykli í staðinn skilur þú notandanafnið eftir autt og geymir lykilinn með **Skrá lykilorð eða API lykil**. |
+| Centara | Biðlaraauðkenni og biðlaraleyndarmál af þjónustuvef Centara. Centara þarf engan API lykil. |
 
 Innskráningarupplýsingar eru ekki afritaðar úr eldra forriti eða við uppfærslu. Sláðu þær aftur inn
 eftir uppsetningu.
@@ -58,6 +60,9 @@ eftir uppsetningu.
 | **Unimaze** | **Skrá notandanafn** / **Skrá lykilorð eða API lykil** | Geymir gildið fyrir valið umhverfi. |
 | | **Hreinsa innskráningarupplýsingar** | Fjarlægir bæði gildin fyrir valið umhverfi, eftir að þú staðfestir. |
 | | **Prófa Unimaze tengingu** | Skráir sig inn hjá Unimaze og sýnir aðila fyrirtækisins á netinu, sem finnst eftir **Kennitala** í **Fyrirtækjaupplýsingum**, og hve mörg skeyti eru í innhólfinu og ósótt, eða segir hvers vegna tengingin mistókst og hvað á að athuga. |
+| **Centara** | **Skrá Centara biðlaraauðkenni** / **Skrá Centara biðlaraleyndarmál** | Geymir gildið fyrir valið umhverfi. |
+| | **Hreinsa Centara innskráningarupplýsingar** | Fjarlægir biðlaraauðkenni og biðlaraleyndarmál fyrir valið umhverfi, eftir að þú staðfestir. |
+| | **Athuga Centara tengingu** | Skráir sig inn hjá Centara með biðlaraauðkenni og biðlaraleyndarmáli og segir hvort tengingin tókst, eða hvers vegna hún mistókst og hvað á að athuga. |
 | **Almennt** | **Leyndarmál forrits** | Opnar lista yfir leyndarmál forritsins: hver eru geymd, hvenær og af hverjum. |
 | | **Uppsetningarleiðsögn** | Opnar Uppsetningarleiðsögn Bifröst, sem leyfir HTTP-beiðnir fyrir Bifröst-forritin. |
 | | **Uppfæra BII gagnaskiptaskilgreiningar** | Býr til að nýju gagnaskiptaskilgreiningarnar sem lesa móttekna rafræna reikninga og kreditreikninga. Keyrðu hana áður en þú tekur á móti skjölum, og eftir uppfærslu ef þú ert beðinn um það. |
@@ -81,10 +86,12 @@ hana, eða **Uppsetningarleiðsögn** á þessari síðu, og leyfðu beiðnirnar
 1. Á **Uppsetning Bifröst** velur þú **Uppsetning skjalaskipta**. Ef HTTP-beiðnir hafa ekki verið leyfðar
    velur þú fyrst **Uppsetningarleiðsögn**.
 2. Gakktu úr skugga um að **Kennitala** í **Fyrirtækjaupplýsingum** sé kennitala fyrirtækisins.
-3. Veldu **Prófun** sem umhverfi hvers nets sem þú notar.
+3. Veldu **Prófun** sem umhverfi hvers nets sem þú notar (hjá Centara **Sandkassi**).
 4. Sláðu inn innskráningarupplýsingarnar með **Skrá notandanafn** og **Skrá lykilorð** (eða **Skrá
-   lykilorð eða API lykil**).
-5. Veldu **Prófa Advania tengingu** eða **Prófa Unimaze tengingu** og lestu niðurstöðuna.
+   lykilorð eða API lykil**; hjá Centara **Skrá Centara biðlaraauðkenni** og **Skrá Centara
+   biðlaraleyndarmál**).
+5. Veldu **Prófa Advania tengingu**, **Prófa Unimaze tengingu** eða **Athuga Centara tengingu** og lestu
+   niðurstöðuna.
 6. Ef þú tekur á móti reikningum velur þú **Uppfæra BII gagnaskiptaskilgreiningar** og fyllir út
    [BIS30 kóðavörpun](/help/iceland-docex/bis30-code-map/) og
    [VSK fjárhagsreikn.vörpun lánardrottins](/help/iceland-docex/vend-vat-gl-map/).
