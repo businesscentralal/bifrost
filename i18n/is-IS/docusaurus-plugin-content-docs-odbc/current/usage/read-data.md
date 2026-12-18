@@ -69,7 +69,7 @@ Lítil niðurstaða kemur beint í svari aðstoðarmannsins. Stærri niðurstað
 
    :::
 
-Sumar niðurstöður eru of stórar jafnvel fyrir skrá. Aðstoðarmaðurinn segir þá að ekki sé hægt að skila niðurstöðunni. Þrengdu afmörkun, veldu færri dálka eða skiptu beiðninni í minni lestra.
+Sumar niðurstöður eru of stórar jafnvel fyrir skrá. Aðstoðarmaðurinn segir þá að ekki sé hægt að skila niðurstöðunni. Þrengdu afmörkun, veldu færri dálka eða skiptu beiðninni í minni lestra. Local SQL Agent skilar að hámarki um 8 MiB í hverju svari, hvort sem niðurstaðan kemur í svarinu eða sem skrá; þetta er hámark miðlarans, ekki fastur línufjöldi. Stærri niðurstöðu er hafnað sem of stórri (`LimitExceeded`): biddu um færri línur, færri eða styttri dálka eða lestu í síðum. Fyrir töflulistann skaltu þrengja nafnasíuna.
 
 Tilvísun í skrána er tímabundin. Aðeins sá sem keyrði lesturinn getur notað hana, í sama fyrirtæki. Hún er uppurin þegar síðara skref nýtir hana, þannig að ekki er hægt að opna hana í annað sinn, og ónotaðri tilvísun er eytt við reglulega hreinsun tímabundinna skráa í Business Central. Biddu aftur um gögnin ef þú þarft þau síðar. Ekki nota tilvísunina sem skjalasafn. Valkvæði Azure-gámurinn fyrir flutning er aðskilinn frá tímabundnum niðurstöðum í Business Central.
 
