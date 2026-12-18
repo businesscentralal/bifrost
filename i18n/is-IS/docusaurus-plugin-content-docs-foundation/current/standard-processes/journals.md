@@ -14,7 +14,8 @@ Notaðu þetta verklag þegar aðstoðarmaður undirbýr færslubókarlínur og 
    :::tip[Dæmi um fyrirmæli]
    „Bættu línu að fjárhæð 150,00 við flokkinn W8A356 í sniðmátinu GENERAL fyrir reikning W8A356-EXP með mótreikningi W8A356-BAL, bókunardegi 10. desember 2026 og fylgiskjalsnúmerinu W8A356-1. Ekki bóka hana.“
    :::
-3. Yfirfarðu stofnaðar línur í **Almennum færslubókum**, **Birgðabókum**, **Verkbókum** eða **Forðabókum**. Athugaðu magn, fjárhæðir, mótreikninga og víddir eftir því sem við á.
+3. Almenn færslubókarlína getur borið reikningsdagsetningu lánardrottins sem skjalsdagsetningu sína. Gjalddagi og dagsetning greiðsluafsláttar eru þá reiknuð út frá þeirri dagsetningu samkvæmt greiðsluskilmálum, ekki út frá bókunardegi. Tilgreindu bókunardag á undan skjalsdagsetningu, því að breyting á bókunardegi línu endurstillir skjalsdagsetningu hennar.
+4. Yfirfarðu stofnaðar línur í **Almennum færslubókum**, **Birgðabókum**, **Verkbókum** eða **Forðabókum**. Athugaðu magn, fjárhæðir, mótreikninga og víddir eftir því sem við á.
 
 Stofnun bætir línum við fyrirliggjandi bókarkeyrsluflokk. Hún stofnar ekki flokkinn og bókar ekkert. Business Central gefur nýjum línum venjuleg sjálfgefin gildi. Bifröst sannreynir háða reiti í fastri röð þannig að athugun reikninga, dagsetninga og fjárhæða fylgi reglum færslubókarinnar. Yfirfarðu niðurstöðuna í stað þess að gera ráð fyrir að öll sjálfgefin gildi séu rétt fyrir þessa vinnu.
 
@@ -53,6 +54,10 @@ Sjá [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) o
 ![Eftir að mótfærslulínu hefur verið bætt við sýnir villuprófunin engar línur með villum.](/img/guides/is-is/journals-check-fixed.png)
 
 Villuprófun bókar ekki línurnar. Þegar línuprófanir almennu færslubókarinnar standast er einnig keyrð prófun bókarkeyrslunnar í Business Central. Villulaus niðurstaða lýsir núverandi stöðu. Síðari breytingar geta enn komið í veg fyrir bókun.
+
+### Reikningsnúmer birgja á færslubókarlínum
+
+Samþætting getur sent reikningsnúmer birgjans sem **Utanaðkomandi skjalsnúmer** á hverja almenna færslubókarlínu. Þegar kveikt er á **Utanaðkomandi skjalsnr. skylda** í fjárhagsuppsetningu finnur villuprófun færslubókar línur þar sem númerið vantar og línur þar sem sama númer er notað oftar en einu sinni fyrir sama lánardrottin, og tilkynnir þær sem villur svo hægt sé að leiðrétta þær áður en bókað er. Við bókun flyst númerið á **Lánardrottnafærslu** svo hægt sé að tengja færsluna við reikning birgjans.
 
 ## Forskoða færslurnar {#preview-the-ledger-entries}
 

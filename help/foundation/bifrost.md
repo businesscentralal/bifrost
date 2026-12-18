@@ -3,7 +3,7 @@ id: bifrost
 title: "Bifröst"
 ---
 
-The **Bifröst** page is your daily overview of Bifröst in the current company. Use it to check activity, connection details, quota use and license status, then open the messages or logs that need attention. Find **Bifrost** in Tell Me. To change configuration, open [Bifrost Setup](/help/foundation/bifrost-setup/) from **Related**.
+The **Bifröst** page is your daily overview of Bifröst in the current company. Use it to check activity, connection details, quota use and license status, then open the messages or logs that need attention. Find **Bifrost** in Tell Me. To change configuration, open [Bifrost Setup](/help/foundation/bifrost-setup/) from **Setup**.
 
 ## Connection
 
@@ -36,12 +36,28 @@ The [License fact box](/help/foundation/license-fact-box/) is shown to license a
 
 The company quota and the User-pool balance are different limits. See [How the monthly quotas are counted](/licensing/license-types/#how-monthly-quotas-are-counted) before changing a quota.
 
-## Monitoring and Related
+## Actions {#monitoring-and-related}
 
-Choose **Bifrost Messages** to inspect the queue, **Request Log** to investigate outbound requests, or **Message Types** to see [which operations are enabled for you](/help/foundation/bifrost-message-types/). The [Active Background Tasks](/help/foundation/active-tasks-fact-box/) and [Background Sessions](/help/foundation/bg-sessions-fact-box/) FactBoxes help you monitor work in progress.
+The action bar groups the actions by task, in this order:
 
-**Related** opens Bifrost Setup and monitoring pages such as **Delete Log**, as well as company memory, user memory, translations and integration. Installed Bifröst apps can add their own setup and work pages here. The entries you see depend on the installed apps and your permissions.
+![Bifröst action bar with Dashboards, Bifrost Messages, Setup, Tools and Apps](/img/help/foundation/bifrost-1033-1-menubar.png)
 
-License administrators on an AppSource installation in Business Central online can use **Connection Status** and **License Usage**. **Find Apps** opens the [Bifrost Apps](/help/foundation/bifrost-apps/) list. The connector store links help you find Bifröst in your assistant's store when those links are available.
+![Bifrost Messages split-button menu showing Bifrost Messages, Request Log, Message Types and Delete Log](/img/help/foundation/bifrost-1033-2-arrow.png)
+
+The screenshots show the actions available in one installation. The entries you see depend on your installation and permissions.
+
+| Entry | What it opens |
+| --- | --- |
+| **Dashboards** | [Bifrost Dashboards](/help/foundation/bifrost-dashboards/). |
+| **Bifrost Messages** | A split button. Choose the button itself to inspect the queue in [Bifrost Messages](/help/foundation/bifrost-messages/). Choose the arrow for **Request Log** to investigate outbound requests, **Message Types** to see [which operations are enabled for you](/help/foundation/bifrost-message-types/), and **Delete Log**. |
+| **Setup** | [Bifrost Setup](/help/foundation/bifrost-setup/). Setup pages from installed Bifröst apps are under **Related > Setup**. They appear in this promoted group only after a release of the respective app adds them. |
+| **Tools** | **Company Memory**, **User Memory**, **Bifrost Translations** and **Bifrost Integration**. |
+| **Licence** | **Connection Status**, **License Usage** and the partner and customer management pages, for license administrators. |
+| **Apps** | **Find Apps** opens the [Bifrost Apps](/help/foundation/bifrost-apps/) list. |
+| **Connectors** | Links that help you find Bifröst in your assistant's store. |
+
+**Related** also gives access to these pages: Bifrost Setup and the setup pages of installed apps are in its **Setup** group, and memory, translations and integration in its **Tools** group. You only see the entries that apply to your installation and permissions. **Licence** is shown to license administrators on an AppSource installation in Business Central online, and **Connectors** when the store links are available.
+
+The [Active Background Tasks](/help/foundation/active-tasks-fact-box/) and [Background Sessions](/help/foundation/bg-sessions-fact-box/) FactBoxes help you monitor work in progress.
 
 To investigate a problem, start with the failed-request cue or the relevant message, then use the log details before changing setup.

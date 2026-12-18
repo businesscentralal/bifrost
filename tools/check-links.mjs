@@ -54,7 +54,7 @@ const sources = [
   ...(await walk(path.join(root, 'src'), (name) => name.endsWith('.tsx'))),
   path.join(root, 'docusaurus.config.ts'),
 ];
-const skip = /^\/(img|skills|apps\.json|llms)/;
+const skip = /^\/(img|skills|certificates|apps\.json|llms)/;
 const broken = [];
 for (const file of sources) {
   const text = await readFile(file, 'utf8');

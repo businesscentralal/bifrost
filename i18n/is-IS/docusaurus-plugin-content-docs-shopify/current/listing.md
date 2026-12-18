@@ -42,7 +42,7 @@ Rafræn viðskipti
 
 ## Kröfur og tungumál {#requirements-and-languages}
 
-- Microsoft Dynamics 365 Business Central, Essentials eða Premium, útgáfa 28, með Shopify Connector frá Microsoft uppsettum og verslun tengda.
+- Microsoft Dynamics 365 Business Central, Essentials eða Premium, útgáfa 29, með Shopify Connector frá Microsoft uppsettum og verslun tengda.
 - Bifröst Foundation og heimildirnar sem lýst er í [yfirlitinu](./index.md#before-you-start).
 - Enska (Bandaríkin) og íslenska (Ísland).
 
