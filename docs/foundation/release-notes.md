@@ -10,6 +10,11 @@ description: "What changed in each version of Bifröst Foundation published on M
 
 This page is for Business Central administrators and users who want to know what changed in Bifröst Foundation. It lists the versions published on Microsoft AppSource, newest first. To see which version you have installed, open **Extension Management** in Business Central and look for **Bifrost Foundation**.
 
+## 28.0.26 — December 2026
+
+### Added
+- **Language for Bifröst messages per user and group.** A Bifröst group and a user in the User Setup Editor can each have a **Language Code**. When a request does not name a language, Bifröst uses the user's code, then the assigned group's, then the default group's, then Bifrost Setup, the company's language and finally English (United States). A language named in the request always wins. The User Setup Editor shows the effective language and where it comes from.
+
 ## 28.0.24 — 13 December 2026
 
 ### Added
