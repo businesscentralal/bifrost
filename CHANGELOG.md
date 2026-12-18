@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Orchestrator help, English and Icelandic (Refs businesscentralal/bc-origo-bifrost-orchestrator#368, PR businesscentralal/bc-origo-bifrost-orchestrator#387): final menu layout on the Bifröst page; supersedes the #364 wording below. Playbooks stay under Setup, Playbook Execution Log sits with Request Log, Table Data and Copy Tables Mapping are in Tools, and Table Data Worksheet is hidden.
 - Release-notes overview, English and Icelandic (Refs #588): show CSP 28.0.1, released 18 December 2026; both build chains now reject missing or stale released-app rows against the published version and date. No new object IDs.
 - Orchestrator help, English and Icelandic (Refs businesscentralal/bc-origo-bifrost-orchestrator#364, PR businesscentralal/bc-origo-bifrost-orchestrator#385): on the Bifröst page, Bifrost Orchestrator Setup is under Setup and Bifrost Playbooks and the tools are under Tools (Foundation 28.0.26, core#1878); release notes 28.0.9 name the Foundation 28.0.26 floor.
 - Iceland Skilagrein guide and help, English and Icelandic (Refs OrigoSoftwareSolutions/bc-origo-bifrost-iceland#490, source #485, merged PR #491 at 736e2c0a7ee3da541d9221d23be61e7962ac3b75): contribution returns in separate steps (build a draft, read people and totals, validate locally, submit one draft). Examples use the test app's simulated collector only. A later payroll build updates the open draft; a draft built from contributions you enter yourself does not replace an earlier open draft. Unknown outcomes: ask the collector first, reopen no earlier than 15 minutes, keep the attempt, and keep any other open draft (the answer lists those drafts). Accepted with comments covers a collector message, a note on the return or an extra amount. Kennitölur in the collector's answer are stored masked. Passwords only for authenticating collectors, extra-amount confirmation only at known addresses, and a notice for the obsolete one-step sending. No message type names. No new object IDs.
@@ -20,9 +21,13 @@
 
 - CI fix (main red at 7b19f42, run 49676176067): `tools/check-public-names.mjs` treats an empty `GITHUB_BASE_REF` (set by GitHub on push events) as unset, so pushes to `main`/`staging` read the public-names baseline from the pushed branch instead of the invalid ref `origin/`; regression test added. No new object IDs.
 
+- Fix the site build on main: the public-name check reads the pushed branch when `GITHUB_BASE_REF` is empty (from #554, Refs #370).
+
 - Promote the bilingual public-name guard and non-held Orchestrator/licensing wording from staging (Refs #370), including the reviewed Orchestrator API notices from #538. Preserve discovery entry points and the generic reply envelope. Held Iceland, DocEx and Treasury pages stay unchanged. No new object IDs.
+- Promote inline example prompts (#483) from staging for the Attachments, CSP, Language Models, ODBC and Orchestrator guides, English and Icelandic (Refs #473). Staging-only sections and their prompts stay on staging; the known-gap baseline drops the 40 filled entries. No new object IDs.
 
 - Foundation and documentation guides, English and Icelandic: promote the reviewed inline example prompts from staging (#484): prompts sit beside their steps, duplicate bottom sections are removed and the 72 converted-page baseline entries are retired from the main baseline (Refs #472). Includes the corrected sample budget reference and the trial setup guidance link. No new object IDs.
+
 - Service Management 28.0.1 live on AppSource (confirmed by Gunnar, 15.12.2026): `data/versions.json` moves Bifrost Service Management to 28.0.1.31, the app registry Foundation minimum to 28.0.22.0 to match the released app.json, and the release notes overview lists 28.0.1 in English and Icelandic. No new object IDs.
 
 - Bifrost Language Models: promote the confirmed bilingual setup guidance for all seven enabled providers and self-hosted Context Tokens from staging (#509): eight catalogue rows, copyable kick-off, three prompts and paired overview values (Refs #242). No new object IDs.
