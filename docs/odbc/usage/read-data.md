@@ -69,7 +69,7 @@ A small result comes back in the assistant's answer. A larger result, or one you
 
    :::
 
-Some results are too large even for a file. The assistant then reports that the result cannot be returned. Narrow the filter, choose fewer columns or split the request into smaller reads.
+Some results are too large even for a file. The assistant then reports that the result cannot be returned. Narrow the filter, choose fewer columns or split the request into smaller reads. The Local SQL Agent answers at most about 8 MiB per reply, whether the result comes back in the answer or as a file; this is the agent's limit, not a fixed number of rows. A larger result is refused as too large (`LimitExceeded`): ask for fewer rows, fewer or shorter columns, or read in pages. For the table list, narrow the name filter.
 
 The file reference is temporary. Only the person who ran the read can use it, in the same company. It is used up when a later step consumes it, so it cannot be opened a second time, and an unused reference is removed by the regular clean-up of temporary files in Business Central. Ask for the data again if you need it later. Do not treat the reference as an archive. The optional Azure transport container is separate from temporary results held by Business Central.
 
