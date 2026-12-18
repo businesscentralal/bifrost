@@ -15,6 +15,9 @@ A Bifröst administrator, or a user with the SUPER permission set, opens this ed
 | --- | --- |
 | **User** | The user whose setup you are editing. When an administrator adds a user with **New** on [Bifrost User Setup](/help/foundation/bifrost-user-setup-list/), choose an existing Business Central user who has no setup yet; the other fields stay locked until you do. |
 | **Group Code** | The group of this user or application. Empty uses the default group. Only a user who may change groups can change it. |
+| **Language Code** | Optional. Your own language for Bifröst messages. It is used before the language of your group, and it applies when a request does not name a language. Leave it empty to use the group's language. See [Which language is used](/help/foundation/bifrost-groups/#which-language-is-used). |
+| **Effective Language** | Read-only. The language Bifröst uses for this user when a request does not name one, for example English (United States) (1033). |
+| **Effective Language Source** | Read-only. Where the effective language comes from: **User**, **Group**, **Default Group**, **Bifrost Setup**, **Company Information** or **Built-in**. |
 | **Has Field Access Entry** | Read-only. Whether the user has Field Access lines of its own. Own lines replace all the field access rules of the group. |
 | **Effective Prompt Source** | Read-only. Whether the system prompt comes from the user, from the user's group or from the default group. |
 | **Charge Type** | Read-only. What this user's messages are charged as: **User**, **App Registration**, **Internal**, **Demo** or **Support**. Set when the user is set up and updated by **Sync** on Bifröst Setup and by the daily usage sync. A delegated partner user is **Support** on every license type; otherwise only **User** and **App Registration** are used on Trial. See [Charge types on Subscription](/licensing/license-types/#charge-types). |
