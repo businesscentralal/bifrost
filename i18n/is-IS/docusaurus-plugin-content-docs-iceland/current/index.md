@@ -57,7 +57,7 @@ Fylgdu launamánuðinum í þessari röð. Hlutverkið lýsir starfi viðkomandi
   lestu stýrivexti og vexti lánafyrirgreiðslu, REIBID og REIBOR, ávöxtun lána eftir binditíma,
   dráttarvexti, vísitölu neysluverðs, gengisvísitölu og hagtölur Seðlabankans.
 - **Sent skilagreinar í gegnum Skilagrein.** Lestu innheimtuaðila, lífeyrissjóði, stéttarfélög og
-  endurhæfingarsjóði, sendu skilagrein til innheimtuaðila og staðfestu eða hafnaðu aukagreiðslum.
+  endurhæfingarsjóði, búðu til, athugaðu og sendu skilagrein til innheimtuaðila og staðfestu eða hafnaðu aukagreiðslum.
 - **Athugað upplýsingar á island.is.** Staðfestu kennitölu, flettu upp ökutæki eftir skráningarnúmeri
   eða verksmiðjunúmeri og vinndu með tollskrárnúmer.
 - **Notað íslensk viðmiðunargögn.** Almenna frídaga, póstnúmeraskrána og lista yfir gjaldmiðla.

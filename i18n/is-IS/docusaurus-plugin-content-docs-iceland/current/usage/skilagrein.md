@@ -60,10 +60,130 @@ handvirkt við aftur.
    innheimtuaðila, sjóð, tímabil og greiðsluupplýsingar. Lokuð innheimtutímabil hindra breytingar á
    útreikningi og bakfærslu.
 
-Sendu yfirfarin skil til innheimtuaðila og notaðu prófunarþjónustu hans fyrst. Sendingarheimild og
-þjónustuuppsetning innheimtuaðila eru aðskildar frá launaútreikningi. Samþykktu eða hafnaðu
-aukagreiðslum sem innheimtuaðilinn skilar. Gerð færslubókar, bókun hennar og greiðsla til lánardrottins eru aðskilin skref;
-sending skilagreinar kemur ekki í stað þeirra. Bókun launaseðils skrifar ekkert í bókhaldið.
+Skilagrein fer til innheimtuaðila í fjórum aðskildum skrefum: búa til uppkast, lesa það, athuga það og
+senda það. Aðeins síðasta skrefið hefur samband við innheimtuaðilann. Sendingarheimild og þjónustuuppsetning
+innheimtuaðila eru aðskildar frá launaútreikningi.
+
+Fyrir dæmin hér að neðan skaltu fyrst biðja aðstoðarmanninn að velja hermi innheimtuaðila í prófunarappinu.
+Notaðu aðeins þann hermi fyrir dæmin; sendu þau aldrei til raunverulegs innheimtuaðila.
+
+:::tip[Dæmi um fyrirmæli]
+„Notaðu hermi innheimtuaðila í prófunarappinu fyrir þessi dæmi um iðgjaldaskilagrein september 2026. Ekki hafa samband við raunverulegan innheimtuaðila.“
+:::
+
+### Búa til uppkast {#build-a-draft}
+
+Segðu aðstoðarmanninum mánuðinn og, ef þú vilt, innheimtuaðilana. Slepptu innheimtuaðilunum til að búa
+til uppkast fyrir hvern innheimtuaðila í launum mánaðarins. Hver innheimtuaðili fær sitt eigið uppkast.
+Ekkert er sent þegar uppkast er búið til. Ef engar launalínur eru fyrir innheimtuaðila í mánuðinum verður
+ekkert uppkast til fyrir hann.
+
+:::tip[Dæmi um fyrirmæli]
+„Búðu til uppköst að iðgjaldaskilagreinum september 2026 fyrir innheimtuaðila 9100 og 9300 úr launum. Ekki senda neitt.“
+:::
+
+Bakfærðir launaseðlar telja ekki með í uppkasti. Iðgjöld sem þú slærð inn sjálfur, í stað þess að taka
+þau úr launum, mynda sérstakt uppkast fyrir launagreiðandann sem er þetta fyrirtæki; samtölum á sjóð sem
+víkja frá línunum er hafnað. Ef byggt er aftur úr launum er opna uppkastið fyrir þann innheimtuaðila
+uppfært. Uppkast sem þú byggir úr iðgjöldum sem þú slærð inn sjálfur kemur ekki í stað eldra opins
+uppkasts fyrir sama innheimtuaðila og mánuð.
+
+### Lesa einstaklinga og samtölur {#read-people-and-totals}
+
+Biddu aðstoðarmanninn að sýna uppkastið: einstaklingana, hvern sjóð og samtölur starfsmanns og
+launagreiðanda, ásamt stöðu og næsta skrefi. Kennitölur einstaklinga í uppkastinu eru faldar nema þú
+hafir aðgang að launum. Kennitölur í svari innheimtuaðilans eru geymdar faldar. Berðu
+samtölurnar saman við **Launaseðilslínur** áður en haldið er áfram.
+
+:::tip[Dæmi um fyrirmæli]
+„Sýndu uppkastið að iðgjaldaskilagrein september 2026 fyrir innheimtuaðila 9100 með hverjum einstaklingi, hverjum sjóði og samtölum starfsmanns og launagreiðanda.“
+:::
+
+### Athuga uppkastið {#validate-the-draft}
+
+Segðu aðstoðarmanninum að athuga uppkastið. Bifröst gerir allar athuganir sem hægt er að gera og telur upp
+allar villur í einu: enga einstaklinga, sama einstakling tvisvar á sama sjóð, óþekktan sjóð og kennitölu
+eða nafn fyrirtækis sem vantar. Ekkert er sent við athugunina.
+
+:::tip[Dæmi um fyrirmæli]
+„Athugaðu uppkastið að iðgjaldaskilagrein september 2026 fyrir innheimtuaðila 9100 og teldu upp allar villur.“
+:::
+
+Athugunin fer fram í Business Central og er ekki samþykki innheimtuaðilans. Aðeins svar innheimtuaðilans
+við sendri skilagrein segir til um hvort hún var samþykkt.
+
+Launalína með stéttarfélags- eða sjóðskóða sem er ekki tala verður ekki send innheimtuaðila. Athugunin
+tilgreinir launafærsluna, línuna og kóðann. Leiðréttu kóðann, reiknaðu mánuðinn aftur og búðu uppkastið
+til á ný.
+
+### Senda eitt uppkast {#submit-one-draft}
+
+Þegar uppkastið er rétt skaltu segja aðstoðarmanninum að senda það eina uppkast. Bifröst athugar það aftur,
+vistar færslunúmer þess og sendir það síðan. Ein beiðni sendir eina skilagrein.
+
+:::tip[Dæmi um fyrirmæli]
+„Sendu yfirfarna uppkastið að iðgjaldaskilagrein september 2026 til innheimtuaðila 9100 og sýndu svar innheimtuaðilans.“
+:::
+
+Svarið er eitt af þessu:
+
+| Niðurstaða | Hvað á að gera |
+| --- | --- |
+| **Samþykkt** eða **samþykkt með athugasemdum** | Samþykkt með athugasemdum þýðir að innheimtuaðilinn samþykkti skilagreinina og sendi skilaboð, athugasemd við skilagreinina eða aukagreiðslu. Lestu það og geymdu tilvísun innheimtuaðilans. Sama skilagrein er aldrei send tvisvar: ef hún er send aftur kemur aðeins fram að hún hafi þegar verið send. |
+| **Hafnað** | Höfnunin er varðveitt í ferlinum. Lagfærðu orsökina og búðu til nýtt uppkast. |
+| **Óþekkt** | Tengingin rofnaði eða ekki var hægt að lesa svarið. Sjá hér á eftir. |
+
+### Þegar niðurstaðan er óþekkt {#when-the-outcome-is-unknown}
+
+Óþekkt niðurstaða þýðir að innheimtuaðilinn kann að hafa tekið við skilagreininni eða ekki. Bifröst sendir
+hana aldrei aftur af sjálfu sér, og býr hvorki til né sendir nýja skilagrein fyrir þann innheimtuaðila og
+mánuð á meðan niðurstaðan er óþekkt.
+
+1. Spyrðu innheimtuaðilann fyrst hvort hann hafi tekið við skilagreininni.
+2. Ef hann gerði það ekki skaltu segja aðstoðarmanninum að opna óþekktu skilagreinina aftur og tilgreina
+   innheimtuaðila, mánuð og færslunúmer. Það er í fyrsta lagi hægt 15 mínútum eftir tilraunina, því kallið
+   gæti enn verið í gangi fram að því. Til þess þarf sömu heimild og til að senda.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Innheimtuaðili 9100 staðfesti að hann fékk ekki iðgjaldaskilagrein okkar fyrir september 2026. Opnaðu óþekktu skilagreinina með færslunúmeri W8A299-TX-0001 aftur sem nýtt uppkast.“
+   :::
+
+3. Athugaðu og sendu nýja uppkastið. Óþekkta tilraunin er varðveitt í ferlinum; henni er ekki eytt.
+   Önnur opin uppköst fyrir þann innheimtuaðila og mánuð standa óbreytt og svarið telur þau upp.
+
+### Samþykkt skil og leiðrétting launa {#accepted-returns-and-payroll-corrections}
+
+Þegar innheimtuaðili hefur samþykkt skilagrein launa fyrir mánuð býr Bifröst ekki aftur til uppkast fyrir
+þann innheimtuaðila og mánuð. Ef laun mánaðarins eru bakfærð eða leiðrétt eftir það skaltu hafa samband
+við innheimtuaðilann til að leiðrétta samþykktu skilagreinina; leiðrétting er ekki send sjálfkrafa. Hjá
+innheimtuaðilum sem taka við skilagreinum sem XML er hvorki hægt að skoða né bakfæra skilagrein hjá
+innheimtuaðilanum.
+
+### Lykilorð og aukagreiðslur {#passwords-and-extra-amounts}
+
+Geymt lykilorð þarf aðeins fyrir innheimtuaðila sem krefst auðkenningar á vefþjónustu sinni. Skráðu það á
+**Innheimtuaðilar** áður en þú sendir; án þess er sendingunni hafnað og ekkert er sent. Aðrir
+innheimtuaðilar þurfa ekkert lykilorð. Lykilorð er aldrei hluti af beiðninni sjálfri. Notandanafn hjá
+innheimtuaðila er kennitala fyrirtækisins nema þú tilgreinir annað.
+
+Sumir innheimtuaðilar svara með aukagreiðslu sem þarf að staðfesta eða hafna. Bifröst býður staðfestingu
+aðeins þegar þekkt staðfestingarslóð er til fyrir sendingarslóð innheimtuaðilans; annars skaltu hafa
+samband við innheimtuaðilann.
+
+:::tip[Dæmi um fyrirmæli]
+„Sýndu aukagreiðsluna sem innheimtuaðili 9100 skilaði fyrir september 2026 og staðfestu hana.“
+:::
+
+Launabókun og greiðsla til lánardrottins eru aðskilin skref; sending skilagreinar kemur ekki í stað þeirra.
+
+### Fyrri sending í einu skrefi {#earlier-one-step-sending}
+
+Fyrri aðgerðin sem bjó til og sendi skilagrein í einu skrefi er úrelt. Hún sendir ekkert lengur og svarar
+með leiðbeiningum um að búa til, lesa, athuga og senda í staðinn. Uppfærðu fyrirmæli aðstoðarmanna,
+skriftur eða samþættingar sem notuðu hana.
+
+Gerð færslubókar, bókun hennar og greiðsla til lánardrottins eru aðskilin skref; sending
+skilagreinar kemur ekki í stað þeirra. Bókun launaseðils skrifar ekkert í bókhaldið.
 
 ## Athuga rafræn skil {#check-electronic-coverage}
 
@@ -127,6 +247,9 @@ en þá myndast ekki opin skuld við lánardrottin. Útflutningur og skráning a
 
 Skoðunarheimild launa veitir aðgang að athugun rafrænna skila og útflutningi. Skilaheimild launa
 veitir aðgang að skráningu skila með öðrum hætti og enduropnun. Sjá [Launaheimildir](/iceland/usage/payroll-access/).
+
+Til að búa til, athuga, senda og opna aftur iðgjaldaskilagreinar þarf `BIFROST Collect ori`; sjá
+[Heimildir](/iceland/#permissions).
 
 ## Staðgreiðslufærslur starfsmanna {#paye-employee-entries}
 

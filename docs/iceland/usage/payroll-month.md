@@ -130,10 +130,10 @@ See [Payments and claims](/iceland-treasury/payments-and-claims/) and [Bank Paym
 ## 11. Send the pension and union returns
 
 :::tip[Example prompt]
-“Send the reviewed September 2026 contribution returns for collectors 9100 and 9300. Show each result and any extra charge that needs a decision.”
+“Build and validate the September 2026 contribution return drafts for collectors 9100 and 9300 from payroll, then submit each one I approve. Show each result and any extra charge that needs a decision.”
 :::
 
-**You should see:** a result for each collector, with employee and employer shares kept separate. **Before sending:** compare the fund numbers, collectors and contributions with the saved payslip. Afterwards, check each response and decide any extra charge explicitly. Sending these returns does not pay the collectors. See [pension and union returns](/iceland/usage/skilagrein/#prepare-and-send-a-return).
+**You should see:** a result for each collector, with employee and employer shares kept separate. **Before submitting:** read each draft and compare the fund numbers, collectors and contributions with the saved payslip; validation is not the collector's approval. If an outcome is unknown, ask the collector before anything is sent again. Afterwards, check each response and decide any extra charge explicitly. Sending these returns does not pay the collectors. See [pension and union returns](/iceland/usage/skilagrein/#prepare-and-send-a-return).
 
 ## 12. Check payroll cost
 

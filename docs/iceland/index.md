@@ -59,7 +59,7 @@ Follow the payroll month in this order. The role describes the person's work; an
   (dráttarvextir), the consumer price index, the exchange rate index and the central bank's economic
   data.
 - **Send contributions through Skilagrein.** Read the collectors, pension funds, unions and
-  rehabilitation funds, send a contribution return to a collector and confirm or reject extra charges
+  rehabilitation funds, build, check and submit a contribution return to a collector and confirm or reject extra charges
   (aukagreiðslur).
 - **Check details on island.is.** Validate a kennitala, look a vehicle up by plate number or vehicle
   identification number and work with customs tariffs.

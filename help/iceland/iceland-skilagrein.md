@@ -46,8 +46,12 @@ collector gave you. **Has Password** is then on for that collector.
 
 ## Good to know
 
-- A contribution return must be sent by someone who has `BIFROST Collect ori`; see
+- Building, validating, submitting and reopening a contribution return need `BIFROST Collect ori`; see
   [Permissions](/iceland/#permissions).
+- A password is needed only for a collector whose web service authenticates (**Web Service Authenticates**).
+  Submitting to such a collector without a stored password is refused, and nothing is sent.
 - A password is never sent in the request itself. The app uses the one stored here, and it refuses a
   request that carries a password.
-- Check the contribution return before you send it. It is your return to the collector.
+- Build, read and validate the contribution return before you submit it. Validation in Business Central is
+  not the collector's approval; it is your return to the collector. See
+  [Prepare and send a return](/iceland/usage/skilagrein/#prepare-and-send-a-return).
