@@ -58,8 +58,15 @@ do not add the same contributions manually a second time.
    fund, period and payment details. Closed collector periods prevent calculation changes and reversal.
 
 A contribution return goes to its collector in four separate steps: build a draft, read it, validate it
-and submit it. Only the last step contacts the collector. Use the collector's test service first. The
-sending permission and the collector service setup are separate from calculating payroll.
+and submit it. Only the last step contacts the collector. The sending permission and the collector
+service setup are separate from calculating payroll.
+
+For the examples below, ask your assistant to select the test app's simulated collector first. Use only
+that simulator for the examples; never send them to a real collector.
+
+:::tip[Example prompt]
+“Use the test app's simulated collector for these September 2026 contribution return examples. Do not contact a real collector.”
+:::
 
 ### Build a draft {#build-a-draft}
 
@@ -137,7 +144,7 @@ outcome is unknown.
    :::
 
 3. Validate and submit the new draft. The unknown attempt is kept in the history; it is not deleted.
-   Any other open draft for that collector and month stays, and the result lists those drafts.
+   Any other open draft for that collector and month stays unchanged, and the answer lists those drafts.
 
 ### Accepted returns and payroll corrections {#accepted-returns-and-payroll-corrections}
 
