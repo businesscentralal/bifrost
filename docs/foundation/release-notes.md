@@ -15,6 +15,9 @@ This page is for Business Central administrators and users who want to know what
 ### Added
 - **Language for Bifröst messages per user and group.** A Bifröst group and a user in the User Setup Editor can each have a **Language Code**. When a request does not name a language, Bifröst uses the user's code, then the assigned group's, then the default group's, then Bifrost Setup, the company's language and finally English (United States). A language named in the request always wins. The User Setup Editor shows the effective language and where it comes from.
 
+### Changed
+- **Required vendor invoice and credit memo numbers.** When the purchase setup requires a vendor invoice number, posting a purchase invoice, credit memo, or an order or return order that invoices is refused with a clear message naming the missing **Vendor Invoice No.** or **Vendor Cr. Memo No.** until that field is filled in.
+
 ## 28.0.24 — 13 December 2026
 
 ### Added
