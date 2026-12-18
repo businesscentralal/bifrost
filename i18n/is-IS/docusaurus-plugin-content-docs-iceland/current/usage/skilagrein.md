@@ -77,12 +77,15 @@ ekkert uppkast til fyrir hann.
 
 Bakfærðir launaseðlar telja ekki með í uppkasti. Iðgjöld sem þú slærð inn sjálfur, í stað þess að taka
 þau úr launum, mynda sérstakt uppkast fyrir launagreiðandann sem er þetta fyrirtæki; samtölum á sjóð sem
-víkja frá línunum er hafnað.
+víkja frá línunum er hafnað. Ef byggt er aftur úr launum er opna uppkastið fyrir þann innheimtuaðila
+uppfært. Uppkast sem þú byggir úr iðgjöldum sem þú slærð inn sjálfur kemur ekki í stað eldra opins
+uppkasts fyrir sama innheimtuaðila og mánuð.
 
 ### Lesa einstaklinga og samtölur {#read-people-and-totals}
 
 Biddu aðstoðarmanninn að sýna uppkastið: einstaklingana, hvern sjóð og samtölur starfsmanns og
-launagreiðanda, ásamt stöðu og næsta skrefi. Kennitölur eru faldar nema þú hafir aðgang að launum. Berðu
+launagreiðanda, ásamt stöðu og næsta skrefi. Kennitölur einstaklinga í uppkastinu eru faldar nema þú
+hafir aðgang að launum. Kennitölur í svari innheimtuaðilans eru geymdar faldar. Berðu
 samtölurnar saman við **Launaseðilslínur** áður en haldið er áfram.
 
 :::tip[Dæmi um fyrirmæli]
@@ -119,7 +122,7 @@ Svarið er eitt af þessu:
 
 | Niðurstaða | Hvað á að gera |
 | --- | --- |
-| **Samþykkt** eða **samþykkt með athugasemdum** | Lestu athugasemdirnar og geymdu tilvísun innheimtuaðilans. Sama skilagrein er aldrei send tvisvar: ef hún er send aftur kemur aðeins fram að hún hafi þegar verið send. |
+| **Samþykkt** eða **samþykkt með athugasemdum** | Samþykkt með athugasemdum þýðir að innheimtuaðilinn samþykkti skilagreinina og sendi skilaboð, athugasemd við skilagreinina eða aukagreiðslu. Lestu það og geymdu tilvísun innheimtuaðilans. Sama skilagrein er aldrei send tvisvar: ef hún er send aftur kemur aðeins fram að hún hafi þegar verið send. |
 | **Hafnað** | Höfnunin er varðveitt í ferlinum. Lagfærðu orsökina og búðu til nýtt uppkast. |
 | **Óþekkt** | Tengingin rofnaði eða ekki var hægt að lesa svarið. Sjá hér á eftir. |
 
@@ -139,6 +142,7 @@ mánuð á meðan niðurstaðan er óþekkt.
    :::
 
 3. Athugaðu og sendu nýja uppkastið. Óþekkta tilraunin er varðveitt í ferlinum; henni er ekki eytt.
+   Önnur opin uppköst fyrir þann innheimtuaðila og mánuð standa óbreytt og niðurstaðan telur þau upp.
 
 ### Samþykkt skil og leiðrétting launa {#accepted-returns-and-payroll-corrections}
 

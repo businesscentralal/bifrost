@@ -73,12 +73,14 @@ nothing. If the month has no payroll lines for a collector, no draft is made for
 
 Reversed payslips do not contribute to a draft. Contributions you enter yourself, instead of taking them
 from payroll, make a separate draft for the company's own employer; control sums per fund that differ from
-the lines are refused.
+the lines are refused. Building again from payroll updates that collector's open draft. A draft you build
+from contributions you enter yourself does not replace an earlier open draft for the same collector and month.
 
 ### Read people and totals {#read-people-and-totals}
 
 Ask your assistant to show the draft: the people, each fund and the employee and employer totals,
-with its status and next step. Kennitölur are masked unless you have payroll access. Compare the totals
+with its status and next step. Kennitölur of the people in the draft are masked unless you have payroll
+access. Kennitölur written in the collector's answer are stored masked. Compare the totals
 with **Payslip Lines** before you go on.
 
 :::tip[Example prompt]
@@ -115,7 +117,7 @@ The answer is one of these:
 
 | Outcome | What to do |
 | --- | --- |
-| **Accepted** or **accepted with comments** | Read any comments and keep the collector's reference. The same return is never sent twice: submitting it again only reports that it was already submitted. |
+| **Accepted** or **accepted with comments** | Accepted with comments means the collector accepted the return and sent a message, a note on the return, or an extra amount. Read that and keep the collector's reference. The same return is never sent twice: submitting it again only reports that it was already submitted. |
 | **Rejected** | The rejection stays in the history. Correct the cause and build a new draft. |
 | **Unknown** | The connection failed or the answer could not be read. See below. |
 
@@ -135,6 +137,7 @@ outcome is unknown.
    :::
 
 3. Validate and submit the new draft. The unknown attempt is kept in the history; it is not deleted.
+   Any other open draft for that collector and month stays, and the result lists those drafts.
 
 ### Accepted returns and payroll corrections {#accepted-returns-and-payroll-corrections}
 
@@ -167,10 +170,8 @@ The earlier operation that built and sent a contribution return in a single step
 nothing and answers with guidance to build, read, validate and submit instead. Update assistant
 instructions, scripts or integrations that used it.
 
-Some collectors answer with an extra charge (aukagreiðsla) to confirm or reject; see
-**Passwords and extra amounts** above. Making the journal, posting that journal and paying the
-vendor are separate steps; sending a contribution return does not replace them. Posting a payslip
-writes nothing to the accounts.
+Making the journal, posting that journal and paying the vendor are separate steps; sending a
+contribution return does not replace them. Posting a payslip writes nothing to the accounts.
 
 ## Check electronic coverage {#check-electronic-coverage}
 
