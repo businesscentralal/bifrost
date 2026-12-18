@@ -12,17 +12,14 @@ fylgjast með kortakeyrslum og uppgjörum.
 
 ## Settu upp kortaþjónustuna
 
-1. Leitaðu að **Uppsetning Verifone** eða **Uppsetning Straumur** og fylltu út reitina undir **Almennt**. Á
-   **Uppsetning Straumur** skaltu færa inn **Vefkrókalykil** og **HMAC-lykil (sextándakerfi)** undir **Leyndarmál**. Leyndarmál eru færð inn
-   einu sinni og aldrei sýnd aftur.
+1. Leitaðu að **Uppsetning Verifone** eða **Uppsetning Straumur** og fylltu út reitina undir **Almennt**.
+   Í **Uppsetning Straumur** er ekki lengur vefkrókalykill eða HMAC-lykill til að færa inn.
 2. Gakktu úr skugga um að útsendar HTTP-beiðnir séu leyfðar fyrir Bifröst-öpp í
    [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/).
 3. Gefðu hverjum notanda sem vinnur með kort heimildasamstæðuna `BIFROST TToken ori` (kort) eða
    `BIFROST TCharge ori` (keyrslur).
 
 ![Uppsetning Verifone](/img/guides/is-is/iceland-treasury-card-payments-verifone.png)
-
-![Uppsetning Straumur](/img/guides/is-is/iceland-treasury-card-payments-straumur.png)
 
 ## Sæktu kort hjá viðskiptamanni
 
@@ -36,9 +33,18 @@ fylgjast með kortakeyrslum og uppgjörum.
 **Með Straumur**
 
 1. Opnaðu **Kortatenglar Straumur** og veldu **Nýr kortatengill**. Sendu viðskiptamanninum tengilinn; hann skráir kortið á síðu Straumur.
-2. Veldu **Endurnýja stöðu** til að lesa stöðu síðunnar. Dálkurinn **Staða** sýnir hvort viðskiptamaðurinn hefur skráð kortið.
+2. Þegar viðskiptamaðurinn hefur vistað kortið skaltu velja tengilinn og **Athuga kort**. Þá er Straumur spurður hvort kortið hafi verið vistað og kortið vistað á viðskiptamanninn ef svo er. Ekkert er athugað sjálfkrafa.
 
-Greiðslusíða fer í gegnum stöðurnar Stofnað, Opið, Lokið, Kortalykill skráður, Útrunnið, Mistókst og Hætt við.
+Hjálpartextinn fyrir **Athuga kort** er: „Spyr Straumur hvort viðskiptamaðurinn hafi vistað kortið á tenglinum og vistar kortið ef svo er. Ekkert er athugað sjálfkrafa.“
+
+| Niðurstaða | Skilaboð og næsta skref |
+| --- | --- |
+| Ekki vistað enn | „Viðskiptavinurinn hefur ekki vistað kortið enn. Athugaðu aftur síðar.“ Veldu **Athuga kort** aftur síðar. |
+| Vistað | „Kortið er vistað.“ Kortið er nú vistað á viðskiptamanninn. Önnur athugun vistar ekki annað eintak. |
+| Tengill útrunninn eða óvirkur | „Kortatengillinn er útrunninn eða óvirkur. Sendu viðskiptamanninum nýjan kortatengil.“ Stofnaðu nýjan tengil og sendu viðskiptamanninum. |
+| Straumur hafnaði kortinu (2004) | „Straumur hafnaði kortinu vegna þess að það er óvirkt. Sendu viðskiptamanninum nýjan kortatengil.“ Stofnaðu nýjan tengil og sendu viðskiptamanninum. |
+
+Greiðslusíða Verifone fer í gegnum stöðurnar Stofnað, Opið, Lokið, Kortalykill skráður, Útrunnið, Mistókst og Hætt við.
 
 ## Sjáðu kort viðskiptamanns
 

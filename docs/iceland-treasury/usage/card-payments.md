@@ -12,17 +12,14 @@ and follow card charges and settlements.
 
 ## Set up the card provider
 
-1. Search for **Verifone Setup** or **Straumur Setup** and fill in the **General** fields. On **Straumur
-   Setup**, enter the **Webhook Key** and the **HMAC Key (hex)** under **Secrets**. Secrets are entered
-   once and never shown again.
+1. Search for **Verifone Setup** or **Straumur Setup** and fill in the **General** fields.
+   **Straumur Setup** no longer has a webhook key or HMAC key to enter.
 2. Make sure outgoing HTTP requests are allowed for Bifröst apps in the
    [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/).
 3. Give each user who works with cards the permission set `BIFROST TToken ori` (cards) or
    `BIFROST TCharge ori` (charges).
 
 ![Verifone Setup](/img/guides/en-us/iceland-treasury-card-payments-verifone.png)
-
-![Straumur Setup](/img/guides/en-us/iceland-treasury-card-payments-straumur.png)
 
 ## Collect a card from a customer
 
@@ -36,9 +33,18 @@ and follow card charges and settlements.
 **With Straumur**
 
 1. Open **Straumur Card Links** and choose **New card link**. Send the link to the customer, who enters the card on Straumur's page.
-2. Choose **Refresh status** to read the status of the page. The **Status** column shows whether the customer has registered the card.
+2. After the customer has saved the card, select the link and choose **Check card**. This asks Straumur whether the card has been saved and saves it on the customer when it has. Nothing is checked automatically.
 
-A checkout moves through the statuses Created, Open, Completed, Token Registered, Expired, Failed and Cancelled.
+The help for **Check card** reads: “Asks Straumur whether the customer has saved the card on the link, and saves the card when they have. Nothing is checked automatically.”
+
+| Result | Message and next step |
+| --- | --- |
+| Not saved yet | “The customer has not saved the card yet. Check again later.” Choose **Check card** again later. |
+| Saved | “The card is saved.” The card is now saved on the customer. Checking again does not save another copy. |
+| Link expired or disabled | “The card link has expired or been disabled. Send the customer a new card link.” Create a new link and send it to the customer. |
+| Card refused by Straumur (2004) | “Straumur refused the card because it is disabled. Send the customer a new card link.” Create a new link and send it to the customer. |
+
+A Verifone checkout moves through the statuses Created, Open, Completed, Token Registered, Expired, Failed and Cancelled.
 
 ## See the cards of a customer
 
