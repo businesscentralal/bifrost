@@ -78,10 +78,38 @@ another amount than the link amount; a person decides what to do. Only the last 
 
 ![Card Settlement with its lines and fees](/img/guides/en-us/iceland-treasury-card-payments-settlement.png)
 
+## Refund a card charge or resolve an uncertain charge
+
+A refund and the resolution of an uncertain charge are done in two steps. First the operation is **prepared**
+(by you or by your assistant); nothing is sent to the card provider. Then a user with the permission set
+`BIFROST TCharge ori` **confirms** it once on **Card Refunds**. Only the confirmation contacts the provider.
+
+1. Open **Card Refunds**. Each row is a refund or a resolution with its amount, currency, status and who
+   prepared it.
+2. Select a prepared row and choose **Confirm and send**. Read the question carefully: money moves at the
+   card provider and Business Central cannot undo it. Choose **Cancel preparation** instead if the operation
+   should not go ahead; nothing was sent.
+3. Follow the **Status**: Prepared, Pending, Succeeded, Failed, Unknown (shown as Indeterminate), Cancelled or Original charged.
+
+- **Partial refunds.** A refund can be for less than the charge. Several partial refunds are allowed as long
+  as together they do not exceed the amount charged. Each refund is its own row; the original charge is not changed.
+- **Unknown outcomes.** If the provider does not clearly confirm what happened (for example after a timeout),
+  the row stays **Unknown**. Business Central never sends it again and never settles it by itself. The
+  charge line stays blocked for another refund or charge until the outcome is resolved.
+- **Resolve an uncertain charge.** Prepare a resolution for a charge whose outcome is unknown and confirm it.
+  The charge is released for another attempt only when the provider explicitly states that the charge was
+  fully reversed or never took place. Any other answer leaves the charge **Unknown**. A resolution never charges the customer.
+- **Posting.** The posting references of a refund are recorded once and cannot be changed afterwards, so your
+  accounting process can post the refund and acknowledge it once. Bifröst Treasury itself never posts to the ledger.
+- Refunds are available for Valitor Pay. For other card providers the operation is refused because no
+  refund is connected yet.
+
+Every refund and resolution is recorded in the card activity log.
+
 ## Good to know
 
 - No full card number or security code is stored in Business Central.
-- Bifröst does not post card payments to the ledger.
+- Bifröst does not post card payments to the ledger, also not refunds. A refund or an uncertain charge is never retried or settled automatically.
 
 ## Example prompts
 

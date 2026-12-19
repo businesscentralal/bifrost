@@ -79,10 +79,40 @@ aðra upphæð en hlekkurinn var gerður fyrir; starfsmaður ákveður hvað er 
 
 ![Kortauppgjör með línum og gjöldum](/img/guides/is-is/iceland-treasury-card-payments-settlement.png)
 
+## Endurgreiða kortaskuldfærslu eða leysa úr óvissri skuldfærslu
+
+Endurgreiðsla og úrlausn óvissrar skuldfærslu eru gerðar í tveimur skrefum. Fyrst er aðgerðin **undirbúin**
+(af þér eða aðstoðarmanninum þínum); ekkert er sent til kortaþjónustunnar. Síðan **staðfestir** notandi með
+heimildasafnið `BIFROST TCharge ori` aðgerðina einu sinni á **Endurgreiðslur korta**. Aðeins staðfestingin hefur samband við þjónustuaðilann.
+
+1. Opnaðu **Endurgreiðslur korta**. Hver lína er endurgreiðsla eða úrlausn með upphæð, gjaldmiðli, stöðu og
+   þeim sem undirbjó hana.
+2. Veldu undirbúna línu og veldu **Staðfesta og senda**. Lestu spurninguna vandlega: peningar hreyfast hjá
+   kortaþjónustunni og Business Central getur ekki afturkallað það. Veldu **Hætta við undirbúning** ef aðgerðin
+   á ekki að fara fram; ekkert var sent.
+3. Fylgstu með **Stöðu**: Undirbúið, Í bið, Tókst, Mistókst, Óvíst, Hætt við eða Upphafleg skuldfærsla fór í gegn.
+
+- **Hlutaendurgreiðslur.** Endurgreiðsla má vera lægri en skuldfærslan. Fleiri en ein hlutaendurgreiðsla er
+  leyfð svo lengi sem samtala þeirra fer ekki yfir skuldfærða upphæð. Hver endurgreiðsla er sérstök lína;
+  upphaflegu skuldfærslunni er ekki breytt.
+- **Óviss niðurstaða.** Ef þjónustuaðilinn staðfestir ekki skýrt hvað gerðist (til dæmis eftir tímamörk) helst
+  línan **Óvíst**. Business Central sendir hana aldrei aftur og gerir hana aldrei upp sjálfkrafa.
+  Skuldfærslulínan er lokuð fyrir nýrri endurgreiðslu eða skuldfærslu þar til niðurstaðan er leyst.
+- **Leysa úr óvissri skuldfærslu.** Undirbúðu úrlausn fyrir skuldfærslu með óvissa niðurstöðu og staðfestu
+  hana. Skuldfærslan er aðeins opnuð fyrir nýja tilraun ef þjónustuaðilinn segir skýrt að hún hafi verið
+  afturkölluð að fullu eða hafi aldrei farið fram. Öll önnur svör láta skuldfærsluna haldast **Óvíst**.
+  Úrlausn skuldfærir viðskiptavininn aldrei.
+- **Bókun.** Bókunartilvísanir endurgreiðslu eru skráðar einu sinni og ekki hægt að breyta þeim síðar, svo
+  bókhaldsferlið ykkar geti bókað endurgreiðsluna og staðfest hana einu sinni. Bifröst Treasury bókar sjálft aldrei í fjárhag.
+- Endurgreiðslur eru í boði fyrir Valitor Pay. Fyrir aðra kortaþjónustuaðila er aðgerðinni hafnað því engin
+  endurgreiðsla er tengd enn.
+
+Hver endurgreiðsla og úrlausn er skráð í kortavirknisskrá.
+
 ## Gott að vita
 
 - Hvorki fullt kortanúmer né öryggiskóði er geymt í Business Central.
-- Bifröst bókar ekki kortagreiðslur í fjárhag.
+- Bifröst bókar ekki kortagreiðslur í fjárhag, ekki heldur endurgreiðslur. Endurgreiðsla eða óviss skuldfærsla er aldrei reynd aftur eða gerð upp sjálfkrafa.
 
 ## Dæmi um fyrirmæli
 
