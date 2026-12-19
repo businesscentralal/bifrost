@@ -88,7 +88,7 @@ The Excel preview works on the proposed rows before they are written. JSON impor
 
 1. From **Bifrost Playbooks**, choose **Tools** > **Copy Tables Mapping**. Open your mapping and review the source and destination tables, source selection, matching strategy, conflict choices and error handling.
 2. Open **Field Mapping**. Select each destination field first, then its source or constant and any transformation. Check validation and insert/modify trigger choices with the table owner. Keep parent and child mappings together when generated keys must preserve relationships.
-3. Tell your assistant to preview the mapping before copying. Start with the schema check, then simulate the proposed copy. A trial can test validation without retaining changes. Review the total selection, evaluated sample, proposed inserts, changes, skips and failures. A sample is not the whole selection.
+3. Tell your assistant to preview the mapping before copying. Start with the schema check, then simulate the proposed copy. A trial pass checks every row without running validation or triggers and keeps nothing. Review the total selection, evaluated sample, proposed inserts, changes, skips and failures. A sample is not the whole selection.
 
    :::tip[Example prompt]
 
@@ -97,7 +97,7 @@ The Excel preview works on the proposed rows before they are written. JSON impor
    :::
 
 4. Correct every refusal before proceeding. Preview gives the mapping revision and selected count for confirmation. If the definition or selection changes, preview again; do not reuse an old confirmation.
-5. For a small selection, ask the assistant to run the confirmed copy in the foreground. For more than 5,000 rows, there are two routes. For an open mapping with Setup Mode off, queue it. For a restricted mapping, or with Setup Mode on, filter the source to at most 5,000 rows, preview that slice again, and run it in the foreground (see the note below). Review the first small run before taking over the remaining data.
+5. For a small selection, ask the assistant to run the confirmed copy in the foreground. For more than 5,000 rows there are two routes, because a foreground run started from a queue, task or direct call is refused above that size. (The limit does not apply when an assistant or a playbook step makes the call; the caller's own time limit still does, and a restricted mapping above 5,000 rows still needs Setup Mode.) For an open mapping with Setup Mode off, queue it. For a restricted mapping, or with Setup Mode on, filter the source to at most 5,000 rows, preview that slice again, and run it in the foreground (see the note below). Review the first small run before taking over the remaining data.
 
    :::tip[Example prompt]
 
@@ -105,7 +105,7 @@ The Excel preview works on the proposed rows before they are written. JSON impor
 
    :::
 
-6. Ask for the run history. Check status, counts and issue codes; copying does not return source values. An interrupted run can resume from the last completed batch once the previous session has ended. Earlier completed batches remain saved if a later batch fails.
+6. Ask for the run history. Check status, counts and issue codes; copying does not return source values. New mappings copy all or nothing: if any write fails, nothing is kept and the run cannot resume, so fix the cause and run again. Mappings created before the upgrade keep batch behaviour, where an interrupted run can resume from the last completed batch and earlier batches remain saved. Import lines from a Data Exchange source are always all or nothing.
 
    :::tip[Example prompt]
 
