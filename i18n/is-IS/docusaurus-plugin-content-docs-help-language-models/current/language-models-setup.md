@@ -19,7 +19,7 @@ Google Gemini) og ber hæfnina: leiðbeiningarnar sem eru sendar með hverju spj
 | Reitur | Lýsing |
 | --- | --- |
 | **Mállíkön** | Hversu mörg mállíkön eru sett upp í þessu fyrirtæki. Veldu töluna til að opna [lista yfir mállíkön](/help/language-models/bifrost-lang-model-list/). |
-| **Sjálfgefið mállíkan** | Líkanið sem sjálfvirkt ferli notar þegar það biður um svar án þess að nefna líkan og sá sem keyrir það hefur ekkert líkan í notandauppsetningu Bifröst. Sýnir `(ekkert)` þegar ekkert líkan er sjálfgefið. Spjallið notar það ekki: hver og einn spjallar við líkanið í sinni eigin notandauppsetningu. |
+| **Sjálfgefið mállíkan** | Líkanið sem sjálfvirkt ferli notar þegar það biður um svar án þess að nefna líkan og ekkert annað líkan á við. Til og með Bifröst mállíkönum 28.0.7 þýðir það að sá sem keyrir ferlið hefur ekkert líkan í notandauppsetningu Bifröst. Frá 28.0.8 (væntanlegt, ekki enn gefið út) reynir ferlið fyrst líkanið í notandauppsetningu viðkomandi, síðan það á Bifröst hópnum hans, síðan það á sjálfgefna hópnum, og notar sjálfgefna mállíkanið aðeins þegar ekkert þeirra hefur líkan. Sýnir `(ekkert)` þegar ekkert líkan er sjálfgefið. Spjallið notar það ekki: til og með 28.0.7 spjallar hver og einn við líkanið í sinni eigin notandauppsetningu; frá 28.0.8 spjallar sá sem hefur ekkert eigið líkan við líkanið á Bifröst hópnum sínum, annars það á sjálfgefna hópnum. |
 
 ## MCP verkfæraþjónn {#mcp-tool-server}
 
