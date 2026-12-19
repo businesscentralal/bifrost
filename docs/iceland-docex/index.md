@@ -50,13 +50,22 @@ with [How Bifröst works](/documentation/how-it-works/).*
 - **Use the Peppol code lists.** Look up the Peppol BIS 3.0 reference data: countries, currencies,
   units, VAT categories, document types and electronic address schemes. No credentials are needed.
 
+## Usage guide {#usage-guide}
+
+- **[Send e-invoices](/iceland-docex/usage/send-invoices/).** Set up the network, check that the
+  customer can receive an e-invoice, send a posted sales invoice or credit memo, and read the delivery
+  status on the posted document.
+- **[Incoming documents from start to finish](/iceland-docex/incoming-documents/).** Bring a supplier
+  invoice in and turn it into a purchase invoice or journal lines, including the vendor's posting mode
+  and the VAT G/L account map.
+
 ## Capabilities
 
 | Domain | Capabilities |
 |---|---|
 | **Sales** | Send posted sales invoices and credit memos as e-invoices, keep their delivery status on the posted documents, check that a customer can receive e-invoices |
 | **Purchase** | Receive e-invoices and credit notes as incoming documents with their files, turn a PDF, scan or photo of an invoice into an e-invoice, create purchase invoices, credit memos or general journal lines from them, tell the supplier an invoice is paid or rejected |
-| **Integration** | Electronic document exchange through Advania and Unimaze, Peppol BIS 3.0 e-invoices and reference data, UBL XML for invoices, credit notes, orders, despatch advices and statements |
+| **Integration** | Electronic document exchange through Advania, Unimaze and Centara, Peppol BIS 3.0 e-invoices and reference data, UBL XML for invoices, credit notes, orders, despatch advices and statements |
 
 ## Get it
 
@@ -64,9 +73,9 @@ Install **Bifrost Iceland DocEx** next to Bifröst Foundation, from AppSource or
 Central partner. It is for companies in Iceland. It needs Business Central 28.0 or later, Essentials or
 Premium, and Bifröst Foundation. For the price, contact your Business Central partner.
 
-You also need an agreement with at least one document exchange network: **Advania** or **Unimaze**. The
-network gives you the user name and password (or API key) the app signs in with. The Peppol code lists
-need none.
+You also need an agreement with at least one document exchange network: **Advania**, **Unimaze** or
+**Centara**. Advania and Unimaze give you a user name and password (or an API key). Centara gives you a
+client ID and a client secret. The Peppol code lists need none.
 
 ## Set it up
 
@@ -74,7 +83,7 @@ need none.
 |---|---|---|
 | 1 | Install Bifröst Foundation and complete its setup, then install **Bifrost Iceland DocEx**. | Business Central administrator |
 | 2 | In the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), allow outgoing HTTP requests for the app. Nothing reaches a network until HTTP requests are allowed. | Business Central administrator |
-| 3 | Open **Bifrost Setup** and choose **Document Exchange Setup** in the **Apps** group. For each network you use, choose **Test** or **Production**, enter the credentials and choose **Test Advania Connection** or **Test Unimaze Connection**. | Business Central administrator |
+| 3 | Open **Bifrost Setup** and choose **Document Exchange Setup** in the **Apps** group. For each network you use — **Advania**, **Unimaze** or **Centara** — choose the test environment, enter the credentials and run **Test Advania Connection**, **Test Unimaze Connection** or **Check Centara Connection**. | Business Central administrator |
 | 4 | Make sure **Registration No.** on **Company Information** holds the company's kennitala, and **VAT Registration No.** its VAT number. The networks know the company by them. | Accountant or administrator |
 | 5 | If you receive invoices: choose **Update BII Data Exchange Definitions**, give each vendor its kennitala in **Registration No.**, and decide how lines are posted: Business Central's **Text-to-Account Mapping**, the **VAT G/L Account Map** and the **BIS30 Code Map**. Choose **Incoming Doc. Posting Mode** on vendors whose invoices should become journal lines. | Accountant or Business Central partner |
 | 6 | Give the people and services that send or receive documents `BIFROST Full ori`. | Business Central administrator |
