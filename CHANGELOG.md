@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Orchestrator guide "Posting with Copy Table", English and Icelandic (Refs businesscentralal/bc-origo-bifrost-orchestrator#384, PR businesscentralal/bc-origo-bifrost-orchestrator#390): playbook group with Commit After Step, run parameters, Delete Source After Copy, read isolation, permission rule and the warning about commits in other apps' code. No message type names. Staging only; no new object IDs.
 - Orchestrator help, English and Icelandic (Refs businesscentralal/bc-origo-bifrost-orchestrator#368, PR businesscentralal/bc-origo-bifrost-orchestrator#387): final menu layout on the Bifröst page; supersedes the #364 wording below. Playbooks stay under Setup, Playbook Execution Log sits with Request Log, Table Data and Copy Tables Mapping are in Tools, and Table Data Worksheet is hidden.
 - Release-notes overview, English and Icelandic (Refs #588): show CSP 28.0.1, released 18 December 2026; both build chains now reject missing or stale released-app rows against the published version and date. No new object IDs.
 - Orchestrator help, English and Icelandic (Refs businesscentralal/bc-origo-bifrost-orchestrator#364, PR businesscentralal/bc-origo-bifrost-orchestrator#385): on the Bifröst page, Bifrost Orchestrator Setup is under Setup and Bifrost Playbooks and the tools are under Tools (Foundation 28.0.26, core#1878); release notes 28.0.9 name the Foundation 28.0.26 floor.
