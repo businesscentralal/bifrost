@@ -30,7 +30,7 @@ Follow the payroll month in this order. The role describes the person's work; an
 | --- | --- | --- |
 | Set up payroll | [Set up Bifröst Iceland](/iceland/usage/iceland-setup/), then [payroll access](/iceland/usage/payroll-access/) | Payroll officer with a Business Central administrator |
 | Run a payroll month | [Gather the calculation inputs](/iceland/usage/payroll-details/), then [follow the payroll month](/iceland/usage/payroll-month/): calculate, review and post the payslips, then create and post the journal. Review [payslips and PDFs](/iceland/usage/payslips/) and [payroll cost](/iceland/usage/payroll-cost/) | Payroll officer; bookkeeper for posting and reconciliation |
-| Handle a special case | [Vacation hours and liability](/iceland/usage/vacation-accrual/), [change an unposted payslip](/iceland/usage/payroll/#change-an-unposted-payslip) or [reverse a posted payslip](/iceland/usage/payroll/#reverse-a-posted-payslip) | Payroll officer; bookkeeper for a reversal |
+| Handle a special case | [Vacation hours and liability](/iceland/usage/vacation-accrual/), [change an unposted payslip](/iceland/usage/payroll/#change-an-unposted-payslip) [reverse a posted payslip](/iceland/usage/payroll/#reverse-a-posted-payslip) after you [confirm the count](/iceland/usage/payroll-confirmations/#confirm-the-count), or follow [payroll situations](/iceland/usage/payroll-situations/) for absence, starting or leaving mid-month, weekly pay, backdated changes and allowances | Payroll officer; bookkeeper for a reversal |
 | File monthly returns | [Payroll withholding return](/iceland/payroll-withholding-return/) and [pension and union returns](/iceland/usage/skilagrein/) | Payroll officer or bookkeeper with filing access |
 | Close the payroll year | [Check the year and export Launaframtal](/iceland/usage/payroll-year-end/) | Payroll officer and bookkeeper |
 | Send annual returns | [Build annual wage statements](/iceland/usage/payroll-year-end/#build-annual-wage-statements), then [annual returns](/iceland/usage/gagnaskil/) | Payroll officer or bookkeeper with filing access |
@@ -65,7 +65,7 @@ Follow the payroll month in this order. The role describes the person's work; an
   identification number and work with customs tariffs.
 - **Use Icelandic reference data.** Public holidays, the postal code register and the list of
   currencies.
-- **Send SMS.** Send a text message through Síminn and read its delivery status.
+- **Send SMS.** Send a text message through the provider chosen in **Bifrost Iceland Setup** (Síminn by default, or Nova) and read its delivery status.
 
 ## Capabilities
 
@@ -83,7 +83,7 @@ Microsoft's Icelandic localization (IS Core) and Bifröst Foundation 28.0.2.523 
 contact your Business Central partner.
 
 Some services need an agreement of their own: a license for Umsjá, web service passwords from
-Skatturinn, a password for each Skilagrein collector and an account with Síminn for SMS. The
+Skatturinn, a password for each Skilagrein collector and, for SMS, an account with Síminn or Nova. The
 exchange rates from Seðlabanki Íslands, the island.is lookups and the reference data need none.
 
 ## Set it up
@@ -92,7 +92,7 @@ exchange rates from Seðlabanki Íslands, the island.is lookups and the referenc
 |---|---|---|
 | 1 | Install Bifröst Foundation and complete its setup, then install **Bifrost Iceland**. Installing does not open the setup guide; start it from **Assisted Setup** or from **Bifrost Setup**. | Business Central administrator |
 | 2 | In the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), allow outgoing HTTP requests for the app and enter the credentials you have. Nothing reaches an outside service until HTTP requests are allowed. | Business Central administrator |
-| 3 | Open **Bifrost Iceland Setup** (from **Bifrost Setup**), choose Skatturinn **Test** or **Live**, enter the Umsjá license number and the Síminn sender ID. | Business Central administrator |
+| 3 | Open **Bifrost Iceland Setup** (from **Bifrost Setup**), choose Skatturinn **Test** or **Live**, enter the Umsjá license number and, for SMS, choose the provider (Síminn by default, or Nova) and enter its sign-in details and sender. | Business Central administrator |
 | 4 | Make sure **Registration No.** on **Company Information** holds the company's kennitala. Skatturinn reads it from there. | Accountant or administrator |
 | 5 | For Skilagrein, open **Skilagrein Collectors** and set the web service password of each collector you send to. | Accountant or administrator |
 | 6 | Assign access for each person’s tasks; see [Payroll access](/iceland/usage/payroll-access/). | Business Central administrator |

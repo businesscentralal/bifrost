@@ -30,7 +30,7 @@ Fylgdu launamánuðinum í þessari röð. Hlutverkið lýsir starfi viðkomandi
 | --- | --- | --- |
 | Setja upp laun | [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/), síðan [launaheimildir](/iceland/usage/payroll-access/) | Launafulltrúi með kerfisstjóra Business Central |
 | Vinna launamánuð | [Safna forsendum útreiknings](/iceland/usage/payroll-details/), síðan [fylgja launamánuðinum](/iceland/usage/payroll-month/): reikna, yfirfara og bóka launaseðla, síðan stofna og bóka færslubók. Skoða [launaseðla og PDF](/iceland/usage/payslips/) og [launakostnað](/iceland/usage/payroll-cost/) | Launafulltrúi; bókari við bókun og afstemmingu |
-| Afgreiða sérstakt tilvik | [Orlofstímar og orlofsskuldbinding](/iceland/usage/vacation-accrual/), [breyta óbókuðum launaseðli](/iceland/usage/payroll/#change-an-unposted-payslip) eða [bakfæra bókaðan seðil](/iceland/usage/payroll/#reverse-a-posted-payslip) | Launafulltrúi; bókari við bakfærslu |
+| Afgreiða sérstakt tilvik | [Orlofstímar og orlofsskuldbinding](/iceland/usage/vacation-accrual/), [breyta óbókuðum launaseðli](/iceland/usage/payroll/#change-an-unposted-payslip) [bakfæra bókaðan seðil](/iceland/usage/payroll/#reverse-a-posted-payslip) eftir að þú [staðfestir fjöldann](/iceland/usage/payroll-confirmations/#confirm-the-count), eða fylgja [launaaðstæðum](/iceland/usage/payroll-situations/) við fjarvistir, upphaf eða lok starfs í miðjum mánuði, vikulaun, afturvirkar breytingar og hlunnindi | Launafulltrúi; bókari við bakfærslu |
 | Skila fyrir mánuðinn | [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/) og [skil lífeyris og félagsgjalda](/iceland/usage/skilagrein/) | Launafulltrúi eða bókari með skilaheimild |
 | Ganga frá launaárinu | [Athuga árið og flytja út Launaframtal](/iceland/usage/payroll-year-end/) | Launafulltrúi og bókari |
 | Senda árleg skil | [Byggja launamiða](/iceland/usage/payroll-year-end/#build-annual-wage-statements), síðan [gagnaskil](/iceland/usage/gagnaskil/) | Launafulltrúi eða bókari með skilaheimild |
@@ -61,7 +61,7 @@ Fylgdu launamánuðinum í þessari röð. Hlutverkið lýsir starfi viðkomandi
 - **Athugað upplýsingar á island.is.** Staðfestu kennitölu, flettu upp ökutæki eftir skráningarnúmeri
   eða verksmiðjunúmeri og vinndu með tollskrárnúmer.
 - **Notað íslensk viðmiðunargögn.** Almenna frídaga, póstnúmeraskrána og lista yfir gjaldmiðla.
-- **Sent SMS.** Sendu smáskilaboð í gegnum Símann og lestu afhendingarstöðu þeirra.
+- **Senda SMS.** Sendu smáskilaboð í gegnum þjónustuaðilann sem er valinn í **Uppsetning Bifröst Ísland** (Símann sjálfgefið, eða Nova) og lestu afhendingarstöðu þeirra.
 
 ## Svið {#capabilities}
 
@@ -79,7 +79,7 @@ Essentials eða Premium, íslenska staðfærslu Microsoft (IS Core) og Bifröst 
 nýrra. Hafðu samband við Business Central samstarfsaðilann þinn varðandi verð.
 
 Sumar þjónustur krefjast eigin samnings: leyfis fyrir Umsjá, lykilorða vefþjónusta frá Skattinum,
-lykilorðs fyrir hvern innheimtuaðila hjá Skilagrein og reiknings hjá Símanum fyrir SMS. Gengi frá
+lykilorðs fyrir hvern innheimtuaðila hjá Skilagrein og, fyrir SMS, reiknings hjá Símanum eða Nova. Gengi frá
 Seðlabanka Íslands, uppflettingar á island.is og viðmiðunargögnin krefjast einskis slíks.
 
 ## Uppsetning {#set-it-up}
@@ -88,7 +88,7 @@ Seðlabanka Íslands, uppflettingar á island.is og viðmiðunargögnin krefjast
 |---|---|---|
 | 1 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, og settu síðan upp **Bifrost Iceland**. Uppsetningarleiðsögnin opnast ekki sjálfkrafa; ræstu hana úr **Uppsetning með hjálp** eða úr **Uppsetning Bifröst**. | Kerfisstjóri Business Central |
 | 2 | Leyfðu útsendar HTTP-beiðnir fyrir forritið í [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/) og sláðu inn innskráningarupplýsingarnar sem þú hefur. Ekkert fer til utanaðkomandi þjónustu fyrr en HTTP-beiðnir eru leyfðar. | Kerfisstjóri Business Central |
-| 3 | Opnaðu **Uppsetning Bifröst Ísland** (úr **Uppsetning Bifröst**), veldu **Prófun** eða **Raun** hjá Skattinum, sláðu inn Umsjár-leyfisnúmerið og sendandanúmer Símans. | Kerfisstjóri Business Central |
+| 3 | Opnaðu **Uppsetning Bifröst Ísland** (úr **Uppsetning Bifröst**), veldu **Prófun** eða **Raun** hjá Skattinum, sláðu inn Umsjár-leyfisnúmerið og veldu, fyrir SMS, þjónustuaðila (Símann sjálfgefið, eða Nova) og sláðu inn innskráningarupplýsingar hans og sendanda. | Kerfisstjóri Business Central |
 | 4 | Gakktu úr skugga um að **Kennitala** í **Fyrirtækjaupplýsingum** sé kennitala fyrirtækisins. Skatturinn les hana þaðan. | Bókari eða kerfisstjóri |
 | 5 | Fyrir Skilagrein: opnaðu **Innheimtuaðilar** og skráðu lykilorð vefþjónustu hvers innheimtuaðila sem þú sendir til. | Bókari eða kerfisstjóri |
 | 6 | Veittu aðgang eftir verkefnum hvers og eins; sjá [Launaheimildir](/iceland/usage/payroll-access/). | Kerfisstjóri Business Central |

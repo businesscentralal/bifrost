@@ -253,10 +253,6 @@ period: what is paid, the tax base, deductions and the amounts that make up the 
 
 ![Payslip lines of one employee for September 2026](/img/guides/en-us/iceland-skilagrein-paye-entries.png)
 
-## Payslips {#print-a-payslip}
+In the [payroll month walkthrough](/iceland/usage/payroll-month/), the [withholding return](/iceland/payroll-withholding-return/) is step 10 and comes before this one; Skilagrein is step 11.
 
-See [Payslips](/iceland/usage/payslips/) for the PDF and printing steps.
-
-Next, follow [Payroll withholding return](/iceland/payroll-withholding-return/) to review the tax return.
-
-See [Payslips](/iceland/usage/payslips/) for three worked examples and step-by-step prompts.
+Next, check [Payroll cost](/iceland/usage/payroll-cost/), which is step 12.

@@ -32,7 +32,7 @@ Launafulltrúinn undirbýr og yfirfer útreikninginn, bókarinn bókar samþykkt
 
 ## 3. Forskoðaðu án vistunar {#3-preview-without-saving}
 
-Gefðu aðstoðarmanninum allar forsendur af upplýsingasíðunni. Þær þurfa að fylgja hverjum nýjum útreikningi, þótt þær séu geymdar í trúnaðarupplýsingum.
+Gefðu aðstoðarmanninum allar forsendur af upplýsingasíðunni. Þær þurfa að fylgja hverjum nýjum útreikningi, þótt þær séu geymdar í trúnaðarupplýsingum. Ef mánuðurinn felur í sér fjarvistir, upphaf eða lok starfs í miðjum mánuði, viku- eða tveggja vikna laun, afturvirka breytingu eða dagpeninga og bílastyrk skaltu fylgja [Launaaðstæðum](/iceland/usage/payroll-situations/) um viðbótarforsendurnar.
 
 :::tip[Dæmi um fyrirmæli]
 „Notaðu allar forsendurnar fyrir september 2026 sem ég gaf þér og forskoðaðu launaseðil GUIDE-531-SEP fyrir GUIDE-531-EMP. Sýndu allar launaseðilslínur og samtölur. Ekki vista eða bóka.“
@@ -75,7 +75,7 @@ Gefðu aðstoðarmanninum allar forsendur af upplýsingasíðunni. Þær þurfa 
 
 ## 6. Bókaðu samþykktan launaseðil og færslubók
 
-1. Biddu aðstoðarmanninn að bóka samþykktan launaseðil. Það læsir launaseðlinum en breytir engu í bókhaldinu.
+1. Biddu aðstoðarmanninn að bóka samþykktan launaseðil. Það læsir launaseðlinum en breytir engu í bókhaldinu. Áður en bókað er segir aðstoðarmaðurinn hve marga launaseðla hann bókar og biður þig að [staðfesta fjöldann](/iceland/usage/payroll-confirmations/#confirm-the-count).
 
    :::tip[Dæmi um fyrirmæli]
    „Bókaðu yfirfarinn launaseðil GUIDE-531-SEP hjá GUIDE-531-EMP fyrir september 2026. Læstu aðeins launaseðlinum. Ekki stofna eða bóka færslubók og ekki greiða.“
@@ -93,7 +93,7 @@ Gefðu aðstoðarmanninum allar forsendur af upplýsingasíðunni. Þær þurfa 
    „Sýndu óbókaðar færslubókarlínur fyrir skjal GUIDE-531-SEP í færslubók LAUN, keyrslu SEPT, þar á meðal 527.250 kr. útborgun og hvort debet jafnist á við kredit. Eftir að ég staðfesti skaltu bóka færslubókina. Ekki breyta launaseðlinum.“
    :::
 
-**Þú ættir að sjá:** læstan launaseðil og síðan jafnaða færslubók til yfirferðar. Bókhaldsfærslur og opin staða starfsmanns að fjárhæð **527.250 kr.** verða ekki til fyrr en færslubókin er bókuð. **Áður en haldið er áfram:** yfirfarðu reikninga, viðtakendur og fjárhæðir færslubókarinnar. Ef engin færslubók var útbúin er engin bakfærsla í bókhaldi. Ef færslubókin er enn óbókuð skaltu leiðrétta eða fjarlægja úreltar dröglínur áður en ný færslubók er útbúin og aldrei bóka úrelt drög bara til að bakfæra þau. Ef færslubókin er bókuð skaltu bakfæra hana sérstaklega með hefðbundinni bakfærsluaðgerð Business Central. Hvorug bakfærslan athugar hina. Bókun greiðir engum. Sjá [bókun launaseðla](/iceland/usage/payroll/#post-payslips) og [leiðréttingar](/iceland/usage/payroll/#reverse-a-posted-payslip).
+**Þú ættir að sjá:** læstan launaseðil og síðan jafnaða færslubók til yfirferðar. Bókhaldsfærslur og opin staða starfsmanns að fjárhæð **527.250 kr.** verða ekki til fyrr en færslubókin er bókuð. **Áður en haldið er áfram:** yfirfarðu reikninga, viðtakendur og fjárhæðir færslubókarinnar. Ef engin færslubók var útbúin er engin bakfærsla í bókhaldi. Ef færslubókin er enn óbókuð skaltu leiðrétta eða fjarlægja úreltar dröglínur áður en ný færslubók er útbúin og aldrei bóka úrelt drög bara til að bakfæra þau. Ef færslubókin er bókuð skaltu bakfæra hana sérstaklega með hefðbundinni bakfærsluaðgerð Business Central. Hvorug bakfærslan athugar hina. Bókun greiðir engum. Sjá [bókun launaseðla](/iceland/usage/payroll/#post-payslips) og [leiðréttingar](/iceland/usage/payroll/#reverse-a-posted-payslip). Bakfærsla bókaðs launaseðils kallar á [sömu staðfestingu fjöldans](/iceland/usage/payroll-confirmations/#confirm-the-count).
 
 ## 7. Útbúðu launaseðil á PDF
 

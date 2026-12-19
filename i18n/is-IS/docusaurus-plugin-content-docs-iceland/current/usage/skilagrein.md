@@ -258,10 +258,6 @@ skattstofn, frádrætti og upphæðirnar sem mynda skilin.
 
 ![Launaseðilslínur eins starfsmanns fyrir september 2026](/img/guides/is-is/iceland-skilagrein-paye-entries.png)
 
-## Launaseðlar {#print-a-payslip}
+Í [launamánuðinum frá upphafi til enda](/iceland/usage/payroll-month/) er [staðgreiðsluskilagreinin](/iceland/payroll-withholding-return/) skref 10 og kemur á undan þessu; Skilagrein er skref 11.
 
-Sjá [Launaseðlar](/iceland/usage/payslips/) um PDF og prentun.
-
-Næst skaltu fylgja [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/) til að yfirfara skattaskilin.
-
-Sjá [Launaseðlar](/iceland/usage/payslips/) fyrir þrjú dæmi og fyrirmæli í réttri röð.
+Næst skaltu yfirfara [Launakostnað](/iceland/usage/payroll-cost/), sem er skref 12.
