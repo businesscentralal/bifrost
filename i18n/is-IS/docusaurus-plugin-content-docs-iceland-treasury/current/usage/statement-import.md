@@ -21,7 +21,7 @@ staðlaða innfærslu í Business Central.
 
 1. Opnaðu **bankaafstemmingar** og veldu bankareikninginn.
 2. Veldu **Lesa inn bankayfirlit**. Business Central sækir yfirlitið frá bankanum með innlestrarsniði reikningsins.
-3. Lestu samantektina sem opnast eftir innfærsluna. Hjá sparisjóðunum sýnir síðan **Innfærsla yfirlits — samantekt**:
+3. Eftir innfærsluna skaltu velja **Sýna samantekt** í tilkynningunni. Hjá sparisjóðunum sýnir síðan **Innfærsla yfirlits — samantekt**:
    - **Niðurstaða**: bankareikninginn, yfirlitsnúmerið og hve margar afstemmingarlínur voru stofnaðar.
    - **Aðvörun**: til dæmis ef upphafsstaða reiknuð úr fyrstu línu stemmir ekki.
    - **Stöður**: reiknaða opnunarstöðu og lokastöðu, stöðu frá banka, ráðstöfunarfé, yfirdráttarheimild og upphæð sem bíður bókunar.
@@ -34,7 +34,7 @@ staðlaða innfærslu í Business Central.
 
 ![Innfærsla yfirlits — samantekt](/img/guides/is-is/iceland-treasury-statement-import-summary.png)
 
-*Myndin sýnir aðeins útlit samantektarinnar. Tölurnar birtast eftir raunverulega bankainnfærslu, því eru reitirnir tómir hér.*
+*Dæmi: Yfirlit SUMMARY276 stofnaði þrjár afstemmingarlínur fyrir bankareikning LBIUI01. Undir Niðurstaða sjást númer bankareiknings, númer yfirlits og fjöldi innfærðra lína.*
 
 ![Bankaafstemming](/img/guides/is-is/iceland-treasury-statement-import-reconciliation.png)
 
