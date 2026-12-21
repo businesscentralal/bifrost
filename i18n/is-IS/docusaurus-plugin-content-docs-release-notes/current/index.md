@@ -43,7 +43,7 @@ Forritin eru Business Central viðbætur úr Microsoft AppSource. Hvert þeirra 
 | [Bifröst Þjónustustjórnun](/service-management/release-notes/) | 28.0.1 | 10. desember 2026 |
 | [Bifröst Sjálfbærni](/sustainability/release-notes/) | 29.0.1 | 10. desember 2026 |
 | [Bifröst Víddir](/dimensions/release-notes/) | 28.0.1 | 10. desember 2026 |
-| [Bifröst CSP](/csp/release-notes/) | Ekki komið út | |
+| [Bifröst CSP](/csp/release-notes/) | 28.0.1 | 18. desember 2026 |
 | [Bifröst Undirverktakar](/subcontracting/release-notes/) | 29.0.1 | 10. desember 2026 |
 
 Útgáfuglósurnar sjálfar eru á ensku.
