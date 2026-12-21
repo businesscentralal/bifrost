@@ -36,7 +36,7 @@ Eftir áætlanakeyrslu geymir **Planning Worksheet** tillögur um hvað á að f
 3. Aðstoðarmaðurinn segir þér fyrst hve margar pantanir hann stofnar eða breytir og breytir engu enn.
 4. Staðfestu þá tölu. Fyrst þá eru pantanirnar stofnaðar eða þeim breytt og blaðlínurnar fjarlægðar.
 
-:::tip[Example prompt]
+:::tip[Dæmi um fyrirmæli]
 „Hve margar samþykktar framleiðslutillögur eru í áætlunarvinnublaðinu mínu? Segðu mér töluna áður en þú breytir nokkru. Framkvæmdu þær síðan sem fastákveðnar pantanir.“
 :::
 
