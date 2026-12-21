@@ -33,7 +33,7 @@ Eftir áætlanakeyrslu geymir **Planning Worksheet** tillögur um hvað á að f
 
 1. Keyrðu áætlunina og samþykktu þær tillögur sem þú vilt í **Planning Worksheet**.
 2. Biddu aðstoðarmanninn um að framkvæma samþykktar framleiðslutillögur blaðsins. Án vals eru allar samþykktar framleiðslutillögur notaðar. Þú getur líka valið stakar línur.
-3. Aðstoðarmaðurinn segir þér fyrst hve margar pantanir hann stofnar eða breytir og breytir engu enn.
+3. Aðstoðarmaðurinn segir þér fyrst hve margar aðgreindar framleiðslulínur áætlunarvinnublaðsins eru gjaldgengar til framkvæmdar og breytir engu enn.
 4. Staðfestu þá tölu. Fyrst þá eru pantanirnar stofnaðar eða þeim breytt og blaðlínurnar fjarlægðar.
 
 :::tip[Dæmi um fyrirmæli]

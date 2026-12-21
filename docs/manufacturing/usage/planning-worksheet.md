@@ -33,7 +33,7 @@ These suggestions are carried out on **Planned** and **Firm Planned** production
 
 1. Run the planning and accept the suggestions you want in the **Planning Worksheet**.
 2. Ask your AI assistant to carry out the accepted production suggestions of that worksheet. Without a selection, all accepted production suggestions are used. You can also pick single lines.
-3. The assistant first tells you how many orders it will create or change, and changes nothing yet.
+3. The assistant first tells you how many unique production worksheet lines are eligible to be carried out, and changes nothing yet.
 4. Confirm that number. Only then are the orders created or changed and the worksheet lines removed.
 
 :::tip[Example prompt]
