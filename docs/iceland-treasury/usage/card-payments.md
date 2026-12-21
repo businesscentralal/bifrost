@@ -44,6 +44,8 @@ The help for **Check card** reads: “Asks Straumur whether the customer has sav
 | Link expired or disabled | “The card link has expired or been disabled. Send the customer a new card link.” Create a new link and send it to the customer. |
 | Card refused by Straumur (2004) | “Straumur refused the card because it is disabled. Send the customer a new card link.” Create a new link and send it to the customer. |
 
+**Card renewal and disabled cards (Straumur).** When the bank renews a customer's card, the card token stays the same and charges keep working. Business Central does not show the renewal, so nothing changes on the saved card. When Straumur disables a card, Business Central still shows it as active until the next charge, and that charge is refused with 2004. Then send the customer a new card link.
+
 A Verifone checkout moves through the statuses Created, Open, Completed, Token Registered, Expired, Failed and Cancelled.
 
 ## See the cards of a customer

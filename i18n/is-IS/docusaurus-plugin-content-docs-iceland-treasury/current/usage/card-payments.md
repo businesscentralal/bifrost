@@ -44,6 +44,8 @@ Hjálpartextinn fyrir **Athuga kort** er: „Spyr Straumur hvort viðskiptamaðu
 | Tengill útrunninn eða óvirkur | „Kortatengillinn er útrunninn eða óvirkur. Sendu viðskiptamanninum nýjan kortatengil.“ Stofnaðu nýjan tengil og sendu viðskiptamanninum. |
 | Straumur hafnaði kortinu (2004) | „Straumur hafnaði kortinu vegna þess að það er óvirkt. Sendu viðskiptamanninum nýjan kortatengil.“ Stofnaðu nýjan tengil og sendu viðskiptamanninum. |
 
+**Endurnýjun korta og óvirk kort (Straumur).** Þegar bankinn endurnýjar kort viðskiptamanns helst kortalykillinn óbreyttur og færslur halda áfram að virka. Business Central sýnir ekki endurnýjunina, þannig að ekkert breytist á vistaða kortinu. Þegar Straumur gerir kort óvirkt sýnir Business Central það áfram sem virkt þar til næsta færsla er reynd, og henni er þá hafnað með 2004. Sendu þá viðskiptamanninum nýjan kortatengil.
+
 Greiðslusíða Verifone fer í gegnum stöðurnar Stofnað, Opið, Lokið, Kortalykill skráður, Útrunnið, Mistókst og Hætt við.
 
 ## Sjáðu kort viðskiptamanns
