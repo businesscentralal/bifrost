@@ -61,8 +61,10 @@ handvirkt við aftur.
    útreikningi og bakfærslu.
 
 Skilagrein fer til innheimtuaðila í fjórum aðskildum skrefum: búa til uppkast, lesa það, athuga það og
-senda það. Aðeins síðasta skrefið hefur samband við innheimtuaðilann. Sendingarheimild og þjónustuuppsetning
-innheimtuaðila eru aðskildar frá launaútreikningi.
+senda það. Aðeins síðasta skrefið sendir skilagreinina; athugunin getur einnig sent uppkastið til
+innheimtuaðilans til skoðunar. Bifröst velur sjálfkrafa XML eða nýju útgáfu Skilagreinar og athugunin sýnir
+hvor leiðin á við í dag. Sendingarheimild og þjónustuuppsetning innheimtuaðila eru aðskildar frá
+launaútreikningi.
 
 Fyrir dæmin hér að neðan skaltu fyrst biðja aðstoðarmanninn að velja hermi innheimtuaðila í prófunarappinu.
 Notaðu aðeins þann hermi fyrir dæmin; sendu þau aldrei til raunverulegs innheimtuaðila.
@@ -101,16 +103,21 @@ samtölurnar saman við **Launaseðilslínur** áður en haldið er áfram.
 
 ### Athuga uppkastið {#validate-the-draft}
 
-Segðu aðstoðarmanninum að athuga uppkastið. Bifröst gerir allar athuganir sem hægt er að gera og telur upp
-allar villur í einu: enga einstaklinga, sama einstakling tvisvar á sama sjóð, óþekktan sjóð og kennitölu
-eða nafn fyrirtækis sem vantar. Ekkert er sent við athugunina.
+Segðu aðstoðarmanninum að athuga uppkastið. Svarið sýnir hvort skilagreinin fer sem XML eða í nýju
+útgáfunni í dag. Bifröst gerir alltaf sínar eigin athuganir og telur upp villurnar sem finnast, til dæmis
+enga einstaklinga, sama einstakling tvisvar á sama sjóð, óþekktan sjóð og kennitölu eða nafn fyrirtækis sem
+vantar.
+
+Ef skilagreinin fer í nýju útgáfunni og innheimtuaðilinn býður upp á athugun er uppkastið einnig sent til
+hans eingöngu til skoðunar; það er ekki sent sem skil. Ef hann býður ekki upp á athugun kemur það fram í
+svarinu. Ef innheimtuaðilinn samþykkir ekki athugunina segir svarið frá því og engin skil eru gerð.
 
 :::tip[Dæmi um fyrirmæli]
 „Athugaðu uppkastið að iðgjaldaskilagrein september 2026 fyrir innheimtuaðila 9100 og teldu upp allar villur.“
 :::
 
-Athugunin fer fram í Business Central og er ekki samþykki innheimtuaðilans. Aðeins svar innheimtuaðilans
-við sendri skilagrein segir til um hvort hún var samþykkt.
+Athugun sem stenst, hjá Bifröst eða hjá innheimtuaðilanum, er ekki samþykki sendrar skilagreinar. Aðeins
+svar innheimtuaðilans við sendri skilagrein segir til um hvort hún var samþykkt.
 
 Launalína með stéttarfélags- eða sjóðskóða sem er ekki tala verður ekki send innheimtuaðila. Athugunin
 tilgreinir launafærsluna, línuna og kóðann. Leiðréttu kóðann, reiknaðu mánuðinn aftur og búðu uppkastið
@@ -154,10 +161,34 @@ mánuð á meðan niðurstaðan er óþekkt.
 ### Samþykkt skil og leiðrétting launa {#accepted-returns-and-payroll-corrections}
 
 Þegar innheimtuaðili hefur samþykkt skilagrein launa fyrir mánuð býr Bifröst ekki aftur til uppkast fyrir
-þann innheimtuaðila og mánuð. Ef laun mánaðarins eru bakfærð eða leiðrétt eftir það skaltu hafa samband
-við innheimtuaðilann til að leiðrétta samþykktu skilagreinina; leiðrétting er ekki send sjálfkrafa. Hjá
-innheimtuaðilum sem taka við skilagreinum sem XML er hvorki hægt að skoða né bakfæra skilagrein hjá
-innheimtuaðilanum.
+þann innheimtuaðila og mánuð nema skilagreinin sé bakfærð. Bakfærsla skilagreinar breytir aldrei
+launagögnum. Ef laun mánaðarins eru bakfærð eða leiðrétt eftir samþykki er leiðrétting ekki send
+sjálfkrafa.
+
+### Bakfæra samþykkta skilagrein {#reverse-an-accepted-return}
+
+Þú getur bakfært eina samþykkta skilagrein í heild sem var send í nýju útgáfunni. Þú staðfestir fjöldann 1:
+eina skilagrein, ekki fjölda einstaklinga eða lína í henni. Til þess þarf sömu heimild og til að senda.
+
+:::tip[Dæmi um fyrirmæli]
+„Bakfærðu alla samþykktu iðgjaldaskilagrein september 2026 hjá innheimtuaðila 9100. Ég staðfesti að þetta er 1 skilagrein.“
+:::
+
+Ekki er hægt að bakfæra skilagrein sem var send sem XML úr Bifröst. Ekkert er sent; hafðu samband við
+innheimtuaðilann.
+
+| Niðurstaða | Hvað á að gera |
+| --- | --- |
+| **Bakfærð** | Innheimtuaðilinn staðfesti bakfærsluna. Leiðréttu laun ef þarf og búðu mánuðinn síðan til aftur. |
+| **Ekki heimilað**, **fannst ekki** eða **þegar bókuð eða bakfærð** | Skilagreinin er áfram samþykkt í Bifröst. Hafðu samband við innheimtuaðilann. |
+| **Óþekkt** | Stoppaðu, spyrðu innheimtuaðilann hvort bakfærslan hafi farið í gegn og geymdu svarið. Hafðu síðan samband við þjónustuver Bifröst. |
+
+Eftir óþekkta bakfærslu reynir Bifröst ekki aftur og hvorki er hægt að bakfæra skilagreinina aftur, opna
+hana aftur né búa mánuðinn til á ný. Enduropnunin eftir 15 mínútur sem lýst er í
+[Þegar niðurstaðan er óþekkt](#when-the-outcome-is-unknown) á aðeins við um óþekkta sendingu.
+
+Athugun og bakfærsla í nýju útgáfunni hafa aðeins verið prófuð gegn hermi innheimtuaðila, ekki gegn
+raunverulegum innheimtuaðila.
 
 ### Lykilorð og aukagreiðslur {#passwords-and-extra-amounts}
 
@@ -248,7 +279,7 @@ en þá myndast ekki opin skuld við lánardrottin. Útflutningur og skráning a
 Skoðunarheimild launa veitir aðgang að athugun rafrænna skila og útflutningi. Skilaheimild launa
 veitir aðgang að skráningu skila með öðrum hætti og enduropnun. Sjá [Launaheimildir](/iceland/usage/payroll-access/).
 
-Til að búa til, athuga, senda og opna aftur iðgjaldaskilagreinar þarf `BIFROST Collect ori`; sjá
+Til að búa til, athuga, senda, bakfæra og opna aftur iðgjaldaskilagreinar þarf `BIFROST Collect ori`; sjá
 [Heimildir](/iceland/#permissions).
 
 ## Staðgreiðslufærslur starfsmanna {#paye-employee-entries}
