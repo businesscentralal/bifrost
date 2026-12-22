@@ -6,8 +6,8 @@ title: "Bifrost User Setup"
 The **Bifrost User Setup** page lists the Bifröst setup of each user: the group the user belongs to, where the
 user's system prompt comes from, and what the user's messages are charged as. Open a line to change it in the
 [User Setup Editor](/help/foundation/bifrost-user-setup-editor/). The
-[User Setup Preview](/help/foundation/bifrost-user-setup-fact-box/) FactBox shows the selected user's system prompt,
-Bifröst usage and linked records.
+[User Setup Preview](/help/foundation/bifrost-user-setup-fact-box/) FactBox shows the selected user's Bifröst usage
+and linked records. It does not show the system prompt; the **Effective Prompt Source** column shows where it comes from.
 
 ## When a row is created
 

@@ -10,6 +10,40 @@ description: "What changed in each version of Bifröst Orchestrator published on
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Orchestrator published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## Version 28.0.9 — DATE
+
+This version is not yet available on Microsoft AppSource.
+
+### Added
+
+- **Legacy data take-over with Copy Table Mapping.** Define field rules and value translations, preview the selection without keeping changes, then confirm a foreground copy or queue a larger copy. Parent and child mappings can retain their relationships. Run history shows progress, counts and issue codes without exposing source values. New mappings copy all or nothing by default: a trial pass checks every row without running validation or triggers, and if a write fails nothing is kept, so there is nothing to resume. Mappings that existed before the upgrade keep their batch behaviour. A mapping can read sensitive source fields only through plain copy, substring or trim rules, and filters on such fields are refused.
+- **Import files through Data Exchange.** A copy mapping can read the lines of one Data Exchange import entry, as well as a table. Text values can be parsed into numbers, dates, times, yes/no values, GUIDs and durations, with explicit date patterns and decimal and thousand separators. Preview, run and run history report how many lines failed and the first line numbers, without showing cell values. A large import can run as a background job, and a playbook can poll its status until it finishes.
+- **Imports that roll back together.** Within a Commit After Step group, an all-or-nothing copy joins the playbook's transaction, so a failure rolls back the run and its target rows. An action outside Business Central, such as deleting a file, may only be the last member of a group. If the commit fails after a file was deleted, the file cannot be restored; import it again from the sender.
+- **Folder import sample.** A bundled playbook sample lists one connection folder and imports, copies and then deletes each file, committing once per file. Failed files stay in place and later files still run, and the run ends as failed if any file failed. Listing is capped at 10,000 files.
+- **Posting with Copy Table.** A copy can delete exactly the source rows it copied, as part of one playbook transaction. It is off by default, and refused when it cannot be done safely, for example without the permission to delete.
+- **Previous runs in playbooks.** A playbook run knows its previous run and its last successful run, so steps can work only on what changed since then.
+- **Report files for later use.** A caller can ask Bifröst to stage a report file and return a file reference. Files above 1 MiB are staged automatically; files above 25 MB are refused. Smaller reports still come back directly by default.
+- **Playbook maintenance.** **Delete Disabled Steps** confirms the affected steps before removing them and keeps run history. **Verify** identifies conditions and field transforms left without a step; **Remove orphaned rows** removes them after confirmation.
+
+### Changed
+
+- **Client credentials for scheduled jobs are removed.** The upgrade deletes the stored client IDs and client secrets. Scheduling, restarting and rescheduling now run inside Business Central in the caller’s session. Background jobs keep the configured job queue user, or use the user who enqueued them if no user is configured. The management job recreates a missing job queue entry only once its earliest start date and time is reached.
+- **Copy Plan is retired.** Its navigation and playbook generator are gone. Existing data stays, and its retained actions do nothing. Use [Copy Table Mapping](/orchestrator/usage/table-data/#take-over-legacy-data) instead.
+- The five Orchestrator API pages are deprecated and will be removed in a later version.
+- **Commit After Step** controls when playbook changes are saved. It is on by default. Turning it off groups compatible operation steps so changes for an item are saved together or rolled back together. Operations that post or save independently cannot join such a group.
+- **Copy Fields Mapping** now uses the same field rules as assistant-authored mappings, including constant values, validation choices and value translations. Existing definitions are converted on upgrade.
+- Assistants can see whether Orchestrator setup is ready and which setup step is still needed. Scheduling guidance directs an administrator to the entry card to pause, resume or retire scheduled playbooks.
+- On **Bifröst**, **Bifrost Orchestrator Setup** and **Bifrost Playbooks** are under **Setup** in the menu bar. **Playbook Execution Log** sits with **Request Log**, and **Table Data** and **Copy Tables Mapping** are in **Tools**. **Table Data Worksheet** is hidden and opens from **Bifrost Playbooks > Related > Tools**.
+- Bifröst Orchestrator now needs Bifröst Foundation 28.0.26 or later.
+
+### Fixed
+
+- Empty new **Recurring Template** and **Scheduled Entry** cards close silently. Saved definitions without a schedule ask whether to close anyway, instead of trapping the user in an error. A saved scheduled entry still needs an object to run.
+- Playbook conditions and field transforms need a saved step. Imports save parents before children and roll back if a row fails; renumbering a step updates its references while preserving history. Upgrade cleans up old orphaned rows. When adding a step with old saved rows, a notification offers to attach or delete them.
+- An unambiguous report layout can be exported by name without first selecting its owning app. Duplicate names still need a more precise selection.
+- Upgrade restarts the management job when it is in error and a valid job queue user is configured. Status information shows management-job errors and failed scheduled entries for follow-up.
+- Telegram restart notifications display their symbols correctly.
+
 ## 28.0.7 — 1 December 2026
 
 ### Added
