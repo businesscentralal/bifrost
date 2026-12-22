@@ -81,6 +81,19 @@ A small result comes back in the assistant's answer. A larger result, or one you
 
 Some results are too large even for a file. The assistant then reports that the result cannot be returned. Narrow the filter, choose fewer columns or split the request into smaller reads. The Local SQL Agent answers at most about 8 MiB per reply, whether the result comes back in the answer or as a file; this is the agent's limit, not a fixed number of rows. A larger result is refused as too large: ask for fewer rows, fewer or shorter columns, or read in pages. For the table list, narrow the name filter.
 
+When you need all the rows, ask the assistant to read the result in pages by a key and keep it as one CSV file. The key is a column that is different in every row and never empty; a whole-number column is the safe choice. The read is either complete or refused, and the answer gives the number of pages and rows. The file may be at most 25 MB.
+
+:::tip[Example prompt]
+
+“Read all the rows of the GUIDE-STOCK stock table in pages by the id column and keep them as one CSV file. Tell me how many rows you read and whether the order was checked.”
+
+:::
+
+- The pages are not a picture of one moment. If rows change during the read, totals and lines may disagree. For figures that must agree, ask for closed data only, such as a posted period.
+- With a text key, Business Central cannot check how the source sorts, and the answer says so. Compare the number of rows with a count in the source.
+- A long read can take more time than the assistant waits. If no answer comes, treat the read as not done and ask again, or split it into smaller key ranges.
+- For whole tables, history or more than 25 MB, use Origo Data Migration instead.
+
 The file reference is temporary. Only the person who ran the read can use it, in the same company. It is used up when a later step consumes it, so it cannot be opened a second time, and an unused reference is removed by the regular clean-up of temporary files in Business Central. Ask for the data again if you need it later. Do not treat the reference as an archive. The optional Azure transport container is separate from temporary results held by Business Central.
 
 Assistants can inspect source setup, test a connection, read metadata and run read-only queries. Changing the source's **Read only** setting does not give an assistant write access.
