@@ -59,10 +59,15 @@ hann á sama hátt.
 
 ## UBL-myndun {#ubl-rendering}
 
-UBL-myndun skrifar viðskiptaskjal sem UBL XML á Peppol BIS 3.0 sniði, úr gögnum sem þú eða aðstoðin
-leggið til. Hún myndar reikninga og kreditreikninga, pantanir og pöntunarsvör, afhendingarseðla, og
-yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt að mynda beint úr Business Central.
+UBL-myndun skrifar viðskiptaskjal sem UBL XML úr gögnum sem þú eða aðstoðin leggið til.
+Hún notar Peppol BIS 3.0 þegar þú nefnir ekki snið. Þú getur líka beðið um Peppol BIS 2.0 eða eldra
+íslenska sniðið, IS e-reikningur BII1. Hún myndar reikninga og kreditreikninga, pantanir og pöntunarsvör,
+afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt að mynda beint úr Business Central.
 
+- **UBL-útgáfan fylgir sniðinu sem þú velur.** BII1-skrá tilgreinir UBL 2.0 efst; Peppol-sniðin tvö
+  tilgreina ekki UBL-útgáfu. Útgáfa sem fylgir gögnunum breytir þessu ekki.
+- **Þegar þú myndar vörulista er útgáfan sem fylgir gögnunum útgáfa vörulistans sjálfs.** Hún er 1 þegar
+  þú gefur enga útgáfu upp.
 - **Hún keyrir í Business Central og sendir ekkert.** Að senda myndaðan reikning á skjalaskiptanet er
   sérstakt skref sem þú biður um.
 - **Gögnin eru yfirfarin áður en XML-skráin er skrifuð:** aðilar, línur og Peppol-kóðar. XML-skrána er

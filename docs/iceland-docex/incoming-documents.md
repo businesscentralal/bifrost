@@ -55,10 +55,15 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 
 ## UBL rendering
 
-UBL rendering writes a business document as UBL XML in the Peppol BIS 3.0 format, from data you or your
-assistant provide. It renders invoices and credit notes, orders and order responses, despatch advices,
-and statements and remittance advices. A purchase order can be rendered straight from Business Central.
+UBL rendering writes a business document as UBL XML from data you or your assistant provide.
+It uses Peppol BIS 3.0 when you do not name a format. You can also ask for Peppol BIS 2.0 or the older
+Icelandic format, IS e-reikningur BII1. It renders invoices and credit notes, orders and order responses,
+despatch advices, and statements and remittance advices. A purchase order can be rendered straight from Business Central.
 
+- **The UBL version follows the format you choose.** A BII1 file states UBL 2.0 at the top; the two Peppol
+  formats do not state a UBL version. A version supplied with the data does not change this.
+- **When you render a catalogue, the supplied version is the catalogue's own version.** It is 1 when
+  you do not supply one.
 - **It runs in Business Central and sends nothing.** Sending a rendered invoice to a network is a separate
   step that you ask for.
 - **The data is checked before the XML is written:** the parties, the lines and the Peppol codes. The XML
