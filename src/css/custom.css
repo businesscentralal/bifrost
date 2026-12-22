@@ -360,6 +360,10 @@ a.bifrostCard:focus-visible,
   width: auto;
 }
 
+.navbar__brand {
+  flex-shrink: 0;
+}
+
 .button {
   font-weight: 600;
 }
@@ -421,8 +425,16 @@ a.bifrostCard:focus-visible,
   display: none;
 }
 
-@media (max-width: 1300px) {
+@media (max-width: 1600px) {
   .navbar__item.navCtaGhost { display: none; }
+}
+
+@media (max-width: 1400px) {
+  .navbar__item.navCta { display: none; }
+}
+
+@media (min-width: 997px) and (max-width: 1200px) {
+  .navbar__search { display: none; }
 }
 
 /* Footer, like the approved mock-up: near-black, logo on top, short columns. */
