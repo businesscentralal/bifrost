@@ -80,7 +80,7 @@ The help of each page has the details:
 | Set | For |
 |---|---|
 | `BIFROST Orchestr ori` | Full use of the app: everything below |
-| `BIFROST OrchSet ori` | The administrators who maintain the setup, the client credentials, the recurring templates and the app's secrets |
+| `BIFROST OrchSet ori` | The administrators who maintain the setup, the recurring templates and the app's secrets |
 | `BIFROST OrchMgt ori` | The people who monitor, run and restart supervised jobs, without changing the setup |
 | `BIFROST PlaybAdm ori` | The people who build, run and schedule playbooks |
 | `BIFROST PlaybVw ori` | The people who only view playbooks and their execution log |
@@ -96,8 +96,7 @@ standard Business Central job queue permissions.
   playbook's execution log.
 - **Try a playbook before you schedule it**, in a sandbox, with a case where there is work to do, one
   where there is none, and one with a bad input.
-- **Secrets stay in Bifröst's secret store.** The Telegram bot token and the client ID and secret of each
-  client credential pair are never shown on a page or kept in a table.
+- **Secrets stay in Bifröst's secret store.** The Telegram bot token is never shown on a page or kept in a table.
 - **Who a job runs as, and where its notifications go, are set in Business Central.** An AI agent cannot
   change the user of a job queue entry or the recipient of its notifications through Bifröst's general
   data operations; they are changed on the entry card and the setup page.
@@ -114,4 +113,4 @@ standard Business Central job queue permissions.
 - [Supervise the job queue](./usage/job-queue-supervision.md)
 - [Build and run playbooks](./usage/playbooks.md)
 - [Manage table data](./usage/table-data.md)
-- [Credentials, report presets and notifications](./usage/notifications-and-credentials.md)
+- [Report presets and notifications](./usage/notifications-and-credentials.md)

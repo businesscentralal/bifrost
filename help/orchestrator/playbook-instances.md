@@ -9,8 +9,8 @@ The **Playbook Execution Log** lists playbook runs, grouped by playbook with the
 here when you need to know whether a playbook ran, or why it failed. The list is read-only. Open a line
 to see the run step by step on [Playbook Execution Detail](/help/orchestrator/playbook-instance-card/).
 
-Open the log with **Playbook Execution Log** on
-[Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/), or with **Execution Log** on a
+Open the log with **Playbook Execution Log** on the **Bifrost Messages** button of the **Bifröst** menu bar,
+next to **Request Log** (see [Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/)), or with **Execution Log** on a
 playbook, which filters it to that playbook.
 
 The **Status** column is colored: completed runs green, failed runs red and running runs yellow.

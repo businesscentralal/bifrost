@@ -84,6 +84,42 @@ The demo company already includes a PEPPOL invoice definition. Open **Data Excha
 
 For an incoming document, select the appropriate data exchange type and main attachment first. The attachment may be stored through a connection; see [incoming document attachments](stored-attachments.md#incoming-document-attachments).
 
+To remove the source file from storage after an import, do it as the last step; see [change storage last](files-in-routines.md#change-storage-last).
+
+## Process the entry now or later
+
+Processing saves its own work as it runs. When a routine runs the import in a group of steps that must succeed or fail together, a request to process the entry right away is therefore refused before anything is written. This applies to importing a stored file, to a file sent with the request, and to finishing an upload in parts into a data exchange entry.
+
+Choose one of these instead:
+
+1. Import the file without processing it, and process the entry as a separate step after the group has finished.
+
+   :::tip[Example prompt]
+
+   “Import guide-rates.csv from GUIDE-TEST with GUIDE-EXCHANGE without processing it. Then process the new entry as a separate step.”
+
+   :::
+
+2. Copy the data with a **Copy Tables Mapping** in Bifröst Orchestrator; see [take over legacy data](/orchestrator/usage/table-data/#take-over-legacy-data).
+
+An upload in parts that was refused stays open with its parts, so the same upload can be finished again. Outside such a group, processing right away works as before.
+
+:::tip[Example prompt]
+
+“Finish the refused upload of guide-large.csv into GUIDE-EXCHANGE again, this time without processing the entry.”
+
+:::
+
+## File size and memory
+
+Keep these limits apart; they are not one limit:
+
+- A file sent inside the import request itself can be at most 1 MiB. Save a larger file in storage first, or upload it in parts.
+- Any other single request that carries file content, and copying a stored file to temporary storage, can be at most 240 MiB.
+- An upload in parts has a product ceiling of 2 GiB. That ceiling is not a size that has been measured for importing a stored file.
+
+Importing a stored file reads the whole file into memory. If the read fails, no entry is created and nothing is silently cut off. The file list does not show file sizes, so check a very large file in the storage account before you import it.
+
 ## Exports and payment journals
 
 For a general data export, choose the export definition, the records to export and a new destination file. Run the approved operation, then inspect the output in the selected storage account.

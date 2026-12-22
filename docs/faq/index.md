@@ -448,3 +448,22 @@ test of Bifröst MCP from 3 to 9 November 2026. It covered the OWASP Top 10 for 
 - **Attestation:** Syndis issued a letter of attestation dated 30 November 2026.
 
 </details>
+
+## Certification {#certification}
+
+<details id="iso-27001">
+<summary>Is Origo certified for information security (ISO/IEC 27001)?</summary>
+
+Yes. BSI has certified Origo's information security management system against ISO/IEC 27001:2022
+(certificate no. IS 80473). The scope covers all business processes, services and operations within
+Origo, including software and digital solutions.
+
+- **Registered since:** 20 October 2004.
+- **Valid:** effective 31 December 2025, expires 30 December 2028.
+- **Latest revision:** 30 November 2026.
+
+The certificate relates to Origo's information security management system, not to individual
+products or services. [Download the certificate (PDF)](/certificates/Origo-ISO-27001-IS-80473.pdf).
+You can check a printed copy at [www.bsigroup.com/ClientDirectory](https://www.bsigroup.com/ClientDirectory).
+
+</details>

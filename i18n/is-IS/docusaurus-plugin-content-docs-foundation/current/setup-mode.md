@@ -78,12 +78,24 @@ aðeins upprunar sem þú samþykkir á meðan glugginn er opinn fá uppsetninga
 
 - **Breytingaskrá:** uppsetning breytingaskrár með töflum og reitum. Hægt er að bæta við færslum í breytingaskrá.
 - **Auðkenni og sérstillingar:** eiginleikar notanda (ekki leynilegir reitir) og sérstillingar notanda.
+- **Persónuupplýsingar starfsmanna:** samþykktur aðstoðarmaður getur lesið, stofnað og breytt aðstandendum starfsmanna og
+  aukaheimilisföngum. Á starfsmanni nær þetta til fæðingardags, kennitölu, stéttarfélagskóða og félagsnúmers, kyns,
+  bankaútibús og bankareikningsnúmers, IBAN og SWIFT-kóða, auk reita sem næmi gagna felur á starfsmanni. Á forða bætist
+  aðeins kennitala við læsilega reiti; næmi gagna felur áfram aðra reiti forða. Aðstoðarmaðurinn getur lesið gildin sem
+  hann breytir. Skýrar færslur reitaaðgangs, harðar hömlur og heimildir Business Central gilda áfram og eyðingarreglur
+  breytast ekki. Lestu upplýsingarnar um persónugögn í fyrsta skrefinu áður en þú byrjar uppsetningarham.
 - **Miðlar:** miðlar leigjanda, miðlar og tengdar miðlatöflur, og tenglar á færslur.
 - **Endapunktar og þjónustur:** uppsetningartöflur tenginga og þjónusta, svo sem uppsetning Doc. Exch. þjónustu, OCR-þjónustu,
   Dataverse-tenginga og vefþjónusta.
 - **Varðveisla og viðkvæmni:** uppsetning varðveislureglna, varðveislutímabil, gagnanæmi, Næmi reita og uppsetning reitavöktunar.
 - **Kerfi:** færslur verkraðaskrár, setur, atburðaáskriftir, tímasett verk og afkastasnið.
 - **Uppsetning Bifröst:** hópar, reitaaðgangur, undanþágur breytingaskrárverndar, uppsetning eyðinga, minni og mælaborð.
+- **Notendur, aðeins lestur:** samþykktur uppruni getur lesið lista notenda til að finna þá á meðan hann setur upp
+  notandauppsetningu, samþykktir, sölumenn eða Bifröst-hópa. Aðeins þessir reitir eru sendir: öryggisauðkenni notanda,
+  notandanafn, fullt nafn, staða, gildistími, leyfistegund, auðkenningarnetfang, netfang tengiliðar og auðkenni forrits.
+  Aldrei er hægt að stofna, breyta eða eyða notendum á þennan hátt og aðrir reitir notanda, svo sem Windows-aðgangur og
+  lykilorðsstillingar, eru aldrei sendir. Skýr færsla reitaaðgangs getur áfram falið einn þessara reita fyrir notanda.
+  Sá sem kallar þarf einnig lesheimild á notendur í Business Central.
 - **Uppsetningargögn fyrirtækisins:** reikningslykillinn, almennir viðskipta- og vörubókunarhópar, almenn bókunaruppsetning,
   VSK-viðskipta- og vörubókunarhópar, VSK-bókunaruppsetning, greiðsluskilmálar, víddir og víddargildi, upprunakóðar og
   reikningstímabil.
@@ -97,11 +109,14 @@ Business Central í skýinu getur áfram neitað töflu sem er bundin við stað
 **Það sem er áfram lokað:**
 
 - Vistuð leyndarmál og innskráningarreiti er hvorki hægt að lesa né skrifa, í neinum ham.
-- **Uppsetning Bifröst**, notendauppsetning Bifröst, notendur, aðgangsstýring og aðrar öryggistöflur.
+- **Uppsetning Bifröst**, notendauppsetning Bifröst, aðgangsstýring og aðrar öryggistöflur. Notendur eru áfram lokaðir
+  fyrir skrif; utan uppsetningarhams eru þeir einnig lokaðir fyrir lestur.
 - Þín eigin færsla í eiginleikum notanda, þinn eigin aðgangur og hópur sem á við um þig: uppruni getur ekki veitt sjálfum sér
   meiri aðgang.
-- Heimildasamstæður, bókunarhlið, samþykki upprunans, notkunarskilmálar, leyfis- og kvótaathuganir, lestrartakmarkanir,
-  gagnanæmi og skýrar færslur reitaaðgangs. Uppsetningarhamur slakar ekki á þeim.
+- Heimildasamstæður, bókunarhlið, samþykki upprunans, notkunarskilmálar, leyfis- og kvótaathuganir og skýrar færslur
+  reitaaðgangs. Lestrartakmarkanir og gagnanæmi gilda áfram utan umfangs starfsmannagagna hér að ofan. Uppsetningarhamur
+  veitir ekki heimildir í Business Central. Trúnaðarupplýsingar starfsmanna og íslensk launagögn falla utan umfangs
+  Foundation; aðgangur sem önnur forrit veita fylgir reglum þeirra.
 
 :::tip[Dæmi um fyrirmæli]
 „Hvaða uppsetningu geturðu breytt í þessari setu á meðan uppsetningarhamur er virkur og hvaða töflur eru áfram lokaðar?“

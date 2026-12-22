@@ -6,5 +6,9 @@
   "sidebar.default.category.Claim collection agencies": {
     "message": "Innheimtufyrirtæki",
     "description": "The label for category 'Claim collection agencies' in sidebar 'default'"
+  },
+  "sidebar.default.category.Usage guide": {
+    "message": "Notkunarleiðbeiningar",
+    "description": "The label for category 'Usage guide' in sidebar 'default'"
   }
 }
