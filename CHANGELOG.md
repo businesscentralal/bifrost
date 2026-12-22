@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+- Refresh the held ODBC 28.0.0 promotion from staging (Refs #603): bilingual guides and removal of the stale source-card images, exact text-file release note, version 28.0.0.43 with DATE placeholders, and the reviewed release-overview placeholder fix and tests. No new object IDs.
+
 - Release-notes overview, English and Icelandic (Refs #588): show CSP 28.0.1, released 18 December 2026; both build chains now reject missing or stale released-app rows against the published version and date. No new object IDs.
 
 - Fix the site build on main: the public-name check reads the pushed branch when `GITHUB_BASE_REF` is empty (from #554, Refs #370).

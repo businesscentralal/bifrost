@@ -26,7 +26,9 @@ export function checkReleaseOverview(markdown, apps, locale) {
       continue;
     }
     const version = app.version.split('.').slice(0, 3).join('.');
-    const released = dateFormat.format(new Date(`${app.released}T00:00:00Z`));
+    // DATE is the release-manager placeholder accepted by tools/lib/versions-file.mjs.
+    const released = app.released === 'DATE'
+      ? 'DATE' : dateFormat.format(new Date(`${app.released}T00:00:00Z`));
     if (/^(?:Not released yet|Ekki komið út)$/i.test(row[1])) {
       errors.push(`${label}: overview shows not released`);
     } else if (row[1] !== version) {
