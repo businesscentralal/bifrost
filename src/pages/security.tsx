@@ -169,7 +169,7 @@ export default function Security(): ReactNode {
               <div className={x.offs}>
                 <div><b>{t('For one person', 'Fyrir einn einstakling')}</b><span>{t('Remove their Bifröst permission sets in Business Central, or disable the user or revoke their sessions in Microsoft Entra ID.', 'Fjarlægðu Bifröst-heimildasamstæður hans í Business Central, eða gerðu notandann óvirkan eða afturkallaðu lotur hans í Microsoft Entra ID.')}</span></div>
                 <div><b>{t('For the whole company', 'Fyrir allt fyrirtækið')}</b><span>{t('An Entra administrator disables or deletes the', 'Entra-kerfisstjóri gerir óvirkt eða eyðir')} <i>Origo Bifrost</i> {t('enterprise application.', 'fyrirtækjaforritinu.')}</span></div>
-                <div><b>{t('Withdraw approval', 'Draga samþykki til baka')}</b><span>{t('Licensing › Revoke EULA Approval, and Bifröst refuses calls for that company.', 'Leyfi › Revoke EULA Approval, og Bifröst hafnar köllum fyrir það fyrirtæki.')}</span></div>
+                <div><b>{t('Withdraw approval', 'Draga samþykki til baka')}</b><span>{t('Licensing › Revoke EULA Approval, and Bifröst refuses calls for that company.', 'Leyfi › Afturkalla samþykki notendaleyfissamnings, og Bifröst hafnar köllum fyrir það fyrirtæki.')}</span></div>
               </div>
               <More links={[['/control-and-safety/', t('Control and safety', 'Stjórn og öryggi')], ['/documentation/end-customers/administrators/', t('For administrators', 'Fyrir kerfisstjóra')]]} />
             </section>
