@@ -1,6 +1,28 @@
 # Changelog
 
 ## [Unreleased]
+- Release-notes overview, English and Icelandic (Refs #588): show CSP 28.0.1, released 18 December 2026; both build chains now reject missing or stale released-app rows against the published version and date. No new object IDs.
+
+- Fix the site build on main: the public-name check reads the pushed branch when `GITHUB_BASE_REF` is empty (from #554, Refs #370).
+
+- Promote the bilingual public-name guard and non-held Orchestrator/licensing wording from staging (Refs #370), including the reviewed Orchestrator API notices from #538. Preserve discovery entry points and the generic reply envelope. Held Iceland, DocEx and Treasury pages stay unchanged. No new object IDs.
+- Promote inline example prompts (#483) from staging for the Attachments, CSP, Language Models, ODBC and Orchestrator guides, English and Icelandic (Refs #473). Staging-only sections and their prompts stay on staging; the known-gap baseline drops the 40 filled entries. No new object IDs.
+
+- Foundation and documentation guides, English and Icelandic: promote the reviewed inline example prompts from staging (#484): prompts sit beside their steps, duplicate bottom sections are removed and the 72 converted-page baseline entries are retired from the main baseline (Refs #472). Includes the corrected sample budget reference and the trial setup guidance link. No new object IDs.
+
+- Service Management 28.0.1 live on AppSource (confirmed by Gunnar, 15.12.2026): `data/versions.json` moves Bifrost Service Management to 28.0.1.31, the app registry Foundation minimum to 28.0.22.0 to match the released app.json, and the release notes overview lists 28.0.1 in English and Icelandic. No new object IDs.
+
+- Bifrost Language Models: promote the confirmed bilingual setup guidance for all seven enabled providers and self-hosted Context Tokens from staging (#509): eight catalogue rows, copyable kick-off, three prompts and paired overview values (Refs #242). No new object IDs.
+
+- Carry forward the reviewed bilingual Foundation listing link to the canonical trial guidance, removing the inherited structure warning. No new object IDs.
+
+- Bifrost Orchestrator: promote confirmed bilingual setup prerequisites, kick-off, three prompts and catalogue guidance from staging to the public documentation (Refs #242). No new object IDs.
+- Bifrost Attachments: promote confirmed bilingual setup prerequisites, kick-off, three prompts and catalogue guidance from staging to the public documentation (Refs #242). No new object IDs.
+
+- Subscription Billing 28.0.4 and Projects 28.1.3 live on AppSource (confirmed by Gunnar, 14.12.2026): release notes for both versions (14 December 2026, English only, from #327 and #425) promoted from staging; `data/versions.json` moves Bifrost Subscription Billing to 28.0.4.81 and Bifrost Projects to 28.1.3.70, both released 2026-12-14. The app registry Foundation minimum moves to 28.0.22.0 for Subscription Billing and 28.0.23.0 for Projects, matching each released app.json. The release notes overview, in English and Icelandic, lists both versions. No new object IDs.
+
+- Move Inventory, Warehouse, Manufacturing, Subcontracting and Quality Management example prompts inline in English and Icelandic, including missing assistant-step examples and overview examples (#474). No new object IDs.
+- App catalogue (#457): `data/apps.json` `foundationMinVersion` now matches the Bifrost Foundation dependency in `app/app.json` at the AppSource-live release tag for 13 apps: Attachments 28.3.4, Inventory 28.3.4, Projects 28.1.2 and Warehouse 28.3.5 need 28.0.19.0; Orchestrator 28.0.7 needs 28.0.20.0; Subscription Billing 28.0.3 needs 28.0.11.0; Dimensions 28.0.1, Language Models 28.0.7, Manufacturing 28.0.1, Quality Management 29.0.1, Shopify 29.0.0, Subcontracting 29.0.1 and Sustainability 29.0.1 need 28.0.22.0. No other field changes. No new object IDs.
 
 - Project billing guide, Icelandic (core#1778 verify-close AC02): the field caption now reads **Reikningsfærð upphæð (SGM)**, the Icelandic Business Central caption shown in the signed-off screenshot, instead of (LCY). Main promotion of #462. No new object IDs.
 - FAQ, setup guides, Foundation drafts and wizard help (English and Icelandic): describe the shared hosted connector and organisation consent; remove the Local MCP customer path and add only the required on-premises API sentence to the FAQ (#490). Licensing and trial guidance is preserved. No new object IDs.
@@ -50,6 +72,7 @@
 - Dimensions usage guides: paired English and Icelandic example prompts for correction and undo, and screenshots of entries with missing dimensions. No new objects.
 
 ### Documentation
+- Customer and vendor payments: add matching English and Icelandic statement PDF previews showing sample invoice and payment entries. No new object IDs.
 
 - Foundation process guides: labelled English and Icelandic example prompts for requesting approval, preparing an email draft, creating purchase and sales documents, and getting a posted sales invoice PDF. No new object IDs.
 
@@ -64,7 +87,6 @@
 
 ### Added
 - Language Models usage guides in English and Icelandic: model setup, user access, usage history, compression and retention, linked from the overview and chat guide, with paired English and Icelandic screenshots (wizard, model list and card, usage log, daily usage, usage setup, chat on a sales order and on General Ledger Entries) and Example prompts sections. No AL objects added.
-
 
 - Foundation notification-method and email-draft guide in English and Icelandic, including paired screenshots and example prompts, with links from the process overview, Foundation overview and Notes help. No new object IDs.
 - Subcontracting usage guide in English and Icelandic (businesscentralal/bc-origo-bifrost-subcontracting#43): plan, order and dispatch, and costs and work in progress, with example prompts. Setup includes a calculated work center calendar and refreshing the firm planned order before release. Bilingual captures show the created order and dispatch list, operation costs before and after pricing, and populated WIP entries. Reopening requires posted output. The prompts cover the six guide actions. No objects added.
@@ -88,7 +110,6 @@
 - Service Management usage guide in English and Icelandic: quote conversion, resource allocation, release, posting, eligible shipment and consumption corrections, loaners and price adjustments. Includes paired screenshots, five verified example prompts in each language, and localized navigation, linked from the overview and user scenarios. No objects added.
 
 - Sustainability usage guides in English and Icelandic: review emissions and scorecards, maintain accounts and goals, prepare and check journals, preview posting, review posted entries and remove unposted lines. Both languages include account, scorecard, journal and posted ledger screenshots and an Example prompts section on each guide. No AL objects added.
-
 
 - App catalogue setup-guidance fields (#242 AC04): optional `tryFirst`, `examples` (`everyday`, `advanced`) and `scenario` per app in `data/apps.schema.json`, each with an Icelandic twin (`tryFirst_is`, `examples_is`, `scenario_is`). One line each, at most 120 characters (`scenario` 160), so the apps overview stays one line per app. `tools/validate-apps.mjs` checks that every field has its twin and no value is blank (new `tools/lib/guidance.mjs`, tests in `tools/guidance.test.mjs`, `npm run test:guidance`). No values are added yet: content comes only from the confirmed setup guidance (H1-H3). The setup help pages (What you need, Try this, kick-off message) follow per area. No objects added.
 - Bifröst CSP first release docs: overview with the access model (who can use the app, direct reads, staged changes applied by a person in Business Central, what the app does not do), Partner Center listing, user scenarios and release notes 28.0.0 (date set at release) under `docs/csp/`, with Icelandic overview, listing and user scenarios (release notes English only), and the app's coming-soon entry with its logo `static/img/apps/csp.png` (the app's own 250x250 logo, the same file as the signed-off Service Management image). Business Central 28.0 or later with Foundation 28.0.20. The unpublished-app hash inventory is unchanged: the name was not in it. `data/versions.json` is not changed until the version is live on AppSource.

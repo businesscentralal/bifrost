@@ -29,6 +29,12 @@ The details are in [Attachments setup](/help/attachments/attachments-setup/),
 [storage connections](/help/attachments/storage-setup/) and the
 [connection card](/help/attachments/storage-card/).
 
+:::tip[Example prompt]
+
+“Which storage connections are available for a sample attachment?”
+
+:::
+
 ## Permissions and responsibility
 
 Your administrator assigns **Bifrost Storage** for the storage features and **Bifrost Data Exchange**

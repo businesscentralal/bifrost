@@ -11,6 +11,10 @@ description: "Find posted entries and documents by their dimensions, preview and
 
 Bifröst Dimensions lets finance teams correct dimensions on posted entries and posted documents in Business Central from an assistant or integration. Find the entries to correct, preview the correction with Business Central's dimension rules applied, run it with a correction log, and undo it if needed. Only dimensions change: amounts, dates and accounts stay as they were posted.
 
+:::tip[Example prompt]
+“Show the dimension correction setup for this company: whether a reason is required, which dimensions are blocked and when corrections run in the background.”
+:::
+
 An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start with [How Bifröst works](/documentation/how-it-works/).
 
 ## Usage guide

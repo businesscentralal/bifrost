@@ -42,6 +42,12 @@ viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 Keðjur geta kallað á aðgerðir allra uppsettra Bifröst-forrita, svo hvert forrit sem þú bætir við gefur
 föstu ferlunum þínum meira að vinna með. Aðstoðarmaður getur líka smíðað keðju með þér í samtali.
 
+:::tip[Dæmi um fyrirmæli]
+
+„Hvaða keðjur eru tiltækar og hvað gerir GUIDE-STATUS?“
+
+:::
+
 ## Svið {#capabilities}
 
 | Lén | Svið |

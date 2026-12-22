@@ -25,3 +25,30 @@ Use **Purge Upload Sessions** when abandoned uploads need cleaning up. It delete
 data, so coordinate with the people running uploads before using it.
 
 To create a connection, start with [storage setup](/help/attachments/storage-setup/).
+
+Recommended storage: **Azure Blob**. Azure File Share and SharePoint remain alternatives.
+
+::what-you-need{app="attachments"}
+
+Issuer page and connector-specific credentials are not named in the published sources; ask your consultant. See the documented setup sources below.
+
+The customer enters all secrets on the Business Central page. Never send secrets by email or chat.
+
+## Kick-off message
+
+```text
+We want to set up Bifrost Attachments beside Foundation. Recommended storage: Azure Blob.
+Administrator: prepare the selected company file account and provider permissions; enter credentials in Business Central’s account setup.
+On Bifrost Attachments Setup use Storage Setup Wizard, or Storage Setup for an existing account.
+Create a Bifröst storage connection, select its connector and file account, agree the optional Base Path and enable it.
+Test Connection checks reachability; verify the rights required for the intended file operations separately.
+Assign Bifrost Storage and the Foundation permissions needed for the work.
+The customer enters all secrets on the Business Central page. Never send secrets by email or chat.
+If anything is unclear, ask your consultant.
+```
+
+## Try this
+
+1. “Which file accounts can this company use?”
+2. “Is the storage connection turned on, and which folder does it start in?”
+3. “Which files are already in that connection?”

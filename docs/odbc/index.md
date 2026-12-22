@@ -13,6 +13,12 @@ ODBC is a database connection standard. An ODBC driver lets the local agent comm
 
 Read the list of configured sources, test a connection, inspect tables and columns, and request a bounded set of rows. Assistants have read-only access. This app does not turn external rows into Business Central entries or post documents.
 
+:::tip[Example prompt]
+
+“Which external databases can you read for me, and is any of them blocked?”
+
+:::
+
 The database account must also have read-only permissions on the intended data. Choose which tables and columns may be read before connecting an assistant.
 
 ## Requirements
@@ -23,6 +29,12 @@ The database account must also have read-only permissions on the intended data. 
 - An Azure Relay connection. An optional private Azure Blob container carries larger requests and results between the components.
 - An administrator responsible for the Windows service, database access and Azure resources.
 
+:::tip[Example prompt]
+
+“Check that you can reach the GUIDE-STOCK database and tell me which database system it runs on.”
+
+:::
+
 ## Usage guide
 
 1. [Set up ODBC sources](usage/setup.md): prepare the connection, install the agent and validate the source.
@@ -30,10 +42,8 @@ The database account must also have read-only permissions on the intended data. 
 
 New to Bifröst? Follow [the company setup guide](/setup/business-central/) first.
 
-## Example prompts
+:::tip[Example prompt]
 
-Type these to your assistant once ODBC is set up. Replace the source description with the one your administrator gave you.
+“Read a few rows from the GUIDE-STOCK database and tell me whether I am seeing everything or only part of it.”
 
-- "Which external databases can you read for me, and is any of them blocked?"
-- "Check that you can reach the warehouse stock database and tell me which database system it runs on."
-- "Read a few rows from the warehouse stock database and tell me whether I am seeing everything or only part of it."
+:::

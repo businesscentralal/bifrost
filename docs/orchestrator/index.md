@@ -41,6 +41,12 @@ app on [Bifröst Foundation](/foundation/). New to Bifröst? Start with
 Playbooks can call the operations of every installed Bifröst app, so each app you add gives your
 routines more to work with. An assistant can also build a playbook with you in a conversation.
 
+:::tip[Example prompt]
+
+“Which playbooks are available, and what does GUIDE-STATUS do?”
+
+:::
+
 ## Capabilities
 
 | Domain | Capabilities |

@@ -11,6 +11,10 @@ description: "Losun, sjálfbærnireikningar, skorkort og sjálfbærnibækur í B
 
 Bifröst sjálfbærni gerir fjármála- og sjálfbærniteymum kleift að nota sjálfbærniforrit Microsoft í Business Central úr aðstoð eða samþættingu: lesa losun og stöður reikninga, viðhalda reikningum, flokkum og markmiðum og undirbúa, athuga, forskoða og bóka sjálfbærnibækur. Hún notar staðlaða sjálfbærnirökfræði Business Central, svo niðurstöðurnar birtast á stöðluðum sjálfbærnisíðum.
 
+:::tip[Dæmi um fyrirmæli]
+„Sýndu stöðu og nettóbreytingu sjálfbærnireiknings GUIDE475 fyrir desember 2026.“
+:::
+
 Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).
 
 ## Hvað þú getur gert {#what-you-can-do}

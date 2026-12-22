@@ -101,7 +101,7 @@
       "domains": [
         "ai"
       ],
-      "foundationMinVersion": "28.0.0.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": 10035421,
       "links": {
@@ -110,7 +110,165 @@
         "repository": null,
         "support": "https://www.origo.is/",
         "logo": "static/img/apps/language-models.png"
-      }
+      },
+      "whatYouNeed": [
+        {
+          "value": {
+            "en": "Copilot — no outside key or configuration needed",
+            "is": "Copilot — enginn utanaðkomandi lykill eða uppsetning nauðsynleg"
+          },
+          "whose": {
+            "en": "Microsoft-managed resources",
+            "is": "Auðlindir sem Microsoft rekur"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri"
+          },
+          "askFor": {
+            "en": "No outside key or configuration needed. Requires Business Central online and an enabled Bifrost Copilot capability. Use Initialize Copilot in the setup wizard and check capability status.",
+            "is": "Enginn utanaðkomandi lykill eða uppsetning nauðsynleg. Krefst Business Central í skýinu og virkrar Bifröst Copilot getu. Veljið Frumstilla Copilot í leiðsögninni og athugið stöðu getu."
+          }
+        },
+        {
+          "value": {
+            "en": "OpenAI API key and Model",
+            "is": "OpenAI: API-lykill og Líkan"
+          },
+          "whose": {
+            "en": "The customer’s company, or the individual user for a personal key",
+            "is": "Fyrirtæki viðskiptavinarins, eða notandinn fyrir persónulegan lykil"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator; each user for a personal key",
+            "is": "Kerfisstjóri; hver notandi fyrir persónulegan lykil"
+          },
+          "askFor": {
+            "en": "Ask for the API key and intended Model. Keep the fixed Base URL default. Use Get API Key; enter a shared or personal key on the model card. If unclear, ask your consultant.",
+            "is": "Biðjið um API-lykil og fyrirhugað Líkan. Haldið sjálfgildi fastra Grunnslóða. Notið Sækja API-lykil; skráið sameiginlegan eða persónulegan lykil á spjaldinu. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        },
+        {
+          "value": {
+            "en": "Azure OpenAI API key, Base URL, Chat Path, Models Path and Model",
+            "is": "Azure OpenAI: API-lykill, Grunnslóð, Spjallslóð, Líkanaslóð og Líkan"
+          },
+          "whose": {
+            "en": "The customer’s company, or the individual user for a personal key",
+            "is": "Fyrirtæki viðskiptavinarins, eða notandinn fyrir persónulegan lykil"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator; each user for a personal key",
+            "is": "Kerfisstjóri; hver notandi fyrir persónulegan lykil"
+          },
+          "askFor": {
+            "en": "Ask for the key, your own Base URL, endpoint paths where needed and intended Model. Blank Chat Path uses /v1/chat/completions; blank Models Path uses /v1/models. If unclear, ask your consultant.",
+            "is": "Biðjið um lykil, eigin Grunnslóð, endapunktaslóðir eftir þörfum og Líkan. Auð Spjallslóð notar /v1/chat/completions; auð Líkanaslóð notar /v1/models. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        },
+        {
+          "value": {
+            "en": "Custom LLM API key, Base URL, Chat Path, Models Path and Model",
+            "is": "Sérsniðið LLM: API-lykill, Grunnslóð, Spjallslóð, Líkanaslóð og Líkan"
+          },
+          "whose": {
+            "en": "The customer’s company, or the individual user for a personal key",
+            "is": "Fyrirtæki viðskiptavinarins, eða notandinn fyrir persónulegan lykil"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator; each user for a personal key",
+            "is": "Kerfisstjóri; hver notandi fyrir persónulegan lykil"
+          },
+          "askFor": {
+            "en": "Ask for the key, your own Base URL, endpoint paths where needed and intended Model. Blank Chat Path uses /v1/chat/completions; blank Models Path uses /v1/models. If unclear, ask your consultant.",
+            "is": "Biðjið um lykil, eigin Grunnslóð, endapunktaslóðir eftir þörfum og Líkan. Auð Spjallslóð notar /v1/chat/completions; auð Líkanaslóð notar /v1/models. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        },
+        {
+          "value": {
+            "en": "Anthropic API key and Model",
+            "is": "Anthropic: API-lykill og Líkan"
+          },
+          "whose": {
+            "en": "The customer’s company, or the individual user for a personal key",
+            "is": "Fyrirtæki viðskiptavinarins, eða notandinn fyrir persónulegan lykil"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator; each user for a personal key",
+            "is": "Kerfisstjóri; hver notandi fyrir persónulegan lykil"
+          },
+          "askFor": {
+            "en": "Ask for the API key and intended Model. Keep the fixed Base URL default. Use Get API Key; enter a shared or personal key on the model card. If unclear, ask your consultant.",
+            "is": "Biðjið um API-lykil og fyrirhugað Líkan. Haldið sjálfgildi fastra Grunnslóða. Notið Sækja API-lykil; skráið sameiginlegan eða persónulegan lykil á spjaldinu. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        },
+        {
+          "value": {
+            "en": "xAI (Grok) API key and Model",
+            "is": "xAI (Grok): API-lykill og Líkan"
+          },
+          "whose": {
+            "en": "The customer’s company, or the individual user for a personal key",
+            "is": "Fyrirtæki viðskiptavinarins, eða notandinn fyrir persónulegan lykil"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator; each user for a personal key",
+            "is": "Kerfisstjóri; hver notandi fyrir persónulegan lykil"
+          },
+          "askFor": {
+            "en": "Ask for the API key and intended Model. Keep the fixed Base URL default. Use Get API Key; enter a shared or personal key on the model card. If unclear, ask your consultant.",
+            "is": "Biðjið um API-lykil og fyrirhugað Líkan. Haldið sjálfgildi fastra Grunnslóða. Notið Sækja API-lykil; skráið sameiginlegan eða persónulegan lykil á spjaldinu. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        },
+        {
+          "value": {
+            "en": "Google (Gemini) API key and Model",
+            "is": "Google (Gemini): API-lykill og Líkan"
+          },
+          "whose": {
+            "en": "The customer’s company, or the individual user for a personal key",
+            "is": "Fyrirtæki viðskiptavinarins, eða notandinn fyrir persónulegan lykil"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator; each user for a personal key",
+            "is": "Kerfisstjóri; hver notandi fyrir persónulegan lykil"
+          },
+          "askFor": {
+            "en": "Ask for the API key and intended Model. Keep the fixed Base URL default. Use Get API Key; enter a shared or personal key on the model card. If unclear, ask your consultant.",
+            "is": "Biðjið um API-lykil og fyrirhugað Líkan. Haldið sjálfgildi fastra Grunnslóða. Notið Sækja API-lykil; skráið sameiginlegan eða persónulegan lykil á spjaldinu. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        },
+        {
+          "value": {
+            "en": "Context Tokens for a self-hosted model",
+            "is": "Samhengistákn fyrir sjálfhýst líkan"
+          },
+          "whose": {
+            "en": "The customer’s hosted model",
+            "is": "Hýst líkan viðskiptavinarins"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri"
+          },
+          "askFor": {
+            "en": "Ask for the model’s context window in tokens; set Context Tokens to that value on the model card. If unclear, ask your consultant.",
+            "is": "Biðjið um samhengisglugga líkansins í tókum; stillið Samhengistákn á það gildi á líkanaspjaldinu. Ef óljóst er, spurðu ráðgjafann þinn."
+          }
+        }
+      ],
+      "tryFirst": "Review the selected provider and its prerequisites before assigning the model to users.",
+      "tryFirst_is": "Yfirfarðu valda veitu og forsendur hennar áður en notendum er úthlutað líkani.",
+      "examples": {
+        "everyday": "Chat with the model selected on your Bifröst user setup.",
+        "advanced": "Let a routine ask a model a question within the running user’s permissions."
+      },
+      "examples_is": {
+        "everyday": "Spjallaðu við líkanið sem er valið í Bifröst-notandauppsetningu.",
+        "advanced": "Láttu sjálfvirkt ferli spyrja líkan spurningar innan heimilda notandans sem keyrir það."
+      },
+      "scenario": "Choose any enabled language model provider for Business Central, including Copilot, and a skill for each model.",
+      "scenario_is": "Veldu hvaða virka mállíkanaveitu sem er fyrir Business Central, þar á meðal Copilot, og hæfni fyrir hvert líkan."
     },
     {
       "appId": "672df32a-a0c5-4a22-b591-0efa38023e95",
@@ -122,7 +280,7 @@
         "documents",
         "integration"
       ],
-      "foundationMinVersion": "28.0.3.530",
+      "foundationMinVersion": "28.0.19.0",
       "status": "available",
       "setupPage": 10035135,
       "links": {
@@ -149,7 +307,75 @@
             "is": "Viðhengi móttekinna skjala: {count}"
           }
         }
-      ]
+      ],
+      "whatYouNeed": [
+        {
+          "value": {
+            "en": "A file account for the selected connector, and provider access details",
+            "is": "Skráareikningur fyrir valinn tengil og aðgangsupplýsingar veitunnar"
+          },
+          "whose": {
+            "en": "The customer’s company account and storage",
+            "is": "Fyrirtækisreikningur og geymsla viðskiptavinarins"
+          },
+          "whoAtCustomer": {
+            "en": "Administrator prepares the connector and enters the account details",
+            "is": "Kerfisstjóri undirbýr tengilinn og skráir reikningsupplýsingar"
+          },
+          "askFor": {
+            "en": "Use Storage Setup Wizard, or review existing accounts with Storage Setup. The connector’s pages determine required credentials. The published guides name Azure Blob, Azure File Share and SharePoint; ask your consultant which fits.",
+            "is": "Notið Leiðsagnarforrit geymsluuppsetningar eða skoðið reikninga með Uppsetning geymslu. Síður tengilsins ráða hvaða auðkenni þarf. Birtu leiðbeiningarnar nefna Azure Blob, Azure File Share og SharePoint; spurðu ráðgjafann þinn hvað hentar."
+          }
+        },
+        {
+          "value": {
+            "en": "Provider permissions and intended company folder",
+            "is": "Heimildir hjá veitu og fyrirhuguð fyrirtækismappa"
+          },
+          "whose": {
+            "en": "The customer’s selected account and storage",
+            "is": "Valinn reikningur og geymsla viðskiptavinarins"
+          },
+          "whoAtCustomer": {
+            "en": "Administrator, with the people responsible for the files",
+            "is": "Kerfisstjóri, með þeim sem bera ábyrgð á skránum"
+          },
+          "askFor": {
+            "en": "Agree who may read, replace or remove files and set rights on the file account and at the provider. Base Path is a path prefix, not an access boundary.",
+            "is": "Ákveðið hver má lesa, skipta út eða fjarlægja skrár og stillið réttindi á skráareikningi og hjá veitu. Grunnslóð er forskeyti slóðar, ekki aðgangsmörk."
+          }
+        },
+        {
+          "value": {
+            "en": "Connector, File Account Name and optional Base Path",
+            "is": "Tengill, Heiti skráareiknings og valfrjáls Grunnslóð"
+          },
+          "whose": {
+            "en": "The company’s registered file account and chosen folder",
+            "is": "Skráður reikningur fyrirtækisins og valin mappa"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri"
+          },
+          "askFor": {
+            "en": "Choose Connector, then Select File Account on the connection card. Set Base Path if needed, enable the connection and Test Connection. If the connector changes, select the account again.",
+            "is": "Veljið Tengill og svo Velja skráareikning á tengispjaldinu. Stillið Grunnslóð ef þarf, virkjið tenginguna og prófið hana. Ef tengli er breytt þarf að velja reikning aftur."
+          }
+        }
+      ],
+      "tryFirst": "Review the selected file account, connection status and base path before using files.",
+      "tryFirst_is": "Yfirfarðu valinn skráareikning, stöðu tengingar og grunnslóð áður en skrár eru notaðar.",
+      "examples": {
+        "everyday": "Find the files already in a storage connection.",
+        "advanced": "Use a storage connection for document attachments and data exchange."
+      },
+      "examples_is": {
+        "everyday": "Finndu skrár sem eru þegar í geymslutengingu.",
+        "advanced": "Notaðu geymslutengingu fyrir viðhengi skjala og gagnaskipti."
+      },
+      "scenario": "Connect Business Central file accounts to assistants and routines for stored attachments, imports and exports.",
+      "scenario_is": "Tengdu skráareikninga Business Central við aðstoðarmenn og ferli fyrir geymd viðhengi, innflutning og útflutning."
     },
     {
       "appId": "7da3f512-5c19-47cd-bbe4-4c2bc713f1db",
@@ -161,7 +387,7 @@
         "integration",
         "other"
       ],
-      "foundationMinVersion": "28.0.4.554",
+      "foundationMinVersion": "28.0.20.0",
       "status": "available",
       "setupPage": 10035536,
       "links": {
@@ -194,7 +420,57 @@
           },
           "minCount": 1
         }
-      ]
+      ],
+      "whatYouNeed": [
+        {
+          "value": {
+            "en": "Telegram Bot Token, from Telegram’s @BotFather",
+            "is": "Telegram-vélmennislykill frá @BotFather hjá Telegram"
+          },
+          "whose": {
+            "en": "The bot used for the customer company’s Telegram notifications",
+            "is": "Vélmennið sem er notað fyrir Telegram-tilkynningar fyrirtækisins"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator with BIFROST OrchSet ori",
+            "is": "Kerfisstjóri með BIFROST OrchSet ori"
+          },
+          "askFor": {
+            "en": "Obtain the bot token from @BotFather and enter it with Set Telegram Bot Token on Bifrost Orchestrator Setup. The page shows Set or Not set, never the value.",
+            "is": "Fáið vélmennislykilinn frá @BotFather og skráið hann með Skrá Telegram-vélmennislykil á Uppsetning Bifröst stjórnanda. Síðan sýnir Skráð eða Ekki skráð, aldrei gildið."
+          }
+        },
+        {
+          "value": {
+            "en": "Telegram Chat ID for each intended recipient",
+            "is": "Telegram-spjallauðkenni fyrir hvern fyrirhugaðan viðtakanda"
+          },
+          "whose": {
+            "en": "The intended notification recipient",
+            "is": "Fyrirhugaður viðtakandi tilkynninga"
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator sets each person’s Bifröst user setup; verify the recipient",
+            "is": "Kerfisstjóri skráir í Bifröst-notandauppsetningu hvers einstaklings; staðfestið viðtakandann"
+          },
+          "askFor": {
+            "en": "Enter Telegram Chat ID in the User Setup Editor. On each supervised entry choose Notification Type Telegram and verify Notification Recipient; a blank recipient can default to your own chat ID.",
+            "is": "Skráið Telegram-spjallauðkenni í Ritli notandauppsetningar. Á hverri færslu undir eftirliti veljið Telegram í Gerð tilkynningar og yfirfarið Viðtakandi tilkynningar; auður viðtakandi getur orðið þitt eigið spjallauðkenni."
+          }
+        }
+      ],
+      "tryFirst": "Check whether the Telegram bot is set up before enabling a job’s notifications.",
+      "tryFirst_is": "Athugaðu hvort Telegram-vélmennið sé sett upp áður en tilkynningar verks eru virkjaðar.",
+      "examples": {
+        "everyday": "Receive a Telegram notification when a supervised job fails or restarts.",
+        "advanced": "Check each supervised entry’s Telegram recipient before enabling notifications."
+      },
+      "examples_is": {
+        "everyday": "Fáðu Telegram-tilkynningu þegar verk undir eftirliti bilar eða er endurræst.",
+        "advanced": "Yfirfarðu Telegram-viðtakanda hverrar færslu undir eftirliti áður en tilkynningar eru virkjaðar."
+      },
+      "scenario": "Add Telegram notifications to supervised Business Central jobs using the company bot and each recipient’s chat ID.",
+      "scenario_is": "Bættu Telegram-tilkynningum við verk í Business Central með vélmenni fyrirtækisins og spjallauðkenni hvers viðtakanda."
     },
     {
       "appId": "02701c94-c962-4825-92c7-ef9f70311a2b",
@@ -205,7 +481,7 @@
       "domains": [
         "inventory"
       ],
-      "foundationMinVersion": "28.0.3.530",
+      "foundationMinVersion": "28.0.19.0",
       "status": "available",
       "setupPage": 10076835,
       "links": {
@@ -265,7 +541,7 @@
       "domains": [
         "finance"
       ],
-      "foundationMinVersion": "28.0.3.530",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -305,7 +581,7 @@
       "domains": [
         "inventory"
       ],
-      "foundationMinVersion": "28.0.3.530",
+      "foundationMinVersion": "28.0.19.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -520,7 +796,7 @@
       "domains": [
         "projects"
       ],
-      "foundationMinVersion": "28.0.15.0",
+      "foundationMinVersion": "28.0.23.0",
       "status": "available",
       "setupPage": 70013500,
       "links": {
@@ -575,7 +851,7 @@
         "inventory",
         "purchasing"
       ],
-      "foundationMinVersion": "28.0.15.6",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -615,7 +891,7 @@
       "domains": [
         "inventory"
       ],
-      "foundationMinVersion": "28.0.16.1",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -636,7 +912,7 @@
         "sales",
         "inventory"
       ],
-      "foundationMinVersion": "28.0.11.669",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -656,7 +932,7 @@
       "domains": [
         "finance"
       ],
-      "foundationMinVersion": "28.0.19.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -676,7 +952,7 @@
       "domains": [
         "finance"
       ],
-      "foundationMinVersion": "28.0.19.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {
@@ -691,15 +967,15 @@
       "appId": "8f42bceb-ae75-4611-b786-3775d870a86c",
       "name": "Bifrost CSP",
       "publisher": "Origo",
-      "summary": "For support and CSP users: read users, permissions and the environment directly, and prepare user and permission changes that a person reviews and applies in Business Central.",
-      "summary_is": "Fyrir stoðþjónustu- og CSP-notendur: lestu notendur, heimildir og umhverfið beint og undirbúðu breytingar á notendum og heimildum sem einstaklingur fer yfir og framkvæmir í Business Central.",
+      "summary": "For support and CSP users: read users, permissions, the environment and monthly usage limits, and prepare user, permission and usage-limit changes that a person reviews and applies in BC.",
+      "summary_is": "Fyrir stoðþjónustu- og CSP-notendur: lestu notendur, heimildir, umhverfi og mánaðarleg notkunarmörk og undirbúðu breytingar sem einstaklingur fer yfir og framkvæmir í Business Central.",
       "domains": [
         "other"
       ],
-      "foundationMinVersion": "28.0.20.0",
-      "status": "coming-soon",
+      "foundationMinVersion": "28.0.24.0",
+      "status": "available",
       "links": {
-        "appSource": null,
+        "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_csp%7CPAPPID.8f42bceb-ae75-4611-b786-3775d870a86c",
         "docs": "https://docs.bifrost.origo.is/en-us/csp/",
         "repository": null,
         "support": "https://www.origo.is/",
@@ -715,7 +991,7 @@
       "domains": [
         "inventory"
       ],
-      "foundationMinVersion": "28.0.19.0",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "links": {
         "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_subcontracting%7CPAPPID.a1a7e927-8beb-4ab5-b2c3-68d0f339e43b",
@@ -735,7 +1011,7 @@
         "sales",
         "inventory"
       ],
-      "foundationMinVersion": "28.0.5.590",
+      "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "setupPage": null,
       "links": {

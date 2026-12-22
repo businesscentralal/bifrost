@@ -15,8 +15,20 @@ Spurðu aðstoðina hvers vegna notandinn getur ekki opnað síðuna eða unnið
 heimildir notandans fyrir hlutinn í fyrirtækinu og sýnir hvaðan hver réttur kemur: úr heimildasetti,
 öryggishópi, innbyggðri heimild eða leyfi notandans. Lesturinn breytir engu.
 
+:::tip[Dæmi um fyrirmæli]
+
+„Hvers vegna getur GUIDE-USER-A ekki opnað lánardrottnalistann í þessu fyrirtæki?“
+
+:::
+
 Ef augljóslega vantar eitt heimildasett skaltu biðja aðstoðina að undirbúa breytingu sem bætir því við. Ef
 ekki er ljóst hvaða hluti verkefnið snertir skaltu taka verkefnið upp.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Undirbúðu beiðni um að veita GUIDE-USER-A innkaupaheimildasettið sem við sáum að vantaði. Ekki framkvæma breytinguna.“
+
+:::
 
 ## Taktu upp hvaða heimildir verkefni þarf {#record-what-permissions-a-task-needs}
 
@@ -25,6 +37,13 @@ Upptaka notar heimildaupptöku Business Central sjálfs. Aðeins notandinn sem v
 
 1. Stoðþjónustu- eða CSP-notandinn biður aðstoðina að undirbúa upptöku fyrir notandann, með stuttri lýsingu
    á verkefninu. Upptakan er stofnuð með stöðuna **Óskað**.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „GUIDE-USER-A getur ekki bókað sölureikninga. Undirbúðu upptöku svo hún geti sýnt okkur verkefnið.“
+
+   :::
+
 2. Aðstoðin skilar tengli á upptökuna. Notandinn opnar hann og þá opnast síðan **CSP heimildaupptaka** fyrir
    upptökuna. Síðan sýnir **Verkefni**, **Fyrirtæki** og **Staða**, ásamt stuttum leiðbeiningum.
 3. Notandinn velur **Hefja upptöku** (staðan **Upptaka**), vinnur verkefnið í sömu lotu, kemur aftur á
@@ -32,6 +51,13 @@ Upptaka notar heimildaupptöku Business Central sjálfs. Aðeins notandinn sem v
 4. **Skráðar heimildir** sýnir alla hluti sem verkefnið notaði, með les-, innsetningar-, breytingar-,
    eyðingar- og keyrsluheimildinni sem verkefnið þurfti (Engin, Bein eða Óbein). **Skráðir hlutir** sýnir
    hve margir þeir eru.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvað fann upptakan mín og vantar einhverjar heimildir?“
+
+   :::
+
 5. Veldu **Undirbúa tillögu**. Business Central ber upptökuna saman við núverandi heimildir notandans og
    undirbýr eina breytingarbeiðni: nýtt heimildasett með því sem vantar og úthlutun þess til notandans.
    Staðfestingarsíðan opnast og breytingarbeiðnin er tengd upptökunni. Ef ekkert vantar er engin beiðni
@@ -54,10 +80,23 @@ Stundum þarf notandi heimildasett aðeins fyrir stutt verkefni, til dæmis með
 
 1. Stoðþjónustu- eða CSP-notandinn biður aðstoðina að undirbúa tímabundinn aðgang: heimildasettið,
    lokatímann, ástæðu og, ef hún er til, tilvísun í mál. Áminning fyrir lokatímann er valfrjáls.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Gefðu GUIDE-USER-A heimildasettið fyrir innkaup til klukkan 17 á morgun vegna stoðþjónustumáls GUIDE-CASE.“
+
+   :::
+
 2. Sá sem framkvæmir fer yfir beiðnina. Með því að framkvæma hana samþykkir hann líka að aðgangurinn sé
    fjarlægður sjálfkrafa á lokatíma.
 3. **CSP hækkaður aðgangur** sýnir veitingarnar: **Staða**, **Auðkenni hlutverks** (heimildasettið),
    **Heiti fyrirtækis**, **Rennur út**, **Ástæða**, **Tilvísun í mál**, hver veitti aðganginn og hvenær.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hver er með hækkaðan aðgang núna og hvenær rennur hann út?“
+
+   :::
 
 ![Virk prufuheimild og lokatími hennar á síðunni CSP hækkaður aðgangur](/img/guides/is-is/csp-permission-recording-elevated-access.png)
 
@@ -73,14 +112,11 @@ biðja um afturköllun. Hvort tveggja eru breytingarbeiðnir. Ef sjálfvirka fja
 til dæmis af því að notandinn er síðasti virki notandinn með `SUPER`, segir **Athugasemd** hvers vegna og
 aðgangurinn helst þar til einhver bregst við.
 
-## Dæmi um fyrirmæli {#example-prompts}
+:::tip[Dæmi um fyrirmæli]
 
-- „Hvers vegna getur DEMO-ANNA ekki opnað lánardrottnalistann í þessu fyrirtæki?“
-- „DEMO-ANNA getur ekki bókað sölureikninga. Undirbúðu upptöku svo hún geti sýnt okkur verkefnið.“
-- „Hvað fann upptakan mín og vantar einhverjar heimildir?“
-- „Gefðu DEMO-ANNA heimildasettið fyrir innkaup til klukkan 17 á morgun vegna stoðþjónustumáls DEMO-42.“
-- „Hver er með hækkaðan aðgang núna og hvenær rennur hann út?“
-- „Ljúktu hækkaða aðganginum hjá DEMO-ANNA núna.“
+„Ljúktu hækkaða aðganginum hjá GUIDE-USER-A núna.“
+
+:::
 
 ## Næstu skref {#next-steps}
 

@@ -1,12 +1,3 @@
 {
-  "en-US | docs/quality-management/usage/dispositions.md | Transfer": 1,
-  "en-US | docs/quality-management/usage/dispositions.md | Negative adjustment": 1,
-  "en-US | docs/quality-management/usage/dispositions.md | Return to vendor": 1,
-  "en-US | docs/quality-management/usage/inspections.md | Create an inspection on receipt": 1,
-  "is-IS | i18n/is-IS/docusaurus-plugin-content-docs-quality-management/current/usage/dispositions.md | Millilagerfærsla": 1,
-  "is-IS | i18n/is-IS/docusaurus-plugin-content-docs-quality-management/current/usage/dispositions.md | Neikvæð birgðaleiðrétting": 1,
-  "is-IS | i18n/is-IS/docusaurus-plugin-content-docs-quality-management/current/usage/dispositions.md | Skil til lánardrottins": 1,
-  "is-IS | i18n/is-IS/docusaurus-plugin-content-docs-quality-management/current/usage/inspections.md | Stofna skoðun við móttöku": 1,
-  "en-US | docs/odbc/usage/setup.md | Validate and test": 1,
-  "is-IS | i18n/is-IS/docusaurus-plugin-content-docs-odbc/current/usage/setup.md | Sannreyna og prófa": 1
+  "_rule": "inline-callout-2026-12-13"
 }
