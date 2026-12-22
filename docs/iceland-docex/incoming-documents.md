@@ -63,6 +63,13 @@ and statements and remittance advices. A purchase order can be rendered straight
   step that you ask for.
 - **The data is checked before the XML is written:** the parties, the lines and the Peppol codes. The XML
   can be stored as an attachment on a Business Central document or as an incoming document.
+- **It can refer to earlier invoices.** An invoice, a credit note or a corrected invoice can name one or more
+  earlier invoices, each by its number and, if you have it, its issue date. When there is more than one, give
+  each its own sequence number; they are written in ascending sequence-number order. A reference that is
+  incomplete, invalid or of an unsupported kind is refused before anything is rendered or stored.
+- **An invoice reference is separate from the order reference.** When you name an earlier invoice, the order
+  reference stays an order reference only. When a credit note names no earlier invoice, the order reference
+  you supply is also used as its invoice reference. This does not apply to corrected invoices.
 - **It is only as right as the data it is given.** When the data comes from a PDF, a scan or a photo, check the
   e-invoice against the original before you create the purchase document.
 
