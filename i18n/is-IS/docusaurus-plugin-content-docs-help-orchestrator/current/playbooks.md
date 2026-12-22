@@ -22,8 +22,8 @@ línu, til að vinna á spjaldinu [Bifröst keðja](/help/orchestrator/playbook-
 | --- | --- |
 | **Kóði** | Einstæður kóði keðjunnar. |
 | **Lýsing** | Hvað keðjan gerir. |
-| **Staða síðustu keyrslu** | Staða síðustu keyrslu. |
-| **Síðast keyrt** | Hvenær keðjan keyrði síðast. |
+| **Staða síðustu keyrslu** | Staða þeirrar keyrslu sem byrjaði síðast. |
+| **Síðast keyrt** | Hvenær þeirri keyrslu lauk, eða hvenær hún byrjaði ef hún er enn í gangi. |
 
 ## Aðgerðir {#actions}
 

@@ -24,8 +24,8 @@ To prepare data in a **Transform** step, add mappings in [Transform Fields](/hel
 | --- | --- |
 | **Code** | The unique code of the playbook. |
 | **Description** | What the playbook does. |
-| **Last Run Status** | The status of the most recent run. |
-| **Last Run At** | When the playbook last ran. |
+| **Last Run Status** | The status of the run that started most recently. |
+| **Last Run At** | When that run ended, or when it started if it is still running. |
 
 ## Actions
 
