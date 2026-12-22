@@ -104,11 +104,11 @@ export default function Security(): ReactNode {
               <h2>{t('Every request passes five checks', 'Hver beiðni fer í gegnum fimm athuganir')}</h2>
               <p className={x.pLead}>{t('Before anything changes in Business Central. Your administrator sets each one, and every step is written to a log in your own system.', 'Áður en nokkuð breytist í Business Central. Kerfisstjórinn þinn stillir hverja þeirra, og hvert skref er skráð í þínu eigin kerfi.')}</p>
               <ol className={x.path}>
-                <li><b>{t('Sign-in', 'Innskráning')}</b><span>{t('Microsoft work account. Bifröst never sees the password.', 'Microsoft-vinnuaðgangur. Bifröst sér aldrei lykilorðið.')}</span><i>{access.name}</i></li>
-                <li><b>{t('Permissions', 'Heimildir')}</b><span>{t("Business Central checks the user's permission sets.", 'Business Central athugar heimildasamstæður notandans.')}</span><i>{access.name}</i></li>
-                <li><b>{t('Gates and fields', 'Hlið og reitir')}</b><span>{t('Posting gates, hidden fields, the ChangeLog Write Guard, quotas.', 'Bókunarhlið, faldir reitir, ChangeLog Write Guard, kvótar.')}</span><i>{access.name} · {data.name}</i></li>
-                <li><b>{t('Preview', 'Forskoðun')}</b><span>{t('A posting is shown as entries before it is posted.', 'Bókun er sýnd sem færslur áður en hún er bókuð.')}</span><i>{oversight.name}</i></li>
-                <li><b>{t('Log', 'Skrá')}</b><span>{t('The request and the answer are kept in Bifrost Messages.', 'Beiðnin og svarið eru geymd í Bifrost Messages.')}</span><i>{oversight.name}</i></li>
+                <li><b>{t('Sign-in', 'Innskráning')}</b><span>{t('Microsoft work account. Bifröst never sees the password.', 'Microsoft-vinnuaðgangur. Bifröst sér aldrei lykilorðið.')}</span>{' '}<i>{access.name}</i></li>
+                <li><b>{t('Permissions', 'Heimildir')}</b><span>{t("Business Central checks the user's permission sets.", 'Business Central athugar heimildasamstæður notandans.')}</span>{' '}<i>{access.name}</i></li>
+                <li><b>{t('Gates and fields', 'Hlið og reitir')}</b><span>{t('Posting gates, hidden fields, the ChangeLog Write Guard, quotas.', 'Bókunarhlið, faldir reitir, ChangeLog Write Guard, kvótar.')}</span>{' '}<i>{access.name} · {data.name}</i></li>
+                <li><b>{t('Preview', 'Forskoðun')}</b><span>{t('A posting is shown as entries before it is posted.', 'Bókun er sýnd sem færslur áður en hún er bókuð.')}</span>{' '}<i>{oversight.name}</i></li>
+                <li><b>{t('Log', 'Skrá')}</b><span>{t('The request and the answer are kept in Bifrost Messages.', 'Beiðnin og svarið eru geymd í Bifrost Messages.')}</span>{' '}<i>{oversight.name}</i></li>
               </ol>
             </section>
 
