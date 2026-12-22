@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- DocEx incoming-documents guide, English and Icelandic (Refs #622): format choices and default, format-controlled UBL version, and the catalogue's own version with default 1. Staging only; no new object IDs.
 - ODBC read-data guide, English and Icelandic, and release notes 28.0.0, English only (Refs #603, source businesscentralal/bc-origo-bifrost-odbc#91 at 80de046): keep JSON, XML or CSV text that the database builds as an exact text file, and what happens when the result is cut off; an error code is replaced with plain words. Staging only; no new object IDs.
 - Release overview check (Refs #603): an app whose `released` value in `data/versions.json` is the placeholder `DATE` must show exactly `DATE` in both release-notes overview pages; before, the check stopped with an invalid date. Tests in both locales. No new object IDs.
 - Iceland Skilagrein guide, English and Icelandic (Refs OrigoSoftwareSolutions/bc-origo-bifrost-iceland#536): record the collector's answer after an unknown reversal (reversed or still accepted), the 15-minute wait, and the risk of a wrong answer. Replaces the advice to contact support. No message type names. No new object IDs.
