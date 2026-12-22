@@ -5,8 +5,8 @@ sidebar_position: 1
 ---
 
 **Setja upp Bifröst vöruhús** er leiðsögnin um uppsetningu Bifröst vöruhúss. Hún er fyrir kerfisstjórann
-sem setur forritið upp: hún sýnir hvað Vöruhús bætir við Bifröst, athugar að HTTP út á við sé leyft í
-gegnum grunnkerfið og útskýrir hvaða heimildasamstæður notendur þurfa.
+sem setur forritið upp: hún sýnir hvað Vöruhús bætir við Bifröst, segir frá því að HTTP út á við sé óþarft
+og útskýrir hvaða heimildasamstæður notendur þurfa.
 
 Opnaðu **Aðstoðuð uppsetning** og veldu **Setja upp Bifröst vöruhús** undir **Viðbætur**. Þú getur
 keyrt leiðsögnina aftur hvenær sem er.
@@ -20,17 +20,8 @@ innskráðs notanda og innan heimilda hans. **Sýna aðgerðir** opnar
 [Tiltækar skilaboðategundir](/help/foundation/bifrost-message-type-list/), þar sem uppsettar aðgerðir eru
 skráðar. **Skjölun** opnar [skjölun Vöruhúss](/warehouse/).
 
-**HTTP í gegnum Bifröst uppsetningu.** Bifröst þarf HTTP út á við fyrir leyfisveitingu.
-
-| Reitur | Lýsing |
-| --- | --- |
-| **HTTP virkt** | Sýnir hvort **Leyfa HttpClient-beiðnir** sé virkt fyrir Bifröst vöruhús. Leiðsögnin les stillinguna aðeins. |
-
-Ef HTTP er ekki virkt opnar **Virkja HTTP í Bifröst uppsetningu**
-[Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/); grunnkerfið gerir breytinguna.
-Komdu aftur og veldu **Staðfesta** til að lesa stillinguna aftur. Ef þú hefur ekki heimild til að breyta
-stillingum viðbóta kemur það fram í skrefinu: biddu þá kerfisstjóra sem hefur **SUPER**
-heimildasamstæðuna um að leyfa beiðnirnar.
+**HTTP út á við er óþarft.** Bifröst vöruhús sendir engar eigin HTTP-beiðnir út á við, svo ekki þarf að
+virkja **Leyfa HttpClient-beiðnir** fyrir það.
 
 **Aðgangur notenda.** Útskýrir heimildasamstæður Vöruhúss:
 
@@ -43,14 +34,12 @@ Notendur þurfa einnig Bifröst-heimildasamstæður grunnkerfisins. Úthlutaðu 
 eða í gegnum Microsoft Entra öryggishóp; **Opna notendur** og **Opna heimildasamstæður** opna staðlaðar
 síður. Leiðsögnin úthlutar aldrei heimildum.
 
-**Tilbúið til að ljúka.** Tekur saman **Vöruhúsaaðgerðir**, **HTTP** (**Lokið** eða **Þarf stjórnanda**)
-og **Leiðbeiningar um aðgang**. **Ljúka** merkir leiðsögnina sem lokið, einnig þegar HTTP þarfnast enn
-stjórnanda. Að loka leiðsögninni fyrr breytir ekki fyrri lokastöðu.
+**Tilbúið til að ljúka.** Tekur saman **Vöruhúsaaðgerðir** og **Leiðbeiningar um aðgang**. **Ljúka** merkir
+leiðsögnina sem lokið. Að loka leiðsögninni fyrr breytir ekki fyrri lokastöðu.
 
 Notaðu **Til baka** og **Áfram** til að fara milli skrefa.
 
 ## Ábyrgð {#responsibility}
 
-Leiðsögnin breytir hvorki HTTP-stillingum, skráir samþykki né úthlutar heimildum. HTTP er virkjað í
-gegnum ferli kerfisstjóra í grunnkerfinu, og heimildasamstæðurnar sem þú úthlutar ráða því hver má bóka
-og reikningsfæra.
+Leiðsögnin breytir hvorki HTTP-stillingum, skráir samþykki né úthlutar heimildum. Heimildasamstæðurnar sem
+þú úthlutar ráða því hver má bóka og reikningsfæra.
