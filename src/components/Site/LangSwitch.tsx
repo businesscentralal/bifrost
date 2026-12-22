@@ -30,13 +30,13 @@ export default function LangSwitch({mobile}: {mobile?: boolean}): ReactNode {
 
   if (mobile) {
     const other = LANGS.find((l) => l.locale !== current) ?? LANGS[0];
-    return <li className="menu__list-item"><a className="menu__link" href={href(other.dir)} lang={other.locale}>{other.name}</a></li>;
+    return <li className="menu__list-item"><a className="menu__link" target="_self" href={href(other.dir)} lang={other.locale}>{other.name}</a></li>;
   }
   return (
     <div className={styles.lang} role="group" aria-label="Language">
       {LANGS.map((l) => (l.locale === current
         ? <span key={l.dir} className={styles.langOn} aria-current="true" title={l.name}>{l.short}</span>
-        : <a key={l.dir} href={href(l.dir)} lang={l.locale} hrefLang={l.locale} title={l.name} aria-label={l.name}>{l.short}</a>))}
+        : <a key={l.dir} className="dropdown__link" target="_self" href={href(l.dir)} lang={l.locale} hrefLang={l.locale} title={l.name} aria-label={l.name}>{l.short}</a>))}
     </div>
   );
 }
