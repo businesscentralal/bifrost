@@ -65,7 +65,7 @@ Hver keyrsla veit líka af fyrri keyrslu keðjunnar og síðustu vel heppnuðu k
 
 Keyrslur sömu keðju mega skarast. Reitirnir um síðustu keyrslu keðjunnar fylgja þá keyrslunni sem **byrjaði** síðast, þótt eldri keyrsla ljúki á eftir henni.
 
-   Ef gagnagrunnslás stöðvar aðgerðina **Keyra núna** utan skrefs inniheldur svarið `status` `Error` ásamt `instanceId`, `playbookStatus` og `anyStepExecuted`. Ekkert skref er keyrt aftur sjálfkrafa: skoðaðu keyrsluskrána áður en þú keyrir keðjuna aftur. `anyStepExecuted` true merkir ekki að breytingar hafi vistast.
+   Ef gagnagrunnslás stöðvar aðgerðina **Keyra núna** utan skrefs greinir svarið frá villu, tilgreinir keyrsluna og stöðu hennar og segir hvort eitthvert skref hafi verið keyrt. Ekkert skref er keyrt aftur sjálfkrafa: skoðaðu keyrsluskrána áður en þú keyrir keðjuna aftur. Þótt skref hafi verið keyrt merkir það ekki að breytingar þess hafi vistast.
 
 3. Veldu **Keyrsluskrá** og opnaðu keyrsluna. Athugaðu stöðu, upphafs- og lokatíma og villuupplýsingar.
 
