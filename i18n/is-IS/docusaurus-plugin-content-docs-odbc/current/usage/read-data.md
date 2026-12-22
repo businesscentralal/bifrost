@@ -69,7 +69,17 @@ Lítil niðurstaða kemur beint í svari aðstoðarmannsins. Stærri niðurstað
 
    :::
 
-Sumar niðurstöður eru of stórar jafnvel fyrir skrá. Aðstoðarmaðurinn segir þá að ekki sé hægt að skila niðurstöðunni. Þrengdu afmörkun, veldu færri dálka eða skiptu beiðninni í minni lestra. Local SQL Agent skilar að hámarki um 8 MiB í hverju svari, hvort sem niðurstaðan kemur í svarinu eða sem skrá; þetta er hámark miðlarans, ekki fastur línufjöldi. Stærri niðurstöðu er hafnað sem of stórri (`LimitExceeded`): biddu um færri línur, færri eða styttri dálka eða lestu í síðum. Fyrir töflulistann skaltu þrengja nafnasíuna.
+4. Biddu aðstoðarmanninn um að geyma nákvæma textaskrá þegar þú þarft gögnin sem JSON-, XML- eða CSV-texta fyrir annað kerfi. Þetta á við þegar gagnagrunnurinn sjálfur býr textann til, í einum dálki. Skráin geymir þá nákvæmlega þann texta sem gagnagrunnurinn bjó til, íslenskir stafir meðtaldir, og engu er bætt við eða endurraðað. Annars er niðurstaðan geymd sem línur og dálkar.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Láttu GUIDE-STOCK gagnagrunninn sjálfan búa til einn JSON-texta með númeri og lýsingu fyrstu tíu varanna og geymdu þann texta óbreyttan sem JSON-skrá. Segðu mér hvort eitthvað hafi verið skorið af.“
+
+   :::
+
+   Ef niðurstaðan er skorin af er skráin samt geymd nema þú biðjir um annað, og svarið segir að hún hafi verið skorin af. Skráin geymir þá aðeins hluta textans. Ef ófullkomin skrá gagnast þér ekki skaltu biðja um að fá eingöngu heila niðurstöðu: afskorinni niðurstöðu er þá hafnað og ekkert er geymt.
+
+Sumar niðurstöður eru of stórar jafnvel fyrir skrá. Aðstoðarmaðurinn segir þá að ekki sé hægt að skila niðurstöðunni. Þrengdu afmörkun, veldu færri dálka eða skiptu beiðninni í minni lestra. Local SQL Agent skilar að hámarki um 8 MiB í hverju svari, hvort sem niðurstaðan kemur í svarinu eða sem skrá; þetta er hámark miðlarans, ekki fastur línufjöldi. Stærri niðurstöðu er hafnað sem of stórri: biddu um færri línur, færri eða styttri dálka eða lestu í síðum. Fyrir töflulistann skaltu þrengja nafnasíuna.
 
 Tilvísun í skrána er tímabundin. Aðeins sá sem keyrði lesturinn getur notað hana, í sama fyrirtæki. Hún er uppurin þegar síðara skref nýtir hana, þannig að ekki er hægt að opna hana í annað sinn, og ónotaðri tilvísun er eytt við reglulega hreinsun tímabundinna skráa í Business Central. Biddu aftur um gögnin ef þú þarft þau síðar. Ekki nota tilvísunina sem skjalasafn. Valkvæði Azure-gámurinn fyrir flutning er aðskilinn frá tímabundnum niðurstöðum í Business Central.
 
@@ -142,6 +152,7 @@ Sláðu þetta inn hjá aðstoðarmanninum þegar ODBC hefur verið sett upp. Sk
 - **Sækja afmarkað gagnasafn (lítill lestur):** "Lestu id-dálkinn fyrir fyrstu tvær línurnar í töflunni í GUIDE-STOCK gagnagrunninum."
 - **Litlar og stórar niðurstöður (stytt):** "Lestu nokkrar línur úr birgðatöflunni í GUIDE-STOCK. Gætu fleiri línur passað en þú sýndir mér? Segðu mér hvað ég ætti að gera næst."
 - **Litlar og stórar niðurstöður (geymt sem skrá):** "Lestu allar línurnar í birgðatöflunni í GUIDE-STOCK og geymdu niðurstöðuna sem skrá. Segðu mér hvort hún hafi verið of stór til að geyma."
+- **Litlar og stórar niðurstöður (nákvæm textaskrá):** "Láttu GUIDE-STOCK gagnagrunninn sjálfan búa til einn JSON-texta með númeri og lýsingu fyrstu tíu varanna og geymdu þann texta óbreyttan sem JSON-skrá. Segðu mér hvort eitthvað hafi verið skorið af."
 - **Texti í gömlum NAV- og Business Central-reitum:** "Lestu vörunúmer og minnispunkta fyrstu fimm varanna úr NAV-prufugagnagrunninum. Sýndu minnispunktana sem læsilegan texta."
 - **Texti í gömlum NAV- og Business Central-reitum (hrátt gildi):** "Lestu minnispunkta fyrstu vörunnar í NAV-prufugagnagrunninum aftur, en sýndu mér hráa geymda gildið í staðinn."
 - **Texti í gömlum NAV- og Business Central-reitum (textasnið):** "Lestu minnispunkta fyrstu vörunnar í NAV-prufugagnagrunninum sem Windows-texta og varðveittu íslenska stafi."

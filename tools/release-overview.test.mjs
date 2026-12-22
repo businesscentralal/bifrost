@@ -31,6 +31,21 @@ for (const [locale, date] of Object.entries(dates)) {
   test(`${locale}: empty date fails`, () => {
     assert.match(checkReleaseOverview(row('28.0.1', ''), [app], locale).join(), /got \(empty\)/);
   });
+  test(`${locale}: DATE placeholder in both places passes`, () => {
+    assert.deepEqual(checkReleaseOverview(row('28.0.1', 'DATE'), [{...app, released: 'DATE'}], locale), []);
+  });
+  test(`${locale}: DATE release with a real overview date fails`, () => {
+    assert.deepEqual(checkReleaseOverview(row('28.0.1', date), [{...app, released: 'DATE'}], locale),
+      [`${locale}: Bifrost CSP: expected release date DATE, got ${date}`]);
+  });
+  test(`${locale}: DATE release with an empty overview date fails`, () => {
+    assert.deepEqual(checkReleaseOverview(row('28.0.1', ''), [{...app, released: 'DATE'}], locale),
+      [`${locale}: Bifrost CSP: expected release date DATE, got (empty)`]);
+  });
+  test(`${locale}: real release with DATE in the overview fails`, () => {
+    assert.deepEqual(checkReleaseOverview(row('28.0.1', 'DATE'), [app], locale),
+      [`${locale}: Bifrost CSP: expected release date ${date}, got DATE`]);
+  });
   test(`${locale}: unrelated unreleased rows are outside versions.json scope`, () => {
     assert.deepEqual(checkReleaseOverview(`${row('28.0.1', date)}\n${row('Not released yet', '', 'odbc')}`, [app], locale), []);
   });

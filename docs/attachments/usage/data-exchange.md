@@ -124,6 +124,8 @@ Importing a stored file reads the whole file into memory. If the read fails, no 
 
 For a general data export, choose the export definition, the records to export and a new destination file. Run the approved operation, then inspect the output in the selected storage account.
 
+An assistant that only needs the file for its next step can ask Bifröst to export records with `output: staged` instead of a destination. The file then goes to the calling user's own staging in the same company, also when it is larger than 1 MB, and the answer returns a staging identifier. A staged export cannot be combined with a storage destination or with the file inline in the answer.
+
 For a payment export:
 
 1. Open the intended payment journal batch and review its lines, balancing bank account and payment export setup.
