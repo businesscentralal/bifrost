@@ -2,7 +2,7 @@ import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import {useLocation} from '@docusaurus/router';
 import useBaseUrl from '@docusaurus/useBaseUrl';
-import {useDoc, useSidebarBreadcrumbs} from '@docusaurus/plugin-content-docs/client';
+import {useActiveDocContext, useDocsVersion, useSidebarBreadcrumbs} from '@docusaurus/plugin-content-docs/client';
 import {apps} from '@site/apps';
 import {useIs, pickFor, type Tr} from '@site/src/components/Site/lang';
 
@@ -41,7 +41,10 @@ function sectionOf(path: string, t: Tr, is: boolean): Crumb[] {
 export default function DocBreadcrumbs(): ReactNode {
   const base = useBaseUrl('/');
   const {pathname} = useLocation();
-  const {metadata} = useDoc();
+  // Generated category indexes have version/sidebar context, but no DocProvider.
+  const version = useDocsVersion();
+  const {activeDoc} = useActiveDocContext(version.pluginId);
+  const metadata = activeDoc ? version.docs[activeDoc.id] : undefined;
   const sidebar = useSidebarBreadcrumbs() ?? [];
   const path = `/${pathname.startsWith(base) ? pathname.slice(base.length) : pathname.replace(/^\//, '')}`;
   const is = useIs();
@@ -51,7 +54,7 @@ export default function DocBreadcrumbs(): ReactNode {
   const tail: Crumb[] = sidebar
     .filter((item) => !seen.has(item.label))
     .map((item) => ({label: item.label, to: item.href}));
-  if (!tail.length && !seen.has(metadata.title)) tail.push({label: metadata.title});
+  if (!tail.length && metadata && !seen.has(metadata.title)) tail.push({label: metadata.title});
   const crumbs = [...section, ...tail];
   return (
     <nav className="theme-doc-breadcrumbs" aria-label={t('Breadcrumbs', 'Brauðmolar')} style={{marginBottom: '0.8rem'}}>

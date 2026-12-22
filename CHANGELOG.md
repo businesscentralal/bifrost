@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Site redesign, English and Icelandic (Refs #618, PR #606): product, playbook, demo and security pages, grouped Apps and Docs menus, and setup steps on one page with redirects from existing addresses. Breadcrumbs support generated category indexes and document pages. No new object IDs.
 - ODBC read-data guide, English and Icelandic, and release notes 28.0.0, English only (Refs #603, source businesscentralal/bc-origo-bifrost-odbc#91 at 80de046): keep JSON, XML or CSV text that the database builds as an exact text file, and what happens when the result is cut off; an error code is replaced with plain words. Staging only; no new object IDs.
 - Release overview check (Refs #603): an app whose `released` value in `data/versions.json` is the placeholder `DATE` must show exactly `DATE` in both release-notes overview pages; before, the check stopped with an invalid date. Tests in both locales. No new object IDs.
 - Iceland Skilagrein guide and collectors help, English and Icelandic (Refs #600, source OrigoSoftwareSolutions/bc-origo-bifrost-iceland#486 slice 11, PR #535 at c2ffcc347b9fcf541745cc3d338bf36bcd315b7b): automatic XML or new-version route, optional collector check of a draft, reversal of one whole accepted return, XML contact guidance, reversed and unknown outcomes, payroll data unchanged; tested against a simulated collector only. No message type names. No new object IDs.
