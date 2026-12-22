@@ -88,6 +88,8 @@ For an incoming document, select the appropriate data exchange type and main att
 
 For a general data export, choose the export definition, the records to export and a new destination file. Run the approved operation, then inspect the output in the selected storage account.
 
+An assistant that only needs the file for its next step can ask `DataExchange.Export.Run` for `output: staged` instead of a destination. The file then goes to the calling user's own staging in the same company, also when it is larger than 1 MB, and the answer returns a `stagingId`. A staged export cannot be combined with a storage destination or with the file in the answer.
+
 For a payment export:
 
 1. Open the intended payment journal batch and review its lines, balancing bank account and payment export setup.

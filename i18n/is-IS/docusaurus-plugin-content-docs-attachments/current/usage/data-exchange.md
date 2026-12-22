@@ -88,6 +88,8 @@ Fyrir innkomið skjal skaltu fyrst velja viðeigandi tegund gagnaskipta og aðal
 
 Fyrir almennan gagnaútflutning skaltu velja útflutningsskilgreiningu, færslurnar sem á að flytja út og nýja áfangaskrá. Keyrðu samþykkta aðgerð og skoðaðu síðan úttakið í völdum geymslureikningi.
 
+Aðstoðarmaður sem þarf skrána aðeins í næsta skref getur beðið `DataExchange.Export.Run` um `output: staged` í stað áfangastaðar. Skráin fer þá í bráðabirgðageymslu notandans sem kallar, í sama fyrirtæki, líka þegar hún er stærri en 1 MB, og svarið skilar `stagingId`. Slíkan útflutning er ekki hægt að sameina geymsluáfangastað eða skrá í svarinu.
+
 Fyrir útflutning greiðslna:
 
 1. Opnaðu rétta greiðslubókarkeyrslu og farðu yfir línur hennar, mótbókunarbankareikning og uppsetningu greiðsluútflutnings.
