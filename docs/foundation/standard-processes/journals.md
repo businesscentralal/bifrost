@@ -19,6 +19,12 @@ Use this guide when an assistant prepares journal entries and you need to check 
 
 Creation adds lines to an existing batch. It does not create the batch or post anything. Business Central supplies the usual defaults for new lines; Bifröst validates dependent fields in a fixed order so that account, date and amount validation follows the journal's rules. Review the result rather than assuming that every default is the one you intended.
 
+### Create many lines from a staged file
+
+For large volumes, the integration can send a staged JSON file instead of the lines themselves. Each record names the line fields it sets, including extension fields, applies-to fields and dimensions. Every record is checked before anything is deleted or inserted. If one record is refused, nothing is created and the file is kept. After a successful call the file is deleted, so it cannot create the same lines twice. The created lines can also be returned as a staged file.
+
+There is no fixed limit on the number of records, but run time grows faster than the number of lines. On a test tenant, general journal creation took 14 to 23 seconds for 1,000 records and about two minutes for 3,000. Split large volumes into several files.
+
 ![A dedicated general journal batch containing the newly created synthetic expense and offset lines.](/img/guides/en-us/journals-created.png)
 
 For the detailed preparation and removal workflow, see [Prepare and revise journals](./journal-preparation.md).
