@@ -19,6 +19,12 @@ Notaðu þetta verklag þegar aðstoðarmaður undirbýr færslubókarlínur og 
 
 Stofnun bætir línum við fyrirliggjandi bókarkeyrsluflokk. Hún stofnar ekki flokkinn og bókar ekkert. Business Central gefur nýjum línum venjuleg sjálfgefin gildi. Bifröst sannreynir háða reiti í fastri röð þannig að athugun reikninga, dagsetninga og fjárhæða fylgi reglum færslubókarinnar. Yfirfarðu niðurstöðuna í stað þess að gera ráð fyrir að öll sjálfgefin gildi séu rétt fyrir þessa vinnu.
 
+### Stofna margar línur úr vistaðri skrá {#create-many-lines-from-a-staged-file}
+
+Þegar línurnar eru margar getur samþættingin sent vistaða JSON-skrá í stað línanna sjálfra. Hver færsla tilgreinir reitina sem hún setur á línuna, þar á meðal viðbótarreiti, jöfnunarreiti og víddir. Allar færslur eru athugaðar áður en nokkru er eytt eða bætt við. Ef einni færslu er hafnað er ekkert stofnað og skráin geymd. Eftir kall sem tekst er skránni eytt, svo hún getur ekki stofnað sömu línurnar tvisvar. Stofnuðu línunum má einnig skila sem vistaðri skrá.
+
+Fjöldi færslna er ekki takmarkaður með föstu hámarki, en keyrslutíminn vex hraðar en línufjöldinn. Á prófunarleigjanda tók 14 til 23 sekúndur að stofna 1.000 færslur í færslubók og um tvær mínútur að stofna 3.000. Skiptu miklu magni í nokkrar skrár.
+
 ![Sérstakur bókarkeyrsluflokkur með nýstofnuðum prófunarlínum fyrir gjald og mótfærslu.](/img/guides/is-is/journals-created.png)
 
 Nánara verklag við undirbúning og eyðingu er í [Undirbúa og yfirfara færslubækur](./journal-preparation.md).
