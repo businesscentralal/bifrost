@@ -134,9 +134,9 @@ root `index.html` (redirects by browser language, defaulting to English), a
 `llms.txt` — the machine-readable index for AI agents, written at the site root
 and inside each locale. `llms.txt` is generated, not committed: it carries
 absolute URLs and is only correct once `SITE_URL` and `BASE_URL` are known.
-Both English (`/en-us/`) and Icelandic (`/is-is/`) are built. The English site
-keeps its language menu hidden; the existing Icelandic menu still links back
-to English.
+Both English (`/en-us/`) and Icelandic (`/is-is/`) are built. Both locales
+show an EN | IS language switch that keeps the current page when changing
+language.
 
 If a local build fails in `DocItem` with `Cannot read properties of undefined
 (reading 'id')`, stale Docusaurus/webpack cache can be the cause. Clear the

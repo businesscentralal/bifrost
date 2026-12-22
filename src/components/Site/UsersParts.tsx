@@ -80,11 +80,11 @@ export function WhenItSaysNo(): ReactNode {
 export function GoodHabits(): ReactNode {
   const t = useT();
   const habits: Array<[string, string]> = [
-    [t('Start with the Connection Prompt', 'Byrjaðu á Connection Prompt'), t('Your administrator gives it to you. Check the company in the first answer.', 'Kerfisstjórinn lætur þig fá það. Athugaðu fyrirtækið í fyrsta svarinu.')],
+    [t('Start with the Connection Prompt', 'Byrjaðu á Biðja um Tengingu'), t('Your administrator gives it to you. Check the company in the first answer.', 'Kerfisstjórinn lætur þig fá það. Athugaðu fyrirtækið í fyrsta svarinu.')],
     [t('Say "show me first"', 'Segðu „sýndu mér fyrst“'), t('Before anything that posts, sends or deletes.', 'Á undan öllu sem bókar, sendir eða eyðir.')],
     [t('Ask for links', 'Biddu um tengla'), t('Open the records when the answer matters.', 'Opnaðu færslurnar þegar svarið skiptir máli.')],
     [t('One task per chat', 'Eitt verk í hverju spjalli'), t('A long chat makes it easier for the assistant to mix things up.', 'Langt spjall auðveldar aðstoðarmanninum að rugla hlutum saman.')],
-    [t('Tell your administrator', 'Láttu kerfisstjórann vita'), t('When the assistant does something unexpected. Bifrost Messages shows exactly what happened.', 'Þegar aðstoðarmaðurinn gerir eitthvað óvænt. Bifrost Messages sýnir nákvæmlega hvað gerðist.')],
+    [t('Tell your administrator', 'Láttu kerfisstjórann vita'), t('When the assistant does something unexpected. Bifrost Messages shows exactly what happened.', 'Þegar aðstoðarmaðurinn gerir eitthvað óvænt. Bifröst skilaboð sýna nákvæmlega hvað gerðist.')],
   ];
   return <div className={styles.habits}>{habits.map(([h, b]) => <div key={h}><b>{h}</b><span>{b}</span></div>)}</div>;
 }

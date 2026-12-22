@@ -20,7 +20,7 @@ export function TryPrep(): ReactNode {
         <ol>
           <li><b style={{display: 'inline'}}>Stofnaðu sandkassa</b> með sýnigögnum í Business Central admin center, eða notaðu einn sem þú átt þegar.</li>
           <li><b style={{display: 'inline'}}>Fylgdu <Link to="/setup/">Uppsetningu</Link> í þeim sandkassa.</b> Ef notandinn þinn hefur SUPER hefur hann þegar það sem Bifröst þarf; annars gefðu honum <code>BIFROST API ori</code>, og <code>BIFROST GL Post ori</code> fyrir forskoðun bókana. Takmörkun reita og varðveisla (skref 4) mega bíða á meðan þú notar sýnigögn; gerðu það áður en raunveruleg gögn koma.</li>
-          <li><b style={{display: 'inline'}}>Beindu aðstoðarmanninum að sandkassanum:</b> límdu <b style={{display: 'inline'}}>Connection Prompt</b> úr Bifrost Setup inn í spjallið, og spurðu <i>„Hver er ég í Business Central?“</i></li>
+          <li><b style={{display: 'inline'}}>Beindu aðstoðarmanninum að sandkassanum:</b> límdu <b style={{display: 'inline'}}>Biðja um Tengingu</b> úr Uppsetningu Bifröst inn í spjallið, og spurðu <i>„Hver er ég í Business Central?“</i></li>
         </ol>,
       )}
     </div>
@@ -73,7 +73,7 @@ export function TryLook(): ReactNode {
   const t = useT();
   return (
     <div className={styles.look}>
-      <div><b>Bifrost Messages</b><p>{t('Every call the assistant made, with the request and the answer: the quickest way to see how it worked out your question.', 'Hvert kall sem aðstoðarmaðurinn gerði, með beiðninni og svarinu: fljótlegasta leiðin til að sjá hvernig hann leysti spurninguna.')}</p></div>
+      <div><b>{t('Bifrost Messages', 'Bifröst skilaboð')}</b><p>{t('Every call the assistant made, with the request and the answer: the quickest way to see how it worked out your question.', 'Hvert kall sem aðstoðarmaðurinn gerði, með beiðninni og svarinu: fljótlegasta leiðin til að sjá hvernig hann leysti spurninguna.')}</p></div>
       <div><b>{t('The record itself', 'Færslan sjálf')}</b><p>{t('Ask for a link and open it in Business Central; see', 'Biddu um tengil og opnaðu hann í Business Central; sjá')} <Link to="/documentation/end-customers/users/#what-a-conversation-looks-like">{t('Check it yourself', 'Athugaðu sjálf(ur)')}</Link>.</p></div>
       <div><b>{t('Where it stops', 'Hvar það stoppar')}</b><p>{t('Some tasks have no operation yet, and the assistant should say so: the edge of what is installed.', 'Sum verk hafa enga aðgerð enn, og aðstoðarmaðurinn á að segja það: mörk þess sem er uppsett.')} <Link to="/documentation/how-it-works/#what-it-covers-and-how-it-grows">{t('What it covers', 'Hvað það nær yfir')}</Link>.</p></div>
       <div><b>{t('When it says no', 'Þegar það segir nei')}</b><p>{t('The answer says why.', 'Svarið segir hvers vegna.')} <Link to="/documentation/end-customers/users/#when-it-says-no">{t('The common answers', 'Algengu svörin')}</Link>.</p></div>
