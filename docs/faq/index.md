@@ -340,7 +340,7 @@ Its storage and activation depend on the assistant.
 </details>
 
 <details id="terms-choose">
-<summary>Which one should I use?</summary>
+<summary>Memory, system prompt or skill: which should I use for what?</summary>
 
 | What you need | Where it belongs |
 |---|---|
