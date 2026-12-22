@@ -173,11 +173,29 @@ A return sent as XML cannot be reversed from Bifröst. Nothing is sent; contact 
 | --- | --- |
 | **Reversed** | The collector confirmed the reversal. Correct payroll if needed, then build the month again. |
 | **Not allowed**, **not found**, or **already booked or reversed** | The return stays accepted in Bifröst. Contact the collector. |
-| **Unknown** | Stop and ask the collector whether the reversal went through, and keep the answer. Then contact Bifröst support. |
+| **Unknown** | Stop and ask the collector whether the reversal went through. Then [record the answer](#record-the-answer-after-an-unknown-reversal). |
 
-After an unknown reversal, Bifröst does not try again, and you cannot reverse the return again, reopen it or
-build the month again. The 15-minute reopening described under
-[When the outcome is unknown](#when-the-outcome-is-unknown) is only for an unknown submission.
+#### Record the answer after an unknown reversal {#record-the-answer-after-an-unknown-reversal}
+
+After an unknown reversal, Bifröst does not try again, and you cannot reverse the return or build the month
+again until you have recorded what the collector told you. You can record the answer when at least 15 minutes
+have passed since the reversal was started.
+
+:::tip[Example prompt]
+“Collector 9100 confirms that the September 2026 contribution return was reversed. Record that answer for the
+unknown reversal.”
+:::
+
+| The collector's answer | What happens |
+| --- | --- |
+| **The return was reversed** | The return becomes reversed. No draft is made; build the month again when you are ready. |
+| **The return is still accepted** | The return is accepted again, and you can try the reversal again. |
+
+Record only what the collector has confirmed. If you record that a return was reversed when it was not, the same
+month can be sent twice. Bifröst keeps every recorded answer with the time and the user. Recording an answer sends
+nothing to the collector and does not change payroll data. It needs the same permission as submitting.
+
+An unknown submission is handled differently; see [When the outcome is unknown](#when-the-outcome-is-unknown).
 
 Checking and reversing in the new version have been tested only against a simulated collector, not against a
 live one.

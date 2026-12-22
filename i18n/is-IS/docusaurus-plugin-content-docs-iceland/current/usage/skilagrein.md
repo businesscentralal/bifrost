@@ -181,11 +181,29 @@ innheimtuaðilann.
 | --- | --- |
 | **Bakfærð** | Innheimtuaðilinn staðfesti bakfærsluna. Leiðréttu laun ef þarf og búðu mánuðinn síðan til aftur. |
 | **Ekki heimilað**, **fannst ekki** eða **þegar bókuð eða bakfærð** | Skilagreinin er áfram samþykkt í Bifröst. Hafðu samband við innheimtuaðilann. |
-| **Óþekkt** | Stoppaðu, spyrðu innheimtuaðilann hvort bakfærslan hafi farið í gegn og geymdu svarið. Hafðu síðan samband við þjónustuver Bifröst. |
+| **Óþekkt** | Stoppaðu og spyrðu innheimtuaðilann hvort bakfærslan hafi farið í gegn. [Skráðu síðan svarið](#record-the-answer-after-an-unknown-reversal). |
 
-Eftir óþekkta bakfærslu reynir Bifröst ekki aftur og hvorki er hægt að bakfæra skilagreinina aftur, opna
-hana aftur né búa mánuðinn til á ný. Enduropnunin eftir 15 mínútur sem lýst er í
-[Þegar niðurstaðan er óþekkt](#when-the-outcome-is-unknown) á aðeins við um óþekkta sendingu.
+#### Skrá svarið eftir óþekkta bakfærslu {#record-the-answer-after-an-unknown-reversal}
+
+Eftir óþekkta bakfærslu reynir Bifröst ekki aftur og hvorki er hægt að bakfæra skilagreinina né búa mánuðinn til
+á ný fyrr en þú hefur skráð svar innheimtuaðilans. Þú getur skráð svarið þegar minnst 15 mínútur eru liðnar frá
+því að bakfærslan hófst.
+
+:::tip[Dæmi um fyrirmæli]
+„Innheimtuaðili 9100 staðfestir að iðgjaldaskilagrein september 2026 hafi verið bakfærð. Skráðu það svar fyrir
+óþekktu bakfærsluna.“
+:::
+
+| Svar innheimtuaðilans | Hvað gerist |
+| --- | --- |
+| **Skilagreinin var bakfærð** | Skilagreinin verður bakfærð. Ekkert uppkast er búið til; búðu mánuðinn til aftur þegar það á við. |
+| **Skilagreinin er enn samþykkt** | Skilagreinin verður aftur samþykkt og þú getur reynt bakfærsluna aftur. |
+
+Skráðu aðeins það sem innheimtuaðilinn hefur staðfest. Ef þú skráir að skilagrein hafi verið bakfærð þegar svo var
+ekki er hægt að senda sama mánuð tvisvar. Bifröst geymir hvert skráð svar með tíma og notanda. Skráning svars sendir
+ekkert til innheimtuaðilans og breytir ekki launagögnum. Til þess þarf sömu heimild og til að senda.
+
+Óþekkt sending er meðhöndluð á annan hátt; sjá [Þegar niðurstaðan er óþekkt](#when-the-outcome-is-unknown).
 
 Athugun og bakfærsla í nýju útgáfunni hafa aðeins verið prófuð gegn hermi innheimtuaðila, ekki gegn
 raunverulegum innheimtuaðila.
