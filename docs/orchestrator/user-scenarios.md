@@ -251,7 +251,7 @@ The scenarios above use one or more of these assignable permission sets, in addi
 | Permission set | Grants |
 | --- | --- |
 | `BIFROST Orchestr ori` | Full use of Bifrost Orchestrator |
-| `BIFROST OrchSet ori` | The setup, client credentials, recurring templates, the setup wizard and the app's secrets |
+| `BIFROST OrchSet ori` | The setup, recurring templates, the setup wizard and the app's secrets |
 | `BIFROST OrchMgt ori` | Monitoring, running and restarting orchestrator entries, and reading the setup |
 | `BIFROST PlaybAdm ori` | Building, running and scheduling playbooks, their execution log and report request presets |
 | `BIFROST PlaybVw ori` | Viewing playbooks and their execution log |

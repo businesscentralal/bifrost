@@ -108,3 +108,13 @@ for the FactBox.
   where there is none, and one with a bad input.
 - The operations a step can call, and what each one needs, are listed in
   [Available Message Types](/help/foundation/bifrost-message-type-list/) on Bifrost Setup.
+
+## Repair saved rows without a step {#orphaned-rows}
+
+Save a step before adding its conditions or field transforms. Unsaved steps show empty child parts. Renumbering a saved step moves its conditions and transforms and updates references in this playbook; execution history stays unchanged.
+
+Choose **Verify** to identify old conditions or field transforms whose step is missing. **Remove orphaned rows** asks for confirmation, then removes those rows for this playbook. Upgrade also cleans up old orphaned rows. This is different from deleting disabled steps, which still have a saved step.
+
+If a new step number already has old saved rows, a notification offers **Attach them** or **Delete them**. Review the rows before deciding: attach them to reuse them with the new step, or delete them if they are no longer intended. Verify again after either choice.
+
+![Confirmation before removing saved rows without a step](/img/guides/en-us/orchestrator-orphans-release.png)

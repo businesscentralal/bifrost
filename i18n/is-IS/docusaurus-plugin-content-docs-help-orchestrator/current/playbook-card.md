@@ -90,3 +90,13 @@ upplýsingareitinn.
   tilviki þar sem ekkert er að gera og tilviki með röngu inntaki.
 - Aðgerðirnar sem skref getur kallað á, og hvað hver þeirra þarf, eru sýndar í
   [Tiltækar skilaboðategundir](/help/foundation/bifrost-message-type-list/) á Uppsetning Bifröst.
+
+## Laga vistaðar línur án skrefs {#orphaned-rows}
+
+Vistaðu skref áður en skilyrðum eða reitaumbreytingum er bætt við. Óvistuð skref sýna tóma undirhluta. Endurnúmerun vistaðs skrefs flytur skilyrði og umbreytingar þess og uppfærir tilvísanir í þessari keðju; keyrslusaga helst óbreytt.
+
+Veldu **Sannreyna** til að finna eldri skilyrði eða reitaumbreytingar sem vantar skref. **Fjarlægja munaðarlausar línur** biður um staðfestingu og fjarlægir síðan þessar línur úr keðjunni. Uppfærsla hreinsar einnig eldri munaðarlausar línur. Þetta er annað en að eyða óvirkum skrefum, sem eiga enn vistað skref.
+
+Ef nýtt skrefanúmer á þegar eldri vistaðar línur býður tilkynning **Tengja þær** eða **Eyða þeim**. Yfirfarðu línurnar áður en þú ákveður: tengdu þær til að endurnýta með nýja skrefinu eða eyddu þeim ef þær eiga ekki lengur við. Sannreyndu aftur eftir hvort val sem er.
+
+![Staðfesting áður en vistaðar línur án skrefs eru fjarlægðar](/img/guides/is-is/orchestrator-orphans-release.png)

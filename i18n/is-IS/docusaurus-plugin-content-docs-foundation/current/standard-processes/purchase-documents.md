@@ -71,7 +71,7 @@ Hvorug aðgerðin bókar pöntunina. Breyta þarf innkaupatilboði eða standand
    „Sýndu mér forskoðun bókunar fyrir innkaupareikning GUIDE-472-PI og dragðu saman færslurnar. Ekki bóka.“
    :::
 
-2. Leystu úr því ef uppsetningu vantar, lánardrottinn eða vara er lokuð, víddir eru rangar eða dagsetning er utan leyfilegs tímabils. Árangursrík forskoðun merkir ekki að skjalið hafi verið samþykkt í verkflæði.
+2. Leystu úr því ef uppsetningu vantar, lánardrottinn eða vara er lokuð, víddir eru rangar eða dagsetning er utan leyfilegs tímabils. Ef innkaupagrunnur krefst reikningsnúmers lánardrottins er bókun innkaupareiknings, innkaupakreditreiknings eða innkaupapöntunar eða vöruskilapöntunar sem er reikningsfærð hafnað með skýrum skilaboðum sem tilgreina hvort **reikningsnúmer lánardrottins** eða **kreditreikningsnúmer lánardrottins** vanti, þar til númerið hefur verið fyllt út. Árangursrík forskoðun merkir ekki að skjalið hafi verið samþykkt í verkflæði.
 3. Ljúktu nauðsynlegu samþykktarferli og gefðu skjalið út. Yfirfarðu magnið sem á að taka á móti, reikningsfæra eða skila.
 4. Staðfestu skjalið og fyrirhugaða bókun áður en þú biður aðstoðarmanninn að bóka. Á innkaupapöntun velurðu hvort taka eigi á móti vörum, reikningsfæra eða hvort tveggja. Á vöruskilapöntun velurðu hvort senda eigi vörurnar til baka, kreditfæra eða hvort tveggja. Ef hvorugur þátturinn er tilgreindur fer niðurstaðan eftir bókunarstillingum skjalsins; ekki ganga út frá ákveðnu sjálfgefnu vali.
 

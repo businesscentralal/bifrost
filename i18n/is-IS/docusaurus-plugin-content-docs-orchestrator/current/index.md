@@ -81,7 +81,7 @@ Hjálp hverrar síðu segir nánar frá:
 | Safn | Fyrir |
 |---|---|
 | `BIFROST Orchestr ori` | Fulla notkun forritsins: allt hér fyrir neðan |
-| `BIFROST OrchSet ori` | Kerfisstjórana sem viðhalda uppsetningunni, auðkennum biðlara, endurtekningarsniðmátum og leyndarmálum forritsins |
+| `BIFROST OrchSet ori` | Kerfisstjórana sem viðhalda uppsetningunni, endurtekningarsniðmátum og leyndarmálum forritsins |
 | `BIFROST OrchMgt ori` | Þau sem fylgjast með, keyra og endurræsa verk undir eftirliti, án þess að breyta uppsetningunni |
 | `BIFROST PlaybAdm ori` | Þau sem smíða, keyra og tímasetja keðjur |
 | `BIFROST PlaybVw ori` | Þau sem aðeins skoða keðjur og keyrsluskrá þeirra |
@@ -97,8 +97,7 @@ hefðbundnar vinnsluraðaheimildir Business Central.
   keðjunnar.
 - **Prófaðu keðju áður en þú tímasetur hana**, í sandkassa, með tilviki þar sem eitthvað er að gera,
   tilviki þar sem ekkert er að gera og tilviki með röngu inntaki.
-- **Leyndarmál eru í leyndarmálageymslu Bifröst.** Telegram-vélmennislykillinn og biðlaraauðkenni og
-  leyniorð hvers auðkennispars biðlara eru aldrei sýnd á síðu eða geymd í töflu.
+- **Leyndarmál eru í leyndarmálageymslu Bifröst.** Telegram-vélmennislykillinn er aldrei sýndur á síðu eða geymdur í töflu.
 - **Hver keyrir verk og hvert tilkynningar þess fara er stillt í Business Central.**
   Gervigreindarfulltrúi getur ekki breytt notanda vinnsluraðafærslu eða viðtakanda tilkynninga hennar í
   gegnum almennar gagnaaðgerðir Bifröst; því er breytt á færsluspjaldinu og uppsetningarsíðunni.
@@ -115,4 +114,4 @@ hefðbundnar vinnsluraðaheimildir Business Central.
 - [Hafa eftirlit með vinnsluröðum](./usage/job-queue-supervision.md)
 - [Búa til og keyra keðjur](./usage/playbooks.md)
 - [Vinna með töflugögn](./usage/table-data.md)
-- [Auðkenni, skýrsluforstillingar og tilkynningar](./usage/notifications-and-credentials.md)
+- [Skýrsluforstillingar og tilkynningar](./usage/notifications-and-credentials.md)

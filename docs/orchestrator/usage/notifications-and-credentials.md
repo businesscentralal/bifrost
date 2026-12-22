@@ -1,29 +1,10 @@
 ---
-title: "Credentials, report presets and notifications"
+title: "Report presets and notifications"
 sidebar_position: 4
-description: "Prepare client credentials, save personal report options and configure job notifications."
+description: "Save personal report options and configure job notifications."
 ---
 
-Use this guide to prepare the settings a supervised job or playbook needs: a client credential reference, saved report options and notification recipients. Ask an administrator to handle credentials and notification setup; prepare report presets as the user who will run the report.
-
-## Prepare a client credential reference
-
-1. Open **Bifrost Orchestrator Setup**, then **Client Credentials**.
-2. Create a record with a code and a description of its purpose. Open its card.
-3. An authorised administrator uses **Set Client ID** and **Set Client Secret** to enter the values issued for the service. Do not put the values in the description or in a screenshot.
-4. Check that both status fields show **Set**. The card shows whether values have been entered, not the values themselves.
-
-   :::tip[Example prompt]
-
-   “Which client credential references exist, and have their values been entered?”
-
-   :::
-
-5. Select the record in **Client Credentials Code** on the supervised entry that needs it.
-
-Creating the reference alone does not configure a working connection. See [Client Credentials](/help/orchestrator/credentials-list/) and [Client Credentials Card](/help/orchestrator/credentials-card/). Changing credentials can affect every job that uses the reference.
-
-![Client credential references with their status](/img/guides/en-us/orchestrator-notifications-and-credentials-credentials-list.png)
+Use this guide to prepare the settings a supervised job or playbook needs: saved report options and notification recipients. Ask an administrator to handle notification setup; prepare report presets as the user who will run the report.
 
 ## Save report filters and options
 
@@ -76,5 +57,19 @@ The setup is shared by jobs in the company; recipients belong to individual supe
 :::
 
 ![Orchestrator setup with the Telegram bot token status](/img/guides/en-us/orchestrator-notifications-and-credentials-telegram-setup.png)
+
+## Retrieve a report saved for later use {#staged-report-output}
+
+A report normally returns its file directly. A caller or assistant can instead ask Bifröst to stage the rendered file and return a file reference, its name, format, content type and size. A file above **1 MiB (1,048,576 bytes)** is staged automatically, including when the caller asked for a direct result. Callers must handle either form of answer. A file above **25 MB** is refused and nothing is staged; narrow the report filters or split the work.
+
+:::tip[Example prompt]
+
+“Save the Customer - List report as a PDF for later use. Show its file name, size and reference, and keep that reference for a later playbook step.”
+
+:::
+
+The file is held in **Bifröst's staged files**. A later operation that accepts staged files retrieves the bytes from that store using the returned reference, as the user who created the file. There is no general file-download action in Orchestrator; ask for a direct report result when you need to review a small file. A reference is not the document itself. In a playbook, retain that reference in the step's result log paths so a later step can use it; avoid copying document content into logs.
+
+Review the file before sending it or using it in a scheduled routine. Staging a report does not send it to a recipient.
 
 For the individual settings, see [Orchestrator Setup](/help/orchestrator/orchestrator-setup/). Next, [supervise a job](./job-queue-supervision.md) or [schedule a playbook](./playbooks.md#schedule-the-checked-routine) and review its notification settings before it runs.

@@ -250,7 +250,7 @@ Sviðsmyndirnar hér að ofan nota eitt eða fleiri af eftirfarandi úthlutanleg
 | Heimildasafn | Veitir |
 | --- | --- |
 | `BIFROST Orchestr ori` | Fulla notkun Bifröst stjórnanda |
-| `BIFROST OrchSet ori` | Uppsetninguna, auðkenni biðlara, endurtekningarsniðmát, uppsetningarleiðsögnina og leyndarmál forritsins |
+| `BIFROST OrchSet ori` | Uppsetninguna, endurtekningarsniðmát, uppsetningarleiðsögnina og leyndarmál forritsins |
 | `BIFROST OrchMgt ori` | Eftirlit með, keyrslu og endurræsingu vinnsluraðarfærslna, og lestur uppsetningarinnar |
 | `BIFROST PlaybAdm ori` | Smíði, keyrslu og tímasetningu keðja, keyrsluskrá þeirra og forsendur skýrslna |
 | `BIFROST PlaybVw ori` | Skoðun keðja og keyrsluskrár þeirra |
