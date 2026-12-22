@@ -124,7 +124,7 @@ Innflutningur á skrá úr geymslu les alla skrána inn í minni. Ef lesturinn m
 
 Fyrir almennan gagnaútflutning skaltu velja útflutningsskilgreiningu, færslurnar sem á að flytja út og nýja áfangaskrá. Keyrðu samþykkta aðgerð og skoðaðu síðan úttakið í völdum geymslureikningi.
 
-Aðstoðarmaður sem þarf skrána aðeins í næsta skref getur beðið `DataExchange.Export.Run` um `output: staged` í stað áfangastaðar. Skráin fer þá í bráðabirgðageymslu notandans sem kallar, í sama fyrirtæki, líka þegar hún er stærri en 1 MB, og svarið skilar `stagingId`. Slíkan útflutning er ekki hægt að sameina geymsluáfangastað eða skrá í svarinu.
+Aðstoðarmaður sem þarf skrána aðeins í næsta skref getur beðið Bifröst um að flytja út færslur með `output: staged` í stað áfangastaðar. Skráin fer þá í bráðabirgðageymslu notandans sem kallar, í sama fyrirtæki, líka þegar hún er stærri en 1 MB, og svarið skilar `stagingId`. Slíkan útflutning er ekki hægt að sameina geymsluáfangastað eða skrá sem er felld beint inn í svarið.
 
 Fyrir útflutning greiðslna:
 
