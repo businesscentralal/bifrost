@@ -58,8 +58,10 @@ do not add the same contributions manually a second time.
    fund, period and payment details. Closed collector periods prevent calculation changes and reversal.
 
 A contribution return goes to its collector in four separate steps: build a draft, read it, validate it
-and submit it. Only the last step contacts the collector. The sending permission and the collector
-service setup are separate from calculating payroll.
+and submit it. Only the last step submits the return; validating can also send the draft to the collector
+for checking. Bifröst chooses XML or the new version of Skilagrein automatically, and validation shows which
+one applies today. The sending permission and the collector service setup are separate from calculating
+payroll.
 
 For the examples below, ask your assistant to select the test app's simulated collector first. Use only
 that simulator for the examples; never send them to a real collector.
@@ -96,16 +98,20 @@ with **Payslip Lines** before you go on.
 
 ### Validate the draft {#validate-the-draft}
 
-Tell your assistant to validate the draft. Bifröst runs every check it can make and lists all errors
-at once: missing people, the same person twice for a fund, an unknown fund, and missing company
-registration number or name. Validation sends nothing.
+Tell your assistant to validate the draft. The answer shows whether the return goes as XML or in the new
+version today. Bifröst always runs its own checks and lists the errors it finds, such as missing people, the
+same person twice for a fund, an unknown fund, and a missing company registration number or name.
+
+If the return uses the new version and the collector offers a check, the draft is also sent to the collector
+for checking only; it is not submitted. If the collector offers no check, the answer says so. If the
+collector does not accept the check, the answer reports it and nothing is submitted.
 
 :::tip[Example prompt]
 “Validate the September 2026 contribution return draft for collector 9100 and list every error.”
 :::
 
-Validation is a local check, not the collector's approval. Only the collector's answer to the submitted
-return tells you whether it was accepted.
+A passed check, by Bifröst or by the collector, is not acceptance of a submitted return. Only the
+collector's answer to the submitted return tells you whether it was accepted.
 
 A payroll line whose union or fund code is not a number cannot be reported to the collector. Validation
 names the payslip entry, the line and the code. Correct the code, recalculate the month and build the draft
@@ -149,9 +155,32 @@ outcome is unknown.
 ### Accepted returns and payroll corrections {#accepted-returns-and-payroll-corrections}
 
 Once a collector has accepted the payroll return for a month, Bifröst does not build that collector's
-month again. If payroll for that month is reversed or corrected afterwards, contact the collector to
-correct the accepted return; a correction is not sent automatically. For collectors that take returns as
-XML, checking and reversing a return at the collector are not available either.
+month again unless the return is reversed. Reversing a return never changes payroll data. If payroll for that
+month is reversed or corrected afterwards, a correction is not sent automatically.
+
+### Reverse an accepted return {#reverse-an-accepted-return}
+
+You can reverse one whole accepted return that was sent in the new version. You confirm a count of 1: one
+return, not the number of people or lines in it. Reversing needs the same permission as submitting.
+
+:::tip[Example prompt]
+“Reverse the whole accepted September 2026 contribution return for collector 9100. I confirm that this is 1 return.”
+:::
+
+A return sent as XML cannot be reversed from Bifröst. Nothing is sent; contact the collector.
+
+| Outcome | What to do |
+| --- | --- |
+| **Reversed** | The collector confirmed the reversal. Correct payroll if needed, then build the month again. |
+| **Not allowed**, **not found**, or **already booked or reversed** | The return stays accepted in Bifröst. Contact the collector. |
+| **Unknown** | Stop and ask the collector whether the reversal went through, and keep the answer. Then contact Bifröst support. |
+
+After an unknown reversal, Bifröst does not try again, and you cannot reverse the return again, reopen it or
+build the month again. The 15-minute reopening described under
+[When the outcome is unknown](#when-the-outcome-is-unknown) is only for an unknown submission.
+
+Checking and reversing in the new version have been tested only against a simulated collector, not against a
+live one.
 
 ### Passwords and extra amounts {#passwords-and-extra-amounts}
 
@@ -243,7 +272,7 @@ does not leave an open vendor payable. Exporting or marking a report as delivere
 Payroll viewing access permits coverage checks and exports. Payroll filing access permits marking
 manual delivery and reopening it. See [Payroll access](/iceland/usage/payroll-access/).
 
-Building, validating, submitting and reopening contribution returns need `BIFROST Collect ori`; see
+Building, validating, submitting, reversing and reopening contribution returns need `BIFROST Collect ori`; see
 [Permissions](/iceland/#permissions).
 
 ## PAYE employee entries {#paye-employee-entries}

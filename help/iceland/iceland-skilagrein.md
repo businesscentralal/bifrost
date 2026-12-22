@@ -46,12 +46,15 @@ collector gave you. **Has Password** is then on for that collector.
 
 ## Good to know
 
-- Building, validating, submitting and reopening a contribution return need `BIFROST Collect ori`; see
+- Building, validating, submitting, reversing and reopening a contribution return need `BIFROST Collect ori`; see
   [Permissions](/iceland/#permissions).
 - A password is needed only for a collector whose web service authenticates (**Web Service Authenticates**).
   Submitting to such a collector without a stored password is refused, and nothing is sent.
 - A password is never sent in the request itself. The app uses the one stored here, and it refuses a
   request that carries a password.
-- Build, read and validate the contribution return before you submit it. Validation in Business Central is
-  not the collector's approval; it is your return to the collector. See
+- Build, read and validate the contribution return before you submit it. Bifröst always runs its own checks.
+  In the new version of Skilagrein, a collector that offers a check also receives the draft for checking
+  only. A passed check is not acceptance of a submitted return. See
   [Prepare and send a return](/iceland/usage/skilagrein/#prepare-and-send-a-return).
+- An accepted return sent in the new version can be reversed as a whole; a return sent as XML cannot. See
+  [Reverse an accepted return](/iceland/usage/skilagrein/#reverse-an-accepted-return).
