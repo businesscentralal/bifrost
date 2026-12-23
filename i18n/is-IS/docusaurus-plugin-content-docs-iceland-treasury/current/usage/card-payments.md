@@ -69,6 +69,12 @@ auðkenni verslunar hjá Teya fyrst.
    greiðslu einu sinni, **Afturkalla hlekk** til að afturkalla opinn hlekk (línan er geymd) eða **Athuga alla opna hlekki** til að lesa alla opna
    hlekki. Hlekkur sem reikningur var greiddur með öðrum hætti er afturkallaður.
 
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða greiðsluhlekkir eru enn opnir og fyrir hvaða reikninga?“
+
+   :::
+
 Hlekkur hefur stöðuna Opin, Greidd, Upphæð víkur frá, Afturkölluð eða Útrunnin. **Upphæð víkur frá** þýðir að þjónustuaðilinn staðfesti
 aðra upphæð en hlekkurinn var gerður fyrir; starfsmaður ákveður hvað er gert. Aðeins síðustu fjórir stafir kortsins eru geymdir.
 
@@ -80,8 +86,27 @@ aðra upphæð en hlekkurinn var gerður fyrir; starfsmaður ákveður hvað er 
 
 - **Kortakeyrsluhópar** sýnir keyrslur með þjónustuaðila, stöðu, dagsetningagrunni, tímabili og síum;
   veldu **Línur** til að sjá línur hóps.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Hvaða kortakeyrsluhópar hafa ekki verið bókaðir enn?“
+
+  :::
+
 - **Kortauppgjör** sýnir uppgjör sem færsluhirðirinn skilar; veldu **Spjald** til að opna eitt
   með línum og gjöldum.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Sýndu mér kortafærslur vikunnar og hvort þær hafa verið gerðar upp.“
+
+  :::
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Hvaða gjöld tók kortaþjónustan í síðasta uppgjöri?“
+
+  :::
 
 ![Kortakeyrsluhópar](/img/guides/is-is/iceland-treasury-card-payments-charge-batches.png)
 
@@ -121,15 +146,6 @@ Hver endurgreiðsla og úrlausn er skráð í kortavirknisskrá.
 
 - Hvorki fullt kortanúmer né öryggiskóði er geymt í Business Central.
 - Bifröst bókar ekki kortagreiðslur í fjárhag, ekki heldur endurgreiðslur. Endurgreiðsla eða óviss skuldfærsla er aldrei reynd aftur eða gerð upp sjálfkrafa.
-
-## Dæmi um fyrirmæli
-
-Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð.
-
-- Hvaða greiðsluhlekkir eru enn opnir og fyrir hvaða reikninga?
-- Hvaða kortakeyrsluhópar hafa ekki verið bókaðir enn?
-- Sýndu mér kortafærslur vikunnar og hvort þær hafa verið gerðar upp.
-- Hvaða gjöld tók kortaþjónustan í síðasta uppgjöri?
 
 ## Næstu skref
 

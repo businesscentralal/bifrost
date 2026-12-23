@@ -65,28 +65,53 @@ The statement of the paying account then shows when its payments are paid.
   imported and the balances, and warns when they do not agree with the bank.
 - Domestic and foreign payment batches, claims, claim batches and claim payments appear on the tracking pages reached
   from **Bifrost Iceland Treasury Setup**; see [Payments and claims](/iceland-treasury/payments-and-claims/).
+
+  :::tip[Example prompt]
+
+  “Which of our payment batches are still waiting for approval at the bank?”
+
+  :::
+
 - The **Customer Ledger Entry Details** FactBox shows the claim that collects an entry.
 - Every call to the bank is logged on the **Bifrost Request Log**, with passwords masked.
 
 ## Step by step: import your first statement
 
+The assistant reads the reconciliation; you start the import itself on the bank reconciliation page.
+
 1. Open **Bifrost Iceland Treasury Setup** and check that the Íslandsbanki row is enabled and that **Secrets** shows **Complete**.
 2. Open the bank account card in Business Central. Check that **Bank Account No.** is the Íslandsbanki account and that **Bank Statement Import Format** is `ISB-FEED-IN`.
 3. Open **Bank Acc. Reconciliations**, choose the bank account and choose **Import Bank Statement**. The first time, enter the start date when it asks.
+
+   :::tip[Example prompt]
+
+   “How many lines are in the open bank reconciliation for our Íslandsbanki account?”
+
+   :::
+
 4. Read the **Statement Import Summary**. If it warns, compare the calculated balance with the balance the bank reported before you go on.
+
+   :::tip[Example prompt]
+
+   “Does the balance on the imported statement agree with the balance the bank reported?”
+
+   :::
+
 5. Close the summary and reconcile the lines as usual, with **Match Automatically** or by hand.
+
+   :::tip[Example prompt]
+
+   “Show me the lines in this bank reconciliation that have not been matched yet.”
+
+   :::
+
 6. Open **Bank Payment Batches** to see that payments shown on the statement are marked **Paid**.
 
-## Example prompts
+   :::tip[Example prompt]
 
-Try these in plain words with your assistant. Business Central needs no special wording. The assistant reads
-the reconciliation; you start the import itself on the bank reconciliation page.
+   “Which payments from last week are now marked as paid?”
 
-- How many lines are in the open bank reconciliation for our Íslandsbanki account?
-- Does the balance on the imported statement agree with the balance the bank reported?
-- Which payments from last week are now marked as paid?
-- Which of our payment batches are still waiting for approval at the bank?
-- Show me the lines in this bank reconciliation that have not been matched yet.
+   :::
 
 ## Next steps
 
