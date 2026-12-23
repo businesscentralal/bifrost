@@ -14,47 +14,49 @@ setup per company; it is created the first time the page opens.
 
 ## Networks
 
-![Document Exchange Setup with the Advania and Unimaze groups, each with its environment set to Production and the credentials not set, and the secure connection status showing not connected on a development install](/img/iceland-docex/en-us/docex-setup.png)
-
-Each network has its own group with an **Environment** field and a read-only **Credentials** status.
+Each network has its own group with an **Environment** field and its credential fields.
 
 | Group | Fields |
 | --- | --- |
-| **Advania** | **Advania Environment** (Production or Test), **Advania Web UI User Name**, **Credentials** |
-| **Unimaze** | **Unimaze Environment** (Production or Test), **Credentials** |
+| **Advania** | **Advania Environment** (Production or Test), **Username**, **Password**, **Advania Web UI User Name** |
+| **Unimaze** | **Unimaze Environment** (Production or Test), **Username**, **Password or API Key** |
+| **Centara** | **Centara Environment** (Production or Test), **Client ID**, **Client Secret** |
 
 - **Environment** decides which service is called. Credentials are stored per network **and** per
   environment, so a Test credential is never used for a Production call. When you change the environment, the
-  **Credentials** status shows whether that environment has its values.
+  credential fields show the values of that environment.
 - **Advania Web UI User Name** is used only by **Open Advania Web UI**, to open the Advania web interface
   with single sign-on. It is not a credential.
-- **Credentials** shows only whether the values are stored, never the values themselves.
 
 ## Credentials
 
-Credentials are not fields on this page. You enter each value once in a masked dialog; it is kept in the
-Bifröst secret store and never shown again.
+You enter the credentials in the fields of each group. The fields are masked.
+
+- **Username** and **Client ID** are identifiers: the eye icon shows the stored value.
+- **Password**, **Password or API Key** and **Client Secret** are secrets: a stored secret shows as eight
+  dots, and the stored value is never shown.
+- Typing a new value replaces the stored one. Clearing a field removes the value after you confirm.
 
 | Network | Values |
 | --- | --- |
 | Advania | The user name and password of the Advania web service user. |
-| Unimaze | The user name and password. To sign in with an API key instead, leave the user name empty and store the key with **Set Password or API Key**. |
+| Unimaze | The user name and password. To sign in with an API key instead, leave the user name empty and enter the key in **Password or API Key**. |
+| Centara | The client ID and client secret from Centara's customer portal. Centara needs no API key. |
 
-Credentials are not copied from an earlier app or an upgrade. Enter them again after installing.
+Credentials are kept in the Bifröst secret store. They are not copied from an earlier app or an upgrade:
+enter them again after installing.
 
 ## Actions
 
-![Document Exchange Setup with the Unimaze actions open: Set Username, Set Password or API Key and Clear Credentials, and Test Unimaze Connection in the action bar](/img/iceland-docex/en-us/docex-setup-actions.png)
-
 | Group | Action | What it does |
 | --- | --- | --- |
-| **Advania** | **Set Username** / **Set Password** | Stores the value for the selected environment. |
-| | **Clear Credentials** | Removes both values for the selected environment, after you confirm. |
+| **Advania** | **Clear Credentials** | Removes the user name and password for the selected environment, after you confirm. |
 | | **Test Advania Connection** | Signs in to Advania and shows the trading partners the user can exchange documents for, with send, receive and view rights, or says why the connection failed and what to check. |
 | | **Open Advania Web UI** | Opens the Advania web interface in the browser with single sign-on. |
-| **Unimaze** | **Set Username** / **Set Password or API Key** | Stores the value for the selected environment. |
-| | **Clear Credentials** | Removes both values for the selected environment, after you confirm. |
+| **Unimaze** | **Clear Credentials** | Removes the user name and the password or API key for the selected environment, after you confirm. |
 | | **Test Unimaze Connection** | Signs in to Unimaze and shows the company's party on the network, found by the **Registration No.** on **Company Information**, and how many messages are in the inbox and unread, or says why the connection failed and what to check. |
+| **Centara** | **Clear Credentials** | Removes the client ID and client secret for the selected environment, after you confirm. |
+| | **Test Centara Connection** | Signs in to Centara with the client ID and client secret and reads one sent document, and says whether the connection succeeded or why it failed. |
 | **General** | Refresh secure connection status | Checks the secure connection again and updates its status. |
 | | **App Secrets** | Opens the list of the app's secrets: which are stored, when and by whom. |
 | | **Setup Wizard** | Opens the Bifrost Setup Wizard, which allows HTTP requests for the Bifröst apps. |
@@ -93,8 +95,9 @@ network succeeds and **Bifrost Setup** shows a notification with **Start setup w
    **Setup Wizard** first.
 2. Make sure **Registration No.** on **Company Information** holds the company's kennitala.
 3. Choose **Test** as the environment of each network you use.
-4. Enter the credentials with **Set Username** and **Set Password** (or **Set Password or API Key**).
-5. Choose **Test Advania Connection** or **Test Unimaze Connection** and read the result.
+4. Enter the credentials in the fields of that network's group.
+5. Choose **Test Advania Connection**, **Test Unimaze Connection** or **Test Centara Connection** and read
+   the result.
 6. If you receive invoices, choose **Update BII Data Exchange Definitions** and fill in the
    [BIS30 Code Map](/help/iceland-docex/bis30-code-map/) and the
    [Vendor VAT G/L Account Map](/help/iceland-docex/vend-vat-gl-map/).

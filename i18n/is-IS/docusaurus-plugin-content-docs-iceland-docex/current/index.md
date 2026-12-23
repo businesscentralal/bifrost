@@ -4,14 +4,14 @@ title: "Bifröst Ísland DocEx"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Sendu og taktu á móti rafrænum reikningum í Business Central í gegnum Advania og Unimaze, á Peppol BIS 3.0 sniði, úr aðstoð, samþættingu eða tímasettri keyrslu."
+description: "Sendu og taktu á móti rafrænum reikningum í Business Central í gegnum Advania, Unimaze og Centara, á Peppol BIS 3.0 sniði, frá aðstoðarmanni, samþættingu eða tímasettri keyrslu."
 ---
 
 # Bifröst Ísland DocEx
 
-**Sendu og taktu á móti rafrænum reikningum úr Business Central, og láttu aðstoðina vinna
-reglubundnu verkin.** Bifröst Ísland DocEx tengir Business Central við skjalaskiptanet Advania og
-Unimaze. Aðstoð, samþætting eða tímasett keyrsla getur sent bókaðan sölureikning eða kreditreikning sem
+**Sendu og taktu á móti rafrænum reikningum úr Business Central, og láttu aðstoðarmanninn þinn vinna
+reglubundnu verkin.** Bifröst Ísland DocEx tengir Business Central við skjalaskiptanet Advania,
+Unimaze og Centara. Aðstoðarmaður, samþætting eða tímasett keyrsla getur sent bókaðan sölureikning eða kreditreikning sem
 rafrænan reikning á Peppol BIS 3.0 sniði, sótt móttekna reikninga sem skjöl á innleið og gert úr þeim
 innkaupareikninga eða færslubókarlínur, og haldið afhendingarstöðu hvers sends skjals uppfærðri.
 
@@ -25,20 +25,20 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
 
 - **Sent bókaða reikninga og kreditreikninga.** Sendu bókaðan sölureikning eða kreditreikning sem
   rafrænan reikning á Peppol BIS 3.0 sniði, með PDF-skjali ef þú vilt. Bókaða skjalið er merkt sent, og
-  skjal sem þegar hefur verið sent er ekki sent aftur fyrir mistök: að senda það aftur þarf að biðja um
-  sérstaklega.
+  skjali sem þegar hefur verið sent er hafnað, svo það fari ekki út tvisvar fyrir mistök.
 - **Fylgst með því sem þú sendir.** Sæktu afhendingarstöðu sendra reikninga og kreditreikninga inn í
   Business Central, svo bókaða skjalið sýni hvort það hafi verið afhent. Lestu sögu skjals og
   niðurstöður prófana á því, eða opnaðu það eins og viðtakandinn sér það.
 - **Tekið á móti reikningum sem skjölum á innleið.** Sjáðu reikningana og kreditreikningana sem bíða
   þín, og sæktu hvern þeirra inn í Business Central sem skjal á innleið, með PDF-skjali og öðrum
-  viðhengjum. Skjal er aðeins sótt einu sinni; síðan staðfestir þú móttökuna við skjalaskiptanetið.
+  viðhengjum. Skjal er aðeins sótt einu sinni. Hjá Advania og Unimaze staðfestir þú síðan móttökuna við
+  skjalaskiptanetið. Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef lánardrottinn er stilltur á það.
 - **Gert innkaupaskjöl eða færslubókarlínur úr mótteknum reikningum.** Lánardrottinn finnst eftir
   kennitölu, Peppol-kóðum er varpað yfir í þína kóða, línur eru bókaðar á reikningana sem þú ákveður, og
   upphæðin stemmir við þá upphæð sem birgirinn biður um að fá greidda. Fyrir hvern lánardrottin velur þú
   á milli innkaupareiknings og færslubókarlína.
 - **Tekið inn reikninga á pappír, í PDF og á mynd.** Reikningur sem berst sem PDF-skjal, skönnun eða
-  ljósmynd fer inn í Business Central sem skjal á innleið. Aðstoðin les hann og breytir honum í rafrænan
+  ljósmynd fer inn í Business Central sem skjal á innleið. Aðstoðarmaðurinn les hann og breytir honum í rafrænan
   reikning á sama skjali á innleið, og upprunalega skráin fylgir áfram, svo Business Central gerir úr honum
   innkaupareikning nákvæmlega eins og úr reikningi sem barst um skjalaskiptanet. Sjá
   [Skjöl á innleið frá upphafi til enda](/iceland-docex/incoming-documents/).
@@ -53,13 +53,50 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   mælieiningum, VSK-flokkum, skjalategundum og rafrænum auðkenniskerfum. Engar innskráningarupplýsingar
   þarf.
 
+## Notkunarleiðbeiningar {#usage-guide}
+
+- **[Senda rafræna reikninga](/iceland-docex/usage/send-invoices/).** Settu netið upp, athugaðu hvort
+  viðskiptamaðurinn geti tekið á móti rafrænum reikningi, sendu bókaðan sölureikning eða kreditreikning
+  og lestu afhendingarstöðuna á bókaða skjalinu.
+- **[Skjöl á innleið frá upphafi til enda](/iceland-docex/incoming-documents/).** Sæktu reikning frá
+  birgi og gerðu úr honum innkaupareikning eða færslubókarlínur, þar á meðal bókunaraðferð
+  lánardrottins og VSK-fjárhagsreikningsvörpunina.
+
 ## Svið {#capabilities}
 
 | Lén | Svið |
 |---|---|
 | **Sales** | Senda bókaða sölureikninga og kreditreikninga sem rafræna reikninga, halda afhendingarstöðu þeirra á bókuðu skjölunum, athuga hvort viðskiptamaður getur tekið á móti rafrænum reikningum |
 | **Purchase** | Taka á móti rafrænum reikningum og kreditreikningum sem skjölum á innleið með viðhengjum, breyta PDF-skjali, skönnun eða ljósmynd af reikningi í rafrænan reikning, gera úr þeim innkaupareikninga, kreditreikninga eða færslubókarlínur, láta birgi vita að reikningur sé greiddur eða hafnað |
-| **Integration** | Rafræn skjalaskipti í gegnum Advania og Unimaze, rafrænir reikningar og viðmiðunargögn Peppol BIS 3.0, UBL XML fyrir reikninga, kreditreikninga, pantanir, afhendingarseðla og yfirlit |
+| **Integration** | Rafræn skjalaskipti í gegnum Advania, Unimaze og Centara, rafrænir reikningar og viðmiðunargögn Peppol BIS 3.0, UBL XML fyrir reikninga, kreditreikninga, pantanir, afhendingarseðla og yfirlit |
+
+## Centara {#centara}
+
+Centara er skjalaskiptanet við hlið Advania og Unimaze. Um Centara getur þú:
+
+- **Sent bókaða sölureikninga og kreditreikninga** sem rafræna reikninga á Peppol BIS 3.0 sniði. Þegar
+  Centara tekur við skjali er bókaða skjalið merkt sent og geymir auðkenni Centara fyrir það.
+- **Yfirfarið rafrænan reikning án þess að senda hann.** Centara yfirfer rafræna reikninginn og telur
+  upp allar villur. Ekkert er sent.
+- **Fylgst með afhendingarstöðu** skjalanna sem þú sendir um Centara.
+- **Tekið á móti reikningum og kreditreikningum** úr innhólfinu þínu hjá Centara sem skjölum á innleið.
+  Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef
+  lánardrottinn er stilltur á það. Ef eitthvað mistekst er skjalið áfram í innhólfinu þar til orsökin
+  er lagfærð eða þú ákveður að merkja það móttekið.
+- **Athugað viðtakanda áður en þú sendir.** Flettu upp hvort fyrirtæki, eftir kennitölu þess, sé skráð
+  á Peppol og hvaða tegundum skjala það getur tekið við.
+
+Gott að vita um Centara:
+
+- Viðskiptamaðurinn sem fær reikninginn þarf kennitölu á viðskiptamannaspjaldinu. Reikningi til
+  viðskiptamanns án kennitölu er hafnað áður en nokkuð er sent.
+- Skjal má vera allt að 20 MB með innfelldum skrám, í reynd um 15 MB af skrám. Skrár sem fylgja
+  reikningi eða kreditreikningi mega vera PDF, PNG, JPEG, CSV, XLSX eða ODS.
+- Skjal er sent einu sinni. Sending sem mistekst er ekki endurtekin sjálfkrafa, og bókuðu skjali sem
+  þegar hefur verið sent er hafnað.
+
+Settu Centara upp í [Uppsetning skjalaskipta](/help/iceland-docex/docex-setup/): veldu umhverfið, sláðu
+inn **Biðlaraauðkenni** og **Biðlaraleyndarmál**, og veldu **Prófa Centara tengingu**.
 
 ## Sæktu forritið {#get-it}
 
@@ -68,9 +105,9 @@ Central samstarfsaðilann þinn. Forritið er fyrir fyrirtæki á Íslandi. Þa�
 nýrra, Essentials eða Premium, og Bifröst Foundation. Hafðu samband við Business Central
 samstarfsaðilann þinn varðandi verð.
 
-Þú þarft líka samning við að minnsta kosti eitt skjalaskiptanet: **Advania** eða **Unimaze**. Netið
-lætur þig fá notandanafnið og lykilorðið (eða API lykil) sem forritið skráir sig inn með.
-Peppol-kóðalistarnir krefjast einskis slíks.
+Þú þarft líka samning við að minnsta kosti eitt skjalaskiptanet: **Advania**, **Unimaze** eða
+**Centara**. Advania og Unimaze láta þig fá notandanafn og lykilorð (eða API lykil). Centara lætur þig
+fá biðlaraauðkenni og biðlaraleyndarmál. Peppol-kóðalistarnir krefjast einskis slíks.
 
 ## Uppsetning {#set-it-up}
 
@@ -78,12 +115,10 @@ Peppol-kóðalistarnir krefjast einskis slíks.
 |---|---|---|
 | 1 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, og settu síðan upp **Bifrost Iceland DocEx**. | Kerfisstjóri Business Central |
 | 2 | Leyfðu útsendar HTTP-beiðnir fyrir forritið í [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Ekkert fer til skjalaskiptanets fyrr en HTTP-beiðnir eru leyfðar. | Kerfisstjóri Business Central |
-| 3 | Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning skjalaskipta** í flokknum **Forrit**. Fyrir hvert net sem þú notar velur þú **Prófun** eða **Framleiðsla**, slærð inn innskráningarupplýsingarnar og velur **Prófa Advania tengingu** eða **Prófa Unimaze tengingu**. | Kerfisstjóri Business Central |
-| 4 | Gakktu úr skugga um að **Kennitala** í **Fyrirtækjaupplýsingum** sé kennitala fyrirtækisins og **VSK-númer** virðisaukaskattsnúmer þess. Netin þekkja fyrirtækið á þeim. | Bókari eða kerfisstjóri |
-| 5 | Ef þú tekur á móti reikningum: veldu **Uppfæra BII gagnaskiptaskilgreiningar**, skráðu kennitölu hvers lánardrottins í **Kennitala**, og ákveddu hvernig línur bókast: **Vörpun texta á reikning** í Business Central, **VSK fjárhagsreikn.vörpun** og **BIS30 kóðavörpun**. Veldu **Bókunaraðferð skjala á innleið** hjá lánardrottnum sem eiga að fá færslubókarlínur. | Bókari eða Business Central samstarfsaðili |
+| 3 | Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning skjalaskipta** í flokknum **Forrit**. Fyrir hvert net sem þú notar velur þú prófunarumhverfið, slærð innskráningarupplýsingarnar inn í reitina í flokki þess og velur **Prófa Advania tengingu**, **Prófa Unimaze tengingu** eða **Prófa Centara tengingu**. | Kerfisstjóri Business Central |
+| 4 | Gakktu úr skugga um að **Kennitala fyrirtækis** í **Fyrirtækjaupplýsingum** sé kennitala fyrirtækisins og **VSK-númer** virðisaukaskattsnúmer þess. Netin þekkja fyrirtækið á þeim. | Bókari eða kerfisstjóri |
+| 5 | Ef þú tekur á móti reikningum: veldu **Uppfæra BII gagnaskiptaskilgreiningar**, skráðu kennitölu hvers lánardrottins í **Kennitala fyrirtækis**, og ákveddu hvernig línur bókast: **Vörpun texta á reikning** í Business Central, **VSK fjárhagsreikn.vörpun** og **BIS30 kóðavörpun**. Veldu **Bókunaraðferð skjala á innleið** hjá lánardrottnum sem eiga að fá færslubókarlínur. | Bókari eða Business Central samstarfsaðili |
 | 6 | Veittu þeim sem senda eða taka á móti skjölum `BIFROST Full ori`. | Kerfisstjóri Business Central |
-
-![Uppsetning skjalaskipta með flokkunum Advania og Unimaze, þar sem umhverfið er Prófun og innskráningarupplýsingar eru geymdar](/img/iceland-docex/is-is/docex-setup.png)
 
 ![Flipinn Reikningsfærsla á lánardrottnaspjaldi, þar sem Bókunaraðferð skjala á innleið er Innkaupaskjal](/img/iceland-docex/is-is/vendor-posting-mode.png)
 
@@ -91,25 +126,26 @@ Hjálp hverrar síðu segir nánar frá: [Uppsetning skjalaskipta](/help/iceland
 [BIS30 kóðavörpun](/help/iceland-docex/bis30-code-map/) og
 [VSK fjárhagsreikn.vörpun lánardrottins](/help/iceland-docex/vend-vat-gl-map/).
 
-Byrjaðu á **Prófun** hjá netinu og sendu skjal frá upphafi til enda áður en þú skiptir yfir í **Framleiðsla**.
+Byrjaðu í prófunarumhverfi netsins og sendu skjal frá upphafi til enda áður en þú skiptir yfir í
+**Raunumhverfi**.
 
 ## Heimildir {#permissions}
 
 `BIFROST Full ori` fær hluti forritsins þegar það er sett upp. Forritið bætir líka því sem síður þess
-þurfa við eigin heimildasöfn Business Central: `D365 Basic - Read`, `D365 Basic - Edit`,
+þurfa við eigin heimildasamstæður Business Central: `D365 Basic - Read`, `D365 Basic - Edit`,
 `D365 BUS FULL ACCESS` og `General Ledger Journals - Edit`.
 
 ## Gott að vita {#good-to-know}
 
 - **Það vinnur sem þú.** Hvert kall keyrir með eigin heimildum þess sem kallar í Business Central og er
   skráð á **Bifröst skilaboð**.
-- **Sending er raunveruleg.** Í umhverfinu **Framleiðsla** fer skjal til viðtakandans. Bókuðu skjali sem þegar
-  hefur verið sent, eða bíður viðtakandans, er hafnað nema beiðnin segi sérstaklega að það eigi að senda
-  aftur.
+- **Sending er raunveruleg.** Í **Raunumhverfi** fer skjal til viðtakandans. Bókuðu skjali sem þegar
+  hefur verið sent, eða bíður viðtakandans, er hafnað. Kannaðu hjá viðtakandanum hvort það hafi borist og
+  láttu kerfisstjóra Business Central ákveða næsta skref.
 - **Innskráningarupplýsingar eru í varinni geymslu**, fyrir hvert net og hvert umhverfi, svo
-  prófunarupplýsingar eru aldrei notaðar í kalli á framleiðsluumhverfi. Gildi er slegið inn einu sinni í földum glugga og
-  birtist aldrei aftur; uppsetningarsíðan segir aðeins hvort gildi er geymt.
-- **Hvert kall til skjalaskiptanets er skráð** í **Annál beiðna**, með innskráningarupplýsingarnar
+  prófunarupplýsingar eru aldrei notaðar í kalli á raunumhverfi. Lykilorð, API lyklar og biðlaraleyndarmál
+  eru slegin inn í falda reiti. Geymt gildi birtist sem átta punktar og er aldrei sýnt aftur.
+- **Hvert kall til skjalaskiptanets er skráð** í **Annál beiðna Bifröst**, með innskráningarupplýsingarnar
   faldar, svo rekja megi misheppnuð samskipti.
 - **Að færa þig frá Origo Cloud Events DocEx?** Settu þetta forrit upp við hlið þess. Stillingar og
   varpanir eru afritaðar, en innskráningarupplýsingar ekki; sláðu þær aftur inn á **Uppsetning

@@ -33,5 +33,5 @@ Opnaðu síðuna með aðgerðinni **BIS30 kóðavörpun** á [Uppsetning skjala
 - Net og sendendur nota mismunandi kóða fyrir sömu einingu: stykki er oft `H87` eða `C62`. Bættu við
   færslu fyrir hvern kóða sem birgjarnir þínir senda.
 - Notaðu **Lokað** frekar en að eyða færslu þegar hún á ekki lengur að gilda en þú vilt halda henni.
-- Peppol-kóðalistarnir sjálfir krefjast engra innskráningarupplýsinga: biddu aðstoðina um
+- Peppol-kóðalistarnir sjálfir krefjast engra innskráningarupplýsinga: biddu aðstoðarmanninn um
   mælieiningakóða Peppol BIS 3.0 til að finna gilda upprunakóða.
