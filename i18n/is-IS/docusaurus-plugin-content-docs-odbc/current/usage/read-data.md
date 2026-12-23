@@ -81,19 +81,6 @@ Lítil niðurstaða kemur beint í svari aðstoðarmannsins. Stærri niðurstað
 
 Sumar niðurstöður eru of stórar jafnvel fyrir skrá. Aðstoðarmaðurinn segir þá að ekki sé hægt að skila niðurstöðunni. Þrengdu afmörkun, veldu færri dálka eða skiptu beiðninni í minni lestra. Local SQL Agent skilar að hámarki um 8 MiB í hverju svari, hvort sem niðurstaðan kemur í svarinu eða sem skrá; þetta er hámark miðlarans, ekki fastur línufjöldi. Stærri niðurstöðu er hafnað sem of stórri: biddu um færri línur, færri eða styttri dálka eða lestu í síðum. Fyrir töflulistann skaltu þrengja nafnasíuna.
 
-Þegar þú þarft allar línurnar skaltu biðja aðstoðarmanninn um að lesa niðurstöðuna í síðum eftir lykli og geyma hana sem eina CSV-skrá. Lykillinn er dálkur sem er ólíkur í hverri línu og aldrei tómur; heiltöludálkur er öruggasti kosturinn. Fyrirspurnin verður að raða línunum eftir þessum sama dálki, lægsta gildi fyrst. Ef lykillinn er heiltala athugar Business Central röðina og lestri í rangri röð er hafnað. Ef lykillinn er texti eða GUID er ekki hægt að athuga röðina og röng röðun getur orðið til þess að línur vanti án þess að villa birtist. Þegar lestri er hafnað er engin skrá geymd. Svarið gefur upp fjölda síðna og lína. Skráin má vera að hámarki 25 MB.
-
-:::tip[Dæmi um fyrirmæli]
-
-„Lestu allar línurnar í birgðatöflunni í GUIDE-STOCK í síðum eftir id-dálkinum, raðað eftir id frá lægsta gildi, og geymdu þær sem eina CSV-skrá. Segðu mér hve margar línur þú last og hvort röðin hafi verið athuguð.“
-
-:::
-
-- Síðurnar sýna ekki stöðuna á einu augnabliki. Ef línur breytast meðan á lestri stendur geta samtölur og línur ekki stemmt. Fyrir tölur sem verða að stemma skaltu aðeins biðja um lokuð gögn, til dæmis bókað tímabil.
-- Ef lykillinn er texti eða GUID segir svarið að röðin hafi ekki verið athuguð. Þá geta línur vantað þótt lestrinum hafi lokið. Gakktu úr skugga um að fyrirspurnin raði eftir lyklinum, lægsta gildi fyrst, og berðu fjölda lína saman við talningu í uppsprettunni. Notaðu heiltölulykil ef taflan hefur slíkan.
-- Langur lestur getur tekið lengri tíma en aðstoðarmaðurinn bíður. Ef ekkert svar berst skaltu líta svo á að lestrinum sé ólokið og biðja aftur, eða skipta honum í minni lykilbil.
-- Fyrir heilar töflur, sögu eða meira en 25 MB skaltu nota Origo Data Migration.
-
 Tilvísun í skrána er tímabundin. Aðeins sá sem keyrði lesturinn getur notað hana, í sama fyrirtæki. Hún er uppurin þegar síðara skref nýtir hana, þannig að ekki er hægt að opna hana í annað sinn, og ónotaðri tilvísun er eytt við reglulega hreinsun tímabundinna skráa í Business Central. Biddu aftur um gögnin ef þú þarft þau síðar. Ekki nota tilvísunina sem skjalasafn. Valkvæði Azure-gámurinn fyrir flutning er aðskilinn frá tímabundnum niðurstöðum í Business Central.
 
 Aðstoðarmenn geta skoðað uppsetningu uppsprettu, prófað tengingu, lesið lýsigögn og keyrt lesfyrirspurnir. Breyting á **Eingöngu lestur** veitir aðstoðarmanni ekki skrifaðgang.
