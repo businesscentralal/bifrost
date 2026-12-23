@@ -9,7 +9,7 @@ description: "Undirbúðu launamánuð, bókaðu samþykkta launaseðla, láttu 
 Fyrir launafulltrúa og bókara: Bifröst reiknar launaseðla, vistar línur þeirra og byggir mánaðarskilin úr þeim.
 Útreikningur, bókun launaseðils og færslubók bókhaldsins eru aðskildar ákvarðanir. Byrjaðu á forskoðun, yfirfarðu fjárhæðirnar og vistaðu
 þá launaseðla sem þú hefur samþykkt. Bókun launaseðils læsir honum og breytir engu í bókhaldinu. Aðstoðarmaðurinn útbýr
-síðan færslubókina úr þessum launaseðlum. Þú yfirferð færslubókina og bókar hana. Bakfærsla launaseðils bakfærir ekki færslubókina.
+síðan færslubókina úr þessum launaseðlum. Þú ferð yfir færslubókina og bókar hana. Bakfærsla launaseðils bakfærir ekki færslubókina.
 
 Dæmin nota tilbúinn starfsmann **GUIDE-476-EMP** og skjal **GUIDE-476-SEP**.
 Stofnaðu eigin prófunargögn og skiptu sýnireikningum, sjóðsnúmerum og fjárhæðum út fyrir samþykktar forsendur.
@@ -383,7 +383,7 @@ Staðgreiðslu- og innheimtutímabil verða að vera opin. Bókaðan launaseðil
 
 ## Útbúa færslubók úr launaseðlunum {#make-the-journal}
 
-Þegar launaseðlarnir eru bókaðir les aðstoðarmaðurinn þá og útbýr eina jafnaða færslubók. Þú yfirferð hana og bókar hana með venjulegri bókun færslubókar í Business Central. Laun bóka ekki færslubókina og geyma hana ekki.
+Þegar launaseðlarnir eru bókaðir les aðstoðarmaðurinn þá og útbýr eina jafnaða færslubók. Þú ferð yfir hana og bókar hana með venjulegri bókun færslubókar í Business Central. Laun bóka ekki færslubókina og geyma hana ekki.
 
 Bókarinn ákveður:
 
