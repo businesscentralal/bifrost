@@ -34,12 +34,12 @@ leyfður er **Samþykkja** hafnað þar til kallarinn er leyfður — annaðhvor
 ef þú hefur heimild, eða af stjórnanda á **Bifrastarkallarar**. Notandi án þeirrar heimildar sér
 viðvörunina og getur ekki samþykkt setuna.
 
-Ef slökkt er á **Leyft** fyrir kallara á **Bifrastarkallarar** fara allir uppruna setu sem samþykktir
+Ef slökkt er á **Leyft** fyrir kallara á **Bifrastarkallarar** fara allir upprunar setu sem samþykktir
 voru undir þeim kallara í þessu fyrirtæki aftur í bið. Ef kveikt er aftur á **Leyft** eru þeir ekki
 samþykktir sjálfkrafa; hver notandi þarf að samþykkja aftur.
 
 Listinn stjórnar því hvaða forrit ná til Business Central í gegnum MCP. Hann er ekki öryggismörk
-gagnvart biðlara sem kallar beint á Cloud Events; sá biðlari þarf áfram auðkennt Entra-auðkenni,
+gagnvart biðlara sem kallar beint á Cloud Events; sá biðlari þarf áfram heimilað Entra-auðkenni,
 samþykkt Bifröst-forrit og samþykki uppruna setu fyrir hvern notanda.
 
 ## Bifrastarkallarar {#bifrost-callers}
@@ -52,7 +52,7 @@ hann birtist ekki í Leit.
 | --- | --- |
 | **Kóði** | Kóði kallarans sem gervigreindarforritið sendir þegar það biður um samþykkt setu. |
 | **Lýsing** | Hvað kallarinn er. |
-| **Leyft** | Hvort þessi kallari megi fá samþykkt setu í þessu fyrirtæki. Ef slökkt er á þessu fara allir uppruna setu sem samþykktir voru undir kallaranum aftur í bið. |
+| **Leyft** | Hvort þessi kallari megi fá samþykkt setu í þessu fyrirtæki. Ef slökkt er á þessu fara allir upprunar setu sem samþykktir voru undir kallaranum aftur í bið. |
 
 Eftir uppsetningu eða uppfærslu eru þekktu gervigreindarforritin bætt við einu sinni sem leyfð; listinn er á
 [Uppsetning Bifröst](/help/foundation/bifrost-setup/#callers). Færsla sem er þegar til staðar er látin í friði,

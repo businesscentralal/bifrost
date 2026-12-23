@@ -48,6 +48,6 @@ Ef eitthvað er óljóst, spurðu ráðgjafann þinn.
 
 ## Prófaðu þetta
 
-1. “Hvaða skráareikninga getur þetta fyrirtæki notað?”
-2. “Er geymslutengingin virk og í hvaða möppu byrjar hún?”
-3. “Hvaða skrár eru þegar í þeirri tengingu?”
+1. „Hvaða skráareikninga getur þetta fyrirtæki notað?“
+2. „Er geymslutengingin virk og í hvaða möppu byrjar hún?“
+3. „Hvaða skrár eru þegar í þeirri tengingu?“

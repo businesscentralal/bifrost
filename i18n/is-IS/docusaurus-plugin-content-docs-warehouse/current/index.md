@@ -33,6 +33,8 @@ innihaldi hólfa.
   tíndar.
 - **Afhent vörur.** Stofnaðu vöruhúsaafhendingar úr útgefnum sölupöntunum og millifærslupöntunum,
   forskoðaðu bókunina og bókaðu afhendinguna, með eða án þess að reikningsfæra sölupöntunina.
+- **Prentað skjöl.** Sæktu vöruhúsatínslu, frágang, hreyfingu, móttöku, afhendingu eða bókað skjal sem
+  PDF í gegnum skýrsluval vöruhúss, án þess að breyta prentunarteljaranum.
 
 :::tip[Dæmi um fyrirmæli]
 „Sýndu innihald hólfa fyrir GUIDE-474-BOX í birgðageymslu G474-WH og útskýrðu hvaða magn er tiltækt til tínslu.“

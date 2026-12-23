@@ -3,7 +3,7 @@ id: payment-links
 title: "Greiðsluhlekkir"
 ---
 
-Á síðunni **Greiðsluhlekkir** má skoða fyrirliggjandi greiðsluhlekkina. Notaðu upplýsingar um verslun, skjal og viðskiptavin til að finna hlekk. Skoðaðu þjónustuveitanda, stöðu, umbeðna og greidda fjárhæð, gjaldmiðil og gildistíma. Listinn sýnir einnig vefslóð, færsluauðkenni og stöðu hjá þjónustuveitanda, kortategund og síðustu fjóra tölustafi kortsins, greiðslutíma og hvenær síðast var athugað.
+Á síðunni **Greiðsluhlekkir** má skoða fyrirliggjandi greiðsluhlekki. Notaðu upplýsingar um verslun, skjal og viðskiptavin til að finna hlekk. Skoðaðu þjónustuveitanda, stöðu, umbeðna og greidda fjárhæð, gjaldmiðil og gildistíma. Listinn sýnir einnig vefslóð, færsluauðkenni og stöðu hjá þjónustuveitanda, kortategund og síðustu fjóra tölustafi kortsins, greiðslutíma og hvenær síðast var athugað.
 
 Ekki er hægt að breyta færslum beint í listanum. Notaðu eftirfarandi aðgerðir:
 

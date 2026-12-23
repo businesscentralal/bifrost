@@ -120,7 +120,7 @@ Einnig má setja forritið upp skref fyrir skref:
 |---|---|---|
 | 1 | Veldu veitu. Copilot þarf ekkert utan Business Central. Fyrir aðra veitu skaltu hafa API-lykil hennar tilbúinn, og fyrir Azure OpenAI eða eigið líkan slóð þess. | Kerfisstjóri Business Central |
 | 2 | Keyrðu uppsetningarleiðsögn Bifröst (**Uppsetningarleiðsögn** á **Uppsetning Bifröst**) ef það hefur ekki verið gert síðan forritið var sett upp. Hún leyfir forritinu að ná í veiturnar um netið. | Kerfisstjóri Business Central |
-| 3 | Á **Uppsetning Bifröst** skaltu velja **Uppsetning Bifröst mállíkana** í flokknum **Forrit** og síðan **Mállíkön**. Búðu til mállíkan með kóða, veitu og hæfni. Fyrir Copilot býr **Frumstilla Copilot sjálfgildi** á listanum til tilbúið líkan. | Kerfisstjóri Business Central |
+| 3 | Á **Uppsetning Bifröst** skaltu velja **Uppsetning Bifröst mállíkana** í flokknum **Forrit** og síðan **Mállíkön**. Búðu til mállíkan með kóða, veitu og hæfni. Fyrir Copilot býr **Frumstilla Copilot-sjálfgildi** á listanum til tilbúið líkan. | Kerfisstjóri Business Central |
 | 4 | Skráðu API-lykilinn á spjaldi mállíkansins: sameiginlegan lykil fyrir allt fyrirtækið, eða persónulegan lykil sem hver notandi skráir. | Kerfisstjóri, eða hver notandi |
 | 5 | Úthlutaðu heimildasamstæðunum (hér fyrir neðan) og veldu **Kóða mállíkans** sem hver og einn spjallar við í notandauppsetningu Bifröst. | Kerfisstjóri Business Central |
 | 6 | Opnaðu viðskiptamann, vöru eða sölupöntun: **Spjalla með Bifröst** birtist í upplýsingareitasvæðinu. | Hver notandi |

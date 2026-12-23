@@ -24,7 +24,7 @@ the agent posts the journal.
 | Bifröst Orchestrator | To run the steps as one playbook and to schedule it. An agent can also run the steps one at a time without it |
 | A bank [set up in Treasury](/iceland-treasury/#set-it-up) | Domestic payments: Arion banki, Íslandsbanki, Kvika banki, Landsbankinn or a savings bank. Foreign payments: Arion banki, Íslandsbanki or Landsbankinn |
 | A payment journal with the payments, prepared as you do today | For example with **Suggest Vendor Payments**. Each line needs the vendor's bank account |
-| **Treasury Configuration**, opened from **Bifrost Iceland Treasury Setup** | The payment definitions (choose **Create Default Definitions**), **Max. Domestic Payments per Send**, **Max. Foreign Payments per Send**, **Default Charge Bearer** and **Default Payment Purpose Code** |
+| [**Treasury Configuration**](/help/iceland-treasury/treasury-configuration/), opened from **Bifrost Iceland Treasury Setup** | The payment definitions (choose **Create Default Definitions**), **Max. Domestic Payments per Send**, **Max. Foreign Payments per Send**, **Default Charge Bearer** and **Default Payment Purpose Code** |
 | An account for bank charges and an account for discounts | The posted result uses them. A missing account that is needed is refused by name |
 | Permission set `BIFROST TPay ori` for domestic and `BIFROST TFrgPay ori` for foreign payments, and permission to post to the general ledger through Bifröst | See [Permissions](/iceland-treasury/#permissions) and [Permission sets and gates](/documentation/end-customers/permissions/) |
 

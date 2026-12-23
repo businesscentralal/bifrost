@@ -30,6 +30,6 @@ Upplýsingaspjaldið **Hópar** sýnir kóða og heiti hvers hóps, hvort hann e
 
 ## Hlaða niður hjálp {#download-help}
 
-Veldu aðgerðirnar sem þú þarft og síðan **Hlaða niður hjálp**. JSON-skráin inniheldur hjálp þeirra úr uppsettu forritunum og samsvarar því umhverfinu sem þú notar. Til að finna aðgerðir fyrir aðstoðarmann notarðu MCP-verkfærin `describe_domains` og `describe_message_type` eða `Help.MessageTypes.Get` og `Help.Implementation.Get`.
+Veldu aðgerðirnar sem þú þarft og síðan **Hlaða niður hjálp**. JSON-skráin inniheldur hjálp þeirra úr uppsettu forritunum og samsvarar því umhverfinu sem þú notar. Til að finna aðgerðir fyrir fulltrúa notarðu MCP-verkfærin `describe_domains` og `describe_message_type` eða `Help.MessageTypes.Get` og `Help.Implementation.Get`.
 
 Til að rannsaka aðgerð sem vantar velurðu **Sýna allt**, velur aðgerðina og lest **Tiltækileika** áður en þú biður stjórnanda að breyta aðgangi.

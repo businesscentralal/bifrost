@@ -28,7 +28,7 @@ niður í bankanum, þegar krafan er lesin aftur og þegar greiðslur hennar eru
 | **Kennitala kröfuhafa** | Kennitala kröfuhafans. |
 | **Kröfunúmer**, **Auðkenni kröfu**, **Tilvísun**, **Reikningsnúmer**, **Auðkenni kröfu hjá banka** | Númer kröfunnar, kröfuauðkenni innheimtusamningsins, tilvísun og reikningsnúmer sem send voru til bankans, og auðkenni kröfunnar í bankanum. |
 | **Villuskilaboð** | Hvers vegna bankinn hafnaði kröfunni. |
-| **Pakkafærslunúmer** | Bunkinn sem krafan var send í, á síðunni [Kröfubunkar í banka](/help/iceland-treasury/bank-claim-batches/). |
+| **Bunkafærslunúmer** | Bunkinn sem krafan var send í, á síðunni [Kröfubunkar í banka](/help/iceland-treasury/bank-claim-batches/). |
 | **Stofnað**, **Síðast breytt**, **Síðast athuguð** | Hvenær krafan var stofnuð, síðast breytt og síðast lesin í bankanum. |
 
 ## Færslur {#ledger-entries}
