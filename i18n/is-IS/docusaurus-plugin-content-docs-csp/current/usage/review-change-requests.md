@@ -47,6 +47,8 @@ Hausinn sýnir **Tegund** breytingarinnar, **Viðfang**, **Staða**, hver bað u
 **Viðvörun** birtist þegar breytingin krefst sérstakrar aðgátar, til dæmis þegar hún bætir við `SUPER`
 eða `SECURITY`.
 
+**Birtingarnafn beiðanda** og **Birtingarnafn staðfestanda** sýna fullt nafn notandans við hlið notandanafnsins. Nöfnin eru lesin af notandafærslunni þegar síðan er opnuð og eru ekki vistuð með beiðninni. Reitirnir eru tómir þegar ekkert nafn eða engin notandafærsla er til eða þú hefur ekki aðgang að notendum. Fullt nafn er persónuupplýsingar.
+
 ![Undirbúnar prufubeiðnir á síðunni CSP breytingarbeiðnir](/img/guides/is-is/csp-review-change-requests-list.png)
 
 ![Prufubeiðni um heimildir á síðunni CSP breytingarstaðfesting](/img/guides/is-is/csp-review-change-requests-confirm.png)
