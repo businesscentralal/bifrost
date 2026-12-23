@@ -56,7 +56,7 @@ notkunartölur eru faldar og aðgerðirnar **Tengingastaða** og **Leyfisnotkun*
 Foundation sem er sett upp úr AppSource í Business Central í skýinu sýnir áfram tætigildi leigjandakennis,
 mánaðarlega notkun og samstillingarstöðu, **Tengingastöðu** og **Leyfisnotkun**. Leyfisstöðureitirnir
 eru faldir. **Tegund leyfis** og notendaleyfissamningurinn birtast í báðum tilvikum. DEV-viðbót sem er
-birt í framleiðsluumhverfi í skýinu notar þessa AppSource-birtingu.
+birt í raunumhverfi í skýinu notar þessa AppSource-birtingu.
 
 ## Aðgerðir {#actions}
 
@@ -77,7 +77,7 @@ birt í framleiðsluumhverfi í skýinu notar þessa AppSource-birtingu.
 | Leyfi | **Uppsetningarleiðsögn** | Opnar [uppsetningarleiðsögnina](/help/foundation/bifrost-setup-wizard/). |
 | | **Samstilla** | Tilkynnir óskráða notkun til leyfisþjónustunnar og uppfærir stöðu leyfisins. Daglega bakgrunnsverkið tilkynnir aðeins notkun. |
 | | **Afturkalla samþykki notendaleyfissamnings** | Dregur samþykki leyfissamningsins til baka fyrir þetta fyrirtæki; köllum er hafnað þar til leiðsögnin hefur verið keyrð aftur. |
-| | **Tengingastaða** | Birtist fyrir uppsetningu úr AppSource í Business Central í skýinu, þar á meðal DEV-viðbót í framleiðsluumhverfi í skýinu. Falin fyrir staðbundna uppsetningu og fyrir DEV-viðbót í SaaS-sandkassa. Hvort náist í leyfisþjónustuna, hvaða tengingarleyndarmál eru aðgengileg, hvort uppurinn pottur loki á skilaboð, og keypt og skráð heildargildi leigjandans. |
+| | **Tengingastaða** | Birtist fyrir uppsetningu úr AppSource í Business Central í skýinu, þar á meðal DEV-viðbót í raunumhverfi í skýinu. Falin fyrir staðbundna uppsetningu og fyrir DEV-viðbót í SaaS-sandkassa. Hvort náist í leyfisþjónustuna, hvaða tengingarleyndarmál eru aðgengileg, hvort uppurinn pottur loki á skilaboð, og keypt og skráð heildargildi leigjandans. |
 | | **Leyfisnotkun** | Birtist og er falin í sömu tilvikum og **Tengingastaða**. Notkunarfærslur leigjandans - sjá [Notkunarfærslur Bifröst](/help/foundation/license-usage/). |
 | Aðgerðir | **Hefja uppsetningarham…** | Opnar leiðsögnina **Uppsetningarhamur** - sjá [Uppsetningarhamur](#setup-mode). Aðeins fyrir stjórnendur Bifröst. |
 | Tengingar | **Anthropic Claude**, **Microsoft Copilot**, **OpenAI ChatGPT** | Opna Bifröst-tenginguna í verslun hvers aðstoðarmanns. |

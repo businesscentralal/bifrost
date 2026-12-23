@@ -4,14 +4,14 @@ title: "Bifröst Foundation"
 sidebar_label: "Overview"
 sidebar_position: 1
 slug: /
-description: "The Bifröst app every other Bifröst app needs: it lets AI assistants and other systems work in Business Central, as you and within your permissions."
+description: "The Bifröst app every other Bifröst app needs: it lets AI assistants and other systems work in Business Central, as you and within the limits your administrator sets."
 ---
 
 # Bifröst Foundation
 
 **The app you always install.** Foundation lets AI assistants and other systems do real work in
-Business Central: answer from live data, carry out tasks and run routines, as you and within your
-permissions. It does not replace Business Central or the extensions you have; it makes their data
+Business Central: answer from live data, carry out tasks and run routines, as you and within the limits your administrator sets.
+It does not replace Business Central or the extensions you have; it makes their data
 and business logic available to the AI you already use.
 
 Foundation is also the base of the whole Bifröst family. The setup page and setup wizard, the
@@ -65,6 +65,7 @@ each saying who is needed.
 - **Preparing journals:** follow [Prepare and revise journals](./standard-processes/journal-preparation.md) before posting general, item or project journals.
 - **Payments and applications:** follow [Customer and vendor payments](./standard-processes/customer-and-vendor-payments.md) to apply or unapply entries, suggest vendor payments, and read credit, sales history and statements. The other [standard processes](./standard-processes/) are collected beside it.
 - **Letting an assistant help with setup:** turn on [Setup Mode](./setup-mode.md) for a limited time.
+- **Dashboards:** a dashboard shows live data and changes nothing. See [Design a dashboard for preview](./preview-dashboards.md).
 - **Its pages in Business Central** (Bifrost Setup, Bifrost Messages, Field Access and the others) each have their
   own help page.
 - **The rest is the same for every Bifröst app:** how it works, using it, running it and its permissions are in the

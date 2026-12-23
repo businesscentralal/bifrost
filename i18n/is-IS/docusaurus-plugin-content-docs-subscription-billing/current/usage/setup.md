@@ -3,7 +3,7 @@ title: "Setja upp Bifröst áskriftareikningagerð"
 sidebar_position: 1
 ---
 
-Þessar leiðbeiningar eru fyrir kerfisstjóra sem tengir áskriftareikningagerð við Bifröst. Að uppsetningu lokinni geta notendur og aðstoðarmenn þeirra unnið með áskriftir innan þeirra heimilda sem þeir hafa í Business Central.
+Þessar leiðbeiningar eru fyrir kerfisstjóra sem tengir áskriftareikningagerð við Bifröst. Að uppsetningu lokinni geta notendur og aðstoðarmenn þeirra unnið með áskriftir innan þeirra marka sem þú setur.
 
 ## Áður en þú byrjar {#before-you-start}
 

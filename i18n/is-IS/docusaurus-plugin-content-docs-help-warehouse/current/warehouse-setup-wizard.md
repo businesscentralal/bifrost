@@ -16,7 +16,7 @@ keyrt leiðsögnina aftur hvenær sem er.
 **Velkomin í Bifröst vöruhús.** Lýsir vöruhúsaaðgerðunum: hólfainnihaldi og opnum vöruhúsaaðgerðum,
 móttökum og afhendingum frá stofnun, í gegnum forskoðun, til bókunar, og tínslum og frágangi frá stofnun
 til skráningar. Gervigreindaraðstoð og önnur kerfi nálgast þessar aðgerðir í gegnum Bifröst í nafni
-innskráðs notanda og innan heimilda hans. **Sýna aðgerðir** opnar
+innskráðs notanda, innan þeirra marka sem kerfisstjórinn setur. **Sýna aðgerðir** opnar
 [Tiltækar skilaboðategundir](/help/foundation/bifrost-message-type-list/), þar sem uppsettar aðgerðir eru
 skráðar. **Skjölun** opnar [skjölun Vöruhúss](/warehouse/).
 

@@ -15,7 +15,7 @@ InExchange, Unimaze og Centara. Aðstoðarmaður, samþætting eða tímasett ke
 rafrænan reikning á Peppol BIS 3.0 sniði, sótt móttekna reikninga sem skjöl á innleið og gert úr þeim
 innkaupareikninga eða færslubókarlínur, og haldið afhendingarstöðu hvers sends skjals uppfærðri.
 
-Allt keyrir í þínu eigin fyrirtæki í Business Central, með þínum eigin heimildum, og hvert kall til
+Allt keyrir í þínu eigin fyrirtæki í Business Central, innan þeirra marka sem kerfisstjórinn setur, og hvert kall til
 skjalaskiptanets er skráð þar.
 
 *Viðbótarforrit ofan á [Bifröst Foundation](/foundation/), fyrir fyrirtæki á Íslandi. Nýr í Bifröst?
@@ -58,6 +58,8 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
 - **[Senda rafræna reikninga](/iceland-docex/usage/send-invoices/).** Settu netið upp, athugaðu hvort
   viðskiptamaðurinn geti tekið á móti rafrænum reikningi, sendu bókaðan sölureikning eða kreditreikning
   og lestu afhendingarstöðuna á bókaða skjalinu.
+- **[Senda rafræna reikninga með keðju](/iceland-docex/usage/send-with-playbook/).** Sendu eitt skjal
+  eða allt sem er ósent, fylgstu með afhendingarstöðunni og sjáðu hvað er ólíkt milli neta.
 - **[Skjöl á innleið frá upphafi til enda](/iceland-docex/incoming-documents/).** Sæktu reikning frá
   birgi og gerðu úr honum innkaupareikning eða færslubókarlínur, þar á meðal bókunaraðferð
   lánardrottins og VSK-fjárhagsreikningsvörpunina.
@@ -163,8 +165,7 @@ Byrjaðu í prófunarumhverfi netsins og sendu skjal frá upphafi til enda áðu
 
 ## Gott að vita {#good-to-know}
 
-- **Það vinnur sem þú.** Hvert kall keyrir með eigin heimildum þess sem kallar í Business Central og er
-  skráð á **Bifröst skilaboð**.
+- **Það vinnur sem þú.** Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og er skráð á **Bifröst skilaboð**.
 - **Sending er raunveruleg.** Í **Raunumhverfi** fer skjal til viðtakandans. Bókuðu skjali sem þegar
   hefur verið sent, eða bíður viðtakandans, er hafnað. Kannaðu hjá viðtakandanum hvort það hafi borist og
   láttu kerfisstjóra Business Central ákveða næsta skref.

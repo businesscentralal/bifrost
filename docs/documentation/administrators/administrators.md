@@ -16,10 +16,11 @@ in the in-product help.
 
 ## Permissions
 
-An AI agent can do at most what the identity it runs as can do in Business Central, and often less.
-Bifröst never gives a caller more than Business Central already allows, apart from reading the change log
-entries and some setup ([which, and why](/documentation/end-customers/permissions/#does-a-bifröst-permission-set-give-a-user-more-rights)),
-and Field Access, the ChangeLog Write Guard and the posting permission sets can narrow it further.
+An AI agent works within the limits you set. It runs as an identity in Business Central, and two layers
+decide what it may do: Business Central's permissions and license, and the Bifröst permission sets and gates.
+Bifröst operations run with the app's own permissions, so an operation can create or change a record that the
+user could not edit directly in the client ([how this works](/documentation/end-customers/permissions/#does-a-bifröst-permission-set-give-a-user-more-rights)).
+Field Access, the ChangeLog Write Guard and the posting permission sets narrow what an agent may do.
 
 import PermissionLayers from '@site/src/components/PermissionLayers';
 
@@ -154,7 +155,7 @@ Online, enter them on **Setup › Secrets**.
 **Apps from other publishers.** An app built on Bifröst adds operations written by its publisher. Their descriptions
 are the publisher's own statements: Origo does not verify that an operation does exactly what it says, and an app
 passing automated checks is not a security review or a guarantee of correct behaviour. What Bifröst enforces for every
-operation, whoever wrote it: it runs as the signed-in user with that user's permissions, posting needs a gate you
+operation, whoever wrote it: it runs as the signed-in user, posting needs a gate you
 grant, Field Access applies to Bifröst's own data operations, and every call is logged. Install apps only from
 publishers you trust, try them in a sandbox first, and give the users who call them only the permissions they need.
 

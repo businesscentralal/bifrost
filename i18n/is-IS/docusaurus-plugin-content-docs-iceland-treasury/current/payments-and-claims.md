@@ -144,10 +144,14 @@ innheimtufyrirtækið sem banka.
 ## Bókun {#posting}
 
 Rakningarsíðurnar hafa reiti fyrir bókun í Business Central: fylgiskjalsnúmer, bókunardagsetningu,
-sniðmát, keyrslu og línu færslubókar, og **Bókað**. Bifröst Ísland Fjárstýring bókar ekki greiðslur eða
-greiðslur krafna, svo þessir reitir eru auðir. Bókaðu greiðslur og greiðslur krafna í Business Central
-eins og þú gerir í dag. Bankareikningurinn sem hver bunki er greiddur af, og sem hver krafa er greidd inn
-á, er sýndur svo auðvelt sé að finna þær.
+sniðmát, keyrslu og línu færslubókar, og **Bókað**. Bifröst Ísland Fjárstýring stofnar ekki sjálf
+færslubókarlínur fyrir greiðslur og greiðslur krafna og bókar þær ekki sjálf. Keðja eða fulltrúi getur sett línurnar í færslubók og bókað þær í
+gegnum Bifröst, og bókunin fyllir þá út þessa reiti. Sjá
+[Greiðslur til lánardrottna frá greiðslubók til bókaðrar niðurstöðu bankans](/iceland-treasury/usage/vendor-payments/)
+og [Kröfur frá opnum reikningum til bókaðra greiðslna](/iceland-treasury/usage/claims/). Þar til þú
+notar slíkt ferli eru reitirnir auðir, og þú bókar greiðslur og greiðslur krafna í Business Central eins
+og þú gerir í dag. Bankareikningurinn sem hver bunki er greiddur af, og sem hver krafa er greidd inn á,
+er sýndur svo auðvelt sé að finna þær.
 
 ## Næstu skref {#next-steps}
 

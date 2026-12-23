@@ -270,7 +270,8 @@ An assistant that reads content from outside, such as an email, an attachment or
 that tries to tell it what to do. Bifröst cannot stop an assistant from being misled, but it limits what a misled
 assistant can do:
 
-- It can still do only what its user may do in Business Central.
+- It can still do only what the user's Bifröst setup allows: the operations of the installed apps, within the
+  permission sets and gates you gave.
 - Posting, approvals and the other gated actions need gates you give on purpose. Give users whose assistant reads
   outside content only the gates they need.
 - Fields you close with Field Access or the default protections stay closed, and the ChangeLog Write Guard keeps

@@ -3,7 +3,7 @@ title: "Set up Bifröst Subscription Billing"
 sidebar_position: 1
 ---
 
-This guide is for the administrator who connects Subscription Billing to Bifröst. After setup, users and their assistants can work with subscriptions within their existing Business Central permissions.
+This guide is for the administrator who connects Subscription Billing to Bifröst. After setup, users and their assistants can work with subscriptions within the limits you set.
 
 ## Before you start
 

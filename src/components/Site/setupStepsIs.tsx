@@ -24,7 +24,7 @@ export const companyStepsIs: Step[] = [
     who: ['BC admin'], whoDetail: 'Business Central-notandi með D365 EXTENSION MGT eða SUPER, eða samstarfsaðilinn þinn.',
     frames: [
       {title: 'Veldu forritin', body: <>Bifröst Grunnur (Foundation) þarf alltaf: hann er hliðið sem hvert kall fer í gegnum, og hann kemur þegar með stöðluðu getu Business Central. Hvert annað Bifröst-forrit bætir við eigin aðgerðum; settu aðeins upp þau sem þú þarft. <Link to="/apps/">Hvaða forrit þarf ég?</Link></>},
-      {title: 'Settu upp úr AppSource', body: <>Settu upp Bifrost Foundation úr <a href={MARKETPLACE_URL}>Microsoft Marketplace (AppSource)</a>, eða í Business Central: opnaðu <b>Viðbótastjórnun</b>, veldu <b>Myndasafn AppSource</b>, leitaðu að <i>Bifrost</i> og veldu <b>Bifrost Foundation</b>; útgefandinn er Origo. Hin forritin finnast á sama hátt. <Link to="/apps/">Forrit byggð á Bifröst</Link> telur upp öll forritin með AppSource-tengli, nýjustu útgáfu og útgáfuglósum.</>},
+      {title: 'Settu upp úr AppSource', body: <>Settu upp Bifrost Foundation úr <a href={MARKETPLACE_URL}>Microsoft Marketplace (AppSource)</a>, eða í Business Central: opnaðu <b>Viðbótastjórnun</b>, veldu <b>Myndasafn AppSource</b>, leitaðu að <i>Bifrost</i> og veldu <b>Bifrost Foundation</b>; útgefandinn er Origo. Hin forritin finnast á sama hátt. <Link to="/apps/">Forrit byggð á Bifröst</Link> telur upp öll forritin með AppSource-tengli, nýjustu útgáfu og útgáfuskýringum.</>},
       {title: 'Grunnurinn kemur fyrst', body: <>Öll forrit byggja á Grunninum, svo Business Central setur hann upp fyrst. Hvert umhverfi, sandkassi og raunumhverfi, fær forritin uppsett sér. Fyrir raunumhverfi þarftu leyfi: sjá <Link to="/price/">Verð</Link>.</>},
     ],
   },
@@ -58,10 +58,10 @@ export const companyStepsIs: Step[] = [
   },
   {
     id: 'data-setup', title: 'Settu upp gögnin',
-    summary: 'Veldu hvaða reiti erindrekar eiga ekki að fá, farðu yfir uppsetningarsíðuna og stilltu hve lengi skrár eru geymdar.',
+    summary: 'Veldu hvaða reiti gervigreindarfulltrúar eiga ekki að fá, farðu yfir uppsetningarsíðuna og stilltu hve lengi skrár eru geymdar.',
     who: ['BC admin', 'Data owner'], whoDetail: 'Kerfisstjóri Business Central, með þeim sem á gögnin. Hver stilling tekur mínútu; hvað þarf að vega fyrst er í Fyrir kerfisstjóra.',
     frames: [
-      {title: 'Takmarkaðu reiti sem erindrekar eiga ekki að fá', img: g('field-access-overview.png'), alt: 'Yfirlit reitaaðgangs Bifröst', body: <>Á síðunni <b>Uppsetning Bifröst</b> velurðu <b>Uppsetning › Reitaaðgangur</b>, svo <b>Nýtt fyrir notanda...</b> til að bæta við línum fyrir notanda eða Entra-forrit. <Link to="/documentation/end-customers/data-access/#field-access">Hvers konar línu á að velja</Link>.</>},
+      {title: 'Takmarkaðu reiti sem gervigreindarfulltrúar eiga ekki að fá', img: g('field-access-overview.png'), alt: 'Yfirlit reitaaðgangs Bifröst', body: <>Á síðunni <b>Uppsetning Bifröst</b> velurðu <b>Uppsetning › Reitaaðgangur</b>, svo <b>Nýtt fyrir notanda...</b> til að bæta við línum fyrir notanda eða Entra-forrit. <Link to="/documentation/end-customers/data-access/#field-access">Hvers konar línu á að velja</Link>.</>},
       {title: 'Farðu yfir uppsetningarsíðuna', img: g('setup-general.png'), alt: 'Hlutinn Almennt á Uppsetningu Bifröst', body: <>Öllum reitum er lýst í <Link to="/help/foundation/bifrost-setup/">Uppsetning Bifröst</Link>. Ákveddu <b>Breytingaskrárvernd</b> af ásetningi, ásamt <b>Uppsetning › Uppsetning breytingaskrár</b>: <Link to="/documentation/end-customers/data-access/#the-changelog-write-guard">Breytingaskrárvernd</Link>.</>},
       {title: 'Stilltu hve lengi skrár eru geymdar', img: g('retention-policies.png'), alt: 'Varðveislureglur', body: <>Opnaðu <b>Uppsetning › Varðveislureglur</b> og stilltu tímabil fyrir Bifröst-skrárnar, fyrst <b>Bifröst skilaboð</b>. Áður en þú velur: <Link to="/documentation/end-customers/administrators/#logs-and-retention">Skrár og varðveisla</Link>.</>},
     ],
@@ -85,10 +85,10 @@ export const adminFramesIs: Record<string, Frame[]> = {
     {title: 'Leyfðu sérsniðnar tengingar', body: <>Í Claude Team eða Enterprise gæti eigandi fyrst þurft að leyfa sérsniðnar tengingar (custom connectors), og getur þá bætt Bifröst við einu sinni fyrir alla, eftir notendaskrefunum hér fyrir neðan.</>},
   ],
   m365: [
-    {title: 'Sæktu pakka erindrekans', body: <>Á meðan á prufunni stendur er erindrekinn <code>.zip</code>-skrá. <a href={AGENT_PACKAGE}>Sæktu pakkann</a> og hafðu hann eins og hann er: ekki afþjappa hann. Stofnunin þín þarf að hafa gefið samþykki (skref 3).</>},
-    {title: 'Hladdu honum upp', img: s('copilot-add-agent.png'), alt: 'Add agent í lista yfir alla erindreka í Microsoft 365 admin center', body: <>Í Microsoft 365 admin center opnarðu <b>Agents › All agents</b>, velur <b>Add agent</b> og hleður <code>.zip</code>-skránni upp.</>},
-    {title: 'Veldu hver fær hann', img: s('copilot-publish-to-users.png'), alt: 'Gefa erindrekann út til valinna notenda', body: <>Undir <b>Publish</b> velurðu <b>All users</b> eða <b>Specific users/groups</b>, til dæmis fólkið sem er með Business Central-notanda. Undir <b>Install (optional)</b> leyfir <b>None</b> hverjum notanda að bæta honum við; veldu notendur eða hópa til að forsetja hann upp.</>},
-    {title: 'Yfirfarðu og ljúktu', body: <>Farðu í gegnum <b>Security policy</b> og <b>Accept permissions</b>, svo <b>Review &amp; finish</b>. Erindrekinn skráir hvern notanda inn sem hann sjálfan. Það getur tekið smá tíma áður en hann birtist notendum.</>},
+    {title: 'Sæktu pakka fulltrúans', body: <>Á meðan á prufunni stendur er fulltrúinn <code>.zip</code>-skrá. <a href={AGENT_PACKAGE}>Sæktu pakkann</a> og hafðu hann eins og hann er: ekki afþjappa hann. Stofnunin þín þarf að hafa gefið samþykki (skref 3).</>},
+    {title: 'Hladdu honum upp', img: s('copilot-add-agent.png'), alt: 'Add agent í lista yfir alla fulltrúa í Microsoft 365 admin center', body: <>Í Microsoft 365 admin center opnarðu <b>Agents › All agents</b>, velur <b>Add agent</b> og hleður <code>.zip</code>-skránni upp.</>},
+    {title: 'Veldu hver fær hann', img: s('copilot-publish-to-users.png'), alt: 'Gefa fulltrúann út til valinna notenda', body: <>Undir <b>Publish</b> velurðu <b>All users</b> eða <b>Specific users/groups</b>, til dæmis fólkið sem er með Business Central-notanda. Undir <b>Install (optional)</b> leyfir <b>None</b> hverjum notanda að bæta honum við; veldu notendur eða hópa til að forsetja hann upp.</>},
+    {title: 'Yfirfarðu og ljúktu', body: <>Farðu í gegnum <b>Security policy</b> og <b>Accept permissions</b>, svo <b>Review &amp; finish</b>. Fulltrúinn skráir hvern notanda inn sem hann sjálfan. Það getur tekið smá tíma áður en hann birtist notendum.</>},
   ],
   chatgpt: [
     {title: 'Leyfðu sérsniðnar tengingar', body: <>Hvort notendur geta bætt við fjarlægum MCP-þjóni eða sérsniðinni tengingu fer eftir ChatGPT-áskriftinni og stillingum stofnunarinnar; kerfisstjóri vinnusvæðisins ræður.</>},
@@ -110,11 +110,11 @@ export const connectFramesIs: Record<string, Frame[]> = {
   m365: [
     {title: 'Viðbót í Copilot Cowork', img: s('copilot-cowork-plugins.png'), alt: 'Plugins í Microsoft 365 Copilot, á Cowork-flipanum, með leitinni', body: <>Í Microsoft 365 Copilot opnarðu <b>Plugins</b>, velur <b>Cowork</b>, leitar að <i>Bifröst</i> og setur upp.</>},
     {title: 'Tengdu viðbótina', img: s('copilot-cowork-connect.png'), alt: 'Bifröst-viðbótin í Copilot Cowork, með Connect undir Connections', body: <>Þegar hún er uppsett sýnir Bifröst <i>Not connected</i> undir <b>Connections</b>: veldu <b>Connect</b>. Hún nær ekki í Business Central fyrr en hún er tengd.</>},
-    {title: 'Eða erindrekinn í Copilot Chat', img: s('copilot-more-agents.png'), alt: 'Agents-valmyndin í Microsoft 365 Copilot, með More agents', body: <>Opnaðu <b>Agents › More agents</b> og bættu <b>Bifröst</b> við (ef hann var forsettur upp er hann þegar þar). Spurðu spurningar eða veldu upphafsspurningu; í fyrsta sinn skráirðu þig inn með vinnuaðganginum. Ef þú getur notað fleiri en eitt fyrirtæki spyr Bifröst hvert. Ef innskráning eða fyrirtækjalistinn bregst, spurðu kerfisstjórann. Engin slóð þjóns er nauðsynleg hér.</>},
+    {title: 'Eða fulltrúinn í Copilot Chat', img: s('copilot-more-agents.png'), alt: 'Agents-valmyndin í Microsoft 365 Copilot, með More agents', body: <>Opnaðu <b>Agents › More agents</b> og bættu <b>Bifröst</b> við (ef hann var forsettur upp er hann þegar þar). Spurðu spurningar eða veldu upphafsspurningu; í fyrsta sinn skráirðu þig inn með vinnuaðganginum. Ef þú getur notað fleiri en eitt fyrirtæki spyr Bifröst hvert. Ef innskráning eða fyrirtækjalistinn bregst, spurðu kerfisstjórann. Engin slóð þjóns er nauðsynleg hér.</>},
     approvalNote,
   ],
   studio: [
-    {title: 'Bættu Bifröst við erindrekann þinn', body: <>Í Copilot Studio bætirðu Bifröst við erindrekann sem þú smíðar sem MCP-þjóni, með slóð þjónsins, og skráir þig inn með vinnuaðganginum.</>},
+    {title: 'Bættu Bifröst við fulltrúann þinn', body: <>Í Copilot Studio bætirðu Bifröst við fulltrúann sem þú smíðar sem MCP-þjóni, með slóð þjónsins, og skráir þig inn með vinnuaðganginum.</>},
     approvalNote,
   ],
   chatgpt: [
@@ -128,7 +128,7 @@ export const connectFramesIs: Record<string, Frame[]> = {
 };
 
 export const pickFramesIs = (name: string, usesUrl: boolean): Frame[] => [
-  {title: 'Það sem þú þarft fyrst', body: <>Aðgang að {name}, og á vinnusvæði fyrirtækis, heimild til að bæta við tengingu; sum fyrirtæki leyfa aðeins eiganda vinnusvæðisins að bæta við tengingum. Þinn Business Central-notandi, með Bifröst-heimildunum sem kerfisstjórinn gaf þér: aðstoðarmaðurinn vinnur sem þú, með nákvæmlega þínum réttindum.{usesUrl ? ' Og slóð þjónsins, sem þú límir inn þegar þú bætir tengingunni við.' : ''}</>},
+  {title: 'Það sem þú þarft fyrst', body: <>Aðgang að {name}, og á vinnusvæði fyrirtækis, heimild til að bæta við tengingu; sum fyrirtæki leyfa aðeins eiganda vinnusvæðisins að bæta við tengingum. Þinn Business Central-notandi, með Bifröst-heimildunum sem kerfisstjórinn gaf þér: aðstoðarmaðurinn vinnur sem þú, innan þeirra marka sem kerfisstjórinn setur.{usesUrl ? ' Og slóð þjónsins, sem þú límir inn þegar þú bætir tengingunni við.' : ''}</>},
   {title: 'Tvennt sem gott er að vita', body: <>Aðstoðarmaðurinn þarf eigið leyfi frá sinni veitu, eins og í dag. Og það sem hann les úr Business Central fer til þeirrar veitu, samkvæmt samningi fyrirtækisins við hana: <Link to="/documentation/how-it-works/#where-your-data-goes">Hvert gögnin fara</Link>.</>},
 ];
 
@@ -149,9 +149,9 @@ export const firstQuestionFramesIs: Frame[] = [
 export const aiIs: Record<string, {name: string; sub: string; who: string; admin?: {title: string; body: string; role: string}}> = {
   claude: {name: 'Claude', sub: 'Vefur eða skjáborð', who: 'Hver notandi bætir tengingunni við. Eigendur Team og Enterprise geta bætt henni við einu sinni fyrir alla.',
     admin: {title: 'Leyfðu sérsniðnar tengingar', body: 'Claude Team eða Enterprise: eigandinn gæti fyrst þurft að leyfa sérsniðnar tengingar, og getur bætt Bifröst við einu sinni fyrir alla.', role: 'Eigandi Claude'}},
-  m365: {name: 'Microsoft 365 Copilot', sub: 'Cowork eða Copilot Chat', who: 'Kerfisstjóri gefur Bifröst út einu sinni, svo bætir hver notandi honum við. Engin slóð þjóns er nauðsynleg. Erindrekinn í Copilot Chat er í prufu: spurðu Origo.',
-    admin: {title: 'Gefðu Bifröst út í Microsoft 365', body: 'Microsoft 365-kerfisstjóri sem má sýsla með erindreka hleður upp pakka Bifröst-erindrekans (.zip, ekki afþjappa) undir Agents, All agents, Add agent, velur hver fær hann og fer yfir heimildirnar.', role: 'Microsoft 365-kerfisstjóri'}},
-  studio: {name: 'Copilot Studio', sub: 'Þínir eigin erindrekar', who: 'Sá sem smíðar erindrekann bætir Bifröst við sem MCP-þjóni.'},
+  m365: {name: 'Microsoft 365 Copilot', sub: 'Cowork eða Copilot Chat', who: 'Kerfisstjóri gefur Bifröst út einu sinni, svo bætir hver notandi honum við. Engin slóð þjóns er nauðsynleg. Fulltrúinn í Copilot Chat er í prufu: spurðu Origo.',
+    admin: {title: 'Gefðu Bifröst út í Microsoft 365', body: 'Microsoft 365-kerfisstjóri sem má sýsla með fulltrúa hleður upp pakka Bifröst-fulltrúans (.zip, ekki afþjappa) undir Agents, All agents, Add agent, velur hver fær hann og fer yfir heimildirnar.', role: 'Microsoft 365-kerfisstjóri'}},
+  studio: {name: 'Copilot Studio', sub: 'Þínir eigin fulltrúar', who: 'Sá sem smíðar fulltrúann bætir Bifröst við sem MCP-þjóni.'},
   chatgpt: {name: 'ChatGPT', sub: 'Ekki enn í versluninni', who: 'Hver notandi, ef ChatGPT-vinnusvæðið leyfir fjarlæga MCP-þjóna eða sérsniðnar tengingar.',
     admin: {title: 'Leyfðu sérsniðnar tengingar', body: 'Kerfisstjóri ChatGPT-vinnusvæðisins athugar að fjarlægir MCP-þjónar eða sérsniðnar tengingar séu leyfðar. Það fer eftir áskrift og stillingum.', role: 'ChatGPT-kerfisstjóri'}},
   other: {name: 'Önnur gervigreind', sub: 'Grok og hvaða MCP-biðlari sem er', who: 'Hvaða aðstoðarmaður sem styður fjarlæga MCP-þjóna, til dæmis Grok ef uppsetningin styður það.',

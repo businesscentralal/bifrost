@@ -100,8 +100,8 @@ síðan opnast.
 og eiginleikar fulltrúa**. **Frumstilla Copilot sjálfgildi** á listanum **Bifröst mállíkön** býr til tilbúið
 Copilot-líkan.
 
-Þau sem spjalla þurfa líka Bifröst-heimildasamstæðurnar fyrir gögnin sem þau vinna með. Aðstoðarmaðurinn getur
-ekki gert meira en þau sjálf; sjá [Heimildasamstæður og hlið](/documentation/end-customers/permissions/).
+Þau sem spjalla þurfa líka Bifröst-heimildasamstæðurnar fyrir gögnin sem þau vinna með. Sjá
+[Heimildasamstæður og hlið](/documentation/end-customers/permissions/).
 
 ## Spurðu spurningar {#ask-a-question}
 
@@ -126,8 +126,8 @@ Skrifaðu í reitinn neðst í spjallinu og veldu **Senda**, eða ýttu á Enter
 
   :::
 
-- **Hann vinnur sem þú.** Hver lestur og hver breyting er gerð með þínum eigin heimildum í Business Central og
-  innan varna Bifröst, og hvert kall er skráð á **Bifröst skilaboð** eins og öll önnur köll í Bifröst.
+- **Hann vinnur sem þú.** Hver lestur og hver breyting er gerð sem þú, innan þeirra marka sem kerfisstjórinn setur,
+  og hvert kall er skráð á **Bifröst skilaboð** eins og öll önnur köll í Bifröst.
 - **Hann spyr áður en hann skrifar.** Áður en aðstoðarmaðurinn stofnar eða breytir færslu segir hann hvað hann
   ætlar að gera og bíður eftir staðfestingu frá þér.
 

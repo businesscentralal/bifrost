@@ -29,7 +29,7 @@ Bifröst eyðir ekki gögnum í Business Central. Aðstoðarmaðurinn getur gefi
 og beðið þig um að eyða henni þar.
 
 Bifröst krefst þess að aðstoðarmaðurinn staðfesti breytingu áður en hann sendir hana í
-framleiðsluumhverfi. Uppflettingar þurfa ekki þessa staðfestingu en aðstoðarmaðurinn gæti samt
+raunumhverfi. Uppflettingar þurfa ekki þessa staðfestingu en aðstoðarmaðurinn gæti samt
 beðið um leyfi til að nota verkfæri. Segðu **„Sýndu mér fyrst“** áður en þú biður hann um að bóka
 eða senda eitthvað. Athugaðu fyrirtækið og fyrirhugaða breytingu áður en þú samþykkir hana. Sjá
 [Hvað þú getur spurt um](/documentation/end-customers/users/#what-you-can-ask).
@@ -195,7 +195,7 @@ búa til án þess að bóka þær. Í raunumhverfi verður hann að staðfesta 
 Ef eitthvað fer úrskeiðis segir villan hvað á að gera næst; aðstoðarmaðurinn getur leiðrétt beiðnina
 eða spurt þig.
 
-**Frá spurningu að svari, með þínum heimildum alla leið:**
+**Frá spurningu að svari, með athugun á heimildum:**
 
 ```mermaid
 sequenceDiagram
@@ -369,7 +369,7 @@ Með **on-behalf-of** skiptum. Þegar notandi skráir sig inn gefur Microsoft En
 Bifröst MCP-þjónsins. Til að kalla á Business Central skiptir þjónninn því fyrir Business Central-*token* fyrir hönd
 notandans. *Token* notandans er ekki einfaldlega skilað áfram.
 
-Þar með keyrir hvert kall sem innskráði notandinn og heimildir notandans sjálfs gilda alltaf.
+Þar með keyrir hvert kall sem innskráði notandinn.
 
 </details>
 
@@ -407,7 +407,7 @@ Sjá einnig [Persónuvernd](/licensing/privacy/) um meðferð Origo á þjónust
 <summary>Hve lengi varir aðgangur notanda og hvernig er honum lokið?</summary>
 
 Aðstoðarmaður getur haldið tengingu án nýrrar innskráningar á meðan Microsoft Entra ID leyfir
-endurnýjun. Hann starfar áfram fyrir hönd innskráðs notanda, með heimildum hans.
+endurnýjun. Hann starfar áfram fyrir hönd innskráðs notanda.
 
 - **Fyrir einn notanda:** gerðu notandann óvirkan eða riftu setum hans í Microsoft Entra ID. Næsta endurnýjun
   mistekst og notandinn þarf að skrá sig inn aftur.

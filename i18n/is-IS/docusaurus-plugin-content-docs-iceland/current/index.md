@@ -108,8 +108,7 @@ Aðgangur að skattþjónustu, þjóðskrá og SMS fer einnig eftir þjónustunn
 
 ## Gott að vita {#good-to-know}
 
-- **Það vinnur sem þú.** Hvert kall keyrir með eigin heimildum þess sem kallar í Business Central og
-  er skráð á **Bifröst skilaboð**.
+- **Það vinnur sem þú.** Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og er skráð á **Bifröst skilaboð**.
 - **Innskráningarupplýsingar eru í varinni geymslu.** Lykilorð eða leyfi er slegið inn einu sinni í
   földum glugga og birtist aldrei aftur; uppsetningarsíðan segir aðeins hvort gildi er geymt.
   Innskráningarupplýsingar flytjast ekki við uppfærslu úr eldri útgáfu eða þegar forritið er sett upp

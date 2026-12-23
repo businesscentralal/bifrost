@@ -38,12 +38,12 @@ export function BridgeLayers(): ReactNode {
     <div className={styles.layers}>
       <div className={styles.layer}>
         {t('Your AI assistant', 'Aðstoðarmaðurinn þinn')}
-        <small>{t('Claude, ChatGPT, Copilot, Copilot Studio or your own agent', 'Claude, ChatGPT, Copilot, Copilot Studio eða þinn eigin erindreki')}</small>
+        <small>{t('Claude, ChatGPT, Copilot, Copilot Studio or your own agent', 'Claude, ChatGPT, Copilot, Copilot Studio eða þinn eigin fulltrúi')}</small>
       </div>
       <div className={styles.arrow} aria-hidden="true">↓</div>
       <Link className={`${styles.layer} ${styles.layerF}`} to="/foundation/">
         {t('Bifröst Foundation', 'Bifröst Grunnur')} <span className={`${styles.tag} ${styles.tagOk}`}>{t('Required', 'Nauðsynlegt')}</span>
-        <small>{t('Signs in as you · one catalogue of operations · your permissions · every call logged', 'Skráir sig inn sem þú · eitt aðgerðasafn · þínar heimildir · hvert kall skráð')}</small>
+        <small>{t('Signs in as you · one catalogue of operations · permissions checked · every call logged', 'Skráir sig inn sem þú · eitt aðgerðasafn · heimildir athugaðar · hvert kall skráð')}</small>
       </Link>
       <div className={styles.arrow} aria-hidden="true">↓</div>
       <div className={`${styles.layer} ${styles.layerA}`}>

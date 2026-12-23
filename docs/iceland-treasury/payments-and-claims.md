@@ -141,10 +141,14 @@ with the agency as the bank.
 ## Posting
 
 The tracking pages have fields for posting in Business Central: document number, posting date,
-journal template, batch and line, and **Posted**. Bifröst Iceland Treasury does not post payments or
-claim payments, so these fields are blank. Post payments and claim payments in Business Central as you
-do today. The bank account each batch is paid from, and each claim is paid into, is shown so you can
-find them.
+journal template, batch and line, and **Posted**. For payments and claim payments, Bifröst Iceland Treasury does not create journal
+lines or post by itself. A playbook or an agent can put the lines in a journal and post them through
+Bifröst, and posting then fills in these fields. See
+[Vendor payments from the journal to the posted bank result](/iceland-treasury/usage/vendor-payments/)
+and [Claims from open invoices to posted payments](/iceland-treasury/usage/claims/). Until you use such a
+routine the fields are blank, and you post payments and claim payments in Business Central as you do
+today. The bank account each batch is paid from, and each claim is paid into, is shown so you can find
+them.
 
 ## Next steps
 

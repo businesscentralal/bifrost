@@ -86,8 +86,7 @@ The help of the setup page has the details: [Inventory Setup](/help/inventory/in
 
 ## Good to know
 
-- **It acts as you.** Every call runs with the caller's own Business Central permissions and is
-  logged on **Bifrost Messages**.
+- **It acts as you.** Every call runs as the caller, within the limits the administrator sets, and is logged on **Bifrost Messages**.
 - **Posting is a separate permission.** Posting transfer and assembly orders, posting or previewing
   reclassification and revaluation journals, running cost adjustment and posting inventory cost to the
   general ledger need `BIFROST InvPost ori` on top of the read and write sets. Creating and releasing

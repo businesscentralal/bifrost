@@ -178,8 +178,7 @@ capability; see [Payroll access](/iceland/usage/payroll-access/).
   **Test** environment until a return has gone through from start to finish.
 - **The request log hides the content.** The content of payroll calls is masked in the request log.
   Kennitalas, passwords, e-mail and the receipt stay masked even while **Request Debug Mode** is on.
-- **Every call is logged** on **Bifrost Messages** and runs with the caller's own Business Central
-  permissions.
+- **Every call is logged** on **Bifrost Messages** and runs as the caller, within the limits the administrator sets.
 - Back to [Bifröst Iceland](/iceland/).
 
 ## See also {#see-also}

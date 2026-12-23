@@ -4,14 +4,14 @@ title: "Bifröst Foundation"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Bifröst-forritið sem öll önnur Bifröst-forrit þurfa: það gerir gervigreindaraðstoðarmönnum og öðrum kerfum kleift að vinna í Business Central, sem þú og innan þinna heimilda."
+description: "Bifröst-forritið sem öll önnur Bifröst-forrit þurfa: það gerir gervigreindaraðstoðarmönnum og öðrum kerfum kleift að vinna í Business Central, sem þú og innan þeirra marka sem kerfisstjórinn setur."
 ---
 
 # Bifröst Foundation
 
 **Forritið sem alltaf er sett upp.** Foundation gerir gervigreindaraðstoðarmönnum og öðrum kerfum
 kleift að vinna raunveruleg verk í Business Central: svara úr lifandi gögnum, framkvæma verk og keyra
-ferla, sem þú og innan þinna heimilda. Það kemur ekki í stað Business Central eða viðbótanna sem þú
+ferla, sem þú og innan þeirra marka sem kerfisstjórinn setur. Það kemur ekki í stað Business Central eða viðbótanna sem þú
 ert með; það gerir gögn þeirra og viðskiptarök aðgengileg gervigreindinni sem þú notar nú þegar.
 
 Foundation er líka grunnur allrar Bifröst-fjölskyldunnar. Uppsetningarsíðan og uppsetningarleiðsögnin,
@@ -65,6 +65,7 @@ Settu **Bifrost Foundation** upp frá [AppSource](https://marketplace.microsoft.
 - **Undirbúningur færslubóka:** fylgdu [Undirbúa og yfirfara færslubækur](./standard-processes/journal-preparation.md) áður en almenn færslubók, birgðabók eða verkbók er bókuð.
 - **Greiðslur og jöfnun:** fylgdu [Greiðslum og jöfnun viðskiptamanna og lánardrottna](./standard-processes/customer-and-vendor-payments.md) til að jafna eða afjafna færslur, leggja til lánardrottnagreiðslur og lesa lánamörk, sölusögu og reikningsyfirlit. Önnur [hefðbundin ferli](./standard-processes/) standa við hliðina á henni.
 - **Aðstoðarmaður hjálpar við uppsetningu:** kveiktu tímabundið á [uppsetningarhami](./setup-mode.md).
+- **Mælaborð:** mælaborð sýnir lifandi gögn og breytir engu. Sjá [Hanna mælaborð fyrir forskoðun](./preview-dashboards.md).
 - **Síður þess í Business Central** (Bifrost Setup, Bifrost Messages, Reitaaðgangur og hinar) hafa hver sína eigin
   hjálparsíðu.
 - **Annað er eins fyrir öll Bifröst forrit:** hvernig það virkar, notkun, rekstur og heimildir eru undir

@@ -15,10 +15,11 @@ krefjast líka `BIFROST LicAdm ori`. Hverri Bifröst-síðu í Business Central 
 
 ## Heimildir {#permissions}
 
-Gervigreindarfulltrúi getur í mesta lagi gert það sem auðkennið sem hann keyrir sem getur gert í Business Central, og oft
-minna. Bifröst gefur kallanda aldrei meira en Business Central leyfir þegar, fyrir utan lestur
-breytingaskrárfærslna og hluta uppsetningar ([hverra, og hvers vegna](/documentation/end-customers/permissions/#does-a-bifröst-permission-set-give-a-user-more-rights)),
-og reitaaðgangur, breytingaskrárverndin og bókunarheimildasamstæðurnar geta þrengt það enn frekar.
+Gervigreindarfulltrúi vinnur innan þeirra marka sem þú setur. Hann keyrir sem auðkenni í Business Central og tvö lög
+ráða því hvað hann má: heimildir og leyfi Business Central, og heimildasamstæður og hlið Bifröst.
+Aðgerðir Bifröst keyra með eigin heimildum forritsins, svo aðgerð getur stofnað eða breytt færslu sem
+notandinn gæti ekki breytt beint í biðlaranum ([svona virkar það](/documentation/end-customers/permissions/#does-a-bifröst-permission-set-give-a-user-more-rights)).
+Reitaaðgangur, breytingaskrárverndin og bókunarheimildasamstæðurnar þrengja það sem fulltrúi má gera.
 
 import PermissionLayers from '@site/src/components/PermissionLayers';
 
@@ -111,7 +112,7 @@ uppsetningarleiðsögnin um leyndarmál þeirra í einu valfrjálsu skrefi. Í s
 **Forrit frá öðrum útgefendum.** Forrit sem byggir á Bifröst bætir við aðgerðum sem útgefandi þess skrifar. Lýsingar
 þeirra eru yfirlýsingar útgefandans sjálfs: Origo staðfestir ekki að aðgerð geri nákvæmlega það sem hún segir, og þótt
 forrit standist sjálfvirkar athuganir er það hvorki öryggisúttekt né trygging fyrir réttri hegðun. Það sem Bifröst
-framfylgir fyrir hverja aðgerð, hver sem skrifaði hana: hún keyrir sem innskráði notandinn með heimildum hans, bókun
+framfylgir fyrir hverja aðgerð, hver sem skrifaði hana: hún keyrir sem innskráði notandinn, bókun
 þarf hlið sem þú veitir, reitaaðgangur gildir um eigin gagnaaðgerðir Bifröst, og hvert kall er skráð. Settu aðeins upp
 forrit frá útgefendum sem þú treystir, prófaðu þau fyrst í sandkassa, og gefðu notendunum sem kalla á þau aðeins þær
 heimildir sem þeir þurfa.
@@ -218,7 +219,7 @@ Til að finna kall opnarðu **Bifröst skilaboð** og síar á notandann og tím
 | *Reiturinn tilheyrir grunnstillingu fyrirtækisins* | Einn af [grunnstillingarreitum fyrirtækisins](/documentation/end-customers/data-access/#company-configuration-fields) | Settu fyrirtækið upp sem notandi með `BIFROST Force ori` og biddu fulltrúann að þvinga breytinguna |
 | Ekki er hægt að lesa eða breyta töflunni | Ein af [töflunum sem Bifröst ver alltaf](/documentation/end-customers/data-access/#what-bifröst-always-protects), eða notandinn hefur ekki heimild á hana í Business Central | Notaðu síðu Business Central í staðinn, eða veittu heimildina |
 | Bifröst hafnar köllum fyrir fyrirtækið | Uppsetningarleiðsögninni hefur ekki verið lokið í þessu fyrirtæki, eða samþykki notendaleyfissamningsins var afturkallað | Keyrðu uppsetningarleiðsögnina (**Leyfi › Uppsetningarleiðsögn**) og veldu **Ljúka**; sjá [skref 2, Settu upp Business Central](/setup/#business-central) |
-| *Prufuleyfi Bifröst hefur ekki verið virkjað* | Í framleiðsluumhverfi í skýinu er prufuleyfið virkjað þegar uppsetningarleiðsögninni lýkur | Ljúktu uppsetningarleiðsögninni, eða veldu **Leyfi › Samstilla**; sjá [Fyrirframgreitt leyfi](/licensing/license-types/#prepaid) |
+| *Prufuleyfi Bifröst hefur ekki verið virkjað* | Í raunumhverfi í skýinu er prufuleyfið virkjað þegar uppsetningarleiðsögninni lýkur | Ljúktu uppsetningarleiðsögninni, eða veldu **Leyfi › Samstilla**; sjá [Fyrirframgreitt leyfi](/licensing/license-types/#prepaid) |
 | Heimildin er uppurin | Mánaðarlegum skilaboðakvóta notandans eða fyrirtækisins er náð | Hækkaðu kvótann, eða bíddu næsta almanaksmánaðar; sjá [Mánaðarlegir kvótar](/licensing/license-types/#monthly-quotas) |
 | Köllum er hafnað, og svæðið Leyfi sýnir engin skilaboð eftir | Fyrirframgreiddu skilaboðin eru uppurin | Hafðu samband við Business Central samstarfsaðilann þinn; sjá [Fyrirframgreitt leyfi](/licensing/license-types/#prepaid) |
 | Svör bera viðvörun um kvótann, eða Uppsetning Bifröst segir að leyfiskvótinn sé að klárast | Mánaðarlegur kvóti eða fyrirframgreiddur pottur er að verða búinn | Skoðaðu svæðið Leyfi og **Leyfisnotkun**; sjá [Mánaðarlegir kvótar](/licensing/license-types/#monthly-quotas) og [Fyrirframgreitt leyfi](/licensing/license-types/#prepaid) |

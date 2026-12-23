@@ -139,15 +139,15 @@ for everyone else it opens read-only. Users enter their own bank password and AP
   only to the web service user, unless its name starts with `*`. Then every user of the company's online
   bank sees it, including the person who approves payments. A batch cannot be renamed: register it again.
 - **It acts as you.** A call uses the user's own bank login when they have entered one, and the
-  company's otherwise. Every call runs with the caller's own Business Central permissions and is logged
-  on **Bifrost Messages**, and every call to a bank is logged on the **Bifrost Request Log** with the
+  company's otherwise. Every call runs as the caller, within the limits the administrator sets, and is logged on **Bifrost Messages**, and every call to a bank is logged on the **Bifrost Request Log** with the
   passwords masked.
 - **Secrets stay in protected storage.** Passwords, certificates and API keys are entered once in a
   masked dialog and never shown again; the setup page only says whether they are stored and when the
   certificate expires.
 - **Tracking is written by Bifröst.** The tracking pages are read-only. They have fields for posting in
-  Business Central (document number, posting date, journal), which Bifröst does not fill: Bifröst does
-  not post payments or claim payments.
+  Business Central (document number, posting date, journal). Bifröst Iceland Treasury does not post
+  payments or claim payments by itself, so the fields are blank until a playbook or an agent posts them
+  through Bifröst. See [Payments and claims](/iceland-treasury/payments-and-claims/#posting).
 - **Moving from Origo's earlier apps for Arion banki or Landsbankinn?** Install Bifröst Iceland Treasury
   next to the earlier app. Its claims, batches, settings and permission assignments are taken over on
   install, then you can remove it. Stored passwords and certificates do not carry over: enter them again.

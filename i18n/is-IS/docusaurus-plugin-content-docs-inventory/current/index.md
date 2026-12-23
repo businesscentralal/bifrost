@@ -88,8 +88,7 @@ Hjálp uppsetningarsíðunnar segir nánar frá: [Uppsetning birgða](/help/inve
 
 ## Gott að vita {#good-to-know}
 
-- **Það vinnur sem þú.** Hvert kall keyrir með eigin heimildum þess sem kallar í Business Central og
-  er skráð á **Bifrost Messages**.
+- **Það vinnur sem þú.** Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og er skráð á **Bifrost Messages**.
 - **Bókun er sérstök heimild.** Til að bóka flutnings- og samsetningarpantanir, bóka eða forskoða
   endurflokkunar- og endurmatsbækur, keyra kostnaðarleiðréttingu og bóka birgðakostnað í fjárhag þarf
   `BIFROST InvPost ori` til viðbótar við lestrar- og skrifheimildirnar. Samþætting getur stofnað og
