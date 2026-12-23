@@ -10,7 +10,7 @@ description: "Samþykktu setu aðstoðarmanns í Business Central, kynntu þér 
 
 Þegar aðstoðarmaðurinn segir að **samþykkis sé krafist** opnarðu samþykkistengilinn í Business Central og samþykkir uppruna setunnar sem þú treystir. Uppruni setu auðkennir aðstoðarmanninn eða samþættinguna sem vill vinna í þínu nafni. Með samþykkinu ákveðurðu hvaða upprunar mega senda viðskiptabeiðnir með aðganginum þínum; venjulegar heimildir þínar í Business Central gilda áfram.
 
-Þetta samþykki er aðskilið frá innskráningu í tengilinn og leyfi aðstoðarmannsins til að nota verkfæri. Sjá þau skref í [Tengdu aðstoðarmanninn þinn](/setup/#connect-your-ai).
+Þetta samþykki er aðskilið frá innskráningu í tenginguna og leyfi aðstoðarmannsins til að nota verkfæri. Sjá þau skref í [Tengdu aðstoðarmanninn þinn](/setup/#connect-your-ai).
 
 ## Veldu sjálfvirkt eða handvirkt samþykki {#choose-approval}
 
