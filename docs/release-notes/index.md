@@ -45,5 +45,6 @@ The apps are Business Central extensions from Microsoft AppSource. Each one has 
 | [Bifröst Dimensions](/dimensions/release-notes/) | 28.0.1 | 10 December 2026 |
 | [Bifröst CSP](/csp/release-notes/) | 28.0.1 | 18 December 2026 |
 | [Bifröst Subcontracting](/subcontracting/release-notes/) | 29.0.1 | 10 December 2026 |
+| [Bifröst ODBC](/odbc/release-notes/) | 28.0.0 | 23 December 2026 |
 
 The release notes themselves are in English.
