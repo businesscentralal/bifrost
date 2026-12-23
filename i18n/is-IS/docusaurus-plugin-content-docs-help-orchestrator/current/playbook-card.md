@@ -68,7 +68,8 @@ skilaboðin nefna skrefið, röðina og gildið. Ef gildi má vanta skaltu bæta
 **Afmörkunartexti** hafnar tómum lista, því tóm afmörkun myndi velja allar færslur. Aðgerðin hafnar einnig afmörkun
 sem er lengri en 40.000 stafir eða 2.000 liðir, sem eru um 1.000 mismunandi gildi. Skiptu lengri lista á fleiri skref.
 
-Aðgerðin **Help.Orchestrator.Get** er með heilt dæmi á ensku sem hægt er að flytja inn og keyra.
+Í hjálpinni sem fylgir uppsettu forriti er heilt dæmi á ensku sem hægt er að flytja inn og keyra. Biddu
+aðstoðarmanninn þinn að fletta því upp.
 
 ## Tímaáætlun {#schedule}
 

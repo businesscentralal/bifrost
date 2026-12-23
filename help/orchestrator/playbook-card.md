@@ -72,7 +72,8 @@ the step, and the message names the step, the row and the value. To allow a miss
 a filter longer than 40,000 characters or 2,000 terms, which is about 1,000 different values. Split a
 longer list over more steps.
 
-The operation **Help.Orchestrator.Get** has a complete example that you can import and run.
+The help that is installed with the app has a complete example that you can import and run. Ask your
+assistant to look it up.
 
 ## Schedule
 
