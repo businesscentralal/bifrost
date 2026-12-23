@@ -126,7 +126,7 @@ stillingum vinnusvæðis; svipuð heiti þýða ekki að stillingar eða heimild
 | [Scheduler](/orchestrator/) (Bifröst Orchestrator) | Keyrir verk á áætlun og hefur eftirlit með verkbiðröðinni. | Í Business Central hjá þér. |
 | [Spjall](/language-models/chat/) (Bifröst Language Models) | Leyfir þér að spjalla við hlið færslna í Business Central með líkani að eigin vali. Language Models veitir líka gervigreindarstuðning í Playbooks. | Í Business Central hjá þér, með köllum í líkanaþjónustuna sem þú stillir. |
 | [Bifröst Attachments](/attachments/) | Leyfir aðstoðarmönnum og sjálfvirkum verkum að vinna með skrár í gegnum uppsetta reikninga og með gagnaskipti í Business Central. | Viðbótin og uppsetningin eru í Business Central; skrárnar eru í tengdri skráageymslu. |
-| [Bifröst ODBC](/odbc/) — væntanlegt | Veitir lesaðgang að samþykktum ytri gagnagrunnum. | Uppsetning í Business Central, með staðbundnum tengibúnaði við ytri gagnagrunninn. |
+| [Bifröst ODBC](/odbc/) | Veitir lesaðgang að samþykktum ytri gagnagrunnum. | Uppsetning í Business Central, með staðbundnum tengibúnaði við ytri gagnagrunninn. |
 
 Hæfnin á spjaldi tungumálalíkans er fyrir eigin notkun Bifrastar. Hún er aldrei send til ytri
 aðstoðarmanna; sjá [svarið um hæfni Language Models](#terms-language-model-skill).
