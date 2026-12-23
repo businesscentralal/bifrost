@@ -48,35 +48,41 @@ Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
 | --- | --- |
 | **Markslóð** | Hvert gildið fer í niðurstöðunni. Notaðu punkta á milli hluta og eina markslóð fyrir hverja vörpun. |
 | **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. Þarf ekki fyrir **Fasti**. |
-| **Aðgerð** | **Afrita** heldur gildinu og tegund þess; **Fasti** notar **Viðfang 1** sem texta; **Skipta um formerki** snýr formerki tölugildis; **Skipta út texta** skiptir út texta sem passar og gerir greinarmun á há- og lágstöfum. **Fletta upp** finnur gildið í lista úr fyrra skrefi og skilar einum eiginleika færslunnar sem passar. **Afmörkunartexti** breytir einum eiginleika lista í afmörkun sem velur nákvæmlega þær færslur. **Sníða tölu** og **Sníða dagsetningu** skrifa tölu eða dagsetningu sem texta. |
-| **Viðfang 1** | Textinn fyrir **Fasti**, eða textinn sem leitað er að fyrir **Skipta út texta**; leitartextinn má ekki vera auður. Fyrir **Fletta upp** er það listinn sem leitað er í. Fyrir **Afmörkunartexti** er það eiginleikinn sem er lesinn úr hverri færslu. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. |
-| **Viðfang 2** | Textinn sem kemur í staðinn fyrir **Skipta út texta**. Fyrir **Fletta upp** er það eiginleikinn sem á að passa við gildið. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
-| **Viðfang 3** | Fyrir **Fletta upp**: eiginleikinn sem er skilað. |
+| **Aðgerð** | Hvað er gert við gildið. Sjá [Aðgerðir](#operations). |
+| **Viðfang 1** | Fer eftir aðgerðinni: textinn, seinna gildið, nákvæmnin, eiginleikinn sem á að leggja saman, varagildið, seinni listinn eða sniðið. |
+| **Viðfang 2** | Fer eftir aðgerðinni: nýi textinn, stefna námundunar, þriðji listinn eða menningarheitið. |
 
-Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæði. Dagsetning með tíma er skrifuð í UTC.
-**Sannreyna** finnur snið og menningarheiti sem ekki er hægt að nota.
+Til að nota niðurstöðu fyrri vörpunar í sama skrefi lestu `@_row.` og markslóð hennar.
 
 Bættu við að minnsta kosti einni vörpun. Breyttu inntaki skrefsins í [Ritli keðjusniðmáts](/help/orchestrator/playbook-template-editor/)
 og notaðu síðan niðurstöðuna í síðara skrefi eins og svar aðgerðar.
 
-### Sækja gildi úr annarri töflu {#look-up-values-from-another-table}
+### Aðgerðir {#operations}
 
-Notaðu **Afmörkunartexti** og **Fletta upp** saman til að lesa aðra töflu einu sinni í stað þess að lesa
-hana fyrir hverja línu:
+| Aðgerð | Hvað hún gerir | Viðfang 1 | Viðfang 2 |
+| --- | --- | --- | --- |
+| **Afrita** | Heldur gildinu og tegund þess. | | |
+| **Fasti** | Skrifar **Viðfang 1** sem texta. | Textinn. | |
+| **Skipta um formerki** | Snýr formerki tölu. | | |
+| **Skipta út texta** | Skiptir út öllum texta sem passar. Há- og lágstafir verða að passa. | Textinn sem leitað er að. Hann má ekki vera auður. | Nýi textinn. |
+| **Þátta JSON** | Breytir texta sem inniheldur JSON, til dæmis svari mállíkans, í hlut eða lista sem síðara skref getur notað. Texti sem er ekki JSON-hlutur eða -listi stöðvar skrefið. | | |
+| **Leggja við**, **Draga frá**, **Margfalda** | Reiknar með upprunatölunni og seinna gildi. | Seinna gildið: tala á borð við `0.5`, slóð í inntakinu eða **@-slóð**. | |
+| **Námunda** | Námundar töluna. | Nákvæmnin, stærri en núll, til dæmis `0.01`. | `=` að næsta gildi (þegar autt), `>` upp eða `<` niður. |
+| **Summa** | Leggur saman einn eiginleika allra færslna í lista. Tómur listi gefur 0. | Eiginleikinn sem á að leggja saman. | |
+| **Telja** | Telur færslurnar í lista. Tómur listi gefur 0. | | |
+| **Sjálfgefið gildi** | Notar varagildi þegar upprunann vantar, hann er null eða auður texti. | Varagildið: texti, eða **@-slóð**, sem heldur tegund sinni. | |
+| **Sameina lista** | Sameinar tvo eða þrjá lista í þeirri röð sem þeir eru gefnir. Tvítekningar haldast. | Seinni listinn. | Þriðji listinn, ef hann er til. |
+| **Sníða tölu**, **Sníða dagsetningu** | Skrifar tölu eða dagsetningu sem texta. | .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. | .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
 
-1. Skref af tegundinni **Umbreyting** með **Afmörkunartexti** safnar kóðum línanna í eina afmörkun.
-2. Skref af tegundinni **Skilaboð** les færslurnar með þeirri afmörkun.
-3. Skref af tegundinni **Umbreyting** sem er endurtekið fyrir hverja línu notar **Fletta upp** til að sækja gildið í þær færslur.
+Í útreikningi eru tölur skrifaðar með punkti sem tugabrotsmerki: `0.5`, ekki `0,5`. Gildi sem vantar eða er ekki tala
+stöðvar línuna og skilaboðin nefna skrefið, markslóðina og línuna. Settu vörpun með **Sjálfgefið gildi** á undan þegar
+gildi má vanta. Engin deiling er til og hver vörpun gerir eina aðgerð.
 
-**Fletta upp** ber saman nákvæman texta, einnig há- og lágstafi. Gildi sem er ekki í listanum stöðvar skrefið og
-skilaboðin nefna skrefið, röðina og gildið. Ef gildi má vanta skaltu bæta við síðari vörpun með
-**Sjálfgefið gildi** sem les `@_row.` og markslóð uppflettingarinnar.
+Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæði. Dagsetning með tíma er skrifuð í UTC.
+**Sannreyna** finnur snið og menningarheiti sem ekki er hægt að nota.
 
-**Afmörkunartexti** hafnar tómum lista, því tóm afmörkun myndi velja allar færslur. Aðgerðin hafnar einnig afmörkun
-sem er lengri en 40.000 stafir eða 2.000 liðir, sem eru um 1.000 mismunandi gildi. Skiptu lengri lista á fleiri skref.
-
-Í hjálpinni sem fylgir uppsettu forriti er heilt dæmi á ensku sem hægt er að flytja inn og keyra. Biddu
-aðstoðarmanninn þinn að fletta því upp.
+Í hjálpinni sem fylgir uppsettu forriti eru heil dæmi á ensku sem hægt er að flytja inn og keyra. Biddu
+aðstoðarmanninn þinn að fletta þeim upp.
 
 ## Tímaáætlun {#schedule}
 
