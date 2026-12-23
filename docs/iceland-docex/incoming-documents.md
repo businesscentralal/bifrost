@@ -5,7 +5,7 @@ sidebar_label: "Incoming documents"
 sidebar_position: 2
 sidebar_custom_props:
   top: true
-description: "Handle every incoming invoice in Business Central with your assistant: e-invoices from Advania and Unimaze, and PDF, scanned or photographed invoices turned into Peppol BIS 3.0 e-invoices with UBL rendering."
+description: "Handle every incoming invoice in Business Central with your assistant: e-invoices from Advania, Unimaze and Centara, and PDF, scanned or photographed invoices turned into Peppol BIS 3.0 e-invoices with UBL rendering."
 ---
 
 # Incoming documents from start to finish
@@ -13,7 +13,7 @@ description: "Handle every incoming invoice in Business Central with your assist
 **Every supplier invoice goes the same way, whatever it arrives as.** Together with
 [Bifröst Foundation](/foundation/), Bifröst Iceland DocEx lets your assistant take an incoming
 document from the first file to a purchase invoice or journal lines in Business Central. An e-invoice
-from Advania or Unimaze is read as it is. An invoice that arrives as a PDF, a scan or a photo is first turned into
+from Advania, Unimaze or Centara is read as it is. An invoice that arrives as a PDF, a scan or a photo is first turned into
 a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it the same way.
 
 ## What each app does
@@ -21,7 +21,7 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 | App | What it adds |
 |---|---|
 | **Bifröst Foundation** | Creates an incoming document from a file, adds more files to it, chooses which file is the main one, reads the document and its files, and creates the purchase invoice, credit memo or journal lines from it. |
-| **Bifröst Iceland DocEx** | Brings e-invoices in from Advania and Unimaze, renders a UBL e-invoice from the data of a PDF, scanned or photographed invoice, finds the vendor by kennitala, translates Peppol codes and decides the G/L accounts. |
+| **Bifröst Iceland DocEx** | Brings e-invoices in from Advania, Unimaze and Centara, renders a UBL e-invoice from the data of a PDF, scanned or photographed invoice, finds the vendor by kennitala, translates Peppol codes and decides the G/L accounts. |
 
 ## Before you start
 
@@ -41,9 +41,9 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 | 1 | **Bring the document in.** An incoming document is created with the file attached. | The e-invoice is brought in with its XML and PDF. A document is brought in only once. | The file is added as a new incoming document, for example from an e-mail or a scan. |
 | 2 | **Make an e-invoice of it.** | Not needed: the XML is the e-invoice. | The assistant reads the invoice and renders it as a Peppol BIS 3.0 e-invoice. The XML is added to the same incoming document and becomes its main file; the original file stays attached. |
 | 3 | **Check it.** The vendor is found by kennitala, codes are translated through the BIS30 Code Map, and the total must match the amount the supplier asks to be paid. | | Compare the e-invoice with the original: vendor, dates, lines, VAT and total. |
-| 4 | **Create the purchase document.** | A purchase invoice or credit memo, or general journal lines when the vendor's **Incoming Doc. Posting Mode** says so. Lines that are not items get their G/L account from the Vendor VAT G/L Account Map, or else from **Text-to-Account Mapping**. | The same. |
+| 4 | **Create the purchase document.** | A purchase invoice or credit memo, or general journal lines when the vendor's **Incoming Doc. Posting Mode** says so. Lines that are not items get their G/L account from the Vendor VAT G/L Account Map: the line with the same VAT %, or else the vendor's 0% line. Without either, **Text-to-Account Mapping** decides. | The same. |
 | 5 | **Review and post** the purchase document or journal lines in Business Central as usual. | | |
-| 6 | **Close the loop with the supplier.** | Confirm the receipt to the network. Through Unimaze you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
+| 6 | **Close the loop with the supplier.** | With Advania and Unimaze, confirm the receipt to the network. Centara is told when the incoming document has been created. Through Unimaze you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
 
 ## On the pages {#on-the-pages}
 
@@ -58,7 +58,7 @@ The app adds a few fields and actions to the pages you already use. It does not 
 | **Vendor List** | The column **Incoming Doc. Posting Mode**. |
 | **Vendor VAT G/L Account Map** | **Vendor No.**, **G/L Account No.**, **VAT %** (calculated, not editable) and **Description**. Open it from **Document Exchange Setup** or from the vendor. |
 
-![Incoming Documents, with the invoice created for this guide.](/img/guides/en-us/iceland-docex-incoming-documents-list.png)
+![Incoming Documents with one invoice and its e-invoice file.](/img/guides/en-us/iceland-docex-incoming-documents-list.png)
 
 ![The incoming document. Vendor Registration No. comes from the e-invoice.](/img/guides/en-us/iceland-docex-incoming-documents-card.png)
 
@@ -68,46 +68,69 @@ The app adds a few fields and actions to the pages you already use. It does not 
 
 **Incoming Doc. Posting Mode** decides what **Create Document** builds for that vendor. **Purchase
 Document** creates a purchase invoice or credit memo. **G/L Journal** creates general journal lines.
-Lines that are not items take their G/L account from this map when the VAT % matches, and otherwise
-from **Text-to-Account Mapping**. The G/L account must allow direct posting, be a purchase account, and
-not be blocked.
+Lines that are not items take their G/L account from the map: the line whose **VAT %** matches, or else
+the vendor's line with 0%. When the vendor has neither, **Text-to-Account Mapping** decides. A G/L
+account on the map must have **Gen. Posting Type** **Purchase**, allow direct posting and not be
+blocked.
 
-## From the incoming document to the purchase invoice {#to-the-purchase-invoice}
+## From the first file to the purchase invoice {#to-the-purchase-invoice}
 
-1. Open the incoming document. Check **Vendor Registration No.** against the vendor's **Registration
-   No.** If no vendor matches, create the vendor or fix the kennitala before you continue.
-2. On the vendor card, set **Incoming Doc. Posting Mode**. Leave it on **Purchase Document** when you
+1. Bring the document in. Ask your assistant to fetch what is waiting at your network, or add a PDF, a
+   scan or a photo as a new incoming document.
+
+   :::tip[Example prompt]
+
+   “Which invoices are waiting for us at Unimaze? Bring them in as incoming documents.”
+
+   :::
+
+2. If the document is a PDF, a scan or a photo, ask the assistant to make an e-invoice of it, and
+   compare the result with the original.
+
+   :::tip[Example prompt]
+
+   “Incoming document 1042 is a PDF invoice. Make a Peppol e-invoice of it and add it to the document.
+   Then show me the e-invoice next to the PDF: vendor, lines, VAT and total.”
+
+   :::
+
+3. Open the incoming document. Check **Vendor Registration No.** against the kennitala on the vendor.
+   If no vendor matches, create the vendor or correct the kennitala before you continue.
+4. On the vendor card, set **Incoming Doc. Posting Mode**. Leave it on **Purchase Document** when you
    want a purchase invoice.
-3. For expense lines, open **VAT G/L Account Map** and add one line per VAT % the supplier uses. Pick
+5. For expense lines, open **VAT G/L Account Map** and add one line per VAT % the supplier uses. Pick
    the G/L account. **VAT %** fills in from the vendor and the account.
-4. Create the purchase document from the incoming document, yourself or by asking your assistant. The
+6. Create the purchase document from the incoming document, yourself or by asking your assistant. The
    total must match the amount the supplier asks to be paid, and each line's VAT must match the
-   account. If it does not, Business Central refuses the document. Fix the map or the e-invoice and
+   account. If it does not, Business Central refuses the document. Correct the map or the e-invoice and
    create it again.
-5. Review the purchase invoice or the journal lines and post them as usual.
 
-![Purchase invoice 1002 for Mock Supplies ehf., ready to review.](/img/guides/en-us/iceland-docex-incoming-documents-purchase.png)
+   :::tip[Example prompt]
+
+   “Create the purchase invoice for incoming document 1042.”
+
+   :::
+
+7. Review the purchase invoice or the journal lines and post them as usual.
 
 ## Answer the supplier {#answer-the-supplier}
 
-When the e-invoice came through a network, tell the network that you received it, so the same document
-is not brought in again. Through **Unimaze** you can also tell the supplier that the invoice has been
-paid, or reject it. A rejection needs the reason and what the supplier should do. A PDF, a scan or a
-photo has no network to answer.
+When the e-invoice came through **Advania** or **Unimaze**, tell the network that you received it, so
+the same document is not brought in again. Through **Unimaze** you can also tell the supplier that the
+invoice has been paid, or reject it. A rejection needs the reason and what the supplier should do.
 
-## What to ask your assistant
+:::tip[Example prompt]
 
-These were tried from scratch data. Listing what is waiting does not by itself create an incoming
-document. Making the Peppol file does, and it stays inside Business Central.
+“Tell the supplier through Unimaze that invoice 2026-118 has been paid.”
 
-- *"Which invoices are waiting for us at Advania?"* The practice answer is one invoice, INV-001, for
-  12,500 from Mock Sender.
-- *"Which invoices are waiting for us at Unimaze?"* The practice answer is one invoice, UMZ-001, for
-  8,500 from Mock Unimaze Sender.
-- *"Make a Peppol e-invoice for supplier Mock Supplies ehf., invoice MOCK-1001, amount 8,500, and store
-  it as an incoming document."* Business Central creates the incoming document and attaches the
-  e-invoice. Nothing is sent.
-- *"Tell the supplier through Unimaze that invoice UMZ-001 has been paid."* The practice call succeeds.
+:::
+
+**Centara** is told that a document was received as soon as its incoming document exists in Business
+Central. A document that could not be brought in stays in the Centara inbox and is reported each time,
+until it is corrected or you decide yourself to mark it as received. Your assistant shows you the error
+and can keep a copy of the document first.
+
+A PDF, a scan or a photo has no network to answer.
 
 ## UBL rendering
 

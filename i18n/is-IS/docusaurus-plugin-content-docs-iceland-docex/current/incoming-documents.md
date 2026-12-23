@@ -5,15 +5,15 @@ sidebar_label: "Skjöl á innleið"
 sidebar_position: 2
 sidebar_custom_props:
   top: true
-description: "Afgreiddu alla reikninga sem berast í Business Central með aðstoðinni: rafræna reikninga frá Advania og Unimaze, og reikninga í PDF, skönnun eða á ljósmynd sem breytt er í rafræna reikninga á Peppol BIS 3.0 sniði með UBL-myndun."
+description: "Afgreiddu alla reikninga sem berast í Business Central með aðstoðarmanninum þínum: rafræna reikninga frá Advania, Unimaze og Centara, og reikninga í PDF, skönnun eða á ljósmynd sem breytt er í rafræna reikninga á Peppol BIS 3.0 sniði með UBL-myndun."
 ---
 
 # Skjöl á innleið frá upphafi til enda
 
 **Allir reikningar frá birgjum fara sömu leið, á hvaða formi sem þeir berast.** Ásamt
-[Bifröst Foundation](/foundation/) gerir Bifröst Ísland DocEx aðstoðinni kleift að fara með skjal á
+[Bifröst Foundation](/foundation/) gerir Bifröst Ísland DocEx aðstoðarmanninum þínum kleift að fara með skjal á
 innleið frá fyrstu skrá að innkaupareikningi eða færslubókarlínum í Business Central. Rafrænn reikningur
-frá Advania eða Unimaze er lesinn eins og hann er. Reikningi sem berst sem PDF-skjal, skönnun eða ljósmynd er
+frá Advania, Unimaze eða Centara er lesinn eins og hann er. Reikningi sem berst sem PDF-skjal, skönnun eða ljósmynd er
 fyrst breytt í rafrænan reikning á Peppol BIS 3.0 sniði með **UBL-myndun**, svo Business Central lesi
 hann á sama hátt.
 
@@ -22,7 +22,7 @@ hann á sama hátt.
 | Forrit | Hvað það bætir við |
 |---|---|
 | **Bifröst Foundation** | Stofnar skjal á innleið úr skrá, bætir fleiri skrám við það, velur hver skráin er aðalskráin, les skjalið og skrár þess, og gerir úr því innkaupareikning, kreditreikning eða færslubókarlínur. |
-| **Bifröst Ísland DocEx** | Sækir rafræna reikninga frá Advania og Unimaze, myndar rafrænan UBL-reikning úr gögnum reiknings í PDF, skönnun eða á ljósmynd, finnur lánardrottin eftir kennitölu, varpar Peppol-kóðum og ákveður fjárhagsreikningana. |
+| **Bifröst Ísland DocEx** | Sækir rafræna reikninga frá Advania, Unimaze og Centara, myndar rafrænan UBL-reikning úr gögnum reiknings í PDF, skönnun eða á ljósmynd, finnur lánardrottin eftir kennitölu, varpar Peppol-kóðum og ákveður fjárhagsreikningana. |
 
 ## Áður en þú byrjar {#before-you-start}
 
@@ -31,8 +31,8 @@ hann á sama hátt.
   [BIS30 kóðavörpun](/help/iceland-docex/bis30-code-map/),
   [VSK fjárhagsreikn.vörpun lánardrottins](/help/iceland-docex/vend-vat-gl-map/) og
   **Bókunaraðferð skjala á innleið** hjá hverjum lánardrottni.
-- Sá eða sú þjónusta sem vinnur verkið þarf `BIFROST Full ori`.
-- Til að breyta reikningum í PDF, skönnun eða á ljósmynd í rafræna reikninga þarftu aðstoð sem getur lesið
+- Notandinn eða þjónustan sem vinnur verkið þarf heimildasamstæðuna `BIFROST Full ori`.
+- Til að breyta reikningum í PDF, skönnun eða á ljósmynd í rafræna reikninga þarftu aðstoðarmann sem getur lesið
   PDF-skrár og myndir. UBL-myndunin sjálf þarf hvorki samning við skjalaskiptanet né
   innskráningarupplýsingar.
 
@@ -41,15 +41,15 @@ hann á sama hátt.
 | Skref | Hvað gerist | Rafrænn reikningur frá neti | PDF, skönnun eða ljósmynd |
 |---|---|---|---|
 | 1 | **Sæktu skjalið inn.** Skjal á innleið er stofnað með skránni í viðhengi. | Rafræni reikningurinn er sóttur með XML-skránni og PDF-skjalinu. Skjal er aðeins sótt einu sinni. | Skráin er sett inn sem nýtt skjal á innleið, til dæmis úr tölvupósti eða skönnun. |
-| 2 | **Gerðu rafrænan reikning úr því.** | Þarf ekki: XML-skráin er rafræni reikningurinn. | Aðstoðin les reikninginn og myndar hann sem rafrænan reikning á Peppol BIS 3.0 sniði. XML-skránni er bætt við sama skjal á innleið og hún verður aðalskrá þess; upprunalega skráin er áfram í viðhengi. |
+| 2 | **Gerðu rafrænan reikning úr því.** | Þarf ekki: XML-skráin er rafræni reikningurinn. | Aðstoðarmaðurinn les reikninginn og myndar hann sem rafrænan reikning á Peppol BIS 3.0 sniði. XML-skránni er bætt við sama skjal á innleið og hún verður aðalskrá þess; upprunalega skráin er áfram í viðhengi. |
 | 3 | **Yfirfarðu það.** Lánardrottinn finnst eftir kennitölu, kóðum er varpað í gegnum BIS30 kóðavörpun, og upphæðin verður að stemma við þá upphæð sem birgirinn biður um að fá greidda. | | Berðu rafræna reikninginn saman við frumritið: lánardrottin, dagsetningar, línur, VSK og upphæð. |
-| 4 | **Gerðu innkaupaskjalið.** | Innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar **Bókunaraðferð skjala á innleið** hjá lánardrottninum segir svo. Línur sem eru ekki vörur fá fjárhagsreikning úr VSK fjárhagsreikn.vörpun lánardrottins, annars úr **Vörpun texta á reikning**. | Það sama. |
+| 4 | **Gerðu innkaupaskjalið.** | Innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar **Bókunaraðferð skjala á innleið** hjá lánardrottninum segir svo. Línur sem eru ekki vörur fá fjárhagsreikning úr VSK fjárhagsreikn.vörpun lánardrottins: úr línunni með sama VSK%, annars úr 0% línu lánardrottinsins. Ef hvorug er til ræður **Vörpun texta á reikning**. | Það sama. |
 | 5 | **Yfirfarðu og bókaðu** innkaupaskjalið eða færslubókarlínurnar í Business Central eins og venjulega. | | |
-| 6 | **Ljúktu málinu gagnvart birgjanum.** | Staðfestu móttökuna við skjalaskiptanetið. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
+| 6 | **Ljúktu málinu gagnvart birgjanum.** | Hjá Advania og Unimaze staðfestir þú móttökuna við skjalaskiptanetið. Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
 
 ## Á síðunum {#on-the-pages}
 
-Forritið bætir nokkrum svæðum og aðgerðum við síðurnar sem þú notar nú þegar. Það bætir ekki dálkum
+Forritið bætir nokkrum reitum og aðgerðum við síðurnar sem þú notar nú þegar. Það bætir ekki dálkum
 við listann **Skjöl á innleið**.
 
 | Síða | Það sem þú sérð |
@@ -58,9 +58,9 @@ við listann **Skjöl á innleið**.
 | **Skjal á innleið** | **Kennitala lánardrottins**, kennitala birgis úr rafræna reikningnum, á eftir **VSK-númeri lánardrottins**. Sama aðgerðin **VSK fjárhagsreikn.vörpun**. |
 | **Lánardrottnaspjald**, **Reikningsfærsla** | **Bókunaraðferð skjala á innleið**: **Innkaupaskjal** eða **Fjárhagsbók**. Aðgerðin **VSK fjárhagsreikn.vörpun** opnar vörpunina fyrir þennan lánardrottin. |
 | **Lánardrottnalisti** | Dálkurinn **Bókunaraðferð skjala á innleið**. |
-| **VSK fjárhagsreikn.vörpun lánardrottins** | **Nr. lánardrottins**, **Fjárhagsreikningsnr.**, **VSK %** (reiknað, ekki breytanlegt) og **Lýsing**. Opnaðu hana af **Uppsetning skjalaskipta** eða af lánardrottninum. |
+| **VSK fjárhagsreikn.vörpun lánardrottins** | **Nr. lánardrottins**, **Fjárhagsreikn.nr.**, **VSK%** (reiknað, ekki hægt að breyta) og **Lýsing**. Opnaðu hana úr **Uppsetning skjalaskipta** eða af lánardrottninum. |
 
-![Skjöl á innleið, með reikningnum sem búinn var til fyrir þessa leiðbeiningu.](/img/guides/is-is/iceland-docex-incoming-documents-list.png)
+![Skjöl á innleið með einum reikningi og skrá rafræna reikningsins.](/img/guides/is-is/iceland-docex-incoming-documents-list.png)
 
 ![Skjalið á innleið. Kennitala lánardrottins kemur úr rafræna reikningnum.](/img/guides/is-is/iceland-docex-incoming-documents-card.png)
 
@@ -70,52 +70,75 @@ við listann **Skjöl á innleið**.
 
 **Bókunaraðferð skjala á innleið** ræður því hvað **Stofna skjal** býr til fyrir þann lánardrottin.
 **Innkaupaskjal** býr til innkaupareikning eða kreditreikning. **Fjárhagsbók** býr til færslubókarlínur.
-Línur sem eru ekki vörur taka fjárhagsreikning úr þessari vörpun þegar VSK % stemmir, og annars úr
-**Vörpun texta á reikning**. Fjárhagsreikningurinn verður að leyfa beina bókun, vera innkaupareikningur
-og vera ekki lokaður.
+Línur sem eru ekki vörur fá fjárhagsreikning úr vörpuninni: úr línunni þar sem **VSK%** stemmir, annars
+úr línu lánardrottinsins með 0%. Ef lánardrottinn á hvoruga ræður **Vörpun texta á reikning**.
+Fjárhagsreikningur í vörpuninni verður að hafa almennu bókunartegundina **Innkaup**, leyfa beina bókun
+og má ekki vera lokaður.
 
-## Frá skjali á innleið í innkaupareikning {#to-the-purchase-invoice}
+## Frá fyrstu skrá að innkaupareikningi {#to-the-purchase-invoice}
 
-1. Opnaðu skjalið á innleið. Berðu **Kennitala lánardrottins** saman við **Kennitölu** lánardrottinsins.
-   Ef enginn lánardrottinn stemmir skaltu stofna hann eða laga kennitöluna áður en þú heldur áfram.
-2. Á lánardrottnaspjaldinu stillir þú **Bókunaraðferð skjala á innleið**. Láttu hana vera
+1. Sæktu skjalið inn. Biddu aðstoðarmanninn að sækja það sem bíður hjá netinu þínu, eða settu PDF-skjal,
+   skönnun eða ljósmynd inn sem nýtt skjal á innleið.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða reikningar bíða okkar hjá Unimaze? Sæktu þá inn sem skjöl á innleið.“
+
+   :::
+
+2. Ef skjalið er PDF-skjal, skönnun eða ljósmynd skaltu biðja aðstoðarmanninn að gera rafrænan reikning
+   úr því, og bera niðurstöðuna saman við frumritið.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Skjal á innleið 1042 er reikningur á PDF-sniði. Gerðu rafrænan Peppol-reikning úr honum og bættu
+   honum við skjalið. Sýndu mér síðan rafræna reikninginn við hlið PDF-skjalsins: lánardrottin, línur,
+   VSK og upphæð.“
+
+   :::
+
+3. Opnaðu skjalið á innleið. Berðu **Kennitala lánardrottins** saman við kennitöluna á lánardrottninum.
+   Ef enginn lánardrottinn stemmir skaltu stofna hann eða leiðrétta kennitöluna áður en þú heldur áfram.
+4. Á lánardrottnaspjaldinu stillir þú **Bókunaraðferð skjala á innleið**. Láttu hana vera
    **Innkaupaskjal** þegar þú vilt innkaupareikning.
-3. Fyrir kostnaðarlínur opnar þú **VSK fjárhagsreikn.vörpun** og bætir við einni línu fyrir hvert VSK %
-   sem birgirinn notar. Veldu fjárhagsreikninginn. **VSK %** fyllist út frá lánardrottninum og
+5. Fyrir kostnaðarlínur opnar þú **VSK fjárhagsreikn.vörpun** og bætir við einni línu fyrir hvert VSK%
+   sem birgirinn notar. Veldu fjárhagsreikninginn. **VSK%** fyllist út frá lánardrottninum og
    reikningnum.
-4. Stofnaðu innkaupaskjalið út frá skjalinu á innleið, sjálfur eða með því að biðja aðstoðina. Upphæðin
-   verður að stemma við þá upphæð sem birgirinn biður um að fá greidda, og VSK hverrar línu verður að
-   stemma við reikninginn. Ef svo er ekki hafnar Business Central skjalinu. Lagaðu vörpunina eða
-   rafræna reikninginn og stofnaðu skjalið aftur.
-5. Yfirfarðu innkaupareikninginn eða færslubókarlínurnar og bókaðu eins og venjulega.
+6. Stofnaðu innkaupaskjalið út frá skjalinu á innleið, á eigin spýtur eða með því að biðja
+   aðstoðarmanninn. Upphæðin verður að stemma við þá upphæð sem birgirinn biður um að fá greidda, og VSK
+   hverrar línu verður að stemma við reikninginn. Ef svo er ekki hafnar Business Central skjalinu.
+   Leiðréttu vörpunina eða rafræna reikninginn og stofnaðu skjalið aftur.
 
-![Innkaupareikningur 1002 fyrir Mock Supplies ehf., tilbúinn til yfirferðar.](/img/guides/is-is/iceland-docex-incoming-documents-purchase.png)
+   :::tip[Dæmi um fyrirmæli]
+
+   „Gerðu innkaupareikninginn fyrir skjal á innleið 1042.“
+
+   :::
+
+7. Yfirfarðu innkaupareikninginn eða færslubókarlínurnar og bókaðu eins og venjulega.
 
 ## Svara birgjanum {#answer-the-supplier}
 
-Þegar rafræni reikningurinn kom um skjalaskiptanet skaltu láta netið vita að þú hafir tekið við honum,
-svo sama skjal sé ekki sótt aftur. Í gegnum **Unimaze** getur þú líka látið birgjann vita að
+Þegar rafræni reikningurinn kom um **Advania** eða **Unimaze** skaltu láta netið vita að þú hafir tekið
+við honum, svo sama skjal sé ekki sótt aftur. Í gegnum **Unimaze** getur þú líka látið birgjann vita að
 reikningurinn hafi verið greiddur, eða hafnað honum. Höfnun þarf ástæðu og hvað birgirinn á að gera.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Láttu birgjann vita í gegnum Unimaze að reikningur 2026-118 hafi verið greiddur.“
+
+:::
+
+**Centara** fær að vita að skjal hafi verið móttekið um leið og skjalið á innleið er til í Business
+Central. Skjal sem ekki tókst að sækja inn er áfram í innhólfi Centara og kemur fram í hvert sinn, þar
+til það er leiðrétt eða þú ákveður sjálf(ur) að merkja það móttekið. Aðstoðarmaðurinn sýnir þér villuna
+og getur geymt afrit af skjalinu fyrst.
+
 PDF-skjal, skönnun eða ljósmynd á ekkert net að svara.
-
-## Hvað þú getur beðið aðstoðina um {#what-to-ask-your-assistant}
-
-Þetta var prófað á gögnum sem búin voru til frá grunni. Að spyrja hvað bíður býr ekki ein og sér til
-skjal á innleið. Að mynda Peppol-skrána gerir það, og hún helst inni í Business Central.
-
-- *„Hvaða reikningar bíða okkar hjá Advania?“* Æfingasvarið er einn reikningur, INV-001, að upphæð
-  12.500 frá Mock Sender.
-- *„Hvaða reikningar bíða okkar hjá Unimaze?“* Æfingasvarið er einn reikningur, UMZ-001, að upphæð
-  8.500 frá Mock Unimaze Sender.
-- *„Gerðu rafrænan Peppol-reikning fyrir birginn Mock Supplies ehf., reikning MOCK-1001, upphæð 8.500,
-  og geymdu hann sem skjal á innleið.“* Business Central stofnar skjalið á innleið og festir rafræna
-  reikninginn við það. Ekkert er sent.
-- *„Láttu birgjann vita í gegnum Unimaze að reikningur UMZ-001 hafi verið greiddur.“* Æfingakallið
-  tekst.
 
 ## UBL-myndun {#ubl-rendering}
 
-UBL-myndun skrifar viðskiptaskjal sem UBL XML úr gögnum sem þú eða aðstoðin leggið til.
+UBL-myndun skrifar viðskiptaskjal sem UBL XML úr gögnum sem þú eða aðstoðarmaðurinn þinn leggið til.
 Hún notar Peppol BIS 3.0 þegar þú nefnir ekki snið. Þú getur líka beðið um Peppol BIS 2.0 eða eldra
 íslenska sniðið, IS e-reikningur BII1. Hún myndar reikninga og kreditreikninga, pantanir og pöntunarsvör,
 afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt að mynda beint úr Business Central.

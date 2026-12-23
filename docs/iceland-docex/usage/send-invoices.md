@@ -8,13 +8,12 @@ description: "Check that a customer can receive an e-invoice, send a posted sale
 # Send e-invoices
 
 **A posted sales invoice or credit memo goes out as a Peppol BIS 3.0 e-invoice.** You ask your
-assistant to send it and to tell you whether it was delivered. Posted Sales Invoice has no separate
-send action for this app, and the page does not show the status. The same steps apply to a posted
-sales credit memo.
+assistant to send it and to tell you whether it was delivered. The result is kept on the posted
+document, in **Document Exchange Status**. The same steps apply to a posted sales credit memo.
 
 You need an agreement with one of the networks on **Document Exchange Setup**: **Advania**, **Unimaze**
 or **Centara**. Start on that network's test environment and send one document from start to finish
-before you switch to production.
+before you switch to **Production**.
 
 ## Before you start {#before-you-start}
 
@@ -24,79 +23,95 @@ before you switch to production.
 2. Open **Bifrost Setup** and choose **Document Exchange Setup** in the **Apps** group. The same page
    opens from the **Bifröst** page, under **Related**, **Document Exchange Setup**. The help for the
    page is [Document Exchange Setup](/help/iceland-docex/docex-setup/).
-3. For the network you use, choose the test environment, store the credentials in the masked dialog,
-   and run the connection test. The page only shows **Stored** or **Not set**. It never shows the
-   secret again.
-   - **Advania:** environment **Test**, then **Test Advania Connection**.
-   - **Unimaze:** environment **Test**, then **Test Unimaze Connection**.
-   - **Centara:** environment **Test (staging)**, then **Check Centara Connection**. Centara uses a
-     client ID and a client secret, not a user name and password.
-4. On **Company Information**, **Registration No.** is the company's kennitala. The networks know the
-   company by it. The customer needs a registration number too, so the network can find the recipient.
-5. Ask your assistant to check the recipient before the first send: whether that customer can receive
-   an e-invoice, and which kinds of document. If the customer cannot receive one, fix the registration
-   number or do not send.
+3. For the network you use, choose the test environment, enter the credentials in the fields of that
+   network's group and run the connection test. The credential fields are masked. A stored password,
+   API key or client secret shows as eight dots, and the stored value is never shown again.
+   - **Advania:** environment **Test**, **Username** and **Password**, then **Test Advania Connection**.
+   - **Unimaze:** environment **Test**, **Username** and **Password or API Key**, then **Test Unimaze
+     Connection**.
+   - **Centara:** environment **Test**, **Client ID** and **Client Secret**, then **Test Centara
+     Connection**.
+4. On **Company Information**, **Registration No.** holds the company's kennitala. The networks know the
+   company by it. The customer you bill needs a kennitala in its registration number too, because that
+   is the address the e-invoice is sent to.
 
-**Advania** and **Unimaze** also offer **Mock**. That choice stays inside Business Central and does not
-call the network. Use it only to practise the steps. A real test document uses **Test** and your
-network agreement.
+The people who send documents need the permission set `BIFROST Full ori`.
 
-![Document Exchange Setup with Advania and Unimaze on Mock. Credentials stay Not set until you store them.](/img/guides/en-us/iceland-docex-send-invoices-setup.png)
+## Check the recipient {#check-the-recipient}
 
-The people who send documents need `BIFROST Full ori`.
+Before the first e-invoice to a customer, ask your assistant whether that customer can receive one
+through your network, and which kinds of document. If the customer cannot receive e-invoices, correct
+the registration number or send the invoice another way.
+
+:::tip[Example prompt]
+
+“Can customer 10000 receive e-invoices through Centara? Use the kennitala on the customer card.”
+
+:::
 
 ## Send a posted sales invoice {#send-a-posted-sales-invoice}
 
 1. Post the sales invoice in Business Central as you usually do. The e-invoice is built from the
    posted document, not from the open invoice.
-2. Ask your assistant to send that posted invoice as an e-invoice. Say if the PDF should go with it.
-   Name the invoice number so the right document is sent.
-3. When the network accepts it, the assistant reports **Sent to Document Exchange Service**.
-4. A document that has already been sent, is waiting for the recipient, or has been delivered is not
-   sent again. Ask to send it again only when you mean to.
+2. Ask your assistant to send the posted invoice as an e-invoice. Name the invoice number and the
+   network, so the right document goes the right way. If files attached to the posted invoice should
+   go with it, say which.
 
-![Posted sales invoice 103033 for Mock Buyer ehf. The page has no send action.](/img/guides/en-us/iceland-docex-send-invoices-posted.png)
+   :::tip[Example prompt]
+
+   “Send posted sales invoice 103033 as an e-invoice through Unimaze.”
+
+   :::
+
+3. If you want to see problems first, ask the assistant to check the e-invoice before it is sent. A
+   check lists everything that needs correcting and sends nothing.
+4. When the network accepts the document, **Document Exchange Status** on the posted invoice becomes
+   **Sent to Document Exchange Service**.
+
+![Posted sales invoice 103033. Document Exchange Status is in General, under Show more.](/img/guides/en-us/iceland-docex-send-invoices-posted.png)
+
+A document is sent once. A posted document that has already been sent is refused, and a failed send is
+not repeated automatically.
 
 ## Follow the status {#follow-the-status}
 
-Ask the assistant for the status of the posted sales invoice or the posted sales credit memo. The page
-does not show the status, so the answer is how you follow it.
+Ask your assistant to read the delivery status from the network. The answer is written to **Document
+Exchange Status** on the posted sales invoice or credit memo. To see the field, open the posted
+document and choose **Show more** in **General**.
+
+:::tip[Example prompt]
+
+“Update the delivery status of the e-invoices we sent this week and tell me which have not been
+delivered.”
+
+:::
 
 | Status | What it means |
 |---|---|
-| Not sent (blank or **Not Sent**) | The document has not been handed to a network. |
+| **Not Sent** | The document has not been handed to a network. |
 | **Sent to Document Exchange Service** | The network accepted the document. |
-| **Pending Connection to Recipient** | The network has it and is still delivering it. |
+| **Pending Connection to Recipient** | The network has the document and is still delivering it. |
 | **Delivered to Recipient** | The recipient's side has the document. |
-| **Delivery Failed** | The network could not deliver it. |
+| **Delivery Failed** | The network could not deliver the document. |
 
-Ask your assistant to refresh the status of that posted document. You can also ask for the history of
-the document: what was checked, and what the recipient sees. With **Mock**, the call stays inside
-Business Central and the posted document is not marked sent.
+When you name no document, only documents that are still **Sent to Document Exchange Service** or
+**Pending Connection to Recipient** are checked. A scheduled routine can do the same check for you.
+Through Advania and Unimaze you can also ask for the history of a document on the network.
 
 ## Common errors {#common-errors}
 
 - **Already sent.** The assistant refuses and tells you the current **Document Exchange Status**. The
-  document is unchanged. Send it again only by asking for that on purpose.
-- **Credentials are missing, or the connection test failed.** Open **Document Exchange Setup**. If the
-  network says **Not set**, enter the credentials again and run the connection test for that network.
+  posted document is unchanged. Check with the recipient whether the document arrived, and ask a
+  Business Central administrator to decide what to do next.
+- **Credentials are missing, or the connection test failed.** Open **Document Exchange Setup**, enter
+  the credentials for the selected environment again and run the connection test for that network.
 - **The company or the customer has no registration number.** Fill in **Registration No.** on
-  **Company Information** and on the customer, then check the recipient again.
+  **Company Information** and the registration number on the customer, then check the recipient again.
 - **The customer cannot receive that document.** The recipient check says so. Do not send until the
   customer is registered for e-invoices, or send another way.
 - **The network did not answer.** The call is on the **Bifrost Request Log**, with the credentials
-  masked. Fix the connection and try the same posted document again. A document that never left
-  Business Central can be sent without asking to force it.
-
-## Example prompts {#example-prompts}
-
-These were tried in a practice company with **Mock** on, so nothing left Business Central.
-
-- *"Can the customer with registration number BIFT-MOCK-001 receive an e-invoice?"* The assistant says
-  the recipient can receive one.
-- *"Send posted sales invoice 103033 as an e-invoice."* The practice call succeeds. The posted invoice
-  is not marked sent, because nothing was handed to a network.
-- *"What happened to the document the network is holding?"* The practice answer is that it was delivered.
+  masked. Read the status of the document before you try again, so the same invoice does not go out
+  twice.
 
 ## Where to go next {#where-to-go-next}
 

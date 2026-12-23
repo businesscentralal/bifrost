@@ -2,108 +2,126 @@
 title: "Senda rafræna reikninga"
 sidebar_label: "Senda rafræna reikninga"
 sidebar_position: 1
-description: "Athugaðu hvort viðskiptamaður geti tekið á móti rafrænum reikningi, sendu bókaðan sölureikning eða kreditreikning og fylgstu með afhendingunni hjá aðstoðinni."
+description: "Athugaðu hvort viðskiptamaður geti tekið á móti rafrænum reikningi, sendu bókaðan sölureikning eða kreditreikning og fylgstu með afhendingunni með aðstoðarmanninum þínum."
 ---
 
 # Senda rafræna reikninga
 
 **Bókaður sölureikningur eða kreditreikningur fer út sem rafrænn reikningur á Peppol BIS 3.0 sniði.**
-Þú biður aðstoðina að senda hann og að segja þér hvort hann hafi verið afhentur. Á bókuðum
-sölureikningi er engin sérstök sendingaraðgerð fyrir þetta forrit, og síðan sýnir ekki stöðuna. Sömu
-skref eiga við um bókaðan sölukreditreikning.
+Þú biður aðstoðarmanninn þinn að senda hann og að segja þér hvort hann hafi verið afhentur. Niðurstaðan
+er geymd á bókaða skjalinu, í reitnum **Staða skjalaskipta**. Sömu skref eiga við um bókaðan
+sölukreditreikning.
 
 Þú þarft samning við eitt af netunum á **Uppsetning skjalaskipta**: **Advania**, **Unimaze** eða
-**Centara**. Byrjaðu á prófunarumhverfi netsins og sendu eitt skjal frá upphafi til enda áður en þú
-skiptir yfir í raunumhverfi.
+**Centara**. Byrjaðu í prófunarumhverfi netsins og sendu eitt skjal frá upphafi til enda áður en þú
+skiptir yfir í **Raunumhverfi**.
 
 ## Áður en þú byrjar {#before-you-start}
 
 1. Settu upp Bifröst Foundation og **Bifrost Iceland DocEx**, og leyfðu útsendar HTTP-beiðnir í
-   [uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Ekkert fer til
+   [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Ekkert fer til
    skjalaskiptanets fyrr en HTTP-beiðnir eru leyfðar.
 2. Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning skjalaskipta** í flokknum **Forrit**. Sama síða
    opnast af síðunni **Bifröst**, undir **Tengt**, **Uppsetning skjalaskipta**. Hjálpin við síðuna er
    [Uppsetning skjalaskipta](/help/iceland-docex/docex-setup/).
-3. Fyrir netið sem þú notar velur þú prófunarumhverfið, geymir innskráningarupplýsingarnar í földum
-   glugga og keyrir tengingarprófunina. Síðan sýnir aðeins **Geymdar** eða **Ekki skráðar**. Hún sýnir
-   leyndarmálið aldrei aftur.
-   - **Advania:** umhverfi **Prófun**, síðan **Prófa Advania tengingu**.
-   - **Unimaze:** umhverfi **Prófun**, síðan **Prófa Unimaze tengingu**.
-   - **Centara:** umhverfi **Sandkassi**, síðan **Athuga Centara tengingu**. Centara notar
-     biðlaraauðkenni og biðlaraleyndarmál, ekki notandanafn og lykilorð.
-4. Í **Fyrirtækjaupplýsingum** er **Kennitala** kennitala fyrirtækisins. Netin þekkja fyrirtækið á
-   henni. Viðskiptamaðurinn þarf líka kennitölu svo netið finni viðtakandann.
-5. Biddu aðstoðina að athuga viðtakandann áður en þú sendir í fyrsta sinn: hvort viðskiptamaðurinn geti
-   tekið á móti rafrænum reikningi, og hvaða tegundum skjala. Ef hann getur það ekki skaltu laga
-   kennitöluna eða senda ekki.
+3. Fyrir netið sem þú notar velur þú prófunarumhverfið, slærð innskráningarupplýsingarnar inn í reitina
+   í flokki netsins og prófar tenginguna. Reitirnir eru faldir. Geymt lykilorð, API lykill eða
+   biðlaraleyndarmál birtist sem átta punktar og geymda gildið er aldrei sýnt aftur.
+   - **Advania:** umhverfið **Prófun**, **Notandanafn** og **Lykilorð**, síðan **Prófa Advania
+     tengingu**.
+   - **Unimaze:** umhverfið **Prófun**, **Notandanafn** og **Lykilorð eða API lykill**, síðan **Prófa
+     Unimaze tengingu**.
+   - **Centara:** umhverfið **Prófunarumhverfi**, **Biðlaraauðkenni** og **Biðlaraleyndarmál**, síðan
+     **Prófa Centara tengingu**.
+4. Í **Fyrirtækjaupplýsingum** geymir **Kennitala** kennitölu fyrirtækisins. Netin þekkja fyrirtækið á
+   henni. Viðskiptamaðurinn sem fær reikninginn þarf líka kennitölu á viðskiptamannaspjaldinu, því
+   rafræni reikningurinn er sendur á hana.
 
-**Advania** og **Unimaze** bjóða líka **Hermir**. Það val helst inni í Business Central og kallar ekki á
-netið. Notaðu það aðeins til að æfa skrefin. Raunverulegt prófunarskjal notar **Prófun** og samninginn
-þinn við netið.
+Þau sem senda skjöl þurfa heimildasamstæðuna `BIFROST Full ori`.
 
-![Uppsetning skjalaskipta með Advania og Unimaze á Hermir. Innskráningarupplýsingar eru Ekki skráðar þar til þú vistar þær.](/img/guides/is-is/iceland-docex-send-invoices-setup.png)
+## Athuga viðtakandann {#check-the-recipient}
 
-Þeir sem senda skjöl þurfa `BIFROST Full ori`.
+Áður en þú sendir viðskiptamanni rafrænan reikning í fyrsta sinn skaltu biðja aðstoðarmanninn að athuga
+hvort viðskiptamaðurinn geti tekið á móti honum um netið þitt, og hvaða tegundum skjala. Ef
+viðskiptamaðurinn getur ekki tekið á móti rafrænum reikningum skaltu leiðrétta kennitöluna eða senda
+reikninginn á annan hátt.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Getur viðskiptamaður 10000 tekið á móti rafrænum reikningum um Centara? Notaðu kennitöluna á
+viðskiptamannaspjaldinu.“
+
+:::
 
 ## Senda bókaðan sölureikning {#send-a-posted-sales-invoice}
 
 1. Bókaðu sölureikninginn í Business Central eins og þú gerir venjulega. Rafræni reikningurinn er
    byggður á bókaða skjalinu, ekki á opna reikningnum.
-2. Biddu aðstoðina að senda þann bókaða reikning sem rafrænan reikning. Segðu til ef PDF-skjalið á að
-   fylgja með. Nefndu reikningsnúmerið svo rétt skjal sé sent.
-3. Þegar netið tekur við segir aðstoðin **Sent í skjalaskiptaþjónustu**.
-4. Skjal sem þegar hefur verið sent, bíður viðtakandans eða hefur verið afhent er ekki sent aftur.
-   Biddu um að senda það aftur aðeins þegar þú meinar það.
+2. Biddu aðstoðarmanninn að senda bókaða reikninginn sem rafrænan reikning. Nefndu reikningsnúmerið og
+   netið svo rétt skjal fari rétta leið. Ef skrár sem eru hengdar við bókaða reikninginn eiga að fylgja
+   með skaltu segja hverjar.
 
-![Bókaður sölureikningur 103033 fyrir Mock Buyer ehf. Síðan hefur enga sendingaraðgerð.](/img/guides/is-is/iceland-docex-send-invoices-posted.png)
+   :::tip[Dæmi um fyrirmæli]
+
+   „Sendu bókaðan sölureikning 103033 sem rafrænan reikning um Unimaze.“
+
+   :::
+
+3. Ef þú vilt sjá villur fyrst skaltu biðja aðstoðarmanninn að yfirfara rafræna reikninginn áður en
+   hann er sendur. Yfirferðin telur upp allt sem þarf að leiðrétta og sendir ekkert.
+4. Þegar netið tekur við skjalinu verður **Staða skjalaskipta** á bókaða reikningnum **Sent í
+   skjalaskiptaþjónustu**.
+
+![Bókaður sölureikningur 103033. Staða skjalaskipta er í Almennt, undir Sýna meira.](/img/guides/is-is/iceland-docex-send-invoices-posted.png)
+
+Skjal er sent einu sinni. Bókuðu skjali sem þegar hefur verið sent er hafnað, og sending sem mistekst
+er ekki endurtekin sjálfkrafa.
 
 ## Fylgjast með stöðunni {#follow-the-status}
 
-Biddu aðstoðina um stöðu bókaða sölureikningsins eða bókaða sölukreditreikningsins. Síðan sýnir ekki
-stöðuna, svo svarið er hvernig þú fylgist með.
+Biddu aðstoðarmanninn að lesa afhendingarstöðuna hjá netinu. Svarið er skráð í **Staða skjalaskipta** á
+bókaða sölureikningnum eða kreditreikningnum. Til að sjá reitinn opnar þú bókaða skjalið og velur
+**Sýna meira** í **Almennt**.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Uppfærðu afhendingarstöðu rafrænu reikninganna sem við sendum í þessari viku og segðu mér hverjir hafa
+ekki verið afhentir.“
+
+:::
 
 | Staða | Hvað hún þýðir |
 |---|---|
-| Ekki sent (autt eða **Ekki sent**) | Skjalið hefur ekki verið afhent skjalaskiptaneti. |
+| **Ekki sent** | Skjalið hefur ekki verið afhent skjalaskiptaneti. |
 | **Sent í skjalaskiptaþjónustu** | Netið tók við skjalinu. |
 | **Bíður tengingar við viðtakanda** | Netið er með skjalið og er enn að afhenda það. |
-| **Afhent viðtakanda** | Viðtakandinn hefur skjalið. |
+| **Afhent viðtakanda** | Viðtakandinn hefur fengið skjalið. |
 | **Afhending mistókst** | Netið gat ekki afhent skjalið. |
 
-Biddu aðstoðina að endurnýja stöðu þess bókaða skjals. Þú getur líka beðið um söguna: hvað var prófað,
-og hvað viðtakandinn sér. Með **Hermir** helst kallið inni í Business Central og bókaða skjalið er ekki
-merkt sent.
+Þegar þú nefnir ekkert skjal eru aðeins skjöl athuguð sem eru enn með stöðuna **Sent í
+skjalaskiptaþjónustu** eða **Bíður tengingar við viðtakanda**. Tímasett keyrsla getur gert sömu athugun
+fyrir þig. Um Advania og Unimaze getur þú líka beðið um sögu skjals hjá netinu.
 
-## Algeng villur {#common-errors}
+## Algengar villur {#common-errors}
 
-- **Þegar sent.** Aðstoðin hafnar sendingunni og segir þér núverandi stöðu skjalaskipta. Skjalið er
-  óbreytt. Sendu það aftur aðeins með því að biðja sérstaklega um það.
+- **Þegar sent.** Aðstoðarmaðurinn hafnar sendingunni og segir þér núverandi **Stöðu skjalaskipta**.
+  Bókaða skjalið er óbreytt. Kannaðu hjá viðtakandanum hvort skjalið hafi borist og biddu kerfisstjóra
+  Business Central að ákveða næsta skref.
 - **Innskráningarupplýsingar vantar, eða tengingarprófunin mistókst.** Opnaðu **Uppsetning
-  skjalaskipta**. Ef netið segir **Ekki skráðar** skaltu slá innskráningarupplýsingarnar inn aftur og
-  prófa tenginguna fyrir það net.
+  skjalaskipta**, sláðu innskráningarupplýsingarnar fyrir valið umhverfi inn aftur og prófaðu
+  tenginguna við það net.
 - **Fyrirtækið eða viðskiptamaðurinn hefur enga kennitölu.** Fylltu út **Kennitala** í
-  **Fyrirtækjaupplýsingum** og á viðskiptamanninum, og athugaðu viðtakandann aftur.
+  **Fyrirtækjaupplýsingum** og kennitöluna á viðskiptamanninum, og athugaðu viðtakandann aftur.
 - **Viðskiptamaðurinn getur ekki tekið við þessu skjali.** Athugun viðtakanda segir það. Sendu ekki
   fyrr en viðskiptamaðurinn er skráður fyrir rafræna reikninga, eða sendu á annan hátt.
-- **Netið svaraði ekki.** Kallið er í **Annáll beiðna**, með innskráningarupplýsingarnar faldar.
-  Lagaðu tenginguna og reyndu sama bókaða skjalið aftur. Skjal sem aldrei fór úr Business Central er
-  hægt að senda án þess að biðja um að þvinga sendinguna.
+- **Netið svaraði ekki.** Kallið er í **Annáll beiðna Bifröst**, með innskráningarupplýsingarnar
+  huldar. Lestu stöðu skjalsins áður en þú reynir aftur, svo sami reikningur fari ekki út tvisvar.
 
-## Dæmi um það sem þú getur beðið um {#example-prompts}
+## Næstu skref {#where-to-go-next}
 
-Þetta var prófað í æfingafyrirtæki með **Hermir** valið, svo ekkert fór úr Business Central.
-
-- *„Getur viðskiptamaðurinn með kennitöluna BIFT-MOCK-001 tekið á móti rafrænum reikningi?“* Aðstoðin
-  segir að viðtakandinn geti tekið við.
-- *„Sendu bókaðan sölureikning 103033 sem rafrænan reikning.“* Æfingakallið tekst. Bókaði reikningurinn
-  er ekki merktur sendur, því ekkert var afhent skjalaskiptaneti.
-- *„Hvað varð um skjalið sem netið er með?“* Æfingasvarið er að það hafi verið afhent.
-
-## Áfram {#where-to-go-next}
-
-Reikningar frá birgjum eru önnur leið:
+Reikningar frá birgjum fara aðra leið:
 [Skjöl á innleið frá upphafi til enda](/iceland-docex/incoming-documents/).
 
-Peppol-kóðar og reikningarnir á mótteknum reikningi eru á
+Peppol-kóðar og reikningarnir á mótteknum reikningi eru stilltir í
 [BIS30 kóðavörpun](/help/iceland-docex/bis30-code-map/) og
 [VSK fjárhagsreikn.vörpun lánardrottins](/help/iceland-docex/vend-vat-gl-map/).
