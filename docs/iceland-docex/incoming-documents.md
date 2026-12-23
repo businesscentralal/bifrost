@@ -68,6 +68,13 @@ despatch advices, and statements and remittance advices. A purchase order can be
   step that you ask for.
 - **The data is checked before the XML is written:** the parties, the lines and the Peppol codes. The XML
   can be stored as an attachment on a Business Central document or as an incoming document.
+- **You give an invoice's amounts the same way for all three formats.** Give the total including VAT without the
+  rounding. The amount to pay is that total, less any prepayment, plus the rounding. The rounding can be negative.
+- **The formats show the rounding differently.** Peppol BIS 3.0 shows it separately from the total including VAT.
+  Peppol BIS 2.0 and BII1 include it in that total. The amount to pay is the same in all three.
+- **Give the amount to pay yourself when an invoice has a prepayment or a rounding.** If you leave out both the
+  line total and the amount to pay, Peppol BIS 3.0 calculates the amount to pay from the lines and VAT only,
+  without the prepayment and the rounding. The two older formats include both when there is a rounding.
 - **It can refer to earlier invoices.** An invoice, a credit note or a corrected invoice can name one or more
   earlier invoices, each by its number and, if you have it, its issue date. When there is more than one, give
   each its own sequence number; they are written in ascending sequence-number order. A reference that is
