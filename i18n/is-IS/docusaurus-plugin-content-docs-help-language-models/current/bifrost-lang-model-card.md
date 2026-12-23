@@ -15,8 +15,8 @@ breytir verðinu.
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Verð á milljón inntakstákna** | Áætlað verð fyrir hverja milljón tákna sem eru send inn. |
-| **Verð á milljón úttakstákna** | Áætlað verð fyrir hverja milljón tákna sem berast. |
+| **Verð á milljón inntakstákna** | Áætlað verð fyrir hverja milljón token sem eru send inn. |
+| **Verð á milljón úttakstákna** | Áætlað verð fyrir hverja milljón token sem berast. |
 | **Gjaldmiðill notkunar** | Gjaldmiðillinn sem kostnaðurinn er reiknaður í. |
 | **Inntakstákn þessa mánaðar** | Inntakstákn þessa líkans í þessum mánuði, í völdum gjaldmiðli, úr nákvæmu skránni og dagsamtölunum. |
 | **Úttakstákn þessa mánaðar** | Úttakstákn, talin á sama hátt. |
@@ -56,8 +56,8 @@ Copilot keyrir á auðlindum sem Microsoft rekur, svo þessir reitir eru ekki no
 | --- | --- |
 | **Grunnslóð** | Slóð API-veitunnar. Fyllt út fyrir veitur með fasta slóð; fyrir Azure OpenAI og sérsniðið LLM skráirðu þína eigin. |
 | **Tímamörk (sekúndur)** | Hve lengi er beðið eftir svari, í sekúndum. `0` notar sjálfgildi veitunnar. |
-| **Hámarksfjöldi tákna** | Lengsta svar sem líkanið má gefa; talið í táknum. `0` notar sjálfgildi veitunnar. |
-| **Samhengistákn** | Hversu mikið samtal líkanið getur tekið við í einu, samhengisgluggi þess; talið í táknum. Bifröst notar það til að ákveða hversu mikið af fyrra samtali er sent með hverri spurningu; núverandi spurning er alltaf send. Autt (`0`) notar sjálfgildi veitunnar: 32.000 tákn fyrir sérsniðið LLM, 128.000 fyrir OpenAI, Azure OpenAI, xAI og Google Gemini, og 200.000 fyrir Anthropic. Stilltu það á samhengisglugga líkansins þegar þú notar líkan með minni eða stærri glugga en það, til dæmis líkan sem þú keyrir sjálf(ur). |
+| **Hámarksfjöldi tákna** | Lengsta svar sem líkanið má gefa; talið í token. `0` notar sjálfgildi veitunnar. |
+| **Samhengistákn** | Hversu mikið samtal líkanið getur tekið við í einu, samhengisgluggi þess; talið í token. Bifröst notar það til að ákveða hversu mikið af fyrra samtali er sent með hverri spurningu; núverandi spurning er alltaf send. Autt (`0`) notar sjálfgildi veitunnar: 32.000 token fyrir sérsniðið LLM, 128.000 fyrir OpenAI, Azure OpenAI, xAI og Google Gemini, og 200.000 fyrir Anthropic. Stilltu það á samhengisglugga líkansins þegar þú notar líkan með minni eða stærri glugga en það, til dæmis líkan sem þú keyrir sjálf(ur). |
 | **Stærðarmörk viðhengja í bætum** | Mesta magn gagna, í bætum, sem skrárnar sem fylgja einni spurningu mega samtals vera. Autt (`0`) leyfir 100 MB. Spurningu með stærri skrár er hafnað áður en veitan er kölluð, svo ekkert er rukkað. |
 | **Spjallslóð** | Slóð spjallendapunktsins, fyrir veitur sem þurfa hana (Azure OpenAI og sérsniðið LLM). Skildu hana eftir auða fyrir `/v1/chat/completions`. |
 | **Líkanaslóð** | Slóðin sem telur upp líkön veitunnar, fyrir veitur sem þurfa hana. Skildu hana eftir auða fyrir `/v1/models`. |

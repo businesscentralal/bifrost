@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Icelandic Language Models help (Refs #647): restore the glossary form token in the pricing and model-limit descriptions; keep the product field names. No new object IDs.
 - Kardio card transactions on the bank reconciliation, English and Icelandic (Refs OrigoSoftwareSolutions/bc-origo-bifrost-iceland-treasury#518, PR OrigoSoftwareSolutions/bc-origo-bifrost-iceland-treasury#524): the Statement import guide describes the bank account setup, what is imported, the calculated ending balance and a repeated import; the Statement Import Summary help describes the fields shown for a card. Staging only; no new object IDs in this repository.
 - ODBC help, English and Icelandic (Refs businesscentralal/bc-origo-bifrost-odbc#125, PR businesscentralal/bc-origo-bifrost-odbc#132): new help pages ODBC Write Mappings and ODBC Write Mapping, and the **Write mappings** action on ODBC Sources. For ODBC 28.0.1. No new object IDs.
 - Orchestrator release notes 28.0.9, English only (Refs businesscentralal/bc-origo-bifrost-orchestrator#442, PR businesscentralal/bc-origo-bifrost-orchestrator#460): a playbook step that reads in pages fails when the operation returns no total. No new object IDs.
