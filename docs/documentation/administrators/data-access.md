@@ -209,7 +209,7 @@ These protections are built in. No Field Access row and no other app opens them.
   Setup**, **CDS Connection Setup**, **Azure AD App Setup**, **Exchange Service Setup**, **Office Admin. Credentials**,
   **Image Analysis Setup**, **IC Partner**, **Business Unit** and **AAD Application**.
 - Approved agents (session sources); approve them as described in
-  [Decide which tools may act for a user](/setup/business-central/#decide-which-tools-may-act-for-a-user).
+  [step 2, Set up Business Central](/setup/#business-central).
 - Retention and classification: **Retention Policy Setup** and its lines, **Retention Period**, **Data Sensitivity**
   and **Bifrost Field Sensitivities**.
 - Background work and sessions: **Job Queue Entry**, **Job Queue Log Entry**, **Active Session**, **Session Event**,

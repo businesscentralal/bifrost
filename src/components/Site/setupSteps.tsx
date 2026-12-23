@@ -29,7 +29,7 @@ export const companySteps: Step[] = [
     frames: [
       {title: 'Choose the apps', body: <>Bifröst Foundation is always needed: it is the gate every call goes through, and it already brings the standard Business Central capabilities. Other Bifröst apps each add operations of their own; install only the ones you need. <Link to="/apps/">Which apps do I need?</Link></>},
       {title: 'Install from AppSource', body: <>Install Bifröst Foundation from <a href={MARKETPLACE_URL}>Microsoft Marketplace (AppSource)</a>, or in Business Central: open <b>Extension Management</b>, choose <b>AppSource Gallery</b>, search for <i>Bifrost</i> and choose <b>Bifrost Foundation</b>; the publisher is Origo. The other apps are found the same way. <Link to="/apps/">Apps built on Bifröst</Link> lists every app with its AppSource link, latest version and release notes.</>},
-      {title: 'Foundation comes first', body: <>Every app depends on Foundation, so Business Central installs Foundation first. Each environment, sandbox and production, gets the apps installed separately. For production you need a license: see <Link to="/price/">Price</Link>.</>},
+      {title: 'Foundation comes first', body: <>Every app depends on Foundation, so Business Central installs Foundation first. Each environment, sandbox and production, gets the apps installed separately. For production you need a license: see <Link to="/price/">Pricing</Link>.</>},
     ],
   },
   {

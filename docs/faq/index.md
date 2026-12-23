@@ -55,9 +55,9 @@ See [Where your data goes](/documentation/how-it-works/#where-your-data-goes) an
 
 Options include Claude, Microsoft 365 Copilot where available to your organisation, and ChatGPT or
 another assistant where remote MCP connectors are allowed. See
-[Pick your assistant](/setup/pick-your-assistant/#which-assistant) for current options and setup.
+[Set it up](/setup/#pick-your-assistant) for current options and setup.
 
-A Microsoft Entra administrator [gives consent once](/setup/consent/) for your organisation, and
+A Microsoft Entra administrator [gives consent once](/setup/#consent) for your organisation, and
 your Business Central administrator gives you Bifröst permissions. In a managed AI workspace, an
 administrator may also need to add or approve the connector. If Business Central asks for separate
 approval, see [Approving a new assistant](/documentation/end-customers/users/#approving-a-new-assistant).
@@ -70,7 +70,7 @@ approval, see [Approving a new assistant](/documentation/end-customers/users/#ap
 - **A sandbox:** it's hidden from the company list by default. Ask your assistant to include sandboxes.
 - **A newly created company or environment:** ask the assistant to refresh the company list.
 - **A company in another tenant:** paste its
-  [Connection Prompt](/setup/first-question/#tell-the-assistant-where-to-work) into the chat.
+  [Connection Prompt](/setup/#first-question) into the chat.
 
 If you still can't find it, ask your administrator to check your access and that Bifröst is set up
 in that company.
@@ -172,7 +172,7 @@ sequenceDiagram
   BC-->>You: Approve this assistant once (if required)
 ```
 
-Follow [Consent once](/setup/consent/), [Connect your assistant](/setup/connect-your-ai/) and
+Follow [Consent once](/setup/#consent), [Connect your assistant](/setup/#connect-your-ai) and
 [Approve Session Source](/help/foundation/session-source-approval/) for the setup and approval steps.
 
 </details>
@@ -408,7 +408,7 @@ continues to act on the signed-in user's behalf, with that user's permissions.
 - **For one user:** disable the user or revoke the user's sessions in Microsoft Entra ID. The next refresh fails
   and the user has to sign in again.
 - **For the whole organisation:** disable or delete the *Origo Bifrost* enterprise application; see
-  [Withdraw it](/setup/consent/#withdraw-it).
+  [step 3, Consent once](/setup/#consent).
 
 </details>
 
@@ -416,7 +416,7 @@ continues to act on the signed-in user's behalf, with that user's permissions.
 <summary>Does Bifröst still ask for Azure Resource Manager permissions?</summary>
 
 No. Bifröst no longer requests or uses Azure Resource Manager (ARM). Your organisation still needs
-to give [consent for Business Central](/setup/consent/#what-the-consent-grants).
+to give [consent for Business Central](/setup/#consent).
 
 If your organisation granted ARM access before, Entra does not revoke that grant automatically.
 Your Entra administrator can revoke **Azure Service Management** without removing the Business Central

@@ -12,7 +12,7 @@ description: "Fyrir kerfisstjóra: heimildasamstæður Bifröst, og hvernig hli�
 Þessi síða er fyrir kerfisstjórann sem veitir fólki og samþættingum aðgang að Bifröst. Hún lýsir heimildasamstæðum Bifröst
 og því hvernig **hliðin** meðal þeirra virka ofan á eigin heimildir hvers notanda í Business Central. Hvaða töflur og reiti
 fulltrúi má lesa og breyta er í [Stjórnaðu því hvað fulltrúar lesa og breyta](/documentation/end-customers/data-access/).
-Stutta útgáfan er í [Veittu fólki og forritum heimildir](/setup/business-central/#give-people-and-apps-permission).
+Stutta útgáfan er í [skrefi 2, Settu upp Business Central](/setup/#business-central).
 
 Heimildasamstæðum er úthlutað í Business Central, á **Notendur** og **Microsoft Entra forrit**, af notanda sem má úthluta
 heimildum.

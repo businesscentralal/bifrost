@@ -211,7 +211,7 @@ töflu fyrir notandann.
   **Uppsetning Microsoft Entra-forrits**, **Uppsetning Exchange-þjónustu**, **Office-stjórnendaskilríki**,
   **Uppsetning myndgreiningar**, **MF-félagi**, **Fyrirtækiseining** og **Microsoft Entra-forrit**.
 - Samþykktir fulltrúar (uppruni setu); samþykktu þá eins og lýst er í
-  [Ákveddu hvaða verkfæri mega starfa fyrir notanda](/setup/business-central/#decide-which-tools-may-act-for-a-user).
+  [skrefi 2, Settu upp Business Central](/setup/#business-central).
 - Varðveisla og flokkun: **Uppsetning varðveislureglu** og línur hennar, **Varðveislutímabil**, **Gagnatrúnaður** og
   **Næmi reita Bifröst**.
 - Bakgrunnsvinnsla og lotur: **Vinnsluraðarfærsla**, **Skrárfærsla vinnsluraðar**, **Virk lota**, **Lotuviðburður**,

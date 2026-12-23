@@ -10,7 +10,7 @@ description: "Veldu mállíkan, stilltu spjallaðgang og úthlutaðu mállíkani
 
 ## Áður en þú byrjar {#before-you-start}
 
-Settu upp Bifröst mállíkön og ljúktu [uppsetningu fyrirtækisins](/setup/business-central/). Þú þarft heimild til að viðhalda mállíkönum. Úthlutun heimildasamstæðna til annarra krefst einnig heimildar til notendastjórnunar. Sjá [Heimildasamstæður](#permission-sets).
+Settu upp Bifröst mállíkön og ljúktu [uppsetningu fyrirtækisins](/setup/#business-central). Þú þarft heimild til að viðhalda mállíkönum. Úthlutun heimildasamstæðna til annarra krefst einnig heimildar til notendastjórnunar. Sjá [Heimildasamstæður](#permission-sets).
 
 Veldu veitanda og líkan sem fyrirtækið hefur samþykkt fyrir gögn sín. Copilot krefst Business Central í skýinu og virkrar **Bifröst Copilot** getu. Aðrir veitendur þurfa tengistillingar og API-lykil. [Hjálp mállíkanaspjaldsins](/help/language-models/bifrost-lang-model-card/) útskýrir reiti hvers veitanda.
 

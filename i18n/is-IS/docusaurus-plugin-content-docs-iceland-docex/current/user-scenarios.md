@@ -31,7 +31,7 @@ Peppol-kóðalistarnir krefjast engra auðkenna.
 
 Flestar sviðsmyndirnar eru keyrðar í gegnum aðstoðarmann (til dæmis Copilot, ChatGPT eða Claude) sem er
 tengdur við prófunarumhverfið í gegnum Bifröst MCP-þjóninn, eins og lýst er í
-[Tengdu aðstoðarmanninn](/setup/connect-your-ai/). Hver beiðni aðstoðarmannsins er skráð á síðunni
+[Tengdu aðstoðarmanninn](/setup/#connect-your-ai). Hver beiðni aðstoðarmannsins er skráð á síðunni
 **Bifröst skilaboð** í Business Central, þar sem prófandinn getur skoðað stöðu hennar og niðurstöðu. Hvert
 kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskráningarupplýsingarnar faldar.
 

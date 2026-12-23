@@ -24,7 +24,7 @@ byggir á, er sett upp af AppSource í sama sandkassa.
 
 Flestar sviðsmyndir eru keyrðar í gegnum aðstoðarmann (til dæmis Copilot, ChatGPT eða Claude) sem er
 tengdur við sandkassann með MCP-þjóni Bifröst, eins og lýst er í
-[Tengdu aðstoðarmanninn](/setup/connect-your-ai/). Hver beiðni aðstoðarmannsins er skráð á síðunni
+[Tengdu aðstoðarmanninn](/setup/#connect-your-ai). Hver beiðni aðstoðarmannsins er skráð á síðunni
 **Bifrost Messages** í Business Central, þar sem prófandinn getur skoðað stöðu hennar og niðurstöðu.
 Niðurstöðurnar eru staðfestar á stöðluðum síðum Business Central.
 

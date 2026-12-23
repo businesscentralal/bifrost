@@ -69,7 +69,7 @@ export default function ControlAndSafety(): ReactNode {
           <div className={s.wrap}>
             <h2>{t('Switch it off', 'Slökktu á því')}</h2>
             <div className={s.grid3} style={{marginTop: 16}}>
-              <div className={s.off}><b>{t('For the whole company', 'Fyrir allt fyrirtækið')}</b><span>{t('An Entra administrator disables or deletes the Bifröst enterprise application in Microsoft Entra ID.', 'Entra-kerfisstjóri gerir Bifröst-fyrirtækjaforritið óvirkt eða eyðir því í Microsoft Entra ID.')}</span></div>
+              <div className={s.off}><b>{t('For the whole company', 'Fyrir allt fyrirtækið')}</b><span>{t(<>An Entra administrator disables or deletes the <i>Origo Bifrost</i> enterprise application in Microsoft Entra ID.</>, <>Entra-kerfisstjóri gerir fyrirtækjaforritið <i>Origo Bifrost</i> óvirkt eða eyðir því í Microsoft Entra ID.</>)}</span></div>
               <div className={s.off}><b>{t('For one person', 'Fyrir einn einstakling')}</b><span>{t('Remove their Bifröst permission sets in Business Central, or disable the user in Microsoft Entra ID.', 'Fjarlægðu Bifröst-heimildasamstæður hans í Business Central, eða gerðu notandann óvirkan í Microsoft Entra ID.')}</span></div>
               <div className={s.off}><b>{t('Withdraw approval', 'Draga samþykki til baka')}</b><span>{t("Licensing › Revoke EULA Approval withdraws the company's approval of the Terms of Use, and Bifröst refuses calls for that company.", 'Leyfi › Afturkalla samþykki notendaleyfissamnings dregur samþykki fyrirtækisins á notkunarskilmálunum til baka, og Bifröst hafnar köllum fyrir það fyrirtæki.')}</span></div>
             </div>
