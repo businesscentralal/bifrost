@@ -23,7 +23,7 @@ export default function PlaybookBuilder(): ReactNode {
     t('Dry run: it runs without changing anything', 'Prufukeyrsla: hún keyrir án þess að breyta neinu'),
     t('One record: it runs on a single record', 'Ein færsla: hún keyrir á einni færslu'),
   ];
-  const users = {queue: t('job queue user', 'notanda verkraðar'), me: t('me', 'mín')};
+  const users = {queue: t('job queue user', 'notandi verkraðar'), me: t('me', 'ég')};
   const [step, setStep] = useState(0);
   const [id, setId] = useState(examples[0].id);
   const [runAs, setRunAs] = useState<'queue' | 'me'>('queue');
@@ -93,7 +93,7 @@ export default function PlaybookBuilder(): ReactNode {
             <>
               <h3>{t('Guardrails', 'Varnir')}</h3>
               <div className={styles.row}>
-                <label htmlFor="pbRunAs">{t('Runs with the permissions of', 'Keyrir með heimildum')}<small>{t('It can never do more than this user can.', 'Hún getur aldrei gert meira en þessi notandi getur.')}</small></label>
+                <label htmlFor="pbRunAs">{t('Runs as', 'Keyrir sem')}<small>{t('It works within the limits the administrator sets for this user.', 'Hún vinnur innan þeirra marka sem kerfisstjórinn setur þessum notanda.')}</small></label>
                 <select id="pbRunAs" value={runAs} onChange={(e) => setRunAs(e.target.value as 'queue' | 'me')}>
                   <option value="queue">{users.queue}</option><option value="me">{users.me}</option>
                 </select>

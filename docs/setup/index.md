@@ -11,8 +11,7 @@ description: "Getting Bifröst running in two parts: the company's one-time setu
 
 # Set it up
 
-When this is done, each person uses Business Central from their own AI assistant, within their own
-permissions. Getting there has three parts: **your company** sets Bifröst up once in Business Central,
+When this is done, each person uses Business Central from their own AI assistant, within the limits the administrator sets. Getting there has three parts: **your company** sets Bifröst up once in Business Central,
 **your AI** may need one step on your organisation's tenant, and **each user** connects their assistant and
 signs in as themselves.
 

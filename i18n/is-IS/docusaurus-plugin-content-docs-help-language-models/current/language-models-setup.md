@@ -24,7 +24,7 @@ Google Gemini) og ber hæfnina: leiðbeiningarnar sem eru sendar með hverju spj
 ## MCP verkfæraþjónn {#mcp-tool-server}
 
 Spjallið býður mállíkaninu aðgerðir Bifröst sem verkfæri (Model Context Protocol), svo líkanið geti lesið
-og breytt gögnum í Business Central fyrir þig, með þínum eigin heimildum.
+og breytt gögnum í Business Central fyrir þig, innan þeirra marka sem kerfisstjórinn setur.
 
 | Reitur | Lýsing |
 | --- | --- |

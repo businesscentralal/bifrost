@@ -45,7 +45,7 @@ Heimildir: [hlutverk við uppsetningu](../../../i18n/is-IS/docusaurus-plugin-con
 | `tryFirst_is` | CONFIRMED | Hver er ég í Business Central? |
 | `examples_is.everyday` | CONFIRMED | Hvaða viðskiptamenn eiga hæstu gjaldfallnu stöðuna? |
 | `examples_is.advanced` | CONFIRMED | Hvaða sölupantanir eru komnar fram yfir afhendingardag? Flokkaðu þær eftir viðskiptamanni, með útistandandi upphæð. |
-| `scenario_is` | CONFIRMED | Spurðu aðstoðarmanninn um gögn í Business Central og undirbúðu vinnu innan þinna eigin heimilda. |
+| `scenario_is` | CONFIRMED | Spurðu aðstoðarmanninn um gögn í Business Central og undirbúðu vinnu innan þeirra marka sem kerfisstjórinn setur. |
 
 Heimildir: [fyrsta spurning](../../../i18n/is-IS/docusaurus-plugin-content-docs-setup/current/users/first-question.md), [birt dæmi](../../../i18n/is-IS/docusaurus-plugin-content-docs-try-it-out/current/index.md#what-to-ask-first) og [yfirlit Foundation](../../../i18n/is-IS/docusaurus-plugin-content-docs-foundation/current/index.md). Hámark: 120 stafir fyrir `tryFirst_is` og hvort dæmi, 160 fyrir `scenario_is`.
 

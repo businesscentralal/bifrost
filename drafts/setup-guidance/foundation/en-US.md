@@ -45,7 +45,7 @@ These are proposals for the optional fields already added by #273. They are not 
 | `tryFirst` | CONFIRMED | Who am I in Business Central? |
 | `examples.everyday` | CONFIRMED | Which customers have the highest balance due? |
 | `examples.advanced` | CONFIRMED | Which sales orders are past their shipment date? Group them by customer, with the amount outstanding. |
-| `scenario` | CONFIRMED | Ask your assistant about Business Central data and prepare work within your own permissions. |
+| `scenario` | CONFIRMED | Ask your assistant about Business Central data and prepare work within the limits your administrator sets. |
 
 Sources: [first question](../../../docs/setup/users/first-question.md), [published example prompts](../../../docs/try-it-out/index.md#what-to-ask-first) and [Foundation overview](../../../docs/foundation/index.md). Limits: 120 characters for `tryFirst` and each example, 160 for `scenario`.
 

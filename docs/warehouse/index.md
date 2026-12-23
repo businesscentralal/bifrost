@@ -64,8 +64,7 @@ Open **Set up Bifrost Warehouse** from **Related** on the Bifröst page or from 
 
 ## Good to know
 
-- **It acts as you.** Every call runs with the caller's own Business Central permissions and is
-  logged on **Bifrost Messages**.
+- **It acts as you.** Every call runs as the caller, within the limits the administrator sets, and is logged on **Bifrost Messages**.
 - **Posting is a separate permission.** Posting receipts and shipments and registering picks and
   put-aways need `BIFROST WhsePost ori` on top of the read and write sets, and invoicing a shipment
   also needs `BIFROST WhseInv ori`. Creating warehouse documents can be given to an integration that

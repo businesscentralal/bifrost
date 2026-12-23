@@ -392,7 +392,7 @@ This version also includes the changes made since 28.0.10.
 ## 28.0.0 — 4 October 2026
 
 ### First version on Microsoft AppSource
-- **Your Business Central, available to the AI you already use.** Foundation lets AI assistants and other systems answer from live data, carry out tasks and run routines in Business Central, as the signed-in user and within that user's permissions.
+- **Your Business Central, available to the AI you already use.** Foundation lets AI assistants and other systems answer from live data, carry out tasks and run routines in Business Central, as the signed-in user and within the limits the administrator sets.
 - **Operations that do the work.** Each operation is a complete Business Central task built on Business Central's own logic: sales and purchase documents from the first line to posting, payments applied to customer and vendor entries, journals, bank reconciliation, financial reports, projects, approvals and more.
 - **Operations explain themselves.** Each operation tells the assistant what it is for, what it needs, what it changes and what can go wrong. The installed operations are listed by the MCP tools and by the help operations `Help.MessageTypes.Get` and `Help.Implementation.Get`.
 - **Control made for agents.** Posting gates, fields hidden from agents, the change log guard, monthly quotas, and one log of every call in your own company.

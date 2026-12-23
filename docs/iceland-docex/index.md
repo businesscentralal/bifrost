@@ -15,7 +15,7 @@ exchange networks. An assistant, an integration or a scheduled routine can send 
 memo as a Peppol BIS 3.0 e-invoice, bring received invoices in as incoming documents and turn them
 into purchase invoices or journal lines, and keep the delivery status of every sent document up to date.
 
-Everything runs inside your own Business Central company, with your own permissions, and every call to a
+Everything runs inside your own Business Central company, within the limits your administrator sets, and every call to a
 network is logged there.
 
 *An additional app on [Bifröst Foundation](/foundation/), for companies in Iceland. New to Bifröst? Start
@@ -134,7 +134,7 @@ to Business Central's own permission sets: `D365 Basic - Read`, `D365 Basic - Ed
 
 ## Good to know
 
-- **It acts as you.** Every call runs with the caller's own Business Central permissions and is logged on
+- **It acts as you.** Every call runs as the caller, within the limits the administrator sets, and is logged on
   **Bifrost Messages**.
 - **Sending is real.** On a **Production** environment a document goes to the recipient. A posted document that
   has already been sent, or is waiting for the recipient, is refused. Check with the recipient whether it

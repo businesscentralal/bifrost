@@ -172,7 +172,7 @@ fjarvistum starfsmanna í Business Central, svo úthlutaðu því aðeins þeim 
 
 ## Gott að vita {#good-to-know}
 
-- **Það vinnur sem þú.** Hvert kall keyrir með eigin heimildum notandans í Business Central og er skráð á
+- **Það vinnur sem þú.** Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og er skráð á
   **Bifrost Messages**. Aðgerð sem notandinn hefur ekki heimild til er ekki boðin aðstoðarmanninum.
 - **Bókun þarf `BIFROST Full ori`.** Bókun VÍV, bakfærsla bókaðs VÍV, bókun vörunotkunar og að setja
   útgáfu verkefnis í safn þurfa `BIFROST Full ori` til viðbótar við heimildir notandans í Business

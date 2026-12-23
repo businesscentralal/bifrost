@@ -132,7 +132,7 @@ export const connectFrames: Record<string, Frame[]> = {
 };
 
 export const pickFrames = (name: string, usesUrl: boolean): Frame[] => [
-  {title: 'What you need first', body: <>An account with {name}, and in a company workspace, permission to add a connector; some companies let only the workspace owner add connectors. Your Business Central user, with the Bifröst permissions your administrator gave you: the assistant works as you, with exactly your rights.{usesUrl ? ' And the server address, which you paste in when you add the connector.' : ''}</>},
+  {title: 'What you need first', body: <>An account with {name}, and in a company workspace, permission to add a connector; some companies let only the workspace owner add connectors. Your Business Central user, with the Bifröst permissions your administrator gave you: the assistant works as you, within the limits your administrator sets.{usesUrl ? ' And the server address, which you paste in when you add the connector.' : ''}</>},
   {title: 'Two things to know', body: <>The assistant needs its own license from its provider, as it does today. And what it reads from Business Central goes to that provider, under your company's agreement with it: <Link to="/documentation/how-it-works/#where-your-data-goes">Where your data goes</Link>.</>},
 ];
 

@@ -112,8 +112,7 @@ Access to tax services, the national registry and SMS also depends on the servic
 
 ## Good to know
 
-- **It acts as you.** Every call runs with the caller's own Business Central permissions and is
-  logged on **Bifrost Messages**.
+- **It acts as you.** Every call runs as the caller, within the limits the administrator sets, and is logged on **Bifrost Messages**.
 - **Credentials stay in protected storage.** A password or license is entered once in a masked dialog
   and never shown again; the setup page only says whether one is stored. Credentials are not copied
   when you upgrade from an earlier version or install next to a predecessor app; enter them again.
