@@ -68,11 +68,26 @@ flowchart TD
    :::
 
 3. **Create and send the claims.** The previewed claims are sent to the bank or the collection agency.
-   Treasury splits a large send by **Max. Claims per Send**, or by the bank's own maximum for one operation when
-   that is lower, and each operation is
-   tracked as its own batch. A customer keeps the claim number of their last claim unless that would
+   Treasury splits a large send into operations of at most **Max. Claims per Send** claims, and never more than
+   100. Each operation is tracked as its own batch. A customer keeps the claim number of their last claim unless that would
    collide with a live claim; then the next free number of the payment method is used. A claim the bank
    refuses is reported with the bank's message, and its invoices are picked up again in the next run.
+
+   When a send does not go through, the outcome decides what happens to the claims in that operation:
+
+   | What happened | The claims | The rest of the send |
+   |---|---|---|
+   | The bank refused the operation and said why | **Rejected**. Their invoices are free again | Continues |
+   | The bank refused the sign-in, or the call never left Business Central | **Rejected**. Their invoices are free again | Stops |
+   | No answer that can be read, for example a lost connection | **Draft**. Their invoices stay reserved | Stops |
+
+   A **Draft** claim is never sent again by itself, because the bank may already have it. Read it from the
+   bank first: if the bank has it, it becomes **Confirmed**. If the bank does not have it, release it, and
+   its invoices come with the next run. Claims that were not sent because the send stopped also come with
+   the next run.
+
+   At Landsbankinn, read the result of the batch once the bank has finished it. That read confirms or
+   rejects each claim. A claim whose result cannot be read stays **Submitted**.
 
    For a large run the playbook works in rounds: a fixed number of claims at a time until nothing is left.
    An invoice on a live claim is never taken again, so a round that failed can be repeated. A round that
