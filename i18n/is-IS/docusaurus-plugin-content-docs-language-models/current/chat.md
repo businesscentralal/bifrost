@@ -75,8 +75,6 @@ Veldu sölupöntunina áður en þú spyrð um línur hennar. Í fjárhagsfærsl
 Spjallið birtist aðeins þegar allt eftirfarandi er til staðar. Fram að því sést það ekki á síðunum hér fyrir
 ofan.
 
-**Væntanlegt — ekki enn gefið út.** Mállíkan á Bifröst hópnum og á sjálfgefna hópnum er fyrirhugað í Bifröst mállíkönum 28.0.8. Fram að þeirri útgáfu notar spjallið aðeins **Kóða mállíkans** í notandauppsetningu Bifröst hjá hverjum og einum.
-
 | Skref | Hvað | Hver |
 |---|---|---|
 | 1 | Settu upp mállíkan: kóða, veitu og hæfni, leiðbeiningarnar sem eru sendar með hverju spjalli. Sjá [Uppsetning Bifröst mállíkana](/help/language-models/language-models-setup/) og [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/). | Kerfisstjóri |
@@ -97,7 +95,7 @@ síðan opnast.
 
 **Copilot** keyrir á auðlindum sem Microsoft rekur, svo það þarf hvorki API-lykil né `BIFROST LLM Chat ori`.
 Það þarf Business Central á netinu, og kerfisstjóri þarf að kveikja á **Bifröst Copilot** á síðunni **Copilot
-og eiginleikar fulltrúa**. **Frumstilla Copilot sjálfgildi** á listanum **Bifröst mállíkön** býr til tilbúið
+og eiginleikar fulltrúa**. **Frumstilla Copilot-sjálfgildi** á listanum **Bifröst mállíkön** býr til tilbúið
 Copilot-líkan.
 
 Þau sem spjalla þurfa líka Bifröst-heimildasamstæðurnar fyrir gögnin sem þau vinna með. Sjá

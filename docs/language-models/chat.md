@@ -74,8 +74,6 @@ On a sales order, select the document before asking about its lines. On General 
 
 The chat shows only when all of the following are in place. Until then it does not appear on the pages above.
 
-**Upcoming — not yet released.** The language model on the Bifröst group and on the default group is planned for Bifröst Language Models 28.0.8. Until that release, the chat uses only the **Language Model Code** on each person's Bifröst user setup.
-
 | Step | What | Who |
 |---|---|---|
 | 1 | Set up a language model: a code, a provider and a skill, the instructions sent with every chat. See [Bifrost Language Models Setup](/help/language-models/language-models-setup/) and [Bifrost Language Model](/help/language-models/bifrost-lang-model-card/). | Administrator |

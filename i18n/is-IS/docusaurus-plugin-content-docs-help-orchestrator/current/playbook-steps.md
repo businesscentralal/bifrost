@@ -5,7 +5,7 @@ sidebar_label: "Keðjuskref"
 sidebar_position: 23
 ---
 
-Hlutinn **Skref** á spjaldinu [Bifröst keðja](/help/orchestrator/playbook-card/) er þar sem keðja er byggð upp: ein lína fyrir hvert skref, hvert skref keyrir eina Bifröst aðgerð, í þeirri röð sem skrefin keyra. Skrefnúmer eru gefin um leið og línum er bætt við og hvert skref segir til um hvaða skref kemur næst, svo keðja getur greinst eftir niðurstöðu.
+Hlutinn **Skref** á spjaldinu [Bifröst keðja](/help/orchestrator/playbook-card/) er þar sem keðja er byggð upp: ein lína fyrir hvert skref, hvert skref kallar á Bifröst-aðgerð eða umbreytir gögnum staðbundið, í þeirri röð sem skrefin keyra. Skrefnúmer eru gefin um leið og línum er bætt við og hvert skref segir til um hvaða skref kemur næst, svo keðja getur greinst eftir niðurstöðu.
 
 Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skref til að sjá skilyrði þess í hlutanum [Skilyrði skrefa](/help/orchestrator/playbook-conditions/) og beiðni þess í upplýsingareitnum [Sniðmát beiðni](/help/orchestrator/playbook-step-template-fact-box/).
 
@@ -16,11 +16,13 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Skrefnúmer** | Raðnúmer skrefsins. |
 | **Síðasta keyrsla** | Niðurstaða skrefsins í síðustu keyrslu: ✓ lokið, ✗ mistókst, – sleppt, · ekki keyrt. Autt þegar keðjan hefur ekki keyrt. |
 | **Lýsing** | Hvað skrefið gerir. |
-| **Skilaboðagerð** | Aðgerðin sem skrefið keyrir. Aðgerðirnar sem eru uppsettar í Business Central eru taldar upp á síðunni **Bifrost Message Types**. |
+| **Tegund skrefs** (Skilaboð eða Umbreyting) | **Skilaboð** kallar á Bifröst-aðgerð. **Umbreyting** undirbýr gögn staðbundið með hlutanum **Reitaumbreytingar** á spjaldinu. Ef **Umbreyting** er valin hreinsast **Skilaboðagerð**. |
+| **Skilaboðagerð** | Aðgerðin sem skref af tegundinni **Skilaboð** keyrir. Aðgerðirnar sem eru uppsettar í Business Central eru taldar upp á síðunni **Bifröst-skilaboðagerðir**. |
 | **Slóð fylkis til ítrunar** | JSON-slóð að fylki í svari fyrra skrefs. Skrefið keyrir þá einu sinni fyrir hvern hlut. Skildu eftir autt fyrir eitt kall. |
 | **Upprunaskref ítrunar** | Fyrra skrefið sem inniheldur fylkið í svari sínu. |
-| **Tegund skrefs** | **Aðgerð**: ósatt árangursskilyrði telst villa. **Athugun**: skilyrðið er einfaldlega svarið og fellir ekki keyrsluna. |
+| **Tegund skrefs** (Aðgerð eða Athugun) | **Aðgerð**: ósatt árangursskilyrði telst villa. **Athugun**: skilyrðið er einfaldlega svarið og fellir ekki keyrsluna. |
 | **Slóðir samantektar** | Slóðir í svari sem afritast í keyrsluskýrslu þessa skrefs. Hafðu listann stuttan; hann fer í skýrsluna, ekki í síðari skref. |
+| **Hámarksfjöldi** | Hæsti fjöldi sem skrefið má staðfesta sjálfkrafa út frá forskoðun. Settu jákvæða heiltölu þegar beiðnin er stillt til að staðfesta út frá forskoðun sinni; annars er reiturinn hafður auður. Sjá [Staðfesta út frá forskoðun](#confirm-from-a-preview). |
 | **Undanskilja frá stöðu keyrslu** | Heldur skrefinu utan við stöðu keyrslu og skýrslu. Notist fyrir skýrsluskrefin sjálf. |
 | **Næsta skref (árangur)** | Skrefið sem haldið er áfram í þegar skrefið tekst. `0` lýkur keðjunni. Óvirkt eða sleppt skref heldur líka áfram hingað. |
 | **Næsta skref (misbrestur)** | Skrefið sem haldið er áfram í þegar skrefið mistekst. `0` lýkur keðjunni. |
@@ -28,12 +30,37 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Bóka eftir skref** | Vistar skrefið strax þegar virkt (sjálfgefið). Slökktu aðeins til að hópa samhæf skref; sjá [Vista samhæf skref saman](#commit-after-step). |
 | **Óvirkt** | Keðjan sleppir skrefinu án þess að keyra það. |
 
+Skref af tegundinni **Umbreyting** getur ekki notað síðuskiptingu.
+
 ## Algeng verk {#common-tasks}
 
-- **Bæta við skrefi:** skráðu nýja línu, veldu aðgerðina í **Skilaboðagerð** og skrifaðu beiðni hennar í upplýsingareitinn **Sniðmát beiðni**.
+- **Bæta við aðgerðarskrefi:** skráðu nýja línu með **Tegund skrefs** stillta á **Skilaboð**, veldu aðgerðina í **Skilaboðagerð** og skrifaðu beiðni hennar í upplýsingareitinn **Sniðmát beiðni**.
+- **Undirbúa gögn fyrir síðara skref:** veldu **Umbreyting** í **Tegund skrefs**, breyttu inntaki skrefsins í upplýsingareitnum **Sniðmát beiðni** og bættu við vörpunum í [Reitaumbreytingar](/help/orchestrator/playbook-card/#transform-fields).
 - **Greina eftir niðurstöðu:** settu ólík skref í **Næsta skref (árangur)** og **Næsta skref (misbrestur)**, og bættu við árangursskilyrðum ef svar aðgerðarinnar, ekki aðeins það að henni ljúki, á að ráða leiðinni.
 - **Vinna úr lista:** láttu **Upprunaskref ítrunar** og **Slóð fylkis til ítrunar** vísa á fylkið sem fyrra skref skilaði.
 - **Prófa breytingu:** veldu **Keyra núna** á spjaldinu og skoðaðu dálkinn **Síðasta keyrsla**.
+
+## Staðfesta út frá forskoðun {#confirm-from-a-preview}
+
+Skref getur staðfest aðgerð sjálfkrafa út frá fjöldanum í forskoðun hennar. Þannig getur tímasett keðja
+haldið áfram innan marka sem þú hefur valið, án þess að bíða eftir að einhver staðfesti hverja keyrslu.
+
+1. Láttu aðstoðarmanninn stilla beiðni skrefsins (tegund **Skilaboð**) þannig að hún staðfesti út frá
+   forskoðun sinni. **Hámarksfjöldi** einn og sér kveikir ekki á þessari hegðun. Aðstoðarmaðurinn getur
+   lesið kröfur uppsettu aðgerðarinnar í lifandi hjálp Bifröst.
+2. Settu í **Hámarksfjöldi** það mesta sem skrefið má staðfesta sjálft. Gildið verður að vera jákvæð heiltala.
+3. Keyrðu keðjuna. Þegar aðgerðin biður um staðfestingu les skrefið fjöldann í forskoðuninni. Ef
+   fjöldinn er jafn eða lægri en **Hámarksfjöldi** staðfestir skrefið nákvæmlega þann fjölda. Ef hann er
+   yfir mörkunum, eða forskoðunin gefur engan nothæfan fjölda, mistekst skrefið án þess að staðfesta
+   aðgerðina. Ef **Hámarksfjöldi** vantar keyrir skref sem er stillt á þennan hátt heldur ekki.
+4. Opnaðu [Atburðaskrá keðjuskrefa](/help/orchestrator/playbook-step-logs/) og lestu **Staðfesting** til að
+   sjá fjöldann í forskoðuninni, fjöldann sem var notaður til að staðfesta, eða ástæðuna fyrir því að
+   staðfestingu var hafnað.
+
+Dæmi: með **Hámarksfjöldi** stilltan á **10** er forskoðun með **8** staðfest sem **8**, forskoðun með
+**10** staðfest sem **10** og forskoðun með **11** hafnað. Yfirfarðu valda vinnu og athugasemdina
+áður en þú breytir mörkunum eða reynir aftur. Í skrefi sem er endurtekið gilda mörkin um hverja keyrslu
+skrefsins, ekki um samtölu allra hluta.
 
 ## Biðja mállíkan um úrskurð {#ask-a-language-model-for-a-verdict}
 

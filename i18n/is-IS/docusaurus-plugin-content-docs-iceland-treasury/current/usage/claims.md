@@ -24,7 +24,7 @@ sömu athugunum og gilda um alla aðra bókun í gegnum Bifröst.
 | Bifröst Orchestrator | Til að keyra skrefin sem eina keðju og tímasetja hana. Fulltrúi getur líka keyrt skrefin eitt í einu án hans |
 | Banka eða innheimtufyrirtæki sem er [sett upp í Fjárstýringu](/iceland-treasury/#set-it-up) | Kröfurnar eru stofnaðar þar |
 | Greiðslumáta fyrir innheimtusamninginn | Hann geymir kröfuauðkennið og síðasta kröfunúmerið sem var notað. Sjá [Greiðsluhættir](/help/iceland-treasury/payment-methods/) |
-| **Stillingar fjárstýringar**, opnaðar úr **Bifröst Ísland Fjárstýring - uppsetning** | Kröfuskilgreininguna (veldu **Stofna sjálfgefnar skilgreiningar**), **Hámark krafna í sendingu**, **Lágmarksfjárhæð kröfu**, **Sjálfgefnir dagar í kröfudag** og **Sjálfgefnir dagar í eindaga** |
+| [**Stillingar fjárstýringar**](/help/iceland-treasury/treasury-configuration/), opnaðar úr **Bifröst Ísland Fjárstýring - uppsetning** | Kröfuskilgreininguna (veldu **Stofna sjálfgefnar skilgreiningar**), **Hámark krafna í sendingu**, **Lágmarksfjárhæð kröfu**, **Sjálfgefnir dagar í kröfudag** og **Sjálfgefnir dagar í eindaga** |
 | Reikninga fyrir vexti, kostnað, afslátt, fjármagnstekjuskatt og sléttun, og sniðmát og keyrslu færslubókar fyrir kröfugreiðslur | Færslubókarlínur greiðslna nota þá. Ef reikning vantar sem greiðsla þarf er henni hafnað og reikningurinn nefndur |
 | Heimildasamstæðurnar `BIFROST TClmEdit ori` og `BIFROST TClmPmt ori`, og heimild til að bóka í fjárhag í gegnum Bifröst | Sjá [Heimildir](/iceland-treasury/#permissions) og [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) |
 

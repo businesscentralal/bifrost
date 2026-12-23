@@ -57,7 +57,8 @@ eða við uppfærslu: sláðu þær aftur inn eftir uppsetningu.
 | | **Prófa Unimaze tengingu** | Skráir sig inn hjá Unimaze og sýnir aðila fyrirtækisins á netinu, sem finnst eftir **Kennitala fyrirtækis** í **Fyrirtækjaupplýsingum**, og hve mörg skeyti eru í innhólfinu og ósótt, eða segir hvers vegna tengingin mistókst og hvað á að athuga. |
 | **Centara** | **Hreinsa innskráningarupplýsingar** | Fjarlægir biðlaraauðkenni og biðlaraleyndarmál fyrir valið umhverfi, eftir að þú staðfestir. |
 | | **Prófa Centara tengingu** | Skráir sig inn hjá Centara með biðlaraauðkenni og biðlaraleyndarmáli og les eitt sent skjal, og segir hvort tengingin tókst eða hvers vegna hún mistókst. |
-| **Almennt** | **Leyndarmál forrits** | Opnar lista yfir leyndarmál forritsins: hver eru geymd, hvenær og af hverjum. |
+| **Almennt** | Endurnýja stöðu öruggrar tengingar | Athugar öruggu tenginguna aftur og uppfærir stöðu hennar. |
+| | **Leyndarmál forrits** | Opnar lista yfir leyndarmál forritsins: hver eru geymd, hvenær og af hverjum. |
 | | **Uppsetningarleiðsögn** | Opnar Uppsetningarleiðsögn Bifröst, sem leyfir HTTP-beiðnir fyrir Bifröst-forritin. |
 | | **Uppfæra BII gagnaskiptaskilgreiningar** | Býr til að nýju gagnaskiptaskilgreiningarnar sem lesa móttekna rafræna reikninga og kreditreikninga. Keyrðu hana áður en þú tekur á móti skjölum, og eftir uppfærslu ef beðið er um það. |
 | | **BIS30 kóðavörpun** | Opnar [BIS30 kóðavörpun](/help/iceland-docex/bis30-code-map/). |
@@ -68,6 +69,18 @@ eða við uppfærslu: sláðu þær aftur inn eftir uppsetningu.
 ## Fyrirtæki afritað í prófunarumhverfi {#copy-to-sandbox}
 
 Þegar Business Central afritar fyrirtæki eða umhverfi úr raunumhverfi í prófunarumhverfi (sandbox) eyðir forritið öllum geymdum innskráningarupplýsingum skjalaskiptaneta og notandanafni Advania vefviðmóts í afritinu og skiptir öllum netum sem eru stillt á **Raunumhverfi** yfir í prófunarumhverfi netsins. Prófunarumhverfið getur því aldrei kallað á net með innskráningarupplýsingum raunumhverfis. Sláðu prófunarupplýsingarnar aftur inn í prófunarumhverfinu. Ekkert er hreinsað þegar fyrirtæki er einfaldlega opnað.
+
+## Staða öruggrar tengingar {#secure-connection-status}
+
+Staða öruggrar tengingar sýnir hvort forritið nær í gildin sem það þarf. Síðan athugar tenginguna þegar hún er opnuð; notaðu endurnýjunaraðgerðina til að athuga hana aftur.
+
+| Staða | Merking |
+| --- | --- |
+| **Tengt** | Tengingin er tiltæk og öll gildi sem forritið þarf eru til staðar. |
+| **Ekki tengt** | Tengingin er ekki tiltæk, eða gildi sem forritið þarf vantar. |
+| **Ekki tengt (ekki AppSource uppsetning)** | Forritið var ekki sett upp frá AppSource og því er örugga tengingin ekki tiltæk. Við því er að búast í þróunaruppsetningu eða uppsetningu fyrir einn leigjanda, og síðan virkar áfram. |
+
+Staðan sýnir aldrei heiti eða gildi leyndarmála.
 
 ## Útsendar HTTP-beiðnir {#outgoing-http-requests}
 

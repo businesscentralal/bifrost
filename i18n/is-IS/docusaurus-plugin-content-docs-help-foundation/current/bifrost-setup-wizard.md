@@ -15,7 +15,7 @@ Opnaðu hana úr listanum Aðstoðuð uppsetning, með **Uppsetningarleiðsögn*
 | **2. Virkja HTTP-biðlarabeiðnir** | Telur upp öll uppsett Bifröst-forrit og hvort þau megi senda útleiðar HTTP-beiðnir. Sjá [HTTP-skref](#http-step). |
 | **3. Auðkenni** | Birtist ekki: leiðsögnin fer beint af HTTP-skrefinu á leyfisskrefið. Skráðu auðkenni með **Leyndarmál** á Uppsetning Bifröst - sjá [Auðkennaskref](#credentials-step). |
 | **4. Leyfi** | Fer eftir umhverfinu - sjá [Leyfisskref](#licensing-step). |
-| **5. MCP-þjónustenging og heimild forrits** | Sýnir vefslóð MCP-þjónsins sem þú bætir við gervigreindarvirkið þitt, tengilinn sem stjórnandi (alstjórnandi eða forritastjórnandi í Microsoft Entra) notar til að heimila Origo Bifrost-fyrirtækjaforritið og tengla á Bifröst-tenginguna í verslunum gervigreindarvirkja. |
+| **5. MCP-þjónustenging og heimild forrits** | Sýnir vefslóð MCP-þjónsins sem þú bætir við gervigreindarfulltrúann þinn, tengilinn sem stjórnandi (Altækur kerfisstjóri eða Forritsstjóri í Microsoft Entra) notar til að heimila Origo Bifrost-fyrirtækjaforritið og tengla á Bifröst-tenginguna í verslunum gervigreindarvirkja. |
 | **6. Uppsetningu lokið** | Veldu **Ljúka** til að samþykkja leyfissamninginn fyrir þetta fyrirtæki, skrá fyrirtækið hjá leyfisþjónustunni og, í raunumhverfi, virkja prufuleyfið. Í uppsetningu á staðnum, eða í DEV-viðbót í sandkassa í skýinu, virkjar **Ljúka** prufuleyfi umhverfisins ef það er ekki þegar virkt. Aðstoðaða uppsetningin er þá merkt sem lokið. |
 
 ### HTTP-skref {#http-step}
@@ -23,7 +23,7 @@ Opnaðu hana úr listanum Aðstoðuð uppsetning, með **Uppsetningarleiðsögn*
 Flest Bifröst-forrit þurfa útleiðar HTTP — Bifröst Foundation þarf það til að ná sambandi við leyfisþjónustuna. Skrefið sýnir listann [Bifröst-forrit](/help/foundation/registered-apps/) með HTTP-stöðu hvers forrits.
 
 -   **Virkja HTTP fyrir öll forrit** birtist hvenær sem að minnsta kosti eitt uppsett Bifröst-forrit er enn með útleiðar HTTP óvirkt. Aðgerðin virkjar útleiðar HTTP fyrir öll forritin á listanum í einu.
--   Ef þú hefur ekki heimild til að breyta stillingum viðbóta er aðgerðin óvirk og athugasemd útskýrir: _„Þú hefur ekki heimild til að breyta stillingum viðbóta. Biddu kerfisstjóra sem hefur SUPER heimildasafnið (eða skrifheimild á töfluna NAV App Setting) um að virkja Leyfa HttpClient-beiðnir fyrir forritin hér að ofan.“_
+-   Ef þú hefur ekki heimild til að breyta stillingum viðbóta er aðgerðin óvirk og athugasemd útskýrir: _„Þú hefur ekki heimild til að breyta stillingum viðbóta. Biddu kerfisstjóra sem hefur SUPER heimildasamstæðuna (eða skrifheimild á töfluna NAV App Setting) um að virkja Leyfa HttpClient-beiðnir fyrir forritin hér að ofan.“_
 -   **Staðfesta** les HTTP-stöðu allra forrita aftur án þess að fara af skrefinu.
 
 ### Auðkennaskref {#credentials-step}

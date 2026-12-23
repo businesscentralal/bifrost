@@ -36,8 +36,6 @@ When you move to another record, the chat follows it.
 The chat appears only when all of these are in place. If one is missing, it does not appear, and there is
 no error message, except on your Bifröst user setup: there the chat always shows, and says when it is disabled.
 
-**Upcoming — not yet released.** The language model on the Bifröst group and on the default group is planned for Bifröst Language Models 28.0.8. Until that release, the chat uses only the **Language Model Code** on each person's Bifröst user setup.
-
 | Requirement | Who sees to it |
 | --- | --- |
 | The `BIFROST Chat ori` permission set, with `BIFROST LLM Rd ori`, and `BIFROST LLM Chat ori` for any provider other than Copilot | Your administrator |
