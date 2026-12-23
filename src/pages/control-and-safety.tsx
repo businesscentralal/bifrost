@@ -48,7 +48,7 @@ export default function ControlAndSafety(): ReactNode {
                 <div key={h} className={`${s.box} ${s.ctl}`}><h3>{h}</h3><p>{b}</p><span className={s.who2}>{who}</span></div>
               ))}
             </div>
-            <p className={s.small} style={{marginTop: 14}}>{t('Your approval workflows in Business Central keep working as before. Everything an administrator sets is described in', 'Samþykktarferlin ykkar í Business Central virka áfram eins og áður. Allt sem kerfisstjóri stillir er lýst í')} <Link to="/documentation/end-customers/administrators/">{t('For administrators', 'Fyrir kerfisstjóra')}</Link>.</p>
+            <p className={s.small} style={{marginTop: 14}}>{t('Your approval workflows in Business Central keep working as before. Everything an administrator sets is described in', 'Samþykktarferlin ykkar í Business Central virka áfram eins og áður. Öllu sem kerfisstjóri stillir er lýst í')} <Link to="/documentation/end-customers/administrators/">{t('For administrators', 'Fyrir kerfisstjóra')}</Link>.</p>
           </div>
         </section>
 
@@ -59,7 +59,7 @@ export default function ControlAndSafety(): ReactNode {
             <div className={s.grid3} style={{marginTop: 16}}>
               <div className={s.box}><b>{t('Accountant', 'Bókari')}</b><p className={s.small}>{t('Read, prepare and preview', 'Lesa, undirbúa og forskoða')}</p><p>{t("\"Post this month's accruals.\"", '„Bókaðu áfallinn kostnað mánaðarins.“')}<br /><span className={s.noT}>{t("Bifröst prepares the journal and shows the preview. It doesn't post: the accountant has no posting permission.", 'Bifröst undirbýr færslubókina og sýnir forskoðunina. Það bókar ekki: bókarinn hefur ekki bókunarheimild.')}</span></p></div>
               <div className={s.box}><b>{t('Finance manager', 'Fjármálastjóri')}</b><p className={s.small}>{t('Has the posting permission', 'Hefur bókunarheimild')}</p><p>{t('The manager asks for the same journal.', 'Fjármálastjórinn biður um sömu færslubók.')}<br /><span className={s.okT}>{t('It is posted, and Bifrost Messages shows who asked and what was done.', 'Hún er bókuð, og Bifröst skilaboð sýna hver bað um hana og hvað var gert.')}</span></p></div>
-              <div className={s.box}><b>{t('A playbook at night', 'Keðja að nóttu')}</b><p className={s.small}>{t('Runs as the job queue user', 'Keyrir sem notandi verkraðar')}</p><p>{t('The playbook releases orders.', 'Keðjan losar pantanir.')}<br /><span className={s.okT}>{t('It can only do what that user may do, and every step is in the log.', 'Hún getur aðeins gert það sem sá notandi má, og hvert skref er í skránni.')}</span></p></div>
+              <div className={s.box}><b>{t('A playbook at night', 'Keðja að nóttu')}</b><p className={s.small}>{t('Runs as the job queue user', 'Keyrir sem notandi verkraðar')}</p><p>{t('The playbook releases orders.', 'Keðjan gefur út pantanir.')}<br /><span className={s.okT}>{t('It can only do what that user may do, and every step is in the log.', 'Hún getur aðeins gert það sem sá notandi má, og hvert skref er í skránni.')}</span></p></div>
             </div>
             <p className={s.small} style={{marginTop: 10}}>{t('Sample situations.', 'Dæmi um aðstæður.')}</p>
           </div>

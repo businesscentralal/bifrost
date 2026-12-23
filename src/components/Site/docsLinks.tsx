@@ -22,7 +22,7 @@ export function docsLinks(t: Tr): {docsTop: MenuLink[]; docsSecurity: MenuGroup;
   const docsSecurity: MenuGroup = {name: t('Security', 'Öryggi'), to: '/security/', links: [
     {label: t('Control and safety', 'Stjórn og öryggi'), to: '/control-and-safety/', about: t('It acts as you: permissions, preview and the log', 'Það vinnur sem þú: heimildir, forskoðun og skráin')},
     {label: t('Permissions', 'Heimildir'), to: '/documentation/end-customers/permissions/', about: t('Permission sets and posting gates', 'Heimildasamstæður og bókunarhlið')},
-    {label: t('Data access', 'Aðgangur að gögnum'), to: '/documentation/end-customers/data-access/', about: t('Hidden fields and the ChangeLog Write Guard', 'Faldir reitir og ChangeLog Write Guard')},
+    {label: t('Data access', 'Aðgangur að gögnum'), to: '/documentation/end-customers/data-access/', about: t('Hidden fields and the ChangeLog Write Guard', 'Faldir reitir og breytingaskrárvernd')},
     {label: t('Where your data goes', 'Hvert gögnin fara'), to: '/faq/#where-does-my-data-go', about: t('Who receives it and who keeps a copy', 'Hver fær þau og hver geymir afrit')},
     {label: t('Sign-in and tokens', 'Innskráning og token'), to: '/faq/#sign-in-and-access', about: t('How sign-in works and how access ends', 'Hvernig innskráning virkar og hvernig aðgangi lýkur')},
     {label: t('Penetration testing', 'Innbrotsprófun'), to: '/faq/#security-testing', about: t('Who tested Bifröst', 'Hver prófaði Bifröst')},

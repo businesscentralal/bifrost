@@ -19,7 +19,7 @@ function Hero(): ReactNode {
     [t('Signed in as you, with your Business Central permissions', 'Skráð inn sem þú, með þínum heimildum í Business Central'), false],
     [t('Found 7 open sales orders for today', 'Fann 7 opnar sölupantanir fyrir daginn'), false],
     [t('Credit check: 6 pass, 1 over the limit', 'Lánshæfisathugun: 6 standast, 1 yfir mörkum'), false],
-    [t('Released 6 orders', 'Losaði 6 pantanir'), false],
+    [t('Released 6 orders', 'Gaf út 6 pantanir'), false],
     [t('Order 101024 held: customer over the credit limit', 'Pöntun 101024 haldið: viðskiptavinur yfir lánamörkum'), true],
   ];
   return (
@@ -41,7 +41,7 @@ function Hero(): ReactNode {
           </div>
         </div>
         <div className={s.run} aria-label={t('An example run', 'Dæmi um keyrslu')}>
-          <div className={s.runQ}><small>{t('You ask your assistant', 'Þú biður aðstoðarmanninn')}</small>{t("Release today's open orders, but only for customers within their credit limit.", 'Losaðu opnar pantanir dagsins, en aðeins fyrir viðskiptavini innan lánamarka.')}</div>
+          <div className={s.runQ}><small>{t('You ask your assistant', 'Þú biður aðstoðarmanninn')}</small>{t("Release today's open orders, but only for customers within their credit limit.", 'Gefðu út opnar pantanir dagsins, en aðeins fyrir viðskiptavini innan lánamarka.')}</div>
           <ol className={s.runList}>
             {run.map(([text, warn], i) => (
               <li key={text} style={{animationDelay: `${0.3 + i * 0.6}s`}}>
@@ -50,11 +50,11 @@ function Hero(): ReactNode {
             ))}
           </ol>
           <div className={s.runRes}>
-            <div><b>6</b><span>{t('orders released', 'pantanir losaðar')}</span></div>
+            <div><b>6</b><span>{t('orders released', 'útgefnar pantanir')}</span></div>
             <div><b>1</b><span>{t('held for a person', 'haldið fyrir manneskju')}</span></div>
             <div><b>5</b><span>{t('calls logged', 'köll skráð')}</span></div>
           </div>
-          <div className={s.runFoot}>{t('Every call is in Bifrost Messages. Sample run on demo data.', 'Hvert kall er í Bifrost Messages. Sýniskeyrsla á sýnigögnum.')}</div>
+          <div className={s.runFoot}>{t('Every call is in Bifrost Messages. Sample run on demo data.', 'Hvert kall er í Bifröst skilaboðum. Sýniskeyrsla á sýnigögnum.')}</div>
         </div>
       </div>
     </section>
@@ -78,7 +78,7 @@ function MoreThanConnector(): ReactNode {
               </div>
             </div>
             <h3>{t('One integration layer for every system', 'Eitt samþættingarlag fyrir öll kerfi')}</h3>
-            <p>{t('Bifröst is an integration platform, not only a link to AI. Any system can use the same operations in Business Central: one connection, one set of permissions and one log, instead of many separate integrations.', 'Bifröst er samþættingarvettvangur, ekki aðeins tenging við gervigreind. Hvaða kerfi sem er getur notað sömu aðgerðir í Business Central: ein tenging, ein sett heimilda og ein skrá, í stað margra aðskildra samþættinga.')}</p>
+            <p>{t('Bifröst is an integration platform, not only a link to AI. Any system can use the same operations in Business Central: one connection, one set of permissions and one log, instead of many separate integrations.', 'Bifröst er samþættingarvettvangur, ekki aðeins tenging við gervigreind. Hvaða kerfi sem er getur notað sömu aðgerðir í Business Central: ein tenging, eitt sett heimilda og ein skrá, í stað margra aðskildra samþættinga.')}</p>
             <div className={s.uqEx}>{t('Your web shop, your bank and your assistant all post through the same operations.', 'Vefverslunin, bankinn og aðstoðarmaðurinn bóka öll í gegnum sömu aðgerðir.')}</div>
           </div>
           <div className={s.uq}>
@@ -132,9 +132,9 @@ function Does(): ReactNode {
   const t = useT();
   const doesCards: Array<[string, string, string, ReactNode]> = [
     [t('Answers from live data', 'Svarar út frá lifandi gögnum'), t('Ask about customers, cash, stock or projects and get figures straight from Business Central.', 'Spurðu um viðskiptavini, lausafé, birgðir eða verk og fáðu tölur beint úr Business Central.'), t('"Which customers are over 60 days and getting worse?"', '„Hvaða viðskiptavinir eru komnir yfir 60 daga og versnandi?“'), <path key="a" d="M4 5h16v11H8l-4 4z" />],
-    [t('Takes real actions', 'Vinnur raunveruleg verk'), t('Release orders, run a credit check or post a journal, with a preview before anything is posted.', 'Losar pantanir, keyrir lánshæfisathugun eða bókar færslubók, með forskoðun áður en nokkuð er bókað.'), t('"Release order 101018 if the credit check passes."', '„Losaðu pöntun 101018 ef lánshæfisathugunin stenst.“'), <path key="b" d="M5 12l4 4 10-10" />],
+    [t('Takes real actions', 'Vinnur raunveruleg verk'), t('Release orders, run a credit check or post a journal, with a preview before anything is posted.', 'Gefur út pantanir, keyrir lánshæfisathugun eða bókar færslubók, með forskoðun áður en nokkuð er bókað.'), t('"Release order 101018 if the credit check passes."', '„Gefðu út pöntun 101018 ef lánshæfisathugunin stenst.“'), <path key="b" d="M5 12l4 4 10-10" />],
     [t('Reports from plain words', 'Skýrslur úr venjulegu máli'), t('Dashboards and reports made from a sentence, and changed the same way.', 'Mælaborð og skýrslur búnar til úr einni setningu, og breytt á sama hátt.'), t('"A 13-week cash forecast, by bank."', '„13 vikna sjóðstreymisspá, eftir bönkum.“'), <path key="c" d="M4 19V9M10 19V5M16 19v-7M22 19H2" />],
-    [t('Playbooks on a schedule', 'Keðjur á tímaáætlun'), t('Chain operations into a playbook that runs every morning, with no one opening Business Central.', 'Tengdu aðgerðir í keðju sem keyrir á hverjum morgni, án þess að nokkur opni Business Central.'), t('"Every weekday at 07:00, release open orders."', '„Alla virka daga kl. 07:00, losaðu opnar pantanir.“'), <g key="d"><circle cx="12" cy="12" r="8" /><path d="M12 8v4l3 2" /></g>],
+    [t('Playbooks on a schedule', 'Keðjur á tímaáætlun'), t('Chain operations into a playbook that runs every morning, with no one opening Business Central.', 'Tengdu aðgerðir í keðju sem keyrir á hverjum morgni, án þess að nokkur opni Business Central.'), t('"Every weekday at 07:00, release open orders."', '„Alla virka daga kl. 07:00, gefðu út opnar pantanir.“'), <g key="d"><circle cx="12" cy="12" r="8" /><path d="M12 8v4l3 2" /></g>],
   ];
   return (
     <section className={`${s.band} ${s.does}`}>
@@ -199,7 +199,7 @@ function Trust(): ReactNode {
         </div>
         <div className={s.trustList}>
           <div><span className={s.trustN}>{t('You', 'Þú')}</span><p><b>{t('It acts as you', 'Það vinnur sem þú')}</b><span>{t("Signs in with your Microsoft account and uses your Business Central permissions. What you can't do, it can't do.", 'Skráir sig inn með Microsoft-aðganginum þínum og notar heimildir þínar í Business Central. Það sem þú getur ekki gert, getur það ekki gert.')}</span></p></div>
-          <div><span className={s.trustN}>{t('Log', 'Skrá')}</span><p><b>{t('Everything is logged', 'Allt er skráð')}</b><span>{t('Every call is kept in Bifrost Messages. Postings can be previewed first, and your Business Central approval rules still apply.', 'Hvert kall er geymt í Bifrost Messages. Bókanir má forskoða fyrst, og samþykktarreglur ykkar í Business Central gilda áfram.')}</span></p></div>
+          <div><span className={s.trustN}>{t('Log', 'Skrá')}</span><p><b>{t('Everything is logged', 'Allt er skráð')}</b><span>{t('Every call is kept in Bifrost Messages. Postings can be previewed first, and your Business Central approval rules still apply.', 'Hvert kall er geymt í Bifröst skilaboðum. Bókanir má forskoða fyrst, og samþykktarreglur ykkar í Business Central gilda áfram.')}</span></p></div>
           <div><span className={s.trustN}>{t('Data', 'Gögn')}</span><p><b>{t('Your data stays yours', 'Gögnin þín eru áfram þín')}</b><span>{t('Bifröst does not store the data it passes on, your data is not used to train AI, and you choose fields the AI never receives.', 'Bifröst geymir ekki gögnin sem það sendir áfram, gögnin þín eru ekki notuð til að þjálfa gervigreind, og þú velur reiti sem gervigreindin fær aldrei.')}</span></p></div>
         </div>
       </div>

@@ -68,6 +68,12 @@ Until the store ID is set, creating a link stops with the message that the Teya 
    payment once, **Cancel Link** to cancel an open link (the row is kept) or **Check All Open Links** to read every open
    link. A link whose invoice was paid another way is cancelled.
 
+   :::tip[Example prompt]
+
+   “Which payment links are still open, and for which invoices?”
+
+   :::
+
 A link has the status Open, Paid, Amount Differs, Cancelled or Expired. **Amount Differs** means the provider confirmed
 another amount than the link amount; a person decides what to do. Only the last four digits of the card are stored.
 
@@ -79,8 +85,27 @@ another amount than the link amount; a person decides what to do. Only the last 
 
 - **Card Charge Batches** lists the charge runs with provider, status, date basis, period and filters;
   choose **Lines** to see the lines of a batch.
+
+  :::tip[Example prompt]
+
+  “Which card charge batches have not been posted yet?”
+
+  :::
+
 - **Card Settlements** lists the settlements reported by the card acquirer; choose **Card** to open one
   with its lines and fees.
+
+  :::tip[Example prompt]
+
+  “Show me the card charges from this week and whether they were settled.”
+
+  :::
+
+  :::tip[Example prompt]
+
+  “What fees did the card provider take in the last settlement?”
+
+  :::
 
 ![Card Charge Batches](/img/guides/en-us/iceland-treasury-card-payments-charge-batches.png)
 
@@ -118,15 +143,6 @@ Every refund and resolution is recorded in the card activity log.
 
 - No full card number or security code is stored in Business Central.
 - Bifröst does not post card payments to the ledger, also not refunds. A refund or an uncertain charge is never retried or settled automatically.
-
-## Example prompts
-
-Try these in plain words with your assistant. Business Central needs no special wording.
-
-- Which payment links are still open, and for which invoices?
-- Which card charge batches have not been posted yet?
-- Show me the card charges from this week and whether they were settled.
-- What fees did the card provider take in the last settlement?
 
 ## Next steps
 
