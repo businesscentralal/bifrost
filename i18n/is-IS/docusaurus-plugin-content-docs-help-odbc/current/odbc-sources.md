@@ -7,4 +7,6 @@ Listinn sýnir ytri gagnauppsprettur sem hafa verið settar upp fyrir fyrirtæki
 
 [Opna spjald uppsprettu](odbc-source.md).
 
+**Skrifvarpanir** opnar [skrifvarpanirnar](odbc-write-mappings.md). Aðeins notandi með `BIFROST ODBCAdm ori` eða `BIFROST ODBCWrt ori` sér aðgerðina.
+
 Sjá heildarferlið í [Setja upp ODBC-uppsprettur](/odbc/usage/setup/).

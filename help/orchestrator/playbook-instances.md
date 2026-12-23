@@ -15,6 +15,10 @@ playbook, which filters it to that playbook.
 
 The **Status** column is colored: completed runs green, failed runs red and running runs yellow.
 
+A run with the status _Waiting_ is between attempts of a step that is
+[tried again until done](/help/orchestrator/playbook-steps/#try-again-until-done). Select it and choose
+**Stop Waiting Run** to stop it.
+
 ## Fields
 
 | Field | Description |

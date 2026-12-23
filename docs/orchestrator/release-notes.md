@@ -43,6 +43,7 @@ This version is not yet available on Microsoft AppSource.
 - An unambiguous report layout can be exported by name without first selecting its owning app. Duplicate names still need a more precise selection.
 - Upgrade restarts the management job when it is in error and a valid job queue user is configured. Status information shows management-job errors and failed scheduled entries for follow-up.
 - Telegram restart notifications display their symbols correctly.
+- **Playbook steps that read in pages** now fail when the operation does not return the total number of records. Before, the run was shown as completed after the first page, although records could be missing. If a playbook starts to fail with this message, turn paging off on the step it names.
 
 ## 28.0.7 — 1 December 2026
 
