@@ -125,8 +125,8 @@ for the FactBox.
 
 ## Tips
 
-- A playbook runs with the permissions of the user who runs it; a scheduled playbook, with those of the
-  user its job queue entry runs as.
+- A playbook runs as the user who runs it; a scheduled playbook, as the user its job queue entry
+  runs as.
 - Try a playbook with **Run Now** before you schedule it: with a case where there is work to do, one
   where there is none, and one with a bad input.
 - The operations a step can call, and what each one needs, are listed in

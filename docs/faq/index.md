@@ -191,7 +191,7 @@ For changes, the assistant can preview first: for example, show the entries a po
 without posting them. In production it must confirm before submitting a change. If something goes
 wrong, the error explains what to do next; the assistant can correct the request or ask you.
 
-**From your question to an answer, with your permissions throughout:**
+**From your question to an answer, with permissions checked:**
 
 ```mermaid
 sequenceDiagram
@@ -365,7 +365,7 @@ Through an **on-behalf-of** exchange. When a user signs in, Microsoft Entra ID i
 the Bifröst MCP server. To call Business Central, the server exchanges it for a Business Central token on the
 user's behalf. The user's token is not passed straight through.
 
-As a result, every call runs as the signed-in user, and the user's own permissions always apply.
+As a result, every call runs as the signed-in user.
 
 </details>
 
@@ -403,7 +403,7 @@ service data.
 <summary>How long does a user's access last, and how is it ended?</summary>
 
 An assistant can stay connected without a new sign-in while Microsoft Entra ID allows renewal. It
-continues to act on the signed-in user's behalf, with that user's permissions.
+continues to act on the signed-in user's behalf.
 
 - **For one user:** disable the user or revoke the user's sessions in Microsoft Entra ID. The next refresh fails
   and the user has to sign in again.

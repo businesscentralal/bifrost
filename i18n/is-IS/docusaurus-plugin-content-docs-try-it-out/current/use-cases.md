@@ -25,7 +25,7 @@ Opnaðu nýtt spjall og staðfestu fyrst hvaða félag þú ert tengd eða tengd
 <CopyPrompt text="Tengstu Business Central með Bifröst-tenglinum og segðu mér hvaða félag og umhverfi er valið." />
 
 Þú þarft Bifröst-tengilinn virkan og aðgang að Business Central; ef það er ekki frágengið, sjá
-[Prófaðu](/try-it-out/). Bifröst vinnur með þínum eigin heimildum í Business Central: það sem þú mátt ekki gera sjálf eða sjálfur getur það ekki heldur.
+[Prófaðu](/try-it-out/). Bifröst vinnur sem þú, innan þeirra marka sem kerfisstjórinn setur.
 
 Fyrsta tenging getur tekið smá stund. Ef svarið segir að ekki náist í Business Central skaltu bíða mínútu og líma
 promptið aftur. Eitt verkefni í hverju spjalli: þegar þú skiptir um efni er betra að byrja nýtt spjall.
@@ -40,8 +40,8 @@ promptið aftur. Eitt verkefni í hverju spjalli: þegar þú skiptir um efni er
 
 - **Merkingarnar skipta máli.** „Aðeins lestur“ breytir engu. „Býr til drög“ stofnar óbókuð skjöl sem þú getur
   hent. „Skrifar í BC“ breytir gögnum, og sum tilvik bóka þegar þú biður um það.
-- **Reglur kerfisins gilda áfram.** Heimildir, lokuð tímabil og uppsetning virka eins og í viðmótinu. Það sem þú
-  mátt ekki gera í Business Central gerist ekki í spjallinu heldur.
+- **Reglur kerfisins gilda áfram.** Lokuð tímabil og uppsetning eru athuguð eins og í Business
+  Central, og heimildir eru athugaðar fyrir hverja aðgerð.
 - **Tilvikin senda ekkert út.** Bréf og póstar sem verða til hér eru drög sem þú sendir sjálf eða sjálfur. Bifröst
   getur sent reikninga í tölvupósti, en það þarf að setja upp sérstaklega.
 - **Yfirfarðu tölur sem fara áfram.** Svarið er unnið úr gögnunum eins og þau standa þann daginn. Þú berð ábyrgð á

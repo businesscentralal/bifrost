@@ -40,7 +40,7 @@ export default function Docs(): ReactNode {
               <div id="security" className={s.secBlock}>
                 <div className={s.secHead}>
                   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z" /><path d="M9 12l2 2 4-4" /></svg>
-                  <div><h2>{docsSecurity.name}</h2><p>{t('It acts as each user, with their own permissions. Everything about sign-in, data, testing and certification is here.', 'Það vinnur sem hver notandi, með hans eigin heimildum. Allt um innskráningu, gögn, prófanir og vottun er hér.')}</p>
+                  <div><h2>{docsSecurity.name}</h2><p>{t('It acts as each user, within the limits your administrator sets. Everything about sign-in, data, testing and certification is here.', 'Það vinnur sem hver notandi, innan þeirra marka sem kerfisstjórinn setur. Allt um innskráningu, gögn, prófanir og vottun er hér.')}</p>
                     <Link to="/security/" className={s.secOpen}>{t('Security, all on one page', 'Öryggi, allt á einni síðu')} →</Link></div>
                 </div>
                 <div className={s.cat}>

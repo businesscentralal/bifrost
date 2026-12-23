@@ -12,7 +12,7 @@ description: "Spjallaðu við Business Central við hliðina á færslunni sem �
 **Spjallaðu við Business Central þar sem þú vinnur nú þegar.** Bifröst mállíkön (Bifrost Language
 Models) setja spjall við hliðina á viðskiptamanninum, vörunni, skjalinu eða færslunum sem þú ert með
 opin. Aðstoðarmaðurinn veit hvaða færslu þú ert að skoða, les lifandi gögn úr Business Central til að
-svara og vinnur sem þú, innan þinna heimilda. Þú velur mállíkanið sem hann notar: Copilot, OpenAI,
+svara og vinnur sem þú, innan þeirra marka sem kerfisstjórinn setur. Þú velur mállíkanið sem hann notar: Copilot, OpenAI,
 Azure OpenAI, Anthropic, Google Gemini, xAI eða líkan sem þú hýsir sjálf(ur).
 
 Þessi síða er fyrir þau sem ákveða að nota forritið og setja það upp. Bifröst mállíkön eru
@@ -148,8 +148,8 @@ Hjálp hverrar síðu segir nánar frá:
 
 ## Gott að vita {#good-to-know}
 
-- **Hann vinnur sem þú.** Aðstoðarmaðurinn getur aðeins lesið og breytt því sem þínar eigin heimildir í
-  Business Central og varnir Bifröst leyfa. Hvert kall sem hann gerir fyrir þig eru Bifröst-skilaboð: þau
+- **Hann vinnur sem þú.** Aðstoðarmaðurinn vinnur innan þeirra marka sem kerfisstjórinn setur:
+  heimildaathugana Business Central og varna Bifröst. Hvert kall sem hann gerir fyrir þig eru Bifröst-skilaboð: þau
   eru skráð á **Bifröst skilaboð** og talin eins og öll önnur (sjá
   [Notkun og reikningsfærsla](/licensing/usage-and-billing/)).
 - **Ekkert spjall fyrr en þrennt er til staðar:** heimildasamstæðan `BIFROST Chat ori`, mállíkan valið í

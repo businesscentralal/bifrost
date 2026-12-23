@@ -128,7 +128,7 @@ export const connectFramesIs: Record<string, Frame[]> = {
 };
 
 export const pickFramesIs = (name: string, usesUrl: boolean): Frame[] => [
-  {title: 'Það sem þú þarft fyrst', body: <>Aðgang að {name}, og á vinnusvæði fyrirtækis, heimild til að bæta við tengingu; sum fyrirtæki leyfa aðeins eiganda vinnusvæðisins að bæta við tengingum. Þinn Business Central-notandi, með Bifröst-heimildunum sem kerfisstjórinn gaf þér: aðstoðarmaðurinn vinnur sem þú, með nákvæmlega þínum réttindum.{usesUrl ? ' Og slóð þjónsins, sem þú límir inn þegar þú bætir tengingunni við.' : ''}</>},
+  {title: 'Það sem þú þarft fyrst', body: <>Aðgang að {name}, og á vinnusvæði fyrirtækis, heimild til að bæta við tengingu; sum fyrirtæki leyfa aðeins eiganda vinnusvæðisins að bæta við tengingum. Þinn Business Central-notandi, með Bifröst-heimildunum sem kerfisstjórinn gaf þér: aðstoðarmaðurinn vinnur sem þú, innan þeirra marka sem kerfisstjórinn setur.{usesUrl ? ' Og slóð þjónsins, sem þú límir inn þegar þú bætir tengingunni við.' : ''}</>},
   {title: 'Tvennt sem gott er að vita', body: <>Aðstoðarmaðurinn þarf eigið leyfi frá sinni veitu, eins og í dag. Og það sem hann les úr Business Central fer til þeirrar veitu, samkvæmt samningi fyrirtækisins við hana: <Link to="/documentation/how-it-works/#where-your-data-goes">Hvert gögnin fara</Link>.</>},
 ];
 

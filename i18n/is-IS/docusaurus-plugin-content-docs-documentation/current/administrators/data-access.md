@@ -272,7 +272,8 @@ Aðstoðarmaður sem les efni utan frá, til dæmis tölvupóst, viðhengi eða 
 segja honum fyrir verkum. Bifröst getur ekki komið í veg fyrir að aðstoðarmaður sé blekktur, en takmarkar hvað
 blekktur aðstoðarmaður getur gert:
 
-- Hann getur samt aðeins gert það sem notandi hans má gera í Business Central.
+- Hann getur samt aðeins gert það sem uppsetning notandans í Bifröst leyfir: aðgerðir uppsettra forrita, innan
+  þeirra heimildasamstæðna og hliða sem þú veittir.
 - Bókun, samþykktir og aðrar aðgerðir á bak við hlið þurfa hlið sem þú veitir viljandi. Gefðu notendum sem láta
   aðstoðarmann lesa efni utan frá aðeins þau hlið sem þeir þurfa.
 - Reitir sem þú lokar með reitaaðgangi eða sjálfgefinni vernd haldast lokaðir, og breytingaskrárverndin heldur

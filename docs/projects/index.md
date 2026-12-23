@@ -168,7 +168,7 @@ employee absence in Business Central, so assign it only to the people who admini
 
 ## Good to know
 
-- **It acts as you.** Every call runs with the caller's own Business Central permissions and is logged on
+- **It acts as you.** Every call runs as the caller, within the limits the administrator sets, and is logged on
   **Bifrost Messages**. An operation the caller has no permission for is not offered to the assistant.
 - **Posting needs `BIFROST Full ori`.** Posting WIP, reversing posted WIP, posting item usage and
   archiving a project version need `BIFROST Full ori` on top of the caller's Business Central

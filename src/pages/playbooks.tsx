@@ -44,7 +44,7 @@ export default function Playbooks(): ReactNode {
               <div className={`${s.pv} ${s.pvMain}`}>
                 <span className={`${s.tag} ${s.tagOk}`}>{t('In Business Central', 'Í Business Central')}</span>
                 <h3>{t('Playbooks', 'Playbooks (keðjur)')}</h3>
-                <p>{t('Chains of Bifröst operations that run inside Business Central, with the permissions of the user they run as. A playbook does what it is told, in the order it is told: if the rule is wrong, the playbook is wrong, only faster. That is why it is tested first, and why the exceptions go to a person.', 'Keðjur af Bifröst-aðgerðum sem keyra inni í Business Central, með heimildum notandans sem þær keyra sem. Keðja gerir það sem henni er sagt, í þeirri röð sem henni er sagt: ef reglan er röng er keðjan röng, bara hraðar. Þess vegna er hún prófuð fyrst og þess vegna fara frávikin til manneskju.')}</p>
+                <p>{t('Chains of Bifröst operations that run inside Business Central, as the user they are set to run as. A playbook does what it is told, in the order it is told: if the rule is wrong, the playbook is wrong, only faster. That is why it is tested first, and why the exceptions go to a person.', 'Keðjur af Bifröst-aðgerðum sem keyra inni í Business Central, sem notandinn sem þær eru stilltar á. Keðja gerir það sem henni er sagt, í þeirri röð sem henni er sagt: ef reglan er röng er keðjan röng, bara hraðar. Þess vegna er hún prófuð fyrst og þess vegna fara frávikin til manneskju.')}</p>
                 <small>{t('Built with the', 'Smíðaðar með')} <Link to="/orchestrator/">{t('Orchestrator app', 'Orchestrator-forritinu')}</Link>.</small>
               </div>
               <div className={s.pvx} aria-hidden="true">⇄</div>

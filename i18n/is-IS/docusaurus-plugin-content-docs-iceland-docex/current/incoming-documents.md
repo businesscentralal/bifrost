@@ -180,5 +180,5 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   aftur.
 - Skjal á innleið heldur öllum skrám sínum. Upprunalega PDF-skjalið, skönnunin eða ljósmyndin er áfram á því eftir að
   rafræna reikningnum er bætt við, svo þú sérð alltaf hvað birgirinn sendi.
-- Allt keyrir með eigin heimildum notandans í Business Central, og hvert kall er skráð á
+- Allt keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og hvert kall er skráð á
   **Bifröst skilaboð**.

@@ -16,7 +16,7 @@ guide again at any time.
 **Welcome to Bifrost Warehouse.** Describes the Warehouse operations: bin content, open warehouse
 activities, receipts and shipments from creation through preview to posting, and picks and put-aways
 from creation to registering. AI assistants and other systems use these operations through Bifröst as
-the signed-in user, within that user's permissions. **Show operations** opens
+the signed-in user, within the limits the administrator sets. **Show operations** opens
 [Available Message Types](/help/foundation/bifrost-message-type-list/), where the installed operations are
 listed. **Documentation** opens the [Warehouse documentation](/warehouse/).
 

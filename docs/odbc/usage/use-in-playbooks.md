@@ -6,7 +6,7 @@ description: "Let a playbook step read ODBC data and pass it on: a value from th
 
 A playbook step can read data from an approved ODBC source and pass the result on to the steps after it. Build and run the playbook as described in [Build and run playbooks](/orchestrator/usage/playbooks). This guide covers only what is different when the data comes from an external database.
 
-The source must be set up and approved first. See [Set up ODBC sources](setup.md). The playbook runs with the permissions of the person or schedule that starts it, so that person needs permission to read the source.
+The source must be set up and approved first. See [Set up ODBC sources](setup.md). The playbook runs as the person who starts it, or as the user its schedule runs as, so that user needs permission to read the source.
 
 ## Read data in a playbook step {#read-data-in-a-playbook-step}
 

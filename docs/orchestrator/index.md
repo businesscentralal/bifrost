@@ -91,8 +91,8 @@ standard Business Central job queue permissions.
 
 ## Good to know
 
-- **A playbook runs with the permissions of the user who runs it**; a scheduled playbook, with those of
-  the user its job queue entry runs as. Every step is logged on **Bifrost Messages** as well as in the
+- **A playbook runs as the user who runs it**; a scheduled playbook, as the user its job queue
+  entry runs as. Every step is logged on **Bifrost Messages** as well as in the
   playbook's execution log.
 - **Try a playbook before you schedule it**, in a sandbox, with a case where there is work to do, one
   where there is none, and one with a bad input.

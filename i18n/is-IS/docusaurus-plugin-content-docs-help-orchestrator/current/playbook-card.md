@@ -121,7 +121,7 @@ upplýsingareitinn.
 
 ## Ábendingar {#tips}
 
-- Keðja keyrir með heimildum notandans sem keyrir hana; tímasett keðja með heimildum notandans sem
+- Keðja keyrir sem notandinn sem keyrir hana; tímasett keðja sem notandinn sem
   vinnsluraðafærsla hennar keyrir sem.
 - Prófaðu keðju með **Keyra núna** áður en þú tímasetur hana: með tilviki þar sem eitthvað er að gera,
   tilviki þar sem ekkert er að gera og tilviki með röngu inntaki.

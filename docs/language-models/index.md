@@ -11,7 +11,7 @@ description: "Chat with Business Central beside the record you have open, with t
 
 **Chat with Business Central where you already work.** Bifröst Language Models puts a chat beside the
 customer, item, document or entries you have open. The assistant knows which record you are looking at,
-reads live data from Business Central to answer, and works as you, within your permissions. You choose
+reads live data from Business Central to answer, and works as you, within the limits your administrator sets. You choose
 the language model it uses: Copilot, OpenAI, Azure OpenAI, Anthropic, Google Gemini, xAI or a model you
 host yourself.
 
@@ -149,8 +149,8 @@ People who chat also need the Bifröst sets they use Bifröst with; see
 
 ## Good to know
 
-- **It acts as you.** The assistant can read and change only what your own Business Central permissions
-  and Bifröst's protections allow. Every call it makes for you is a Bifröst message: it is logged on
+- **It acts as you.** The assistant works within the limits your administrator sets: Business Central's
+  permission checks and Bifröst's protections. Every call it makes for you is a Bifröst message: it is logged on
   **Bifrost Messages** and counted like any other (see [Usage and billing](/licensing/usage-and-billing/)).
 - **No chat until three things are in place:** the `BIFROST Chat ori` permission set, a language model
   chosen on your Bifröst user setup, and a model that can answer (an API key, or Copilot turned on). Until
