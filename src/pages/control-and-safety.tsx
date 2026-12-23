@@ -15,7 +15,7 @@ export default function ControlAndSafety(): ReactNode {
   const t = useT();
   const admin = t('Set by: Business Central admin', 'Stillt af: kerfisstjóra Business Central');
   const controls: Array<[string, ReactNode, string]> = [
-    [t('Your own permissions', 'Þínar eigin heimildir'), t("The assistant acts as you. What you can't see or do in Business Central, it can't either.", 'Aðstoðarmaðurinn vinnur sem þú. Það sem þú getur ekki séð eða gert í Business Central, getur hann ekki heldur.'), t('Set by: your Business Central admin', 'Stillt af: kerfisstjóra Business Central')],
+    [t('Permissions on every call', 'Heimildir í hverju kalli'), t('The assistant signs in as you, and Business Central checks permissions on every call. What your Bifröst setup does not allow, the assistant cannot do.', 'Aðstoðarmaðurinn skráir sig inn sem þú og Business Central athugar heimildir í hverju kalli. Það sem uppsetningin þín í Bifröst leyfir ekki getur aðstoðarmaðurinn ekki gert.'), t('Set by: your Business Central admin', 'Stillt af: kerfisstjóra Business Central')],
     [t('Posting gate per user', 'Bókunarhlið fyrir hvern notanda'), <>{t('Reading and preparing is one thing, posting is another. Only users you give a posting permission set can post through Bifröst. See', 'Að lesa og undirbúa er eitt, að bóka er annað. Aðeins notendur sem þú gefur bókunarheimildasamstæðu geta bókað í gegnum Bifröst. Sjá')} <Link to="/documentation/end-customers/permissions/">{t('Permissions', 'Heimildir')}</Link>.</>, admin],
     [t('Preview before posting', 'Forskoðun fyrir bókun'), t('A journal or document is shown as the entries it would create, without posting, so a person can check it first.', 'Færslubók eða skjal er sýnt sem færslurnar sem það myndi stofna, án bókunar, svo manneskja getur athugað það fyrst.'), t('Built in', 'Innbyggt')],
     [t('ChangeLog Write Guard', 'Breytingaskrárvernd'), <>{t("Changes to fields are traced in Business Central's change log. See", 'Breytingar á reitum eru raktar í breytingaskrá Business Central. Sjá')} <Link to="/documentation/end-customers/data-access/">{t('Data access', 'Aðgang að gögnum')}</Link>.</>, admin],
@@ -23,7 +23,7 @@ export default function ControlAndSafety(): ReactNode {
     [t('Monthly quotas', 'Mánaðarlegir kvótar'), t('Limit how many messages each company and each user can send per month, and see the usage.', 'Takmarkaðu hve mörg skilaboð hvert fyrirtæki og hver notandi má senda á mánuði, og sjáðu notkunina.'), admin],
   ];
   return (
-    <Layout title={t('Control and safety', 'Stjórn og öryggi')} description={t('How Bifröst keeps the AI within your rules: your permissions, posting gates, preview, hidden fields, quotas, the log, and how to switch it off.', 'Hvernig Bifröst heldur gervigreindinni innan ykkar reglna: heimildir, bókunarhlið, forskoðun, faldir reitir, kvótar, skráin og hvernig slökkt er á því.')}>
+    <Layout title={t('Control and safety', 'Stjórn og öryggi')} description={t('How Bifröst keeps the AI within your rules: permissions, posting gates, preview, hidden fields, quotas, the log, and how to switch it off.', 'Hvernig Bifröst heldur gervigreindinni innan ykkar reglna: heimildir, bókunarhlið, forskoðun, faldir reitir, kvótar, skráin og hvernig slökkt er á því.')}>
       <main className={s.page}>
         <section className={s.band}>
           <div className={s.wrap}>
@@ -32,7 +32,7 @@ export default function ControlAndSafety(): ReactNode {
             <p className={s.lead}>{t('Every request passes five checks before anything changes in Business Central. Your administrator sets each one, and every step is written to a log in your own system.', 'Hver beiðni fer í gegnum fimm athuganir áður en nokkuð breytist í Business Central. Kerfisstjórinn þinn stillir hverja þeirra, og hvert skref er skráð í þínu eigin kerfi.')}</p>
             <div className={s.flow}>
               <div><b>{t('You sign in', 'Þú skráir þig inn')}</b><span>{t('With your Microsoft work account. Bifröst never sees your password.', 'Með Microsoft-vinnuaðganginum þínum. Bifröst sér aldrei lykilorðið þitt.')}</span></div>
-              <div><b>{t('Your permissions', 'Þínar heimildir')}</b><span>{t('Business Central checks your permission sets on every call.', 'Business Central athugar heimildasamstæður þínar í hverju kalli.')}</span></div>
+              <div><b>{t('Permissions', 'Heimildir')}</b><span>{t('Business Central checks permissions on every call.', 'Business Central athugar heimildir í hverju kalli.')}</span></div>
               <div className={s.hl}><b>{t("Bifröst's gates", 'Hlið Bifröst')}</b><span>{t('Posting gates, the ChangeLog Write Guard, hidden fields and quotas.', 'Bókunarhlið, Breytingaskrárvernd, faldir reitir og kvótar.')}</span></div>
               <div><b>{t('Preview', 'Forskoðun')}</b><span>{t('A posting is shown as entries before anything is posted.', 'Bókun er sýnd sem færslur áður en nokkuð er bókað.')}</span></div>
               <div><b>{t('Logged', 'Skráð')}</b><span>{t('The request and the answer are kept in Bifrost Messages.', 'Beiðnin og svarið eru geymd í Bifröst skilaboðum.')}</span></div>

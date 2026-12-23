@@ -66,8 +66,8 @@ function MoreThanConnector(): ReactNode {
   return (
     <section className={`${s.band} ${s.uniq}`}>
       <div className={s.wrap}>
-        <h2>{t('More than an AI connector.', 'Meira en tenging við gervigreind.')}</h2>
-        <p className={s.lead}>{t("Four things Bifröst does that a chat in Business Central doesn't.", 'Fjórir hlutir sem Bifröst gerir en spjall í Business Central gerir ekki.')}</p>
+        <h2>{t('One platform for your whole Business Central.', 'Einn vettvangur fyrir allt Business Central.')}</h2>
+        <p className={s.lead}>{t('Four things Bifröst gives you.', 'Fjórir hlutir sem Bifröst gefur þér.')}</p>
         <div className={s.grid2} style={{gap: 20, marginTop: 8}}>
           <div className={s.uq}>
             <div className={s.vis} aria-hidden="true">
@@ -78,7 +78,7 @@ function MoreThanConnector(): ReactNode {
               </div>
             </div>
             <h3>{t('One integration layer for every system', 'Eitt samþættingarlag fyrir öll kerfi')}</h3>
-            <p>{t('Bifröst is an integration platform, not only a link to AI. Any system can use the same operations in Business Central: one connection, one set of permissions and one log, instead of many separate integrations.', 'Bifröst er samþættingarvettvangur, ekki aðeins tenging við gervigreind. Hvaða kerfi sem er getur notað sömu aðgerðir í Business Central: ein tenging, eitt sett heimilda og ein skrá, í stað margra aðskildra samþættinga.')}</p>
+            <p>{t('Bifröst is an integration platform. Any system can use the same operations in Business Central: one connection, one set of permissions and one log.', 'Bifröst er samþættingarvettvangur. Hvaða kerfi sem er getur notað sömu aðgerðir í Business Central: ein tenging, eitt sett heimilda og ein skrá.')}</p>
             <div className={s.uqEx}>{t('Your web shop, your bank and your assistant all post through the same operations.', 'Vefverslunin, bankinn og aðstoðarmaðurinn bóka öll í gegnum sömu aðgerðir.')}</div>
           </div>
           <div className={s.uq}>
@@ -94,13 +94,13 @@ function MoreThanConnector(): ReactNode {
           <div className={s.uq}>
             <div className={s.vis} aria-hidden="true">
               <div className={s.rep}>
-                <div className={`${s.repOld} ${s.strike}`}><span>{t('Bank add-on', 'Bankalausn')}</span><span>{t('E-invoice add-on', 'Lausn fyrir rafræna reikninga')}</span><span>{t('Registry lookup', 'Uppfletting í þjóðskrá')}</span><span>{t('Tax filing tool', 'Skattskilatól')}</span></div>
+                <div className={s.repOld}><span>{t('Banks', 'Bankar')}</span><span>{t('E-invoicing', 'Rafrænir reikningar')}</span><span>{t('National registry', 'Þjóðskrá')}</span><span>{t('Tax returns', 'Skattskil')}</span></div>
                 <div style={{fontSize: 20}}>→</div>
                 <div className={s.repNew}>{t('Bifröst Iceland apps', 'Íslandsforrit Bifröst')}<br /><span>{t('one vendor, one log', 'einn birgir, ein skrá')}</span></div>
               </div>
             </div>
-            <h3>{t("Replaces Iceland's special add-ons", 'Kemur í stað íslensku sérlausnanna')}</h3>
-            <p>{t('Banks and collection, e-invoicing, VAT and tax returns, payroll, the national registry and island.is, all in the Bifröst Iceland apps. Fewer add-ons from different vendors, and your assistant can use all of it.', 'Bankar og innheimta, rafrænir reikningar, VSK- og skattskil, laun, þjóðskrá og island.is, allt í Íslandsforritum Bifröst. Færri sérlausnir frá ólíkum birgjum, og aðstoðarmaðurinn getur notað þetta allt.')}</p>
+            <h3>{t("Iceland's requirements in one place", 'Íslensku kröfurnar á einum stað')}</h3>
+            <p>{t('Banks and collection, e-invoicing, VAT and tax returns, payroll, the national registry and island.is, all in the Bifröst Iceland apps. One vendor and one log, and your assistant can use all of it.', 'Bankar og innheimta, rafrænir reikningar, VSK- og skattskil, laun, þjóðskrá og island.is, allt í Íslandsforritum Bifröst. Einn birgir og ein skrá, og aðstoðarmaðurinn getur notað þetta allt.')}</p>
             <div className={s.uqEx}><Link to="/apps/">{t('See the Iceland apps →', 'Sjá Íslandsforritin →')}</Link></div>
           </div>
           <div className={s.uq}>
@@ -193,12 +193,12 @@ function Trust(): ReactNode {
     <section className={s.band}>
       <div className={`${s.wrap} ${s.trustGrid}`}>
         <div>
-          <h2>{t('As safe as Business Central itself.', 'Jafn öruggt og Business Central sjálft.')}</h2>
-          <p className={s.lead}>{t('Bifröst cannot go around Business Central. It acts as you, and you can see everything it did.', 'Bifröst kemst ekki fram hjá Business Central. Það vinnur sem þú, og þú sérð allt sem það gerði.')}</p>
+          <h2>{t('Your AI works within the limits your administrator sets.', 'Gervigreindin þín vinnur innan þeirra marka sem kerfisstjórinn setur.')}</h2>
+          <p className={s.lead}>{t('Bifröst works through Business Central, signed in as you, and you can see everything it did.', 'Bifröst vinnur í gegnum Business Central, innskráð sem þú, og þú sérð allt sem það gerði.')}</p>
           <Link className={`${s.btn} ${s.ghost}`} to="/security/">{t('Security', 'Öryggi')}</Link>
         </div>
         <div className={s.trustList}>
-          <div><span className={s.trustN}>{t('You', 'Þú')}</span><p><b>{t('It acts as you', 'Það vinnur sem þú')}</b><span>{t("Signs in with your Microsoft account and uses your Business Central permissions. What you can't do, it can't do.", 'Skráir sig inn með Microsoft-aðganginum þínum og notar heimildir þínar í Business Central. Það sem þú getur ekki gert, getur það ekki gert.')}</span></p></div>
+          <div><span className={s.trustN}>{t('You', 'Þú')}</span><p><b>{t('It acts as you', 'Það vinnur sem þú')}</b><span>{t('Signs in with your Microsoft account. Your administrator decides what it may do, with permission sets, gates and hidden fields.', 'Skráir sig inn með Microsoft-aðganginum þínum. Kerfisstjórinn ræður hvað það má gera, með heimildasamstæðum, hliðum og földum reitum.')}</span></p></div>
           <div><span className={s.trustN}>{t('Log', 'Skrá')}</span><p><b>{t('Everything is logged', 'Allt er skráð')}</b><span>{t('Every call is kept in Bifrost Messages. Postings can be previewed first, and your Business Central approval rules still apply.', 'Hvert kall er geymt í Bifröst skilaboðum. Bókanir má forskoða fyrst, og samþykktarreglur ykkar í Business Central gilda áfram.')}</span></p></div>
           <div><span className={s.trustN}>{t('Data', 'Gögn')}</span><p><b>{t('Your data stays yours', 'Gögnin þín eru áfram þín')}</b><span>{t('Bifröst does not store the data it passes on, your data is not used to train AI, and you choose fields the AI never receives.', 'Bifröst geymir ekki gögnin sem það sendir áfram, gögnin þín eru ekki notuð til að þjálfa gervigreind, og þú velur reiti sem gervigreindin fær aldrei.')}</span></p></div>
         </div>
