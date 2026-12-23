@@ -89,8 +89,8 @@
         "everyday": "Hvaða viðskiptamenn eiga hæstu gjaldfallnu stöðuna?",
         "advanced": "Hvaða sölupantanir eru komnar fram yfir afhendingardag? Flokkaðu þær eftir viðskiptamanni, með útistandandi upphæð."
       },
-      "scenario": "Ask your assistant about Business Central data and prepare work within your own permissions.",
-      "scenario_is": "Spurðu aðstoðarmanninn um gögn í Business Central og undirbúðu vinnu innan þinna eigin heimilda."
+      "scenario": "Ask your assistant about Business Central data and prepare work within the limits your administrator sets.",
+      "scenario_is": "Spurðu aðstoðarmanninn um gögn í Business Central og undirbúðu vinnu innan þeirra marka sem kerfisstjórinn setur."
     },
     {
       "appId": "f1722684-0c24-4022-a2e0-0f63154aca76",
