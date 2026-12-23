@@ -179,6 +179,18 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
 - **Tilvísun í reikning er aðskilin frá pöntunartilvísun.** Þegar þú tilgreinir fyrri reikning er pöntunartilvísunin
   áfram aðeins tilvísun í pöntun. Þegar kreditreikningur tilgreinir engan fyrri reikning er pöntunartilvísunin
   sem þú gefur upp einnig notuð sem tilvísun hans í reikning. Þetta á aðeins við um kreditreikninga, ekki reikninga eða leiðrétta reikninga.
+- **Í eldra íslenska sniðinu getur pöntunarsvar aðeins samþykkt pöntunina í heild eða hafnað henni í heild.**
+  BII1-pöntunarsvar verður að tilgreina pöntunina sem það svarar og höfnun verður að tilgreina ástæðuna. Í skránni
+  eru engar pöntunarlínur, enginn gjaldmiðill og engar afhendingarupplýsingar. Hún er mynduð úr gögnum sem þú leggur
+  til, þar á meðal pöntunarnúmerinu, ekki beint úr innkaupapöntun. Svari án pöntunarnúmers, höfnun án ástæðu og svari
+  með breytingum eða lofuðum afhendingardegi er hafnað með skilaboðum sem segja hvað þarf að leiðrétta, áður en
+  nokkuð er myndað eða geymt. Notaðu annað hvort Peppol-sniðanna til að svara með breytingum eða senda lofaðan
+  afhendingardag.
+- **Segðu hvers konar skjali viðhengið tilheyrir.** Þegar XML-skráin er geymd sem viðhengi á óbókuðu sölu- eða
+  innkaupaskjali þarf að tilgreina tegund skjalsins: tilboð, pöntun, reikningur, kreditreikningur, standandi pöntun
+  eða vöruskilapöntun. Viðhengið er þá vistað á því skjali. Beiðni án tegundar, eða með tegund sem er ekki til, er
+  hafnað áður en XML-skráin er mynduð eða geymd. Beiðni án tegundar var áður samþykkt og viðhengið vistað eins og
+  skjalið væri tilboð. Beiðni sem tilgreinir tegund fyrir aðrar færslur, þar á meðal bókuð skjöl, er hafnað.
 - **Hún er aðeins jafn rétt og gögnin sem hún fær.** Þegar gögnin koma úr PDF-skjali, skönnun eða ljósmynd skaltu bera
   rafræna reikninginn saman við frumritið áður en þú gerir innkaupaskjalið.
 

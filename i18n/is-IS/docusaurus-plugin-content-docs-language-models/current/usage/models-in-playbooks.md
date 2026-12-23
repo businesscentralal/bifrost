@@ -102,3 +102,4 @@ skref. Sjá [Notkun, mörk og skrár](./usage-and-limits.md).
 - [Setja upp mállíkön](./model-setup.md)
 - [Flytja inn skjöl (XML, PDF og PNG) með keðju](/orchestrator/usage/import-documents/)
 - [Það sem keðja þarf til að virka](/orchestrator/usage/what-a-playbook-needs/)
+- [Keðjur í daglegri notkun: dæmi](/orchestrator/usage/playbooks-in-daily-use/)

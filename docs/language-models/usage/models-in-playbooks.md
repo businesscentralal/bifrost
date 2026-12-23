@@ -100,3 +100,4 @@ other step. See [Usage, limits and logs](./usage-and-limits.md).
 - [Set up language models](./model-setup.md)
 - [Import documents (XML, PDF and PNG) with a playbook](/orchestrator/usage/import-documents/)
 - [What a playbook needs to work](/orchestrator/usage/what-a-playbook-needs/)
+- [Playbooks in daily use: examples](/orchestrator/usage/playbooks-in-daily-use/)
