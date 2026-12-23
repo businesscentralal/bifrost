@@ -81,7 +81,7 @@ despatch advices, and statements and remittance advices. A purchase order can be
   incomplete, invalid or of an unsupported kind is refused before anything is rendered or stored.
 - **An invoice reference is separate from the order reference.** When you name an earlier invoice, the order
   reference stays an order reference only. When a credit note names no earlier invoice, the order reference
-  you supply is also used as its invoice reference. This does not apply to corrected invoices.
+  you supply is also used as its invoice reference. This applies only to credit notes, not to invoices or corrected invoices.
 - **It is only as right as the data it is given.** When the data comes from a PDF, a scan or a photo, check the
   e-invoice against the original before you create the purchase document.
 
