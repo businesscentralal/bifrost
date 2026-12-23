@@ -33,7 +33,7 @@ skiptir yfir í **Raunumhverfi**.
      Unimaze tengingu**.
    - **Centara:** umhverfið **Prófunarumhverfi**, **Biðlaraauðkenni** og **Biðlaraleyndarmál**, síðan
      **Prófa Centara tengingu**.
-4. Í **Fyrirtækjaupplýsingum** geymir **Kennitala** kennitölu fyrirtækisins. Netin þekkja fyrirtækið á
+4. Í **Fyrirtækjaupplýsingum** geymir **Kennitala fyrirtækis** kennitölu fyrirtækisins. Netin þekkja fyrirtækið á
    henni. Viðskiptamaðurinn sem fær reikninginn þarf líka kennitölu á viðskiptamannaspjaldinu, því
    rafræni reikningurinn er sendur á hana.
 
@@ -67,12 +67,12 @@ viðskiptamannaspjaldinu.“
 
    :::
 
-3. Ef þú vilt sjá villur fyrst skaltu biðja aðstoðarmanninn að yfirfara rafræna reikninginn áður en
-   hann er sendur. Yfirferðin telur upp allt sem þarf að leiðrétta og sendir ekkert.
+3. Um Centara getur þú beðið aðstoðarmanninn að yfirfara rafræna reikninginn áður en hann er sendur.
+   Yfirferðin telur upp allt sem þarf að leiðrétta og sendir ekkert.
 4. Þegar netið tekur við skjalinu verður **Staða skjalaskipta** á bókaða reikningnum **Sent í
    skjalaskiptaþjónustu**.
 
-![Bókaður sölureikningur 103033. Staða skjalaskipta er í Almennt, undir Sýna meira.](/img/guides/is-is/iceland-docex-send-invoices-posted.png)
+![Bókaður sölureikningur 103033 áður en hann er sendur.](/img/guides/is-is/iceland-docex-send-invoices-posted.png)
 
 Skjal er sent einu sinni. Bókuðu skjali sem þegar hefur verið sent er hafnað, og sending sem mistekst
 er ekki endurtekin sjálfkrafa.
@@ -81,7 +81,8 @@ er ekki endurtekin sjálfkrafa.
 
 Biddu aðstoðarmanninn að lesa afhendingarstöðuna hjá netinu. Svarið er skráð í **Staða skjalaskipta** á
 bókaða sölureikningnum eða kreditreikningnum. Til að sjá reitinn opnar þú bókaða skjalið og velur
-**Sýna meira** í **Almennt**.
+**Sýna meira** í **Almennt**. Á bókuðum sölureikningi birtist reiturinn ekki fyrr en reikningurinn
+hefur verið sendur.
 
 :::tip[Dæmi um fyrirmæli]
 
@@ -94,8 +95,8 @@ ekki verið afhentir.“
 |---|---|
 | **Ekki sent** | Skjalið hefur ekki verið afhent skjalaskiptaneti. |
 | **Sent í skjalaskiptaþjónustu** | Netið tók við skjalinu. |
-| **Bíður tengingar við viðtakanda** | Netið er með skjalið og er enn að afhenda það. |
-| **Afhent viðtakanda** | Viðtakandinn hefur fengið skjalið. |
+| **Bíður tengingar við viðtakanda** | Netið er með skjalið og er enn að afhenda það. Á við um Advania og Unimaze. |
+| **Afhent viðtakanda** | Skjalið er komið til viðtakanda. |
 | **Afhending mistókst** | Netið gat ekki afhent skjalið. |
 
 Þegar þú nefnir ekkert skjal eru aðeins skjöl athuguð sem eru enn með stöðuna **Sent í
@@ -104,17 +105,17 @@ fyrir þig. Um Advania og Unimaze getur þú líka beðið um sögu skjals hjá 
 
 ## Algengar villur {#common-errors}
 
-- **Þegar sent.** Aðstoðarmaðurinn hafnar sendingunni og segir þér núverandi **Stöðu skjalaskipta**.
+- **Þegar sent.** Sendingunni er hafnað og aðstoðarmaðurinn segir þér gildið í **Staða skjalaskipta**.
   Bókaða skjalið er óbreytt. Kannaðu hjá viðtakandanum hvort skjalið hafi borist og biddu kerfisstjóra
   Business Central að ákveða næsta skref.
 - **Innskráningarupplýsingar vantar, eða tengingarprófunin mistókst.** Opnaðu **Uppsetning
   skjalaskipta**, sláðu innskráningarupplýsingarnar fyrir valið umhverfi inn aftur og prófaðu
   tenginguna við það net.
-- **Fyrirtækið eða viðskiptamaðurinn hefur enga kennitölu.** Fylltu út **Kennitala** í
+- **Fyrirtækið eða viðskiptamaðurinn hefur enga kennitölu.** Fylltu út **Kennitala fyrirtækis** í
   **Fyrirtækjaupplýsingum** og kennitöluna á viðskiptamanninum, og athugaðu viðtakandann aftur.
 - **Viðskiptamaðurinn getur ekki tekið við þessu skjali.** Athugun viðtakanda segir það. Sendu ekki
   fyrr en viðskiptamaðurinn er skráður fyrir rafræna reikninga, eða sendu á annan hátt.
-- **Netið svaraði ekki.** Kallið er í **Annáll beiðna Bifröst**, með innskráningarupplýsingarnar
+- **Netið svaraði ekki.** Kallið er skráð á síðunni **Annáll beiðna Bifröst**, með innskráningarupplýsingarnar
   huldar. Lestu stöðu skjalsins áður en þú reynir aftur, svo sami reikningur fari ekki út tvisvar.
 
 ## Næstu skref {#where-to-go-next}

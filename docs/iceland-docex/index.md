@@ -32,7 +32,7 @@ with [How Bifröst works](/documentation/how-it-works/).*
 - **Receive invoices as incoming documents.** See the invoices and credit notes waiting for you, and bring
   each one into Business Central as an incoming document, with its PDF and other attached files. A
   document is brought in only once. With Advania and Unimaze you then confirm to the network that it was
-  received; Centara is told when the incoming document exists.
+  received. Centara is told only when the incoming document, and the purchase document where the vendor is set up for one, has been created.
 - **Turn received invoices into purchase documents or journal lines.** The vendor is found by its
   kennitala, Peppol codes are translated into your own codes, lines are posted to the accounts you
   decide, and the total matches the amount the supplier asks to be paid. For each vendor you choose
@@ -78,9 +78,9 @@ Centara is a document exchange network next to Advania and Unimaze. Through Cent
   Nothing is sent.
 - **Follow the delivery status** of the documents you sent through Centara.
 - **Receive invoices and credit notes** from your Centara inbox as incoming documents. Centara is told
-  that a document was received only after its incoming document exists in Business Central. A document
-  that could not be brought in stays in the inbox until it is corrected or you decide to mark it as
-  received.
+  only when the incoming document, and the purchase document where the vendor is set up for one, has
+  been created. If something fails, the document stays in the inbox until the cause is corrected or you
+  decide to mark it as received.
 - **Check a recipient before you send.** Look up whether a company, by its kennitala, is registered on
   Peppol, and which kinds of document it can receive.
 
@@ -88,8 +88,8 @@ Good to know about Centara:
 
 - The customer you bill needs its kennitala in the registration number on the customer. An invoice to
   a customer without one is refused before anything is sent.
-- A document can be up to 20 MB, counting the files sent with it. Files sent with an invoice or a credit
-  note can be PDF, PNG, JPEG, CSV, XLSX or ODS.
+- A document can be up to 20 MB with its files embedded, in practice about 15 MB of files. Files sent
+  with an invoice or a credit note can be PDF, PNG, JPEG, CSV, XLSX or ODS.
 - A document is sent once. A failed send is not repeated automatically, and a posted document that has
   already been sent is refused.
 

@@ -27,7 +27,7 @@ hann á sama hátt.
 ## Áður en þú byrjar {#before-you-start}
 
 - Ljúktu uppsetningunni á [síðu forritsins](/iceland-docex/#set-it-up): **Uppfæra BII
-  gagnaskiptaskilgreiningar**, kennitala hvers lánardrottins í **Kennitala**,
+  gagnaskiptaskilgreiningar**, kennitala hvers lánardrottins í **Kennitala fyrirtækis**,
   [BIS30 kóðavörpun](/help/iceland-docex/bis30-code-map/),
   [VSK fjárhagsreikn.vörpun lánardrottins](/help/iceland-docex/vend-vat-gl-map/) og
   **Bókunaraðferð skjala á innleið** hjá hverjum lánardrottni.
@@ -45,7 +45,7 @@ hann á sama hátt.
 | 3 | **Yfirfarðu það.** Lánardrottinn finnst eftir kennitölu, kóðum er varpað í gegnum BIS30 kóðavörpun, og upphæðin verður að stemma við þá upphæð sem birgirinn biður um að fá greidda. | | Berðu rafræna reikninginn saman við frumritið: lánardrottin, dagsetningar, línur, VSK og upphæð. |
 | 4 | **Gerðu innkaupaskjalið.** | Innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar **Bókunaraðferð skjala á innleið** hjá lánardrottninum segir svo. Línur sem eru ekki vörur fá fjárhagsreikning úr VSK fjárhagsreikn.vörpun lánardrottins: úr línunni með sama VSK%, annars úr 0% línu lánardrottinsins. Ef hvorug er til ræður **Vörpun texta á reikning**. | Það sama. |
 | 5 | **Yfirfarðu og bókaðu** innkaupaskjalið eða færslubókarlínurnar í Business Central eins og venjulega. | | |
-| 6 | **Ljúktu málinu gagnvart birgjanum.** | Hjá Advania og Unimaze staðfestir þú móttökuna við skjalaskiptanetið. Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
+| 6 | **Ljúktu málinu gagnvart birgjanum.** | Hjá Advania og Unimaze staðfestir þú móttökuna við skjalaskiptanetið. Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef lánardrottinn er stilltur á það. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
 
 ## Á síðunum {#on-the-pages}
 
@@ -85,6 +85,9 @@ og má ekki vera lokaður.
    „Hvaða reikningar bíða okkar hjá Unimaze? Sæktu þá inn sem skjöl á innleið.“
 
    :::
+
+   Um Centara er innkaupaskjalið stofnað í sama skrefi hjá lánardrottnum sem eru stilltir á
+   **Innkaupaskjal**, svo settu lánardrottininn og vörpunina upp fyrst (skref 4 og 5).
 
 2. Ef skjalið er PDF-skjal, skönnun eða ljósmynd skaltu biðja aðstoðarmanninn að gera rafrænan reikning
    úr því, og bera niðurstöðuna saman við frumritið.
@@ -129,10 +132,11 @@ reikningurinn hafi verið greiddur, eða hafnað honum. Höfnun þarf ástæðu 
 
 :::
 
-**Centara** fær að vita að skjal hafi verið móttekið um leið og skjalið á innleið er til í Business
-Central. Skjal sem ekki tókst að sækja inn er áfram í innhólfi Centara og kemur fram í hvert sinn, þar
-til það er leiðrétt eða þú ákveður sjálf(ur) að merkja það móttekið. Aðstoðarmaðurinn sýnir þér villuna
-og getur geymt afrit af skjalinu fyrst.
+**Centara** fær að vita að skjal hafi verið móttekið þegar Business Central hefur lokið við það. Hjá
+lánardrottni með **Bókunaraðferð skjala á innleið** stillta á **Innkaupaskjal** er innkaupaskjalið
+stofnað í sama skrefi og Centara fær ekki að vita af móttökunni fyrr en það hefur tekist. Ef eitthvað
+mistekst er skjalið áfram í innhólfi Centara þar til orsökin er lagfærð eða þú ákveður að merkja það
+móttekið. Aðstoðarmaðurinn sýnir þér villuna og getur geymt afrit af skjalinu fyrst.
 
 PDF-skjal, skönnun eða ljósmynd á ekkert net að svara.
 
@@ -177,4 +181,4 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
 - Skjal á innleið heldur öllum skrám sínum. Upprunalega PDF-skjalið, skönnunin eða ljósmyndin er áfram á því eftir að
   rafræna reikningnum er bætt við, svo þú sérð alltaf hvað birgirinn sendi.
 - Allt keyrir með eigin heimildum notandans í Business Central, og hvert kall er skráð á
-  **Bifrost Messages**.
+  **Bifröst skilaboð**.

@@ -211,6 +211,7 @@ Request Log**, with the credentials masked.
 2. On "Document Exchange Setup", set "Centara Environment" to "Test" and enter the Centara test values in "Client ID" and "Client Secret"
 3. A customer with the kennitala of the receiving Peppol participant, and a posted sales invoice for that customer
 4. At least one test invoice from a supplier waiting in the Centara inbox of the test company, and a vendor with the supplier's kennitala
+5. The receiving setup of Scenario 6: "Update BII Data Exchange Definitions", the "BIS30 Code Map" entry and an account for the invoice's lines
 
 ### Steps
 1. Choose "Test Centara Connection"
@@ -228,7 +229,7 @@ Request Log**, with the credentials masked.
 - Step 3 confirms that Centara accepted the invoice; step 4 shows "Sent to Document Exchange Service"
 - Step 5 reads the status from Centara and updates the posted invoice when it has been delivered or has failed
 - Step 6 is refused: the invoice has already been sent; nothing is sent
-- Step 7 lists the waiting invoices and creates one incoming document for each, with the e-invoice attached and the supplier's kennitala filled in
+- Step 7 lists the waiting invoices and creates one incoming document for each, with the e-invoice attached and the supplier's kennitala filled in, and the purchase invoice for it
 - Step 8 shows the new incoming documents; repeating step 7 creates nothing new
 
 ---

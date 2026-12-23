@@ -20,7 +20,7 @@ Bifröst. Sjá „Prófunarauðkenni“ og „Aðstoðarmaður“ hér fyrir ne�
 viðtakanda, hvorn með þeirri kennitölu sem aðilinn er skráður með. Origo lætur þau fylgja umsókninni.
 Auðkennin eru slegin inn í reitina **Notandanafn** og **Lykilorð eða API lykill** á síðunni
 **Uppsetning skjalaskipta** og geymd í leyndarmálageymslu Bifröst; geymt lykilorð birtist aðeins sem
-átta punktar. Netið finnur fyrirtækið eftir **Kennitala** í **Fyrirtækjaupplýsingum**, svo sviðsmyndirnar skipta
+átta punktar. Netið finnur fyrirtækið eftir **Kennitala fyrirtækis** í **Fyrirtækjaupplýsingum**, svo sviðsmyndirnar skipta
 henni á milli prófunaraðilanna tveggja.
 
 Fyrir sviðsmynd 10 skal einnig **útvega** prófunarbiðlaraauðkenni og biðlaraleyndarmál fyrir
@@ -68,7 +68,7 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 **Svið:** Uppsetning
 
 ### Undirbúningur {#setup-1}
-1. Í „Fyrirtækjaupplýsingum“ setur þú „Kennitala“ á kennitölu sendandans
+1. Í „Fyrirtækjaupplýsingum“ setur þú „Kennitala fyrirtækis“ á kennitölu sendandans
 
 ### Skref {#steps-1}
 1. Á „Uppsetning skjalaskipta“ setur þú „Unimaze umhverfi“ á „Prófun“
@@ -120,14 +120,14 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 
 ### Skref {#steps-4}
 1. Spyrðu aðstoðarmanninn: „Sendu bókaða sölureikninginn [reikningsnr.] til viðskiptamannsins sem rafrænan reikning í gegnum Unimaze.“
-2. Opnaðu bókaða sölureikninginn og skoðaðu stöðu skjalaskipta
+2. Opnaðu bókaða sölureikninginn og skoðaðu „Staða skjalaskipta“
 3. Eftir mínútu spyrðu aðstoðarmanninn: „Uppfærðu afhendingarstöðu reikninganna sem ég sendi í gegnum Unimaze.“
 4. Biddu aðstoðarmanninn að senda sama reikning aftur
 
 ### Væntar niðurstöður {#expected-results-4}
 - Skref 1 staðfestir að reikningurinn hafi verið sendur og að netið hafi tekið við honum
-- Skref 2 sýnir að skjalið hafi verið sent til skjalaskiptaþjónustu
-- Skref 3 uppfærir bókaða reikninginn í „afhent viðtakanda“
+- Skref 2 sýnir „Sent í skjalaskiptaþjónustu“
+- Skref 3 uppfærir bókaða reikninginn í „Afhent viðtakanda“
 - Skrefi 4 er hafnað: svarið segir að reikningurinn hafi þegar verið sendur og hvað eigi að gera næst; ekkert er sent
 
 ---
@@ -137,9 +137,9 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 **Svið:** Innkaup
 
 ### Undirbúningur {#setup-3}
-1. Í „Fyrirtækjaupplýsingum“ setur þú „Kennitala“ á kennitölu prófunarviðtakandans, og slærð inn auðkenni hans á „Uppsetning skjalaskipta“
+1. Í „Fyrirtækjaupplýsingum“ setur þú „Kennitala fyrirtækis“ á kennitölu prófunarviðtakandans, og slærð inn auðkenni hans á „Uppsetning skjalaskipta“
 2. Á „Uppsetning skjalaskipta“ velur þú „Uppfæra BII gagnaskiptaskilgreiningar“
-3. Lánardrottinn fyrir sendandann, með kennitölu hans í „Kennitala“
+3. Lánardrottinn fyrir sendandann, með kennitölu hans í „Kennitala fyrirtækis“
 4. Í „BIS30 kóðavörpun“ færsla af tegundinni „Mælieining“ frá `H87` í þína mælieiningu fyrir stykki; í „Vörpun texta á reikning“ í Business Central eða „VSK fjárhagsreikn.vörpun“ reikningur fyrir línur reikningsins
 
 ### Skref {#steps-5}
@@ -191,7 +191,7 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 **Svið:** Öryggi
 
 ### Undirbúningur {#setup-4}
-1. Prófunarnotandi með heimildasafnið „D365 Basic - Read“ og engin heimildasöfn Bifröst
+1. Prófunarnotandi með heimildasamstæðuna „D365 Basic - Read“ og engar heimildasamstæður Bifröst
 
 ### Skref {#steps-8}
 1. Skráðu þig inn sem prófunarnotandinn og biddu aðstoðarmanninn að senda bókaðan sölureikning
@@ -208,10 +208,11 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 **Svið:** Sala og innkaup
 
 ### Undirbúningur {#setup-5}
-1. Í „Fyrirtækjaupplýsingum“ setur þú kennitölu Centara-prófunarfyrirtækisins í „Kennitala“
+1. Í „Fyrirtækjaupplýsingum“ setur þú kennitölu Centara-prófunarfyrirtækisins í „Kennitala fyrirtækis“
 2. Á „Uppsetning skjalaskipta“ setur þú „Centara umhverfi“ á „Prófunarumhverfi“ og slærð prófunargildi Centara inn í „Biðlaraauðkenni“ og „Biðlaraleyndarmál“
 3. Viðskiptamaður með kennitölu Peppol-þátttakandans sem tekur á móti, og bókaður sölureikningur á þann viðskiptamann
 4. Að minnsta kosti einn prófunarreikningur frá birgi sem bíður í innhólfi prófunarfyrirtækisins hjá Centara, og lánardrottinn með kennitölu birgisins
+5. Móttökuuppsetningin úr sviðsmynd 6: „Uppfæra BII gagnaskiptaskilgreiningar“, færslan í „BIS30 kóðavörpun“ og reikningur fyrir línur reikningsins
 
 ### Skref {#steps-9}
 1. Veldu „Prófa Centara tengingu“
@@ -229,7 +230,7 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 - Skref 3 staðfestir að Centara hafi tekið við reikningnum; skref 4 sýnir „Sent í skjalaskiptaþjónustu“
 - Skref 5 les stöðuna hjá Centara og uppfærir bókaða reikninginn þegar hann hefur verið afhentur eða afhending hefur mistekist
 - Skrefi 6 er hafnað: reikningurinn hefur þegar verið sendur; ekkert er sent
-- Skref 7 telur upp reikningana sem bíða og stofnar eitt skjal á innleið fyrir hvern, með rafræna reikninginn í viðhengi og kennitölu birgisins útfyllta
+- Skref 7 telur upp reikningana sem bíða og stofnar eitt skjal á innleið fyrir hvern, með rafræna reikninginn í viðhengi og kennitölu birgisins útfyllta, og innkaupareikninginn fyrir það
 - Skref 8 sýnir nýju skjölin á innleið; þegar skref 7 er endurtekið verður ekkert nýtt til
 
 ---

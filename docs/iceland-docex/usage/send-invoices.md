@@ -63,12 +63,12 @@ the registration number or send the invoice another way.
 
    :::
 
-3. If you want to see problems first, ask the assistant to check the e-invoice before it is sent. A
-   check lists everything that needs correcting and sends nothing.
+3. Through Centara you can ask the assistant to check the e-invoice before it is sent. The check
+   lists everything that needs correcting and sends nothing.
 4. When the network accepts the document, **Document Exchange Status** on the posted invoice becomes
    **Sent to Document Exchange Service**.
 
-![Posted sales invoice 103033. Document Exchange Status is in General, under Show more.](/img/guides/en-us/iceland-docex-send-invoices-posted.png)
+![Posted sales invoice 103033 before it is sent.](/img/guides/en-us/iceland-docex-send-invoices-posted.png)
 
 A document is sent once. A posted document that has already been sent is refused, and a failed send is
 not repeated automatically.
@@ -77,7 +77,8 @@ not repeated automatically.
 
 Ask your assistant to read the delivery status from the network. The answer is written to **Document
 Exchange Status** on the posted sales invoice or credit memo. To see the field, open the posted
-document and choose **Show more** in **General**.
+document and choose **Show more** in **General**. On a posted sales invoice the field appears only after
+the invoice has been sent.
 
 :::tip[Example prompt]
 
@@ -90,7 +91,7 @@ delivered.”
 |---|---|
 | **Not Sent** | The document has not been handed to a network. |
 | **Sent to Document Exchange Service** | The network accepted the document. |
-| **Pending Connection to Recipient** | The network has the document and is still delivering it. |
+| **Pending Connection to Recipient** | The network has the document and is still delivering it. Used by Advania and Unimaze. |
 | **Delivered to Recipient** | The recipient's side has the document. |
 | **Delivery Failed** | The network could not deliver the document. |
 
@@ -100,7 +101,8 @@ Through Advania and Unimaze you can also ask for the history of a document on th
 
 ## Common errors {#common-errors}
 
-- **Already sent.** The assistant refuses and tells you the current **Document Exchange Status**. The
+- **Already sent.** The send is refused, and the assistant tells you the current **Document Exchange
+  Status**. The
   posted document is unchanged. Check with the recipient whether the document arrived, and ask a
   Business Central administrator to decide what to do next.
 - **Credentials are missing, or the connection test failed.** Open **Document Exchange Setup**, enter

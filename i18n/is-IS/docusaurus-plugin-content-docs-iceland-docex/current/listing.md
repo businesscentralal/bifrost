@@ -71,7 +71,7 @@ https://docs.bifrost.origo.is/is-is/licensing/eula/
 
 ## Full description text {#full-description-text}
 
-**Bifrost Iceland DocEx** gerir aðstoðinni þinni, samþættingum og tímasettum keyrslum kleift að senda og
+**Bifrost Iceland DocEx** gerir aðstoðarmanninum þínum, samþættingum og tímasettum keyrslum kleift að senda og
 taka á móti rafrænum reikningum í Business Central. Forritið tengir Business Central við skjalaskiptanet
 Advania, Unimaze og Centara á Íslandi, á Peppol BIS 3.0 sniði.
 
@@ -94,8 +94,8 @@ Advania, Unimaze og Centara á Íslandi, á Peppol BIS 3.0 sniði.
 ### Hvernig það virkar {#how-it-works}
 
 Bifrost Iceland DocEx bætir aðgerðum við Bifrost Foundation. Hver þeirra er heilt verk í Business Central
-sem útskýrir sig sjálft fyrir aðstoðinni: til hvers það er, hvað það þarf og hverju það breytir. Aðstoðin
-þín (Copilot, ChatGPT, Claude eða önnur) kallar á þær í gegnum Bifrost MCP-þjóninn; samþættingar og
+sem útskýrir sig sjálft fyrir aðstoðarmanninum: til hvers það er, hvað það þarf og hverju það breytir. Aðstoðarmaðurinn
+þinn (Copilot, ChatGPT, Claude eða annar) kallar á þær í gegnum Bifrost MCP-þjóninn; samþættingar og
 tímasettar keyrslur kalla á þær í gegnum Bifrost API eða biðröð Bifröst. Hvert kall keyrir með eigin
 heimildum notandans í Business Central og er skráð í fyrirtækinu.
 
