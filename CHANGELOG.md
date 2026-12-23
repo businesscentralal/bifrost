@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- DocEx incoming-documents guide, English and Icelandic (Refs #623, source OrigoSoftwareSolutions/bc-origo-bifrost-iceland-docex#331, merged PR OrigoSoftwareSolutions/bc-origo-bifrost-iceland-docex#355): how to give invoice totals with a prepayment or a rounding, how each UBL format shows the rounding, and when to give the amount to pay yourself. Staging only; no new object IDs.
 - Orchestrator help, English and Icelandic (Refs businesscentralal/bc-origo-bifrost-orchestrator#445, PR businesscentralal/bc-origo-bifrost-orchestrator#451): Playbook Card, Transform Fields: Format Number and Format Date with a .NET format string and a .NET culture name. The Icelandic page gets the section it lacked. Staging only; no new object IDs.
 - DocEx incoming-documents guide, English and Icelandic (Refs #622): format choices and default, format-controlled UBL version, and the catalogue's own version with default 1. Staging only; no new object IDs.
 - Site redesign, English and Icelandic (Refs #618, PR #606): product, playbook, demo and security pages, grouped Apps and Docs menus, and setup steps on one page with redirects from existing addresses. Breadcrumbs support generated category indexes and document pages; language links keep Docusaurus switcher markers. Icelandic setup and guidance use the Business Central captions shown in the Icelandic client. No new object IDs.

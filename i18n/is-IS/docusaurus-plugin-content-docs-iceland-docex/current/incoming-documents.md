@@ -72,6 +72,14 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   sérstakt skref sem þú biður um.
 - **Gögnin eru yfirfarin áður en XML-skráin er skrifuð:** aðilar, línur og Peppol-kóðar. XML-skrána er
   hægt að geyma sem viðhengi á skjali í Business Central eða sem skjal á innleið.
+- **Þú gefur upphæðir reiknings upp á sama hátt fyrir öll sniðin þrjú.** Gefðu heildarupphæð með VSK upp án
+  sléttunar. Upphæð til greiðslu er sú heildarupphæð, að frádreginni fyrirframgreiðslu ef hún er til staðar, að
+  viðbættri sléttun. Sléttunin getur verið neikvæð.
+- **Sniðin sýna sléttunina á ólíkan hátt.** Peppol BIS 3.0 sýnir hana aðskilda frá heildarupphæð með VSK.
+  Peppol BIS 2.0 og BII1 telja hana með í þeirri heildarupphæð. Upphæð til greiðslu er sú sama í öllum þremur.
+- **Gefðu upphæð til greiðslu upp þegar fyrirframgreiðsla eða sléttun er á reikningi.** Ef þú sleppir bæði
+  samtölu lína og upphæð til greiðslu reiknar Peppol BIS 3.0 upphæð til greiðslu aðeins út frá línum og VSK,
+  án fyrirframgreiðslu og sléttunar. Eldri sniðin tvö taka tillit til beggja þegar sléttun er á reikningnum.
 - **Hún er aðeins jafn rétt og gögnin sem hún fær.** Þegar gögnin koma úr PDF-skjali, skönnun eða ljósmynd skaltu bera
   rafræna reikninginn saman við frumritið áður en þú gerir innkaupaskjalið.
 
