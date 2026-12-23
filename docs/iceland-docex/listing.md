@@ -14,10 +14,10 @@ description: "The marketplace listing copy for this extension: offer name, summa
 Bifrost Iceland DocEx
 
 ## Search Result Summary (max 50 chars)
-Send and receive e-invoices via Advania, Unimaze
+E-invoices via Advania, Unimaze and Centara
 
 ## Offer Summary (max 100 chars)
-Send and receive Peppol e-invoices in Business Central through Advania and Unimaze, from any assistant.
+Send and receive Peppol e-invoices in Business Central via Advania, Unimaze and Centara.
 
 ## Search Keywords
 1. E-invoice
@@ -72,7 +72,7 @@ https://docs.bifrost.origo.is/en-us/licensing/eula/
 ## Full description text
 
 **Bifrost Iceland DocEx** lets your assistant, your integrations and your routines send and receive
-electronic invoices in Business Central. It connects Business Central to the Advania and Unimaze
+electronic invoices in Business Central. It connects Business Central to the Advania, Unimaze and Centara
 document exchange networks in Iceland, in the Peppol BIS 3.0 format.
 
 ### What it does
@@ -110,5 +110,5 @@ Business Central permissions and is logged in the company.
 
 - Microsoft Dynamics 365 Business Central 28.0 or later (Essentials or Premium), for companies in Iceland
 - Bifrost Foundation (available separately on AppSource)
-- An agreement with Advania or Unimaze for document exchange
+- An agreement with Advania, Unimaze or Centara for document exchange
 - For the price, contact your Business Central partner
