@@ -63,7 +63,7 @@ then use the result in a later step as you would an operation's answer.
 | --- | --- | --- | --- |
 | **Copy** | Keeps the value and its type. | | |
 | **Constant** | Writes **Argument 1** as text. | The text. | |
-| **Negate** | Changes the sign of a number. | | |
+| **Negate** | Changes the sign of a number. Text that is not a number is left unchanged. | | |
 | **Replace Text** | Replaces every match. Upper and lower case must match. | The text to find. It must not be empty. | The replacement text. |
 | **Parse JSON** | Turns text that holds JSON, for example the answer of a language model, into an object or a list that a later step can use. Text that is not a JSON object or list stops the step. | | |
 | **Add**, **Subtract**, **Multiply** | Calculates with the source number and a second value. | The second value: a number such as `0.5`, a path in the input or an **@ path**. | |
@@ -76,13 +76,13 @@ then use the result in a later step as you would an operation's answer.
 
 In a calculation, write numbers with a dot for decimals: `0.5`, not `0,5`. A value that is missing or is not a number
 stops the row, and the message names the step, the target path and the row. Put a **Default** mapping first when a
-value may be missing. There is no division, and one mapping does one operation.
+value may be missing, and read its result with `@_row.`. There is no division, and one mapping does one operation.
 
 A formatted text is the same for every user, whatever their language and region. A date with time is written
 in UTC. **Verify** finds a format or culture that cannot be used.
 
-The help that is installed with the app has complete examples that you can import and run. Ask your
-assistant to look them up.
+The help that is installed with the app has a complete example that you can import and run. Ask your
+assistant to look it up.
 
 ## Schedule
 

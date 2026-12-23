@@ -48,41 +48,42 @@ Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
 | --- | --- |
 | **Markslóð** | Hvert gildið fer í niðurstöðunni. Notaðu punkta á milli hluta og eina markslóð fyrir hverja vörpun. |
 | **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. Þarf ekki fyrir **Fasti**. |
-| **Aðgerð** | Hvað er gert við gildið. Sjá [Aðgerðir](#operations). |
-| **Viðfang 1** | Fer eftir aðgerðinni: textinn, seinna gildið, nákvæmnin, eiginleikinn sem á að leggja saman, varagildið, seinni listinn eða sniðið. |
+| **Aðgerð** | Hvað er gert við gildið. Sjá [Aðgerðir í vörpunum](#operations). |
+| **Viðfang 1** | Fer eftir aðgerðinni: textinn, seinna gildið, nákvæmnin, eigindið sem á að leggja saman, varagildið, seinni listinn eða sniðið. |
 | **Viðfang 2** | Fer eftir aðgerðinni: nýi textinn, stefna námundunar, þriðji listinn eða menningarheitið. |
 
-Til að nota niðurstöðu fyrri vörpunar í sama skrefi lestu `@_row.` og markslóð hennar.
+Til að nota niðurstöðu fyrri vörpunar í sama skrefi skaltu lesa `@_row.` og síðan markslóð hennar.
 
 Bættu við að minnsta kosti einni vörpun. Breyttu inntaki skrefsins í [Ritli keðjusniðmáts](/help/orchestrator/playbook-template-editor/)
 og notaðu síðan niðurstöðuna í síðara skrefi eins og svar aðgerðar.
 
-### Aðgerðir {#operations}
+### Aðgerðir í vörpunum {#operations}
 
 | Aðgerð | Hvað hún gerir | Viðfang 1 | Viðfang 2 |
 | --- | --- | --- | --- |
 | **Afrita** | Heldur gildinu og tegund þess. | | |
 | **Fasti** | Skrifar **Viðfang 1** sem texta. | Textinn. | |
-| **Skipta um formerki** | Snýr formerki tölu. | | |
+| **Skipta um formerki** | Snýr formerki tölu. Texti sem er ekki tala helst óbreyttur. | | |
 | **Skipta út texta** | Skiptir út öllum texta sem passar. Há- og lágstafir verða að passa. | Textinn sem leitað er að. Hann má ekki vera auður. | Nýi textinn. |
 | **Þátta JSON** | Breytir texta sem inniheldur JSON, til dæmis svari mállíkans, í hlut eða lista sem síðara skref getur notað. Texti sem er ekki JSON-hlutur eða -listi stöðvar skrefið. | | |
 | **Leggja við**, **Draga frá**, **Margfalda** | Reiknar með upprunatölunni og seinna gildi. | Seinna gildið: tala á borð við `0.5`, slóð í inntakinu eða **@-slóð**. | |
 | **Námunda** | Námundar töluna. | Nákvæmnin, stærri en núll, til dæmis `0.01`. | `=` að næsta gildi (þegar autt), `>` upp eða `<` niður. |
-| **Summa** | Leggur saman einn eiginleika allra færslna í lista. Tómur listi gefur 0. | Eiginleikinn sem á að leggja saman. | |
+| **Summa** | Leggur saman eitt eigindi allra færslna í lista. Tómur listi gefur 0. | Eigindið sem á að leggja saman. | |
 | **Telja** | Telur færslurnar í lista. Tómur listi gefur 0. | | |
-| **Sjálfgefið gildi** | Notar varagildi þegar upprunann vantar, hann er null eða auður texti. | Varagildið: texti, eða **@-slóð**, sem heldur tegund sinni. | |
+| **Sjálfgefið gildi** | Notar varagildi þegar upprunann vantar eða hann er null eða auður texti. | Varagildið: texti, eða **@-slóð**, sem heldur tegund sinni. | |
 | **Sameina lista** | Sameinar tvo eða þrjá lista í þeirri röð sem þeir eru gefnir. Tvítekningar haldast. | Seinni listinn. | Þriðji listinn, ef hann er til. |
 | **Sníða tölu**, **Sníða dagsetningu** | Skrifar tölu eða dagsetningu sem texta. | .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. | .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
 
 Í útreikningi eru tölur skrifaðar með punkti sem tugabrotsmerki: `0.5`, ekki `0,5`. Gildi sem vantar eða er ekki tala
-stöðvar línuna og skilaboðin nefna skrefið, markslóðina og línuna. Settu vörpun með **Sjálfgefið gildi** á undan þegar
-gildi má vanta. Engin deiling er til og hver vörpun gerir eina aðgerð.
+stöðvar röðina og skilaboðin nefna skrefið, markslóðina og röðina. Ef gildi má vanta skaltu setja vörpun með
+**Sjálfgefið gildi** á undan og lesa niðurstöðu hennar með `@_row.`. Engin deiling er til og hver vörpun framkvæmir
+eina aðgerð.
 
 Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæði. Dagsetning með tíma er skrifuð í UTC.
 **Sannreyna** finnur snið og menningarheiti sem ekki er hægt að nota.
 
-Í hjálpinni sem fylgir uppsettu forriti eru heil dæmi á ensku sem hægt er að flytja inn og keyra. Biddu
-aðstoðarmanninn þinn að fletta þeim upp.
+Í hjálpinni sem fylgir uppsettu forriti er heilt dæmi á ensku sem hægt er að flytja inn og keyra. Biddu
+aðstoðarmanninn þinn að fletta því upp.
 
 ## Tímaáætlun {#schedule}
 
