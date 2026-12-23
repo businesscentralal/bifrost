@@ -24,8 +24,8 @@ oft aðeins forrit.
 | Vinna með annað svið, til dæmis vöruhús eða verk | Bifröst-forritið fyrir það svið. Sjá [Forrit](/apps/) |
 
 Til að sjá hvað er uppsett skaltu opna **Bifröst-skilaboðagerðir**: þar eru aðgerðir uppsettu
-forritanna taldar upp. Veldu **Sannreyna** á keðjuspjaldinu fyrir fyrstu keyrslu. Aðgerðin segir frá
-skrefi þar sem aðgerðin er ekki tiltæk.
+forritanna taldar upp. Veldu **Sannreyna** á keðjuspjaldinu fyrir fyrstu keyrslu. Þá er sagt frá skrefi sem notar aðgerð sem er ekki
+tiltæk.
 
 :::tip[Dæmi um fyrirmæli]
 
@@ -58,7 +58,7 @@ flowchart LR
 | Eining | Hvað hún gerir | Breytir gögnum í Business Central |
 |---|---|---|
 | **Lesa** | Skref kallar á lesaðgerð: færslur, samtölur, skrá, forskoðun | Nei |
-| **Umbreyta** | Skref undirbýr gögn fyrir seinna skref: afritar gildi, setur fast gildi, snýr formerki, skiptir út texta, leggur saman, dregur frá, margfaldar, sléttar, tekur summu eða telur, notar sjálfgefið gildi þegar gildi vantar eða sameinar lista | Nei |
+| **Umbreyta** | Skref undirbýr gögn fyrir seinna skref: afritar gildi, setur fast gildi, snýr formerki, skiptir út texta, leggur saman, dregur frá, margfaldar, námundar, tekur summu eða telur, notar sjálfgefið gildi þegar gildi vantar eða sameinar lista | Nei |
 | **Athuga** | Skref þar sem svarið er já eða nei. Keðjan heldur áfram aðra hvora leiðina. Nei fellir ekki keyrsluna | Nei |
 | **Afrita** | Skref afritar línur úr uppruna í töflu eftir vörpun töfluafritunar, til dæmis innfluttar skráarlínur í færslubók | Já |
 | **Framkvæma** | Skref kallar á aðgerð sem stofnar, breytir, bókar eða sendir | Já |
@@ -87,12 +87,13 @@ settu lesskref á undan henni.
 2. Næstu skref afgreiða þá umferð og merkja hana sem lokið.
 3. Næsta umferð velur aftur. Þar sem það sem er lokið er ekki lengur valið má einfaldlega endurtaka
    umferð sem mistókst, og ekkert er afgreitt tvisvar.
-4. Stöðvaðu þegar umferð finnur ekkert, og líka þegar umferð skilar engu. Gefðu upp ástæðuna.
+4. Stöðvaðu þegar umferð finnur ekkert, og líka þegar ekkert miðar áfram í umferð. Gefðu upp ástæðuna.
 
 ## Athuga áður en nokkuð er bókað eða sent
 
-1. **Forskoðaðu fyrst.** Aðgerðir sem bóka eða senda hafa forskoðun sem sýnir hvað myndi gerast og
-   breytir engu. Settu forskoðunina í eigið skref og lestu fjölda og samtölur úr henni.
+1. **Forskoðaðu fyrst.** Margar aðgerðir sem bóka eða senda hafa forskoðun sem sýnir hvað myndi gerast
+   og breytir engu. Notaðu hana þar sem hún er í boði: settu forskoðunina í eigið skref og lestu fjölda
+   og samtölur úr henni.
 2. **Athugaðu forskoðunina.** Bættu við athugunarskrefi, til dæmis að færslubókin stemmi eða að fjöldi
    skjala sé sá sem þú býst við.
 3. **Settu mörk.** Skref getur aðeins staðfest aðgerð út frá forskoðun hennar upp að þeim fjölda sem þú
@@ -119,8 +120,9 @@ Bókunarskref geta ekki verið hluti af slíkum hópi. Sjá
 | Aðstoðarmaður eða kerfi ræsir hana og bíður | Stuttar keyrslur | Sá sem kallar getur hætt að bíða áður en löng keyrsla klárast. Biddu hann að setja langa keyrslu í vinnsluröð í staðinn |
 | Í vinnsluröð eða tímasett | Langar keyrslur og dagleg verk | Hún keyrir í bakgrunni sem notandi vinnsluraðarinnar. Vinnsluröðin verður að vera í gangi |
 
-Töfluafritun sem er ræst í forgrunni er hafnað yfir 5.000 línum; settu hana í vinnsluröð í staðinn. Sjá
-[Vinna með töflugögn](./table-data.md).
+Afritun sem skrifar allar línur eða enga er hafnað yfir gildinu í **Hámarksfjöldi færslna í heildarkeyrslu** á síðunni
+[Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/), sjálfgefið 100.000 línur. 5.000 lína mörkin á afritun í forgrunni gilda ekki um
+keðjuskref. Sjá [Vinna með töflugögn](./table-data.md).
 
 Lestu niðurstöðuna í **Keyrsluskrá** á keðjuspjaldinu: stöðu keyrslunnar, beiðni og svar hvers skrefs og
 fyrsta skrefið sem brást. Seinni villa afturkallar ekki það sem fyrri skref vistuðu, svo athugaðu

@@ -22,7 +22,7 @@ Um móttöku rafrænna reikninga frá neti sem skjöl á innleið án þess að 
 | Bifröst Foundation, Bifröst Orchestrator og Bifröst Attachments | Attachments les skrána og geymir hana með skjalinu; Orchestrator varpar gildunum og keyrir keðjuna |
 | Gagnaskiptaskilgreiningu og vörpun töfluafritunar fyrir hverja skjalategund | Skilgreiningin les XML-skrána; vörpunin stofnar hausinn og línurnar |
 | Fyrir PDF og myndir: Bifröst Language Models og mállíkan sem getur lesið skrár | Líkanið les gildin úr skránni. Sjá [Mállíkön í keðjum og spjalli](/language-models/usage/models-in-playbooks/) |
-| Lánardrottna, viðskiptamenn og vörur sem hægt er að para skrána við | Óþekktur aðili eða vara stöðvar innflutninginn. Ekkert er giskað |
+| Lánardrottna, viðskiptamenn og vörur sem hægt er að para skrána við | Óþekktur aðili eða vara stöðvar innflutninginn. Aldrei er giskað |
 | Heimild til að stofna skjölin í gegnum Bifröst, til að flytja inn um gagnaskipti og til að keyra keðjur | Sjá [Það sem keðja þarf til að virka](./what-a-playbook-needs.md#permissions) |
 
 ## Verkflæðið

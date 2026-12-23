@@ -61,7 +61,8 @@ flowchart TD
    :::
 
 3. **Sendu í bankann.** Forskoðuðu greiðslurnar eru skráðar í bankanum. Fjárstýring skiptir stórri
-   sendingu eftir hámarki bankans fyrir einn bunka, og hverjum bankabunka er fylgt eftir sérstaklega.
+   sendingu eftir hámarkinu fyrir sendingu í **Stillingar fjárstýringar**, eða eftir hámarki bankans
+   fyrir einn bunka þegar það er lægra, og hverjum bankabunka er fylgt eftir sérstaklega.
    Þegar bankinn tekur við greiðslu er færslubókarlínan tengd við greiðsluna sem fylgst er með, og línan
    er merkt útflutt svo enginn flytji hana út aftur.
 
@@ -76,7 +77,8 @@ flowchart TD
    bunka.
 
 5. **Bíddu þar til bankinn hefur lokið.** Ekkert er bókað á meðan bunki er enn í vinnslu. Ekki er í boði
-   að bóka fyrr. Þegar niðurstaðan er lesin er hver greiðsla greidd, henni hafnað eða hún ekki afgreidd.
+   að bóka fyrr. Þegar niðurstaðan er lesin hefur hver greiðsla verið greidd, henni
+   verið hafnað eða hún ekki verið afgreidd.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -103,7 +105,7 @@ flowchart TD
 
 7. **Athugaðu, forskoðaðu bókunina og bókaðu.** Keðjan athugar færslubókina, forskoðar bókunina og
    bókar. Athugun sem bregst stöðvar keyrsluna áður en nokkuð er bókað. Bókunin merkir hverja greiðslu
-   og kostnað hennar sem bókuð, í sömu færslu gagnagrunnsins. Ef bókun er bakfærð síðar eru greiðslurnar
+   og kostnað hennar sem bókuð, í sömu gagnagrunnsaðgerð. Ef bókun er bakfærð síðar eru greiðslurnar
    merktar bakfærðar.
 
    :::tip[Dæmi um fyrirmæli]
@@ -120,9 +122,10 @@ greiðslubunka.
 Erlend greiðsla fer í gegnum sömu skref, með þessum mun:
 
 - **Það sem hún þarf.** IBAN viðtakandans, eða reikningsnúmer og banka (SWIFT/BIC), nafn, heimilisfang
-  og land viðtakandans, gjaldmiðilinn, hver greiðir kostnaðinn og kóða greiðslutilgangs. Tvö þau
-  síðustu koma af bankareikningi lánardrottins eða línunni, og annars úr **Sjálfgefinn gjaldgreiðandi**
-  og **Sjálfgefinn greiðslutilgangur**. Lína sem vantar áskilið gildi er talin upp og er ekki send;
+  og land viðtakandans, gjaldmiðilinn, hver greiðir kostnaðinn og kóða greiðslutilgangs. Hver greiðir
+  kostnaðinn kemur af bankareikningi lánardrottins eða línunni, og annars úr **Sjálfgefinn
+  gjaldgreiðandi**. Kóði greiðslutilgangs kemur af lánardrottninum eða línunni, og annars úr
+  **Sjálfgefinn greiðslutilgangur**. Lína þar sem áskilið gildi vantar er talin upp og er ekki send;
   hinar línurnar fara.
 - **Hvaða bankar.** Arion banki, Íslandsbanki og Landsbankinn. Kvika banki og sparisjóðirnir bjóða ekki
   erlendar greiðslur í gegnum Bifröst; erlend lína sem færi um þá er talin upp með þeirri ástæðu, og

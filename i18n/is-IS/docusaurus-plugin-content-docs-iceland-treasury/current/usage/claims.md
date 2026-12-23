@@ -69,14 +69,14 @@ flowchart TD
    :::
 
 3. **Stofnaðu og sendu kröfurnar.** Forskoðuðu kröfurnar eru sendar í bankann eða til
-   innheimtufyrirtækisins. Fjárstýring skiptir stórri sendingu eftir hámarki bankans fyrir eina aðgerð,
+   innheimtufyrirtækisins. Fjárstýring skiptir stórri sendingu eftir **Hámark krafna í sendingu**, eða eftir
+   hámarki bankans fyrir eina aðgerð þegar það er lægra,
    og hverri aðgerð er fylgt eftir sem sérstökum bunka. Viðskiptamaður heldur kröfunúmeri síðustu kröfu
    sinnar nema það rekist á virka kröfu; þá er næsta lausa númer greiðslumátans notað. Kröfu sem bankinn
    hafnar fylgja skilaboð bankans, og reikningar hennar eru teknir aftur í næstu keyrslu.
 
    Í stórri keyrslu vinnur keðjan í umferðum: fastan fjölda krafna í einu þar til ekkert er eftir.
-   Reikningur á virkri kröfu er aldrei tekinn aftur, svo endurtaka má umferð sem mistókst. Umferð sem
-   skilar engu stöðvar keyrsluna og gefur upp ástæðuna.
+   Reikningur á virkri kröfu er aldrei tekinn aftur, svo endurtaka má umferð sem mistókst. Umferð þar sem ekkert miðar áfram stöðvar keyrsluna og gefur upp ástæðuna.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -105,7 +105,7 @@ flowchart TD
    - annar vanskilakostnaður sem bankinn eða innheimtufyrirtækið heldur eftir er aldrei bókaður. Hann er
      sýndur og bankalínan er lægri sem honum nemur.
 
-   Línurnar eru sýndar fyrst. Ekkert er komið í færslubók.
+   Línurnar eru sýndar fyrst. Ekkert er enn komið í færslubók.
 
 6. **Athugaðu og forskoðaðu bókunina.** Keðjan setur línurnar í færslubókarkeyrsluna fyrir
    kröfugreiðslur, sem verður að vera tóm og hafa númeraröð bókunar. Síðan athugar hún færslubókina og
@@ -118,7 +118,7 @@ flowchart TD
    :::
 
 7. **Bókaðu.** Þegar færslubókin er bókuð er hver greiðsla merkt bókuð, með fylgiskjalsnúmeri og
-   bókunardagsetningu, í sömu færslu gagnagrunnsins. Ekki er hægt að bóka greiðslu tvisvar: seinni
+   bókunardagsetningu, í sömu gagnagrunnsaðgerð. Ekki er hægt að bóka greiðslu tvisvar: seinni
    bókun er hafnað og ekkert er bókað. Ef bókun er bakfærð síðar er greiðslan merkt bakfærð og hún er
    ekki tekin aftur.
 

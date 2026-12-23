@@ -68,7 +68,8 @@ flowchart TD
    :::
 
 3. **Create and send the claims.** The previewed claims are sent to the bank or the collection agency.
-   Treasury splits a large send into the bank's own maximum for one operation, and each operation is
+   Treasury splits a large send by **Max. Claims per Send**, or by the bank's own maximum for one operation when
+   that is lower, and each operation is
    tracked as its own batch. A customer keeps the claim number of their last claim unless that would
    collide with a live claim; then the next free number of the payment method is used. A claim the bank
    refuses is reported with the bank's message, and its invoices are picked up again in the next run.

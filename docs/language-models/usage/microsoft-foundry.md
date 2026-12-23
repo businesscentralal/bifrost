@@ -34,12 +34,13 @@ change.
 
 | Microsoft states | Source |
 |---|---|
-| Your prompts and completions are not available to other customers, are not available to OpenAI or other providers of the models, and are not used to train foundation models, without your permission or instruction | [Data, privacy, and security for Foundry Models sold by Azure](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy) |
+| Your prompts and completions are not available to other customers, are not available to OpenAI or other providers of the models, and are not used to train foundation models, without your permission or instruction | [Data, privacy, and security for Foundry Models sold by Azure in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy) |
 | The models are stateless: no prompts or completions are stored in the model | The same page |
-| With a **Standard** deployment, prompts and responses are processed within the Azure geography you chose, and may be processed between regions within that geography | [Deployment types in Microsoft Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types) |
-| With a **Data Zone** deployment, they are processed only within the data zone, for example the EU data zone. With a **Global** deployment, they may be processed in any Azure region | The same page |
+| With a **Standard** deployment, prompts and responses are processed within the Azure geography you chose, and may be processed between regions within that geography | [Understanding deployment types in Microsoft Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types) |
+| With a **Data Zone** deployment, they are processed only within the data zone, for example the EU data zone, which can include EFTA countries such as Norway and Switzerland. With a **Global** deployment, they may be processed in any Azure region | The same page |
 | Data stored at rest stays in the Azure geography of the resource, for every deployment type | The same page |
-| To detect abuse, the service can select a sample of prompts and completions for review, and store them for that purpose in the geography of the resource | [Data, privacy, and security for Foundry Models sold by Azure](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy) |
+| With the Responses API, the service stores the request and the answer in your Foundry resource, in the geography of the resource. You can delete them. By default they are kept for 30 days | The same page, and [Use the Azure OpenAI Responses API](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses) |
+| To detect abuse, the service can select a sample of prompts and completions for review. The review is automated by default. Samples that are flagged can be stored, in the geography of the resource, and read by authorised Microsoft employees. For models deployed in the European Economic Area those employees are located there, unless documented exceptions apply | [Data, privacy, and security for Foundry Models sold by Azure in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy) |
 
 Other models in the Foundry catalogue, from other publishers, can have other terms. Check the terms of the
 model you deploy.
@@ -51,7 +52,7 @@ model you deploy.
 2. Create the Foundry resource in an Azure region in that area.
 3. Choose the deployment type that keeps the processing there: **Standard** for one geography, or
    **Data Zone** for a data zone. **Global** is cheaper and gets new models first, but processes in any
-   region.
+   region. **Global Standard** is a Global type, not the same as **Standard**.
 4. Check that the model you want is offered in that region with that deployment type. Not every model is.
 
 ## Connect it to Bifröst
@@ -62,7 +63,8 @@ model you deploy.
 3. In **Base URL**, enter the address of your Foundry resource. In **Model**, enter the name of your
    deployment.
 4. Leave **Chat Path** empty unless your deployment uses another endpoint. For a model on the Responses
-   API, enter the path that ends in `/responses`, with its API version. See the
+   API, enter the path that ends in `/responses`, with its API version. Microsoft then stores the request
+   and the answer in your resource, by default for 30 days. See the
    [language model card](/help/language-models/bifrost-lang-model-card/).
 5. Choose **Set Shared API Key** and enter a key of the resource. The key is kept in Bifröst's secret
    store and is never shown.

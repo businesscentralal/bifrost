@@ -15,7 +15,7 @@ viðskiptagögnum: hún les aðeins og gefur skýrslu.
 |---|---|
 | Bifröst Foundation, Bifröst Orchestrator og Bifröst Attachments | Attachments les yfirlitsskrána; Orchestrator ber saman og gefur skýrslu |
 | Gagnaskiptaskilgreiningu fyrir yfirlitsskrána | Hún les eina röð fyrir hverja yfirlitslínu |
-| Vörpun töfluafritunar sem setur raðirnar í vinnutöflu | Hún sléttar upphæðirnar og gefur þeim rétt formerki. Vinnutaflan er tæknilegt biðminni, ekki fjárhagsfærslur |
+| Vörpun töfluafritunar sem setur raðirnar í vinnutöflu | Hún námundar upphæðirnar og gefur þeim rétt formerki. Vinnutaflan er tæknilegt biðminni, ekki fjárhagsfærslur |
 | Reikningsnúmer lánardrottins í **Númer utanaðk. skjals** á innkaupaskjölunum þínum | Samanburðurinn finnur færsluna eftir lánardrottni og því númeri |
 | Heimild til að lesa lánardrottnafærslur, til að flytja inn um gagnaskipti og til að keyra keðjur | Sjá [Það sem keðja þarf til að virka](./what-a-playbook-needs.md#permissions) |
 
@@ -23,7 +23,7 @@ viðskiptagögnum: hún les aðeins og gefur skýrslu.
 
 ```mermaid
 flowchart TD
-  A["1. Flytja yfirlitsskrána inn"] --> B["2. Ein röð fyrir hverja línu, sléttuð og með formerki"]
+  A["1. Flytja yfirlitsskrána inn"] --> B["2. Ein röð fyrir hverja línu, námunduð og með formerki"]
   B --> C["3. Finna færsluna: lánardrottinn og númer utanaðk. skjals"]
   C --> D["4. Bera saman gjaldmiðil og eftirstöðvar"]
   D --> E["5. Skýrsla með einni niðurstöðu fyrir hverja línu"]
@@ -32,8 +32,8 @@ flowchart TD
 ## Skrefin
 
 1. **Flyttu yfirlitsskrána inn** með gagnaskiptaskilgreiningunni.
-2. **Búðu til eina röð fyrir hverja línu.** Vörpunin sléttar hverja upphæð og gefur debet- og
-   kreditlínum rétt formerki. Sléttunarnákvæmnin er fast gildi í reglu vörpunarinnar, svo gjaldmiðill
+2. **Búðu til eina röð fyrir hverja línu.** Vörpunin námundar hverja upphæð og gefur debet- og
+   kreditlínum rétt formerki. Námundunarnákvæmnin er fast gildi í reglu vörpunarinnar, svo gjaldmiðill
    með aðra nákvæmni þarf eigin reglu. Innflutningurinn, raðirnar og fjarlæging gagnaskiptafærslunnar
    eru vistuð saman eða alls ekki.
 3. **Finndu færsluna.** Hver lína er borin saman við lánardrottnafærslur þess lánardrottins með sama

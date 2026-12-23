@@ -108,8 +108,7 @@ flowchart TD
    settlement is checked first: gross must equal net plus the fees, and the fee rows must add up. Then
    the playbook checks the journal, previews the posting and posts.
 
-   Settlement posting covers Teya settlements. A settlement from another source is listed as not
-   supported and is posted by hand.
+   Settlement posting covers Teya settlements. A settlement from another provider than Teya is listed as not supported and is posted by hand.
 
    :::tip[Example prompt]
 

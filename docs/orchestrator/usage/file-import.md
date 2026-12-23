@@ -67,8 +67,10 @@ Central and the file unchanged. See
 
 ## Good to know
 
-- **Large files.** A copy started in the foreground is refused above 5,000 rows. Queue the run for a
-  larger file. A queued copy has no Setup Mode, so it works for tables that are not protected.
+- **Large files.** A file import always writes all rows or none, and such a copy is refused above
+  **Atomic Max Rows** on [Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/), 100,000 rows by default. The 5,000-row limit on foreground
+  copies does not apply to a playbook step. Queue long runs, because the caller can stop waiting. A
+  queued copy has no Setup Mode, so it works for tables that are not protected.
 - **Typed values.** Text from the file becomes a date, a number or a yes/no value through the rule on
   the field mapping. State the format of the file there, so that the result does not depend on the
   language or region of the user who runs it.

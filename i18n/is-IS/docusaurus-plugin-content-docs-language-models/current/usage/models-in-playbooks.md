@@ -22,7 +22,7 @@ Um val á líkani, sjá [Mælt með: Microsoft Foundry í þínu eigin Azure](./
 | Bifröst Foundation og Bifröst Language Models | Já | Já |
 | Bifröst Orchestrator | Nei | Já |
 | Bifröst Attachments | Nei | Þegar skrefið sendir vistaða skrá til líkansins |
-| Mállíkan með veitanda og lykli | Já. Copilot þarf engan lykil | Já. Ekki er hægt að nota Copilot: sjá neðar |
+| Mállíkan með veitanda og lykli | Já. Copilot þarf engan lykil | Já, frá öðrum veitanda en Copilot: sjá [Hvaða líkan er notað](#which-model-is-used) |
 | Útsendar HTTP-beiðnir leyfðar fyrir Bifröst Language Models | Fyrir alla veitendur nema Copilot | Já |
 | Heimildasamstæður | `BIFROST Chat ori`, `BIFROST LLM Rd ori`, og `BIFROST LLM Chat ori` fyrir alla veitendur nema Copilot | Sömu samstæður, fyrir notandann sem keðjan keyrir sem |
 
@@ -56,19 +56,19 @@ og [Láttu sjálfvirkt ferli spyrja spurningar](/language-models/#ask).
 
 :::
 
-## Hvaða líkan er notað
+## Hvaða líkan er notað {#which-model-is-used}
 
 1. Mállíkanið sem skrefið nefnir, eftir reitnum **Kóði**.
 2. Annars líkanið í notandauppsetningu Bifröst hjá notandanum sem keðjan keyrir sem.
 3. Annars líkan hóps þess notanda, og síðan líkan sjálfgefna hópsins.
 4. Síðast líkanið sem er merkt **Sjálfgefið**.
 
-Nefndu líkanið í skrefinu þegar niðurstaðan skiptir máli: þá breytir breyting á uppsetningu notanda því
-ekki hvaða líkan les reikningana þína.
+Nefndu líkanið í skrefinu þegar niðurstaðan skiptir máli: þá hefur breyting á uppsetningu notanda
+ekki áhrif á hvaða líkan les reikningana þína.
 
-**Ekki er hægt að nota Copilot í keðju sem keyrir í bakgrunni eða sem ytri aðstoðarmaður eða kerfi
-ræsir.** Business Central keyrir Copilot aðeins fyrir notanda sem er að vinna í biðlaranum, og Copilot
-styður ekki uppflettingu gagna. Notaðu líkan frá öðrum veitanda í keðjum.
+**Notaðu líkan frá öðrum veitanda en Copilot í keðjum.** Business Central keyrir Copilot aðeins fyrir
+notanda sem er að vinna í biðlaranum: ekki í bakgrunni og ekki þegar ytri aðstoðarmaður eða kerfi ræsir
+keðjuna. Copilot tekur heldur ekki við skrám og styður ekki uppflettingu gagna.
 
 ## Hvert gögnin fara
 

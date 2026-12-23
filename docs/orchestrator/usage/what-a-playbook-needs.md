@@ -45,7 +45,7 @@ A playbook runs as the user who runs it; a scheduled playbook, as the user its j
 Give that user what the steps need, and no more. Tables that your administrator protects, such as setup
 tables, can be written only in an approved Setup Mode session. See
 [Permission sets and gates](/documentation/end-customers/permissions/) and
-[Data access](/documentation/end-customers/data-access/).
+[Control what agents read and change](/documentation/end-customers/data-access/).
 
 ## The building blocks
 
@@ -90,8 +90,9 @@ For large volumes, let the playbook take a fixed number at a time until nothing 
 
 ## Check before anything is posted or sent
 
-1. **Preview first.** Operations that post or send have a preview that shows what would happen and
-   changes nothing. Put the preview in its own step and read its counts and totals.
+1. **Preview first.** Many operations that post or send have a preview that shows what would happen and
+   changes nothing. Use it where there is one: put the preview in its own step and read its counts and
+   totals.
 2. **Check the preview.** Add a check step, for example that the journal balances, or that the number of
    documents is what you expect.
 3. **Set a limit.** A step can confirm an operation from its preview only up to the count you allow. Above
@@ -118,7 +119,8 @@ steps cannot be part of such a group. See
 | An assistant or a system starts it and waits | Short runs | The caller can stop waiting before a long run ends. For a long run, ask it to queue the playbook instead |
 | Queued or scheduled | Long runs and daily routines | It runs in the background as the job queue user. The job queue must be running |
 
-A table copy that is started in the foreground is refused above 5,000 rows; queue it instead. See
+A copy that writes all rows or none is refused above **Atomic Max Rows** on [Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/), 100,000 rows by
+default. The 5,000-row limit on foreground copies does not apply to a playbook step. See
 [Manage table data](./table-data.md).
 
 Read the result in **Execution Log** on the playbook card: the status of the run, each step's request and

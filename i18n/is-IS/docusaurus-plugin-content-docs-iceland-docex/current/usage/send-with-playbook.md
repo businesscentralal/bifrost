@@ -88,14 +88,14 @@ flowchart TD
 Notaðu fyrri leiðina þar sem hún er í boði: hún hefur færri skref og netskrefið beitir eigin athugunum.
 Notaðu seinni leiðina þegar þú þarft skrána sjálfa, til dæmis til að geyma hana með bókaða skjalinu.
 
-Um Unimaze getur keðja ekki sent beint út frá gildum bókaða skjalsins, því til þess þarf útreikning
-fyrir hverja línu sem keðjuskref getur ekki gert. Notaðu seinni leiðina þar.
+Ekki hefur verið staðfest að hægt sé að senda beint út frá gildum bókaða skjalsins um Unimaze. Notaðu
+seinni leiðina þar.
 
 ## Það sem er ólíkt milli neta
 
 - **Hvað svar við sendingu sem tókst inniheldur.** Hvert net svarar á sinn hátt, svo skilyrðið fyrir
   því að sendingarskrefið hafi tekist er ólíkt. Innbyggða hjálpin við hverja aðgerð sýnir hvað svar
-  hennar inniheldur. Ekki prófa almennt gildi um að „tekist hafi“.
+  hennar inniheldur. Ekki miða við almennt gildi á borð við „tókst“.
 - **Staða eftir sendingu.** Advania og Unimaze geta skilað **Bíður tengingar við viðtakanda** á undan
   **Afhent viðtakanda**.
 - **Prufusendingar.** Notaðu prófunarumhverfi netsins fyrst. Sum prófunarumhverfi leyfa aðeins fáar

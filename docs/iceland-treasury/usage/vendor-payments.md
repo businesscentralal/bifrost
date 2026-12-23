@@ -61,7 +61,8 @@ flowchart TD
    :::
 
 3. **Send to the bank.** The previewed payments are registered at the bank. Treasury splits a large send
-   into the bank's own maximum for one batch, and each bank batch is tracked on its own. When the bank
+   by the maximum per send in **Treasury Configuration**, or by the bank's own maximum for one batch
+   when that is lower, and each bank batch is tracked on its own. When the bank
    accepts a payment, its journal line is linked to the tracked payment, and the line is marked as
    exported so that nobody exports it again.
 
@@ -116,9 +117,10 @@ Payments the bank did not process are not posted. Their invoices can go into a n
 A foreign payment follows the same steps, with these differences:
 
 - **What it needs.** The recipient's IBAN, or account number and bank (SWIFT/BIC), the recipient's name,
-  address and country, the currency, who pays the charges and the payment purpose code. The last two
-  come from the vendor's bank account or the line, and otherwise from **Default Charge Bearer** and
-  **Default Payment Purpose Code**. A line that lacks a required value is listed and stays unsent; the
+  address and country, the currency, who pays the charges and the payment purpose code. Who pays the
+  charges comes from the vendor's bank account or the line, and otherwise from **Default Charge Bearer**.
+  The payment purpose code comes from the vendor or the line, and otherwise from **Default Payment
+  Purpose Code**. A line that lacks a required value is listed and stays unsent; the
   other lines go.
 - **Which banks.** Arion banki, Íslandsbanki and Landsbankinn. Kvika banki and the savings banks do not
   offer foreign payments through Bifröst; a foreign line that would go through them is listed with that

@@ -62,8 +62,7 @@ flowchart LR
    many rows are not shown. Never cut the list without saying so. Each data source has a page size and a
    maximum number of pages; see [Dashboard Data Sources](/help/foundation/bifrost-dashboard-data-sources/).
 
-4. **Show errors.** When the viewer may not read a source, show its message in that part of the page. An
-   empty list would look like "nothing to do".
+4. **Show errors.** When the viewer may not read a source, show its message in that part of the page. An empty list would look like “nothing to do”.
 
 5. **Try it as a viewer.** Open the dashboard as a user with only the viewing permission set and the
    business permissions of that role. Check the language, and the number and date formats: write amounts

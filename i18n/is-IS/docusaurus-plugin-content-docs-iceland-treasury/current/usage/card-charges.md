@@ -14,7 +14,7 @@ Hvernig kort er sótt hjá viðskiptamanni og greiðsluhlekkur sendur er lýst �
 
 Bifröst Ísland Fjárstýring undirbýr skuldfærslurnar, sendir þær til kortaþjónustunnar og fylgist með
 þeim. Hún stofnar aldrei færslubókarlínur og bókar aldrei. Kortanúmer og kortatókar eru aldrei sýnd:
-ekki í svari, ekki í skrá sem keðjan sendir áfram og ekki í skráningunni.
+ekki í svari, ekki í skrá sem keðjan sendir áfram og ekki í aðgerðaskránni.
 
 ## Það sem þú þarft
 
@@ -79,7 +79,7 @@ flowchart TD
    næstu keyrslu. Skuldfærsla með óljósa niðurstöðu er frátekin þar til niðurstaðan liggur fyrir.
 
    Í stórri keyrslu vinnur keðjan í umferðum: fastan fjölda skuldfærslna í einu þar til ekkert er eftir.
-   Umferð sem skilar engu stöðvar keyrsluna og gefur upp ástæðuna.
+   Umferð þar sem ekkert miðar áfram stöðvar keyrsluna og gefur upp ástæðuna.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -109,7 +109,7 @@ flowchart TD
    skrefi 4. Uppgjörið er athugað fyrst: brúttó verður að vera jafnt nettó að viðbættum gjöldum, og
    gjaldalínurnar verða að stemma. Síðan athugar keðjan færslubókina, forskoðar bókunina og bókar.
 
-   Bókun uppgjöra nær til uppgjöra frá Teya. Uppgjör úr annarri átt er skráð sem óstutt og er bókað
+   Bókun uppgjöra nær til uppgjöra frá Teya. Uppgjör frá öðrum en Teya er skráð sem óstutt og er bókað
    handvirkt.
 
    :::tip[Dæmi um fyrirmæli]
@@ -119,7 +119,7 @@ flowchart TD
    :::
 
 Bókunin merkir hverja kortagreiðslu og hvert uppgjör sem bókað, með fylgiskjalsnúmeri og
-bókunardagsetningu, í sömu færslu gagnagrunnsins. Seinni bókun er hafnað. Ef bókun er bakfærð síðar er
+bókunardagsetningu, í sömu gagnagrunnsaðgerð. Seinni bókun er hafnað. Ef bókun er bakfærð síðar er
 færslan merkt bakfærð og hún er ekki tekin aftur.
 
 ## Það sem fer til manneskju

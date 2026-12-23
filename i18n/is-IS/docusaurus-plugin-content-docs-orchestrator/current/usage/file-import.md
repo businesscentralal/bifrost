@@ -24,7 +24,7 @@ fyrstu keyrslu.
 
 ```mermaid
 flowchart TD
-  A["1. Fá skrána"] --> B["2. Lesa hana með gagnaskiptaskilgreiningunni"]
+  A["1. Sækja skrána"] --> B["2. Lesa hana með gagnaskiptaskilgreiningunni"]
   B --> C["3. Forskoða afritunina"]
   C --> D["4. Afrita línurnar í marktöfluna"]
   D --> E["5. Fjarlægja gagnaskiptafærsluna"]
@@ -35,7 +35,7 @@ flowchart TD
 
 ## Skrefin
 
-1. **Fáðu skrána.** Skránni er hlaðið upp í Bifröst, í hlutum þegar hún er stór, eða hún liggur í
+1. **Sæktu skrána.** Skránni er hlaðið upp í Bifröst, í hlutum þegar hún er stór, eða hún liggur í
    geymslumöppu sem Attachments getur lesið. Keðja getur líka tekið allar skrár í geymslumöppu, eina í
    einu.
 2. **Lestu hana með gagnaskiptaskilgreiningunni.** Skráin verður að gagnaskiptafærslu með einni röð
@@ -68,9 +68,11 @@ Central og skrána eftir óbreytt. Sjá
 
 ## Gott að vita
 
-- **Stórar skrár.** Afritun sem er ræst í forgrunni er hafnað yfir 5.000 línum. Settu keyrsluna í
-  vinnsluröð fyrir stærri skrá. Afritun í vinnsluröð hefur engan uppsetningarham, svo hún virkar fyrir
-  töflur sem eru ekki varðar.
+- **Stórar skrár.** Innflutningur skráar skrifar alltaf allar línur eða enga, og slíkri afritun er
+  hafnað yfir gildinu í **Hámarksfjöldi færslna í heildarkeyrslu** á síðunni [Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/), sjálfgefið
+  100.000 línur. 5.000 lína mörkin á afritun í forgrunni gilda ekki um keðjuskref. Settu langar keyrslur
+  í vinnsluröð, því sá sem kallar getur hætt að bíða. Afritun í vinnsluröð hefur engan uppsetningarham,
+  svo hún virkar fyrir töflur sem eru ekki varðar.
 - **Gildi með gagnagerð.** Texti úr skránni verður að dagsetningu, tölu eða já/nei-gildi eftir reglunni
   á reitavörpuninni. Tilgreindu snið skráarinnar þar, svo niðurstaðan ráðist ekki af tungumáli eða
   svæði notandans sem keyrir.

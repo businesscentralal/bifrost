@@ -88,8 +88,8 @@ flowchart TD
 Use the first way where it is available: it has fewer steps and the network step applies its own checks.
 Use the second way when you need the file itself, for example to keep it with the posted document.
 
-Through Unimaze, a playbook cannot send from the values of the posted document directly, because that
-needs a calculation for each line that a playbook step cannot do. Use the second way there.
+Sending directly from the values of the posted document has not been confirmed for Unimaze. Use the second
+way there.
 
 ## What differs between the networks
 
@@ -109,7 +109,7 @@ needs a calculation for each line that a playbook step cannot do. Use the second
 - **No answer from the network.** Check that outgoing HTTP requests are allowed for the app. A new
   installation has them switched off. See [Before you start](./send-invoices.md#before-you-start).
 - **The schedule does not run.** Check the job queue. See
-  [Job queue supervision](/orchestrator/usage/job-queue-supervision/).
+  [Supervise the job queue](/orchestrator/usage/job-queue-supervision/).
 
 ## Next steps
 

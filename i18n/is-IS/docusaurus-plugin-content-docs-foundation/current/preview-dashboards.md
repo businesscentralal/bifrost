@@ -47,7 +47,7 @@ flowchart LR
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Búðu til mælaborð sem sýnir opna reikninga viðskiptamanna sem eru komnir fram yfir gjalddaga: samtöluna, fjölda viðskiptamanna og tuttugu þá stærstu.“
+   „Búðu til mælaborð sem sýnir opna reikninga viðskiptamanna sem eru komnir fram yfir gjalddaga: samtöluna, fjölda viðskiptamanna og þá tuttugu stærstu.“
 
    :::
 
@@ -63,8 +63,8 @@ flowchart LR
    gagnagjafi hefur síðustærð og hámarksfjölda síðna; sjá
    [Gagnagjafar mælaborðs](/help/foundation/bifrost-dashboard-data-sources/).
 
-4. **Sýndu villur.** Þegar skoðandinn má ekki lesa gagnagjafa skaltu sýna skilaboð hans í þeim hluta
-   síðunnar. Tómur listi liti út eins og „ekkert að gera“.
+4. **Sýndu villur.** Þegar skoðandinn má ekki lesa gagnagjafa skaltu sýna skilaboðin frá gagnagjafanum í þeim
+   hluta síðunnar. Tómur listi liti út eins og „ekkert að gera“.
 
 5. **Prófaðu sem skoðandi.** Opnaðu mælaborðið sem notandi með aðeins heimildasamstæðuna til að skoða
    og viðskiptaheimildir þess hlutverks. Athugaðu tungumálið og snið talna og dagsetninga: skrifaðu
