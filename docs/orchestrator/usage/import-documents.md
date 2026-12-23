@@ -87,4 +87,5 @@ with your own documents before you rely on them.
 
 - [Import a file with a playbook](./file-import.md)
 - [Reconcile a vendor statement](./reconcile-vendor-statement.md)
+- [Playbooks in daily use: examples](./playbooks-in-daily-use.md), with an example that goes on from an unposted invoice to posting
 - [Language models in playbooks and Chat](/language-models/usage/models-in-playbooks/)
