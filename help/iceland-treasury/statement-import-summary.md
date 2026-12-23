@@ -3,8 +3,9 @@ id: statement-import-summary
 title: "Statement Import Summary"
 ---
 
-**Statement Import Summary** opens when a bank statement has been imported into a bank account
-reconciliation. It shows what arrived and how the balances add up, so the accountant can check the
+When a bank statement has been imported into a bank account reconciliation, Business Central shows a
+notification that the statement was imported, with the number of lines. Choose **Show summary** on the
+notification to open **Statement Import Summary**. It shows what arrived and how the balances add up, so the accountant can check the
 import before matching the lines.
 
 Everything on it is read-only. Closing it does not undo the import.
