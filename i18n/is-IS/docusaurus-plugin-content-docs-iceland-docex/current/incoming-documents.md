@@ -115,14 +115,34 @@ skjal á innleið. Að mynda Peppol-skrána gerir það, og hún helst inni í B
 
 ## UBL-myndun {#ubl-rendering}
 
-UBL-myndun skrifar viðskiptaskjal sem UBL XML á Peppol BIS 3.0 sniði, úr gögnum sem þú eða aðstoðin
-leggið til. Hún myndar reikninga og kreditreikninga, pantanir og pöntunarsvör, afhendingarseðla, og
-yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt að mynda beint úr Business Central.
+UBL-myndun skrifar viðskiptaskjal sem UBL XML úr gögnum sem þú eða aðstoðin leggið til.
+Hún notar Peppol BIS 3.0 þegar þú nefnir ekki snið. Þú getur líka beðið um Peppol BIS 2.0 eða eldra
+íslenska sniðið, IS e-reikningur BII1. Hún myndar reikninga og kreditreikninga, pantanir og pöntunarsvör,
+afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt að mynda beint úr Business Central.
 
+- **UBL-útgáfan fylgir sniðinu sem þú velur.** BII1-skrá tilgreinir UBL 2.0 efst; Peppol-sniðin tvö
+  tilgreina ekki UBL-útgáfu. Útgáfa sem fylgir gögnunum breytir þessu ekki.
+- **Þegar þú myndar vörulista er útgáfan sem fylgir gögnunum útgáfa vörulistans sjálfs.** Hún er 1 þegar
+  þú gefur enga útgáfu upp.
 - **Hún keyrir í Business Central og sendir ekkert.** Að senda myndaðan reikning á skjalaskiptanet er
   sérstakt skref sem þú biður um.
 - **Gögnin eru yfirfarin áður en XML-skráin er skrifuð:** aðilar, línur og Peppol-kóðar. XML-skrána er
   hægt að geyma sem viðhengi á skjali í Business Central eða sem skjal á innleið.
+- **Þú gefur upphæðir reiknings upp á sama hátt fyrir öll sniðin þrjú.** Gefðu heildarupphæð með VSK upp án
+  sléttunar. Upphæð til greiðslu er sú heildarupphæð, að frádreginni fyrirframgreiðslu ef hún er til staðar, að
+  viðbættri sléttun. Sléttunin getur verið neikvæð.
+- **Sniðin sýna sléttunina á ólíkan hátt.** Peppol BIS 3.0 sýnir hana aðskilda frá heildarupphæð með VSK.
+  Peppol BIS 2.0 og BII1 telja hana með í þeirri heildarupphæð. Upphæð til greiðslu er sú sama í öllum þremur.
+- **Gefðu upphæð til greiðslu upp þegar fyrirframgreiðsla eða sléttun er á reikningi.** Ef þú sleppir bæði
+  samtölu lína og upphæð til greiðslu reiknar Peppol BIS 3.0 upphæð til greiðslu aðeins út frá línum og VSK,
+  án fyrirframgreiðslu og sléttunar. Eldri sniðin tvö taka tillit til beggja þegar sléttun er á reikningnum.
+- **Hún getur vísað í fyrri reikninga.** Reikningur, kreditreikningur eða leiðréttur reikningur getur tilgreint einn
+  eða fleiri fyrri reikninga, hvern með númeri og útgáfudegi ef hann er þekktur. Þegar þeir eru fleiri en einn
+  skaltu gefa hverjum sitt raðnúmer; tilvísanirnar eru skrifaðar í hækkandi röð raðnúmera. Tilvísun sem er
+  ófullnægjandi, ógild eða af gerð sem ekki er studd er hafnað áður en nokkuð er myndað eða geymt.
+- **Tilvísun í reikning er aðskilin frá pöntunartilvísun.** Þegar þú tilgreinir fyrri reikning er pöntunartilvísunin
+  áfram aðeins tilvísun í pöntun. Þegar kreditreikningur tilgreinir engan fyrri reikning er pöntunartilvísunin
+  sem þú gefur upp einnig notuð sem tilvísun hans í reikning. Þetta á aðeins við um kreditreikninga, ekki reikninga eða leiðrétta reikninga.
 - **Hún er aðeins jafn rétt og gögnin sem hún fær.** Þegar gögnin koma úr PDF-skjali, skönnun eða ljósmynd skaltu bera
   rafræna reikninginn saman við frumritið áður en þú gerir innkaupaskjalið.
 

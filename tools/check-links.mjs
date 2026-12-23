@@ -48,13 +48,19 @@ for (const [prefix, dir] of instances) {
   }
 }
 
+// Pages in src/pages are routes too: products/playbooks.tsx -> /products/playbooks (redesign 21.12.2026).
+for (const file of await walk(path.join(root, 'src', 'pages'), (name) => /\.(tsx|mdx?)$/.test(name))) {
+  const rel = path.relative(path.join(root, 'src', 'pages'), file).split(path.sep).join('/').replace(/\.(tsx|mdx?)$/, '');
+  routes.add(`/${rel.replace(/(^|\/)index$/, '')}`.replace(/\/$/, '') || '/');
+}
+
 const sources = [
   ...(await walk(path.join(root, 'docs'), (name) => /\.mdx?$/.test(name))),
   ...(await walk(path.join(root, 'help'), (name) => /\.mdx?$/.test(name))),
   ...(await walk(path.join(root, 'src'), (name) => name.endsWith('.tsx'))),
   path.join(root, 'docusaurus.config.ts'),
 ];
-const skip = /^\/(img|skills|apps\.json|llms)/;
+const skip = /^\/(img|skills|certificates|apps\.json|llms)/;
 const broken = [];
 for (const file of sources) {
   const text = await readFile(file, 'utf8');

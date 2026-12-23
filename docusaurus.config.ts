@@ -4,6 +4,11 @@ import type {Options as DocsOptions} from '@docusaurus/plugin-content-docs';
 import {existsSync, readdirSync} from 'node:fs';
 import {themes as prismThemes} from 'prism-react-renderer';
 import {apps, crossAppInstances} from './apps';
+import {DEMO_URL, MARKETPLACE_URL} from './src/components/Site/links';
+// "What you need" rows from data/apps.json on the setup help pages (#280).
+// @ts-ignore: plain ES module without type declarations
+import {remarkWhatYouNeed} from './tools/lib/what-you-need.mjs';
+import {orderAppSidebar} from './tools/lib/app-sidebar.mjs';
 
 /**
  * The site is built once per locale into a locale-prefixed folder, because
@@ -51,30 +56,22 @@ function ensureTrailingSlash(value: string): string {
   return value.endsWith('/') ? value : `${value}/`;
 }
 
-/** Builds a docs plugin instance with the conventions shared by every section. */
 /**
- * An app's sidebar keeps two items on top, Overview and Capabilities, and folds everything else
- * (message type guides, the generated reference, listing and validation texts) into one collapsed
- * "Reference" group. The pages and their addresses do not change. A guide page that belongs on top
- * as well sets `sidebar_custom_props: {top: true}` in its front matter.
+ * Every app's sidebar has the same order, in both locales (Gunnar, 10.12.2026):
+ *
+ *   Overview · Capabilities (if present) · Setup Mode · Standard processes · Release notes · Reference
+ *
+ * "Standard processes" is everything a reader works through: Foundation's standard-processes folder,
+ * an app's usage guide and any other guide page, in their sidebar_position order. "Reference" is one
+ * collapsed group holding only the listing, the generated reference and the validation texts (user
+ * scenarios). A page that belongs in Reference without one of those ids sets
+ * `sidebar_custom_props: {reference: true}`; `{top: true}` keeps a guide page among the processes.
+ * The sidebar only regroups items, so no page address changes. Logic and tests: tools/lib/app-sidebar.mjs.
  */
-const groupAppSidebar: NonNullable<DocsOptions['sidebarItemsGenerator']> = async ({defaultSidebarItemsGenerator, ...args}) => {
-  const items = await defaultSidebarItemsGenerator(args);
-  const top = items.filter((item) => item.type === 'doc' && (['index', 'capabilities'].includes(item.id) || item.customProps?.top === true));
-  const rest = items.filter((item) => !top.includes(item));
-  if (!rest.length) return items;
-  return [
-    ...top,
-    {
-      type: 'category',
-      label: buildLocale === 'is-IS' ? 'Tilvísanir' : 'Reference',
-      collapsed: true,
-      collapsible: true,
-      items: rest,
-    },
-  ];
-};
+const groupAppSidebar = (routeBasePath: string): NonNullable<DocsOptions['sidebarItemsGenerator']> => async ({defaultSidebarItemsGenerator, ...args}) =>
+  orderAppSidebar(await defaultSidebarItemsGenerator(args), buildLocale, routeBasePath) as Awaited<ReturnType<typeof defaultSidebarItemsGenerator>>;
 
+/** Builds a docs plugin instance with the conventions shared by every section. */
 function docsInstance(id: string, routeBasePath: string, path: string, isApp = false): [string, DocsOptions] {
   return [
     '@docusaurus/plugin-content-docs',
@@ -84,7 +81,7 @@ function docsInstance(id: string, routeBasePath: string, path: string, isApp = f
       routeBasePath,
       sidebarPath: './sidebars.ts',
       showLastUpdateTime: true,
-      ...(isApp ? {sidebarItemsGenerator: groupAppSidebar} : {}),
+      ...(isApp ? {sidebarItemsGenerator: groupAppSidebar(routeBasePath)} : {}),
     } satisfies DocsOptions,
   ];
 }
@@ -92,6 +89,8 @@ function docsInstance(id: string, routeBasePath: string, path: string, isApp = f
 /**
  * A help instance: one page per Business Central page, opened from that page's help icon and never
  * browsed. No sidebar, so no list of pages, no breadcrumbs and no previous/next links.
+ * `::what-you-need{app="<id>"}` on a setup help page renders that app's "What you need" rows
+ * from data/apps.json at build time (tools/lib/what-you-need.mjs).
  */
 function helpInstance(id: string, routeBasePath: string, path: string): [string, DocsOptions] {
   return [
@@ -103,6 +102,7 @@ function helpInstance(id: string, routeBasePath: string, path: string): [string,
       sidebarPath: false,
       breadcrumbs: false,
       showLastUpdateTime: true,
+      remarkPlugins: [remarkWhatYouNeed],
     } satisfies DocsOptions,
   ];
 }
@@ -122,6 +122,8 @@ const routeIdRenames: Array<[fromPrefix: string, toPrefix: string]> = [
 ];
 
 const slugRenames: Array<{from: string; to: string}> = [
+  {from: '/iceland/usage/sample-payslips', to: '/iceland/usage/payslips'},
+  {from: '/help/iceland/iceland-gagnaskil', to: '/help/iceland/gagnaskil-submissions'},
   // Licensing, Terms of Use and Privacy moved out of Foundation into their own section.
   {from: '/foundation/eula', to: '/licensing/eula'},
   {from: '/foundation/privacy', to: '/licensing/privacy'},
@@ -129,6 +131,8 @@ const slugRenames: Array<{from: string; to: string}> = [
   {from: '/licensing/rate-limits', to: '/licensing/license-types'},
   // The Guides overview page gave way to How it works, which leads to the page for each role.
   {from: '/documentation', to: '/documentation/how-it-works'},
+  // Prepare and revise journals moved into Standard processes, next to Check, preview and post journals (10.12.2026).
+  {from: '/foundation/journal-preparation', to: '/foundation/standard-processes/journal-preparation'},
 ];
 
 function withTrailingSlash(path: string): string {
@@ -155,6 +159,8 @@ const config: Config = {
 
   url: SITE_URL,
   baseUrl,
+  // Where both language builds live (/en-us/ and /is-is/ under it): the EN | IS switch links across them.
+  customFields: {siteRoot: BASE_URL},
 
   organizationName: 'businesscentralal',
   projectName: 'bifrost',
@@ -182,7 +188,7 @@ const config: Config = {
       {
         docs: false,
         blog: false,
-        theme: {customCss: './src/css/custom.css'},
+        theme: {customCss: ['./src/css/custom.css', './src/css/docs-style.css']},
         // The logo page (src/pages/logo.tsx) is unlisted, so it stays out of the sitemap.
         sitemap: {lastmod: 'date', changefreq: 'weekly', ignorePatterns: ['**/logo/**']},
       } satisfies Preset.Options,
@@ -237,83 +243,81 @@ const config: Config = {
 
   themeConfig: {
     image: 'img/foundation.png',
+    // Light only, in the Origo look (redesign 21.12.2026): no dark mode and no switch.
     colorMode: {
-      defaultMode: 'dark',
-      respectPrefersColorScheme: true,
+      defaultMode: 'light',
+      disableSwitch: true,
+      respectPrefersColorScheme: false,
     },
     navbar: {
-      title: 'Bifröst',
+      logo: {
+        alt: 'Bifröst',
+        src: 'img/brand/bifrost-logo.png',
+        height: 30,
+      },
       items: [
-        // Left to right, the reader's journey: set it up (the company's steps, then each user's), try
-        // it, how it works (the concepts, then a page per role), the price, and licensing and terms.
-        // The apps sit on the right.
-        {label: buildLocale === 'is-IS' ? 'Uppsetning' : 'Set it up', to: '/setup/', position: 'left'},
-        {label: buildLocale === 'is-IS' ? 'Prófaðu' : 'Try it out', to: '/try-it-out/', position: 'left'},
-        {label: buildLocale === 'is-IS' ? 'Hvernig það virkar' : 'How it works', to: '/documentation/how-it-works/', position: 'left', activeBasePath: '/documentation/'},
-        {label: buildLocale === 'is-IS' ? 'Verð' : 'Price', to: '/price/', position: 'left'},
-        {label: buildLocale === 'is-IS' ? 'Leyfi' : 'Licensing', to: '/licensing/', position: 'left'},
-        {label: buildLocale === 'is-IS' ? 'Spurt og svarað' : 'FAQ', to: '/faq/', position: 'left'},
-        {label: buildLocale === 'is-IS' ? 'Útgáfuglósur' : 'Release notes', to: '/release-notes/', position: 'left'},
-        {label: buildLocale === 'is-IS' ? 'Aðstoð' : 'Support', to: '/support/', position: 'left'},
-        // On the right, set apart: one Apps menu with Foundation, each additional app and the list
-        // of all apps. It is built from apps.ts, so a new app appears here when it is added there,
-        // and the bar stays on one line however many apps are published (check:structure guards it).
-        {
-          type: 'dropdown',
-          label: buildLocale === 'is-IS' ? 'Forrit' : 'Apps',
-          position: 'right',
-          className: 'navAppsMenu',
-          items: [
-            ...apps.map((app) => ({
-              label: buildLocale === 'is-IS' ? (app.titleIs ?? app.title) : app.title,
-              to: `/${app.id}/`,
-              activeBasePath: `/${app.id}/`,
-            })),
-            {label: buildLocale === 'is-IS' ? 'Öll forrit' : 'All apps', to: '/apps/'},
-          ],
-        },
-        // The Icelandic site is not offered from the English one until the new chapters are
-        // translated; the Icelandic build keeps the switcher so its readers can reach English.
-        ...(buildLocale === 'is-IS'
-          ? [
-            {
-              type: 'dropdown' as const,
-              label: 'Íslenska',
-              position: 'right' as const,
-              items: [
-                {label: 'English', href: `${siteRoot}en-us/`, target: '_self'},
-                {label: 'Íslenska', href: `${siteRoot}is-is/`, target: '_self'},
-              ],
-            },
-          ]
-          : []),
+        // Redesign 21.12.2026 (from the approved mock-up), left to right: the product, playbooks, demos,
+        // the apps, setting it up, the docs in one menu, security, and pricing. Docs pages keep their addresses;
+        // only where they are reached from changes. check:structure guards this order.
+        {label: buildLocale === 'is-IS' ? 'Bifröst' : 'Product', position: 'left', to: '/', activeBaseRegex: '^/(en-us/|is-is/)?$'},
+        {label: buildLocale === 'is-IS' ? 'Playbooks' : 'Playbooks', position: 'left', to: '/playbooks/'},
+        {label: buildLocale === 'is-IS' ? 'Sýnidæmi' : 'Demos', position: 'left', to: '/demos/'},
+        // Apps: a link to /apps/ that opens a panel of the apps by area of work, built from apps.ts
+        // (src/components/Site/AppsMenu.tsx), so a new app appears when it is added there. Never one
+        // long list, and never a button per app on the bar (check:structure guards both).
+        {label: buildLocale === 'is-IS' ? 'Forrit' : 'Apps', position: 'left', type: 'custom-appsMenu'},
+        {label: buildLocale === 'is-IS' ? 'Uppsetning' : 'Set it up', position: 'left', to: '/setup/'},
+        // Docs: a link to /docs/ that opens a wide menu of every docs page (src/components/Site/DocsMenu.tsx,
+        // registered in src/theme/NavbarItem/ComponentTypes.tsx). Every page of the former menu is in it.
+        {label: buildLocale === 'is-IS' ? 'Skjölun' : 'Docs', position: 'left', type: 'custom-docsMenu'},
+        {label: buildLocale === 'is-IS' ? 'Öryggi' : 'Security', position: 'left', to: '/security/'},
+        {label: buildLocale === 'is-IS' ? 'Verð' : 'Pricing', position: 'left', to: '/price/'},
+        // The two calls to action on the right.
+        {label: buildLocale === 'is-IS' ? 'Bókaðu kynningu' : 'Book a demo', position: 'right', href: DEMO_URL, className: 'navCta navCtaGhost'},
+        {label: buildLocale === 'is-IS' ? 'Sækja á Marketplace' : 'Get it on Marketplace', position: 'right', href: MARKETPLACE_URL, className: 'navCta'},
+        // EN | IS in the top right corner, on every page of both languages (Jóhann, 21.12.2026). It links to
+        // the same page in the other language's build (src/components/Site/LangSwitch.tsx).
+        {type: 'custom-langSwitch', position: 'right'},
       ],
     },
     footer: {
       style: 'dark',
+      logo: {
+        alt: 'Bifröst',
+        src: 'img/brand/bifrost-logo-white.png',
+        height: 36,
+      },
+      // Like the approved mock-up: three short columns, no list of every app (the Apps menu has it).
       links: [
         {
-          title: buildLocale === 'is-IS' ? 'Byrjaðu' : 'Get going',
+          title: buildLocale === 'is-IS' ? 'Varan' : 'Product',
           items: [
+            {label: buildLocale === 'is-IS' ? 'Bifröst' : 'What is Bifröst', to: '/'},
+            {label: 'Playbooks', to: '/playbooks/'},
+            {label: buildLocale === 'is-IS' ? 'Sýnidæmi' : 'Demos', to: '/demos/'},
+            {label: buildLocale === 'is-IS' ? 'Forrit' : 'Apps', to: '/apps/'},
+            {label: buildLocale === 'is-IS' ? 'Öryggi' : 'Security', to: '/security/'},
             {label: buildLocale === 'is-IS' ? 'Uppsetning' : 'Set it up', to: '/setup/'},
-            {label: buildLocale === 'is-IS' ? 'Prófaðu' : 'Try it out', to: '/try-it-out/'},
-            {label: buildLocale === 'is-IS' ? 'Verð' : 'Price', to: '/price/'},
+          ],
+        },
+        {
+          title: buildLocale === 'is-IS' ? 'Skjölun' : 'Docs',
+          items: [
+            {label: buildLocale === 'is-IS' ? 'Öll skjölun' : 'All documentation', to: '/docs/'},
             {label: buildLocale === 'is-IS' ? 'Hvernig það virkar' : 'How it works', to: '/documentation/how-it-works/'},
+            {label: buildLocale === 'is-IS' ? 'Spurt og svarað' : 'FAQ', to: '/faq/'},
+            {label: buildLocale === 'is-IS' ? 'Útgáfuglósur' : 'Release notes', to: '/release-notes/'},
             {label: buildLocale === 'is-IS' ? 'Útgáfuskýringar MCP (á ensku)' : 'MCP release notes', to: '/mcp/release-notes/'},
+            {label: buildLocale === 'is-IS' ? 'Aðstoð' : 'Support', to: '/support/'},
+          ],
+        },
+        {
+          title: buildLocale === 'is-IS' ? 'Meira' : 'More',
+          items: [
+            {label: buildLocale === 'is-IS' ? 'Verð' : 'Price', to: '/price/'},
+            {label: buildLocale === 'is-IS' ? 'Leyfi' : 'Licensing', to: '/licensing/'},
             {label: buildLocale === 'is-IS' ? 'Persónuvernd' : 'Privacy', to: '/licensing/privacy/'},
             {label: buildLocale === 'is-IS' ? 'Notkunarskilmálar' : 'Terms of Use', to: '/licensing/eula/'},
-          ],
-        },
-        {
-          title: buildLocale === 'is-IS' ? 'Forrit' : 'Apps',
-          items: [
-            {label: buildLocale === 'is-IS' ? 'Öll forrit' : 'All apps', to: '/apps/'},
-            ...apps.map((app) => ({label: app.title, to: `/${app.id}/`})),
-          ],
-        },
-        {
-          title: buildLocale === 'is-IS' ? 'Fyrir vélar' : 'For machines',
-          items: [
             {label: 'llms.txt', href: `${siteRoot}llms.txt`, target: '_self'},
             {label: 'apps.json', href: `${siteRoot}apps.json`, target: '_self'},
             {label: buildLocale === 'is-IS' ? 'Kóði þessarar síðu (GitHub)' : 'Site source (GitHub)', href: 'https://github.com/businesscentralal/bifrost'},
@@ -328,7 +332,9 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `© ${new Date().getFullYear()} Origo ehf. Bifröst is a family of Business Central extensions by Origo.`,
+      copyright: buildLocale === 'is-IS'
+        ? `© ${new Date().getFullYear()} Origo ehf. Bifröst er fjölskylda viðbóta við Business Central frá Origo.`
+        : `© ${new Date().getFullYear()} Origo ehf. Bifröst is a family of Business Central extensions by Origo.`,
     },
     prism: {
       theme: prismThemes.github,

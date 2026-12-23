@@ -31,6 +31,12 @@ and put-aways, their registered and posted documents, and bin contents.
 - **Pick goods.** Create the pick for a warehouse shipment and register it when the goods are picked.
 - **Ship goods.** Create warehouse shipments from released sales orders and transfer orders, preview the
   posting and post the shipment, with or without invoicing the sales order.
+- **Print documents (coming in an upcoming release).** Get a warehouse pick, put-away, movement, receipt, shipment or posted document as a
+  PDF through the warehouse report selection, without changing the print count.
+
+:::tip[Example prompt]
+“Show the bin contents for GUIDE-474-BOX at location G474-WH and explain which quantities are available to pick.”
+:::
 
 ## Capabilities
 
@@ -46,7 +52,7 @@ Foundation 28.0.3.530 or later. For the price, contact your Business Central par
 
 ## Set it up
 
-Bifröst Warehouse has no setup page of its own.
+Open **Set up Bifrost Warehouse** from **Related** on the Bifröst page or from **Assisted Setup**. See the [setup guide](./usage/warehouse-setup.md) and [wizard help](/help/warehouse/warehouse-setup-wizard/).
 
 | Step | What | Who |
 |---|---|---|
@@ -72,3 +78,9 @@ Bifröst Warehouse has no setup page of its own.
 - **Message types.** The operations this app adds are listed with all the others by the MCP tools
   (`list_domains`, `describe_domains`, `describe_message_type`) and on the **Bifrost Message Types**
   page, and each explains itself through `Help.Implementation.Get`.
+
+## Usage guide
+
+- [Set up Bifröst Warehouse](./usage/warehouse-setup.md)
+- [Receive and put away](./usage/receive-and-put-away.md)
+- [Pick and ship](./usage/pick-and-ship.md)

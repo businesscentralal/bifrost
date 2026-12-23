@@ -1,7 +1,7 @@
 ---
-title: "Onboard and offboard users with role templates"
+title: "Onboard users with role templates"
 sidebar_position: 2
-description: "Keep the permission sets for a role in a role template, give new users that role through a change request, and check what blocks offboarding a user."
+description: "Keep the permission sets for a role in a role template, and give new users that role through a change request."
 ---
 
 A role template is a named list of permission sets for a role, such as sales staff or approvers. A
@@ -18,10 +18,16 @@ in [Review and confirm a change request](review-change-requests.md).
 - **Version** goes up every time a line is added, changed or deleted. A change request records the
   template version it was prepared from, so you can see which version a user got.
 
+:::tip[Example prompt]
+
+“Which role templates do we have, and which permission sets are in GUIDE-SALES?”
+
+:::
+
 ## Create a template and its lines
 
 1. Search for **CSP Role Templates** and choose **New**.
-2. Fill in **Code** and **Description**, for example `DEMO-SALES` and *Sales staff*.
+2. Fill in **Code** and **Description**, for example `GUIDE-SALES` and *Sales staff*.
 3. In **Permission Sets**, add one line for each permission set the role needs. Choose the permission set
    and, if the role is for one company only, the **Company**.
 4. Close the page. The template is ready to use.
@@ -29,7 +35,7 @@ in [Review and confirm a change request](review-change-requests.md).
 To change a role later, edit the lines. Users who already have the role keep their permission sets; the
 next request from the template uses the new lines.
 
-![The DEMO-SALES role template](/img/guides/en-us/csp-role-templates-list.png)
+![The GUIDE-SALES role template](/img/guides/en-us/csp-role-templates-list.png)
 
 ![Permission set lines of the demo role template](/img/guides/en-us/csp-role-templates-lines.png)
 
@@ -37,8 +43,22 @@ next request from the template uses the new lines.
 
 1. The support or CSP user asks the assistant to give one or more users the role. The users must already
    exist in Business Central.
+
+   :::tip[Example prompt]
+
+   “Give the new user GUIDE-USER-A the GUIDE-SALES role in this company.”
+
+   :::
+
 2. The assistant prepares one bulk change request with one step for each user and permission set, and
    returns the link. One request can hold at most 50 steps.
+
+   :::tip[Example prompt]
+
+   “Give GUIDE-USER-A and GUIDE-USER-B the GUIDE-SALES role in one request.”
+
+   :::
+
 3. The person who applies opens the request on **CSP Change Confirmation**, chooses **Validate**, checks the
    lines and chooses **Apply**.
 
@@ -49,31 +69,7 @@ A template only gives permission sets. To set the user's language, region, time 
 ask for a user settings change; to give a user the sets and settings that another user has, ask for a
 copy from a template user.
 
-![The onboarding change request prepared from DEMO-SALES](/img/guides/en-us/csp-role-templates-onboarding.png)
-
-## Offboard a user
-
-Before a user leaves, ask the assistant to check what still depends on the user. The check reads, and
-changes nothing. It reports, for example:
-
-- the user is the only enabled user with `SUPER` for all companies;
-- job queue entries run as the user;
-- open approval entries wait for the user, or other users have the user as approver or substitute;
-- a notification setup is tied to the user;
-- the user has an active session.
-
-Each finding says what to do. Fix the findings first, for example by moving job queue entries to
-another user or by choosing another approver in **User Setup**. Then ask the assistant to prepare the
-change that disables the user or removes their permission sets, and apply it as usual. The last enabled
-user with `SUPER` cannot lose `SUPER` or be disabled.
-
-## Example prompts
-
-- “Which role templates do we have, and which permission sets are in DEMO-SALES?”
-- “Give the new user DEMO-ANNA the DEMO-SALES role in this company.”
-- “Give DEMO-ANNA and DEMO-BJORN the DEMO-SALES role in one request.”
-- “DEMO-TEMP is leaving. Check what still depends on that user before we disable it.”
-- “Prepare a change that disables DEMO-TEMP and removes its permission sets.”
+![The onboarding change request prepared from GUIDE-SALES](/img/guides/en-us/csp-role-templates-onboarding.png)
 
 ## Next steps
 

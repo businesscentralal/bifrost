@@ -12,7 +12,6 @@ aðeins kóða, svo þú getir yfirfarið uppsetninguna í fljótu bragði.
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Kerfisleiðbeiningar** | Forskoðun á kerfisleiðbeiningum notandans. |
 | **Gjaldskyld skilaboð í þessum mánuði** | Gjaldskyld skilaboð notandans í núverandi fyrirtæki frá fyrsta degi mánaðarins til dagsins í dag. Veldu fjöldann til að sjá skilaboðin. |
 | **Gjaldskyld skilaboð í síðasta mánuði** | Gjaldskyld skilaboð notandans í núverandi fyrirtæki í öllum síðasta almanaksmánuði. Veldu fjöldann til að sjá skilaboðin. |
 | **Fjárhagsreikningur**, **Starfsmaður**, **Viðskiptamaður**, **Lánardrottinn**, **Forði**, **Sölumaður**, **Tengiliður**, **Birgðageymsla** | Heiti tengdu færslnanna. |

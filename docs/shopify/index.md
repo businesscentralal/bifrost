@@ -11,6 +11,10 @@ description: "Shopify orders, products, customers, prices, stock and shipments f
 
 **Bring a Shopify shop into the assistant you already use.** Bifröst Shopify lets an assistant, a scheduled routine or an integration run the Shopify work that sits on the shop in Business Central: import orders, products and customers, create the sales document and the credit memo, and send prices, stock and shipments back to Shopify.
 
+:::tip[Example prompt]
+“Which imported orders from shop GUIDE have no sales document yet?”
+:::
+
 It runs the logic of Microsoft's **Shopify Connector**. The results appear on the connector's shop, order, product and customer pages, and on the standard sales and inventory pages, so you review them where you always do.
 
 *An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start with [How Bifröst works](/documentation/how-it-works/).*
@@ -54,6 +58,6 @@ The app has no pages of its own. Review the shop, orders, products and customers
 
 ## Get it {#get-it}
 
-Install **Bifrost Shopify** next to Bifröst Foundation and Microsoft's **Shopify Connector**. Your Business Central partner installs it. It needs Business Central Essentials or Premium, version 28, with the Shopify Connector installed and a shop connected. For the price, contact your Business Central partner.
+Install **Bifrost Shopify** next to Bifröst Foundation and Microsoft's **Shopify Connector**. Your Business Central partner installs it. It needs Business Central Essentials or Premium, version 29, with the Shopify Connector installed and a shop connected. For the price, contact your Business Central partner.
 
-Next: follow the [user scenarios](./user-scenarios.md), or read the [release notes](./release-notes.md).
+Next: follow the [usage guide](./usage/index.md), the [user scenarios](./user-scenarios.md), or read the [release notes](./release-notes.md).

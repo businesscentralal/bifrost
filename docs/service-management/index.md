@@ -11,6 +11,10 @@ description: "Service orders, allocation, posting, loaners, service quotes and s
 
 Bifröst Service Management lets service teams run Business Central's Service Management from an assistant or integration: release and reopen service orders, allocate resources, convert quotes, post and undo service work, lend loaner equipment and run service contract billing. It uses the standard Service Management logic of Business Central, so the results appear on the standard service pages.
 
+:::tip[Example prompt]
+“Summarize service quote W8A299-SQ1 and the work requested.”
+:::
+
 An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start with [How Bifröst works](/documentation/how-it-works/).
 
 ## What you can do
@@ -22,7 +26,7 @@ An additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start
 - **Adjust prices** on the service lines of one service item line from a service price group, with a preview and a reset.
 - **Post service orders** (ship, invoice, ship and invoice, or ship and consume), preview the posting first, and **undo** posted shipment or consumption lines.
 - **Bill without an order**: collect compatible shipments onto one invoice, preview the posting, and post invoices or credit memos.
-- **Lend and receive loaner equipment** against open order lines, posted shipment lines or loaner numbers.
+- **Lend loaner equipment** on service order item lines, and **receive returns** using the order line, posted shipment line or loaner number.
 - **Run service contracts**: convert a contract quote, sign, lock and unlock a contract, and create invoices, service orders or a credit memo for a bounded set of contracts. The documents are created unposted, and the contract lines are kept.
 
 ## Before you start
@@ -40,4 +44,4 @@ Contract runs are bounded: you state the contracts and the expected number, and 
 
 The app adds no pages of its own. Review the results on the standard Service Management pages, such as **Service Orders**, **Service Quotes**, **Service Contracts** and **Posted Service Shipments**.
 
-Next: follow the [user scenarios](./user-scenarios.md), or read the [release notes](./release-notes.md).
+Next: follow [Service orders from quote to invoice](./usage/service-orders.md) in the usage guide, browse the [user scenarios](./user-scenarios.md), or read the [release notes](./release-notes.md).

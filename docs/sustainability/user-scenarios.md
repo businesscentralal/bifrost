@@ -45,3 +45,5 @@ These scenarios help a sustainability coordinator or finance administrator work 
 **Result:** only the named lines are removed. A line that is not in that batch is refused, and the batch is left unchanged. Removal never posts.
 
 For changes included in the app, see the [release notes](./release-notes.md).
+
+For detailed steps, see [emissions, scorecards and goals](./usage/emissions-and-goals.md) and [sustainability journals](./usage/journals.md).

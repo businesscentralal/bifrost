@@ -11,6 +11,10 @@ description: "Shopify pantanir, vörur, viðskiptavinir, verð, birgðir og send
 
 **Tengdu Shopify verslun við aðstoðina sem þú notar nú þegar.** Bifröst Shopify lætur aðstoð, tímasett ferli eða samþættingu vinna Shopify verkin sem sitja á versluninni í Business Central: sækja pantanir, vörur og viðskiptavini, stofna söluskjalið og kreditnótuna og senda verð, birgðir og sendingar til baka í Shopify.
 
+:::tip[Dæmi um fyrirmæli]
+„Hvaða innfluttu pantanir úr verslun GUIDE eru enn án söluskjals?“
+:::
+
 Það keyrir rökfræði **Shopify Connector** frá Microsoft. Niðurstöðurnar birtast á síðum tengilsins fyrir verslun, pantanir, vörur og viðskiptavini og á hefðbundnum sölu- og birgðasíðum, svo þú ferð yfir þær þar sem þú ert vanur.
 
 *Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
@@ -54,6 +58,6 @@ Forritið hefur engar eigin síður. Farðu yfir verslun, pantanir, vörur og vi
 
 ## Sækja forritið {#get-it}
 
-Settu upp **Bifrost Shopify** við hlið Bifröst Foundation og **Shopify Connector** frá Microsoft. Business Central samstarfsaðilinn þinn setur það upp. Það þarf Business Central Essentials eða Premium, útgáfu 28, með Shopify Connector uppsettum og verslun tengda. Varðandi verð, hafðu samband við Business Central samstarfsaðilann þinn.
+Settu upp **Bifrost Shopify** við hlið Bifröst Foundation og **Shopify Connector** frá Microsoft. Business Central samstarfsaðilinn þinn setur það upp. Það þarf Business Central Essentials eða Premium, útgáfu 29, með Shopify Connector uppsettum og verslun tengda. Varðandi verð, hafðu samband við Business Central samstarfsaðilann þinn.
 
-Næst: fylgdu [notkunardæmunum](./user-scenarios.md).
+Næst: fylgdu [notkunarleiðbeiningunum](./usage/index.md) eða [notkunardæmunum](./user-scenarios.md).

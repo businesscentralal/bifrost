@@ -1,7 +1,7 @@
 ---
 id: listing
 title: "Partner Center listing"
-sidebar_label: "Listing"
+sidebar_label: "Skráning"
 sidebar_position: 9
 description: "Skráningartextinn fyrir Bifrost Foundation á markaðstorginu: heiti tilboðs, samantekt og full lýsing."
 ---
@@ -20,7 +20,7 @@ Gervigreind sem vinnur í Business Central: tengdu Claude, ChatGPT, Copilot eða
 ## Help Link {#help-link}
 https://docs.bifrost.origo.is/is-is/foundation/
 
-## Products your app works with {#products-your-app-works-with}
+## Vörur sem forritið vinnur með {#products-your-app-works-with}
 - Dynamics 365 Business Central
 
 ---
@@ -63,8 +63,7 @@ störfum, án þess að smíða eigin samþættingar.
 ### Kröfur og verð {#requirements-and-pricing}
 
 - Virkt Microsoft Dynamics 365 Business Central-umhverfi.
-- **Prufutímabil án endurgjalds:** þegar uppsetningarleiðsögninni er lokið í raunumhverfi hefst prufutímabil með
-  1.000 notandaskilaboðum og 1.000 skilaboðum skráðra forrita, einu sinni fyrir hvern Microsoft Entra-leigjanda.
+- **Prufuleyfi án endurgjalds:** sjá [uppsetningu prufuleyfis og skilaboðakvóta](/setup/business-central/).
 - Hafðu samband við Business Central-samstarfsaðilann þinn um verð. Ef þú ert samstarfsaðili, hafðu samband við The
   App Channel.
 

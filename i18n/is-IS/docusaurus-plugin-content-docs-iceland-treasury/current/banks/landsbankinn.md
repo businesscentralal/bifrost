@@ -39,7 +39,8 @@ Landsbankanum, hvað þú setur upp og hvað þú sérð í Business Central á 
 ## Hvað þú setur upp {#what-you-set-up}
 
 1. **Samning við Landsbankann** um vefþjónusturnar sem þú notar, með notandanafni og lykilorði,
-   biðlaraskírteini (`.pfx`-skjali með eigin lykilorði) og API-lykli.
+   biðlaraskírteini (`.pfx`-skjali með eigin lykilorði) og API-lykli. Þú stofnar API-lykilinn í
+   netbankanum; sjá [Sækja API-lykil](#get-the-api-key).
 2. **Línu Landsbankans í [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)**:
    hafðu hana virka, skráðu notandanafn fyrirtækisins og notaðu svo **Skrá lykilorð fyrirtækis**, **Skrá
    skírteini** og **Skrá API-lykil**. **Leyndarmál** sýnir **Fullskráð** þegar allt er vistað.
@@ -57,6 +58,33 @@ Landsbankanum, hvað þú setur upp og hvað þú sérð í Business Central á 
 6. **Heimildir.** Úthlutaðu [heimildasamstæðunum](/iceland-treasury/#permissions) fyrir það sem hver
    notandi má gera.
 
+### Sækja API-lykil {#get-the-api-key}
+
+API-lykillinn tilheyrir *kerfisaðgangi* sem þú stofnar í netbanka fyrirtækja hjá Landsbankanum. Til þess
+þarf notanda sem má stýra aðgangi þar.
+
+1. Opnaðu **Aðgangsstýring** í netbankanum og síðan **Kerfisaðgangar**.
+2. Veldu **Stofna nýjan kerfisaðgang**. Gefðu honum heiti og lýsingu sem segja til hvers hann er, til
+   dæmis *Bifröst*.
+3. Veittu honum heimild fyrir þær þjónustur og aðgerðir sem þú ætlar að nota úr Bifröst, og ekki aðrar:
+   til dæmis reikninga og yfirlit, greiðslur, kröfur, kort, verðbréf eða rafræn skjöl. Bankinn hafnar
+   þjónustu sem vantar heimild fyrir, þótt allt sé rétt sett upp í Business Central.
+4. Vistaðu og afritaðu API-lykil kerfisaðgangsins. Farðu með hann eins og lykilorð: ekki senda hann í
+   tölvupósti eða geyma hann í skjali.
+
+![Kerfisaðgangar í netbanka Landsbankans og hnappurinn sem stofnar nýjan](/img/guides/is-is/iceland-treasury-landsbankinn-system-access.png)
+
+Skráðu svo lykilinn í Business Central:
+
+1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og veldu línuna **Landsbankinn**.
+2. Veldu **Aðgerðir** > **Leyndarmál** > **Skrá API-lykil** og límdu lykilinn inn. Hann er vistaður í
+   varinni geymslu og er ekki sýndur aftur.
+3. Athugaðu að **Leyndarmál** á línunni sýni **Fullskráð**. Til þess þarf lykilorð fyrirtækis og skírteini líka að vera skráð.
+
+![Skrá API-lykil undir Aðgerðir og Leyndarmál í uppsetningunni](/img/guides/is-is/iceland-treasury-landsbankinn-api-key.png)
+
+Ef þú byrjar að nota nýja þjónustu síðar skaltu bæta heimildinni við sama kerfisaðgang í netbankanum.
+
 ## Hvað þú sérð í Business Central {#what-you-see-in-business-central}
 
 - **Flytja inn bankayfirlit** í afstemmingu bankareiknings sækir yfirlitið eða kortafærslurnar.
@@ -66,6 +94,13 @@ Landsbankanum, hvað þú setur upp og hvað þú sérð í Business Central á 
   innfærðar línur og stöður, og varar við ef þær stemma ekki við bankann.
 - Greiðslubunkar, kröfur og greiðslur krafna birtast á rakningarsíðunum sem opnaðar eru úr **Bifröst
   Ísland Fjárstýring - uppsetning**; sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Hvaða greiðslubunkar bíða enn samþykkis í bankanum?“
+
+  :::
+
 - Upplýsingareiturinn **Upplýsingar um viðskiptamannafærslu** sýnir kröfuna sem innheimtir færsluna.
 - Hvert kall til bankans er skráð á síðunni **Annáll beiðna Bifröst**, með lykilorð og lykla falin.
 
@@ -81,23 +116,41 @@ Lykilorð, skírteini og API-lyklar flytjast ekki. Skráðu þau einu sinni efti
 
 ## Skref fyrir skref: fyrsta yfirlitið
 
+Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
+
 1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Landsbankinn sé virk og að **Leyndarmál** sýni **Fullskráð**.
-2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Landsbankann og að **Innflutningssnið bankayfirlits** sé `LBI-FEED-IN`.
+2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Landsbankanum og að **Innflutningssnið bankayfirlits** sé `LBI-FEED-IN`.
 3. Opnaðu **bankaafstemmingar**, veldu bankareikninginn og veldu **Lesa inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hversu margar línur eru í opnu bankaafstemmingunni fyrir reikninginn okkar hjá Landsbankanum?“
+
+   :::
+
 4. Lestu **Innfærsla yfirlits — samantekt**. Ef hún varar við skaltu bera reiknaða stöðu saman við stöðuna sem bankinn gaf upp áður en þú heldur áfram.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Stemmir staðan á innfærða yfirlitinu við stöðuna sem bankinn gaf upp?“
+
+   :::
+
 5. Lokaðu samantektinni og afstemmdu línurnar eins og venjulega, með **Para sjálfvirkt** eða handvirkt.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Sýndu mér línurnar í þessari bankaafstemmingu sem hafa ekki enn verið paraðar.“
+
+   :::
+
 6. Opnaðu **Greiðslubunka í banka** og athugaðu að greiðslur sem koma fram á yfirlitinu séu merktar **Greitt**.
 
-## Dæmi um fyrirmæli
+   :::tip[Dæmi um fyrirmæli]
 
-Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð. Aðstoðarmaðurinn
-les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
+   „Hvaða greiðslur frá síðustu viku eru núna merktar sem greiddar?“
 
-- Hversu margar línur eru í opnu bankaafstemmingunni fyrir reikninginn okkar hjá Landsbankanum?
-- Stemmir staðan á innfærða yfirlitinu við stöðuna sem bankinn gaf upp?
-- Hvaða greiðslur frá síðustu viku eru núna merktar sem greiddar?
-- Hvaða greiðslubunkar bíða enn samþykkis í bankanum?
-- Sýndu mér línurnar í þessari bankaafstemmingu sem hafa ekki enn verið paraðar.
+   :::
 
 ## Næstu skref {#next-steps}
 

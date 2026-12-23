@@ -38,6 +38,43 @@ sannur.
 
 Sjá [Skilyrði skrefa](/help/orchestrator/playbook-conditions/) um alla dálka.
 
+## Reitaumbreytingar {#transform-fields}
+
+**Reitaumbreytingar** sýna varpanir skrefsins sem er valið í **Skref**. Notaðu þær með skrefi af tegundinni
+**Umbreyting** til að undirbúa gögn fyrir síðara skref. Hver vörpun setur gildi á markslóð í nýjum JSON-hlut.
+Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Markslóð** | Hvert gildið fer í niðurstöðunni. Notaðu punkta á milli hluta og eina markslóð fyrir hverja vörpun. |
+| **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. |
+| **Aðgerð** | Hvað er gert við gildið. **Fletta upp** finnur gildið í lista úr fyrra skrefi og skilar einum eiginleika færslunnar sem passar. **Afmörkunartexti** breytir einum eiginleika lista í afmörkun sem velur nákvæmlega þær færslur. **Sníða tölu** og **Sníða dagsetningu** skrifa tölu eða dagsetningu sem texta. |
+| **Viðfang 1** | Fer eftir aðgerð. Fyrir **Fletta upp** er það listinn sem leitað er í. Fyrir **Afmörkunartexti** er það eiginleikinn sem er lesinn úr hverri færslu. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. |
+| **Viðfang 2** | Fer eftir aðgerð. Fyrir **Fletta upp** er það eiginleikinn sem á að passa við gildið. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
+| **Viðfang 3** | Fyrir **Fletta upp**: eiginleikinn sem er skilað. |
+
+Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæði. Dagsetning með tíma er skrifuð í UTC.
+**Sannreyna** finnur snið og menningarheiti sem ekki er hægt að nota.
+
+### Sækja gildi úr annarri töflu {#look-up-values-from-another-table}
+
+Notaðu **Afmörkunartexti** og **Fletta upp** saman til að lesa aðra töflu einu sinni í stað þess að lesa
+hana fyrir hverja línu:
+
+1. Umbreytingarskref með **Afmörkunartexti** safnar kóðum línanna í eina afmörkun.
+2. Skilaboðaskref les færslurnar með þeirri afmörkun.
+3. Umbreytingarskref sem er endurtekið fyrir hverja línu notar **Fletta upp** til að sækja gildið í þær færslur.
+
+**Fletta upp** ber saman nákvæman texta, einnig há- og lágstafi. Gildi sem er ekki í listanum stöðvar skrefið og
+skilaboðin nefna skrefið, röðina og gildið. Ef gildi má vanta skaltu bæta við síðari vörpun með
+**Sjálfgefið gildi** sem les `@_row.` og markslóð uppflettingarinnar.
+
+**Afmörkunartexti** hafnar tómum lista, því tóm afmörkun myndi velja allar færslur. Aðgerðin hafnar einnig afmörkun
+sem er lengri en 40.000 stafir eða 2.000 liðir, sem eru um 1.000 mismunandi gildi. Skiptu lengri lista á fleiri skref.
+
+Í hjálpinni sem fylgir uppsettu forriti er heilt dæmi á ensku sem hægt er að flytja inn og keyra. Biddu
+aðstoðarmanninn þinn að fletta því upp.
+
 ## Tímaáætlun {#schedule}
 
 | Reitur | Lýsing |
@@ -55,9 +92,9 @@ Sjá [Skilyrði skrefa](/help/orchestrator/playbook-conditions/) um alla dálka.
 Hvert skref sendir beiðni sem er byggð á sniðmáti beiðni þess, sem er sýnt í upplýsingareitnum
 **Sniðmát beiðni**. Sniðmát getur notað gildi sem keyrslan hefur safnað með **@-slóð**:
 
-- `@10.customerNo` er gildi sem var geymt úr svari skrefs 10.
-- `@_sys.today`, `@_sys.workDate`, `@_sys.thisMonthStart`, `@_sys.companyName` og `@_sys.userId` eru
-  gildi sem hver keyrsla leggur til: dagsetningar, fyrirtækið og notandinn sem keyrir.
+- Tilvísun í fyrra skref getur endurnýtt gildi úr svari þess, til dæmis númer viðskiptamanns.
+- Hver keyrsla veitir einnig daginn í dag, vinnudagsetningu, fyrsta dag mánaðarins, heiti fyrirtækisins
+  og auðkenni notandans sem keyrir hana.
 - Þegar JSON-gildi er aðeins @-slóð heldur gildið tegund sinni (tala, hlutur eða listi). Þegar @-slóðin
   er inni í öðrum texta er gildið skrifað inn í textann.
 
@@ -90,3 +127,13 @@ upplýsingareitinn.
   tilviki þar sem ekkert er að gera og tilviki með röngu inntaki.
 - Aðgerðirnar sem skref getur kallað á, og hvað hver þeirra þarf, eru sýndar í
   [Tiltækar skilaboðategundir](/help/foundation/bifrost-message-type-list/) á Uppsetning Bifröst.
+
+## Laga vistaðar línur án skrefs {#orphaned-rows}
+
+Vistaðu skref áður en skilyrðum eða reitaumbreytingum er bætt við. Óvistuð skref sýna tóma undirhluta. Endurnúmerun vistaðs skrefs flytur skilyrði og umbreytingar þess og uppfærir tilvísanir í þessari keðju; keyrslusaga helst óbreytt.
+
+Veldu **Sannreyna** til að finna eldri skilyrði eða reitaumbreytingar sem vantar skref. **Fjarlægja munaðarlausar línur** biður um staðfestingu og fjarlægir síðan þessar línur úr keðjunni. Uppfærsla hreinsar einnig eldri munaðarlausar línur. Þetta er annað en að eyða óvirkum skrefum, sem eiga enn vistað skref.
+
+Ef nýtt skrefanúmer á þegar eldri vistaðar línur býður tilkynning **Tengja þær** eða **Eyða þeim**. Yfirfarðu línurnar áður en þú ákveður: tengdu þær til að endurnýta með nýja skrefinu eða eyddu þeim ef þær eiga ekki lengur við. Sannreyndu aftur eftir hvort val sem er.
+
+![Staðfesting áður en vistaðar línur án skrefs eru fjarlægðar](/img/guides/is-is/orchestrator-orphans-release.png)

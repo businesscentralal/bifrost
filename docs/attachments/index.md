@@ -29,6 +29,12 @@ The details are in [Attachments setup](/help/attachments/attachments-setup/),
 [storage connections](/help/attachments/storage-setup/) and the
 [connection card](/help/attachments/storage-card/).
 
+:::tip[Example prompt]
+
+“Which storage connections are available for a sample attachment?”
+
+:::
+
 ## Permissions and responsibility
 
 Your administrator assigns **Bifrost Storage** for the storage features and **Bifrost Data Exchange**
@@ -44,3 +50,10 @@ with the person responsible for those processes before applying them.
 
 For the available operations, use the live catalogue in your installed environment. See
 [How Bifröst works](/documentation/how-it-works/).
+
+## Usage guide
+
+- [Connect file storage](usage/storage-setup.md)
+- [Document attachments in external storage](usage/stored-attachments.md)
+- [Work with files from an assistant or routine](usage/files-in-routines.md)
+- [Data exchange definitions and entries](usage/data-exchange.md)

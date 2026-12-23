@@ -13,6 +13,10 @@ description: "Microsoft's Subscription Billing app made callable — contracts, 
 an integration, a scheduled routine or an assistant do the work that sits behind the action buttons
 in Microsoft's **Subscription Billing** app.
 
+:::tip[Example prompt]
+“Show the customer subscription contracts for customer GUIDE-C475 without changing them.”
+:::
+
 It runs Microsoft's own Subscription Billing logic. Where Microsoft offers a step only behind a page,
 the app carries Microsoft's code for that step. The results appear in the standard Subscription
 Billing pages, so you review them where you always do.
@@ -63,7 +67,7 @@ Central partner.
 | 3 | Install **Bifrost Subscription Billing** next to Bifröst Foundation. | Business Central administrator |
 | 4 | Give each user or service that calls it the **Bifrost Sub. Billing** (`BIFROST SubBil ori`) permission set, next to their Foundation permissions. Add **Sub. Billing Posting** (`BIFROST SubPost ori`) only for those who may post billing documents. | Business Central administrator |
 
-The app has no pages of its own: its results appear in the standard Subscription Billing pages.
+Start with the [setup guide](usage/setup.md), then follow [Billing proposals and invoices](usage/billing.md) or [Usage-based billing](usage/usage-based-billing.md). The app has an assisted setup wizard and an operations page. Billing results appear in the standard Subscription Billing pages. The [setup help](/help/subscription-billing/subscription-billing-setup/) explains the wizard’s controls.
 
 ## Good to know
 

@@ -4,6 +4,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import registry from '@site/data/apps.json';
 import versionFile from '@site/data/versions.json';
+import {sitePath} from '@site/tools/lib/site-path.mjs';
 import styles from './styles.module.css';
 
 type Domain =
@@ -42,6 +43,26 @@ type RegistryApp = {
 
 const apps = (registry as {apps: RegistryApp[]}).apps;
 
+/** Business areas share the catalogue's names, links and availability. */
+export function BusinessAreaApps(): ReactNode {
+  const {i18n} = useDocusaurusContext();
+  const isIcelandic = i18n.currentLocale === 'is-IS';
+  const platformPaths = new Set([
+    '/foundation/', '/language-models/', '/attachments/', '/orchestrator/', '/odbc/',
+  ]);
+  return (
+    <ul>
+      {apps.filter((app) => app.links.docs && !platformPaths.has(sitePath(app.links.docs))).map((app) => (
+        <li key={app.appId}>
+          <Link to={sitePath(app.links.docs!)}>{app.name}</Link>
+          {app.status === 'coming-soon' && (isIcelandic ? ' — væntanlegt' : ' — coming soon')}
+          {app.status === 'preview' && (isIcelandic ? ' — forskoðun' : ' — preview')}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 type ReleasedVersion = {
   appId: string;
   version: string;
@@ -53,15 +74,6 @@ type ReleasedVersion = {
 const latestVersions = new Map(
   (versionFile as {apps: ReleasedVersion[]}).apps.map((v) => [v.appId.toLowerCase(), v]),
 );
-
-/** versions.json holds absolute en-us URLs; link the site path so the reader stays in their own language. */
-function releaseNotesPath(url: string): string {
-  try {
-    return new URL(url).pathname.replace(/^\/(en-us|is-is)(?=\/)/, '');
-  } catch {
-    return url;
-  }
-}
 
 function formatReleased(date: string, isIcelandic: boolean): string {
   // DATE is the release-manager placeholder in data/versions.json. Show it as written.
@@ -151,7 +163,7 @@ function AppCard({app, isIcelandic}: {app: RegistryApp; isIcelandic: boolean}): 
         <p className={styles.version}>
           {t.latestVersion} <strong>{latest.version}</strong>, {t.releasedOn} {formatReleased(latest.released, isIcelandic)}
           {' · '}
-          <Link to={releaseNotesPath(latest.releaseNotes)}>{t.releaseNotes}</Link>
+          <Link to={sitePath(latest.releaseNotes)}>{t.releaseNotes}</Link>
         </p>
       )}
       <div className={styles.chips}>
@@ -170,7 +182,7 @@ function AppCard({app, isIcelandic}: {app: RegistryApp; isIcelandic: boolean}): 
           <span className={`${styles.actionButton} ${styles.comingSoonPill}`}>{t.comingSoonPill}</span>
         )}
         {app.links.docs && (
-          <Link className={`button button--secondary button--sm ${styles.actionButton}`} to={app.links.docs}>
+          <Link className={`button button--secondary button--sm ${styles.actionButton}`} to={sitePath(app.links.docs)} data-app-id={app.appId}>
             {t.docs}
           </Link>
         )}

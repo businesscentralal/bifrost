@@ -19,7 +19,7 @@ Google Gemini) og ber hæfnina: leiðbeiningarnar sem eru sendar með hverju spj
 | Reitur | Lýsing |
 | --- | --- |
 | **Mállíkön** | Hversu mörg mállíkön eru sett upp í þessu fyrirtæki. Veldu töluna til að opna [lista yfir mállíkön](/help/language-models/bifrost-lang-model-list/). |
-| **Sjálfgefið mállíkan** | Líkanið sem sjálfvirkt ferli notar þegar það biður um svar án þess að nefna líkan og sá sem keyrir það hefur ekkert líkan í notandauppsetningu Bifröst. Sýnir `(ekkert)` þegar ekkert líkan er sjálfgefið. Spjallið notar það ekki: hver og einn spjallar við líkanið í sinni eigin notandauppsetningu. |
+| **Sjálfgefið mállíkan** | Líkanið sem sjálfvirkt ferli notar þegar það biður um svar án þess að nefna líkan og ekkert annað líkan á við. Til og með Bifröst mállíkönum 28.0.7 þýðir það að sá sem keyrir ferlið hefur ekkert líkan í notandauppsetningu Bifröst. Frá 28.0.8 (væntanlegt, ekki enn gefið út) reynir ferlið fyrst líkanið í notandauppsetningu viðkomandi, síðan það á Bifröst hópnum hans, síðan það á sjálfgefna hópnum, og notar sjálfgefna mállíkanið aðeins þegar ekkert þeirra hefur líkan. Sýnir `(ekkert)` þegar ekkert líkan er sjálfgefið. Spjallið notar það ekki: til og með 28.0.7 spjallar hver og einn við líkanið í sinni eigin notandauppsetningu; frá 28.0.8 spjallar sá sem hefur ekkert eigið líkan við líkanið á Bifröst hópnum sínum, annars það á sjálfgefna hópnum. |
 
 ## MCP verkfæraþjónn {#mcp-tool-server}
 
@@ -84,3 +84,34 @@ að HTTP-beiðnir séu ekki leyfðar fyrir viðbótina.
 5. Veldu **Kóða mállíkans** sem hver og einn spjallar við í
    [notandauppsetningu Bifröst](/help/foundation/bifrost-user-setup-editor/) viðkomandi.
 6. Opnaðu viðskiptamann, vöru eða söluskjal og spurðu spurningar í **Spjalla með Bifröst**.
+
+Öll virk mállíkön: Copilot, OpenAI, Azure OpenAI, Sérsniðið LLM, Anthropic, xAI (Grok) og Google (Gemini). Enginn er ekki virkur veitandi.
+
+::what-you-need{app="language-models"}
+
+Notið Sækja API-lykil á völdu líkani; engin föst útgefandaslóð er nefnd. Spurðu ráðgjafann þinn. [Source](/help/language-models/bifrost-lang-model-card/).
+
+Birt hjálp líkanaspjaldsins lýsir uppsetningu eigin líkans og Samhengistáknum. [Source](/help/language-models/bifrost-lang-model-card/).
+
+Fyrir aðrar veitur en Copilot er lykill skráður með Skrá sameiginlegan API-lykil (BIFROST ChatSvc ori) eða Skrá persónulegan API-lykil. Persónulegur lykill hefur forgang yfir sameiginlegan lykil. Spjaldið sýnir aðeins hvort lykill sé skráður. Fyrir Azure OpenAI og Sérsniðið LLM er eigin Grunnslóð skráð; sjálfgildi veitunnar gilda þar sem þau eru skjalfest. Skiljið Líkan eftir autt fyrir sjálfgefið líkan veitunnar eða veljið fyrirhugað líkan. Grunnslóð, Spjallslóð og Líkanaslóð eru breytt í Business Central, ekki af gervigreindarfulltrúa. [Source](/help/language-models/bifrost-lang-model-card/).
+
+Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
+
+## Ræsingarskilaboð
+
+```text
+Við viljum setja upp Bifröst mállíkön með Foundation fyrir hvaða virka mállíkanaveitu sem er, þar á meðal Copilot.
+Kerfisstjóri með BIFROST LLM ori til að búa til og breyta mállíkönum: veljið veitu og hæfni, fyrir aðrar veitur en Copilot fáið tilskilinn lykil og upplýsingar um eigin endapunkt ef þarf, og leyfið HTTP-beiðnir með Uppsetningarleiðsögn Bifröst.
+Fyrir Copilot: engan utanaðkomandi lykil eða uppsetningu þarf; notið Business Central í skýinu, virkið Bifröst Copilot og athugið stöðuna með Frumstilla Copilot í leiðsögninni.
+Fyrir aðrar veitur, kerfisstjóri með BIFROST ChatSvc ori: skráið sameiginlegan lykil, eða látið hvern notanda skrá persónulegan lykil, á mállíkanaspjaldinu.
+Úthlutið BIFROST Chat ori og BIFROST LLM Rd ori til allra sem spjalla, auk BIFROST LLM Chat ori fyrir aðrar veitur en Copilot, og veljið líkan í Bifröst-notandauppsetningu.
+Líkanaspjaldið býður Prófa tengingu og Prófa; semjið um prófun hjá veitu áður en hún er keyrð.
+Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
+Ef eitthvað er óljóst, spurðu ráðgjafann þinn.
+```
+
+## Prófaðu þetta
+
+1. “Hvaða mállíkan er valið í Bifröst-notandauppsetningunni minni?”
+2. “Hvaða hæfni er stillt fyrir þetta mállíkan?”
+3. „Hjá hvaða veitanda er fjármálaaðstoðarmaðurinn okkar og hvaða líkan notar hann?“

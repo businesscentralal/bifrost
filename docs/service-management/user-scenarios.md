@@ -10,6 +10,8 @@ description: "Follow service work from quote and allocation to posting, loaners 
 
 These scenarios help a service coordinator or service administrator work through service tasks with an assistant or integration and review the result in Business Central. Complete the [prerequisites](./index.md#before-you-start) first. The examples describe the outcome to request; your assistant reads the available operations from your installed environment.
 
+For ordered steps and checks on the standard service pages, follow [Service orders from quote to invoice](./usage/service-orders.md).
+
 ## Turn a quote into an allocated order
 
 1. Select the service quote and ask your assistant to convert it into a service order. Review the new order in Business Central.
@@ -30,8 +32,8 @@ These scenarios help a service coordinator or service administrator work through
 
 ## Lend a loaner
 
-1. Select the open order line, posted shipment line or loaner number.
-2. Ask the assistant to lend the loaner, then to receive it when the customer returns it.
+1. Select an open service order item line and an available loaner.
+2. Ask the assistant to lend the loaner. When the customer returns it, ask to receive it using the order line, posted shipment line or loaner number.
 3. Review the loaner and its loan history in Business Central.
 
 **Result:** the loaner is lent and received through Business Central's own process, and the loan history is kept. Changing the loaner number directly is not the way to lend; use the lend request.

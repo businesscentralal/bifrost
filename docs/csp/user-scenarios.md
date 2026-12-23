@@ -3,7 +3,7 @@ id: user-scenarios
 title: "CSP user scenarios"
 sidebar_label: "User scenarios"
 sidebar_position: 5
-description: "Find out why a user cannot open a page, give a user a permission set, onboard a user from a template, offboard a user and check the job queue and locks."
+description: "Find out why a user cannot open a page, give a user a permission set, onboard a user from a template and check sessions and locks."
 ---
 
 # CSP user scenarios
@@ -37,21 +37,12 @@ These scenarios help a support or CSP user, or an administrator on the customer 
 
 **Result:** **BEN** has the template's permission sets and settings, and the audit shows who prepared and who applied the change.
 
-## Offboard a user
+## Check sessions and locks when users report that things hang
 
-1. Ask to prepare a bulk change for user **CARL**: disable the user and remove the permission sets he no longer needs.
-2. Open the link, choose **Validate** and check each step.
-3. Choose **Apply**.
+1. Ask for the active sessions and the current database locks.
+2. Ask for the missing-index suggestions on the tables involved.
 
-**Result:** **CARL** is disabled and the permission sets are removed. A step that is no longer valid when you apply, for example a set that was already removed, is skipped and recorded as failed; the other steps are applied. The last enabled user with `SUPER` cannot be disabled or lose `SUPER`. Microsoft Entra ID group membership and licenses are managed outside Business Central.
-
-## Check the job queue and locks when users report that things hang
-
-1. Ask for the job queue entries in the company, with stalled or missed runs flagged, and for the latest log entries of a failing job.
-2. Ask for the active sessions and the current database locks.
-3. Ask for the missing-index suggestions on the tables involved.
-
-**Result:** an overview of jobs, sessions and locks at that moment. Nothing is stopped, released or created: put a job on hold or end a session in Business Central yourself, after checking with the owner.
+**Result:** an overview of sessions and locks at that moment. Nothing is stopped or released: end a session in Business Central yourself, after checking with the owner.
 
 ## Follow up on open requests
 
