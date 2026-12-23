@@ -23,7 +23,7 @@ export default function PlaybookBuilder(): ReactNode {
     t('Dry run: it runs without changing anything', 'Prufukeyrsla: hún keyrir án þess að breyta neinu'),
     t('One record: it runs on a single record', 'Ein færsla: hún keyrir á einni færslu'),
   ];
-  const users = {queue: t('job queue user', 'notanda verkraðar'), me: t('me', 'mín')};
+  const users = {queue: t('job queue user', 'notandi verkraðar'), me: t('me', 'ég')};
   const [step, setStep] = useState(0);
   const [id, setId] = useState(examples[0].id);
   const [runAs, setRunAs] = useState<'queue' | 'me'>('queue');
