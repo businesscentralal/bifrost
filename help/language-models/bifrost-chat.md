@@ -54,7 +54,7 @@ device. The chat shows which tool it is calling while it works, and one question
 - **Figures come from your data.** The assistant is told never to state a business figure it has not read.
   When an answer contains figures that the assistant has not read in that turn, Bifröst asks it once to
   check them against Business Central or to say that it cannot.
-- **It works as you.** It can read and change only what you could yourself, within Bifröst's protections.
+- **It works as you.** It works within the limits your administrator sets.
   Every call is logged on **Bifrost Messages**.
 - **It answers in your language**, the language of your Business Central session.
 - **What it remembers.** Ask it to remember a preference and it keeps it for your next conversations. It

@@ -174,5 +174,5 @@ despatch advices, and statements and remittance advices. A purchase order can be
   an account with a different VAT. Fix the map or the e-invoice and process the document again.
 - An incoming document keeps all its files. The original PDF, scan or photo stays on it after the e-invoice
   is added, so you can always see what the supplier sent.
-- Everything runs with the caller's own Business Central permissions, and every call is logged on
+- Everything runs as the caller, within the limits the administrator sets, and every call is logged on
   **Bifrost Messages**.

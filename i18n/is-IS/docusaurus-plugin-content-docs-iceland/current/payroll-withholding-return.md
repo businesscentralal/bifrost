@@ -179,8 +179,7 @@ senda og opna skil aftur. Það inniheldur skoðunarheimild. `BIFROST Full ori` 
   **Prófun**-umhverfi Skattsins þar til skilagrein hefur farið alla leið frá upphafi til enda.
 - **Annáll beiðna felur efnið.** Efni staðgreiðslukalla er falið í Annál beiðna. Kennitölur, lykilorð,
   netföng og kvittunin eru falin jafnvel meðan kveikt er á **Villuleitarstillingu beiðna**.
-- **Hvert kall er skráð** á **Bifröst skilaboð** og keyrir með eigin heimildum þess sem kallar í
-  Business Central.
+- **Hvert kall er skráð** á **Bifröst skilaboð** og keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur.
 - Aftur á [Bifröst Ísland](/iceland/).
 
 ## Sjá einnig {#see-also}

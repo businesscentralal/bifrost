@@ -92,7 +92,7 @@ hefðbundnar vinnsluraðaheimildir Business Central.
 
 ## Gott að vita {#good-to-know}
 
-- **Keðja keyrir með heimildum notandans sem keyrir hana**; tímasett keðja með heimildum notandans sem
+- **Keðja keyrir sem notandinn sem keyrir hana**; tímasett keðja sem notandinn sem
   vinnsluraðafærsla hennar keyrir sem. Hvert skref er skráð á **Bifrost Messages** auk keyrsluskrár
   keðjunnar.
 - **Prófaðu keðju áður en þú tímasetur hana**, í sandkassa, með tilviki þar sem eitthvað er að gera,

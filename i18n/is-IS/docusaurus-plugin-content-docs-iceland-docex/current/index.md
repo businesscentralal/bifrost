@@ -137,8 +137,7 @@ Byrjaðu í prófunarumhverfi netsins og sendu skjal frá upphafi til enda áðu
 
 ## Gott að vita {#good-to-know}
 
-- **Það vinnur sem þú.** Hvert kall keyrir með eigin heimildum þess sem kallar í Business Central og er
-  skráð á **Bifröst skilaboð**.
+- **Það vinnur sem þú.** Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og er skráð á **Bifröst skilaboð**.
 - **Sending er raunveruleg.** Í **Raunumhverfi** fer skjal til viðtakandans. Bókuðu skjali sem þegar
   hefur verið sent, eða bíður viðtakandans, er hafnað. Kannaðu hjá viðtakandanum hvort það hafi borist og
   láttu kerfisstjóra Business Central ákveða næsta skref.

@@ -106,7 +106,7 @@ your administrator. After that it works as usual.
 ## Who can use it
 
 Anyone whose Business Central user has been given the Bifröst permissions by an administrator. The
-assistant then works with exactly that user's rights. There is no separate Bifröst login and nothing
+assistant then works as that user, within the limits the administrator sets. There is no separate Bifröst login and nothing
 to install; you only add Bifröst to your assistant once. If the assistant cannot reach Business Central at all, ask your
 administrator. Your administrator helps you first; your company's Business Central partner supports Bifröst.
 
@@ -121,7 +121,7 @@ administrator. Your administrator helps you first; your company's Business Centr
 - **Act for you from an assistant nobody has approved**, if your company requires approval. A new
   assistant then has to be approved once before it can act as you.
 
-**It can really post, send and delete**, with your rights. The assistant is still software that can
+**It can really post, send and delete**, as you. The assistant is still software that can
 misunderstand you: say *"show me first"*, and read what it proposes before you say yes.
 
 ## When it says no

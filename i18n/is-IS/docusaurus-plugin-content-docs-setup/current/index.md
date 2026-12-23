@@ -11,7 +11,7 @@ description: "Bifröst sett upp: uppsetning fyrirtækisins einu sinni, eitt skre
 
 # Settu það upp
 
-Þegar þessu er lokið notar hver og einn Business Central úr sínum eigin aðstoðarmanni, innan eigin heimilda.
+Þegar þessu er lokið notar hver og einn Business Central úr sínum eigin aðstoðarmanni, innan þeirra marka sem kerfisstjórinn setur.
 Uppsetningin er í þremur hlutum: **fyrirtækið** setur Bifröst upp einu sinni í Business Central, **gervigreindin**
 gæti þurft eitt skref í umhverfi stofnunarinnar, og **hver notandi** tengir aðstoðarmanninn sinn og skráir sig inn
 sem hann sjálfur.

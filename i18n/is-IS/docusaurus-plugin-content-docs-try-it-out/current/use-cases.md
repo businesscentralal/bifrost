@@ -40,8 +40,8 @@ promptið aftur. Eitt verkefni í hverju spjalli: þegar þú skiptir um efni er
 
 - **Merkingarnar skipta máli.** „Aðeins lestur“ breytir engu. „Býr til drög“ stofnar óbókuð skjöl sem þú getur
   hent. „Skrifar í BC“ breytir gögnum, og sum tilvik bóka þegar þú biður um það.
-- **Reglur kerfisins gilda áfram.** Heimildir, lokuð tímabil og uppsetning eru athuguð eins og í Business
-  Central.
+- **Reglur kerfisins gilda áfram.** Lokuð tímabil og uppsetning eru athuguð eins og í Business
+  Central, og heimildir eru athugaðar fyrir hverja aðgerð.
 - **Tilvikin senda ekkert út.** Bréf og póstar sem verða til hér eru drög sem þú sendir sjálf eða sjálfur. Bifröst
   getur sent reikninga í tölvupósti, en það þarf að setja upp sérstaklega.
 - **Yfirfarðu tölur sem fara áfram.** Svarið er unnið úr gögnunum eins og þau standa þann daginn. Þú berð ábyrgð á

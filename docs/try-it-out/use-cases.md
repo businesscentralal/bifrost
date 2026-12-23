@@ -41,8 +41,8 @@ a minute and paste the prompt again. Use one task per chat: when you change topi
 
 - **The labels matter.** *Read only* changes nothing. *Creates drafts* creates unposted documents
   that you can throw away. *Writes to BC* changes data, and some cases post when you ask.
-- **System rules still apply.** Permissions, closed periods and setup are checked as in Business
-  Central.
+- **System rules still apply.** Closed periods and setup are checked as in Business
+  Central, and permissions are checked for each operation.
 - **The cases send nothing out.** Letters and emails made here are drafts that you send yourself.
   Bifröst can send invoices by email, but that has to be set up separately.
 - **Check figures you pass on.** The answer is worked out from the data as it stands that day. You

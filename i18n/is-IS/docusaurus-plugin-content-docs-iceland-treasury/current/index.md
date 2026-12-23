@@ -141,7 +141,7 @@ API-lykil í banka án þeirrar samstæðu.
   vefþjónustunotandanum, nema heitið byrji á `*`. Þá sjá allir notendur netbanka fyrirtækisins hann,
   líka sá sem samþykkir greiðslur. Ekki er hægt að endurnefna bunka: skráðu hann aftur.
 - **Forritið vinnur sem þú.** Kall notar eigin innskráningu notandans í bankann ef hann hefur skráð hana,
-  annars innskráningu fyrirtækisins. Hvert kall keyrir með eigin heimildum kallandans í Business Central
+  annars innskráningu fyrirtækisins. Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur,
   og er skráð á síðunni **Bifröst skilaboð**, og hvert kall til banka er skráð á síðunni **Annáll beiðna
   Bifröst** með lykilorðin falin.
 - **Leyndarmál eru í varinni geymslu.** Lykilorð, skírteini og API-lyklar eru slegin inn einu sinni í

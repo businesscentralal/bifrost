@@ -106,7 +106,7 @@ samþykktu verkfærið, eða sendu kerfisstjóranum tengilinn. Eftir það virka
 ## Hver getur notað það {#who-can-use-it}
 
 Hver sá sem kerfisstjóri hefur veitt Bifröst-heimildirnar fyrir notanda sinn í Business Central. Aðstoðarmaðurinn vinnur
-þá með nákvæmlega réttindi þess notanda. Það er engin sérstök innskráning í Bifröst og ekkert að setja upp; þú bætir
+þá sem sá notandi, innan þeirra marka sem kerfisstjórinn setur. Það er engin sérstök innskráning í Bifröst og ekkert að setja upp; þú bætir
 Bifröst aðeins einu sinni við aðstoðarmanninn. Ef aðstoðarmaðurinn nær alls ekki í Business Central, spurðu
 kerfisstjórann. Kerfisstjórinn hjálpar þér fyrst; Business Central samstarfsaðili fyrirtækisins styður Bifröst.
 
@@ -120,7 +120,7 @@ kerfisstjórann. Kerfisstjórinn hjálpar þér fyrst; Business Central samstarf
 - **Starfar ekki fyrir þig úr aðstoðarmanni sem enginn hefur samþykkt**, ef fyrirtækið þitt krefst samþykktar. Nýr
   aðstoðarmaður þarf þá að vera samþykktur einu sinni áður en hann getur starfað sem þú.
 
-**Hann getur raunverulega bókað, sent og eytt**, með þínum réttindum. Aðstoðarmaðurinn er samt hugbúnaður sem getur
+**Hann getur raunverulega bókað, sent og eytt**, í þínu nafni. Aðstoðarmaðurinn er samt hugbúnaður sem getur
 misskilið þig: segðu *„sýndu mér fyrst"*, og lestu það sem hann leggur til áður en þú segir já.
 
 ## Þegar hann segir nei {#when-it-says-no}

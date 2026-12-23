@@ -93,7 +93,7 @@ export default function PlaybookBuilder(): ReactNode {
             <>
               <h3>{t('Guardrails', 'Varnir')}</h3>
               <div className={styles.row}>
-                <label htmlFor="pbRunAs">{t('Runs with the permissions of', 'Keyrir með heimildum')}<small>{t('It can never do more than this user can.', 'Hún getur aldrei gert meira en þessi notandi getur.')}</small></label>
+                <label htmlFor="pbRunAs">{t('Runs as', 'Keyrir sem')}<small>{t('It works within the limits the administrator sets for this user.', 'Hún vinnur innan þeirra marka sem kerfisstjórinn setur þessum notanda.')}</small></label>
                 <select id="pbRunAs" value={runAs} onChange={(e) => setRunAs(e.target.value as 'queue' | 'me')}>
                   <option value="queue">{users.queue}</option><option value="me">{users.me}</option>
                 </select>

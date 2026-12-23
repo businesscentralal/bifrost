@@ -155,7 +155,7 @@ Online, enter them on **Setup › Secrets**.
 **Apps from other publishers.** An app built on Bifröst adds operations written by its publisher. Their descriptions
 are the publisher's own statements: Origo does not verify that an operation does exactly what it says, and an app
 passing automated checks is not a security review or a guarantee of correct behaviour. What Bifröst enforces for every
-operation, whoever wrote it: it runs as the signed-in user with that user's permissions, posting needs a gate you
+operation, whoever wrote it: it runs as the signed-in user, posting needs a gate you
 grant, Field Access applies to Bifröst's own data operations, and every call is logged. Install apps only from
 publishers you trust, try them in a sandbox first, and give the users who call them only the permissions they need.
 

@@ -10,7 +10,7 @@ export const kinds: Record<Kind, {name: string; about: string}> = {
   read: {name: 'Read', about: 'Entries, statuses or the company’s own rules from Business Central.'},
   check: {name: 'Check', about: 'A gate that decides whether the playbook goes on. If not, the run ends cleanly and nothing is done.'},
   model: {name: 'Language model', about: 'Reads and judges each entry, plans or writes text: pass, fail or unsure. Only the unusual ones go on for review.'},
-  do: {name: 'Do', about: 'Posts, pairs, books or adds a note, within the permissions of the user the playbook runs as.'},
+  do: {name: 'Do', about: 'Posts, pairs, books or adds a note, within the limits set for the user the playbook runs as.'},
   notify: {name: 'Notify', about: 'An email summary to whoever needs to act.'},
 };
 
@@ -97,7 +97,7 @@ export const kindsIs: Record<Kind, {name: string; about: string}> = {
   read: {name: 'Lesa', about: 'Færslur, stöður eða eigin reglur fyrirtækisins úr Business Central.'},
   check: {name: 'Athuga', about: 'Hlið sem ræður því hvort keðjan heldur áfram. Ef ekki lýkur keyrslunni snyrtilega og ekkert er gert.'},
   model: {name: 'Mállíkan', about: 'Les og metur hverja færslu, skipuleggur eða skrifar texta: stenst, stenst ekki eða óvíst. Aðeins það óvenjulega fer áfram til yfirferðar.'},
-  do: {name: 'Gera', about: 'Bókar, parar, skráir eða bætir við athugasemd, innan heimilda notandans sem keðjan keyrir sem.'},
+  do: {name: 'Gera', about: 'Bókar, parar, skráir eða bætir við athugasemd, innan þeirra marka sem notandanum sem keðjan keyrir sem eru sett.'},
   notify: {name: 'Láta vita', about: 'Samantekt í tölvupósti til þeirra sem þurfa að bregðast við.'},
 };
 

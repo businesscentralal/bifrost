@@ -112,7 +112,7 @@ uppsetningarleiðsögnin um leyndarmál þeirra í einu valfrjálsu skrefi. Í s
 **Forrit frá öðrum útgefendum.** Forrit sem byggir á Bifröst bætir við aðgerðum sem útgefandi þess skrifar. Lýsingar
 þeirra eru yfirlýsingar útgefandans sjálfs: Origo staðfestir ekki að aðgerð geri nákvæmlega það sem hún segir, og þótt
 forrit standist sjálfvirkar athuganir er það hvorki öryggisúttekt né trygging fyrir réttri hegðun. Það sem Bifröst
-framfylgir fyrir hverja aðgerð, hver sem skrifaði hana: hún keyrir sem innskráði notandinn með heimildum hans, bókun
+framfylgir fyrir hverja aðgerð, hver sem skrifaði hana: hún keyrir sem innskráði notandinn, bókun
 þarf hlið sem þú veitir, reitaaðgangur gildir um eigin gagnaaðgerðir Bifröst, og hvert kall er skráð. Settu aðeins upp
 forrit frá útgefendum sem þú treystir, prófaðu þau fyrst í sandkassa, og gefðu notendunum sem kalla á þau aðeins þær
 heimildir sem þeir þurfa.

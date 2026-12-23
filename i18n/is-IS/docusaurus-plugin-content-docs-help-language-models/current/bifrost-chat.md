@@ -56,8 +56,7 @@ skref.
 - **Tölur koma úr gögnunum þínum.** Aðstoðarmanninum er sagt að nefna aldrei viðskiptatölu sem hann hefur
   ekki lesið. Ef svar inniheldur tölur sem hann hefur ekki lesið í þeirri umferð biður Bifröst hann einu
   sinni að sannreyna þær í Business Central eða segja að hann geti það ekki.
-- **Hann vinnur sem þú.** Hann getur aðeins lesið og breytt því sem þú gætir sjálf(ur), innan varna
-  Bifröst. Hvert kall er skráð á **Bifröst skilaboð**.
+- **Hann vinnur sem þú.** Hann vinnur innan þeirra marka sem kerfisstjórinn setur. Hvert kall er skráð á **Bifröst skilaboð**.
 - **Hann svarar á þínu tungumáli**, tungumáli Business Central-setunnar þinnar.
 - **Það sem hann man.** Biddu hann að muna eitthvað og hann geymir það fyrir næstu samtöl. Hann les líka
   það sem hefur verið geymt fyrir allt fyrirtækið.

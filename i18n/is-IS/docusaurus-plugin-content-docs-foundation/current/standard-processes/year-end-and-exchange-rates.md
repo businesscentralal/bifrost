@@ -11,7 +11,7 @@ Bifröst Foundation gerir bókurum kleift að vinna með aðstoðarmanni við he
 
 ## Áður en þú byrjar {#before-you-start}
 
-Athugaðu fyrirtækið og heimildir þínar áður en þú biður aðstoðarmanninn að halda áfram. Hann vinnur innan aðgangs þíns í Business Central. Bæði forskoðun og bókun gengisleiðréttingar krefjast einnig heimildar til fjárhagsbókunar í Bifröst.
+Athugaðu fyrirtækið og heimildir þínar áður en þú biður aðstoðarmanninn að halda áfram. Hann vinnur innan þeirra marka sem kerfisstjórinn setur. Bæði forskoðun og bókun gengisleiðréttingar krefjast einnig heimildar til fjárhagsbókunar í Bifröst.
 
 Fyrir áramótauppgjör þarf reikningsár í **Fjárhagstímabilum** með bókuðum rekstrarfærslum. Lokaðu reikningsárinu fyrst. Lokadagurinn verður að vera síðasti dagur þess reikningsárs og upphaf næsta reikningsárs þarf að vera skráð í Fjárhagstímabilum.
 
