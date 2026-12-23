@@ -6,7 +6,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
  * Keep both texts side by side, so a change to one is seen next to the other.
  *
  * Terms (agreed with Jóhann, 21.12.2026): Playbooks stays as the name, with "keðja/keðjur" in text
- * ("Playbooks (keðjur)" on first mention); agent = erindreki; assistant = aðstoðarmaður (as in the docs);
+ * ("Playbooks (keðjur)" on first mention); agent = fulltrúi / gervigreindarfulltrúi; assistant = aðstoðarmaður (as in the docs);
  * permission set = heimildasamstæða; gate = hlið; preview = forskoðun;
  * token stays "token" in Icelandic (not tóki), uninflected: access token, refresh token.
  */

@@ -19,7 +19,7 @@ framleiðslusíðunum, svo þú fylgir framleiðslupöntun á síðum sem þú �
 Áður en þú byrjar skaltu setja upp framleiðslu eins og þú gerir í dag: vöru með framleiðsluefnislista og
 vinnsluleið, hvort tveggja **Vottað**, og vinnustöð með vinnudagatali. Heimildarsöfnin eru í
 [yfirlitinu](/manufacturing/). Að breyta stöðu pöntunar og ljúka henni krefst bókunarheimildarsafnsins
-ofan á aðalheimildarsafnið.
+ofan á aðalheimildasamstæðuna.
 
 ## Stofna pöntun út frá sölupöntun
 

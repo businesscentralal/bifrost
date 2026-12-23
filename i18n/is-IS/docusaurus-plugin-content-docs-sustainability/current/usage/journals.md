@@ -7,7 +7,7 @@ description: "Undirbúðu sjálfbærnifærslubókarlínur, athugaðu og forskoð
 
 # Sjálfbærnifærslubækur
 
-Hér lærir þú að undirbúa losun til bókunar, yfirfara væntanlegar færslur og staðfesta niðurstöðuna í Business Central. Aðstoðarmaðurinn vinnur með stöðluðu sjálfbærnifærslubókina. Þú yfirferður sömu keyrslu á síðunni **Færslubók fyrir sjálfbærni**. Ljúktu fyrst við [uppsetningu og úthlutun heimilda](../index.md#before-you-start) og undirbúðu [reikninga og flokka](./emissions-and-goals.md#maintain-categories-and-accounts).
+Hér lærir þú að undirbúa losun til bókunar, yfirfara væntanlegar færslur og staðfesta niðurstöðuna í Business Central. Aðstoðarmaðurinn vinnur með stöðluðu sjálfbærnifærslubókina. Þú ferð yfir sömu keyrslu á síðunni **Færslubók fyrir sjálfbærni**. Ljúktu fyrst við [uppsetningu og úthlutun heimilda](../index.md#before-you-start) og undirbúðu [reikninga og flokka](./emissions-and-goals.md#maintain-categories-and-accounts).
 
 ## Undirbúðu keyrsluna {#prepare-the-batch}
 

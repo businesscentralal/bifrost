@@ -199,4 +199,4 @@ fjarvistum starfsmanna í Business Central, svo úthlutaðu því aðeins þeim 
   MCP-tólunum (`list_domains`, `describe_domains`, `describe_message_type`) og á Uppsetning Bifröst, og
   hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.
 
-[Útgáfuupplýsingar](./release-notes) · [Texti AppSource-skráningar](./listing) · [Prófunarsviðsmyndir AppSource](./user-scenarios)
+[Útgáfuskýringar](./release-notes) · [Texti AppSource-skráningar](./listing) · [Prófunarsviðsmyndir AppSource](./user-scenarios)

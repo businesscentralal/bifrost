@@ -11,6 +11,6 @@ opnaðir notkunarsíðuna fyrir.
 | --- | --- |
 | **Nafn fyrirtækis** | Heiti fyrirtækisins. |
 | **Heiti umhverfis** | Business Central-umhverfið sem fyrirtækið keyrir í. |
-| **Tegund umhverfis** | **Production** (framleiðsluumhverfi), **Sandbox** (sandkassi) eða **OnPremises** (á staðnum). |
+| **Tegund umhverfis** | **Production** (raunumhverfi), **Sandbox** (sandkassi) eða **OnPremises** (á staðnum). |
 
 Veldu fyrirtæki og síðan **Í lagi** til að sía notkunarfærslurnar eftir því.

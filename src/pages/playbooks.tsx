@@ -18,13 +18,13 @@ export default function Playbooks(): ReactNode {
   ];
   return (
     <Layout
-      title={t('Playbooks: agents inside Business Central', 'Playbooks (keðjur): erindrekar inni í Business Central')}
-      description={t('A playbook is an agent inside Business Central: a chain of steps that reads, judges, decides, posts and tells you, while you do something else. See how you build one, with three examples.', 'Keðja er erindreki inni í Business Central: röð skrefa sem les, metur, ákveður, bókar og lætur þig vita, á meðan þú gerir eitthvað annað. Sjáðu hvernig þú smíðar keðju, með þremur dæmum.')}>
+      title={t('Playbooks: agents inside Business Central', 'Playbooks (keðjur): fulltrúar inni í Business Central')}
+      description={t('A playbook is an agent inside Business Central: a chain of steps that reads, judges, decides, posts and tells you, while you do something else. See how you build one, with three examples.', 'Keðja er fulltrúi inni í Business Central: röð skrefa sem les, metur, ákveður, bókar og lætur þig vita, á meðan þú gerir eitthvað annað. Sjáðu hvernig þú smíðar keðju, með þremur dæmum.')}>
       <main className={s.page}>
         <section className={s.band}>
           <div className={s.wrap}>
             <PageCrumbs trail={[{label: 'Playbooks'}]} />
-            <h1>{t('Playbooks: agents inside Business Central', 'Playbooks (keðjur): erindrekar inni í Business Central')}</h1>
+            <h1>{t('Playbooks: agents inside Business Central', 'Playbooks (keðjur): fulltrúar inni í Business Central')}</h1>
             <p className={s.lead}>
               {t('A playbook takes care of the recurring work. It reads, judges, decides, posts and tells you, step by step, while you do something else. It runs the same whichever AI your people use, and many playbooks use no AI at all.',
                 'Keðja sér um endurtekna vinnu. Hún les, metur, ákveður, bókar og lætur þig vita, skref fyrir skref, á meðan þú gerir eitthvað annað. Hún keyrir eins hvaða gervigreind sem fólkið þitt notar, og margar keðjur nota enga gervigreind.')}
@@ -50,8 +50,8 @@ export default function Playbooks(): ReactNode {
               <div className={s.pvx} aria-hidden="true">⇄</div>
               <div className={s.pv}>
                 <span className={s.tag}>{t('In your AI', 'Í gervigreindinni þinni')}</span>
-                <h3>{t('Agents in your AI', 'Erindrekar í gervigreindinni þinni')}</h3>
-                <p>{t('The agents of the AI you choose, such as Claude, Copilot Studio, ChatGPT or Grok, work through Bifröst with the same permissions and the same log, and they can start your playbooks.', 'Erindrekar gervigreindarinnar sem þú velur, eins og Claude, Copilot Studio, ChatGPT eða Grok, vinna í gegnum Bifröst með sömu heimildum og sömu skrá, og þeir geta ræst keðjurnar þínar.')}</p>
+                <h3>{t('Agents in your AI', 'Fulltrúar í gervigreindinni þinni')}</h3>
+                <p>{t('The agents of the AI you choose, such as Claude, Copilot Studio, ChatGPT or Grok, work through Bifröst with the same permissions and the same log, and they can start your playbooks.', 'Fulltrúar gervigreindarinnar sem þú velur, eins og Claude, Copilot Studio, ChatGPT eða Grok, vinna í gegnum Bifröst með sömu heimildum og sömu skrá, og þeir geta ræst keðjurnar þínar.')}</p>
                 <small>{t('See', 'Sjá')} <Link to="/setup/">{t('Set it up', 'Uppsetningu')}</Link>.</small>
               </div>
             </div>

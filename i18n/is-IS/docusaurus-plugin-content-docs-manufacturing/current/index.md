@@ -77,7 +77,7 @@ Forritið hefur engar eigin síður: niðurstöðurnar birtast á stöðluðum f
 - **Það vinnur sem þú.** Heimildarsöfnin leyfa notanda aðeins að keyra aðgerðir þessa forrits. Þau auka ekki
   aðgang að framleiðslugögnum; eigin heimildir notandans gilda áfram.
 - **Bókun er sérstök heimild.** Að breyta stöðu pöntunar, ljúka henni, bóka framleiðslubókina og bakfæra bókun
-  krefst `BIFROST MfgPost ori` ofan á aðalheimildarsafnið, svo hægt er að veita skipulagningu og bókun ólíku fólki.
+  krefst `BIFROST MfgPost ori` ofan á aðalheimildasamstæðuna, svo hægt er að veita skipulagningu og bókun ólíku fólki.
 - **Allt sem bókar biður fyrst um fjölda.** Aðgerðin segir hversu margar færslur hún myndi hafa áhrif á og gerir
   ekkert fyrr en fjöldinn er staðfestur.
 - **Opna aftur má einu sinni.** Lokna pöntun má opna aftur einu sinni, og aðeins þegar engin afköst eða

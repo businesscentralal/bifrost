@@ -75,4 +75,4 @@ samþykki sé ekki nauðsynlegt.
 
 Staðbundin uppsetning, og DEV-viðbót í SaaS-sandkassa í Business Central, notar fyrri birtinguna.
 Foundation sem er sett upp úr AppSource í Business Central í skýinu notar seinni birtinguna. DEV-viðbót
-sem er birt í framleiðsluumhverfi í skýinu notar einnig þá birtingu.
+sem er birt í raunumhverfi í skýinu notar einnig þá birtingu.
