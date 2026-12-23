@@ -22,7 +22,7 @@ MCP-þjónninn er hýsta Bifröst-þjónustan sem tengir gervigreindaraðstoðar
 
 ## Forrit
 
-Forritin eru Business Central viðbætur úr Microsoft AppSource. Hvert þeirra er með eigin útgáfunúmer. Forrit sem er ekki komið út er merkt sem slíkt.
+Forritin eru Business Central viðbætur úr Microsoft AppSource. Hvert þeirra er með eigin útgáfunúmer.
 
 | Forrit | Nýjasta útgáfa | Gefin út |
 | --- | --- | --- |

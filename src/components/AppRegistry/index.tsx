@@ -178,7 +178,7 @@ function AppCard({app, isIcelandic}: {app: RegistryApp; isIcelandic: boolean}): 
           <Link className={`button button--primary button--sm ${styles.actionButton}`} to={app.links.appSource}>
             {t.appSource}
           </Link>
-        ) : (
+        ) : app.status === 'coming-soon' && (
           <span className={`${styles.actionButton} ${styles.comingSoonPill}`}>{t.comingSoonPill}</span>
         )}
         {app.links.docs && (
