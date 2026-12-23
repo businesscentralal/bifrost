@@ -171,8 +171,8 @@ it does it.
 
 ## Usage and limits
 
-Bifröst counts **messages**: one for each successful call that does work. The help, memory, session, webhook
-and change-log calls of Bifröst are not counted.
+Bifröst counts **messages**: one for each successful call that does work. The help, memory, session
+and change-log calls of Bifröst are not counted. Incoming webhook calls are counted: see [Free calls](/licensing/license-types/#free-calls).
 
 - **Limits you can set.** A monthly message quota per company and per user stops usage at a level you choose.
   Only users with `BIFROST Full ori` or SUPER can change the company quota. The fields, what `0` means and what happens when a quota is reached: [Monthly quotas](/licensing/license-types/#monthly-quotas).
