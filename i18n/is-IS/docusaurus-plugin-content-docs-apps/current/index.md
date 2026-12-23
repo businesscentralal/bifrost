@@ -32,7 +32,7 @@ aðgangsupplýsingar frá utanaðkomandi þjónustu, og síða hvers forrits seg
 
 ## Forrit og hjálp: hver er munurinn {#apps-and-help-what-is-the-difference}
 
-Hvert forrit hefur tvenns konar síður á þessum vef. Erindreki þarf hvorugt: hann spyr Bifröst hvaða aðgerðir eru til
+Hvert forrit hefur tvenns konar síður á þessum vef. Fulltrúi þarf hvorugt: hann spyr Bifröst hvaða aðgerðir eru til
 og les hjálp þeirra beint.
 
 <AppsHelpDiff />

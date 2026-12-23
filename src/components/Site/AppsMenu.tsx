@@ -31,7 +31,7 @@ export default function AppsMenu({label = 'Apps', mobile}: {label?: string; mobi
       featured={[
         {label: t('All apps', 'Öll forrit'), to: '/apps/', about: t('What each app adds, and how they fit together', 'Hvað hvert forrit bætir við, og hvernig þau vinna saman')},
         {label: t('Foundation', 'Grunnur'), to: '/foundation/', about: t('The base every app needs', 'Grunnurinn sem öll forrit þurfa'), tag: t('Required', 'Nauðsynlegt')},
-        {label: 'Playbooks', to: '/playbooks/', about: t('Agents inside Business Central', 'Erindrekar inni í Business Central')},
+        {label: 'Playbooks', to: '/playbooks/', about: t('Agents inside Business Central', 'Fulltrúar inni í Business Central')},
       ]}
       groups={groups}
       all={{label: t('All apps', 'Öll forrit'), to: '/apps/'}} />

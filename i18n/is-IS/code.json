@@ -237,7 +237,7 @@
     "description": "SetupFlow: step 5, who is needed"
   },
   "setupFlow.caption": {
-    "message": "Uppsetningarskref fyrirtækisins: hvað gerist, hvar, og hvern þarf. Taktu þau fyrst í sandkassa, og síðan aftur í framleiðsluumhverfi. Síðan tengir hver notandi sinn eigin aðstoðarmann.",
+    "message": "Uppsetningarskref fyrirtækisins: hvað gerist, hvar, og hvern þarf. Taktu þau fyrst í sandkassa, og síðan aftur í raunumhverfi. Síðan tengir hver notandi sinn eigin aðstoðarmann.",
     "description": "SetupFlow: caption"
   },
   "askOrAct.youAsk": {

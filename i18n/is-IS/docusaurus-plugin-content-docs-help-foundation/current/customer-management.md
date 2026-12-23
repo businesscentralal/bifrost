@@ -28,7 +28,7 @@ Reiturinn **Yfirlit** efst á síðunni sýnir hvers viðskiptavinir eru á list
 | **Innri skilaboð frá byrjun mánaðar** | Skilaboð í mánuðinum frá fólki hjá þessum viðskiptavini þegar hann er þinn eigin leigjandi. Tilkynnt aðskilið frá notkun viðskiptavina. |
 | **Skilaboð sýniumhverfis frá byrjun mánaðar** | Skilaboð í mánuðinum frá fólki hjá þessum viðskiptavini þegar þú merktir hann sem sýniumhverfi. Tilkynnt aðskilið frá notkun viðskiptavina. |
 | **Skilaboð þjónustuaðila frá byrjun mánaðar** | Skilaboð í mánuðinum frá þínum notendum sem vinna hjá þessum viðskiptavini gegnum framselda samstarfsaðilaáskrift. Tilkynnt aðskilið frá notkun viðskiptavina. |
-| **Notendaskilaboð í sandkassa frá byrjun mánaðar**, **Forritsskilaboð í sandkassa frá byrjun mánaðar**, **Innri skilaboð í sandkassa frá byrjun mánaðar**, **Skilaboð sýniumhverfis í sandkassa frá byrjun mánaðar**, **Skilaboð þjónustuaðila í sandkassa frá byrjun mánaðar** | Sami fjöldi fyrir skilaboð í sandkassaumhverfum í mánuðinum. Dálkarnir án *sandkassa* sýna fjöldann í framleiðsluumhverfi. Aðeins magn. |
+| **Notendaskilaboð í sandkassa frá byrjun mánaðar**, **Forritsskilaboð í sandkassa frá byrjun mánaðar**, **Innri skilaboð í sandkassa frá byrjun mánaðar**, **Skilaboð sýniumhverfis í sandkassa frá byrjun mánaðar**, **Skilaboð þjónustuaðila í sandkassa frá byrjun mánaðar** | Sami fjöldi fyrir skilaboð í sandkassaumhverfum í mánuðinum. Dálkarnir án *sandkassa* sýna fjöldann í raunumhverfi. Aðeins magn. |
 
 ## Aðgerðir
 

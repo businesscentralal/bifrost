@@ -38,7 +38,7 @@ export function BridgeLayers(): ReactNode {
     <div className={styles.layers}>
       <div className={styles.layer}>
         {t('Your AI assistant', 'Aðstoðarmaðurinn þinn')}
-        <small>{t('Claude, ChatGPT, Copilot, Copilot Studio or your own agent', 'Claude, ChatGPT, Copilot, Copilot Studio eða þinn eigin erindreki')}</small>
+        <small>{t('Claude, ChatGPT, Copilot, Copilot Studio or your own agent', 'Claude, ChatGPT, Copilot, Copilot Studio eða þinn eigin fulltrúi')}</small>
       </div>
       <div className={styles.arrow} aria-hidden="true">↓</div>
       <Link className={`${styles.layer} ${styles.layerF}`} to="/foundation/">

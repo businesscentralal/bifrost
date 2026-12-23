@@ -16,7 +16,7 @@ Opnaðu hana úr listanum Aðstoðuð uppsetning, með **Uppsetningarleiðsögn*
 | **3. Auðkenni** | Birtist ekki: leiðsögnin fer beint af HTTP-skrefinu á leyfisskrefið. Skráðu auðkenni með **Leyndarmál** á Uppsetning Bifröst - sjá [Auðkennaskref](#credentials-step). |
 | **4. Leyfi** | Fer eftir umhverfinu - sjá [Leyfisskref](#licensing-step). |
 | **5. MCP-þjónustenging og heimild forrits** | Sýnir vefslóð MCP-þjónsins sem þú bætir við gervigreindarvirkið þitt, tengilinn sem stjórnandi (alstjórnandi eða forritastjórnandi í Microsoft Entra) notar til að heimila Origo Bifrost-fyrirtækjaforritið og tengla á Bifröst-tenginguna í verslunum gervigreindarvirkja. |
-| **6. Uppsetningu lokið** | Veldu **Ljúka** til að samþykkja leyfissamninginn fyrir þetta fyrirtæki, skrá fyrirtækið hjá leyfisþjónustunni og, í framleiðsluumhverfi, virkja prufuleyfið. Í uppsetningu á staðnum, eða í DEV-viðbót í sandkassa í skýinu, virkjar **Ljúka** prufuleyfi umhverfisins ef það er ekki þegar virkt. Aðstoðaða uppsetningin er þá merkt sem lokið. |
+| **6. Uppsetningu lokið** | Veldu **Ljúka** til að samþykkja leyfissamninginn fyrir þetta fyrirtæki, skrá fyrirtækið hjá leyfisþjónustunni og, í raunumhverfi, virkja prufuleyfið. Í uppsetningu á staðnum, eða í DEV-viðbót í sandkassa í skýinu, virkjar **Ljúka** prufuleyfi umhverfisins ef það er ekki þegar virkt. Aðstoðaða uppsetningin er þá merkt sem lokið. |
 
 ### HTTP-skref {#http-step}
 
@@ -36,7 +36,7 @@ Auðkenni sem vantar eru aldrei villa, hvorki hér né á Uppsetning Bifröst �
 
 | Umhverfi | Hvað skrefið sýnir |
 | --- | --- |
-| **Framleiðsluumhverfi (í skýinu)** | Prufuleyfið: **1.000 notendaskilaboð + 1.000 forritsskráningarskilaboð**, virkjað einu sinni fyrir hvern Microsoft Entra leigjanda. **Ljúka** virkjar það ef leigjandinn hefur ekki fengið prufuleyfi. Á prufuleyfi útskýrir skrefið einnig hvernig áskriftarleyfið hefst: þegar Bifröst samstarfsaðili þinn býður leigjandanum sem viðskiptavin og þú samþykkir. |
+| **Raunumhverfi (í skýinu)** | Prufuleyfið: **1.000 notendaskilaboð + 1.000 forritsskráningarskilaboð**, virkjað einu sinni fyrir hvern Microsoft Entra leigjanda. **Ljúka** virkjar það ef leigjandinn hefur ekki fengið prufuleyfi. Á prufuleyfi útskýrir skrefið einnig hvernig áskriftarleyfið hefst: þegar Bifröst samstarfsaðili þinn býður leigjandanum sem viðskiptavin og þú samþykkir. |
 | **Sandkassi (í skýinu)** | **Sandkassaleyfi**: leyfi eru ekki virkjuð í sandkassa. Sjá [Sandkassaumhverfi](/licensing/license-types/#sandbox-environments) um hvernig leyfismálum er háttað í sandkassa. |
 | **Á staðnum, eða DEV-viðbót í sandkassa í skýinu** | **Virkja prufuleyfi**: prufuleyfi umhverfisins gildir í 90 daga eða fyrir 1.000 skilaboð, hvort sem kemur fyrr, og öll fyrirtæki umhverfisins deila því. **Staða** sýnir hvort það er virkt og, eftir hafnaða eða misheppnaða virkjun, ástæðuna. **Virkja prufuleyfi** sendir virkjunarbeiðnina og sýnir niðurstöðuna; engin notkun er tilkynnt. Höfnuð eða misheppnuð virkjun stöðvar ekki leiðsögnina: **Ljúka** lýkur samt og þú getur virkjað prufuleyfið síðar hér eða á Uppsetning Bifröst. |
 

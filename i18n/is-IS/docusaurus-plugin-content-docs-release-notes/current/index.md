@@ -10,7 +10,7 @@ description: "Hvað breyttist í Bifröst MCP-þjóninum og hverju Bifröst-forr
 
 # Útgáfuglósur
 
-Bifröst MCP-þjónninn og Bifröst-forritin eru uppfærð með ólíkum hætti og því eru útgáfuglósurnar aðskildar.
+Bifröst MCP-þjónninn og Bifröst-forritin eru uppfærð með ólíkum hætti og því eru útgáfuskýringarnar aðskildar.
 
 ## MCP-þjónninn
 
