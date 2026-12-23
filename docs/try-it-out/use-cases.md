@@ -25,8 +25,8 @@ Open a new chat and first confirm which company you are connected to. Paste this
 <CopyPrompt text="Connect to Business Central with the Bifröst connector and tell me which company and environment is selected." />
 
 You need the Bifröst connector switched on and access to Business Central; if that is not done yet,
-follow [Try it out](/try-it-out/). Bifröst works with your own Business Central
-permissions: what you may not do yourself, it cannot do either.
+follow [Try it out](/try-it-out/). Bifröst works as you,
+within the limits your administrator sets.
 
 The first connection can take a moment. If the answer says Business Central cannot be reached, wait
 a minute and paste the prompt again. Use one task per chat: when you change topic, start a new chat.
@@ -41,8 +41,8 @@ a minute and paste the prompt again. Use one task per chat: when you change topi
 
 - **The labels matter.** *Read only* changes nothing. *Creates drafts* creates unposted documents
   that you can throw away. *Writes to BC* changes data, and some cases post when you ask.
-- **System rules still apply.** Permissions, closed periods and setup work as in the interface. What
-  you may not do in Business Central does not happen in the chat either.
+- **System rules still apply.** Permissions, closed periods and setup are checked as in Business
+  Central.
 - **The cases send nothing out.** Letters and emails made here are drafts that you send yourself.
   Bifröst can send invoices by email, but that has to be set up separately.
 - **Check figures you pass on.** The answer is worked out from the data as it stands that day. You

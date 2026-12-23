@@ -15,7 +15,7 @@ exchange networks. An assistant, an integration or a scheduled routine can send 
 memo as a Peppol BIS 3.0 e-invoice, bring received invoices in as incoming documents and turn them
 into purchase invoices or journal lines, and keep the delivery status of every sent document up to date.
 
-Everything runs inside your own Business Central company, with your own permissions, and every call to a
+Everything runs inside your own Business Central company, within the limits your administrator sets, and every call to a
 network is logged there.
 
 *An additional app on [Bifröst Foundation](/foundation/), for companies in Iceland. New to Bifröst? Start

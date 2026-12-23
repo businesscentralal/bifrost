@@ -4,14 +4,14 @@ title: "Bifröst Foundation"
 sidebar_label: "Overview"
 sidebar_position: 1
 slug: /
-description: "The Bifröst app every other Bifröst app needs: it lets AI assistants and other systems work in Business Central, as you and within your permissions."
+description: "The Bifröst app every other Bifröst app needs: it lets AI assistants and other systems work in Business Central, as you and within the limits your administrator sets."
 ---
 
 # Bifröst Foundation
 
 **The app you always install.** Foundation lets AI assistants and other systems do real work in
-Business Central: answer from live data, carry out tasks and run routines, as you and within your
-permissions. It does not replace Business Central or the extensions you have; it makes their data
+Business Central: answer from live data, carry out tasks and run routines, as you and within the limits your administrator sets.
+It does not replace Business Central or the extensions you have; it makes their data
 and business logic available to the AI you already use.
 
 Foundation is also the base of the whole Bifröst family. The setup page and setup wizard, the

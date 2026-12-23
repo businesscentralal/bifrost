@@ -5,7 +5,7 @@ title: "Spjalla með Bifröst"
 
 **Spjalla með Bifröst** er gervigreindaraðstoðarmaður í upplýsingareitasvæði síðunnar sem þú ert á.
 Spurðu á venjulegu máli; aðstoðarmaðurinn les lifandi gögn úr Business Central til að svara og vinnur
-sem þú, innan þinna heimilda. Business Central bætir þessari hjálp við síðurnar sem sýna spjallið, við hlið hjálpar síðunnar sjálfrar.
+sem þú, innan þeirra marka sem kerfisstjórinn setur. Business Central bætir þessari hjálp við síðurnar sem sýna spjallið, við hlið hjálpar síðunnar sjálfrar.
 
 ## Hvar þú finnur það {#where-you-find-it}
 

@@ -365,7 +365,7 @@ Through an **on-behalf-of** exchange. When a user signs in, Microsoft Entra ID i
 the Bifröst MCP server. To call Business Central, the server exchanges it for a Business Central token on the
 user's behalf. The user's token is not passed straight through.
 
-As a result, every call runs as the signed-in user, and the user's own permissions always apply.
+As a result, every call runs as the signed-in user.
 
 </details>
 

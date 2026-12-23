@@ -369,7 +369,7 @@ Með **on-behalf-of** skiptum. Þegar notandi skráir sig inn gefur Microsoft En
 Bifröst MCP-þjónsins. Til að kalla á Business Central skiptir þjónninn því fyrir Business Central-*token* fyrir hönd
 notandans. *Token* notandans er ekki einfaldlega skilað áfram.
 
-Þar með keyrir hvert kall sem innskráði notandinn og heimildir notandans sjálfs gilda alltaf.
+Þar með keyrir hvert kall sem innskráði notandinn.
 
 </details>
 

@@ -112,7 +112,7 @@ kerfisstjórann. Kerfisstjórinn hjálpar þér fyrst; Business Central samstarf
 
 ## Hvað það gerir ekki {#what-it-will-not-do}
 
-- **Neitt sem þú mátt ekki.** Aðstoðarmaðurinn vinnur sem þú, með þínum heimildum. Ef þú getur ekki bókað reikninga í
+- **Neitt sem uppsetningin þín í Bifröst leyfir ekki.** Aðstoðarmaðurinn vinnur sem þú, innan þeirra marka sem kerfisstjórinn setur. Ef þú getur ekki bókað reikninga í
   Business Central getur hann það ekki heldur.
 - **Fer ekki framhjá Business Central.** Bókunarreglur, villuprófanir og endurskoðunarslóðin gilda eins og í Business
   Central biðlaranum.

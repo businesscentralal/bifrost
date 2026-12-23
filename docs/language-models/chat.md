@@ -99,8 +99,8 @@ Business Central online, and an administrator must turn on **Bifrost Copilot** o
 capabilities** page. **Init Copilot Defaults** on the **Bifrost Language Models** list creates a ready Copilot
 model.
 
-People who chat also need the Bifröst permission sets for the data they work with. The assistant can do no more
-than they can; see [Permission sets and gates](/documentation/end-customers/permissions/).
+People who chat also need the Bifröst permission sets for the data they work with. See
+[Permission sets and gates](/documentation/end-customers/permissions/).
 
 ## Ask a question {#ask-a-question}
 
@@ -125,8 +125,8 @@ Type in the box at the bottom of the chat and choose **Send**, or press Enter.
 
   :::
 
-- **It works as you.** Every read and every change is made with your own Business Central permissions and
-  within Bifröst's protections, and each one is logged on **Bifrost Messages** like any other Bifröst call.
+- **It works as you.** Every read and every change is made as you, within the limits your administrator sets,
+  and each one is logged on **Bifrost Messages** like any other Bifröst call.
 - **It asks before it writes.** Before the assistant creates or changes a record, it says what it is about to
   do and waits for you to confirm.
 

@@ -15,7 +15,7 @@ Unimaze og Centara. Aðstoðarmaður, samþætting eða tímasett keyrsla getur 
 rafrænan reikning á Peppol BIS 3.0 sniði, sótt móttekna reikninga sem skjöl á innleið og gert úr þeim
 innkaupareikninga eða færslubókarlínur, og haldið afhendingarstöðu hvers sends skjals uppfærðri.
 
-Allt keyrir í þínu eigin fyrirtæki í Business Central, með þínum eigin heimildum, og hvert kall til
+Allt keyrir í þínu eigin fyrirtæki í Business Central, innan þeirra marka sem kerfisstjórinn setur, og hvert kall til
 skjalaskiptanets er skráð þar.
 
 *Viðbótarforrit ofan á [Bifröst Foundation](/foundation/), fyrir fyrirtæki á Íslandi. Nýr í Bifröst?

@@ -112,7 +112,7 @@ administrator. Your administrator helps you first; your company's Business Centr
 
 ## What it will not do
 
-- **Anything you are not allowed to do.** The assistant acts as you, with your permissions. If you
+- **Anything your Bifröst setup does not allow.** The assistant acts as you, within the limits your administrator sets. If you
   cannot post invoices in Business Central, neither can it.
 - **Work around Business Central.** Posting rules, validations and the audit trail apply as they
   do in the Business Central client.

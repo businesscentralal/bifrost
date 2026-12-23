@@ -24,7 +24,7 @@ xAI or Google Gemini) and carries the skill: the instructions sent with every ch
 ## MCP Tool Server
 
 The chat offers Bifröst's operations to the language model as tools (Model Context Protocol), so the model
-can read and change Business Central data for you, with your own permissions.
+can read and change Business Central data for you, within the limits your administrator sets.
 
 | Field | Description |
 | --- | --- |

@@ -15,10 +15,11 @@ krefjast líka `BIFROST LicAdm ori`. Hverri Bifröst-síðu í Business Central 
 
 ## Heimildir {#permissions}
 
-Gervigreindarfulltrúi getur í mesta lagi gert það sem auðkennið sem hann keyrir sem getur gert í Business Central, og oft
-minna. Bifröst gefur kallanda aldrei meira en Business Central leyfir þegar, fyrir utan lestur
-breytingaskrárfærslna og hluta uppsetningar ([hverra, og hvers vegna](/documentation/end-customers/permissions/#does-a-bifröst-permission-set-give-a-user-more-rights)),
-og reitaaðgangur, breytingaskrárverndin og bókunarheimildasamstæðurnar geta þrengt það enn frekar.
+Gervigreindarfulltrúi vinnur innan þeirra marka sem þú setur. Hann keyrir sem auðkenni í Business Central og tvö lög
+ráða því hvað hann má: heimildir og leyfi Business Central, og heimildasamstæður og hlið Bifröst.
+Aðgerðir Bifröst keyra með eigin heimildum forritsins, svo aðgerð getur stofnað eða breytt færslu sem
+notandinn gæti ekki breytt beint í biðlaranum ([svona virkar það](/documentation/end-customers/permissions/#does-a-bifröst-permission-set-give-a-user-more-rights)).
+Reitaaðgangur, breytingaskrárverndin og bókunarheimildasamstæðurnar þrengja það sem fulltrúi má gera.
 
 import PermissionLayers from '@site/src/components/PermissionLayers';
 

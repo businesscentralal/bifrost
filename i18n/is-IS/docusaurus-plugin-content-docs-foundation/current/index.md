@@ -4,14 +4,14 @@ title: "Bifröst Foundation"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Bifröst-forritið sem öll önnur Bifröst-forrit þurfa: það gerir gervigreindaraðstoðarmönnum og öðrum kerfum kleift að vinna í Business Central, sem þú og innan þinna heimilda."
+description: "Bifröst-forritið sem öll önnur Bifröst-forrit þurfa: það gerir gervigreindaraðstoðarmönnum og öðrum kerfum kleift að vinna í Business Central, sem þú og innan þeirra marka sem kerfisstjórinn setur."
 ---
 
 # Bifröst Foundation
 
 **Forritið sem alltaf er sett upp.** Foundation gerir gervigreindaraðstoðarmönnum og öðrum kerfum
 kleift að vinna raunveruleg verk í Business Central: svara úr lifandi gögnum, framkvæma verk og keyra
-ferla, sem þú og innan þinna heimilda. Það kemur ekki í stað Business Central eða viðbótanna sem þú
+ferla, sem þú og innan þeirra marka sem kerfisstjórinn setur. Það kemur ekki í stað Business Central eða viðbótanna sem þú
 ert með; það gerir gögn þeirra og viðskiptarök aðgengileg gervigreindinni sem þú notar nú þegar.
 
 Foundation er líka grunnur allrar Bifröst-fjölskyldunnar. Uppsetningarsíðan og uppsetningarleiðsögnin,
