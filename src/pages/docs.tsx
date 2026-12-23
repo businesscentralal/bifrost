@@ -17,20 +17,20 @@ export default function Docs(): ReactNode {
     .filter((g) => g.links.length);
   const security = docsSecurity.links.filter((l) => !term || `${docsSecurity.name} ${l.label} ${l.about}`.toLowerCase().includes(term));
   return (
-    <Layout title={t('Documentation', 'Skjölun')} description={t('All Bifröst documentation: setting it up, guides for each role, every app, release notes, FAQ, support and licensing.', 'Öll skjölun Bifröst: uppsetning, leiðbeiningar fyrir hvert hlutverk, öll forrit, útgáfuglósur, spurt og svarað, aðstoð og leyfi.')}>
+    <Layout title={t('Documentation', 'Skjölun')} description={t('All Bifröst documentation: setting it up, guides for each role, every app, release notes, FAQ, support and licensing.', 'Öll skjölun Bifröst: uppsetning, leiðbeiningar fyrir hvert hlutverk, öll forrit, útgáfuskýringar, spurt og svarað, aðstoð og leyfi.')}>
       <main className={s.page}>
         <section className={s.band}>
           <div className={s.wrap}>
             <PageCrumbs trail={[{label: t('Docs', 'Skjölun')}]} />
             <h1>{t('Documentation', 'Skjölun')}</h1>
-            <p className={s.lead}>{t('Guides for each role, every app, release notes, FAQ and support, in one place.', 'Leiðbeiningar fyrir hvert hlutverk, öll forrit, útgáfuglósur, spurt og svarað og aðstoð, á einum stað.')}</p>
+            <p className={s.lead}>{t('Guides for each role, every app, release notes, FAQ and support, in one place.', 'Leiðbeiningar fyrir hvert hlutverk, öll forrit, útgáfuskýringar, spurt og svarað og aðstoð, á einum stað.')}</p>
             <div className={s.grid3} style={{marginTop: 20}}>
               {docsTop.map((d) => (
                 <Link key={d.to} to={d.to} className={`${s.app} ${s.docTop}`}><span className={s.appTop}><b>{d.label}</b></span><p>{d.about}</p></Link>
               ))}
             </div>
             <label htmlFor="docsFilter" className={s.small} style={{display: 'block', marginTop: 28}}>{t('Filter this page', 'Sía þessa síðu')}</label>
-            <input id="docsFilter" type="search" className={s.search} value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('For example consent, permissions, release notes', 'Til dæmis samþykki, heimildir, útgáfuglósur')} />
+            <input id="docsFilter" type="search" className={s.search} value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('For example consent, permissions, release notes', 'Til dæmis samþykki, heimildir, útgáfuskýringar')} />
             <p className={s.small} style={{marginTop: 6}}>{t('To search inside every page, use the search box at the top.', 'Til að leita í öllum síðum skaltu nota leitina efst.')}</p>
           </div>
         </section>

@@ -11,7 +11,7 @@ export type DocLink = MenuLink;
 export function docsLinks(t: Tr): {docsTop: MenuLink[]; docsSecurity: MenuGroup; docsGroups: MenuGroup[]} {
   const docsTop: MenuLink[] = [
     {label: t('FAQ', 'Spurt og svarað'), to: '/faq/', about: t('Common questions, terms and sign-in', 'Algengar spurningar, hugtök og innskráning')},
-    {label: t('Release notes', 'Útgáfuglósur'), to: '/release-notes/', about: t('What changed in each app, and when', 'Hvað breyttist í hverju forriti, og hvenær')},
+    {label: t('Release notes', 'Útgáfuskýringar'), to: '/release-notes/', about: t('What changed in each app, and when', 'Hvað breyttist í hverju forriti, og hvenær')},
     {label: t('Support', 'Aðstoð'), to: '/support/', about: t('How to reach us and what to send', 'Hvernig þú nærð í okkur og hvað á að senda')},
   ];
 

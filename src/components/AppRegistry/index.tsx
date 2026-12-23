@@ -129,7 +129,7 @@ const STRINGS = {
     comingSoonPill: 'Væntanlegt',
     latestVersion: 'Nýjasta útgáfa',
     releasedOn: 'gefin út',
-    releaseNotes: 'Útgáfulýsing',
+    releaseNotes: 'Útgáfuskýringar',
     noResults: 'Ekkert forrit passar við leitina.',
     resultCount: (n: number, total: number) => `Sýni ${n} af ${total} forritum`,
   },

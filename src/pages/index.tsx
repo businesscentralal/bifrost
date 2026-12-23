@@ -51,7 +51,7 @@ function Hero(): ReactNode {
           </ol>
           <div className={s.runRes}>
             <div><b>6</b><span>{t('orders released', 'útgefnar pantanir')}</span></div>
-            <div><b>1</b><span>{t('held for a person', 'haldið fyrir manneskju')}</span></div>
+            <div><b>1</b><span>{t('held for a person', 'bíður yfirferðar starfsmanns')}</span></div>
             <div><b>5</b><span>{t('calls logged', 'köll skráð')}</span></div>
           </div>
           <div className={s.runFoot}>{t('Every call is in Bifrost Messages. Sample run on demo data.', 'Hvert kall er í Bifröst skilaboðum. Sýniskeyrsla á sýnigögnum.')}</div>
@@ -139,7 +139,7 @@ function Does(): ReactNode {
   return (
     <section className={`${s.band} ${s.does}`}>
       <div className={s.wrap}>
-        <h2>{t("It answers, it acts, and it works while you don't.", 'Það svarar, það framkvæmir, og það vinnur á meðan þú gerir það ekki.')}</h2>
+        <h2>{t("It answers, it acts, and it works while you don't.", 'Það svarar, það framkvæmir og það vinnur áfram þegar þú ert ekki við.')}</h2>
         <p className={s.lead}>{t('Bifröst goes past reading data. Your assistant does real work in Business Central, within the limits your administrator sets.', 'Bifröst gerir meira en að lesa gögn. Aðstoðarmaðurinn vinnur raunveruleg verk í Business Central, innan þeirra marka sem kerfisstjórinn setur.')}</p>
         <div className={s.grid4}>
           {doesCards.map(([h, b, ex, icon]) => (
@@ -162,7 +162,7 @@ function Teaser(): ReactNode {
       <div className={`${s.wrap} ${s.teaserGrid}`}>
         <div>
           <h2>{t('Build a playbook in five clicks.', 'Smíðaðu keðju í fimm smellum.')}</h2>
-          <p className={s.lead}>{t('A playbook is an agent inside Business Central: a chain of operations that runs by itself. Pick a job, see the steps, set the guardrails, choose when it runs, and watch it work. A simulation with made-up data.', 'Keðja (playbook) er erindreki inni í Business Central: röð aðgerða sem keyrir sjálf. Veldu verk, sjáðu skrefin, settu varnir, veldu hvenær hún keyrir og fylgstu með henni vinna. Hermun með tilbúnum gögnum.')}</p>
+          <p className={s.lead}>{t('A playbook is an agent inside Business Central: a chain of operations that runs by itself. Pick a job, see the steps, set the guardrails, choose when it runs, and watch it work. A simulation with made-up data.', 'Keðja (playbook) er fulltrúi inni í Business Central: röð aðgerða sem keyrir sjálf. Veldu verk, sjáðu skrefin, settu varnir, veldu hvenær hún keyrir og fylgstu með henni vinna. Hermun með tilbúnum gögnum.')}</p>
           <Link className={`${s.btn} ${s.light}`} to="/playbooks/">{t('Try the playbook builder', 'Prófaðu keðjusmiðinn')}</Link>
         </div>
         <div className={s.steps5}>{steps.map((x) => <div key={x}>{x}</div>)}</div>

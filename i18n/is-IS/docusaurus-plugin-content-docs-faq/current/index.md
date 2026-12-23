@@ -29,7 +29,7 @@ Bifröst eyðir ekki gögnum í Business Central. Aðstoðarmaðurinn getur gefi
 og beðið þig um að eyða henni þar.
 
 Bifröst krefst þess að aðstoðarmaðurinn staðfesti breytingu áður en hann sendir hana í
-framleiðsluumhverfi. Uppflettingar þurfa ekki þessa staðfestingu en aðstoðarmaðurinn gæti samt
+raunumhverfi. Uppflettingar þurfa ekki þessa staðfestingu en aðstoðarmaðurinn gæti samt
 beðið um leyfi til að nota verkfæri. Segðu **„Sýndu mér fyrst“** áður en þú biður hann um að bóka
 eða senda eitthvað. Athugaðu fyrirtækið og fyrirhugaða breytingu áður en þú samþykkir hana. Sjá
 [Hvað þú getur spurt um](/documentation/end-customers/users/#what-you-can-ask).

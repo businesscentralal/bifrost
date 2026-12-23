@@ -306,7 +306,7 @@ const config: Config = {
             {label: buildLocale === 'is-IS' ? 'Öll skjölun' : 'All documentation', to: '/docs/'},
             {label: buildLocale === 'is-IS' ? 'Hvernig það virkar' : 'How it works', to: '/documentation/how-it-works/'},
             {label: buildLocale === 'is-IS' ? 'Spurt og svarað' : 'FAQ', to: '/faq/'},
-            {label: buildLocale === 'is-IS' ? 'Útgáfuglósur' : 'Release notes', to: '/release-notes/'},
+            {label: buildLocale === 'is-IS' ? 'Útgáfuskýringar' : 'Release notes', to: '/release-notes/'},
             {label: buildLocale === 'is-IS' ? 'Útgáfuskýringar MCP (á ensku)' : 'MCP release notes', to: '/mcp/release-notes/'},
             {label: buildLocale === 'is-IS' ? 'Aðstoð' : 'Support', to: '/support/'},
           ],
