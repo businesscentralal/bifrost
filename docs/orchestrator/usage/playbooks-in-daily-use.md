@@ -4,7 +4,7 @@ sidebar_position: 11
 description: "Six examples of what can be built with playbooks, simplest first: exchange rates, a daily e-mail and weekly health check, purchase invoices from inbox to posted, outgoing bank payments, claim payments and rent invoices with a price index, and the safety pattern they share."
 ---
 
-These are examples of what can be built with playbooks. They are taken from playbooks that run every day
+These are examples of what can be built with playbooks. They are taken from playbooks in use
 at a company that uses Bifröst, and they are described here in outline. They are not delivered with the
 apps: each one is tied to the accounts, journals and habits of the company that built it, so use them as
 ideas for your own. To build one, see [Build and run playbooks](./playbooks.md) and
@@ -23,7 +23,9 @@ Start with the first two. They are small, and the second one changes nothing in 
 
 ## The pattern they share {#the-pattern-they-share}
 
-The examples that post are built the same way. This is what keeps them safe.
+The examples that post follow the same pattern, and this is what keeps them safe. There is one
+exception: in the purchase invoice example the model looks records up itself, read-only, and one run
+goes through all open invoices.
 
 ```mermaid
 flowchart LR
@@ -33,7 +35,7 @@ flowchart LR
   P -. "not as expected" .-> H
 ```
 
-1. **Read first, decide after.** Fixed steps read all the data. The language model gets it as context.
+1. **Read first, decide after.** Fixed steps read the data. The language model gets it as context.
 2. **The model picks; it never supplies a figure.** It answers in a fixed form: post, hold or nothing to
    do, with the entry it picked and a reason. When it is unsure, the answer is hold.
 3. **Fixed steps check the answer.** The next steps read the records again: exactly one open entry,
@@ -47,6 +49,7 @@ flowchart LR
 7. **Quiet when all is well.** A message is sent only when something needs a person.
 
 For arithmetic, use a **Transform** step, not a model. Leave the model to judge, not to calculate.
+Calculations in a **Transform** step need Bifröst Orchestrator 28.0.9 or later.
 
 The playbooks that run every working day check the Icelandic calendar first and end quietly on a public
 holiday.
@@ -127,7 +130,8 @@ the place to start.
 held, and corrects setup that the preview refused.
 
 **Needs:** Bifröst Foundation, Bifröst Orchestrator, Bifröst Language Models with a model set up, Bifröst
-Iceland, Bifröst Iceland DocEx for e-invoices from the network, and Bifröst Iceland Treasury with a bank
+Iceland, Bifröst Iceland DocEx for e-invoices from the network and for making e-invoice files from PDF files and
+pictures, and Bifröst Iceland Treasury with a bank
 connection for the bank's mailbox.
 
 :::tip[Example prompt]
@@ -173,7 +177,7 @@ Iceland, and Bifröst Iceland Treasury with a bank connection.
 ## 5. Claim payments from customers {#claim-payments}
 
 **What it does.** Two playbooks. The first fetches paid claims (*kröfur*) from the bank. The second posts
-one payment each time it runs: customer, bank, and separate lines for the notification fee, late-payment
+one payment each time it runs: customer, bank, and separate lines for the notice fee, late-payment
 interest and capital gains tax when the bank reports them.
 
 The lines for interest and tax are ordinary conditions, not a model's decision: a line is created only
@@ -216,9 +220,9 @@ flowchart LR
 Posting and sending the invoices is a separate playbook that a person starts. Keep posting and sending
 in separate steps, so that a new attempt sends without posting again.
 
-Work out the percentage change with a **Transform** step.
+The percentage change must come from a fixed step, never from the model.
 
-**When it runs.** Once a month, when the new index is published.
+**When it runs.** Once a month, on a fixed day.
 
 **What a person still does.** Compares the list with last month's invoices, then posts and sends.
 

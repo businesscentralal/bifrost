@@ -4,7 +4,7 @@ sidebar_position: 11
 description: "Sex dæmi um það sem hægt er að smíða með keðjum, það einfaldasta fyrst: gengi, daglegur tölvupóstur og vikuleg stöðuathugun, innkaupareikningar frá innhólfi til bókunar, útgreiðslur í banka, greiðslur krafna og leigureikningar með vísitölu, ásamt öryggismynstrinu sem þau eiga sameiginlegt."
 ---
 
-Þetta eru dæmi um það sem hægt er að smíða með keðjum. Þau eru tekin úr keðjum sem keyra daglega hjá
+Þetta eru dæmi um það sem hægt er að smíða með keðjum. Þau eru tekin úr keðjum sem eru í notkun hjá
 fyrirtæki sem notar Bifröst og þeim er lýst hér í stórum dráttum. Þau fylgja ekki forritunum: hvert
 þeirra er bundið reikningum, færslubókum og venjum fyrirtækisins sem smíðaði það, svo notaðu þau sem
 hugmyndir að þínum eigin. Um smíði keðju, sjá [Búa til og keyra keðjur](./playbooks.md) og
@@ -16,14 +16,16 @@ Byrjaðu á fyrstu tveimur. Þau eru lítil og það síðara breytir engu í b�
 |---|---|---|
 | [1. Gengi](#exchange-rates) | Já, gengi gjaldmiðla | Nei |
 | [2. Daglegur tölvupóstur og vikuleg stöðuathugun](#daily-email-and-weekly-health-check) | Nei | Já, til að skrifa samantektina |
-| [3. Innkaupareikningar, frá innhólfi til bókunar](#purchase-invoices) | Já, hún bókar | Já, til að lesa skjöl og ákveða að bóka eða bíða |
-| [4. Útgreiðslur í banka](#outgoing-bank-payments) | Já, hún bókar | Já, til að velja greiðsluna |
-| [5. Greiðslur krafna frá viðskiptamönnum](#claim-payments) | Já, hún bókar | Já, til að velja greiðsluna |
+| [3. Innkaupareikningar, frá innhólfi til bókunar](#purchase-invoices) | Já, það bókar | Já, til að lesa skjöl og ákveða að bóka eða bíða |
+| [4. Útgreiðslur í banka](#outgoing-bank-payments) | Já, það bókar | Já, til að velja greiðsluna |
+| [5. Greiðslur krafna frá viðskiptamönnum](#claim-payments) | Já, það bókar | Já, til að velja greiðsluna |
 | [6. Leigureikningar með vísitölu](#rent-invoices) | Já, aðeins óbókaða reikninga | Já, til að yfirfara tillöguna |
 
 ## Mynstrið sem þau eiga sameiginlegt {#the-pattern-they-share}
 
-Dæmin sem bóka eru byggð á sama hátt. Það er þetta sem gerir þau örugg.
+Dæmin sem bóka fylgja sama mynstri og það er þetta sem gerir þau örugg. Ein undantekning er á því: í
+dæminu um innkaupareikninga flettir líkanið sjálft upp færslum, aðeins með lestri, og ein keyrsla fer
+yfir alla opna reikninga.
 
 ```mermaid
 flowchart LR
@@ -33,8 +35,8 @@ flowchart LR
   P -. "ekki eins og búist var við" .-> H
 ```
 
-1. **Lesa fyrst, ákveða svo.** Föst skref lesa öll gögnin. Mállíkanið fær þau sem samhengi.
-2. **Líkanið velur; það leggur aldrei til tölu.** Það svarar á föstu formi: bóka, bíða eða ekkert að
+1. **Lesa fyrst, ákveða svo.** Föst skref lesa gögnin. Mállíkanið fær þau sem samhengi.
+2. **Líkanið velur; það leggur aldrei til tölur.** Það svarar á föstu formi: bóka, bíða eða ekkert að
    gera, ásamt færslunni sem það valdi og ástæðu. Þegar það er í vafa er svarið að bíða.
 3. **Föst skref athuga svarið.** Næstu skref lesa færslurnar aftur: nákvæmlega ein opin færsla, ekkert
    bókað áður fyrir sömu bankafærslu og tóm færslubókarkeyrsla. Ef ein athugun bregst er ekkert stofnað.
@@ -46,6 +48,7 @@ flowchart LR
 7. **Þögn þegar allt er í lagi.** Skilaboð eru aðeins send þegar eitthvað þarfnast manneskju.
 
 Notaðu skref af tegundinni **Umbreyting** fyrir útreikninga, ekki mállíkan. Láttu líkanið meta, ekki reikna.
+Útreikningar í skrefi af tegundinni **Umbreyting** þurfa Bifröst Orchestrator 28.0.9 eða nýrri.
 
 Keðjurnar sem keyra alla virka daga athuga fyrst íslenska dagatalið og ljúka hljóðlega á almennum
 frídegi.
@@ -70,10 +73,10 @@ skref og ekkert mállíkan.
 ## 2. Daglegur tölvupóstur og vikuleg stöðuathugun {#daily-email-and-weekly-health-check}
 
 **Hvað hún gerir.** Daglega keðjan safnar keðjukeyrslum dagsins, skrefum sem brugðust, ákvörðunum um að
-bíða, óbókuðum innkaupareikningum og mótteknum skjölum með villum. Mállíkan skrifar einn tölvupóst: stutt
+bíða, óbókuðum innkaupareikningum og skjölum á innleið með villum. Mállíkan skrifar einn tölvupóst: stutt
 yfirlit og síðan tölusettan lista yfir það sem manneskja þarf að gera, hvert atriði með tengli á
 færsluna í Business Central. Tenglarnir koma úr föstu skrefi, aldrei frá líkaninu. Ef líkanið svarar
-ekki er reynt við annað líkan frá öðrum þjónustuaðila, og ef það bregst líka eru gögnin send óunnin.
+ekki er reynt við annað líkan frá öðrum veitanda, og ef það bregst líka eru gögnin send óunnin.
 
 Vikulega keðjan telur opna reikninga, óunnin skjöl, bankafærslur, opnar VSK-færslur, færslubókarlínur og
 viðskiptamenn í vanskilum með lesskrefum. Mállíkan svarar hvort bókhaldið sé uppfært eða á eftir, með
@@ -88,7 +91,7 @@ tölvupóstreikning í Business Central.
 
 :::tip[Dæmi um fyrirmæli]
 
-„Búðu til keðju sem les keðjuskref dagsins sem brugðust, óbókaða innkaupareikninga og móttekin skjöl með villum og sendir mér í tölvupósti stuttan lista yfir það sem ég þarf að gera, með tengli á hverja færslu. Hún má ekki breyta neinum gögnum.“
+„Búðu til keðju sem les keðjuskref dagsins sem brugðust, óbókaða innkaupareikninga og skjöl á innleið með villum og sendir mér í tölvupósti stuttan lista yfir það sem ég þarf að gera, með tengli á hverja færslu. Hún má ekki breyta neinum gögnum.“
 
 :::
 
@@ -105,7 +108,7 @@ flowchart LR
 1. Sækja skjöl úr rafrænu pósthólfi bankans og rafræna reikninga af reikninganetinu.
 2. Lesa PDF-skjöl og myndir með mállíkani og búa til rafræna reikningsskrá úr þeim.
 3. Finna lánardrottininn eftir kennitölu og stofna hann þegar hann vantar.
-4. Stofna innkaupareikninga úr mótteknu skjölunum.
+4. Stofna innkaupareikninga úr skjölunum á innleið.
 5. Reyna einu sinni aftur við skjölin sem brugðust og senda í tölvupósti lista yfir þau sem þarfnast
    manneskju.
 6. Forskoða hvern opinn reikning, láta líkan ákveða að bóka eða bíða, og bóka.
@@ -127,7 +130,8 @@ byrja.
 og leiðréttir uppsetningu sem forskoðunin hafnaði.
 
 **Þarf:** Bifröst Foundation, Bifröst Orchestrator, Bifröst Language Models með uppsettu mállíkani,
-Bifröst Ísland, Bifröst Ísland DocEx fyrir rafræna reikninga af netinu og Bifröst Ísland Fjárstýringu með
+Bifröst Ísland, Bifröst Ísland DocEx fyrir rafræna reikninga af netinu og til að búa til rafrænar reikningsskrár úr
+PDF-skjölum og myndum, og Bifröst Ísland Fjárstýringu með
 bankatengingu fyrir pósthólf bankans.
 
 :::tip[Dæmi um fyrirmæli]
@@ -149,7 +153,7 @@ bókar þær eina í einu.
    bankafærslu, og tóm keyrsla.
 4. Stofna greiðslulínuna, setja tilvísun bankans í **Númer utanaðk. skjals** og jafna hana við
    reikninginn.
-5. Athuga, forskoða, bóka. Lesa aftur að reikningnum sé lokað og að bankafærslan beri tilvísun bankans.
+5. Athuga, forskoða, bóka. Lesa aftur og staðfesta að reikningnum sé lokað og að bankafærslan beri tilvísun bankans.
 
 Tilvísun bankans í **Númer utanaðk. skjals** er það sem kemur í veg fyrir tvíbókun, í þessari keðju og
 öllum síðari.
@@ -210,15 +214,15 @@ flowchart LR
    þess að skref hafi brugðist og engar tillögulínur eru eftir. Annars senda tölvupóst og stöðva.
 3. **Einn samningur í einu.** Aðalkeðjan keyrir minni keðju fyrir hvern samning: er lína komin á gjalddaga,
    bíður reikningur þegar, forskoða, stofna óbókaðan reikning.
-4. **Manneskja ákveður.** Tölvupóstur listar nýju reikningana við hlið reikninga síðasta mánaðar. Þessar
+4. **Manneskja ákveður.** Tölvupóstur telur upp nýju reikningana við hlið reikninga síðasta mánaðar. Þessar
    keðjur bóka ekkert og senda ekkert.
 
 Bókun og sending reikninganna er sérstök keðja sem manneskja ræsir. Hafðu bókun og sendingu í aðskildum
 skrefum, svo að ný tilraun sendi án þess að bóka aftur.
 
-Reiknaðu prósentubreytinguna með skrefi af tegundinni **Umbreyting**.
+Prósentubreytingin verður að koma úr föstu skrefi, aldrei frá líkaninu.
 
-**Hvenær hún keyrir.** Einu sinni í mánuði, þegar nýja vísitalan er birt.
+**Hvenær hún keyrir.** Einu sinni í mánuði, á föstum degi.
 
 **Hvað manneskja gerir áfram.** Ber listann saman við reikninga síðasta mánaðar og bókar síðan og sendir.
 
