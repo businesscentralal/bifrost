@@ -81,16 +81,16 @@ A small result comes back in the assistant's answer. A larger result, or one you
 
 Some results are too large even for a file. The assistant then reports that the result cannot be returned. Narrow the filter, choose fewer columns or split the request into smaller reads. The Local SQL Agent answers at most about 8 MiB per reply, whether the result comes back in the answer or as a file; this is the agent's limit, not a fixed number of rows. A larger result is refused as too large: ask for fewer rows, fewer or shorter columns, or read in pages. For the table list, narrow the name filter.
 
-When you need all the rows, ask the assistant to read the result in pages by a key and keep it as one CSV file. The key is a column that is different in every row and never empty; a whole-number column is the safe choice. The read is either complete or refused, and the answer gives the number of pages and rows. The file may be at most 25 MB.
+When you need all the rows, ask the assistant to read the result in pages by a key and keep it as one CSV file. The key is a column that is different in every row and never empty; a whole-number column is the safe choice. The query must sort the rows by that same column, lowest value first. With a whole-number key, Business Central checks the order, and a read in the wrong order is refused. With a text or GUID key it cannot check the order, and a wrong sort can leave rows out without an error. A read that is refused stores no file. The answer gives the number of pages and rows. The file may be at most 25 MB.
 
 :::tip[Example prompt]
 
-“Read all the rows of the GUIDE-STOCK stock table in pages by the id column and keep them as one CSV file. Tell me how many rows you read and whether the order was checked.”
+“Read all the rows of the GUIDE-STOCK stock table in pages by the id column, sorted by id from the lowest value, and keep them as one CSV file. Tell me how many rows you read and whether the order was checked.”
 
 :::
 
 - The pages are not a picture of one moment. If rows change during the read, totals and lines may disagree. For figures that must agree, ask for closed data only, such as a posted period.
-- With a text key, Business Central cannot check how the source sorts, and the answer says so. Compare the number of rows with a count in the source.
+- With a text or GUID key, the answer says that the order was not checked. Rows can then be missing even though the read finished. Make sure that the query sorts by the key, lowest value first, and compare the number of rows with a count in the source. Use a whole-number key if the table has one.
 - A long read can take more time than the assistant waits. If no answer comes, treat the read as not done and ask again, or split it into smaller key ranges.
 - For whole tables, history or more than 25 MB, use Origo Data Migration instead.
 
