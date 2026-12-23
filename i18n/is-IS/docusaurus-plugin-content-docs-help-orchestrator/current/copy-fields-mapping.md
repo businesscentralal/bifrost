@@ -15,13 +15,13 @@ safn mynda eða tvíundarviðhengi, eru aðeins þessar umbreytingar leyfðar:
 
 | Umbreyting | Leyfð á vörðum upprunareit |
 | --- | --- |
-| **Copy** | Já |
-| **Substring** (Hlutstrengur) | Já |
-| **Trim** (Snyrta) | Já |
-| **Constant** (Fasti), **Template** (Sniðmát), **ValueMap** (Gildavörpun), **RegexReplace** (Regluleg segð) | Nei |
+| **Afrita** | Já |
+| **Hlutstrengur** | Já |
+| **Snyrta** | Já |
+| **Fasti**, **Sniðmát**, **Gildavörpun**, **Regluleg segð** | Nei |
 
-Hinar umbreytingarnar geta afhjúpað eða mótað varða gildið og er því hafnað. Þetta á líka við um **Constant** reglu
-sem hefur upprunareit. **Constant** regla án upprunareits er óbreytt og áfram leyfð.
+Hinar umbreytingarnar geta afhjúpað eða mótað varða gildið og er því hafnað. Þetta á líka við um **Fasti** reglu
+sem hefur upprunareit. **Fasti** regla án upprunareits er óbreytt og áfram leyfð.
 
 Höfnunin á sér stað þegar þú slærð inn regluna og aftur áður en afritun hefst, þannig að ekkert er skrifað ef vistuð
 regla brýtur þessa reglu. Villuboðin sýna aldrei gildi úr upprunafærslunni.

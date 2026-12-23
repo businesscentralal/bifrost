@@ -84,4 +84,4 @@ spjaldi. Aðstoðarmaður getur aðeins sett viðtakanda þegar hann tímasetur 
 
 ## Loka óloknu spjaldi {#close-card}
 
-Nýtt tómt spjald lokast án fyrirspurnar. Vistuð færsla þarf enn **Kenni hlutar til keyrslu**. Ef áætlun vantar er spurt hvort loka eigi samt: **Nei** fer aftur í breytingar og **Já** lokar spjaldinu. Lokun býr ekki til áætlun og opnar ekki færsluna. Yfirfarðu áætlunina áður en verkið fær að keyra.
+Nýtt tómt spjald lokast án fyrirspurnar. Vistuð færsla þarf enn **Auðkenni hluts til keyrslu**. Ef áætlun vantar er spurt hvort loka eigi samt: **Nei** fer aftur í breytingar og **Já** lokar spjaldinu. Lokun býr ekki til áætlun og opnar ekki færsluna. Yfirfarðu áætlunina áður en verkið fær að keyra.

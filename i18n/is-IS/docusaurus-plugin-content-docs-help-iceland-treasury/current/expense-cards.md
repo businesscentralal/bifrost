@@ -51,5 +51,5 @@ Flokkurinn **Innflutningsvalkostir** efst á listanum stýrir aðgerðinni **Fly
 
 Aðgerðirnar fylgja núverandi stöðu og uppsetningu færslunnar. Ef lína kemst ekki áfram skaltu lesa höfnunina,
 leiðrétta vörpunina eða uppsetninguna sem vantar og keyra aðgerðina aftur. Upplýsingasíðan leyfir ekki stofnun,
-eyðingu eða yfirskrift þjónustuveitufærslna. Sjá [leiðbeiningar um Bifröst Ísland Treasury](/iceland-treasury/) um almenna
+eyðingu eða yfirskrift þjónustuveitufærslna. Sjá [leiðbeiningar um Bifröst Ísland Fjárstýringu](/iceland-treasury/) um almenna
 uppsetningu og heimildir.

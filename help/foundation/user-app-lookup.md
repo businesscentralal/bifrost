@@ -10,11 +10,7 @@ The **Select User or Application** lookup page lists all active Business Central
 | Column | Description |
 | --- | --- |
 | **Name** | The display name of the user or Entra ID application. |
-| **Source Type** | Indicates whether the entry represents:
--   **User** – a regular Business Central user account.
--   **Application** – an Entra ID (AAD) application using service principal authentication.
-
- |
+| **Source Type** | Indicates whether the entry represents a **User** (a regular Business Central user account) or an **AAD Application** (a Microsoft Entra application that signs in with a service principal). |
 
 ## Usage
 

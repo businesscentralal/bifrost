@@ -17,14 +17,14 @@ A Bifröst administrator, or a user with the SUPER permission set, opens this ed
 | **Group Code** | The group of this user or application. Empty uses the default group. Only a user who may change groups can change it. |
 | **Language Code** | Optional. Your own language for Bifröst messages. It is used before the language of your group, and it applies when a request does not name a language. Leave it empty to use the group's language. See [Which language is used](/help/foundation/bifrost-groups/#which-language-is-used). |
 | **Effective Language** | Read-only. The language Bifröst uses for this user when a request does not name one, for example English (United States) (1033). |
-| **Effective Language Source** | Read-only. Where the effective language comes from: **User**, **Group**, **Default Group**, **Bifrost Setup**, **Company Information** or **Built-in**. |
+| **Effective Language Source** | Read-only. Where the effective language comes from: **User**, **Group**, **Default**, **Bifrost Setup**, **Company Information** or **Built-in**. |
 | **Has Field Access Entry** | Read-only. Whether the user has Field Access lines of its own. Own lines replace all the field access rules of the group. |
 | **Effective Prompt Source** | Read-only. Whether the system prompt comes from the user, from the user's group or from the default group. |
 | **Charge Type** | Read-only. What this user's messages are charged as: **User**, **App Registration**, **Internal**, **Demo** or **Support**. Set when the user is set up and updated by **Sync** on Bifröst Setup and by the daily usage sync. A delegated partner user is **Support** on every license type; otherwise only **User** and **App Registration** are used on Trial. See [Charge types on Subscription](/licensing/license-types/#charge-types). |
 | **Approval Type** | Whether message sources are accepted automatically or need approval for this user. When approval is required, a new source must be approved on [Approve Session Source](/help/foundation/session-source-approval/) before its messages are accepted. |
-| **Language Model Code** | Shown when [Bifröst Language Models](/language-models/) is installed: the language model this user chats with in [Chat via Bifrost](/help/language-models/bifrost-chat/). Up to Bifröst Language Models 28.0.7: when it is empty, the chat is not available to this user. From 28.0.8 (upcoming, not yet released): when it is empty, the user chats with the code on the user's group, otherwise the code on the default group; the chat is not available only when none of them has a code. |
-| **Effective Language Model Code** | Upcoming in Bifröst Language Models 28.0.8 (not yet released). Read-only. The language model this user chats with: the user's own code, otherwise the code on the user's group, otherwise the code on the default group. |
-| **Language Model Code Source** | Upcoming in Bifröst Language Models 28.0.8 (not yet released). Read-only. Where the effective code comes from: **User**, **Group** or **Default**. Empty when no code applies. |
+| **Language Model Code** | Shown when [Bifröst Language Models](/language-models/) is installed: the language model this user chats with in [Chat via Bifrost](/help/language-models/bifrost-chat/). When it is empty, the user chats with the code on the user's group, otherwise the code on the default group; the chat is not available only when none of them has a code. |
+| **Effective Language Model Code** | Read-only. The language model this user chats with: the user's own code, otherwise the code on the user's group, otherwise the code on the default group. |
+| **Language Model Code Source** | Read-only. Where the effective code comes from: **User**, **Group** or **Default**. Empty when no code applies. |
 
 ## Monthly Quota
 
@@ -38,7 +38,7 @@ These fields link your user to specific business entities, enabling the system t
 
 | Field | Description |
 | --- | --- |
-| **G/L Account No.** | The general ledger account associated with this user. |
+| **G/L Account No. (Due to/from Owner)** | The general ledger account used for transactions due to or from the owner. |
 | **Employee No.** | The employee record linked to this user. |
 | **Customer No.** | The customer record linked to this user. |
 | **Vendor No.** | The vendor record linked to this user. |

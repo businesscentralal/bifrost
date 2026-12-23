@@ -5,7 +5,7 @@ sidebar_position: 8
 ---
 
 **Bifreiðagögn** geyma upplýsingar um bifreiðar fyrirtækisins sem starfsmenn nota í einkaþágu. Síðan er fyrir
-launafulltrúa sem undirbýr sérstakt skil á bifreiðahlunnindum. Síðan er ekki notuð fyrir árlegan launamiða, sem sækir
+launafulltrúa sem undirbýr sérstök skil á bifreiðahlunnindum. Síðan er ekki notuð fyrir árlegan launamiða, sem sækir
 upplýsingar um bifreiðar í launafærslur.
 
 Finndu hana með því að leita að *Bifreiðagögn* í Business Central. Skráðu eina línu fyrir hverja bifreið og
@@ -19,14 +19,14 @@ skrifvarin. Opnaðu **Gagnaskil** á eftir til að yfirfara niðurstöðuna.
 | **Tekjuár** | Tekjuár bifreiðahlunninda. |
 | **Kennitala starfsmanns** | Kennitala starfsmannsins sem notar bifreiðina. |
 | **Skráningarnúmer** | Skráningarnúmer bifreiðarinnar, í mesta lagi 6 stafir. |
-| **Rekstur frá** | Fyrsti dagur sem bifreiðin var í rekstri. |
-| **Rekstur til** | Síðasti dagur sem bifreiðin var í rekstri. |
-| **Tegund notkunar** | Notkun bifreiðarinnar eins og RSK skilgreinir hana: 1 ótakmörkuð endurgjaldslaus afnot, 2 ótakmörkuð afnot gegn greiðslu eldsneytis, 3 engin afnot launamanns, 4 ótakmörkuð afnot gegn endurgjaldi, 5 takmörkuð afnot. |
+| **Í rekstri frá** | Fyrsti dagur sem bifreiðin var í rekstri. |
+| **Í rekstri til** | Síðasti dagur sem bifreiðin var í rekstri. |
+| **Notkun bifreiðar** | Notkun bifreiðarinnar eins og RSK skilgreinir hana: 1 ótakmörkuð endurgjaldslaus afnot, 2 ótakmörkuð afnot gegn greiðslu eldsneytis, 3 engin afnot launamanns, 4 ótakmörkuð afnot gegn endurgjaldi, 5 takmörkuð afnot. |
 | **Notkun frá** | Fyrsti dagur sem starfsmaðurinn notaði bifreiðina. |
 | **Notkun til** | Síðasti dagur sem starfsmaðurinn notaði bifreiðina. |
 | **Geymslustaður** | Hvar bifreiðin er geymd. |
 | **Starf notanda** | Starf notanda bifreiðarinnar. |
-| **Matsverð** | Matsverð bifreiðarinnar. Það er notað þegar launaseðilslínur geyma það ekki. |
+| **Matsverð bifreiðar** | Matsverð bifreiðarinnar. Það er notað þegar launaseðilslínur geyma það ekki. |
 | **Athugasemdir** | Athugasemdir sem fylgja bifreiðahlunnindunum. |
 
 ## Gott að vita

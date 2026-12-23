@@ -7,7 +7,7 @@ sidebar_position: 24
 
 Hlutinn **Skilyrði skrefa** á spjaldinu [Bifröst keðja](/help/orchestrator/playbook-card/) ræður því hvort skref keyrir, hvaða leið keðjan fer á eftir því og hvort keyrslan skuli merkt sem mistekin. Hann sýnir skilyrði þess skrefs sem valið er í hlutanum [Skref](/help/orchestrator/playbook-steps/); nýjar línur tilheyra því skrefi.
 
-Skref án skilyrða keyrir alltaf og það tekst þegar aðgerð þess lýkur án villu.
+Virkt skref án skilyrða keyrir þegar röðin kemur að því og það tekst þegar aðgerð þess eða umbreyting lýkur án villu.
 
 
 Vistaðu skrefið áður en skilyrðum er bætt við. Óvistað skref sýnir tóman skilyrðahluta. Ef **Sannreyna** finnur vistaðar línur án skrefs skaltu nota [viðgerðarvalkosti keðjuspjaldsins](/help/orchestrator/playbook-card/#orphaned-rows) fyrir keyrslu. Endurnúmerun vistaðs skrefs flytur skilyrði þess og uppfærir tilvísanir; keyrslusagan helst óbreytt.
@@ -23,6 +23,10 @@ Vistaðu skrefið áður en skilyrðum er bætt við. Óvistað skref sýnir tó
 | **Virki** | Hvernig gildið á slóðinni er borið saman: _Jafnt_, _Ekki jafnt_, _Stærra en_, _Minna en_, _Stærra eða jafnt_, _Minna eða jafnt_, _Inniheldur_ eða _Er til_. |
 | **Gildi** | Gildið sem borið er saman við. Þarf ekki fyrir _Er til_. |
 | **Lýsing** | Valfrjáls skýring á tilgangi skilyrðisins. |
+
+## Athuga hvort gildi er til {#check-that-a-value-exists}
+
+Veldu **Er til** þegar slóð verður að hafa gildi. Skilyrðið er ósatt þegar slóðina vantar og þegar gildið er `null`, tómur texti, tómt fylki eða tómur hlutur. Gildin `0` og `false` eru til. Hafðu **Gildi** autt með þessum virkja.
 
 ## Algeng verk {#common-tasks}
 
