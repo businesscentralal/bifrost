@@ -15,10 +15,24 @@ and received. The card is read-only. Open it from the
 | Field | Description |
 | --- | --- |
 | **Playbook Code** | The playbook that ran. |
-| **Status** | The status of the run: _Running_, _Completed_, _Failed_ or _Cancelled_. |
+| **Status** | The status of the run: _Running_, _Waiting_, _Completed_, _Failed_ or _Cancelled_. |
 | **Started At** | When the run started. |
 | **Completed At** | When the run ended. |
 | **Total Duration** | How long the run took. |
+
+## Attempts
+
+The **Attempts** group appears when a step of the run is
+[tried again until done](/help/orchestrator/playbook-steps/#try-again-until-done).
+
+| Field | Description |
+| --- | --- |
+| **Waiting Step No.** | The step that is tried again. |
+| **Attempts So Far** | The number of attempts made. |
+| **Next Attempt At** | When the next attempt is due. Blank when the run is not waiting. |
+
+Choose **Stop Waiting Run** to stop a run with the status _Waiting_. It then has the status _Cancelled_, and
+no more steps run.
 
 ## Counters
 

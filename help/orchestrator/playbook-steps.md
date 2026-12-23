@@ -28,6 +28,9 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Next Step No. (Failure)** | The step to continue with when the step fails. `0` ends the playbook. |
 | **Stop On Item Error** | Stops the playbook when one item of an iteration fails, instead of continuing with the remaining items. |
 | **Commit After Step** | Saves this step immediately when on (the default). Turn off only to group compatible steps; see [Save compatible steps together](#commit-after-step). |
+| **Retry Until Done** | Tries the step again until its **Done** conditions are true. See [Try again until done](#try-again-until-done). |
+| **Retry Every (Minutes)** | The number of minutes between attempts, from 1 to 1440. |
+| **Max Attempts** | The largest number of attempts, from 2 to 1000. The first run of the step is attempt 1. |
 | **Disabled** | The playbook skips the step without running it. |
 
 A **Transform** step cannot use paging.
@@ -39,6 +42,30 @@ A **Transform** step cannot use paging.
 - **Branch on the outcome:** set **Next Step No. (Success)** and **Next Step No. (Failure)** to different steps, and add Success conditions if the operation's answer, not just its completion, decides the branch.
 - **Process a list:** point **Iterate Source Step No.** and **Iterate Array Path** at the array an earlier step returned.
 - **Check a change:** choose **Run Now** on the card and read the **Last Run** column.
+
+## Try again until done
+
+Some answers take time. An e-invoice is delivered minutes or hours after it is sent, and a bank batch is
+processed later. A step can ask again at an interval until the answer says it is done.
+
+1. Send in one step, and ask for the status in the next. Only the status step is tried again, so nothing
+   is sent twice.
+2. On the status step, turn on **Retry Until Done** and set **Retry Every (Minutes)** and **Max Attempts**.
+   The attempts together can span at most 7 days.
+3. Add a [condition](/help/orchestrator/playbook-conditions/) of type **Done** that reads the answer, for
+   example that the delivery status is _delivered_.
+4. Choose **Verify** on the card.
+
+Between attempts the run has the status _Waiting_, and the job queue continues it. Earlier steps do not run
+again. When the Done conditions are true, the playbook continues. If the step fails, or the attempts are
+used up, the step takes its failure branch.
+
+Only a **Message** step that is safe to repeat can wait: one that reads, or one whose operation is declared
+safe to repeat. A step that repeats over an array cannot. If the playbook is changed while a run waits,
+that run fails, so change a playbook when no run is waiting.
+
+To stop a waiting run, use **Stop Waiting Run** in the
+[Playbook Execution Log](/help/orchestrator/playbook-instances/).
 
 ## Confirm from a preview
 

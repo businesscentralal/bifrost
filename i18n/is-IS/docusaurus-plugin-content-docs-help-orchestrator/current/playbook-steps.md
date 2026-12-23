@@ -26,6 +26,9 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Næsta skref (misbrestur)** | Skrefið sem haldið er áfram í þegar skrefið mistekst. `0` lýkur keðjunni. |
 | **Stöðva við villu hlutar** | Stöðvar keðjuna þegar einn hlutur í ítrun mistekst, í stað þess að halda áfram með hina hlutina. |
 | **Bóka eftir skref** | Vistar skrefið strax þegar virkt (sjálfgefið). Slökktu aðeins til að hópa samhæf skref; sjá [Vista samhæf skref saman](#commit-after-step). |
+| **Reyna þar til lokið** | Reynir skrefið aftur þar til **Lokið**-skilyrði þess eru sönn. Sjá [Reyna aftur þar til lokið er](#try-again-until-done). |
+| **Reyna á (mínútna) fresti** | Fjöldi mínútna milli tilrauna, frá 1 upp í 1440. |
+| **Hámarksfjöldi tilrauna** | Mesti fjöldi tilrauna, frá 2 upp í 1000. Fyrsta keyrsla skrefsins er tilraun 1. |
 | **Óvirkt** | Keðjan sleppir skrefinu án þess að keyra það. |
 
 ## Algeng verk {#common-tasks}
@@ -34,6 +37,30 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 - **Greina eftir niðurstöðu:** settu ólík skref í **Næsta skref (árangur)** og **Næsta skref (misbrestur)**, og bættu við árangursskilyrðum ef svar aðgerðarinnar, ekki aðeins það að henni ljúki, á að ráða leiðinni.
 - **Vinna úr lista:** láttu **Upprunaskref ítrunar** og **Slóð fylkis til ítrunar** vísa á fylkið sem fyrra skref skilaði.
 - **Prófa breytingu:** veldu **Keyra núna** á spjaldinu og skoðaðu dálkinn **Síðasta keyrsla**.
+
+## Reyna aftur þar til lokið er {#try-again-until-done}
+
+Sum svör taka tíma. Rafrænn reikningur er afhentur mínútum eða klukkustundum eftir sendingu og bankabunki
+er unninn síðar. Skref getur spurt aftur með jöfnu millibili þar til svarið segir að verkinu sé lokið.
+
+1. Sendu í einu skrefi og spurðu um stöðuna í því næsta. Aðeins stöðuskrefið er reynt aftur, svo ekkert er
+   sent tvisvar.
+2. Kveiktu á **Reyna þar til lokið** á stöðuskrefinu og fylltu út **Reyna á (mínútna) fresti** og
+   **Hámarksfjöldi tilrauna**. Tilraunirnar geta samtals náð yfir mest 7 daga.
+3. Bættu við [skilyrði](/help/orchestrator/playbook-conditions/) af gerðinni **Lokið** sem les svarið, til
+   dæmis að afhendingarstaðan sé _delivered_.
+4. Veldu **Sannreyna** á spjaldinu.
+
+Milli tilrauna hefur keyrslan stöðuna _Bíður_ og verkröðin heldur henni áfram. Fyrri skref keyra ekki aftur.
+Þegar Lokið-skilyrðin eru sönn heldur keðjan áfram. Ef skrefið mistekst eða tilraunirnar klárast fer skrefið
+sína misbrestsleið.
+
+Aðeins skref sem óhætt er að endurtaka getur beðið: skref sem les, eða skref með aðgerð sem er skráð
+endurtakanleg. Skref sem endurtekur sig yfir fylki getur það ekki. Ef keðjunni er breytt meðan keyrsla bíður
+mistekst sú keyrsla, svo breyttu keðju þegar engin keyrsla bíður.
+
+Til að stöðva keyrslu sem bíður skaltu nota **Stöðva keyrslu sem bíður** í
+[Keyrsluskrá keðju](/help/orchestrator/playbook-instances/).
 
 ## Biðja mállíkan um úrskurð {#ask-a-language-model-for-a-verdict}
 

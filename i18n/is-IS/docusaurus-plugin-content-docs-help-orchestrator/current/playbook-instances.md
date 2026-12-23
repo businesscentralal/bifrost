@@ -17,6 +17,10 @@ sem síar hana á þá keðju.
 Dálkurinn **Staða** er litaður: keyrslur sem lauk eru grænar, keyrslur sem mistókust rauðar og keyrslur
 í gangi gular.
 
+Keyrsla með stöðuna _Bíður_ er á milli tilrauna skrefs sem er
+[reynt aftur þar til því er lokið](/help/orchestrator/playbook-steps/#try-again-until-done). Veldu hana og
+síðan **Stöðva keyrslu sem bíður** til að stöðva hana.
+
 ## Reitir {#fields}
 
 | Reitur | Lýsing |
