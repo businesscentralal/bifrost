@@ -77,7 +77,7 @@ Central.
 
 ### Hvað er flutt inn
 
-- Lesið er frá deginum eftir síðasta bókaða yfirliti til dagsetningar yfirlitsins, þó aldrei lengra en til dagsins í
+- Lesið er frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, þó aldrei lengra en til dagsins í
   dag. Í fyrsta skipti velur þú upphafsdaginn.
 - Hver kortafærsla verður ein lína með dagsetningu, upphæð, færsluauðkenni, söluaðila, korthafa, númeri
   fylgiskjals og athugasemdum. Viðbótarupplýsingar færslunnar byrja á kortanúmeri, upprunalegri upphæð og þóknun. Kaup eru í mínus og endurgreiðslur í plús. Upphæð línunnar er heildarupphæðin frá Kardio, að meðtalinni
