@@ -55,7 +55,7 @@ staðlaða innfærslu í Business Central.
 
 ![Innfærsla yfirlits — samantekt](/img/guides/is-is/iceland-treasury-statement-import-summary.png)
 
-*Dæmi: Yfirlit SUMMARY276 stofnaði þrjár afstemmingarlínur fyrir bankareikning LBIUI01. Undir Niðurstaða sjást númer bankareiknings, númer yfirlits og fjöldi innfærðra lína.*
+*Dæmi: Yfirlit 2026-12 stofnaði fjórar afstemmingarlínur fyrir bankareikning BANK-01. Undir Niðurstaða sjást númer bankareiknings, númer yfirlits og fjöldi innfærðra lína.*
 
 ![Bankaafstemming](/img/guides/is-is/iceland-treasury-statement-import-reconciliation.png)
 
