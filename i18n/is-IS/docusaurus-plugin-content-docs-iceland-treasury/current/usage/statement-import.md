@@ -67,10 +67,11 @@ Central.
 ### Settu upp bankareikninginn fyrir kortið
 
 1. Settu Kardio upp sem kortaþjónustu í Bifröst.
-2. Stofnaðu bankareikning fyrir kortið og veldu `KARDIO-CARD-IN` sem **innlestrarsnið bankayfirlits**.
+2. Stofnaðu bankareikning fyrir kortið og veldu `KARDIO-CARD-IN` sem **innlestrarsnið bankayfirlits**. Ef sniðið
+   vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Kardio í uppsetningu fjárstýringar.
 3. Settu kortakóðann frá Kardio í reitinn fyrir **bankareikningsnúmer**. Há- og lágstafir skipta ekki máli. Reiturinn
    tekur 30 stafi: ef kóðinn er lengri skaltu setja inn fyrstu 30 stafina. Innflutningurinn stöðvast ef þeir eiga við
-   fleiri en eitt kort.
+   fleiri en eitt kort með færslur á tímabilinu.
 4. Hafðu **gjaldmiðilskóðann** auðan ef kortið er í heimagjaldmiðli. Annars seturðu inn gjaldmiðil kortsins.
 5. Gefðu notandanum heimildasamstæðuna `BIFROST TCard ori` eða `BIFROST Full ori`.
 
@@ -78,14 +79,18 @@ Central.
 
 - Lesið er frá deginum eftir síðasta bókaða yfirliti til dagsetningar yfirlitsins, þó aldrei lengra en til dagsins í
   dag. Í fyrsta skipti velur þú upphafsdaginn.
-- Hver kortafærsla verður ein lína með dagsetningu, upphæð, færsluauðkenni, söluaðila, númeri fylgiskjals og
-  athugasemdum. Kaup eru í mínus og endurgreiðslur í plús. Upphæð línunnar er heildarupphæðin frá Kardio, að meðtalinni
+- Hver kortafærsla verður ein lína með dagsetningu, upphæð, færsluauðkenni, söluaðila, korthafa, númeri
+  fylgiskjals og athugasemdum. Viðbótarupplýsingar færslunnar byrja á kortanúmeri, upprunalegri upphæð og þóknun. Kaup eru í mínus og endurgreiðslur í plús. Upphæð línunnar er heildarupphæðin frá Kardio, að meðtalinni
   þóknun ef hún er einhver.
-- Veldu **Sundurliðun** á línunni til að sjá allt sem Kardio sendi um hana.
+- Langur texti getur styst á línunni. Til að sjá allt sem Kardio sendi velur þú línuna og síðan **Sundurliðun** í
+  valmyndinni **Bankayfirlitslínur**. Gildi sem er lengra en 250 stafir heldur áfram í tölusettum línum.
 - Ef **Dags. yfirlits** er auð er dagsetning nýjustu línunnar sett þar inn.
 - Kardio sýnir ekki hvort færsla er í bið eða henni var hafnað og því getur innflutningurinn ekki sleppt slíkum færslum.
 - Innflutningurinn stöðvast með villu og engar línur bætast við ef færsla er í öðrum gjaldmiðli en bankareikningurinn,
-  ef Kardio skilar villu eða ef fleiri færslur eru á einum degi en hægt er að lesa. Upphæðum er aldrei umbreytt.
+  ef færslu vantar auðkenni, upphæð eða dagsetningu, ef Kardio skilar villu eða ef fleiri færslur eru á einum degi en
+  hægt er að lesa. Upphæðum er aldrei umbreytt.
+- Ef ekkert er til að flytja inn koma kortakóðinn og tímabilið fram í skilaboðunum. Athugaðu kortakóðann ef þú áttir von
+  á færslum.
 
 ### Hvernig lokastaðan er reiknuð
 

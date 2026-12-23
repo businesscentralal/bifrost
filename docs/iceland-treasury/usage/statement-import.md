@@ -70,9 +70,11 @@ Business Central.
 ### Set up the bank account for the card
 
 1. Set up Kardio as a card provider in Bifröst.
-2. Create a bank account for the card and choose `KARDIO-CARD-IN` in **Bank Statement Import Format**.
+2. Create a bank account for the card and choose `KARDIO-CARD-IN` in **Bank Statement Import Format**. If the format is
+   missing, choose **Recreate Setup Data** on the Kardio line on **Bifrost Iceland Treasury Setup**.
 3. Enter the card code from Kardio in **Bank Account No.** Upper and lower case do not matter. The field holds 30
-   characters: for a longer code, enter the first 30. The import stops if they fit more than one card.
+   characters: for a longer code, enter the first 30. The import stops if they fit more than one card with transactions
+   in the period.
 4. Leave **Currency Code** blank if the card is in your local currency. Otherwise enter the currency of the card.
 5. Give the user the permission set `BIFROST TCard ori`, or `BIFROST Full ori`.
 
@@ -80,13 +82,18 @@ Business Central.
 
 - The import reads from the day after the last posted statement to the statement date, and never later than today. The
   first time, you choose the start date.
-- Each card transaction becomes one line with date, amount, transaction ID, merchant, document number and comments.
+- Each card transaction becomes one line with date, amount, transaction ID, merchant, card holder, document number and
+  comments. **Additional Transaction Info** starts with the card number, the original amount and the fee.
   A purchase is negative and a refund is positive. The line amount is the total amount from Kardio, with any fee included.
-- To see everything Kardio sent about a line, choose **Details** on the line.
+- A long text can be cut on the line. To see everything Kardio sent, select the line and choose **Details** in the
+  **Bank Statement Lines** menu. A value over 250 characters continues in numbered rows.
 - If **Statement Date** is blank, it is filled with the date of the newest line.
 - Kardio does not show whether a transaction is pending or declined, so the import cannot leave such transactions out.
 - The import stops with an error and adds no lines if a transaction is in another currency than the bank account, if
-  Kardio returns an error, or if one day has more transactions than can be read. Amounts are never converted.
+  a transaction has no ID, amount or date, if Kardio returns an error, or if one day has more transactions than can be
+  read. Amounts are never converted.
+- If there is nothing to import, the message names the card code and the period. Check the card code if you expected
+  transactions.
 
 ### How the ending balance is calculated
 
