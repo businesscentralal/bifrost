@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Icelandic Language Models help (Refs #647): restore the glossary form token in the pricing and model-limit descriptions; keep the product field names. No new object IDs.
 - ODBC help, English and Icelandic (Refs businesscentralal/bc-origo-bifrost-odbc#125, PR businesscentralal/bc-origo-bifrost-odbc#132): new help pages ODBC Write Mappings and ODBC Write Mapping, and the **Write mappings** action on ODBC Sources. For ODBC 28.0.1. No new object IDs.
 - Orchestrator release notes 28.0.9, English only (Refs businesscentralal/bc-origo-bifrost-orchestrator#442, PR businesscentralal/bc-origo-bifrost-orchestrator#460): a playbook step that reads in pages fails when the operation returns no total. No new object IDs.
 - Iceland Treasury help, English and Icelandic (Refs #410): Statement Import Summary opens from **Show summary** on the notification shown after a bank statement import, not by itself.
