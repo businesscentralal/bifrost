@@ -38,6 +38,38 @@ sannur.
 
 Sjá [Skilyrði skrefa](/help/orchestrator/playbook-conditions/) um alla dálka.
 
+## Reitaumbreytingar {#transform-fields}
+
+Hlutinn **Reitaumbreytingar** sýnir varpanir skrefsins sem er valið í **Skref**. Hver vörpun setur eitt gildi
+á markslóð í nýjum JSON-hlut. Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Markslóð** | Hvar gildið fer í niðurstöðuna. |
+| **Upprunaslóð** | Hvaðan gildið er lesið: úr inntaki skrefsins eða með **@-slóð** úr gildum sem keyrslan hefur safnað. |
+| **Aðgerð** | Hvað er gert við gildið. **Fletta upp** finnur gildið í lista úr fyrra skrefi og skilar einum eiginleika færslunnar sem passar. **Afmörkunartexti** breytir einum eiginleika lista í afmörkun sem velur nákvæmlega þær færslur. |
+| **Viðfang 1** | Fyrir **Fletta upp**: listinn sem leitað er í. Fyrir **Afmörkunartexti**: eiginleikinn sem er lesinn úr hverri færslu. |
+| **Viðfang 2** | Fyrir **Fletta upp**: eiginleikinn sem á að passa við gildið. |
+| **Viðfang 3** | Fyrir **Fletta upp**: eiginleikinn sem er skilað. |
+
+### Sækja gildi úr annarri töflu {#look-up-values-from-another-table}
+
+Notaðu **Afmörkunartexti** og **Fletta upp** saman til að lesa aðra töflu einu sinni í stað þess að lesa
+hana fyrir hverja línu:
+
+1. Umbreytingarskref með **Afmörkunartexti** safnar kóðum línanna í eina afmörkun.
+2. Skilaboðaskref les færslurnar með þeirri afmörkun.
+3. Umbreytingarskref sem er endurtekið fyrir hverja línu notar **Fletta upp** til að sækja gildið í þær færslur.
+
+**Fletta upp** ber saman nákvæman texta, einnig há- og lágstafi. Gildi sem er ekki í listanum stöðvar skrefið og
+skilaboðin nefna skrefið, röðina og gildið. Ef gildi má vanta skaltu bæta við síðari vörpun með
+**Sjálfgefið gildi** sem les `@_row.` og markslóð uppflettingarinnar.
+
+**Afmörkunartexti** hafnar tómum lista, því tóm afmörkun myndi velja allar færslur. Aðgerðin hafnar einnig afmörkun
+sem er lengri en 40.000 stafir eða 2.000 liðir, sem eru um 1.000 mismunandi gildi. Skiptu lengri lista á fleiri skref.
+
+Aðgerðin **Help.Orchestrator.Get** er með heilt dæmi á ensku sem hægt er að flytja inn og keyra.
+
 ## Tímaáætlun {#schedule}
 
 | Reitur | Lýsing |

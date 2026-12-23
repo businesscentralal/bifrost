@@ -48,12 +48,31 @@ in a new JSON object. It changes the playbook's data, without changing Business 
 | --- | --- |
 | **Target Path** | Where to put the value in the result. Use dots to separate nested fields, and give each mapping a distinct target. |
 | **Source Path** | Where to read the value in the step's input, or an **@ path** to a value the run has already collected. Not needed for **Constant**. |
-| **Operation** | **Copy** keeps the value and its type; **Constant** uses **Argument 1** as text; **Negate** changes the sign of a numeric value; **Replace Text** replaces matching text, with case sensitivity. |
-| **Argument 1** | The text for **Constant**, or the text to find for **Replace Text**. The search text must not be empty. |
-| **Argument 2** | The replacement text for **Replace Text**. |
+| **Operation** | **Copy** keeps the value and its type; **Constant** uses **Argument 1** as text; **Negate** changes the sign of a numeric value; **Replace Text** replaces matching text, with case sensitivity; **Lookup** finds the value in a list from an earlier step and returns one property of the matching entry; **Filter Text** turns one property of a list into a Business Central filter that selects exactly those records. |
+| **Argument 1** | The text for **Constant**, or the text to find for **Replace Text**. The search text must not be empty. For **Lookup**, the list to search; for **Filter Text**, the property to read from each entry. |
+| **Argument 2** | The replacement text for **Replace Text**. For **Lookup**, the property to match. |
+| **Argument 3** | For **Lookup**, the property to return. |
 
 Add at least one mapping. Edit the step's input in the [Playbook Template Editor](/help/orchestrator/playbook-template-editor/),
 then use the result in a later step as you would an operation's answer.
+
+### Look up values from another table
+
+Use **Filter Text** and **Lookup** together to read another table once instead of once for each line:
+
+1. A **Transform** step with **Filter Text** collects the codes from the lines into one filter.
+2. A **Message** step reads the records with that filter.
+3. A **Transform** step that repeats for each line uses **Lookup** to take the value from those records.
+
+**Lookup** compares the exact text, including upper and lower case. A value that is not in the list stops
+the step, and the message names the step, the row and the value. To allow a missing value, add a later
+**Default** mapping that reads `@_row.` followed by the target path of the lookup.
+
+**Filter Text** refuses an empty list, because an empty filter would select every record. It also refuses
+a filter longer than 40,000 characters or 2,000 terms, which is about 1,000 different values. Split a
+longer list over more steps.
+
+The operation **Help.Orchestrator.Get** has a complete example that you can import and run.
 
 ## Schedule
 
