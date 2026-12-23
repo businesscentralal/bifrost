@@ -118,6 +118,8 @@ og má ekki vera lokaður.
 
    :::
 
+   ![Innkaupareikningurinn sem stofnaður var út frá skjali á innleið. Rafræni reikningurinn og PDF-skjalið eru undir Skjalaskrár á innleið.](/img/guides/is-is/iceland-docex-incoming-documents-invoice.png)
+
 7. Yfirfarðu innkaupareikninginn eða færslubókarlínurnar og bókaðu eins og venjulega.
 
 ## Svara birgjanum {#answer-the-supplier}
