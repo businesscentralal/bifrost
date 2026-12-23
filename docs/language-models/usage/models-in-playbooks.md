@@ -22,7 +22,7 @@ model to choose is covered in [Recommended: Microsoft Foundry in your own Azure]
 | Bifröst Foundation and Bifröst Language Models | Yes | Yes |
 | Bifröst Orchestrator | No | Yes |
 | Bifröst Attachments | No | When the step sends a stored file to the model |
-| A language model with a provider and a key | Yes. Copilot needs no key | Yes, from another provider than Copilot: see [Which model is used](#which-model-is-used) |
+| A language model with a provider and a key | Yes. Copilot needs no key | Yes, from a provider other than Copilot: see [Which model is used](#which-model-is-used) |
 | Outgoing HTTP requests allowed for Bifröst Language Models | For every provider except Copilot | Yes |
 | Permission sets | `BIFROST Chat ori`, `BIFROST LLM Rd ori`, and `BIFROST LLM Chat ori` for every provider except Copilot | The same sets, for the user the playbook runs as |
 
@@ -66,7 +66,7 @@ and [Let a routine ask a question](/language-models/#ask).
 Name the model in the step when the result matters: then a change to a user's setup does not change which
 model reads your invoices.
 
-**Use a model from another provider than Copilot for playbooks.** Business Central runs Copilot only for a
+**Use a model from a provider other than Copilot for playbooks.** Business Central runs Copilot only for a
 user who is working in the client: not in the background, and not when an outside assistant or system
 starts the playbook. Copilot also takes no files and does not support the data lookup.
 

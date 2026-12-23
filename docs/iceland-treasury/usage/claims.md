@@ -11,8 +11,8 @@ This guide shows the whole claim routine as a playbook or an agent runs it, and 
 It is an overview of the workflow, not a list of fields. For how one claim is created and followed, see
 [Payments and claims](/iceland-treasury/payments-and-claims/#a-claim-start-to-finish).
 
-Bifröst Iceland Treasury prepares the claims, sends them and tracks them. It never creates journal lines
-and never posts. The playbook or the agent puts the lines in a journal and posts them, with the same
+Bifröst Iceland Treasury prepares the claims, sends them and tracks them. It does not create the journal lines for
+claim payments or post them by itself. The playbook or the agent puts the lines in a journal and posts them, with the same
 checks as any other posting through Bifröst.
 
 ## What you need

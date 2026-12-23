@@ -13,7 +13,7 @@ verkflæðið. Um það hvernig einn greiðslubunki er skráður og honum fylgt 
 [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/#a-payment-batch-start-to-finish).
 
 Bifröst Ísland Fjárstýring sendir greiðslurnar og fylgist með þeim. Hún samþykkir aldrei bunka í
-bankanum, stofnar aldrei færslubókarlínur og bókar aldrei. Manneskja samþykkir bunkann í netbankanum,
+bankanum og bókar greiðslurnar ekki sjálf. Manneskja samþykkir bunkann í netbankanum,
 og keðjan eða fulltrúinn bókar færslubókina.
 
 ## Það sem þú þarft
@@ -122,9 +122,9 @@ greiðslubunka.
 Erlend greiðsla fer í gegnum sömu skref, með þessum mun:
 
 - **Það sem hún þarf.** IBAN viðtakandans, eða reikningsnúmer og banka (SWIFT/BIC), nafn, heimilisfang
-  og land viðtakandans, gjaldmiðilinn, hver greiðir kostnaðinn og kóða greiðslutilgangs. Hver greiðir
-  kostnaðinn kemur af bankareikningi lánardrottins eða línunni, og annars úr **Sjálfgefinn
-  gjaldgreiðandi**. Kóði greiðslutilgangs kemur af lánardrottninum eða línunni, og annars úr
+  og land viðtakandans, gjaldmiðilinn, hver greiðir kostnaðinn og kóða greiðslutilgangs. Upplýsingar um hver greiðir
+  kostnaðinn koma af bankareikningi lánardrottins eða línunni, og annars úr **Sjálfgefinn
+  gjaldgreiðandi**. Kóði greiðslutilgangs kemur frá lánardrottninum eða línunni, og annars úr
   **Sjálfgefinn greiðslutilgangur**. Lína þar sem áskilið gildi vantar er talin upp og er ekki send;
   hinar línurnar fara.
 - **Hvaða bankar.** Arion banki, Íslandsbanki og Landsbankinn. Kvika banki og sparisjóðirnir bjóða ekki

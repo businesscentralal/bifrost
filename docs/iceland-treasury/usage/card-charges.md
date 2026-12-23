@@ -12,8 +12,8 @@ posts the result, and what each step needs. It is an overview of the workflow. C
 customer and sending a payment link are described in
 [Card payments and payment links](/iceland-treasury/usage/card-payments/).
 
-Bifröst Iceland Treasury prepares the charges, sends them to the card provider and tracks them. It never
-creates journal lines and never posts. Card numbers and card tokens are never shown: not in an answer,
+Bifröst Iceland Treasury prepares the charges, sends them to the card provider and tracks them. It does not
+create the journal lines for card charges and settlements or post them by itself. Card numbers and card tokens are never shown: not in an answer,
 not in a file the playbook passes on, and not in the log.
 
 ## What you need
@@ -108,7 +108,7 @@ flowchart TD
    settlement is checked first: gross must equal net plus the fees, and the fee rows must add up. Then
    the playbook checks the journal, previews the posting and posts.
 
-   Settlement posting covers Teya settlements. A settlement from another provider than Teya is listed as not supported and is posted by hand.
+   Settlement posting covers Teya settlements. A settlement from a provider other than Teya is listed as not supported and is posted by hand.
 
    :::tip[Example prompt]
 

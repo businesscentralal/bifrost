@@ -12,8 +12,8 @@ result, and what each step needs. It covers domestic and foreign payments. It is
 workflow. For how one payment batch is registered and followed, see
 [Payments and claims](/iceland-treasury/payments-and-claims/#a-payment-batch-start-to-finish).
 
-Bifröst Iceland Treasury sends the payments and tracks them. It never approves a batch in the bank, never
-creates journal lines and never posts. A person approves the batch in online banking, and the playbook or
+Bifröst Iceland Treasury sends the payments and tracks them. It never approves a batch in the bank,
+and it does not post the payments by itself. A person approves the batch in online banking, and the playbook or
 the agent posts the journal.
 
 ## What you need

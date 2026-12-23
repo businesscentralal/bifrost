@@ -12,8 +12,8 @@ description: "Kröfuferlið eins og keðja eða fulltrúi keyrir það: velja op
 henni fylgt eftir, sjá
 [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/#a-claim-start-to-finish).
 
-Bifröst Ísland Fjárstýring undirbýr kröfurnar, sendir þær og fylgist með þeim. Hún stofnar aldrei
-færslubókarlínur og bókar aldrei. Keðjan eða fulltrúinn setur línurnar í færslubók og bókar þær, með
+Bifröst Ísland Fjárstýring undirbýr kröfurnar, sendir þær og fylgist með þeim. Hún stofnar ekki sjálf
+færslubókarlínur fyrir greiðslur krafna og bókar þær ekki sjálf. Keðjan eða fulltrúinn setur línurnar í færslubók og bókar þær, með
 sömu athugunum og gilda um alla aðra bókun í gegnum Bifröst.
 
 ## Það sem þú þarft
@@ -69,7 +69,7 @@ flowchart TD
    :::
 
 3. **Stofnaðu og sendu kröfurnar.** Forskoðuðu kröfurnar eru sendar í bankann eða til
-   innheimtufyrirtækisins. Fjárstýring skiptir stórri sendingu eftir **Hámark krafna í sendingu**, eða eftir
+   innheimtufyrirtækisins. Fjárstýring skiptir stórri sendingu eftir gildinu í **Hámark krafna í sendingu**, eða eftir
    hámarki bankans fyrir eina aðgerð þegar það er lægra,
    og hverri aðgerð er fylgt eftir sem sérstökum bunka. Viðskiptamaður heldur kröfunúmeri síðustu kröfu
    sinnar nema það rekist á virka kröfu; þá er næsta lausa númer greiðslumátans notað. Kröfu sem bankinn
