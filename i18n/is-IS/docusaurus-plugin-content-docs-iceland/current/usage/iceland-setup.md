@@ -88,7 +88,7 @@ nauðsynleg leyndarmál eru til. **Ótengt** merkir að athuga þurfi tengingu e
 **Endurnýja lykilhirslu** athugar stöðuna aftur án þess að sýna heiti eða gildi leyndarmála.
 Staðbundnar uppsetningar og þróunaruppsetningar lesa ekki lykilhirslu forritsins.
 
-**Verðskrá** er stjórnunarsíða Origo sem er aðeins aðgengileg í heimiluðu framleiðsluumhverfi Origo með
+**Verðskrá** er stjórnunarsíða Origo sem er aðeins aðgengileg í heimiluðu raunumhverfi Origo með
 **BIFROST Full** eða **SUPER** aðgangi. Utan þeirra skilyrða er eðlilegt að aðgerðin sjáist ekki.
 Þar sem hún er tiltæk eru skráð þjónustuauðkenni, lýsingar, einingar, mánaðar- eða árstímabil, verð með
 VSK, VSK-prósenta og lokun. Þjónustuauðkenni þarf að vera einkvæmt og því má ekki breyta eftir stofnun.

@@ -35,7 +35,7 @@ Ef beiðni tilgreinir tungumál gildir það alltaf. Annars notar Bifröst fyrst
 1. **Tungumálakóði** í eigin uppsetningu notandans í [Notendauppsetningarritli](/help/foundation/bifrost-user-setup-editor/).
 2. **Tungumálakóði** úthlutaða hóps notandans.
 3. **Tungumálakóði** sjálfgefna hópsins.
-4. Sjálfgefinn tungumálakóði í **Bifrost-uppsetningu**, síðan tungumál fyrirtækisins í upplýsingum um fyrirtæki.
+4. Sjálfgefinn tungumálakóði í **Uppsetningu Bifröst**, síðan tungumál fyrirtækisins í upplýsingum um fyrirtæki.
 5. Enska (Bandaríkin), 1033.
 
 ## Úthluta meðlimum {#assign-members}
