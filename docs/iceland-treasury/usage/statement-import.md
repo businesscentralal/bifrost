@@ -58,7 +58,7 @@ adds what it needs on top of the standard Business Central import.
 
 ![Statement Import Summary](/img/guides/en-us/iceland-treasury-statement-import-summary.png)
 
-*Example: statement SUMMARY276 created three reconciliation lines for bank account LBIUI01. The Result section identifies the account and statement and shows how many lines were imported.*
+*Example: statement 2026-12 created four reconciliation lines for bank account BANK-01. The Result section identifies the account and statement and shows how many lines were imported.*
 
 ![Bank Acc. Reconciliation](/img/guides/en-us/iceland-treasury-statement-import-reconciliation.png)
 
