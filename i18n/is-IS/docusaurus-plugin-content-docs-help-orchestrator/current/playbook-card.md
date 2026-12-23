@@ -48,12 +48,32 @@ Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
 | --- | --- |
 | **Markslóð** | Hvert gildið fer í niðurstöðunni. Notaðu punkta á milli hluta og eina markslóð fyrir hverja vörpun. |
 | **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. |
-| **Aðgerð** | Hvað er gert við gildið. **Sníða tölu** og **Sníða dagsetningu** skrifa tölu eða dagsetningu sem texta. |
-| **Viðfang 1** | Fer eftir aðgerð. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. |
-| **Viðfang 2** | Fer eftir aðgerð. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
+| **Aðgerð** | Hvað er gert við gildið. **Fletta upp** finnur gildið í lista úr fyrra skrefi og skilar einum eiginleika færslunnar sem passar. **Afmörkunartexti** breytir einum eiginleika lista í afmörkun sem velur nákvæmlega þær færslur. **Sníða tölu** og **Sníða dagsetningu** skrifa tölu eða dagsetningu sem texta. |
+| **Viðfang 1** | Fer eftir aðgerð. Fyrir **Fletta upp** er það listinn sem leitað er í. Fyrir **Afmörkunartexti** er það eiginleikinn sem er lesinn úr hverri færslu. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. |
+| **Viðfang 2** | Fer eftir aðgerð. Fyrir **Fletta upp** er það eiginleikinn sem á að passa við gildið. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
+| **Viðfang 3** | Fyrir **Fletta upp**: eiginleikinn sem er skilað. |
 
 Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæði. Dagsetning með tíma er skrifuð í UTC.
 **Sannreyna** finnur snið og menningarheiti sem ekki er hægt að nota.
+
+### Sækja gildi úr annarri töflu {#look-up-values-from-another-table}
+
+Notaðu **Afmörkunartexti** og **Fletta upp** saman til að lesa aðra töflu einu sinni í stað þess að lesa
+hana fyrir hverja línu:
+
+1. Umbreytingarskref með **Afmörkunartexti** safnar kóðum línanna í eina afmörkun.
+2. Skilaboðaskref les færslurnar með þeirri afmörkun.
+3. Umbreytingarskref sem er endurtekið fyrir hverja línu notar **Fletta upp** til að sækja gildið í þær færslur.
+
+**Fletta upp** ber saman nákvæman texta, einnig há- og lágstafi. Gildi sem er ekki í listanum stöðvar skrefið og
+skilaboðin nefna skrefið, röðina og gildið. Ef gildi má vanta skaltu bæta við síðari vörpun með
+**Sjálfgefið gildi** sem les `@_row.` og markslóð uppflettingarinnar.
+
+**Afmörkunartexti** hafnar tómum lista, því tóm afmörkun myndi velja allar færslur. Aðgerðin hafnar einnig afmörkun
+sem er lengri en 40.000 stafir eða 2.000 liðir, sem eru um 1.000 mismunandi gildi. Skiptu lengri lista á fleiri skref.
+
+Í hjálpinni sem fylgir uppsettu forriti er heilt dæmi á ensku sem hægt er að flytja inn og keyra. Biddu
+aðstoðarmanninn þinn að fletta því upp.
 
 ## Tímaáætlun {#schedule}
 
