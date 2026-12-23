@@ -58,6 +58,8 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
 - **[Senda rafræna reikninga](/iceland-docex/usage/send-invoices/).** Settu netið upp, athugaðu hvort
   viðskiptamaðurinn geti tekið á móti rafrænum reikningi, sendu bókaðan sölureikning eða kreditreikning
   og lestu afhendingarstöðuna á bókaða skjalinu.
+- **[Senda rafræna reikninga með keðju](/iceland-docex/usage/send-with-playbook/).** Sendu eitt skjal
+  eða allt sem er ósent, fylgstu með afhendingarstöðunni og sjáðu hvað er ólíkt milli neta.
 - **[Skjöl á innleið frá upphafi til enda](/iceland-docex/incoming-documents/).** Sæktu reikning frá
   birgi og gerðu úr honum innkaupareikning eða færslubókarlínur, þar á meðal bókunaraðferð
   lánardrottins og VSK-fjárhagsreikningsvörpunina.

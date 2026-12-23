@@ -115,3 +115,8 @@ hefðbundnar vinnsluraðaheimildir Business Central.
 - [Búa til og keyra keðjur](./usage/playbooks.md)
 - [Vinna með töflugögn](./usage/table-data.md)
 - [Skýrsluforstillingar og tilkynningar](./usage/notifications-and-credentials.md)
+- [Það sem keðja þarf til að virka](./usage/what-a-playbook-needs.md)
+- [Flytja inn skrá með keðju](./usage/file-import.md)
+- [Flytja inn skjöl (XML, PDF og PNG) með keðju](./usage/import-documents.md)
+- [Afstemma yfirlit lánardrottins með keðju](./usage/reconcile-vendor-statement.md)
+- [Flytja gögn út í skrá með keðju](./usage/export-data-to-file.md)

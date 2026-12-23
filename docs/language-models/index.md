@@ -23,6 +23,8 @@ additional app on [Bifröst Foundation](/foundation/). New to Bifröst? Start wi
 
 - [Set up language models](/language-models/usage/model-setup/): use the wizard, configure a model and assign chat access.
 - [Usage, limits and logs](/language-models/usage/usage-and-limits/): review calls, configure compression and retain history.
+- [Language models in playbooks and Chat](/language-models/usage/models-in-playbooks/): what each needs, which model is used and where the data goes.
+- [Recommended: Microsoft Foundry in your own Azure](/language-models/usage/microsoft-foundry/): why, what Microsoft states about the data, and how to connect it.
 - [Bifrost Chat in Business Central](/language-models/chat/): use the model beside your records.
 
 ## What you can do

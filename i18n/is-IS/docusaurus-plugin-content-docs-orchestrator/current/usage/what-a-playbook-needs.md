@@ -1,0 +1,136 @@
+---
+title: "Það sem keðja þarf til að virka"
+sidebar_position: 6
+description: "Forritin, heimildirnar og byggingareiningarnar sem keðja þarf: lestur, umbreyting, athugun, afritun og aðgerð, gögn milli skrefa, vinna í umferðum og athugun áður en nokkuð er bókað eða sent."
+---
+
+Notaðu þessa síðu áður en þú býrð til keðju eða biður fulltrúa að búa hana til. Hún telur upp hvað þarf
+að vera til staðar og hvaða byggingareiningar keðja hefur. Um það að búa til keðju og keyra hana á
+spjaldinu, sjá [Búa til og keyra keðjur](./playbooks.md).
+
+## Forritin
+
+Skref getur aðeins notað aðgerð úr forriti sem er uppsett. Þegar virkni virðist vanta í keðju vantar
+oft aðeins forrit.
+
+| Keðjan á að | Hún þarf |
+|---|---|
+| Keyra yfirleitt | Bifröst Foundation og Bifröst Orchestrator |
+| Lesa eða skrifa skrár, flytja inn skrá um gagnaskiptaskilgreiningu eða flytja gögn út í skrá | Bifröst Attachments |
+| Biðja mállíkan að lesa skjal eða gefa úrskurð | Bifröst Language Models og mállíkan sem er sett upp. Sjá [Mállíkön í keðjum og spjalli](/language-models/usage/models-in-playbooks/) |
+| Senda eða taka við rafrænum reikningum | Bifröst Ísland DocEx |
+| Senda kröfur, kortaskuldfærslur eða greiðslur í banka | Bifröst Ísland Fjárstýringu |
+| Lesa annan gagnagrunn | Bifröst ODBC |
+| Vinna með annað svið, til dæmis vöruhús eða verk | Bifröst-forritið fyrir það svið. Sjá [Forrit](/apps/) |
+
+Til að sjá hvað er uppsett skaltu opna **Bifröst-skilaboðagerðir**: þar eru aðgerðir uppsettu
+forritanna taldar upp. Veldu **Sannreyna** á keðjuspjaldinu fyrir fyrstu keyrslu. Aðgerðin segir frá
+skrefi þar sem aðgerðin er ekki tiltæk.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Hvaða Bifröst-forrit þarf keðjan GUIDE-IMPORT og eru þau öll uppsett?“
+
+:::
+
+## Heimildir {#permissions}
+
+| Hver | Þarf |
+|---|---|
+| Sá sem býr til, keyrir og tímasetur keðjur | `BIFROST PlaybAdm ori` |
+| Sá sem aðeins les keðjur og keyrsluskrá þeirra | `BIFROST PlaybVw ori` |
+| Notandinn sem keðjan keyrir sem | Heimildasamstæður og hlið Bifröst fyrir hverja aðgerð í keðjunni, til dæmis hliðið fyrir bókun í fjárhag |
+
+Keðja keyrir sem notandinn sem keyrir hana; tímasett keðja sem notandinn sem vinnsluraðarfærsla hennar
+keyrir sem. Veittu þeim notanda það sem skrefin þurfa og ekki meira. Í töflur sem kerfisstjórinn ver,
+til dæmis uppsetningartöflur, er aðeins hægt að skrifa í samþykktri lotu í uppsetningarham. Sjá
+[Heimildasamstæður og hlið](/documentation/end-customers/permissions/) og
+[Stjórnaðu því hvað fulltrúar lesa og breyta](/documentation/end-customers/data-access/).
+
+## Byggingareiningarnar
+
+```mermaid
+flowchart LR
+  R["Lesa"] --> T["Umbreyta"] --> C["Athuga"] --> W["Afrita eða framkvæma"]
+  C -. "svarið er nei" .-> S["Stöðva, eða fara aðra leið"]
+```
+
+| Eining | Hvað hún gerir | Breytir gögnum í Business Central |
+|---|---|---|
+| **Lesa** | Skref kallar á lesaðgerð: færslur, samtölur, skrá, forskoðun | Nei |
+| **Umbreyta** | Skref undirbýr gögn fyrir seinna skref: afritar gildi, setur fast gildi, snýr formerki, skiptir út texta, leggur saman, dregur frá, margfaldar, sléttar, tekur summu eða telur, notar sjálfgefið gildi þegar gildi vantar eða sameinar lista | Nei |
+| **Athuga** | Skref þar sem svarið er já eða nei. Keðjan heldur áfram aðra hvora leiðina. Nei fellir ekki keyrsluna | Nei |
+| **Afrita** | Skref afritar línur úr uppruna í töflu eftir vörpun töfluafritunar, til dæmis innfluttar skráarlínur í færslubók | Já |
+| **Framkvæma** | Skref kallar á aðgerð sem stofnar, breytir, bókar eða sendir | Já |
+
+Umbreyting vinnur með gögnin sem keyrslan hefur þegar safnað. Hún getur ekki lesið úr Business Central;
+settu lesskref á undan henni.
+
+## Gögn milli skrefa
+
+- Seinna skref getur notað hvaða gildi sem er úr svari fyrra skrefs og úr beiðninni sem keyrslan var
+  ræst með.
+- Stór gögn ferðast ekki í svörunum. Skref skrifar þau í skrá í tímabundinni geymslu og skilar auðkenni,
+  og næsta skref tekur við auðkenninu.
+- Skrá í tímabundinni geymslu tilheyrir notandanum sem kallar og er ætluð til notkunar einu sinni.
+  Skrefið sem notar hana fjarlægir hana. Ekki nota sama auðkennið tvisvar: búðu til nýja skrá í hverri
+  umferð.
+- Skref getur endurtekið sig fyrir hvert atriði í lista sem fyrra skref skilaði. Ákveddu hvort eitt
+  atriði sem bregst á að stöðva keyrsluna eða aðeins koma fram í skýrslu.
+
+## Vinna í umferðum
+
+Þegar magnið er mikið skaltu láta keðjuna taka fastan fjölda í einu þar til ekkert er eftir:
+
+1. Lesskrefið velur aðeins það sem er ólokið, til dæmis reikninga sem eru ekki á virkri kröfu eða
+   greiðslur sem eru ekki bókaðar.
+2. Næstu skref afgreiða þá umferð og merkja hana sem lokið.
+3. Næsta umferð velur aftur. Þar sem það sem er lokið er ekki lengur valið má einfaldlega endurtaka
+   umferð sem mistókst, og ekkert er afgreitt tvisvar.
+4. Stöðvaðu þegar umferð finnur ekkert, og líka þegar umferð skilar engu. Gefðu upp ástæðuna.
+
+## Athuga áður en nokkuð er bókað eða sent
+
+1. **Forskoðaðu fyrst.** Aðgerðir sem bóka eða senda hafa forskoðun sem sýnir hvað myndi gerast og
+   breytir engu. Settu forskoðunina í eigið skref og lestu fjölda og samtölur úr henni.
+2. **Athugaðu forskoðunina.** Bættu við athugunarskrefi, til dæmis að færslubókin stemmi eða að fjöldi
+   skjala sé sá sem þú býst við.
+3. **Settu mörk.** Skref getur aðeins staðfest aðgerð út frá forskoðun hennar upp að þeim fjölda sem þú
+   leyfir. Yfir mörkunum bregst skrefið án þess að gera neitt. Sjá
+   [Keðjuskref: staðfesting út frá forskoðun](/help/orchestrator/playbook-steps/#confirm-from-a-preview).
+4. **Sendu frávik til manneskju.** Gefðu hverri athugun leið fyrir nei. Sú leið lýkur keyrslunni eða
+   skrifar skýrslu; hún giskar ekki.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Athugaðu keðjuna GUIDE-POST: er forskoðun og athugun á undan hverju skrefi sem bókar?“
+
+:::
+
+Skref sem eiga saman má vista saman, þannig að annaðhvort eru þau öll vistuð eða ekkert þeirra.
+Bókunarskref geta ekki verið hluti af slíkum hópi. Sjá
+[Keðjuskref: vista samhæf skref saman](/help/orchestrator/playbook-steps/#commit-after-step).
+
+## Keyra hana og lesa niðurstöðuna
+
+| Hvernig hún keyrir | Notaðu það fyrir | Gott að vita |
+|---|---|---|
+| **Keyra núna** á spjaldinu | Fyrstu tilraun með lítið úrtak | Hún keyrir á meðan þú bíður, og þetta er ekki forskoðun: hún gerir það sem skrefin segja |
+| Aðstoðarmaður eða kerfi ræsir hana og bíður | Stuttar keyrslur | Sá sem kallar getur hætt að bíða áður en löng keyrsla klárast. Biddu hann að setja langa keyrslu í vinnsluröð í staðinn |
+| Í vinnsluröð eða tímasett | Langar keyrslur og dagleg verk | Hún keyrir í bakgrunni sem notandi vinnsluraðarinnar. Vinnsluröðin verður að vera í gangi |
+
+Töfluafritun sem er ræst í forgrunni er hafnað yfir 5.000 línum; settu hana í vinnsluröð í staðinn. Sjá
+[Vinna með töflugögn](./table-data.md).
+
+Lestu niðurstöðuna í **Keyrsluskrá** á keðjuspjaldinu: stöðu keyrslunnar, beiðni og svar hvers skrefs og
+fyrsta skrefið sem brást. Seinni villa afturkallar ekki það sem fyrri skref vistuðu, svo athugaðu
+færslurnar sem um ræðir áður en þú keyrir aftur. Sjá [Búa til og keyra keðjur](./playbooks.md).
+
+## Næstu skref
+
+- [Búa til og keyra keðjur](./playbooks.md)
+- [Flytja inn skrá með keðju](./file-import.md)
+- [Flytja inn skjöl (XML, PDF og PNG)](./import-documents.md)
+- [Afstemma yfirlit lánardrottins](./reconcile-vendor-statement.md)
+- [Flytja gögn út í skrá](./export-data-to-file.md)
+- [Hanna mælaborð fyrir forskoðun](/foundation/preview-dashboards/)
