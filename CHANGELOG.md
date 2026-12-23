@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Icelandic corrections in docs and help pages, Icelandic only (Refs #647): wording in the Iceland payroll and setup guides, the Foundation user setup and groups help and the language model card; the Manufacturing planning worksheet page uses the names an Icelandic Business Central shows for the page, the action and the action messages, and its headings carry the English anchors. No new object IDs.
 - Screenshot corrections, slice 1 (Refs #649): retook the User Setup editor pictures (English and Icelandic) on an example record with example text, replaced blurred areas with solid blocks in the Landsbankinn system access picture, and removed four unused pictures. No text or object changes.
 - DocEx incoming-documents guide, English and Icelandic (Refs #623, source OrigoSoftwareSolutions/bc-origo-bifrost-iceland-docex#331, merged PR OrigoSoftwareSolutions/bc-origo-bifrost-iceland-docex#355): how to give invoice totals with a prepayment or a rounding, how each UBL format shows the rounding, and when to give the amount to pay yourself. Staging only; no new object IDs.
 - Orchestrator help, English and Icelandic (Refs businesscentralal/bc-origo-bifrost-orchestrator#445, PR businesscentralal/bc-origo-bifrost-orchestrator#451): Playbook Card, Transform Fields: Format Number and Format Date with a .NET format string and a .NET culture name. The Icelandic page gets the section it lacked. Staging only; no new object IDs.
