@@ -24,7 +24,7 @@ ekki í svari, ekki í skrá sem keðjan sendir áfram og ekki í aðgerðaskrá
 | Bifröst Orchestrator | Til að keyra skrefin sem eina keðju og tímasetja hana. Fulltrúi getur líka keyrt skrefin eitt í einu án hans |
 | Kortaþjónustu sem er [sett upp í Fjárstýringu](/iceland-treasury/#set-it-up), með biðreikningi hennar | Skuldfærslurnar eru gerðar þar. Greiðslur eru bókaðar á biðreikninginn þar til uppgjörið berst |
 | Vistað kort fyrir hvern viðskiptamann sem er skuldfærður | Viðskiptamaður þarf nákvæmlega eitt nothæft vistað kort. Sjá [Kortagreiðslur og greiðsluhlekkir](/iceland-treasury/usage/card-payments/) |
-| **Stillingar fjárstýringar**, opnaðar úr **Bifröst Ísland Fjárstýring - uppsetning** | Skilgreiningu kortaskuldfærslna (veldu **Stofna sjálfgefnar skilgreiningar**), **Hámark kortaskuldfærslna í sendingu** og **Lágmarksfjárhæð kortaskuldfærslu** |
+| [**Stillingar fjárstýringar**](/help/iceland-treasury/treasury-configuration/), opnaðar úr **Bifröst Ísland Fjárstýring - uppsetning** | Skilgreiningu kortaskuldfærslna (veldu **Stofna sjálfgefnar skilgreiningar**), **Hámark kortaskuldfærslna í sendingu** og **Lágmarksfjárhæð kortaskuldfærslu** |
 | Reikning fyrir gjöld kortaþjónustunnar, og sniðmát og keyrslu færslubókar fyrir kortagreiðslur | Færslubókarlínurnar nota þau. Ef reikning vantar sem þörf er á er beiðninni hafnað og reikningurinn nefndur |
 | Heimildasamstæðuna `BIFROST TCard ori`, og heimild til að bóka í fjárhag í gegnum Bifröst | Sjá [Heimildir](/iceland-treasury/#permissions) og [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) |
 

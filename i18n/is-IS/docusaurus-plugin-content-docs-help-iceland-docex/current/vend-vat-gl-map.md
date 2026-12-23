@@ -22,8 +22,8 @@ lánardrottininn.
 | Reitur | Lýsing |
 | --- | --- |
 | **Nr. lánardrottins** | Lánardrottinninn sem færslan á við um. |
-| **Nr. fjárhagsreiknings** | Fjárhagsreikningurinn fyrir línur með þessari VSK-prósentu. Reikningurinn þarf að hafa **Almenna bókunartegund** Innkaup og **Beina bókun** á, og má ekki vera lokaður. |
-| **VSK %** | Ekki hægt að breyta. Reiknað út frá **VSK viðsk.bókunarflokki** lánardrottins og **VSK vörubókunarflokki** fjárhagsreikningsins. |
+| **Fjárhagsreikn.nr.** | Fjárhagsreikningurinn fyrir línur með þessari VSK-prósentu. Reikningurinn þarf að hafa **Almenna bókunartegund** Innkaup og **Beina bókun** á, og má ekki vera lokaður. |
+| **VSK%** | Ekki hægt að breyta. Reiknað út frá **VSK viðsk.bókunarflokki** lánardrottins og **VSK vörubókunarflokki** fjárhagsreikningsins. |
 | **Lýsing** | Valfrjáls lýsing. |
 
 ## Ábendingar {#tips}

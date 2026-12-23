@@ -25,6 +25,7 @@ setting up is shown on Bifrost Setup.
 | **Log Job Queue Activity** | Records what Bifrost Orchestrator does with each supervised entry in the activity log, which **Activity Log** on the entry card shows. |
 | **User ID** | The user that owns the management job queue entry. That user must be allowed to run job queue entries. If it is blank, the current user is used. Shown on-premises only. An AI agent cannot change this field through Bifröst; change it here. |
 | **Job Queue Orchestrator Status** | Whether the management job queue entry is running. Choose the value to open that job queue entry; if there is none, you are offered to schedule it. |
+| **Atomic Max Rows** | The largest number of source rows one whole-run (all-or-nothing) table copy may handle. The default is 100,000. A copy that selects more rows is refused before it writes anything. |
 | **Emit Telemetry** | Emits telemetry for every run. |
 
 ## Telegram

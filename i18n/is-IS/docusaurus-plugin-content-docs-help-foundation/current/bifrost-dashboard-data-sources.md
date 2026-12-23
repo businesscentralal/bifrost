@@ -14,7 +14,7 @@ Opnaðu síðuna með **Gagnagjafar** á lista mælaborða eða í skoðara mæl
 | **Kóði mælaborðs** | Mælaborðið sem þessi gagnagjafi fyllir. |
 | **Raðnúmer** | Staða gagnagjafans meðal gagnagjafa mælaborðsins. |
 | **Lykill gagnagjafa** | Lykillinn sem mælaborðið finnur gögn þessa gagnagjafa undir. |
-| **Skilaboðagerð** | Lestraraðgerðin sem uppfærslan kallar á til að sækja gögnin. |
+| **Skilaboðategund** | Lestraraðgerðin sem uppfærslan kallar á til að sækja gögnin. |
 | **Athugasemd** | Athugasemd um þennan gagnagjafa. |
 | **Hámarksfjöldi síðna** | Stilling höfundar um hve margar síður af svari í síðum uppfærslan les úr þessum gagnagjafa (sjálfgefið 50). Engin efri mörk eru á gildinu. Gagnagjafi stoppar við eigin hámark eða þegar gögnin klárast. |
 | **Síðustærð** | Stilling höfundar um hve margar línur uppfærslan les á hverri síðu (sjálfgefið 1000). Engin efri mörk eru á gildinu. |

@@ -3,7 +3,7 @@ id: bifrost-note-message
 title: "Skilaboð"
 ---
 
-**Skilaboð** síðan er skrifvarinn gluggi sem sýnir allt innihald eins skilaboðs. Hann opnast þegar þú smellir á skilaboð í þræði eða tilkynningalista.
+**Skilaboð** síðan er skrifvarinn gluggi sem sýnir allt innihald eins skilaboðs. Hann opnast úr tilkynningalistanum eða tilkynningaspjaldinu, svo hægt sé að lesa allt efni skilaboðanna án hættu á að breyta þeim óvart.
 
 ## Reitir
 
@@ -11,10 +11,10 @@ title: "Skilaboð"
 | --- | --- |
 | **Efni** | Efnislína skilaboðanna. |
 | **Sendandi** | Nafn sendanda. |
-| **Dagsetning** | Dagsetning og tími skilaboðanna. |
+| **Dagsetning/Tími** | Hvenær tilkynningin var stofnuð. |
 | **Meginmál** | Allt innihald skilaboðanna. |
 
 ## Sjá einnig
 
--   [Tilkynningaspjald](/help/foundation/bifrost-note-card/) – Nákvæmar upplýsingar
--   [Tilkynningar](/help/foundation/bifrost-notes/) – Innhólfið
+-   [Tilkynningaspjald Bifröst](/help/foundation/bifrost-note-card/) – Nákvæmar upplýsingar
+-   [Tilkynningar Bifröst](/help/foundation/bifrost-notes/) – Innhólfið

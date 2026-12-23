@@ -11,7 +11,7 @@ breyta. Opnaðu línu til að sjá keyrsluna skref fyrir skref á
 [Upplýsingar um keðjukeyrslu](/help/orchestrator/playbook-instance-card/).
 
 Opnaðu skrána með **Keyrsluskrá keðju** á hnappnum **Bifröst skilaboð** í valmyndastikunni á síðunni **Bifröst**,
-hjá **Request Log** (sjá [Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/)), eða með **Keyrsluskrá** á keðju,
+hjá **Annál beiðna** (sjá [Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/)), eða með **Keyrsluskrá** á keðju,
 sem síar hana á þá keðju.
 
 Dálkurinn **Staða** er litaður: keyrslur sem lauk eru grænar, keyrslur sem mistókust rauðar og keyrslur

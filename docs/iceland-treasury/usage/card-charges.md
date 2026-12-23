@@ -24,7 +24,7 @@ not in a file the playbook passes on, and not in the log.
 | Bifröst Orchestrator | To run the steps as one playbook and to schedule it. An agent can also run the steps one at a time without it |
 | A card provider [set up in Treasury](/iceland-treasury/#set-it-up), with its clearing account | The charges are made there. Payments are posted to the clearing account until the settlement arrives |
 | A saved card for each customer that is charged | A customer needs exactly one usable saved card. See [Card payments and payment links](/iceland-treasury/usage/card-payments/) |
-| **Treasury Configuration**, opened from **Bifrost Iceland Treasury Setup** | The card charge definition (choose **Create Default Definitions**), **Max. Card Charges per Send** and **Min. Card Charge Amount** |
+| [**Treasury Configuration**](/help/iceland-treasury/treasury-configuration/), opened from **Bifrost Iceland Treasury Setup** | The card charge definition (choose **Create Default Definitions**), **Max. Card Charges per Send** and **Min. Card Charge Amount** |
 | An account for the card provider's fee, and a journal template and batch for card payments | The journal lines use them. A missing account that is needed is refused by name |
 | Permission set `BIFROST TCard ori`, and permission to post to the general ledger through Bifröst | See [Permissions](/iceland-treasury/#permissions) and [Permission sets and gates](/documentation/end-customers/permissions/) |
 

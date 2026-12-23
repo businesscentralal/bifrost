@@ -220,10 +220,16 @@ const config: Config = {
     [
       '@docusaurus/plugin-client-redirects',
       {
-        redirects: slugRenames.map(({from, to}) => ({
-          from: withTrailingSlash(from),
-          to: withTrailingSlash(to),
-        })),
+        redirects: [
+          ...slugRenames.map(({from, to}) => ({
+            from: withTrailingSlash(from),
+            to: withTrailingSlash(to),
+          })),
+          // Business Central opens contextSensitiveHelpUrl without a slug for a page that names no help
+          // page (a report request page, for example). A help instance has no index page, so that
+          // address forwards to the app's overview instead of ending in "Page not found".
+          ...helpApps.map((app) => ({from: `/help/${app.id}/`, to: `/${app.id}/`})),
+        ],
         createRedirects(existingPath: string) {
           const normalized = existingPath.endsWith('/')
             ? existingPath.slice(0, -1)

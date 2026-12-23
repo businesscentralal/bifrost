@@ -32,7 +32,7 @@ Notaðu **Hópa Bifröst** til að samnýta reglur um reitaaðgang, óvirkar að
 
 Ef beiðni tilgreinir tungumál gildir það alltaf. Annars notar Bifröst fyrsta tungumálakóðann sem finnst, í þessari röð:
 
-1. **Tungumálakóði** í eigin uppsetningu notandans í [Notendauppsetningarritli](/help/foundation/bifrost-user-setup-editor/).
+1. **Tungumálakóði** í eigin uppsetningu notandans í [Ritli notandauppsetningar](/help/foundation/bifrost-user-setup-editor/).
 2. **Tungumálakóði** úthlutaða hóps notandans.
 3. **Tungumálakóði** sjálfgefna hópsins.
 4. Sjálfgefinn tungumálakóði í **Uppsetningu Bifröst**, síðan tungumál fyrirtækisins í upplýsingum um fyrirtæki.

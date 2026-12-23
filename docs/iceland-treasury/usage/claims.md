@@ -23,7 +23,7 @@ checks as any other posting through Bifröst.
 | Bifröst Orchestrator | To run the steps as one playbook and to schedule it. An agent can also run the steps one at a time without it |
 | A bank or collection agency [set up in Treasury](/iceland-treasury/#set-it-up) | The claims are created there |
 | A payment method for the collection agreement | It holds the claim identifier and the last claim number used. See [Payment Methods](/help/iceland-treasury/payment-methods/) |
-| **Treasury Configuration**, opened from **Bifrost Iceland Treasury Setup** | The claim definition (choose **Create Default Definitions**), **Max. Claims per Send**, **Min. Claim Amount**, **Default Days to Claim Date** and **Default Days to Final Due Date** |
+| [**Treasury Configuration**](/help/iceland-treasury/treasury-configuration/), opened from **Bifrost Iceland Treasury Setup** | The claim definition (choose **Create Default Definitions**), **Max. Claims per Send**, **Min. Claim Amount**, **Default Days to Claim Date** and **Default Days to Final Due Date** |
 | Accounts for interest, costs, discount, capital gains tax and rounding, and a journal template and batch for claim payments | The journal lines for payments use them. A missing account that a payment needs is refused by name |
 | Permission sets `BIFROST TClmEdit ori` and `BIFROST TClmPmt ori`, and permission to post to the general ledger through Bifröst | See [Permissions](/iceland-treasury/#permissions) and [Permission sets and gates](/documentation/end-customers/permissions/) |
 

@@ -18,7 +18,7 @@ title: "Mælaborð Bifröst"
 | **Uppfæra sjálfkrafa við opnun** | Vistuð stilling mælaborðs. Við opnun eða endurhleðslu eru núverandi gögn þín notuð eins og lýst er í [Uppfærslu gagna](#data-refresh). |
 | **Síðast uppfært** | Hvenær gögnin voru síðast uppfærð. |
 | **Staða síðustu uppfærslu** | Niðurstaða síðustu uppfærslu. |
-| **Hlaðið upp** | Hvenær mælaborðið var síðast skrifað. |
+| **Hlaðið upp þann** | Hvenær mælaborðið var síðast skrifað. |
 | **Hlaðið upp af** | Notandinn sem skrifaði mælaborðið síðast. |
 
 ## Aðgerðir {#actions}

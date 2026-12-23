@@ -7,22 +7,26 @@ title: "Ritill notandauppsetningar"
 hvernig uppruni setu er samþykktur, mánaðarlegan skilaboðakvóta, eigin reitaaðgangsreglur notandans, tengingu notandans við færslur í
 Business Central og eigin kerfisleiðbeiningar.
 
+## Bæta notanda við fyrir fram {#add-a-user-in-advance}
+
+Stjórnandi Bifröst, eða notandi með heimildasamstæðuna SUPER, opnar þennan ritil með **Nýtt** á síðunni [Uppsetning notanda Bifröst](/help/foundation/bifrost-user-setup-list/) til að stofna uppsetningu fyrir notanda sem er þegar til í Business Central, áður en hann notar Bifröst í fyrsta sinn. Veldu notandann í **Notandi**. Uppsetningin fær sömu sjálfgildi og við sjálfvirka stofnun, þar á meðal **Gjaldfærslutegund** og upphaflegan mánaðarkvóta. Síðan getur þú stillt hópinn, kerfisleiðbeiningarnar og kvótana. Við fyrstu notkun helst uppsetningin sem bætt var við fyrir fram, og aðrir notendur geta ekki bætt við uppsetningu handvirkt. Sjá [Hvenær lína verður til](/help/foundation/bifrost-user-setup-list/#when-a-row-is-created).
+
 ## Almennt {#general}
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Notandi** | Notandinn sem þú breytir uppsetningu fyrir. |
+| **Notandi** | Notandinn sem þú breytir uppsetningu fyrir. Þegar stjórnandi bætir notanda við með **Nýtt** á síðunni [Uppsetning notanda Bifröst](/help/foundation/bifrost-user-setup-list/) velur hann notanda sem er til í Business Central og hefur enga uppsetningu enn; aðrir reitir eru læstir þangað til. |
 | **Hópkóði** | Hópur þessa notanda eða forrits. Tómt gildi notar sjálfgefinn hóp. Aðeins notandi sem má breyta hópum getur breytt honum. |
 | **Tungumálakóði** | Valfrjáls. Þitt eigið tungumál fyrir Bifröst-skilaboð. Það er notað á undan tungumáli hópsins þíns og gildir þegar beiðni tilgreinir ekkert tungumál. Hafðu reitinn auðan til að nota tungumál hópsins. Sjá [Hvaða tungumál er notað](/help/foundation/bifrost-groups/#which-language-is-used). |
 | **Virkt tungumál** | Lesskráð. Tungumálið sem Bifröst notar fyrir þennan notanda þegar beiðni tilgreinir ekkert, til dæmis enska (Bandaríkin) (1033). |
-| **Virkur uppruni tungumáls** | Lesskráð. Hvaðan virka tungumálið kemur: **Notandi**, **Hópur**, **Sjálfgefinn hópur**, **Uppsetning Bifröst**, **Upplýsingar um fyrirtæki** eða **Innbyggt**. |
+| **Virkur uppruni tungumáls** | Lesskráð. Hvaðan virka tungumálið kemur: **Notandi**, **Hópur**, **Sjálfgefið**, **Uppsetning Bifröst**, **Fyrirtækisupplýsingar** eða **Innbyggt**. |
 | **Er með reitaaðgangsfærslu** | Lesskráð. Hvort notandinn hefur eigin línur í reitaaðgangi. Eigin línur koma í stað allra reitaaðgangsreglna hópsins. |
 | **Virkur uppruni leiðbeininga** | Lesskráð. Hvort kerfisleiðbeiningarnar koma frá notandanum, hópi notandans eða sjálfgefna hópnum. |
 | **Gjaldfærslutegund** | Lesskráð. Sem hvað skilaboð þessa notanda eru gjaldfærð: **Notandi**, **Forritsskráning**, **Innri**, **Sýniumhverfi** eða **Þjónustuaðili**. Ákvörðuð þegar notandinn er settur upp og uppfærð með **Samstilla** á síðunni Uppsetning Bifröst og með daglegu notkunarsamstillingunni. Notandi samstarfsaðila með framselda heimild er **Þjónustuaðili** á öllum leyfistegundum; annars eru aðeins **Notandi** og **Forritsskráning** notuð á prufuleyfi. Sjá [Gjaldfærslutegundir í áskrift](/licensing/license-types/#charge-types). |
 | **Tegund samþykktar** | Hvort uppruni skilaboða er samþykktur sjálfvirkt eða krefst samþykktar fyrir þennan notanda. Þegar krafist er samþykktar þarf að samþykkja nýjan uppruna á síðunni [Samþykkja uppruna setu](/help/foundation/session-source-approval/) áður en skilaboð frá honum eru móttekin. |
-| **Kóði mállíkans** | Sýndur þegar [Bifröst mállíkön](/language-models/) eru uppsett: mállíkanið sem þessi notandi spjallar við í [Spjalla með Bifröst](/help/language-models/bifrost-chat/). Til og með Bifröst mállíkönum 28.0.7: þegar hann er auður er spjallið ekki í boði fyrir þennan notanda. Frá 28.0.8 (væntanlegt, ekki enn gefið út): þegar hann er auður spjallar notandinn við kóðann á hópnum sínum, annars kóðann á sjálfgefna hópnum; spjallið er aðeins ekki í boði þegar enginn þeirra hefur kóða. |
-| **Gildandi kóði mállíkans** | Væntanlegt í Bifröst mállíkönum 28.0.8 (ekki enn gefið út). Lesskráð. Mállíkanið sem þessi notandi spjallar við: eigin kóði notandans, annars kóðinn á hópi notandans, annars kóðinn á sjálfgefna hópnum. |
-| **Uppruni kóða mállíkans** | Væntanlegt í Bifröst mállíkönum 28.0.8 (ekki enn gefið út). Lesskráð. Hvaðan gildandi kóðinn kemur: **Notandi**, **Hópur** eða **Sjálfgefið**. Auður þegar enginn kóði gildir. |
+| **Kóði mállíkans** | Sýndur þegar [Bifröst mállíkön](/language-models/) eru uppsett: mállíkanið sem þessi notandi spjallar við í [Spjalla með Bifröst](/help/language-models/bifrost-chat/). Þegar hann er auður spjallar notandinn við kóðann á hópnum sínum, annars kóðann á sjálfgefna hópnum; spjallið er aðeins ekki í boði þegar enginn þeirra hefur kóða. |
+| **Gildandi kóði mállíkans** | Lesskráð. Mállíkanið sem þessi notandi spjallar við: eigin kóði notandans, annars kóðinn á hópi notandans, annars kóðinn á sjálfgefna hópnum. |
+| **Uppruni kóða mállíkans** | Lesskráð. Hvaðan gildandi kóðinn kemur: **Notandi**, **Hópur** eða **Sjálfgefið**. Auður þegar enginn kóði gildir. |
 
 ## Mánaðarlegur kvóti {#monthly-quota}
 
@@ -38,7 +42,7 @@ Business Central og eigin kerfisleiðbeiningar.
 | --- | --- |
 | **Fjárhagsreikn.nr. (til/frá eiganda)** | Fjárhagsreikningurinn sem notaður er fyrir viðskipti til/frá eiganda. |
 | **Starfsmannanr.** | Starfsmaðurinn sem er tengdur notandanum. |
-| **Viðskiptavinarnr.** | Viðskiptavinurinn sem er tengdur notandanum. |
+| **Viðskiptamannsnr.** | Viðskiptamaðurinn sem er tengdur notandanum. |
 | **Lánardrottnsnr.** | Lánardrottinninn sem er tengdur notandanum. |
 | **Forðanr.** | Forðinn sem er tengdur notandanum. |
 | **Kóði sölumanns** | Sölumaðurinn/innkaupaaðilinn sem er tengdur notandanum. |
@@ -65,6 +69,7 @@ Upplýsingareiturinn [Forskoðun notandauppsetningar](/help/foundation/bifrost-u
 
 ## Sjá einnig {#see-also}
 
--   [Forskoðun notandauppsetningar](/help/foundation/bifrost-user-setup-fact-box/) – Fljótlegt yfirlit
+-   [Uppsetning notanda Bifröst](/help/foundation/bifrost-user-setup-list/) – Uppsetning allra notenda
 -   [Samþykkja uppruna setu](/help/foundation/session-source-approval/) – Samþykkja uppruna skilaboða fyrir notandann þinn
 -   [Mánaðarlegir kvótar](/licensing/license-types/#monthly-quotas) – Mánaðarlegur kvóti fyrirtækis og notanda
+-   [Uppsetning Bifröst](/help/foundation/bifrost-setup/) – Almennar stillingar forritsins

@@ -9,9 +9,9 @@ The **Bifrost Memory** page manages company-level memory blobs used by Bifröst 
 
 | Field | Description |
 | --- | --- |
-| **Id** | A unique identifier (GUID) for the memory entry. |
+| **Id** | A unique identifier (GUID) for the memory entry. Hidden by default. |
 | **Description** | A short description of what this memory entry contains. |
-| **Last Modified** | The date and time the memory was last updated. |
+| **Modified At** | The date and time the memory was last updated. |
 | **Data Size** | The size of the stored data in bytes. |
 
 ## Actions
