@@ -166,15 +166,16 @@ despatch advices, and statements and remittance advices. A purchase order can be
   reference stays an order reference only. When a credit note names no earlier invoice, the order reference
   you supply is also used as its invoice reference. This applies only to credit notes, not to invoices or corrected invoices.
 - **In the older Icelandic format, an order response can only accept or refuse the whole order.** A BII1 order
-  response names the order it answers, and a refusal gives the reason. The file has no order lines, currency or
-  delivery details, and it is made from data you supply, not straight from a purchase order. An answer with changes
-  or with a promised delivery date is refused with a message that says what to correct, before anything is rendered
-  or stored. Use one of the Peppol formats for those.
+  response must name the order it answers, and a refusal must give the reason. The file has no order lines, currency
+  or delivery details. It is made from data you supply, including the order number, not straight from a purchase
+  order. A response without the order number, a refusal without a reason, and an answer with changes or a promised
+  delivery date are refused with a message that says what to correct, before anything is rendered or stored. Use one
+  of the Peppol formats to answer with changes or to send a promised delivery date.
 - **Say what kind of document the attachment belongs to.** When the XML is stored as an attachment on an unposted
   sales or purchase document, name the kind of document: quote, order, invoice, credit memo, blanket order or return
   order. The attachment is then filed on that document. A request without the kind, or with a kind that does not
-  exist, is refused before the XML is rendered or stored. Such a request was accepted before, and the attachment was
-  filed as if the document were a quote. For other records, posted documents included, naming a kind is refused.
+  exist, is refused before the XML is rendered or stored. A request without the kind was accepted before, and the
+  attachment was filed as if the document were a quote. For other records, posted documents included, naming a kind is refused.
 - **It is only as right as the data it is given.** When the data comes from a PDF, a scan or a photo, check the
   e-invoice against the original before you create the purchase document.
 
