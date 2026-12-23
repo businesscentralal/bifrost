@@ -97,7 +97,7 @@ settu lesskref á undan henni.
    skjala sé sá sem þú býst við.
 3. **Settu mörk.** Skref getur aðeins staðfest aðgerð út frá forskoðun hennar upp að þeim fjölda sem þú
    leyfir. Yfir mörkunum bregst skrefið án þess að gera neitt. Sjá
-   [Keðjuskref: staðfesting út frá forskoðun](/help/orchestrator/playbook-steps/#confirm-from-a-preview).
+   [Keðjuskref: staðfesting út frá forskoðun](/help/orchestrator/playbook-steps/).
 4. **Sendu frávik til manneskju.** Gefðu hverri athugun leið fyrir nei. Sú leið lýkur keyrslunni eða
    skrifar skýrslu; hún giskar ekki.
 
