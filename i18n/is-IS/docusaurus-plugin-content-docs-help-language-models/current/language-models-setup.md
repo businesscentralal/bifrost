@@ -114,4 +114,4 @@ Ef eitthvað er óljóst, spurðu ráðgjafann þinn.
 
 1. „Hvaða mállíkan er valið í Bifröst-notandauppsetningunni minni?“
 2. „Hvaða hæfni er stillt fyrir þetta mállíkan?“
-3. „Hjá hvaða veitanda er fjármálaaðstoðarmaðurinn okkar og hvaða líkan notar hann?„
+3. „Hjá hvaða veitanda er fjármálaaðstoðarmaðurinn okkar og hvaða líkan notar hann?“

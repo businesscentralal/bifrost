@@ -19,7 +19,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 Vélmennislykillinn er sleginn inn með **Skrá Telegram-vélmennislykil** á síðunni „Uppsetning Bifröst
 stjórnanda“ og er geymdur í leyndarmálageymslu Bifröst í Business Central; síðan sýnir aðeins hvort hann
 sé skráður. Spjallauðkennið er slegið inn fyrir hvern notanda í reitinn **Telegram-spjallauðkenni** í
-Bifröst-notandauppsetningu hans (Bifröst notandauppsetning, Bifrost Foundation).
+Bifröst-notandauppsetningu hans (Uppsetning notanda Bifröst, Bifrost Foundation).
 
 Fyrir tölvupósttilkynningar þarf að setja upp tölvupóstreikning í Business Central.
 

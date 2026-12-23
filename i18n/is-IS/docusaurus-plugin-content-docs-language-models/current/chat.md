@@ -95,7 +95,7 @@ síðan opnast.
 
 **Copilot** keyrir á auðlindum sem Microsoft rekur, svo það þarf hvorki API-lykil né `BIFROST LLM Chat ori`.
 Það þarf Business Central á netinu, og kerfisstjóri þarf að kveikja á **Bifröst Copilot** á síðunni **Copilot
-og eiginleikar fulltrúa**. **Frumstilla Copilot sjálfgildi** á listanum **Bifröst mállíkön** býr til tilbúið
+og eiginleikar fulltrúa**. **Frumstilla Copilot-sjálfgildi** á listanum **Bifröst mállíkön** býr til tilbúið
 Copilot-líkan.
 
 Þau sem spjalla þurfa líka Bifröst-heimildasamstæðurnar fyrir gögnin sem þau vinna með. Sjá

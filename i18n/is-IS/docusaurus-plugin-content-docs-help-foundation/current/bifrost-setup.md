@@ -65,7 +65,7 @@ birt í raunumhverfi í skýinu notar þessa AppSource-birtingu.
 | Skilaboð | **Skilaboðagerðir** | Opnar [Bifröst-skilaboðagerðir](/help/foundation/bifrost-message-types/), með upplýsingaspjöldunum Tiltækileiki og Hópar. |
 | | **Bifröst skilaboð** | Skilaboðin í biðröðinni. |
 | | **Annáll beiðna** | Útleiðar HTTP-beiðnir þínar - sjá [Annáll beiðna Bifröst](/help/foundation/bifrost-request-log/). |
-| | **Eyðingaskrá** / **Uppsetning eyðingarskráningar** | Endurskoðunarskrá yfir eyddar færslur og uppsetning hennar. |
+| | **Eyðingaskrá** / **Uppsetning eyðingaskráningar** | Endurskoðunarskrá yfir eyddar færslur og uppsetning hennar. |
 | Uppsetning | **Uppsetning notenda** | Uppsetning fyrir hvern notanda: tengdar færslur, hópur, kerfisleiðbeiningar, mánaðarlegur skilaboðakvóti - sjá [Uppsetning notenda](/help/foundation/bifrost-user-setup-list/). |
 | | **Kallarar** | Opnar listann **Bifrastarkallarar** fyrir þetta fyrirtæki: hvaða gervigreindarforrit (kallarar) mega fá samþykkt uppruna setu hér. Listinn birtist ekki í Leit; opnaðu hann með þessari aðgerð. Sjá [Bifrastarkallarar](/help/foundation/session-source-approval/#bifrost-callers). |
 | | **Hópar** | Sameiginlegur reitaaðgangur, kerfisleiðbeiningar og óvirkar skilaboðategundir fyrir notendur og forrit. Krefst heimildar til að breyta hópum. |
