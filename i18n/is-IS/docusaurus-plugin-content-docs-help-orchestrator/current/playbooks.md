@@ -39,30 +39,30 @@ Afritunaráætlun hefur verið aflögð. Leiðsögn í hana og myndun keðju haf
 
 Þessi virkni er ekki enn komin í útgáfuna á Microsoft AppSource.
 
-Lína á síðunni fyrir keðjuatburði Bifröst ræsir keðju þegar atburður verður í öðru forriti.
+Lína á síðunni **Keðjuatburðir Bifrastar** ræsir keðju þegar atburður verður í öðru forriti.
 
-### Uppsetning línu {#playbook-events-setup}
+### Uppsetning línu {#set-up-a-line}
 
 - Veldu atburðinn, keðjuna, töfluafmörkun ef við á, færibreytur, hvort keyrt sé í bakgrunni eða strax og töf í sekúndum.
 - Línan er yfirfarin þegar kveikt er á henni: forrit atburðarins er uppsett, keðjan er til og afmörkun og færibreytur eru gildar. Slökkt er á línu sem er breytt.
 - Afmörkunin er metin út frá gildunum á þeirri stundu sem atburðurinn verður. Ekki er hægt að nota reiknaða reiti.
 - Færibreyta er texti, tala, satt/ósatt eða gildi úr atburðinum. Heiti á borð við `order.no` býr til hreiðrað gildi. Tilvísun án gildis skilar null. Ekki skrá leyndarmál.
-- Hægt er að senda færibreyturnar einar, sem alla beiðnina.
+- **Senda aðeins færibreyturnar** gerir færibreyturnar að allri beiðninni.
 
-### Hvað gerist {#playbook-events-behaviour}
+### Hvað gerist {#what-happens}
 
-- Atburður stöðvar aldrei bókun. Villa í línunni, keðjunni eða heimildum er skráð í fjarmælingu og aðrar línur halda áfram. Eina undantekningin er villa í gagnagrunni þegar verið er að vista bakgrunnsverkið eða beiðni þess.
-- Ef breytingar bókunarinnar eru afturkallaðar er ekkert ræst.
+- Atburður stöðvar aldrei bókun. Ef lína getur ekki ræst keðjuna sína vegna villu í línunni, keðju sem vantar eða heimilda sem vantar er það skráð í fjarmælingu sem berst Origo og aðrar línur halda áfram. Eina undantekningin er villa í gagnagrunni þegar verið er að vista bakgrunnsverkið eða beiðni þess.
+- Ef breytingar bókunarinnar eru afturkallaðar er engin bakgrunnskeyrsla ræst.
 - Aðeins er keyrt strax ef atburðurinn leyfir það og engin breyting bíður vistunar. Annars fer keyrslan í biðröð. Misheppnuð keyrsla sem keyrði strax birtist í tilkynningu.
 - Bakgrunnskeyrsla er gerð sem notandinn sem olli atburðinum. Endurræst verk keyrir sem notandinn sem endurræsir það. Beiðnin er sú sama og geymir nafn fyrsta notandans.
 - Endurræsing keyrir alla keðjuna aftur frá fyrsta skrefi. Fyrri skref gætu þegar hafa vistað breytingar og endurræsing getur gert þær breytingar í annað sinn. Athugaðu hvað var vistað áður en þú endurræsir verkið.
-- Misheppnuð keyrsla skilur færslu verkraðar eftir með stöðuna Villa. Sé færslunni eytt er beiðninni eytt.
+- Misheppnuð keyrsla skilur vinnsluraðafærsluna eftir með stöðuna Villa. Sé færslunni eytt er beiðninni eytt.
 - Keðja er ekki ræst aftur af eigin atburðakeðju og atburðakeðja er mest 5 liðir.
-- Slökkt er á línu við um 1000 atburði á klukkustund.
+- Slökkt er á línu þegar hún hefur ræst um 1000 keyrslur á klukkustund. Atburðir sem falla ekki að afmörkuninni eru ekki taldir.
 - Eftir afritun fyrirtækis eða umhverfis er slökkt á öllum línum og afrituð verk keyra ekkert.
 
-### Heimildir {#playbook-events-permissions}
+### Heimildir {#permissions}
 
 - Heimildasamstæðan **BIFROST EventAdm ori** setur upp atburði.
-- **BIFROST EventUse ori** er valfrjáls. Hún veitir réttindin sem Business Central þarf til að setja bakgrunnsverk í biðröð. Notandi án þeirra veldur atburðum sem ræsa ekkert og er ekki stöðvaður.
-- Hvorug samstæðan veitir réttindi að því sem keðja gerir.
+- **BIFROST EventUse ori** er valfrjáls. Hún veitir réttindin sem Business Central þarf til að setja bakgrunnsverk í biðröð. Notandi án þeirra veldur atburðum sem ræsa enga bakgrunnskeyrslu og er ekki stöðvaður.
+- Hvorug samstæðan veitir réttindi til að keyra keðjur eða að því sem keðja gerir.
