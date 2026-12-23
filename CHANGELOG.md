@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Orchestrator guides, English and Icelandic: new page "Playbooks in daily use: examples" with six examples of what can be built (exchange rates, daily e-mail and weekly health check, purchase invoices from inbox to posted, outgoing bank payments, claim payments, rent invoices with a price index), the safety pattern they share and one example prompt each; linked from "What a playbook needs to work", "Language models in playbooks and Chat" and "Import documents". No new object IDs.
 - Orchestrator help, Playbook Card, English and Icelandic: the Transform Fields section lists the operations that are in the app (adds Parse JSON, Add, Subtract, Multiply, Round, Sum, Count, Default and Join Lists with their arguments; keeps Format Number and Format Date) and no longer describes Lookup, Filter Text and Argument 3, which are not in the app yet. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic (Refs #632, #635): a BII1 order response only accepts or refuses the whole order; an attachment on an unposted sales or purchase document needs the kind of document. No new object IDs.
 - Icelandic Language Models help (Refs #647): restore the glossary form token in the pricing and model-limit descriptions; keep the product field names. No new object IDs.

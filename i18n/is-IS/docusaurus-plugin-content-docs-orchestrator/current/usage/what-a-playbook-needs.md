@@ -131,6 +131,7 @@ færslurnar sem um ræðir áður en þú keyrir aftur. Sjá [Búa til og keyra 
 ## Næstu skref
 
 - [Búa til og keyra keðjur](./playbooks.md)
+- [Keðjur í daglegri notkun: dæmi](./playbooks-in-daily-use.md)
 - [Flytja inn skrá með keðju](./file-import.md)
 - [Flytja inn skjöl (XML, PDF og PNG)](./import-documents.md)
 - [Afstemma yfirlit lánardrottins](./reconcile-vendor-statement.md)
