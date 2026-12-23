@@ -114,3 +114,8 @@ standard Business Central job queue permissions.
 - [Build and run playbooks](./usage/playbooks.md)
 - [Manage table data](./usage/table-data.md)
 - [Report presets and notifications](./usage/notifications-and-credentials.md)
+- [What a playbook needs to work](./usage/what-a-playbook-needs.md)
+- [Import a file with a playbook](./usage/file-import.md)
+- [Import documents (XML, PDF and PNG) with a playbook](./usage/import-documents.md)
+- [Reconcile a vendor statement with a playbook](./usage/reconcile-vendor-statement.md)
+- [Export data to a file with a playbook](./usage/export-data-to-file.md)

@@ -56,6 +56,9 @@ with [How Bifröst works](/documentation/how-it-works/).*
 - **[Send e-invoices](/iceland-docex/usage/send-invoices/).** Set up the network, check that the
   customer can receive an e-invoice, send a posted sales invoice or credit memo, and read the delivery
   status on the posted document.
+- **[Send e-invoices with a playbook](/iceland-docex/usage/send-with-playbook/).** Send one document or
+  everything that is not sent yet, follow the delivery status, and see what differs between the
+  networks.
 - **[Incoming documents from start to finish](/iceland-docex/incoming-documents/).** Bring a supplier
   invoice in and turn it into a purchase invoice or journal lines, including the vendor's posting mode
   and the VAT G/L account map.

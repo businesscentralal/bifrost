@@ -148,8 +148,9 @@ API-lykil í banka án þeirrar samstæðu.
   huldum glugga og birtast aldrei aftur; uppsetningarsíðan segir aðeins hvort þau eru vistuð og hvenær
   skírteinið rennur út.
 - **Bifröst skrifar rakninguna.** Rakningarsíðurnar eru aðeins til lestrar. Þær hafa reiti fyrir
-  bókun í Business Central (fylgiskjalsnúmer, bókunardagsetningu, færslubók) sem Bifröst fyllir ekki út:
-  Bifröst bókar ekki greiðslur eða greiðslur krafna.
+  bókun í Business Central (fylgiskjalsnúmer, bókunardagsetningu, færslubók). Bifröst Ísland Fjárstýring
+  bókar ekki sjálf greiðslur eða greiðslur krafna, svo reitirnir eru auðir þar til keðja eða fulltrúi
+  bókar þær í gegnum Bifröst. Sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/#posting).
 - **Ertu að flytja þig úr eldri forritum Origo fyrir Arion banka eða Landsbankann?** Settu Bifröst Ísland
   Fjárstýringu upp við hlið eldra forritsins. Kröfur þess, bunkar, stillingar og heimildaúthlutanir eru
   teknar yfir við uppsetningu og síðan geturðu fjarlægt það. Vistuð lykilorð og skírteini flytjast ekki:

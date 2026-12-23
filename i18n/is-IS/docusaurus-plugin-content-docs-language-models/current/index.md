@@ -23,6 +23,8 @@ viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 
 - [Setja upp mállíkön](/language-models/usage/model-setup/): nota leiðsögnina, stilla mállíkan og úthluta spjallaðgangi.
 - [Notkun, mörk og skrár](/language-models/usage/usage-and-limits/): skoða köll, stilla þjöppun og varðveita sögu.
+- [Mállíkön í keðjum og spjalli](/language-models/usage/models-in-playbooks/): hvað hvort um sig þarf, hvaða líkan er notað og hvert gögnin fara.
+- [Mælt með: Microsoft Foundry í þínu eigin Azure](/language-models/usage/microsoft-foundry/): hvers vegna, hvað Microsoft segir um gögnin og hvernig á að tengja það.
 - [Bifröst spjall í Business Central](/language-models/chat/): nota mállíkanið samhliða færslunum þínum.
 
 ## Hvað þú getur gert {#what-you-can-do}

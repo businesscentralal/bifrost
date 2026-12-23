@@ -145,8 +145,9 @@ for everyone else it opens read-only. Users enter their own bank password and AP
   masked dialog and never shown again; the setup page only says whether they are stored and when the
   certificate expires.
 - **Tracking is written by Bifröst.** The tracking pages are read-only. They have fields for posting in
-  Business Central (document number, posting date, journal), which Bifröst does not fill: Bifröst does
-  not post payments or claim payments.
+  Business Central (document number, posting date, journal). Bifröst Iceland Treasury does not post
+  payments or claim payments by itself, so the fields are blank until a playbook or an agent posts them
+  through Bifröst. See [Payments and claims](/iceland-treasury/payments-and-claims/#posting).
 - **Moving from Origo's earlier apps for Arion banki or Landsbankinn?** Install Bifröst Iceland Treasury
   next to the earlier app. Its claims, batches, settings and permission assignments are taken over on
   install, then you can remove it. Stored passwords and certificates do not carry over: enter them again.
