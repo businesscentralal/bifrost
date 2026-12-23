@@ -5,8 +5,8 @@ sidebar_label: "Bifröst keðja"
 sidebar_position: 6
 ---
 
-Á spjaldinu **Bifröst keðja** skilgreinir þú keðju: fast ferli í skrefum, þar sem hvert skref er
-Bifröst-aðgerð í Business Central og svar eins skrefs getur nært það næsta. Á spjaldinu setur þú skrefin,
+Á spjaldinu **Bifröst keðja** skilgreinir þú keðju: fast ferli í skrefum sem kalla á
+Bifröst-aðgerðir í Business Central eða umbreyta gögnum á staðnum, þar sem niðurstaða eins skrefs getur nært það næsta. Á spjaldinu setur þú skrefin,
 skilyrðin sem stýra þeim og greina leiðir, og beiðnina sem fyrsta skrefið fær, keyrir keðjuna og
 tímasetur hana. Spjaldið sýnir líka hvernig hverju skrefi gekk í síðustu keyrslu.
 
@@ -21,8 +21,8 @@ Opnaðu spjaldið af listanum [Bifröst keðjur](/help/orchestrator/playbooks/).
 
 ## Skref {#steps}
 
-Hlutinn **Skref** sýnir skrefin í þeirri röð sem þau keyra. Fyrir hvert skref velur þú aðgerðina sem það
-kallar á (dálkurinn **Skilaboðagerð**), hvort það endurtaki sig fyrir hvert stak í fylki úr fyrra skrefi,
+Hlutinn **Skref** sýnir skrefin í þeirri röð sem þau keyra. Veldu **Skilaboð** í **Tegund skrefs** til að kalla á
+aðgerð (dálkurinn **Skilaboðagerð**) eða **Umbreyting** til að undirbúa gögn á staðnum. Fyrir hvert skref velur þú hvort það endurtaki sig fyrir hvert stak í fylki úr fyrra skrefi,
 hvort það sé athugun eða aðgerð, og hvaða skref tekur við eftir árangur og eftir misbrest. Skref sem
 endurtaka sig yfir fylki eru inndregin og óvirk skref eru dempuð. Dálkurinn **Síðasta keyrsla** sýnir
 hvernig hverju skrefi gekk í síðustu keyrslu: ✓ lokið, ✗ mistókst, – sleppt, · ekki keyrt.
@@ -47,23 +47,26 @@ Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
 | Reitur | Lýsing |
 | --- | --- |
 | **Markslóð** | Hvert gildið fer í niðurstöðunni. Notaðu punkta á milli hluta og eina markslóð fyrir hverja vörpun. |
-| **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. |
-| **Aðgerð** | Hvað er gert við gildið. **Fletta upp** finnur gildið í lista úr fyrra skrefi og skilar einum eiginleika færslunnar sem passar. **Afmörkunartexti** breytir einum eiginleika lista í afmörkun sem velur nákvæmlega þær færslur. **Sníða tölu** og **Sníða dagsetningu** skrifa tölu eða dagsetningu sem texta. |
-| **Viðfang 1** | Fer eftir aðgerð. Fyrir **Fletta upp** er það listinn sem leitað er í. Fyrir **Afmörkunartexti** er það eiginleikinn sem er lesinn úr hverri færslu. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. |
-| **Viðfang 2** | Fer eftir aðgerð. Fyrir **Fletta upp** er það eiginleikinn sem á að passa við gildið. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
+| **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. Þarf ekki fyrir **Fasti**. |
+| **Aðgerð** | **Afrita** heldur gildinu og tegund þess; **Fasti** notar **Viðfang 1** sem texta; **Skipta um formerki** snýr formerki tölugildis; **Skipta út texta** skiptir út texta sem passar og gerir greinarmun á há- og lágstöfum. **Fletta upp** finnur gildið í lista úr fyrra skrefi og skilar einum eiginleika færslunnar sem passar. **Afmörkunartexti** breytir einum eiginleika lista í afmörkun sem velur nákvæmlega þær færslur. **Sníða tölu** og **Sníða dagsetningu** skrifa tölu eða dagsetningu sem texta. |
+| **Viðfang 1** | Textinn fyrir **Fasti**, eða textinn sem leitað er að fyrir **Skipta út texta**; leitartextinn má ekki vera auður. Fyrir **Fletta upp** er það listinn sem leitað er í. Fyrir **Afmörkunartexti** er það eiginleikinn sem er lesinn úr hverri færslu. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. |
+| **Viðfang 2** | Textinn sem kemur í staðinn fyrir **Skipta út texta**. Fyrir **Fletta upp** er það eiginleikinn sem á að passa við gildið. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
 | **Viðfang 3** | Fyrir **Fletta upp**: eiginleikinn sem er skilað. |
 
 Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæði. Dagsetning með tíma er skrifuð í UTC.
 **Sannreyna** finnur snið og menningarheiti sem ekki er hægt að nota.
+
+Bættu við að minnsta kosti einni vörpun. Breyttu inntaki skrefsins í [Ritli keðjusniðmáts](/help/orchestrator/playbook-template-editor/)
+og notaðu síðan niðurstöðuna í síðara skrefi eins og svar aðgerðar.
 
 ### Sækja gildi úr annarri töflu {#look-up-values-from-another-table}
 
 Notaðu **Afmörkunartexti** og **Fletta upp** saman til að lesa aðra töflu einu sinni í stað þess að lesa
 hana fyrir hverja línu:
 
-1. Umbreytingarskref með **Afmörkunartexti** safnar kóðum línanna í eina afmörkun.
-2. Skilaboðaskref les færslurnar með þeirri afmörkun.
-3. Umbreytingarskref sem er endurtekið fyrir hverja línu notar **Fletta upp** til að sækja gildið í þær færslur.
+1. Skref af tegundinni **Umbreyting** með **Afmörkunartexti** safnar kóðum línanna í eina afmörkun.
+2. Skref af tegundinni **Skilaboð** les færslurnar með þeirri afmörkun.
+3. Skref af tegundinni **Umbreyting** sem er endurtekið fyrir hverja línu notar **Fletta upp** til að sækja gildið í þær færslur.
 
 **Fletta upp** ber saman nákvæman texta, einnig há- og lágstafi. Gildi sem er ekki í listanum stöðvar skrefið og
 skilaboðin nefna skrefið, röðina og gildið. Ef gildi má vanta skaltu bæta við síðari vörpun með
@@ -89,8 +92,9 @@ aðstoðarmanninn þinn að fletta því upp.
 
 ## Sniðmát beiðna {#request-templates}
 
-Hvert skref sendir beiðni sem er byggð á sniðmáti beiðni þess, sem er sýnt í upplýsingareitnum
-**Sniðmát beiðni**. Sniðmát getur notað gildi sem keyrslan hefur safnað með **@-slóð**:
+Skref af tegundinni **Skilaboð** byggir beiðni sína á sniðmátinu sem er sýnt í upplýsingareitnum
+**Sniðmát beiðni**. Í skrefi af tegundinni **Umbreyting** leggur sama sniðmát til inntakið fyrir reitavarpanir þess.
+Sniðmát getur notað gildi sem keyrslan hefur safnað með **@-slóð**:
 
 - Tilvísun í fyrra skref getur endurnýtt gildi úr svari þess, til dæmis númer viðskiptamanns.
 - Hver keyrsla veitir einnig daginn í dag, vinnudagsetningu, fyrsta dag mánaðarins, heiti fyrirtækisins
@@ -98,7 +102,7 @@ Hvert skref sendir beiðni sem er byggð á sniðmáti beiðni þess, sem er sý
 - Þegar JSON-gildi er aðeins @-slóð heldur gildið tegund sinni (tala, hlutur eða listi). Þegar @-slóðin
   er inni í öðrum texta er gildið skrifað inn í textann.
 
-Breyttu sniðmáti í [Ritill keðjusniðmáts](/help/orchestrator/playbook-template-editor/), sem **Breyta** í
+Breyttu sniðmáti í [Ritli keðjusniðmáts](/help/orchestrator/playbook-template-editor/), sem **Breyta** í
 upplýsingareitnum opnar. Sjá [Sniðmát beiðni](/help/orchestrator/playbook-step-template-fact-box/) um
 upplýsingareitinn.
 
@@ -106,7 +110,7 @@ upplýsingareitinn.
 
 | Upplýsingareitur | Lýsing |
 | --- | --- |
-| **Sniðmát beiðni** | Sniðmát beiðni þess skrefs sem er valið í **Skref**, með aðgerðum til að breyta því, sækja það og hlaða því upp. |
+| **Sniðmát beiðni** | Beiðni eða inntak umbreytingar þess skrefs sem er valið í **Skref**, með aðgerðum til að breyta því, sækja það og hlaða því upp. |
 | **Síðasta keyrsla** | Samantekt síðustu keyrslu: staða, upphaf, tímalengd, teljarar og villa ef einhver var. Sjá [Síðasta keyrsla](/help/orchestrator/playbook-last-run-fact-box/). |
 | **Spjalla með Bifröst** | Spjall um keðjuna sem er opin á þessu spjaldi. Spjallið notar þá keðju sem samhengi. Upplýsingareiturinn er falinn fyrir notanda sem hefur ekki heimild til að spjalla, og þegar engin spjallveita er stillt. Sjá [Spjalla með Bifröst](/help/foundation/bifrost-chat-fact-box/). |
 

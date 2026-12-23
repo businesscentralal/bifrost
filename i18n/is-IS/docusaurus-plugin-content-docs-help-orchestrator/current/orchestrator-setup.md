@@ -5,7 +5,7 @@ sidebar_label: "Uppsetning Bifröst stjórnanda"
 sidebar_position: 17
 ---
 
-Opnaðu **Bifröst > Uppsetning > Uppsetning Bifröst stjórnanda** til að stilla stjórnandann (hnappurinn **Uppsetning** í valmyndastikunni, eða **Tengt > Uppsetning > Annað**). Aðgerðin er á eftir **Uppsetning Bifröst** og **Bifröst keðjur** koma þar á eftir. **Keyrsluskrá keðju** er hjá beiðnaskránni: hún er á hnappnum **Bifröst skilaboð** í valmyndastikunni. **Töflugögn** og **Töfluafritun - vörpun** eru í hópnum **Verkfæri** á síðunni **Bifröst**, með minni fyrirtækis, minni notanda, þýðingum og samþættingu; notaðu hnappinn **Verkfæri** í valmyndastikunni. **Vinnublað töflugagna** er falið á síðunni Bifröst því **Töflugögn** koma í þess stað. Ef þú þarft vinnublaðið skaltu opna **Bifröst keðjur** og síðan **Tengt > Verkfæri > Vinnublað töflugagna**. **Uppsetning Bifröst > Forrit** heldur uppsetningaraðgerðinni.
+Opnaðu **Bifröst > Uppsetning > Uppsetning Bifröst stjórnanda** til að stilla stjórnandann (hnappurinn **Uppsetning** í valmyndastikunni, eða **Tengt > Uppsetning > Annað**). Aðgerðin er á eftir **Uppsetning Bifröst** og **Bifröst keðjur** koma þar á eftir. **Keyrsluskrá keðju** er hjá **Annál beiðna**: hún er á hnappnum **Bifröst skilaboð** í valmyndastikunni. **Töflugögn** og **Töfluafritun - vörpun** eru í hópnum **Verkfæri** á síðunni **Bifröst**, með minni fyrirtækis, minni notanda, þýðingum og samþættingu; notaðu hnappinn **Verkfæri** í valmyndastikunni. **Vinnublað töflugagna** er falið á síðunni Bifröst því **Töflugögn** koma í þess stað. Ef þú þarft vinnublaðið skaltu opna **Bifröst keðjur** og síðan **Tengt > Verkfæri > Vinnublað töflugagna**. **Uppsetning Bifröst > Forrit** heldur uppsetningaraðgerðinni.
 
 **Uppsetning Bifröst stjórnanda** er uppsetningarsíða Bifröst stjórnanda, fyrir kerfisstjórann sem setur
 forritið upp. Þar eru stillingar stjórnunarvinnsluraðafærslunnar sem fylgist með og endurræsir verkin
@@ -25,6 +25,7 @@ eftir að setja upp er sýnt á Uppsetning Bifröst.
 | **Skrá virkni vinnsluraða** | Skráir í aðgerðaskrá hvað Bifröst stjórnandinn gerir við hverja færslu undir eftirliti; **Aðgerðaskrá** á færsluspjaldinu sýnir hana. |
 | **Notendaauðkenni** | Notandinn sem á stjórnunarvinnsluraðafærsluna. Hann verður að hafa heimild til að keyra vinnsluraðafærslur. Sé reiturinn auður er núverandi notandi notaður. Aðeins sýnt í staðbundinni uppsetningu. Gervigreindarfulltrúi getur ekki breytt þessum reit í gegnum Bifröst; breyttu honum hér. |
 | **Staða vinnsluraðara** | Hvort stjórnunarvinnsluraðafærslan sé í gangi. Veldu gildið til að opna þá vinnsluraðafærslu; sé hún ekki til býðst þér að tímasetja hana. |
+| **Hámarksfjöldi færslna í heildarkeyrslu** | Mesti fjöldi upprunafærslna sem ein töfluafritun í heildarkeyrslu (allt eða ekkert) má taka. Sjálfgefið gildi er 100.000. Afritun sem velur fleiri færslur er hafnað áður en nokkuð er skrifað. |
 | **Senda fjarmælingar** | Sendir fjarmælingar fyrir hverja keyrslu. |
 
 ## Telegram {#telegram}

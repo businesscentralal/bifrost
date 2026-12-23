@@ -28,8 +28,6 @@ The permissions shown describe your access; the page does not grant new rights. 
 
 ## Restricted tables and fields
 
-**Upcoming — not yet released.** The behavior below is planned for an Orchestrator release after 28.0.9.
-
 Some tables and fields are restricted by Bifröst. A restriction protects the data regardless of the Business Central permissions you hold.
 
 - **Marks in the list.** The **Read restricted** and **Write restricted** columns in **Table Data Management** show separate restrictions. A read restriction prevents opening, editing, importing and exporting the table; **View** and **Edit** are disabled. A write-only restriction prevents editing and importing, but you can still view and export the table if you have read permission. The option to hide restricted tables hides tables with a read restriction; tables with only a write restriction remain in the list.

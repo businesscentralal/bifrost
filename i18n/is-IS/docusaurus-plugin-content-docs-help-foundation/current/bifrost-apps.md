@@ -22,7 +22,7 @@ title: "Bifröst-forrit"
 | --- | --- |
 | **Ekki uppsett** | Forritið er fáanlegt en ekki uppsett í umhverfinu. |
 | **Uppfært** | Uppsetta útgáfan er nýjasta útgáfan á AppSource. |
-| **Uppfærsla fáanleg** | Nýrri útgáfa er á AppSource. Línan er undirstrikuð. |
+| **Uppfærsla fáanleg** | Nýrri útgáfa er á AppSource. Línan er auðkennd. |
 | **Nýrra en á AppSource** | Uppsetta útgáfan er nýrri en nýjasta útgáfan á AppSource, til dæmis forútgáfa eða útgáfa sem er ekki enn birt. |
 | **Væntanlegt** | Forritið hefur verið kynnt en er ekki enn á AppSource. |
 | **Óþekkt** | Ekki er hægt að bera útgáfurnar saman, til dæmis þegar nýjasta útgáfa er ekki þekkt. |

@@ -10,7 +10,7 @@ the same invitations. Choose the Partner you want to work with.
 
 | Field | Description |
 | --- | --- |
-| **Friendly Name** | The name the Partner gave your tenant. |
+| **Partner** | The registered company name of the Partner that sent the invitation. When it cannot be read, the hash of the Partner tenant is shown instead. |
 | **Partner Tenant Id Hash** | The Partner that sent the invitation. |
 | **Invited At** | When the invitation was sent (UTC). |
 

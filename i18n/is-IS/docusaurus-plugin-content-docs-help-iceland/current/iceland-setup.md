@@ -90,13 +90,26 @@ Hver innheimtuaðili hefur sitt eigið lykilorð fyrir vefþjónustu. Opnaðu **
 | **Skrá notandanafn**, **Skrá lykilorð**, **Hreinsa innskráningarupplýsingar** | Sláðu inn eða fjarlægðu notandanafn og lykilorð Umsjár. |
 | **Skrá notandanafn Símans**, **Skrá lykilorð Símans**, **Hreinsa innskráningarupplýsingar Símans** | Sláðu inn eða fjarlægðu notandanafn og lykilorð Símans magnSMS. |
 | **Skrá VSK lykilorð**, **Skrá staðgreiðslu lykilorð**, **Skrá lykilorð fjármagnstekjuskatts** | Sláðu inn lykilorð viðkomandi þjónustu Skattsins fyrir umhverfið sem valið er í **Tegund biðlara Skattsins**. |
-| **Hreinsa lykilorð Skattsins** | Fjarlægir geymd lykilorð virðisaukaskatts, staðgreiðslu og fjármagnstekjuskatts valda umhverfisins. |
+| **Hreinsa lykilorð Skattsins** | Fjarlægir geymd lykilorð virðisaukaskatts, staðgreiðslu og fjármagnstekjuskatts valins umhverfis. |
+| Endurnýja stöðu öruggrar tengingar | Athugar öruggu tenginguna aftur og uppfærir stöðu hennar. |
 | **Leyndarmál forrits** | Opnar [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/) síuð á þetta forrit, til að sjá hvaða innskráningarupplýsingar eru geymdar, hvenær þær voru færðar inn og af hverjum. |
 | **Uppsetningarleiðsögn Bifröst** | Opnar [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/), sameiginlega öllum Bifröst forritum: útsendar HTTP-beiðnir og innskráningarupplýsingar allra forrita. |
 | **Uppsetningarleiðsögn Íslands** | Opnar leiðsögnina **Uppsetning tenginga Bifröst Ísland** á fyrsta skrefi: biðlarar tenginga og laun. |
 | **Setja upp laun** | Opnar leiðsögnina **Uppsetning tenginga Bifröst Ísland** á launaskrefinu; sjá [Laun](#payroll). |
 | **Innheimtuaðilar** | Opnar lista innheimtuaðila. |
 | **Einingar þjóðskrár** | Birtist þegar biðlari Umsjár er virkur. Opnar staðbundið afrit af þjóðskrá; sjá [Einingar þjóðskrár](/help/iceland/iceland-umsja-registry/). |
+
+## Staða öruggrar tengingar {#secure-connection-status}
+
+Staða öruggrar tengingar sýnir hvort forritið nær í gildin sem það þarf. Síðan athugar tenginguna þegar hún er opnuð; notaðu endurnýjunaraðgerðina til að athuga hana aftur.
+
+| Staða | Merking |
+| --- | --- |
+| **Tengt** | Tengingin er tiltæk og öll gildi sem forritið þarf eru til staðar. |
+| **Ekki tengt** | Tengingin er ekki tiltæk, eða gildi sem forritið þarf vantar. |
+| **Ekki tengt (ekki AppSource uppsetning)** | Forritið var ekki sett upp frá AppSource og því er örugga tengingin ekki tiltæk. Við því er að búast í þróunaruppsetningu eða uppsetningu fyrir einn leigjanda, og síðan virkar áfram. |
+
+Staðan sýnir aldrei heiti eða gildi leyndarmála.
 
 ## Gott að vita {#good-to-know}
 

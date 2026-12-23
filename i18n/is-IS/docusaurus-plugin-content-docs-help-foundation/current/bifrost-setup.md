@@ -27,9 +27,9 @@ Engin tilkynning er um vantandi auðkenni: auðkenni sem hefur ekki verið skrá
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Tegund lánamarks viðskiptavinar** | Útfærslan sem notuð er þegar Bifröst les lánamark viðskiptavinar. Sjálfgefna útfærslan notar staðlaðan lánamarksútreikning Business Central. |
-| **Vikmörk lánamarks %** | Prósenta (0–100) sem bætist ofan á lánamark viðskiptavinar. Með 10 % og lánamarki upp á 10.000 SGM getur viðskiptavinurinn notað allt að 11.000 SGM áður en hann er merktur. |
-| **Tegund yfirlits viðskiptavinar** | Útfærslan sem notuð er þegar Bifröst býr til yfirlit viðskiptavinar sem PDF-skrá. |
+| **Tegund hámarksskuldar viðskiptamanns** | Útfærslan sem notuð er þegar Bifröst les lánamark viðskiptavinar. Sjálfgefna útfærslan notar staðlaðan lánamarksútreikning Business Central. |
+| **Vikmörk hámarksskuldar %** | Prósenta (0–100) sem bætist ofan á lánamark viðskiptavinar. Með 10 % og lánamarki upp á 10.000 SGM getur viðskiptavinurinn notað allt að 11.000 SGM áður en hann er merktur. |
+| **Tegund yfirlits viðskiptamanns** | Útfærslan sem notuð er þegar Bifröst býr til yfirlit viðskiptavinar sem PDF-skrá. |
 | **Tegund verðútreiknings vöru** | Útfærslan sem notuð er þegar Bifröst reiknar söluverð vöru. Sjálfgefna útfærslan les virkar línur söluverðlista, þar á meðal verðlista fyrir tiltekinn viðskiptavin og alla viðskiptavini, með VSK. |
 | **Sjálfgefinn tungumálakóði** | Tungumálið sem notað er fyrir skilaboð sem senda ekki `lcid`. Ef reiturinn er auður er tungumál fyrirtækisupplýsinga notað og síðan enska (1033). |
 | **Breytingaskrárvernd** | Hvaða reitum Bifröst má breyta, byggt á því hvort breytingaskráin nær yfir þá. **Lokað** (sjálfgefið) - aðeins reitir sem breytingaskráin skráir, reitir með [undanþágu](/help/foundation/changelog-guard-exceptions/) og reitir sem notandi hefur **Framhjá**-línu fyrir í [reitaaðgangi](/help/foundation/bifrost-field-accesses/). **Með þvingunarheimild** - eins og Lokað, og kallari með heimildasamstæðuna `BIFROST Force ori` getur þvingað breytinguna. **Opið** - engin athugun. Í öllum stillingum má þvinguð breyting notanda með `BIFROST Force ori` breyta [grunnstillingarreitum fyrirtækisins](/documentation/end-customers/data-access/#company-configuration-fields) (bókunardagsetningum, reikningstímabilum, númeraröðum, VSK-númeri og kennitölu fyrirtækisins) meðan fyrirtæki er sett upp. |
@@ -66,9 +66,9 @@ birt í raunumhverfi í skýinu notar þessa AppSource-birtingu.
 | | **Bifröst skilaboð** | Skilaboðin í biðröðinni. |
 | | **Annáll beiðna** | Útleiðar HTTP-beiðnir þínar - sjá [Annáll beiðna Bifröst](/help/foundation/bifrost-request-log/). |
 | | **Eyðingaskrá** / **Uppsetning eyðingarskráningar** | Endurskoðunarskrá yfir eyddar færslur og uppsetning hennar. |
-| Uppsetning | **Uppsetning notenda** | Uppsetning fyrir hvern notanda: tengdar færslur, hópur, kerfisfyrirmæli, mánaðarlegur skilaboðakvóti - sjá [Uppsetning notenda](/help/foundation/bifrost-user-setup-list/). |
+| Uppsetning | **Uppsetning notenda** | Uppsetning fyrir hvern notanda: tengdar færslur, hópur, kerfisleiðbeiningar, mánaðarlegur skilaboðakvóti - sjá [Uppsetning notenda](/help/foundation/bifrost-user-setup-list/). |
 | | **Kallarar** | Opnar listann **Bifrastarkallarar** fyrir þetta fyrirtæki: hvaða gervigreindarforrit (kallarar) mega fá samþykkt uppruna setu hér. Listinn birtist ekki í Leit; opnaðu hann með þessari aðgerð. Sjá [Bifrastarkallarar](/help/foundation/session-source-approval/#bifrost-callers). |
-| | **Hópar** | Sameiginlegur reitaaðgangur, kerfisfyrirmæli og óvirkar skilaboðategundir fyrir notendur og forrit. Krefst heimildar til að breyta hópum. |
+| | **Hópar** | Sameiginlegur reitaaðgangur, kerfisleiðbeiningar og óvirkar skilaboðategundir fyrir notendur og forrit. Krefst heimildar til að breyta hópum. |
 | | **Reitaaðgangur** | Opnar [yfirlit reitaaðgangs](/help/foundation/bifrost-field-accesses/): les- og skriflínur allra notenda og forrita. |
 | | **Næmi reita** | Flokkun fyrirtækisins á reitum sem viðkvæmum eða persónulegum - sjá [Næmi reita Bifröst](/help/foundation/bifrost-field-accesses/#field-sensitivities). |
 | | **Undanþágur breytingaskrárverndar**, **Uppsetning breytingaskrár**, **Varðveislureglur** | Undanþágur frá breytingaskrárvernd, hvaða reiti breytingaskráin nær yfir og sjálfvirk hreinsun. Geymdu Bifröst-skilaboð í minnst 31 dag ef þú notar mánaðarlegu kvótana. |
@@ -124,11 +124,11 @@ Aðeins stjórnandi Bifröst (`BIFROST Full ori` eða SUPER) getur hafið eða l
 
 Óþekktur kallari er bættur sjálfkrafa við sem ekki leyfður, og lýsingin sett sem kóðinn.
 
-**Leyft** ræður hvort kallarinn megi fá samþykkt setu í þessu fyrirtæki. Ef slökkt er á þessu fara allir uppruna setu sem samþykktir voru undir kallaranum í þessu fyrirtæki aftur í bið. Ef kveikt er aftur á **Leyft** eru þeir ekki samþykktir sjálfkrafa; hver notandi þarf að samþykkja aftur.
+**Leyft** ræður hvort kallarinn megi fá samþykkt setu í þessu fyrirtæki. Ef slökkt er á þessu fara allir upprunar setu sem samþykktir voru undir kallaranum í þessu fyrirtæki aftur í bið. Ef kveikt er aftur á **Leyft** eru þeir ekki samþykktir sjálfkrafa; hver notandi þarf að samþykkja aftur.
 
 Notendur með `BIFROST SrcApAdm ori`, `BIFROST SrcApCfg ori` eða `BIFROST Full ori` geta breytt listanum og leyft kallara um leið og seta er samþykkt. Notendur með aðeins `BIFROST SrcApOwn ori` eða `BIFROST Read ori` geta séð kallarann en ekki breytt **Leyft** eða leyft kallara á samþykktarsíðunni.
 
-Listinn stjórnar því hvaða forrit ná til Business Central í gegnum MCP. Hann er ekki öryggismörk gagnvart biðlara sem kallar beint á Cloud Events; sá biðlari þarf áfram auðkennt Entra-auðkenni, samþykkt Bifröst-forrit og samþykki uppruna setu fyrir hvern notanda.
+Listinn stjórnar því hvaða forrit ná til Business Central í gegnum MCP. Hann er ekki öryggismörk gagnvart biðlara sem kallar beint á Cloud Events; sá biðlari þarf áfram heimilað Entra-auðkenni, samþykkt Bifröst-forrit og samþykki uppruna setu fyrir hvern notanda.
 
 Kallarakóði í beiðni um samþykkt setu er valkvæður í bili. Beiðni án kallarakóða, eða með auðum kóða, er tekin gild. Kóði sem beiðnin sendir er samt athugaður: kallari sem fyrirtækið þekkir ekki er bættur við sem ekki leyfður, og ekki er hægt að samþykkja setu fyrir kallara sem er ekki leyfður fyrr en sá kallari er leyfður. Beiðni án kóða athugar ekki uppruna sem hefur engan skráðan kallara. Þegar uppruninn er þegar með skráðan kallara er sá kallari athugaður og honum haldið, og skráðum kallara sem er ekki leyfður er hafnað á sama hátt og beiðni sem nefnir hann.
 

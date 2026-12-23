@@ -7,6 +7,6 @@ title: "Endurgreiðslur korta"
 
 Veldu undirbúna línu og veldu **Staðfesta og senda** til að senda hana til þjónustuaðilans. Peningar hreyfast hjá þjónustuaðilanum og Business Central getur ekki afturkallað það. Veldu **Hætta við undirbúning** til að fella niður undirbúna línu sem var aldrei staðfest; ekkert var sent.
 
-Endurgreiðsla má vera að hluta. Ef þjónustuaðilinn staðfestir ekki niðurstöðuna skýrt helst línan **Óvíst** og er aldrei send aftur eða gerð upp sjálfkrafa. Úrlausn opnar óvissa skuldfærslu aðeins ef þjónustuaðilinn segir að hún hafi verið afturkölluð að fullu eða aldrei farið fram. Treasury bókar aldrei í fjárhag.
+Endurgreiðsla má vera að hluta. Ef þjónustuaðilinn staðfestir ekki niðurstöðuna skýrt helst línan **Óvíst** og er aldrei send aftur eða gerð upp sjálfkrafa. Úrlausn opnar óvissa skuldfærslu aðeins ef þjónustuaðilinn segir að hún hafi verið afturkölluð að fullu eða aldrei farið fram. Fjárstýring bókar aldrei í fjárhag.
 
 Sjá [Kortagreiðslur og greiðsluhlekkir](/iceland-treasury/usage/card-payments/).

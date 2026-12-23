@@ -10,7 +10,7 @@ sýnir sömu boð. Veldu samstarfsaðilann sem þú vilt starfa með.
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Gælunafn samstarfsaðila** | Heitið sem samstarfsaðilinn gaf leigjandanum þínum. |
+| **Samstarfsaðili** | Skráð fyrirtækjaheiti samstarfsaðilans sem sendi boðið. Þegar ekki er hægt að lesa það er tætigildi leigjanda samstarfsaðilans sýnt í staðinn. |
 | **Tætigildi leigjanda samstarfsaðila** | Samstarfsaðilinn sem sendi boðið. |
 | **Boðið (UTC)** | Hvenær boðið var sent (UTC). |
 

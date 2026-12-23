@@ -17,7 +17,7 @@ Síðan **Bifröst** gefur daglegt yfirlit yfir Bifröst í núverandi fyrirtæk
 
 ## Staða {#status}
 
-**Tegund leyfis** sýnir leyfistegund fyrirtækisins. Í uppsetningu á staðnum sýnir **Staða leyfis** einnig staðfesta leyfisstöðu. **Uppsetningarhamur til** sýnir hvenær núverandi uppsetningargluggi rennur út; autt merkir að uppsetningarhamur sé óvirkur. Opnaðu [Uppsetningu Bifröst](/help/foundation/bifrost-setup/#setup-mode) til að hefja eða breyta uppsetningarham.
+**Tegund leyfis** sýnir leyfistegund fyrirtækisins. Í uppsetningu á staðnum sýnir **Staða leyfis** einnig leyfisstöðuna sem er staðfest á staðnum. **Uppsetningarhamur til** sýnir hvenær núverandi uppsetningargluggi rennur út; autt merkir að uppsetningarhamur sé óvirkur. Opnaðu [Uppsetningu Bifröst](/help/foundation/bifrost-setup/#setup-mode) til að hefja eða breyta uppsetningarham.
 
 **Villuleitarstilling beiðna** varar við þegar fullar beiðnir og svör eru geymd óhulin. Breyttu stillingunni í Uppsetningu Bifröst og slökktu á henni að villuleit lokinni.
 
@@ -53,7 +53,7 @@ Skjámyndirnar sýna aðgerðir sem eru tiltækar í einni uppsetningu. Færslur
 | **Uppsetning** | [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Uppsetningarsíður uppsettra Bifröst-forrita eru undir **Tengt > Uppsetning**. Þær birtast í þessum flokki á aðgerðastikunni aðeins eftir að útgáfa viðkomandi forrits bætir þeim við. |
 | **Verkfæri** | **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst** og **Samþætting Bifröst**. |
 | **Leyfi** | **Tengingastaða**, **Leyfisnotkun** og síður fyrir umsjón samstarfsaðila og viðskiptavina, fyrir leyfisstjórnendur. |
-| **Forrit** | **Finna forrit** opnar listann [Forrit Bifröst](/help/foundation/bifrost-apps/). |
+| **Forrit** | **Finna forrit** opnar listann [Bifröst-forrit](/help/foundation/bifrost-apps/). |
 | **Tengingar** | Tenglar sem hjálpa þér að finna Bifröst í verslun aðstoðarmannsins. |
 
 **Tengt** veitir einnig aðgang að þessum síðum: Uppsetning Bifröst og uppsetningarsíður uppsettra forrita eru í flokknum **Uppsetning**, og minni, þýðingar og samþætting í flokknum **Verkfæri**. Þú sérð aðeins færslurnar sem eiga við uppsetninguna þína og heimildir. **Leyfi** birtist leyfisstjórnendum í AppSource-uppsetningu Business Central á netinu og **Tengingar** þegar tenglar í forritaverslanir eru tiltækir.

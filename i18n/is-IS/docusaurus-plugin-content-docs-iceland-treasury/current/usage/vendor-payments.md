@@ -24,7 +24,7 @@ og keðjan eða fulltrúinn bókar færslubókina.
 | Bifröst Orchestrator | Til að keyra skrefin sem eina keðju og tímasetja hana. Fulltrúi getur líka keyrt skrefin eitt í einu án hans |
 | Banka sem er [settur upp í Fjárstýringu](/iceland-treasury/#set-it-up) | Innlendar greiðslur: Arion banki, Íslandsbanki, Kvika banki, Landsbankinn eða sparisjóður. Erlendar greiðslur: Arion banki, Íslandsbanki eða Landsbankinn |
 | Greiðslubók með greiðslunum, útbúna eins og þú gerir í dag | Til dæmis með tillögum Business Central um greiðslur til lánardrottna. Hver lína þarf bankareikning lánardrottins |
-| **Stillingar fjárstýringar**, opnaðar úr **Bifröst Ísland Fjárstýring - uppsetning** | Greiðsluskilgreiningarnar (veldu **Stofna sjálfgefnar skilgreiningar**), **Hámark innlendra greiðslna í sendingu**, **Hámark erlendra greiðslna í sendingu**, **Sjálfgefinn gjaldgreiðandi** og **Sjálfgefinn greiðslutilgangur** |
+| [**Stillingar fjárstýringar**](/help/iceland-treasury/treasury-configuration/), opnaðar úr **Bifröst Ísland Fjárstýring - uppsetning** | Greiðsluskilgreiningarnar (veldu **Stofna sjálfgefnar skilgreiningar**), **Hámark innlendra greiðslna í sendingu**, **Hámark erlendra greiðslna í sendingu**, **Sjálfgefinn gjaldgreiðandi** og **Sjálfgefinn greiðslutilgangur** |
 | Reikning fyrir bankakostnað og reikning fyrir afslætti | Bókaða niðurstaðan notar þá. Ef reikning vantar sem þörf er á er beiðninni hafnað og reikningurinn nefndur |
 | Heimildasamstæðuna `BIFROST TPay ori` fyrir innlendar og `BIFROST TFrgPay ori` fyrir erlendar greiðslur, og heimild til að bóka í fjárhag í gegnum Bifröst | Sjá [Heimildir](/iceland-treasury/#permissions) og [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) |
 

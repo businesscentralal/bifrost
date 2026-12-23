@@ -15,8 +15,8 @@ breytir verðinu.
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Verð á milljón inntakstákna** | Áætlað verð fyrir hverja milljón token sem eru send inn. |
-| **Verð á milljón úttakstákna** | Áætlað verð fyrir hverja milljón token sem berast. |
+| **Verð á milljón inntakstákna** | Áætlað verð fyrir hverja milljón tákna sem eru send inn. |
+| **Verð á milljón úttakstákna** | Áætlað verð fyrir hverja milljón tákna sem berast. |
 | **Gjaldmiðill notkunar** | Gjaldmiðillinn sem kostnaðurinn er reiknaður í. |
 | **Inntakstákn þessa mánaðar** | Inntakstákn þessa líkans í þessum mánuði, í völdum gjaldmiðli, úr nákvæmu skránni og dagsamtölunum. |
 | **Úttakstákn þessa mánaðar** | Úttakstákn, talin á sama hátt. |
@@ -36,7 +36,7 @@ skrár og lyklar eru ekki geymd. Ef veitan skilar ekki táknafjölda segir skrá
 | **Þjappa notkun** | Tekur daga sem eru eldri en mörkin, skráir þá sem dagsamtöl og fjarlægir aðeins þær nákvæmu færslur, fyrir allt fyrirtækið. Að keyra hana aftur lætur dag sem er þegar þjappaður óbreyttan. Hægt er að setja hana á áætlun. |
 | **Varðveislureglur** | Opnar varðveislureglur Business Central. Forritið stingur upp á 90 dögum fyrir nákvæmu skrána og tveimur árum fyrir dagsamtöl, og skilur báðar reglur eftir óvirkar þar til stjórnandi kveikir á þeim. Þjappaðu fyrst ef dagsagan á að haldast. |
 
-**Lesa mállíkananotkun Bifrastar** leyfir að skoða skrána og dagsamtölin. **Stýra mállíkananotkun Bifrastar**
+**Lesa mállíkananotkun Bifrastar** leyfir að skoða skrána og dagsamtölin. **Stýra mállíkananotkun**
 leyfir að keyra þjöppun. Full heimild Bifrastar innifelur þá stjórnun.
 
 ## Almennt {#general}
@@ -56,8 +56,8 @@ Copilot keyrir á auðlindum sem Microsoft rekur, svo þessir reitir eru ekki no
 | --- | --- |
 | **Grunnslóð** | Slóð API-veitunnar. Fyllt út fyrir veitur með fasta slóð; fyrir Azure OpenAI og sérsniðið LLM skráirðu þína eigin. |
 | **Tímamörk (sekúndur)** | Hve lengi er beðið eftir svari, í sekúndum. `0` notar sjálfgildi veitunnar. |
-| **Hámarksfjöldi tókena** | Lengsta svar sem líkanið má gefa, í token. `0` notar sjálfgildi veitunnar. |
-| **Samhengistákn** | Hversu mikið samtal líkanið getur tekið við í einu, samhengisgluggi þess, í token. Bifröst notar það til að ákveða hversu mikið af fyrra samtali er sent með hverri spurningu; núverandi spurning er alltaf send. Autt (`0`) notar sjálfgildi veitunnar: 32.000 token fyrir sérsniðið LLM, 128.000 fyrir OpenAI, Azure OpenAI, xAI og Google Gemini, og 200.000 fyrir Anthropic. Stilltu það á samhengisglugga líkansins þegar þú notar líkan með minni eða stærri glugga en það, til dæmis líkan sem þú keyrir sjálf(ur). |
+| **Hámarksfjöldi tákna** | Lengsta svar sem líkanið má gefa; talið í táknum. `0` notar sjálfgildi veitunnar. |
+| **Samhengistákn** | Hversu mikið samtal líkanið getur tekið við í einu, samhengisgluggi þess; talið í táknum. Bifröst notar það til að ákveða hversu mikið af fyrra samtali er sent með hverri spurningu; núverandi spurning er alltaf send. Autt (`0`) notar sjálfgildi veitunnar: 32.000 tákn fyrir sérsniðið LLM, 128.000 fyrir OpenAI, Azure OpenAI, xAI og Google Gemini, og 200.000 fyrir Anthropic. Stilltu það á samhengisglugga líkansins þegar þú notar líkan með minni eða stærri glugga en það, til dæmis líkan sem þú keyrir sjálf(ur). |
 | **Stærðarmörk viðhengja í bætum** | Mesta magn gagna, í bætum, sem skrárnar sem fylgja einni spurningu mega samtals vera. Autt (`0`) leyfir 100 MB. Spurningu með stærri skrár er hafnað áður en veitan er kölluð, svo ekkert er rukkað. |
 | **Spjallslóð** | Slóð spjallendapunktsins, fyrir veitur sem þurfa hana (Azure OpenAI og sérsniðið LLM). Skildu hana eftir auða fyrir `/v1/chat/completions`. |
 | **Líkanaslóð** | Slóðin sem telur upp líkön veitunnar, fyrir veitur sem þurfa hana. Skildu hana eftir auða fyrir `/v1/models`. |
@@ -97,9 +97,9 @@ leiðbeiningum í kerfisleiðbeiningum [notandauppsetningar Bifröst](/help/foun
 | **Prófa tengingu** | Kallar á veituna með lyklinum sem gildir fyrir þig og segir hvort líkanið svari. |
 | **Prófa** | Opnar spjall við þetta mállíkan, svo þú getir prófað það áður en þú úthlutar því nokkrum. |
 | **Sækja API-lykil** | Opnar síðu veitunnar þar sem þú færð API-lykil. |
-| **Skrá persónulegan API-lykil** | Skráðu þinn eigin lykil fyrir þetta líkan, í glugga sem felur innsláttinn. |
+| **Setja inn persónulegan API-lykil** | Skráðu þinn eigin lykil fyrir þetta líkan, í glugga sem felur innsláttinn. |
 | **Hreinsa persónulegan API-lykil** | Fjarlægir þinn eigin lykil. Sameiginlegi lykillinn, ef hann er til, gildir þá aftur. |
-| **Skrá sameiginlegan API-lykil** | Skráðu lykilinn fyrir allt fyrirtækið. Krefst heimildasamstæðunnar `BIFROST ChatSvc ori`. |
+| **Setja inn sameiginlegan API-lykil** | Skráðu lykilinn fyrir allt fyrirtækið. Krefst heimildasamstæðunnar `BIFROST ChatSvc ori`. |
 | **Hreinsa sameiginlegan API-lykil** | Fjarlægir lykil fyrirtækisins; allir sem hafa engan persónulegan lykil missa aðgang. Krefst heimildasamstæðunnar `BIFROST ChatSvc ori`. |
 
 Ef mállíkan fær nýtt heiti halda lyklarnir sér. Ef því er eytt eru báðir lyklar þess fjarlægðir.

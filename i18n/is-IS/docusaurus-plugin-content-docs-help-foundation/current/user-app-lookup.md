@@ -3,18 +3,14 @@ id: user-app-lookup
 title: "Velja notanda eða forrit"
 ---
 
-Uppflettingarsíðan **Velja notanda eða forrit** sýnir alla virka Business Central notendur og skráð Entra ID (AAD) forrit. Hún er opnuð af síðunni [Reitaaðgangar Bifröst](/help/foundation/bifrost-field-accesses/) þegar uppflettingartakkinn er notaður á síunum **Notandanafn** til að velja hvers takmarkanir á að stjórna.
+Uppflettingarsíðan **Velja notanda eða forrit** sýnir alla virka Business Central notendur og skráð Entra ID (AAD) forrit. Hún er opnuð af síðunni [Reitaaðgangar Bifröst](/help/foundation/bifrost-field-accesses/) þegar uppflettingartakkinn er notaður á síunni **Notandanafn** til að velja hvers takmarkanir á að stjórna.
 
 ## Dálkar
 
 | Dálkur | Lýsing |
 | --- | --- |
 | **Nafn** | Birtingarnafn notandans eða Entra ID forritsins. |
-| **Upprunateg.** | Sýnir hvort færslan táknar:
--   **Notandi** – venjulegan Business Central notandareikning.
--   **Forrit** – Entra ID (AAD) forrit sem notar þjónustuprinsipalssannvottun.
-
- |
+| **Tegund uppruna** | Sýnir hvort færslan táknar **Notanda** (venjulegan Business Central notandareikning) eða **Microsoft Entra forrit** (forrit sem auðkennir sig með þjónustuaðgangi, e. service principal). |
 
 ## Notkun
 

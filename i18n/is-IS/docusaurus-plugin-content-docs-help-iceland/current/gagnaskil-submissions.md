@@ -20,8 +20,8 @@ Finndu hana með því að leita að *Gagnaskil* í Business Central. Listinn og
 | **Tegund skila** | Tegund skilanna. |
 | **Kennitala greiðanda** | Kennitala greiðanda. |
 | **Staða** | **Drög**, **Staðfest villulaust**, **Sent**, **Samþykkt**, **Hafnað** eða **Leiðrétt**. |
-| **Leiðréttir færslunúmer** | Skilin sem þessi leiðrétta. |
-| **Sent þann** | Hvenær skilin voru send. |
+| **Leiðréttir færslunr.** | Skilin sem þessi leiðrétta. |
+| **Sent** | Hvenær skilin voru send. |
 
 ## Spjaldið
 

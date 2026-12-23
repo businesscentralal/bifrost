@@ -28,8 +28,6 @@ Heimildirnar sem birtast lýsa aðgangi þínum; síðan veitir ekki nýjar heim
 
 ## Takmarkaðar töflur og reitir
 
-**Væntanlegt — ekki enn gefið út.** Virknin hér að neðan er fyrirhuguð í útgáfu Orchestrator á eftir 28.0.9.
-
 Sumar töflur og reitir eru takmarkaðir af Bifröst. Takmörkunin ver gögnin óháð þeim Business Central-heimildum sem þú hefur.
 
 - **Merkingar í listanum.** Dálkarnir **Lestur takmarkaður** og **Skrif takmörkuð** í **Vinna með töflugögn** sýna aðskildar takmarkanir. Lestakmörkun kemur í veg fyrir að opna töfluna, breyta henni eða flytja gögn inn eða út; **Skoða** og **Breyta** eru óvirkar. Ef aðeins skrif eru takmörkuð er ekki hægt að breyta eða flytja inn, en þú getur enn skoðað töfluna og flutt hana út ef þú hefur lesheimild. Valkosturinn til að fela takmarkaðar töflur felur töflur með lestakmörkun; töflur með eingöngu skrifatakmörkun eru áfram í listanum.
