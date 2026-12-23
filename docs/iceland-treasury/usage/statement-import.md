@@ -80,8 +80,8 @@ Business Central.
 
 ### What is imported
 
-- The import reads from the day after the last posted statement to the statement date, and never later than today. The
-  first time, you choose the start date.
+- The import reads from the day after the last posted statement to the statement date, and never later than today. If the
+  bank account has no posted statement, it reads one year back from that date. You are not asked for a start date.
 - Each card transaction becomes one line with date, amount, transaction ID, merchant, card holder, document number and
   comments. **Additional Transaction Info** starts with the card number, the original amount and the fee.
   A purchase is negative and a refund is positive. The line amount is the total amount from Kardio, with any fee included.

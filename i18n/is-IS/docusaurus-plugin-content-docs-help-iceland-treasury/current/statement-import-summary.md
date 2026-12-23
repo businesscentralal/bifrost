@@ -60,7 +60,7 @@ aðvörun, engar upplýsingar um reikning og engin staða frá banka.
 | **Samtala yfirlitslína** | Samtala allra lína á afstemmingunni, einnig lína sem voru þar fyrir innflutninginn. |
 | **Lokastaða yfirlits** | **Staða síðasta yfirlits** að viðbættri **Samtölu yfirlitslína**. Hún er reiknuð; Kardio sendir hana ekki. |
 
-Kardio sýnir ekki hvort færsla er í bið eða henni var hafnað og því er slíkum færslum ekki sleppt. Um uppsetninguna og
+Kardio sýnir ekki hvort færsla er í bið eða hvort henni var hafnað og því er slíkum færslum ekki sleppt. Um uppsetninguna og
 hvað gerist þegar sama tímabil er flutt inn aftur, sjá
 [Flytja inn kortafærslur frá Kardio](/iceland-treasury/usage/statement-import/#import-card-transactions-from-kardio).
 
