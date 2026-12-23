@@ -73,12 +73,12 @@ Bifröst skráir ekki bunka erlendra greiðslna í Kviku banka.
 Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
 
 1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Kvika banki sé virk og að **Leyndarmál** sýni **Fullskráð**.
-2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Kvika banka og að **Innflutningssnið bankayfirlits** sé `KVIKA-FEED-IN`.
+2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Kviku banka og að **Innflutningssnið bankayfirlits** sé `KVIKA-FEED-IN`.
 3. Opnaðu **bankaafstemmingar**, veldu bankareikninginn og veldu **Lesa inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Hversu margar línur eru í opnu bankaafstemmingunni fyrir reikninginn okkar hjá Kvika banka?“
+   „Hversu margar línur eru í opnu bankaafstemmingunni fyrir reikninginn okkar hjá Kviku banka?“
 
    :::
 

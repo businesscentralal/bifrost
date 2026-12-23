@@ -119,7 +119,7 @@ Lykilorð, skírteini og API-lyklar flytjast ekki. Skráðu þau einu sinni efti
 Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
 
 1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Landsbankinn sé virk og að **Leyndarmál** sýni **Fullskráð**.
-2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Landsbankann og að **Innflutningssnið bankayfirlits** sé `LBI-FEED-IN`.
+2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Landsbankanum og að **Innflutningssnið bankayfirlits** sé `LBI-FEED-IN`.
 3. Opnaðu **bankaafstemmingar**, veldu bankareikninginn og veldu **Lesa inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
 
    :::tip[Dæmi um fyrirmæli]

@@ -42,7 +42,7 @@ fyrir sjálfgefna vörpun sem gildir fyrir alla þjónustuaðila.
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Sýndu mér færslur útgjaldakorta sem voru fluttar inn í þessum mánuði.“
+   „Sýndu mér færslur fyrirtækjakorta sem voru fluttar inn í þessum mánuði.“
 
    :::
 
