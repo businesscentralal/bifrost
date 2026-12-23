@@ -17,7 +17,7 @@ Bifrost Iceland DocEx
 Rafrænir reikningar: Advania, InExchange og fleiri
 
 ## Offer Summary (max 100 chars) {#offer-summary-max-100-chars}
-Rafrænir Peppol-reikningar í Business Central um Advania, InExchange, Unimaze og Centara.
+Sendu og taktu á móti Peppol-reikningum í Business Central: Advania, InExchange, Unimaze, Centara.
 
 ## Search Keywords {#search-keywords}
 1. Rafrænn reikningur
@@ -87,7 +87,7 @@ Advania, InExchange, Unimaze og Centara á Íslandi, á Peppol BIS 3.0 sniði.
 - **Gerir úr þeim innkaupaskjöl eða færslubókarlínur.** Lánardrottinn finnst eftir kennitölu,
   Peppol-kóðum er varpað yfir í þína kóða, línur eru bókaðar á þá reikninga sem þú ákveður eftir
   lánardrottni og VSK-prósentu, og upphæðin stemmir við þá upphæð sem birgirinn biður um að fá greidda.
-- **Svarar birgjanum.** Láttu birgi vita í gegnum Unimaze að reikningur hafi verið greiddur, eða hafnaðu
+- **Svarar birgjanum.** Láttu birgi vita í gegnum Unimaze eða InExchange að reikningur hafi verið greiddur, eða hafnaðu
   honum með ástæðu.
 - **Athugar viðtakanda áður en þú sendir**, og flettir upp í kóðalistum Peppol BIS 3.0.
 

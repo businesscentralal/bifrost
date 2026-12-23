@@ -43,7 +43,7 @@ You enter the credentials in the fields of each group. The fields are masked.
 | --- | --- |
 | Advania | The user name and password of the Advania web service user. |
 | Unimaze | The user name and password. To sign in with an API key instead, leave the user name empty and enter the key in **Password or API Key**. |
-| InExchange | The company UUID and the user API key from InExchange. Leave **Software Key** empty unless Origo gives you one: the app then uses its own. |
+| InExchange | The company UUID and the user API key from InExchange. Leave **Software Key** empty and the app uses its own key, which needs the secure connection. Fill it in only if Origo gives you a key. |
 | Centara | The client ID and client secret from Centara's customer portal. Centara needs no API key. |
 
 Credentials are kept in the Bifröst secret store. They are not copied from an earlier app or an upgrade:
@@ -60,7 +60,7 @@ enter them again after installing.
 | | **Test Unimaze Connection** | Signs in to Unimaze and shows the company's party on the network, found by the **Registration No.** on **Company Information**, and how many messages are in the inbox and unread, or says why the connection failed and what to check. |
 | **InExchange** | **Clear Credentials** | Removes the company UUID, the user API key and the software key for the selected environment, after you confirm. |
 | | **Test InExchange Connection** | Signs in to InExchange and shows the name of the company the credentials belong to, or says why the connection failed. It also reads what the company is registered to receive and updates the **Receiving profile** fields. |
-| | **Read Receiving Profiles** | Reads what the company is registered to receive on the network. Nothing is changed. |
+| | **Read Receiving Profiles** | Reads what the company is registered to receive and sets the **Receiving profile** fields to match. Ticks you have not registered are removed. Nothing is changed on the network. |
 | | **Preview Receiving Profiles** | Shows what **Register Receiving Profiles** would add. Nothing is sent. |
 | | **Register Receiving Profiles** | Registers the kinds of document you ticked that are not registered yet. Existing registrations are kept. |
 | **Centara** | **Clear Credentials** | Removes the client ID and client secret for the selected environment, after you confirm. |
@@ -85,6 +85,9 @@ replies**, **Despatch advices**, **Reminders**, **Invoice replies** and **Invoic
 3. Choose **Preview Receiving Profiles** to see what would be added, in **Receiving Profile Result**.
 4. Choose **Register Receiving Profiles**. Only what is missing is added, and existing registrations are
    kept. Registering changes how other companies reach yours on Peppol, so check the preview first.
+
+Removing a tick does not remove a registration. Only invoices and credit notes become incoming documents.
+Your assistant can read the other kinds, but they are not stored in Business Central.
 
 ## Copying a company to a sandbox
 

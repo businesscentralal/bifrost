@@ -43,7 +43,7 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 | 3 | **Check it.** The vendor is found by kennitala, codes are translated through the BIS30 Code Map, and the total must match the amount the supplier asks to be paid. | | Compare the e-invoice with the original: vendor, dates, lines, VAT and total. |
 | 4 | **Create the purchase document.** | A purchase invoice or credit memo, or general journal lines when the vendor's **Incoming Doc. Posting Mode** says so. Lines that are not items get their G/L account from the Vendor VAT G/L Account Map: the line with the same VAT %, or else the vendor's 0% line. Without either, **Text-to-Account Mapping** decides. | The same. |
 | 5 | **Review and post** the purchase document or journal lines in Business Central as usual. | | |
-| 6 | **Close the loop with the supplier.** | With Advania and Unimaze, confirm the receipt to the network. Centara is told only when the incoming document, and the purchase document where the vendor is set up for one, has been created. InExchange marks an invoice as handled when its record exists in Business Central. Through Unimaze and InExchange you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
+| 6 | **Close the loop with the supplier.** | With Advania and Unimaze, confirm the receipt to the network. Centara is told only when the incoming document, and the purchase document where the vendor is set up for one, has been created. An InExchange invoice is marked as handled only after the same has been created. Through Unimaze and InExchange you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
 
 ## On the pages {#on-the-pages}
 
@@ -84,7 +84,7 @@ blocked.
 
    :::
 
-   Through Centara the purchase document is created in the same step for vendors on **Purchase
+   Through Centara and InExchange the purchase document is created in the same step for vendors on **Purchase
    Document**, so set up the vendor and the map (steps 4 and 5) first.
 
 2. If the document is a PDF, a scan or a photo, ask the assistant to make an e-invoice of it, and
@@ -120,7 +120,7 @@ blocked.
 
 When the e-invoice came through **Advania** or **Unimaze**, tell the network that you received it, so
 the same document is not brought in again. Through **Unimaze** and **InExchange** you can also tell the
-supplier that the invoice has been paid, or reject it. A rejection needs the reason and what the supplier should do.
+supplier that the invoice has been paid, or reject it. When you reject, give the reason and what the supplier should do.
 
 :::tip[Example prompt]
 
@@ -128,8 +128,11 @@ supplier that the invoice has been paid, or reject it. A rejection needs the rea
 
 :::
 
-**InExchange** marks an invoice as handled once its record exists in Business Central. A rejection
-through InExchange is final: the same document cannot be rejected twice.
+When you receive your **InExchange** inbox, each invoice is marked as handled at InExchange only after
+the incoming document, and the purchase document where the vendor is set up for one, has been created.
+If something fails, the invoice stays unhandled and is tried again the next time. An invoice you fetch
+on its own is not marked: ask your assistant to mark it as handled afterwards. A rejection through
+InExchange is final: the same document cannot be rejected twice. The answer can be sent only if the supplier accepts invoice replies on Peppol. If not, nothing is sent and you contact the supplier another way.
 
 **Centara** is told that a document was received once Business Central has finished with it. For a
 vendor whose **Incoming Doc. Posting Mode** is **Purchase Document**, the purchase document is created

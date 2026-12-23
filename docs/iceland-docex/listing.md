@@ -87,7 +87,7 @@ document exchange networks in Iceland, in the Peppol BIS 3.0 format.
 - **Turn them into purchase documents or journal lines.** The vendor is found by its kennitala, Peppol
   codes are translated into your own codes, lines are posted to the accounts you decide per vendor and
   VAT percentage, and the total matches the amount the supplier asks to be paid.
-- **Answer the supplier.** Tell a supplier through Unimaze that an invoice has been paid, or reject it
+- **Answer the supplier.** Tell a supplier through Unimaze or InExchange that an invoice has been paid, or reject it
   with a reason.
 - **Check a recipient before you send**, and look up the Peppol BIS 3.0 code lists.
 

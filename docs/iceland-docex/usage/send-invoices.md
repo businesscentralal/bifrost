@@ -95,16 +95,16 @@ delivered.”
 | **Sent to Document Exchange Service** | The network accepted the document. |
 | **Pending Connection to Recipient** | The network has the document and is still delivering it. Used by Advania and Unimaze. |
 | **Delivered to Recipient** | The recipient's side has the document. |
-| **Delivery Failed** | The network could not deliver the document. |
+| **Delivery Failed** | The network could not deliver the document. With InExchange it can also mean that the customer rejected the invoice. |
 
 When you name no document, only documents that are still **Sent to Document Exchange Service** or
 **Pending Connection to Recipient** are checked. A scheduled routine can do the same check for you.
-Through Advania and Unimaze you can also ask for the history of a document on the network.
+Through Advania, InExchange and Unimaze you can also ask for the history of a document on the network.
 
 ## Common errors {#common-errors}
 
-- **A send through InExchange failed.** Ask your assistant to send the failed invoice again. This works
-  only for an invoice that InExchange reports as failed.
+- **Delivery through InExchange failed.** Ask your assistant to send the invoice again. This works only
+  when InExchange accepted the invoice and then reported it as failed.
 - **Already sent.** The send is refused, and the assistant tells you the current **Document Exchange
   Status**. The
   posted document is unchanged. Check with the recipient whether the document arrived, and ask a

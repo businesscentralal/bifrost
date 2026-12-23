@@ -80,9 +80,10 @@ can:
 - **Follow the delivery status** of the documents you sent through InExchange, and send a failed
   invoice again.
 - **Receive invoices** as incoming documents. An invoice is marked as handled at InExchange only after
-  its record exists in Business Central.
+  the incoming document, and the purchase document where the vendor is set up for one, has been created.
 - **Answer the supplier.** Tell a supplier that a received invoice has been paid, or reject an invoice
   or a credit note. A rejection is final: a second rejection of the same document is refused.
+  The answer can be sent only if the supplier accepts invoice replies on Peppol. If not, nothing is sent and you contact the supplier another way.
 - **Check a recipient before you send.** Look up a company by its e-invoice address, its business ID or
   its name.
 - **Choose what you receive.** On **Document Exchange Setup** you tick the kinds of document the company

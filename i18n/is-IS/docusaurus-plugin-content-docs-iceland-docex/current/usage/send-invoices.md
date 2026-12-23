@@ -99,16 +99,16 @@ ekki verið afhentir.“
 | **Sent í skjalaskiptaþjónustu** | Netið tók við skjalinu. |
 | **Bíður tengingar við viðtakanda** | Netið er með skjalið og er enn að afhenda það. Á við um Advania og Unimaze. |
 | **Afhent viðtakanda** | Skjalið er komið til viðtakanda. |
-| **Afhending mistókst** | Netið gat ekki afhent skjalið. |
+| **Afhending mistókst** | Netið gat ekki afhent skjalið. Hjá InExchange getur það líka þýtt að viðskiptamaðurinn hafi hafnað reikningnum. |
 
 Þegar þú nefnir ekkert skjal eru aðeins skjöl athuguð sem eru enn með stöðuna **Sent í
 skjalaskiptaþjónustu** eða **Bíður tengingar við viðtakanda**. Tímasett keyrsla getur gert sömu athugun
-fyrir þig. Um Advania og Unimaze getur þú líka beðið um sögu skjals hjá netinu.
+fyrir þig. Um Advania, InExchange og Unimaze getur þú líka beðið um sögu skjals hjá netinu.
 
 ## Algengar villur {#common-errors}
 
-- **Sending um InExchange mistókst.** Biddu aðstoðarmanninn að senda reikninginn aftur. Það er aðeins
-  hægt fyrir reikning sem InExchange segir að hafi mistekist.
+- **Afhending um InExchange mistókst.** Biddu aðstoðarmanninn að senda reikninginn aftur. Það er aðeins
+  hægt ef InExchange tók við reikningnum og tilkynnti síðan að afhending hefði mistekist.
 - **Þegar sent.** Sendingunni er hafnað og aðstoðarmaðurinn segir þér gildið í **Staða skjalaskipta**.
   Bókaða skjalið er óbreytt. Kannaðu hjá viðtakandanum hvort skjalið hafi borist og biddu kerfisstjóra
   Business Central að ákveða næsta skref.

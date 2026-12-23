@@ -81,13 +81,15 @@ InExchange er skjalaskiptanet við hlið Advania, Unimaze og Centara. Um InExcha
 - **Fylgst með afhendingarstöðu** skjalanna sem þú sendir um InExchange, og sent aftur reikning sem
   mistókst.
 - **Tekið á móti reikningum** sem skjölum á innleið. Reikningur er ekki merktur afgreiddur hjá
-  InExchange fyrr en færslan hans er til í Business Central.
+  InExchange fyrr en skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef lánardrottinn er
+  stilltur á það.
 - **Svarað birgjanum.** Láttu birgi vita að móttekinn reikningur hafi verið greiddur, eða hafnaðu
-  reikningi eða kreditreikningi. Höfnun er endanleg: annarri höfnun á sama skjali er hafnað.
-- **Athugað viðtakanda áður en þú sendir.** Flettu fyrirtæki upp eftir netfangi þess fyrir rafræna
-  reikninga, kennitölu eða nafni.
+  reikningi eða kreditreikningi. Höfnun er endanleg: ekki er hægt að hafna sama skjali aftur.
+  Aðeins er hægt að senda svarið ef birgirinn tekur við reikningssvörum á Peppol. Annars er ekkert sent og þú hefur samband við birginn á annan hátt.
+- **Athugað viðtakanda áður en þú sendir.** Flettu fyrirtæki upp eftir rafrænu reikningsfangi, kennitölu eða
+  nafni.
 - **Valið hvað þú tekur á móti.** Í **Uppsetning skjalaskipta** hakar þú við þær tegundir skjala sem
-  fyrirtækið tekur á móti um InExchange og skráir þær á netið.
+  fyrirtækið tekur á móti um InExchange og skráir þær hjá InExchange.
 
 Settu InExchange upp í [Uppsetning skjalaskipta](/help/iceland-docex/docex-setup/#inexchange): veldu
 umhverfið, sláðu inn **Fyrirtækisauðkenni (UUID)** og **API lykill notanda**, og veldu **Prófa InExchange

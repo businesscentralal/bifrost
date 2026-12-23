@@ -42,7 +42,7 @@ Hvert net hefur eigin flokk með reit fyrir umhverfi og reitum fyrir innskránin
 | --- | --- |
 | Advania | Notandanafn og lykilorð vefþjónustunotandans hjá Advania. |
 | Unimaze | Notandanafn og lykilorð. Til að skrá þig inn með API lykli í staðinn skilur þú notandanafnið eftir autt og slærð lykilinn inn í **Lykilorð eða API lykill**. |
-| InExchange | Fyrirtækisauðkenni (UUID) og API lykill notanda frá InExchange. Skildu **Hugbúnaðarlykill** eftir auðan nema Origo láti þig fá lykil: forritið notar þá sinn eigin. |
+| InExchange | Fyrirtækisauðkenni (UUID) og API lykill notanda frá InExchange. Ef reiturinn **Hugbúnaðarlykill** er auður notar forritið sinn eigin lykil, og til þess þarf örugga tengingu. Fylltu hann aðeins út ef Origo lætur þig fá lykil. |
 | Centara | Biðlaraauðkenni og biðlaraleyndarmál úr þjónustugátt Centara. Centara þarf engan API lykil. |
 
 Innskráningarupplýsingar eru geymdar í leyndarmálageymslu Bifröst. Þær eru ekki afritaðar úr eldra forriti
@@ -59,7 +59,7 @@ eða við uppfærslu: sláðu þær aftur inn eftir uppsetningu.
 | | **Prófa Unimaze tengingu** | Skráir sig inn hjá Unimaze og sýnir aðila fyrirtækisins á netinu, sem finnst eftir **Kennitala fyrirtækis** í **Fyrirtækjaupplýsingum**, og hve mörg skeyti eru í innhólfinu og ósótt, eða segir hvers vegna tengingin mistókst og hvað á að athuga. |
 | **InExchange** | **Hreinsa innskráningarupplýsingar** | Fjarlægir fyrirtækisauðkenni (UUID), API lykil notanda og hugbúnaðarlykil fyrir valið umhverfi, eftir að þú staðfestir. |
 | | **Prófa InExchange tengingu** | Skráir sig inn hjá InExchange og sýnir nafn fyrirtækisins sem innskráningarupplýsingarnar tilheyra, eða segir hvers vegna tengingin mistókst. Hún les líka hvað fyrirtækið er skráð til að taka á móti og uppfærir reitina undir **Móttökusnið**. |
-| | **Lesa móttökusnið** | Les hvað fyrirtækið er skráð til að taka á móti á netinu. Engu er breytt. |
+| | **Lesa móttökusnið** | Les hvað fyrirtækið er skráð til að taka á móti og stillir reitina undir **Móttökusnið** eftir því. Hök sem þú hefur ekki skráð hverfa. Engu er breytt á netinu. |
 | | **Forskoða móttökusnið** | Sýnir hverju **Skrá móttökusnið** myndi bæta við. Ekkert er sent. |
 | | **Skrá móttökusnið** | Skráir þær tegundir skjala sem þú hakaðir við og eru ekki skráðar enn. Fyrri skráningar haldast. |
 | **Centara** | **Hreinsa innskráningarupplýsingar** | Fjarlægir biðlaraauðkenni og biðlaraleyndarmál fyrir valið umhverfi, eftir að þú staðfestir. |
@@ -83,6 +83,9 @@ geta sent þér um InExchange: **Pantanir**, **Pöntunarsvör**, **Vörulistar**
 3. Veldu **Forskoða móttökusnið** til að sjá hverju yrði bætt við, í **Niðurstaða móttökusniða**.
 4. Veldu **Skrá móttökusnið**. Aðeins því sem vantar er bætt við og fyrri skráningar haldast. Skráningin
    breytir því hvernig önnur fyrirtæki ná til þín á Peppol, svo skoðaðu forskoðunina fyrst.
+
+Skráning fellur ekki niður þótt þú takir hakið af. Aðeins reikningar og kreditreikningar verða að skjölum
+á innleið. Aðstoðarmaðurinn getur lesið aðrar tegundir, en þær eru ekki vistaðar í Business Central.
 
 ## Fyrirtæki afritað í prófunarumhverfi {#copy-to-sandbox}
 

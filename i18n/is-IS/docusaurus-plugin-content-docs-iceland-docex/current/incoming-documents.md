@@ -45,7 +45,7 @@ hann á sama hátt.
 | 3 | **Yfirfarðu það.** Lánardrottinn finnst eftir kennitölu, kóðum er varpað í gegnum BIS30 kóðavörpun, og upphæðin verður að stemma við þá upphæð sem birgirinn biður um að fá greidda. | | Berðu rafræna reikninginn saman við frumritið: lánardrottin, dagsetningar, línur, VSK og upphæð. |
 | 4 | **Gerðu innkaupaskjalið.** | Innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar **Bókunaraðferð skjala á innleið** hjá lánardrottninum segir svo. Línur sem eru ekki vörur fá fjárhagsreikning úr VSK fjárhagsreikn.vörpun lánardrottins: úr línunni með sama VSK%, annars úr 0% línu lánardrottinsins. Ef hvorug er til ræður **Vörpun texta á reikning**. | Það sama. |
 | 5 | **Yfirfarðu og bókaðu** innkaupaskjalið eða færslubókarlínurnar í Business Central eins og venjulega. | | |
-| 6 | **Ljúktu málinu gagnvart birgjanum.** | Hjá Advania og Unimaze staðfestir þú móttökuna við skjalaskiptanetið. Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef lánardrottinn er stilltur á það. InExchange merkir reikning afgreiddan þegar færslan hans er til í Business Central. Í gegnum Unimaze og InExchange getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
+| 6 | **Ljúktu málinu gagnvart birgjanum.** | Hjá Advania og Unimaze staðfestir þú móttökuna við skjalaskiptanetið. Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef lánardrottinn er stilltur á það. Reikningur frá InExchange er ekki merktur afgreiddur fyrr en það sama hefur verið stofnað. Í gegnum Unimaze og InExchange getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
 
 ## Á síðunum {#on-the-pages}
 
@@ -86,7 +86,7 @@ og má ekki vera lokaður.
 
    :::
 
-   Um Centara er innkaupaskjalið stofnað í sama skrefi hjá lánardrottnum sem eru stilltir á
+   Um Centara og InExchange er innkaupaskjalið stofnað í sama skrefi hjá lánardrottnum sem eru stilltir á
    **Innkaupaskjal**, svo settu lánardrottininn og vörpunina upp fyrst (skref 4 og 5).
 
 2. Ef skjalið er PDF-skjal, skönnun eða ljósmynd skaltu biðja aðstoðarmanninn að gera rafrænan reikning
@@ -124,7 +124,7 @@ og má ekki vera lokaður.
 
 Þegar rafræni reikningurinn kom um **Advania** eða **Unimaze** skaltu láta netið vita að þú hafir tekið
 við honum, svo sama skjal sé ekki sótt aftur. Í gegnum **Unimaze** og **InExchange** getur þú líka látið
-birgjann vita að reikningurinn hafi verið greiddur, eða hafnað honum. Höfnun þarf ástæðu og hvað birgirinn á að gera.
+birgjann vita að reikningurinn hafi verið greiddur, eða hafnað honum. Þegar þú hafnar reikningi skaltu gefa upp ástæðu og hvað birgirinn á að gera.
 
 :::tip[Dæmi um fyrirmæli]
 
@@ -132,8 +132,11 @@ birgjann vita að reikningurinn hafi verið greiddur, eða hafnað honum. Höfnu
 
 :::
 
-**InExchange** merkir reikning afgreiddan þegar færslan hans er til í Business Central. Höfnun í gegnum
-InExchange er endanleg: sama skjali er ekki hægt að hafna tvisvar.
+Þegar þú tekur við innhólfinu hjá **InExchange** er hver reikningur ekki merktur afgreiddur þar fyrr en
+skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef lánardrottinn er stilltur á það. Ef
+eitthvað mistekst er reikningurinn áfram óafgreiddur og reynt er aftur næst. Reikningur sem þú sækir
+stakan er ekki merktur: biddu aðstoðarmanninn að merkja hann afgreiddan á eftir. Höfnun í gegnum
+InExchange er endanleg: sama skjali er ekki hægt að hafna tvisvar. Aðeins er hægt að senda svarið ef birgirinn tekur við reikningssvörum á Peppol. Annars er ekkert sent og þú hefur samband við birginn á annan hátt.
 
 **Centara** fær að vita að skjal hafi verið móttekið þegar Business Central hefur lokið við það. Hjá
 lánardrottni með **Bókunaraðferð skjala á innleið** stillta á **Innkaupaskjal** er innkaupaskjalið
