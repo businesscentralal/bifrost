@@ -38,6 +38,23 @@ sannur.
 
 Sjá [Skilyrði skrefa](/help/orchestrator/playbook-conditions/) um alla dálka.
 
+## Reitaumbreytingar {#transform-fields}
+
+**Reitaumbreytingar** sýna varpanir skrefsins sem er valið í **Skref**. Notaðu þær með skrefi af tegundinni
+**Umbreyting** til að undirbúa gögn fyrir síðara skref. Hver vörpun setur gildi á markslóð í nýjum JSON-hlut.
+Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Markslóð** | Hvert gildið fer í niðurstöðunni. Notaðu punkta á milli hluta og eina markslóð fyrir hverja vörpun. |
+| **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. |
+| **Aðgerð** | Hvað er gert við gildið. **Sníða tölu** og **Sníða dagsetningu** skrifa tölu eða dagsetningu sem texta. |
+| **Viðfang 1** | Fer eftir aðgerð. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. |
+| **Viðfang 2** | Fer eftir aðgerð. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
+
+Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæði. Dagsetning með tíma er skrifuð í UTC.
+**Sannreyna** finnur snið og menningarheiti sem ekki er hægt að nota.
+
 ## Tímaáætlun {#schedule}
 
 | Reitur | Lýsing |
