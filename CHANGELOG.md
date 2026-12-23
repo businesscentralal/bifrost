@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Orchestrator help, Playbook Card, English and Icelandic: the Transform Fields section lists the operations that are in the app (adds Parse JSON, Add, Subtract, Multiply, Round, Sum, Count, Default and Join Lists with their arguments; keeps Format Number and Format Date) and no longer describes Lookup, Filter Text and Argument 3, which are not in the app yet. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic (Refs #632, #635): a BII1 order response only accepts or refuses the whole order; an attachment on an unposted sales or purchase document needs the kind of document. No new object IDs.
 - Icelandic Language Models help (Refs #647): restore the glossary form token in the pricing and model-limit descriptions; keep the product field names. No new object IDs.
 - Screenshot corrections, last slice (Closes #649): retook 60 Iceland, Orchestrator and Treasury pictures on invented example data, 31 Icelandic with Icelandic number and date formats and 29 English; accounts and identification numbers are masked, and no picture shows leftover test names. The statement import example, English and Icelandic, now names the statement, account and four lines in its new picture. No new object IDs.
