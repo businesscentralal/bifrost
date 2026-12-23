@@ -89,7 +89,7 @@ The assistant reads the reconciliation; you start the import itself on the bank 
 
    :::
 
-4. Check the imported lines on the reconciliation, and compare the statement balance with the balance the bank reported before you go on.
+4. Check the imported lines on the reconciliation, and compare the statement balance with the balance in online banking before you go on.
 
    :::tip[Example prompt]
 
@@ -97,7 +97,7 @@ The assistant reads the reconciliation; you start the import itself on the bank 
 
    :::
 
-5. Close the summary and reconcile the lines as usual, with **Match Automatically** or by hand.
+5. Reconcile the lines as usual, with **Match Automatically** or by hand.
 
    :::tip[Example prompt]
 

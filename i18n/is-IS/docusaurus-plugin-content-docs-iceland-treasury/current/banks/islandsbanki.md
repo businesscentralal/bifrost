@@ -92,7 +92,7 @@ Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á s�
 
    :::
 
-4. Farðu yfir innfærðu línurnar í afstemmingunni og berðu stöðu yfirlitsins saman við stöðuna sem bankinn gaf upp áður en þú heldur áfram.
+4. Farðu yfir innfærðu línurnar í afstemmingunni og berðu stöðu yfirlitsins saman við stöðuna í netbankanum áður en þú heldur áfram.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -100,7 +100,7 @@ Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á s�
 
    :::
 
-5. Lokaðu samantektinni og afstemmdu línurnar eins og venjulega, með **Para sjálfvirkt** eða handvirkt.
+5. Afstemmdu línurnar eins og venjulega, með **Para sjálfvirkt** eða handvirkt.
 
    :::tip[Dæmi um fyrirmæli]
 
