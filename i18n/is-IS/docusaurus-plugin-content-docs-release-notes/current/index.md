@@ -1,14 +1,14 @@
 ---
 id: index
-title: "Útgáfuglósur"
-sidebar_label: "Útgáfuglósur"
+title: "Útgáfuskýringar"
+sidebar_label: "Útgáfuskýringar"
 sidebar_position: 1
 slug: /
 displayed_sidebar: null
 description: "Hvað breyttist í Bifröst MCP-þjóninum og hverju Bifröst-forriti, með nýjustu útgáfu hvers og eins."
 ---
 
-# Útgáfuglósur
+# Útgáfuskýringar
 
 Bifröst MCP-þjónninn og Bifröst-forritin eru uppfærð með ólíkum hætti og því eru útgáfuskýringarnar aðskildar.
 
@@ -16,7 +16,7 @@ Bifröst MCP-þjónninn og Bifröst-forritin eru uppfærð með ólíkum hætti 
 
 MCP-þjónninn er hýsta Bifröst-þjónustan sem tengir gervigreindaraðstoðarmanninn þinn við Business Central. Uppfærslur hans eru skráðar eftir dagsetningu, ekki útgáfunúmeri.
 
-| Útgáfuglósur | Nýjasta uppfærsla |
+| Útgáfuskýringar | Nýjasta uppfærsla |
 | --- | --- |
 | [Bifröst MCP-þjónninn](/mcp/release-notes/) | 24. nóvember 2026 |
 
@@ -46,4 +46,4 @@ Forritin eru Business Central viðbætur úr Microsoft AppSource. Hvert þeirra 
 | [Bifröst CSP](/csp/release-notes/) | 28.0.1 | 18. desember 2026 |
 | [Bifröst Undirverktakar](/subcontracting/release-notes/) | 29.0.1 | 10. desember 2026 |
 
-Útgáfuglósurnar sjálfar eru á ensku.
+Útgáfuskýringarnar sjálfar eru á ensku.

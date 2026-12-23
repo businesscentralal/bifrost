@@ -58,10 +58,10 @@ export const companyStepsIs: Step[] = [
   },
   {
     id: 'data-setup', title: 'Settu upp gögnin',
-    summary: 'Veldu hvaða reiti fulltrúar eiga ekki að fá, farðu yfir uppsetningarsíðuna og stilltu hve lengi skrár eru geymdar.',
+    summary: 'Veldu hvaða reiti gervigreindarfulltrúar eiga ekki að fá, farðu yfir uppsetningarsíðuna og stilltu hve lengi skrár eru geymdar.',
     who: ['BC admin', 'Data owner'], whoDetail: 'Kerfisstjóri Business Central, með þeim sem á gögnin. Hver stilling tekur mínútu; hvað þarf að vega fyrst er í Fyrir kerfisstjóra.',
     frames: [
-      {title: 'Takmarkaðu reiti sem fulltrúar eiga ekki að fá', img: g('field-access-overview.png'), alt: 'Yfirlit reitaaðgangs Bifröst', body: <>Á síðunni <b>Uppsetning Bifröst</b> velurðu <b>Uppsetning › Reitaaðgangur</b>, svo <b>Nýtt fyrir notanda...</b> til að bæta við línum fyrir notanda eða Entra-forrit. <Link to="/documentation/end-customers/data-access/#field-access">Hvers konar línu á að velja</Link>.</>},
+      {title: 'Takmarkaðu reiti sem gervigreindarfulltrúar eiga ekki að fá', img: g('field-access-overview.png'), alt: 'Yfirlit reitaaðgangs Bifröst', body: <>Á síðunni <b>Uppsetning Bifröst</b> velurðu <b>Uppsetning › Reitaaðgangur</b>, svo <b>Nýtt fyrir notanda...</b> til að bæta við línum fyrir notanda eða Entra-forrit. <Link to="/documentation/end-customers/data-access/#field-access">Hvers konar línu á að velja</Link>.</>},
       {title: 'Farðu yfir uppsetningarsíðuna', img: g('setup-general.png'), alt: 'Hlutinn Almennt á Uppsetningu Bifröst', body: <>Öllum reitum er lýst í <Link to="/help/foundation/bifrost-setup/">Uppsetning Bifröst</Link>. Ákveddu <b>Breytingaskrárvernd</b> af ásetningi, ásamt <b>Uppsetning › Uppsetning breytingaskrár</b>: <Link to="/documentation/end-customers/data-access/#the-changelog-write-guard">Breytingaskrárvernd</Link>.</>},
       {title: 'Stilltu hve lengi skrár eru geymdar', img: g('retention-policies.png'), alt: 'Varðveislureglur', body: <>Opnaðu <b>Uppsetning › Varðveislureglur</b> og stilltu tímabil fyrir Bifröst-skrárnar, fyrst <b>Bifröst skilaboð</b>. Áður en þú velur: <Link to="/documentation/end-customers/administrators/#logs-and-retention">Skrár og varðveisla</Link>.</>},
     ],
