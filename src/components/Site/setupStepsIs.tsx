@@ -49,7 +49,7 @@ export const companyStepsIs: Step[] = [
     summary: 'Gefðu Bifröst MCP-þjóninum samþykki einu sinni í Microsoft Entra ID, fyrir alla stofnunina.',
     who: ['Entra admin'], whoDetail: 'Global Administrator eða Application Administrator í Microsoft Entra ID, einu sinni fyrir alla stofnunina, eftir skref 2.',
     frames: [
-      {title: 'Það sem þú færð úr álfinum', img: s('wizard-5-mcp.png'), alt: 'Skref 5 í álfinum: slóð MCP-þjónsins, samþykktarsíðan og tengiverslanirnar', body: <>Aðstoðarmenn tengjast í gegnum <b>MCP</b>, og Origo rekur Bifröst MCP-þjóninn: þú setur ekkert upp. Skref 5 í uppsetningarálfinum gefur <b>slóð þjónsins</b> (notendurnir þurfa hana), samþykktartengilinn <b>Opna heimildasíðu</b> fyrir fyrirtækjaforritið <i>Origo Bifrost</i>, og tengla á tengilinn í verslunum aðstoðarmannanna. Ef skref 5 sýnir enga slóð eða tengil, hafðu samband við samstarfsaðila þinn í Business Central.</>},
+      {title: 'Það sem þú færð úr álfinum', img: s('wizard-5-mcp.png'), alt: 'Skref 5 í álfinum: slóð MCP-þjónsins, samþykktarsíðan og tengiverslanirnar', body: <>Aðstoðarmenn tengjast í gegnum <b>MCP</b>, og Origo rekur Bifröst MCP-þjóninn: þú setur ekkert upp. Skref 5 í uppsetningarálfinum gefur <b>slóð þjónsins</b> (notendurnir þurfa hana), samþykktartengilinn <b>Opna heimildasíðu</b> fyrir fyrirtækjaforritið <i>Origo Bifrost</i>, og tengla á tenginguna í verslunum aðstoðarmannanna. Ef skref 5 sýnir enga slóð eða tengil, hafðu samband við samstarfsaðila þinn í Business Central.</>},
       {title: 'Hvað samþykkið veitir', body: <>Samþykki kerfisstjóra fyrir allt umhverfið fyrir eitt fyrirtækjaforrit, <i>Origo Bifrost</i>. Það leyfir MCP-þjóninum að skrá notendurna ykkar inn og kalla á Business Central fyrir hönd hvers notanda; það hefur engan eigin aðgang og veitir engum aðgang eitt og sér. Entra sýnir nákvæmar heimildir áður en þú samþykkir; sjá <a href="https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent">Grant tenant-wide admin consent</a> hjá Microsoft. Þjónninn sendir beiðnir og svör áfram: <Link to="/licensing/privacy/">Persónuvernd</Link>.</>},
       {title: 'Gefðu samþykkið', body: <>Entra-kerfisstjórinn opnar samþykktartengilinn einu sinni, fer yfir heimildirnar og samþykkir. Upp frá því getur MCP-þjónninn skráð notendurna ykkar inn.</>},
       {title: 'Athugaðu að það virkaði', body: <>Í <a href="https://entra.microsoft.com">Microsoft Entra admin center</a> sýnir <b>Enterprise applications</b> <i>Origo Bifrost</i>. Notandi sem tengir aðstoðarmann og spyr <i>„Hver er ég í Business Central?“</i> sér fyrirtækin sín; ef engin birtast vantar samþykkið.</>},
@@ -82,7 +82,7 @@ export const companyStepsIs: Step[] = [
 /** Skref kerfisstjóra fyrir aðstoðarmann, einu sinni (aðeins þar sem aðstoðarmaðurinn þarf þau). */
 export const adminFramesIs: Record<string, Frame[]> = {
   claude: [
-    {title: 'Leyfðu sérsniðna tengla', body: <>Í Claude Team eða Enterprise gæti eigandi fyrst þurft að leyfa sérsniðna tengla (custom connectors), og getur þá bætt Bifröst við einu sinni fyrir alla, eftir notendaskrefunum hér fyrir neðan.</>},
+    {title: 'Leyfðu sérsniðnar tengingar', body: <>Í Claude Team eða Enterprise gæti eigandi fyrst þurft að leyfa sérsniðnar tengingar (custom connectors), og getur þá bætt Bifröst við einu sinni fyrir alla, eftir notendaskrefunum hér fyrir neðan.</>},
   ],
   m365: [
     {title: 'Sæktu pakka erindrekans', body: <>Á meðan á prufunni stendur er erindrekinn <code>.zip</code>-skrá. <a href={AGENT_PACKAGE}>Sæktu pakkann</a> og hafðu hann eins og hann er: ekki afþjappa hann. Stofnunin þín þarf að hafa gefið samþykki (skref 3).</>},
@@ -91,7 +91,7 @@ export const adminFramesIs: Record<string, Frame[]> = {
     {title: 'Yfirfarðu og ljúktu', body: <>Farðu í gegnum <b>Security policy</b> og <b>Accept permissions</b>, svo <b>Review &amp; finish</b>. Erindrekinn skráir hvern notanda inn sem hann sjálfan. Það getur tekið smá tíma áður en hann birtist notendum.</>},
   ],
   chatgpt: [
-    {title: 'Leyfðu sérsniðna tengla', body: <>Hvort notendur geta bætt við fjarlægum MCP-þjóni eða sérsniðnum tengli fer eftir ChatGPT-áskriftinni og stillingum stofnunarinnar; kerfisstjóri vinnusvæðisins ræður.</>},
+    {title: 'Leyfðu sérsniðnar tengingar', body: <>Hvort notendur geta bætt við fjarlægum MCP-þjóni eða sérsniðinni tengingu fer eftir ChatGPT-áskriftinni og stillingum stofnunarinnar; kerfisstjóri vinnusvæðisins ræður.</>},
   ],
   other: [
     {title: 'Athugaðu hvort kerfisstjóra þarf', body: <>Sumir aðstoðarmenn leyfa notendum að bæta við MCP-þjónum sjálfir, aðrir þurfa kerfisstjóra. Sjá eigin hjálp aðstoðarmannsins.</>},
@@ -101,9 +101,9 @@ export const adminFramesIs: Record<string, Frame[]> = {
 /** Tenging hvers aðstoðarmanns (skref 2 hjá notanda). */
 export const connectFramesIs: Record<string, Frame[]> = {
   claude: [
-    {title: 'Bættu tenglinum við', body: <>Í Claude, á vefnum eða í <a href="https://claude.ai/download">Claude Desktop</a>, opnarðu <b>Customize › Connectors</b> (eldri útgáfur: <b>Settings › Connectors</b>), velur <b>+ Add</b>, svo <b>Add custom connector</b>. Gefðu honum nafnið <b>Bifröst Origo</b> og límdu slóð þjónsins inn. Láttu valkostina merkta <i>Detected</i> vera eins og þeir eru: þeir þýða að hver og einn skráir sig inn sem hann sjálfur, án client ID eða leyndarmáls; ef þeir finnast ekki, athugaðu slóðina.</>},
-    {title: 'Skráðu þig inn', img: s('claude-connector.png'), alt: 'Tenglalisti Claude, með Bifröst Origo tengt', body: <>Veldu <b>Connect</b> og skráðu þig inn með aðganginum sem hefur aðgang að Business Central. Microsoft sýnir hvað tengillinn biður um; veldu <b>Accept</b>. Láttu <i>Consent on behalf of your organization</i> vera nema þú sért kerfisstjórinn. Hann er tengdur þegar hann sýnir <b>Disconnect</b>.</>},
-    {title: 'Kveiktu á honum í spjalli', img: s('claude-connector-in-chat.png'), alt: 'Kveikt á Bifröst Origo fyrir spjall', body: <>Veldu <b>+</b>, svo <b>Connectors</b>, og gættu þess að kveikt sé á Bifröst Origo.</>},
+    {title: 'Bættu tengingunni við', body: <>Í Claude, á vefnum eða í <a href="https://claude.ai/download">Claude Desktop</a>, opnarðu <b>Customize › Connectors</b> (eldri útgáfur: <b>Settings › Connectors</b>), velur <b>+ Add</b>, svo <b>Add custom connector</b>. Gefðu henni nafnið <b>Bifröst Origo</b> og límdu slóð þjónsins inn. Láttu valkostina merkta <i>Detected</i> vera eins og þeir eru: þeir þýða að hver og einn skráir sig inn sem hann sjálfur, án client ID eða leyndarmáls; ef þeir finnast ekki, athugaðu slóðina.</>},
+    {title: 'Skráðu þig inn', img: s('claude-connector.png'), alt: 'Tengingalisti Claude, með Bifröst Origo tengt', body: <>Veldu <b>Connect</b> og skráðu þig inn með aðganginum sem hefur aðgang að Business Central. Microsoft sýnir hvað tengingin biður um; veldu <b>Accept</b>. Láttu <i>Consent on behalf of your organization</i> vera nema þú sért kerfisstjórinn. Hún er tengd þegar hún sýnir <b>Disconnect</b>.</>},
+    {title: 'Kveiktu á henni í spjalli', img: s('claude-connector-in-chat.png'), alt: 'Kveikt á Bifröst Origo fyrir spjall', body: <>Veldu <b>+</b>, svo <b>Connectors</b>, og gættu þess að kveikt sé á Bifröst Origo.</>},
     {title: 'Samþykktu verkfærin', img: s('claude-allow-tool.png'), alt: 'Claude spyr áður en það notar Bifröst-verkfæri í fyrsta sinn', body: <>Í fyrsta sinn sem Claude vill nota Bifröst-verkfæri spyr það. <b>Allow once</b> leyfir þér að athuga hvert kall; <b>Always allow</b> hættir að spyrja fyrir það verkfæri. Byrjaðu á <b>Allow once</b>.</>},
     approvalNote,
   ],
@@ -118,17 +118,17 @@ export const connectFramesIs: Record<string, Frame[]> = {
     approvalNote,
   ],
   chatgpt: [
-    {title: 'Bættu honum við sem fjarlægum MCP-þjóni', body: <>Bifröst-tengillinn er ekki enn í verslun OpenAI; <b>OpenAI ChatGPT</b>-aðgerðin á síðunni Uppsetning Bifröst opnar verslunina án hans. Þangað til, ef vinnusvæðið leyfir það, bætirðu slóð þjónsins við sem fjarlægum MCP-þjóni eða sérsniðnum tengli, skráir þig inn með vinnuaðganginum, kveikir á honum í spjalli og samþykkir verkfærin.</>},
+    {title: 'Bættu henni við sem fjarlægum MCP-þjóni', body: <>Bifröst-tengingin er ekki enn í verslun OpenAI; <b>OpenAI ChatGPT</b>-aðgerðin á síðunni Uppsetning Bifröst opnar verslunina án hennar. Þangað til, ef vinnusvæðið leyfir það, bætirðu slóð þjónsins við sem fjarlægum MCP-þjóni eða sérsniðinni tengingu, skráir þig inn með vinnuaðganginum, kveikir á henni í spjalli og samþykkir verkfærin.</>},
     approvalNote,
   ],
   other: [
-    {title: 'Bættu þjóninum við', body: <>Í stillingum aðstoðarmannsins bætirðu slóð þjónsins við sem fjarlægum MCP-þjóni eða sérsniðnum tengli; hjálp hans segir hvar. Svo sama mynstur og í Claude: skráðu þig inn með vinnuaðganginum, kveiktu á honum, samþykktu verkfærin. Breytingar á því hvernig Bifröst vinnur með aðstoðarmönnum: <Link to="/mcp/release-notes/">Útgáfuskýringar MCP</Link>.</>},
+    {title: 'Bættu þjóninum við', body: <>Í stillingum aðstoðarmannsins bætirðu slóð þjónsins við sem fjarlægum MCP-þjóni eða sérsniðinni tengingu; hjálp hans segir hvar. Svo sama mynstur og í Claude: skráðu þig inn með vinnuaðganginum, kveiktu á henni, samþykktu verkfærin. Breytingar á því hvernig Bifröst vinnur með aðstoðarmönnum: <Link to="/mcp/release-notes/">Útgáfuskýringar MCP</Link>.</>},
     approvalNote,
   ],
 };
 
 export const pickFramesIs = (name: string, usesUrl: boolean): Frame[] => [
-  {title: 'Það sem þú þarft fyrst', body: <>Aðgang að {name}, og á vinnusvæði fyrirtækis, heimild til að bæta við tengli; sum fyrirtæki leyfa aðeins eiganda vinnusvæðisins að bæta við tenglum. Þinn Business Central-notandi, með Bifröst-heimildunum sem kerfisstjórinn gaf þér: aðstoðarmaðurinn vinnur sem þú, með nákvæmlega þínum réttindum.{usesUrl ? ' Og slóð þjónsins, sem þú límir inn þegar þú bætir tenglinum við.' : ''}</>},
+  {title: 'Það sem þú þarft fyrst', body: <>Aðgang að {name}, og á vinnusvæði fyrirtækis, heimild til að bæta við tengingu; sum fyrirtæki leyfa aðeins eiganda vinnusvæðisins að bæta við tengingum. Þinn Business Central-notandi, með Bifröst-heimildunum sem kerfisstjórinn gaf þér: aðstoðarmaðurinn vinnur sem þú, með nákvæmlega þínum réttindum.{usesUrl ? ' Og slóð þjónsins, sem þú límir inn þegar þú bætir tengingunni við.' : ''}</>},
   {title: 'Tvennt sem gott er að vita', body: <>Aðstoðarmaðurinn þarf eigið leyfi frá sinni veitu, eins og í dag. Og það sem hann les úr Business Central fer til þeirrar veitu, samkvæmt samningi fyrirtækisins við hana: <Link to="/documentation/how-it-works/#where-your-data-goes">Hvert gögnin fara</Link>.</>},
 ];
 
@@ -138,7 +138,7 @@ export const firstQuestionFramesIs: Frame[] = [
   {title: 'Ef svarið er ekki rétt', body: <ul style={{margin: 0, paddingLeft: 18}}>
     <li><b>Rangt fyrirtæki:</b> biddu aðstoðarmanninn að skipta um fyrirtæki.</li>
     <li><b>Rangur notandi:</b> stoppaðu, og láttu kerfisstjórann vita.</li>
-    <li><b>Engin Business Central-verkfæri:</b> ekki er kveikt á tenglinum í þessu spjalli.</li>
+    <li><b>Engin Business Central-verkfæri:</b> ekki er kveikt á tengingunni í þessu spjalli.</li>
     <li><b>Samþykktartengill:</b> opnaðu hann, eða sendu hann á kerfisstjórann; sjá <Link to="/documentation/end-customers/users/#approving-a-new-assistant">Samþykki nýs aðstoðarmanns</Link>.</li>
     <li><b>Engin umhverfi eða fyrirtæki:</b> samþykki stofnunarinnar vantar.</li>
     <li><b>Köllum hafnað fyrir fyrirtækið:</b> uppsetningarálfurinn er ekki búinn þar.</li>
@@ -147,13 +147,13 @@ export const firstQuestionFramesIs: Frame[] = [
 ];
 
 export const aiIs: Record<string, {name: string; sub: string; who: string; admin?: {title: string; body: string; role: string}}> = {
-  claude: {name: 'Claude', sub: 'Vefur eða skjáborð', who: 'Hver notandi bætir tenglinum við. Eigendur Team og Enterprise geta bætt honum við einu sinni fyrir alla.',
-    admin: {title: 'Leyfðu sérsniðna tengla', body: 'Claude Team eða Enterprise: eigandinn gæti fyrst þurft að leyfa sérsniðna tengla, og getur bætt Bifröst við einu sinni fyrir alla.', role: 'Eigandi Claude'}},
+  claude: {name: 'Claude', sub: 'Vefur eða skjáborð', who: 'Hver notandi bætir tengingunni við. Eigendur Team og Enterprise geta bætt henni við einu sinni fyrir alla.',
+    admin: {title: 'Leyfðu sérsniðnar tengingar', body: 'Claude Team eða Enterprise: eigandinn gæti fyrst þurft að leyfa sérsniðnar tengingar, og getur bætt Bifröst við einu sinni fyrir alla.', role: 'Eigandi Claude'}},
   m365: {name: 'Microsoft 365 Copilot', sub: 'Cowork eða Copilot Chat', who: 'Kerfisstjóri gefur Bifröst út einu sinni, svo bætir hver notandi honum við. Engin slóð þjóns er nauðsynleg. Erindrekinn í Copilot Chat er í prufu: spurðu Origo.',
     admin: {title: 'Gefðu Bifröst út í Microsoft 365', body: 'Microsoft 365-kerfisstjóri sem má sýsla með erindreka hleður upp pakka Bifröst-erindrekans (.zip, ekki afþjappa) undir Agents, All agents, Add agent, velur hver fær hann og fer yfir heimildirnar.', role: 'Microsoft 365-kerfisstjóri'}},
   studio: {name: 'Copilot Studio', sub: 'Þínir eigin erindrekar', who: 'Sá sem smíðar erindrekann bætir Bifröst við sem MCP-þjóni.'},
-  chatgpt: {name: 'ChatGPT', sub: 'Ekki enn í versluninni', who: 'Hver notandi, ef ChatGPT-vinnusvæðið leyfir fjarlæga MCP-þjóna eða sérsniðna tengla.',
-    admin: {title: 'Leyfðu sérsniðna tengla', body: 'Kerfisstjóri ChatGPT-vinnusvæðisins athugar að fjarlægir MCP-þjónar eða sérsniðnir tenglar séu leyfðir. Það fer eftir áskrift og stillingum.', role: 'ChatGPT-kerfisstjóri'}},
+  chatgpt: {name: 'ChatGPT', sub: 'Ekki enn í versluninni', who: 'Hver notandi, ef ChatGPT-vinnusvæðið leyfir fjarlæga MCP-þjóna eða sérsniðnar tengingar.',
+    admin: {title: 'Leyfðu sérsniðnar tengingar', body: 'Kerfisstjóri ChatGPT-vinnusvæðisins athugar að fjarlægir MCP-þjónar eða sérsniðnar tengingar séu leyfðar. Það fer eftir áskrift og stillingum.', role: 'ChatGPT-kerfisstjóri'}},
   other: {name: 'Önnur gervigreind', sub: 'Grok og hvaða MCP-biðlari sem er', who: 'Hvaða aðstoðarmaður sem styður fjarlæga MCP-þjóna, til dæmis Grok ef uppsetningin styður það.',
     admin: {title: 'Athugaðu hvort kerfisstjóra þarf', body: 'Sumir aðstoðarmenn leyfa notendum að bæta við MCP-þjónum sjálfir, aðrir þurfa kerfisstjóra. Sjá eigin hjálp aðstoðarmannsins.', role: 'Kerfisstjóri gervigreindarinnar'}},
 };

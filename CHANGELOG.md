@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Site redesign pages, Icelandic wording corrections (Closes #646): a connector is "tenging" (not "tengill"), release is "gefa út", domains are "lén", "Bifröst skilaboð", "breytingaskrárvernd" and two grammar fixes. English unchanged. No new object IDs.
 - DocEx incoming-documents guide, English and Icelandic (Refs #623, source OrigoSoftwareSolutions/bc-origo-bifrost-iceland-docex#331, merged PR OrigoSoftwareSolutions/bc-origo-bifrost-iceland-docex#355): how to give invoice totals with a prepayment or a rounding, how each UBL format shows the rounding, and when to give the amount to pay yourself. Staging only; no new object IDs.
 - Orchestrator help, English and Icelandic (Refs businesscentralal/bc-origo-bifrost-orchestrator#445, PR businesscentralal/bc-origo-bifrost-orchestrator#451): Playbook Card, Transform Fields: Format Number and Format Date with a .NET format string and a .NET culture name. The Icelandic page gets the section it lacked. Staging only; no new object IDs.
 - DocEx incoming-documents guide, English and Icelandic (Refs #622): format choices and default, format-controlled UBL version, and the catalogue's own version with default 1. Staging only; no new object IDs.
