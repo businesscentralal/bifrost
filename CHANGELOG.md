@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- ON HOLD, merged only if InExchange is released with Document Exchange 28.0.3: InExchange on the Iceland DocEx overview, send and incoming-documents guides, listing, user scenarios, release notes and Document Exchange Setup help, English and Icelandic. No new object IDs.
 - Iceland Treasury guides, English and Icelandic (Closes #642, Refs #477): the example prompts on 11 pages (Gjaldskil, InKasso, the five bank pages, payments and claims, card payments, expense cards, statement import) now sit directly under the step they belong to, instead of in a list at the bottom. Wording unchanged. The 22 matching entries are removed from `tools/example-prompts-baseline.json`. Staging only; no new object IDs.
 - Site redesign pages, Icelandic wording corrections (Closes #646): a connector is "tenging" (not "tengill"), release is "gefa út", domains are "lén", "Bifröst skilaboð", "breytingaskrárvernd" and two grammar fixes. English unchanged. No new object IDs.
 - Icelandic corrections in docs and help pages, Icelandic only (Refs #647): wording in the Iceland payroll and setup guides, the Foundation user setup and groups help and the language model card; the Manufacturing planning worksheet page uses the names an Icelandic Business Central shows for the page, the action and the action messages, and its headings carry the English anchors. No new object IDs.

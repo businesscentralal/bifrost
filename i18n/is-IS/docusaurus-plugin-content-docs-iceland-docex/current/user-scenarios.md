@@ -14,7 +14,7 @@ Bifröst. Sjá „Prófunarauðkenni“ og „Aðstoðarmaður“ hér fyrir ne�
 
 ## Prófunarauðkenni {#test-credentials}
 
-Þessi viðbót skiptist á skjölum í gegnum skjalaskiptanet Advania, Unimaze og Centara.
+Þessi viðbót skiptist á skjölum í gegnum skjalaskiptanet Advania, InExchange, Unimaze og Centara.
 
 **Útvegið:** Prófunarauðkenni fyrir prófunarumhverfi Unimaze fyrir tvo prófunaraðila, sendanda og
 viðtakanda, hvorn með þeirri kennitölu sem aðilinn er skráður með. Origo lætur þau fylgja umsókninni.

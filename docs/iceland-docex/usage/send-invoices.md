@@ -11,8 +11,8 @@ description: "Check that a customer can receive an e-invoice, send a posted sale
 assistant to send it and to tell you whether it was delivered. The result is kept on the posted
 document, in **Document Exchange Status**. The same steps apply to a posted sales credit memo.
 
-You need an agreement with one of the networks on **Document Exchange Setup**: **Advania**, **Unimaze**
-or **Centara**. Start on that network's test environment and send one document from start to finish
+You need an agreement with one of the networks on **Document Exchange Setup**: **Advania**, **InExchange**,
+**Unimaze** or **Centara**. Start on that network's test environment and send one document from start to finish
 before you switch to **Production**.
 
 ## Before you start {#before-you-start}
@@ -27,6 +27,8 @@ before you switch to **Production**.
    network's group and run the connection test. The credential fields are masked. A stored password,
    API key or client secret shows as eight dots, and the stored value is never shown again.
    - **Advania:** environment **Test**, **Username** and **Password**, then **Test Advania Connection**.
+   - **InExchange:** environment **Test**, **Company UUID** and **User API Key**, then **Test InExchange
+     Connection**.
    - **Unimaze:** environment **Test**, **Username** and **Password or API Key**, then **Test Unimaze
      Connection**.
    - **Centara:** environment **Test**, **Client ID** and **Client Secret**, then **Test Centara
@@ -63,7 +65,7 @@ the registration number or send the invoice another way.
 
    :::
 
-3. Through Centara you can ask the assistant to check the e-invoice before it is sent. The check
+3. Through InExchange and Centara you can ask the assistant to check the e-invoice before it is sent. The check
    lists everything that needs correcting and sends nothing.
 4. When the network accepts the document, **Document Exchange Status** on the posted invoice becomes
    **Sent to Document Exchange Service**.
@@ -101,6 +103,8 @@ Through Advania and Unimaze you can also ask for the history of a document on th
 
 ## Common errors {#common-errors}
 
+- **A send through InExchange failed.** Ask your assistant to send the failed invoice again. This works
+  only for an invoice that InExchange reports as failed.
 - **Already sent.** The send is refused, and the assistant tells you the current **Document Exchange
   Status**. The
   posted document is unchanged. Check with the recipient whether the document arrived, and ask a

@@ -5,7 +5,7 @@ sidebar_label: "Skjöl á innleið"
 sidebar_position: 2
 sidebar_custom_props:
   top: true
-description: "Afgreiddu alla reikninga sem berast í Business Central með aðstoðarmanninum þínum: rafræna reikninga frá Advania, Unimaze og Centara, og reikninga í PDF, skönnun eða á ljósmynd sem breytt er í rafræna reikninga á Peppol BIS 3.0 sniði með UBL-myndun."
+description: "Afgreiddu alla reikninga sem berast í Business Central með aðstoðarmanninum þínum: rafræna reikninga frá Advania, InExchange, Unimaze og Centara, og reikninga í PDF, skönnun eða á ljósmynd sem breytt er í rafræna reikninga á Peppol BIS 3.0 sniði með UBL-myndun."
 ---
 
 # Skjöl á innleið frá upphafi til enda
@@ -13,7 +13,7 @@ description: "Afgreiddu alla reikninga sem berast í Business Central með aðst
 **Allir reikningar frá birgjum fara sömu leið, á hvaða formi sem þeir berast.** Ásamt
 [Bifröst Foundation](/foundation/) gerir Bifröst Ísland DocEx aðstoðarmanninum þínum kleift að fara með skjal á
 innleið frá fyrstu skrá að innkaupareikningi eða færslubókarlínum í Business Central. Rafrænn reikningur
-frá Advania, Unimaze eða Centara er lesinn eins og hann er. Reikningi sem berst sem PDF-skjal, skönnun eða ljósmynd er
+frá Advania, InExchange, Unimaze eða Centara er lesinn eins og hann er. Reikningi sem berst sem PDF-skjal, skönnun eða ljósmynd er
 fyrst breytt í rafrænan reikning á Peppol BIS 3.0 sniði með **UBL-myndun**, svo Business Central lesi
 hann á sama hátt.
 
@@ -22,7 +22,7 @@ hann á sama hátt.
 | Forrit | Hvað það bætir við |
 |---|---|
 | **Bifröst Foundation** | Stofnar skjal á innleið úr skrá, bætir fleiri skrám við það, velur hver skráin er aðalskráin, les skjalið og skrár þess, og gerir úr því innkaupareikning, kreditreikning eða færslubókarlínur. |
-| **Bifröst Ísland DocEx** | Sækir rafræna reikninga frá Advania, Unimaze og Centara, myndar rafrænan UBL-reikning úr gögnum reiknings í PDF, skönnun eða á ljósmynd, finnur lánardrottin eftir kennitölu, varpar Peppol-kóðum og ákveður fjárhagsreikningana. |
+| **Bifröst Ísland DocEx** | Sækir rafræna reikninga frá Advania, InExchange, Unimaze og Centara, myndar rafrænan UBL-reikning úr gögnum reiknings í PDF, skönnun eða á ljósmynd, finnur lánardrottin eftir kennitölu, varpar Peppol-kóðum og ákveður fjárhagsreikningana. |
 
 ## Áður en þú byrjar {#before-you-start}
 
@@ -45,7 +45,7 @@ hann á sama hátt.
 | 3 | **Yfirfarðu það.** Lánardrottinn finnst eftir kennitölu, kóðum er varpað í gegnum BIS30 kóðavörpun, og upphæðin verður að stemma við þá upphæð sem birgirinn biður um að fá greidda. | | Berðu rafræna reikninginn saman við frumritið: lánardrottin, dagsetningar, línur, VSK og upphæð. |
 | 4 | **Gerðu innkaupaskjalið.** | Innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar **Bókunaraðferð skjala á innleið** hjá lánardrottninum segir svo. Línur sem eru ekki vörur fá fjárhagsreikning úr VSK fjárhagsreikn.vörpun lánardrottins: úr línunni með sama VSK%, annars úr 0% línu lánardrottinsins. Ef hvorug er til ræður **Vörpun texta á reikning**. | Það sama. |
 | 5 | **Yfirfarðu og bókaðu** innkaupaskjalið eða færslubókarlínurnar í Business Central eins og venjulega. | | |
-| 6 | **Ljúktu málinu gagnvart birgjanum.** | Hjá Advania og Unimaze staðfestir þú móttökuna við skjalaskiptanetið. Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef lánardrottinn er stilltur á það. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
+| 6 | **Ljúktu málinu gagnvart birgjanum.** | Hjá Advania og Unimaze staðfestir þú móttökuna við skjalaskiptanetið. Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef lánardrottinn er stilltur á það. InExchange merkir reikning afgreiddan þegar færslan hans er til í Business Central. Í gegnum Unimaze og InExchange getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
 
 ## Á síðunum {#on-the-pages}
 
@@ -123,14 +123,17 @@ og má ekki vera lokaður.
 ## Svara birgjanum {#answer-the-supplier}
 
 Þegar rafræni reikningurinn kom um **Advania** eða **Unimaze** skaltu láta netið vita að þú hafir tekið
-við honum, svo sama skjal sé ekki sótt aftur. Í gegnum **Unimaze** getur þú líka látið birgjann vita að
-reikningurinn hafi verið greiddur, eða hafnað honum. Höfnun þarf ástæðu og hvað birgirinn á að gera.
+við honum, svo sama skjal sé ekki sótt aftur. Í gegnum **Unimaze** og **InExchange** getur þú líka látið
+birgjann vita að reikningurinn hafi verið greiddur, eða hafnað honum. Höfnun þarf ástæðu og hvað birgirinn á að gera.
 
 :::tip[Dæmi um fyrirmæli]
 
 „Láttu birgjann vita í gegnum Unimaze að reikningur 2026-118 hafi verið greiddur.“
 
 :::
+
+**InExchange** merkir reikning afgreiddan þegar færslan hans er til í Business Central. Höfnun í gegnum
+InExchange er endanleg: sama skjali er ekki hægt að hafna tvisvar.
 
 **Centara** fær að vita að skjal hafi verið móttekið þegar Business Central hefur lokið við það. Hjá
 lánardrottni með **Bókunaraðferð skjala á innleið** stillta á **Innkaupaskjal** er innkaupaskjalið

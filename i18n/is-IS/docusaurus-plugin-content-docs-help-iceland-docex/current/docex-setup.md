@@ -19,6 +19,7 @@ Hvert net hefur eigin flokk með reit fyrir umhverfi og reitum fyrir innskránin
 | Flokkur | Reitir |
 | --- | --- |
 | **Advania** | **Advania umhverfi** (Raunumhverfi eða Prófun), **Notandanafn**, **Lykilorð**, **Advania notandanafn fyrir vefviðmót** |
+| **InExchange** | **InExchange umhverfi** (Raunumhverfi eða Prófun), **Fyrirtækisauðkenni (UUID)**, **API lykill notanda**, **Hugbúnaðarlykill** og reitirnir undir **Móttökusnið** |
 | **Unimaze** | **Unimaze umhverfi** (Raunumhverfi eða Prófun), **Notandanafn**, **Lykilorð eða API lykill** |
 | **Centara** | **Centara umhverfi** (Raunumhverfi eða Prófunarumhverfi), **Biðlaraauðkenni**, **Biðlaraleyndarmál** |
 
@@ -32,8 +33,8 @@ Hvert net hefur eigin flokk með reit fyrir umhverfi og reitum fyrir innskránin
 
 Þú slærð innskráningarupplýsingarnar inn í reiti hvers flokks. Reitirnir eru faldir.
 
-- **Notandanafn** og **Biðlaraauðkenni** eru auðkenni: augað birtir geymda gildið.
-- **Lykilorð**, **Lykilorð eða API lykill** og **Biðlaraleyndarmál** eru leyndarmál: geymt leyndarmál birtist
+- **Notandanafn**, **Fyrirtækisauðkenni (UUID)** og **Biðlaraauðkenni** eru auðkenni: augað birtir geymda gildið.
+- **Lykilorð**, **API lykill notanda**, **Hugbúnaðarlykill**, **Lykilorð eða API lykill** og **Biðlaraleyndarmál** eru leyndarmál: geymt leyndarmál birtist
   sem átta punktar og geymda gildið er aldrei sýnt.
 - Nýtt gildi kemur í stað þess sem geymt er. Ef reitur er hreinsaður er gildið fjarlægt eftir að þú staðfestir.
 
@@ -41,6 +42,7 @@ Hvert net hefur eigin flokk með reit fyrir umhverfi og reitum fyrir innskránin
 | --- | --- |
 | Advania | Notandanafn og lykilorð vefþjónustunotandans hjá Advania. |
 | Unimaze | Notandanafn og lykilorð. Til að skrá þig inn með API lykli í staðinn skilur þú notandanafnið eftir autt og slærð lykilinn inn í **Lykilorð eða API lykill**. |
+| InExchange | Fyrirtækisauðkenni (UUID) og API lykill notanda frá InExchange. Skildu **Hugbúnaðarlykill** eftir auðan nema Origo láti þig fá lykil: forritið notar þá sinn eigin. |
 | Centara | Biðlaraauðkenni og biðlaraleyndarmál úr þjónustugátt Centara. Centara þarf engan API lykil. |
 
 Innskráningarupplýsingar eru geymdar í leyndarmálageymslu Bifröst. Þær eru ekki afritaðar úr eldra forriti
@@ -55,6 +57,11 @@ eða við uppfærslu: sláðu þær aftur inn eftir uppsetningu.
 | | **Opna Advania vefviðmót** | Opnar vefviðmót Advania í vafranum með einni innskráningu. |
 | **Unimaze** | **Hreinsa innskráningarupplýsingar** | Fjarlægir notandanafn og lykilorð eða API lykil fyrir valið umhverfi, eftir að þú staðfestir. |
 | | **Prófa Unimaze tengingu** | Skráir sig inn hjá Unimaze og sýnir aðila fyrirtækisins á netinu, sem finnst eftir **Kennitala fyrirtækis** í **Fyrirtækjaupplýsingum**, og hve mörg skeyti eru í innhólfinu og ósótt, eða segir hvers vegna tengingin mistókst og hvað á að athuga. |
+| **InExchange** | **Hreinsa innskráningarupplýsingar** | Fjarlægir fyrirtækisauðkenni (UUID), API lykil notanda og hugbúnaðarlykil fyrir valið umhverfi, eftir að þú staðfestir. |
+| | **Prófa InExchange tengingu** | Skráir sig inn hjá InExchange og sýnir nafn fyrirtækisins sem innskráningarupplýsingarnar tilheyra, eða segir hvers vegna tengingin mistókst. Hún les líka hvað fyrirtækið er skráð til að taka á móti og uppfærir reitina undir **Móttökusnið**. |
+| | **Lesa móttökusnið** | Les hvað fyrirtækið er skráð til að taka á móti á netinu. Engu er breytt. |
+| | **Forskoða móttökusnið** | Sýnir hverju **Skrá móttökusnið** myndi bæta við. Ekkert er sent. |
+| | **Skrá móttökusnið** | Skráir þær tegundir skjala sem þú hakaðir við og eru ekki skráðar enn. Fyrri skráningar haldast. |
 | **Centara** | **Hreinsa innskráningarupplýsingar** | Fjarlægir biðlaraauðkenni og biðlaraleyndarmál fyrir valið umhverfi, eftir að þú staðfestir. |
 | | **Prófa Centara tengingu** | Skráir sig inn hjá Centara með biðlaraauðkenni og biðlaraleyndarmáli og les eitt sent skjal, og segir hvort tengingin tókst eða hvers vegna hún mistókst. |
 | **Almennt** | **Leyndarmál forrits** | Opnar lista yfir leyndarmál forritsins: hver eru geymd, hvenær og af hverjum. |
@@ -64,6 +71,18 @@ eða við uppfærslu: sláðu þær aftur inn eftir uppsetningu.
 | | **VSK fjárhagsreikn.vörpun** | Opnar [VSK fjárhagsreikn.vörpun lánardrottins](/help/iceland-docex/vend-vat-gl-map/). |
 
 ![Skilaboðin eftir Prófa Unimaze tengingu: tengt við prófunarumhverfi Unimaze sem aðili fyrirtækisins, með fjölda skeyta í innhólfinu og hve mörg hafa ekki verið sótt í Business Central](/img/iceland-docex/is-is/test-unimaze-connection.png)
+
+## Móttökusnið InExchange {#inexchange}
+
+Reitirnir undir **Móttökusnið** í flokknum **InExchange** ráða því hvaða tegundir skjala önnur fyrirtæki
+geta sent þér um InExchange: **Pantanir**, **Pöntunarsvör**, **Vörulistar**, **Vörulistasvör**,
+**Afhendingartilkynningar**, **Áminningar**, **Reikningssvör** og **Reikningar og kreditreikningar**.
+
+1. Veldu **Lesa móttökusnið**. Reitirnir sýna hvað er skráð í dag.
+2. Hakaðu við þær tegundir skjala sem þú vilt taka á móti.
+3. Veldu **Forskoða móttökusnið** til að sjá hverju yrði bætt við, í **Niðurstaða móttökusniða**.
+4. Veldu **Skrá móttökusnið**. Aðeins því sem vantar er bætt við og fyrri skráningar haldast. Skráningin
+   breytir því hvernig önnur fyrirtæki ná til þín á Peppol, svo skoðaðu forskoðunina fyrst.
 
 ## Fyrirtæki afritað í prófunarumhverfi {#copy-to-sandbox}
 
@@ -82,7 +101,8 @@ hana, eða **Uppsetningarleiðsögn** á þessari síðu, og leyfðu beiðnirnar
 2. Gakktu úr skugga um að **Kennitala fyrirtækis** í **Fyrirtækjaupplýsingum** sé kennitala fyrirtækisins.
 3. Veldu prófunarumhverfi fyrir hvert net sem þú notar (**Prófun**, hjá Centara **Prófunarumhverfi**).
 4. Sláðu innskráningarupplýsingarnar inn í reitina í flokki netsins.
-5. Veldu **Prófa Advania tengingu**, **Prófa Unimaze tengingu** eða **Prófa Centara tengingu** og lestu
+5. Veldu **Prófa Advania tengingu**, **Prófa InExchange tengingu**, **Prófa Unimaze tengingu** eða
+   **Prófa Centara tengingu** og lestu
    niðurstöðuna.
 6. Ef þú tekur á móti reikningum velur þú **Uppfæra BII gagnaskiptaskilgreiningar** og fyllir út
    [BIS30 kóðavörpun](/help/iceland-docex/bis30-code-map/) og

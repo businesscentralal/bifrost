@@ -12,8 +12,8 @@ description: "Athugaðu hvort viðskiptamaður geti tekið á móti rafrænum re
 er geymd á bókaða skjalinu, í reitnum **Staða skjalaskipta**. Sömu skref eiga við um bókaðan
 sölukreditreikning.
 
-Þú þarft samning við eitt af netunum á **Uppsetning skjalaskipta**: **Advania**, **Unimaze** eða
-**Centara**. Byrjaðu í prófunarumhverfi netsins og sendu eitt skjal frá upphafi til enda áður en þú
+Þú þarft samning við eitt af netunum á **Uppsetning skjalaskipta**: **Advania**, **InExchange**,
+**Unimaze** eða **Centara**. Byrjaðu í prófunarumhverfi netsins og sendu eitt skjal frá upphafi til enda áður en þú
 skiptir yfir í **Raunumhverfi**.
 
 ## Áður en þú byrjar {#before-you-start}
@@ -29,6 +29,8 @@ skiptir yfir í **Raunumhverfi**.
    biðlaraleyndarmál birtist sem átta punktar og geymda gildið er aldrei sýnt aftur.
    - **Advania:** umhverfið **Prófun**, **Notandanafn** og **Lykilorð**, síðan **Prófa Advania
      tengingu**.
+   - **InExchange:** umhverfið **Prófun**, **Fyrirtækisauðkenni (UUID)** og **API lykill notanda**,
+     síðan **Prófa InExchange tengingu**.
    - **Unimaze:** umhverfið **Prófun**, **Notandanafn** og **Lykilorð eða API lykill**, síðan **Prófa
      Unimaze tengingu**.
    - **Centara:** umhverfið **Prófunarumhverfi**, **Biðlaraauðkenni** og **Biðlaraleyndarmál**, síðan
@@ -67,7 +69,7 @@ viðskiptamannaspjaldinu.“
 
    :::
 
-3. Um Centara getur þú beðið aðstoðarmanninn að yfirfara rafræna reikninginn áður en hann er sendur.
+3. Um InExchange og Centara getur þú beðið aðstoðarmanninn að yfirfara rafræna reikninginn áður en hann er sendur.
    Yfirferðin telur upp allt sem þarf að leiðrétta og sendir ekkert.
 4. Þegar netið tekur við skjalinu verður **Staða skjalaskipta** á bókaða reikningnum **Sent í
    skjalaskiptaþjónustu**.
@@ -105,6 +107,8 @@ fyrir þig. Um Advania og Unimaze getur þú líka beðið um sögu skjals hjá 
 
 ## Algengar villur {#common-errors}
 
+- **Sending um InExchange mistókst.** Biddu aðstoðarmanninn að senda reikninginn aftur. Það er aðeins
+  hægt fyrir reikning sem InExchange segir að hafi mistekist.
 - **Þegar sent.** Sendingunni er hafnað og aðstoðarmaðurinn segir þér gildið í **Staða skjalaskipta**.
   Bókaða skjalið er óbreytt. Kannaðu hjá viðtakandanum hvort skjalið hafi borist og biddu kerfisstjóra
   Business Central að ákveða næsta skref.
