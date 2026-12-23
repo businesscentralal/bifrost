@@ -22,7 +22,7 @@ The MCP server is the hosted Bifröst service that connects your AI assistant to
 
 ## Apps
 
-The apps are Business Central extensions from Microsoft AppSource. Each one has its own version numbers. An app that is not released yet is shown as such.
+The apps are Business Central extensions from Microsoft AppSource. Each one has its own version numbers.
 
 | App | Latest version | Released |
 | --- | --- | --- |

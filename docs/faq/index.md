@@ -124,7 +124,7 @@ a similar name does not mean that the settings or permissions are shared.
 | [Scheduler](/orchestrator/) (Bifröst Orchestrator) | Runs work on a schedule and supervises the job queue. | Your Business Central. |
 | [Chat](/language-models/chat/) (Bifröst Language Models) | Lets you chat beside your Business Central records using a model you choose. Language Models also supplies AI support for Playbooks. | Your Business Central, calling the model provider you configure. |
 | [Bifröst Attachments](/attachments/) | Lets assistants and routines work with files through the accounts you configure, and with Business Central data exchange. | The app and setup are in Business Central; files are in the connected storage. |
-| [Bifröst ODBC](/odbc/) — coming soon | Gives read-only access to approved external databases. | Setup in Business Central, with a local agent beside the external database. |
+| [Bifröst ODBC](/odbc/) | Gives read-only access to approved external databases. | Setup in Business Central, with a local agent beside the external database. |
 
 The skill on the language model card is for Bifröst's own use. It is never sent to outside assistants;
 see [the Language Models skill answer](#terms-language-model-skill).
