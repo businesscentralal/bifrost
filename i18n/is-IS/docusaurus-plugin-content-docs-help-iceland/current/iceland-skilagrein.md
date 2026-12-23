@@ -46,7 +46,14 @@ lykilorðið sem innheimtuaðilinn gaf þér. Þá er kveikt á **Lykilorð skr�
 
 ## Gott að vita {#good-to-know}
 
-- Sá sem sendir skilagrein þarf að hafa `BIFROST Collect ori`; sjá [Heimildir](/iceland/#permissions).
+- Til að búa til, athuga, senda, bakfæra og opna aftur skilagrein þarf `BIFROST Collect ori`; sjá [Heimildir](/iceland/#permissions).
+- Lykilorð þarf aðeins fyrir innheimtuaðila sem krefst auðkenningar (**Vefþjónusta krefst auðkenningar**). Sendingu til
+  slíks innheimtuaðila án geymds lykilorðs er hafnað og ekkert er sent.
 - Lykilorð er aldrei sent í beiðninni sjálfri. Forritið notar það sem er geymt hér og hafnar beiðni sem
   ber lykilorð.
-- Yfirfarðu skilagreinina áður en þú sendir hana. Hún er þín skilagrein til innheimtuaðilans.
+- Búðu til, lestu og athugaðu skilagreinina áður en þú sendir hana. Bifröst gerir alltaf sínar eigin
+  athuganir. Í nýju útgáfu Skilagreinar fær innheimtuaðili sem býður upp á athugun einnig uppkastið eingöngu
+  til skoðunar. Athugun sem stenst er ekki samþykki sendrar skilagreinar. Sjá
+  [Undirbúa og senda skil](/iceland/usage/skilagrein/#prepare-and-send-a-return).
+- Samþykkta skilagrein sem var send í nýju útgáfunni er hægt að bakfæra í heild; skilagrein sem var send sem
+  XML er ekki hægt að bakfæra. Sjá [Bakfæra samþykkta skilagrein](/iceland/usage/skilagrein/#reverse-an-accepted-return).

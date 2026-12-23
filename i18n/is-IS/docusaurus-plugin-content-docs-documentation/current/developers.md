@@ -29,7 +29,7 @@ OAuth client credentials flæðinu, sem Business Central kallar þjónustu-til-�
 1. **Skráðu forritið í Microsoft Entra ID.** Gefðu því biðlaraleyndarmál og forritsheimildina fyrir API-in (fullur aðgangur; leiðbeiningar Microsoft hér að neðan nefna hana) á
    **Dynamics 365 Business Central**, og veittu stjórnandasamþykki. Microsoft lýsir hverju skrefi í
    [Using service-to-service authentication](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/automation-apis-using-s2s-authentication)
-   (á ensku). Umfang (scope) tókans er `https://api.businesscentral.dynamics.com/.default`.
+   (á ensku). Umfang (scope) *token* er `https://api.businesscentral.dynamics.com/.default`.
 2. **Bættu því við í Business Central** á síðunni **Microsoft Entra forrit**: biðlarakenni þess og lýsingu, og gerðu
    það virkt (stöðureiturinn).
 3. **Gefðu því heimildir** á sama spjaldi: `BIFROST API ori`, heimildir Business Central fyrir gögnin sem það vinnur

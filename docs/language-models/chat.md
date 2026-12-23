@@ -74,12 +74,14 @@ On a sales order, select the document before asking about its lines. On General 
 
 The chat shows only when all of the following are in place. Until then it does not appear on the pages above.
 
+**Upcoming — not yet released.** The language model on the Bifröst group and on the default group is planned for Bifröst Language Models 28.0.8. Until that release, the chat uses only the **Language Model Code** on each person's Bifröst user setup.
+
 | Step | What | Who |
 |---|---|---|
 | 1 | Set up a language model: a code, a provider and a skill, the instructions sent with every chat. See [Bifrost Language Models Setup](/help/language-models/language-models-setup/) and [Bifrost Language Model](/help/language-models/bifrost-lang-model-card/). | Administrator |
 | 2 | Give the model a way to answer. For OpenAI, Azure OpenAI, Anthropic, Google Gemini, xAI or a model of your own: an API key, either a shared key for the company or a personal key per user, entered on the model's card. For Copilot: no key, see below. | Administrator, or each user for a personal key |
 | 3 | Assign the permission sets: `BIFROST Chat ori` and `BIFROST LLM Rd ori` to everyone who chats, and `BIFROST LLM Chat ori` as well when the model's provider is not Copilot. | Administrator |
-| 4 | On each person's Bifröst user setup, choose the model in **Language Model Code**. | Administrator, or the user |
+| 4 | Choose the model in **Language Model Code** on the Bifröst group (once for everyone in it) or on each person's Bifröst user setup. | Administrator, or the user |
 
 The skill on the language model card applies only to Bifröst chat inside Business Central. It is never
 sent to an outside assistant connected to Bifröst. See [What “skill” means](/faq/#terms-language-model-skill)
@@ -87,7 +89,9 @@ for the difference from Claude Skills and the other assistants’ task features.
 
 ![Language Model Code on the Bifröst user setup, with the chat ready beside it](/img/language-models/en-us/chat-user-setup.png)
 
-After you change **Language Model Code**, close the page and open it again: the chat reads the model when the
+The chat uses the first model it finds in this order: the **Language Model Code** on the user's own setup, the code on the group assigned to the user, then the code on the default group. A code on the default group gives chat to every user who has no code of their own and none on their group. A user's own code always wins. In the Bifröst User Setup Editor, **Effective Language Model Code** and **Language Model Code Source** (User, Group or Default) show which one applies; the setup wizard shows the same, and an inherited model is not saved on the user.
+
+After you change **Language Model Code** on a user or a group, close the page and open it again: the chat reads the model when the
 page opens.
 
 **Copilot** runs on resources Microsoft manages, so it needs no API key and no `BIFROST LLM Chat ori`. It needs
@@ -164,7 +168,7 @@ oldest first?"*, *"Is anything on this order short in stock?"*, *"Summarise thes
 | What you see | What to do |
 |---|---|
 | The chat does not appear on a page | One of the steps in [Before you start](#before-you-start) is missing: a permission set, a **Language Model Code** on your user setup, or a key for the model. Open your Bifröst user setup: the chat always shows there. It says that it is disabled when no model is chosen, and asks for a key when the model has none. |
-| *Chat via Bifrost is disabled. Assign a Language Model with a provider in your Bifrost User Setup to enable chat.* | Choose a **Language Model Code** on your Bifröst user setup, close the page and open it again. If one is chosen, ask your administrator whether the model has a provider. |
+| *Chat via Bifrost is disabled. Assign a Language Model with a provider in your Bifrost User Setup or on your Bifrost Group to enable chat.* | Choose a **Language Model Code** on your Bifröst user setup or on your Bifröst group (or the default group), close the page and open it again. Before Bifröst Language Models 28.0.8 the message names only the user setup, and only the user setup counts. If one is chosen, ask your administrator whether the model has a provider. |
 | *Copilot is not enabled for Bifrost Chat. Ask your administrator to enable it on the Copilot & agent capabilities page.* | An administrator turns on **Bifrost Copilot** on **Copilot & agent capabilities**. Copilot is available only in Business Central online. |
 | *LLM API returned status 401* or *403* | The provider refused the API key. The administrator enters the shared key again, or you enter your personal key again, on the language model card, then chooses **Test Connection**. |
 | *LLM API returned status 429* | The provider's limit or quota for the key is used up. Wait and try again, or raise the limit with the provider. |

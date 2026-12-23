@@ -344,7 +344,7 @@ virkjun fara eftir aðstoðarmanninum.
 </details>
 
 <details id="terms-choose">
-<summary>Hvað á ég að nota?</summary>
+<summary>Minni, kerfisfyrirmæli eða hæfni: hvað nota ég í hvað?</summary>
 
 | Það sem þú þarft | Hvar það á heima |
 |---|---|
@@ -363,41 +363,41 @@ og aðgang í [Hvað aðstoðarmaðurinn man](/documentation/end-customers/users
 ## Innskráning og aðgangur {#sign-in-and-access}
 
 <details id="on-behalf-of">
-<summary>Hvernig fær Bifröst MCP-þjónninn tókann sem hann notar til að kalla á Business Central?</summary>
+<summary>Hvernig fær Bifröst MCP-þjónninn token sem hann notar til að kalla á Business Central?</summary>
 
-Með **on-behalf-of** skiptum. Þegar notandi skráir sig inn gefur Microsoft Entra ID út tóka fyrir þann notanda til
-Bifröst MCP-þjónsins. Til að kalla á Business Central skiptir þjónninn honum fyrir Business Central tóka fyrir hönd
-notandans. Tóka notandans er ekki einfaldlega skilað áfram.
+Með **on-behalf-of** skiptum. Þegar notandi skráir sig inn gefur Microsoft Entra ID út *token* fyrir þann notanda til
+Bifröst MCP-þjónsins. Til að kalla á Business Central skiptir þjónninn því fyrir Business Central-*token* fyrir hönd
+notandans. *Token* notandans er ekki einfaldlega skilað áfram.
 
 Þar með keyrir hvert kall sem innskráði notandinn og heimildir notandans sjálfs gilda alltaf.
 
 </details>
 
 <details id="refresh-tokens">
-<summary>Hver geymir endurnýjunartókana: þjónn Origo eða gervigreindarbiðlarinn?</summary>
+<summary>Hver geymir refresh token: þjónn Origo eða gervigreindarbiðlarinn?</summary>
 
 Þegar aðstoðarmaður notar innskráningu í gegnum Bifröst starfar MCP-þjónninn sem OAuth-milliliður
 milli aðstoðarmannsins og Microsoft Entra ID.
 
-- **Entra tókar.** MCP-þjónninn geymir tókana sem hann fær frá Microsoft Entra ID og sendir þá
-  ekki til aðstoðarmannsins. Sjá [hvernig Origo verndar innskráningartóka](#stored-sign-ins).
-- **Tókar gervigreindarbiðlarans.** Gervigreindarbiðlarinn fær sérstaka aðgangs- og endurnýjunartóka sem
-  MCP-þjónninn gefur út. Þeir virka aðeins gagnvart MCP-þjóninum og innihalda engin Microsoft-auðkenni. Hvern
-  endurnýjunartóka biðlarans má aðeins nota einu sinni: hver endurnýjun skilar nýjum tóka og ógildir þann gamla.
-  Hann virkar líka aðeins fyrir þá biðlaraskráningu sem hann var gefinn út fyrir.
+- **Token frá Entra.** MCP-þjónninn geymir þau *token* sem hann fær frá Microsoft Entra ID og sendir þau
+  ekki til aðstoðarmannsins. Sjá [hvernig Origo verndar innskráningar](#stored-sign-ins).
+- **Token gervigreindarbiðlarans.** Gervigreindarbiðlarinn fær sérstök *access token* og *refresh token* sem
+  MCP-þjónninn gefur út. Þau virka aðeins gagnvart MCP-þjóninum og innihalda engin Microsoft-auðkenni. Hvert
+  *refresh token* biðlarans má aðeins nota einu sinni: hver endurnýjun skilar nýju og ógildir það gamla.
+  Það virkar líka aðeins fyrir þá biðlaraskráningu sem það var gefið út fyrir.
 
 </details>
 
 <LinkedFaqAnswer id="stored-sign-ins" question="Geymir Origo innskráningarupplýsingar notenda á sínum þjónum? Ef svo er, hvernig eru þær varðar og hve lengi eru þær geymdar?">
 
-**Já, þegar aðstoðarmaðurinn notar innskráningu í gegnum Bifröst.** Origo geymir aðgangs- og
-endurnýjunartóka frá Microsoft Entra ID svo tengingin haldist virk. Tókarnir eru dulkóðaðir í
-geymslu. Origo fær ekki Microsoft-lykilorðið þitt og geymir það ekki. Aðstoðarmaður sem fær tóka
-beint frá Microsoft sér sjálfur um sína endurnýjunartóka.
+**Já, þegar aðstoðarmaðurinn notar innskráningu í gegnum Bifröst.** Origo geymir *access token* og
+*refresh token* frá Microsoft Entra ID svo tengingin haldist virk. Þau eru dulkóðuð í
+geymslu. Origo fær ekki Microsoft-lykilorðið þitt og geymir það ekki. Aðstoðarmaður sem fær *token*
+beint frá Microsoft sér sjálfur um sín *refresh token*.
 
-**Hve lengi?** Tengingin getur haldist virk á meðan Microsoft Entra ID leyfir endurnýjun tóka.
-Ef Microsoft krefst nýrrar innskráningar þarftu að skrá þig inn aftur. Þegar tóki rennur út eða er
-afturkallaður er ekki lengur hægt að nota hann, en það segir ekki til um hvenær honum er eytt úr
+**Hve lengi?** Tengingin getur haldist virk á meðan Microsoft Entra ID leyfir endurnýjun.
+Ef Microsoft krefst nýrrar innskráningar þarftu að skrá þig inn aftur. Þegar *token* rennur út eða er
+afturkallað er ekki lengur hægt að nota það, en það segir ekki til um hvenær því er eytt úr
 geymslu. [Hafðu samband við þjónustuver Bifrastar](/support/) til að fá upplýsingar um geymslutíma.
 Sjá einnig [Persónuvernd](/licensing/privacy/) um meðferð Origo á þjónustugögnum.
 
@@ -450,5 +450,24 @@ aðferð 3.–9. nóvember 2026. Prófið náði yfir OWASP Top 10 fyrir vef- og
   allir lagfærðir.
 - **Opnir veikleikar eftir endurprófun:** 0 critical, 0 high, 0 medium, 0 low og 0 informational.
 - **Staðfesting:** Syndis gaf út staðfestingarbréf dagsett 30. nóvember 2026.
+
+</details>
+
+## Vottun {#certification}
+
+<details id="iso-27001">
+<summary>Er Origo með vottun í upplýsingaöryggi (ISO/IEC 27001)?</summary>
+
+Já. BSI hefur vottað stjórnkerfi Origo fyrir upplýsingaöryggi samkvæmt ISO/IEC 27001:2022
+(vottorð nr. IS 80473). Gildissviðið nær til allra viðskiptaferla, þjónustu og reksturs innan Origo,
+þar á meðal hugbúnaðar og stafrænna lausna.
+
+- **Skráð frá:** 20. október 2004.
+- **Gildistími:** í gildi frá 31. desember 2025 og rennur út 30. desember 2028.
+- **Síðasta endurskoðun:** 30. nóvember 2026.
+
+Vottorðið á við stjórnkerfi Origo fyrir upplýsingaöryggi, ekki einstakar vörur eða þjónustu.
+[Sækja vottorðið (PDF, á ensku)](/certificates/Origo-ISO-27001-IS-80473.pdf).
+Hægt er að sannreyna útprentað afrit á [www.bsigroup.com/ClientDirectory](https://www.bsigroup.com/ClientDirectory).
 
 </details>

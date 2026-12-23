@@ -58,6 +58,6 @@ The app has no pages of its own. Review the shop, orders, products and customers
 
 ## Get it {#get-it}
 
-Install **Bifrost Shopify** next to Bifröst Foundation and Microsoft's **Shopify Connector**. Your Business Central partner installs it. It needs Business Central Essentials or Premium, version 28, with the Shopify Connector installed and a shop connected. For the price, contact your Business Central partner.
+Install **Bifrost Shopify** next to Bifröst Foundation and Microsoft's **Shopify Connector**. Your Business Central partner installs it. It needs Business Central Essentials or Premium, version 29, with the Shopify Connector installed and a shop connected. For the price, contact your Business Central partner.
 
 Next: follow the [usage guide](./usage/index.md), the [user scenarios](./user-scenarios.md), or read the [release notes](./release-notes.md).

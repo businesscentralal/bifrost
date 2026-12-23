@@ -26,7 +26,9 @@ const IS = (section) => `i18n/is-IS/docusaurus-plugin-content-docs-${section}/cu
 
 // 1. The menu, left to right.
 // FAQ added after Licensing, then Support after FAQ (11.11.2026); Release notes between FAQ and Support (09.12.2026).
-const menu = ['Set it up', 'Try it out', 'How it works', 'Price', 'Licensing', 'FAQ', 'Release notes', 'Support'];
+// Redesign 21.12.2026 (pending review): Product, Playbooks, Demos, Apps, Set it up, Docs (a dropdown with Try it out,
+// How it works, Control and safety, FAQ, Release notes, MCP release notes, Support, Licensing, Privacy, Terms of Use), Pricing.
+const menu = ['Product', 'Playbooks', 'Demos', 'Apps', 'Set it up', 'Docs', 'Security', 'Pricing'];
 const config = read('docusaurus.config.ts');
 const navbar = config.slice(config.indexOf('navbar:'), config.indexOf('footer:'));
 const leftLabels = [...navbar.matchAll(/label:\s*buildLocale === 'is-IS' \? '[^']*' : '([^']+)'[^}]*position: 'left'/g)].map((m) => m[1]);
@@ -40,8 +42,13 @@ const rightAppLinks = [...navbar.matchAll(/to: ['`]\/([a-z-]+)\/['`][^}]*positio
 if (rightAppLinks.length) {
   errors.push(`Navbar: app links on the bar outside the Apps menu (${rightAppLinks.join(', ')}). Add a new app to apps.ts; the Apps menu lists it.`);
 }
-if (!/type: 'dropdown'[\s\S]*?className: 'navAppsMenu'[\s\S]*?\.\.\.apps\.map\(/.test(navbar)) {
-  errors.push('Navbar: the Apps menu (className navAppsMenu) must be built from apps.ts with ...apps.map(...).');
+// Since the redesign (21.12.2026) the Apps menu is a panel grouped by area of work (type custom-appsMenu),
+// built from apps.ts in src/components/Site/AppsMenu.tsx.
+if (!/type: 'custom-appsMenu'/.test(navbar)) {
+  errors.push('Navbar: the Apps menu must be the panel menu (type custom-appsMenu).');
+}
+if (!/from '@site\/apps'/.test(read('src/components/Site/AppsMenu.tsx'))) {
+  errors.push('src/components/Site/AppsMenu.tsx must build the Apps menu from apps.ts.');
 }
 const appsTs = read('apps.ts');
 const appsSource = appsTs.slice(appsTs.indexOf('export const apps'), appsTs.indexOf('export const crossAppInstances'));
@@ -131,7 +138,8 @@ for (const p of mdFiles('docs').filter((f) => !/price|licensing/.test(f.replace(
 
 // 6. One owner per fact: warn when an owned fact is written out on another page.
 const owned = [
-  {fact: 'trial size', re: /1,000 user messages and 1,000 app/i, owner: 'docs/setup/company/business-central.md'},
+  // Since the redesign (21.12.2026) the trial size is stated in src/components/Site/setupSteps.tsx, so no docs page owns it.
+  {fact: 'trial size', re: /1,000 user messages and 1,000 app/i, owner: 'src/components/Site/setupSteps.tsx'},
   {fact: 'the posting gate list', re: /BIFROST FA Post ori.*BIFROST Job Post ori/, owner: 'docs/documentation/administrators/permissions.md'},
   {fact: 'Field Access types None and Bypass', re: /\*\*Bypass\*\*/, owner: 'docs/documentation/administrators/data-access.md'},
 ];

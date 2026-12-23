@@ -5,7 +5,7 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
-    "start:is": "cross-env DOCUSAURUS_LOCALE=is-IS docusaurus start --locale is-IS",
+    "start:is": "cross-env DOCUSAURUS_LOCALE=is-IS docusaurus start --locale is-IS --port 3001",
     "build:en": "cross-env DOCUSAURUS_LOCALE=en-US docusaurus build --locale en-US --out-dir build/en-us",
     "build:is": "cross-env DOCUSAURUS_LOCALE=is-IS docusaurus build --locale is-IS --out-dir build/is-is",
     "build": "npm run test:release-overview && npm run check:release-overview && node tools/copy-apps-json.mjs && npm run build:en && npm run build:is && node tools/build-root.mjs && npm run check:links && npm run check:structure && npm run test:example-prompts && npm run check:example-prompts && npm run test:site-path && npm run test:apps-links && npm run test:app-sidebar && npm run check:built-links && npm run test:public-names && npm run check:public-names",

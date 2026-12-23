@@ -51,6 +51,26 @@ Bifröst skráir ekki greiðslur, les ekki yfirlit og sækir ekki gengi hjá Gja
 - Upplýsingareiturinn **Upplýsingar um viðskiptamannafærslu** sýnir kröfuna sem innheimtir færsluna.
 - Hvert kall til Gjaldskila er skráð á síðunni **Annáll beiðna Bifröst**, með lykilorðið falið.
 
+## Skref fyrir skref: settu upp og fylgstu með kröfum
+
+1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan Gjaldskil sé virk og að **Leyndarmál** sýni **Fullskráð**.
+2. Opnaðu **Greiðsluhætti**. Fyrir hvern innheimtusamning við Gjaldskil skaltu skrá kröfuauðkennið og síðasta kröfunúmer sem var notað. Kröfureikningurinn byrjar á bankanúmerinu `08`.
+3. Þessi leiðbeining fjallar um að fylgjast með kröfum, ekki um að stofna þær: kröfurnar sem þú hefur stofnað samkvæmt þessum samningi eru raktar frá skrefi 4. Sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
+4. Opnaðu **Kröfubunka í banka** til að sjá hvort Gjaldskil samþykkti bunkann og niðurstöðu hverrar kröfu.
+5. Opnaðu **Kröfur í banka** til að fylgjast með kröfu og **Greiðslur krafna í banka** til að sjá greiðslurnar sem Gjaldskil tilkynnti.
+6. Á viðskiptamannafærslu sýnir upplýsingareiturinn **Upplýsingar um viðskiptamannafærslu** kröfuna sem innheimtir hana.
+
+## Dæmi um fyrirmæli
+
+Prófaðu þetta með aðstoðarmanninum þínum, á venjulegu máli. Business Central þarf engin sérstök orð.
+
+- Hvaða kröfur hjá Gjaldskil eru enn opnar?
+- Sýndu mér greiðslurnar sem Gjaldskil tilkynnti á kröfurnar okkar í þessum mánuði.
+- Hvaða viðskiptamenn eru með opna kröfu yfir 100.000 krónum?
+- Var síðasti kröfubunki samþykktur hjá Gjaldskil?
+- Hvaða kröfur eru fallnar úr gildi?
+- Hvaða opnu kröfur hjá Gjaldskil eru meira en 30 daga fram yfir gjalddaga?
+
 ## Næstu skref {#next-steps}
 
 - [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)
