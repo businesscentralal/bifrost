@@ -130,7 +130,8 @@ npm run serve              # serve the combined build at http://localhost:3000
 `npm run build` runs three steps: an English build into `build/en-us`, an
 Icelandic build into `build/is-is`, and `tools/build-root.mjs`, which writes the
 root `index.html` (redirects by browser language, defaulting to English), a
-`404.html` that sends any unknown locale prefix to the English site, and
+`404.html` that sends any unknown locale prefix to the English site and shows
+Icelandic text for a missing page under `/is-is/`, and
 `llms.txt` — the machine-readable index for AI agents, written at the site root
 and inside each locale. `llms.txt` is generated, not committed: it carries
 absolute URLs and is only correct once `SITE_URL` and `BASE_URL` are known.
