@@ -314,7 +314,7 @@ const config: Config = {
         {
           title: buildLocale === 'is-IS' ? 'Meira' : 'More',
           items: [
-            {label: buildLocale === 'is-IS' ? 'Verð' : 'Price', to: '/price/'},
+            {label: buildLocale === 'is-IS' ? 'Verð' : 'Pricing', to: '/price/'},
             {label: buildLocale === 'is-IS' ? 'Leyfi' : 'Licensing', to: '/licensing/'},
             {label: buildLocale === 'is-IS' ? 'Persónuvernd' : 'Privacy', to: '/licensing/privacy/'},
             {label: buildLocale === 'is-IS' ? 'Notkunarskilmálar' : 'Terms of Use', to: '/licensing/eula/'},

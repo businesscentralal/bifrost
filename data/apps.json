@@ -38,7 +38,7 @@
             "en": "The server address shown at step 5 of the Setup Wizard. Ask your consultant if it is missing or looks wrong.",
             "is": "Slóð þjónsins sem birtist í skrefi 5 í uppsetningarleiðsögninni. Spyrðu ráðgjafann þinn ef hana vantar eða hún virðist röng."
           },
-          "issuerUrl": "https://docs.bifrost.origo.is/en-us/setup/consent/#what-you-get-from-the-setup-wizard"
+          "issuerUrl": "https://docs.bifrost.origo.is/en-us/setup/#consent"
         },
         {
           "value": {

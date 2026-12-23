@@ -44,12 +44,12 @@ Business Central extensions, see the release notes for each app under [Apps](/ap
 ### Azure Resource Manager permission removed
 
 Bifröst MCP no longer requests or uses the Azure Resource Manager (ARM) permission, called **Azure
-Service Management** in Microsoft Entra ID. [Business Central consent and user permissions](/setup/consent/#what-the-consent-grants)
+Service Management** in Microsoft Entra ID. [Business Central consent and user permissions](/setup/#consent)
 are still required.
 
 - **Finding a company in another tenant.** Bifröst starts with the tenant you sign in to instead
   of looking for other tenants through Azure. If a company isn't listed, paste its
-  [Connection Prompt](/setup/first-question/#tell-the-assistant-where-to-work) into your chat.
+  [Connection Prompt](/setup/#first-question) into your chat.
   Custom MCP integrations can pass `tenant_id` to `list_companies`.
 - **If your organisation granted ARM access before:** Entra doesn't revoke that grant
   automatically. Ask your Entra administrator to [review the permissions for Origo Bifrost](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/manage-application-permissions#review-and-revoke-permissions-in-the-microsoft-entra-admin-center)
@@ -60,7 +60,7 @@ are still required.
 ### Added
 
 - **Microsoft 365 Copilot pilot.** Pilot participants can sign in with their work account and choose
-  a Business Central company from Copilot. See [Connect your assistant](/setup/connect-your-ai/#microsoft-copilot)
+  a Business Central company from Copilot. See [Connect your assistant](/setup/?ai=m365#connect-your-ai)
   for administrator and user steps.
 
 ### Changed

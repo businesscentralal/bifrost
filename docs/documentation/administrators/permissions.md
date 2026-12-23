@@ -13,7 +13,7 @@ This page is for the administrator who gives people and integrations access to B
 permission sets, and how the **gates** among them work on top of each user's own Business Central permissions. Which
 tables and fields an agent may read and change is in
 [Control what agents read and change](/documentation/end-customers/data-access/). The short version is in
-[Give people and apps permission](/setup/business-central/#give-people-and-apps-permission).
+[step 2, Set up Business Central](/setup/#business-central).
 
 Permission sets are assigned in Business Central, on **Users** and **Microsoft Entra Applications**, by a user who may
 assign permissions.

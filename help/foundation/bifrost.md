@@ -9,7 +9,7 @@ The **Bifröst** page is your daily overview of Bifröst in the current company.
 
 | Field | Description |
 | --- | --- |
-| **Connection Prompt** | Identifies the tenant, environment and company for your assistant's connection. Shown for Business Central online. See [Connect your assistant](/setup/connect-your-ai/). |
+| **Connection Prompt** | Identifies the tenant, environment and company for your assistant's connection. Shown for Business Central online. See [Connect your assistant](/setup/#connect-your-ai). |
 | **Environment Name** | The current Business Central online environment. |
 | **Company Id** | The identifier of the current company. |
 | **Entra Tenant Id** | Your Microsoft Entra tenant identifier. On-premises installations without Microsoft Entra show a default value instead. |
@@ -17,7 +17,7 @@ The **Bifröst** page is your daily overview of Bifröst in the current company.
 
 ## Status
 
-**License Type** shows the company's license type. On an on-premises installation, **License State** also shows the locally verified state. **Setup Mode Until** shows when the current setup window ends; blank means Setup Mode is inactive. Start or change Setup Mode on [Bifrost Setup](/help/foundation/bifrost-setup/#setup-mode).
+**License Type** shows the company's license type. On an on-premises installation, **Licence State** also shows the locally verified state. **Setup Mode Until** shows when the current setup window ends; blank means Setup Mode is inactive. Start or change Setup Mode on [Bifrost Setup](/help/foundation/bifrost-setup/#setup-mode).
 
 **Request Debug Mode** warns when full, unmasked request and response bodies are being stored. Change this setting on Bifrost Setup, and switch it off after troubleshooting.
 

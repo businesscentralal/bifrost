@@ -43,7 +43,7 @@ To let an assistant help you set Bifröst up, turn on [Setup Mode](/foundation/s
 **Setup › User Setup** lists every user of Bifröst in the company. Open a user to set:
 
 - **Approval Type:** whether a new agent or tool must be approved once before it can act for the user
-  (see [Decide which tools may act for a user](/setup/business-central/#decide-which-tools-may-act-for-a-user)).
+  (see [step 2, Set up Business Central](/setup/#business-central)).
 - **User Monthly Message Quota:** the user's monthly limit.
 - **Charge Type** (read-only): how the user's messages are counted. **User** for people, **App Registration** for
   integrations.
@@ -180,7 +180,7 @@ and change-log calls of Bifröst are not counted.
   figures at once; a background task does the same every day.
 
 How licensing works, and what happens when a quota runs out: [Licensing](/licensing/).
-Prices: [Price](/price/).
+Prices: [Pricing](/price/).
 
 ## Keep an eye on it
 
@@ -199,11 +199,11 @@ find a call, open **Bifrost Messages** and filter on the user and the time.
 
 | What you hear or see | Why | What to do |
 |---|---|---|
-| The assistant has no Business Central tools at all | The Bifröst connector is not switched on in that chat | The user switches it on; see [Connect your assistant](/setup/connect-your-ai/#claude) |
-| No environments or companies appear when the assistant connects | The one-time consent for the *Origo Bifrost* enterprise application in your Microsoft Entra ID is missing | [Step 3: Consent once for your organisation](/setup/consent/) |
+| The assistant has no Business Central tools at all | The Bifröst connector is not switched on in that chat | The user switches it on; see [Connect your assistant](/setup/?ai=claude#connect-your-ai) |
+| No environments or companies appear when the assistant connects | The one-time consent for the *Origo Bifrost* enterprise application in your Microsoft Entra ID is missing | [Step 3: Consent once for your organisation](/setup/#consent) |
 | Adding the connector does not find the sign-in options, or sign-in fails | The Bifröst MCP server address is wrong, or the sign-in itself fails | Check the address from wizard step 5. If it is right, contact your Business Central partner and pass on the exact error |
 | *Who am I?* answers with another user | The user signed in to the connector with another account | In the connector, the user chooses **Disconnect**, then connects again with their Business Central account |
-| The tool must be approved first, with a link | The user's **Approval Type** requires each new tool (session source) to be approved once | The user opens the link and approves it (with `BIFROST SrcApOwn ori`), or sends it to you and you approve it on the same page (with `BIFROST SrcApAdm ori`); see [Approve Session Source](/help/foundation/session-source-approval/). The setting: [Decide which tools may act for a user](/setup/business-central/#decide-which-tools-may-act-for-a-user) |
+| The tool must be approved first, with a link | The user's **Approval Type** requires each new tool (session source) to be approved once | The user opens the link and approves it (with `BIFROST SrcApOwn ori`), or sends it to you and you approve it on the same page (with `BIFROST SrcApAdm ori`); see [Approve Session Source](/help/foundation/session-source-approval/). The setting: [step 2, Set up Business Central](/setup/#business-central) |
 | *The operation is not available* | The app that provides it is not installed in this company, a secret it needs is not set, or it is switched off for this user: Bifröst offers an operation only to a user with the permissions it needs | Install the app from the [list of apps](/apps/) and run the setup wizard again; set the secret on **Setup › Secrets**; check the user's permission sets ([Permission sets and gates](/documentation/end-customers/permissions/)) |
 | It cannot do that yet | No installed app has an operation for that task | Look in the [list of apps](/apps/), or see [Missing something?](/documentation/how-it-works/#what-it-covers-and-how-it-grows) |
 | It cannot call Bifröst at all | The user has no `BIFROST API ori` | Assign it; see [Assign and check](/documentation/end-customers/permissions/#assign-and-check) |
@@ -215,7 +215,7 @@ find a call, open **Bifrost Messages** and filter on the user and the time.
 | *The field is write-restricted or not permitted* | A Field Access row that closes the field, a default protection, or data Bifröst always protects | Check the user's rows on **Bifrost Field Access Overview**; see [Field Access](/documentation/end-customers/data-access/#field-access) and [Sensitive fields](/documentation/end-customers/data-access/#sensitive-fields) |
 | *The field belongs to the company configuration* | One of the [company configuration fields](/documentation/end-customers/data-access/#company-configuration-fields) | Set up the company as a user with `BIFROST Force ori`, and ask the agent to force the change |
 | The table cannot be read or changed | One of the [tables Bifröst always protects](/documentation/end-customers/data-access/#what-bifröst-always-protects), or the user has no permission to it in Business Central | Use the Business Central page instead, or give the permission |
-| Bifröst refuses calls for the company | The setup wizard has not been finished in this company, or the license agreement was revoked | Run the setup wizard (**Licensing › Setup Wizard**) and choose **Finish**; see [Run the setup wizard](/setup/business-central/#run-the-setup-wizard) |
+| Bifröst refuses calls for the company | The setup wizard has not been finished in this company, or the license agreement was revoked | Run the setup wizard (**Licensing › Setup Wizard**) and choose **Finish**; see [step 2, Set up Business Central](/setup/#business-central) |
 | *Bifrost trial has not been started* | Online in production, the trial starts when the setup wizard is finished | Finish the setup wizard, or choose **Licensing › Sync**; see [Prepaid](/licensing/license-types/#prepaid) |
 | The allowance is used up | The user's or the company's monthly message quota is reached | Raise the quota, or wait for the next calendar month; see [Monthly quotas](/licensing/license-types/#monthly-quotas) |
 | Calls are refused, and the License pane shows no messages left | The prepaid messages are used up | Contact your Business Central partner; see [Prepaid](/licensing/license-types/#prepaid) |

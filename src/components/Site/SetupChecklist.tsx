@@ -1,6 +1,7 @@
 import {useEffect, useState, type ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import {ais} from './AiPicker';
 import {adminFrames as adminFramesEn, companySteps as companyStepsEn, connectFrames as connectFramesEn, firstQuestionFrames as firstQuestionFramesEn, pickFrames as pickFramesEn, SERVER, type Frame, type Step} from './setupSteps';
 import {adminFramesIs, aiIs, companyStepsIs, connectFramesIs, firstQuestionFramesIs, pickFramesIs} from './setupStepsIs';
@@ -115,6 +116,9 @@ export default function SetupChecklist(): ReactNode {
     {id: 'part-users', name: t('Each user', 'Hver notandi'), note: t('About ten minutes each', 'Um tíu mínútur hver'), steps: userSteps},
   ];
   const all = parts.flatMap((p) => p.steps);
+  // Tell the build's link check which anchors this page has: docs link to /setup/#<step>.
+  const {collectAnchor} = useBrokenLinks();
+  [...parts, ...all].forEach((x) => collectAnchor(x.id));
   const count = all.filter((x) => done[x.id]).length;
   const matches = (x: Step) => role === 'All roles' || (role === 'AI admin' ? !!x.ai : x.who.includes(role));
 
@@ -217,7 +221,7 @@ export default function SetupChecklist(): ReactNode {
           <ul className={styles.sideList}>
             <li>{t('A supported Business Central:', 'Studd útgáfa af Business Central:')} <Link to="/foundation/#get-it-and-set-it-up">{t('Requirements', 'Kröfur')}</Link></li>
             <li>{t('A sandbox first; then', 'Sandkassi fyrst; svo er í')} <Link to="/try-it-out/">{t('Try it out', 'Prófaðu')}</Link> {t('has the first questions to ask', 'fyrstu spurningarnar')}</li>
-            <li>{t('A license for production:', 'Leyfi fyrir raunumhverfi:')} <Link to="/price/">{t('Price', 'Verð')}</Link></li>
+            <li>{t('A license for production:', 'Leyfi fyrir raunumhverfi:')} <Link to="/price/">{t('Pricing', 'Verð')}</Link></li>
             <li>{t('No partner needed; a partner can do the Business Central steps', 'Enginn samstarfsaðili nauðsynlegur; samstarfsaðili getur gert Business Central-skrefin')}</li>
             <li>{t('Does your security officer know?', 'Veit öryggisstjórinn af þessu?')}</li>
             <li>{t('Are Business Central permissions right? Bifröst sees what each user sees.', 'Eru heimildir í Business Central réttar? Bifröst sér það sem hver notandi sér.')}</li>

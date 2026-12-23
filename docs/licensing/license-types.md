@@ -80,7 +80,7 @@ checks talk to the licensing service.
 Prepaid is the license type of every new installation and of every tenant that is not the Customer
 of a Partner.
 
-- **Trial.** A trial ([its size](/setup/business-central/#run-the-setup-wizard)) is activated once per
+- **Trial.** A trial (its size is in [step 2, Set up Business Central](/setup/#business-central)) is activated once per
   Microsoft Entra tenant, when the Setup Wizard finishes in a SaaS production environment, or on the
   next **Sync** on Bifrost Setup. Until it is activated, chargeable calls are answered with
   a *trial has not been started* error.

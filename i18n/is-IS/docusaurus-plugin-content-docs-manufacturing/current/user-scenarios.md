@@ -30,7 +30,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 2. Notið fyrirtæki með uppsetta framleiðslu: vöru með áfyllingaraðferðina Framleiðslupöntun, vottaðan framleiðsluefnislista og vinnsluleið, og númeraröð framleiðslupantana. Sýnifyrirtækið hefur þetta.
 3. Setjið **Bifrost Manufacturing** upp.
 4. Úthlutið prófunarnotandanum heimildasöfnunum **Bifröst - framleiðsla** (`BIFROST Mfg ori`) og **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`), auk heimilda hans í Bifröst Foundation.
-5. Tengið gervigreindaraðstoð (til dæmis Copilot, ChatGPT eða Claude) við sandkassann í gegnum Bifröst MCP-þjóninn, eins og lýst er í [Tengdu gervigreindaraðstoðina þína](/setup/connect-your-ai/). Hver beiðni aðstoðarinnar er skráð á síðunni **Bifrost Messages** í Business Central.
+5. Tengið gervigreindaraðstoð (til dæmis Copilot, ChatGPT eða Claude) við sandkassann í gegnum Bifröst MCP-þjóninn, eins og lýst er í [Tengdu gervigreindaraðstoðina þína](/setup/#connect-your-ai). Hver beiðni aðstoðarinnar er skráð á síðunni **Bifrost Messages** í Business Central.
 
 ---
 

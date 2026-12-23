@@ -30,7 +30,7 @@ This extension holds no secrets of its own and calls no external service. Everyt
 2. Install **Subscription Billing** (Microsoft) and run its assisted setup, so that Subscription Contract Setup, number series and a Billing Template exist.
 3. Install **Bifrost Subscription Billing**.
 4. Assign the permission set **Bifrost Sub. Billing** (`BIFROST SubBil ori`) to the test user, in addition to their Bifröst Foundation permissions.
-5. Connect an AI assistant (for example Copilot, ChatGPT or Claude) to the sandbox through the Bifröst MCP server, as described in [Connect your AI assistant](/setup/connect-your-ai/). Every request the assistant makes is logged on the **Bifrost Messages** page in Business Central.
+5. Connect an AI assistant (for example Copilot, ChatGPT or Claude) to the sandbox through the Bifröst MCP server, as described in [Connect your AI assistant](/setup/#connect-your-ai). Every request the assistant makes is logged on the **Bifrost Messages** page in Business Central.
 
 ### Company setup the later scenarios depend on
 

@@ -113,7 +113,7 @@ function MoreThanConnector(): ReactNode {
             </div>
             <h3>{t('Keep your partner', 'Haltu þínum samstarfsaðila')}</h3>
             <p>{t("Bifröst doesn't belong to any one service partner. It works alongside the add-ons you already have, and you can buy it through your own partner. Nothing has to change before you start.", 'Bifröst tilheyrir engum einum þjónustuaðila. Það vinnur með viðbótunum sem þú ert þegar með, og þú getur keypt það í gegnum þinn eigin samstarfsaðila. Engu þarf að breyta áður en þú byrjar.')}</p>
-            <div className={s.uqEx}>{t('Already with a partner? Ask them about Bifröst. See', 'Ertu með samstarfsaðila? Spurðu hann um Bifröst. Sjá')} <Link to="/price/">{t('Price', 'Verð')}</Link>.</div>
+            <div className={s.uqEx}>{t('Already with a partner? Ask them about Bifröst. See', 'Ertu með samstarfsaðila? Spurðu hann um Bifröst. Sjá')} <Link to="/price/">{t('Pricing', 'Verð')}</Link>.</div>
           </div>
         </div>
         <div className={s.nums}>

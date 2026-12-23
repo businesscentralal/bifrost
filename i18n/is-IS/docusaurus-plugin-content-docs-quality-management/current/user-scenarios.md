@@ -74,4 +74,4 @@ Sjá ítarleg skref í [leiðbeiningum um skoðanir](./usage/inspections.md) og 
 
 **Niðurstaða:** nýtt sniðmát eða eitt endurtekið verk sem stofnar skoðanir út frá stofnunarreglunum. Flokkur sem þegar hefur tímasett verk fær ekki annað; breyttu fyrirliggjandi verki í verkbiðraðarfærslum.
 
-Sjá [útgáfuupplýsingarnar á ensku](/is-is/quality-management/release-notes/) fyrir breytingar í forritinu.
+Sjá [útgáfuupplýsingarnar á ensku](/quality-management/release-notes/) fyrir breytingar í forritinu.

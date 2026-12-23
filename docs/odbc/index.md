@@ -43,7 +43,7 @@ The database account must also have read-only permissions on the intended data. 
 2. [Read data from a source](usage/read-data.md): choose the right source, request data and check incomplete results.
 3. [Use ODBC data in playbooks](usage/use-in-playbooks.md): read rows in a playbook step and pass them on.
 
-New to Bifröst? Follow [the company setup guide](/setup/business-central/) first.
+New to Bifröst? Follow [the company setup guide](/setup/#business-central) first.
 
 :::tip[Example prompt]
 
