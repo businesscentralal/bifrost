@@ -75,6 +75,13 @@ despatch advices, and statements and remittance advices. A purchase order can be
 - **Give the amount to pay yourself when an invoice has a prepayment or a rounding.** If you leave out both the
   line total and the amount to pay, Peppol BIS 3.0 calculates the amount to pay from the lines and VAT only,
   without the prepayment and the rounding. The two older formats include both when there is a rounding.
+- **It can refer to earlier invoices.** An invoice, a credit note or a corrected invoice can name one or more
+  earlier invoices, each by its number and, if you have it, its issue date. When there is more than one, give
+  each its own sequence number; they are written in ascending sequence-number order. A reference that is
+  incomplete, invalid or of an unsupported kind is refused before anything is rendered or stored.
+- **An invoice reference is separate from the order reference.** When you name an earlier invoice, the order
+  reference stays an order reference only. When a credit note names no earlier invoice, the order reference
+  you supply is also used as its invoice reference. This applies only to credit notes, not to invoices or corrected invoices.
 - **It is only as right as the data it is given.** When the data comes from a PDF, a scan or a photo, check the
   e-invoice against the original before you create the purchase document.
 

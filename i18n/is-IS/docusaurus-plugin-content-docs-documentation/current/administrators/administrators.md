@@ -174,8 +174,8 @@ Central spyr áður en það gerir það.
 
 ## Notkun og mörk {#usage-and-limits}
 
-Bifröst telur **skilaboð**: ein fyrir hvert vel heppnað kall sem vinnur verk. Hjálpar-, minnis-, setu-, vefkróka- og
-breytingaskrárköll Bifröst eru ekki talin.
+Bifröst telur **skilaboð**: ein fyrir hvert vel heppnað kall sem vinnur verk. Hjálpar-, minnis-, setu- og
+breytingaskrárköll Bifröst eru ekki talin. Innkomin vefkrókaköll eru talin: sjá [Gjaldfrjáls köll](/licensing/license-types/#free-calls).
 
 - **Mörk sem þú getur sett.** Mánaðarlegur skilaboðakvóti fyrir hvert fyrirtæki og hvern notanda stöðvar notkun við mörk
   sem þú velur. Aðeins notendur með `BIFROST Full ori` eða SUPER geta breytt kvóta fyrirtækisins. Reitirnir, hvað `0` þýðir og hvað gerist þegar kvóta er náð: [Mánaðarlegir kvótar](/licensing/license-types/#monthly-quotas).
