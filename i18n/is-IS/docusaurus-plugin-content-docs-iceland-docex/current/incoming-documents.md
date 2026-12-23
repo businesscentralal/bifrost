@@ -132,11 +132,14 @@ birgjann vita að reikningurinn hafi verið greiddur, eða hafnað honum. Þegar
 
 :::
 
-Þegar þú tekur við innhólfinu hjá **InExchange** er hver reikningur ekki merktur afgreiddur þar fyrr en
+Þegar þú tekur við innhólfinu hjá **InExchange** er reikningur ekki merktur afgreiddur þar fyrr en
 skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef lánardrottinn er stilltur á það. Ef
 eitthvað mistekst er reikningurinn áfram óafgreiddur og reynt er aftur næst. Reikningur sem þú sækir
-stakan er ekki merktur: biddu aðstoðarmanninn að merkja hann afgreiddan á eftir. Höfnun í gegnum
-InExchange er endanleg: sama skjali er ekki hægt að hafna tvisvar. Aðeins er hægt að senda svarið ef birgirinn tekur við reikningssvörum á Peppol. Annars er ekkert sent og þú hefur samband við birginn á annan hátt.
+stakan er ekki merktur: biddu aðstoðarmanninn að merkja hann afgreiddan á eftir.
+
+Í gegnum InExchange getur þú aðeins látið birgjann vita að reikningur sé greiddur, eða hafnað honum, ef
+birgirinn tekur við reikningssvörum á Peppol. Annars er ekkert sent og þú hefur samband við birginn á
+annan hátt. Höfnun er endanleg: sama skjali er ekki hægt að hafna tvisvar.
 
 **Centara** fær að vita að skjal hafi verið móttekið þegar Business Central hefur lokið við það. Hjá
 lánardrottni með **Bókunaraðferð skjala á innleið** stillta á **Innkaupaskjal** er innkaupaskjalið

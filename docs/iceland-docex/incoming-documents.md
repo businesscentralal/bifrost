@@ -128,11 +128,14 @@ supplier that the invoice has been paid, or reject it. When you reject, give the
 
 :::
 
-When you receive your **InExchange** inbox, each invoice is marked as handled at InExchange only after
-the incoming document, and the purchase document where the vendor is set up for one, has been created.
-If something fails, the invoice stays unhandled and is tried again the next time. An invoice you fetch
-on its own is not marked: ask your assistant to mark it as handled afterwards. A rejection through
-InExchange is final: the same document cannot be rejected twice. The answer can be sent only if the supplier accepts invoice replies on Peppol. If not, nothing is sent and you contact the supplier another way.
+When you receive your **InExchange** inbox, an invoice is marked as handled at InExchange only after the
+incoming document, and the purchase document where the vendor is set up for one, has been created. If
+something fails, the invoice stays unhandled and is tried again the next time. An invoice you fetch on
+its own is not marked: ask your assistant to mark it as handled afterwards.
+
+Through InExchange you can tell the supplier that an invoice is paid, or reject it, only if the supplier
+accepts invoice replies on Peppol. If not, nothing is sent and you contact the supplier another way. A
+rejection is final: the same document cannot be rejected twice.
 
 **Centara** is told that a document was received once Business Central has finished with it. For a
 vendor whose **Incoming Doc. Posting Mode** is **Purchase Document**, the purchase document is created
