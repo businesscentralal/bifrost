@@ -393,7 +393,7 @@ Bókarinn ákveður:
 - hvort upphafsstaða orlofs eða ávinnslu fer í færslubókina; yfirfærsla myndar enga línu
 - færslubókina og keyrsluna
 
-Fyrir staðgreiðslu, tryggingagjald, lífeyri, stéttarfélög og aðrar fjárhæðir sem greiddar eru síðar mælum við með **lánardrottni** sem viðtakanda. Aðeins opna stöðu lánardrottins er síðar hægt að greiða í greiðslubunka í Bifröst Iceland Treasury. Fjárhagsreikningur virkar líka, en þá birtist fjárhæðin ekki sem opin skuld.
+Fyrir staðgreiðslu, tryggingagjald, lífeyri, stéttarfélög og aðrar fjárhæðir sem greiddar eru síðar mælum við með **lánardrottni** sem viðtakanda. Aðeins opna stöðu lánardrottins er síðar hægt að greiða í greiðslubunka í Bifröst Ísland Fjárstýringu. Fjárhagsreikningur virkar líka, en þá birtist fjárhæðin ekki sem opin skuld.
 
 Áður en línum er bætt við fer aðstoðarmaðurinn yfir tvo staði. Hann leitar að skjalanúmeri launaseðilsins í bókuðum fjárhagsfærslum. Hann leitar líka í valinni færslubók og keyrslu að dröglínum með sama skjalanúmeri. Ef annar hvor staðurinn er þegar með samsvörun stöðvar aðstoðarmaðurinn og sýnir þær færslur svo þú getir stemmt þær af. Hann bætir ekki við, skiptir ekki út og endurnúmerar ekki. Þetta er yfirferð aðstoðarmannsins. Hún er ekki sérstaða sem launakerfið framfylgir.
 

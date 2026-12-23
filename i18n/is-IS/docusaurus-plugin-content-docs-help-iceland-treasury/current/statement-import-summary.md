@@ -3,8 +3,9 @@ id: statement-import-summary
 title: "Innfærsla yfirlits — samantekt"
 ---
 
-**Innfærsla yfirlits — samantekt** opnast þegar bankayfirlit hefur verið flutt inn í afstemmingu
-bankareiknings. Hún sýnir hvað barst og hvernig stöðurnar ganga upp, svo bókarinn geti farið yfir
+Þegar bankayfirlit hefur verið flutt inn í afstemmingu bankareiknings sýnir Business Central
+tilkynningu um að yfirlitið hafi verið flutt inn, ásamt fjölda lína. Veldu **Sýna samantekt** í
+tilkynningunni til að opna síðuna **Innfærsla yfirlits — samantekt**. Tilkynningin birtist ekki þegar yfirlit er flutt inn frá Íslandsbanka. Samantektin sýnir hvað barst og hvernig stöðurnar ganga upp, svo bókarinn geti farið yfir
 innflutninginn áður en línurnar eru paraðar.
 
 Allt á henni er aðeins til lestrar. Innflutningurinn gengur ekki til baka þótt henni sé lokað.

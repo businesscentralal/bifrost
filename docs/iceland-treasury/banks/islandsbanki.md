@@ -60,9 +60,9 @@ The statement of the paying account then shows when its payments are paid.
 
 - **Import Bank Statement** on a bank account reconciliation fetches the statement from Íslandsbanki.
   The period starts the day after the last posted statement; the first time, it asks for a
-  [start date](/help/iceland-treasury/date-input-dialog/). The
-  [Statement Import Summary](/help/iceland-treasury/statement-import-summary/) then shows the lines
-  imported and the balances, and warns when they do not agree with the bank.
+  [start date](/help/iceland-treasury/date-input-dialog/). An import from Íslandsbanki does not show the
+  [Statement Import Summary](/help/iceland-treasury/statement-import-summary/); check the imported
+  lines and the balances on the reconciliation itself.
 - Domestic and foreign payment batches, claims, claim batches and claim payments appear on the tracking pages reached
   from **Bifrost Iceland Treasury Setup**; see [Payments and claims](/iceland-treasury/payments-and-claims/).
 
@@ -89,7 +89,7 @@ The assistant reads the reconciliation; you start the import itself on the bank 
 
    :::
 
-4. Read the **Statement Import Summary**. If it warns, compare the calculated balance with the balance the bank reported before you go on.
+4. Check the imported lines on the reconciliation, and compare the statement balance with the balance in online banking before you go on.
 
    :::tip[Example prompt]
 
@@ -97,7 +97,7 @@ The assistant reads the reconciliation; you start the import itself on the bank 
 
    :::
 
-5. Close the summary and reconcile the lines as usual, with **Match Automatically** or by hand.
+5. Reconcile the lines as usual, with **Match Automatically** or by hand.
 
    :::tip[Example prompt]
 
