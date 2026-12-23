@@ -20,6 +20,19 @@ bank until it is paid, and where you see each step in Business Central.
    payment batches to Arion banki, Íslandsbanki or Landsbankinn.
    Bifröst checks the batch before it calls the bank: a name that contains *STP* is refused, and so is a
    date of forward payment in the past. When no date is given, the batch is for today.
+
+   :::tip[Example prompt]
+
+   “Which payment batches were created this week?”
+
+   :::
+
+   :::tip[Example prompt]
+
+   “Which payments in the batch are missing a vendor bank account?”
+
+   :::
+
 2. **Approve and pay it at the bank.** At Arion banki, Íslandsbanki and Landsbankinn the batch now waits in the bank's
    online banking. A person at your company with the right to approve payments there approves it and the
    bank pays it. At Kvika banki and the savings banks whether it waits depends on the rights the bank gives your web-service
@@ -30,6 +43,13 @@ bank until it is paid, and where you see each step in Business Central.
    bank refused shows its error, and the refused payments can be registered again as a new batch.
    Íslandsbanki stops answering for a domestic batch once it is approved; its status becomes **Unknown**
    and the statement shows when it is paid.
+
+   :::tip[Example prompt]
+
+   “Has the bank completed the last payment batch we sent?”
+
+   :::
+
 4. **See that it is paid.** A payment is paid when the statement of the account it is paid from shows
    it. Every statement Bifröst reads, and every bank reconciliation import, is checked against the open
    payments of that account: a matching debit marks the payment **Paid**, with the statement reference,
@@ -80,10 +100,29 @@ bank until it is paid, and where you see each step in Business Central.
 3. **Follow it.** The claim and its ledger entries are kept in Business Central, and the customer ledger
    entry shows the claim's account, date and status in its FactBox. Changing or cancelling the claim at
    the bank updates it.
+
+   :::tip[Example prompt]
+
+   “Which open claims are more than 30 days past their due date?”
+
+   :::
+
+   :::tip[Example prompt]
+
+   “Which claims have been cancelled?”
+
+   :::
+
 4. **Register the payments.** Reading the claim payments at the bank registers each payment once,
    against its claim. A claim is **Partially Paid** or **Paid** only from the payments registered against
    it, and **Expired** when the bank's cancellation date has passed. When the bank reports a cancelled
    claim as open again, for example because it was reactivated in the online bank, the claim reopens.
+
+   :::tip[Example prompt]
+
+   “Which claims were paid this month, and which are still open?”
+
+   :::
 
 A claim collection agency handles claims the same way as a bank, and its claims show on the same pages,
 with the agency as the bank.
@@ -106,18 +145,6 @@ journal template, batch and line, and **Posted**. Bifröst Iceland Treasury does
 claim payments, so these fields are blank. Post payments and claim payments in Business Central as you
 do today. The bank account each batch is paid from, and each claim is paid into, is shown so you can
 find them.
-
-## Example prompts
-
-Try these in plain words with your assistant. Business Central needs no special wording. The assistant reads
-payment batches and claims for you.
-
-- Which payment batches were created this week?
-- Which payments in the batch are missing a vendor bank account?
-- Has the bank completed the last payment batch we sent?
-- Which open claims are more than 30 days past their due date?
-- Which claims were paid this month, and which are still open?
-- Which claims have been cancelled?
 
 ## Next steps
 

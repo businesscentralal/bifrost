@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland Treasury guides, English and Icelandic (Closes #642, Refs #477): the example prompts on 11 pages (Gjaldskil, InKasso, the five bank pages, payments and claims, card payments, expense cards, statement import) now sit directly under the step they belong to, instead of in a list at the bottom. Wording unchanged. The 22 matching entries are removed from `tools/example-prompts-baseline.json`. Staging only; no new object IDs.
 - DocEx incoming-documents guide, English and Icelandic (Refs #623, source OrigoSoftwareSolutions/bc-origo-bifrost-iceland-docex#331, merged PR OrigoSoftwareSolutions/bc-origo-bifrost-iceland-docex#355): how to give invoice totals with a prepayment or a rounding, how each UBL format shows the rounding, and when to give the amount to pay yourself. Staging only; no new object IDs.
 - Orchestrator help, English and Icelandic (Refs businesscentralal/bc-origo-bifrost-orchestrator#445, PR businesscentralal/bc-origo-bifrost-orchestrator#451): Playbook Card, Transform Fields: Format Number and Format Date with a .NET format string and a .NET culture name. The Icelandic page gets the section it lacked. Staging only; no new object IDs.
 - DocEx incoming-documents guide, English and Icelandic (Refs #622): format choices and default, format-controlled UBL version, and the catalogue's own version with default 1. Staging only; no new object IDs.
