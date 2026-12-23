@@ -80,6 +80,13 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
 - **Gefðu upphæð til greiðslu upp þegar fyrirframgreiðsla eða sléttun er á reikningi.** Ef þú sleppir bæði
   samtölu lína og upphæð til greiðslu reiknar Peppol BIS 3.0 upphæð til greiðslu aðeins út frá línum og VSK,
   án fyrirframgreiðslu og sléttunar. Eldri sniðin tvö taka tillit til beggja þegar sléttun er á reikningnum.
+- **Hún getur vísað í fyrri reikninga.** Reikningur, kreditreikningur eða leiðréttur reikningur getur tilgreint einn
+  eða fleiri fyrri reikninga, hvern með númeri og útgáfudegi ef hann er þekktur. Þegar þeir eru fleiri en einn
+  skaltu gefa hverjum sitt raðnúmer; tilvísanirnar eru skrifaðar í hækkandi röð raðnúmera. Tilvísun sem er
+  ófullnægjandi, ógild eða af gerð sem ekki er studd er hafnað áður en nokkuð er myndað eða geymt.
+- **Tilvísun í reikning er aðskilin frá pöntunartilvísun.** Þegar þú tilgreinir fyrri reikning er pöntunartilvísunin
+  áfram aðeins tilvísun í pöntun. Þegar kreditreikningur tilgreinir engan fyrri reikning er pöntunartilvísunin
+  sem þú gefur upp einnig notuð sem tilvísun hans í reikning. Þetta á aðeins við um kreditreikninga, ekki reikninga eða leiðrétta reikninga.
 - **Hún er aðeins jafn rétt og gögnin sem hún fær.** Þegar gögnin koma úr PDF-skjali, skönnun eða ljósmynd skaltu bera
   rafræna reikninginn saman við frumritið áður en þú gerir innkaupaskjalið.
 
