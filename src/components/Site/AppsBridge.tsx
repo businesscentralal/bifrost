@@ -43,7 +43,7 @@ export function BridgeLayers(): ReactNode {
       <div className={styles.arrow} aria-hidden="true">↓</div>
       <Link className={`${styles.layer} ${styles.layerF}`} to="/foundation/">
         {t('Bifröst Foundation', 'Bifröst Grunnur')} <span className={`${styles.tag} ${styles.tagOk}`}>{t('Required', 'Nauðsynlegt')}</span>
-        <small>{t('Signs in as you · one catalogue of operations · your permissions · every call logged', 'Skráir sig inn sem þú · eitt aðgerðasafn · þínar heimildir · hvert kall skráð')}</small>
+        <small>{t('Signs in as you · one catalogue of operations · permissions checked · every call logged', 'Skráir sig inn sem þú · eitt aðgerðasafn · heimildir athugaðar · hvert kall skráð')}</small>
       </Link>
       <div className={styles.arrow} aria-hidden="true">↓</div>
       <div className={`${styles.layer} ${styles.layerA}`}>
