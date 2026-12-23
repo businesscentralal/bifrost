@@ -45,6 +45,25 @@ The **Account** group repeats what the bank sent about the account: account numb
 owner's kennitala, the account's own name, its status and other information. Use it to check that the
 statement is for the account you meant.
 
+## Card imports from Kardio
+
+After an import of Kardio card transactions, the summary shows only what exists for a card. It has no warning, no
+account details and no balance reported by a bank.
+
+| Field | Description |
+| --- | --- |
+| **Card Provider** | The provider the card transactions came from. |
+| **Bank Account No.** | The Business Central bank account the transactions were imported to. |
+| **Statement No.** | The reconciliation's statement number. |
+| **Lines Imported** | How many reconciliation lines this import created. |
+| **Balance Last Statement** | The opening balance on the reconciliation. |
+| **Total of Statement Lines** | The total of all lines on the reconciliation, also lines that were there before this import. |
+| **Statement Ending Balance** | **Balance Last Statement** plus **Total of Statement Lines**. It is calculated; Kardio does not send it. |
+
+Kardio does not show whether a transaction is pending or declined, so such transactions are not left out. For the
+setup and for what happens when you import the same period again, see
+[Import card transactions from Kardio](/iceland-treasury/usage/statement-import/#import-card-transactions-from-kardio).
+
 ## Good to know
 
 - Every imported statement is also checked against the open payments of the account. A payment the
