@@ -118,7 +118,7 @@ export default function RoleTabs(): ReactNode {
               <h3>{t('Less handwork, a faster close.', 'Minni handavinna, hraðara uppgjör.')}</h3>
               <Values items={[
                 [t('Forecasts and dashboards from a sentence', 'Spár og mælaborð úr einni setningu'), t('A 13-week cash forecast or a margin report, built and kept up to date in plain words.', '13 vikna sjóðstreymisspá eða framlegðarskýrsla, búin til og haldið við á venjulegu máli.')],
-                [t('Real work, within your permissions', 'Raunveruleg verk, innan þinna heimilda'), t('Post journals, run credit checks and prepare payment batches, with a preview first.', 'Bókaðu færslubækur, keyrðu lánshæfisathuganir og undirbúðu greiðslubunka, með forskoðun fyrst.')],
+                [t('Real work, within set limits', 'Raunveruleg verk, innan settra marka'), t('Post journals, run credit checks and prepare payment batches, with a preview first.', 'Bókaðu færslubækur, keyrðu lánshæfisathuganir og undirbúðu greiðslubunka, með forskoðun fyrst.')],
                 [t('Icelandic finance built in', 'Íslensk fjármál innbyggð'), t('Banks, e-invoices, VAT and tax returns and the national registry, through the Iceland apps.', 'Bankar, rafrænir reikningar, VSK- og skattskil og þjóðskrá, í gegnum Íslandsforritin.')],
               ]} />
               <Asks label={t('Try asking', 'Prófaðu að spyrja')} items={[
@@ -151,7 +151,7 @@ export default function RoleTabs(): ReactNode {
               <h3>{t('One connection instead of many.', 'Ein tenging í stað margra.')}</h3>
               <Values items={[
                 [t('One API for all of Business Central', 'Eitt API fyrir allt Business Central'), t('AI assistants, web shops, banks and your own apps use the same catalogue of operations.', 'Aðstoðarmenn, vefverslanir, bankar og eigin forrit nota sama aðgerðasafnið.')],
-                [t("Security you don't have to build", 'Öryggi sem þú þarft ekki að smíða'), t('Each call runs as a real user with their permissions, and is logged in Bifrost Messages.', 'Hvert kall keyrir sem raunverulegur notandi með hans heimildum, og er skráð í Bifrost Messages.')],
+                [t("Security you don't have to build", 'Öryggi sem þú þarft ekki að smíða'), t('Each call runs as a real user, with permissions checked, and is logged in Bifrost Messages.', 'Hvert kall keyrir sem raunverulegur notandi, með heimildaathugun, og er skráð í Bifröst skilaboðum.')],
                 [t('Extend it with your own app', 'Bættu við með eigin forriti'), t('App makers can add their operations to the catalogue for every Bifröst customer.', 'Forritasmiðir geta bætt eigin aðgerðum í safnið fyrir alla viðskiptavini Bifröst.')],
               ]} />
               <Asks label={t('What you get', 'Það sem þú færð')} items={[
