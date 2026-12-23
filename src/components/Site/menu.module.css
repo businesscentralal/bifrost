@@ -1,0 +1,57 @@
+/* Navbar items with a panel (Docs, Apps): click goes to the page, hover or focus opens the panel. */
+.wrap { position: relative; display: flex; align-items: center; }
+.trigger { display: inline-flex; align-items: center; gap: 4px; border-radius: 999px; }
+.triggerOpen { background: var(--bifrost-section); color: var(--ifm-color-primary); }
+.caret { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: 0.7; transition: transform 0.15s; }
+.triggerOpen .caret { transform: rotate(180deg); }
+
+.panel {
+  position: fixed;
+  top: calc(var(--ifm-navbar-height) - 4px);
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  max-height: calc(100vh - var(--ifm-navbar-height) - 16px);
+  overflow: auto;
+  background: #fff;
+  border: 1px solid var(--bifrost-border);
+  border-radius: 18px;
+  box-shadow: 0 24px 48px -24px rgba(15, 16, 21, 0.3);
+  z-index: 300;
+  animation: drop 0.14s ease-out;
+}
+@keyframes drop { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .panel { animation: none; } .caret { transition: none; } }
+
+/* Left: a few featured links with one line each. */
+.featured { background: #effaf8; padding: 14px; display: grid; gap: 4px; align-content: start; border-radius: 18px 0 0 18px; }
+.featured a { display: block; padding: 10px 12px; border-radius: 12px; text-decoration: none; color: var(--bifrost-ink); }
+.featured a:hover, .featured a:focus-visible { background: #fff; text-decoration: none; }
+.featured b { display: flex; align-items: center; gap: 6px; font-size: 15px; }
+.featured span { display: block; font-size: 13px; color: #5d6166; line-height: 1.35; margin-top: 2px; }
+
+/* Right: grouped columns, labels only. */
+.groups { padding: 18px 22px 16px; display: flex; flex-direction: column; }
+.cols { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 18px 22px; }
+.group b { display: block; font-size: 12.5px; color: #5d6166; margin-bottom: 4px; font-weight: 600; }
+.group a { display: flex; align-items: center; gap: 6px; padding: 4px 8px; margin: 0 -8px; border-radius: 8px; text-decoration: none; color: var(--bifrost-ink); font-size: 14.5px; line-height: 1.4; }
+.group a:hover, .group a:focus-visible { background: var(--bifrost-section); color: var(--ifm-color-primary); text-decoration: none; }
+.out::after { content: '↗'; color: #5d6166; font-size: 11px; }
+.tag { font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 999px; background: #dff5f2; color: var(--ifm-color-primary); }
+.special { margin-top: 16px; padding: 12px 14px; border-radius: 14px; background: #0f2f33; color: #fff; }
+.special .specialHead { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: #86ded5; margin-bottom: 6px; }
+.special a.specialHead { padding: 0; margin: 0 0 6px; text-decoration: none; }
+.special a.specialHead:hover { color: #fff; text-decoration: none; }
+.special svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.special > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 0 22px; }
+.special > div a { display: block; padding: 4px 8px; margin: 0 -8px; border-radius: 8px; color: #e8f3f2; font-size: 14.5px; text-decoration: none; }
+.special > div a:hover, .special > div a:focus-visible { background: rgba(255,255,255,.1); color: #fff; text-decoration: none; }
+.all { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--bifrost-border); font-weight: 600; font-size: 14.5px; }
+
+@media (max-width: 996px) { .panel { display: none; } }
+
+/* EN | IS in the top right corner (LangSwitch.tsx). */
+.lang { display: inline-flex; align-items: center; margin-left: 10px; padding: 3px; border: 1px solid var(--bifrost-border); border-radius: 999px; font-size: 13px; font-weight: 600; }
+.lang a, .lang span { display: inline-grid; place-items: center; min-width: 32px; height: 28px; padding: 0 8px; border-radius: 999px; text-decoration: none; }
+.lang a { color: #5d6166; }
+.lang a:hover { color: var(--ifm-color-primary); background: var(--bifrost-section); text-decoration: none; }
+.langOn { background: var(--ifm-color-primary); color: #fff; }

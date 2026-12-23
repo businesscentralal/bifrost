@@ -8,33 +8,37 @@ description: "The Business Central extensions built on Bifröst Foundation: sear
 ---
 
 import AppRegistry from '@site/src/components/AppRegistry';
+import AppsBridge from '@site/src/components/Site/AppsBridge';
+
+import {AppsHelpDiff} from '@site/src/components/Site/AppsParts';
+import AppGuide from '@site/src/components/Site/AppGuide';
 
 # Apps built on Bifröst
 
-Each app on this page gives your assistant more it can do in Business Central. Technically, each one is a Business Central
-extension that depends on [Bifröst Foundation](/foundation/) and adds its own operations, help pages
-and setup.
+**Foundation is the bridge, and each app teaches it a new area of work.** Install Foundation once, then add the apps
+for the work you do. Each app is a Business Central extension that depends on [Bifröst Foundation](/foundation/) and
+adds its own operations, help pages and setup. Select an app to open its pages.
 
-**Most apps are an install and a short setup wizard.** Some also need an agreement or credentials
-from an outside service; each app's page says so. Its operations join the
-same catalogue, run with the same permissions and are logged on Bifrost Messages. Each app's page
-says who is needed and which permission sets to assign.
+<AppsBridge />
 
-Search by name or summary, or filter by category, to find the app you need. (These categories are
-for this list only; they are not the [domains](/documentation/how-it-works/#domains-and-operations)
-an assistant works with.)
+## Which apps do I need?
+
+Pick your market, what your business does and what you want on top, and see which apps to start with and what each one needs from outside.
+Most apps are an install and a short setup wizard; some also need an agreement or credentials from an outside service,
+and each app's page says so.
+
+<AppGuide />
 
 ## Apps and help: what is the difference
 
-Each app has two kinds of pages on this site:
+Each app has two kinds of pages on this site. An agent needs neither: it asks Bifröst which operations exist and reads
+their help directly.
 
-| | The app's section (for example [Foundation](/foundation/)) | The app's help pages |
-|---|---|---|
-| **What it says** | What the app adds, in Business Central terms | What one page in Business Central is for, its fields and actions |
-| **Who reads it** | Anyone choosing apps, administrators and developers | A user on that page, who opens it from Business Central with the help button |
-| **Find it** | **Apps** on the right of the menu: each published app, and All apps | From the help icon on each Bifröst page in Business Central |
+<AppsHelpDiff />
 
-An agent does not need either: it asks Bifröst which operations exist and reads their help
-directly.
+## Find an app
+
+Search by name or summary, or filter by category. (These categories are for this list only; they are not the
+[domains](/documentation/how-it-works/#domains-and-operations) an assistant works with.)
 
 <AppRegistry />

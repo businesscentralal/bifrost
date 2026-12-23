@@ -7,6 +7,8 @@ sidebar_label: "Notendur"
 description: "Hvað þú getur beðið gervigreindaraðstoðarmann að gera í Business Central í gegnum Bifröst, hvað hann gerir ekki, og hvað á að gera þegar hann segir nei."
 ---
 
+import {UserStart, ChatExample, WhenItSaysNo, GoodHabits} from '@site/src/components/Site/UsersParts';
+
 # Notkun Bifröst
 
 Einhver í fyrirtækinu þínu hefur tengt gervigreindaraðstoðarmann, til dæmis Copilot eða Claude, við Business Central og
@@ -15,33 +17,11 @@ Central gerir. Þessi síða segir hvað það þýðir fyrir þig.
 
 ## Áður en þú byrjar {#before-you-start}
 
-- **Hvar á að spyrja.** Í gervigreindaraðstoðarmanninum sem fyrirtækið þitt tengdi, til dæmis Microsoft Copilot eða
-  Claude. Kerfisstjórinn segir þér hver það er og hvernig hann er opnaður.
-- **Tengstu einu sinni.** Bættu Bifröst við aðstoðarmanninn og skráðu þig inn með vinnureikningnum þínum; skrefin eru í
-  [Fyrir hvern notanda](/setup/pick-your-assistant/).
-- **Í fyrsta sinn** gæti Bifröst gefið þér tengil til að samþykkja aðstoðarmanninn áður en hann getur starfað fyrir þig.
-  Opnaðu hann, eða sendu kerfisstjóranum. Aðstoðarmaðurinn sjálfur gæti líka spurt áður en hann notar Bifröst-verkfæri,
-  eins og Claude gerir með **Allow once**: leyfðu það þegar þú þekkir beiðnina.
-- **Fyrsta spurning til að prófa:** *„Hver er ég í Business Central?"* Svarið ætti að vera þinn eigin notandi og þitt
-  fyrirtæki. Ef fyrirtækið er rangt, biddu hann að skipta um fyrirtæki; ef notandinn er rangur, hættu og láttu
-  kerfisstjórann vita. Fleiri spurningar til að prófa, eftir hlutverki, eru í
-  [Hvað er hægt að gera með Bifröst](/try-it-out/use-cases/).
+<UserStart />
 
 ## Hvernig samtal lítur út {#what-a-conversation-looks-like}
 
-> **Þú:** Bókaðu sölupöntunina fyrir Adatum frá því í gær.
->
-> **Aðstoðarmaður:** Ég fann sölupöntun 1023 fyrir Adatum Corporation, dagsetta 17. september, 3 línur, 412.500 kr.
-> Á ég að sýna þér fyrst hvað bókunin myndi gera?
->
-> **Þú:** Já, sýndu mér.
->
-> **Aðstoðarmaður:** Bókunin myndi stofna reikningslínur fyrir vörurnar 3, viðskiptamannafærslu upp á 412.500 kr. og
-> samsvarandi fjárhags- og VSK-færslur. Á ég að bóka hana?
->
-> **Þú:** Já.
->
-> **Aðstoðarmaður:** Bókað. Reikningur 103045 var stofnaður.
+<ChatExample />
 
 Hér er raunverulegt svar, í Claude, við spurningu um birgðir:
 
@@ -145,18 +125,9 @@ misskilið þig: segðu *„sýndu mér fyrst"*, og lestu það sem hann leggur 
 
 ## Þegar hann segir nei {#when-it-says-no}
 
-| Aðstoðarmaðurinn segir | Það þýðir | Hvern á að spyrja |
-| --- | --- | --- |
-| Hann hefur engin Business Central verkfæri, eða svarar eins og Bifröst sé ekki til | Ekki er kveikt á Bifröst-tengingunni í þessu spjalli. Kveiktu á henni (í Claude: **+**, síðan **Connectors**) og spurðu aftur. | Þú |
-| Aðgerðin er ekki í boði | Forritið sem býður hana er ekki uppsett, það er ekki fullsett upp, eða hún þarf heimild sem þú hefur ekki. | Kerfisstjórann |
-| Hann getur það ekki enn | Engin aðgerð er til fyrir þetta verk í forritunum sem þú hefur. Það er ekki villa: annað forrit gæti haft hana, eða það er hægt að smíða hana; sjá [Vantar eitthvað?](/documentation/how-it-works/#what-it-covers-and-how-it-grows). | Kerfisstjórann eða samstarfsaðilann |
-| Þú hefur ekki heimild | Þú hefur ekki þá heimild í Business Central, og aðstoðarmaðurinn hefur nákvæmlega þín réttindi. | Kerfisstjórann |
-| Bókun er hafnað, þótt þú megir bóka í Business Central | Bókun í gegnum aðstoðarmann þarf sína eigin heimild, sem kerfisstjórinn veitir sérstaklega. Hún þarf líka til að sýna hvað bókun myndi gera. Þangað til geturðu bókað í Business Central eins og venjulega. | Kerfisstjórann |
-| Hluta svarsins vantar | Þeir reitir eru takmarkaðir fyrir þig. | Kerfisstjórann, ef þú þarft þá |
-| Það þarf fyrst að samþykkja verkfærið, með tengli | Fyrirtækið þitt krefst þess að ný aðstoðarverkfæri séu samþykkt einu sinni. Opnaðu tengilinn, eða sendu kerfisstjóranum hann. | Þú, eða kerfisstjórinn |
-| Heimildin er uppurin | Mörkum er náð: þínum eigin eða mánaðarlegum mörkum fyrirtækisins (þau byrja aftur 1. næsta mánaðar), eða skilaboðunum sem fyrirtækið hefur keypt. | Kerfisstjórann |
-| Bifröst hafnar köllum fyrir fyrirtækið | Uppsetningarleiðsögninni hefur ekki verið lokið í þessu fyrirtæki, eða prufuleyfið er ekki enn virkt. | Kerfisstjórann |
-| Eitthvað var bókað sem hefði ekki átt að bóka | Aðstoðarmaðurinn gerði það sem hann var beðinn um, með þínum réttindum. Bakfærðu það í Business Central eins og hverja aðra bókun og láttu kerfisstjórann vita; hver beiðni og hvert svar er skráð, svo það má rekja. | Kerfisstjórann |
+Veldu hvað aðstoðarmaðurinn segir til að sjá hvað það þýðir og hvern á að spyrja.
+
+<WhenItSaysNo />
 
 Ef aðstoðarmaðurinn bregst með því sem lítur út fyrir að vera tæknileg villa, biddu hann að sýna þér villutextann. Svar
 Bifröst segir hvað fór úrskeiðis á mæltu máli. Sendu kerfisstjóranum þann texta, með tímanum: hann getur fundið kallið á
@@ -165,12 +136,7 @@ eru í [Úrræðaleit](/documentation/end-customers/administrators/#troubleshoot
 
 ## Góðar venjur {#good-habits}
 
-- **Byrjaðu hvert spjall á tengitextanum** (**Biðja um Tengingu**) sem kerfisstjórinn gefur þér, og athugaðu fyrirtækið í
-  fyrsta svarinu.
-- **Segðu „sýndu mér fyrst"** áður en eitthvað er bókað, sent eða eytt.
-- **Biddu um tengla** og opnaðu færslurnar þegar svarið skiptir máli.
-- **Hafðu eitt verk í hverju spjalli**: langt spjall gerir aðstoðarmanninum auðveldara að rugla hlutum saman.
-- **Láttu kerfisstjórann vita** þegar aðstoðarmaðurinn gerir eitthvað óvænt. Bifröst skilaboð sýna nákvæmlega hvað gerðist.
+<GoodHabits />
 
 ## Næst {#next}
 
