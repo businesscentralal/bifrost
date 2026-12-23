@@ -28,7 +28,7 @@ Hvert gjaldskylt kall kostar nákvæmlega ein skilaboð, óháð því hvað þa
 útgefandi bætir við er gjaldskyld hvað sem hún gerir. Gjaldfrjáls köll krefjast samt samþykkts
 notendaleyfissamnings - sjá [Fyrir fyrsta kallið](#before-the-first-call).
 
-Innkomin vefkrókaköll eru ekki gjaldfrjáls. Vel heppnaður innkominn vefkrókur telst eitt gjaldskylt skilaboð og lýtur leyfis- og kvótahliðum. Þegar hlið hafnar kallinu inniheldur svar vefkróksins `acknowledged: false`. Sjá [core PR #1913](https://github.com/OrigoSoftwareSolutions/bc-origo-bifrost-core/pull/1913) (mál #1912).
+Innkomin vefkrókaköll eru ekki gjaldfrjáls. Vel heppnað innkomið vefkrókakall telst sem ein gjaldskyld skilaboð og lýtur leyfis- og kvótahliðum. Þegar hlið hafnar kallinu kemur fram í svari vefkróksins að kallinu hafi verið hafnað.
 
 ### Tveir pottar {#two-pools}
 
