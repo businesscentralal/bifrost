@@ -123,7 +123,7 @@ export default function AiPicker(): ReactNode {
         </div>
       </div>
       <p className={styles.small} style={{marginTop: 10}}>
-        Full details: <Link to="/setup/pick-your-assistant/">Pick your assistant</Link> · <Link to="/setup/connect-your-ai/">Connect your assistant</Link> · <Link to="/setup/first-question/">Ask your first question</Link>
+        Full details: <Link to="/setup/#pick-your-assistant">Pick your assistant</Link> · <Link to="/setup/#connect-your-ai">Connect your assistant</Link> · <Link to="/setup/#first-question">Ask your first question</Link>
       </p>
     </div>
   );

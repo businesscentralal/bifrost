@@ -29,7 +29,7 @@ Scenarios 1 to 5 and 8 need no credentials.
 ## AI assistant
 
 Scenario 7 is run through an AI assistant (for example Copilot, ChatGPT or Claude) connected to the
-sandbox through the Bifröst MCP server, as described in [Connect your assistant](/setup/connect-your-ai/).
+sandbox through the Bifröst MCP server, as described in [Connect your assistant](/setup/#connect-your-ai).
 Every request the assistant makes is logged on the **Bifrost Messages** page in Business Central, where
 the tester can check its status and result. Every call to a bank is also logged on the **Bifrost Request
 Log**, with the passwords masked.

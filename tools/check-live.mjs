@@ -28,7 +28,7 @@ const pages = [
   ['documentation/end-customers/permissions/', 'Permission sets'],
   ['documentation/end-customers/data-access/', 'agents read and change'],
   ['documentation/end-customers/developers/', 'developers'],
-  ['price/', 'Price'],
+  ['price/', 'Pricing'],
   ['licensing/', 'Licensing'],
   ['licensing/eula/', 'Terms of Use'],
   ['licensing/privacy/', 'Privacy'],

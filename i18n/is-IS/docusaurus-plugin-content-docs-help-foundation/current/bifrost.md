@@ -9,7 +9,7 @@ Síðan **Bifröst** gefur daglegt yfirlit yfir Bifröst í núverandi fyrirtæk
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Biðja um Tengingu** | Auðkennir leigjanda, umhverfi og fyrirtæki fyrir tengingu aðstoðarmannsins. Birtist í Business Central á netinu. Sjá [Tengdu aðstoðarmanninn þinn](/setup/connect-your-ai/). |
+| **Biðja um Tengingu** | Auðkennir leigjanda, umhverfi og fyrirtæki fyrir tengingu aðstoðarmannsins. Birtist í Business Central á netinu. Sjá [Tengdu aðstoðarmanninn þinn](/setup/#connect-your-ai). |
 | **Heiti umhverfis** | Núverandi Business Central umhverfi á netinu. |
 | **Kenni fyrirtækis** | Auðkenni núverandi fyrirtækis. |
 | **Entra leigjandakenni** | Leigjandakenni Microsoft Entra. Uppsetningar á staðnum án Microsoft Entra sýna sjálfgefið gildi í staðinn. |

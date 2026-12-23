@@ -29,7 +29,7 @@ For the e-mail notification scenarios, a Business Central e-mail account must be
 
 Some scenarios are run through an AI assistant (for example Copilot, ChatGPT or Claude)
 connected to the sandbox through the Bifröst MCP server, as described in
-[Connect your assistant](/setup/connect-your-ai/). Every request the assistant makes is
+[Connect your assistant](/setup/#connect-your-ai). Every request the assistant makes is
 logged on the **Bifrost Messages** page in Business Central, where the tester can check its
 status and result.
 

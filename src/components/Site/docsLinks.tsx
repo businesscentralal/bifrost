@@ -43,7 +43,7 @@ export function docsLinks(t: Tr): {docsTop: MenuLink[]; docsSecurity: MenuGroup;
       {label: t('For developers', 'Fyrir forritara'), to: '/documentation/end-customers/developers/', about: t('One API for every operation', 'Eitt API fyrir allar aðgerðir')},
     ]},
     {name: t('Buying and terms', 'Kaup og skilmálar'), links: [
-      {label: t('Price', 'Verð'), to: '/price/', about: t('How to buy Bifröst', 'Hvernig þú kaupir Bifröst')},
+      {label: t('Pricing', 'Verð'), to: '/price/', about: t('How to buy Bifröst', 'Hvernig þú kaupir Bifröst')},
       {label: t('Licensing', 'Leyfi'), to: '/licensing/', about: t('License types, usage and billing', 'Leyfistegundir, notkun og reikningar')},
       {label: t('Terms of Use', 'Notkunarskilmálar'), to: '/licensing/eula/', about: t('The terms for using Bifröst', 'Skilmálar fyrir notkun Bifröst')},
     ]},

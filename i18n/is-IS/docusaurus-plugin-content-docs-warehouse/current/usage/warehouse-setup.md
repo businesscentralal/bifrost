@@ -9,7 +9,7 @@ Staðlaðar vöruhúsasíður í skjámyndunum sýna ensk reita- og aðgerðahei
 
 ## Keyra uppsetningarleiðsögnina
 
-1. Settu upp Bifröst Foundation og ljúktu [uppsetningu fyrirtækis](/setup/get-the-app/). Settu síðan upp **Bifrost Warehouse**.
+1. Settu upp Bifröst Foundation og ljúktu [uppsetningu fyrirtækis](/setup/#get-the-app). Settu síðan upp **Bifrost Warehouse**.
 2. Opnaðu **Bifröst**, veldu **Tengt** og síðan **Setja upp Bifröst vöruhús**. Einnig má opna leiðsögnina úr **Uppsetning með hjálp** (**Assisted Setup**).
 3. Veldu **Áfram**. Bifröst vöruhús sendir engar eigin HTTP-beiðnir út á við, svo ekki þarf að virkja **Leyfa HttpClient-beiðnir** fyrir það. Veldu **Áfram** aftur.
 4. Lestu **Aðgangur notenda** og úthlutaðu viðeigandi heimildum sérstaklega. Leiðsögnin býður upp á **Opna notendur** og **Opna heimildasamstæður** en úthlutar ekki aðgangi.

@@ -56,9 +56,9 @@ Sjá [Hvert gögnin þín fara](/documentation/how-it-works/#where-your-data-goe
 
 Þú getur meðal annars tengt Claude, Microsoft 365 Copilot ef það er í boði fyrir fyrirtækið þitt
 og ChatGPT eða annan aðstoðarmann þar sem fjartengdir MCP-þjónar eru leyfðir. Sjá
-[Veldu aðstoðarmanninn](/setup/pick-your-assistant/#which-assistant) fyrir valkosti og uppsetningu.
+valkosti og leiðbeiningar í [Uppsetningu](/setup/#pick-your-assistant).
 
-Stjórnandi í Microsoft Entra [veitir samþykki einu sinni](/setup/consent/) fyrir fyrirtækið og
+Stjórnandi í Microsoft Entra [veitir samþykki einu sinni](/setup/#consent) fyrir fyrirtækið og
 kerfisstjórinn í Business Central veitir þér Bifröst-heimildir. Á vinnusvæði fyrirtækisins gæti
 stjórnandi líka þurft að bæta við eða samþykkja tenginguna. Ef Business Central biður um sérstakt
 samþykki, sjá [Samþykki nýs aðstoðarmanns](/documentation/end-customers/users/#approving-a-new-assistant).
@@ -72,7 +72,7 @@ samþykki, sjá [Samþykki nýs aðstoðarmanns](/documentation/end-customers/us
   sýna sandkassa líka.
 - **Nýtt fyrirtæki eða umhverfi:** biddu aðstoðarmanninn að endurnýja fyrirtækjalistann.
 - **Fyrirtæki í öðrum leigjanda:** límdu
-  [tengitexta fyrirtækisins](/setup/first-question/#tell-the-assistant-where-to-work) inn í spjallið.
+  [tengitexta fyrirtækisins](/setup/#first-question) inn í spjallið.
 
 Ef þú finnur fyrirtækið enn ekki skaltu biðja kerfisstjórann að athuga aðganginn þinn og hvort
 Bifröst hafi verið sett upp í fyrirtækinu.
@@ -175,7 +175,7 @@ sequenceDiagram
   BC-->>You: Samþykktu þennan aðstoðarmann einu sinni (ef þarf)
 ```
 
-Fylgdu [Samþykki fyrir fyrirtækið](/setup/consent/), [Tengdu aðstoðarmanninn](/setup/connect-your-ai/) og
+Fylgdu [Samþykki fyrir fyrirtækið](/setup/#consent), [Tengdu aðstoðarmanninn](/setup/#connect-your-ai) og
 [Samþykki fyrir uppruna lotu](/help/foundation/session-source-approval/) fyrir uppsetningu og samþykki.
 
 </details>
@@ -412,7 +412,7 @@ endurnýjun. Hann starfar áfram fyrir hönd innskráðs notanda, með heimildum
 - **Fyrir einn notanda:** gerðu notandann óvirkan eða riftu setum hans í Microsoft Entra ID. Næsta endurnýjun
   mistekst og notandinn þarf að skrá sig inn aftur.
 - **Fyrir alla fyrirtækjaheildina:** gerðu fyrirtækjaforritið *Origo Bifrost* óvirkt eða eyddu því; sjá
-  [Afturkalla það](/setup/consent/#withdraw-it).
+  [skref 3, Samþykki einu sinni](/setup/#consent).
 
 </details>
 
@@ -420,7 +420,7 @@ endurnýjun. Hann starfar áfram fyrir hönd innskráðs notanda, með heimildum
 <summary>Biður Bifröst enn um heimild fyrir Azure Resource Manager?</summary>
 
 Nei. Bifröst biður ekki lengur um heimild fyrir Azure Resource Manager (ARM) og notar hana ekki.
-Enn þarf [samþykki fyrir aðgangi að Business Central](/setup/consent/#what-the-consent-grants).
+Enn þarf [samþykki fyrir aðgangi að Business Central](/setup/#consent).
 
 Hafi fyrirtækið áður veitt ARM-heimild fellur hún ekki sjálfkrafa úr gildi. Stjórnandi í Microsoft
 Entra ID getur afturkallað **Azure Service Management** án þess að afturkalla heimildina fyrir

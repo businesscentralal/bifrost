@@ -30,7 +30,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 2. Setjið **Subscription Billing** (Microsoft) upp og keyrið leiðsagnaruppsetningu þess, svo Subscription Contract Setup, númeraraðir og reikningssniðmát séu til.
 3. Setjið **Bifrost Subscription Billing** upp.
 4. Úthlutið prófunarnotandanum heimildasafninu **Bifrost Sub. Billing** (`BIFROST SubBil ori`), auk heimilda hans í Bifröst Foundation.
-5. Tengið gervigreindaraðstoð (til dæmis Copilot, ChatGPT eða Claude) við sandkassann í gegnum MCP-þjón Bifrastar, eins og lýst er í [Tengdu gervigreindaraðstoðina](/setup/connect-your-ai/). Hver beiðni aðstoðarinnar er skráð á síðunni **Bifrost Messages** í Business Central.
+5. Tengið gervigreindaraðstoð (til dæmis Copilot, ChatGPT eða Claude) við sandkassann í gegnum MCP-þjón Bifrastar, eins og lýst er í [Tengdu gervigreindaraðstoðina](/setup/#connect-your-ai). Hver beiðni aðstoðarinnar er skráð á síðunni **Bifrost Messages** í Business Central.
 
 ### Uppsetning fyrirtækis sem síðari sviðsmyndir byggja á
 

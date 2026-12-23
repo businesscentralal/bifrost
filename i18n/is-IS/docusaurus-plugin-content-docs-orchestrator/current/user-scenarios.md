@@ -29,7 +29,7 @@ Fyrir tölvupósttilkynningar þarf að setja upp tölvupóstreikning í Busines
 
 Sumar sviðsmyndir eru keyrðar í gegnum aðstoðarmann (til dæmis Copilot, ChatGPT eða Claude) sem er
 tengdur við sandkassann í gegnum MCP-þjón Bifröst, eins og lýst er í
-[Tengdu aðstoðarmanninn](/setup/connect-your-ai/). Hver beiðni aðstoðarmannsins er skráð á síðunni
+[Tengdu aðstoðarmanninn](/setup/#connect-your-ai). Hver beiðni aðstoðarmannsins er skráð á síðunni
 **Bifrost Messages** í Business Central, þar sem prófandinn getur skoðað stöðu hennar og niðurstöðu.
 
 ---

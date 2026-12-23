@@ -15,10 +15,10 @@ með þig frá tómum Entra-leigjanda að fyrsta kalli; hugmyndirnar eru í [Hve
 ## Áður en þú byrjar {#before-you-start}
 
 Kerfisstjóri þarf fyrst að hafa keyrt uppsetningarleiðsögnina í hverju fyrirtæki sem þú munt kalla í, í
-[skrefi 2 í Settu það upp](/setup/business-central/). Þangað til hafnar Bifröst köllum fyrir það fyrirtæki.
+[skrefi 2 í Settu það upp](/setup/#business-central). Þangað til hafnar Bifröst köllum fyrir það fyrirtæki.
 
-Samþætting þarf hvorki [skref 3, Samþykktu einu sinni](/setup/consent/), né skrefin
-[Fyrir hvern notanda](/setup/pick-your-assistant/): þau eru fyrir gervigreindaraðstoðarmenn. Hún skráir sig inn með eigin
+Samþætting þarf hvorki [skref 3, Samþykki einu sinni](/setup/#consent), né skrefin
+[Fyrir hvern notanda](/setup/#pick-your-assistant): þau eru fyrir gervigreindaraðstoðarmenn. Hún skráir sig inn með eigin
 Entra forriti.
 
 ## Skráðu samþættinguna {#register-your-integration}
@@ -120,7 +120,7 @@ lesheimild á skilaboðum Bifröst, til dæmis með `BIFROST Read ori`.
 
 ## Stýrðu því frá gervigreindarfulltrúa {#drive-it-from-an-ai-agent}
 
-Tengdu gervigreindaraðstoðarmann í gegnum Bifröst MCP-þjóninn: sjá [Tengdu aðstoðarmanninn](/setup/connect-your-ai/).
+Tengdu gervigreindaraðstoðarmann í gegnum Bifröst MCP-þjóninn: sjá [Tengdu aðstoðarmanninn](/setup/#connect-your-ai).
 Aðstoðarmaðurinn les uppsettar aðgerðir og lýsingar þeirra úr Business Central sjálfu.
 
 ## Finndu hvað aðgerð gerir {#find-what-an-operation-does}

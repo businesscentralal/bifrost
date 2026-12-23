@@ -35,4 +35,4 @@ Then try your own questions: the ones you would normally need a report for, or p
 
 ## When you are ready
 
-Set it up in production with [Set it up](/setup/), and see [Price](/price/) for the license.
+Set it up in production with [Set it up](/setup/), and see [Pricing](/price/) for the license.
