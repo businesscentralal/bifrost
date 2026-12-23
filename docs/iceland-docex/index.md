@@ -26,6 +26,8 @@ with [How Bifröst works](/documentation/how-it-works/).*
 - **Send posted invoices and credit memos.** Send a posted sales invoice or credit memo as a Peppol
   BIS 3.0 e-invoice, with its PDF if you want. The posted document is marked as sent, and a document that
   has already been sent is not sent again by mistake: sending it again must be asked for on purpose.
+  Your assistant or a playbook only needs the number of the posted document: the app creates the
+  e-invoice from it and sends it through Advania or Unimaze in one step.
 - **Follow what you sent.** Bring the delivery status of sent invoices and credit memos into Business
   Central, so the posted document shows whether it was delivered. Read a document's history and
   validation results, or open it as the recipient sees it.
