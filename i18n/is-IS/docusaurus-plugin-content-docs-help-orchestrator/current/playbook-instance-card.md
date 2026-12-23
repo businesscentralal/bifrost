@@ -15,10 +15,24 @@ vegna keyrsla mistókst eða hvað skref sendi og fékk. Spjaldinu er ekki hægt
 | Reitur | Lýsing |
 | --- | --- |
 | **Kóði keðju** | Keðjan sem keyrði. |
-| **Staða** | Staða keyrslunnar: _Í keyrslu_, _Lokið_, _Mistókst_ eða _Hætt við_. |
+| **Staða** | Staða keyrslunnar: _Í keyrslu_, _Bíður_, _Lokið_, _Mistókst_ eða _Hætt við_. |
 | **Byrjaði** | Hvenær keyrslan hófst. |
 | **Lauk** | Hvenær keyrslunni lauk. |
 | **Heildartími** | Hve langan tíma keyrslan tók. |
+
+## Tilraunir {#attempts}
+
+Flokkurinn **Tilraunir** birtist þegar skref í keyrslunni er
+[reynt aftur þar til því er lokið](/help/orchestrator/playbook-steps/#try-again-until-done).
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Skref sem bíður** | Skrefið sem er reynt aftur. |
+| **Tilraunir hingað til** | Fjöldi tilrauna sem hafa verið gerðar. |
+| **Næsta tilraun** | Hvenær næsta tilraun er áætluð. Autt þegar keyrslan bíður ekki. |
+
+Veldu **Stöðva keyrslu sem bíður** til að stöðva keyrslu með stöðuna _Bíður_. Hún fær þá stöðuna _Hætt við_
+og engin fleiri skref keyra.
 
 ## Teljarar {#counters}
 
