@@ -65,9 +65,9 @@ Hver keyrsla veit líka af fyrri keyrslu keðjunnar og síðustu vel heppnuðu k
 
    Keyrslur sömu keðju mega skarast. Reitirnir um síðustu keyrslu keðjunnar fylgja þá keyrslunni sem **byrjaði** síðast, þótt eldri keyrslu ljúki á eftir henni.
 
-   Ef gagnagrunnslás stöðvar **Keyra núna** birtist villa. Skoðaðu keyrsluskrána áður en þú keyrir keðjuna aftur.
+   Ef gagnagrunnslás stöðvar **Keyra núna** utan skrefs birtist villa. Skoðaðu keyrsluskrána áður en þú keyrir keðjuna aftur.
 
-   Þegar aðstoðarmaður eða samþætting biður um keyrsluna og bíður eftir svari getur gagnagrunnslás stöðvað hana utan skrefs. Svarið greinir þá frá villu, tilgreinir keyrsluna og stöðu hennar og segir hvort eitthvert skref hafi verið keyrt. Ekkert skref er keyrt aftur sjálfkrafa: skoðaðu keyrsluskrána áður en þú biður aftur um keyrsluna. Þótt skref hafi verið keyrt merkir það ekki að breytingar þess hafi vistast.
+   Þegar aðstoðarmaður eða samþætting biður um keyrsluna og bíður eftir svari getur gagnagrunnslás stöðvað hana utan skrefs. Svarið greinir þá frá villu, tilgreinir keyrsluna og stöðu hennar ef keyrslan vistaðist og segir hvort eitthvert skref hafi verið keyrt. Ekkert skref er keyrt aftur sjálfkrafa: skoðaðu keyrsluskrána áður en þú biður aftur um keyrsluna. Þótt skref hafi verið keyrt merkir það ekki að breytingar þess hafi vistast.
 
 3. Veldu **Keyrsluskrá** og opnaðu keyrsluna. Athugaðu stöðu, upphafs- og lokatíma og villuupplýsingar.
 

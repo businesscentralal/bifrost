@@ -65,9 +65,9 @@ See [Step Conditions](/help/orchestrator/playbook-conditions/) for comparison op
 
    Runs of the same playbook may overlap. The last-run fields of the playbook then follow the run that **started** last, even when an earlier one finishes after it.
 
-   If a database lock stops **Run Now**, an error is shown. Check the execution log before you run the playbook again.
+   If a database lock stops **Run Now** outside a step, an error is shown. Check the execution log before you run the playbook again.
 
-   When an assistant or an integration requests the run and waits for the answer, a database lock can stop the run outside a step. The answer then reports an error, identifies the run and its status, and tells whether any step ran. No step is run again automatically: check the execution log before you request the run again. A step having run does not mean that its changes were saved.
+   When an assistant or an integration requests the run and waits for the answer, a database lock can stop the run outside a step. The answer then reports an error, identifies the run and its status if the run was saved, and tells whether any step ran. No step is run again automatically: check the execution log before you request the run again. A step having run does not mean that its changes were saved.
 
 3. Choose **Execution Log** and open the run. Check its status, start and end times, and error information.
 
