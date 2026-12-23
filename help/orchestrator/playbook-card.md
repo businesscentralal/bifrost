@@ -48,10 +48,13 @@ in a new JSON object. It changes the playbook's data, without changing Business 
 | --- | --- |
 | **Target Path** | Where to put the value in the result. Use dots to separate nested fields, and give each mapping a distinct target. |
 | **Source Path** | Where to read the value in the step's input, or an **@ path** to a value the run has already collected. Not needed for **Constant**. |
-| **Operation** | **Copy** keeps the value and its type; **Constant** uses **Argument 1** as text; **Negate** changes the sign of a numeric value; **Replace Text** replaces matching text, with case sensitivity; **Lookup** finds the value in a list from an earlier step and returns one property of the matching entry; **Filter Text** turns one property of a list into a Business Central filter that selects exactly those records. |
-| **Argument 1** | The text for **Constant**, or the text to find for **Replace Text**. The search text must not be empty. For **Lookup**, the list to search; for **Filter Text**, the property to read from each entry. |
-| **Argument 2** | The replacement text for **Replace Text**. For **Lookup**, the property to match. |
+| **Operation** | **Copy** keeps the value and its type; **Constant** uses **Argument 1** as text; **Negate** changes the sign of a numeric value; **Replace Text** replaces matching text, with case sensitivity; **Lookup** finds the value in a list from an earlier step and returns one property of the matching entry; **Filter Text** turns one property of a list into a Business Central filter that selects exactly those records; **Format Number** and **Format Date** write a number or a date as text. |
+| **Argument 1** | The text for **Constant**, or the text to find for **Replace Text**. The search text must not be empty. For **Lookup**, the list to search; for **Filter Text**, the property to read from each entry. For **Format Number** and **Format Date**, a .NET format string such as `0.00` or `dd.MM.yyyy`, not a Business Central format such as `<Day,2>.<Month,2>.<Year4>`. |
+| **Argument 2** | The replacement text for **Replace Text**. For **Lookup**, the property to match. For **Format Number** and **Format Date**, a .NET culture name such as `is-IS`, picked from the lookup, or an **@ path** to a culture name or a language code. Empty gives neutral text. |
 | **Argument 3** | For **Lookup**, the property to return. |
+
+A formatted text is the same for every user, whatever their language and region. A date with time is written
+in UTC. **Verify** finds a format or culture that cannot be used.
 
 Add at least one mapping. Edit the step's input in the [Playbook Template Editor](/help/orchestrator/playbook-template-editor/),
 then use the result in a later step as you would an operation's answer.

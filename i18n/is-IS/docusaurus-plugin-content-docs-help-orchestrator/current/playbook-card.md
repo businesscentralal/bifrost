@@ -40,17 +40,21 @@ Sjá [Skilyrði skrefa](/help/orchestrator/playbook-conditions/) um alla dálka.
 
 ## Reitaumbreytingar {#transform-fields}
 
-Hlutinn **Reitaumbreytingar** sýnir varpanir skrefsins sem er valið í **Skref**. Hver vörpun setur eitt gildi
-á markslóð í nýjum JSON-hlut. Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
+**Reitaumbreytingar** sýna varpanir skrefsins sem er valið í **Skref**. Notaðu þær með skrefi af tegundinni
+**Umbreyting** til að undirbúa gögn fyrir síðara skref. Hver vörpun setur gildi á markslóð í nýjum JSON-hlut.
+Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Markslóð** | Hvar gildið fer í niðurstöðuna. |
-| **Upprunaslóð** | Hvaðan gildið er lesið: úr inntaki skrefsins eða með **@-slóð** úr gildum sem keyrslan hefur safnað. |
-| **Aðgerð** | Hvað er gert við gildið. **Fletta upp** finnur gildið í lista úr fyrra skrefi og skilar einum eiginleika færslunnar sem passar. **Afmörkunartexti** breytir einum eiginleika lista í afmörkun sem velur nákvæmlega þær færslur. |
-| **Viðfang 1** | Fyrir **Fletta upp**: listinn sem leitað er í. Fyrir **Afmörkunartexti**: eiginleikinn sem er lesinn úr hverri færslu. |
-| **Viðfang 2** | Fyrir **Fletta upp**: eiginleikinn sem á að passa við gildið. |
+| **Markslóð** | Hvert gildið fer í niðurstöðunni. Notaðu punkta á milli hluta og eina markslóð fyrir hverja vörpun. |
+| **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. |
+| **Aðgerð** | Hvað er gert við gildið. **Fletta upp** finnur gildið í lista úr fyrra skrefi og skilar einum eiginleika færslunnar sem passar. **Afmörkunartexti** breytir einum eiginleika lista í afmörkun sem velur nákvæmlega þær færslur. **Sníða tölu** og **Sníða dagsetningu** skrifa tölu eða dagsetningu sem texta. |
+| **Viðfang 1** | Fer eftir aðgerð. Fyrir **Fletta upp** er það listinn sem leitað er í. Fyrir **Afmörkunartexti** er það eiginleikinn sem er lesinn úr hverri færslu. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. |
+| **Viðfang 2** | Fer eftir aðgerð. Fyrir **Fletta upp** er það eiginleikinn sem á að passa við gildið. Fyrir **Sníða tölu** og **Sníða dagsetningu** er það .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
 | **Viðfang 3** | Fyrir **Fletta upp**: eiginleikinn sem er skilað. |
+
+Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæði. Dagsetning með tíma er skrifuð í UTC.
+**Sannreyna** finnur snið og menningarheiti sem ekki er hægt að nota.
 
 ### Sækja gildi úr annarri töflu {#look-up-values-from-another-table}
 
