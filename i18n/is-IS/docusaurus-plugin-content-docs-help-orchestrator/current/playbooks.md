@@ -52,9 +52,10 @@ Lína á síðunni fyrir keðjuatburði Bifröst ræsir keðju þegar atburður 
 ### Hvað gerist {#playbook-events-behaviour}
 
 - Atburður stöðvar aldrei bókun. Villa í línunni, keðjunni eða heimildum er skráð í fjarmælingu og aðrar línur halda áfram. Eina undantekningin er villa í gagnagrunni þegar verið er að vista bakgrunnsverkið eða beiðni þess.
-- Ef bókunin er bakfærð er ekkert ræst.
+- Ef breytingar bókunarinnar eru afturkallaðar er ekkert ræst.
 - Aðeins er keyrt strax ef atburðurinn leyfir það og engin breyting bíður vistunar. Annars fer keyrslan í biðröð. Misheppnuð keyrsla sem keyrði strax birtist í tilkynningu.
 - Bakgrunnskeyrsla er gerð sem notandinn sem olli atburðinum. Endurræst verk keyrir sem notandinn sem endurræsir það. Beiðnin er sú sama og geymir nafn fyrsta notandans.
+- Endurræsing keyrir alla keðjuna aftur frá fyrsta skrefi. Fyrri skref gætu þegar hafa vistað breytingar og endurræsing getur gert þær breytingar í annað sinn. Athugaðu hvað var vistað áður en þú endurræsir verkið.
 - Misheppnuð keyrsla skilur færslu verkraðar eftir með stöðuna Villa. Sé færslunni eytt er beiðninni eytt.
 - Keðja er ekki ræst aftur af eigin atburðakeðju og atburðakeðja er mest 5 liðir.
 - Slökkt er á línu við um 1000 atburði á klukkustund.

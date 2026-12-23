@@ -55,6 +55,7 @@ A line on the page **Bifrost Playbook Events** starts a playbook when an event h
 - If the posting is rolled back, nothing is started.
 - A run at once happens only when the event allows it and no change is waiting to be saved. Otherwise the run is queued. A failed run at once is shown in a notification.
 - A background run is made as the user who caused the event. A restarted job runs as the user who restarts it. The request is the same and keeps the name of the first user.
+- A restart runs the whole playbook again from its first step. Earlier steps may already have saved changes, and a restart can make those changes a second time. Check what was saved before you restart the job.
 - A failed run leaves the job queue entry with the status Error. Deleting the entry deletes the request.
 - A playbook is not started again by its own chain of events, and a chain is at most 5 long.
 - A line is turned off at about 1000 events in an hour.
