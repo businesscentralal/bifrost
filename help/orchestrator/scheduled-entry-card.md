@@ -7,7 +7,12 @@ sidebar_position: 15
 
 The **Job Queue Orchestrator Entry Card** defines one job that Bifrost Orchestrator supervises: what to
 run, when, what to do when it fails, and whom to notify. Bifrost Orchestrator creates the job queue
-entry from this definition and recreates it when it fails or disappears.
+entry from this definition. The management job restarts failed jobs according to the retry policy.
+If a job queue entry is missing, the management job recreates it once **Earliest Start Date/Time** is reached.
+
+Scheduling, rescheduling and restart calls run inside Business Central in the session that invokes
+them. That user needs permission to schedule job queue entries. Background execution uses the
+entry’s configured **User ID**, or the user who enqueued it when that field is blank.
 
 Open the card from the **Orchestrator Entries** part of
 [Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/), with **Orchestrator Entry** on a
@@ -27,10 +32,9 @@ definition before the job runs.
 | **Description** | A description of the entry. When the entry was created for a record, choose the value to open that record. |
 | **Report Output Type** | The output format of the report. Shown only when **Object Type to Run** is _Report_. |
 | **Job Queue Category Code** | The job queue category of the entry. |
-| **User ID** | The user that owns the job queue entry and whose permissions it runs with. That user must be allowed to run job queue entries. If it is blank, the current user is used. Shown on-premises only. |
+| **User ID** | The user that owns the job queue entry and whose permissions it runs with. That user must be allowed to run job queue entries. If it is blank, the user who enqueues the job is used. Shown on-premises only. |
 | **Blocked** | Stops Bifrost Orchestrator from scheduling the entry. Clear it when the definition is complete. |
 | **Emit Telemetry** | Emits telemetry for every run of the entry. |
-| **Client Credentials Code** | The [client credentials](/help/orchestrator/credentials-list/) used when the job calls an external service. |
 | **Earliest Start Date/Time** | The earliest date and time the job may run. |
 | **Recurring Template Code** | A [recurring template](/help/orchestrator/recurring-template/) that gives the schedule. When one is selected, the **Recurrence** fields follow the template and cannot be edited. |
 | **Scheduled** | Shows whether a job queue entry is currently scheduled for the entry. |
@@ -72,8 +76,8 @@ set the recipient only when it schedules a playbook for you.
 | Action | Description |
 | --- | --- |
 | **Run once (foreground)** | Runs a copy of the job once, now, in the foreground. Use it to test a definition before it runs on its schedule. |
-| **Reschedule** | Removes the current job queue entry; Bifrost Orchestrator creates a new one on its next pass. The entry must not be blocked. |
-| **Schedule Now** | Recreates the job queue entry so the job is scheduled to run now. The entry must not be blocked. |
+| **Reschedule** | Removes the current job queue entry; Bifrost Orchestrator creates a new one on its next pass once **Earliest Start Date/Time** is reached. The entry must not be blocked. |
+| **Schedule Now** | Removes the current job queue entry and schedules a replacement now if **Earliest Start Date/Time** has been reached; otherwise the management job waits until it is due. The entry must not be blocked. |
 | **Activity Log** | Shows what Bifrost Orchestrator has done with this entry, such as restarts and errors, when **Log Job Queue Activity** is selected on the setup page. |
 | **Job Queue Entry** | Opens the [Job Queue Entry Card](/help/orchestrator/job-queue-entry-card/) of the entry's job queue entry. Available only while that job queue entry exists. |
 

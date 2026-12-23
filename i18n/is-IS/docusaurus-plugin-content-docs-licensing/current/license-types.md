@@ -22,12 +22,13 @@ Hvert gjaldskylt kall kostar nákvæmlega ein skilaboð, óháð því hvað þa
 - uppgötvun og sjálfslýsing - listinn yfir skilaboðategundir, samningur tegundar, hver er ég;
 - lestur og skrif minnisfærslna;
 - meðhöndlun setu, t.d. samþykkt á uppruna setu;
-- innkomin vefkrókaköll;
 - lestur breytingasögu og endurheimt gilda í reitum.
 
 Þau eru aðeins gjaldfrjáls þegar þau tilheyra Bifröst-forriti frá Origo. Skilaboðategund sem annar
 útgefandi bætir við er gjaldskyld hvað sem hún gerir. Gjaldfrjáls köll krefjast samt samþykkts
 notendaleyfissamnings - sjá [Fyrir fyrsta kallið](#before-the-first-call).
+
+Innkomin vefkrókaköll eru ekki gjaldfrjáls. Vel heppnað innkomið vefkrókakall telst sem ein gjaldskyld skilaboð og lýtur leyfis- og kvótahliðum. Þegar hlið hafnar kallinu kemur fram í svari vefkróksins að kallinu hafi verið hafnað.
 
 ### Tveir pottar {#two-pools}
 
@@ -92,7 +93,7 @@ viðskiptavinir samstarfsaðila.
   viðvörun. Þegar vikmörkin eru líka uppurin er potturinn tæmdur.
 - **Lokun.** Tæmdur pottur hafnar köllum með villunni um uppurinn kvóta - nema leyfissamningur
   leigjandans kveði á um að potturinn skuli halda áfram. Þá halda köllin áfram, eru áfram talin og
-  skila áfram viðvöruninni. Gildandi stilling birtist sem `blockOnMissingQuota` í leyfisstöðunni.
+  skila áfram viðvöruninni. Leyfisstaðan sýnir hvort lokað er fyrir köll þegar kvótinn er uppurinn.
 
 ## Áskrift {#subscription}
 

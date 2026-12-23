@@ -1,5 +1,6 @@
 ---
 title: "What to tell your payroll assistant"
+sidebar_position: 3
 description: "Gather the details the assistant needs for each calculation, keep recurring values, and resolve common refusals."
 ---
 
@@ -24,7 +25,7 @@ Use this checklist before the [payroll month walkthrough](/iceland/usage/payroll
 | Share of personal allowance used here | Employee's tax-card instructions and allocation between employers | 100% |
 | Unused allowance carried into the month, including an explicit zero | Last payslip and employee's tax-card information | 0 kr.; never assume or derive a missing amount |
 | Pension deduction limits | Applicable tax rules and the checked payroll instructions | Mandatory 4%; supplementary 4% |
-| Mandatory pension fund, collector and both contribution percentages | Employment terms, fund's website and fund list | Fund 9101, collector 9100; employee 4%, employer 11.5% |
+| Mandatory pension fund, collector and both contribution percentages | Employment terms, fund's website and fund list. Two fund numbers: the skilagrein.is fund number (from the Skilagrein fund list) and Skatturinn's number for the same fund (from Skatturinn's published list of pension fund numbers). | Fund 9101, collector 9100, Skatturinn number as published; employee 4%, employer 11.5% |
 | Payout account to use | Employee's confirmed bank details and Employee Bank Accounts | BANK-1 |
 | Preview or save, and the number of payslips you approve saving | Your reviewed selection | Preview first; save one payslip only after review |
 
@@ -38,7 +39,7 @@ The employee must exist, be active and not privacy blocked, with a valid **Socia
 | Weekly or fortnightly pay and which payment within the month | Payroll calendar and previous payslip | Identify the second weekly payment; keep the month's allowance inputs consistent |
 | Pension age limits | Applicable fund rules and payroll instructions | Ages 16–70 in this example |
 | Spouse's transferred personal allowance | Employee's tax-card instructions | No transfer in this example |
-| Supplementary pension fund, collector, employee share and employer percentage or fixed amount | Employee's agreement and fund's website | Fund 9301, collector 9300; employee 4%, employer 2% |
+| Supplementary pension fund, collector, employee share and employer percentage or fixed amount | Employee's agreement and fund's website. Give both the skilagrein.is fund number and Skatturinn's number for the fund. | Fund 9301, collector 9300, Skatturinn number as published; employee 4%, employer 2% |
 | Rehabilitation fund and employer share | Fund's website and employment terms | VIRK fund 9401, collector 9100; 0.1% |
 | Union, collector and membership dues | Collective agreement, union's website and employee's membership | Union 9201, collector 9100; 0.7% |
 | Employer contributions to the union's funds | Collective agreement and union's website | Sickness 1%; holiday homes 0.25%; vocational training 0.3% |

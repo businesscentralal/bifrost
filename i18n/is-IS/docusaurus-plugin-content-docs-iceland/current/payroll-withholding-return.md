@@ -2,7 +2,7 @@
 id: payroll-withholding-return
 title: "Staðgreiðsluskilagrein"
 sidebar_label: "Staðgreiðsluskilagrein"
-sidebar_position: 2
+sidebar_position: 3
 sidebar_custom_props:
   top: true
 description: "Hvernig Bifröst Ísland skilar mánaðarlegri staðgreiðsluskilagrein til Skattsins: laun og reiknað endurgjald, samtölur, Engin laun, villuprófun, kvittun og tvö dæmi."
@@ -48,6 +48,8 @@ af skatti (staðgreiðsla) og hvað það skuldar í tryggingagjald.
    :::tip[Dæmi um fyrirmæli]
    „Sæktu launatímabil september 2026 og sýndu persónuafslátt og hlutföll tryggingagjalds.“
    :::
+
+   ![Vistað staðgreiðslutímabil og hlutföll þess í sýndarfyrirtækinu](/img/iceland/payroll-guide/is-is/withholding-period.png)
 
 2. **Reiknaðu og yfirfarðu launaseðla.** Bifröst endurreiknar samtölur starfsmanna og staðgreiðsluskil úr reiknuðum línum. Yfirfarðu samtölur starfsmanna, eiganda og launatengdra gjalda fyrir villuprófun. Einnig má gefa heila skilagrein reiknaða utan Bifrastar; við endurnýjun varðveitast fyrri línur sem saga. Staða á eftir: **Opið**.
 

@@ -25,6 +25,12 @@ Open **Expense Card Mappings**. Each row maps a value from the card provider to 
 3. Enter what it maps to: **G/L Account No.**, **VAT Prod. Posting Group**, **Dimension Code** and
    **Dimension Value Code**, **Employee No.**, and **Bal. Account Type** and **Bal. Account No.** as needed.
 
+   :::tip[Example prompt]
+
+   “Which imported transactions have no mapping to an account yet?”
+
+   :::
+
 ![Expense Card Mappings](/img/guides/en-us/iceland-treasury-expense-cards-mappings.png)
 
 ## Import and process the transactions
@@ -33,6 +39,13 @@ Open **Expense Card Mappings**. Each row maps a value from the card provider to 
 2. Under **Import Options**, choose the **Source**, **From Date** and **To Date**.
 3. Run the import with **Create Documents for Selected Rows** turned off. Each transaction is a row with source, provider transaction id, status, date,
    merchant, amount, currency, card, user, category and team.
+
+   :::tip[Example prompt]
+
+   “Show me the expense card transactions imported this month.”
+
+   :::
+
 4. Open a row to see **Expense Card Transaction** with the **Provider Dimensions** the provider sent.
 
 ![Expense Card Transactions, with document creation turned off](/img/guides/en-us/iceland-treasury-expense-cards-list.png)
@@ -45,26 +58,30 @@ Importing and creating documents are two separate runs. With **Create Documents 
 
 1. Import the transactions first, as above, with the toggle off.
 2. Review the imported rows and select the ones to process.
+
+   :::tip[Example prompt]
+
+   “Which transactions still have the status New?”
+
+   :::
+
 3. Turn on **Create Documents for Selected Rows** and enter the **Journal Template Name** and **Journal Batch Name**.
 4. Run it again. The selected rows get documents and their status changes.
 
 A transaction has the status New, Document Created, Journal Created, Posted or Ignored. **Private** shows
 that the card holder marked it as private use.
 
+:::tip[Example prompt]
+
+“Show me the transactions the card holders marked as private.”
+
+:::
+
 ## Good to know
 
 - The transaction pages are read-only; they are written by Bifröst.
 - A transaction changes to **Posted** when its journal line is posted in Business Central.
-
-## Example prompts
-
-Try these in plain words with your assistant. Business Central needs no special wording. The assistant reads
-the imported transactions; you import them and create documents or journal lines on the pages above.
-
-- Show me the expense card transactions imported this month.
-- Which imported transactions have no mapping to an account yet?
-- Show me the transactions the card holders marked as private.
-- Which transactions still have the status New?
+- The assistant reads the imported transactions; you import them and create documents or journal lines on the pages above.
 
 ## Next steps
 

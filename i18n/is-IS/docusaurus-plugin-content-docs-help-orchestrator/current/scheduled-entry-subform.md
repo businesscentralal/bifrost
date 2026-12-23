@@ -22,12 +22,11 @@ Listinn er óbreytanlegur. Opnaðu línu til að breyta verkinu á [spjaldi vinn
 | **Tímabelti** | Tímabeltið sem áætlunin miðast við. |
 | **Fjöldi mínúta milli keyrslu** | Hversu oft verkið keyrir yfir daginn. Autt þýðir að verkið er ekki endurtekið innan dagsins. |
 | **Flokkunarkóði vinnsluraða** | Vinnsluraðaflokkurinn sem verkið tilheyrir. |
-| **Notendaauðkenni** | Notandinn sem á vinnsluraðafærsluna. Hann verður að hafa heimild til að keyra vinnsluraðafærslur; sé reiturinn auður er núverandi notandi notaður. Aðeins sýnt í staðbundinni uppsetningu. |
+| **Notendaauðkenni** | Notandinn sem á vinnsluraðafærsluna. Hann verður að hafa heimild til að keyra vinnsluraðafærslur; sé reiturinn auður er notandinn sem setur verkið í vinnsluröð notaður. Aðeins sýnt í staðbundinni uppsetningu. |
 | **Lokað** | Stjórnandinn tímasetur ekki lokað verk. |
 | **Gerð tilkynningar** | Hvernig niðurstaðan er tilkynnt: _Engin_, _Tölvupóstur_ eða _Telegram_. |
 | **Viðtakandi tilkynningar** | Hver fær tilkynninguna. |
 | **Senda fjarmælingar** | Sendir fjarmælingar fyrir hverja keyrslu verksins. |
-| **Kóði biðlaraauðkenningar** | [Auðkenni biðlara](/help/orchestrator/credentials-list/) sem verkið notar til að tengjast ytri þjónustu. |
 | **Tímasett** | Sýnir hvort verkið hafi vinnsluraðafærslu núna. |
 | **Keyra á mánudögum** … **Keyra á sunnudögum** | Vikudagarnir sem verkið keyrir. |
 | **Upphafstími** / **Lokatími** | Fyrsti og síðasti tími dagsins sem verkið keyrir. |
@@ -38,8 +37,8 @@ Listinn er óbreytanlegur. Opnaðu línu til að breyta verkinu á [spjaldi vinn
 | Aðgerð | Lýsing |
 | --- | --- |
 | **Keyra einu sinni (forgrunni)** | Keyrir, eftir staðfestingu, afrit af verkinu einu sinni strax á meðan þú bíður og segir hvort það tókst. Áætluninni er ekki breytt. |
-| **Endurstilla** | Fjarlægir núverandi vinnsluraðafærslu verksins. Stjórnandinn býr til nýja út frá skilgreiningu verksins í næstu yfirferð. Ekki í boði fyrir lokað verk. |
-| **Tímasetja núna** | Skiptir vinnsluraðafærslu verksins út fyrir nýja sem er tímasett til keyrslu strax. Ekki í boði fyrir lokað verk. |
+| **Endurstilla** | Fjarlægir núverandi vinnsluraðafærslu verksins. Stjórnandinn býr til nýja út frá skilgreiningu verksins í næstu yfirferð þegar **Fyrsti tími til keyrslu** er kominn. Ekki í boði fyrir lokað verk. |
+| **Tímasetja núna** | Fjarlægir núverandi vinnsluraðafærslu og tímasetur nýja strax ef **Fyrsti tími til keyrslu** er kominn; annars bíður stjórnunarvinnslan þar til sá tími kemur. Ekki í boði fyrir lokað verk. |
 | **Aðgerðakladdi** | Sýnir virknina sem skráð hefur verið fyrir verkið. |
 | **Vinnsluraðafærsla** | Opnar staðlaða spjald vinnsluraðafærslu verksins. Í boði þegar verkið hefur vinnsluraðafærslu. |
 | **Færa niður** | Opnar færsluna sem verkið var búið til fyrir, þegar slík færsla er tengd því. |

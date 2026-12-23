@@ -1,7 +1,7 @@
 ---
 title: "Uppsetning Bifröst Ísland"
 sidebar_position: 1
-description: "Keyrðu uppsetningarleiðsögn Bifröst Ísland, opnaðu uppsetninguna, athugaðu fyrirtækjaupplýsingar og merktu verktaka á lánardrottnaspjaldi."
+description: "Keyrðu uppsetningarleiðsögn Bifröst Ísland, opnaðu uppsetninguna, athugaðu fyrirtækjaupplýsingar."
 ---
 
 # Uppsetning Bifröst Ísland
@@ -80,10 +80,6 @@ launaheimildasöfnunum; sjá [Laun](/iceland/usage/payroll/).
 „Er kveikt á launavernd í þessu fyrirtæki? Segðu mér aðeins gildi Laun virk á uppsetningu Íslands; ekki breyta því.“
 :::
 
-## Bókunarflokkur gefenda (almannaheillafélög) {#donor-posting-group}
-
-Reiturinn **Bókunarflokkur gefenda (almannaheillafélög)** velur viðskiptamannabókunarflokkinn þar sem reikningar og kreditreikningar eru gjafir til almannaheillafélagsins. Yfirlit almannaheillafélaga leggur þá saman á gefanda og ár. Reiturinn er falinn sjálfgefið; birtu hann með því að sérsníða **Uppsetning Bifröst Ísland**. Hafðu reitinn auðan ef fyrirtækið er ekki á almannaheillaskrá.
-
 ## Tengistaða og verðskrá {#connection-status-and-the-price-list}
 
 Einnig má opna **Uppsetningu Bifröst Ísland** úr **Tengt** valmynd á yfirlitssíðu Bifröst, strax á eftir **Uppsetning Bifröst**. Lesreiturinn **Lykilhirsla** sýnir **Tengt** aðeins þegar forritið nær í hirsluna og öll
@@ -92,7 +88,7 @@ nauðsynleg leyndarmál eru til. **Ótengt** merkir að athuga þurfi tengingu e
 **Endurnýja lykilhirslu** athugar stöðuna aftur án þess að sýna heiti eða gildi leyndarmála.
 Staðbundnar uppsetningar og þróunaruppsetningar lesa ekki lykilhirslu forritsins.
 
-**Verðskrá** er stjórnunarsíða Origo sem er aðeins aðgengileg í heimiluðu framleiðsluumhverfi Origo með
+**Verðskrá** er stjórnunarsíða Origo sem er aðeins aðgengileg í heimiluðu raunumhverfi Origo með
 **BIFROST Full** eða **SUPER** aðgangi. Utan þeirra skilyrða er eðlilegt að aðgerðin sjáist ekki.
 Þar sem hún er tiltæk eru skráð þjónustuauðkenni, lýsingar, einingar, mánaðar- eða árstímabil, verð með
 VSK, VSK-prósenta og lokun. Þjónustuauðkenni þarf að vera einkvæmt og því má ekki breyta eftir stofnun.
@@ -118,10 +114,20 @@ heimila sendingu.
 [Uppsetningarhamur](/foundation/setup-mode/) heimilar viðurkenndum stjórnanda lestur og skrif í
 rakningar- og sögutöflur Íslands: staðgreiðslu- og skilagreinarfærslur tímabila, launasundurliðun,
 tímabilsfærslur fjármagnstekjuskatts, kröfur þinggjalda og útsvars og innlestrarhausa, og gagnaskil, móttakendur,
-reiti og hluthafa. Foundation skráir öll skrif. Ljúktu uppsetningarham að viðhaldi loknu; venjulegar
+reiti. Foundation skráir öll skrif. Ljúktu uppsetningarham að viðhaldi loknu; venjulegar
 hömlur taka þá aftur gildi. Innskráningarupplýsingar opnast ekki: varinn innskráningarreitur uppsetningar
 Íslands, aðgangshlið Umsjár, sandkassastaða og þjóðskrá haldast lokuð. Hamurinn veitir ekki aðgang að
 þjónustuveitum og kemur ekki í stað launahlutverka.
+
+Uppsetningarhamur opnar einnig trúnaðarupplýsingar starfsmanna, trúnaðarkóða og línur trúnaðarupplýsinga
+hvers starfsmanns, fyrir samþykkta uppsetningaruppsprettu, einnig þegar **Laun virk** er kveikt og stjórnandinn
+hefur ekkert launahlutverk. Venjulegar töfluheimildir Business Central gilda áfram. Síður, skýrslan um
+trúnaðarupplýsingar og beinar breytingar í biðlaranum halda launaverndinni. Heimildahlið launa, rofinn
+**Laun virk** og útreikningur, bókun og bakfærsla launa krefjast áfram launahlutverka.
+
+Gagnaskil, móttakendur og reitir þeirra opnast í uppsetningarham aðeins til lestrar. Þau eru áfram
+aðeins skrifuð í gegnum umsýslu gagnaskila, eins og í [Árleg gagnaskil](/iceland/usage/gagnaskil/), einnig á meðan
+kveikt er á uppsetningarham.
 
 ## Upplýsingar um fyrirtæki {#company-information}
 
@@ -134,22 +140,6 @@ að hún sé skráð áður en þú sendir nokkuð.
 „Er kennitala fyrirtækisins útfyllt í upplýsingum um fyrirtæki?“
 :::
 
-## Merkja verktaka á lánardrottnaspjaldi {#mark-a-contractor-on-the-vendor-card}
-
-![Lánardrottnaspjald með stillingu fyrir verktaka](/img/guides/is-is/iceland-iceland-setup-vendor-contractor.png)
-
-Á **lánardrottnaspjaldi** kveikir þú á **Verktaki í gagnaskilum** fyrir lánardrottna sem greiðslur til eru
-tilkynntar í árlegu verktakamiðanum, og skráir tíu stafa kennitölu lánardrottins. Sjá
-[Kröfur, verktakar og þjóðskrá](/iceland/usage/tax-claims-and-registry/).
-
-:::tip[Dæmi um fyrirmæli]
-„Hvaða lánardrottnar eru merktir sem verktakar í gagnaskilum?“
-:::
-
-:::tip[Dæmi um fyrirmæli]
-„Stofnaðu lánardrottin sem heitir 'GUIDE-476 Verktaki' til prófunar, merktu hann sem verktaka í gagnaskilum og skráðu kennitöluna 0000000000. Sýndu mér síðan lánardrottininn svo ég geti athugað stillinguna.“
-:::
-
 ## Heimildir {#permissions}
 
 Gefðu `BIFROST Full ori` þeim notendum og þjónustum sem nota forritið. Aukaheimildirnar í yfirlitinu gera
@@ -158,5 +148,3 @@ Gefðu `BIFROST Full ori` þeim notendum og þjónustum sem nota forritið. Auka
 Laun nota einnig sérstök hlutverk fyrir **Skoðun**, **Útreikning**, **Bókun** og **Skil**, eða
 sameinað hlutverk. Úthlutaðu **Skilum** fyrir undirbúning, villuprófun og sendingu gagnaskila, og
 **Skoðun** fyrir lestur og stöðuathugun. Eldri launaheimild nægir ekki ein og sér eftir uppfærslu.
-
-Notaðu prófunarfyrirtæki fyrir lánardrottinsdæmið. Eyddu GUIDE-476 Verktaka síðan handvirkt á **lánardrottnaspjaldinu**.

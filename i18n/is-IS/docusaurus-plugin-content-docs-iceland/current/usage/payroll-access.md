@@ -1,6 +1,6 @@
 ---
 title: "Launaheimildir"
-sidebar_position: 6
+sidebar_position: 2
 description: "Veldu hverjir mega skoða laun, reikna, bóka, bakfæra og skila."
 ---
 
@@ -21,9 +21,25 @@ heimildir sem erfast frá hópi gilda einnig.
 | `BIF PAYROLL ALL ori` | POST og FILE saman, ásamt erfðum heimildum þeirra. |
 
 Eldra heimildasafnið `BIFROST Payroll ori` veitir eitt og sér ekki þessar aðgerðir. Skrifheimild á
-töflu kemur ekki í stað launahlutverks. Aðrar nauðsynlegar heimildir Business Central fyrir valda
-reikninga og færslubók gilda áfram. Skil þurfa einnig viðeigandi þjónustuuppsetningu;
+töflu kemur ekki í stað launahlutverks. Hlutverkið Post bókar og bakfærir aðeins launaseðla.
+Það veitir ekki heimild til að útbúa eða bóka færslubók. Sá sem útbýr og bókar færslubókina
+þarf eigin færslubókarheimildir Business Central fyrir reikningana og keyrslurnar sem hann notar. Skil þurfa einnig viðeigandi þjónustuuppsetningu;
 úthlutun hlutverks setur þjónustuna ekki upp.
+
+## Hvaða hlutverk fyrir hvaða verk {#which-role-for-which-task}
+
+Notaðu heiti heimildasettanna nákvæmlega eins og þau birtast í Business Central; þeim er ekki breytt.
+
+| Verk | Hlutverk sem er úthlutað |
+|---|---|
+| Skoða tímabil og launaseðla, prenta, flytja út, keyra umfangsathugun | `BIF PAYROLL VIEW ori` |
+| Lesa **Trúnaðarupplýsingar** starfsmanns í gegnum aðstoðarmanninn | `BIF PAYROLL VIEW ori` eða `BIF PAYROLL CALC ori`, með staðlaðri lesheimild, og útgáfu Foundation sem leyfir það |
+| Forskoða eða reikna; breyta trúnaðarlaunaupplýsingum eða launakóðum | `BIF PAYROLL CALC ori` |
+| Bóka eða bakfæra launaseðla | `BIF PAYROLL POST ori` |
+| Senda eða enduropna staðgreiðsluskil og ársskil, merkja handvirka afhendingu | `BIF PAYROLL FILE ori` |
+| Bóka og skila | `BIF PAYROLL ALL ori` |
+
+Hvert hlutverk inniheldur þau sem eru neðar: POST inniheldur CALC, CALC og FILE innihalda VIEW og ALL er POST ásamt FILE. Hvort aðstoðarmaðurinn getur lesið trúnaðarupplýsingar fer einnig eftir uppsettri útgáfu Foundation: útgáfa 28.0.24 hafnar öllum notendum en útgáfa 28.0.26 leyfir notanda með VIEW eða CALC. Sjá [Fjöldi, sjóðir og prófað dæmi í launum](/iceland/usage/payroll-confirmations/#confidential-and-versions).
 
 ## Það sem notandi án aðgangs sér {#without-access}
 

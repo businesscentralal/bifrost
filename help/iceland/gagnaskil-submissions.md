@@ -44,3 +44,22 @@ by Bifröst.
 - A sent statement is corrected with a new draft that refers to the original.
 - Details of company cars are kept on [Car Benefit Data](/help/iceland/gagnaskil-car-data/).
 - See [Annual returns](/iceland/usage/gagnaskil/) for all statement types and corrections.
+
+## Recipients and source notes
+
+| Part | What to review |
+| --- | --- |
+| **Recipients** | Kennitala and name of each person or company. For the eleven supplied-data types, compare the list with the data you approved before the assistant saved it. |
+| **Field values** | The statement fields and amounts for each recipient. Amounts are whole krónur. |
+| **Note** | The source of a supplied value, such as the account, period and entry references or a supporting list. Optional, stored per value and not sent to Skatturinn. |
+| **Show source** | Opens the linked Business Central record when a value has one. A note on a supplied value does not create a record link. |
+
+Wage statements use payroll data; car benefits use **Car Benefit Data**. For the other eleven statement types, the assistant collects the data with you and shows the recipients before saving. For contractor statements, choose the contractor-cost G/L accounts and tax-year **Posting Date** range. Sum **Amount** + **VAT Amount** for every VAT type, identify the vendor from each entry and use its **Registration No.** as the kennitala. Resolve entries without a vendor and vendors without a kennitala before sending.
+
+## Change a draft through the assistant
+
+1. Review and approve the complete recipient list before the assistant saves the draft.
+2. Ask the assistant to add, change or delete a recipient, or replace the whole list. When changing a recipient, provide all its values and notes that should remain: omitted values are removed. Other recipients stay unless you replace the complete list.
+3. Compare the saved recipients and notes with the approved data. One invalid recipient refuses the entire request; totals that can be calculated are calculated automatically.
+
+The assistant can also delete an unsent draft and its contents after you identify it. Changing a **Validated** return moves it back to **Draft** and requires validation again. Sent returns are corrected only with a new draft linked to the original. Payer-level values can be added, replaced or explicitly removed; other payer values stay. See [Annual returns](/iceland/usage/gagnaskil/#change-a-draft) for example prompts.

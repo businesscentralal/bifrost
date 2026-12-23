@@ -1,12 +1,12 @@
 ---
-title: "Kröfur, verktakar og þjóðskrá"
-sidebar_position: 4
-description: "Yfirfarðu kröfur þinggjalda og útsvars, sjáðu hvaða greiðslur eru tilkynntar fyrir verktaka og notaðu einingar þjóðskrár og ástæður útfalls."
+title: "Kröfur og þjóðskrá"
+sidebar_position: 13
+description: "Yfirfarðu kröfur þinggjalda og útsvars, notaðu einingar þjóðskrár og ástæður útfalls."
 ---
 
-# Kröfur, verktakar og þjóðskrá
+# Kröfur og þjóðskrá
 
-Hér lærirðu að yfirfara kröfur þinggjalda og útsvars, rekja verktakagreiðslur og skoða staðbundið afrit þjóðskrár.
+Hér lærirðu að yfirfara kröfur þinggjalda og útsvars, skoða staðbundið afrit þjóðskrár.
 
 ## Kröfur þinggjalda og útsvars {#tax-claims}
 
@@ -41,24 +41,6 @@ eftir því til að stemma línur af við samtölu skrárinnar. Ný krafa er **O
 **Dregin frá** eða **Skilað**. Listinn er skrifvarinn; leiðréttu ekki innlesna kröfu beint þar.
 Skrá í tímabundinni skráageymslu er notuð einu sinni, einnig við forskoðun; hlaða þarf henni upp aftur
 fyrir eiginlegan innlestur. [Reitahjálpin](/help/iceland/tax-claims/) útskýrir dálka og síur.
-
-## Uppruni verktakagreiðslna {#contractor-payment-sources}
-
-Greiðslur til lánardrottna sem merktir eru **Verktaki í gagnaskilum** á lánardrottnaspjaldi safnast í
-verktakamiðann. **Uppruni verktakagreiðslna** sýnir fyrir skil hvaða lánardrottnafærslur mynda upphæð
-hvers móttakanda (lánardrottinn, bókunardagur og upphæð í SGM).
-
-1. Merktu lánardrottin sem verktaka og skráðu kennitölu hans samkvæmt
-   [uppsetningarleiðbeiningunum](/iceland/usage/iceland-setup/#mark-a-contractor-on-the-vendor-card).
-2. Búðu til verktakamiða fyrir tekjuárið. Greiðslur og endurgreiðslur eru valdar eftir bókunardegi;
-   bakfærðar færslur eru ekki teknar með. Yfirfarðu drögin áður en þú sendir þau.
-3. Opnaðu drögin í **Gagnaskilum** og felldu út **Verktakagreiðslur**. Berðu upprunafærslu,
-   lánardrottin, bókunardag og greidda fjárhæð saman við heildarfjárhæð móttakandans.
-
-![Uppruni greiðslna á drögum að verktakamiða](/img/guides/is-is/iceland-tax-claims-and-registry-contractor-payment-sources.png)
-
-Greiðslufjárhæð miðans er brúttó, með VSK; engin staðbundin VSK-sundurliðun fylgir.
-Endurgreiðslur lækka samtöluna.
 
 ## Þjóðskrá og ástæður útfalls {#the-national-registry-and-fade-reasons}
 

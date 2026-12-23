@@ -1,6 +1,6 @@
 ---
 title: "Payroll cost for a month"
-sidebar_position: 5
+sidebar_position: 7
 description: "See what a payroll month cost, check that it ties out to the staðgreiðsla return, and see where withholdings went."
 ---
 
@@ -21,6 +21,8 @@ The figures come only from the payroll rows already stored for the month. The re
 
 You can limit the views to some employees. The reconciliation always covers the whole month.
 
+![Payroll cost for an unposted demonstration payslip](/img/iceland/payroll-guide/en-us/cost.png)
+
 ## Does the month tie out?
 
 The report compares three things and shows the difference:
@@ -37,9 +39,7 @@ A zero difference prints **Reconciled**. Any difference is listed on its own lin
 
 ## Where the withholdings went
 
-For posted lines the report shows the receiver: a vendor or a G/L account.
-
-Prefer a vendor. A G/L account is not an open payable, and only an open vendor balance can later be paid in a Treasury payment batch. The report does not force a vendor. Posting still accepts a G/L account.
+The report does not show a receiver. Payroll does not store where an amount was posted, and it does not read a journal to find one. The bookkeeper chooses the receivers when the assistant [makes the journal](/iceland/usage/payroll/#make-the-journal). Use a vendor when the amount is to be paid later from Treasury. A G/L account does not leave an open payable.
 
 ## Accrued bonus balances {#accrued-bonus-balances}
 

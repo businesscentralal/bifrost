@@ -88,7 +88,7 @@ Excel-forskoðunin vinnur með fyrirhugaðar línur áður en þær eru skrifað
 
 1. Í **Bifröst keðjur** skaltu velja **Verkfæri** > **Töfluafritun - vörpun**. Opnaðu þína vörpun og yfirfarðu uppruna- og viðtökutöflu, gagnaval, samsvörun, árekstra og villumeðhöndlun.
 2. Opnaðu **Reitavörpun**. Veldu viðtökureit fyrst, síðan uppruna eða fasta og umbreytingu. Yfirfarðu prófun reita og stofnunar- og breytingakveikjur með eiganda gagnanna. Haltu foreldra- og undirvörpunum saman þegar mynduð kenni þurfa að varðveita tengsl.
-3. Biddu aðstoðarmanninn um forskoðun áður en afritað er. Byrjaðu á athugun skilgreiningar og hermdu síðan afritunina. Tilraun getur prófað sannprófun án þess að halda breytingum. Skoðaðu heildarval, úrtak, fyrirhugaðar stofnanir, breytingar, slepptar línur og villur. Úrtak er ekki allt gagnavalið.
+3. Biddu aðstoðarmanninn um forskoðun áður en afritað er. Byrjaðu á athugun skilgreiningar og hermdu síðan afritunina. Tilraunalota athugar hverja línu án þess að keyra sannprófun eða kveikjur og heldur engum breytingum. Skoðaðu heildarval, úrtak, fyrirhugaðar stofnanir, breytingar, slepptar línur og villur. Úrtak er ekki allt gagnavalið.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -97,7 +97,7 @@ Excel-forskoðunin vinnur með fyrirhugaðar línur áður en þær eru skrifað
    :::
 
 4. Leystu úr öllum höfnunum áður en haldið er áfram. Forskoðunin skilar útgáfu vörpunar og völdum fjölda til staðfestingar. Ef skilgreining eða gagnaval breytist þarf nýja forskoðun; ekki endurnýta eldri staðfestingu.
-5. Fyrir lítið gagnaval skaltu biðja um staðfesta afritun í forgrunni. Fyrir fleiri en 5.000 línur skal nota biðröð. Yfirfarðu litla fyrstu keyrslu áður en afgangurinn er tekinn yfir.
+5. Fyrir lítið gagnaval skaltu biðja um staðfesta afritun í forgrunni. Fyrir fleiri en 5.000 línur eru tvær leiðir, því keyrsla í forgrunni sem hefst úr biðröð, verkefni eða beinu kalli er hafnað yfir þeirri stærð. (Mörkin gilda ekki þegar aðstoðarmaður eða skref í verkferli kallar; tímamörk kallanda gilda áfram og takmörkuð vörpun yfir 5.000 línum krefst áfram uppsetningarhams.) Fyrir opna vörpun með uppsetningarham slökktan skal nota biðröð. Fyrir takmarkaða vörpun, eða með uppsetningarham virkan, skaltu afmarka upprunann við í mesta lagi 5.000 línur, forskoða þann hluta aftur og keyra hann í forgrunni (sjá athugasemdina hér á eftir). Yfirfarðu litla fyrstu keyrslu áður en afgangurinn er tekinn yfir.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -105,7 +105,7 @@ Excel-forskoðunin vinnur með fyrirhugaðar línur áður en þær eru skrifað
 
    :::
 
-6. Biddu um keyrslusöguna. Skoðaðu stöðu, fjölda og villukóða; afritunin skilar ekki upprunagildum. Hægt er að halda áfram frá síðasta lokna hluta eftir rof þegar fyrri lotu er lokið. Loknir hlutar haldast vistaðir þótt síðari hluti mistakist.
+6. Biddu um keyrslusöguna. Skoðaðu stöðu, fjölda og villukóða; afritunin skilar ekki upprunagildum. Nýjar varpanir afrita allt eða ekkert: ef skrif mistekst er engu haldið og keyrslan getur ekki haldið áfram, svo lagaðu orsökina og keyrðu aftur. Varpanir sem voru til fyrir uppfærslu halda lotuhegðun þar sem hægt er að halda áfram frá síðasta lokna hluta eftir rof og eldri hlutar haldast vistaðir. Línur úr Data Exchange-uppruna eru alltaf allt eða ekkert.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -113,7 +113,21 @@ Excel-forskoðunin vinnur með fyrirhugaðar línur áður en þær eru skrifað
 
    :::
 
-Afritun í biðröð keyrir sem notandinn sem sendi hana og hefur **engan uppsetningarham**. Viðtökutafla sem aðeins má skrifa í í uppsetningarham getur verið samþykkt í biðröð en keyrslan samt brugðist. Fyrir slíka töflu þarf stjórnandi að keyra afritun í forgrunni í samþykktri uppsetningarlotu. Heimildir og gagnaaðgangsreglur Bifrastar gilda áfram. Aðeins er hægt að nota eigin varpanir og keyrslusögu.
+Afritun í biðröð keyrir sem notandinn sem sendi hana og hefur **engan uppsetningarham**. Biðröð er aðeins fyrir opnar varpanir með uppsetningarham slökktan. Afritun í biðröð er hafnað meðan uppsetningarhamur er virkur, jafnvel fyrir opna vörpun, og takmörkuð vörpun (til dæmis með viðtökutöflu sem aðeins má skrifa í í uppsetningarham) er hafnað í stað þess að vera samþykkt og bregðast síðar. Verkið athugar takmarkanir aftur þegar það ræsist. Fyrir stóra takmarkaða vörpun, eða þegar uppsetningarhamur er virkur, skaltu taka gögnin yfir í hlutum með í mesta lagi 5.000 línum: afmarkaðu upprunann við einn hluta, forskoðaðu hann aftur og yfirfarðu nýja fjöldann, og biddu síðan aðstoðarmanninn um að keyra hann í forgrunni í samþykktri uppsetningarlotu með nýrri staðfestingu. Afmarkaðu því næst næsta hluta og endurtaktu þar til öll gögnin hafa verið afrituð. Staðfesting frá fyrri hluta er ekki endurnýtt. Aðeins er hægt að nota eigin varpanir og keyrslusögu.
+
+### Aðgangsheimildir og varðar töflur {#copy-permissions}
+
+Afritun fylgir sömu reglum og þegar þú vinnur sjálf(ur) í Business Central:
+
+- **Þínar eigin aðgangsheimildir gilda.** Afritunin les og skrifar aðeins það sem aðgangsheimildir þínar í Business Central leyfa. Hún veitir þér engan aðgang sem þú hefur ekki þegar og gagnaaðgangsreglur Bifrastar gilda áfram.
+- **Öryggis- og uppsetningartöflur eru aldrei viðtökutöflur.** Miðlægur listi yfir töflur fyrir öryggi, aðgangsheimildir, leyfi, innskráningu, gáttir og geymslu leyndarmála má ekki vera viðtökutafla, sama hver keyrir afritunina. Á listanum eru gáttir Iceland og Treasury. Treasury Card Token, Card Token Import og DocEx Credential Id eru áfram leyfilegar viðtökutöflur þegar aðgangsheimildir þínar leyfa það.
+- **Vörðum afmörkunum er hafnað.** Afmörkun eða röðun á uppruna má ekki nota reit sem þú mátt ekki lesa. Vörpun með slíkri afmörkun er hafnað áður en nokkuð er afritað. Það nægir ekki að fjarlægja afmörkunina ef vörpunin afritar enn varða reiti; þá þarf stjórnanda, eins og lýst er hér á eftir.
+- **Takmörkuðu vali er hafnað og ekkert er skrifað.** Ef færslurnar sem þú velur á síðunni innihalda varinn uppruna eða viðtökutöflu sem þú mátt ekki skrifa í er allri afritunni hafnað áður en nokkur færsla er skrifuð. Engin hlutaafritun á sér stað.
+- **Takmarkaðar varpanir krefjast stjórnanda í uppsetningarham.** Stjórnandi getur beðið aðstoðarmanninn um að keyra afritun í forgrunni í samþykktri uppsetningarlotu. Fyrir fleiri en 5.000 línur skal afmarka upprunann við í mesta lagi 5.000 línur, forskoða þann hluta aftur, keyra hann með nýrri staðfestingu og endurtaka fyrir hvern hluta. Afritun í biðröð er hafnað fyrir slíka vörpun og með uppsetningarham virkan er ekki hægt að setja neina afritun í biðröð, ekki einu sinni opna vörpun. Verk í biðröð athuga takmarkanir aftur þegar þau ræsast.
+
+![Afritun töfluggagna hafnað án þess að nokkuð sé skrifað því valda vörpunin les varða töflu](/img/guides/is-is/orchestrator-copy-restricted-refusal.png)
+
+Niðurstöður og keyrslusaga sýna fjölda og auðkenni uppsetningar og keyrslna en aldrei gildi uppruna- eða viðtökufærslna.
 
 ![Vörpunarspjald fyrir tilbúið dæmi um yfirtöku eldri gagna](/img/guides/is-is/orchestrator-copy-mapping-release.png)
 

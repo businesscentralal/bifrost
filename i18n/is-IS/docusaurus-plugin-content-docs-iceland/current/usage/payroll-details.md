@@ -1,5 +1,6 @@
 ---
 title: "Hvaða upplýsingar þarf launaaðstoðarmaðurinn?"
+sidebar_position: 3
 description: "Taktu saman forsendur hvers útreiknings, geymdu reglulegar upplýsingar og leystu úr algengum höfnunum."
 ---
 
@@ -24,7 +25,7 @@ Notaðu þennan gátlista áður en þú fylgir [launamánuði frá upphafi til 
 | Hlutfall persónuafsláttar sem er nýtt hér | Upplýsingar starfsmanns um skattkort og skiptingu milli launagreiðenda | 100% |
 | Ónýttur persónuafsláttur inn í mánuðinn, einnig þegar hann er núll | Síðasti launaseðill og skattkortaupplýsingar starfsmanns | 0 kr.; ekki giska á eða reikna gildi sem vantar |
 | Frádráttarmörk lífeyrisiðgjalda | Viðeigandi skattareglur og yfirfarnar launaforsendur | Samtrygging 4%; séreign 4% |
-| Lífeyrissjóður, innheimtuaðili og iðgjaldshlutföll beggja aðila | Ráðningarkjör, vefur sjóðsins og sjóðalisti | Sjóður 9101, innheimtuaðili 9100; starfsmaður 4%, launagreiðandi 11,5% |
+| Lífeyrissjóður, innheimtuaðili og iðgjaldshlutföll beggja aðila | Ráðningarkjör, vefur sjóðsins og sjóðalisti. Tvö sjóðsnúmer: númer sjóðsins hjá skilagrein.is (úr sjóðalista Skilagreinar) og númer Skattsins fyrir sama sjóð (úr birtum lista Skattsins yfir númer lífeyrissjóða). | Sjóður 9101, innheimtuaðili 9100, númer Skattsins samkvæmt lista; starfsmaður 4%, launagreiðandi 11,5% |
 | Útborgunarreikningur | Staðfestar bankaupplýsingar starfsmanns og bankareikningar starfsmanns | BANK-1 |
 | Forskoðun eða vistun og fjöldi launaseðla sem þú samþykkir að vista | Yfirfarið val þitt | Forskoða fyrst; vista einn launaseðil eftir yfirferð |
 
@@ -38,7 +39,7 @@ Starfsmaðurinn verður að vera til, virkur og án persónuverndarlokunar, með
 | Vikulaun eða laun á tveggja vikna fresti og hvaða greiðsla mánaðarins er reiknuð | Launadagatal og fyrri launaseðill | Tilgreindu aðra vikugreiðsluna; haltu forsendum persónuafsláttar mánaðarins samræmdum |
 | Aldursmörk lífeyrisiðgjalda | Viðeigandi sjóðsreglur og launaforsendur | 16–70 ára í þessu dæmi |
 | Yfirfærður persónuafsláttur maka | Skattkortaupplýsingar starfsmanns | Engin yfirfærsla í þessu dæmi |
-| Séreignarsjóður, innheimtuaðili, hlutur starfsmanns og hlutfall eða föst fjárhæð launagreiðanda | Samningur starfsmanns og vefur sjóðsins | Sjóður 9301, innheimtuaðili 9300; starfsmaður 4%, launagreiðandi 2% |
+| Séreignarsjóður, innheimtuaðili, hlutur starfsmanns og hlutfall eða föst fjárhæð launagreiðanda | Samningur starfsmanns og vefur sjóðsins. Gefðu bæði númer sjóðsins hjá skilagrein.is og númer Skattsins fyrir sjóðinn. | Sjóður 9301, innheimtuaðili 9300, númer Skattsins samkvæmt lista; starfsmaður 4%, launagreiðandi 2% |
 | Endurhæfingarsjóður og hlutur launagreiðanda | Vefur sjóðsins og ráðningarkjör | VIRK-sjóður 9401, innheimtuaðili 9100; 0,1% |
 | Stéttarfélag, innheimtuaðili og félagsgjald | Kjarasamningur, vefur stéttarfélags og félagsaðild starfsmanns | Félag 9201, innheimtuaðili 9100; 0,7% |
 | Framlög launagreiðanda í sjóði stéttarfélags | Kjarasamningur og vefur stéttarfélags | Sjúkrasjóður 1%; orlofsheimilasjóður 0,25%; starfsmenntasjóður 0,3% |

@@ -48,6 +48,13 @@ Bifröst does not register payments, read statements or fetch currency rates at 
 - Claims, claim batches and claim payments appear on the tracking pages reached from **Bifrost Iceland
   Treasury Setup**, with **Gjaldskil** as the bank, exactly like claims at a bank; see
   [Payments and claims](/iceland-treasury/payments-and-claims/).
+
+  :::tip[Example prompt]
+
+  “Which claims at Gjaldskil are still open?”
+
+  :::
+
 - The **Customer Ledger Entry Details** FactBox shows the claim that collects an entry.
 - Every call to Gjaldskil is logged on the **Bifrost Request Log**, with the password masked.
 
@@ -57,19 +64,40 @@ Bifröst does not register payments, read statements or fetch currency rates at 
 2. Open **Payment Methods**. For each collection agreement with Gjaldskil, enter the claim identifier and the last claim number used. The claim account starts with the bank number `08`.
 3. This guide covers following claims, not creating them: the claims you have created under this agreement are followed from step 4. See [Payments and claims](/iceland-treasury/payments-and-claims/).
 4. Open **Bank Claim Batches** to see whether Gjaldskil accepted the batch and the outcome of each claim.
+
+   :::tip[Example prompt]
+
+   “Was the last batch of claims accepted by Gjaldskil?”
+
+   :::
+
 5. Open **Bank Claims** to follow a claim, and **Bank Claim Payments** to see the payments Gjaldskil reported.
+
+   :::tip[Example prompt]
+
+   “Which claims have expired?”
+
+   :::
+
+   :::tip[Example prompt]
+
+   “Which open claims at Gjaldskil are more than 30 days past their due date?”
+
+   :::
+
+   :::tip[Example prompt]
+
+   “Show me the payments Gjaldskil reported on our claims this month.”
+
+   :::
+
 6. On a customer ledger entry, the **Customer Ledger Entry Details** FactBox shows the claim that collects it.
 
-## Example prompts
+   :::tip[Example prompt]
 
-Try these in plain words with your assistant. Business Central needs no special wording.
+   “Which customers have an open claim over 100,000 ISK?”
 
-- Which claims at Gjaldskil are still open?
-- Show me the payments Gjaldskil reported on our claims this month.
-- Which customers have an open claim over 100,000 ISK?
-- Was the last batch of claims accepted by Gjaldskil?
-- Which claims have expired?
-- Which open claims at Gjaldskil are more than 30 days past their due date?
+   :::
 
 ## Next steps
 

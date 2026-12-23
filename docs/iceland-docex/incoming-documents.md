@@ -55,14 +55,33 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 
 ## UBL rendering
 
-UBL rendering writes a business document as UBL XML in the Peppol BIS 3.0 format, from data you or your
-assistant provide. It renders invoices and credit notes, orders and order responses, despatch advices,
-and statements and remittance advices. A purchase order can be rendered straight from Business Central.
+UBL rendering writes a business document as UBL XML from data you or your assistant provide.
+It uses Peppol BIS 3.0 when you do not name a format. You can also ask for Peppol BIS 2.0 or the older
+Icelandic format, IS e-reikningur BII1. It renders invoices and credit notes, orders and order responses,
+despatch advices, and statements and remittance advices. A purchase order can be rendered straight from Business Central.
 
+- **The UBL version follows the format you choose.** A BII1 file states UBL 2.0 at the top; the two Peppol
+  formats do not state a UBL version. A version supplied with the data does not change this.
+- **When you render a catalogue, the supplied version is the catalogue's own version.** It is 1 when
+  you do not supply one.
 - **It runs in Business Central and sends nothing.** Sending a rendered invoice to a network is a separate
   step that you ask for.
 - **The data is checked before the XML is written:** the parties, the lines and the Peppol codes. The XML
   can be stored as an attachment on a Business Central document or as an incoming document.
+- **You give an invoice's amounts the same way for all three formats.** Give the total including VAT without the
+  rounding. The amount to pay is that total, less any prepayment, plus the rounding. The rounding can be negative.
+- **The formats show the rounding differently.** Peppol BIS 3.0 shows it separately from the total including VAT.
+  Peppol BIS 2.0 and BII1 include it in that total. The amount to pay is the same in all three.
+- **Give the amount to pay yourself when an invoice has a prepayment or a rounding.** If you leave out both the
+  line total and the amount to pay, Peppol BIS 3.0 calculates the amount to pay from the lines and VAT only,
+  without the prepayment and the rounding. The two older formats include both when there is a rounding.
+- **It can refer to earlier invoices.** An invoice, a credit note or a corrected invoice can name one or more
+  earlier invoices, each by its number and, if you have it, its issue date. When there is more than one, give
+  each its own sequence number; they are written in ascending sequence-number order. A reference that is
+  incomplete, invalid or of an unsupported kind is refused before anything is rendered or stored.
+- **An invoice reference is separate from the order reference.** When you name an earlier invoice, the order
+  reference stays an order reference only. When a credit note names no earlier invoice, the order reference
+  you supply is also used as its invoice reference. This applies only to credit notes, not to invoices or corrected invoices.
 - **It is only as right as the data it is given.** When the data comes from a PDF, a scan or a photo, check the
   e-invoice against the original before you create the purchase document.
 

@@ -22,12 +22,13 @@ These calls are never counted and never refused for quota:
 - discovery and self-description - the list of operations, what an operation does, who am I;
 - reading and writing memory records;
 - session handling, such as approving a session source;
-- incoming webhook calls;
 - reading change-log history and restoring field values.
 
 They are free only when they belong to a Bifröst application from Origo. An operation that
 another publisher's app adds is chargeable whatever it does. Free calls still need the approved EULA -
 see [Before the first call](#before-the-first-call).
+
+Incoming webhook calls are not free. A successful incoming webhook call counts as one chargeable message and is subject to the license and quota gates. When a gate refuses the call, the answer to the webhook says that the call was not accepted.
 
 ### Two pools
 

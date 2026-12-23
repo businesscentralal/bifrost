@@ -1,5 +1,6 @@
 ---
 title: "A payroll month from start to finish"
+sidebar_position: 4
 description: "Follow one employee through a payroll month, from the inputs and preview to posting, returns and the cost check."
 ---
 
@@ -19,6 +20,8 @@ The payroll officer prepares and checks the calculation; the bookkeeper posts ap
 
 **You should see:** the employee and the setup details the assistant is allowed to read, or a clear refusal for inaccessible information. **Before continuing:** check the employee card, fund and collector numbers, registrations, and your access. The employee's kennitala belongs in **Social Security No.** on the card; use the employee number or name in prompts. Give the assistant the [pay details](/iceland/usage/payroll-details/); a readiness check does not supply them automatically.
 
+![Employee card of the invented employee GUIDE-531-EMP with name and number, without pay amounts](/img/guides/en-us/iceland-payroll-month-employee.png)
+
 ## 2. Fetch the month's figures
 
 :::tip[Example prompt]
@@ -29,7 +32,7 @@ The payroll officer prepares and checks the calculation; the bookkeeper posts ap
 
 ## 3. Preview without saving
 
-Give the assistant the complete inputs from the details page. Every new calculation needs them, even if you have kept them in Confidential Information.
+Give the assistant the complete inputs from the details page. Every new calculation needs them, even if you have kept them in Confidential Information. If the month includes absence, a start or end mid-month, weekly or biweekly pay, a backdated change, or per diem and car allowance, follow [Payroll situations](/iceland/usage/payroll-situations/) for the extra inputs.
 
 :::tip[Example prompt]
 “Using the complete September 2026 inputs I just gave you, preview GUIDE-531-EMP's payslip GUIDE-531-SEP. Show every payslip line and the totals. Do not save or post.”
@@ -72,11 +75,25 @@ Give the assistant the complete inputs from the details page. Every new calculat
 
 ## 6. Post the approved payslip and journal
 
-1. Post the approved payslip. This locks the payslip; it changes nothing in the accounts.
-2. The assistant prepares the payroll journal from the posted payslip, using the accounts and receivers the bookkeeper chooses.
-3. The bookkeeper checks the journal and posts it separately.
+1. Tell your assistant to post the approved payslip. This locks the payslip; it changes nothing in the accounts. Before posting, the assistant tells you how many payslips it will post and asks you to [confirm the count](/iceland/usage/payroll-confirmations/#confirm-the-count).
 
-**You should see:** a locked payslip, followed by a journal to review. Only posting the journal creates the accounting entries and an open employee balance for **527,250 kr.** **Before continuing:** check the journal's accounts, receivers and amounts. Correcting a posted payslip requires reversing the payslip and, separately, reversing the journal through the standard reversal function. Posting does not pay anyone. See [posting payslips](/iceland/usage/payroll/#post-payslips).
+   :::tip[Example prompt]
+   “Post GUIDE-531-EMP's reviewed payslip GUIDE-531-SEP for September 2026. Lock the payslip only. Do not create or post a journal, and do not make a payment.”
+   :::
+
+2. Tell your assistant to prepare the payroll journal from the posted payslip, using the accounts and receivers the bookkeeper chooses. If the document number is already in the posted ledger or in the chosen batch, the assistant stops and shows those entries.
+
+   :::tip[Example prompt]
+   “From the posted payslip GUIDE-531-SEP, make a balanced general journal in template LAUN, batch SEPT. Before you add lines, look for document GUIDE-531-SEP in posted general ledger entries and in draft lines of that batch. If either already has it, stop and show those entries; do not add, change or renumber them. Use the accounts and vendor receivers I name for wages, tryggingagjald, pension, unions and other deductions. Use the payslip document number and its posting date. Show the journal and confirm debits equal credits. Do not post it. Net pay on the journal must be 527,250 kr.”
+   :::
+
+3. Tell your assistant to show the journal, then post it after you have checked it. Posting the journal is separate from the payslip.
+
+   :::tip[Example prompt]
+   “Show the unposted journal lines for document GUIDE-531-SEP in journal LAUN, batch SEPT, including the 527,250 kr. net pay and whether debits equal credits. After I confirm, post that journal. Do not change the payslip.”
+   :::
+
+**You should see:** a locked payslip, followed by a balanced journal to review. Only posting the journal creates the accounting entries and an open employee balance for **527,250 kr.** **Before continuing:** check the journal's accounts, receivers and amounts. If no journal was made, there is no accounting reversal. If the journal is still unposted, correct or remove its obsolete draft lines before a replacement journal is made, and never post an obsolete draft just to reverse it. If the journal is posted, reverse it separately with Business Central's standard reverse function. Neither reversal checks the other. Posting does not pay anyone. See [posting payslips](/iceland/usage/payroll/#post-payslips) and [corrections](/iceland/usage/payroll/#reverse-a-posted-payslip). Reversing a posted payslip asks for the [same count confirmation](/iceland/usage/payroll-confirmations/#confirm-the-count).
 
 ## 7. Produce the payslip PDF
 
@@ -115,10 +132,10 @@ See [Payments and claims](/iceland-treasury/payments-and-claims/) and [Bank Paym
 ## 11. Send the pension and union returns
 
 :::tip[Example prompt]
-“Send the reviewed September 2026 contribution returns for collectors 9100 and 9300. Show each result and any extra charge that needs a decision.”
+“Build and validate the September 2026 contribution return drafts for collectors 9100 and 9300 from payroll, then submit each one I approve. Show each result and any extra charge that needs a decision.”
 :::
 
-**You should see:** a result for each collector, with employee and employer shares kept separate. **Before sending:** compare the fund numbers, collectors and contributions with the saved payslip. Afterwards, check each response and decide any extra charge explicitly. Sending these returns does not pay the collectors. See [pension and union returns](/iceland/usage/skilagrein/#prepare-and-send-a-return).
+**You should see:** a result for each collector, with employee and employer shares kept separate. **Before submitting:** read each draft and compare the fund numbers, collectors and contributions with the saved payslip; validation is not the collector's approval. If an outcome is unknown, ask the collector before anything is sent again. Afterwards, check each response and decide any extra charge explicitly. Sending these returns does not pay the collectors. See [pension and union returns](/iceland/usage/skilagrein/#prepare-and-send-a-return).
 
 ## 12. Check payroll cost
 

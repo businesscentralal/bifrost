@@ -2,7 +2,7 @@
 id: payroll-withholding-return
 title: "Payroll withholding return (Staðgreiðsluskilagrein)"
 sidebar_label: "Payroll withholding return"
-sidebar_position: 2
+sidebar_position: 3
 sidebar_custom_props:
   top: true
 description: "How Bifröst Iceland files the monthly payroll withholding return with Skatturinn: laun and reiknað endurgjald, the totals, Engin laun, validation, the receipt and two worked examples."
@@ -48,6 +48,8 @@ a month, what it withheld in tax (staðgreiðsla) and what it owes in social sec
    :::tip[Example prompt]
    “Fetch the payroll period for September 2026 and show its personal allowance and tryggingagjald rates.”
    :::
+
+   ![Stored withholding period and its rates in the demonstration company](/img/iceland/payroll-guide/en-us/withholding-period.png)
 
 2. **Calculate and review payslips.** Bifröst rebuilds the employee totals and withholding return from their calculated rows. Check the employee, owner and employer-charge totals before validation. A complete externally calculated return can also be supplied; its replacement retains earlier lines as history. Status after: **Open**.
 

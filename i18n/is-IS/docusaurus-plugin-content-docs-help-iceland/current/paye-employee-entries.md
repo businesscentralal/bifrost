@@ -6,7 +6,7 @@ sidebar_position: 5
 
 **Launaseðilslínur** sýnir launaseðilslínur launakeyrslunnar: eina línu fyrir hver laun, hlunnindi,
 frádrátt, skatt, launatengd gjöld eða aðra fjárhæð á launaseðli starfsmanns í launamánuði. Síðan er fyrir
-launafulltrúa sem fer yfir útreikning áður en launaseðlar eru prentaðir og tímabilið bókað.
+launafulltrúa sem fer yfir útreikning áður en launaseðlar eru prentaðir og launaseðlarnir bókaðir. Bókun launaseðils læsir línunum. Hún skrifar ekkert í bókhaldið.
 
 Finndu hana með því að leita að *Launaseðilslínur* í Business Central. Síðan er aðeins til lestrar: línurnar
 eru skrifaðar þegar launin eru reiknuð og hér er ekki hægt að stofna, breyta eða eyða þeim. Línunum er
@@ -18,7 +18,7 @@ raðað eftir ári, mánuði, línu launamanns og röð þeirra á launaseðlinu
 | --- | --- |
 | **Ár** | Launaárið. |
 | **Mánuður** | Launamánuðurinn. |
-| **Kröfuhafi** | Viðtakandi frádráttar til þriðja aðila. |
+| **Kröfuhafi** | Hver frádráttur til þriðja aðila tilheyrir á launaseðlinum. Bókhaldslegur viðtakandi er valinn síðar, þegar færslubókin er útbúin. |
 | **Kennitala kröfuhafa** | Kennitala kröfuhafa, notuð til að afmarka frádrátt. |
 | **Tilvísun kröfu** | Tilvísun frá kröfuhafa. |
 | **Tilvísun greiðanda** | Tilvísun greiðanda. |

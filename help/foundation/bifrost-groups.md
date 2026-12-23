@@ -24,7 +24,18 @@ You need permission to administer Bifröst groups. If the page refuses access, a
 | **Code** | Identifies the group. To use another code, create another group and move its members. |
 | **Name** | Describes who the group is for. |
 | **Default** | Selects the fallback group. Selecting another group clears this setting on the previous default. |
+| **Language Code** | The language for the group's members when a message does not name one. Leave it empty to use the next step in the order below. |
 | **System Prompt** | Shared instructions for the assistant. A member's own instructions take precedence; when those are blank, the assigned group's instructions are used, followed by the default group's instructions. |
+
+### Which language is used
+
+When a request names a language, that language is always used. Otherwise Bifröst uses the first language code it finds, in this order:
+
+1. The **Language Code** on the user's own setup in the [User Setup Editor](/help/foundation/bifrost-user-setup-editor/).
+2. The **Language Code** of the user's assigned group.
+3. The **Language Code** of the default group.
+4. The default language code on **Bifrost Setup**, then the language of the company in Company Information.
+5. English (United States), 1033.
 
 ## Assign members
 
