@@ -10,15 +10,15 @@ description: "Lýsing á Bifröst sjálfbærni fyrir Business Central á markað
 
 ## Samantekt í leitarniðurstöðum {#search-result-summary}
 
-Lestu losun, haltu við sjálfbærnigögnum og bókaðu sjálfbærnibækur úr aðstoð eða samþættingu.
+Lestu losun, haltu við sjálfbærnigögnum og bókaðu sjálfbærnibækur úr aðstoðarmanni eða samþættingu.
 
 ## Samantekt tilboðs {#offer-summary}
 
-Bifröst sjálfbærni tengir aðstoð eða samþættingu við sjálfbærniforrit Microsoft í Business Central. Lestu losun og stöður reikninga, haltu við reikningum, flokkum og markmiðum og undirbúðu, athugaðu, forskoðaðu og bókaðu sjálfbærnibækur með stöðluðum ferlum Business Central.
+Bifröst sjálfbærni tengir aðstoðarmann eða samþættingu við sjálfbærniforrit Microsoft í Business Central. Lestu losun og stöður reikninga, haltu við reikningum, flokkum og markmiðum og undirbúðu, athugaðu, forskoðaðu og bókaðu sjálfbærnibækur með stöðluðum ferlum Business Central.
 
 ## Ítarleg lýsing {#full-description}
 
-Fjármála- og sjálfbærniteymi geta lesið losun og haldið sjálfbærnibækur án þess að yfirgefa aðstoðina sem þau nota nú þegar. Niðurstöðurnar haldast sýnilegar á stöðluðum sjálfbærnisíðum í Business Central.
+Fjármála- og sjálfbærniteymi geta lesið losun og haldið sjálfbærnibækur án þess að yfirgefa aðstoðarmanninn sem þau nota nú þegar. Niðurstöðurnar haldast sýnilegar á stöðluðum sjálfbærnisíðum í Business Central.
 
 Lestu bókaða losun eftir umfangi og tímabili, þar á meðal CO2, CH4, N2O, CO2e og kolefnisgjald, og vatn, úrgang og orku þegar þú biður um það. Lestu stöður reikninga og skorkort með framvindu markmiða þess. Lestur breytir engu.
 

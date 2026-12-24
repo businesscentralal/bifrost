@@ -65,16 +65,24 @@ viðskiptamannaspjaldinu.“
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Sendu bókaðan sölureikning 103033 sem rafrænan reikning um Unimaze.“
+   „Sendu bókaðan sölureikning 103037 sem rafrænan reikning um Unimaze.“
 
    :::
 
 3. Um InExchange og Centara getur þú beðið aðstoðarmanninn að yfirfara rafræna reikninginn áður en hann er sendur.
    Yfirferðin telur upp allt sem þarf að leiðrétta og sendir ekkert.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Yfirfarðu bókaðan sölureikning 103033 hjá Centara áður en hann er sendur og segðu mér hvað þarf að
+   leiðrétta.“
+
+   :::
+
 4. Þegar netið tekur við skjalinu verður **Staða skjalaskipta** á bókaða reikningnum **Sent til
    skjalaskiptaþjónustu**.
 
-![Bókaður sölureikningur 103033 áður en hann er sendur.](/img/guides/is-is/iceland-docex-send-invoices-posted.png)
+![Bókaður sölureikningur 103037 áður en hann er sendur.](/img/guides/is-is/iceland-docex-send-invoices-posted.png)
 
 Skjal er sent einu sinni. Bókuðu skjali sem þegar hefur verið sent er hafnað, og sending sem mistekst
 er ekki endurtekin sjálfkrafa.

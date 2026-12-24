@@ -4,12 +4,12 @@ title: "Bifröst víddir"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Finndu bókaðar færslur og bókuð skjöl eftir víddum, forskoðaðu og framkvæmdu víddaleiðréttingar og afturkallaðu þær úr aðstoð eða samþættingu."
+description: "Finndu bókaðar færslur og bókuð skjöl eftir víddum, forskoðaðu og framkvæmdu víddaleiðréttingar og afturkallaðu þær úr aðstoðarmanni eða samþættingu."
 ---
 
 # Bifröst víddir
 
-Bifröst víddir gerir fjármálateymum kleift að leiðrétta víddir á bókuðum færslum og bókuðum skjölum í Business Central úr aðstoð eða samþættingu. Finndu færslurnar sem á að leiðrétta, forskoðaðu leiðréttinguna með víddareglum Business Central, framkvæmdu hana með leiðréttingarskrá og afturkallaðu hana ef þarf. Aðeins víddirnar breytast: fjárhæðir, dagsetningar og reikningar haldast eins og þau voru bókuð.
+Bifröst víddir gerir fjármálateymum kleift að leiðrétta víddir á bókuðum færslum og bókuðum skjölum í Business Central úr aðstoðarmanni eða samþættingu. Finndu færslurnar sem á að leiðrétta, forskoðaðu leiðréttinguna með víddareglum Business Central, framkvæmdu hana með leiðréttingarskrá og afturkallaðu hana ef þarf. Aðeins víddirnar breytast: fjárhæðir, dagsetningar og reikningar haldast eins og þau voru bókuð.
 
 :::tip[Dæmi um fyrirmæli]
 „Sýndu uppsetningu víddaleiðréttinga fyrir þetta fyrirtæki: hvort ástæða sé áskilin, hvaða víddir séu lokaðar og hvenær leiðréttingar keyri í bakgrunni.“
@@ -36,7 +36,7 @@ Forritið vinnur á bókuðum færslum, til dæmis fjárhags-, viðskiptamanna-,
 
 ## Áður en þú byrjar {#before-you-start}
 
-1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.
+1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoðarmann þinn eða samþættingu.
 2. Settu upp Bifröst víddir á Business Central 28.0 eða nýrri með Bifröst Foundation 28.0.22 eða nýrri. Það er enginn sérstakur rofi.
 3. Biddu kerfisstjórann um heimildirnar sem þú þarft:
    - `BIFROST DIMRead ori` finnur færslur, forskoðar leiðréttingar og les leiðréttingarsöguna og uppsetninguna. Hún getur engu breytt.

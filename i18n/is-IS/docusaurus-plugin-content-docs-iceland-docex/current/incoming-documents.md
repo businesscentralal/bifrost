@@ -172,6 +172,10 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   tilgreina ekki UBL-útgáfu. Útgáfa sem fylgir gögnunum breytir þessu ekki.
 - **Þegar þú myndar vörulista er útgáfan sem fylgir gögnunum útgáfa vörulistans sjálfs.** Hún er 1 þegar
   þú gefur enga útgáfu upp.
+- **Vörulisti á Peppol BIS 3.0 sniði sýnir birgjann og viðskiptamanninn með skráðu heiti þeirra,** því að Peppol
+  hefur engan sérstakan reit fyrir annað heiti aðila í vörulista. Skráða heitið er notað þegar þú gefur það upp,
+  annars venjulegt heiti aðilans. Vörulistar á Peppol BIS 2.0 og IS e-reikningur BII1 sniði sýna áfram venjulegt
+  heiti aðilans.
 - **Hún keyrir í Business Central og sendir ekkert.** Að senda myndaðan reikning á skjalaskiptanet er
   sérstakt skref sem þú biður um.
 - **Gögnin eru yfirfarin áður en XML-skráin er skrifuð:** aðilar, línur og Peppol-kóðar. XML-skrána er

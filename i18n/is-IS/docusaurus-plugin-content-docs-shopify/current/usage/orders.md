@@ -8,7 +8,7 @@ description: "Sækja pantanir úr Shopify verslun, stofna sölupöntun eða reik
 
 # Sækja Shopify pantanir
 
-Sæktu pantanir einnar Shopify verslunar, breyttu pöntun í söluskjal og stofnaðu kreditnótu fyrir endurgreiðslu. Þú biður aðstoðina eða samþættinguna um hvert skref og ferð yfir niðurstöðuna í Business Central.
+Sæktu pantanir einnar Shopify verslunar, breyttu pöntun í söluskjal og stofnaðu kreditnótu fyrir endurgreiðslu. Þú biður aðstoðarmanninn eða samþættinguna um hvert skref og ferð yfir niðurstöðuna í Business Central.
 
 ## Áður en þú byrjar {#before-you-start}
 

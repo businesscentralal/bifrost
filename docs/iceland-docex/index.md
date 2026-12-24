@@ -27,7 +27,7 @@ with [How Bifröst works](/documentation/how-it-works/).*
   BIS 3.0 e-invoice, with its PDF if you want. The posted document is marked as sent, and a document that
   has already been sent is refused, so it does not go out twice by mistake.
   Your assistant or a playbook only needs the number of the posted document: the app creates the
-  e-invoice from it and sends it through Advania or Unimaze in one step.
+  e-invoice from it and sends it through Advania, Unimaze or Centara in one step.
 - **Follow what you sent.** Bring the delivery status of sent invoices and credit memos into Business
   Central, so the posted document shows whether it was delivered. Read a document's history and
   validation results, or open it as the recipient sees it.
@@ -110,6 +110,12 @@ Centara is a document exchange network next to Advania, InExchange and Unimaze. 
 - **Check an e-invoice without sending it.** Centara checks the e-invoice and lists every problem.
   Nothing is sent.
 - **Follow the delivery status** of the documents you sent through Centara.
+- **Receive the buyer's answer to an invoice or credit memo** you sent, such as accepted, rejected or
+  paid, and see it on the posted document. Each new answer adds a line with the answer and its reason
+  to the Activity Log of the posted document. A rejection sets **Document Exchange Status** to
+  **Delivery Failed**. The status stays so until a newer answer with a recognised code other than a
+  rejection arrives, and then it follows the delivery status again. An answer with an unknown code does
+  not change that. An answer that says paid posts no payment.
 - **Receive invoices and credit notes** from your Centara inbox as incoming documents. Centara is told
   only when the incoming document, and the purchase document where the vendor is set up for one, has
   been created. If something fails, the document stays in the inbox until the cause is corrected or you
@@ -125,6 +131,14 @@ Good to know about Centara:
   with an invoice or a credit note can be PDF, PNG, JPEG, CSV, XLSX or ODS.
 - A document is sent once. A failed send is not repeated automatically, and a posted document that has
   already been sent is refused.
+- An answer to an order is only reported to the person or assistant that reads the inbox, with its
+  reason. Nothing is stored in Business Central, because it has no document to show the answer on.
+  Once the answer has been read, Centara is told that it was received.
+- An answer that matches no sent document stays in the Centara inbox. The reason why is reported each
+  time the inbox is read, until you decide to mark the answer as received.
+- Centara has no PDF of an answer.
+- Updating the delivery status also reads new answers. Centara lists a new document about 15 minutes
+  after it was created, so a new answer can be missing until then.
 
 Set Centara up on [Document Exchange Setup](/help/iceland-docex/docex-setup/): choose the environment,
 enter the **Client ID** and the **Client Secret**, and choose **Test Centara Connection**.

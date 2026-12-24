@@ -168,6 +168,10 @@ despatch advices, and statements and remittance advices. A purchase order can be
   formats do not state a UBL version. A version supplied with the data does not change this.
 - **When you render a catalogue, the supplied version is the catalogue's own version.** It is 1 when
   you do not supply one.
+- **A catalogue in Peppol BIS 3.0 shows the supplier and the customer by their registered name,** because Peppol
+  has no separate field for another party name in a catalogue. The registered name is used when you supply it,
+  otherwise the party's ordinary name. Catalogues in Peppol BIS 2.0 and IS e-reikningur BII1 still show the
+  ordinary party name.
 - **It runs in Business Central and sends nothing.** Sending a rendered invoice to a network is a separate
   step that you ask for.
 - **The data is checked before the XML is written:** the parties, the lines and the Peppol codes. The XML

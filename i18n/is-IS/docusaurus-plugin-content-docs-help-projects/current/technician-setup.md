@@ -15,7 +15,7 @@ hvern tæknimann.
 
 ## Fleiri en einn forði {#more-than-one-resource}
 
-Notandi getur átt fleiri en einn tæknimannsforða. Hver forði hefur eigin uppsetningarlínu og staðsetningu bíls. Hægt er að velja hvaða eigin forða á að nota fyrir heimsóknir, vörur úr bíl, undirritun og skýrslur heimsókna og eftirfylgnibeiðnir. Ef notandinn á fleiri en einn og enginn er valinn biður beiðnin um val áður en nokkuð er skráð. Vali á forða annars eiganda er hafnað. Sjá [Val á forða](/projects/usage/field-service/#val-á-forða).
+Notandi getur átt fleiri en einn tæknimannsforða. Hver forði hefur eigin uppsetningarlínu og staðsetningu bíls. Hægt er að velja hvaða eigin forða á að nota fyrir heimsóknir, vörur úr bíl, undirritun og skýrslur heimsókna og eftirfylgnibeiðnir. Ef notandinn á fleiri en einn og enginn er valinn biður beiðnin um val áður en nokkuð er skráð. Vali á forða annars eiganda er hafnað. Sjá [Val á forða](/projects/usage/field-service/#choosing-the-resource).
 
 ## Reitir {#fields}
 

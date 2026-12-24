@@ -51,8 +51,9 @@ ended.
   **Time limit reached (90 days)** or **Both limits reached (1,000 messages, 90 days)**, and the license
   state shows expired. If the trial counter cannot be read, **Trial Messages** and **Trial Ends** show
   **Unknown** and **Trial Limit Reached** says **Trial counter cannot be read**.
-- **What to do next.** Register with a Partner for a Subscription. Licensing is a Trial first, then a
-  Subscription once you link a Partner. See [License types](/licensing/license-types/).
+- **What to do next.** Calls are refused until an administrator chooses **Request License** on Bifrost
+  Setup and Origo approves the request. A running trial continues while the request is reviewed. See
+  [License types](/licensing/license-types/#on-premises-installations).
 
 ## SaaS installations from AppSource
 

@@ -17,7 +17,7 @@ Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-
 
 ## Áður en þú byrjar {#before-you-start}
 
-Biddu stjórnanda að yfirfara eftirfarandi:
+Biddu kerfisstjóra að yfirfara eftirfarandi:
 
 - **Virkjaðu samþykktarverkflæði í Business Central** fyrir hverja skjalategund sem þarf að samþykkja fyrir bókun. Fyrir innkaupareikninga skaltu til dæmis virkja samþykktarverkflæði innkaupareikninga á síðunni **Verkflæði**. Jafnvel þegar Bifröst stofnar samþykktarfærslurnar skaltu ekki treysta á að þær einar stöðvi bókun án virks verkflæðis.
 - **Samþykktarnotendur:** bæði sendandi og allir samþykkjendur þurfa að vera skráðir á síðunni **Notandauppsetning samþykktar** í Business Central. Athugið hverjum er úthlutað samþykkt, í hvaða röð samþykkja á og hver samþykktarmörk innkaupa eða sölu eru í staðbundinni mynt. Heimild samþykkjanda þarf að ná yfir fjárhæðina sem honum er falin, nema ótakmörkuð samþykkt sé virk.
@@ -184,10 +184,10 @@ Sjá [Tilkynningar og drög að tölvupósti í Hefðbundnum ferlum](index.md#ch
 | Það sem kemur í veg fyrir aðgerðina | Það sem þú athugar næst |
 |---|---|
 | Færslan er ekki lengur opin. | Endurnýjaðu færslurnar. Einhver gæti þegar hafa samþykkt, hafnað, úthlutað eða afturkallað beiðnina. |
-| Þú ert hvorki tilgreindur samþykkjandi né samþykktarstjóri. | Biddu tilgreindan samþykkjanda að afgreiða beiðnina eða stjórnanda að yfirfara úthlutunina. |
-| Nýi samþykkjandinn er ekki skráður. | Láttu stjórnanda bæta við eða leiðrétta notandauppsetningu viðkomandi áður en þú úthlutar færslunni. |
+| Þú ert hvorki tilgreindur samþykkjandi né samþykktarstjóri. | Biddu tilgreindan samþykkjanda að afgreiða beiðnina eða kerfisstjóra að yfirfara úthlutunina. |
+| Nýi samþykkjandinn er ekki skráður. | Láttu kerfisstjóra bæta við eða leiðrétta notandauppsetningu viðkomandi áður en þú úthlutar færslunni. |
 | Sendandi eða samþykkjandi vantar í uppsetningu, eða fjárhæðin er yfir samþykktarmörkum. | Leiðréttu uppsetninguna eða veldu samþykkjanda með næga heimild. |
-| Þú mátt ekki lesa eða breyta tengdu skjali. | Biddu stjórnanda að yfirfara heimildir þínar að skjalinu. |
+| Þú mátt ekki lesa eða breyta tengdu skjali. | Biddu kerfisstjóra að yfirfara heimildir þínar að skjalinu. |
 | Ekkert er til að samþykkja eða engin opin beiðni til að afturkalla. | Athugaðu skjalið og fyrirliggjandi samþykktarfærslur áður en þú sendir nýja beiðni. |
 
 Þegar margar samþykktarfærslur eru afgreiddar saman athugar Bifröst þær allar áður en breytingar hefjast. Að vinnslu lokinni skaltu yfirfara niðurstöðu hverrar færslu og endurnýja skjalið áður en þú heldur áfram.

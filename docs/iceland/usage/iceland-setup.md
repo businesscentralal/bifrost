@@ -16,10 +16,12 @@ once per company. The [overview](/iceland/) lists what each service needs from y
 1. Search for **Bifrost Iceland Connector Setup** (or start it from **Assisted Setup**, or with
    **Iceland Setup Wizard** on **Bifrost Iceland Setup**).
 2. The first step explains that outgoing HTTP requests and stored credentials are set once for all
-   Bifröst apps, in the Bifröst setup guide. Do that first if you have not, because the Icelandic
-   connections cannot reach any service without it.
+   Bifröst apps. Do that first if you have not, because the Icelandic connections cannot reach any
+   service without it: allow HTTP requests in the
+   [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/) and enter credentials on
+   **Setup › Secrets** in Bifrost Setup.
 3. Choose **Next** to select the connector clients. The wizard explains where to store credentials;
-   enter them in the shared Bifröst setup, not in this step. Then choose **Next** and **Finish**.
+   enter them on **Setup › Secrets** in Bifrost Setup, not in this step. Then choose **Next** and **Finish**.
 
 ![The connector-client step after choosing Next in the Bifröst Iceland setup wizard](/img/guides/en-us/iceland-iceland-setup-wizard-clients.png)
 
@@ -48,8 +50,8 @@ changed in the setup wizard, where the payroll codes are proposed.
 
 The page has two wizard actions, so tell them apart:
 
-- **Bifrost Setup Wizard** opens the Bifröst setup shared by all apps (outgoing HTTP requests and
-  credentials). It has no payroll step.
+- **Bifrost Setup Wizard** opens the Bifröst setup wizard shared by all apps, which allows outgoing HTTP
+  requests. It has no credentials step and no payroll step.
 - **Iceland Setup Wizard** opens **Bifrost Iceland Connector Setup** at its first step.
 - **Set up payroll** opens **Bifrost Iceland Connector Setup** directly at its Payroll step.
 

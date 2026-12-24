@@ -3,7 +3,7 @@ id: bifrost-groups
 title: "Hópar Bifröst"
 ---
 
-Notaðu **Hópa Bifröst** til að samnýta reglur um reitaaðgang, óvirkar aðgerðir og kerfisleiðbeiningar fyrir notendur og forritsaðganga. Hópur geymir sameiginlegar Bifröst-stillingar fyrir meðlimi sína. Stjórnendur sjá um hópa og hver meðlimur getur tilheyrt einum hópi.
+Notaðu **Hópa Bifröst** til að samnýta reglur um reitaaðgang, óvirkar aðgerðir og kerfisleiðbeiningar fyrir notendur og forritsaðganga. Hópur geymir sameiginlegar Bifröst-stillingar fyrir meðlimi sína. Kerfisstjórar sjá um hópa og hver meðlimur getur tilheyrt einum hópi.
 
 ## Opna hópa {#open-groups}
 
@@ -11,7 +11,7 @@ Notaðu **Hópa Bifröst** til að samnýta reglur um reitaaðgang, óvirkar að
 2. Veldu **Hópar** undir aðgerðunum í **Uppsetning**.
 3. Opnaðu hóp til að sjá spjaldið **Hópur Bifröst**. Listarnir **Reitaaðgangur hóps** og **Óvirkar skilaboðategundir** eru á spjaldinu.
 
-Þú þarft heimild til að stjórna hópum Bifröst. Ef aðgangi að síðunni er hafnað skaltu biðja stjórnanda Bifröst um að gera breytinguna.
+Þú þarft heimild til að stjórna hópum Bifröst. Ef aðgangi að síðunni er hafnað skaltu biðja kerfisstjóra Bifröst um að gera breytinguna.
 
 ## Stofna hóp {#create-a-group}
 

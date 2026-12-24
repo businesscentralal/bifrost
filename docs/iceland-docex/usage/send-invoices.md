@@ -61,16 +61,23 @@ the registration number or send the invoice another way.
 
    :::tip[Example prompt]
 
-   “Send posted sales invoice 103033 as an e-invoice through Unimaze.”
+   “Send posted sales invoice 103037 as an e-invoice through Unimaze.”
 
    :::
 
 3. Through InExchange and Centara you can ask the assistant to check the e-invoice before it is sent. The check
    lists everything that needs correcting and sends nothing.
+
+   :::tip[Example prompt]
+
+   “Check posted sales invoice 103033 with Centara before it is sent, and tell me what needs correcting.”
+
+   :::
+
 4. When the network accepts the document, **Document Exchange Status** on the posted invoice becomes
    **Sent to Document Exchange Service**.
 
-![Posted sales invoice 103033 before it is sent.](/img/guides/en-us/iceland-docex-send-invoices-posted.png)
+![Posted sales invoice 103037 before it is sent.](/img/guides/en-us/iceland-docex-send-invoices-posted.png)
 
 A document is sent once. A posted document that has already been sent is refused, and a failed send is
 not repeated automatically.

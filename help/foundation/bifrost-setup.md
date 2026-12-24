@@ -21,7 +21,7 @@ Every setup notification of the Bifröst family appears here, never on another a
 | _Bifrost … license quota is running low_ | Shown when a Trial pool has fewer than 200 messages left. |
 | _Request Debug Mode is ON_ | A reminder to switch off **Request Debug Mode** after troubleshooting. |
 
-There is no notification for missing credentials: a credential that has not been entered disables the message types that need it. Enter credentials from **Secrets** or in the wizard.
+There is no notification for missing credentials: a credential that has not been entered disables the message types that need it. Enter credentials on **Setup › Secrets**; the setup wizard does not ask for them.
 
 ## Fields
 

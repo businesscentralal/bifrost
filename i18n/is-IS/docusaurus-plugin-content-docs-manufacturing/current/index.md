@@ -4,13 +4,13 @@ title: "Bifröst framleiðsla"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Framleiðslupantanir, framleiðsluefnislistar, vinnsluleiðir, framleiðslubók og leiðréttingar í Business Central úr aðstoð eða samþættingu."
+description: "Framleiðslupantanir, framleiðsluefnislistar, vinnsluleiðir, framleiðslubók og leiðréttingar í Business Central úr aðstoðarmanni eða samþættingu."
 ---
 
 # Bifröst framleiðsla
 
 **Stýrðu framleiðslunni í Business Central án þess að smella þig í gegnum hverja pöntun.** Bifröst
-framleiðsla gerir samþættingu, tímasettri keyrslu eða aðstoð kleift að vinna verkin sem liggja á bak við
+framleiðsla gerir samþættingu, tímasettri keyrslu eða aðstoðarmanni kleift að vinna verkin sem liggja á bak við
 aðgerðir framleiðslusíðna Microsoft: stofna og endurnýja framleiðslupantanir, votta framleiðsluefnislista
 og vinnsluleiðir, bóka afköst og notkun, ljúka pöntunum og leiðrétta það sem var bókað.
 

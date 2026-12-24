@@ -49,7 +49,7 @@ mánaðarbreytinguna neikvæða. Þetta eru upplýsingatölur, aðskildar frá h
 Þær koma úr vistuðum ávinnslulínum, ekki nýjum útreikningi. Sjá ferlið í
 [safna áunninni samningsbundinni uppbót](/iceland/usage/payroll/#accrue-an-agreed-bonus).
 
-Segðu aðstoðaranum hvaða starfsmann, launaár og mánuð á að skoða.
+Segðu aðstoðarmanninum hvaða starfsmann, launaár og mánuð á að skoða.
 
 :::tip[Dæmi um fyrirmæli]
 „Sýndu launakostnað E0003 í desember og áunnar uppbótarfjárhæðir og stöður eftir uppbótarkóða.“

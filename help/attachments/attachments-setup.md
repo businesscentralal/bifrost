@@ -18,7 +18,7 @@ maintain them.
 | **Storage Setup Wizard** | Opens Business Central's guided setup for a new file storage account. |
 | **Storage Setup** | Opens the registered file accounts. Maintain their credentials in Business Central's account setup. |
 | **Bifrost Storage Setup** | Opens the app's list of storage connections. |
-| **Setup Wizard** | Opens the Bifröst setup wizard, which allows HTTP requests for the installed Bifröst apps and guides their credential setup. |
+| **Setup Wizard** | Opens the Bifröst setup wizard, which allows HTTP requests for the installed Bifröst apps. It does not ask for credentials: enter them on **Setup › Secrets** in Bifrost Setup. |
 | **Purge Upload Sessions** | Removes abandoned upload sessions and their stored chunks. |
 
 Use **Purge Upload Sessions** when abandoned uploads need cleaning up. It deletes temporary upload

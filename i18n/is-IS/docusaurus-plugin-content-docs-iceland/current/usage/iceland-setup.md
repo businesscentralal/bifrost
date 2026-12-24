@@ -16,10 +16,12 @@ gera einu sinni fyrir hvert fyrirtæki. Í [yfirlitinu](/iceland/) kemur fram hv
 1. Leitaðu að **Uppsetning tenginga Bifröst Ísland** (eða ræstu hana úr **Aðstoð við uppsetningu**, eða
    með **Uppsetningarleiðsögn Íslands** á **Uppsetning Bifröst Ísland**).
 2. Fyrsta skrefið segir að HTTP-útleið og geymdar innskráningarupplýsingar séu stilltar einu sinni fyrir
-   öll Bifröst-forrit, í uppsetningarleiðsögn Bifrastar. Gerðu það fyrst ef það hefur ekki verið gert, því
-   íslensku tengingarnar ná ekki til neinnar þjónustu án þess.
+   öll Bifröst-forrit. Gerðu það fyrst ef það hefur ekki verið gert, því íslensku tengingarnar ná ekki til
+   neinnar þjónustu án þess: leyfðu HTTP-beiðnir í
+   [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/) og skráðu
+   innskráningarupplýsingar á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst.
 3. Veldu **Áfram** til að velja biðlara tenginga. Leiðsögnin útskýrir hvar innskráningarupplýsingar eru
-   geymdar; skráðu þær í sameiginlegri uppsetningu Bifrastar, ekki í þessu skrefi. Veldu síðan **Áfram**
+   geymdar; skráðu þær á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst, ekki í þessu skrefi. Veldu síðan **Áfram**
    og **Ljúka**.
 
 ![Skrefið Biðlarar tenginga eftir að valið er Áfram í uppsetningarleiðsögn Bifröst Ísland](/img/guides/is-is/iceland-iceland-setup-wizard-clients.png)
@@ -49,8 +51,8 @@ uppsetningarleiðsögninni, þar sem launakóðar eru lagðir til.
 
 Síðan hefur tvær leiðsagnaraðgerðir, svo gættu að muninum:
 
-- **Uppsetningarleiðsögn Bifröst** opnar sameiginlega uppsetningu allra Bifröst forrita (útsendar
-  HTTP-beiðnir og innskráningarupplýsingar). Hún hefur ekkert launaskref.
+- **Uppsetningarleiðsögn Bifröst** opnar sameiginlega uppsetningarleiðsögn allra Bifröst forrita, sem
+  leyfir útsendar HTTP-beiðnir. Hún hefur hvorki skref fyrir innskráningarupplýsingar né launaskref.
 - **Uppsetningarleiðsögn Íslands** opnar **Uppsetning tenginga Bifröst Ísland** á fyrsta skrefi.
 - **Setja upp laun** opnar **Uppsetning tenginga Bifröst Ísland** beint á launaskrefinu.
 
@@ -110,7 +112,7 @@ Yfirfarðu afhendingarstöðu hvers móttakanda eftir heimila sendingu.
 
 ## Uppsetningarhamur og varin gögn {#setup-mode-and-protected-data}
 
-[Uppsetningarhamur](/foundation/setup-mode/) heimilar viðurkenndum stjórnanda lestur og skrif í
+[Uppsetningarhamur](/foundation/setup-mode/) heimilar viðurkenndum kerfisstjóra lestur og skrif í
 rakningar- og sögutöflur Íslands: staðgreiðslu- og skilagreinarfærslur tímabila, launasundurliðun,
 tímabilsfærslur fjármagnstekjuskatts, kröfur þinggjalda og útsvars og innlestrarhausa, og gagnaskil, móttakendur,
 reiti. Foundation skráir öll skrif. Ljúktu uppsetningarham að viðhaldi loknu; venjulegar
@@ -119,7 +121,7 @@ hömlur taka þá aftur gildi. Innskráningarupplýsingar opnast ekki: varinn in
 þjónustuveitum og kemur ekki í stað launahlutverka.
 
 Uppsetningarhamur opnar einnig trúnaðarupplýsingar starfsmanna, trúnaðarkóða og línur trúnaðarupplýsinga
-hvers starfsmanns, fyrir samþykkta uppsetningaruppsprettu, einnig þegar **Laun virk** er kveikt og stjórnandinn
+hvers starfsmanns, fyrir samþykkta uppsetningaruppsprettu, einnig þegar **Laun virk** er kveikt og kerfisstjórinn
 hefur ekkert launahlutverk. Venjulegar töfluheimildir Business Central gilda áfram. Síður, skýrslan um
 trúnaðarupplýsingar og beinar breytingar í biðlaranum halda launaverndinni. Heimildahlið launa, rofinn
 **Laun virk** og útreikningur, bókun og bakfærsla launa krefjast áfram launahlutverka.

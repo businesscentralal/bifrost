@@ -78,13 +78,6 @@ hvor leiðin á við í dag. Ef hvorug er fær stöðvast athugun og sending á�
 [Þegar sending er stöðvuð](#when-sending-is-stopped). Sendingarheimild og þjónustuuppsetning innheimtuaðila eru aðskildar frá
 launaútreikningi.
 
-Fyrir dæmin hér að neðan skaltu fyrst biðja aðstoðarmanninn að velja hermi innheimtuaðila í prófunarappinu.
-Notaðu aðeins þann hermi fyrir dæmin; sendu þau aldrei til raunverulegs innheimtuaðila.
-
-:::tip[Dæmi um fyrirmæli]
-„Notaðu hermi innheimtuaðila í prófunarappinu fyrir þessi dæmi um iðgjaldaskilagrein september 2026. Ekki hafa samband við raunverulegan innheimtuaðila.“
-:::
-
 ### Búa til uppkast {#build-a-draft}
 
 Segðu aðstoðarmanninum mánuðinn og, ef þú vilt, innheimtuaðilana. Slepptu innheimtuaðilunum til að búa
@@ -101,6 +94,67 @@ Bakfærðir launaseðlar telja ekki með í uppkasti. Iðgjöld sem þú slærð
 víkja frá línunum er hafnað. Ef byggt er aftur úr launum er opna uppkastið fyrir þann innheimtuaðila
 uppfært. Uppkast sem þú byggir úr iðgjöldum sem þú slærð inn sjálfur kemur ekki í stað eldra opins
 uppkasts fyrir sama innheimtuaðila og mánuð.
+
+### Viðbótarreitir sem sjóður biður um {#extra-fields-a-fund-asks-for}
+
+Sumir sjóðir biðja um reiti sem eru ekki á hverri iðgjaldslínu. Þeir reitir eru aðeins sendir í nýju útgáfu
+Skilagreinar. Þú gefur aðstoðarmanninum gildin þegar uppkastið er undirbúið. Bifröst flettir þeim ekki upp
+og reiknar þau aldrei út frá öðrum gögnum.
+
+1. Segðu aðstoðarmanninum viðbótarreitina þegar uppkastið er búið til: sjóðinn, færslutegundina, reitinn
+   og gildið, og starfsmanninn þegar gildið á við einn einstakling.
+
+   :::tip[Dæmi um fyrirmæli]
+   „Búðu til uppkast að iðgjaldaskilagrein september 2026 fyrir innheimtuaðila 9100 úr launum. Fyrir sjóð 1005 og færslutegund L skaltu taka með viðbótarreitinn launatákn með gildinu 001 fyrir starfsmann E1. Ekki senda neitt.“
+   :::
+
+Þessir reitir, eins og aðrir hlutar nýju útgáfunnar, hafa aðeins verið prófaðir gegn hermi innheimtuaðila.
+
+**Uppkast úr launum.** Hvert gildi nefnir sjóð, færslutegund og reit, og má nefna einn starfsmann. Gildi
+sem nefnir starfsmann er notað á línum þess starfsmanns. Gildi sem nefnir engan starfsmann er notað á
+öðrum línum sama sjóðs og sömu færslutegundar. Þar sem bæði eru til er gildi starfsmannsins sent. Sami
+sjóður, sama færslutegund, sami starfsmaður og sami reitur mega aðeins koma fyrir einu sinni. Ef uppkastið
+er búið til aftur koma nýju gildin í stað hinna fyrri. Uppkast sem er opnað aftur heldur viðbótarreitunum
+sem það hefur þegar.
+
+Ef gildi passar við enga línu nefnir svarið þann lið og ekkert er búið til. Leiðréttu sjóðinn, færslutegundina
+eða starfsmanninn, eða slepptu liðnum, og búðu til aftur. Ef liður hefur engan sjóð, enga færslutegund, engan
+reit eða ekkert gildi nefnir svarið liðinn og ekkert er búið til. Svarið endurtekur ekki gildið, því það getur
+verið persónuupplýsingar.
+
+**Línur sem þú slærð inn sjálfur.** Settu viðbótarreitina á hverja línu. Gefðu listann hér að ofan aðeins
+upp þegar uppkastið er búið til úr launum. Ef þú gefur þann lista upp ásamt línum sem þú slærð inn sjálfur
+er ekkert búið til.
+
+**Gildi sem þegar eru geymd á línunni.** Þegar sjóðurinn biður um þau sendir Bifröst gildin sem þegar eru
+geymd á iðgjaldslínunni: sjódaga, starfshlutfall, launatöflu, launaflokk, launaundirflokk og viðbótarupphæð.
+Tómu gildi er sleppt. Viðbótarupphæðin núll er aðeins send þegar þú gafst það núll upp. Gildi sem þú gefur
+upp sem viðbótarreit er sent í stað þess sem er geymt. Viðbótarupphæð á línunni er ekki aukagreiðslan sem
+innheimtuaðilinn biður þig síðar um að staðfesta.
+
+**Hvað athugunin nefnir.** Þegar þú athugar eða sendir skilagrein í nýju útgáfunni les Bifröst reitina sem
+sjóðurinn birtir, áður en eigin athugun innheimtuaðilans fer fram og áður en nokkuð er sent. Regla fyrir
+fullan kóða færslutegundar er notuð fremur en regla fyrir eins stafs kóða hennar. Eins stafs reglan nær
+yfir bæði hlut starfsmanns og hlut launagreiðanda.
+
+Ef áskilinn reitur vantar, gildið er á röngu formi eða sjóðurinn leyfir ekki gildið, stöðvast athugunin.
+Svarið nefnir línuna, stöðu hennar, starfsmanninn, sjóðinn og hlutinn, og reitinn. Það endurtekur ekki
+gildið sem þú gafst upp. Þegar formið er rangt segir svarið hvað sjóðurinn krefst: tölu með punkti sem
+tugabrotsmerki, dagsetningar á forminu ár-mánuður-dagur, til dæmis 2026-09-01, eða orðanna true eða false.
+Þegar sjóðurinn leyfir aðeins tiltekin gildi telur svarið þau upp. Gefðu upp rétt gildi, búðu uppkastið til
+aftur og athugaðu það aftur. Ekkert er sent fyrr en athugunin stenst.
+
+Reitur sem þú gafst upp og sjóðurinn biður ekki um er ekki sendur. Svarið segir frá því og nefnir reitinn og
+línurnar, aldrei gildið. Sá texti er upplýsingar, ekki villa.
+
+Ef ekki er hægt að lesa lista reitanna stöðvast athugun og sending. Ekkert er sent og skilagreinin er ekki
+send sem XML í staðinn. Athugaðu aftur þegar hægt er að lesa listann.
+
+**Þegar skilagreinin fer sem XML.** Viðbótargildin eru ekki send og svarið segir frá því. Sá texti er
+upplýsingar, ekki villa.
+
+Gildin eru persónuupplýsingar. Þegar geymd skilagrein er lesin sjást þau aðeins hjá þeim sem hefur aðgang
+að launum. Ef viðbótarreitir einnar línu eru lengri en línan rúmar er ekkert búið til og svarið nefnir mörkin.
 
 ### Lesa einstaklinga og samtölur {#read-people-and-totals}
 
@@ -134,6 +188,9 @@ svar innheimtuaðilans við sendri skilagrein segir til um hvort hún var samþy
 Launalína með stéttarfélags- eða sjóðskóða sem er ekki tala verður ekki send innheimtuaðila. Athugunin
 tilgreinir launafærsluna, línuna og kóðann. Leiðréttu kóðann, reiknaðu mánuðinn aftur og búðu uppkastið
 til á ný.
+
+Í nýju útgáfunni nefnir athugunin einnig viðbótarreit sem sjóður biður um þegar reiturinn vantar eða er ógildur. Sjá
+[Viðbótarreitir sem sjóður biður um](#extra-fields-a-fund-asks-for).
 
 ### Senda eitt uppkast {#submit-one-draft}
 
@@ -238,6 +295,10 @@ innheimtuaðila, stöðvast sendingin líka; Bifröst notar ekki XML í staðinn
 Sending stöðvast einnig þegar innheimtuaðilinn gefur upp önnur vistföng fyrir nýju útgáfuna en þau sem eru
 samþykkt. Notandi með skrifréttindi á uppsetningu Íslands yfirfer þau þá og velur **Samþykkja vistföng nýrrar
 útgáfu**.
+
+Athugun og sending stöðvast einnig þegar ekki er hægt að lesa lista viðbótarreita sem sjóðirnir biðja um.
+Ekkert er sent og skilagreinin er ekki send sem XML í staðinn. Sjá
+[Viðbótarreitir sem sjóður biður um](#extra-fields-a-fund-asks-for).
 
 Sending í nýju útgáfunni hefur aðeins verið prófuð gegn hermi innheimtuaðila, ekki gegn raunverulegum
 innheimtuaðila.

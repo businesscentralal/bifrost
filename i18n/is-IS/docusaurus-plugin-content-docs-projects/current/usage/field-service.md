@@ -27,7 +27,7 @@ Sjá [Uppsetningu tæknimanna](/help/projects/technician-setup/) um reiti og ré
 
 ![Uppsetning tæknimanns með staðsetningu bíls](/img/guides/is-is/projects-field-service-technician-setup.png)
 
-## Val á forða
+## Val á forða {#choosing-the-resource}
 
 Hægt er að tilgreina forða sérstaklega fyrir heimsóknir, vörur skráðar úr bíl, undirritun viðskiptavinar, heimsóknarskýrslur og eftirfylgnibeiðnir. Innskráður notandi þarf að vera eigandi tímaskýrslna forðans. Ef notandinn á nákvæmlega einn forða er hann notaður þegar valinu er sleppt. Ef forðarnir eru fleiri skilar beiðnin valkostum notandans svo tæknimaðurinn geti valið áður en nokkuð er skráð. Óþekktum forða eða forða annars eiganda er hafnað.
 

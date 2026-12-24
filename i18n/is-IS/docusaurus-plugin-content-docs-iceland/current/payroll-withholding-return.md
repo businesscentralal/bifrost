@@ -11,7 +11,7 @@ description: "Hvernig Bifröst Ísland skilar mánaðarlegri staðgreiðsluskila
 # Staðgreiðsluskilagrein
 
 **Fyrir bókarann eða launafulltrúann sem skilar staðgreiðslu til Skattsins.** Með Bifröst Íslandi getur
-aðstoðin þín eða samþætting skilað mánaðarlegri staðgreiðsluskilagrein beint úr Business Central: sótt
+aðstoðarmaðurinn þinn eða samþætting skilað mánaðarlegri staðgreiðsluskilagrein beint úr Business Central: sótt
 tímabilið, villuprófað skilagreinina, sent hana og geymt kvittunina. Þessi síða útskýrir hvað er sent,
 hvernig reiknað endurgjald eigandans er haldið aðskildu frá launum og hvernig samtölurnar verða til, með
 tveimur dæmum.
