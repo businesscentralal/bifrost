@@ -184,4 +184,4 @@ reikningum.“*
 - [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/): veita, líkan, lykill, samhengistákn og hæfni
 - [Notkun og reikningsfærsla](/licensing/usage-and-billing/): hvernig köll spjallsins eru talin
 
-Stjórnendur finna skref fyrir skref leiðbeiningar í [Setja upp mállíkön](/language-models/usage/model-setup/) og [Notkun, mörk og skrár](/language-models/usage/usage-and-limits/).
+Kerfisstjórar finna skref fyrir skref leiðbeiningar í [Setja upp mállíkön](/language-models/usage/model-setup/) og [Notkun, mörk og skrár](/language-models/usage/usage-and-limits/).

@@ -33,7 +33,7 @@ Fáðu kerfisstjóra til að undirbúa birgðastaði, hólf, færslubókarbunka 
 
 ## Frágangur og flutningur {#put-away-and-move}
 
-1. Veldu skoðunina og segðu aðstoðinni hvort nota eigi samþykkt eða hafnað magn. Fyrir flutning skaltu tilgreina birgðastað eða hólf á áfangastað, til dæmis aðskilið skoðunar- eða sóttkvíarhólf.
+1. Veldu skoðunina og segðu aðstoðarmanninum hvort nota eigi samþykkt eða hafnað magn. Fyrir flutning skaltu tilgreina birgðastað eða hólf á áfangastað, til dæmis aðskilið skoðunar- eða sóttkvíarhólf.
 
    :::tip[Dæmi um fyrirmæli]
    „Undirbúðu innri flutning á þremur einingum sem var hafnað í gæðaeftirliti GUIDE-474-QI í sóttkvíarhólf G474-Q. Hafðu flutninginn til yfirferðar; ekki bóka eða skrá hann.“
@@ -49,7 +49,7 @@ Stofnun frágangs skráir hann ekki og bókar ekki. Að gefa innri frágang út 
 ## Millilagerfærsla {#transfer}
 
 1. Veldu skoðunina, samþykkt eða hafnað magn og áfangabirgðastað. Athugaðu flutningsleið og uppsetningu birgða á leiðinni með starfsfólki vöruhúss.
-2. Biddu aðstoðina um að stofna millilagerfærslu og staðfestu fyrirhugaðan flutning.
+2. Biddu aðstoðarmanninn um að stofna millilagerfærslu og staðfestu fyrirhugaðan flutning.
 
    :::tip[Dæmi um fyrirmæli]
    „Stofnaðu millilagerfærslupöntun fyrir þrjár einingar sem var hafnað í gæðaeftirliti GUIDE-474-QI í birgðageymslu G474-WEST. Ekki afhenda eða bóka hana.“
@@ -69,7 +69,7 @@ Dæmið er drög að flutningi. Engar birgðir eru á upprunabirgðastaðnum. Le
 Notaðu neikvæða birgðaleiðréttingu þegar afskrifa á vörurnar. Fáðu tilskilið samþykki fyrir áhrifum á birgðir og bókhald áður en bókað er.
 
 1. Veldu skoðunina og samþykkt eða hafnað magn sem á að afskrifa. Athugaðu upprunabirgðastað, hólf, rekjanleika og magn.
-2. Biddu aðstoðina um að undirbúa neikvæða leiðréttingu í færslubókarbunkanum sem er settur upp fyrir gæðavinnu. Skildu bókun eftir til yfirferðar nema sérstaklega hafi verið samþykkt að bóka strax.
+2. Biddu aðstoðarmanninn um að undirbúa neikvæða leiðréttingu í færslubókarbunkanum sem er settur upp fyrir gæðavinnu. Skildu bókun eftir til yfirferðar nema sérstaklega hafi verið samþykkt að bóka strax.
 
    :::tip[Dæmi um fyrirmæli]
    „Undirbúðu óbókaða neikvæða birgðaleiðréttingu fyrir þrjár einingar sem var hafnað í gæðaeftirliti GUIDE-474-QI í gæðabókarkeyrslu G474QM. Sýndu línurnar til yfirferðar.“
@@ -85,7 +85,7 @@ Notaðu neikvæða birgðaleiðréttingu þegar afskrifa á vörurnar. Fáðu ti
 ## Skil til lánardrottins {#return-to-vendor}
 
 1. Veldu skoðun sem á uppruna í innkaupalínu, með jákvætt hafnað magn og nægilegt móttekið magn fyrir skilin.
-2. Biddu aðstoðina um að stofna innkaupaskilapöntun fyrir hafnað magn. Gefðu upp skilaástæðu og kreditnótunúmer lánardrottins þegar það á við.
+2. Biddu aðstoðarmanninn um að stofna innkaupaskilapöntun fyrir hafnað magn. Gefðu upp skilaástæðu og kreditnótunúmer lánardrottins þegar það á við.
 
    :::tip[Dæmi um fyrirmæli]
    „Stofnaðu innkaupaskilapöntun fyrir þrjár einingar sem var hafnað í gæðaeftirliti GUIDE-474-QI og hafðu hana óbókaða til yfirferðar.“

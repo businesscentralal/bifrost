@@ -23,7 +23,7 @@ Drög að tölvupósti eru sérstakt ferli. Val á **Origo Bifröst** breytir ek
 
 ## Settu upp tilkynningar fyrir notanda {#set-up-notifications-for-a-user}
 
-1. Biddu stjórnanda um að veita notandanum aðgang að Tilkynningum Bifröst og þeim skjölum sem hann þarf að opna. Til að lesa tilkynningar og breyta lestrarstöðu þarf viðeigandi heimildir. Lesaðgangur einn heimilar ekki breytingar.
+1. Biddu kerfisstjóra um að veita notandanum aðgang að Tilkynningum Bifröst og þeim skjölum sem hann þarf að opna. Til að lesa tilkynningar og breyta lestrarstöðu þarf viðeigandi heimildir. Lesaðgangur einn heimilar ekki breytingar.
 2. Opnaðu uppsetningu samþykktarnotenda, veldu notandann og opnaðu **Uppsetning verkflæðistilkynningar**.
 3. Veldu **Origo Bifröst** í **Aðferð tilkynningar** fyrir hverja gerð tilkynninga sem á að berast í Bifröst. Yfirfarðu einnig **Áætlun tilkynninga** fyrir notandann.
 4. Gakktu úr skugga um að samþykktarverkflæði og uppsetning samþykkjenda hæfi skjölunum. Breyting á tilkynningaaðferð stofnar ekki verkflæði og veitir ekki heimild til að samþykkja.
@@ -75,13 +75,13 @@ Gömul samþykktartilkynning staðfestir ekki að skjalið bíði enn samþykkis
 
 ### Athugaðu tilkynningu sem vantar {#check-a-missing-notification}
 
-Athugaðu fyrst tilkynningaaðferð, tegund og tímaáætlun fyrir viðtakandann. Biddu síðan stjórnanda um að athuga tilkynningar sem bíða afgreiðslu og villur við sendingu þeirra.
+Athugaðu fyrst tilkynningaaðferð, tegund og tímaáætlun fyrir viðtakandann. Biddu síðan kerfisstjóra um að athuga tilkynningar sem bíða afgreiðslu og villur við sendingu þeirra.
 
 Þegar tilkynning berst er hún skráð sem send og biðfærslan fjarlægð. Ef ekki tekst að stofna tilkynningu í Bifröst við afgreiðslu tilkynninga er villan skráð og tilkynningin bíður áfram. Þegar villumeðhöndlun afgreiðslunnar er virk getur vinnsla annarra tilkynninga haldið áfram. Leystu villuna áður en þú reynir aftur.
 
 ## Undirbúðu og yfirfarðu drög að tölvupósti {#prepare-and-review-an-email-draft}
 
-1. Fáðu stjórnanda til að setja upp tölvupóstsreikning í Business Central fyrir viðeigandi sviðsmynd tölvupósts. Athugaðu aðgang að **Úthólfi tölvupósts** og heimild til að nota reikninginn.
+1. Fáðu kerfisstjóra til að setja upp tölvupóstsreikning í Business Central fyrir viðeigandi sviðsmynd tölvupósts. Athugaðu aðgang að **Úthólfi tölvupósts** og heimild til að nota reikninginn.
 2. Biddu aðstoðarmanninn um að útbúa drög og tilgreindu viðtakendur, efnislínu, texta og viðhengi. Taktu fram að þú viljir yfirfara drögin áður en þau eru send.
 
    :::tip[Dæmi um fyrirmæli]
@@ -95,7 +95,7 @@ Athugaðu fyrst tilkynningaaðferð, tegund og tímaáætlun fyrir viðtakandann
 
 ![Drög að tölvupósti eru opin til yfirferðar með tilbúnum sendanda, viðtakanda, efni og texta.](/img/guides/is-is/notifications-and-email-drafts-draft.png)
 
-Undirbúningurinn vistar drög í úthólfinu en sendir þau ekki. Sviðsmynd tölvupósts ræður hvaða uppsetti reikningur er notaður. Ef enginn viðeigandi reikningur er til skaltu biðja stjórnanda um að laga tölvupóstsuppsetninguna.
+Undirbúningurinn vistar drög í úthólfinu en sendir þau ekki. Sviðsmynd tölvupósts ræður hvaða uppsetti reikningur er notaður. Ef enginn viðeigandi reikningur er til skaltu biðja kerfisstjóra um að laga tölvupóstsuppsetninguna.
 
 Ef undirbúningur virðist mistakast eða beiðni rennur út á tíma skaltu athuga úthólfið áður en þú biður aftur um sömu drög. Endurtekin beiðni getur stofnað önnur drög.
 

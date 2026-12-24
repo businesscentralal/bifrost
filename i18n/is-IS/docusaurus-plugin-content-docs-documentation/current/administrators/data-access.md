@@ -204,7 +204,7 @@ töflu fyrir notandann.
 
 ### Lesið, en aldrei breytt {#read-but-never-changed}
 
-- Skilaboð Bifröst (hver notandi les sín eigin; umsjónarmenn lesa öll) og skrá yfir leyndarmál forrita.
+- Skilaboð Bifröst (hver notandi les sín eigin; kerfisstjórar lesa öll) og skrá yfir leyndarmál forrita.
 - **Notandauppsetning** Business Central: notandi gæti víkkað eigin bókunardagsetningar eða samþykktarmörk.
 - Uppsetningar sem geyma leyndarmál við hlið vistfangs: **Uppsetning skjalaskiptaþjónustu**, **Uppsetning
   stafakennslaþjónustu**, **Uppsetning tengingar Microsoft Dynamics 365**, **Uppsetning Dataverse-tengingar**,

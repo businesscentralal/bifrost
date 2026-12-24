@@ -10,11 +10,11 @@ description: "Lýsing á Bifröst undirverktökum fyrir Business Central á mark
 
 ## Samantekt í leitarniðurstöðum {#search-result-summary}
 
-Stýrðu undirverktakaforriti Microsoft úr aðstoð eða samþættingu: vinnublað, innkaupapantanir, afhendingarlistar, verð og verk í vinnslu.
+Stýrðu undirverktakaforriti Microsoft úr aðstoðarmanni eða samþættingu: vinnublað, innkaupapantanir, afhendingarlistar, verð og verk í vinnslu.
 
 ## Samantekt tilboðs {#offer-summary}
 
-Bifröst undirverktakar tengir aðstoð eða samþættingu við undirverktakaforrit Microsoft í Business Central. Reiknaðu undirverktakavinnublaðið, búðu til innkaupapantanir undirverktaka, útbúðu afhendingarlista, beittu undirverktakaverðum og leiðréttu eða opnaðu aftur verk í vinnslu hjá undirverktökum.
+Bifröst undirverktakar tengir aðstoðarmann eða samþættingu við undirverktakaforrit Microsoft í Business Central. Reiknaðu undirverktakavinnublaðið, búðu til innkaupapantanir undirverktaka, útbúðu afhendingarlista, beittu undirverktakaverðum og leiðréttu eða opnaðu aftur verk í vinnslu hjá undirverktökum.
 
 ## Ítarleg lýsing {#full-description}
 

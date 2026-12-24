@@ -7,7 +7,7 @@ Notaðu gagnaskipti til að lesa skipulagða skrá inn í Business Central eða 
 
 ## Áður en þú byrjar {#before-you-start}
 
-Fáðu **Bifröst gagnaskipti** og nauðsynlegar Business Central heimildir fyrir áfangagögnunum hjá stjórnanda. Ef skrár eru lesnar úr eða skrifaðar í geymslu skaltu einnig [undirbúa tenginguna](storage-setup.md). Ábyrgðaraðili viðskiptaferlisins ætti að samþykkja skilgreininguna og varpanir áður en þær eru notaðar.
+Fáðu **Bifröst gagnaskipti** og nauðsynlegar Business Central heimildir fyrir áfangagögnunum hjá kerfisstjóra. Ef skrár eru lesnar úr eða skrifaðar í geymslu skaltu einnig [undirbúa tenginguna](storage-setup.md). Ábyrgðaraðili viðskiptaferlisins ætti að samþykkja skilgreininguna og varpanir áður en þær eru notaðar.
 
 Notaðu nýja tilraunaskrá og sérstaka prófunarskilgreiningu í fyrstu keyrslu. Láttu snið, stafakóðun, dálka og varpanir passa við skrána. Innflutningsvinnsla getur skrifað viðskiptagögn, svo athugaðu áfangastaðinn áður en hún er keyrð.
 

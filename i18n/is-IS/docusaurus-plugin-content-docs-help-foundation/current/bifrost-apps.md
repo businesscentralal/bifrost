@@ -51,4 +51,4 @@ Ef ekki tekst að lesa forritaskrána, til dæmis þegar forritið má ekki gera
 
 Listinn setur ekki upp eða uppfærir forrit. Settu forrit upp frá AppSource og uppfærðu þau í stjórnendamiðstöð Business Central undir **Umhverfi**, **Forrit**.
 
-Til að sjá allar uppsettar viðbætur opnarðu **Umsjón viðbóta**. Stjórnendur í skýjaumhverfi fá einnig listann **Uppfærslur Bifröst-forrita**, sem er lýst á síðunni [Bifröst-forrit](/help/foundation/registered-apps/), þegar nýrri útgáfa af uppsettu Bifröst-forriti er á AppSource.
+Til að sjá allar uppsettar viðbætur opnarðu **Umsjón viðbóta**. Kerfisstjórar í skýjaumhverfi fá einnig listann **Uppfærslur Bifröst-forrita**, sem er lýst á síðunni [Bifröst-forrit](/help/foundation/registered-apps/), þegar nýrri útgáfa af uppsettu Bifröst-forriti er á AppSource.

@@ -18,11 +18,11 @@ Central. Opnaðu síðuna frá [Uppsetningu Bifröst viðhengja](/help/attachmen
 Opnaðu línu til að viðhalda henni á [tengingarspjaldinu](/help/attachments/storage-card/). Skráðu
 skráareikning með **Leiðsagnarforriti geymsluuppsetningar** á uppsetningarsíðu viðhengja áður en hann er valinn.
 
-## Uppsetningarleiðsögn viðhengja
+## Uppsetningarleiðsögn viðhengja {#attachments-setup-wizard}
 
 Uppsetningarleiðsögn viðhengja opnar einnig þessa hjálp. Hún kannar hvort HTTP-beiðnir séu virkar
 fyrir viðbótina. Ef þær eru óvirkar, veldu **Virkja HTTP-biðlarabeiðnir** ef heimildir leyfa, eða biddu
-stjórnanda að virkja þær í **Stillingum viðbótar**. Veldu **Staðfesta** eftir breytingu, haltu áfram og ljúktu.
+kerfisstjóra að virkja þær í **Stillingum viðbótar**. Veldu **Staðfesta** eftir breytingu, haltu áfram og ljúktu.
 
 Leiðsögnin stofnar hvorki skráareikning né geymslutengingu. Farðu aftur í uppsetningu viðhengja til að
 stilla hvort tveggja og prófa tenginguna.

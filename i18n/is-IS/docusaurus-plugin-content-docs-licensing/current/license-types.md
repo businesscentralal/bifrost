@@ -83,12 +83,13 @@ leyfisathuganirnar eiga samskipti við leyfisþjónustuna.
 Fyrirframgreitt leyfi er tegund leyfis allra nýrra uppsetninga og allra leigjenda sem eru ekki
 viðskiptavinir samstarfsaðila.
 
-- **Prufuleyfi.** Prufuleyfi (stærð þess er í [skrefi 2, Settu upp Business Central](/setup/#business-central)) er
+- **Prufuleyfi.** Í skýinu er prufuleyfi (stærð þess er í [skrefi 2, Settu upp Business Central](/setup/#business-central))
   virkjað einu sinni fyrir hvern Microsoft Entra leigjanda, þegar uppsetningarleiðsögninni lýkur í
   SaaS-raunumhverfi, eða næst þegar **Samstilla** er valið á síðunni Uppsetning Bifröst. Þar til það hefur
   verið virkjað er gjaldskyldum köllum svarað með villu um að *prufuleyfið hafi ekki verið virkjað*.
   Prufuleyfið á aðeins við um fyrirframgreitt leyfi, ekki um [áskrift](#subscription).
-- **Keyptur kvóti.** Að prufuleyfinu loknu kaupir þú fleiri skilaboð í hvorn pott: hafðu samband við Business Central samstarfsaðilann þinn.
+  Prufuleyfi [uppsetninga á staðnum](#on-premises-installations) er annars konar.
+- **Keyptur kvóti.** Í skýinu kaupir þú að prufuleyfinu loknu fleiri skilaboð í hvorn pott: hafðu samband við Business Central samstarfsaðilann þinn.
   Uppsetning Bifröst sýnir tilkynningu þegar annar hvor potturinn fer undir 200 skilaboð.
 - **Vikmörk.** Þegar pottur nær núlli er enn hægt að nota **100 skilaboð** í vikmörk; svörin bera þá
   viðvörun. Þegar vikmörkin eru líka uppurin er potturinn tæmdur.
@@ -124,7 +125,7 @@ Báðar tegundir leyfa geta sett þak á eigin mánaðarlega notkun:
   gjaldskyld skilaboð þess notanda í almanaksmánuðinum, hver sem gjaldfærslutegund þeirra er.
 
 Aðeins notendur með **BIFROST Full ori** eða **SUPER** geta breytt Mánaðarlegum skilaboðakvóta fyrirtækis.
-Leyfisstjórnandi án þessara heimilda sér reitinn skrifvarinn, einnig í breytingaham. Kvóti notanda er
+Leyfisstjóri án þessara heimilda sér reitinn skrifvarinn, einnig í breytingaham. Kvóti notanda er
 stilltur í Uppsetningu notanda Bifröst fyrir hvern notanda.
 
 `0` (sjálfgefið) þýðir engin takmörk. Þegar kvóta er náð er köllum hafnað með villu um uppurinn
@@ -150,9 +151,17 @@ Spurðu Business Central samstarfsaðilann þinn hvernig leyfismálum Bifröst e
 
 ## Uppsetningar á staðnum {#on-premises-installations}
 
-Uppsetningar á staðnum (í eigin umhverfi) eru **eingöngu með fyrirframgreitt leyfi**. Þar er ekkert
-prufuleyfi; Origo afhendir tenginguna við leyfisþjónustuna ásamt leyfinu fyrir uppsetningu á
-staðnum, og keypti kvótinn virkar eins og lýst er undir [Fyrirframgreitt leyfi](#prepaid).
+Uppsetning á staðnum (í eigin umhverfi) hefur eigið prufuleyfi og leyfi.
+
+- **Prufuleyfi.** **Virkja prufuleyfi** eða **Ljúka** í
+  [uppsetningarleiðsögninni](/help/foundation/bifrost-setup-wizard/) ræsir prufuleyfið. Það gildir í
+  **90 daga eða fyrir 1.000 skilaboð**, hvort sem kemur fyrr, og er sameiginlegt öllum fyrirtækjum í
+  umhverfinu. Ekki er hægt að ræsa það aftur.
+- **Að prufuleyfinu loknu.** Köllum er hafnað þar til kerfisstjóri velur **Óska eftir leyfi** í
+  Uppsetningu Bifröst og Origo samþykkir beiðnina. Prufuleyfi sem er í gangi heldur áfram á meðan
+  farið er yfir beiðnina.
+- **Leyfi.** Samþykkt leyfi takmarkast af fjölda notenda sem það leyfir, ekki af keyptum
+  skilaboðapottum.
 
 ## Staða leyfisins skoðuð {#checking-the-licence}
 

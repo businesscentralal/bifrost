@@ -11,7 +11,7 @@ description: "Íslensk þjónusta í Business Central frá aðstoðarmanni eða 
 
 **Notaðu íslensku þjónustuna sem þú átt nú þegar í samskiptum við úr Business Central, og frá aðstoðarmanninum
 eða kerfinu sem þú notar nú þegar.** Bifröst Ísland gerir samþættingu, tímasettri keyrslu eða
-gervigreindaraðstoð kleift að fletta fólki og fyrirtækjum upp í þjóðskrá, skila skattframtölum til
+gervigreindaraðstoðarmanni kleift að fletta fólki og fyrirtækjum upp í þjóðskrá, skila skattframtölum til
 Skattsins, bóka uppgjör virðisaukaskatts, sækja gengi og aðra vexti hjá Seðlabanka Íslands, senda
 skilagreinar í gegnum Skilagrein, athuga upplýsingar á island.is og senda SMS.
 
@@ -87,7 +87,7 @@ Seðlabanka Íslands, uppflettingar á island.is og viðmiðunargögnin krefjast
 | Skref | Hvað | Hver |
 |---|---|---|
 | 1 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, og settu síðan upp **Bifrost Iceland**. Uppsetningarleiðsögnin opnast ekki sjálfkrafa; ræstu hana úr **Uppsetning með hjálp** eða úr **Uppsetning Bifröst**. | Kerfisstjóri Business Central |
-| 2 | Leyfðu útsendar HTTP-beiðnir fyrir forritið í [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/) og sláðu inn innskráningarupplýsingarnar sem þú hefur. Ekkert fer til utanaðkomandi þjónustu fyrr en HTTP-beiðnir eru leyfðar. | Kerfisstjóri Business Central |
+| 2 | Leyfðu útsendar HTTP-beiðnir fyrir forritið í [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Sláðu síðan inn innskráningarupplýsingarnar sem þú hefur á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst; leiðsögnin biður ekki um þær. Ekkert fer til utanaðkomandi þjónustu fyrr en HTTP-beiðnir eru leyfðar. | Kerfisstjóri Business Central |
 | 3 | Opnaðu **Uppsetning Bifröst Ísland** (úr **Uppsetning Bifröst**), veldu **Prófun** eða **Raun** hjá Skattinum, sláðu inn Umsjár-leyfisnúmerið og veldu, fyrir SMS, þjónustuaðila (Símann sjálfgefið, eða Nova) og sláðu inn innskráningarupplýsingar hans og sendanda. | Kerfisstjóri Business Central |
 | 4 | Gakktu úr skugga um að **Kennitala** í **Fyrirtækjaupplýsingum** sé kennitala fyrirtækisins. Skatturinn les hana þaðan. | Bókari eða kerfisstjóri |
 | 5 | Fyrir Skilagrein: opnaðu **Innheimtuaðilar** og skráðu lykilorð vefþjónustu hvers innheimtuaðila sem þú sendir til. Fyrir innheimtuaðila sem hefur opnað nýju útgáfu Skilagreinar skaltu einnig skrá auðkenni hans með **Skrá auðkenni nýrrar útgáfu**. | Bókari eða kerfisstjóri |

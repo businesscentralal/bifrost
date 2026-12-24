@@ -58,7 +58,7 @@ Orchestrator supervises, with its object, schedule, notification and status. Ope
 ## Secrets
 
 Bifrost Orchestrator keeps the Telegram bot token in the Bifröst secret store for this company,
-never on a page or in a table. Enter it here or in the Bifrost Setup Wizard; its value is never shown again.
+never on a page or in a table. Enter it here or on **Setup › Secrets** in Bifrost Setup; its value is never shown again.
 
 ## Getting started
 

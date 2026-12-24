@@ -9,13 +9,13 @@ Business Central og eigin kerfisleiðbeiningar.
 
 ## Bæta notanda við fyrir fram {#add-a-user-in-advance}
 
-Stjórnandi Bifröst, eða notandi með heimildasamstæðuna SUPER, opnar þennan ritil með **Nýtt** á síðunni [Uppsetning notanda Bifröst](/help/foundation/bifrost-user-setup-list/) til að stofna uppsetningu fyrir notanda sem er þegar til í Business Central, áður en hann notar Bifröst í fyrsta sinn. Veldu notandann í **Notandi**. Uppsetningin fær sömu sjálfgildi og við sjálfvirka stofnun, þar á meðal **Gjaldfærslutegund** og upphaflegan mánaðarkvóta. Síðan getur þú stillt hópinn, kerfisleiðbeiningarnar og kvótana. Við fyrstu notkun helst uppsetningin sem bætt var við fyrir fram, og aðrir notendur geta ekki bætt við uppsetningu handvirkt. Sjá [Hvenær lína verður til](/help/foundation/bifrost-user-setup-list/#when-a-row-is-created).
+Kerfisstjóri Bifröst, eða notandi með heimildasamstæðuna SUPER, opnar þennan ritil með **Nýtt** á síðunni [Uppsetning notanda Bifröst](/help/foundation/bifrost-user-setup-list/) til að stofna uppsetningu fyrir notanda sem er þegar til í Business Central, áður en hann notar Bifröst í fyrsta sinn. Veldu notandann í **Notandi**. Uppsetningin fær sömu sjálfgildi og við sjálfvirka stofnun, þar á meðal **Gjaldfærslutegund** og upphaflegan mánaðarkvóta. Síðan getur þú stillt hópinn, kerfisleiðbeiningarnar og kvótana. Við fyrstu notkun helst uppsetningin sem bætt var við fyrir fram, og aðrir notendur geta ekki bætt við uppsetningu handvirkt. Sjá [Hvenær lína verður til](/help/foundation/bifrost-user-setup-list/#when-a-row-is-created).
 
 ## Almennt {#general}
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Notandi** | Notandinn sem þú breytir uppsetningu fyrir. Þegar stjórnandi bætir notanda við með **Nýtt** á síðunni [Uppsetning notanda Bifröst](/help/foundation/bifrost-user-setup-list/) velur hann notanda sem er til í Business Central og hefur enga uppsetningu enn; aðrir reitir eru læstir þangað til. |
+| **Notandi** | Notandinn sem þú breytir uppsetningu fyrir. Þegar kerfisstjóri bætir notanda við með **Nýtt** á síðunni [Uppsetning notanda Bifröst](/help/foundation/bifrost-user-setup-list/) velur hann notanda sem er til í Business Central og hefur enga uppsetningu enn; aðrir reitir eru læstir þangað til. |
 | **Hópkóði** | Hópur þessa notanda eða forrits. Tómt gildi notar sjálfgefinn hóp. Aðeins notandi sem má breyta hópum getur breytt honum. |
 | **Tungumálakóði** | Valfrjáls. Þitt eigið tungumál fyrir Bifröst-skilaboð. Það er notað á undan tungumáli hópsins þíns og gildir þegar beiðni tilgreinir ekkert tungumál. Hafðu reitinn auðan til að nota tungumál hópsins. Sjá [Hvaða tungumál er notað](/help/foundation/bifrost-groups/#which-language-is-used). |
 | **Virkt tungumál** | Lesskráð. Tungumálið sem Bifröst notar fyrir þennan notanda þegar beiðni tilgreinir ekkert, til dæmis enska (Bandaríkin) (1033). |
@@ -53,7 +53,7 @@ Stjórnandi Bifröst, eða notandi með heimildasamstæðuna SUPER, opnar þenna
 
 Hlutinn **Reitaaðgangur** sýnir eigin [reitaaðgangsreglur Bifröst](/help/foundation/bifrost-field-accesses/) notandans, með sömu reitum og sú síða: **Töflunúmer**, **Heiti töflu**, **Reitur nr.**, **Heiti reits** og **Tegund takmarkana**. Reglur sem notandinn fær frá Bifröst-hópi eru ekki sýndar hér; þær eru á spjaldi hópsins. Þegar notandinn hefur eigin reglur koma þær í stað allra reitaaðgangsreglna hópsins (sjá **Er með reitaaðgangsfærslu**).
 
-Þú getur bætt við, breytt og eytt reglum notandans beint á spjaldinu. Ný regla tilheyrir alltaf notanda spjaldsins. Reglurnar eru prófaðar á sama hátt og á síðunni Reitaaðgangur Bifröst og aðeins stjórnandi Bifröst (BIFROST Full ori) getur breytt þeim.
+Þú getur bætt við, breytt og eytt reglum notandans beint á spjaldinu. Ný regla tilheyrir alltaf notanda spjaldsins. Reglurnar eru prófaðar á sama hátt og á síðunni Reitaaðgangur Bifröst og aðeins kerfisstjóri Bifröst (BIFROST Full ori) getur breytt þeim.
 
 ## Kerfisleiðbeiningar {#system-prompt}
 

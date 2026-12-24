@@ -4,13 +4,13 @@ title: "Bifröst birgðir"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Birgðavinna í Business Central úr aðstoð eða samþættingu — flutningar, samsetning, vörurakning, frátektir, framboð, vörutilvísanir og vöruflokkar, talningar, kostnaður og tímabil."
+description: "Birgðavinna í Business Central úr aðstoðarmanni eða samþættingu — flutningar, samsetning, vörurakning, frátektir, framboð, vörutilvísanir og vöruflokkar, talningar, kostnaður og tímabil."
 ---
 
 # Bifröst birgðir
 
-**Vinndu birgðaverkin í Business Central úr aðstoðinni eða kerfinu sem þú notar nú þegar.** Bifröst
-birgðir gera vöruhúsakerfi, samþættingu eða gervigreindaraðstoð kleift að flytja birgðir milli
+**Vinndu birgðaverkin í Business Central úr aðstoðarmanninum eða kerfinu sem þú notar nú þegar.** Bifröst
+birgðir gera vöruhúsakerfi, samþættingu eða gervigreindaraðstoðarmanni kleift að flytja birgðir milli
 birgðageymslna, setja saman vörur, finna vörur eftir strikamerki eða tilvísun, athuga framboð, taka frá
 birgðir, telja birgðir og loka tímabilinu.
 
@@ -96,9 +96,9 @@ Hjálp uppsetningarsíðunnar segir nánar frá: [Uppsetning birgða](/help/inve
 - **Slökkva má á hverju sviði.** Svið sem slökkt er á í **Uppsetning birgða** er ekki á lista
   aðstoðarmanna í því fyrirtæki. Rofinn stýrir því hvað er sýnt; heimildir Business Central
   stýra aðgangi þegar aðgerð er kölluð.
-- **Sumum töflum er aðeins breytt með þessum aðgerðum.** Aðstoð getur ekki breytt vörueigindagögnum,
+- **Sumum töflum er aðeins breytt með þessum aðgerðum.** Aðstoðarmaður getur ekki breytt vörueigindagögnum,
   vörurakningarlínum, frátektarfærslum, vöruflokkum, úthlutun kostnaðarauka eða Uppsetningu birgða í gegnum almennar gagnaaðgerðir
-  Bifröst; hún notar aðgerðir þessa forrits, sem halda eigin athugunum Business Central.
+  Bifröst; hann notar aðgerðir þessa forrits, sem halda eigin athugunum Business Central.
 - **Skilaboðategundir.** Aðgerðirnar sem þetta forrit bætir við eru taldar upp með öllum hinum af
   MCP-verkfærunum (`list_domains`, `describe_domains`, `describe_message_type`) og á síðunni
   **Bifrost Message Types**, og hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.

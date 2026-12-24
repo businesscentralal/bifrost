@@ -24,6 +24,7 @@ This version is not yet available on Microsoft AppSource.
 - **Previous runs in playbooks.** A playbook run knows its previous run and its last successful run, so steps can work only on what changed since then.
 - **Report files for later use.** A caller can ask Bifröst to stage a report file and return a file reference. Files above 1 MiB are staged automatically; files above 25 MB are refused. Smaller reports still come back directly by default.
 - **Playbook maintenance.** **Delete Disabled Steps** confirms the affected steps before removing them and keeps run history. **Verify** identifies conditions and field transforms left without a step; **Remove orphaned rows** removes them after confirmation.
+- **More Transform operations.** Transform steps can now also calculate (**Add**, **Subtract**, **Multiply**, **Divide**, **Round**, **Min**, **Max**, **Absolute**), work with lists (**Sum**, **Count**, **Join Lists**, **Lookup**, **Filter Text**) and dates (**Calculate Date**, **Days Between**), clean and cut text (**Default**, **Trim**, **Upper Case**, **Lower Case**, **Substring**, **Regex Replace**, **Regex Extract**, **Regex Is Match**), format numbers and dates (**Format Number**, **Format Date**) and read and write XML (**Parse XML**, **Write XML**). See [Operations](/help/orchestrator/playbook-card/#operations).
 
 ### Changed
 

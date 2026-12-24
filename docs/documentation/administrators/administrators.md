@@ -104,8 +104,8 @@ Values are stored for the company (or the company and user), never shown again, 
 
 ![Bifrost App Secrets](/img/guides/en-us/secrets.png)
 
-The list fills when you install Bifröst apps that connect to other systems. On-premises, the setup wizard asks for
-their secrets in one optional step. Online, set them on **Setup › Secrets**.
+The list fills when you install Bifröst apps that connect to other systems. The setup wizard does not ask for
+their secrets: it goes from step 2 to step 4. Set them on **Setup › Secrets**, online and on-premises.
 
 ## The other settings on Bifrost Setup
 
@@ -149,8 +149,8 @@ Each Bifröst app adds capabilities of its own. Once installed, each adds an act
 ![The Apps group](/img/guides/en-us/menu-apps.png)
 
 **After installing an app, run the setup wizard again** (**Licensing › Setup Wizard**). It shows whether outbound HTTP
-is on for the new app (choose **Enable HTTP for all apps** in step 2), and on-premises it asks for the credentials.
-Online, enter them on **Setup › Secrets**.
+is on for the new app (choose **Enable HTTP for all apps** in step 2). It then goes to
+step 4: enter the credentials on **Setup › Secrets**, online and on-premises.
 
 **Apps from other publishers.** An app built on Bifröst adds operations written by its publisher. Their descriptions
 are the publisher's own statements: Origo does not verify that an operation does exactly what it says, and an app

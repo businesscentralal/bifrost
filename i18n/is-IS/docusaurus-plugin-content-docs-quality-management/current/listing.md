@@ -10,15 +10,15 @@ description: "Lýsing á Bifröst gæðastjórnun fyrir Business Central á mark
 
 ## Stutt lýsing í leitarniðurstöðum {#search-result-summary}
 
-Framkvæmdu gæðaskoðanir og ráðstafaðu skoðuðum vörum úr aðstoð eða samþættingu.
+Framkvæmdu gæðaskoðanir og ráðstafaðu skoðuðum vörum úr aðstoðarmanni eða samþættingu.
 
 ## Yfirlit yfir forritið {#offer-summary}
 
-Bifröst gæðastjórnun tengir aðstoð eða samþættingu við Quality Management frá Microsoft í Business Central. Stofnaðu og finndu skoðanir, skráðu prófunargildi og myndir, ljúktu skoðunum eða opnaðu þær aftur, stofnaðu endurskoðanir, prentaðu gæðaskýrslur og ráðstafaðu skoðuðum vörum með hefðbundnum ferlum Business Central.
+Bifröst gæðastjórnun tengir aðstoðarmann eða samþættingu við Quality Management frá Microsoft í Business Central. Stofnaðu og finndu skoðanir, skráðu prófunargildi og myndir, ljúktu skoðunum eða opnaðu þær aftur, stofnaðu endurskoðanir, prentaðu gæðaskýrslur og ráðstafaðu skoðuðum vörum með hefðbundnum ferlum Business Central.
 
 ## Ítarleg lýsing {#full-description}
 
-Gæðateymi geta unnið skoðun frá upprunafærslu í gegnum mælingar og lok án þess að yfirgefa aðstoðina sem þau nota nú þegar. Niðurstöðurnar eru áfram sýnilegar á hefðbundnum síðum Quality Management í Business Central.
+Gæðateymi geta unnið skoðun frá upprunafærslu í gegnum mælingar og lok án þess að yfirgefa aðstoðarmanninn sem þau nota nú þegar. Niðurstöðurnar eru áfram sýnilegar á hefðbundnum síðum Quality Management í Business Central.
 
 Veldu skoðunarsniðmát eða notaðu uppsettar stofnunarreglur. Finndu skoðanir sem tilheyra upprunafærslu. Skráðu prófunargildi og láttu Business Central sannreyna það og endurreikna niðurstöðuna og bættu við mynd af vörunum. Ljúktu skoðun þegar nauðsynlegum athugunum er fullnægt, opnaðu hana aftur með viðeigandi heimildum eða stofnaðu endurskoðun sem varðveitir söguna. Prentaðu greiningarvottorð, frávikaskýrslu eða almenna skoðunarskýrslu sem PDF.
 

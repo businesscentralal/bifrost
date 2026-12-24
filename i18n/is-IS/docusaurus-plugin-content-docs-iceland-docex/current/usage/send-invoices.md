@@ -69,6 +69,14 @@ viðskiptamannaspjaldinu.“
 
 3. Um Centara getur þú beðið aðstoðarmanninn að yfirfara rafræna reikninginn áður en hann er sendur.
    Yfirferðin telur upp allt sem þarf að leiðrétta og sendir ekkert.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Yfirfarðu bókaðan sölureikning 103033 hjá Centara áður en hann er sendur og segðu mér hvað þarf að
+   leiðrétta.“
+
+   :::
+
 4. Þegar netið tekur við skjalinu verður **Staða skjalaskipta** á bókaða reikningnum **Sent til
    skjalaskiptaþjónustu**.
 

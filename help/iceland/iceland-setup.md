@@ -11,12 +11,12 @@ Skilagrein is on this one page.
 Open it from the list of installed apps on [Bifrost Setup](/help/foundation/bifrost-setup/). There is one setup record per company. The **Bifrost Iceland Connector Setup**
 guide, started from **Assisted Setup**, shows the choices of this page step by step (the client types, the
 Umsjá license, the sender ID and payroll), so this page describes it too. The guide takes no passwords: enter them
-here or in the Bifrost Setup Wizard.
+here or on **Setup › Secrets** in Bifrost Setup.
 
 Credentials are never shown. Each **Set** action opens a masked dialog, the value goes straight to
-protected storage, and the page only reports whether a value is **Stored** or **Not set**. Outgoing HTTP
-requests for the app, and the credentials of every Bifröst app, are also managed in the
-[Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/). Nothing reaches an outside service until
+protected storage, and the page only reports whether a value is **Stored** or **Not set**. The credentials
+of every Bifröst app are also on **Setup › Secrets** in Bifrost Setup. Outgoing HTTP requests for the app
+are allowed in the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/). Nothing reaches an outside service until
 HTTP requests are allowed there.
 
 ## Payroll
@@ -93,7 +93,7 @@ them with **Set New Version Credentials** on the same page. See [Skilagrein Coll
 | **Clear Skatturinn Passwords** | Removes the stored VAT, payroll and capital income tax passwords of the chosen environment. |
 | **App Secrets** | Opens [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/) filtered to this app, to see which credentials are stored, when they were entered and by whom. |
 | Refresh secure connection status | Checks the secure connection again and updates its status. |
-| **Bifrost Setup Wizard** | Opens the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), shared by all Bifröst apps: outgoing HTTP requests and the credentials of every app. |
+| **Bifrost Setup Wizard** | Opens the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), shared by all Bifröst apps, which allows outgoing HTTP requests. It does not ask for credentials: enter them on **Setup › Secrets** in Bifrost Setup. |
 | **Iceland Setup Wizard** | Opens the **Bifrost Iceland Connector Setup** wizard at its first step: the connector clients and payroll. |
 | **Set up payroll** | Opens the **Bifrost Iceland Connector Setup** wizard at its Payroll step; see [Payroll](#payroll). |
 | **Skilagrein Collectors** | Opens the list of collectors. |
@@ -124,15 +124,13 @@ The status never shows secret names or values.
   **Request Debug Mode** in Bifrost Setup keeps it in full while you troubleshoot; turn it off again
   afterwards.
 
-The Business Central administrator installs Bifrost Iceland beside Foundation, allows outgoing HTTP requests in the Bifrost Setup Wizard, and enters credentials on **Bifrost Iceland Setup**. The accountant or administrator checks **Registration No.** on **Company Information** and the Skilagrein collector passwords. Start with Skatturinn **Test**. If a value is missing, ask your consultant.
+The Business Central administrator installs Bifrost Iceland beside Foundation, allows outgoing HTTP requests in the Bifrost Setup Wizard, and enters credentials on **Bifrost Iceland Setup**. The accountant or administrator checks **Registration No.** on **Company Information** and the Skilagrein collector passwords. Start with Skatturinn **Test**.
 
 Seðlabanki Íslands rates, island.is lookups and the Icelandic reference data need no outside credential. Source: [Get it](/iceland/#get-it).
 
 ::what-you-need{app="iceland"}
 
 Skatturinn Test and Live each have their own passwords. Start with **Test**. The kennitala is **Registration No.** on **Company Information**, not a password on this page. When the capital income tax password is not stored, the payroll password is used.
-
-Issuer page not named in the published guides; ask your consultant. Documented source: [Bifrost Iceland Setup](https://docs.bifrost.origo.is/en-us/help/iceland/iceland-setup/)
 
 The customer enters any required secret on the Business Central page, using the **Set** actions. Never send secrets by email or chat. The page only reports **Stored** or **Not set**.
 
@@ -146,7 +144,6 @@ Accountant or administrator: set Registration No. on Company Information to the 
 Business Central administrator: assign the permission sets named in the Iceland overview to the people who may load the national registry, send returns or send SMS.
 Start with Skatturinn Test. Switch to Live only after a return has been checked from start to finish.
 The customer enters any required secret on the Business Central page. Never send secrets by email or chat.
-If a setup value is missing or unclear, ask your consultant.
 ```
 
 ## Try this
