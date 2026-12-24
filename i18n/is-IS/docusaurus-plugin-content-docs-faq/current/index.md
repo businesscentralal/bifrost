@@ -58,9 +58,9 @@ Sjá [Hvert gögnin þín fara](/documentation/how-it-works/#where-your-data-goe
 og ChatGPT eða annan aðstoðarmann þar sem fjartengdir MCP-þjónar eru leyfðir. Sjá
 valkosti og leiðbeiningar í [Uppsetningu](/setup/#pick-your-assistant).
 
-Stjórnandi í Microsoft Entra [veitir samþykki einu sinni](/setup/#consent) fyrir fyrirtækið og
+Kerfisstjóri í Microsoft Entra [veitir samþykki einu sinni](/setup/#consent) fyrir fyrirtækið og
 kerfisstjórinn í Business Central veitir þér Bifröst-heimildir. Á vinnusvæði fyrirtækisins gæti
-stjórnandi líka þurft að bæta við eða samþykkja tenginguna. Ef Business Central biður um sérstakt
+kerfisstjóri líka þurft að bæta við eða samþykkja tenginguna. Ef Business Central biður um sérstakt
 samþykki, sjá [Samþykki nýs aðstoðarmanns](/documentation/end-customers/users/#approving-a-new-assistant).
 
 </details>
@@ -328,7 +328,7 @@ Sjá [Bifröst-spjall](/language-models/chat/) og [mállíkansspjaldið](/help/l
 
 | Hugtak | Hvað það er og hvenær það er notað | Hvar það er | Hver stillir það |
 |---|---|---|---|
-| Verkefnahæfni / business skills | Endurnýtanlegt verklag fyrir ákveðið verk, hlaðið eða valið þegar verkið kallar á það. | Í hæfni- eða verklagsstillingum aðstoðarmannsins, **ekki** á mállíkansspjaldi í BC. | Höfundur hæfninnar eða fyrirtækið; stjórnendur vinnusvæðis ráða aðgengi. |
+| Verkefnahæfni / business skills | Endurnýtanlegt verklag fyrir ákveðið verk, hlaðið eða valið þegar verkið kallar á það. | Í hæfni- eða verklagsstillingum aðstoðarmannsins, **ekki** á mállíkansspjaldi í BC. | Höfundur hæfninnar eða fyrirtækið; kerfisstjórar vinnusvæðis ráða aðgengi. |
 
 Hæfni fyrir mánaðaruppgjör getur lýst hvaða aðgerðir á að nota, í hvaða röð og hvar einstaklingur þarf
 að yfirfara niðurstöðuna. Hún er verklag, ekki ný heimild eða ný Business Central-aðgerð. Geymsla og
@@ -422,7 +422,7 @@ endurnýjun. Hann starfar áfram fyrir hönd innskráðs notanda.
 Nei. Bifröst biður ekki lengur um heimild fyrir Azure Resource Manager (ARM) og notar hana ekki.
 Enn þarf [samþykki fyrir aðgangi að Business Central](/setup/#consent).
 
-Hafi fyrirtækið áður veitt ARM-heimild fellur hún ekki sjálfkrafa úr gildi. Stjórnandi í Microsoft
+Hafi fyrirtækið áður veitt ARM-heimild fellur hún ekki sjálfkrafa úr gildi. Kerfisstjóri í Microsoft
 Entra ID getur afturkallað **Azure Service Management** án þess að afturkalla heimildina fyrir
 Business Central. Sjá [útgáfuskýringar MCP frá 16. nóvember (á ensku)](/mcp/release-notes/#16-november-2026)
 fyrir frekari upplýsingar og hvað á að gera ef fyrirtæki í öðrum leigjanda sést ekki.

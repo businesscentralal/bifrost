@@ -4,12 +4,12 @@ title: "Bifröst þjónustustjórnun"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Þjónustupantanir, úthlutun, bókun, lánsbúnaður, þjónustutilboð og þjónustusamningar í Business Central úr aðstoð eða samþættingu."
+description: "Þjónustupantanir, úthlutun, bókun, lánsbúnaður, þjónustutilboð og þjónustusamningar í Business Central úr aðstoðarmanni eða samþættingu."
 ---
 
 # Bifröst þjónustustjórnun
 
-Bifröst þjónustustjórnun gerir þjónustuteymum kleift að keyra þjónustustjórnun Business Central úr aðstoð eða samþættingu: gefa út og opna aftur þjónustupantanir, úthluta forða, breyta tilboðum í pantanir, bóka og afturkalla þjónustuvinnu, lána lánsbúnað og keyra reikningagerð þjónustusamninga. Hún notar staðlaða þjónustustjórnunarrökfræði Business Central, svo niðurstöðurnar birtast á stöðluðum þjónustusíðum.
+Bifröst þjónustustjórnun gerir þjónustuteymum kleift að keyra þjónustustjórnun Business Central úr aðstoðarmanni eða samþættingu: gefa út og opna aftur þjónustupantanir, úthluta forða, breyta tilboðum í pantanir, bóka og afturkalla þjónustuvinnu, lána lánsbúnað og keyra reikningagerð þjónustusamninga. Hún notar staðlaða þjónustustjórnunarrökfræði Business Central, svo niðurstöðurnar birtast á stöðluðum þjónustusíðum.
 
 :::tip[Dæmi um fyrirmæli]
 „Taktu saman þjónustutilboð W8A299-SQ1 og vinnuna sem beðið er um.“
@@ -31,7 +31,7 @@ Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 
 ## Áður en þú byrjar {#before-you-start}
 
-1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.
+1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoðarmann þinn eða samþættingu.
 2. Settu upp Bifröst þjónustustjórnun. Þjónustustjórnun er hluti af grunnforriti Business Central og krefst Premium-leyfis fyrir notendur sem vinna með hana. Láttu kerfisstjóra setja upp þjónustustjórnun í Business Central: þjónustuuppsetningu, númeraraðir, þjónustuvöruflokka, verðflokka, svæði, hæfni og samningssniðmát eftir því sem þú notar þau.
 3. Biddu kerfisstjórann um fulla heimildasamstæðu forritsins og þær heimildir í Business Central sem þjónustuvinnan krefst. Heimildasamstæðan til lestrar getur ekki breytt neinu. Bókun krefst sérstakrar bókunarheimildar sem er ekki hluti af fullu heimildasamstæðunni eða lestrarheimildasamstæðunni.
 4. Prófaðu vinnuna fyrst með sýnigögnum og yfirfarðu niðurstöðurnar í Business Central.

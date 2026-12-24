@@ -21,7 +21,7 @@ Síðan **Bifröst** gefur daglegt yfirlit yfir Bifröst í núverandi fyrirtæk
 
 **Villuleitarstilling beiðna** varar við þegar fullar beiðnir og svör eru geymd óhulin. Breyttu stillingunni í Uppsetningu Bifröst og slökktu á henni að villuleit lokinni.
 
-[Leyfisspjaldið](/help/foundation/license-fact-box/) birtist leyfisstjórnendum. Reitir þess fara eftir uppsetningunni. Sjá [Leyfistegundir](/licensing/license-types/) til að skilja stöðu og kvóta.
+[Leyfisspjaldið](/help/foundation/license-fact-box/) birtist leyfisstjórum. Reitir þess fara eftir uppsetningunni. Sjá [Leyfistegundir](/licensing/license-types/) til að skilja stöðu og kvóta.
 
 ## Virkni og kvótar {#activity-and-quotas}
 
@@ -52,11 +52,11 @@ Skjámyndirnar sýna aðgerðir sem eru tiltækar í einni uppsetningu. Færslur
 | **Bifröst skilaboð** | Skiptur hnappur. Veldu hnappinn sjálfan til að skoða biðröðina í [Bifröst skilaboðum](/help/foundation/bifrost-messages/). Veldu örina fyrir **Annál beiðna** til að rannsaka útleiðarbeiðnir, **Skilaboðagerðir** til að sjá [hvaða aðgerðir eru virkar fyrir þig](/help/foundation/bifrost-message-types/) og **Eyðingarannál**. |
 | **Uppsetning** | [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Uppsetningarsíður uppsettra Bifröst-forrita eru undir **Tengt > Uppsetning**. Þær birtast í þessum flokki á aðgerðastikunni aðeins eftir að útgáfa viðkomandi forrits bætir þeim við. |
 | **Verkfæri** | **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst** og **Samþætting Bifröst**. |
-| **Leyfi** | **Tengingastaða**, **Leyfisnotkun** og síður fyrir umsjón samstarfsaðila og viðskiptavina, fyrir leyfisstjórnendur. |
+| **Leyfi** | **Tengingastaða**, **Leyfisnotkun** og síður fyrir umsjón samstarfsaðila og viðskiptavina, fyrir leyfisstjóra. |
 | **Forrit** | **Finna forrit** opnar listann [Bifröst-forrit](/help/foundation/bifrost-apps/). |
 | **Tengingar** | Tenglar sem hjálpa þér að finna Bifröst í verslun aðstoðarmannsins. |
 
-**Tengt** veitir einnig aðgang að þessum síðum: Uppsetning Bifröst og uppsetningarsíður uppsettra forrita eru í flokknum **Uppsetning**, og minni, þýðingar og samþætting í flokknum **Verkfæri**. Þú sérð aðeins færslurnar sem eiga við uppsetninguna þína og heimildir. **Leyfi** birtist leyfisstjórnendum í AppSource-uppsetningu Business Central á netinu og **Tengingar** þegar tenglar í forritaverslanir eru tiltækir.
+**Tengt** veitir einnig aðgang að þessum síðum: Uppsetning Bifröst og uppsetningarsíður uppsettra forrita eru í flokknum **Uppsetning**, og minni, þýðingar og samþætting í flokknum **Verkfæri**. Þú sérð aðeins færslurnar sem eiga við uppsetninguna þína og heimildir. **Leyfi** birtist leyfisstjórum í AppSource-uppsetningu Business Central á netinu og **Tengingar** þegar tenglar í forritaverslanir eru tiltækir.
 
 Upplýsingaspjöldin [Virk bakgrunnsverkefni](/help/foundation/active-tasks-fact-box/) og [Bakgrunnslotur](/help/foundation/bg-sessions-fact-box/) hjálpa þér að fylgjast með vinnslu.
 

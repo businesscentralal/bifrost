@@ -10,7 +10,7 @@ Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-
 
 ## Stofna og breyta
 
-1. Gakktu úr skugga um að lánardrottinn og vörur eða reikningar séu til og heimilt sé að nota þau við innkaup. Stjórnandi þarf að undirbúa viðeigandi bókunarflokka, VSK-bókunargrunn og númeraraðir skjala í **Innkaupagrunnur**.
+1. Gakktu úr skugga um að lánardrottinn og vörur eða reikningar séu til og heimilt sé að nota þau við innkaup. Kerfisstjóri þarf að undirbúa viðeigandi bókunarflokka, VSK-bókunargrunn og númeraraðir skjala í **Innkaupagrunnur**.
 2. Veldu tegund skjals. Notaðu innkaupatilboð til að skrá tilboð lánardrottins, standandi innkaupapöntun fyrir magn sem á að panta í áföngum, innkaupapöntun fyrir vörur sem taka á á móti og innkaupareikning til að skrá reikning lánardrottins. Notaðu innkaupakreditreikning eða vöruskilapöntun vegna inneignar eða vöruskila.
 3. Biddu aðstoðarmanninn að stofna skjalið fyrir lánardrottin með nauðsynlegum línum. Tilgreindu magn og, eftir þörfum, einingarkostnað, afslátt, birgðageymslu, mælieiningu og áætlaða móttökudaga. Business Central sækir sjálfgefin gildi lánardrottins.
 
@@ -107,7 +107,7 @@ Eftir afturköllun eða leiðréttingu skaltu nota skjalanúmerin í svarinu til
 
 ## Heimildir og takmarkanir
 
-Auðkennið sem aðstoðarmaðurinn notar þarf aðgang að Bifröst og viðeigandi innkaupagögnum. Bókun, forskoðun bókunar, leiðrétting og afturköllun krefjast **Bókunarhliðs fjárhags**, auk nauðsynlegs aðgangs í Business Central. **Bókunarhlið vara** á við um bókun í birgðabókum; það kemur ekki í stað bókunarhliðs fjárhags fyrir innkaupaskjöl með vörulínum. Stjórnandi úthlutar hliðum sérstaklega, einnig til stjórnenda sem þurfa þær.
+Auðkennið sem aðstoðarmaðurinn notar þarf aðgang að Bifröst og viðeigandi innkaupagögnum. Bókun, forskoðun bókunar, leiðrétting og afturköllun krefjast **Bókunarhliðs fjárhags**, auk nauðsynlegs aðgangs í Business Central. **Bókunarhlið vara** á við um bókun í birgðabókum; það kemur ekki í stað bókunarhliðs fjárhags fyrir innkaupaskjöl með vörulínum. Kerfisstjóri úthlutar hliðum sérstaklega, einnig til kerfisstjóra sem þurfa þær.
 
 Takmarkanir á reitum geta stýrt því hverju aðstoðarmaðurinn má breyta eða sýna. Þótt fjárhæð vanti í svar merkir það ekki að hún sé núll. Ef breytingu er hafnað skaltu lesa ástæðuna og athuga núverandi stöðu skjalsins áður en þú reynir aftur.
 

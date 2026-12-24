@@ -34,7 +34,7 @@ skrár og lyklar eru ekki geymd. Ef veitan skilar ekki fjölda token segir skrá
 | **Dagsamtöl** | Opnar þjöppuðu söguna. |
 | **Uppsetning þjöppunar** | **Þjappa eftir daga** (sjálfgefið 30) og **Geyma notanda í dagsamtölum** (sjálfgefið slökkt). |
 | **Þjappa notkun** | Tekur daga sem eru eldri en mörkin, skráir þá sem dagsamtöl og fjarlægir aðeins þær nákvæmu færslur, fyrir allt fyrirtækið. Að keyra hana aftur lætur dag sem er þegar þjappaður óbreyttan. Hægt er að setja hana á áætlun. |
-| **Varðveislureglur** | Opnar varðveislureglur Business Central. Forritið stingur upp á 90 dögum fyrir nákvæmu skrána og tveimur árum fyrir dagsamtöl, og skilur báðar reglur eftir óvirkar þar til stjórnandi kveikir á þeim. Þjappaðu fyrst ef dagsagan á að haldast. |
+| **Varðveislureglur** | Opnar varðveislureglur Business Central. Forritið stingur upp á 90 dögum fyrir nákvæmu skrána og tveimur árum fyrir dagsamtöl, og skilur báðar reglur eftir óvirkar þar til kerfisstjóri kveikir á þeim. Þjappaðu fyrst ef dagsagan á að haldast. |
 
 **Lesa mállíkananotkun Bifrastar** leyfir að skoða skrána og dagsamtölin. **Stýra mállíkananotkun**
 leyfir að keyra þjöppun. Full heimild Bifrastar innifelur þá stjórnun.

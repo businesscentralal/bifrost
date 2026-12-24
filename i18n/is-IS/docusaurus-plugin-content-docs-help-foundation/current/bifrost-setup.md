@@ -37,13 +37,13 @@ Engin tilkynning er um vantandi auðkenni: auðkenni sem hefur ekki verið skrá
 | **Sjálfgefin sviðsmynd tölvupósts** | Sviðsmynd tölvupósts sem ræður hvaða sendingarreikningur er valinn þegar beiðni tilgreinir engan. |
 | **Villuleitarstilling beiðna** | Vistar óhulið innihald beiðna og svara í heild sinni í [Annál beiðna](/help/foundation/bifrost-request-log/). Notaðu aðeins við villuleit. Krefst heimildasamstæðunnar `BIFROST ReqLgAdm ori`. |
 | **Virða næmi gagna** | Undir *Sýna meira*. Hvort reitirnir sem eru flokkaðir á [Næmi reita Bifröst](/help/foundation/bifrost-field-accesses/#field-sensitivities) eru faldir fyrir öllum notendum: **Slökkt** (sjálfgefið) felur ekkert, **Viðkvæmt** felur viðkvæmu reitina, **Viðkvæmt + Persónulegt** felur hvora tveggja. **Engin**-lína í reitaaðgangi opnar falinn reit fyrir einn notanda. |
-| **Krefjast staðfestingar fyrir óafturkræf skilaboð** | Undir *Sýna meira*. Kveikt (sjálfgefið): beiðni sem ekki er hægt að afturkalla verður að tilgreina hve mörgum færslum hún á von á að breyta. Tilgreindur fjöldi er alltaf athugaður og ef hann stemmir ekki er ekkert keyrt. Stjórnandi getur slökkt á kröfunni fyrir fyrirtækið. |
-| **Mánaðarlegur skilaboðakvóti fyrirtækis** | Hámarksfjöldi gjaldskyldra skilaboða sem fyrirtækið má nota í almanaksmánuði, á hvorri leyfistegundinni sem er. `0` þýðir engin takmörk. Gildir ekki í sandkassa. Þegar kvótanum er náð er köllum hafnað til næsta mánaðar. Í áskrift telur hann ekki forritsskráningarskilaboð. Talið út frá Bifröst-skilaboðum mánaðarins, svo geymdu Bifröst-skilaboð í minnst 31 dag í varðveislustefnunni. Sjá [Hvernig mánaðarlegu kvótarnir eru taldir](/licensing/license-types/#how-monthly-quotas-are-counted). Aðeins notendur með BIFROST Full ori eða SUPER geta breytt Mánaðarlegum skilaboðakvóta fyrirtækis á uppsetningarspjaldi Bifröst. Leyfisstjórnandi án þessara uppsetningarheimilda getur skoðað kvótann en ekki breytt honum, heldur ekki í breytingaham. Tilraun til að þvinga vistun er hafnað og vistaður kvóti helst óbreyttur. |
+| **Krefjast staðfestingar fyrir óafturkræf skilaboð** | Undir *Sýna meira*. Kveikt (sjálfgefið): beiðni sem ekki er hægt að afturkalla verður að tilgreina hve mörgum færslum hún á von á að breyta. Tilgreindur fjöldi er alltaf athugaður og ef hann stemmir ekki er ekkert keyrt. Kerfisstjóri getur slökkt á kröfunni fyrir fyrirtækið. |
+| **Mánaðarlegur skilaboðakvóti fyrirtækis** | Hámarksfjöldi gjaldskyldra skilaboða sem fyrirtækið má nota í almanaksmánuði, á hvorri leyfistegundinni sem er. `0` þýðir engin takmörk. Gildir ekki í sandkassa. Þegar kvótanum er náð er köllum hafnað til næsta mánaðar. Í áskrift telur hann ekki forritsskráningarskilaboð. Talið út frá Bifröst-skilaboðum mánaðarins, svo geymdu Bifröst-skilaboð í minnst 31 dag í varðveislustefnunni. Sjá [Hvernig mánaðarlegu kvótarnir eru taldir](/licensing/license-types/#how-monthly-quotas-are-counted). Aðeins notendur með BIFROST Full ori eða SUPER geta breytt Mánaðarlegum skilaboðakvóta fyrirtækis á uppsetningarspjaldi Bifröst. Leyfisstjóri án þessara uppsetningarheimilda getur skoðað kvótann en ekki breytt honum, heldur ekki í breytingaham. Tilraun til að þvinga vistun er hafnað og vistaður kvóti helst óbreyttur. |
 | **Upphafskvóti skilaboða notanda** | Undir *Sýna meira*. Mánaðarlegi skilaboðakvótinn sem hver ný notandauppsetning Bifröst fær. `0` þýðir engin takmörk. Breyting á gildinu breytir ekki núverandi notendum. |
 
 Flipinn **Umhverfi** (aðeins í skýinu) sýnir **Heiti umhverfis**, **Kenni fyrirtækis**, **Entra leigjandakenni**, **Vefslóð verkefna-API** og **Vefslóð biðraðar-API** þessa fyrirtækis ásamt **Biðja um Tengingu**, texta sem þú getur límt inn í gervigreindaraðstoðarmann til að tengja hann við þetta umhverfi.
 
-Undir **Tiltækar skilaboðategundir** er bent á aðgerðina **Skilaboðagerðir**, sem opnar [Bifröst-skilaboðagerðir](/help/foundation/bifrost-message-types/). Þar sérðu hvað er virkt fyrir þig og hvers vegna. [Leyfisspjaldið](/help/foundation/license-fact-box/) birtist leyfisstjórnendum.
+Undir **Tiltækar skilaboðategundir** er bent á aðgerðina **Skilaboðagerðir**, sem opnar [Bifröst-skilaboðagerðir](/help/foundation/bifrost-message-types/). Þar sérðu hvað er virkt fyrir þig og hvers vegna. [Leyfisspjaldið](/help/foundation/license-fact-box/) birtist leyfisstjórum.
 
 ## Leyfisupplýsingar eftir uppsetningu {#licensing-display-by-installation}
 
@@ -79,7 +79,7 @@ birt í raunumhverfi í skýinu notar þessa AppSource-birtingu.
 | | **Afturkalla samþykki notendaleyfissamnings** | Dregur samþykki leyfissamningsins til baka fyrir þetta fyrirtæki; köllum er hafnað þar til leiðsögnin hefur verið keyrð aftur. |
 | | **Tengingastaða** | Birtist fyrir uppsetningu úr AppSource í Business Central í skýinu, þar á meðal DEV-viðbót í raunumhverfi í skýinu. Falin fyrir staðbundna uppsetningu og fyrir DEV-viðbót í SaaS-sandkassa. Hvort náist í leyfisþjónustuna, hvaða tengingarleyndarmál eru aðgengileg, hvort uppurinn pottur loki á skilaboð, og keypt og skráð heildargildi leigjandans. |
 | | **Leyfisnotkun** | Birtist og er falin í sömu tilvikum og **Tengingastaða**. Notkunarfærslur leigjandans - sjá [Notkunarfærslur Bifröst](/help/foundation/license-usage/). |
-| Aðgerðir | **Hefja uppsetningarham…** | Opnar leiðsögnina **Uppsetningarhamur** - sjá [Uppsetningarhamur](#setup-mode). Aðeins fyrir stjórnendur Bifröst. |
+| Aðgerðir | **Hefja uppsetningarham…** | Opnar leiðsögnina **Uppsetningarhamur** - sjá [Uppsetningarhamur](#setup-mode). Aðeins fyrir kerfisstjóra Bifröst. |
 | Tengingar | **Anthropic Claude**, **Microsoft Copilot**, **OpenAI ChatGPT** | Opna Bifröst-tenginguna í verslun hvers aðstoðarmanns. |
 | Minni | **Minni**, **Notandaminni** | Minnisfærslur fyrir fyrirtækið og fyrir notandann. |
 | | **Þýðingar Bifröst**, **Samþætting Bifröst** | Þýðingar og samþættingarskráin. |
@@ -98,7 +98,7 @@ reitaaðgangi gilda áfram. Uppsetning Bifröst, notandauppsetning Bifröst, ley
 eru áfram varin. Meðan uppsetningarhamur er virkur þarf hver kallari samþykktan uppruna setu, og öll skrif
 eru skráð.
 
-Aðeins stjórnandi Bifröst (`BIFROST Full ori` eða SUPER) getur hafið eða lokið uppsetningarham. Veldu
+Aðeins kerfisstjóri Bifröst (`BIFROST Full ori` eða SUPER) getur hafið eða lokið uppsetningarham. Veldu
 **Hefja uppsetningarham…**. Leiðsögnin hefur tvö skref og engan sérstakan staðfestingarglugga:
 
 | Skref | Það sem þú gerir |
@@ -145,7 +145,7 @@ Afritaðu þessi skilaboð og sendu þau til þeirra sem aðstoða við uppsetni
 ```text
 Við viljum fyrst setja Bifröst Foundation upp í Business Central-sandkassa.
 Kerfisstjóri Business Central: settu Foundation upp, ljúktu uppsetningarleiðsögninni fyrir fyrirtækið og úthlutaðu nauðsynlegum notendaheimildum.
-Entra-stjórnandi: farðu yfir heimildirnar sem óskað er eftir með Opna heimildasíðu og samþykktu þær fyrir stofnunina okkar.
+Entra-kerfisstjóri: farðu yfir heimildirnar sem óskað er eftir með Opna heimildasíðu og samþykktu þær fyrir stofnunina okkar.
 Kerfisstjóri Business Central: láttu hvern notanda fá slóð MCP-þjónsins, textann Biðja um Tengingu fyrir rétt fyrirtæki og tengil á uppsetningarleiðbeiningar notenda.
 Hver notandi: tengdu aðstoðarmanninn þinn og skráðu þig inn sem þú sjálf(ur). Spurðu „Hver er ég í Business Central?“ og athugaðu notanda, umhverfi og fyrirtæki áður en þú heldur áfram.
 Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál með tölvupósti eða í spjalli.

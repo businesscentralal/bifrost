@@ -285,7 +285,7 @@ aðstoðarmaðurinn seðlana í skömmtum. Til að prenta eða senda launaseðil
 Ákveddu launaárið og notaðu þær forsendur útreiknings sem þú hefur þegar yfirfarið.
 
 1. Ákveddu uppbótina, starfsmanninn, ársfjárhæðina og fjölda ávinnsluskipta áður en laun eru reiknuð.
-2. Biddu aðstoðarann að taka ávinnslu mánaðarins með í útreikningi starfsmannsins. Notaðu sama
+2. Biddu aðstoðarmanninn að taka ávinnslu mánaðarins með í útreikningi starfsmannsins. Notaðu sama
    uppbótarkóða allt árið, til dæmis **DESEMBERUPPBOT** fyrir desemberuppbót eða
    **ORLOFSUPPBOT** fyrir orlofsuppbót.
 
@@ -303,7 +303,7 @@ verði samþykkt ársfjárhæð, án þess að safna umfram hana. Fyrir 106.000 
 
 ### Greiða uppbót og leysa upp áunna stöðu {#pay-and-release-a-bonus}
 
-1. Biddu aðstoðarann að taka uppbótina með sem venjuleg laun í greiðslumánuðinum, í þá stofna skatts,
+1. Biddu aðstoðarmanninn að taka uppbótina með sem venjuleg laun í greiðslumánuðinum, í þá stofna skatts,
    lífeyris, félagsgjalda og annarra gjalda sem samningurinn kveður á um, og leysa upp áunna stöðu
    sama uppbótarkóða.
 
