@@ -86,6 +86,12 @@ Centara er skjalaskiptanet við hlið Advania og Unimaze. Um Centara getur þú:
 - **Yfirfarið rafrænan reikning án þess að senda hann.** Centara yfirfer rafræna reikninginn og telur
   upp allar villur. Ekkert er sent.
 - **Fylgst með afhendingarstöðu** skjalanna sem þú sendir um Centara.
+- **Tekið á móti svari kaupandans við reikningi eða kreditreikningi** sem þú sendir, til dæmis
+  samþykkt, hafnað eða greitt, og séð það á bókaða skjalinu. Hvert nýtt svar bætir línu með svarinu og
+  ástæðu þess í aðgerðaskrá bókaða skjalsins. Höfnun setur **Staða skjalaskipta** í
+  **Afhending mistókst**. Staðan helst þannig þar til nýrra svar með þekktum kóða, annað en höfnun,
+  berst og þá fylgir hún aftur afhendingarstöðunni. Svar með óþekktum kóða breytir því ekki. Svar um að
+  reikningurinn sé greiddur bókar enga greiðslu.
 - **Tekið á móti reikningum og kreditreikningum** úr innhólfinu þínu hjá Centara sem skjölum á innleið.
   Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef
   lánardrottinn er stilltur á það. Ef eitthvað mistekst er skjalið áfram í innhólfinu þar til orsökin
@@ -101,6 +107,14 @@ Gott að vita um Centara:
   reikningi eða kreditreikningi mega vera PDF, PNG, JPEG, CSV, XLSX eða ODS.
 - Skjal er sent einu sinni. Sending sem mistekst er ekki endurtekin sjálfkrafa, og bókuðu skjali sem
   þegar hefur verið sent er hafnað.
+- Svar við pöntun er aðeins birt þeim einstaklingi eða aðstoðarmanni sem les innhólfið, ásamt ástæðu
+  þess. Ekkert er vistað í Business Central, því þar er ekkert skjal til að sýna svarið á. Þegar svarið
+  hefur verið lesið fær Centara staðfestingu á móttöku.
+- Svar sem passar ekki við neitt sent skjal verður eftir í innhólfinu hjá Centara. Greint er frá ástæðunni
+  í hvert sinn sem innhólfið er lesið, þar til þú ákveður að merkja svarið móttekið.
+- Centara á ekkert PDF af svari.
+- Þegar afhendingarstaða er uppfærð eru ný svör líka lesin. Centara birtir nýtt skjal í listum um
+  15 mínútum eftir að það er stofnað og því getur nýtt svar vantað þangað til.
 
 Settu Centara upp í [Uppsetning skjalaskipta](/help/iceland-docex/docex-setup/): veldu umhverfið, sláðu
 inn **Biðlaraauðkenni** og **Biðlaraleyndarmál**, og veldu **Prófa Centara tengingu**.
