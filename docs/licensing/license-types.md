@@ -83,7 +83,8 @@ of a Partner.
 - **Trial.** A trial (its size is in [step 2, Set up Business Central](/setup/#business-central)) is activated once per
   Microsoft Entra tenant, when the Setup Wizard finishes in a SaaS production environment, or on the
   next **Sync** on Bifrost Setup. Until it is activated, chargeable calls are answered with
-  a *trial has not been started* error.
+  a *trial has not been started* error. The trial applies to Prepaid only, not to
+  [Subscription](#subscription).
 - **Purchased quota.** After the trial you buy more messages per pool: contact your Business Central partner. Bifrost Setup
   shows a notification when either pool drops below 200 messages.
 - **Grace.** When a pool reaches zero, a grace of **100 messages** still runs; the responses carry a
@@ -101,6 +102,9 @@ company of the tenant is on Subscription, including companies that start using B
 - **Invoicing.** The Partner invoices the Customer for the messages it used each month. There is no
   purchased quota: the pools are counted, not limited. The [monthly quotas](#monthly-quotas) are the
   Customer's way to cap its bill.
+- **No trial activation.** Trial activation does not apply to Subscription: calls do not wait for a
+  trial, and there is nothing to activate. The company and user [monthly quotas](#monthly-quotas)
+  still apply, and usage is still counted.
 
 When the relationship with the Partner ends, the tenant returns to **Prepaid**. The change takes effect when a license administrator chooses **Sync** on
 Bifrost Setup.
