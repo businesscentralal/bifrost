@@ -43,7 +43,7 @@ flowchart TD
   F -. "athugun sem bregst stöðvar keyrsluna" .-> P
 ```
 
-## Skrefin
+## Skrefin {#the-steps}
 
 1. **Veldu reikningana.** Keyrslan tekur viðskiptamannafærslur eftir afmörkun sem þú velur, til dæmis á
    viðskiptamann, gjalddaga, greiðslumáta eða **Í bið**. Fjórar reglur gilda alltaf og ekki er hægt að slökkva
@@ -69,11 +69,26 @@ flowchart TD
    :::
 
 3. **Stofnaðu og sendu kröfurnar.** Forskoðuðu kröfurnar eru sendar í bankann eða til
-   innheimtufyrirtækisins. Fjárstýring skiptir stórri sendingu eftir gildinu í **Hámark krafna í sendingu**, eða eftir
-   hámarki bankans fyrir eina aðgerð þegar það er lægra,
-   og hverri aðgerð er fylgt eftir sem sérstökum bunka. Viðskiptamaður heldur kröfunúmeri síðustu kröfu
+   innheimtufyrirtækisins. Fjárstýring skiptir stórri sendingu í aðgerðir með í mesta lagi þeim fjölda krafna
+   sem er í **Hámark krafna í sendingu**, og aldrei fleiri en 100. Hverri aðgerð er fylgt eftir sem sérstökum bunka. Viðskiptamaður heldur kröfunúmeri síðustu kröfu
    sinnar nema það rekist á virka kröfu; þá er næsta lausa númer greiðslumátans notað. Kröfu sem bankinn
    hafnar fylgja skilaboð bankans, og reikningar hennar eru teknir aftur í næstu keyrslu.
+
+   Þegar sending fer ekki í gegn ræður niðurstaðan því hvað verður um kröfurnar í þeirri aðgerð:
+
+   | Hvað gerðist | Kröfurnar | Það sem eftir er af sendingunni |
+   |---|---|---|
+   | Bankinn hafnaði aðgerðinni og sagði hvers vegna | **Hafnað**. Reikningar þeirra eru aftur lausir | Heldur áfram |
+   | Bankinn hafnaði innskráningunni, eða kallið fór aldrei úr Business Central | **Hafnað**. Reikningar þeirra eru aftur lausir | Stöðvast |
+   | Ekkert læsilegt svar barst, til dæmis vegna þess að samband rofnaði | **Drög**. Reikningar þeirra eru áfram fráteknir | Stöðvast |
+
+   Krafa með stöðuna **Drög** er aldrei send aftur sjálfkrafa, því bankinn gæti þegar verið með hana. Lestu
+   hana fyrst úr bankanum: ef bankinn er með hana verður hún **Staðfest**. Ef bankinn er ekki með hana skaltu
+   losa hana, og þá koma reikningar hennar með næstu keyrslu. Kröfur sem voru ekki sendar vegna þess að
+   sendingin stöðvaðist koma líka með næstu keyrslu.
+
+   Hjá Landsbankanum skaltu lesa niðurstöðu bunkans þegar bankinn hefur lokið honum. Sá lestur staðfestir
+   eða hafnar hverri kröfu. Krafa þar sem ekki er hægt að lesa niðurstöðuna heldur stöðunni **Send**.
 
    Í stórri keyrslu vinnur keðjan í umferðum: fastan fjölda krafna í einu þar til ekkert er eftir.
    Reikningur á virkri kröfu er aldrei tekinn aftur, svo endurtaka má umferð sem mistókst. Umferð þar sem ekkert miðar áfram stöðvar keyrsluna og gefur upp ástæðuna.
