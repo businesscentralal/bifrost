@@ -22,10 +22,39 @@ leyfðar.
 | Reitur | Lýsing |
 | --- | --- |
 | **Banki** | Bankinn eða innheimtufyrirtækið sem línan stillir. Sparisjóðirnir fjórir deila einni línu, **Sparisjóðir**. |
-| **Virkt** | Hvort kalla megi á bankann. Slökktu á reitnum til að stöðva allar aðgerðir bankans án þess að eyða stillingum hans. |
+| **Virkjað** | Hvort kalla megi á bankann. Slökktu á reitnum til að stöðva allar aðgerðir bankans án þess að eyða stillingum hans. |
 | **Notandanafn** | Notandanafn fyrirtækisins í bankanum. Notandi sem hefur eigin innskráningu skráir hana með **Skrá mína bankaauðkenningu**, sem vistar nafnið á síðunni **Uppsetning notanda Bifröst** fyrir þann notanda. Autt eigið nafn heldur þessu sjálfgefna nafni fyrirtækisins. |
 | **Leyndarmál** | **Fullskráð** þegar þín eigin auðkenning eða auðkenning fyrirtækisins er vistuð fyrir bankann; **Vantar** þegar hvorug er vistuð. Staða skírteinis er sýnd sér. Gildin eru aldrei sýnd. |
 | **SOAP-undirritari** | Aðeins hægt að breyta honum fyrir Íslandsbanka, Kviku banka og sparisjóðina; á öðrum línum er hann aðeins til lestrar. Hafðu hann auðan nema bankinn biðji þig um að nota WSE2 eða WSE3. Auður reitur notar venjulegt snið bankans: WSE2 fyrir Íslandsbanka og Kviku banka, WSE3 fyrir sparisjóðina. |
+
+## Prófun kortaþjónustu í sandkassa {#testing-a-card-provider-in-a-sandbox}
+
+Dálkurinn **Prófun í sandkassa** er aðeins til lestrar. Hann sýnir **Já** þegar óútgefin kortaþjónusta
+er virkjuð til prófunar með flutningsleið sem er staðfest að sé ekki raunumhverfi. Þetta á við í
+sandkassa í netþjónustu (SaaS) eða í þróunaruppsetningu á eigin þjóni þar sem forritið er birt sem
+**Dev**. Bankalínur sýna alltaf **Nei**. Dálkurinn lýsir uppsetningunni; hann staðfestir hvorki að
+tenging hafi tekist né að greiðsla hafi farið fram.
+
+Til að undirbúa línu kortaþjónustu fyrir prófun:
+
+1. Veldu **Prófun** eða **Þróun** í **Umhverfi**. Bæði nota prófunarhýsil þjónustunnar þar sem hann
+   er til. **Sjálfgefið** notar raunumhverfisútfærsluna og er hafnað fyrir óútgefna kortaþjónustu,
+   rétt eins og **Raunumhverfi**.
+2. Kveiktu á **Virkjað**. Ef skilyrðin um sandkassa og flutningsleið eru uppfyllt sýnir **Prófun í
+   sandkassa** gildið **Já**. Það að virkja línuna sendir eitt og sér enga beiðni til þjónustunnar.
+3. Slökktu á **Virkjað** þegar prófun er lokið.
+
+Ef prófunarhýsill hefur ekki verið settur upp fyrir þjónustuna er beiðninni hafnað áður en hún er
+send. Hafðu línuna óvirka; ekki skipta yfir í raunumhverfi til að komast fram hjá höfnuninni.
+
+Útgáfuvörnin sýnir þessi tvö skilaboð orðrétt:
+
+- Utan viðeigandi sandkassa eða þróunaruppsetningar: „Þessi kortaþjónusta hefur ekki verið gefin út.“
+- Í viðeigandi uppsetningu með flutningsleið í raunumhverfi: „Óútgefna kortaþjónustu má aðeins nota með prófunar-, þróunar- eða líkingarflutningsleið.“
+
+Síðasta flutningsleiðin í skilaboðunum er prófunarflutningsleið sem kallar ekki á neinn hýsil; hún er
+ekki valkostur í valmyndinni **Umhverfi**. Ekkert breytist fyrir fyrirtæki í raunumhverfi: þar er ekki
+hægt að virkja óútgefna kortaþjónustu. Útgefnar kortaþjónustur falla utan þessarar sandkassareglu.
 
 ## Upplýsingar {#information}
 
@@ -116,7 +145,7 @@ Skírteinið og lykilorð þess eru afrituð saman. Ef áfangastaðurinn hefur �
 áður en því er skipt út; ef þú hættir við helst það óbreytt. Ekkert er afritað ef upprunabankinn hefur
 ekkert vistað skírteini. Veldu línu áfangastaðarins til að skoða upplýsingareitinn **Skírteini**.
 
-**Hætta að nota banka.** Slökktu á **Virkt**. Aðgerðir hans stöðvast en stillingarnar haldast, svo þú
+**Hætta að nota banka.** Slökktu á **Virkjað**. Aðgerðir hans stöðvast en stillingarnar haldast, svo þú
 getur kveikt á honum aftur síðar.
 
 **Endurnýja skírteini.** Veldu **Skrá skírteini** og hladdu upp nýja `.pfx`-skjalinu með lykilorði þess.
