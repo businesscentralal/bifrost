@@ -149,6 +149,9 @@ Hún notar Peppol BIS 3.0 þegar þú nefnir ekki snið. Þú getur líka beði�
 íslenska sniðið, IS e-reikningur BII1. Hún myndar reikninga og kreditreikninga, pantanir og pöntunarsvör,
 afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt að mynda beint úr Business Central.
 
+- **Afhendingarseðill er til í tveimur sniðum.** Þú getur myndað hann sem Peppol BIS 3.0, sem er notað þegar
+  þú nefnir ekki snið, eða sem Peppol BIS 2.0. IS e-reikningur BII1 á engan afhendingarseðil: beiðni um hann er
+  hafnað áður en nokkuð er skrifað eða geymt.
 - Yfirlit og greiðslutilkynning eru aðeins til á Peppol BIS 3.0 sniði. Peppol BIS 2.0 og IS e-reikningur BII1
   er hafnað áður en nokkuð er skrifað eða vistað.
 - Reikningssvar getur verið á Peppol BIS 3.0 eða Peppol BIS 2.0 sniði. IS e-reikningur BII1 er hafnað á sama
@@ -172,6 +175,21 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
 - **Gefðu upphæð til greiðslu upp þegar fyrirframgreiðsla eða sléttun er á reikningi.** Ef þú sleppir bæði
   samtölu lína og upphæð til greiðslu reiknar Peppol BIS 3.0 upphæð til greiðslu aðeins út frá línum og VSK,
   án fyrirframgreiðslu og sléttunar. Eldri sniðin tvö taka tillit til beggja þegar sléttun er á reikningnum.
+- **Pöntun sem er mynduð úr gögnum sem þú leggur til inniheldur gjöld og afslætti á pöntunina í heild,** til dæmis
+  flutningsgjald eða pöntunarafslátt. Hvert gjald og hver afsláttur er skrifaður með ástæðu sinni og samtölurnar taka tillit
+  til þeirra, í öllum sniðunum þremur. Fyrirframgreiðsla og sléttun geta aðeins fylgt pöntun á Peppol BIS 3.0 sniði.
+- **Sleppa má samtölum gjalda og afslátta í slíkri pöntun.** Þegar samtölu er sleppt eða hún er núll er hún
+  reiknuð út frá einstökum færslum. Ef þú gefur aðrar samtölur upp verða þær að taka tillit til gjaldanna og afsláttanna.
+- **VSK af gjaldi er ekki reiknaður.** Gefðu VSK pöntunarinnar upp, með VSK-stofni sem inniheldur gjaldið.
+- **Pöntun sem er mynduð úr gögnum sem þú leggur til er hafnað þegar ekki er hægt að skrifa upphæðir hennar rétt.** Ekkert
+  er myndað eða vistað þegar eitthvað af þessu á við:
+  - Samtala gjalda er ekki núll og er önnur en summa gjaldanna.
+  - Samtala afslátta er ekki núll og er önnur en summa afsláttanna.
+  - Texta með ástæðu vantar á gjald eða afslátt á pöntunina í heild.
+  - Fyrirframgreiðsla er á pöntuninni og sniðið er Peppol BIS 2.0 eða BII1.
+  - Sléttun er á pöntuninni og sniðið er Peppol BIS 2.0 eða BII1.
+
+  Fyrirframgreiðsla eða sléttun sem er sleppt eða er núll er samþykkt í öllum sniðum.
 - **Hún getur vísað í fyrri reikninga.** Reikningur, kreditreikningur eða leiðréttur reikningur getur tilgreint einn
   eða fleiri fyrri reikninga, hvern með númeri og útgáfudegi ef hann er þekktur. Þegar þeir eru fleiri en einn
   skaltu gefa hverjum sitt raðnúmer; tilvísanirnar eru skrifaðar í hækkandi röð raðnúmera. Tilvísun sem er

@@ -29,13 +29,16 @@ adds what it needs on top of the standard Business Central import.
 
    :::
 
-3. After the import, choose **Show summary** in the notification to open the summary. For the savings banks
-   (*Sparisjóðir*) the **Statement Import Summary** page shows:
+3. After the import, choose **Show summary** in the notification to open the summary. For a bank account the
+   **Statement Import Summary** page shows:
    - **Result**: the bank account, the statement number and how many reconciliation lines were created.
    - **Warning**: for example when the starting balance calculated from the first line does not match.
    - **Balances**: the calculated starting and ending balance, the balance the bank reported, the available
      amount, the overdraft and the amount waiting to be posted.
    - **Account**: the account number, IBAN, currency, owner and status the bank reported.
+
+   A card import shows fewer fields. See
+   [Statement Import Summary](/help/iceland-treasury/statement-import-summary/#card-imports-from-landsbankinn).
 
    :::tip[Example prompt]
 
