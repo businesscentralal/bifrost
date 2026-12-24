@@ -49,8 +49,9 @@ in a new JSON object. It changes the playbook's data, without changing Business 
 | **Target Path** | Where to put the value in the result. Use dots to separate nested fields, and give each mapping a distinct target. |
 | **Source Path** | Where to read the value in the step's input, or an **@ path** to a value the run has already collected. Not needed for **Constant**. |
 | **Operation** | What is done with the value. See [Operations](#operations). |
-| **Argument 1** | Depends on the operation: the text, the second value, the precision, the property to add up, the fallback, the second list, the format, the date formula, the second date, the start position or the pattern. |
-| **Argument 2** | Depends on the operation: the replacement text, the rounding direction, the precision of **Divide**, a third list, the culture, the length or the group of a pattern. |
+| **Argument 1** | Depends on the operation: the text, the second value, the precision, the property to add up, the fallback, the second list, the format, the date formula, the second date, the start position, the pattern, the list to search, the property to read, the paths that are always lists or the name of the outer element. |
+| **Argument 2** | Depends on the operation: the replacement text, the rounding direction, the precision of **Divide**, a third list, the culture, the length, the group of a pattern, the property to match or `RemovePrefixes`. |
+| **Argument 3** | Used by two operations: the rounding direction of **Divide**, and the property that **Lookup** returns. |
 
 To use the result of an earlier mapping in the same step, read `@_row.` followed by its target path.
 
@@ -83,6 +84,10 @@ then use the result in a later step as you would an operation's answer.
 | **Regex Replace** | Replaces every match of a pattern. Without a match the text is unchanged. | The pattern. | The replacement, which can use `$1` or `${name}`. Empty removes the match. |
 | **Regex Extract** | Gives the first match of a pattern, or one group of it. Without a match the row stops, see below. | The pattern. | The number or name of a group. Empty means the whole match. |
 | **Regex Is Match** | Tells whether a pattern matches, as true or false. | The pattern. | |
+| **Lookup** | Finds the value in a list from an earlier step and gives one property of the matching entry. **Argument 3** names the property to return. See [Look up values from another table](#look-up-values-from-another-table). | The list to search, for example `@30.units`. | The property to match. |
+| **Filter Text** | Turns one property of every entry in a list into a Business Central filter that selects the records with those values. | The property to read from each entry. | |
+| **Parse XML** | Reads XML text into an object that a later step can use. See [Read and write XML](#read-and-write-xml). | The paths that are always lists, separated by commas. Can be empty. | Empty, or `RemovePrefixes`. |
+| **Write XML** | Writes an object or a value as XML text. | The name of the outer element. | |
 | **Format Number**, **Format Date** | Writes a number or a date as text. | A .NET format string such as `0.00` or `dd.MM.yyyy`, not a Business Central format such as `<Day,2>.<Month,2>.<Year4>`. | A .NET culture name such as `is-IS`, picked from the lookup, or an **@ path** to a culture name or a language code. Empty gives neutral text. |
 
 In a calculation, write numbers with a dot for decimals: `0.5`, not `0,5`. A value that is missing or is not a number
@@ -99,7 +104,7 @@ and writes it in UTC. Use `@_sys.today` for today. For seven days back, set **So
 
 A date formula uses the capital letters D (day), WD (weekday), W (week), M (month), Q (quarter), Y (year) and
 C (current), whatever the language of the user. **Days Between** counts calendar days and does not skip weekends or
-holidays. Holidays are handled by Bifröst Iceland; the help that is installed with the app names the message types to
+holidays. Holidays are handled by Bifröst Iceland; the help that is installed with the app names the operations to
 use.
 
 Power, root, logarithm, trigonometry and formulas written as text are not included.
@@ -109,6 +114,37 @@ in UTC. **Verify** finds a format or culture that cannot be used.
 
 The help that is installed with the app has a complete example that you can import and run. Ask your
 assistant to look it up.
+
+#### Look up values from another table {#look-up-values-from-another-table}
+
+Use **Filter Text** and **Lookup** together to read another table once instead of once for each line:
+
+1. A **Transform** step with **Filter Text** collects the codes from the lines into one filter.
+2. A **Message** step reads the records with that filter.
+3. A **Transform** step that repeats for each line uses **Lookup** to take the value from those records.
+
+**Lookup** compares the exact text, including upper and lower case. A value that is not in the list stops
+the row, and the message names the step, the row and the value. To allow a missing value, add a later
+**Default** mapping that reads `@_row.` followed by the target path of the lookup and writes another target.
+
+**Filter Text** refuses an empty list, because an empty filter would select every record. It also refuses
+a filter longer than 40,000 characters or 2,000 terms. Most values take two terms, so the limit is about
+1,000 different values. The values must be text or codes, not numbers. Split a longer list over more steps.
+
+#### Read and write XML {#read-and-write-xml}
+
+**Parse XML** reads XML text, for example from a webhook, into an object with the outer element as its only
+property. **Write XML** writes an object as XML text and puts the outer element named in **Argument 1** around
+it. To write a parsed document back, point **Source Path** at the content of the outer element, for example
+`@10.doc.Order` with `Order` in **Argument 1**. Nothing is fetched from a file or an address.
+
+- **Parse XML** gives every value as text: `0012` stays `0012`.
+- Attributes are in `_attr`, and the text of an element that has attributes is in `_text`.
+- One element gives an object and two give a list. Name the paths that must always be lists in **Argument 1**,
+  for example `order.line,order.tax`, so that a document with one line works like a document with three.
+- Prefixes such as `cbc:` stay in the names. `RemovePrefixes` in **Argument 2** removes them.
+- Text that is not valid XML, an empty text and a document type definition (DTD) are refused. The message does not quote
+  the content.
 
 #### Patterns {#patterns}
 

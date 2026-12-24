@@ -55,7 +55,7 @@ færðu kóða, lýsingu og hver greiðir (starfsmaður eða launagreiðandi), �
 nota áfram gömlu kóðana.
 
 :::tip[Dæmi um fyrirmæli]
-“Teldu upp færslutegundir nýju útgáfu Skilagreinar og sýndu hverjar eiga gamlan eins stafs kóða.”
+„Teldu upp færslutegundir nýju útgáfu Skilagreinar og sýndu hverjar eiga gamlan eins stafs kóða.“
 :::
 
 ## Undirbúa og senda skil {#prepare-and-send-a-return}
@@ -306,7 +306,7 @@ sjóðs sem skilað með öðrum hætti. Staðfestu valinn sjóð og mánuð. Ú
 stöðu og skil eins sjóðs merkja ekki aðra sjóði sama innheimtuaðila sem skilaða.
 
 :::tip[Dæmi um fyrirmæli]
-„Merktu september 2026skil stéttarfélags 9201 hjá innheimtuaðila 9100 sem skilað með öðrum hætti. Ég hef afhent skýrsluna utan þjónustu innheimtuaðila.“
+„Merktu skil stéttarfélags 9201 hjá innheimtuaðila 9100 fyrir september 2026 sem skilað með öðrum hætti. Ég hef afhent skýrsluna utan þjónustu innheimtuaðila.“
 :::
 
 Þessi staða læsir útreikningi, bókun og bakfærslu fyrir mánuð innheimtuaðilans. Hún uppfyllir einnig
@@ -319,7 +319,7 @@ eru leiðrétt. Aðrir sjóðir halda eigin stöðu; annar lokaður sjóður get
 Enduropnun í kerfinu afturkallar ekki skýrslu sem þegar var afhent. Semdu um leiðrétt skil við sjóðinn.
 
 :::tip[Dæmi um fyrirmæli]
-„Opnaðu aftur september 2026mánuð stéttarfélags 9201 hjá innheimtuaðila 9100 sem var skilað með öðrum hætti svo við getum leiðrétt laun.“
+„Opnaðu aftur september 2026 fyrir stéttarfélag 9201 hjá innheimtuaðila 9100, mánuð sem var skilað með öðrum hætti, svo við getum leiðrétt laun.“
 :::
 
 ## Greiða iðgjöld {#pay-the-contributions}

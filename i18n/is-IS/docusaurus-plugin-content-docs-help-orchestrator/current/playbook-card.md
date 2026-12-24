@@ -49,8 +49,9 @@ Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
 | **Markslóð** | Hvert gildið fer í niðurstöðunni. Notaðu punkta á milli hluta og eina markslóð fyrir hverja vörpun. |
 | **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. Þarf ekki fyrir **Fasti**. |
 | **Aðgerð** | Hvað er gert við gildið. Sjá [Aðgerðir í vörpunum](#operations). |
-| **Viðfang 1** | Fer eftir aðgerðinni: textinn, seinna gildið, nákvæmnin, eigindið sem á að leggja saman, varagildið, seinni listinn, sniðið, dagsetningarreglan, seinni dagsetningin, upphafsstaðan eða mynstrið. |
-| **Viðfang 2** | Fer eftir aðgerðinni: nýi textinn, stefna námundunar, nákvæmni í **Deila**, þriðji listinn, menningarheitið, lengdin eða hópur í mynstri. |
+| **Viðfang 1** | Fer eftir aðgerðinni: textinn, seinna gildið, nákvæmnin, eigindið sem á að leggja saman, varagildið, seinni listinn, sniðið, dagsetningarreglan, seinni dagsetningin, upphafsstaðan, mynstrið, listinn sem leitað er í, eigindið sem er lesið, slóðirnar sem eru alltaf listar eða heiti ystu einingarinnar. |
+| **Viðfang 2** | Fer eftir aðgerðinni: nýi textinn, stefna námundunar, nákvæmni í **Deila**, þriðji listinn, menningarheitið, lengdin, hópur í mynstri, eigindið sem borið er saman eða `RemovePrefixes`. |
+| **Viðfang 3** | Notað í tveimur aðgerðum: stefna námundunar í **Deila** og eigindið sem **Fletta upp** skilar. |
 
 Til að nota niðurstöðu fyrri vörpunar í sama skrefi skaltu lesa `@_row.` og síðan markslóð hennar.
 
@@ -83,6 +84,10 @@ og notaðu síðan niðurstöðuna í síðara skrefi eins og svar aðgerðar.
 | **Skipta út með reglulegri segð** | Skiptir út öllu sem passar við mynstur. Ef ekkert passar er textinn óbreyttur. | Mynstrið. | Nýi textinn, sem getur notað `$1` eða `${name}`. Autt fjarlægir það sem passar. |
 | **Sækja með reglulegri segð** | Skilar því fyrsta sem passar við mynstur, eða einum hópi þess. Ef ekkert passar stöðvast röðin, sjá hér að neðan. | Mynstrið. | Númer eða heiti hóps. Autt merkir alla samsvörunina. |
 | **Samsvarar reglulegri segð** | Segir hvort mynstur passar við textann, sem satt eða ósatt. | Mynstrið. | |
+| **Fletta upp** | Finnur gildið í lista úr fyrra skrefi og skilar einu eigindi færslunnar sem passar. **Viðfang 3** tilgreinir eigindið sem er skilað. Sjá [Sækja gildi úr annarri töflu](#look-up-values-from-another-table). | Listinn sem leitað er í, til dæmis `@30.units`. | Eigindið sem borið er saman. |
+| **Afmörkunartexti** | Breytir einu eigindi allra færslna í lista í Business Central-afmörkun sem velur færslurnar með þeim gildum. | Eigindið sem er lesið úr hverri færslu. | |
+| **Þátta XML** | Les XML-texta í hlut sem síðara skref getur notað. Sjá [Lesa og skrifa XML](#read-and-write-xml). | Slóðirnar sem eru alltaf listar, aðskildar með kommum. Má vera autt. | Autt, eða `RemovePrefixes`. |
+| **Rita XML** | Skrifar hlut eða gildi sem XML-texta. | Heiti ystu einingarinnar. | |
 | **Sníða tölu**, **Sníða dagsetningu** | Skrifar tölu eða dagsetningu sem texta. | .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. | .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
 
 Í útreikningi eru tölur skrifaðar með punkti sem tugabrotsmerki: `0.5`, ekki `0,5`. Gildi sem vantar eða er ekki tala
@@ -100,7 +105,7 @@ seturðu `@_sys.today` í **Upprunaslóð** og `-7D` í **Viðfang 1**.
 
 Dagsetningarregla notar hástafina D (dagur), WD (vikudagur), W (vika), M (mánuður), Q (ársfjórðungur), Y (ár) og
 C (núverandi), óháð tungumáli notandans. **Dagar á milli** telur almanaksdaga og sleppir hvorki helgum né frídögum.
-Bifröst Iceland sér um frídaga. Skeytategundirnar sem á að nota eru nefndar í hjálpinni sem fylgir uppsettu forriti.
+Bifröst Ísland sér um frídaga. Aðgerðirnar sem á að nota eru nefndar í hjálpinni sem fylgir uppsettu forriti.
 
 Veldi, rætur, lograr, hornaföll og formúlur skrifaðar sem texti fylgja ekki með.
 
@@ -109,6 +114,38 @@ Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæ�
 
 Í hjálpinni sem fylgir uppsettu forriti er heilt dæmi á ensku sem hægt er að flytja inn og keyra. Biddu
 aðstoðarmanninn þinn að fletta því upp.
+
+#### Sækja gildi úr annarri töflu {#look-up-values-from-another-table}
+
+Notaðu **Afmörkunartexti** og **Fletta upp** saman til að lesa aðra töflu einu sinni í stað þess að lesa
+hana fyrir hverja línu:
+
+1. Skref af tegundinni **Umbreyting** með **Afmörkunartexti** safnar kóðum línanna í eina afmörkun.
+2. Skref af tegundinni **Skilaboð** les færslurnar með þeirri afmörkun.
+3. Skref af tegundinni **Umbreyting** sem er endurtekið fyrir hverja línu notar **Fletta upp** til að sækja gildið í þær færslur.
+
+**Fletta upp** ber saman nákvæman texta, einnig há- og lágstafi. Gildi sem er ekki í listanum stöðvar röðina og
+skilaboðin nefna skrefið, röðina og gildið. Ef gildi má vanta skaltu bæta við síðari vörpun með
+**Sjálfgefið gildi** sem les `@_row.` og markslóð uppflettingarinnar og skrifar í aðra markslóð.
+
+**Afmörkunartexti** hafnar tómum lista, því tóm afmörkun myndi velja allar færslur. Aðgerðin hafnar einnig afmörkun
+sem er lengri en 40.000 stafir eða 2.000 liðir. Flest gildi taka tvo liði, svo mörkin eru um 1.000 ólík gildi.
+Gildin verða að vera texti eða kóðar, ekki tölur. Skiptu lengri lista á fleiri skref.
+
+#### Lesa og skrifa XML {#read-and-write-xml}
+
+**Þátta XML** les XML-texta, til dæmis úr vefkrók, í hlut þar sem ysta einingin er eina eigindið.
+**Rita XML** skrifar hlut sem XML-texta og setur ystu eininguna, sem er tilgreind í **Viðfang 1**, utan um hann.
+Til að skrifa þáttað skjal aftur skaltu láta **Upprunaslóð** vísa á innihald ystu einingarinnar, til dæmis
+`@10.doc.Order` með `Order` í **Viðfang 1**. Ekkert er sótt úr skrá eða af vistfangi.
+
+- **Þátta XML** skilar öllum gildum sem texta: `0012` helst `0012`.
+- Eigindi XML-einingar eru í `_attr`, og texti einingar sem hefur eigindi er í `_text`.
+- Ein eining gefur hlut og tvær gefa lista. Tilgreindu í **Viðfang 1** slóðirnar sem eiga alltaf að vera listar,
+  til dæmis `order.line,order.tax`, svo skjal með einni línu virki eins og skjal með þremur.
+- Forskeyti á borð við `cbc:` haldast í heitunum. `RemovePrefixes` í **Viðfang 2** fjarlægir þau.
+- Texta sem er ekki gilt XML, auðum texta og skjalgerðarlýsingu (DTD) er hafnað. Skilaboðin vitna ekki í
+  innihaldið.
 
 #### Mynstur {#patterns}
 

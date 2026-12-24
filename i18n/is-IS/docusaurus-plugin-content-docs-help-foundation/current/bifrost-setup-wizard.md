@@ -15,7 +15,7 @@ Opnaðu hana úr listanum Aðstoðuð uppsetning, með **Uppsetningarleiðsögn*
 | **2. Virkja HTTP-biðlarabeiðnir** | Telur upp öll uppsett Bifröst-forrit og hvort þau megi senda útleiðar HTTP-beiðnir. Sjá [HTTP-skref](#http-step). |
 | **3. Auðkenni** | Birtist ekki: leiðsögnin fer beint af HTTP-skrefinu á leyfisskrefið. Skráðu auðkenni með **Leyndarmál** á Uppsetning Bifröst - sjá [Auðkennaskref](#credentials-step). |
 | **4. Leyfi** | Fer eftir umhverfinu - sjá [Leyfisskref](#licensing-step). |
-| **5. MCP-þjónustenging og heimild forrits** | Sýnir vefslóð MCP-þjónsins sem þú bætir við gervigreindarfulltrúann þinn, tengilinn sem stjórnandi (Altækur kerfisstjóri eða Forritsstjóri í Microsoft Entra) notar til að heimila Origo Bifrost-fyrirtækjaforritið og tengla á Bifröst-tenginguna í verslunum gervigreindarvirkja. |
+| **5. MCP-þjónustenging og heimild forrits** | Sýnir vefslóð MCP-þjónsins sem þú bætir við gervigreindarfulltrúann þinn, tengilinn sem kerfisstjóri (Altækur kerfisstjóri eða Forritsstjóri í Microsoft Entra) notar til að heimila Origo Bifrost-fyrirtækjaforritið og tengla á Bifröst-tenginguna í verslunum gervigreindarfulltrúa. |
 | **6. Uppsetningu lokið** | Veldu **Ljúka** til að samþykkja leyfissamninginn fyrir þetta fyrirtæki, skrá fyrirtækið hjá leyfisþjónustunni og, í raunumhverfi í skýinu á fyrirframgreiddu leyfi, virkja prufuleyfið. Á áskrift virkjar **Ljúka** ekkert prufuleyfi. Í uppsetningu á staðnum, eða í DEV-viðbót í sandkassa í skýinu, virkjar **Ljúka** prufuleyfi umhverfisins ef það er ekki þegar virkt. Aðstoðaða uppsetningin er þá merkt sem lokið. |
 
 ### HTTP-skref {#http-step}

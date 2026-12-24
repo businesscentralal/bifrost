@@ -126,7 +126,7 @@ og má ekki vera lokaður.
 
 Þegar rafræni reikningurinn kom um **Advania** eða **Unimaze** skaltu láta netið vita að þú hafir tekið
 við honum, svo sama skjal sé ekki sótt aftur. Í gegnum **Unimaze** getur þú líka látið birgjann vita að
-reikningurinn hafi verið greiddur, eða hafnað honum. Höfnun þarf ástæðu og hvað birgirinn á að gera.
+reikningurinn hafi verið greiddur, eða hafnað honum. Þegar þú hafnar skaltu gefa upp ástæðuna og hvað birgirinn á að gera.
 
 :::tip[Dæmi um fyrirmæli]
 

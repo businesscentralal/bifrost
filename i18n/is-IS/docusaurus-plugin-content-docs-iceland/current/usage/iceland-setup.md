@@ -106,8 +106,7 @@ Veldu **Nova** sem SMS-veitu til að sjá stöðu innskráningarupplýsinga og s
 þess að lesa gildin aftur. Auður sendandi notar notandanafnið; skráður sendandi má vera allt að 11 stafir.
 **Hreinsa innskráningarupplýsingar Nova** fjarlægir bæði gildin eftir staðfestingu.
 Sending og stöðuathugun hafa samband við Nova; árangursrík sendingarsvörun staðfestir ekki afhendingu.
-Notaðu hermiveitu við staðbundnar athuganir og yfirfarðu afhendingarstöðu hvers móttakanda eftir
-heimila sendingu.
+Yfirfarðu afhendingarstöðu hvers móttakanda eftir heimila sendingu.
 
 ## Uppsetningarhamur og varin gögn {#setup-mode-and-protected-data}
 

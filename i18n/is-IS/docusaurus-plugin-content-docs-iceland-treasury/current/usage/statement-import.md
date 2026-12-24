@@ -8,7 +8,7 @@ description: "Færðu bankayfirlit frá íslenska bankanum þínum inn í bankaa
 # Innfærsla bankayfirlits í bankaafstemmingu
 
 Notaðu þessar leiðbeiningar til að sækja yfirlit frá bankanum í **bankaafstemmingu** og afstemma það. Þetta virkar eins hjá
-öllum bönkum sem appið styður. Hver banki hefur sitt innlestrarsnið og appið bætir við því sem það þarf ofan á
+öllum bönkum sem forritið styður. Hver banki hefur sitt innlestrarsnið og forritið bætir við því sem það þarf ofan á
 staðlaða innfærslu í Business Central.
 
 ## Áður en þú byrjar
@@ -110,6 +110,7 @@ línunum og sannar því ekki að allar færslur hafi borist. Berðu hana saman 
 
 Færslu sem er þegar á opnu eða bókuðu yfirliti sama bankareiknings er sleppt, nema leyft sé að tvítaka færslur á
 afstemmingunni. Kort frá Landsbankanum virka eins.
+
 ## Flytja inn kortafærslur frá Síminn Pay {#import-card-transactions-from-siminn-pay}
 
 Þú getur afstemmt fyrirtækjakort frá Síminn Pay á sama hátt og bankareikning. Hvert kort á sinn bankareikning í
@@ -162,8 +163,7 @@ stöðurnar og fjölda lína.
 Færslu sem er þegar á opnu eða bókuðu yfirliti sama bankareiknings er sleppt, nema leyft sé að tvítaka færslur á
 afstemmingunni. Kort frá Landsbankanum virka eins.
 
-
-## Hvað appið gerir eftir innfærsluna
+## Hvað forritið gerir eftir innfærsluna {#what-the-app-does-after-the-import}
 
 Þegar yfirlit hefur verið fært inn ber Bifröst það saman við greiðslubunka og kröfur sem það fylgist með: greiðsla eða
 kröfugreiðsla sem sést á yfirlitinu er merkt greidd á rakningarsíðunum. Þessi samanburður er sá sami og fyrir hvert yfirlit
