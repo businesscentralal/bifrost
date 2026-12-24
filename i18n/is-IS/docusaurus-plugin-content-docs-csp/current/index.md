@@ -9,7 +9,7 @@ description: "Stoðþjónusta og CSP-vinna í Business Central úr aðstoðarman
 
 # Bifröst CSP
 
-Bifröst CSP er fyrir starfsfólk stoðþjónustu, CSP-samstarfsaðila Microsoft (Cloud Solution Provider) og kerfisstjórar hjá viðskiptavininum. Aðstoðarmaður eða samþætting getur lesið notendur, heimildir og stöðu Business Central umhverfis og undirbúið breytingar á notendum og heimildum. Undirbúin breyting gerir ekkert fyrr en einstaklingur opnar hana í Business Central, fer yfir hana og velur **Framkvæma**.
+Bifröst CSP er fyrir starfsfólk stoðþjónustu, CSP-samstarfsaðila Microsoft (Cloud Solution Provider) og kerfisstjóra hjá viðskiptavininum. Aðstoðarmaður eða samþætting getur lesið notendur, heimildir og stöðu Business Central umhverfis og undirbúið breytingar á notendum og heimildum. Undirbúin breyting gerir ekkert fyrr en einstaklingur opnar hana í Business Central, fer yfir hana og velur **Framkvæma**.
 
 Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).
 

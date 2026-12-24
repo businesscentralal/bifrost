@@ -65,7 +65,7 @@ description: "Sæktu Shopify verslun, stofnaðu söluskjalið og kreditnótuna o
 ## Beiðni sem getur ekki keyrt {#request-that-cannot-run}
 
 1. Biddu aðstoðarmanninn að sækja pantanir fyrir verslunarkóða sem er ekki til, eða fyrir verslun sem er ekki virk.
-2. Biddu hana að stofna vörur þegar vörusniðmátið sem tengillinn þarf vantar.
+2. Biddu hann að stofna vörur þegar vörusniðmátið sem tengillinn þarf vantar.
 
 **Niðurstaða:** beiðninni er hafnað og svarið segir hvað er að. Hún breytir ekki færslum sem tengillinn hafði ekki þegar vistað. Lagfærðu orsökina og keyrðu aftur.
 
