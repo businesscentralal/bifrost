@@ -106,8 +106,8 @@ aldrei afrituð milli fyrirtækja.
 
 ![Leyndarmál forrita Bifröst](/img/guides/is-is/secrets.png)
 
-Listinn fyllist þegar þú setur upp Bifröst forrit sem tengjast öðrum kerfum. Í staðbundinni uppsetningu biður
-uppsetningarleiðsögnin um leyndarmál þeirra í einu valfrjálsu skrefi. Í skýinu skráirðu þau á **Uppsetning › Leyndarmál**.
+Listinn fyllist þegar þú setur upp Bifröst forrit sem tengjast öðrum kerfum. Uppsetningarleiðsögnin
+biður ekki um leyndarmál þeirra: hún fer úr skrefi 2 í skref 4. Skráðu þau á **Uppsetning › Leyndarmál**, bæði í skýinu og á staðnum.
 
 **Forrit frá öðrum útgefendum.** Forrit sem byggir á Bifröst bætir við aðgerðum sem útgefandi þess skrifar. Lýsingar
 þeirra eru yfirlýsingar útgefandans sjálfs: Origo staðfestir ekki að aðgerð geri nákvæmlega það sem hún segir, og þótt
@@ -159,8 +159,8 @@ listann Bifröst-forrit í Business Central, sem sýnir hver forrit eru uppsett 
 ![Flokkurinn Forrit](/img/guides/is-is/menu-apps.png)
 
 **Eftir að forrit er sett upp skaltu keyra uppsetningarleiðsögnina aftur** (**Leyfi › Uppsetningarleiðsögn**). Hún sýnir
-hvort útleið HTTP sé virk fyrir nýja forritið (veldu **Virkja HTTP fyrir öll forrit** í skrefi 2), og í staðbundinni
-uppsetningu biður hún um auðkennin. Í skýinu skráirðu þau á **Uppsetning › Leyndarmál**.
+hvort útleið HTTP sé virk fyrir nýja forritið (veldu **Virkja HTTP fyrir öll forrit** í skrefi 2). Síðan fer hún í
+skref 4: skráðu auðkennin á **Uppsetning › Leyndarmál**, bæði í skýinu og á staðnum.
 
 ## Notendaleyfissamningurinn og leiðsögnin {#the-license-agreement-and-the-wizard}
 

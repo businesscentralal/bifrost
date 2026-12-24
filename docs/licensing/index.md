@@ -18,10 +18,12 @@ served by a Bifröst **Partner**.
 | Who | Every tenant when Bifröst Foundation is installed, and every tenant without a Partner | A tenant that has accepted an invitation from a Bifröst Partner (a *Customer*) |
 | How you pay | You buy message quota up front and use it until it runs out | Your Partner invoices you every month for the messages you used |
 | Limits | The purchased quota, per [pool](./license-types.md#two-pools), and optional **monthly quotas** you set yourself | Optional company and user **monthly quotas** you set yourself - there is no purchased quota |
-| Trial | Once per tenant; its size is in [step 2, Set up Business Central](/setup/#business-central) | Does not apply - the trial is for Prepaid only. The monthly quotas still apply and usage is still counted |
+| Trial | Once per tenant; its size is in [step 2, Set up Business Central](/setup/#business-central). [On-premises](./license-types.md#on-premises-installations): 90 days or 1,000 messages, once per environment | Does not apply - the trial is for Prepaid only. The monthly quotas still apply and usage is still counted |
 
 A new installation always starts on **Prepaid**: the administrator approves the license agreement
-(EULA) and activates the trial in the [Setup Wizard](/help/foundation/bifrost-setup-wizard/). A
+(EULA) and activates the trial in the [Setup Wizard](/help/foundation/bifrost-setup-wizard/).
+On-premises, **Activate Trial** or **Finish** in the wizard starts a
+[local trial](./license-types.md#on-premises-installations) for the environment. A
 tenant only becomes a Subscription customer later, when a Partner invites it and it accepts.
 
 See [License types](./license-types.md) for the full rules, including sandboxes and on-premises
