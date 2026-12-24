@@ -87,11 +87,16 @@ value may be missing, and read its result with `@_row.`. One mapping does one op
 a percentage, multiply by 100 first and divide last. Only the last operation then rounds.
 
 Dates are written as `YYYY-MM-DD`, for example `2026-12-23`. **Calculate Date** and **Days Between** refuse a date with
-a time, because its day depends on the time zone. Use `@_sys.today` for today. For seven days back, set
-**Source Path** to `@_sys.today` and **Argument 1** to `-7D`.
+a time, because its day depends on the time zone. This differs from **Format Date**, which accepts a date with a time
+and writes it in UTC. Use `@_sys.today` for today. For seven days back, set **Source Path** to `@_sys.today` and
+**Argument 1** to `-7D`.
 
 A date formula uses the capital letters D (day), WD (weekday), W (week), M (month), Q (quarter), Y (year) and
-C (current), whatever the language of the user. **Days Between** does not skip weekends or holidays.
+C (current), whatever the language of the user. **Days Between** counts calendar days and does not skip weekends or
+holidays. Holidays are handled by Bifröst Iceland; the help that is installed with the app names the message types to
+use.
+
+Power, root, logarithm, trigonometry and formulas written as text are not included.
 
 A formatted text is the same for every user, whatever their language and region. A date with time is written
 in UTC. **Verify** finds a format or culture that cannot be used.

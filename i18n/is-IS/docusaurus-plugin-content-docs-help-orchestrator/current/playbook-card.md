@@ -88,11 +88,15 @@ aðgerð.
 prósenta er reiknuð skaltu fyrst margfalda með 100 og deila síðast. Þá námundar aðeins síðasta aðgerðin.
 
 Dagsetningar eru skrifaðar sem `YYYY-MM-DD`, til dæmis `2026-12-23`. **Reikna dagsetningu** og **Dagar á milli** hafna
-dagsetningu með tíma, því að dagurinn fer eftir tímabelti. Notaðu `@_sys.today` fyrir daginn í dag. Til að fara sjö daga
-aftur í tímann seturðu `@_sys.today` í **Upprunaslóð** og `-7D` í **Viðfang 1**.
+dagsetningu með tíma, því að dagurinn fer eftir tímabelti. Þetta er ólíkt **Sníða dagsetningu**, sem tekur við
+dagsetningu með tíma og skrifar hana í UTC. Notaðu `@_sys.today` fyrir daginn í dag. Til að fara sjö daga aftur í tímann
+seturðu `@_sys.today` í **Upprunaslóð** og `-7D` í **Viðfang 1**.
 
 Dagsetningarregla notar hástafina D (dagur), WD (vikudagur), W (vika), M (mánuður), Q (ársfjórðungur), Y (ár) og
-C (núverandi), óháð tungumáli notandans. **Dagar á milli** sleppir hvorki helgum né frídögum.
+C (núverandi), óháð tungumáli notandans. **Dagar á milli** telur almanaksdaga og sleppir hvorki helgum né frídögum.
+Bifröst Iceland sér um frídaga. Skeytategundirnar sem á að nota eru nefndar í hjálpinni sem fylgir uppsettu forriti.
+
+Veldi, rætur, lograr, hornaföll og formúlur skrifaðar sem texti fylgja ekki með.
 
 Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæði. Dagsetning með tíma er skrifuð í UTC.
 **Sannreyna** finnur snið og menningarheiti sem ekki er hægt að nota.
