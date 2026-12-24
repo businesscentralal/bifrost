@@ -58,7 +58,7 @@ Línur af tegundunum **Korthafi**, **Teymi/deild** og **Vídd þjónustuveitu** 
 1. Opnaðu **Færslur fyrirtækjakorta**.
 2. Veldu undir **Innflutningsvalkostir** **Uppruna**, **Frá dagsetningu** og **Til dagsetningar**.
 3. Veldu **Flytja inn** með **Stofna skjöl fyrir valdar færslur** slökkt. Hver færsla er lína með uppruna, færsluauðkenni þjónustuveitu, stöðu, dagsetningu,
-   söluaðila, upphæð, gjaldmiðli, korti, notanda, flokki og teymi. Færslu sem þegar hefur verið flutt inn er ekki bætt við aftur; hún er uppfærð ef þjónustuveitan hefur breytt henni.
+   söluaðila, upphæð, gjaldmiðli, korti, notanda, flokki og teymi. Færslu sem þegar hefur verið flutt inn er ekki bætt við aftur; á meðan staða hennar er **Ný** er hún uppfærð ef þjónustuveitan hefur breytt henni.
 
    :::tip[Dæmi um fyrirmæli]
 

@@ -59,7 +59,7 @@ A **Tax Code** row sets the VAT product posting group and is used before that of
 1. Open **Expense Card Transactions**.
 2. Under **Import Options**, choose the **Source**, **From Date** and **To Date**.
 3. Choose **Import** with **Create Documents for Selected Rows** turned off. Each transaction is a row with source, provider transaction id, status, date,
-   merchant, amount, currency, card, user, category and team. A transaction that was imported before is not added again; it is updated if the provider has changed it.
+   merchant, amount, currency, card, user, category and team. A transaction that was imported before is not added again; while its status is **New**, it is updated if the provider has changed it.
 
    :::tip[Example prompt]
 
@@ -120,8 +120,8 @@ Either way, the status becomes **Posted** and **Posted Document No.** shows the 
 
 ## Report the posting to the provider
 
-Kardio and Landsbankinn can be told which transactions are posted. Select posted rows from one source and
-choose **Report Posted Transactions**, and confirm the number of transactions. **Exported To Provider** is then turned on, and a row is reported only
+Kardio and Landsbankinn can be told which transactions are posted. Select posted rows from one source,
+choose **Report Posted Transactions** and confirm the number of transactions. **Exported To Provider** is then turned on, and a row is reported only
 once. Arion banki and Síminn Pay do not take this report.
 
 ## Statuses
