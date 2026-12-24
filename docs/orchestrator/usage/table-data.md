@@ -84,7 +84,7 @@ The Excel preview works on the proposed rows before they are written. JSON impor
 
 ### JSON file format
 
-The page saves JSON exports as **TableData.json**. The file contains one property per exported table, whose value is an array of records. Table and field keys use English names with spaces removed and some punctuation removed or replaced by underscores; keep the keys from your export, even when working in Icelandic.
+**Table Data Management** saves JSON exports as **TableData.json**. The file contains one property per exported table, whose value is an array of records. Table and field keys use English names with spaces removed and some punctuation removed or replaced by underscores; keep the keys from your export, even when working in Icelandic.
 
 Each record contains:
 
