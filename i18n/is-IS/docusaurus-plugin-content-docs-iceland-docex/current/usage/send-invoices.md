@@ -63,7 +63,7 @@ viðskiptamannaspjaldinu.“
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Sendu bókaðan sölureikning 103033 sem rafrænan reikning um Unimaze.“
+   „Sendu bókaðan sölureikning 103037 sem rafrænan reikning um Unimaze.“
 
    :::
 
@@ -72,7 +72,7 @@ viðskiptamannaspjaldinu.“
 4. Þegar netið tekur við skjalinu verður **Staða skjalaskipta** á bókaða reikningnum **Sent til
    skjalaskiptaþjónustu**.
 
-![Bókaður sölureikningur 103033 áður en hann er sendur.](/img/guides/is-is/iceland-docex-send-invoices-posted.png)
+![Bókaður sölureikningur 103037 áður en hann er sendur.](/img/guides/is-is/iceland-docex-send-invoices-posted.png)
 
 Skjal er sent einu sinni. Bókuðu skjali sem þegar hefur verið sent er hafnað, og sending sem mistekst
 er ekki endurtekin sjálfkrafa.
