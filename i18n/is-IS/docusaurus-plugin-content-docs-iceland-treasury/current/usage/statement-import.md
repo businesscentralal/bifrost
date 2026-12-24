@@ -59,6 +59,55 @@ staðlaða innfærslu í Business Central.
 
 ![Bankaafstemming](/img/guides/is-is/iceland-treasury-statement-import-reconciliation.png)
 
+## Flytja inn kortafærslur frá Kardio {#import-card-transactions-from-kardio}
+
+Þú getur afstemmt fyrirtækjakort frá Kardio á sama hátt og bankareikning. Hvert kort á sinn bankareikning í Business
+Central.
+
+### Settu upp bankareikninginn fyrir kortið
+
+1. Settu Kardio upp sem kortaþjónustu í Bifröst.
+2. Stofnaðu bankareikning fyrir kortið og veldu `KARDIO-CARD-IN` í **Innflutningssnið bankayfirlits**. Ef sniðið
+   vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Kardio á síðunni **Bifröst Ísland Fjárstýring - uppsetning**.
+3. Settu kortakóðann frá Kardio í reitinn **Númer bankareiknings**. Há- og lágstafir skipta ekki máli. Reiturinn
+   tekur 30 stafi: ef kóðinn er lengri skaltu setja inn fyrstu 30 stafina. Innflutningurinn stöðvast ef þeir eiga við
+   fleiri en eitt kort með færslur á tímabilinu.
+4. Hafðu **gjaldmiðilskóðann** auðan ef kortið er í heimagjaldmiðli. Annars seturðu inn gjaldmiðil kortsins.
+5. Gefðu notandanum heimildasamstæðuna `BIFROST TCard ori` eða `BIFROST Full ori`.
+
+### Hvað er flutt inn
+
+- Lesið er frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, þó aldrei lengra en til dagsins í
+  dag. Ef ekkert yfirlit hefur verið bókað á bankareikninginn er lesið eitt ár aftur í tímann frá þeirri dagsetningu.
+  Ekki er beðið um upphafsdag.
+- Hver kortafærsla verður ein lína með dagsetningu, upphæð, færsluauðkenni, söluaðila, korthafa, númeri
+  fylgiskjals og athugasemdum. Viðbótarupplýsingar færslunnar byrja á kortanúmeri, upprunalegri upphæð og þóknun. Kaup eru í mínus og endurgreiðslur í plús. Upphæð línunnar er heildarupphæðin frá Kardio, að meðtalinni
+  þóknun ef hún er einhver.
+- Langur texti getur styst á línunni. Til að sjá allt sem Kardio sendi velur þú línuna og síðan **Sundurliðun** í
+  valmyndinni **Bankayfirlitslínur**. Gildi sem er lengra en 250 stafir heldur áfram í tölusettum línum.
+- Ef **Dags. yfirlits** er auð er dagsetning nýjustu línunnar sett þar inn.
+- Kardio sýnir ekki hvort færsla er í bið eða hvort henni var hafnað og því getur innflutningurinn ekki sleppt slíkum færslum.
+- Innflutningurinn stöðvast með villu og engar línur bætast við ef færsla er í öðrum gjaldmiðli en bankareikningurinn,
+  ef færslu vantar auðkenni, upphæð eða dagsetningu, ef Kardio skilar villu eða ef fleiri færslur eru á einum degi en
+  hægt er að lesa. Upphæðum er aldrei umbreytt.
+- Ef ekkert er til að flytja inn koma kortakóðinn og tímabilið fram í skilaboðunum. Athugaðu kortakóðann ef þú áttir von
+  á færslum.
+
+### Hvernig lokastaðan er reiknuð
+
+Kardio sendir ekki stöðu yfirlits. **Lokastaða yfirlits** er **Staða síðasta yfirlits** að viðbættri samtölu allra lína
+á afstemmingunni. Ef síðasta staða er 10.000 og samtala línanna er -2.500 er lokastaðan 7.500. Talan er reiknuð út frá
+línunum og sannar því ekki að allar færslur hafi borist. Berðu hana saman við stöðuna hjá Kardio.
+
+![Innfærsla yfirlits — samantekt fyrir kort](/img/guides/is-is/iceland-treasury-statement-import-card-summary.png)
+
+*Dæmi: Þrjár kortafærslur voru fluttar inn. Samantektin sýnir síðustu stöðu, samtölu línanna og reiknaða lokastöðu.*
+
+### Flytja sama tímabil inn aftur
+
+Færslu sem er þegar á opnu eða bókuðu yfirliti sama bankareiknings er sleppt, nema leyft sé að tvítaka færslur á
+afstemmingunni. Kort frá Landsbankanum virka eins.
+
 ## Hvað appið gerir eftir innfærsluna
 
 Þegar yfirlit hefur verið fært inn ber Bifröst það saman við greiðslubunka og kröfur sem það fylgist með: greiðsla eða

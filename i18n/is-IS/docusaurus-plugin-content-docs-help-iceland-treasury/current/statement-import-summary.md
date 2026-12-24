@@ -45,6 +45,25 @@ Flokkurinn **Reikningur** endurtekur það sem bankinn sendi um reikninginn: rei
 kennitölu eiganda, sérheiti reikningsins, stöðu hans og aðrar upplýsingar. Notaðu hann til að ganga úr
 skugga um að yfirlitið sé fyrir reikninginn sem þú ætlaðir.
 
+## Kortafærslur frá Kardio {#card-imports-from-kardio}
+
+Þegar kortafærslur frá Kardio hafa verið fluttar inn sýnir samantektin aðeins það sem er til fyrir kort. Þar er engin
+aðvörun, engar upplýsingar um reikning og engin staða frá banka.
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Kortaþjónusta** | Þjónustan sem kortafærslurnar komu frá. |
+| **Bankareikningsnr.** | Bankareikningurinn í Business Central sem færslurnar voru fluttar inn á. |
+| **Yfirlitsnr.** | Yfirlitsnúmer afstemmingarinnar. |
+| **Innfluttar línur** | Hversu margar afstemmingarlínur þessi innflutningur stofnaði. |
+| **Staða síðasta yfirlits** | Upphafsstaðan á afstemmingunni. |
+| **Samtala yfirlitslína** | Samtala allra lína á afstemmingunni, einnig lína sem voru þar fyrir innflutninginn. |
+| **Lokastaða yfirlits** | **Staða síðasta yfirlits** að viðbættri **Samtölu yfirlitslína**. Hún er reiknuð; Kardio sendir hana ekki. |
+
+Kardio sýnir ekki hvort færsla er í bið eða hvort henni var hafnað og því er slíkum færslum ekki sleppt. Um uppsetninguna og
+hvað gerist þegar sama tímabil er flutt inn aftur, sjá
+[Flytja inn kortafærslur frá Kardio](/iceland-treasury/usage/statement-import/#import-card-transactions-from-kardio).
+
 ## Gott að vita {#good-to-know}
 
 - Hvert innflutt yfirlit er líka borið saman við opnar greiðslur reikningsins. Greiðsla sem yfirlitið
