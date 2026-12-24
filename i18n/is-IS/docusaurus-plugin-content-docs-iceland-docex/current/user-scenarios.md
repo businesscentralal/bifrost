@@ -126,7 +126,7 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 
 ### Væntar niðurstöður {#expected-results-4}
 - Skref 1 staðfestir að reikningurinn hafi verið sendur og að netið hafi tekið við honum
-- Skref 2 sýnir „Sent í skjalaskiptaþjónustu“
+- Skref 2 sýnir „Sent til skjalaskiptaþjónustu“
 - Skref 3 uppfærir bókaða reikninginn í „Afhent viðtakanda“
 - Skrefi 4 er hafnað: svarið segir að reikningurinn hafi þegar verið sendur og hvað eigi að gera næst; ekkert er sent
 
@@ -227,7 +227,7 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 ### Væntar niðurstöður {#expected-results-9}
 - Skref 1 segir að tengingin við Centara hafi tekist
 - Skref 2 segir hvort þátttakandinn sé skráður á Peppol og hvaða tegundum skjala hann getur tekið við
-- Skref 3 staðfestir að Centara hafi tekið við reikningnum; skref 4 sýnir „Sent í skjalaskiptaþjónustu“
+- Skref 3 staðfestir að Centara hafi tekið við reikningnum; skref 4 sýnir „Sent til skjalaskiptaþjónustu“
 - Skref 5 les stöðuna hjá Centara og uppfærir bókaða reikninginn þegar hann hefur verið afhentur eða afhending hefur mistekist
 - Skrefi 6 er hafnað: reikningurinn hefur þegar verið sendur; ekkert er sent
 - Skref 7 telur upp reikningana sem bíða og stofnar eitt skjal á innleið fyrir hvern, með rafræna reikninginn í viðhengi og kennitölu birgisins útfyllta, og innkaupareikninginn fyrir það
