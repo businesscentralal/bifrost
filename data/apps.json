@@ -1200,7 +1200,7 @@
       "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "links": {
-        "appSource": null,
+        "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_odbc%7CPAPPID.a83ef9e7-287e-4a1d-922c-c30686c4fd5d",
         "docs": "https://docs.bifrost.origo.is/en-us/odbc/",
         "repository": null,
         "support": "https://www.origo.is/",

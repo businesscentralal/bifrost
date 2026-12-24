@@ -10,7 +10,7 @@ description: "What changed in each version of Bifröst ODBC published on Microso
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst ODBC published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
-## 28.0.0 — DATE
+## 28.0.0 — 23 December 2026
 
 This is the first release of Bifröst ODBC.
 
