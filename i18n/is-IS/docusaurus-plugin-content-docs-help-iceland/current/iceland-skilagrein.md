@@ -124,5 +124,11 @@ fyrir innheimtuaðilann. Ef innheimtuaðilinn gefur síðar upp önnur vistföng
   [Undirbúa og senda skil](/iceland/usage/skilagrein/#prepare-and-send-a-return).
 - Sending í nýju útgáfunni hefur aðeins verið prófuð gegn hermi innheimtuaðila, ekki gegn raunverulegum
   innheimtuaðila.
+- Sjóður getur beðið um viðbótarreiti á skilagrein í nýju útgáfunni. Þú gefur aðstoðarmanninum gildin þegar
+  uppkastið er undirbúið; Bifröst flettir þeim ekki upp. Gildi sem þegar eru geymd á iðgjaldslínunni, svo sem
+  sjódagar eða launatafla, eru notuð þegar sjóðurinn biður um þau. Ef reitur vantar eða er ógildur nefnir
+  svarið línuna og reitinn, ekki gildið sem þú gafst upp, svo þú getir leiðrétt hann, búið uppkastið til aftur
+  og athugað aftur. Þegar skilagreinin fer sem XML eru þessi gildi ekki send og svarið segir frá því. Sjá
+  [Viðbótarreitir sem sjóður biður um](/iceland/usage/skilagrein/#extra-fields-a-fund-asks-for).
 - Samþykkta skilagrein sem var send í nýju útgáfunni er hægt að bakfæra í heild; skilagrein sem var send sem
   XML er ekki hægt að bakfæra. Sjá [Bakfæra samþykkta skilagrein](/iceland/usage/skilagrein/#reverse-an-accepted-return).
