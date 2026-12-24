@@ -176,15 +176,31 @@ despatch advices, and statements and remittance advices. A purchase order can be
 - **Totals for charges and discounts can be left out of such an order.** When a total is left out or zero, it is
   calculated from the individual entries. If you supply the other totals yourself, they must include the charges and discounts.
 - **VAT on a charge is not calculated.** Supply the VAT for the order, with a VAT base that includes the charge.
+- **In Peppol BIS 3.0, such an order can also include charges and discounts on each line.** Each one is written on its line
+  with its reason, given as text or as a code. The net amount you supply for the line must already include them. They are
+  not added to the order's totals for charges and discounts. Peppol BIS 2.0 and BII1 orders cannot have them.
 - **An order made from data you supply is refused when its amounts cannot be written correctly.** Nothing is rendered or
-  stored when any of these applies:
+  stored, and the answer names the field to correct. In all three formats, an order is refused when any of these applies:
   - The total for charges is not zero and differs from the sum of the charges.
   - The total for discounts is not zero and differs from the sum of the discounts.
   - A charge or a discount for the whole order has no reason text.
-  - The order has a prepayment and the format is Peppol BIS 2.0 or BII1.
-  - The order has a rounding amount and the format is Peppol BIS 2.0 or BII1.
+  - The amount of a charge or a discount is negative, on a line or for the whole order.
+  - A value for a charge, a discount or the prepayment cannot be read, such as an amount that is not a number.
 
-  A prepayment or a rounding amount that is left out or zero is accepted in every format.
+  In Peppol BIS 3.0, an order is also refused when any of these applies:
+  - A charge or a discount names a line that is not in the order.
+  - A charge or a discount on a line has no amount. Zero is accepted.
+  - A charge or a discount on a line has neither a reason text nor a reason code.
+  - The prepayment is higher than the total including VAT plus the rounding.
+
+  In Peppol BIS 2.0 and BII1, an order is also refused when any of these applies:
+  - A line has a charge or a discount.
+  - The order has a prepayment.
+  - The order has a rounding amount.
+
+  A prepayment or a rounding amount that is left out or zero is accepted in every format. These rules for charges, discounts
+  and prepayment apply only to orders made from data you supply. They do not apply to a purchase order rendered straight
+  from Business Central, or to order responses, catalogues or invoices.
 - **It can refer to earlier invoices.** An invoice, a credit note or a corrected invoice can name one or more
   earlier invoices, each by its number and, if you have it, its issue date. When there is more than one, give
   each its own sequence number; they are written in ascending sequence-number order. A reference that is
