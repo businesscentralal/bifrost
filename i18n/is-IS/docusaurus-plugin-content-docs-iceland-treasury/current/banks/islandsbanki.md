@@ -62,9 +62,9 @@ greiddar.
 - **Flytja inn bankayfirlit** í afstemmingu bankareiknings sækir yfirlitið til Íslandsbanka. Tímabilið
   hefst daginn eftir síðasta bókaða yfirlit; í fyrsta sinn er spurt um
   [upphafsdagsetningu](/help/iceland-treasury/date-input-dialog/).
-  Innflutningur frá Íslandsbanka sýnir ekki síðuna
-  [Innfærsla yfirlits — samantekt](/help/iceland-treasury/statement-import-summary/); farðu yfir
-  innfærðu línurnar og stöðurnar í afstemmingunni sjálfri.
+  Veldu síðan **Sýna samantekt** í tilkynningunni til að opna síðuna
+  [Innfærsla yfirlits — samantekt](/help/iceland-treasury/statement-import-summary/). Hún sýnir innfærðar
+  línur og stöður, og varar við ef opnunarstaðan stemmir ekki við síðasta yfirlit.
 - Bunkar innlendra og erlendra greiðslna, kröfur, kröfubunkar og greiðslur krafna birtast á rakningarsíðunum sem
   opnaðar eru úr **Bifröst Ísland Fjárstýring - uppsetning**; sjá
   [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
@@ -92,7 +92,7 @@ Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á s�
 
    :::
 
-4. Farðu yfir innfærðu línurnar í afstemmingunni og berðu stöðu yfirlitsins saman við stöðuna í netbankanum áður en þú heldur áfram.
+4. Veldu **Sýna samantekt** í tilkynningunni og lestu síðuna **Innfærsla yfirlits — samantekt**. Ef hún varar við skaltu bera reiknaða stöðu saman við stöðuna sem bankinn gaf upp áður en þú heldur áfram.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -100,7 +100,7 @@ Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á s�
 
    :::
 
-5. Afstemmdu línurnar eins og venjulega, með **Para sjálfvirkt** eða handvirkt.
+5. Lokaðu samantektinni og afstemmdu línurnar eins og venjulega, með **Para sjálfvirkt** eða handvirkt.
 
    :::tip[Dæmi um fyrirmæli]
 

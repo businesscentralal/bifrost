@@ -26,6 +26,35 @@ allowed.
 | **Secrets** | **Complete** when your own authorization or the company authorization is stored for this bank; **Missing** when neither is stored. Certificate status is shown separately. The values are never shown. |
 | **SOAP Signer** | You can change it only for Íslandsbanki, Kvika banki and Sparisjóðir; on other rows it is read-only. Leave it blank unless the bank tells you to use WSE2 or WSE3. Blank uses the bank's usual profile: WSE2 for Íslandsbanki and Kvika banki, WSE3 for the savings banks. |
 
+## Testing a card provider in a sandbox
+
+The read-only **Sandbox Test** column shows **Yes** when an unreleased card provider is enabled
+for testing with a transport that is confirmed to be non-production. This applies in an online
+(SaaS) sandbox, or in an on-premises development installation where the app is published as **Dev**.
+Bank rows always show **No**. This indicator describes the setup; it does not confirm a successful
+connection or a payment.
+
+To prepare a card-provider row for testing:
+
+1. Choose **Test** or **Development** in **Environment**. Both use the provider’s test host where
+   one exists. **Default** uses the production implementation and is refused for an unreleased
+   provider, as is **Production**.
+2. Turn on **Enabled**. If the sandbox and transport conditions are met, **Sandbox Test** shows
+   **Yes**. Enabling the row does not itself send a request to the provider.
+3. Turn off **Enabled** when you finish testing.
+
+A provider without a configured test host is refused before any request is sent. Keep its row
+disabled; do not switch it to production to get past that refusal.
+
+The two release safeguards show these messages exactly:
+
+- Outside an eligible sandbox or development installation: “This card provider is not released.”
+- In an eligible installation with a production transport: “An unreleased card provider can be used only with a Test, Development or Mock transport.”
+
+The additional test transport mentioned in that message makes no host call; it is not an
+**Environment** menu choice. Production companies are unchanged: an unreleased card provider cannot
+be enabled there. Released providers are outside this sandbox rule.
+
 ## Information
 
 The **Information** FactBox follows the selected bank. It keeps the secure connection status line and
