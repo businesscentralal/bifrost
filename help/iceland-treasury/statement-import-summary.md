@@ -4,9 +4,9 @@ title: "Statement Import Summary"
 ---
 
 When a bank statement has been imported into a bank account reconciliation, Business Central shows a
-notification that the statement was imported, with the number of lines. Choose **Show summary** on the
-notification to open **Statement Import Summary**. Imports from Íslandsbanki do not show this notification. The summary shows what arrived and how the balances add up, so the accountant can check the
-import before matching the lines.
+notification with the statement number and the number of lines. Choose **Show summary** on the notification
+to open **Statement Import Summary**. The summary shows what arrived and how the balances add up, so the
+accountant can check the import before matching the lines.
 
 Everything on it is read-only. Closing it does not undo the import.
 
@@ -30,20 +30,37 @@ import again for the right period if the balances are wrong.
 | Field | Description |
 | --- | --- |
 | **Computed starting balance** | The opening balance worked out from the statement: the balance of the first line less its amount. |
-| **Computed ending balance** | The closing balance worked out from the statement: the balance of the last line. |
+| **Computed ending balance** | The closing balance worked out from the statement: the balance of the last line. If the bank sends no ending balance, it is calculated as described below. |
 | **Bank-Reported Balance** | The closing balance the bank reported. |
 | **Available amount** | The amount available on the account, as the bank reported it. |
 | **Overdraft** | The overdraft facility on the account. |
 | **Total amount waiting** | The total of transactions waiting to be posted on the account. |
 
-**Computed ending balance** and **Bank-Reported Balance** should agree. **Available amount** can differ from
-the closing balance, because it counts the overdraft and the amounts waiting.
+When the bank sends the balance, **Computed ending balance** and **Bank-Reported Balance** should agree.
+**Available amount** can differ from the closing balance, because it counts the overdraft and the amounts
+waiting.
+
+When the bank sends no ending balance, the import calculates it: **Balance Last Statement** plus the total of all
+statement lines on the reconciliation. The result is written to **Statement Ending Balance** and shown as
+**Computed ending balance**. It is calculated from the lines, so it does not prove that every transaction has
+arrived. Compare it with the balance in the online bank.
 
 ## Account
 
 The **Account** group repeats what the bank sent about the account: account number, IBAN, currency, the
 owner's kennitala, the account's own name, its status and other information. Use it to check that the
 statement is for the account you meant.
+
+## Card imports from Landsbankinn
+
+Landsbankinn sends card transactions without a balance, so the ending balance is always calculated. The summary has no
+warning, no account details and no balance reported by the bank. **Result** is the same as for a bank account, and
+**Balances** shows two fields:
+
+| Field | Description |
+| --- | --- |
+| **Opening balance** | The opening balance registered on the reconciliation, in **Balance Last Statement**. |
+| **Computed ending balance** | The opening balance plus the total of all statement lines on the reconciliation, also lines that were there before this import. The import writes it to **Statement Ending Balance**. |
 
 ## Card imports from Kardio
 
