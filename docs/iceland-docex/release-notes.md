@@ -1,0 +1,79 @@
+---
+id: release-notes
+title: "Release notes"
+sidebar_label: "Release notes"
+sidebar_position: 90
+description: "What changed in each version of Bifröst Iceland DocEx published on Microsoft AppSource."
+---
+
+# Bifröst Iceland DocEx release notes
+
+This page is for the people who decide on the app and run it. It lists the versions of Bifröst Iceland DocEx published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
+
+## 28.0.3 — DATE
+
+### Centara
+
+- **Centara is a new document exchange network**, next to Advania and Unimaze. Send posted sales invoices and credit memos as Peppol BIS 3.0 e-invoices, check an e-invoice at Centara without sending it, read the delivery status of what you sent, and check whether a company is registered on Peppol and which kinds of document it can receive.
+- **Receive invoices and credit notes from your Centara inbox** as incoming documents. Centara is told only when the incoming document, and the purchase document where the vendor is set up for one, has been created. If something fails, the document stays in the inbox until the cause is corrected or you decide to mark it as received.
+- **Document Exchange Setup** has a **Centara** group: choose **Production** or **Test**, enter the **Client ID** and the **Client Secret**, and choose **Test Centara Connection**.
+- An invoice to a customer without a kennitala in its registration number is refused before anything is sent.
+- A document can be up to 20 MB with its files embedded, in practice about 15 MB of files. Files sent with an invoice or a credit note can be PDF, PNG, JPEG, CSV, XLSX or ODS.
+
+### Document Exchange Setup
+
+- **Credentials are entered in fields on the page.** Each network group has masked fields for its user name or client ID and for its password, API key or client secret. A stored secret shows as eight dots and is never shown again. Typing a new value replaces the stored one, and clearing a field removes the value after you confirm. The separate actions for entering each value are gone.
+- **Bifröst page.** **Document Exchange Setup** is under **Related** on the **Bifröst** page, right after **Bifrost Setup**.
+
+### Other changes
+
+- **Icelandic search phrases.** Every operation carries everyday Icelandic search phrases, for example "senda reikning" or "sækja PDF", so an assistant finds the right one when you ask in Icelandic.
+- **Unimaze needs its connector app and a license.** Unimaze operations need the Unimaze connector app and a valid Bifröst license for the environment. Without them, a request is refused with a clear next step before anything is sent to Unimaze.
+- **Order totals and units.** A UBL order for a purchase order now carries its expected total from the lines (line amounts, invoice discount and amounts without VAT) instead of 0.00. Orders, order responses and catalogues send each unit as its international standard code, for example EA for a piece. A line without a unit gets C62, and a unit of measure without an international standard code is refused, naming the line and the unit.
+- **E-invoice XML.** Line allowances and charges, rounding, the tax point date and references to earlier invoices are written correctly, and orders carry their VAT total.
+- **Requirements.** Bifröst Foundation 28.0.26 or later.
+
+## 28.0.2 — 21 November 2026
+
+### Bug-fix release
+
+- Sending, registering and updating documents with Advania and Unimaze no longer asks for a count to confirm. These actions can be repeated or corrected, so an assistant or another app treats them as ordinary changes. Reading documents and statuses is unchanged.
+- Older callers that still send a count keep working; the count is ignored.
+
+## 28.0.1 — 21 November 2026
+
+### Bug-fix release
+
+#### E-invoices
+
+- The seller's VAT number is filled in from **Company Information** when you do not send one, so the network no longer refuses invoices with standard-rated VAT. If neither exists, you are told what is missing.
+- The seller's kennitala is filled in from **Registration No.** on **Company Information** as the endpoint and party identifier. The VAT number is never used as one.
+- Kennitalas are written as ten digits, also when they arrive with a hyphen or the `0196:` prefix. A kennitala of the wrong length is refused before anything is stored.
+- Totals you leave out are calculated from the lines. A total that does not match the lines is refused.
+- A line without a unit code gets the default unit code `C62` instead of an empty one.
+- A party without an address gets one from **Company Information**, from the posted document or from the customer card. An Icelandic party that still has no street name or postcode is refused with a clear message instead of an invoice the network would reject.
+- Statements show debit and credit amounts with the right signs, and invoice references use the document reference you give instead of an item name.
+- When you check an invoice, every problem is listed at once instead of one at a time.
+
+#### Incoming documents
+
+- An invoice kept as an incoming document uses the supplier details of the sender. Your own company's VAT number and defaults are no longer filled in for a supplier.
+- The supplier's kennitala is stored on the incoming document, and shown on its card, for e-invoices from Advania and Unimaze and for invoices your assistant turns into e-invoices.
+
+#### Safer set-up
+
+- A request with missing or malformed information is refused with a clear message, in English or Icelandic, before any call is made to a network.
+- When Business Central copies a company to a sandbox, the stored network credentials are cleared and every network set to **Production** is switched to **Test**. A sandbox can no longer send documents with production credentials.
+- **Document Exchange Setup** shows the secure connection status, with an action to refresh it.
+- The environment names on **Document Exchange Setup** are now **Production** and **Test**. Your existing choices are kept.
+
+## 28.0.0 — 21 October 2026
+
+### First version on Microsoft AppSource
+
+- Send posted sales invoices and credit memos as Peppol BIS 3.0 e-invoices through Advania or Unimaze. A document that was already sent is not sent again unless you ask for it on purpose.
+- Keep the delivery status of every sent document up to date on the posted document.
+- Receive invoices and credit notes as incoming documents, with their PDF and other files, and turn them into purchase invoices or general journal lines.
+- Bring in invoices that arrive as a PDF, a scan or a photo, and let your assistant turn them into e-invoices.
+- Tell a supplier that an invoice is paid or rejected, and check that a customer can receive e-invoices before you send.
+- Start on the network's test environment. Credentials are stored per network and per environment, and every call to a network is logged.

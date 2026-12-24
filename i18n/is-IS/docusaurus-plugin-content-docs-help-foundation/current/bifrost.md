@@ -1,0 +1,63 @@
+---
+id: bifrost
+title: "Bifröst"
+---
+
+Síðan **Bifröst** gefur daglegt yfirlit yfir Bifröst í núverandi fyrirtæki. Hér sérðu virkni, tengiupplýsingar, kvótanotkun og leyfisstöðu og getur síðan opnað skilaboðin eða annálana sem þarf að skoða. Finndu **Bifröst** í leitinni. Til að breyta stillingum opnarðu [Uppsetningu Bifröst](/help/foundation/bifrost-setup/) úr **Uppsetning**.
+
+## Tenging {#connection}
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Biðja um Tengingu** | Auðkennir leigjanda, umhverfi og fyrirtæki fyrir tengingu aðstoðarmannsins. Birtist í Business Central á netinu. Sjá [Tengdu aðstoðarmanninn þinn](/setup/#connect-your-ai). |
+| **Heiti umhverfis** | Núverandi Business Central umhverfi á netinu. |
+| **Kenni fyrirtækis** | Auðkenni núverandi fyrirtækis. |
+| **Entra leigjandakenni** | Leigjandakenni Microsoft Entra. Uppsetningar á staðnum án Microsoft Entra sýna sjálfgefið gildi í staðinn. |
+| **Vefslóð verkefna-API**, **Vefslóð biðraðar-API** | Tengivistföng fyrir þetta fyrirtæki, aðgengileg undir *Sýna meira*. |
+
+## Staða {#status}
+
+**Tegund leyfis** sýnir leyfistegund fyrirtækisins. Í uppsetningu á staðnum sýnir **Staða leyfis** einnig leyfisstöðuna sem er staðfest á staðnum. **Uppsetningarhamur til** sýnir hvenær núverandi uppsetningargluggi rennur út; autt merkir að uppsetningarhamur sé óvirkur. Opnaðu [Uppsetningu Bifröst](/help/foundation/bifrost-setup/#setup-mode) til að hefja eða breyta uppsetningarham.
+
+**Villuleitarstilling beiðna** varar við þegar fullar beiðnir og svör eru geymd óhulin. Breyttu stillingunni í Uppsetningu Bifröst og slökktu á henni að villuleit lokinni.
+
+[Leyfisspjaldið](/help/foundation/license-fact-box/) birtist leyfisstjórnendum. Reitir þess fara eftir uppsetningunni. Sjá [Leyfistegundir](/licensing/license-types/) til að skilja stöðu og kvóta.
+
+## Virkni og kvótar {#activity-and-quotas}
+
+| Vísir | Hvað þú getur gert |
+| --- | --- |
+| **Skilaboð (24 klst.)** | Opna skilaboð sem bárust síðustu 24 klukkustundir. |
+| **Misheppnaðar beiðnir (24 klst.)** | Opna annál beiðna síaðan á misheppnaðar beiðnir síðustu 24 klukkustunda. |
+| **Virk verkefni** | Opna skilaboð með bakgrunnsverkefni. |
+| **Notaður mánaðarkvóti** | Opna skilaboðin sem telja upp í fyrirtækiskvótann í þessum almanaksmánuði. |
+| **Hámark mánaðarkvóta** | Opna Uppsetningu Bifröst til að skoða eða breyta fyrirtækiskvótanum. Núll merkir engin takmörk. |
+| **Kvóti eftir** | Opna Leyfisnotkun. Vísirinn sýnir eftirstandandi mánaðarkvóta notendapotts sem leyfisþjónustan skilaði síðast og er auður þegar engin tala er þekkt. |
+
+Fyrirtækiskvótinn og staða notendapottsins eru ólík takmörk. Sjá [Hvernig mánaðarkvótar eru taldir](/licensing/license-types/#how-monthly-quotas-are-counted) áður en þú breytir kvóta.
+
+## Aðgerðir {#monitoring-and-related}
+
+Aðgerðastikan flokkar aðgerðirnar eftir verkefnum, í þessari röð:
+
+![Aðgerðastika Bifröst með Mælaborðum, Bifröst skilaboðum, Uppsetningu, Verkfærum og Forritum](/img/help/foundation/bifrost-1039-1-menubar.png)
+
+![Valmynd skipta hnappsins Bifröst skilaboð með Bifröst skilaboðum, Annáli beiðna, Skilaboðagerðum og Eyðingarannál](/img/help/foundation/bifrost-1039-2-arrow.png)
+
+Skjámyndirnar sýna aðgerðir sem eru tiltækar í einni uppsetningu. Færslurnar sem þú sérð fara eftir uppsetningunni þinni og heimildum.
+
+| Færsla | Hvað hún opnar |
+| --- | --- |
+| **Mælaborð** | [Mælaborð Bifröst](/help/foundation/bifrost-dashboards/). |
+| **Bifröst skilaboð** | Skiptur hnappur. Veldu hnappinn sjálfan til að skoða biðröðina í [Bifröst skilaboðum](/help/foundation/bifrost-messages/). Veldu örina fyrir **Annál beiðna** til að rannsaka útleiðarbeiðnir, **Skilaboðagerðir** til að sjá [hvaða aðgerðir eru virkar fyrir þig](/help/foundation/bifrost-message-types/) og **Eyðingarannál**. |
+| **Uppsetning** | [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Uppsetningarsíður uppsettra Bifröst-forrita eru undir **Tengt > Uppsetning**. Þær birtast í þessum flokki á aðgerðastikunni aðeins eftir að útgáfa viðkomandi forrits bætir þeim við. |
+| **Verkfæri** | **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst** og **Samþætting Bifröst**. |
+| **Leyfi** | **Tengingastaða**, **Leyfisnotkun** og síður fyrir umsjón samstarfsaðila og viðskiptavina, fyrir leyfisstjórnendur. |
+| **Forrit** | **Finna forrit** opnar listann [Bifröst-forrit](/help/foundation/bifrost-apps/). |
+| **Tengingar** | Tenglar sem hjálpa þér að finna Bifröst í verslun aðstoðarmannsins. |
+
+**Tengt** veitir einnig aðgang að þessum síðum: Uppsetning Bifröst og uppsetningarsíður uppsettra forrita eru í flokknum **Uppsetning**, og minni, þýðingar og samþætting í flokknum **Verkfæri**. Þú sérð aðeins færslurnar sem eiga við uppsetninguna þína og heimildir. **Leyfi** birtist leyfisstjórnendum í AppSource-uppsetningu Business Central á netinu og **Tengingar** þegar tenglar í forritaverslanir eru tiltækir.
+
+Upplýsingaspjöldin [Virk bakgrunnsverkefni](/help/foundation/active-tasks-fact-box/) og [Bakgrunnslotur](/help/foundation/bg-sessions-fact-box/) hjálpa þér að fylgjast með vinnslu.
+
+Til að rannsaka vandamál byrjarðu á vísi misheppnaðra beiðna eða viðeigandi skilaboðum og skoðar síðan annálsupplýsingar áður en þú breytir uppsetningu.

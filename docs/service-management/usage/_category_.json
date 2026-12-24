@@ -1,0 +1,9 @@
+{
+  "label": "Usage guide",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "title": "Usage guide",
+    "description": "Follow service work from a quote to a posted invoice, and correct eligible shipments."
+  }
+}

@@ -1,0 +1,469 @@
+/**
+ * Bifröst site theme. Brand colours are taken from the Bifröst wordmark:
+ * teal accent on near-black, which doubles as a usable link colour on the
+ * light background and stays readable when inverted for dark mode.
+ */
+
+/*
+ * Origo look, light only (redesign 21.12.2026). Colours from the Bifröst logo and origo.is:
+ * deep teal #026B76 (logo), teal #0BB7A7, mint #86DED5 (logo), peach #FFE9CF, near-black #0F1015.
+ * TT Norms Pro is Origo's typeface; until its web licence for this site is confirmed, the stack falls
+ * back to the system sans-serif.
+ */
+
+:root {
+  --ifm-color-primary: #026b76;
+  --ifm-color-primary-dark: #02606a;
+  --ifm-color-primary-darker: #025a64;
+  --ifm-color-primary-darkest: #014a52;
+  --ifm-color-primary-light: #027682;
+  --ifm-color-primary-lighter: #037c88;
+  --ifm-color-primary-lightest: #038c9a;
+  --ifm-font-family-base: 'TT Norms Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-background-color: #f8fafb;
+  --ifm-navbar-background-color: rgba(248, 250, 251, 0.94);
+  --ifm-footer-background-color: #0f1015;
+  --ifm-code-font-size: 92%;
+  --ifm-heading-font-weight: 700;
+  --ifm-button-border-radius: 999px;
+  --ifm-card-border-radius: 16px;
+  --bifrost-ink: #0f1015;
+  --bifrost-surface: #ffffff;
+  --bifrost-section: #f2f4f5;
+  --bifrost-border: #dde2e5;
+  --bifrost-teal: #0bb7a7;
+  --bifrost-mint: #86ded5;
+  --bifrost-peach: #ffe9cf;
+  --bifrost-orange: #ffb582;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.08);
+}
+
+.navbar__title {
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+/* Hero -------------------------------------------------------------------- */
+
+.bifrostHero {
+  padding: 4rem 1rem 3rem;
+  text-align: center;
+  border-bottom: 1px solid var(--bifrost-border);
+}
+
+.bifrostHero h1 {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  margin-bottom: 0.5rem;
+}
+
+.bifrostHero p {
+  max-width: 46rem;
+  margin: 0 auto 1.5rem;
+  font-size: 1.15rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* App grid ---------------------------------------------------------------- */
+
+.bifrostGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1.25rem;
+  padding: 2.5rem 0 3rem;
+}
+
+.bifrostCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border: 1px solid var(--bifrost-border);
+  border-radius: 12px;
+  background: var(--bifrost-surface);
+  color: inherit;
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+a.bifrostCard:hover,
+a.bifrostCard:focus-visible {
+  text-decoration: none;
+  color: inherit;
+  border-color: var(--ifm-color-primary);
+  transform: translateY(-2px);
+}
+
+/* The app marks are square wordmarks on white, so they keep their own plate
+   in dark mode instead of dissolving into the page background. */
+.bifrostCard img {
+  width: 100%;
+  max-width: 8.5rem;
+  border-radius: 8px;
+  background: #ffffff;
+  align-self: center;
+}
+
+.bifrostCard h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.bifrostCard p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* Secondary link row ------------------------------------------------------ */
+
+.bifrostLinks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.25rem;
+}
+
+/* Developer band: set apart from the app grid so the paths do not read as apps. */
+.bifrostBand {
+  margin-top: 1rem;
+  padding: 3rem 0 4rem;
+  border-top: 1px solid var(--bifrost-border);
+  background: var(--ifm-color-emphasis-100);
+}
+
+.bifrostBand h2 {
+  margin-bottom: 0.5rem;
+}
+
+.bifrostBandLead {
+  max-width: 46rem;
+  margin-bottom: 1.75rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.bifrostPath {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.25rem 1.25rem 1.1rem;
+  border-left: 4px solid var(--ifm-color-primary);
+  border-radius: 0 12px 12px 0;
+  background: var(--ifm-background-color);
+  color: inherit;
+  transition: transform 120ms ease;
+}
+
+.bifrostPath:hover,
+.bifrostPath:focus-visible {
+  text-decoration: none;
+  color: inherit;
+  transform: translateX(3px);
+}
+
+.bifrostPath h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.bifrostPath p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.bifrostPathCta {
+  margin-top: auto;
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+}
+
+/* Screenshots in docs: a frame so light Business Central pages stand out in dark mode. */
+.markdown img {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 6px;
+  margin: 0.5rem 0 1rem;
+}
+
+/* The apps group on the right of the navbar: a small "Apps" label, then Foundation and the
+   additional apps, each in its own frame. */
+.navAppsLabel {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.65;
+  margin-right: 0.35rem;
+}
+@media (min-width: 997px) {
+  .navbar__item.navAppsItem,
+  .navbar__link.navAppsItem {
+    border: 1px solid var(--ifm-color-emphasis-300);
+    border-radius: 8px;
+    margin: 0 0.2rem;
+    padding: 0.3rem 0.75rem;
+  }
+  .navbar__item.dropdown.navAppsItem > .navbar__link { padding: 0; }
+}
+
+/* Home: the request path in three steps, and the chapter doors. */
+.bifrostSteps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1.5rem;
+  margin: 1rem 0 2.5rem;
+  counter-reset: step;
+}
+
+.bifrostStep {
+  border-top: 3px solid var(--ifm-color-primary);
+  padding-top: 0.75rem;
+}
+
+.bifrostStep h3 {
+  margin-bottom: 0.35rem;
+}
+
+.bifrostStep p {
+  margin: 0;
+}
+
+/* Visible keyboard focus on the linked boxes. */
+a.bifrostCard:focus-visible,
+.bifrostPath:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* The menu holds one item per role; keep each label on one line ("Set it up", "How it works")
+   and tighten the spacing a little so the items fit next to the apps group. */
+.navbar__items .navbar__link {
+  white-space: nowrap;
+}
+@media (min-width: 997px) {
+  .navbar__items:not(.navbar__items--right) .navbar__item {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+}
+
+/* The Apps menu on the right of the navbar: one framed button that opens Foundation and the apps. */
+@media (min-width: 997px) {
+  .navbar__item.dropdown.navAppsMenu > .navbar__link {
+    border: 1px solid var(--ifm-color-emphasis-300);
+    border-radius: 8px;
+    padding: 0.3rem 0.75rem;
+  }
+}
+
+/* Setup panels: expandable step-by-step blocks on setup pages
+   (<details className="setup-panel"> with a title and a meta line in the summary). */
+.markdown details.setup-panel {
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: var(--ifm-color-emphasis-300);
+  --docusaurus-details-decoration-color: var(--ifm-color-emphasis-200);
+  margin: 0 0 1rem;
+  padding: 0;
+  color: var(--ifm-font-color-base);
+  background: var(--ifm-background-surface-color);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-left: 4px solid var(--ifm-color-primary);
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 5%);
+  transition: box-shadow 150ms ease;
+}
+
+.markdown details.setup-panel:hover {
+  box-shadow: 0 4px 14px rgb(0 0 0 / 8%);
+}
+
+.markdown details.setup-panel > summary {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.9rem 3rem 0.9rem 1.25rem;
+  border-radius: 12px;
+}
+
+.markdown details.setup-panel > summary::before {
+  top: 50%;
+  left: auto;
+  right: 1.35rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-style: solid;
+  border-color: var(--ifm-color-primary);
+  border-width: 0 2px 2px 0;
+  transform: translateY(-70%) rotate(45deg);
+  transform-origin: center;
+}
+
+.markdown details.setup-panel[data-collapsed='false'] > summary::before,
+.markdown details.setup-panel[open]:not([data-collapsed]) > summary::before {
+  transform: translateY(-30%) rotate(-135deg);
+}
+
+.setup-panel__title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ifm-heading-color);
+}
+
+.setup-panel__meta {
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.markdown details.setup-panel > div > div {
+  margin-top: 0;
+  padding: 1rem 1.25rem 0.25rem;
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+
+/* Homepage: a light rounded box around "What it looks like" and the role demo. */
+.bifrostShowcase {
+  margin: 2.5rem 0;
+  padding: 1.75rem 1.75rem 1.25rem;
+  background: color-mix(in srgb, var(--ifm-color-primary) 4%, var(--ifm-background-color));
+  border: 1px solid color-mix(in srgb, var(--ifm-color-primary) 22%, transparent);
+  border-radius: 24px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 4%), 0 8px 24px rgb(0 0 0 / 4%);
+}
+
+.bifrostShowcase > h2 {
+  margin-top: 0;
+}
+
+.bifrostShowcase section[aria-label] {
+  margin-bottom: 1rem;
+}
+
+.bifrostShowcaseNote {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .bifrostShowcase {
+    padding: 1.25rem 1rem 1rem;
+    border-radius: 18px;
+  }
+}
+
+/* Origo look: shared pieces ------------------------------------------------ */
+
+.navbar {
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--bifrost-border);
+  box-shadow: none;
+}
+
+.navbar__logo img {
+  height: 30px;
+  width: auto;
+}
+
+.navbar__brand {
+  flex-shrink: 0;
+}
+
+.button {
+  font-weight: 600;
+}
+
+.button--secondary {
+  background: transparent;
+  border: 1.5px solid var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+.button--secondary:hover {
+  background: #e3f6f4;
+  color: var(--ifm-color-primary-darkest);
+}
+
+.bifrostCard,
+.bifrostPath,
+.bifrostStep {
+  border-radius: 16px;
+}
+
+.footer--dark {
+  --ifm-footer-link-color: #cfd6da;
+  --ifm-footer-title-color: #ffffff;
+}
+
+.footer__logo {
+  height: 36px;
+  width: auto;
+}
+
+.navbar__item.navCta {
+  margin-left: 0.5rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  background: var(--ifm-color-primary);
+  color: #fff;
+  font-weight: 600;
+}
+
+.navbar__item.navCta:hover {
+  background: var(--ifm-color-primary-darkest);
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar__item.navCtaGhost {
+  background: transparent;
+  color: var(--ifm-color-primary);
+  border: 1.5px solid var(--ifm-color-primary);
+}
+
+.navbar__item.navCtaGhost:hover {
+  background: #e3f6f4;
+  color: var(--ifm-color-primary);
+}
+
+.navCta svg {
+  display: none;
+}
+
+@media (max-width: 1600px) {
+  .navbar__item.navCtaGhost { display: none; }
+}
+
+@media (max-width: 1400px) {
+  .navbar__item.navCta { display: none; }
+}
+
+@media (min-width: 997px) and (max-width: 1200px) {
+  .navbar__search { display: none; }
+}
+
+/* Footer, like the approved mock-up: near-black, logo on top, short columns. */
+.footer {
+  padding: 3rem max(5vw, 16px) 2rem;
+}
+
+.footer__logo {
+  height: 40px;
+  margin-bottom: 0.25rem;
+}
+
+.footer__title {
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer__link-item {
+  font-size: 0.95rem;
+  line-height: 2;
+}
+
+.footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+}
+
+.footer__copyright {
+  font-size: 0.85rem;
+  color: #8d959c;
+}

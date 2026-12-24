@@ -1,0 +1,87 @@
+{
+  "name": "bifrost-docs",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "docusaurus": "docusaurus",
+    "start": "docusaurus start",
+    "start:is": "cross-env DOCUSAURUS_LOCALE=is-IS docusaurus start --locale is-IS --port 3001",
+    "build:en": "cross-env DOCUSAURUS_LOCALE=en-US docusaurus build --locale en-US --out-dir build/en-us",
+    "build:is": "cross-env DOCUSAURUS_LOCALE=is-IS docusaurus build --locale is-IS --out-dir build/is-is",
+    "build": "npm run test:release-overview && npm run check:release-overview && node tools/copy-apps-json.mjs && npm run build:en && npm run build:is && node tools/build-root.mjs && npm run test:site-consistency && npm run check:links && npm run check:structure && npm run test:example-prompts && npm run check:example-prompts && npm run test:site-path && npm run test:apps-links && npm run test:app-sidebar && npm run check:built-links && npm run test:public-names && npm run check:public-names",
+    "build:en-only": "npm run test:release-overview && npm run check:release-overview && node tools/copy-apps-json.mjs && npm run build:en && node tools/build-root.mjs && npm run test:site-consistency && npm run check:links && npm run check:structure && npm run test:example-prompts && npm run check:example-prompts && npm run test:site-path && npm run test:apps-links && npm run test:app-sidebar && npm run check:built-links && npm run test:public-names && npm run check:public-names",
+    "build:all": "npm run build",
+    "serve": "docusaurus serve --dir build --port 3000",
+    "clear": "docusaurus clear",
+    "write-translations": "docusaurus write-translations --locale is-IS",
+    "validate:apps": "node tools/validate-apps.mjs",
+    "test:versions": "node --test tools/versions-file.test.mjs",
+    "test:site-consistency": "node --test tools/site-consistency.test.mjs",
+    "test:site-path": "node --test tools/site-path.test.mjs",
+    "test:apps-links": "node --test tools/apps-links.test.mjs",
+    "test:app-sidebar": "node --test tools/app-sidebar.test.mjs",
+    "check:public-names": "node tools/check-public-names.mjs",
+    "test:public-names": "node --test tools/public-names.test.mjs",
+    "check:built-links": "node tools/check-built-links.mjs",
+    "check:example-prompts": "node tools/check-example-prompts.mjs",
+    "test:example-prompts": "node --test tools/example-prompts.test.mjs",
+    "test:signals": "node --test tools/signals.test.mjs",
+    "test:guidance": "node --test tools/guidance.test.mjs",
+    "test:what-you-need": "node --test tools/what-you-need.test.mjs",
+    "typecheck": "tsc",
+    "check:ip-boundary": "npm run test:ip-boundary && node tools/check-docs.mjs ipBoundary",
+    "check:docs": "node tools/check-docs.mjs",
+    "check:links": "node tools/check-links.mjs",
+    "check:structure": "node tools/check-structure.mjs",
+    "check:live": "node tools/check-live.mjs",
+    "test:ip-boundary": "node --test tools/check-docs.test.mjs",
+    "check:release-overview": "node tools/check-release-overview.mjs",
+    "test:release-overview": "node --test tools/release-overview.test.mjs"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/faster": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@docusaurus/plugin-client-redirects": "3.10.2",
+    "@docusaurus/theme-mermaid": "3.10.2",
+    "@easyops-cn/docusaurus-search-local": "0.52.1",
+    "@mdx-js/react": "^3.0.0",
+    "clsx": "^2.0.0",
+    "prism-react-renderer": "^2.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@docusaurus/module-type-aliases": "3.10.2",
+    "@docusaurus/tsconfig": "3.10.2",
+    "@docusaurus/types": "3.10.2",
+    "@types/react": "^19.0.0",
+    "ajv": "8.20.0",
+    "ajv-formats": "2.1.1",
+    "cross-env": "10.1.0",
+    "turndown": "^7.2.2",
+    "turndown-plugin-gfm": "^1.0.2",
+    "typescript": "~6.0.2"
+  },
+  "browserslist": {
+    "production": [
+      ">0.5%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 3 chrome version",
+      "last 3 firefox version",
+      "last 5 safari version"
+    ]
+  },
+  "engines": {
+    "node": ">=20.0"
+  },
+  "allowScripts": {
+    "@swc/core@1.16.2": true,
+    "core-js@3.50.0": true
+  },
+  "description": "Documentation site for the Bifröst family of Business Central extensions",
+  "license": "MIT"
+}
