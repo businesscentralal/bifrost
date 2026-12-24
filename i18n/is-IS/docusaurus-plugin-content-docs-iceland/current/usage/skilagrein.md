@@ -78,13 +78,6 @@ hvor leiðin á við í dag. Ef hvorug er fær stöðvast athugun og sending á�
 [Þegar sending er stöðvuð](#when-sending-is-stopped). Sendingarheimild og þjónustuuppsetning innheimtuaðila eru aðskildar frá
 launaútreikningi.
 
-Fyrir dæmin hér að neðan skaltu fyrst biðja aðstoðarmanninn að velja hermi innheimtuaðila í prófunarappinu.
-Notaðu aðeins þann hermi fyrir dæmin; sendu þau aldrei til raunverulegs innheimtuaðila.
-
-:::tip[Dæmi um fyrirmæli]
-„Notaðu hermi innheimtuaðila í prófunarappinu fyrir þessi dæmi um iðgjaldaskilagrein september 2026. Ekki hafa samband við raunverulegan innheimtuaðila.“
-:::
-
 ### Búa til uppkast {#build-a-draft}
 
 Segðu aðstoðarmanninum mánuðinn og, ef þú vilt, innheimtuaðilana. Slepptu innheimtuaðilunum til að búa
@@ -115,8 +108,7 @@ og reiknar þau aldrei út frá öðrum gögnum.
    „Búðu til uppkast að iðgjaldaskilagrein september 2026 fyrir innheimtuaðila 9100 úr launum. Fyrir sjóð 1005 og færslutegund L skaltu taka með viðbótarreitinn launatákn með gildinu 001 fyrir starfsmann E1. Ekki senda neitt.“
    :::
 
-Notaðu hermi innheimtuaðila í prófunarappinu fyrir þetta dæmi. Þessir reitir, eins og aðrir hlutar nýju
-útgáfunnar, hafa aðeins verið prófaðir gegn hermi innheimtuaðila.
+Þessir reitir, eins og aðrir hlutar nýju útgáfunnar, hafa aðeins verið prófaðir gegn hermi innheimtuaðila.
 
 **Uppkast úr launum.** Hvert gildi nefnir sjóð, færslutegund og reit, og má nefna einn starfsmann. Gildi
 sem nefnir starfsmann er notað á línum þess starfsmanns. Gildi sem nefnir engan starfsmann er notað á

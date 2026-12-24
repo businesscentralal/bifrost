@@ -82,14 +82,13 @@ flowchart TD
 
 | Leið | Hvað keðjan gerir | Staðfest í prófunum fyrir |
 |---|---|---|
-| **Netskrefið býr til rafræna reikninginn** | Eitt skref tekur númer bókaða skjalsins, býr til rafræna reikninginn og sendir hann | Centara: reikninga og kreditreikninga. Advania: reikninga og kreditreikninga, þegar keðjan les fyrst haus, aðila, línur og VSK bókaða skjalsins og afhendir sendingarskrefinu |
+| **Netskrefið býr til rafræna reikninginn** | Eitt skref tekur númer bókaða skjalsins, býr til rafræna reikninginn og sendir hann | Advania, Unimaze og Centara: reikninga og kreditreikninga, beint út frá númeri bókaða skjalsins |
 | **Keðjan býr til skrána** | Skref lesa bókaða skjalið, búa til skrá rafræna reikningsins og hengja hana við bókaða skjalið. Síðasta skrefið skilar skránni til netsins | Unimaze: reikninga. Skráin var rétt búin til fyrir reikninga og kreditreikninga án afsláttar í Peppol BIS Billing 3.0 |
 
 Notaðu fyrri leiðina þar sem hún er í boði: hún hefur færri skref og netskrefið beitir eigin athugunum.
 Notaðu seinni leiðina þegar þú þarft skrána sjálfa, til dæmis til að geyma hana með bókaða skjalinu.
 
-Ekki hefur verið staðfest að hægt sé að senda beint út frá gildum bókaða skjalsins um Unimaze. Notaðu
-seinni leiðina þar.
+Öll þrjú netin styðja fyrri leiðina fyrir reikninga og kreditreikninga.
 
 ## Það sem er ólíkt milli neta
 

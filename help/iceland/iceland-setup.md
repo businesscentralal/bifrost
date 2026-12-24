@@ -124,15 +124,13 @@ The status never shows secret names or values.
   **Request Debug Mode** in Bifrost Setup keeps it in full while you troubleshoot; turn it off again
   afterwards.
 
-The Business Central administrator installs Bifrost Iceland beside Foundation, allows outgoing HTTP requests in the Bifrost Setup Wizard, and enters credentials on **Bifrost Iceland Setup**. The accountant or administrator checks **Registration No.** on **Company Information** and the Skilagrein collector passwords. Start with Skatturinn **Test**. If a value is missing, ask your consultant.
+The Business Central administrator installs Bifrost Iceland beside Foundation, allows outgoing HTTP requests in the Bifrost Setup Wizard, and enters credentials on **Bifrost Iceland Setup**. The accountant or administrator checks **Registration No.** on **Company Information** and the Skilagrein collector passwords. Start with Skatturinn **Test**.
 
 Seðlabanki Íslands rates, island.is lookups and the Icelandic reference data need no outside credential. Source: [Get it](/iceland/#get-it).
 
 ::what-you-need{app="iceland"}
 
 Skatturinn Test and Live each have their own passwords. Start with **Test**. The kennitala is **Registration No.** on **Company Information**, not a password on this page. When the capital income tax password is not stored, the payroll password is used.
-
-Issuer page not named in the published guides; ask your consultant. Documented source: [Bifrost Iceland Setup](https://docs.bifrost.origo.is/en-us/help/iceland/iceland-setup/)
 
 The customer enters any required secret on the Business Central page, using the **Set** actions. Never send secrets by email or chat. The page only reports **Stored** or **Not set**.
 
@@ -146,7 +144,6 @@ Accountant or administrator: set Registration No. on Company Information to the 
 Business Central administrator: assign the permission sets named in the Iceland overview to the people who may load the national registry, send returns or send SMS.
 Start with Skatturinn Test. Switch to Live only after a return has been checked from start to finish.
 The customer enters any required secret on the Business Central page. Never send secrets by email or chat.
-If a setup value is missing or unclear, ask your consultant.
 ```
 
 ## Try this

@@ -27,7 +27,7 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   rafrænan reikning á Peppol BIS 3.0 sniði, með PDF-skjali ef þú vilt. Bókaða skjalið er merkt sent, og
   skjali sem þegar hefur verið sent er hafnað, svo það fari ekki út tvisvar fyrir mistök.
   Aðstoðarmaðurinn eða keðja þarf aðeins númer bókaða skjalsins: forritið býr til rafræna
-  reikninginn úr því og sendir hann í gegnum Advania eða Unimaze í einu skrefi.
+  reikninginn úr því og sendir hann í gegnum Advania, Unimaze eða Centara í einu skrefi.
 - **Fylgst með því sem þú sendir.** Sæktu afhendingarstöðu sendra reikninga og kreditreikninga inn í
   Business Central, svo bókaða skjalið sýni hvort það hafi verið afhent. Lestu sögu skjals og
   niðurstöður prófana á því, eða opnaðu það eins og viðtakandinn sér það.
