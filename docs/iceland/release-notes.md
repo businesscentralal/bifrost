@@ -32,6 +32,9 @@ Not yet available on Microsoft AppSource.
   Source notes and field explanations help you review the figures. Add, change or remove recipients
   while preparing a draft; a change requires validation again. Correct a sent return with a new
   draft linked to the original. Sending requires confirmation.
+- Leave out pension, rehabilitation fund, union dues and union fund percentages when the collector publishes
+  a default. A percentage you give always wins, and the payslip lines show where each percentage came from.
+  Without a default the calculation is refused and says why. Tested only against a simulated collector.
 - Preview and import late-tax claim files, review skipped or duplicate lines, and list the claims
   waiting to be deducted.
 - Select Nova for SMS, store its credentials through protected setup actions and review delivery

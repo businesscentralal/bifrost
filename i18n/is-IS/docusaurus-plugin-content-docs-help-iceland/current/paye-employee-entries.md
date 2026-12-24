@@ -28,6 +28,10 @@ raðað eftir ári, mánuði, línu launamanns og röð þeirra á launaseðlinu
 | **Lýsing** | Lýsing línunnar. |
 | **Magn** | Magn í einingu línunnar. |
 | **Taxti** | Taxtinn sem notaður er til að reikna fjárhæðina. |
+| **Prósenta** | Hlutfallið sem línan notar. |
+| **Uppruni hlutfalls** | Hvaðan hlutfall í lífeyrissjóð, endurhæfingarsjóð eða til stéttarfélags kom: **Beiðni** þegar það var gefið upp með útreikningnum, eða **Sjálfgefið hjá innheimtuaðila** þegar því var sleppt og birt sjálfgefið hlutfall innheimtuaðilans var notað. |
+| **Dagsetning hlutfalls** | Dagurinn sem sjálfgefna hlutfallið var lesið. Aðeins útfyllt þegar uppruninn er **Sjálfgefið hjá innheimtuaðila**. |
+| **Sjálfgefið hlutfall innheimtuaðila** | Sjálfgefna hlutfallið hjá innheimtuaðilanum. Aðeins útfyllt þegar það er annað en notaða hlutfallið. |
 | **Fjárhæð** | Fjárhæð línunnar. |
 | **Staðgreiðslusvið** | Staðgreiðslusviðið sem línan leggst við. |
 | **Launamiðareitur** | Launamiðareiturinn sem línan leggst við. |
@@ -48,7 +52,16 @@ starfsmannsins í röð.
 
 **Sjá hvað fer í staðgreiðslu.** Síaðu **Staðgreiðslusvið** til að sjá hvaða línur leggjast við hvert svið.
 
+**Sjá hvaðan hlutfall kom.** Lestu **Uppruni hlutfalls** á línunni. Ef gildi er í **Sjálfgefið hlutfall
+innheimtuaðila** notar launaseðillinn annað hlutfall en það sem er sjálfgefið hjá innheimtuaðilanum.
+
 ## Gott að vita
 
 - **Prenta launaseðla** prentar alla launaseðla mánaðarins, ekki aðeins seðil valins starfsmanns.
 - Bakfærð lína er áfram á síðunni með **Bakfært** merkt, svo saga mánaðarins varðveitist.
+- **Uppruni hlutfalls** er auður á línum án slíks hlutfalls og á línum sem voru vistaðar áður en dálkurinn
+  bættist við. Þegar eldri óbókaður launaseðill er endurreiknaður haldast hlutföllin óbreytt og birtast sem **Beiðni**.
+- Óbókaður launaseðill heldur hlutfalli sínu og uppruna þess við endurreikning. Sjá
+  [Hvað verður um hlutföllin](/iceland/usage/payroll/#percentages-when-recalculated).
+- Prentaður launaseðill sýnir ekki upprunann.
+- Sjálfgefin hlutföll hafa aðeins verið prófuð gegn hermi innheimtuaðila, ekki gegn raunverulegum innheimtuaðila.

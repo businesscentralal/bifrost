@@ -26,10 +26,13 @@ tryggingagjald rates before calculating. Bifröst uses the rates stored on that 
 supply missing rates. See [Payroll withholding return](/iceland/payroll-withholding-return/).
 
 Give the assistant the inputs for this calculation: pay and benefits, dates, employment percentage,
-occupation, the share of personal allowance and any carry-in or spouse transfer, pension funds and
-employee/employer percentages, supplementary pension and union dues. State the applicable deduction
-limits and age limits too. These inputs come with the request; there are no payroll setup tables
-that supply employee percentages or accounting choices. Stored calculation inputs can be reused when
+occupation, the share of personal allowance and any carry-in or spouse transfer, and the pension funds
+and union with their collectors. State the applicable deduction limits and age limits too. Give a
+pension, rehabilitation fund, union dues or union fund percentage when it differs from the collector's
+default or when the collector has no default; see [When a percentage can be left out](#default-percentages).
+The employee's own supplementary pension percentage must always be given. These inputs come with the
+request; there are no payroll setup tables that supply employee percentages or accounting choices. A
+default percentage comes from the collector. Stored calculation inputs can be reused when
 you change an existing unposted payslip.
 
 Pension funds and unions must exist in the [Skilagrein lists](/iceland/usage/skilagrein/). Check the
@@ -41,7 +44,9 @@ refused. See [Payroll access](/iceland/usage/payroll-access/) for the roles requ
 Details that stay the same from month to month, such as salary, employment percentage (starfshlutfall),
 pension fund and percentages, supplementary pension (séreign), union and dues, the share of personal
 allowance (persónuafsláttur) and the payout bank account, can be kept on the employee in Business
-Central's standard **Confidential Information**. Each detail has its own confidential code.
+Central's standard **Confidential Information**. Each detail has its own confidential code. A percentage
+that follows the collector's default does not have to be stored; store an agreed percentage that differs
+from it. [What to keep on the employee](/iceland/usage/payroll-details/#keep-recurring-details) lists the rest.
 
 ### Create the payroll codes {#create-the-payroll-codes}
 
@@ -156,6 +161,35 @@ figures.
 4. Ask for a [preview](#preview-a-payslip). Calculation needs **BIF PAYROLL CALC ori**. Reading with
    VIEW grants no calculation rights: a VIEW-only calculation attempt is refused and creates no
    payslip.
+
+### When a percentage can be left out {#default-percentages}
+
+A collector can publish default percentages for its funds in its new version. When it does, these
+percentages can be left out of the request:
+
+- the employee's and the employer's share of the mandatory pension;
+- the employer's share of the supplementary pension;
+- the rehabilitation fund share;
+- union dues;
+- the employer's share to the union's funds.
+
+The fund or union and its collector must always be given. The employee's own supplementary pension
+percentage, the bases and the tax values never come from a default.
+
+| What the request contains | What the calculation does |
+|---|---|
+| A percentage, also 0 | Uses the percentage given. If it differs from the collector's default, the answer says so as information. |
+| An amount for the employer's supplementary pension or a union fund | Uses the amount instead of a percentage. No default is used. |
+| Neither, and the collector publishes a default | Uses the collector's default. |
+| Neither, and there is no default | Refuses the calculation, names the missing percentage and gives the reason, for example that the collector could not be read or publishes nothing for that fund. Nothing is saved. |
+
+A rehabilitation fund or union fund with neither a percentage nor an amount is no longer counted as 0.
+To use 0, give 0.
+
+A percentage kept in **Confidential Information** is used only when the assistant sends it. It then counts
+as a percentage given in the request.
+
+Default percentages have been tested only against a simulated collector, not against a live one.
 
 ### Who can see and change the details {#who-can-see-payroll-details}
 
@@ -278,7 +312,14 @@ posted or reversed). Reading them changes nothing.
 Each line shows its description and amount, the base and percentage where they apply, and the
 pension fund, union or collector it belongs to. A claimant's kennitala is masked. The answer
 contains only the employees you are allowed to see; for a month with many employees the assistant
-reads the payslips in batches. To print or send a payslip, use [Payslips](/iceland/usage/payslips/).
+reads the payslips in batches.
+
+The answer also shows where each pension, rehabilitation fund and union percentage came from: the request
+or the collector's default, and for a default the day it was read. **Payslip Lines** shows the same in
+**Percent Source** and the columns beside it; see [Payslip Lines](/help/iceland/paye-employee-entries/). The
+printed payslip and the PDF do not show the source.
+
+To print or send a payslip, use [Payslips](/iceland/usage/payslips/).
 
 ## Accrue an agreed bonus {#accrue-an-agreed-bonus}
 
@@ -349,9 +390,29 @@ See [accrued bonus balances in Payroll cost](/iceland/usage/payroll-cost/#accrue
 
 Lines keep their identity across changes. Changing one field keeps the others. Adding a line that
 already exists is refused unless you explicitly ask to update it. A full replacement needs all the
-inputs again. The document number and posting date stay fixed when editing an existing payslip.
+inputs again; a percentage that is then left out is read from the collector's current default. The document number and posting date stay fixed when editing an existing payslip.
 At least one earning or benefit line must remain; deleting the whole calculation is a separate choice.
 Posted or reversed payslips cannot be edited. Closed withholding or collector periods also prevent changes.
+
+### What happens to the percentages {#percentages-when-recalculated}
+
+An unposted payslip keeps its percentages and their source when it is recalculated or another line is
+changed. If a collector's default has changed since, the answer says so and the payslip keeps the old one.
+
+| Change | Percentage used |
+|---|---|
+| You give a new percentage | The one you give. |
+| You replace the whole payslip | The percentage given, otherwise the collector's current default. |
+| You change the fund, union or collector | A default from the old one is not kept. The default of the new one is read; without one, the calculation is refused until you give a percentage. A percentage you gave earlier stays until you give a new one. |
+| You change a value in **Confidential Information** | No effect until the assistant sends the new value. |
+| You calculate a new month | The percentage given, otherwise the collector's current default. |
+
+Payslips saved before this version keep their figures when recalculated, also a rehabilitation fund or
+union fund share that was counted as 0.
+
+**Example with invented figures:** a September payslip was saved with a collector default of 4%. The
+collector then changes its default to 4.5%. Recalculating September still uses 4%, and the answer says that
+the default is now 4.5%. The October payslip uses 4.5% if no percentage is given.
 
 ## Delete a calculation {#delete-a-calculation}
 
