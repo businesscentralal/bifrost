@@ -122,7 +122,7 @@ blocked.
 
 When the e-invoice came through **Advania** or **Unimaze**, tell the network that you received it, so
 the same document is not brought in again. Through **Unimaze** you can also tell the supplier that the
-invoice has been paid, or reject it. A rejection needs the reason and what the supplier should do.
+invoice has been paid, or reject it. When you reject, give the reason and what the supplier should do.
 
 :::tip[Example prompt]
 
