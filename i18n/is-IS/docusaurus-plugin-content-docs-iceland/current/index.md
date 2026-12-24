@@ -4,7 +4,7 @@ title: "Bifröst Ísland"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Íslensk þjónusta í Business Central úr aðstoð eða samþættingu — þjóðskrá, skil á VSK, staðgreiðslu og fjármagnstekjuskatti, gengi og vextir Seðlabankans, Skilagrein, island.is og SMS."
+description: "Íslensk þjónusta í Business Central frá aðstoðarmanni eða samþættingu — þjóðskrá, skil á VSK, staðgreiðslu og fjármagnstekjuskatti, gengi og vextir Seðlabankans, Skilagrein, island.is og SMS."
 ---
 
 # Bifröst Ísland
