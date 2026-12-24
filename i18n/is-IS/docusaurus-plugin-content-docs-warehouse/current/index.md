@@ -67,7 +67,7 @@ Opnaðu **Setja upp Bifröst vöruhús** undir **Tengt** á Bifröst-síðunni e
 
 ## Gott að vita {#good-to-know}
 
-- **Það vinnur sem þú.** Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og er skráð á **Bifrost Messages**.
+- **Það vinnur sem þú.** Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og er skráð á síðunni **Bifröst skilaboð**.
 - **Bókun er sérstök heimild.** Til að bóka móttökur og afhendingar og skrá tínslur og fráganga þarf
   `BIFROST WhsePost ori` til viðbótar við lestrar- og skrifheimildirnar, og til að reikningsfæra
   afhendingu þarf líka `BIFROST WhseInv ori`. Samþætting getur stofnað vöruhúsaskjöl án þess að geta

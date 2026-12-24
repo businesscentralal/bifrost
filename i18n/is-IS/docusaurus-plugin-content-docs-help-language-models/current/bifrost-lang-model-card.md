@@ -18,13 +18,13 @@ breytir verðinu.
 | **Verð á milljón inntakstákna** | Áætlað verð fyrir hverja milljón token sem eru send inn. |
 | **Verð á milljón úttakstákna** | Áætlað verð fyrir hverja milljón token sem berast. |
 | **Gjaldmiðill notkunar** | Gjaldmiðillinn sem kostnaðurinn er reiknaður í. |
-| **Inntakstákn þessa mánaðar** | Inntakstákn þessa líkans í þessum mánuði, í völdum gjaldmiðli, úr nákvæmu skránni og dagsamtölunum. |
-| **Úttakstákn þessa mánaðar** | Úttakstákn, talin á sama hátt. |
+| **Inntakstákn þessa mánaðar** | Token sem voru send inn til þessa líkans í þessum mánuði, í völdum gjaldmiðli, úr nákvæmu skránni og dagsamtölunum. |
+| **Úttakstákn þessa mánaðar** | Token sem bárust frá líkaninu, talin á sama hátt. |
 | **Kostnaður þessa mánaðar** | Áætlaður kostnaður þessa líkans í þessum mánuði, í völdum gjaldmiðli. Upphæðir í öðrum gjaldmiðli eru ekki lagðar við. |
 
-**Notkunarskrá** opnar lista yfir köllin: tákn inn og út, tákn í skyndiminni og röktákn þegar veitan
+**Notkunarskrá** opnar lista yfir köllin: token inn og út, token úr skyndiminni og token í röksemdafærslu þegar veitan
 skilar þeim, tímalengd, líkan, hvaðan kallið kom, hver spurði og hvort það tókst. Spurningin, svarið,
-skrár og lyklar eru ekki geymd. Ef veitan skilar ekki táknafjölda segir skráin það.
+skrár og lyklar eru ekki geymd. Ef veitan skilar ekki fjölda token segir skráin það.
 
 Á notkunarskránni:
 

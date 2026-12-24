@@ -40,7 +40,7 @@ eða ferð á verkhluta, og lokar heimsókninni.
 
 - **Virkt hefur ekki áhrif á tímaskýrslur.** Stofnun, innsending, samþykkt, bókun og safnvistun
   tímaskýrslna, notkunarlínur og vettvangsheimsóknir eru óháðar þessum reit. Þær ráðast af heimildum
-  notandans til tímaskýrslna og af heimildasöfnum forritsins.
+  notandans til tímaskýrslna og af heimildasamstæðum forritsins.
 - **Að kveikja á reitnum veitir engar heimildir.** Notendur þurfa áfram eigin heimildir í Business Central
   til verkefna og `BIFROST Read ori` eða `BIFROST Full ori` frá Bifröst. Aðgerð sem notandinn hefur ekki
   heimild til er ekki boðin aðstoðarmanninum.

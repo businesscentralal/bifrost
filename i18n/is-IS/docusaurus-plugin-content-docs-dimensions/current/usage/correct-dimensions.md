@@ -11,7 +11,7 @@ Notaðu þessar leiðbeiningar þegar vídd vantar á bókaða færslu eða víd
 
 ## Áður en þú byrjar {#before-you-start}
 
-1. Athugaðu [uppsetningu og heimildir](../index.md#before-you-start). Lestrarheimildir þarf til að finna færslur og yfirfara forskoðun. Fullt heimildasafn Bifröst vídda þarf til að framkvæma leiðréttingu. Þú þarft líka aðgang að bókuðu færslunum sem þú vilt skoða.
+1. Athugaðu [uppsetningu og heimildir](../index.md#before-you-start). Lestrarheimildir þarf til að finna færslur og yfirfara forskoðun. Fulla heimildasamstæðu Bifröst vídda þarf til að framkvæma leiðréttingu. Þú þarft líka aðgang að bókuðu færslunum sem þú vilt skoða.
 2. Biddu aðstoðina að sýna uppsetningu víddaleiðréttinga fyrir núverandi fyrirtæki. Athugaðu hvort ástæðu sé krafist, hvaða víddir eru á læstum lista og hvenær leiðréttingar keyra í bakgrunni. Ræddu við kerfisstjóra áður en þessum stillingum er breytt.
 
    :::tip[Dæmi um fyrirmæli]

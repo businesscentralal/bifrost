@@ -24,7 +24,7 @@ Lestu bókaða losun eftir umfangi og tímabili, þar á meðal CO2, CH4, N2O, C
 
 Stofnaðu eða uppfærðu sjálfbærnireikninga, flokka og undirflokkana sem þú tilgreinir, og skorkort með markmiðum. Bættu við óbókuðum bókarlínum, athugaðu keyrsluna og forskoðaðu bókunina. Bókaðu þegar þú staðfestir línufjöldann úr forskoðuninni og bakfærðu bókaðar færslur þegar þú staðfestir fjölda þeirra. Fjarlægðu valdar óbókaðar línur þegar leiðrétta þarf keyrslu áður en hún er bókuð.
 
-Forritið krefst Bifröst Foundation, sjálfbærniforrits Microsoft og heimilda fyrir vinnunni sem er framkvæmd. Bókun skrifar sjálfbærnifærslur; yfirfarðu forskoðunina áður en þú staðfestir. Línufjöldi sem stemmir ekki lengur við keyrsluna bókar engu. Endurtekin beiðni um að bæta við línum býr til fleiri línur. Heimildasettið til lestrar getur ekki breytt gögnum og bókun krefst sérstakrar bókunarheimildar.
+Forritið krefst Bifröst Foundation, sjálfbærniforrits Microsoft og heimilda fyrir vinnunni sem er framkvæmd. Bókun skrifar sjálfbærnifærslur; yfirfarðu forskoðunina áður en þú staðfestir. Línufjöldi sem stemmir ekki lengur við keyrsluna bókar engu. Endurtekin beiðni um að bæta við línum býr til fleiri línur. Heimildasamstæðan til lestrar getur ekki breytt gögnum og bókun krefst sérstakrar bókunarheimildar.
 
 ## Leitarorð {#search-keywords}
 

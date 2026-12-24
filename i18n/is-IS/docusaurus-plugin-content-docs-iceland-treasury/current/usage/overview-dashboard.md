@@ -56,7 +56,7 @@ flowchart LR
 
    :::
 
-Hluti sem þú mátt ekki lesa sýnir skilaboð sín, ekki tóman lista. Kortanúmer og tókar eru aldrei sýnd.
+Hluti sem þú mátt ekki lesa sýnir skilaboð sín, ekki tóman lista. Kortanúmer og token eru aldrei sýnd.
 
 Sjá [Mælaborð Bifröst](/help/foundation/bifrost-dashboards/) um skoðarann, uppfærslu, PDF og Excel.
 

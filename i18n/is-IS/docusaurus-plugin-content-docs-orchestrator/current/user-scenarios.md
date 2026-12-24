@@ -30,7 +30,7 @@ Fyrir tölvupósttilkynningar þarf að setja upp tölvupóstreikning í Busines
 Sumar sviðsmyndir eru keyrðar í gegnum aðstoðarmann (til dæmis Copilot, ChatGPT eða Claude) sem er
 tengdur við sandkassann í gegnum MCP-þjón Bifröst, eins og lýst er í
 [Tengdu aðstoðarmanninn](/setup/#connect-your-ai). Hver beiðni aðstoðarmannsins er skráð á síðunni
-**Bifrost Messages** í Business Central, þar sem prófandinn getur skoðað stöðu hennar og niðurstöðu.
+**Bifröst skilaboð** í Business Central, þar sem prófandinn getur skoðað stöðu hennar og niðurstöðu.
 
 ---
 
@@ -243,11 +243,11 @@ tengdur við sandkassann í gegnum MCP-þjón Bifröst, eins og lýst er í
 
 ---
 
-## Heimildasöfn {#permission-sets}
+## Heimildasamstæður {#permission-sets}
 
-Sviðsmyndirnar hér að ofan nota eitt eða fleiri af eftirfarandi úthlutanlegu heimildasöfnum, auk heimildasafna Bifrost Foundation:
+Sviðsmyndirnar hér að ofan nota eina eða fleiri af eftirfarandi úthlutanlegum heimildasamstæðum, auk heimildasamstæðna Bifrost Foundation:
 
-| Heimildasafn | Veitir |
+| Heimildasamstæða | Veitir |
 | --- | --- |
 | `BIFROST Orchestr ori` | Fulla notkun Bifröst stjórnanda |
 | `BIFROST OrchSet ori` | Uppsetninguna, endurtekningarsniðmát, uppsetningarleiðsögnina og leyndarmál forritsins |

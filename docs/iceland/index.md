@@ -94,7 +94,7 @@ exchange rates from Seðlabanki Íslands, the island.is lookups and the referenc
 | 2 | In the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), allow outgoing HTTP requests for the app and enter the credentials you have. Nothing reaches an outside service until HTTP requests are allowed. | Business Central administrator |
 | 3 | Open **Bifrost Iceland Setup** (from **Bifrost Setup**), choose Skatturinn **Test** or **Live**, enter the Umsjá license number and, for SMS, choose the provider (Síminn by default, or Nova) and enter its sign-in details and sender. | Business Central administrator |
 | 4 | Make sure **Registration No.** on **Company Information** holds the company's kennitala. Skatturinn reads it from there. | Accountant or administrator |
-| 5 | For Skilagrein, open **Skilagrein Collectors** and set the web service password of each collector you send to. | Accountant or administrator |
+| 5 | For Skilagrein, open **Skilagrein Collectors** and set the web service password of each collector you send to. For a collector that has opened the new version of Skilagrein, also store its credentials with **Set New Version Credentials**. | Accountant or administrator |
 | 6 | Assign access for each person’s tasks; see [Payroll access](/iceland/usage/payroll-access/). | Business Central administrator |
 
 The help of the setup page has the details: [Bifrost Iceland Setup](/help/iceland/iceland-setup/). It

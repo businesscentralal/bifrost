@@ -21,7 +21,7 @@ Stjórnandi opnar **Uppsetning Bifröst › Uppsetning notenda**, velur notandan
 | **Sjálfvirkt** | Setan er samþykkt án sérstaks samþykkisskrefs. Þetta er sjálfgefið, einnig fyrir notendur án notandauppsetningar í Bifröst. |
 | **Handvirkt** | Fyrsta viðskiptabeiðnin er stöðvuð þar til notandinn samþykkir upprunann í Business Central. |
 
-Notaðu handvirkt samþykki þegar notendur eiga að yfirfara hvern nýjan uppruna áður en hann vinnur í þeirra nafni. Sjá uppsetningu og heimildir í [Ritli notandauppsetningar](/help/foundation/bifrost-user-setup-editor/) og [Heimildasöfnum og hliðum](/documentation/end-customers/permissions/).
+Notaðu handvirkt samþykki þegar notendur eiga að yfirfara hvern nýjan uppruna áður en hann vinnur í þeirra nafni. Sjá uppsetningu og heimildir í [Ritli notandauppsetningar](/help/foundation/bifrost-user-setup-editor/) og [Heimildasamstæðum og hliðum](/documentation/end-customers/permissions/).
 
 Samþykki gildir fyrir **einn notanda, einn uppruna og eitt fyrirtæki**. Annar notandi, annar uppruni eða annað fyrirtæki þarf eigið samþykki. Utan uppsetningarhams rennur samþykki ekki út.
 
@@ -66,12 +66,12 @@ Aðstoðarmaðurinn athugar samþykki aftur öðru hverju. Samþykki sem þú ve
 
 ## Hver má samþykkja setu? {#who-may-approve}
 
-| Heimildasafn | Tilgangur |
+| Heimildasamstæða | Tilgangur |
 | --- | --- |
 | `BIFROST SrcApOwn ori` | Samþykkja eigin uppruna setu. |
 | `BIFROST SrcApAdm ori` | Stjórnunarheimild fyrir samþykki setu. |
 
-Hver notandi samþykkir sínar eigin setur á samþykkissíðunni: hún sýnir uppruna innskráða notandans. Stjórnandi getur aðstoðað með heimildir og kallara; síðan býður ekki upp á að velja uppruna annars notanda. Sjá [Heimildasöfn og hlið](/documentation/end-customers/permissions/) áður en aðgangi er úthlutað.
+Hver notandi samþykkir sínar eigin setur á samþykkissíðunni: hún sýnir uppruna innskráða notandans. Stjórnandi getur aðstoðað með heimildir og kallara; síðan býður ekki upp á að velja uppruna annars notanda. Sjá [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) áður en aðgangi er úthlutað.
 
 :::tip[Dæmi um fyrirmæli]
 „Má ég samþykkja mína eigin setu aðstoðarmannsins í þessu fyrirtæki, eða þarf stjórnandi að gera það?“

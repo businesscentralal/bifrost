@@ -19,7 +19,7 @@ Til að finna og leiðrétta færslur skaltu byrja á [Finna og leiðrétta víd
 
 2. Athugaðu að leiðréttingin sé ekki lengur í keyrslu, hafi skráðar línur og hafi ekki þegar verið afturkölluð. Bakgrunnsleiðrétting sem mistókst getur hafa lokið nokkrum lotum; hægt er að afturkalla þær skráðu breytingar.
 3. Athugaðu að línurnar séu enn til og hafi enn víddirnar sem voru skráðar sem niðurstaða leiðréttingarinnar. Síðari leiðrétting eða bókun sem breytti línu kemur í veg fyrir afturköllun. Yfirfarðu línurnar sem synjunin nefnir; afturkallaðu síðari leiðréttingu fyrst ef það á við eða undirbúðu nýja leiðréttingu.
-4. Athugaðu [heimildir og bókunartímabil](./correct-dimensions.md#before-you-start). Afturköllun krefst fulls heimildasafns Bifröst vídda. Ef einhver skráð lína er utan leyfilegs bókunartímabils er allri afturkölluninni hafnað og engu breytt.
+4. Athugaðu [heimildir og bókunartímabil](./correct-dimensions.md#before-you-start). Afturköllun krefst fullrar heimildasamstæðu Bifröst vídda. Ef einhver skráð lína er utan leyfilegs bókunartímabils er allri afturkölluninni hafnað og engu breytt.
 5. Yfirfarðu synjanir vegna læstra vídda. Breytingu á vídd sem er á öðrum hvorum læsta lista víddaleiðréttinga er hafnað. Læst vídd eða víddargildi í gömlu víddunum kemur líka í veg fyrir endurheimt. Biddu ábyrgan kerfisstjóra að yfirfara viðeigandi takmörkun; ekki er hægt að hnekkja henni við afturköllun.
 
 ![Fyrir afturköllun hefur æfingafærslan víddina GUIDEAREA með gildinu NORTH. Berðu þetta saman við leiðréttingarsöguna hjá aðstoðinni.](/img/guides/is-is/dimensions-undo-correction-before.png)

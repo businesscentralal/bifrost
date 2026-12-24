@@ -86,8 +86,8 @@ uppsett eða að fyrirtækið eigi engar vörur.
 - Að kveikja á sviði veitir enga heimild. Þau sem kalla þurfa áfram eigin heimildir í Business Central
   og `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst.
 - Bókun flutnings- og samsetningarpantana, bókun eða forskoðun endurflokkunar- og endurmatsbóka,
-  kostnaðarleiðrétting og bókun birgðakostnaðar í fjárhag þurfa auk þess heimildasafnið
-  **Bókunarhlið birgða** (`BIFROST InvPost ori`). Það safn leyfir notanda líka að opna þessa síðu og
+  kostnaðarleiðrétting og bókun birgðakostnaðar í fjárhag þurfa auk þess heimildasamstæðuna
+  **Bókunarhlið birgða** (`BIFROST InvPost ori`). Sú heimildasamstæða leyfir notanda líka að opna þessa síðu og
   breyta henni.
 - Aðstoð getur ekki breytt stillingum þessarar síðu í gegnum almennar gagnaaðgerðir Bifröst; breyttu
   þeim hér.

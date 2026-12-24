@@ -152,7 +152,7 @@ Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Busine
 Ef uppsetningargildi vantar eða er óljóst skaltu spyrja ráðgjafann þinn.
 ```
 
-Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central með **Leyndarmál** og **Skrá...**. Aldrei senda leyndarmál með tölvupósti eða í spjalli. Ekki bæta lykilorðum, lyklum eða aðgangstáknum við slóðina eða tengitextann. Sjá [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/).
+Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central með **Leyndarmál** og **Skrá...**. Aldrei senda leyndarmál með tölvupósti eða í spjalli. Ekki bæta lykilorðum, lyklum eða access token við slóðina eða tengitextann. Sjá [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/).
 
 ## Prófaðu þetta
 
