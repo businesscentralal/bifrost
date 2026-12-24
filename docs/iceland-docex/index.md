@@ -28,7 +28,6 @@ with [How Bifröst works](/documentation/how-it-works/).*
   has already been sent is refused, so it does not go out twice by mistake.
   Your assistant or a playbook only needs the number of the posted document: the app creates the
   e-invoice from it and sends it through Advania, Unimaze or Centara in one step.
-  These paths are supported by the app source; this is not a claim of live-network verification.
 - **Follow what you sent.** Bring the delivery status of sent invoices and credit memos into Business
   Central, so the posted document shows whether it was delivered. Read a document's history and
   validation results, or open it as the recipient sees it.

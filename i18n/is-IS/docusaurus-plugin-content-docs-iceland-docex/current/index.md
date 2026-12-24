@@ -28,7 +28,6 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   skjali sem þegar hefur verið sent er hafnað, svo það fari ekki út tvisvar fyrir mistök.
   Aðstoðarmaðurinn eða keðja þarf aðeins númer bókaða skjalsins: forritið býr til rafræna
   reikninginn úr því og sendir hann í gegnum Advania, Unimaze eða Centara í einu skrefi.
-  Þessar leiðir eru studdar í forritskóðanum; hér er ekki fullyrt að þær hafi verið sannreyndar á raunverulegum skjalaskiptanetum.
 - **Fylgst með því sem þú sendir.** Sæktu afhendingarstöðu sendra reikninga og kreditreikninga inn í
   Business Central, svo bókaða skjalið sýni hvort það hafi verið afhent. Lestu sögu skjals og
   niðurstöður prófana á því, eða opnaðu það eins og viðtakandinn sér það.
