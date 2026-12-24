@@ -81,13 +81,13 @@ spjall. Þess vegna:
 - mundu að skilmálar veitandans ráða því hvernig hann fer með það sem hann fær.
 
 Bifröst geymir lykil veitandans í leyndarmálageymslu sinni, og notkunarskráin skráir hvert kall: hver
-spurði, hvaða líkan, tókar og tímalengd. Spurningin, svarið og skrárnar eru ekki geymd í
+spurði, hvaða líkan, token og tímalengd. Spurningin, svarið og skrárnar eru ekki geymd í
 notkunarskránni. Beiðni og svar keðjuskrefs eru geymd í skrefaskrá keðjunnar, eins og fyrir öll önnur
 skref. Sjá [Notkun, mörk og skrár](./usage-and-limits.md).
 
 ## Kostnaður og mörk
 
-- Veitandinn rukkar fyrir hvert kall til líkans, eftir tókum. Skref sem endurtekur sig fyrir hverja
+- Veitandinn rukkar fyrir hvert kall til líkans, eftir fjölda token. Skref sem endurtekur sig fyrir hverja
   færslu gerir eitt kall fyrir hverja færslu, svo takmarkaðu það sem fyrra skrefið les.
 - Hver uppfletting sem líkanið gerir er Bifröst-skilaboð, talin eins og öll önnur. Sjá
   [Notkun og reikningsfærsla](/licensing/usage-and-billing/).

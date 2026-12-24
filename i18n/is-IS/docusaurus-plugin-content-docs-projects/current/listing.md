@@ -99,7 +99,7 @@ vettvangsþjónusta.
 ### Hvernig það virkar {#how-it-works}
 
 1. Settu upp Bifrost Foundation og Bifrost Projects, og tengdu aðstoðarmanninn þinn við Bifröst.
-2. Farðu yfir **Uppsetning verkefna** og úthlutaðu heimildasöfnum fyrir verkefnavinnu, tímaskýrslur og
+2. Farðu yfir **Uppsetning verkefna** og úthlutaðu heimildasamstæðum fyrir verkefnavinnu, tímaskýrslur og
    vettvangsþjónustu.
 3. Biddu aðstoðarmanninn að vinna verkið: „Stofnaðu verkefni fyrir innréttingu nýju skrifstofunnar með
    þremur verkhlutum“, „Sýndu mér tímaskýrslulínurnar sem bíða samþykktar minnar“, „Byrjaðu vinnu á
