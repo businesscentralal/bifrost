@@ -12,7 +12,7 @@ heimildir sem erfast frá hópi gilda einnig.
 
 ## Velja hlutverk {#choose-a-role}
 
-| Heimildasafn | Verkefni sem það leyfir |
+| Heimildasamstæða | Verkefni sem hún leyfir |
 |---|---|
 | `BIF PAYROLL VIEW ori` | Lesa launatímabil og kvittanir, skoða launaseðilslínur, prenta launaseðla og flytja út Launaframtal. |
 | `BIF PAYROLL CALC ori` | Forskoða, reikna og breyta óbókuðum launum; inniheldur VIEW. |
@@ -20,7 +20,7 @@ heimildir sem erfast frá hópi gilda einnig.
 | `BIF PAYROLL FILE ori` | Villuprófa, senda og opna staðgreiðsluskil aftur; byggja, villuprófa og senda árleg gagnaskil; inniheldur VIEW. |
 | `BIF PAYROLL ALL ori` | POST og FILE saman, ásamt erfðum heimildum þeirra. |
 
-Eldra heimildasafnið `BIFROST Payroll ori` veitir eitt og sér ekki þessar aðgerðir. Skrifheimild á
+Eldri heimildasamstæðan `BIFROST Payroll ori` veitir ein og sér ekki þessar aðgerðir. Skrifheimild á
 töflu kemur ekki í stað launahlutverks. Hlutverkið Post bókar og bakfærir aðeins launaseðla.
 Það veitir ekki heimild til að útbúa eða bóka færslubók. Sá sem útbýr og bókar færslubókina
 þarf eigin færslubókarheimildir Business Central fyrir reikningana og keyrslurnar sem hann notar. Skil þurfa einnig viðeigandi þjónustuuppsetningu;
@@ -28,7 +28,7 @@ töflu kemur ekki í stað launahlutverks. Hlutverkið Post bókar og bakfærir 
 
 ## Hvaða hlutverk fyrir hvaða verk {#which-role-for-which-task}
 
-Notaðu heiti heimildasettanna nákvæmlega eins og þau birtast í Business Central; þeim er ekki breytt.
+Notaðu heiti heimildasamstæðnanna nákvæmlega eins og þau birtast í Business Central; þeim er ekki breytt.
 
 | Verk | Hlutverk sem er úthlutað |
 |---|---|

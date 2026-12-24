@@ -15,7 +15,7 @@ athugar hana og velur **Framkvæma**. Þessi síða er fyrir þann einstakling.
 
   :::tip[Dæmi um fyrirmæli]
 
-  „Undirbúðu breytingu sem gefur notandanum GUIDE-USER-A heimildasettið fyrir sölupantanir í þessu fyrirtæki. Ég framkvæmi hana sjálfur.“
+  „Undirbúðu breytingu sem gefur notandanum GUIDE-USER-A heimildasamstæðuna fyrir sölupantanir í þessu fyrirtæki. Ég framkvæmi hana sjálfur.“
 
   :::
 
@@ -25,7 +25,7 @@ athugar hana og velur **Framkvæma**. Þessi síða er fyrir þann einstakling.
 - Sumar beiðnir verður **annar en beiðandinn** að framkvæma. Reiturinn **Krefjast annars staðfestanda**
   sýnir það.
 
-Sjá [Hvernig aðgangur virkar](../index.md#how-access-works) um heimildasettin.
+Sjá [Hvernig aðgangur virkar](../index.md#how-access-works) um heimildasamstæðurnar.
 
 ## Opnaðu beiðnina {#open-the-request}
 

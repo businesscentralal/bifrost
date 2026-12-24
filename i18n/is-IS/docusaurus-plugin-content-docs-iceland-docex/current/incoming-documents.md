@@ -181,15 +181,33 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
 - **Sleppa má samtölum gjalda og afslátta í slíkri pöntun.** Þegar samtölu er sleppt eða hún er núll er hún
   reiknuð út frá einstökum færslum. Ef þú gefur aðrar samtölur upp verða þær að taka tillit til gjaldanna og afsláttanna.
 - **VSK af gjaldi er ekki reiknaður.** Gefðu VSK pöntunarinnar upp, með VSK-stofni sem inniheldur gjaldið.
+- **Á Peppol BIS 3.0 sniði geta gjöld og afslættir líka verið á einstökum línum slíkrar pöntunar.** Hvert gjald og hver
+  afsláttur er skrifaður á sína línu með ástæðu, sem er gefin upp sem texti eða kóði. Nettóupphæð línunnar sem þú gefur upp
+  þarf þegar að taka tillit til þeirra. Þau teljast ekki með í samtölum gjalda og afslátta pöntunarinnar. Pantanir á
+  Peppol BIS 2.0 og BII1 sniði geta ekki innihaldið þau.
 - **Pöntun sem er mynduð úr gögnum sem þú leggur til er hafnað þegar ekki er hægt að skrifa upphæðir hennar rétt.** Ekkert
-  er myndað eða vistað þegar eitthvað af þessu á við:
+  er myndað eða vistað og svarið nefnir reitinn sem þarf að leiðrétta. Í öllum sniðunum þremur er pöntun hafnað þegar
+  eitthvað af þessu á við:
   - Samtala gjalda er ekki núll og er önnur en summa gjaldanna.
   - Samtala afslátta er ekki núll og er önnur en summa afsláttanna.
   - Texta með ástæðu vantar á gjald eða afslátt á pöntunina í heild.
-  - Fyrirframgreiðsla er á pöntuninni og sniðið er Peppol BIS 2.0 eða BII1.
-  - Sléttun er á pöntuninni og sniðið er Peppol BIS 2.0 eða BII1.
+  - Upphæð gjalds eða afsláttar er neikvæð, á línu eða á pöntuninni í heild.
+  - Ekki er hægt að lesa gildi fyrir gjald, afslátt eða fyrirframgreiðslu, til dæmis upphæð sem er ekki tala.
 
-  Fyrirframgreiðsla eða sléttun sem er sleppt eða er núll er samþykkt í öllum sniðum.
+  Á Peppol BIS 3.0 sniði er pöntun einnig hafnað þegar eitthvað af þessu á við:
+  - Gjald eða afsláttur vísar í línu sem er ekki í pöntuninni.
+  - Upphæð vantar á gjald eða afslátt á línu. Núll er samþykkt.
+  - Bæði texta með ástæðu og ástæðukóða vantar á gjald eða afslátt á línu.
+  - Fyrirframgreiðslan er hærri en heildarupphæð með VSK að viðbættri sléttun.
+
+  Á Peppol BIS 2.0 og BII1 sniði er pöntun einnig hafnað þegar eitthvað af þessu á við:
+  - Gjald eða afsláttur er á línu.
+  - Fyrirframgreiðsla er á pöntuninni.
+  - Sléttun er á pöntuninni.
+
+  Fyrirframgreiðsla eða sléttun sem er sleppt eða er núll er samþykkt í öllum sniðum. Þessar reglur um gjöld, afslætti og
+  fyrirframgreiðslu eiga aðeins við um pantanir sem eru myndaðar úr gögnum sem þú leggur til. Þær eiga ekki við um
+  innkaupapöntun sem er mynduð beint úr Business Central, né um pöntunarsvör, vörulista eða reikninga.
 - **Hún getur vísað í fyrri reikninga.** Reikningur, kreditreikningur eða leiðréttur reikningur getur tilgreint einn
   eða fleiri fyrri reikninga, hvern með númeri og útgáfudegi ef hann er þekktur. Þegar þeir eru fleiri en einn
   skaltu gefa hverjum sitt raðnúmer; tilvísanirnar eru skrifaðar í hækkandi röð raðnúmera. Tilvísun sem er

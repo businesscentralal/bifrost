@@ -18,7 +18,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 | --- | --- |
 | Umhverfi | Sandkassi með Subscription Billing virkt |
 | Fyrirtæki | Sýnifyrirtækið, eða hvaða fyrirtæki sem er með Subscription Billing uppsett |
-| Notandi | Notandi með SUPER, eða með `BIFROST SubBil ori` auk heimildasafns Bifröst Foundation |
+| Notandi | Notandi með SUPER, eða með `BIFROST SubBil ori` auk heimildasamstæðu Bifröst Foundation |
 
 Þessi viðbót geymir engin eigin leyndarmál og kallar ekki á neina ytri þjónustu. Allt sem hún gerir keyrir inni í Business Central, á móti appi Microsoft, Subscription Billing.
 
@@ -29,8 +29,8 @@ description: "The scenarios Microsoft's validation team executes to certify this
 1. Setjið **Bifrost Foundation** upp og virkjið það — sjá uppsetningarleiðbeiningar Foundation-appsins.
 2. Setjið **Subscription Billing** (Microsoft) upp og keyrið leiðsagnaruppsetningu þess, svo Subscription Contract Setup, númeraraðir og reikningssniðmát séu til.
 3. Setjið **Bifrost Subscription Billing** upp.
-4. Úthlutið prófunarnotandanum heimildasafninu **Bifrost Sub. Billing** (`BIFROST SubBil ori`), auk heimilda hans í Bifröst Foundation.
-5. Tengið gervigreindaraðstoð (til dæmis Copilot, ChatGPT eða Claude) við sandkassann í gegnum MCP-þjón Bifrastar, eins og lýst er í [Tengdu gervigreindaraðstoðina](/setup/#connect-your-ai). Hver beiðni aðstoðarinnar er skráð á síðunni **Bifrost Messages** í Business Central.
+4. Úthlutið prófunarnotandanum heimildasamstæðunni **Bifrost Sub. Billing** (`BIFROST SubBil ori`), auk heimilda hans í Bifröst Foundation.
+5. Tengið gervigreindaraðstoð (til dæmis Copilot, ChatGPT eða Claude) við sandkassann í gegnum MCP-þjón Bifrastar, eins og lýst er í [Tengdu gervigreindaraðstoðina](/setup/#connect-your-ai). Hver beiðni aðstoðarinnar er skráð á síðunni **Bifröst skilaboð** í Business Central.
 
 ### Uppsetning fyrirtækis sem síðari sviðsmyndir byggja á
 
@@ -67,11 +67,11 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 1. Opnið **Extension Management**.
 2. Staðfestið að **Bifrost Subscription Billing** sé á listanum og uppsett.
 3. Staðfestið að forsendan **Bifrost Foundation** sé uppsett og birtist fyrir ofan.
-4. Opnið **Notendur**, veljið prófunarnotandann og staðfestið að hægt sé að úthluta heimildasafninu **Bifrost Sub. Billing**.
+4. Opnið **Notendur**, veljið prófunarnotandann og staðfestið að hægt sé að úthluta heimildasamstæðunni **Bifrost Sub. Billing**.
 
 ### Væntar niðurstöður
 - Viðbótin setst upp án villna.
-- Hægt er að úthluta heimildasafni hennar á notanda.
+- Hægt er að úthluta heimildasamstæðu hennar á notanda.
 
 ---
 
@@ -163,7 +163,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 ### Skref
 1. Biðjið aðstoðina: „Búðu til reikningstillögu fyrir reikningssniðmátið DOES-NOT-EXIST.“
 2. Biðjið aðstoðina að gera samningsreikning án þess að nefna samning, og segið henni að senda beiðnina eins og hún er.
-3. Opnið **Bifrost Messages** og finnið báðar beiðnirnar.
+3. Opnið **Bifröst skilaboð** og finnið báðar beiðnirnar.
 
 ### Væntar niðurstöður
 - Báðum beiðnum lýkur með villustöðu og læsilegum skilaboðum — sú fyrri nefnir reikningssniðmátið sem vantar, sú síðari samninginn sem vantar.
@@ -205,15 +205,15 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 **Svið:** Heimildaprófun
 
 ### Undirbúningur
-1. Búið til notanda **án** heimildasafnsins `BIFROST SubBil ori`, aðeins með aðgang að Bifröst Foundation.
+1. Búið til notanda **án** heimildasamstæðunnar `BIFROST SubBil ori`, aðeins með aðgang að Bifröst Foundation.
 
 ### Skref
 1. Tengið gervigreindaraðstoðina sem þann notanda og biðjið hana að búa til reikningstillögu fyrir reikningssniðmát sem er til.
 2. Úthlutið `BIFROST SubBil ori` og reynið aftur.
 
 ### Væntar niðurstöður
-- Án heimildasafnsins mistekst beiðnin með skýrri heimildavillu og ekkert er skrifað.
-- Með því tekst beiðnin — háð eigin heimildum notandans á töflum Subscription Billing, sem þessi viðbót víkkar ekki.
+- Án heimildasamstæðunnar mistekst beiðnin með skýrri heimildavillu og ekkert er skrifað.
+- Með henni tekst beiðnin — háð eigin heimildum notandans á töflum Subscription Billing, sem þessi viðbót víkkar ekki.
 
 ---
 

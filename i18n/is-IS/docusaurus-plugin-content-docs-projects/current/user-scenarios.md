@@ -25,7 +25,7 @@ byggir á, er sett upp af AppSource í sama sandkassa.
 Flestar sviðsmyndir eru keyrðar í gegnum aðstoðarmann (til dæmis Copilot, ChatGPT eða Claude) sem er
 tengdur við sandkassann með MCP-þjóni Bifröst, eins og lýst er í
 [Tengdu aðstoðarmanninn](/setup/#connect-your-ai). Hver beiðni aðstoðarmannsins er skráð á síðunni
-**Bifrost Messages** í Business Central, þar sem prófandinn getur skoðað stöðu hennar og niðurstöðu.
+**Bifröst skilaboð** í Business Central, þar sem prófandinn getur skoðað stöðu hennar og niðurstöðu.
 Niðurstöðurnar eru staðfestar á stöðluðum síðum Business Central.
 
 ---
@@ -34,7 +34,7 @@ Niðurstöðurnar eru staðfestar á stöðluðum síðum Business Central.
 
 Sviðsmynd 4 þarf tvo notendur í Business Central, því enginn getur samþykkt eigin tímaskýrslu:
 **starfsmann** sem á tímaskýrsluna og **samþykkjanda**. Hinar sviðsmyndirnar eru keyrðar sem einn
-notandi. Úthlutaðu heimildasöfnunum sem eru talin upp neðst á síðunni.
+notandi. Úthlutaðu heimildasamstæðunum sem eru taldar upp neðst á síðunni.
 
 ---
 
@@ -211,12 +211,12 @@ notandi. Úthlutaðu heimildasöfnunum sem eru talin upp neðst á síðunni.
 
 ---
 
-## Heimildasöfn {#permission-sets}
+## Heimildasamstæður {#permission-sets}
 
-Sviðsmyndirnar hér fyrir ofan nota þessi úthlutanlegu heimildasöfn, til viðbótar við heimildasöfn Bifrost
+Sviðsmyndirnar hér fyrir ofan nota þessar úthlutanlegu heimildasamstæður, til viðbótar við heimildasamstæður Bifrost
 Foundation:
 
-| Heimildasafn | Veitir | Úthlutað með |
+| Heimildasamstæða | Veitir | Úthlutað með |
 | --- | --- | --- |
 | `PROJ TS SELF ori` | Eigin tímaskýrslur notandans | `BIFROST Read ori` |
 | `PROJ TS APPROVER ori` | Samþykkt og höfnun tímaskýrslna sem beinast að notandanum | `BIFROST Read ori` |

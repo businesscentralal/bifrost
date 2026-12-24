@@ -76,7 +76,7 @@ Hjálp hverrar síðu segir nánar frá:
 [Bifröst keðjur](/help/orchestrator/playbooks/) og
 [Spjald vinnsluraðarafærslu](/help/orchestrator/scheduled-entry-card/).
 
-### Heimildasöfn {#permission-sets}
+### Heimildasamstæður {#permission-sets}
 
 | Safn | Fyrir |
 |---|---|
@@ -86,14 +86,14 @@ Hjálp hverrar síðu segir nánar frá:
 | `BIFROST PlaybAdm ori` | Þau sem smíða, keyra og tímasetja keðjur |
 | `BIFROST PlaybVw ori` | Þau sem aðeins skoða keðjur og keyrsluskrá þeirra |
 
-Úthlutaðu þeim ásamt þeim Bifröst-söfnum sem fólk notar Bifröst með; sjá
-[Heimildasöfn og hlið](/documentation/end-customers/permissions/). Til að tímasetja verk þarf líka
+Úthlutaðu þeim ásamt þeim Bifröst-heimildasamstæðum sem fólk notar Bifröst með; sjá
+[Heimildasamstæður og hlið](/documentation/end-customers/permissions/). Til að tímasetja verk þarf líka
 hefðbundnar vinnsluraðaheimildir Business Central.
 
 ## Gott að vita {#good-to-know}
 
 - **Keðja keyrir sem notandinn sem keyrir hana**; tímasett keðja sem notandinn sem
-  vinnsluraðafærsla hennar keyrir sem. Hvert skref er skráð á **Bifrost Messages** auk keyrsluskrár
+  vinnsluraðafærsla hennar keyrir sem. Hvert skref er skráð á síðunni **Bifröst skilaboð** auk keyrsluskrár
   keðjunnar.
 - **Prófaðu keðju áður en þú tímasetur hana**, í sandkassa, með tilviki þar sem eitthvað er að gera,
   tilviki þar sem ekkert er að gera og tilviki með röngu inntaki.

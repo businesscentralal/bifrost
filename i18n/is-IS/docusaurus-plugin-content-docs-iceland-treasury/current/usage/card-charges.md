@@ -13,7 +13,7 @@ Hvernig kort er sótt hjá viðskiptamanni og greiðsluhlekkur sendur er lýst �
 [Kortagreiðslur og greiðsluhlekkir](/iceland-treasury/usage/card-payments/).
 
 Bifröst Ísland Fjárstýring undirbýr skuldfærslurnar, sendir þær til kortaþjónustunnar og fylgist með
-þeim. Hún stofnar ekki sjálf færslubókarlínur fyrir kortaskuldfærslur og uppgjör og bókar þær ekki sjálf. Kortanúmer og kortatókar eru aldrei sýnd:
+þeim. Hún stofnar ekki sjálf færslubókarlínur fyrir kortaskuldfærslur og uppgjör og bókar þær ekki sjálf. Kortanúmer og token eru aldrei sýnd:
 ekki í svari, ekki í skrá sem keðjan sendir áfram og ekki í aðgerðaskránni.
 
 ## Það sem þú þarft

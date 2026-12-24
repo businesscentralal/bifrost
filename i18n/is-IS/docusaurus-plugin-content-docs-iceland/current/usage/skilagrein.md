@@ -125,18 +125,18 @@ sjóður, sama færslutegund, sami starfsmaður og sami reitur mega aðeins koma
 er búið til aftur koma nýju gildin í stað hinna fyrri. Uppkast sem er opnað aftur heldur viðbótarreitunum
 sem það hefur þegar.
 
-Ef gildi passar við enga línu nefnir svarið þann lið og engu er búið til. Leiðréttu sjóðinn, færslutegundina
+Ef gildi passar við enga línu nefnir svarið þann lið og ekkert er búið til. Leiðréttu sjóðinn, færslutegundina
 eða starfsmanninn, eða slepptu liðnum, og búðu til aftur. Ef liður hefur engan sjóð, enga færslutegund, engan
-reit eða ekkert gildi nefnir svarið liðinn og engu er búið til. Svarið endurtekur ekki gildið, því það getur
+reit eða ekkert gildi nefnir svarið liðinn og ekkert er búið til. Svarið endurtekur ekki gildið, því það getur
 verið persónuupplýsingar.
 
 **Línur sem þú slærð inn sjálfur.** Settu viðbótarreitina á hverja línu. Gefðu listann hér að ofan aðeins
 upp þegar uppkastið er búið til úr launum. Ef þú gefur þann lista upp ásamt línum sem þú slærð inn sjálfur
-er engu búið til.
+er ekkert búið til.
 
 **Gildi sem þegar eru geymd á línunni.** Þegar sjóðurinn biður um þau sendir Bifröst gildin sem þegar eru
 geymd á iðgjaldslínunni: sjódaga, starfshlutfall, launatöflu, launaflokk, launaundirflokk og viðbótarupphæð.
-Tómt gildi er sleppt. Viðbótarupphæðin núll er aðeins send þegar þú gafst það núll upp. Gildi sem þú gefur
+Tómu gildi er sleppt. Viðbótarupphæðin núll er aðeins send þegar þú gafst það núll upp. Gildi sem þú gefur
 upp sem viðbótarreit er sent í stað þess sem er geymt. Viðbótarupphæð á línunni er ekki aukagreiðslan sem
 innheimtuaðilinn biður þig síðar um að staðfesta.
 
@@ -162,7 +162,7 @@ send sem XML í staðinn. Athugaðu aftur þegar hægt er að lesa listann.
 upplýsingar, ekki villa.
 
 Gildin eru persónuupplýsingar. Þegar geymd skilagrein er lesin sjást þau aðeins hjá þeim sem hefur aðgang
-að launum. Ef viðbótarreitir einnar línu eru lengri en línan rúmar er engu búið til og svarið nefnir mörkin.
+að launum. Ef viðbótarreitir einnar línu eru lengri en línan rúmar er ekkert búið til og svarið nefnir mörkin.
 
 ### Lesa einstaklinga og samtölur {#read-people-and-totals}
 
