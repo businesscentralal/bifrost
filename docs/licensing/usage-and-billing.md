@@ -9,7 +9,7 @@ description: "Who invoices your tenant, how its usage is reported, and where you
 
 | License type | Invoiced by | Based on |
 |---|---|---|
-| **Prepaid** | The seller of your quota (ask your Business Central partner) | The message quota you buy, per pool. |
+| **Prepaid** | The seller of your quota (ask your Business Central partner) | Online, the message quota you buy, per pool. An [on-premises license](./license-types.md#on-premises-installations) is limited by users, not by purchased quota. |
 | **Subscription** | Your Bifröst **Partner** | The messages your tenant used in the month, per [charge type](./license-types.md#charge-types), at the prices agreed with your Partner. |
 
 ## How usage is reported

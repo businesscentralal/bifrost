@@ -98,7 +98,7 @@ segir upplýsingareiturinn það. Gjaldskil og InKasso nota ekkert skírteini.
 | **Kröfubunkar í banka** | Opnar [Kröfubunkar í banka](/help/iceland-treasury/bank-claim-batches/). |
 | **Greiðslur krafna í banka** | Opnar [Greiðslur krafna í banka](/help/iceland-treasury/bank-claim-payments/). |
 | **Ferilskrá bankaaðgerða** | Opnar [Ferilskrá bankaaðgerða](/help/iceland-treasury/bank-tracking-log/). |
-| **Uppsetningarleiðsögn** | Opnar Uppsetningarleiðsögn Bifröst, sem leyfir HTTP-beiðnir út og fer í gegnum innskráningarupplýsingar hvers Bifröst-forrits. |
+| **Uppsetningarleiðsögn** | Opnar Uppsetningarleiðsögn Bifröst, sem leyfir HTTP-beiðnir út. Hún biður ekki um auðkenni: skráðu þau á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst. |
 | **Leyndarmál forrita Bifröst** | Opnar [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/). |
 | **Uppsetning Bifröst** | Opnar [Uppsetning Bifröst](/help/foundation/bifrost-setup/). |
 

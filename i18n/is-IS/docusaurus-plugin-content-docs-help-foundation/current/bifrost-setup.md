@@ -21,7 +21,7 @@ Allar uppsetningartilkynningar Bifröst-fjölskyldunnar birtast hér og aldrei �
 | _Skilaboðakvóti Bifröst er að klárast_ | Birtist þegar færri en 200 skilaboð eru eftir í potti prufuleyfis. |
 | _Villuleitarstilling beiðna er VIRK_ | Áminning um að slökkva á **Villuleitarstilling beiðna** að villuleit lokinni. |
 
-Engin tilkynning er um vantandi auðkenni: auðkenni sem hefur ekki verið skráð gerir óvirkar þær skilaboðategundir sem þurfa á því að halda. Skráðu auðkenni með **Leyndarmál** eða í leiðsögninni.
+Engin tilkynning er um vantandi auðkenni: auðkenni sem hefur ekki verið skráð gerir óvirkar þær skilaboðategundir sem þurfa á því að halda. Skráðu auðkenni á **Uppsetning › Leyndarmál**; uppsetningarleiðsögnin biður ekki um þau.
 
 ## Reitir {#fields}
 

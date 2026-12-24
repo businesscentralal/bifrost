@@ -50,8 +50,9 @@ runnið út.
   **Tímamörkum náð (90 dagar)** eða **Báðum mörkum náð (1.000 skilaboð, 90 dagar)** og leyfisstaðan sýnir
   útrunnið. Ef ekki er hægt að lesa teljara prufuleyfisins sýna **Skilaboð prufuleyfis** og **Prufuleyfi
   lýkur** **Óþekkt** og **Prufumörkum náð** segir **Ekki er hægt að lesa teljara prufuleyfis**.
-- **Hvað á að gera næst.** Skráðu þig hjá samstarfsaðila til að fá áskrift. Leyfisveiting byrjar á
-  prufuleyfi og verður að áskrift þegar þú tengir samstarfsaðila. Sjá [Tegundir leyfa](/licensing/license-types/).
+- **Hvað á að gera næst.** Köllum er hafnað þar til kerfisstjóri velur **Óska eftir leyfi** í
+  Uppsetningu Bifröst og Origo samþykkir beiðnina. Prufuleyfi sem er í gangi heldur áfram á meðan
+  farið er yfir beiðnina. Sjá [Tegundir leyfa](/licensing/license-types/#on-premises-installations).
 
 ## SaaS-uppsetning úr AppSource {#saas-installations-from-appsource}
 
