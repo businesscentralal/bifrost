@@ -17,8 +17,8 @@ framleiðslusíðunum, svo þú fylgir framleiðslupöntun á síðum sem þú �
 á myndunum: **Firm Planned Prod. Order**, **Released Production Order** og **Finished Production Order**.
 
 Áður en þú byrjar skaltu setja upp framleiðslu eins og þú gerir í dag: vöru með framleiðsluefnislista og
-vinnsluleið, hvort tveggja **Vottað**, og vinnustöð með vinnudagatali. Heimildarsöfnin eru í
-[yfirlitinu](/manufacturing/). Að breyta stöðu pöntunar og ljúka henni krefst bókunarheimildarsafnsins
+vinnsluleið, hvort tveggja **Vottað**, og vinnustöð með vinnudagatali. Heimildasamstæðurnar eru í
+[yfirlitinu](/manufacturing/). Að breyta stöðu pöntunar og ljúka henni krefst bókunarheimildasamstæðunnar
 ofan á aðalheimildasamstæðuna.
 
 ## Stofna pöntun út frá sölupöntun
