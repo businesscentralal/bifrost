@@ -25,35 +25,55 @@ test('rejects a tryFirst value past 120 characters', () => {
   assert.ok(packetErrors(tooLong, 'en-US', {confirmed: true}).some((error) => error.includes('tryFirst is 121')));
 });
 
-test('publishes the confirmed Iceland catalogue values and seven prerequisite rows', () => {
+// The setup page and the catalogue are living text. Since the packet was confirmed they have a row for
+// Nova, a kick-off message without the consultant line and other vocabulary in Icelandic, so the rows
+// and the kick-off message are not compared with the packet word for word. What must stay true is
+// checked here.
+test('publishes the confirmed Iceland catalogue values and every prerequisite row', () => {
   const app = JSON.parse(read('data/apps.json')).apps.find(a => a.name === 'Bifrost Iceland');
-  assert.equal(app.whatYouNeed.length, 7);
   for (const [packet, suffix] of [[en, ''], [is, '_is']]) {
     const values = catalogueValues(packet);
     assert.equal(app['tryFirst' + suffix], values.tryFirst);
     assert.deepEqual(app['examples' + suffix], {everyday: values['examples.everyday'], advanced: values['examples.advanced']});
     assert.equal(app['scenario' + suffix], values.scenario);
   }
-  for (const word of ['VAT Password', 'Payroll Password', 'Capital Income Tax Password']) {
-    assert.ok(app.whatYouNeed.some(r => r.value.en.includes(word)));
+  const skatturinn = [];
+  for (const word of ['Licence', 'Umsjá user name', 'Síminn', 'Nova', 'VAT Password', 'Payroll Password', 'Capital Income Tax Password', 'Skilagrein']) {
+    const row = app.whatYouNeed.find(r => r.value.en.includes(word));
+    assert.ok(row, word);
+    if (word.endsWith('Password')) skatturinn.push(row);
   }
+  for (const row of app.whatYouNeed) {
+    for (const field of ['value', 'whose', 'whoAtCustomer', 'askFor']) {
+      assert.ok(row[field].en && row[field].is, field);
+    }
+  }
+  for (const row of skatturinn) {
+    assert.deepEqual(row.whose, skatturinn[0].whose);
+    assert.deepEqual(row.whoAtCustomer, skatturinn[0].whoAtCustomer);
+  }
+  assert.ok(skatturinn[0].whose.en.includes('**Test** and **Live**') || skatturinn[0].whose.en.includes('Test and Live'));
 });
 
-test('publishes both setup pages with the full kick-off, three prompts and Skatturinn shared facts', () => {
-  for (const [packet, page, guard, fallback, company] of [
-    [en, 'help/iceland/iceland-setup.md', 'Start with **Test**', 'the payroll password is used', '**Company Information**'],
-    [is, 'i18n/is-IS/docusaurus-plugin-content-docs-help-iceland/current/iceland-setup.md', 'Byrjaðu á **Prófun**', 'staðgreiðslulykilorðið notað', '**Fyrirtækjaupplýsingum**'],
+test('publishes both setup pages with a safe kick-off, the three prompts and the Skatturinn facts', () => {
+  for (const [packet, page, guard, fallback, company, secrets, testFirst] of [
+    [en, 'help/iceland/iceland-setup.md', 'Start with **Test**', 'the payroll password is used', '**Company Information**',
+      'Never send secrets by email or chat.', 'Skatturinn Client Type to Test'],
+    [is, 'i18n/is-IS/docusaurus-plugin-content-docs-help-iceland/current/iceland-setup.md', 'Byrjaðu á **Prófun**', 'staðgreiðslulykilorðið notað', '**Fyrirtækjaupplýsingum**',
+      'Aldrei senda leyndarmál í tölvupósti eða spjalli.', 'Tegund biðlara Skattsins á Prófun'],
   ]) {
     const help = read(page);
     assert.ok(help.includes('::what-you-need{app="iceland"}'));
     assert.ok(!help.includes('UNCONFIRMED'));
-    assert.ok(help.includes(packet.match(/```text\n([\s\S]*?)\n```/)[1]));
     for (const fact of [guard, fallback, company]) assert.ok(help.includes(fact), fact);
+    const kickOff = help.match(/```text\n([\s\S]*?)\n```/);
+    assert.ok(kickOff, 'kick-off message');
+    for (const fact of [secrets, testFirst]) assert.ok(kickOff[1].includes(fact), fact);
     const tail = help.split(/## (?:Try this|Prófaðu þetta)/)[1];
     assert.equal((tail.match(/^[123]\. /gm) || []).length, 3);
     for (const line of packet.split('\n').filter(l => /^[123]\. /.test(l))) {
       const prompt = line.match(/[“„]([^“”]+)[“”]/)[1];
-      assert.ok(tail.includes(prompt));
+      assert.ok(tail.includes(prompt), prompt);
     }
   }
 });
@@ -91,19 +111,4 @@ test('keeps Treasury proposals out of the live catalogue and setup help', () => 
   }
   assert.equal(read('help/iceland-treasury/treasury-setup.md').includes('## What you need'), false);
   assert.equal(read('i18n/is-IS/docusaurus-plugin-content-docs-help-iceland-treasury/current/treasury-setup.md').includes('## Hvað þú þarft'), false);
-});
-
-test('Iceland publication retains all unsplit confirmed cells and shared Skatturinn ownership', () => {
-  const app = JSON.parse(read('data/apps.json')).apps.find(a => a.name === 'Bifrost Iceland');
-  for (const [packet, lang] of [[en, 'en'], [is, 'is']]) {
-    const rows = packet.split(/## (?:What you need|Hvað þú þarft)/)[1].split('\n## ')[0].split('\n').filter(l => l.startsWith('| ')).slice(2).map(l => l.split('|').slice(1, -1).map(c => c.trim().replaceAll('**', '')));
-    assert.equal(rows.length, 5);
-    for (const [source, published] of [[0, 0], [1, 1], [2, 2], [4, 6]]) {
-      ['value', 'whose', 'whoAtCustomer', 'askFor'].forEach((field, i) => assert.equal(app.whatYouNeed[published][field][lang], rows[source][i]));
-    }
-    for (const i of [3, 4, 5]) {
-      assert.equal(app.whatYouNeed[i].whose[lang], rows[3][1]);
-      assert.equal(app.whatYouNeed[i].whoAtCustomer[lang], rows[3][2]);
-    }
-  }
 });

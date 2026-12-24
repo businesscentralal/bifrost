@@ -129,6 +129,7 @@ samstæðu.
 | `BIFROST TStmt ori` | Yfirlit, reikningar, yfirlit gjaldeyrisreikninga og móttekin rafræn skjöl hjá Landsbankanum | Já | Já |
 | `BIFROST TBill ori` | Ógreiddir reikningar, seðlar og greiðsluseðlar | Já | Nei |
 | `BIFROST TCard ori` | Kort, bókhaldslyklar korta og færsluhirðing | Já | Nei |
+| `BIFROST TCrdPost ori` | Bókun skjala sem stofnuð eru úr [færslum fyrirtækjakorta](/iceland-treasury/usage/expense-cards/). Inniheldur `BIFROST TCard ori` og veitir engar bókunarheimildir í Business Central | Nei | Nei |
 | `BIFROST TDoc ori` | Rafræn skjöl | Já | Nei |
 | `BIFROST TAsset ori` | Eignasöfn og eignafærslur | Já | Nei |
 | `BIFROST TReverse ori` | [Að bakfæra rakningu greiðslna og krafna](/iceland-treasury/tracking-reversal/) | Nei | Nei |

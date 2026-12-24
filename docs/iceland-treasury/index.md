@@ -128,6 +128,7 @@ own.
 | `BIFROST TStmt ori` | Statements, accounts, foreign-currency statements and received electronic documents at Landsbankinn | Yes | Yes |
 | `BIFROST TBill ori` | Unpaid invoices, bills and payment slips | Yes | No |
 | `BIFROST TCard ori` | Cards, card ledger keys and card acquiring | Yes | No |
+| `BIFROST TCrdPost ori` | Posting the documents created from [expense card transactions](/iceland-treasury/usage/expense-cards/). Includes `BIFROST TCard ori` and gives no posting rights in Business Central | No | No |
 | `BIFROST TDoc ori` | Electronic documents | Yes | No |
 | `BIFROST TAsset ori` | Portfolios and asset transactions | Yes | No |
 | `BIFROST TReverse ori` | [Reversing payment and claim tracking](/iceland-treasury/tracking-reversal/) | No | No |
