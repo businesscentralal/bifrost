@@ -163,6 +163,21 @@ despatch advices, and statements and remittance advices. A purchase order can be
   has no separate field for another party name in a catalogue. The registered name is used when you supply it,
   otherwise the party's ordinary name. Catalogues in Peppol BIS 2.0 and IS e-reikningur BII1 still show the
   ordinary party name.
+- **A catalogue can say how long it is valid** (from version 28.0.3). Give the first day of the period, the last
+  day or both, and they are written in the catalogue. Peppol BIS 3.0 needs at least one of the two dates. Peppol
+  BIS 2.0 and IS e-reikningur BII1 also render without a period.
+- **A catalogue is refused in these three cases,** and nothing is rendered or stored:
+  - A Peppol BIS 3.0 catalogue has neither date. This includes a catalogue made straight from a purchase order,
+    which has no validity period: give the catalogue data yourself, with a period.
+  - A date cannot be read, in any of the three formats.
+  - The period ends before it starts, in any of the three formats.
+
+  :::tip[Example prompt]
+
+  “Create a Peppol catalogue from the attached price list, valid from 1 January 2027 to 31 December 2027. Do not send it.”
+
+  :::
+
 - **It runs in Business Central and sends nothing.** Sending a rendered invoice to a network is a separate
   step that you ask for.
 - **The data is checked before the XML is written:** the parties, the lines and the Peppol codes. The XML
