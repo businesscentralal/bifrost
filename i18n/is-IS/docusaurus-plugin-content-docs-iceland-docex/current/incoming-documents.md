@@ -146,7 +146,7 @@ PDF-skjal, skönnun eða ljósmynd á ekkert net að svara.
 
 UBL-myndun skrifar viðskiptaskjal sem UBL XML úr gögnum sem þú eða aðstoðarmaðurinn þinn leggið til.
 Hún notar Peppol BIS 3.0 þegar þú nefnir ekki snið. Þú getur líka beðið um Peppol BIS 2.0 eða eldra
-íslenska sniðið, IS e-reikningur BII1. Hún myndar reikninga og kreditreikninga, pantanir og pöntunarsvör,
+íslenska sniðið, IS e-reikningur BII1. Hún myndar reikninga og kreditreikninga, reikningssvör, pantanir og pöntunarsvör,
 afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt að mynda beint úr Business Central.
 
 - **UBL-útgáfan fylgir sniðinu sem þú velur.** BII1-skrá tilgreinir UBL 2.0 efst; Peppol-sniðin tvö
@@ -172,6 +172,17 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
 - **Tilvísun í reikning er aðskilin frá pöntunartilvísun.** Þegar þú tilgreinir fyrri reikning er pöntunartilvísunin
   áfram aðeins tilvísun í pöntun. Þegar kreditreikningur tilgreinir engan fyrri reikning er pöntunartilvísunin
   sem þú gefur upp einnig notuð sem tilvísun hans í reikning. Þetta á aðeins við um kreditreikninga, ekki reikninga eða leiðrétta reikninga.
+- **Reikningssvar (Invoice Response) nefnir reikninginn sem það svarar,** eftir númeri, dagsetningu og
+  tegund. Dagsetning reiknings er aðskilin frá dagsetningu svarsins. Svar við kreditreikningi verður að
+  segja að skjalið sé kreditreikningur.
+- **Svarið getur borið ástæður og umbeðnar aðgerðir.** Hverri ástæðu og hverri umbeðinni aðgerð má fylgja
+  texti, og textanum má sleppa. Ef skilyrt samþykki, fyrirspurn eða höfnun gefur enga ástæðu er ástæðan „annað“.
+- **Fyrir Peppol BIS 3.0 þurfa bæði fyrirtækin rafrænt heimilisfang og nafn.** Birgir og viðskiptamaður
+  þurfa hvort tveggja.
+- **Reikningslínur eru ekki nauðsynlegar.** Hægt er að mynda svarið án þeirra. Línur sem þú tekur með eru
+  samt yfirfarnar.
+- **Svari sem ekki er hægt að nota er hafnað áður en nokkuð er stofnað eða vistað.** Það á við um stöðu sem
+  sniðið þekkir ekki, svar án reikningsnúmers eða ástæðu sem er ekki gild.
 - **Í eldra íslenska sniðinu getur pöntunarsvar aðeins samþykkt pöntunina í heild eða hafnað henni í heild.**
   BII1-pöntunarsvar verður að tilgreina pöntunina sem það svarar og höfnun verður að tilgreina ástæðuna. Í skránni
   eru engar pöntunarlínur, enginn gjaldmiðill og engar afhendingarupplýsingar. Hún er mynduð úr gögnum sem þú leggur

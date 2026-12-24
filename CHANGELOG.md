@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland DocEx incoming documents, UBL rendering, English and Icelandic (Refs #628): an invoice response names the invoice by number, date and type, and the invoice date is separate from the date of the response; a response to a credit note says that it is a credit note; reasons and requested actions, each with an optional text, and the reason "other" when a conditional acceptance, a query or a rejection gives no reason; for Peppol BIS 3.0 both companies need an electronic address and a name; invoice lines are not needed; an unknown status, no invoice number or an invalid reason is refused before anything is created or stored. No new object IDs.
 - Síminn Pay card transactions on the bank reconciliation, English and Icelandic: the Statement import guide describes the bank account setup, what is imported and what stops the import, the calculated ending balance and a repeated import; the Statement Import Summary help has a section on Síminn Pay. Staging only; no new object IDs.
 - Iceland DocEx Centara, English and Icelandic: Invoice Response and Order Response can be sent through Centara; overview and 28.0.3 release notes.
 - ODBC help, ODBC Write Mapping, English and Icelandic: the SQL preview on the card, and how dates, times and empty values are written. For ODBC 28.0.1. No new object IDs.
