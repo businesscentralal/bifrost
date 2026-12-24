@@ -141,7 +141,7 @@ it. To write a parsed document back, point **Source Path** at the content of the
 - **Parse XML** gives every value as text: `0012` stays `0012`.
 - Attributes are in `_attr`, and the text of an element that has attributes is in `_text`.
 - One element gives an object and two give a list. Name the paths that must always be lists in **Argument 1**,
-  for example `Invoice.InvoiceLine,Invoice.TaxTotal`, so that a document with one line works like a document with three.
+  for example `order.line,order.tax`, so that a document with one line works like a document with three.
 - Prefixes such as `cbc:` stay in the names. `RemovePrefixes` in **Argument 2** removes them.
 - Text that is not valid XML, an empty text and a document type definition (DTD) are refused. The message does not quote
   the content.

@@ -142,7 +142,7 @@ Til að skrifa þáttað skjal aftur skaltu láta **Upprunaslóð** vísa á inn
 - **Þátta XML** skilar öllum gildum sem texta: `0012` helst `0012`.
 - Eigindi XML-einingar eru í `_attr`, og texti einingar sem hefur eigindi er í `_text`.
 - Ein eining gefur hlut og tvær gefa lista. Tilgreindu í **Viðfang 1** slóðirnar sem eiga alltaf að vera listar,
-  til dæmis `Invoice.InvoiceLine,Invoice.TaxTotal`, svo skjal með einni línu virki eins og skjal með þremur.
+  til dæmis `order.line,order.tax`, svo skjal með einni línu virki eins og skjal með þremur.
 - Forskeyti á borð við `cbc:` haldast í heitunum. `RemovePrefixes` í **Viðfang 2** fjarlægir þau.
 - Texta sem er ekki gilt XML, auðum texta og skjalgerðarlýsingu (DTD) er hafnað. Skilaboðin vitna ekki í
   innihaldið.
