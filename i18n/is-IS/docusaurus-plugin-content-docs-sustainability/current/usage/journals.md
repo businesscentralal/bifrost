@@ -60,7 +60,7 @@ Forskoðunin notar bókunarvinnslu Business Central án þess að vista færslur
 
 ## Staðfestu bókun og yfirfarðu færslur {#confirm-posting-and-review-the-ledger}
 
-1. Gættu þess að þú hafir sérstaka heimild til að bóka sjálfbærnifærslur. Fullt viðhaldsheimildasett forritsins veitir eitt og sér ekki bókunarheimild.
+1. Gættu þess að þú hafir sérstaka heimild til að bóka sjálfbærnifærslur. Full viðhaldsheimildasamstæða forritsins veitir ein og sér ekki bókunarheimild.
 2. Biddu aðstoðarmanninn um að bóka keyrsluna sem þú yfirfórst og staðfestu línufjöldann úr forskoðuninni.
 
    :::tip[Dæmi um fyrirmæli]

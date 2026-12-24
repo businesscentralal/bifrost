@@ -44,7 +44,7 @@ endurhæfingarsjóði), einingar þjóðskrár og verðskrána.
 ![Uppsetning Bifröst Ísland með flokknum Laun og aðgerðinni Setja upp laun](/img/guides/is-is/iceland-iceland-setup-payroll-page.png)
 
 **Laun virk** í flokknum **Laun** á **Uppsetning Bifröst Ísland** sýnir hvort trúnaðarupplýsingar
-starfsmanna eru varðar af launaheimildasöfnunum. Reiturinn er aðeins til lestrar; honum er breytt í
+starfsmanna eru varðar af launaheimildasamstæðunum. Reiturinn er aðeins til lestrar; honum er breytt í
 uppsetningarleiðsögninni, þar sem launakóðar eru lagðir til.
 
 Síðan hefur tvær leiðsagnaraðgerðir, svo gættu að muninum:
@@ -74,7 +74,7 @@ breytir engu.
 
 **Vernd er ekki útreikningur.** **Laun virk** ver trúnaðarupplýsingarnar; stillingin veitir engum
 aðgang og hægt er að reikna laun án hennar. Hverjir mega lesa, reikna, bóka og skila launum ræðst af
-launaheimildasöfnunum; sjá [Laun](/iceland/usage/payroll/).
+launaheimildasamstæðunum; sjá [Laun](/iceland/usage/payroll/).
 
 :::tip[Dæmi um fyrirmæli]
 „Er kveikt á launavernd í þessu fyrirtæki? Segðu mér aðeins gildi Laun virk á uppsetningu Íslands; ekki breyta því.“

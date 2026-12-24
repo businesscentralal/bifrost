@@ -24,7 +24,7 @@ Finndu bókaðar færslur og skjöl eftir fylgiskjalsnúmeri, bókunardegi, uppr
 
 Framkvæmdu forskoðuðu leiðréttinguna. Hver leiðrétt lína er skráð og greiningarsýnir sem innihalda breytta vídd eru uppfærðar. Stórar leiðréttingar keyra í bakgrunni í lotum og þú getur fylgst með þeim í leiðréttingarsögunni. Afturköllun setur gömlu víddirnar aftur og er sjálf skráð.
 
-Forritið krefst Bifröst Foundation og heimilda fyrir vinnunni sem er framkvæmd. Leiðrétting breytir bókuðum gögnum; yfirfarðu forskoðunina áður en þú framkvæmir hana. Framkvæmd er hafnað ef línurnar hafa breyst frá forskoðun. Víddum á læstum lista forritsins, eða sem eru læstar í eigin uppsetningu víddaleiðréttinga í Business Central, er ekki hægt að breyta. Heimildasettið til lestrar getur ekki breytt gögnum, og lestur bókaðra gagna krefst eigin lestrarheimildar notandans í Business Central.
+Forritið krefst Bifröst Foundation og heimilda fyrir vinnunni sem er framkvæmd. Leiðrétting breytir bókuðum gögnum; yfirfarðu forskoðunina áður en þú framkvæmir hana. Framkvæmd er hafnað ef línurnar hafa breyst frá forskoðun. Víddum á læstum lista forritsins, eða sem eru læstar í eigin uppsetningu víddaleiðréttinga í Business Central, er ekki hægt að breyta. Heimildasamstæðan til lestrar getur ekki breytt gögnum, og lestur bókaðra gagna krefst eigin lestrarheimildar notandans í Business Central.
 
 ## Leitarorð {#search-keywords}
 

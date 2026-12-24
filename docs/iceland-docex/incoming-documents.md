@@ -142,7 +142,7 @@ A PDF, a scan or a photo has no network to answer.
 
 UBL rendering writes a business document as UBL XML from data you or your assistant provide.
 It uses Peppol BIS 3.0 when you do not name a format. You can also ask for Peppol BIS 2.0 or the older
-Icelandic format, IS e-reikningur BII1. It renders invoices and credit notes, orders and order responses,
+Icelandic format, IS e-reikningur BII1. It renders invoices and credit notes, invoice responses, orders and order responses,
 despatch advices, and statements and remittance advices. A purchase order can be rendered straight from Business Central.
 
 - **A despatch advice has two formats.** You can write it as Peppol BIS 3.0, which is used when you name no
@@ -176,15 +176,31 @@ despatch advices, and statements and remittance advices. A purchase order can be
 - **Totals for charges and discounts can be left out of such an order.** When a total is left out or zero, it is
   calculated from the individual entries. If you supply the other totals yourself, they must include the charges and discounts.
 - **VAT on a charge is not calculated.** Supply the VAT for the order, with a VAT base that includes the charge.
+- **In Peppol BIS 3.0, such an order can also include charges and discounts on each line.** Each one is written on its line
+  with its reason, given as text or as a code. The net amount you supply for the line must already include them. They are
+  not added to the order's totals for charges and discounts. Peppol BIS 2.0 and BII1 orders cannot have them.
 - **An order made from data you supply is refused when its amounts cannot be written correctly.** Nothing is rendered or
-  stored when any of these applies:
+  stored, and the answer names the field to correct. In all three formats, an order is refused when any of these applies:
   - The total for charges is not zero and differs from the sum of the charges.
   - The total for discounts is not zero and differs from the sum of the discounts.
   - A charge or a discount for the whole order has no reason text.
-  - The order has a prepayment and the format is Peppol BIS 2.0 or BII1.
-  - The order has a rounding amount and the format is Peppol BIS 2.0 or BII1.
+  - The amount of a charge or a discount is negative, on a line or for the whole order.
+  - A value for a charge, a discount or the prepayment cannot be read, such as an amount that is not a number.
 
-  A prepayment or a rounding amount that is left out or zero is accepted in every format.
+  In Peppol BIS 3.0, an order is also refused when any of these applies:
+  - A charge or a discount names a line that is not in the order.
+  - A charge or a discount on a line has no amount. Zero is accepted.
+  - A charge or a discount on a line has neither a reason text nor a reason code.
+  - The prepayment is higher than the total including VAT plus the rounding.
+
+  In Peppol BIS 2.0 and BII1, an order is also refused when any of these applies:
+  - A line has a charge or a discount.
+  - The order has a prepayment.
+  - The order has a rounding amount.
+
+  A prepayment or a rounding amount that is left out or zero is accepted in every format. These rules for charges, discounts
+  and prepayment apply only to orders made from data you supply. They do not apply to a purchase order rendered straight
+  from Business Central, or to order responses, catalogues or invoices.
 - **An order made straight from a purchase order keeps the line discount visible.** In Peppol BIS 3.0 the line shows
   the agreed unit price before the line discount, the discount as an amount of its own, and the net line amount. The unit
   price and the discount are both shown without VAT, also when the prices on the purchase order include VAT. The two
@@ -196,6 +212,19 @@ despatch advices, and statements and remittance advices. A purchase order can be
 - **An invoice reference is separate from the order reference.** When you name an earlier invoice, the order
   reference stays an order reference only. When a credit note names no earlier invoice, the order reference
   you supply is also used as its invoice reference. This applies only to credit notes, not to invoices or corrected invoices.
+- **An invoice response names the invoice it answers** by its number, its date and its type. The date of
+  the invoice is separate from the date of the response. A response to a credit note must say that it is a
+  credit note.
+- **A response can carry reasons and requested actions.** Each reason and each requested action can include
+  a text. The text can be left out, except for the reason "partially paid": that reason must have a text, and it
+  can be used only when the status of the response is "paid". A conditional acceptance, a query or a rejection that gives no
+  reason is written with the reason "other".
+- **For an invoice response in Peppol BIS 3.0, both companies need an electronic address and a name.** The supplier and the
+  customer each need both.
+- **An invoice response does not need invoice lines.** The response can be rendered without them. Lines you do include are
+  still checked.
+- **A response that cannot be used is refused before anything is created or stored.** That is a status the
+  format does not recognize, a response with no invoice number, or a reason that is not valid.
 - **In the older Icelandic format, an order response can only accept or refuse the whole order.** A BII1 order
   response must name the order it answers, and a refusal must give the reason. The file has no order lines, currency
   or delivery details. It is made from data you supply, including the order number, not straight from a purchase

@@ -162,7 +162,7 @@ export default function RoleTabs(): ReactNode {
               <p style={{marginTop: 16}}><Link to="/documentation/end-customers/developers/">{t('Developer docs →', 'Skjölun fyrir forritara →')}</Link></p>
             </div>
             <div className={styles.win}>
-              <WinBar title="Bifrost Messages" badge={t('one log', 'ein skrá')} />
+              <WinBar title={t('Bifrost Messages', 'Bifröst skilaboð')} badge={t('one log', 'ein skrá')} />
               <div className={styles.winBody}>
                 <div className={styles.dev}>
                   {[t('AI assistant', 'Aðstoðarmaður'), t('Web shop', 'Vefverslun'), t('Bank', 'Banki'), t('Your own app', 'Eigið forrit')].map((src) => (
