@@ -80,7 +80,8 @@ fjármagnstekjuskatti.
 | **Tegund biðlara Skilagreinar** | Hvaða tengingu skilagreinar nota. |
 
 Hver innheimtuaðili hefur sitt eigið lykilorð fyrir vefþjónustu. Opnaðu **Innheimtuaðilar** og notaðu
-**Skrá lykilorð vefþjónustu** á innheimtuaðilanum; sjá
+**Skrá lykilorð vefþjónustu** á innheimtuaðilanum. Nýja útgáfa Skilagreinar notar biðlaraauðkenni og
+biðlaraleyndarmál í staðinn; skráðu þau með **Skrá auðkenni nýrrar útgáfu** á sömu síðu. Sjá
 [Innheimtuaðilar skilagreinar](/help/iceland/iceland-skilagrein/).
 
 ## Aðgerðir {#actions}

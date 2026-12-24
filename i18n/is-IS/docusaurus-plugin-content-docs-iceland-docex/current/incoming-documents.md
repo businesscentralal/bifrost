@@ -146,7 +146,7 @@ PDF-skjal, skönnun eða ljósmynd á ekkert net að svara.
 
 UBL-myndun skrifar viðskiptaskjal sem UBL XML úr gögnum sem þú eða aðstoðarmaðurinn þinn leggið til.
 Hún notar Peppol BIS 3.0 þegar þú nefnir ekki snið. Þú getur líka beðið um Peppol BIS 2.0 eða eldra
-íslenska sniðið, IS e-reikningur BII1. Hún myndar reikninga og kreditreikninga, pantanir og pöntunarsvör,
+íslenska sniðið, IS e-reikningur BII1. Hún myndar reikninga og kreditreikninga, reikningssvör, pantanir og pöntunarsvör,
 afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt að mynda beint úr Business Central.
 
 - **Afhendingarseðill er til í tveimur sniðum.** Þú getur myndað hann sem Peppol BIS 3.0, sem er notað þegar
@@ -175,6 +175,21 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
 - **Gefðu upphæð til greiðslu upp þegar fyrirframgreiðsla eða sléttun er á reikningi.** Ef þú sleppir bæði
   samtölu lína og upphæð til greiðslu reiknar Peppol BIS 3.0 upphæð til greiðslu aðeins út frá línum og VSK,
   án fyrirframgreiðslu og sléttunar. Eldri sniðin tvö taka tillit til beggja þegar sléttun er á reikningnum.
+- **Pöntun sem er mynduð úr gögnum sem þú leggur til inniheldur gjöld og afslætti á pöntunina í heild,** til dæmis
+  flutningsgjald eða pöntunarafslátt. Hvert gjald og hver afsláttur er skrifaður með ástæðu sinni og samtölurnar taka tillit
+  til þeirra, í öllum sniðunum þremur. Fyrirframgreiðsla og sléttun geta aðeins fylgt pöntun á Peppol BIS 3.0 sniði.
+- **Sleppa má samtölum gjalda og afslátta í slíkri pöntun.** Þegar samtölu er sleppt eða hún er núll er hún
+  reiknuð út frá einstökum færslum. Ef þú gefur aðrar samtölur upp verða þær að taka tillit til gjaldanna og afsláttanna.
+- **VSK af gjaldi er ekki reiknaður.** Gefðu VSK pöntunarinnar upp, með VSK-stofni sem inniheldur gjaldið.
+- **Pöntun sem er mynduð úr gögnum sem þú leggur til er hafnað þegar ekki er hægt að skrifa upphæðir hennar rétt.** Ekkert
+  er myndað eða vistað þegar eitthvað af þessu á við:
+  - Samtala gjalda er ekki núll og er önnur en summa gjaldanna.
+  - Samtala afslátta er ekki núll og er önnur en summa afsláttanna.
+  - Texta með ástæðu vantar á gjald eða afslátt á pöntunina í heild.
+  - Fyrirframgreiðsla er á pöntuninni og sniðið er Peppol BIS 2.0 eða BII1.
+  - Sléttun er á pöntuninni og sniðið er Peppol BIS 2.0 eða BII1.
+
+  Fyrirframgreiðsla eða sléttun sem er sleppt eða er núll er samþykkt í öllum sniðum.
 - **Hún getur vísað í fyrri reikninga.** Reikningur, kreditreikningur eða leiðréttur reikningur getur tilgreint einn
   eða fleiri fyrri reikninga, hvern með númeri og útgáfudegi ef hann er þekktur. Þegar þeir eru fleiri en einn
   skaltu gefa hverjum sitt raðnúmer; tilvísanirnar eru skrifaðar í hækkandi röð raðnúmera. Tilvísun sem er
@@ -182,6 +197,18 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
 - **Tilvísun í reikning er aðskilin frá pöntunartilvísun.** Þegar þú tilgreinir fyrri reikning er pöntunartilvísunin
   áfram aðeins tilvísun í pöntun. Þegar kreditreikningur tilgreinir engan fyrri reikning er pöntunartilvísunin
   sem þú gefur upp einnig notuð sem tilvísun hans í reikning. Þetta á aðeins við um kreditreikninga, ekki reikninga eða leiðrétta reikninga.
+- **Reikningssvar (Invoice Response) nefnir reikninginn sem það svarar,** eftir númeri, dagsetningu og
+  tegund. Dagsetning reiknings er aðskilin frá dagsetningu svarsins. Svar við kreditreikningi verður að
+  segja að skjalið sé kreditreikningur.
+- **Svarið getur borið ástæður og umbeðnar aðgerðir.** Hverri ástæðu og hverri umbeðinni aðgerð má fylgja
+  texti. Textanum má sleppa, nema með ástæðunni „greitt að hluta“: henni verður að fylgja texti og hana má
+  aðeins nota þegar staða svarsins er „greitt“. Ef skilyrt samþykki, fyrirspurn eða höfnun gefur enga ástæðu er ástæðan „annað“.
+- **Í reikningssvari á Peppol BIS 3.0 sniði þurfa bæði fyrirtækin rafrænt heimilisfang og nafn.** Birgir og viðskiptamaður
+  þurfa hvort tveggja.
+- **Reikningssvar þarf ekki reikningslínur.** Hægt er að mynda svarið án þeirra. Línur sem þú tekur með eru
+  samt yfirfarnar.
+- **Svari sem ekki er hægt að nota er hafnað áður en nokkuð er stofnað eða vistað.** Það á við um stöðu sem
+  sniðið þekkir ekki, svar án reikningsnúmers eða ástæðu sem er ekki gild.
 - **Í eldra íslenska sniðinu getur pöntunarsvar aðeins samþykkt pöntunina í heild eða hafnað henni í heild.**
   BII1-pöntunarsvar verður að tilgreina pöntunina sem það svarar og höfnun verður að tilgreina ástæðuna. Í skránni
   eru engar pöntunarlínur, enginn gjaldmiðill og engar afhendingarupplýsingar. Hún er mynduð úr gögnum sem þú leggur
