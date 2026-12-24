@@ -190,6 +190,10 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   - Sléttun er á pöntuninni og sniðið er Peppol BIS 2.0 eða BII1.
 
   Fyrirframgreiðsla eða sléttun sem er sleppt eða er núll er samþykkt í öllum sniðum.
+- **Pöntun sem er mynduð beint úr innkaupapöntun sýnir línuafsláttinn.** Á Peppol BIS 3.0 sniði sýnir línan umsamið
+  einingarverð fyrir línuafslátt, afsláttinn sem sérstaka upphæð og nettóupphæð línunnar. Einingarverðið og afslátturinn
+  eru bæði sýnd án VSK, einnig þegar verð á innkaupapöntuninni eru með VSK. Eldri sniðin tvö sýna einingarverðið fyrir
+  afslátt og nettóupphæð línunnar, án sérstaks línuafsláttar.
 - **Hún getur vísað í fyrri reikninga.** Reikningur, kreditreikningur eða leiðréttur reikningur getur tilgreint einn
   eða fleiri fyrri reikninga, hvern með númeri og útgáfudegi ef hann er þekktur. Þegar þeir eru fleiri en einn
   skaltu gefa hverjum sitt raðnúmer; tilvísanirnar eru skrifaðar í hækkandi röð raðnúmera. Tilvísun sem er

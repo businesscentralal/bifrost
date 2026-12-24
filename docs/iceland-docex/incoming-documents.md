@@ -185,6 +185,10 @@ despatch advices, and statements and remittance advices. A purchase order can be
   - The order has a rounding amount and the format is Peppol BIS 2.0 or BII1.
 
   A prepayment or a rounding amount that is left out or zero is accepted in every format.
+- **An order made straight from a purchase order keeps the line discount visible.** In Peppol BIS 3.0 the line shows
+  the agreed unit price before the line discount, the discount as an amount of its own, and the net line amount. The unit
+  price and the discount are both shown without VAT, also when the prices on the purchase order include VAT. The two
+  older formats show the unit price before the discount and the net line amount, without a separate line discount.
 - **It can refer to earlier invoices.** An invoice, a credit note or a corrected invoice can name one or more
   earlier invoices, each by its number and, if you have it, its issue date. When there is more than one, give
   each its own sequence number; they are written in ascending sequence-number order. A reference that is
