@@ -13,7 +13,7 @@ provider.
 
 ## Before you start
 
-- The bank or card provider is set up on **Bifrost Iceland Treasury Setup**. Kardio and Síminn Pay are
+- The bank or card provider is set up on [**Bifrost Iceland Treasury Setup**](/help/iceland-treasury/treasury-setup/). Kardio and Síminn Pay are
   described under [Company cards](/help/iceland-treasury/treasury-setup/#company-cards).
 - You have the permission set `BIFROST TCard ori`. Posting from the transaction list also needs
   `BIFROST TCrdPost ori` and your own posting rights in Business Central. See
@@ -47,8 +47,8 @@ What a document needs before it can be created:
 | Document | Mappings it needs |
 | --- | --- |
 | A general journal line | A **Category** row with the expense account, and a **Card** row with the balancing account. Without a Category row, the account of the Card row is used, then that of the Card Holder row. Without a balancing account on the Card row, that of the Card Holder row is used. The balancing account cannot be an employee. |
-| A journal line for private use | A **Card Holder** row with **Employee No.** The line goes to the employee's account and not to an expense account. |
-| A purchase invoice | The same as a journal line, and also a **Merchant** row with **Vendor No.** and a **Source Setup** row with **Payment Method Code**. The balancing account of that payment method must be the same G/L account as the balancing account of the card. |
+| A journal line for private use | A **Card Holder** row with **Employee No.**, and the balancing account as for any journal line. The line goes to the employee's account and not to an expense account. |
+| A purchase invoice | The same as a journal line, and also a **Merchant** row with **Vendor No.** and a **Source Setup** row with **Payment Method Code**. The balancing account of that payment method must be the same G/L account as the balancing account of the card, and that account must not be blocked and must allow direct posting. |
 
 A **Tax Code** row sets the VAT product posting group and is used before that of the Category row.
 **Card Holder**, **Team/Department** and **Provider Dimension** rows set dimensions.
@@ -59,7 +59,7 @@ A **Tax Code** row sets the VAT product posting group and is used before that of
 1. Open **Expense Card Transactions**.
 2. Under **Import Options**, choose the **Source**, **From Date** and **To Date**.
 3. Choose **Import** with **Create Documents for Selected Rows** turned off. Each transaction is a row with source, provider transaction id, status, date,
-   merchant, amount, currency, card, user, category and team. A transaction that was imported before is not added again.
+   merchant, amount, currency, card, user, category and team. A transaction that was imported before is not added again; it is updated if the provider has changed it.
 
    :::tip[Example prompt]
 
@@ -101,7 +101,7 @@ Each transaction gets an incoming document and one unposted document:
   **Invoice Created**. A transaction marked **Private** cannot become a purchase invoice. Choose **General Journal** for it.
 
 Where the provider delivers receipts, which Landsbankinn does, they are attached to the incoming document.
-If a mapping is missing, nothing is created for that row and the message says what to complete.
+If a mapping is missing for one of the rows, the action stops and the message says what to complete.
 
 **Import** with **Create Documents for Selected Rows** turned on does the same for the selected rows, without
 asking you to confirm.
@@ -112,7 +112,7 @@ Check the vendor, accounts, VAT and dimensions of each document first. Then post
 
 - Post the journal or the purchase invoice in Business Central as you usually do. **Open Journal** opens the
   journal batch of the selected row.
-- Select the rows and choose **Post Selected Documents**. This needs `BIFROST TCrdPost ori` and your own posting
+- Select the rows, choose **Post Selected Documents** and confirm the number of documents. This needs `BIFROST TCrdPost ori` and your own posting
   rights. For journal lines, select every row whose line is in the batch. If the batch also holds other lines,
   posting is refused: use a separate batch. If one of the selected documents cannot be posted, none of them is.
 
@@ -121,7 +121,7 @@ Either way, the status becomes **Posted** and **Posted Document No.** shows the 
 ## Report the posting to the provider
 
 Kardio and Landsbankinn can be told which transactions are posted. Select posted rows from one source and
-choose **Report Posted Transactions**. **Exported To Provider** is then turned on, and a row is reported only
+choose **Report Posted Transactions**, and confirm the number of transactions. **Exported To Provider** is then turned on, and a row is reported only
 once. Arion banki and Síminn Pay do not take this report.
 
 ## Statuses
@@ -143,8 +143,8 @@ that the transaction is marked as private use.
   Before it sets mappings, marks transactions, creates documents, posts or reports, it says how many items the
   change covers, and that number must be confirmed. It can post only for a user who has `BIFROST TCrdPost ori`
   and posting rights in Business Central.
-- For a transaction marked **Private**, an assistant gets only the amount, the date and the status. For the
-  others it gets a masked user code, and no names of card holders and no card numbers.
+- In the list of imported transactions, an assistant gets only the amount, the date and the status of a
+  transaction marked **Private**, and a masked user code for the others.
 
 ## Next steps
 

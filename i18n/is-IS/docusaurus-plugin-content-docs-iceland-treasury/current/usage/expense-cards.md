@@ -12,7 +12,7 @@ lánardrottna og víddir, stofna óbókuð skjöl úr þeim, bóka skjölin og t
 
 ## Áður en þú byrjar
 
-- Bankinn eða kortaþjónustan er sett upp á [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/).
+- Bankinn eða kortaþjónustan er sett upp á [**Bifröst Ísland Fjárstýring - uppsetning**](/help/iceland-treasury/treasury-setup/).
   Kardio og Síminn Pay er lýst undir [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards).
 - Þú hefur heimildasamstæðuna `BIFROST TCard ori`. Til að bóka úr færslulistanum þarf einnig
   `BIFROST TCrdPost ori` og eigin bókunarheimildir í Business Central. Sjá
@@ -22,7 +22,7 @@ lánardrottna og víddir, stofna óbókuð skjöl úr þeim, bóka skjölin og t
 ## Varpaðu færslunum
 
 Opnaðu **Varpanir fyrirtækjakorta**. Hver lína varpar gildi frá kortaþjónustunni á Business Central. Hafðu **Uppruna** auðan
-fyrir sjálfgefna vörpun sem gildir fyrir alla þjónustuaðila. Línur af tegundinni **Söluaðili** og **Uppsetning uppruna**
+fyrir sjálfgefna vörpun sem gildir fyrir allar þjónustuveitur. Línur af tegundinni **Söluaðili** og **Uppsetning uppruna**
 þurfa alltaf **Uppruna**.
 
 1. Veldu **Tegund vörpunar**: Flokkur, Teymi/deild, Korthafi, Kort, Skattkóði, Vídd þjónustuveitu,
@@ -35,7 +35,7 @@ fyrir sjálfgefna vörpun sem gildir fyrir alla þjónustuaðila. Línur af tegu
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Hvaða innfluttu færslur eru ekki enn varpaðar á reikning?“
+   „Hvaða innfluttu færslum hefur ekki enn verið varpað á reikning?“
 
    :::
 
@@ -46,8 +46,8 @@ fyrir sjálfgefna vörpun sem gildir fyrir alla þjónustuaðila. Línur af tegu
 | Skjal | Varpanir sem það þarf |
 | --- | --- |
 | Færslubókarlína | Lína af tegundinni **Flokkur** með kostnaðarreikningnum og lína af tegundinni **Kort** með mótreikningnum. Ef engin flokkslína finnst er reikningur kortalínunnar notaður, og síðan reikningur korthafalínunnar. Ef kortalínan hefur engan mótreikning er mótreikningur korthafalínunnar notaður. Mótreikningurinn má ekki vera starfsmaður. |
-| Færslubókarlína fyrir einkanotkun | Lína af tegundinni **Korthafi** með **Starfsmannsnr.** Línan fer á reikning starfsmannsins en ekki á kostnaðarreikning. |
-| Innkaupareikningur | Það sama og færslubókarlína, og einnig lína af tegundinni **Söluaðili** með **Lánardrottinsnr.** og lína af tegundinni **Uppsetning uppruna** með **Greiðsluháttarkóða**. Mótreikningur þess greiðsluháttar verður að vera sami fjárhagsreikningur og mótreikningur kortsins. |
+| Færslubókarlína fyrir einkanotkun | Lína af tegundinni **Korthafi** með **Starfsmannsnr.**, og mótreikningurinn eins og fyrir aðrar færslubókarlínur. Línan fer á reikning starfsmannsins en ekki á kostnaðarreikning. |
+| Innkaupareikningur | Það sama og færslubókarlína, og einnig lína af tegundinni **Söluaðili** með **Lánardrottinsnr.** og lína af tegundinni **Uppsetning uppruna** með **Greiðsluháttarkóða**. Mótreikningur þess greiðsluháttar verður að vera sami fjárhagsreikningur og mótreikningur kortsins, og sá reikningur má ekki vera lokaður og verður að leyfa beina bókun. |
 
 Lína af tegundinni **Skattkóði** ákveður VSK vörubókunarflokkinn og gengur fyrir flokkslínunni.
 Línur af tegundunum **Korthafi**, **Teymi/deild** og **Vídd þjónustuveitu** setja víddir.
@@ -58,7 +58,7 @@ Línur af tegundunum **Korthafi**, **Teymi/deild** og **Vídd þjónustuveitu** 
 1. Opnaðu **Færslur fyrirtækjakorta**.
 2. Veldu undir **Innflutningsvalkostir** **Uppruna**, **Frá dagsetningu** og **Til dagsetningar**.
 3. Veldu **Flytja inn** með **Stofna skjöl fyrir valdar færslur** slökkt. Hver færsla er lína með uppruna, færsluauðkenni þjónustuveitu, stöðu, dagsetningu,
-   söluaðila, upphæð, gjaldmiðli, korti, notanda, flokki og teymi. Færslu sem þegar hefur verið flutt inn er ekki bætt við aftur.
+   söluaðila, upphæð, gjaldmiðli, korti, notanda, flokki og teymi. Færslu sem þegar hefur verið flutt inn er ekki bætt við aftur; hún er uppfærð ef þjónustuveitan hefur breytt henni.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -66,7 +66,7 @@ Línur af tegundunum **Korthafi**, **Teymi/deild** og **Vídd þjónustuveitu** 
 
    :::
 
-4. Veldu **Upplýsingar færslu** til að sjá **Færsla fyrirtækjakorts** með **Víddum þjónustuveitu** sem þjónustuveitan sendi.
+4. Veldu **Upplýsingar færslu** til að sjá síðuna **Færsla fyrirtækjakorts** með hlutanum **Víddir þjónustuveitu**, sem sýnir víddirnar sem þjónustuveitan sendi.
 5. Yfirfarðu línurnar með stöðuna **Ný**. **Breyta einkanotkun** merkir línu sem einkanotkun eða tekur merkið af.
    **Hunsa** leggur línu til hliðar með stöðuna **Hunsuð** og **Aftur í yfirferð** gerir hana **Ný** aftur.
 
@@ -100,7 +100,7 @@ Hver færsla fær skjal á innleið og eitt óbókað skjal:
   **Reikningur stofnaður**. Færsla sem er merkt **Einkanotkun** getur ekki orðið innkaupareikningur. Veldu **Færslubók fjárhags** fyrir hana.
 
 Þegar þjónustuveitan afhendir kvittanir, eins og Landsbankinn gerir, eru þær hengdar við skjalið á innleið.
-Ef vörpun vantar er ekkert stofnað fyrir þá línu og skilaboðin segja hvað þarf að ljúka við.
+Ef vörpun vantar fyrir einhverja línuna stöðvast aðgerðin og skilaboðin segja hvað þarf að ljúka við.
 
 **Flytja inn** með kveikt á **Stofna skjöl fyrir valdar færslur** gerir það sama fyrir valdar línur, án þess
 að biðja þig um staðfestingu.
@@ -111,7 +111,7 @@ Athugaðu fyrst lánardrottin, reikninga, VSK og víddir hvers skjals. Bókaðu 
 
 - Bókaðu færslubókina eða innkaupareikninginn í Business Central eins og þú gerir venjulega. **Opna bók** opnar
   bókarkeyrslu valinnar línu.
-- Veldu línurnar og veldu **Bóka valin skjöl**. Til þess þarf `BIFROST TCrdPost ori` og eigin bókunarheimildir.
+- Veldu línurnar, veldu **Bóka valin skjöl** og staðfestu fjölda skjalanna. Til þess þarf `BIFROST TCrdPost ori` og eigin bókunarheimildir.
   Fyrir bókarlínur velur þú allar línur sem eiga bókarlínu í keyrslunni. Ef aðrar línur eru líka í keyrslunni
   er bókun hafnað: notaðu sérstaka keyrslu. Ef ekki er hægt að bóka eitt af völdu skjölunum er ekkert þeirra bókað.
 
@@ -120,7 +120,7 @@ Athugaðu fyrst lánardrottin, reikninga, VSK og víddir hvers skjals. Bókaðu 
 ## Tilkynntu þjónustuveitunni bókunina
 
 Hægt er að láta Kardio og Landsbankann vita hvaða færslur eru bókaðar. Veldu bókaðar línur frá einum uppruna og
-veldu **Tilkynna bókaðar færslur**. Þá er kveikt á **Tilkynnt þjónustuveitu** og lína er aðeins tilkynnt
+veldu **Tilkynna bókaðar færslur** og staðfestu fjölda færslnanna. Þá er kveikt á **Tilkynnt þjónustuveitu** og lína er aðeins tilkynnt
 einu sinni. Arion banki og Síminn Pay taka ekki við þessari tilkynningu.
 
 ## Stöður
@@ -139,11 +139,11 @@ að færslan er merkt sem einkanotkun.
 - Þú getur ekki breytt reitum færslu á síðunum. Notaðu aðgerðirnar á listanum.
 - Aðstoðarmaður getur unnið sömu verk og aðgerðirnar á listanum: flutt inn, sýnt færslurnar, stungið upp á vörpunum
   og skráð þær, merkt færslu sem einkanotkun eða hunsaða, stofnað óbókuðu skjölin, bókað þau og tilkynnt þau.
-  Áður en hann skráir varpanir, merkir færslur, stofnar skjöl, bókar eða tilkynnir segir hann hve mörg atriði
-  breytingin nær til og þann fjölda þarf að staðfesta. Hann getur aðeins bókað fyrir notanda sem hefur
+  Áður en hann skráir varpanir, merkir færslur, stofnar skjöl, bókar eða tilkynnir segir hann til hve margra atriða
+  breytingin nær og þann fjölda þarf að staðfesta. Hann getur aðeins bókað fyrir notanda sem hefur
   `BIFROST TCrdPost ori` og bókunarheimildir í Business Central.
-- Fyrir færslu sem er merkt **Einkanotkun** fær aðstoðarmaður aðeins upphæðina, dagsetninguna og stöðuna. Fyrir
-  aðrar færslur fær hann hulinn notandakóða, en hvorki nöfn korthafa né kortanúmer.
+- Í lista innfluttra færslna fær aðstoðarmaður aðeins upphæðina, dagsetninguna og stöðuna fyrir færslu sem er
+  merkt **Einkanotkun**, og hulinn notandakóða fyrir aðrar færslur.
 
 ## Næstu skref
 
