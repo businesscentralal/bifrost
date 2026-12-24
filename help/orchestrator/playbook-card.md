@@ -141,7 +141,7 @@ it. To write a parsed document back, point **Source Path** at the content of the
 - **Parse XML** gives every value as text: `0012` stays `0012`.
 - Attributes are in `_attr`, and the text of an element that has attributes is in `_text`.
 - One element gives an object and two give a list. Name the paths that must always be lists in **Argument 1**,
-  for example `order.line,order.tax`, so that a document with one line works like a document with three.
+  for example `Order.line,Order.tax`, so that a document with one line works like a document with three.
 - Prefixes such as `cbc:` stay in the names. `RemovePrefixes` in **Argument 2** removes them.
 - Text that is not valid XML, an empty text and a document type definition (DTD) are refused. The message does not quote
   the content.
@@ -205,6 +205,7 @@ for the FactBox.
 
 | Action | Description |
 | --- | --- |
+| **Verify** | Saves the open playbook record and checks the playbook without running it. A message shows each finding with what to do next, including saved rows whose step is missing, or says that no problems were found. See [Repair saved rows without a step](#orphaned-rows). |
 | **Run Now** | Runs the playbook immediately, in the foreground, with the **Initial Request JSON**. When the run ends, a message gives its status and **Last Execution** is updated. |
 | **Schedule** | Opens [Schedule Playbook](/help/orchestrator/schedule-playbook/), which creates an orchestrator entry that runs the playbook on a recurring schedule. Available only while the playbook is not scheduled. |
 | **Orchestrator Entry** | Opens the playbook's [orchestrator entry](/help/orchestrator/scheduled-entry-card/), where you change the schedule, block it or run it once. Available only when the playbook is scheduled. |

@@ -142,7 +142,7 @@ Til að skrifa þáttað skjal aftur skaltu láta **Upprunaslóð** vísa á inn
 - **Þátta XML** skilar öllum gildum sem texta: `0012` helst `0012`.
 - Eigindi XML-einingar eru í `_attr`, og texti einingar sem hefur eigindi er í `_text`.
 - Ein eining gefur hlut og tvær gefa lista. Tilgreindu í **Viðfang 1** slóðirnar sem eiga alltaf að vera listar,
-  til dæmis `order.line,order.tax`, svo skjal með einni línu virki eins og skjal með þremur.
+  til dæmis `Order.line,Order.tax`, svo skjal með einni línu virki eins og skjal með þremur.
 - Forskeyti á borð við `cbc:` haldast í heitunum. `RemovePrefixes` í **Viðfang 2** fjarlægir þau.
 - Texta sem er ekki gilt XML, auðum texta og skjalgerðarlýsingu (DTD) er hafnað. Skilaboðin vitna ekki í
   innihaldið.
@@ -208,6 +208,7 @@ upplýsingareitinn.
 
 | Aðgerð | Lýsing |
 | --- | --- |
+| **Sannreyna** | Vistar opnu keðjufærsluna og athugar keðjuna án þess að keyra hana. Skilaboð sýna hverja athugasemd ásamt því sem á að gera næst, þar á meðal um vistaðar línur sem vantar skref, eða segja að engin vandamál hafi fundist. Sjá [Laga vistaðar línur án skrefs](#orphaned-rows). |
 | **Keyra núna** | Keyrir keðjuna strax, í forgrunni, með **Upphafsbeiðni JSON**. Þegar keyrslu lýkur sýna skilaboð stöðu hennar og **Síðasta keyrsla** uppfærist. |
 | **Tímasetja** | Opnar [Tímasetja keðju](/help/orchestrator/schedule-playbook/), sem stofnar vinnsluraðarfærslu sem keyrir keðjuna eftir endurtekinni tímaáætlun. Aðeins í boði meðan keðjan er ekki tímasett. |
 | **Vinnsluraðarstjórafærsla** | Opnar [vinnsluraðarfærslu](/help/orchestrator/scheduled-entry-card/) keðjunnar, þar sem þú breytir áætluninni, lokar henni eða keyrir einu sinni. Aðeins í boði þegar keðjan er tímasett. |
