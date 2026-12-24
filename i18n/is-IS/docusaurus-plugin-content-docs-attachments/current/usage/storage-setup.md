@@ -42,7 +42,7 @@ Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu inngangi
 
 Tengillinn ræður hvaða stillingar og athuganir reikningurinn þarf. Ef tenging tekst ekki skaltu leiðrétta reikningsstillingar og heimildir hjá veitandanum áður en þú stofnar Bifröst tengingu.
 
-![Upphafssíða leiðsagnarforrits fyrir skráareikninga áður en tengill er valinn](/img/guides/is-is/attachments-storage-setup-wizard-welcome.png)
+![Upphafssíða uppsetningarleiðsagnar fyrir skráareikninga áður en tengill er valinn](/img/guides/is-is/attachments-storage-setup-wizard-welcome.png)
 
 Síðurnar á eftir þessari upphafssíðu tilheyra tenglinum sem þú velur. Þær eru ekki sýndar hér, því skráning Azure Blob, Azure File Share eða SharePoint krefst aðgangsupplýsinga veitanda. Undirbúðu þann reikning fyrir fyrirtækið sérstaklega. Geymslutengingin hér að neðan notar reikning sem þegar hefur verið skráður.
 

@@ -185,4 +185,4 @@ senda og opna skil aftur. Það inniheldur skoðunarheimild. `BIFROST Full ori` 
 ## Sjá einnig {#see-also}
 
 - [Skilagrein og launaseðlar](/iceland/usage/skilagrein/): staðgreiðslufærslur launamanna á bak við þessa skilagrein og hvernig launaseðill er prentaður.
-- [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/): uppsetningarhjálpin, upplýsingar um fyrirtæki og heimildir.
+- [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/): uppsetningarleiðsögnin, upplýsingar um fyrirtæki og heimildir.
