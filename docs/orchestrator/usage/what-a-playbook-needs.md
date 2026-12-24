@@ -58,7 +58,7 @@ flowchart LR
 | Block | What it does | Changes Business Central data |
 |---|---|---|
 | **Read** | A step calls a read operation: records, totals, a file, a preview | No |
-| **Transform** | A step prepares data for a later step: copy a value, set a fixed value, calculate with numbers and dates, trim, cut or match text, format a number or a date, read JSON or XML text, look up a value in a list, use a default for a missing value, or join lists. See [Operations](/help/orchestrator/playbook-card/#operations) | No |
+| **Transform** | A step prepares data for a later step: copy a value, set a fixed value, calculate with numbers and dates, trim, cut, replace or match text, format a number or a date, read JSON or XML text, write XML, look up a value in a list, use a default for a missing value, or join lists. See [Operations](/help/orchestrator/playbook-card/#operations) | No |
 | **Check** | A step whose answer is yes or no. The playbook continues on one path or the other. A no does not fail the run | No |
 | **Copy** | A step copies rows from a source into a table through a Copy Table Mapping, for example imported file lines into a journal | Yes |
 | **Act** | A step calls an operation that creates, changes, posts or sends | Yes |

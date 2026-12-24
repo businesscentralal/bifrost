@@ -49,8 +49,8 @@ in a new JSON object. It changes the playbook's data, without changing Business 
 | **Target Path** | Where to put the value in the result. Use dots to separate nested fields, and give each mapping a distinct target. |
 | **Source Path** | Where to read the value in the step's input, or an **@ path** to a value the run has already collected. Not needed for **Constant**. |
 | **Operation** | What is done with the value. See [Operations](#operations). |
-| **Argument 1** | Depends on the operation: the text, the second value, the precision, the property to add up, the fallback, the second list, the format, the date formula, the second date, the start position, the pattern, the list to search, the property to read or the name of the outer element. |
-| **Argument 2** | Depends on the operation: the replacement text, the rounding direction, the precision of **Divide**, a third list, the culture, the length, the group of a pattern or the property to match. |
+| **Argument 1** | Depends on the operation: the text, the second value, the precision, the property to add up, the fallback, the second list, the format, the date formula, the second date, the start position, the pattern, the list to search, the property to read, the paths that are always lists or the name of the outer element. |
+| **Argument 2** | Depends on the operation: the replacement text, the rounding direction, the precision of **Divide**, a third list, the culture, the length, the group of a pattern, the property to match or `RemovePrefixes`. |
 | **Argument 3** | Used by two operations: the rounding direction of **Divide**, and the property that **Lookup** returns. |
 
 To use the result of an earlier mapping in the same step, read `@_row.` followed by its target path.
@@ -125,22 +125,25 @@ Use **Filter Text** and **Lookup** together to read another table once instead o
 
 **Lookup** compares the exact text, including upper and lower case. A value that is not in the list stops
 the row, and the message names the step, the row and the value. To allow a missing value, add a later
-**Default** mapping that reads `@_row.` followed by the target path of the lookup.
+**Default** mapping that reads `@_row.` followed by the target path of the lookup and writes another target.
 
 **Filter Text** refuses an empty list, because an empty filter would select every record. It also refuses
-a filter longer than 40,000 characters or 2,000 terms. Split a longer list over more steps.
+a filter longer than 40,000 characters or 2,000 terms. Most values take two terms, so the limit is about
+1,000 different values. The values must be text or codes, not numbers. Split a longer list over more steps.
 
 #### Read and write XML {#read-and-write-xml}
 
 **Parse XML** reads XML text, for example from a webhook, into an object with the outer element as its only
-property. **Write XML** writes an object back as XML text. Nothing is fetched from a file or an address.
+property. **Write XML** writes an object as XML text and puts the outer element named in **Argument 1** around
+it. To write a parsed document back, point **Source Path** at the content of the outer element, for example
+`@10.doc.Order` with `Order` in **Argument 1**. Nothing is fetched from a file or an address.
 
-- Every value is text: `0012` stays `0012`.
+- **Parse XML** gives every value as text: `0012` stays `0012`.
 - Attributes are in `_attr`, and the text of an element that has attributes is in `_text`.
 - One element gives an object and two give a list. Name the paths that must always be lists in **Argument 1**,
   for example `Invoice.InvoiceLine,Invoice.TaxTotal`, so that a document with one line works like a document with three.
 - Prefixes such as `cbc:` stay in the names. `RemovePrefixes` in **Argument 2** removes them.
-- Text that is not valid XML, an empty text and a document type definition are refused. The message does not quote
+- Text that is not valid XML, an empty text and a document type definition (DTD) are refused. The message does not quote
   the content.
 
 #### Patterns {#patterns}

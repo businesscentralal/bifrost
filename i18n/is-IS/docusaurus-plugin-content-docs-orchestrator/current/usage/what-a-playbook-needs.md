@@ -58,7 +58,7 @@ flowchart LR
 | Eining | Hvað hún gerir | Breytir gögnum í Business Central |
 |---|---|---|
 | **Lesa** | Skref kallar á lesaðgerð: færslur, samtölur, skrá, forskoðun | Nei |
-| **Umbreyta** | Skref undirbýr gögn fyrir seinna skref: afritar gildi, setur fast gildi, reiknar með tölur og dagsetningar, snyrtir texta, klippir hann eða ber hann saman við mynstur, sníður tölu eða dagsetningu, les JSON- eða XML-texta, flettir upp gildi í lista, notar sjálfgefið gildi þegar gildi vantar eða sameinar lista. Sjá [Aðgerðir í vörpunum](/help/orchestrator/playbook-card/#operations) | Nei |
+| **Umbreyta** | Skref undirbýr gögn fyrir seinna skref: afritar gildi, setur fast gildi, reiknar með tölur og dagsetningar, snyrtir texta, klippir hann, skiptir honum út eða ber hann saman við mynstur, sníður tölu eða dagsetningu, les JSON- eða XML-texta, skrifar XML, flettir upp gildi í lista, notar sjálfgefið gildi þegar gildi vantar eða sameinar lista. Sjá [Aðgerðir í vörpunum](/help/orchestrator/playbook-card/#operations) | Nei |
 | **Athuga** | Skref þar sem svarið er já eða nei. Keðjan heldur áfram aðra hvora leiðina. Nei fellir ekki keyrsluna | Nei |
 | **Afrita** | Skref afritar línur úr uppruna í töflu eftir vörpun töfluafritunar, til dæmis innfluttar skráarlínur í færslubók | Já |
 | **Framkvæma** | Skref kallar á aðgerð sem stofnar, breytir, bókar eða sendir | Já |
