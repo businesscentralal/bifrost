@@ -36,6 +36,9 @@ Not yet available on Microsoft AppSource.
   waiting to be deducted.
 - Select Nova for SMS, store its credentials through protected setup actions and review delivery
   results per recipient.
+- See on Skilagrein Collectors how a return goes to each collector today, why, and whom to contact for
+  credentials. Approve new addresses of a collector before anything is sent to them. A collector with an
+  inactive XML service can receive returns in the new version of Skilagrein when its credentials are stored.
 
 ### Changed
 

@@ -90,7 +90,7 @@ Seðlabanka Íslands, uppflettingar á island.is og viðmiðunargögnin krefjast
 | 2 | Leyfðu útsendar HTTP-beiðnir fyrir forritið í [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/) og sláðu inn innskráningarupplýsingarnar sem þú hefur. Ekkert fer til utanaðkomandi þjónustu fyrr en HTTP-beiðnir eru leyfðar. | Kerfisstjóri Business Central |
 | 3 | Opnaðu **Uppsetning Bifröst Ísland** (úr **Uppsetning Bifröst**), veldu **Prófun** eða **Raun** hjá Skattinum, sláðu inn Umsjár-leyfisnúmerið og veldu, fyrir SMS, þjónustuaðila (Símann sjálfgefið, eða Nova) og sláðu inn innskráningarupplýsingar hans og sendanda. | Kerfisstjóri Business Central |
 | 4 | Gakktu úr skugga um að **Kennitala** í **Fyrirtækjaupplýsingum** sé kennitala fyrirtækisins. Skatturinn les hana þaðan. | Bókari eða kerfisstjóri |
-| 5 | Fyrir Skilagrein: opnaðu **Innheimtuaðilar** og skráðu lykilorð vefþjónustu hvers innheimtuaðila sem þú sendir til. | Bókari eða kerfisstjóri |
+| 5 | Fyrir Skilagrein: opnaðu **Innheimtuaðilar** og skráðu lykilorð vefþjónustu hvers innheimtuaðila sem þú sendir til. Fyrir innheimtuaðila sem hefur opnað nýju útgáfu Skilagreinar skaltu einnig skrá auðkenni hans með **Skrá auðkenni nýrrar útgáfu**. | Bókari eða kerfisstjóri |
 | 6 | Veittu aðgang eftir verkefnum hvers og eins; sjá [Launaheimildir](/iceland/usage/payroll-access/). | Kerfisstjóri Business Central |
 
 Hjálp uppsetningarsíðunnar segir nánar frá: [Uppsetning Bifröst Ísland](/help/iceland/iceland-setup/).
