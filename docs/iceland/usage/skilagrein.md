@@ -24,12 +24,23 @@ shows only whether a password is stored.
 
 ![Skilagrein collectors list](/img/guides/en-us/iceland-skilagrein-collectors.png)
 
-The collectors page has three columns for the new version of Skilagrein:
+The collectors page also has columns for the new version of Skilagrein:
 
 - **Accepts New Version** shows whether the collector has opened for the new version.
 - **Discovery Endpoint** is the address of the collector for the new version. An empty address means
-  the collector still takes returns as XML only.
+  the collector has not opened the new version.
+- **New Version Credentials Stored** shows whether the client ID and client secret for the new version are
+  stored. Store them with **Set New Version Credentials**.
+- **Submission Route** shows how a return goes to the collector today: **XML**, **New version** or
+  **Stopped**. **Route Reason** says why.
+- **Contact for Credentials** shows whom to ask for credentials, when the collector publishes a contact.
+- **Approved Addresses** shows the only addresses that may receive the collector's client secret.
+- **Version in Use** and **New Version Configuration** show the version that is valid today and whether the
+  collector's settings could be read.
 - **Expires At** is the date the central service gives for the collector entry, when it gives one.
+
+The help page [Skilagrein Collectors](/help/iceland/iceland-skilagrein/#what-the-route-means) explains each
+route and reason, how to store credentials and when to approve addresses.
 
 If the central lists cannot be read or are invalid (for example empty, incomplete or with a duplicate
 number), the lookup stops with a clear message and a next step. Bifröst never shows a short or empty
@@ -60,7 +71,8 @@ do not add the same contributions manually a second time.
 A contribution return goes to its collector in four separate steps: build a draft, read it, validate it
 and submit it. Only the last step submits the return; validating can also send the draft to the collector
 for checking. Bifröst chooses XML or the new version of Skilagrein automatically, and validation shows which
-one applies today. The sending permission and the collector service setup are separate from calculating
+one applies today. If neither can be used, validation and sending stop before anything is sent; see
+[When sending is stopped](#when-sending-is-stopped). The sending permission and the collector service setup are separate from calculating
 payroll.
 
 For the examples below, ask your assistant to select the test app's simulated collector first. Use only
@@ -200,11 +212,30 @@ An unknown submission is handled differently; see [When the outcome is unknown](
 Checking and reversing in the new version have been tested only against a simulated collector, not against a
 live one.
 
+### When sending is stopped {#when-sending-is-stopped}
+
+Validation and sending stop, and nothing is sent, when the return would go as XML and the collector's XML
+service is inactive or has no address. The answer says whom to contact.
+
+- If the collector has opened the new version, ask it for credentials and store them with **Set New Version
+  Credentials** on **Skilagrein Collectors**. Then validate the draft again.
+- If it has not, or if its new version cannot be used today, ask the collector how to deliver the return. You can
+  [export the report](#export-an-uncovered-funds-report) and deliver it another way.
+
+A collector with an inactive XML service can still receive returns in the new version when its credentials are
+stored. If credentials are stored but the collector's settings cannot be read or name another collector, sending
+also stops; Bifröst does not use XML instead.
+
+Sending also stops when the collector gives other addresses for the new version than the approved ones. A user
+with write permission on Iceland Setup then checks them and chooses **Approve New Version Addresses**.
+
+Sending in the new version has been tested only against a simulated collector, not against a live one.
+
 ### Passwords and extra amounts {#passwords-and-extra-amounts}
 
-A stored password is needed only for a collector whose web service requires authentication. Store it on
+For returns sent as XML, a stored password is needed only for a collector whose web service requires authentication. Store it on
 **Skilagrein Collectors** before you submit; without it the submission is refused and nothing is sent.
-Other collectors need no password. A password is never part of the request itself. The collector user name
+Other collectors need no password. The new version uses a client ID and a client secret instead of the password. A password is never part of the request itself. The collector user name
 is the company's registration number unless you give another.
 
 Some collectors answer with an extra amount (aukagreiðsla) to confirm or reject. Bifröst offers the
@@ -235,7 +266,8 @@ examples refer to that year; replace the sample union and collector numbers with
 Tell your assistant to check which unions and funds used in the month can receive an electronic
 contribution return. The result identifies their collectors and distinguishes an inactive web service
 from a fund missing from the service's list. A fund already reported by other means remains visible,
-but is no longer marked as missing. This check does not send a return. By default it lists only the funds used in the month; ask for all funds to see the complete list. See [Payroll counts, funds and a tested example](/iceland/usage/payroll-confirmations/#funds-used-in-the-month).
+but is no longer marked as missing. This check does not send a return. It looks only at the collector's XML web service. A collector it reports as
+inactive can still receive returns when **Submission Route** on **Skilagrein Collectors** is **New version**. By default it lists only the funds used in the month; ask for all funds to see the complete list. See [Payroll counts, funds and a tested example](/iceland/usage/payroll-confirmations/#funds-used-in-the-month).
 
 :::tip[Example prompt]
 “Which unions and funds used in September 2026 cannot receive an electronic contribution return?”
@@ -254,8 +286,8 @@ Kennitölur are masked unless the caller has payroll posting access.
 :::
 
 Review the report and arrange delivery by the method agreed with that fund. Exporting creates a
-file; it does not send it or pay anyone. An electronic send to an inactive collector is refused and
-directs you to this export instead. You can also run the contribution report in Business Central.
+file; it does not send it or pay anyone. Use the export for a fund that cannot receive the return
+electronically, for example when [sending is stopped](#when-sending-is-stopped). You can also run the contribution report in Business Central.
 
 ## Record delivery by other means {#record-delivery-by-other-means}
 

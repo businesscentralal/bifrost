@@ -79,7 +79,8 @@ income tax returns.
 | **Skilagrein Client Type** | Which connection the contribution returns use. |
 
 Each collector has its own web service password. Open **Skilagrein Collectors** and use **Set Web Service
-Password** on the collector; see [Skilagrein Collectors](/help/iceland/iceland-skilagrein/).
+Password** on the collector. The new version of Skilagrein uses a client ID and a client secret instead; store
+them with **Set New Version Credentials** on the same page. See [Skilagrein Collectors](/help/iceland/iceland-skilagrein/).
 
 ## Actions
 
