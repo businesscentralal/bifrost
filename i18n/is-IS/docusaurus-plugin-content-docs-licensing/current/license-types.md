@@ -87,6 +87,7 @@ viðskiptavinir samstarfsaðila.
   virkjað einu sinni fyrir hvern Microsoft Entra leigjanda, þegar uppsetningarleiðsögninni lýkur í
   SaaS-raunumhverfi (eða úr tilkynningunni um að virkja prufuleyfið). Þar til það hefur
   verið virkjað er gjaldskyldum köllum svarað með villu um að *prufuleyfið hafi ekki verið virkjað*.
+  Prufuleyfið á aðeins við um fyrirframgreitt leyfi, ekki um [áskrift](#subscription).
 - **Keyptur kvóti.** Að prufuleyfinu loknu kaupir þú fleiri skilaboð í hvorn pott: hafðu samband við Business Central samstarfsaðilann þinn.
   Uppsetning Bifröst sýnir tilkynningu þegar annar hvor potturinn fer undir 200 skilaboð.
 - **Vikmörk.** Þegar pottur nær núlli er enn hægt að nota **100 skilaboð** í vikmörk; svörin bera þá
@@ -104,6 +105,9 @@ leigjandann: öll fyrirtæki hans eru á áskrift, líka fyrirtæki sem byrja a�
 - **Reikningsfærsla.** Samstarfsaðilinn rukkar viðskiptavininn fyrir skilaboðin sem hann notaði í
   hverjum mánuði. Enginn kvóti er keyptur: pottarnir eru taldir en ekki takmarkaðir.
   [Mánaðarlegu kvótarnir](#monthly-quotas) eru leið viðskiptavinarins til að setja þak á reikninginn.
+- **Engin virkjun prufuleyfis.** Virkjun prufuleyfis á ekki við um áskrift: köll bíða ekki eftir
+  prufuleyfi og ekkert þarf að virkja. [Mánaðarlegir kvótar](#monthly-quotas) fyrirtækis og
+  notanda gilda áfram og notkun er áfram talin.
 
 Þegar sambandinu við samstarfsaðilann lýkur fer leigjandinn aftur á **fyrirframgreitt leyfi**. Breytingin tekur gildi þegar leyfisstjóri velur **Samstilla** á
 síðunni Uppsetning Bifröst.
