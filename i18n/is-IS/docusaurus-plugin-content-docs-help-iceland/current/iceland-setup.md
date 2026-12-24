@@ -24,7 +24,7 @@ HTTP-beiðnir forritsins, og innskráningarupplýsingar allra Bifröst forrita, 
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Laun virk** | Aðeins til lestrar. Sýnir geymt val: hvort trúnaðarupplýsingar starfsmanna eru varðar af launaheimildasöfnunum. Stillingin veitir engan aðgang og hægt er að reikna laun án hennar. Breyttu henni með **Setja upp laun**. |
+| **Laun virk** | Aðeins til lestrar. Sýnir geymt val: hvort trúnaðarupplýsingar starfsmanna eru varðar af launaheimildasamstæðunum. Stillingin veitir engan aðgang og hægt er að reikna laun án hennar. Breyttu henni með **Setja upp laun**. |
 
 **Setja upp laun** opnar leiðsögnina **Uppsetning tenginga Bifröst Ísland** beint á launaskrefinu.
 Kveiktu eða slökktu á **Virkja laun?**, farðu yfir tillögur að launakóðum og veldu síðan **Áfram** og
@@ -117,7 +117,7 @@ Staðan sýnir aldrei heiti eða gildi leyndarmála.
   við hlið forvera þess. Sláðu öll lykilorð og leyfi inn aftur á þessari síðu.
 - Þegar **Tegund biðlara Skattsins** breytist breytast geymdu lykilorðin sem eru notuð. Lykilorð sem
   var fært inn fyrir **Prófun** virkar ekki fyrir **Raun**.
-- Hverjir mega senda skil, hlaða þjóðskrá eða senda SMS ræðst af heimildasöfnum; sjá
+- Hverjir mega senda skil, hlaða þjóðskrá eða senda SMS ræðst af heimildasamstæðum; sjá
   [Heimildir](/iceland/#permissions).
 - Annáll beiðna felur efni kalla á Umsjá, Skattinn og Skilagrein. Með því að kveikja á
   **Villuleitarstilling beiðna** í Uppsetningu Bifröst er efnið geymt í heild meðan þú leitar að villu;
@@ -142,7 +142,7 @@ Við viljum setja upp Bifrost Iceland í sandkassa í Business Central fyrst, vi
 Kerfisstjóri Business Central: leyfðu útsendar HTTP-beiðnir fyrir forritið í Uppsetningarleiðsögn Bifröst. Ekkert fer til utanaðkomandi þjónustu fyrr en þær beiðnir eru leyfðar.
 Kerfisstjóri Business Central: á Uppsetningu Bifröst Ísland skaltu setja Tegund biðlara Skattsins á Prófun, skrá Leyfisnúmer Umsjár og skrá innskráningu Umsjár og Símans magnSMS með Skrá-aðgerðunum. Skráðu Sjálfgefið sendandanúmer Símans ef SMS verða notuð.
 Bókari eða kerfisstjóri: settu Kennitölu í Fyrirtækjaupplýsingum sem kennitölu fyrirtækisins. Fyrir hvern innheimtuaðila sem við sendum til skaltu skrá lykilorð vefþjónustu hans á Innheimtuaðilum.
-Kerfisstjóri Business Central: veittu heimildasöfnin sem nefnd eru í yfirliti Íslands þeim sem mega hlaða þjóðskrá, senda skil eða senda SMS.
+Kerfisstjóri Business Central: veittu heimildasamstæðurnar sem nefndar eru í yfirliti Íslands þeim sem mega hlaða þjóðskrá, senda skil eða senda SMS.
 Byrjaðu á prófunarumhverfi Skattsins. Skiptu yfir í Raun þegar skil hafa verið athuguð frá upphafi til enda.
 Viðskiptavinurinn slær hvert leyndarmál inn á síðu Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
 Ef uppsetningargildi vantar eða er óljóst, spurðu ráðgjafann þinn.

@@ -129,9 +129,9 @@ Niðurstöður og keyrslusaga sýna fjölda og auðkenni uppsetningar og keyrsln
 
 ![Vörpunarspjald fyrir tilbúið dæmi um yfirtöku eldri gagna](/img/guides/is-is/orchestrator-copy-mapping-release.png)
 
-## Undirbúa gildistíma kortatákna {#card-token-expiry}
+## Undirbúa gildistíma kortalykla {#card-token-expiry}
 
-Við yfirtöku kortatákna þarf að útbúa gildismánuð og gildisár sem aðskilda **heiltölureiti** áður en þeim er varpað. Tilbúið dæmi **12/2030** þarf þannig þegar að vera mánuður **12** og ár **2030**. Hlutstrengur skilar texta og getur ekki skrifað beint í heiltölureit gildistíma.
+Við yfirtöku kortalykla þarf að útbúa gildismánuð og gildisár sem aðskilda **heiltölureiti** áður en þeim er varpað. Tilbúið dæmi **12/2030** þarf þannig þegar að vera mánuður **12** og ár **2030**. Hlutstrengur skilar texta og getur ekki skrifað beint í heiltölureit gildistíma.
 
 Yfirfarðu þessi viðtökugildi með eiganda gagnanna:
 
@@ -140,7 +140,7 @@ Yfirfarðu þessi viðtökugildi með eiganda gagnanna:
 | Kenni | Mynda nýtt kenni. |
 | Þjónustuaðili | Nota samþykktan þjónustuaðila, til dæmis ValitorPay. |
 | Viðskiptamaður | Afrita tilvísun og krefjast tengds viðskiptamanns sem er til. |
-| Kortatákn | Afrita eldri tákntilvísun án þess að sýna tákngildi í samtalinu. |
+| Kortalykill | Afrita eldri tilvísun í kortalykil án þess að sýna gildi kortalykla í samtalinu. |
 | Gildismánuður / gildisár | Afrita undirbúnu heiltölureitina tvo. |
 | Staða | Varpa eldri lokunarstöðu í **Lokað** og ólokaðri stöðu í **Virkt**. |
 | Uppruni skráningar | Merkja færslurnar sem yfirtöku eldri gagna. |
