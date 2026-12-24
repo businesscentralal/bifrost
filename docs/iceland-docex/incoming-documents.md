@@ -145,6 +145,13 @@ It uses Peppol BIS 3.0 when you do not name a format. You can also ask for Peppo
 Icelandic format, IS e-reikningur BII1. It renders invoices and credit notes, orders and order responses,
 despatch advices, and statements and remittance advices. A purchase order can be rendered straight from Business Central.
 
+- A statement and a remittance advice exist only as Peppol BIS 3.0. Peppol BIS 2.0 and IS e-reikningur BII1
+  are refused before anything is written or stored.
+- An invoice response can be Peppol BIS 3.0 or Peppol BIS 2.0. IS e-reikningur BII1 is refused the same way,
+  before anything is written or stored.
+- An order response, a catalogue and an invoice response in Peppol BIS 3.0 use the identifiers Peppol
+  publishes for that document. A catalogue in IS e-reikningur BII1 or Peppol BIS 2.0, and an invoice response
+  in Peppol BIS 2.0, use the identifiers of that format.
 - **The UBL version follows the format you choose.** A BII1 file states UBL 2.0 at the top; the two Peppol
   formats do not state a UBL version. A version supplied with the data does not change this.
 - **When you render a catalogue, the supplied version is the catalogue's own version.** It is 1 when
