@@ -51,14 +51,21 @@ Lína á síðunni **Keðjuatburðir Bifrastar** ræsir keðju þegar atburður 
 
 ### Hvað gerist {#what-happens}
 
-- Atburður stöðvar aldrei bókun. Ef lína getur ekki ræst keðjuna sína vegna villu í línunni, keðju sem vantar eða heimilda sem vantar er það skráð í fjarmælingu sem berst Origo og aðrar línur halda áfram. Eina undantekningin er villa í gagnagrunni þegar verið er að vista bakgrunnsverkið eða beiðni þess.
+- Lína sem keyrir í bakgrunni stöðvar aldrei bókun. Ef slík lína getur ekki ræst keðjuna sína vegna villu í línunni, keðju sem vantar eða heimilda sem vantar er það skráð í fjarmælingu sem berst Origo og aðrar línur halda áfram. Eina undantekningin er villa í gagnagrunni þegar verið er að vista bakgrunnsverkið eða beiðni þess.
 - Ef breytingar bókunarinnar eru afturkallaðar er engin bakgrunnskeyrsla ræst.
-- Aðeins er keyrt strax ef atburðurinn leyfir það og engin breyting bíður vistunar. Annars fer keyrslan í biðröð. Misheppnuð keyrsla sem keyrði strax birtist í tilkynningu.
+- Lína sem keyrir strax getur stöðvað aðgerð notandans með villu:
+  - Þegar keðjan endar á skrefinu **Stöðva með villu** fær notandinn alltaf textann sem þú skrifaðir í skrefið.
+  - Þegar keðjan getur ekki gefið svar ræður **Ef athugun er ekki möguleg**. **Stöðva** (sjálfgefið) sýnir villu með línunni og ástæðunni. **Halda áfram** sýnir tilkynningu og notandinn heldur áfram. Dæmi eru skref sem mistekst, heimild sem vantar og keðja sem vantar eða er ekki með neitt virkt skref.
+  - Þegar notandinn á óvistaða breytingu getur keðjan ekki keyrt strax. **Stöðva** stöðvar notandann og **Halda áfram** setur keyrsluna í biðröð í bakgrunni.
+  - Ef fleiri en ein lína stöðva fær notandinn eina villu með öllum textunum og engin bakgrunnskeyrsla fer í biðröð.
+- Stöðvun getur ekki afturkallað það sem gerðist á undan atburðinum. Bókað skjal er áfram bókað, skjal sem þegar var sent er áfram sent og sendandi vefkróks fær villu og gæti sent aftur.
+- Keyrslan og skrefaskrá hennar geymast eftir villuna, svo hægt er að sjá ástæðuna síðar. **Slökkva á öllum atburðum** leyfir notendum að halda aftur áfram.
+- Ekki er hægt að kveikja á línu sem keyrir strax ef keðjan er ekki með neitt virkt skref eða er með skref sem reynir aftur síðar.
 - Bakgrunnskeyrsla er gerð sem notandinn sem olli atburðinum. Endurræst verk keyrir sem notandinn sem endurræsir það. Beiðnin er sú sama og geymir nafn fyrsta notandans.
 - Endurræsing keyrir alla keðjuna aftur frá fyrsta skrefi. Fyrri skref gætu þegar hafa vistað breytingar og endurræsing getur gert þær breytingar í annað sinn. Athugaðu hvað var vistað áður en þú endurræsir verkið.
 - Misheppnuð keyrsla skilur vinnsluraðafærsluna eftir með stöðuna Villa. Sé færslunni eytt er beiðninni eytt.
 - Keðja er ekki ræst aftur af eigin atburðakeðju og atburðakeðja er mest 5 liðir.
-- Slökkt er á línu þegar hún hefur ræst um 1000 keyrslur á klukkustund. Atburðir sem falla ekki að afmörkuninni eru ekki taldir.
+- Slökkt er á línu þegar hún hefur ræst um 1000 keyrslur á klukkustund. Þetta á ekki við línu sem keyrir strax með **Stöðva**. Atburðir sem falla ekki að afmörkuninni eru ekki taldir.
 - Eftir afritun fyrirtækis eða umhverfis er slökkt á öllum línum og afrituð verk keyra ekkert.
 
 ### Heimildir {#permissions}
