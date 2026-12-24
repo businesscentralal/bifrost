@@ -62,7 +62,7 @@ a shared key for the whole company and a personal key for each user.
 | **Language Models** | Opens the [language model list](/help/language-models/bifrost-lang-model-list/). |
 | **API Keys** | Opens [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/) filtered to Bifrost Language Models: every key of every language model and whether a value has been entered. The value itself is never shown. |
 | **Setup Wizard** | Opens the Language Models setup wizard, *Set up Bifrost Language Models*. See [Set up with the wizard](/language-models/#set-up-with-the-wizard). |
-| **Bifrost Setup Wizard** | Opens the [Bifrost setup wizard](/help/foundation/bifrost-setup-wizard/), which allows every Bifröst app to reach the internet and walks through the credentials of every app. |
+| **Bifrost Setup Wizard** | Opens the [Bifrost setup wizard](/help/foundation/bifrost-setup-wizard/), which allows every Bifröst app to reach the internet. It does not ask for credentials: enter them on **Setup › Secrets** in Bifrost Setup. |
 
 ## Reaching the providers
 

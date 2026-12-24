@@ -58,7 +58,7 @@ stjórnandi hefur eftirlit með, ásamt hlut, áætlun, tilkynningu og stöðu. 
 ## Leyndarmál {#secrets}
 
 Bifröst stjórnandi geymir Telegram-vélmennislykilinn í leyndarmálageymslu Bifröst fyrir þetta fyrirtæki,
-aldrei á síðu eða í töflu. Skráðu hann hér eða í Uppsetningarleiðsögn Bifröst; gildið er aldrei sýnt aftur.
+aldrei á síðu eða í töflu. Skráðu hann hér eða á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst; gildið er aldrei sýnt aftur.
 
 ## Fyrstu skref {#getting-started}
 

@@ -17,7 +17,7 @@ Business Central. Opnaðu [Uppsetning Bifröst geymslu](/help/attachments/storag
 | **Leiðsagnarforrit geymsluuppsetningar** | Opnar leiðsögn Business Central fyrir nýjan skráargeymslureikning. |
 | **Uppsetning geymslu** | Opnar skráða skráareikninga. Aðgangsupplýsingar þeirra eru viðhaldnar í reikningsuppsetningu Business Central. |
 | **Uppsetning Bifröst geymslu** | Opnar lista forritsins yfir geymslutengingar. |
-| **Uppsetningarleiðsögn** | Opnar Bifröst leiðsögn sem leyfir HTTP-beiðnir fyrir uppsett Bifröst forrit og leiðir í gegnum uppsetningu aðgangsupplýsinga. |
+| **Uppsetningarleiðsögn** | Opnar Bifröst leiðsögn sem leyfir HTTP-beiðnir fyrir uppsett Bifröst forrit. Hún biður ekki um auðkenni: skráðu þau á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst. |
 | **Hreinsa upphleðslulotur** | Fjarlægir yfirgefnar upphleðslulotur og geymda búta þeirra. |
 
 Notaðu **Hreinsa upphleðslulotur** þegar hreinsa þarf yfirgefnar upphleðslur. Aðgerðin eyðir

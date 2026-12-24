@@ -11,13 +11,13 @@ og Skilagrein er á þessari einu síðu.
 Opnaðu hana úr lista uppsettra forrita á [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Ein uppsetningarfærsla er til fyrir hvert fyrirtæki.
 Leiðsögnin **Uppsetning tenginga Bifröst Ísland**, sem ræst er úr **Uppsetning með hjálp**, sýnir
 valkosti þessarar síðu skref fyrir skref (gerðir biðlara, Umsjár-leyfið, sendandanúmerið og laun), svo þessi
-síða lýsir henni líka. Leiðsögnin tekur ekki við lykilorðum: sláðu þau inn hér eða í Uppsetningarleiðsögn
-Bifröst.
+síða lýsir henni líka. Leiðsögnin tekur ekki við lykilorðum: sláðu þau inn hér eða á **Uppsetning › Leyndarmál**
+í Uppsetningu Bifröst.
 
 Innskráningarupplýsingar birtast aldrei. Hver **Skrá**-aðgerð opnar faldan glugga, gildið fer beint í
-verndaða geymslu og síðan segir aðeins hvort gildi er **Geymt** eða **Ekki skráð**. Útsendar
-HTTP-beiðnir forritsins, og innskráningarupplýsingar allra Bifröst forrita, eru einnig stjórnað í
-[Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Ekkert fer til utanaðkomandi
+verndaða geymslu og síðan segir aðeins hvort gildi er **Geymt** eða **Ekki skráð**. Innskráningarupplýsingar
+allra Bifröst forrita eru líka á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst. Útsendar HTTP-beiðnir
+forritsins eru leyfðar í [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Ekkert fer til utanaðkomandi
 þjónustu fyrr en HTTP-beiðnir eru leyfðar þar.
 
 ## Laun {#payroll}
@@ -95,7 +95,7 @@ biðlaraleyndarmál í staðinn; skráðu þau með **Skrá auðkenni nýrrar ú
 | **Hreinsa lykilorð Skattsins** | Fjarlægir geymd lykilorð virðisaukaskatts, staðgreiðslu og fjármagnstekjuskatts valins umhverfis. |
 | Endurnýja stöðu öruggrar tengingar | Athugar öruggu tenginguna aftur og uppfærir stöðu hennar. |
 | **Leyndarmál forrits** | Opnar [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/) síuð á þetta forrit, til að sjá hvaða innskráningarupplýsingar eru geymdar, hvenær þær voru færðar inn og af hverjum. |
-| **Uppsetningarleiðsögn Bifröst** | Opnar [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/), sameiginlega öllum Bifröst forritum: útsendar HTTP-beiðnir og innskráningarupplýsingar allra forrita. |
+| **Uppsetningarleiðsögn Bifröst** | Opnar [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/), sameiginlega öllum Bifröst forritum, sem leyfir útsendar HTTP-beiðnir. Hún biður ekki um auðkenni: skráðu þau á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst. |
 | **Uppsetningarleiðsögn Íslands** | Opnar leiðsögnina **Uppsetning tenginga Bifröst Ísland** á fyrsta skrefi: biðlarar tenginga og laun. |
 | **Setja upp laun** | Opnar leiðsögnina **Uppsetning tenginga Bifröst Ísland** á launaskrefinu; sjá [Laun](#payroll). |
 | **Innheimtuaðilar** | Opnar lista innheimtuaðila. |
@@ -125,15 +125,13 @@ Staðan sýnir aldrei heiti eða gildi leyndarmála.
   **Villuleitarstilling beiðna** í Uppsetningu Bifröst er efnið geymt í heild meðan þú leitar að villu;
   slökktu á stillingunni aftur þegar því er lokið.
 
-Kerfisstjóri Business Central setur Bifrost Iceland upp við hlið Foundation, leyfir útsendar HTTP-beiðnir í Uppsetningarleiðsögn Bifröst og slær innskráningarupplýsingar inn á **Uppsetning Bifröst Ísland**. Bókari eða kerfisstjóri athugar **Kennitölu** í **Fyrirtækjaupplýsingum** og lykilorð innheimtuaðila í Skilagrein. Byrjaðu á **Prófun** hjá Skattinum. Ef gildi vantar, spurðu ráðgjafann þinn.
+Kerfisstjóri Business Central setur Bifrost Iceland upp við hlið Foundation, leyfir útsendar HTTP-beiðnir í Uppsetningarleiðsögn Bifröst og slær innskráningarupplýsingar inn á **Uppsetning Bifröst Ísland**. Bókari eða kerfisstjóri athugar **Kennitölu** í **Fyrirtækjaupplýsingum** og lykilorð innheimtuaðila í Skilagrein. Byrjaðu á **Prófun** hjá Skattinum.
 
 Gengi Seðlabanka Íslands, uppflettingar á island.is og íslensk viðmiðunargögn krefjast engrar utanaðkomandi innskráningar. Heimild: [Sæktu forritið](/iceland/#get-it).
 
 ::what-you-need{app="iceland"}
 
 Prófun og Raun hjá Skattinum hafa hvort sitt lykilorð. Byrjaðu á **Prófun**. Kennitalan er **Kennitala** í **Fyrirtækjaupplýsingum**, ekki lykilorð á þessari síðu. Sé lykilorð fjármagnstekjuskatts ekki geymt er staðgreiðslulykilorðið notað.
-
-Síða útgefanda er ekki nefnd í útgefnum leiðbeiningum; spurðu ráðgjafann þinn. Skjalfest heimild: [Uppsetning Bifröst Ísland](https://docs.bifrost.origo.is/is-is/help/iceland/iceland-setup/#umsja)
 
 Viðskiptavinurinn slær hvert leyndarmál inn á síðu Business Central með **Skrá**-aðgerðunum. Aldrei senda leyndarmál í tölvupósti eða spjalli. Síðan segir aðeins **Geymt** eða **Ekki skráð**.
 
@@ -147,7 +145,6 @@ Bókari eða kerfisstjóri: settu Kennitölu í Fyrirtækjaupplýsingum sem kenn
 Kerfisstjóri Business Central: veittu heimildasamstæðurnar sem nefndar eru í yfirliti Íslands þeim sem mega hlaða þjóðskrá, senda skil eða senda SMS.
 Byrjaðu á prófunarumhverfi Skattsins. Skiptu yfir í Raun þegar skil hafa verið athuguð frá upphafi til enda.
 Viðskiptavinurinn slær hvert leyndarmál inn á síðu Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
-Ef uppsetningargildi vantar eða er óljóst, spurðu ráðgjafann þinn.
 ```
 
 ## Prófaðu þetta

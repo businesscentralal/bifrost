@@ -28,32 +28,7 @@ allowed.
 
 ## Testing a card provider in a sandbox
 
-The read-only **Sandbox Test** column shows **Yes** when an unreleased card provider is enabled
-for testing with a transport that is confirmed to be non-production. This applies in an online
-(SaaS) sandbox, or in an on-premises development installation where the app is published as **Dev**.
-Bank rows always show **No**. This indicator describes the setup; it does not confirm a successful
-connection or a payment.
-
-To prepare a card-provider row for testing:
-
-1. Choose **Test** or **Development** in **Environment**. Both use the provider’s test host where
-   one exists. **Default** uses the production implementation and is refused for an unreleased
-   provider, as is **Production**.
-2. Turn on **Enabled**. If the sandbox and transport conditions are met, **Sandbox Test** shows
-   **Yes**. Enabling the row does not itself send a request to the provider.
-3. Turn off **Enabled** when you finish testing.
-
-A provider without a configured test host is refused before any request is sent. Keep its row
-disabled; do not switch it to production to get past that refusal.
-
-The two release safeguards show these messages exactly:
-
-- Outside an eligible sandbox or development installation: “This card provider is not released.”
-- In an eligible installation with a production transport: “An unreleased card provider can be used only with a Test, Development or Mock transport.”
-
-The additional test transport mentioned in that message makes no host call; it is not an
-**Environment** menu choice. Production companies are unchanged: an unreleased card provider cannot
-be enabled there. Released providers are outside this sandbox rule.
+The read-only **Sandbox Test** column shows **Yes** when an unreleased card provider is enabled for testing in an eligible sandbox or development installation with a non-production transport; bank rows always show **No**. It describes the setup and does not confirm a successful connection or a payment.
 
 ## Information
 
@@ -97,7 +72,7 @@ password, the FactBox says so. Gjaldskil and InKasso use no certificate.
 | **Bank Claim Batches** | Opens [Bank Claim Batches](/help/iceland-treasury/bank-claim-batches/). |
 | **Bank Claim Payments** | Opens [Bank Claim Payments](/help/iceland-treasury/bank-claim-payments/). |
 | **Bank Tracking Log** | Opens the [Bank Tracking Log](/help/iceland-treasury/bank-tracking-log/). |
-| **Setup Wizard** | Opens the Bifrost Setup Wizard, which allows outgoing HTTP requests and walks through the credentials of every Bifröst app. |
+| **Setup Wizard** | Opens the Bifrost Setup Wizard, which allows outgoing HTTP requests. It does not ask for credentials: enter them on **Setup › Secrets** in Bifrost Setup. |
 | **Bifrost App Secrets** | Opens [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/). |
 | **Bifrost Setup** | Opens [Bifrost Setup](/help/foundation/bifrost-setup/). |
 

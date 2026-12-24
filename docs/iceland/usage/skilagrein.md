@@ -75,13 +75,6 @@ one applies today. If neither can be used, validation and sending stop before an
 [When sending is stopped](#when-sending-is-stopped). The sending permission and the collector service setup are separate from calculating
 payroll.
 
-For the examples below, ask your assistant to select the test app's simulated collector first. Use only
-that simulator for the examples; never send them to a real collector.
-
-:::tip[Example prompt]
-“Use the test app's simulated collector for these September 2026 contribution return examples. Do not contact a real collector.”
-:::
-
 ### Build a draft {#build-a-draft}
 
 Tell your assistant the month and, if you want, the collectors. Leave the collectors out to build a draft
@@ -110,8 +103,7 @@ look them up and never works them out from other data.
    “Build the September 2026 contribution return draft for collector 9100 from payroll. For fund 1005 and contribution type L, include the extra field salary symbol with the value 001 for employee E1. Do not send anything.”
    :::
 
-Use the test app's simulated collector for this example. These fields, like the rest of the new version,
-have been tested only against a simulated collector.
+These fields, like the rest of the new version, have been tested only against a simulated collector.
 
 **A draft built from payroll.** Each value names the fund, the contribution type and the field, and may
 name one employee. A value that names an employee is used on that employee's lines. A value that names no

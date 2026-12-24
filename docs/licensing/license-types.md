@@ -80,12 +80,13 @@ checks talk to the licensing service.
 Prepaid is the license type of every new installation and of every tenant that is not the Customer
 of a Partner.
 
-- **Trial.** A trial (its size is in [step 2, Set up Business Central](/setup/#business-central)) is activated once per
+- **Trial.** Online, a trial (its size is in [step 2, Set up Business Central](/setup/#business-central)) is activated once per
   Microsoft Entra tenant, when the Setup Wizard finishes in a SaaS production environment, or on the
   next **Sync** on Bifrost Setup. Until it is activated, chargeable calls are answered with
   a *trial has not been started* error. The trial applies to Prepaid only, not to
-  [Subscription](#subscription).
-- **Purchased quota.** After the trial you buy more messages per pool: contact your Business Central partner. Bifrost Setup
+  [Subscription](#subscription). The trial on [on-premises installations](#on-premises-installations)
+  is different.
+- **Purchased quota.** Online, after the trial you buy more messages per pool: contact your Business Central partner. Bifrost Setup
   shows a notification when either pool drops below 200 messages.
 - **Grace.** When a pool reaches zero, a grace of **100 messages** still runs; the responses carry a
   warning. When the grace is used up, the pool is exhausted.
@@ -144,9 +145,16 @@ Ask your Business Central partner how Bifröst is licensed in sandbox environmen
 
 ## On-premises installations
 
-On-premises installations are **Prepaid only**. There is no trial; Origo supplies the connection to
-the licensing service together with the on-premises license, and the purchased quota works as
-described under [Prepaid](#prepaid).
+An on-premises installation has its own trial and license.
+
+- **Trial.** **Activate Trial**, or **Finish**, in the
+  [Setup Wizard](/help/foundation/bifrost-setup-wizard/) starts the trial. It lasts **90 days or 1,000
+  messages**, whichever comes first, shared by all companies in the environment. It cannot be started
+  again.
+- **After the trial.** Calls are refused until an administrator chooses **Request License** on Bifrost
+  Setup and Origo approves the request. A running trial continues while the request is reviewed.
+- **License.** An approved license is limited by the number of users it allows, not by purchased
+  message pools.
 
 ## Checking the license {#checking-the-licence}
 
