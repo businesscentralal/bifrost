@@ -30,6 +30,12 @@ Aðstoðarmaður, samþætting eða keðja bakfærir færslu: þú gefur upp fæ
 Bakfærsla þarf sína eigin heimildasamstæðu, `BIFROST TReverse ori`; sjá
 [Heimildir](/iceland-treasury/#permissions).
 
+:::tip[Dæmi um fyrirmæli]
+
+„Merktu greiðslubunkann GUIDE-477-A sem bakfærðan í Business Central, með ástæðunni: skráður fyrir mistök og bankinn hafnaði honum.“
+
+:::
+
 ## Hvað bakfærsla nær yfir {#what-a-reversal-covers}
 
 Þú getur bakfært staka línu eða heila fjölskyldu færslna:
@@ -59,6 +65,13 @@ Bakfærðar færslur eru sjálfgefið faldar, svo vinnulistarnir sýna aðeins �
 - Á rakningarsíðunum merkir reiturinn **Bakfært** færsluna, og **Sýna/fela bakfærslur** birtir bakfærðar
   færslur í listanum eða felur þær aftur. Að birta þær breytir ekki stöðu þeirra í bankanum.
 - Listar sem aðstoðarmaður les sleppa bakfærðum færslum nema beðið sé um þær.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Sýndu mér greiðslubunka mánaðarins, líka þá bakfærðu.“
+
+  :::
+
 - Bakfærðar færslur bjóða engin næstu skref, eru ekki uppfærðar frá bankanum og pörun yfirlita sleppir þeim.
 - Krafa sem var bakfærð hér er ekki opnuð aftur þótt bankinn tilkynni hana síðar sem virka.
 - Venjulegar aðgerðir til að stofna og breyta geta ekki sett reitinn Bakfært beint.

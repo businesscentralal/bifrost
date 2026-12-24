@@ -4,12 +4,12 @@ title: "Bifröst gæðastjórnun"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Gæðaskoðanir og ráðstöfun birgða í Business Central úr aðstoð eða samþættingu."
+description: "Gæðaskoðanir og ráðstöfun birgða í Business Central úr aðstoðarmanni eða samþættingu."
 ---
 
 # Bifröst gæðastjórnun
 
-Bifröst gæðastjórnun gerir gæðateymum kleift að stofna skoðanir, skrá prófunarniðurstöður og ákveða hvað verður um skoðaðar vörur úr aðstoð eða samþættingu. Forritið notar **Quality Management** frá Microsoft í Business Central. Farðu yfir niðurstöðurnar á hefðbundnum síðum Quality Management.
+Bifröst gæðastjórnun gerir gæðateymum kleift að stofna skoðanir, skrá prófunarniðurstöður og ákveða hvað verður um skoðaðar vörur úr aðstoðarmanni eða samþættingu. Forritið notar **Quality Management** frá Microsoft í Business Central. Farðu yfir niðurstöðurnar á hefðbundnum síðum Quality Management.
 
 Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).
 
@@ -47,7 +47,7 @@ Hver þessara aðgerða vinnur með samþykkt eða hafnað magn einnar skoðunar
 
 ## Áður en þú byrjar {#before-you-start}
 
-1. Fylgdu [Settu það upp](/setup/) til að undirbúa Foundation og tengja aðstoðina eða samþættinguna.
+1. Fylgdu [Settu það upp](/setup/) til að undirbúa Foundation og tengja aðstoðarmanninn eða samþættinguna.
 2. Settu upp Quality Management frá Microsoft og Bifröst Quality Management. Fáðu kerfisstjóra til að stilla gæðasniðmát, prófanir, númeraraðir, tengingar við upprunafærslur og stofnunarreglur í Business Central. Afskriftir og breytingar á vörurakningu nota færslubókarkeyrslurnar sem eru tilgreindar í uppsetningu Quality Management.
 3. Biddu kerfisstjóra um heimildasamstæðuna **Bifröst - gæði fullur aðgangur** og þær Business Central heimildir sem þarf fyrir upprunaskjöl og birgðavinnu. Lesaðgangur nægir til að finna skoðanir og prenta skýrslur en leyfir ekki breytingar. Til að opna skoðun aftur þarf einnig gæðastjórnunarheimildir Microsoft.
 4. Prófaðu skoðun með sýnigögnum og farðu yfir niðurstöðuna í Business Central áður en verkferlið er tekið í daglega notkun.

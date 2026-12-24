@@ -11,7 +11,7 @@ Business Central.
 
 ## Finndu út hvers vegna notandi getur ekki opnað síðu {#find-out-why-a-user-cannot-open-a-page}
 
-Spurðu aðstoðina hvers vegna notandinn getur ekki opnað síðuna eða unnið verkefnið. Hún les virkar
+Spurðu aðstoðarmanninn hvers vegna notandinn getur ekki opnað síðuna eða unnið verkefnið. Hann les virkar
 heimildir notandans fyrir hlutinn í fyrirtækinu og sýnir hvaðan hver réttur kemur: úr heimildasamstæðu,
 öryggishópi, innbyggðri heimild eða leyfi notandans. Lesturinn breytir engu.
 
@@ -21,7 +21,7 @@ heimildir notandans fyrir hlutinn í fyrirtækinu og sýnir hvaðan hver réttur
 
 :::
 
-Ef augljóslega vantar eina heimildasamstæðu skaltu biðja aðstoðina að undirbúa breytingu sem bætir henni við. Ef
+Ef augljóslega vantar eina heimildasamstæðu skaltu biðja aðstoðarmanninn að undirbúa breytingu sem bætir henni við. Ef
 ekki er ljóst hvaða hluti verkefnið snertir skaltu taka verkefnið upp.
 
 :::tip[Dæmi um fyrirmæli]
@@ -35,7 +35,7 @@ ekki er ljóst hvaða hluti verkefnið snertir skaltu taka verkefnið upp.
 Upptaka notar heimildaupptöku Business Central sjálfs. Aðeins notandinn sem vinnur verkefnið tekur það upp,
 í eigin lotu og fyrirtæki.
 
-1. Stoðþjónustu- eða CSP-notandinn biður aðstoðina að undirbúa upptöku fyrir notandann, með stuttri lýsingu
+1. Stoðþjónustu- eða CSP-notandinn biður aðstoðarmanninn að undirbúa upptöku fyrir notandann, með stuttri lýsingu
    á verkefninu. Upptakan er stofnuð með stöðuna **Óskað**.
 
    :::tip[Dæmi um fyrirmæli]
@@ -44,7 +44,7 @@ Upptaka notar heimildaupptöku Business Central sjálfs. Aðeins notandinn sem v
 
    :::
 
-2. Aðstoðin skilar tengli á upptökuna. Notandinn opnar hann og þá opnast síðan **CSP heimildaupptaka** fyrir
+2. Aðstoðarmaðurinn skilar tengli á upptökuna. Notandinn opnar hann og þá opnast síðan **CSP heimildaupptaka** fyrir
    upptökuna. Síðan sýnir **Verkefni**, **Fyrirtæki** og **Staða**, ásamt stuttum leiðbeiningum.
 3. Notandinn velur **Hefja upptöku** (staðan **Upptaka**), vinnur verkefnið í sömu lotu, kemur aftur á
    síðuna og velur **Stöðva upptöku** (staðan **Skráð**).
@@ -62,7 +62,7 @@ Upptaka notar heimildaupptöku Business Central sjálfs. Aðeins notandinn sem v
    undirbýr eina breytingarbeiðni: nýja heimildasamstæðu með því sem vantar og úthlutun hennar til notandans.
    Staðfestingarsíðan opnast og breytingarbeiðnin er tengd upptökunni. Ef ekkert vantar er engin beiðni
    stofnuð.
-6. Stjórnandi fer yfir beiðnina og framkvæmir hana eins og lýst er í
+6. Kerfisstjóri fer yfir beiðnina og framkvæmir hana eins og lýst er í
    [Farðu yfir og staðfestu breytingarbeiðni](review-change-requests.md). Upptakan sjálf úthlutar aldrei
    heimildum.
 
@@ -78,7 +78,7 @@ upptöku áður en þú hefur aðra.
 
 Stundum þarf notandi heimildasamstæðu aðeins fyrir stutt verkefni, til dæmis meðan stoðþjónustumál er opið.
 
-1. Stoðþjónustu- eða CSP-notandinn biður aðstoðina að undirbúa tímabundinn aðgang: heimildasamstæðuna,
+1. Stoðþjónustu- eða CSP-notandinn biður aðstoðarmanninn að undirbúa tímabundinn aðgang: heimildasamstæðuna,
    lokatímann, ástæðu og, ef hún er til, tilvísun í mál. Áminning fyrir lokatímann er valfrjáls.
 
    :::tip[Dæmi um fyrirmæli]

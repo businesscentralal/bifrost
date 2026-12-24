@@ -10,7 +10,7 @@ description: "Áskriftarreikningagerð Microsoft gerð aðgengileg utan frá —
 # Bifröst Subscription Billing
 
 **Keyrðu reglulega reikningagerð án þess að smella í gegnum hvern samning.** Bifröst Subscription
-Billing gerir samþættingu, tímasettu ferli eða aðstoð kleift að vinna verkin sem búa á bak við
+Billing gerir samþættingu, tímasettu ferli eða aðstoðarmanni kleift að vinna verkin sem búa á bak við
 aðgerðahnappana í forriti Microsoft, **Subscription Billing**.
 
 :::tip[Dæmi um fyrirmæli]
@@ -80,8 +80,8 @@ Byrjaðu á [uppsetningu](usage/setup.md) og haltu svo áfram í [Reikningstill�
 - **Afturköllun aðeins fyrir bókun.** Fjarlægja má tillögu og skjöl reikningskeyrslu á meðan ekkert
   er bókað. Bókaður reikningur er felldur niður eða leiðréttur með stöðluðum aðgerðum Business
   Central.
-- **Gjaldmiðli samnings er breytt á samningnum.** Aðstoð getur ekki breytt gjaldmiðli
-  áskriftarsamnings með almennu gagnaaðgerðunum; hún uppfærir í staðinn gengi á línum samningsins.
+- **Gjaldmiðli samnings er breytt á samningnum.** Aðstoðarmaður getur ekki breytt gjaldmiðli
+  áskriftarsamnings með almennu gagnaaðgerðunum; hann uppfærir í staðinn gengi á línum samningsins.
 - **Losun frestana bókar í fjárhag, fyrir alla samninga, fram að vinnudagsetningu.** Ekki er hægt
   að senda dagsetninguna inn utan frá. Athugaðu vinnudagsetninguna áður en þú keyrir þetta í
   raunumhverfi.

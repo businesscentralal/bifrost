@@ -97,6 +97,68 @@ from payroll, make a separate draft for the company's own employer; control sums
 the lines are refused. Building again from payroll updates that collector's open draft. A draft you build
 from contributions you enter yourself does not replace an earlier open draft for the same collector and month.
 
+### Extra fields a fund asks for {#extra-fields-a-fund-asks-for}
+
+Some funds ask for fields that are not on every contribution line. Those fields are sent only in the new
+version of Skilagrein. You give the values to your assistant when the draft is prepared. Bifröst does not
+look them up and never works them out from other data.
+
+1. Tell your assistant the extra fields when you build the draft: the fund, the contribution type, the
+   field and the value, and the employee when the value is for one person.
+
+   :::tip[Example prompt]
+   “Build the September 2026 contribution return draft for collector 9100 from payroll. For fund 1005 and contribution type L, include the extra field salary symbol with the value 001 for employee E1. Do not send anything.”
+   :::
+
+Use the test app's simulated collector for this example. These fields, like the rest of the new version,
+have been tested only against a simulated collector.
+
+**A draft built from payroll.** Each value names the fund, the contribution type and the field, and may
+name one employee. A value that names an employee is used on that employee's lines. A value that names no
+employee is used on the other lines of that fund and type. Where both exist, the employee's value is the
+one that is sent. The same fund, type, employee and field may be given only once. Building the draft again
+replaces these values. A reopened draft keeps the extra fields it already has.
+
+If a value matches no line, the answer names that item and nothing is built. Correct the fund, the
+contribution type or the employee, or leave the item out, and build again. If an item has no fund, no
+contribution type, no field or no value, the answer names the item and nothing is built. The answer does
+not repeat the value, because it can be personal data.
+
+**Lines you enter yourself.** Put the extra fields on each line. Give the list described above only when
+the draft is built from payroll. If you give that list together with lines you enter yourself, nothing is
+built.
+
+**Values already stored on the line.** When the fund asks for them, Bifröst sends the values already stored
+on the contribution line: days at sea, employment ratio, salary table, salary category, salary subcategory
+and additional amount. An empty value is left out. An additional amount of zero is sent only when you
+supplied that zero. A value you give as an extra field is sent instead of the stored one. The additional
+amount on the line is not the extra amount a collector later asks you to confirm.
+
+**What the check names.** When you validate or submit a return in the new version, Bifröst reads the fields
+the fund publishes, before the collector's own check and before anything is sent. A rule for the full
+contribution code is used instead of a rule for its one-letter code. The one-letter rule covers both the
+employee share and the employer share.
+
+A required field that is missing, a value in the wrong form, or a value the fund does not allow stops the
+check. The answer names the line — its place, the employee, the fund and the share — and the field. It
+does not repeat the value you gave. When the form is wrong, the answer says what the fund requires: a
+number with a decimal point, a date written as year-month-day, such as 2026-09-01, or the words true or
+false. When the fund allows only some values, the answer lists those values. Give the correct value, build
+the draft again and check it again. Nothing is sent until the check passes.
+
+A field you gave that the fund does not ask for is not sent. The answer says so and names the field and
+the lines, never the value. That note is information, not an error.
+
+If the list of fields cannot be read, checking and sending stop. Nothing is sent, and the return is not
+sent as XML instead. Check again when the list can be read.
+
+**When the return goes as XML.** The extra values are not sent, and the answer says so. That note is
+information, not an error.
+
+The values are personal data. Reading a stored return shows them only to someone with payroll access. If
+the extra fields on one line are longer than the line can store, nothing is built and the answer names the
+limit.
+
 ### Read people and totals {#read-people-and-totals}
 
 Ask your assistant to show the draft: the people, each fund and the employee and employer totals,
@@ -128,6 +190,9 @@ collector's answer to the submitted return tells you whether it was accepted.
 A payroll line whose union or fund code is not a number cannot be reported to the collector. Validation
 names the payslip entry, the line and the code. Correct the code, recalculate the month and build the draft
 again.
+
+In the new version, the check also names a missing or invalid extra field a fund asks for. See
+[Extra fields a fund asks for](#extra-fields-a-fund-asks-for).
 
 ### Submit one draft {#submit-one-draft}
 
@@ -228,6 +293,10 @@ also stops; Bifröst does not use XML instead.
 
 Sending also stops when the collector gives other addresses for the new version than the approved ones. A user
 with write permission on Iceland Setup then checks them and chooses **Approve New Version Addresses**.
+
+Checking and sending also stop when the list of extra fields the funds ask for cannot be read. Nothing is
+sent, and the return is not sent as XML instead. See
+[Extra fields a fund asks for](#extra-fields-a-fund-asks-for).
 
 Sending in the new version has been tested only against a simulated collector, not against a live one.
 

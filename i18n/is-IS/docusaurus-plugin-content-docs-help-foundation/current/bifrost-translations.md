@@ -3,7 +3,7 @@ id: bifrost-translations
 title: "Þýðingar Bifröst"
 ---
 
-Síðan **Þýðingar Bifröst** gerir stjórnendum kleift að viðhalda þýðingarfærslum. Ytri kerfi geta notað þessar færslur til að sækja þýddan texta fyrir tiltekinn skilaboðauppruna, tungumál og enskan upprunatexta.
+Síðan **Þýðingar Bifröst** gerir kerfisstjórum kleift að viðhalda þýðingarfærslum. Ytri kerfi geta notað þessar færslur til að sækja þýddan texta fyrir tiltekinn skilaboðauppruna, tungumál og enskan upprunatexta.
 
 ## Dálkar
 

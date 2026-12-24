@@ -39,6 +39,10 @@ Not yet available on Microsoft AppSource.
 - See on Skilagrein Collectors how a return goes to each collector today, why, and whom to contact for
   credentials. Approve new addresses of a collector before anything is sent to them. A collector with an
   inactive XML service can receive returns in the new version of Skilagrein when its credentials are stored.
+- When a fund asks for extra fields on a contribution return in the new version of Skilagrein, you supply
+  the values. Values already stored on the contribution line are used when the fund asks for them. A
+  missing or invalid field is named so you can correct it and check again. If the fund's list of fields
+  cannot be read, the return is not sent as XML instead.
 
 ### Changed
 

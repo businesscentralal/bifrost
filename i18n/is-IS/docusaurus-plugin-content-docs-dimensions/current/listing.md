@@ -10,11 +10,11 @@ description: "Lýsing á Bifröst víddum fyrir Business Central á markaðstorg
 
 ## Samantekt í leitarniðurstöðum {#search-result-summary}
 
-Finndu, forskoðaðu, leiðréttu og afturkallaðu víddir á bókuðum færslum og skjölum úr aðstoð eða samþættingu.
+Finndu, forskoðaðu, leiðréttu og afturkallaðu víddir á bókuðum færslum og skjölum úr aðstoðarmanni eða samþættingu.
 
 ## Samantekt tilboðs {#offer-summary}
 
-Bifröst víddir tengir aðstoð eða samþættingu við víddaleiðréttingar í Business Central. Finndu bókaðar færslur og skjöl eftir víddum, forskoðaðu leiðréttingu með víddareglum Business Central, framkvæmdu hana með leiðréttingarskrá og afturkallaðu hana.
+Bifröst víddir tengir aðstoðarmann eða samþættingu við víddaleiðréttingar í Business Central. Finndu bókaðar færslur og skjöl eftir víddum, forskoðaðu leiðréttingu með víddareglum Business Central, framkvæmdu hana með leiðréttingarskrá og afturkallaðu hana.
 
 ## Ítarleg lýsing {#full-description}
 

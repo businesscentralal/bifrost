@@ -3,12 +3,12 @@ id: setup-mode
 title: "Uppsetningarhamur"
 sidebar_label: "Uppsetningarhamur"
 sidebar_position: 3
-description: "Fyrir stjórnendur Bifröst: kveiktu tímabundið á uppsetningarhami svo samþykktur aðstoðarmaður geti sett upp Bifröst og eigin gögn fyrirtækisins, sjáðu hvað hann opnar og hvernig honum lýkur."
+description: "Fyrir kerfisstjóra Bifröst: kveiktu tímabundið á uppsetningarhami svo samþykktur aðstoðarmaður geti sett upp Bifröst og eigin gögn fyrirtækisins, sjáðu hvað hann opnar og hvernig honum lýkur."
 ---
 
 # Uppsetningarhamur
 
-Þessi síða er fyrir stjórnanda Bifröst sem vill að gervigreindaraðstoðarmaður setji upp Bifröst og eigin gögn fyrirtækisins.
+Þessi síða er fyrir kerfisstjóra Bifröst sem vill að gervigreindaraðstoðarmaður setji upp Bifröst og eigin gögn fyrirtækisins.
 Í nýju, tómu fyrirtæki í Business Central, með uppsetningarham virkan, getur aðstoðarmaðurinn sett upp reikningslykilinn
 og uppsetninguna sem honum fylgir, tilbúinn til að hefja bókhald. Eftir lesturinn veistu hvernig þú kveikir tímabundið á
 **uppsetningarhami**, hvaða uppsetningu hann opnar, hvaða athuganir gilda áfram og hvernig þú slekkur á honum aftur.
@@ -17,7 +17,7 @@ Sjá [Samþykktu setu aðstoðarmannsins](/foundation/session-approval/) til að
 
 ## Hvað er uppsetningarhamur? {#what-setup-mode-is}
 
-Uppsetningarhamur er **tímabundinn gluggi fyrir eitt fyrirtæki**. Stjórnandi kveikir á honum og velur hve lengi hann
+Uppsetningarhamur er **tímabundinn gluggi fyrir eitt fyrirtæki**. Kerfisstjóri kveikir á honum og velur hve lengi hann
 varir, og á meðan má samþykktur uppruni breyta tvenns konar uppsetningu:
 
 - **Uppsetning Bifröst sjálfrar:** töflunum þar sem breytingaskrárstillingar, varðveisla, reitavernd og aðrar stillingar
@@ -40,8 +40,8 @@ Bifröst biður þig aldrei um að fara framhjá vörn. Ef aðstoðarmanni er ne
 
 ## Hver getur kveikt á honum {#who-can-turn-it-on}
 
-Aðeins stjórnandi Bifröst: notandi með heimildasamstæðuna `BIFROST Full ori`, eða `SUPER`. Aðrir sem opna leiðsögnina fá
-þau skilaboð að aðeins stjórnandi Bifröst geti stjórnað uppsetningarhami. Venjulegar leyfis- og kvótaathuganir gilda áfram um vinnu aðstoðarmannsins. Heimildasamstæðurnar eru útskýrðar í
+Aðeins kerfisstjóri Bifröst: notandi með heimildasamstæðuna `BIFROST Full ori`, eða `SUPER`. Aðrir sem opna leiðsögnina fá
+þau skilaboð að aðeins kerfisstjóri Bifröst geti stjórnað uppsetningarhami. Venjulegar leyfis- og kvótaathuganir gilda áfram um vinnu aðstoðarmannsins. Heimildasamstæðurnar eru útskýrðar í
 [Heimildasamstæður og hlið](/documentation/end-customers/permissions/).
 
 ## Kveiktu á honum með leiðsögninni {#turn-it-on-with-the-wizard}
@@ -200,7 +200,7 @@ listann og bíddu eftir jái áður en aðstoðarmaðurinn stofnar reikningana.
 | Aðstoðarmanni í nýju fyrirtæki er neitað um breytingar á reikningslyklinum eða annarri uppsetningu fyrirtækisins | Kveiktu á uppsetningarhami og samþykktu setuna. |
 | Aðstoðarmanni er neitað þótt uppsetningarhamur sé virkur | Uppruninn var samþykktur áður en glugginn hófst, eða glugganum er lokið: láttu aðstoðarmanninn óska eftir samþykki aftur og samþykktu það. |
 | Töflu er neitað þótt uppsetningarhamur sé virkur | Hún gæti verið á listanum yfir lokaðar töflur hér að ofan, eða bundin við staðbundnar uppsetningar. |
-| „Uppsetningarhamur getur ekki breytt þinni eigin færslu í eiginleikum notanda…“ | Biddu annan stjórnanda að breyta þínum eigin aðgangi. |
+| „Uppsetningarhamur getur ekki breytt þinni eigin færslu í eiginleikum notanda…“ | Biddu annan kerfisstjóra að breyta þínum eigin aðgangi. |
 
 ![Villan þegar tímalengd er yfir 8 klukkustundir](/img/guides/is-is/setup-mode-refusal-points-to-setup-mode.png)
 

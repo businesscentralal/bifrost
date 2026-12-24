@@ -8,7 +8,7 @@ description: "Lestu losun og skorkort, haltu við sjálfbærnigögnum og athuga�
 
 # Notkunardæmi sjálfbærni
 
-Þessi dæmi hjálpa sjálfbærnistjóra eða fjármálastjóra að vinna sjálfbærniverkefni með aðstoð eða samþættingu og yfirfara niðurstöðuna í Business Central. Ljúktu fyrst við [forsendurnar](./index.md#before-you-start). Dæmin lýsa niðurstöðunni sem þú biður um; aðstoðin les tiltækar aðgerðir úr uppsettu umhverfi þínu.
+Þessi dæmi hjálpa sjálfbærnistjóra eða fjármálastjóra að vinna sjálfbærniverkefni með aðstoðarmanni eða samþættingu og yfirfara niðurstöðuna í Business Central. Ljúktu fyrst við [forsendurnar](./index.md#before-you-start). Dæmin lýsa niðurstöðunni sem þú biður um; aðstoðarmaðurinn les tiltækar aðgerðir úr uppsettu umhverfi þínu.
 
 ## Lestu losun og skorkort {#read-emissions-and-a-scorecard}
 
@@ -21,7 +21,7 @@ description: "Lestu losun og skorkort, haltu við sjálfbærnigögnum og athuga�
 
 ## Viðhaltu reikningum, flokkum og markmiðum {#maintain-accounts-categories-and-goals}
 
-1. Biddu aðstoðina að stofna eða uppfæra sjálfbærnireikning, ásamt flokki hans og undirflokki.
+1. Biddu aðstoðarmanninn að stofna eða uppfæra sjálfbærnireikning, ásamt flokki hans og undirflokki.
 2. Biddu um að uppfæra flokk og aðeins undirflokkana sem þú tilgreinir. Undirflokkar sem þú sleppir haldast óbreyttir.
 3. Biddu um að stofna eða uppfæra skorkort og markmið þess, með grunnlínutímabili sem lýkur áður en markmiðstímabilið hefst.
 4. Yfirfarðu skráningarnar á **Sjálfbærnireikningum** og **Sjálfbærniskorkortum**.

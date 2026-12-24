@@ -14,7 +14,7 @@ description: "Samþykktu setu aðstoðarmanns í Business Central, kynntu þér 
 
 ## Veldu sjálfvirkt eða handvirkt samþykki {#choose-approval}
 
-Stjórnandi opnar **Uppsetning Bifröst › Uppsetning notenda**, velur notandann og opnar uppsetningu hans. Stilltu **Tegund samþykktar** eftir því hvaða fyrirkomulag á að gilda:
+Kerfisstjóri opnar **Uppsetning Bifröst › Uppsetning notenda**, velur notandann og opnar uppsetningu hans. Stilltu **Tegund samþykktar** eftir því hvaða fyrirkomulag á að gilda:
 
 | Tegund samþykktar | Hvað gerist með nýjan uppruna |
 | --- | --- |
@@ -71,16 +71,16 @@ Aðstoðarmaðurinn athugar samþykki aftur öðru hverju. Samþykki sem þú ve
 | `BIFROST SrcApOwn ori` | Samþykkja eigin uppruna setu. |
 | `BIFROST SrcApAdm ori` | Stjórnunarheimild fyrir samþykki setu. |
 
-Hver notandi samþykkir sínar eigin setur á samþykkissíðunni: hún sýnir uppruna innskráða notandans. Stjórnandi getur aðstoðað með heimildir og kallara; síðan býður ekki upp á að velja uppruna annars notanda. Sjá [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) áður en aðgangi er úthlutað.
+Hver notandi samþykkir sínar eigin setur á samþykkissíðunni: hún sýnir uppruna innskráða notandans. Kerfisstjóri getur aðstoðað með heimildir og kallara; síðan býður ekki upp á að velja uppruna annars notanda. Sjá [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) áður en aðgangi er úthlutað.
 
 :::tip[Dæmi um fyrirmæli]
-„Má ég samþykkja mína eigin setu aðstoðarmannsins í þessu fyrirtæki, eða þarf stjórnandi að gera það?“
+„Má ég samþykkja mína eigin setu aðstoðarmannsins í þessu fyrirtæki, eða þarf kerfisstjóri að gera það?“
 :::
 
 ## Leyfðu kallara {#allow-caller}
 
-1. Ef samþykkissíðan varar við því að kallarinn sé ekki leyfður skaltu hafa samband við stjórnanda sem má breyta **Bifrastarköllurum**.
-2. Notandi með þá heimild getur hakað við **Leyfa þennan kallara** á samþykkissíðunni. Stjórnandi getur einnig opnað **Uppsetning Bifröst › Kallarar** og kveikt á **Leyft** fyrir viðkomandi kallara.
+1. Ef samþykkissíðan varar við því að kallarinn sé ekki leyfður skaltu hafa samband við kerfisstjóra sem má breyta **Bifrastarköllurum**.
+2. Notandi með þá heimild getur hakað við **Leyfa þennan kallara** á samþykkissíðunni. Kerfisstjóri getur einnig opnað **Uppsetning Bifröst › Kallarar** og kveikt á **Leyft** fyrir viðkomandi kallara.
 3. Farðu aftur á samþykkissíðuna og samþykktu upprunann.
 
 Kallari er gervigreindarforritið sem setan notar. **Kallari** birtist aðeins þegar kallari er skráður á upprunann. Ekki allar tengingar tilgreina kallara, svo reiturinn og viðvörunin geta verið fjarverandi. Án heimildar til að breyta köllurum geturðu ekki notað **Leyfa þennan kallara** til að samþykkja kallara sem er ekki leyfður. Sjá [reithjálp fyrir kallara](/help/foundation/session-source-approval/#bifrost-callers).
@@ -91,7 +91,7 @@ Meðan fyrirtækið er í **Uppsetningarham** þarf hver ný seta handvirkt sam�
 
 ## Taktu samþykki til baka fyrir kallara {#take-approval-back}
 
-1. Stjórnandi sem má breyta köllurum opnar **Uppsetning Bifröst › Kallarar**.
+1. Kerfisstjóri sem má breyta köllurum opnar **Uppsetning Bifröst › Kallarar**.
 2. Slökktu á **Leyft** fyrir viðkomandi kallara.
 3. Allir upprunar setu sem voru samþykktir undir þeim kallara í þessu fyrirtæki fara aftur í bið eftir samþykki. Ef kveikt er á kallaranum aftur eru þeir ekki samþykktir sjálfkrafa; hver notandi þarf að samþykkja aftur.
 
@@ -111,8 +111,8 @@ Meðan fyrirtækið er í **Uppsetningarham** þarf hver ný seta handvirkt sam�
 | --- | --- |
 | Aðstoðarmaðurinn segir að samþykkis sé krafist eða að beðið sé eftir samþykki. | Fáðu samþykkistengilinn og samþykktu upprunann sem sami notandi í sama fyrirtæki. |
 | Þú valdir Hætta við. | Opnaðu samþykkistengilinn aftur þegar þú vilt samþykkja. |
-| Kallarinn er ekki leyfður. | Biddu stjórnanda sem má breyta Bifrastarköllurum að leyfa viðkomandi kallara og samþykktu síðan upprunann. |
-| Þú getur ekki samþykkt eigin uppruna. | Biddu stjórnanda að athuga heimild þína til að samþykkja eigin uppruna og viðvörun um kallara, ef hún birtist. |
+| Kallarinn er ekki leyfður. | Biddu kerfisstjóra sem má breyta Bifrastarköllurum að leyfa viðkomandi kallara og samþykktu síðan upprunann. |
+| Þú getur ekki samþykkt eigin uppruna. | Biddu kerfisstjóra að athuga heimild þína til að samþykkja eigin uppruna og viðvörun um kallara, ef hún birtist. |
 | Samþykki er lokið en beiðnin er enn stöðvuð. | Athugaðu að notandi, uppruni og fyrirtæki séu þau sömu og reyndu aftur. Athugaðu nýju synjunina: venjulegar gagna- og bókunarheimildir gilda áfram. |
 | Notandi með sjálfvirkt samþykki er beðinn um samþykki eða eldra samþykki veitir ekki lengur uppsetningaraðgang. | Athugaðu hvort uppsetningarhamur sé virkur. Samþykktu upprunann á núverandi tímabili fyrir uppsetningarvinnu. |
 | Reiturinn Kallari birtist ekki. | Uppruninn gæti verið án skráðs kallara. Athugaðu Uppruni setu; ekki álykta hvaða gervigreindarforrit var skráð. |

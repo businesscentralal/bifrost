@@ -45,7 +45,7 @@ Hver keyrsla veit líka af fyrri keyrslu keðjunnar og síðustu vel heppnuðu k
 
 ![Upphafs- og árangursskilyrði valins skrefs](/img/guides/is-is/orchestrator-playbooks-conditions.png)
 
-## Keyra einu sinni og skoða niðurstöðuna
+## Keyra einu sinni og skoða niðurstöðuna {#run-once-and-read-the-result}
 
 1. Yfirfarðu skref, inntak og fyrirhugaðar gagnabreytingar. **Keyra núna** framkvæmir keðjuna; aðgerðin er ekki forskoðun á allri keðjunni.
 
@@ -86,7 +86,7 @@ Sjá [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/), [keyrsluspja
 
 ![Skrefaskrá og svar valins skrefs í keyrsluupplýsingum](/img/guides/is-is/orchestrator-playbooks-step-logs.png)
 
-## Tímasetja yfirfarna keðju
+## Tímasetja yfirfarna keðju {#schedule-the-checked-routine}
 
 1. Þegar niðurstaða handvirkrar keyrslu er rétt skaltu velja **Tímasetja** á keðjuspjaldinu.
 2. Veldu endurtekningarsniðmát og yfirfarðu flokk, endurprófunarreglur og tilkynningar í [Tímasetja keðju](/help/orchestrator/schedule-playbook/) og staðfestu.
@@ -108,4 +108,4 @@ Hafðu **Bóka eftir skref** virkt nema samhæf skref þurfi að vistast eða af
 
 Notaðu **Eyða óvirkum skrefum** aðeins eftir að hafa yfirfarið skrefanúmer í staðfestingunni. Lagaðu fyrst tilvísanir í niðurstöður þeirra. Fyrir eldri skilyrði eða reitaumbreytingar án skrefs skaltu nota **Sannreyna**, síðan **Fjarlægja munaðarlausar línur** á spjaldinu. Þegar nýtt skref býður **Tengja þær** eða **Eyða þeim** skaltu yfirfara gömlu línurnar áður en þú velur. Sjá [viðgerð vistaðra lína](/help/orchestrator/playbook-card/#orphaned-rows). Keyrslusagan helst.
 
-Til að gera hlé á tímasettri keðju skaltu biðja stjórnanda að loka **vinnsluraðarafærslunni** á spjaldinu. Opnaðu hana aftur til að halda áfram, eftir yfirferð áætlunar. Til að leggja keðjuna af skal halda færslunni lokaðri og yfirfara tímasetninguna áður en nokkuð er fjarlægt; eyðing keðjunnar ein og sér er ekki hléstýringin.
+Til að gera hlé á tímasettri keðju skaltu biðja kerfisstjóra að loka **vinnsluraðarafærslunni** á spjaldinu. Opnaðu hana aftur til að halda áfram, eftir yfirferð áætlunar. Til að leggja keðjuna af skal halda færslunni lokaðri og yfirfara tímasetninguna áður en nokkuð er fjarlægt; eyðing keðjunnar ein og sér er ekki hléstýringin.
