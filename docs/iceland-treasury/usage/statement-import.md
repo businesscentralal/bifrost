@@ -72,7 +72,7 @@ Business Central.
 
 ### Set up the bank account for the card
 
-1. Set up Kardio as a card provider in Bifröst.
+1. Set up Kardio as a card provider. The fields are in [Company cards](/help/iceland-treasury/treasury-setup/#company-cards).
 2. Create a bank account for the card and choose `KARDIO-CARD-IN` in **Bank Statement Import Format**. If the format is
    missing, choose **Recreate Setup Data** on the Kardio line on **Bifrost Iceland Treasury Setup**.
 3. Enter the card code from Kardio in **Bank Account No.** Upper and lower case do not matter. The field holds 30
@@ -103,7 +103,7 @@ Business Central.
 Kardio does not send a statement balance. **Statement Ending Balance** is **Balance Last Statement** plus the total of
 all lines on the reconciliation. If the last balance is 10,000 and the lines total -2,500, the ending balance is 7,500.
 Because the figure is calculated from the lines, it does not prove that every transaction has arrived. Compare it with
-the balance in Kardio.
+the balance in Kardio. Choose **Show summary** on the notification after the import to open the summary.
 
 ![Statement Import Summary for a card](/img/guides/en-us/iceland-treasury-statement-import-card-summary.png)
 
@@ -121,7 +121,7 @@ Business Central.
 
 ### Set up the bank account for a Síminn Pay card
 
-1. Set up Síminn Pay as a card provider in Bifröst.
+1. Set up Síminn Pay as a card provider. The fields are in [Company cards](/help/iceland-treasury/treasury-setup/#company-cards).
 2. Create a bank account for the card and choose `SIMINN-CARD-IN` in **Bank Statement Import Format**. If the format is
    missing, choose **Recreate Setup Data** on the Síminn Pay line on **Bifrost Iceland Treasury Setup**.
 3. Enter the card code from Síminn Pay in **Bank Account No.** Upper and lower case do not matter. The field holds 30

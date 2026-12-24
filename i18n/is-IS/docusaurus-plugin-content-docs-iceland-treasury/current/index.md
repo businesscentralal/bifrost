@@ -82,6 +82,8 @@ Gjaldskil og InKasso gefa aðeins út notandanafn og lykilorð.
 | 5 | Fyrir kröfur: skráðu kröfuauðkenni bankans á greiðslumáta (síðan **Greiðsluhættir**) fyrir hvern innheimtusamning. | Bókari eða kerfisstjóri |
 | 6 | Úthlutaðu hverjum notanda eða þjónustu heimildasamstæðunum fyrir það sem hann má gera í bankanum (sjá [Heimildir](#permissions)). Notendur sem hafa eigin innskráningu í banka skrá hana á síðunni **Uppsetning notanda Bifröst**, eða með **Skrá mína bankaauðkenningu** á **Bifröst Ísland Fjárstýring - uppsetning**. | Kerfisstjóri Business Central, síðan hver notandi |
 
+Fyrirtækjakort nota sömu síðu: [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards) nefnir **Skrá API-lykil**, **Umhverfi** og **Prófa tengingu við Kardio** fyrir Kardio, og **Gáttarslóð**, **Auðkenningarslóð**, **Lykill útgefanda**, **Skrá auðkenni biðlara**, **Skrá leyndarmál biðlara** og **Prófa tengingu** fyrir Síminn Pay.
+
 Á **Bifröst Ísland Fjárstýring - uppsetning** heldur upplýsingareiturinn **Upplýsingar** stöðulínu öruggrar
 tengingar og sýnir **Notandanafn**, **Mín auðkenning** og **Auðkenning** fyrir valinn banka. Notandanafnið
 er þitt eigið eða sjálfgefið fyrirtækisins, og lykilorð er ekki sýnt. **Skrá mína bankaauðkenningu** biður
