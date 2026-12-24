@@ -4,12 +4,12 @@ title: "Bifröst CSP"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Stoðþjónusta og CSP-vinna í Business Central úr aðstoð eða samþættingu: lestu notendur, heimildir og umhverfið beint og undirbúðu breytingar sem einstaklingur fer yfir og framkvæmir í Business Central."
+description: "Stoðþjónusta og CSP-vinna í Business Central úr aðstoðarmanni eða samþættingu: lestu notendur, heimildir og umhverfið beint og undirbúðu breytingar sem einstaklingur fer yfir og framkvæmir í Business Central."
 ---
 
 # Bifröst CSP
 
-Bifröst CSP er fyrir starfsfólk stoðþjónustu, CSP-samstarfsaðila Microsoft (Cloud Solution Provider) og stjórnendur hjá viðskiptavininum. Aðstoð eða samþætting getur lesið notendur, heimildir og stöðu Business Central umhverfis og undirbúið breytingar á notendum og heimildum. Undirbúin breyting gerir ekkert fyrr en einstaklingur opnar hana í Business Central, fer yfir hana og velur **Framkvæma**.
+Bifröst CSP er fyrir starfsfólk stoðþjónustu, CSP-samstarfsaðila Microsoft (Cloud Solution Provider) og kerfisstjórar hjá viðskiptavininum. Aðstoðarmaður eða samþætting getur lesið notendur, heimildir og stöðu Business Central umhverfis og undirbúið breytingar á notendum og heimildum. Undirbúin breyting gerir ekkert fyrr en einstaklingur opnar hana í Business Central, fer yfir hana og velur **Framkvæma**.
 
 Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).
 
@@ -19,7 +19,7 @@ Forritið fylgir fjórum reglum:
 
 1. **Aðeins stoðþjónustu- og CSP-notendur geta notað það.** Aðrir sjá ekki aðgerðir þess og beinu kalli er hafnað.
 2. **Lestur er beinn.** Lestur skilar gögnum strax og breytir engu.
-3. **Hver breyting er sett í bið.** Aðstoðin eða samþættingin undirbýr breytingarbeiðni og fær tengil. Engu öðru er breytt.
+3. **Hver breyting er sett í bið.** Aðstoðarmaðurinn eða samþættingin undirbýr breytingarbeiðni og fær tengil. Engu öðru er breytt.
 4. **Einstaklingur framkvæmir breytinguna í Business Central.** Breytingin er framkvæmd í hans eigin lotu, með hans eigin heimildum. Business Central hafnar því sem hann má ekki gera.
 
 ### Hver getur notað forritið {#who-can-use-the-app}
@@ -32,11 +32,11 @@ Notandi er stoðþjónustu- eða CSP-notandi þegar hann hefur eitt af þessu:
 
 `BIFROST CSPRead ori` opnar listann **CSP breytingarbeiðnir** til lestrar. Ein og sér gerir hún notanda ekki að stoðþjónustu- eða CSP-notanda.
 
-`BIFROST Read ori` og `BIFROST Full ori` í Foundation innihalda ekki þessar heimildasamstæður. Stjórnandi úthlutar þeim beint, til þeirra sem þurfa þær.
+`BIFROST Read ori` og `BIFROST Full ori` í Foundation innihalda ekki þessar heimildasamstæður. Kerfisstjóri úthlutar þeim beint, til þeirra sem þurfa þær.
 
 ### Hvað lestur getur gert {#what-a-read-can-do}
 
-Lestur skilar gögnum og skrifar ekkert. Hann keyrir með heimildum þess sem kallar, svo Business Central ræður hvað hann má sjá. Til dæmis þarf stjórnendaheimildir Business Central fyrir notendur til að lesa heimildir annars notanda.
+Lestur skilar gögnum og skrifar ekkert. Hann keyrir með heimildum þess sem kallar, svo Business Central ræður hvað hann má sjá. Til dæmis þarf kerfisstjóraheimildir Business Central fyrir notendur til að lesa heimildir annars notanda.
 
 - **Notendur og heimildir:** virkar heimildir notanda í fyrirtæki, fyrir alla hluti eða einn hlut. Fyrir einn hlut sérðu líka hvaðan hver heimild kemur: úr heimildasamstæðu, öryggishópi, innbyggðri heimild eða leyfi notandans.
 - **Umhverfi:** útgáfa Business Central og hýsing, uppsettar viðbætur og hvaða viðbætur þær eru háðar, fyrirtæki, eiginleikar og staða gagnauppfærslu, varðveislureglur og áskriftarleiðir með fjölda úthlutaðra notenda.
@@ -48,7 +48,7 @@ Sum gildi eru ekki aðgengileg forriti í Business Central á netinu, til dæmis
 
 ### Hvað breytingarbeiðni getur gert {#what-a-change-request-can-do}
 
-Aðstoð eða samþætting getur undirbúið þessar breytingar:
+Aðstoðarmaður eða samþætting getur undirbúið þessar breytingar:
 
 - **Heimildasamstæður:** bæta heimildasamstæðu við notanda eða fjarlægja hana, fyrir öll fyrirtæki eða eitt fyrirtæki.
 - **Staða notanda:** gera notanda virkan eða óvirkan.
@@ -61,7 +61,7 @@ Aðild að öryggishópum er stýrt í Microsoft Entra ID og er ekki hluti af fo
 
 ## Farðu yfir og framkvæmdu breytingu {#review-and-apply-a-change}
 
-1. Aðstoðin eða samþættingin undirbýr breytinguna og gefur þér tengil á síðuna **CSP breytingarstaðfesting**.
+1. Aðstoðarmaðurinn eða samþættingin undirbýr breytinguna og gefur þér tengil á síðuna **CSP breytingarstaðfesting**.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -93,7 +93,7 @@ Hver atburður er skráður í **CSP breytingarskrá**: stofnuð, sannreynd, fra
 
 ## Það sem forritið gerir ekki {#what-the-app-does-not-do}
 
-- Aðstoð eða samþætting getur ekki framkvæmt breytingu. Það getur aðeins einstaklingur á síðunni í Business Central.
+- Aðstoðarmaður eða samþætting getur ekki framkvæmt breytingu. Það getur aðeins einstaklingur á síðunni í Business Central.
 - Það fer ekki út fyrir heimildir þess sem framkvæmir breytinguna.
 - Það stýrir ekki umhverfum í stjórnborði Business Central, til dæmis afritun, endurheimt eða endurnefningu umhverfa, tímasetningu uppfærslna eða uppsetningu forrita.
 - Það samþykkir ekki eða breytir almennum viðskiptagögnum, bókunum eða yfirlitum.
@@ -101,7 +101,7 @@ Hver atburður er skráður í **CSP breytingarskrá**: stofnuð, sannreynd, fra
 
 ## Áður en þú byrjar {#before-you-start}
 
-1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.
+1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoðarmann þinn eða samþættingu.
 2. Settu upp Bifröst CSP á Business Central 28.0 eða nýrra með Bifröst Foundation 28.0.24 eða nýrra.
 3. Úthlutaðu `BIFROST CSP ori` eða `BIFROST CSPFull ori` til stoðþjónustu- og CSP-notenda sem undirbúa og framkvæma breytingar, og `BIFROST CSPRead ori` til þeirra sem fylgjast aðeins með beiðnunum. Notendur með `SUPER` fyrir öll fyrirtæki þurfa ekkert viðbótarsett.
 4. Ákveðið hver framkvæmir breytingar hjá viðskiptavininum og gangið úr skugga um að hann hafi heimild Business Central sjálfs til að stýra notendum og heimildum.

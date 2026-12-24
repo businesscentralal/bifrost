@@ -8,7 +8,7 @@ description: "Breyttu þjónustutilboði í pöntun, úthlutaðu forða, gefðu 
 
 # Þjónustupantanir frá tilboði að reikningi
 
-Fylgdu þessum leiðbeiningum til að skipuleggja vinnu út frá samþykktu þjónustutilboði, reikningsfæra hana og yfirfara niðurstöðurnar í Business Central. Þú getur beðið tengda aðstoð um að framkvæma skrefin og skoðað svo niðurstöðurnar á stöðluðum þjónustusíðum. Bifröst bætir ekki við sérstakri þjónustupöntunarsíðu.
+Fylgdu þessum leiðbeiningum til að skipuleggja vinnu út frá samþykktu þjónustutilboði, reikningsfæra hana og yfirfara niðurstöðurnar í Business Central. Þú getur beðið tengdan aðstoðarmann um að framkvæma skrefin og skoðað svo niðurstöðurnar á stöðluðum þjónustusíðum. Bifröst bætir ekki við sérstakri þjónustupöntunarsíðu.
 
 Heiti á skjánum fara eftir tungumáli og staðfærslu Business Central. Í myndunum er íslenska valin sem viðmótstungumál en sum heiti á þjónustusíðum eru enn á ensku. **Release Status** heitir **Afgreiðslustaða** í íslenskri staðfærslu, **Release to Ship** heitir **Gefa út til afhendingar** og **Loaner No.** heitir **Nr. lánshlutar**.
 
@@ -34,7 +34,7 @@ Heiti á skjánum fara eftir tungumáli og staðfærslu Business Central. Í myn
 
 ## Breyttu tilboðinu í pöntun
 
-1. Segðu aðstoðinni hvaða þjónustutilboði á að breyta. Tilgreindu tilboðsnúmerið og biddu hana um að gera þjónustupöntun.
+1. Segðu aðstoðarmanninum hvaða þjónustutilboði á að breyta. Tilgreindu tilboðsnúmerið og biddu hann um að gera þjónustupöntun.
 
    :::tip[Dæmi um fyrirmæli]
    „Breyttu þjónustutilboði W8A299-SQ1 í þjónustupöntun og segðu mér nýja pöntunarnúmerið.“
@@ -48,14 +48,14 @@ Umbreytingin notar staðlaða ferlið **Gera pöntun** í Business Central. Þa�
 
 ## Úthlutaðu forða
 
-1. Tilgreindu pöntunina og þjónustuvörulínuna sem vinna á við. Biddu aðstoðina um tillögur að forða fyrir fyrirhugað tímabil.
+1. Tilgreindu pöntunina og þjónustuvörulínuna sem vinna á við. Biddu aðstoðarmanninn um tillögur að forða fyrir fyrirhugað tímabil.
 
    :::tip[Dæmi um fyrirmæli]
    „Finndu forða sem getur unnið tvær klukkustundir á þjónustupöntun W8A299-SO1 þann 15. janúar 2027 og útskýrðu valið.“
    :::
 
 2. Yfirfarðu hæfni, þjónustusvæði og lausa tíma. Tillögur breyta engu.
-3. Veldu forða eða forðaflokk. Biddu aðstoðina um að úthluta fyrirhuguðum vinnustundum á pöntunarlínuna og tilgreindu dagsetningu og tíma verksins.
+3. Veldu forða eða forðaflokk. Biddu aðstoðarmanninn um að úthluta fyrirhuguðum vinnustundum á pöntunarlínuna og tilgreindu dagsetningu og tíma verksins.
 
    :::tip[Dæmi um fyrirmæli]
    „Úthlutaðu forðanum sem ég valdi á þjónustuvörulínu 10000 á W8A299-SO1 í tvær klukkustundir þann 15. janúar 2027 klukkan níu.“
@@ -75,7 +75,7 @@ Umbreytingin notar staðlaða ferlið **Gera pöntun** í Business Central. Þa�
 ## Gefðu pöntunina út
 
 1. Yfirfarðu viðskiptamann, þjónustuvörulínur, úthlutanir og þjónustulínur á síðunni **Þjónustupantanir**.
-2. Biddu aðstoðina um að gefa pöntunina út. Athugaðu reitinn **Afgreiðslustaða** á pöntuninni; hann á að sýna að pöntunin sé gefin út til afhendingar.
+2. Biddu aðstoðarmanninn um að gefa pöntunina út. Athugaðu reitinn **Afgreiðslustaða** á pöntuninni; hann á að sýna að pöntunin sé gefin út til afhendingar.
 
    :::tip[Dæmi um fyrirmæli]
    „Gefðu út þjónustupöntun W8A299-SO1 og segðu mér afgreiðslustöðu hennar.“
@@ -92,7 +92,7 @@ Umbreytingin notar staðlaða ferlið **Gera pöntun** í Business Central. Þa�
 ## Forskoðaðu, bókaðu og reikningsfærðu
 
 1. Athugaðu þjónustulínur, verð, bókunardagsetningu og magn til afhendingar, notkunar eða reikningsfærslu.
-2. Biddu aðstoðina um að forskoða bókunina með þeim bókunarkosti sem þú ætlar að nota. Yfirfarðu færslurnar og leystu villur frá Business Central áður en þú heldur áfram. Forskoðun bókar ekki færslur.
+2. Biddu aðstoðarmanninn um að forskoða bókunina með þeim bókunarkosti sem þú ætlar að nota. Yfirfarðu færslurnar og leystu villur frá Business Central áður en þú heldur áfram. Forskoðun bókar ekki færslur.
 
    :::tip[Dæmi um fyrirmæli]
    „Forskoðaðu bókun þjónustupöntunar W8A299-SO1 með kostinum Afhenda og reikningsfæra og taktu saman færslurnar. Ekki bóka strax.“
@@ -107,7 +107,7 @@ Umbreytingin notar staðlaða ferlið **Gera pöntun** í Business Central. Þa�
    | **Afhenda og reikningsfæra** | Bóka á afhendingu og reikning saman. |
    | **Afhenda og nota** | Bóka á afhendingu og notkun án reiknings. |
 
-4. Staðfestu pöntunina og bókunarkostinn við aðstoðina. Bókun krefst sérstakrar bókunarheimildar sem er lýst í [forsendunum](../index.md#before-you-start).
+4. Staðfestu pöntunina og bókunarkostinn við aðstoðarmanninn. Bókun krefst sérstakrar bókunarheimildar sem er lýst í [forsendunum](../index.md#before-you-start).
 
    :::tip[Dæmi um fyrirmæli]
    „Bókaðu þjónustupöntun W8A299-SO1 með Afhenda og reikningsfæra samkvæmt forskoðuninni sem ég yfirfór og sýndu númer bókuðu skjalanna.“
@@ -117,7 +117,7 @@ Umbreytingin notar staðlaða ferlið **Gera pöntun** í Business Central. Þa�
 
 Bókun breytir bókhaldi og birgðum. Það afturkallar ekki bókun að endurtaka beiðnina. Ef niðurstaðan er óljós skaltu skoða bókuð skjöl og eftirstöðvar magns á pöntuninni áður en þú reynir aftur. Business Central getur fjarlægt pöntun þegar allt verkið hefur verið bókað; notaðu númer bókuðu skjalanna til að finna niðurstöðuna.
 
-Ef reikningsfæra á nokkrar samræmanlegar afhendingar saman skaltu biðja aðstoðina um að safna þeim á óbókaðan þjónustureikning. Yfirfarðu reikninginn, forskoðaðu bókun hans og staðfestu bókunina sérstaklega.
+Ef reikningsfæra á nokkrar samræmanlegar afhendingar saman skaltu biðja aðstoðarmanninn um að safna þeim á óbókaðan þjónustureikning. Yfirfarðu reikninginn, forskoðaðu bókun hans og staðfestu bókunina sérstaklega.
 
 :::tip[Dæmi um fyrirmæli]
 „Safnaðu völdum samrýmanlegum þjónustuafhendingum á óbókaðan þjónustureikning fyrir viðskiptamann W8A299-C1. Ekki bóka hann.“
@@ -128,7 +128,7 @@ Ef reikningsfæra á nokkrar samræmanlegar afhendingar saman skaltu biðja aðs
 ## Afturkallaðu afhendingu eða notkun þegar skilyrði leyfa
 
 1. Opnaðu **Bókaðar þjónustuafhendingar** og finndu afhendinguna sem á að leiðrétta. Tilgreindu línurnar og athugaðu hvort þær hafi verið reikningsfærðar eða notaðar.
-2. Ef magnið hefur verið afhent en hvorki notað né reikningsfært skaltu biðja aðstoðina um að afturkalla afhendingarlínurnar.
+2. Ef magnið hefur verið afhent en hvorki notað né reikningsfært skaltu biðja aðstoðarmanninn um að afturkalla afhendingarlínurnar.
 
    :::tip[Dæmi um fyrirmæli]
    „Afturkallaðu afhendingarlínu 10000 á óreikningsfærðri þjónustuafhendingu W8A299-SH1.“
@@ -152,14 +152,14 @@ Notaðu sérstaka, óreikningsfærða afhendingu þegar þú prófar afturköllu
 ## Lánaðu og taktu við lánsbúnaði
 
 1. Tilgreindu þjónustuvörulínuna á opnu þjónustupöntuninni og veldu tiltækan lánsbúnað. Athugaðu að hann sé hvorki lokaður né þegar í útláni og að enginn lánsbúnaður sé þegar í útláni á línunni.
-2. Biddu aðstoðina um að lána búnaðinn á pöntunarlínuna.
+2. Biddu aðstoðarmanninn um að lána búnaðinn á pöntunarlínuna.
 
    :::tip[Dæmi um fyrirmæli]
    „Lánaðu lánsbúnað W8A299-L1 á þjónustuvörulínu 10000 í þjónustupöntun W8A299-SO1.“
    :::
 
 3. Opnaðu **Lánsbúnaður** með leitinni og skoðaðu útlánsstöðu búnaðarins og lánasögu hans.
-4. Þegar viðskiptamaðurinn skilar búnaðinum skaltu biðja aðstoðina um að taka við honum. Tilgreindu lánsbúnaðinn, pöntunarlínu hans eða bókaða afhendingarlínu.
+4. Þegar viðskiptamaðurinn skilar búnaðinum skaltu biðja aðstoðarmanninn um að taka við honum. Tilgreindu lánsbúnaðinn, pöntunarlínu hans eða bókaða afhendingarlínu.
 
    :::tip[Dæmi um fyrirmæli]
    „Lánsbúnaður W8A299-L1 er kominn til baka. Taktu við honum og segðu mér hvenær láninu var lokað.“
@@ -172,7 +172,7 @@ Notaðu sérstaka, óreikningsfærða afhendingu þegar þú prófar afturköllu
 ## Leiðréttu verð fyrir reikningsfærslu
 
 1. Tilgreindu þjónustuvörulínuna á pöntuninni eða tilboðinu. Athugaðu að hún sé með þjónustuverðflokk og viðeigandi verðleiðréttingaruppsetningu.
-2. Biddu aðstoðina um að forskoða verðleiðréttingu fyrir línuna.
+2. Biddu aðstoðarmanninn um að forskoða verðleiðréttingu fyrir línuna.
 
    :::tip[Dæmi um fyrirmæli]
    „Forskoðaðu verðleiðréttingu fyrir þjónustuvörulínu 10000 í pöntun W8A299-SO1 og sýndu mér núverandi og fyrirhugaða heildarupphæð.“

@@ -14,10 +14,10 @@ description: "The marketplace listing copy for this extension: offer name, summa
 Bifrost Subscription Billing
 
 ## Search Result Summary (max 100 chars)
-Keyrðu reglulega reikningagerð úr aðstoð eða samþættingu: samningar, keyrslur, notkun, frestanir.
+Keyrðu reglulega reikningagerð úr aðstoðarmanni eða samþættingu: samningar, keyrslur, notkun, frestanir.
 
 ## Offer Summary
-Bifröst Subscription Billing gerir aðstoð, tímasettu ferli eða samþættingu kleift að vinna verkin sem Subscription Billing frá Microsoft geymir á síðum sínum: nota áskriftarpakka, tengja línur við samninga viðskiptamanna og lánardrottna, keyra reikningagerð, forskoða keyrslu án þess að geyma niðurstöðuna, flytja inn og vinna notkun, losa frestanir, uppfæra verð, endurbyggja greiningu samninga og stofna áskriftir úr innfluttum biðlínum.
+Bifröst Subscription Billing gerir aðstoðarmanni, tímasettu ferli eða samþættingu kleift að vinna verkin sem Subscription Billing frá Microsoft geymir á síðum sínum: nota áskriftarpakka, tengja línur við samninga viðskiptamanna og lánardrottna, keyra reikningagerð, forskoða keyrslu án þess að geyma niðurstöðuna, flytja inn og vinna notkun, losa frestanir, uppfæra verð, endurbyggja greiningu samninga og stofna áskriftir úr innfluttum biðlínum.
 
 ## Search Keywords
 1. Áskriftarreikningar
@@ -59,9 +59,9 @@ https://www.origo.is/
 
 ## Heildartexti lýsingar {#full-description-text}
 
-### Keyrðu Subscription Billing úr aðstoðinni sem þú notar nú þegar
+### Keyrðu Subscription Billing úr aðstoðarmanninum sem þú notar nú þegar
 
-Bifröst færir Business Central út í aðstoðina sem fólk notar nú þegar. **Bifröst Subscription Billing** gerir þeirri aðstoð, tímasettu ferli eða samþættingu kleift að vinna verkin í forriti Microsoft, **Subscription Billing**: koma áskriftarlínum á samning, stofna samningsreikninginn, keyra reikningstillöguna, flytja inn notkunarskrá, losa frestanir og uppfæra verð.
+Bifröst færir Business Central út í aðstoðarmanninn sem fólk notar nú þegar. **Bifröst Subscription Billing** gerir þeim aðstoðarmanni, tímasettu ferli eða samþættingu kleift að vinna verkin í forriti Microsoft, **Subscription Billing**: koma áskriftarlínum á samning, stofna samningsreikninginn, keyra reikningstillöguna, flytja inn notkunarskrá, losa frestanir og uppfæra verð.
 
 Það keyrir eigin rökfræði Microsoft í Subscription Billing. Niðurstöðurnar birtast á stöðluðu síðum Subscription Billing, svo þú ferð yfir þær þar sem þú ert vanur.
 
@@ -69,7 +69,7 @@ Bifröst færir Business Central út í aðstoðina sem fólk notar nú þegar. 
 
 **Fjármálateymi sem gera endurtekna reikninga.** Tímasettu mánaðarlega reikningstillögu, stofnun skjala og bókun, og sinntu frávikunum.
 
-**Teymi sem tengja aðstoð eða eigin samþættingu.** Hver aðgerð útskýrir sig úr Business Central: til hvers hún er, hvað hún þarf, hvað hún breytir og hvað getur farið úrskeiðis. Aðstoðin les þá hjálp og vinnur verkið.
+**Teymi sem tengja aðstoðarmann eða eigin samþættingu.** Hver aðgerð útskýrir sig úr Business Central: til hvers hún er, hvað hún þarf, hvað hún breytir og hvað getur farið úrskeiðis. Aðstoðarmaðurinn les þá hjálp og vinnur verkið.
 
 **Markhópar:** sérfræðiþjónusta, hugbúnaðar- og upplýsingatækniþjónusta, fjarskipti og fjölmiðlar, og hvert það fyrirtæki sem sendir sömu viðskiptamönnum reikninga reglulega.
 

@@ -73,7 +73,7 @@ er hér að neðan. Þetta er aðskilið frá því að aðgerð noti heimildir 
 |---|---|---|
 | `BIFROST API ori` | Hvern þann einstakling eða samþættingu sem kallar í Bifröst | Að kalla í Bifröst, eigin skilaboð notandans, minni og athugasemdir, og uppsetninguna sem Bifröst les til að svara (gjaldmiðlar, verð, VSK-bókunargrunnur). Hún veitir líka lestur breytingaskrárfærslna ([sjá ofar](#does-a-bifröst-permission-set-give-a-user-more-rights)). Engin önnur viðskiptagögn |
 | `BIFROST Read ori` | Þjónustufólk | Að skoða síður og annála Bifröst, og eigin skilaboð notandans. Hún breytir engum stillingum |
-| `BIFROST Full ori` | Umsjónarmenn Bifröst | Öll eigin gögn og síður Bifröst, þar á meðal skilaboð allra notenda. Ekki bókunar-, samþykktar-, leyfis-, þvingunar-, spjall- eða upprunahliðin: umsjónarmaður úthlutar þeim sérstaklega, líka sjálfum sér. Hún inniheldur þó hliðið fyrir innkomna vefkróka |
+| `BIFROST Full ori` | Kerfisstjórar Bifröst | Öll eigin gögn og síður Bifröst, þar á meðal skilaboð allra notenda. Ekki bókunar-, samþykktar-, leyfis-, þvingunar-, spjall- eða upprunahliðin: kerfisstjóri úthlutar þeim sérstaklega, líka sjálfum sér. Hún inniheldur þó hliðið fyrir innkomna vefkróka |
 
 **Hlið**: hvert opnar eina tegund aðgerða. Þau geyma engin gögn.
 
@@ -120,7 +120,7 @@ Af þessu leiðir:
   til að bóka söluskjöl *og* `BIFROST GL Post ori`. Forskoðun bókunar þarf líka hliðið.
 - **Hlið virka í gegnum öryggishópa** eins og hver önnur heimildasamstæða: úthlutaðu hliðinu á hópinn. Nema
   `BIFROST ReqLgAdm ori`: úthlutaðu henni beint á notandann.
-- **`BIFROST Full ori` opnar ekkert bókunarhlið** (aðeins hliðið fyrir innkomna vefkróka). Umsjónarmaður sem bókar í
+- **`BIFROST Full ori` opnar ekkert bókunarhlið** (aðeins hliðið fyrir innkomna vefkróka). Kerfisstjóri sem bókar í
   gegnum Bifröst þarf líka bókunarhliðin.
 
 :::warning SUPER og Bifröst
@@ -156,7 +156,7 @@ með í gegnum Bifröst aðeins þær heimildasamstæður sem það þarf. Samþ
 | Auðkennið sem framsendir vefkróka | `BIFROST API ori`, `BIFROST Webhook ori` |
 | Þjónustufólk | `BIFROST Read ori` |
 | Leyfisstjóri | `BIFROST LicAdm ori`; líka `BIFROST API ori` til að lesa notkun eða leyfi í gegnum aðstoðarmann |
-| Umsjónarmaður Bifröst | `BIFROST Full ori`, `BIFROST LicAdm ori`; `BIFROST ReqLgAdm ori` aðeins meðan villuleitað er |
+| Kerfisstjóri Bifröst | `BIFROST Full ori`, `BIFROST LicAdm ori`; `BIFROST ReqLgAdm ori` aðeins meðan villuleitað er |
 
 Bættu við venjulegum heimildasamstæðum Business Central hvers notanda fyrir gögnin sem hann vinnur með, eins og fyrir
 biðlarann.

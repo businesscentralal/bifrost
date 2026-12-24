@@ -4,6 +4,6 @@ title: "CSP heimildaupptaka"
 
 Á síðunni **CSP heimildaupptaka** tekurðu upp hvaða heimildir verkefnið þitt þarf í eigin Business Central lotu og fyrirtæki. Síðan sýnir verkefni, fyrirtæki, stöðu og fjölda skráðra hluta. Heimildirnar sem upptakan fann birtast fyrir neðan.
 
-**Hefja upptöku** byrjar upptökuna; **Stöðva upptöku** lýkur henni eftir að þú hefur unnið verkefnið. **Undirbúa tillögu** ber upptökuna saman við heimildir þínar og undirbýr breytingarbeiðni vegna aðgangs sem vantar. Stjórnandi fer yfir beiðnina áður en heimildum er breytt. **Hafna** fleygir upptöku sem þú þarft ekki lengur.
+**Hefja upptöku** byrjar upptökuna; **Stöðva upptöku** lýkur henni eftir að þú hefur unnið verkefnið. **Undirbúa tillögu** ber upptökuna saman við heimildir þínar og undirbýr breytingarbeiðni vegna aðgangs sem vantar. Kerfisstjóri fer yfir beiðnina áður en heimildum er breytt. **Hafna** fleygir upptöku sem þú þarft ekki lengur.
 
 Sjá ferlið og takmarkanir upptöku í [Taktu upp hvaða heimildir verkefni þarf](/csp/usage/permission-recording/#record-what-permissions-a-task-needs).

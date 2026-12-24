@@ -8,7 +8,7 @@ description: "Finndu út hvers vegna notandi getur ekki opnað síðu, gefðu no
 
 # Notkunardæmi CSP
 
-Þessi dæmi hjálpa stoðþjónustu- eða CSP-notanda, eða stjórnanda hjá viðskiptavininum, að leysa algeng mál um notendur, heimildir og umhverfi með aðstoð eða samþættingu og framkvæma breytingarnar í Business Central. Ljúktu fyrst við [forsendurnar](./index.md#before-you-start). Dæmin nota sýnigögn og tilbúna notendur; aðstoðin les tiltækar aðgerðir úr uppsettu umhverfi þínu.
+Þessi dæmi hjálpa stoðþjónustu- eða CSP-notanda, eða kerfisstjóra hjá viðskiptavininum, að leysa algeng mál um notendur, heimildir og umhverfi með aðstoðarmanni eða samþættingu og framkvæma breytingarnar í Business Central. Ljúktu fyrst við [forsendurnar](./index.md#before-you-start). Dæmin nota sýnigögn og tilbúna notendur; aðstoðarmaðurinn les tiltækar aðgerðir úr uppsettu umhverfi þínu.
 
 ## Finndu út hvers vegna notandi getur ekki opnað síðu {#find-out-why-a-user-cannot-open-a-page}
 

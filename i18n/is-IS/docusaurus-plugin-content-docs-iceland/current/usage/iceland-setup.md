@@ -110,7 +110,7 @@ Yfirfarðu afhendingarstöðu hvers móttakanda eftir heimila sendingu.
 
 ## Uppsetningarhamur og varin gögn {#setup-mode-and-protected-data}
 
-[Uppsetningarhamur](/foundation/setup-mode/) heimilar viðurkenndum stjórnanda lestur og skrif í
+[Uppsetningarhamur](/foundation/setup-mode/) heimilar viðurkenndum kerfisstjóra lestur og skrif í
 rakningar- og sögutöflur Íslands: staðgreiðslu- og skilagreinarfærslur tímabila, launasundurliðun,
 tímabilsfærslur fjármagnstekjuskatts, kröfur þinggjalda og útsvars og innlestrarhausa, og gagnaskil, móttakendur,
 reiti. Foundation skráir öll skrif. Ljúktu uppsetningarham að viðhaldi loknu; venjulegar
@@ -119,7 +119,7 @@ hömlur taka þá aftur gildi. Innskráningarupplýsingar opnast ekki: varinn in
 þjónustuveitum og kemur ekki í stað launahlutverka.
 
 Uppsetningarhamur opnar einnig trúnaðarupplýsingar starfsmanna, trúnaðarkóða og línur trúnaðarupplýsinga
-hvers starfsmanns, fyrir samþykkta uppsetningaruppsprettu, einnig þegar **Laun virk** er kveikt og stjórnandinn
+hvers starfsmanns, fyrir samþykkta uppsetningaruppsprettu, einnig þegar **Laun virk** er kveikt og kerfisstjórinn
 hefur ekkert launahlutverk. Venjulegar töfluheimildir Business Central gilda áfram. Síður, skýrslan um
 trúnaðarupplýsingar og beinar breytingar í biðlaranum halda launaverndinni. Heimildahlið launa, rofinn
 **Laun virk** og útreikningur, bókun og bakfærsla launa krefjast áfram launahlutverka.
