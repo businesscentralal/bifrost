@@ -130,6 +130,7 @@ the affected records before you run again. See [Run once and read the result](./
 ## Next steps
 
 - [Build and run playbooks](./playbooks.md)
+- [Playbooks in daily use: examples](./playbooks-in-daily-use.md)
 - [Import a file with a playbook](./file-import.md)
 - [Import documents (XML, PDF and PNG)](./import-documents.md)
 - [Reconcile a vendor statement](./reconcile-vendor-statement.md)

@@ -88,4 +88,5 @@ varpanir með þínum eigin skjölum áður en þú treystir á þær.
 
 - [Flytja inn skrá með keðju](./file-import.md)
 - [Afstemma yfirlit lánardrottins](./reconcile-vendor-statement.md)
+- [Keðjur í daglegri notkun: dæmi](./playbooks-in-daily-use.md), með dæmi sem heldur áfram frá óbókuðum reikningi til bókunar
 - [Mállíkön í keðjum og spjalli](/language-models/usage/models-in-playbooks/)
