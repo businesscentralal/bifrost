@@ -178,11 +178,12 @@ despatch advices, and statements and remittance advices. A purchase order can be
   the invoice is separate from the date of the response. A response to a credit note must say that it is a
   credit note.
 - **A response can carry reasons and requested actions.** Each reason and each requested action can include
-  a text, and that text can be left out. A conditional acceptance, a query or a rejection that gives no
+  a text. The text can be left out, except for the reason "partially paid": that reason must have a text, and it
+  can be used only when the status of the response is "paid". A conditional acceptance, a query or a rejection that gives no
   reason is written with the reason "other".
-- **For Peppol BIS 3.0, both companies need an electronic address and a name.** The supplier and the
+- **For an invoice response in Peppol BIS 3.0, both companies need an electronic address and a name.** The supplier and the
   customer each need both.
-- **Invoice lines are not needed.** The response can be rendered without them. Lines you do include are
+- **An invoice response does not need invoice lines.** The response can be rendered without them. Lines you do include are
   still checked.
 - **A response that cannot be used is refused before anything is created or stored.** That is a status the
   format does not recognize, a response with no invoice number, or a reason that is not valid.

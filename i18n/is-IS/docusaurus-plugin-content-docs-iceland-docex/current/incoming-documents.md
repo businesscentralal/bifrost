@@ -183,10 +183,11 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   tegund. Dagsetning reiknings er aðskilin frá dagsetningu svarsins. Svar við kreditreikningi verður að
   segja að skjalið sé kreditreikningur.
 - **Svarið getur borið ástæður og umbeðnar aðgerðir.** Hverri ástæðu og hverri umbeðinni aðgerð má fylgja
-  texti, og textanum má sleppa. Ef skilyrt samþykki, fyrirspurn eða höfnun gefur enga ástæðu er ástæðan „annað“.
-- **Fyrir Peppol BIS 3.0 þurfa bæði fyrirtækin rafrænt heimilisfang og nafn.** Birgir og viðskiptamaður
+  texti. Textanum má sleppa, nema með ástæðunni „greitt að hluta“: henni verður að fylgja texti og hana má
+  aðeins nota þegar staða svarsins er „greitt“. Ef skilyrt samþykki, fyrirspurn eða höfnun gefur enga ástæðu er ástæðan „annað“.
+- **Í reikningssvari á Peppol BIS 3.0 sniði þurfa bæði fyrirtækin rafrænt heimilisfang og nafn.** Birgir og viðskiptamaður
   þurfa hvort tveggja.
-- **Reikningslínur eru ekki nauðsynlegar.** Hægt er að mynda svarið án þeirra. Línur sem þú tekur með eru
+- **Reikningssvar þarf ekki reikningslínur.** Hægt er að mynda svarið án þeirra. Línur sem þú tekur með eru
   samt yfirfarnar.
 - **Svari sem ekki er hægt að nota er hafnað áður en nokkuð er stofnað eða vistað.** Það á við um stöðu sem
   sniðið þekkir ekki, svar án reikningsnúmers eða ástæðu sem er ekki gild.
