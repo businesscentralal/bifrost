@@ -1,18 +1,18 @@
 ---
 title: "Taktu upp heimildir og veittu hækkaðan aðgang"
 sidebar_position: 3
-description: "Taktu upp hvaða heimildir verkefni þarf, breyttu upptökunni í breytingarbeiðni, veittu heimildasett í takmarkaðan tíma og finndu út hvers vegna notandi getur ekki opnað síðu."
+description: "Taktu upp hvaða heimildir verkefni þarf, breyttu upptökunni í breytingarbeiðni, veittu heimildasamstæðu í takmarkaðan tíma og finndu út hvers vegna notandi getur ekki opnað síðu."
 ---
 
 Þegar notandi getur ekki unnið verkefni hefur stoðþjónustu- eða CSP-notandi þrjú verkfæri: lesa virkar
-heimildir notandans, taka upp hvaða heimildir verkefnið þarf, eða gefa notandanum heimildasett í
+heimildir notandans, taka upp hvaða heimildir verkefnið þarf, eða gefa notandanum heimildasamstæðu í
 takmarkaðan tíma. Allar breytingar fara samt í gegnum breytingarbeiðni sem einstaklingur framkvæmir í
 Business Central.
 
 ## Finndu út hvers vegna notandi getur ekki opnað síðu {#find-out-why-a-user-cannot-open-a-page}
 
 Spurðu aðstoðina hvers vegna notandinn getur ekki opnað síðuna eða unnið verkefnið. Hún les virkar
-heimildir notandans fyrir hlutinn í fyrirtækinu og sýnir hvaðan hver réttur kemur: úr heimildasetti,
+heimildir notandans fyrir hlutinn í fyrirtækinu og sýnir hvaðan hver réttur kemur: úr heimildasamstæðu,
 öryggishópi, innbyggðri heimild eða leyfi notandans. Lesturinn breytir engu.
 
 :::tip[Dæmi um fyrirmæli]
@@ -21,12 +21,12 @@ heimildir notandans fyrir hlutinn í fyrirtækinu og sýnir hvaðan hver réttur
 
 :::
 
-Ef augljóslega vantar eitt heimildasett skaltu biðja aðstoðina að undirbúa breytingu sem bætir því við. Ef
+Ef augljóslega vantar eina heimildasamstæðu skaltu biðja aðstoðina að undirbúa breytingu sem bætir henni við. Ef
 ekki er ljóst hvaða hluti verkefnið snertir skaltu taka verkefnið upp.
 
 :::tip[Dæmi um fyrirmæli]
 
-„Undirbúðu beiðni um að veita GUIDE-USER-A innkaupaheimildasettið sem við sáum að vantaði. Ekki framkvæma breytinguna.“
+„Undirbúðu beiðni um að veita GUIDE-USER-A innkaupaheimildasamstæðuna sem við sáum að vantaði. Ekki framkvæma breytinguna.“
 
 :::
 
@@ -59,7 +59,7 @@ Upptaka notar heimildaupptöku Business Central sjálfs. Aðeins notandinn sem v
    :::
 
 5. Veldu **Undirbúa tillögu**. Business Central ber upptökuna saman við núverandi heimildir notandans og
-   undirbýr eina breytingarbeiðni: nýtt heimildasett með því sem vantar og úthlutun þess til notandans.
+   undirbýr eina breytingarbeiðni: nýja heimildasamstæðu með því sem vantar og úthlutun hennar til notandans.
    Staðfestingarsíðan opnast og breytingarbeiðnin er tengd upptökunni. Ef ekkert vantar er engin beiðni
    stofnuð.
 6. Stjórnandi fer yfir beiðnina og framkvæmir hana eins og lýst er í
@@ -76,20 +76,20 @@ upptöku áður en þú hefur aðra.
 
 ## Veittu hækkaðan aðgang í takmarkaðan tíma {#grant-elevated-access-for-a-limited-time}
 
-Stundum þarf notandi heimildasett aðeins fyrir stutt verkefni, til dæmis meðan stoðþjónustumál er opið.
+Stundum þarf notandi heimildasamstæðu aðeins fyrir stutt verkefni, til dæmis meðan stoðþjónustumál er opið.
 
-1. Stoðþjónustu- eða CSP-notandinn biður aðstoðina að undirbúa tímabundinn aðgang: heimildasettið,
+1. Stoðþjónustu- eða CSP-notandinn biður aðstoðina að undirbúa tímabundinn aðgang: heimildasamstæðuna,
    lokatímann, ástæðu og, ef hún er til, tilvísun í mál. Áminning fyrir lokatímann er valfrjáls.
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Gefðu GUIDE-USER-A heimildasettið fyrir innkaup til klukkan 17 á morgun vegna stoðþjónustumáls GUIDE-CASE.“
+   „Gefðu GUIDE-USER-A heimildasamstæðuna fyrir innkaup til klukkan 17 á morgun vegna stoðþjónustumáls GUIDE-CASE.“
 
    :::
 
 2. Sá sem framkvæmir fer yfir beiðnina. Með því að framkvæma hana samþykkir hann líka að aðgangurinn sé
    fjarlægður sjálfkrafa á lokatíma.
-3. **CSP hækkaður aðgangur** sýnir veitingarnar: **Staða**, **Auðkenni hlutverks** (heimildasettið),
+3. **CSP hækkaður aðgangur** sýnir veitingarnar: **Staða**, **Auðkenni hlutverks** (heimildasamstæðan),
    **Heiti fyrirtækis**, **Rennur út**, **Ástæða**, **Tilvísun í mál**, hver veitti aðganginn og hvenær.
 
    :::tip[Dæmi um fyrirmæli]
@@ -102,7 +102,7 @@ Stundum þarf notandi heimildasett aðeins fyrir stutt verkefni, til dæmis með
 
 | Staða | Merking |
 | --- | --- |
-| Virkt | Notandinn hefur heimildasettið þar til **Rennur út**. |
+| Virkt | Notandinn hefur heimildasamstæðuna þar til **Rennur út**. |
 | Framlengt | Lokatíminn var færður aftar með nýrri breytingarbeiðni. |
 | Afturkallað | Aðgangi var lokið fyrr með breytingarbeiðni. |
 | Útrunnið | Aðgangurinn var fjarlægður sjálfkrafa á lokatíma. |

@@ -67,7 +67,7 @@ trúnaðarkóða.
    stofnað kóða í millitíðinni er ekkert stofnað og aðstoðarmaðurinn sýnir listann aftur. Þessi leið
    kveikir ekki á launavernd; notaðu skrefið í uppsetningarleiðsögninni til þess.
 
-Nýir kóðar fá lýsingu á tungumáli notandans sem stofnar þá. Til að stofna kóða þarf heimildasafnið
+Nýir kóðar fá lýsingu á tungumáli notandans sem stofnar þá. Til að stofna kóða þarf heimildasamstæðuna
 **BIF PAYROLL CALC ori**.
 
 ### Launakóðarnir {#the-payroll-codes}
@@ -160,10 +160,10 @@ leiðsögninni og breyta tölunum.
 Þegar laun eru virk þarf **BIF PAYROLL VIEW ori** eða **BIF PAYROLL CALC ori** til að lesa
 trúnaðarupplýsingar starfsmanns, og **BIF PAYROLL CALC ori** til að breyta þeim eða launakóðunum,
 líka við þvingaða breytingu.
-Notendur þurfa einnig staðlaðar heimildir Business Central fyrir trúnaðarupplýsingar; staðlaða
-heimildasafninu **Confidential - Edit** er ekki hægt að úthluta í Business Central á netinu. Notanda
-án launaheimildasafnanna er synjað þegar hann opnar **Trúnaðarupplýsingar** og honum sagt hvaða
-heimildasafn hann á að biðja um. Töflusýn bilanagreiningar, aðrar viðbætur og útflutningur
+Notendur þurfa einnig staðlaðar heimildir Business Central fyrir trúnaðarupplýsingar; stöðluðu
+heimildasamstæðunni **Confidential - Edit** er ekki hægt að úthluta í Business Central á netinu. Notanda
+án launaheimildasamstæðnanna er synjað þegar hann opnar **Trúnaðarupplýsingar** og honum sagt hvaða
+heimildasamstæðu hann á að biðja um. Töflusýn bilanagreiningar, aðrar viðbætur og útflutningur
 stillingapakka geta farið fram hjá þessari lesvernd. Sjá [Launaheimildir](/iceland/usage/payroll-access/).
 
 Um orlofsrétt, tíma og skuldbindingu, sjá

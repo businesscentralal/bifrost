@@ -42,5 +42,5 @@ og launakeyrslan merkir þær síðar dregnar frá eða skilað.
   launagreiðanda passar ekki við skráningarnúmerið í fyrirtækjaupplýsingum.
 - Í skrá sem er samþykkt er línu fyrir óþekktan starfsmann og línu sem var þegar lesin inn sleppt, einni
   í einu; hinar línurnar eru skrifaðar.
-- Til að lesa kröfurnar þarf heimildasafnið **Bifröst Ísland - Kröfur þinggjalda og útsvars** (`BIFROST TaxClaim ori`); sjá
+- Til að lesa kröfurnar þarf heimildasamstæðuna **Bifröst Ísland - Kröfur þinggjalda og útsvars** (`BIFROST TaxClaim ori`); sjá
   [Heimildir](/iceland/#permissions).
