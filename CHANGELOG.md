@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 - Síminn Pay card transactions on the bank reconciliation, English and Icelandic: the Statement import guide describes the bank account setup, what is imported and what stops the import, the calculated ending balance and a repeated import; the Statement Import Summary help has a section on Síminn Pay. Staging only; no new object IDs.
+- Iceland DocEx Centara, English and Icelandic: Invoice Response and Order Response can be sent through Centara; overview and 28.0.3 release notes.
 - ODBC help, ODBC Write Mapping, English and Icelandic: the SQL preview on the card, and how dates, times and empty values are written. For ODBC 28.0.1. No new object IDs.
 - Iceland DocEx pictures, English and Icelandic: the Unimaze group on Document Exchange Setup with masked fields, the posted sales invoice after sending with **Document Exchange Status** shown, and the purchase invoice created from an incoming document, all on Document Exchange 28.0.3 with invented data. Icelandic only: two values of **Staða skjalaskipta** now read as in Business Central, **Sent til skjalaskiptaþjónustu** and **Tenging við viðtakanda bíður**. No new object IDs.
 - Bifröst ODBC 28.0.0 is live on Microsoft AppSource (Gunnar, 23.12.2026): row in `data/versions.json` and in the release notes overview, English and Icelandic, the release date in the ODBC release notes, and the AppSource link in `data/apps.json`. No new object IDs.
