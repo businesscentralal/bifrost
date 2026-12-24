@@ -167,6 +167,21 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   hefur engan sérstakan reit fyrir annað heiti aðila í vörulista. Skráða heitið er notað þegar þú gefur það upp,
   annars venjulegt heiti aðilans. Vörulistar á Peppol BIS 2.0 og IS e-reikningur BII1 sniði sýna áfram venjulegt
   heiti aðilans.
+- **Vörulisti getur sagt til um hve lengi hann gildir** (frá útgáfu 28.0.3). Gefðu upp fyrsta dag tímabilsins,
+  síðasta daginn eða báða og þeir eru skrifaðir í vörulistann. Peppol BIS 3.0 þarf að minnsta kosti aðra
+  dagsetninguna. Peppol BIS 2.0 og IS e-reikningur BII1 myndast líka án gildistíma.
+- **Vörulista er hafnað í þessum þremur tilvikum** og ekkert er myndað eða vistað:
+  - Á vörulista á Peppol BIS 3.0 sniði vantar báðar dagsetningarnar. Það á líka við um vörulista sem er myndaður
+    beint úr innkaupapöntun, því að hún hefur engan gildistíma: leggðu þá til gögn vörulistans ásamt gildistíma.
+  - Ekki er hægt að lesa dagsetningu, í öllum sniðunum þremur.
+  - Tímabilinu lýkur áður en það hefst, í öllum sniðunum þremur.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Búðu til Peppol-vörulista úr verðlistanum í viðhenginu sem gildir frá 1. janúar 2027 til 31. desember 2027. Ekki senda hann.“
+
+  :::
+
 - **Hún keyrir í Business Central og sendir ekkert.** Að senda myndaðan reikning á skjalaskiptanet er
   sérstakt skref sem þú biður um.
 - **Gögnin eru yfirfarin áður en XML-skráin er skrifuð:** aðilar, línur og Peppol-kóðar. XML-skrána er
