@@ -149,6 +149,9 @@ Hún notar Peppol BIS 3.0 þegar þú nefnir ekki snið. Þú getur líka beði�
 íslenska sniðið, IS e-reikningur BII1. Hún myndar reikninga og kreditreikninga, pantanir og pöntunarsvör,
 afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt að mynda beint úr Business Central.
 
+- **Afhendingarseðill er til í tveimur sniðum.** Þú getur myndað hann sem Peppol BIS 3.0, sem er notað þegar
+  þú nefnir ekki snið, eða sem Peppol BIS 2.0. IS e-reikningur BII1 á engan afhendingarseðil: beiðni um hann er
+  hafnað áður en nokkuð er skrifað eða geymt.
 - **UBL-útgáfan fylgir sniðinu sem þú velur.** BII1-skrá tilgreinir UBL 2.0 efst; Peppol-sniðin tvö
   tilgreina ekki UBL-útgáfu. Útgáfa sem fylgir gögnunum breytir þessu ekki.
 - **Þegar þú myndar vörulista er útgáfan sem fylgir gögnunum útgáfa vörulistans sjálfs.** Hún er 1 þegar
