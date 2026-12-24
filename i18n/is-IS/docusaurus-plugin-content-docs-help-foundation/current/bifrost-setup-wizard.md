@@ -30,7 +30,7 @@ Flest Bifröst-forrit þurfa útleiðar HTTP — Bifröst Foundation þarf það
 
 Hvert uppsett Bifröst-forrit getur skráð auðkennin sem það þarf í sameiginlegu leyndarmálageymsluna (sjá [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/)). Leiðsögnin sýnir ekki skrefið [Auðkenni](/help/foundation/wizard-credentials/): skráðu gildin með **Leyndarmál** á Uppsetning Bifröst.
 
-Auðkenni sem vantar eru aldrei villa, hvorki hér né á Uppsetning Bifröst — auðkenni sem er ekki skráð gerir óvirkar þær skilaboðategundir sem eru háðar því og hægt er að skrá það síðar með **Leyndarmál** á Uppsetning Bifröst.
+Auðkenni sem vantar eru aldrei villa, hvorki hér né á Uppsetning Bifröst — auðkenni sem er ekki skráð gerir óvirkar þær aðgerðir sem eru háðar því og hægt er að skrá það síðar með **Leyndarmál** á Uppsetning Bifröst.
 
 ### Leyfisskref {#licensing-step}
 

@@ -15,6 +15,6 @@ the same invitations. Choose the Partner you want to work with.
 | **Invited At** | When the invitation was sent (UTC). |
 
 Select a row and choose **Accept**. Your tenant then moves to the **Subscription** license and the
-Partner invoices your usage. Only a licence administrator can accept an invitation.
+Partner invoices your usage. Only a license administrator can accept an invitation.
 
 See [License types](/licensing/license-types/#subscription).

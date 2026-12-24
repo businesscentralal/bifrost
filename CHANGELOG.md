@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Foundation help and licensing, English and Icelandic: "license" in US spelling in the help text (product captions unchanged); the page name **Bifrost Setup** written as Business Central shows it; the setup wizard help says "operations"; the Icelandic license types page lists the same delegated partner plans as the English page, says that the trial is also activated on the next **Sync**, and points to the setup step for the size of the trial. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic (Closes #708): how an order made straight from a purchase order shows a line discount in Peppol BIS 3.0 and in the two older formats. No new object IDs.
 - Bifrost Usage Entries help, English and Icelandic: new section on the **Usage Totals** FactBox: the figures for the filters, this month and how fresh they are, when each is recalculated, and how the figures set or clear **License Type Filter**. The **Environment Type Filter** is described. No new object IDs.
 - Orchestrator help, Playbook Card, English and Icelandic: the Transform Fields section describes Trim, Upper Case, Lower Case, Substring, Regex Replace, Regex Extract and Regex Is Match, with a new section on patterns: examples for a date, an invoice number and a match, what happens without a match, and the time limit. For Orchestrator 28.0.9. No new object IDs.
