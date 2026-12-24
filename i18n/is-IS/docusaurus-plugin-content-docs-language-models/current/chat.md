@@ -88,7 +88,7 @@ fyrir muninn á henni, Claude Skills og verkefnaeiginleikum annarra aðstoðarma
 
 ![Kóði mállíkans í notandauppsetningu Bifröst, með spjallið tilbúið við hliðina](/img/language-models/is-is/chat-user-setup.png)
 
-Spjallið notar fyrsta líkanið sem það finnur í þessari röð: **Kóða mállíkans** í eigin uppsetningu notandans, kóðann á hópnum sem notandinn tilheyrir og loks kóðann á sjálfgefna hópnum. Kóði á sjálfgefna hópnum gefur öllum notendum, sem hafa engan eigin kóða og engan á hópnum sínum, aðgang að spjalli. Eigin kóði notandans gildir alltaf fremur. Í notandauppsetningu Bifröst sýna **Gildandi kóði mállíkans** og **Uppruni kóða mállíkans** (Notandi, Hópur eða Sjálfgefið) hvað gildir; uppsetningarhjálpin sýnir það líka og erft líkan er ekki vistað á notandanum.
+Spjallið notar fyrsta líkanið sem það finnur í þessari röð: **Kóða mállíkans** í eigin uppsetningu notandans, kóðann á hópnum sem notandinn tilheyrir og loks kóðann á sjálfgefna hópnum. Kóði á sjálfgefna hópnum gefur öllum notendum, sem hafa engan eigin kóða og engan á hópnum sínum, aðgang að spjalli. Eigin kóði notandans gildir alltaf fremur. Í notandauppsetningu Bifröst sýna **Gildandi kóði mállíkans** og **Uppruni kóða mállíkans** (Notandi, Hópur eða Sjálfgefið) hvað gildir; uppsetningarleiðsögnin sýnir það líka og erft líkan er ekki vistað á notandanum.
 
 Þegar þú hefur breytt **Kóða mállíkans** á notanda eða hópi skaltu loka síðunni og opna hana aftur: spjallið les líkanið þegar
 síðan opnast.
