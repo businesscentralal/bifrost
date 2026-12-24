@@ -65,6 +65,13 @@ the registration number or send the invoice another way.
 
 3. Through Centara you can ask the assistant to check the e-invoice before it is sent. The check
    lists everything that needs correcting and sends nothing.
+
+   :::tip[Example prompt]
+
+   “Check posted sales invoice 103033 with Centara before it is sent, and tell me what needs correcting.”
+
+   :::
+
 4. When the network accepts the document, **Document Exchange Status** on the posted invoice becomes
    **Sent to Document Exchange Service**.
 

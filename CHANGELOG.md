@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland DocEx *Send e-invoices* guide, English and Icelandic: an example prompt for checking an e-invoice with Centara before it is sent.
 - Síminn Pay card transactions on the bank reconciliation, English and Icelandic: the Statement import guide describes the bank account setup, what is imported and what stops the import, the calculated ending balance and a repeated import; the Statement Import Summary help has a section on Síminn Pay. Staging only; no new object IDs.
 - Iceland DocEx Centara, English and Icelandic: Invoice Response and Order Response can be sent through Centara; overview and 28.0.3 release notes.
 - ODBC help, ODBC Write Mapping, English and Icelandic: the SQL preview on the card, and how dates, times and empty values are written. For ODBC 28.0.1. No new object IDs.
