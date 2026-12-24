@@ -9,7 +9,7 @@ description: "Íslensk þjónusta í Business Central úr aðstoð eða samþæt
 
 # Bifröst Ísland
 
-**Notaðu íslensku þjónustuna sem þú átt nú þegar í samskiptum við úr Business Central, og úr aðstoðinni
+**Notaðu íslensku þjónustuna sem þú átt nú þegar í samskiptum við úr Business Central, og frá aðstoðarmanninum
 eða kerfinu sem þú notar nú þegar.** Bifröst Ísland gerir samþættingu, tímasettri keyrslu eða
 gervigreindaraðstoð kleift að fletta fólki og fyrirtækjum upp í þjóðskrá, skila skattframtölum til
 Skattsins, bóka uppgjör virðisaukaskatts, sækja gengi og aðra vexti hjá Seðlabanka Íslands, senda

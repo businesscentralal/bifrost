@@ -141,7 +141,7 @@ The customer enters any required secret on the Business Central page, using the 
 ```text
 We want to set up Bifrost Iceland in a Business Central sandbox first, beside Foundation.
 Business Central administrator: allow outgoing HTTP requests for the app in the Bifrost Setup Wizard. Nothing reaches an outside service until those requests are allowed.
-Business Central administrator: on Bifrost Iceland Setup, set Skatturinn Client Type to Test, enter the Umsjá Licence, and enter the Umsjá and Síminn magnSMS credentials with the Set actions. Enter the Síminn Default Sender ID if SMS will be used.
+Business Central administrator: on Bifrost Iceland Setup, set Skatturinn Client Type to Test, enter the Umsjá Licence, and enter the Umsjá credentials with the Set actions. If SMS will be used, choose Síminn or Nova in SMS Client Type and enter that gateway's credentials and default sender ID.
 Accountant or administrator: set Registration No. on Company Information to the company's kennitala. For each Skilagrein collector we send to, enter that collector's web service password on Skilagrein Collectors.
 Business Central administrator: assign the permission sets named in the Iceland overview to the people who may load the national registry, send returns or send SMS.
 Start with Skatturinn Test. Switch to Live only after a return has been checked from start to finish.

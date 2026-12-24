@@ -657,7 +657,7 @@
       "name": "Bifrost Iceland",
       "publisher": "Origo",
       "summary": "Use Icelandic services from an assistant or integration: the national registry, VAT, payroll and capital income tax returns, central bank rates, Skilagrein, island.is lookups and SMS.",
-      "summary_is": "Notaðu íslenska þjónustu úr aðstoð eða samþættingu: þjóðskrá, skil á VSK, staðgreiðslu og fjármagnstekjuskatti, gengi og vexti Seðlabankans, Skilagrein, island.is og SMS.",
+      "summary_is": "Notaðu íslenska þjónustu frá aðstoðarmanni eða samþættingu: þjóðskrá, skil á VSK, staðgreiðslu og fjármagnstekjuskatti, gengi og vexti Seðlabankans, Skilagrein, island.is og SMS.",
       "domains": [
         "finance",
         "integration"
@@ -745,8 +745,8 @@
             "is": "Notandanafn og lykilorð Símans magnSMS og Sjálfgefið sendandanúmer Símans"
           },
           "whose": {
-            "en": "The customer's Síminn magnSMS account. Síminn is the SMS gateway of this version.",
-            "is": "magnSMS-reikningur viðskiptavinarins hjá Símanum. Síminn er SMS-gátt þessarar útgáfu."
+            "en": "The customer's Síminn magnSMS account. Needed when SMS Client Type is Síminn.",
+            "is": "magnSMS-reikningur viðskiptavinarins hjá Símanum. Þarf þegar Tegund SMS biðlara er Síminn."
           },
           "whoAtCustomer": {
             "en": "Business Central administrator",
@@ -755,6 +755,24 @@
           "askFor": {
             "en": "The magnSMS user name and password, entered with Set Síminn User Name and Set Síminn Password, and the sender shown when a message names none (up to 11 characters).",
             "is": "Notandanafn og lykilorð magnSMS, skráð með Skrá notandanafn Símans og Skrá lykilorð Símans, og sendandinn sem birtist þegar skilaboð nefna engan (að hámarki 11 stafir)."
+          }
+        },
+        {
+          "value": {
+            "en": "Nova user name, password and Nova Default Sender ID",
+            "is": "Notandanafn og lykilorð Nova og Sjálfgefið sendandanúmer Nova"
+          },
+          "whose": {
+            "en": "The customer's Nova SMS account. Needed when SMS Client Type is Nova.",
+            "is": "SMS-reikningur viðskiptavinarins hjá Nova. Þarf þegar Tegund SMS biðlara er Nova."
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri Business Central"
+          },
+          "askFor": {
+            "en": "The Nova user name and password, entered with Set Nova User Name and Set Nova Password, and the sender shown when a message names none (up to 11 characters).",
+            "is": "Notandanafn og lykilorð Nova, skráð með Skrá notandanafn Nova og Skrá lykilorð Nova, og sendandinn sem birtist þegar skilaboð nefna engan (að hámarki 11 stafir)."
           }
         },
         {

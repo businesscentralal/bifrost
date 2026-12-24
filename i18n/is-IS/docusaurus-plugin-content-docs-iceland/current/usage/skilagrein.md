@@ -319,7 +319,7 @@ eru leiðrétt. Aðrir sjóðir halda eigin stöðu; annar lokaður sjóður get
 Enduropnun í kerfinu afturkallar ekki skýrslu sem þegar var afhent. Semdu um leiðrétt skil við sjóðinn.
 
 :::tip[Dæmi um fyrirmæli]
-„Opnaðu aftur september 2026 hjá stéttarfélagi 9201 og innheimtuaðila 9100, sem var skilað með öðrum hætti, svo við getum leiðrétt laun.“
+„Opnaðu aftur september 2026 fyrir stéttarfélag 9201 hjá innheimtuaðila 9100, mánuð sem var skilað með öðrum hætti, svo við getum leiðrétt laun.“
 :::
 
 ## Greiða iðgjöld {#pay-the-contributions}

@@ -56,7 +56,7 @@ Umsjá er þjónustan sem afhendir þjóðskrá (Þjóðskrá Íslands). Hún kr
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Tegund SMS biðlara** | Gáttin sem notuð er til að senda SMS: **Síminn** eða **Nova**. Síðan sýnir flokk þeirrar gáttar sem þú velur. |
+| **Tegund SMS biðlara** | Gáttin sem notuð er til að senda SMS: **Síminn** eða **Nova**. Síðan sýnir hóp þeirrar gáttar sem þú velur. |
 | **Sjálfgefið sendandanúmer Símans**, **Sjálfgefið sendandanúmer Nova** | Sendandinn sem birtist á smáskilaboðunum þegar beiðnin tilgreinir engan, að hámarki 11 stafir. |
 | **Innskráningarupplýsingar** | Hvort notandanafn og lykilorð gáttarinnar sem er valin eru geymd. |
 
@@ -142,7 +142,7 @@ Viðskiptavinurinn slær hvert leyndarmál inn á síðu Business Central með *
 ```text
 Við viljum setja upp Bifrost Iceland í sandkassa í Business Central fyrst, við hlið Foundation.
 Kerfisstjóri Business Central: leyfðu útsendar HTTP-beiðnir fyrir forritið í Uppsetningarleiðsögn Bifröst. Ekkert fer til utanaðkomandi þjónustu fyrr en þær beiðnir eru leyfðar.
-Kerfisstjóri Business Central: á Uppsetningu Bifröst Ísland skaltu setja Tegund biðlara Skattsins á Prófun, skrá Leyfisnúmer Umsjár og skrá innskráningu Umsjár og Símans magnSMS með Skrá-aðgerðunum. Skráðu Sjálfgefið sendandanúmer Símans ef SMS verða notuð.
+Kerfisstjóri Business Central: á Uppsetningu Bifröst Ísland skaltu setja Tegund biðlara Skattsins á Prófun, skrá Leyfisnúmer Umsjár og skrá innskráningu Umsjár með Skrá-aðgerðunum. Ef SMS verða notuð skaltu velja Síminn eða Nova í Tegund SMS biðlara og skrá innskráningu og sjálfgefið sendandanúmer þeirrar gáttar.
 Bókari eða kerfisstjóri: settu Kennitölu í Fyrirtækjaupplýsingum sem kennitölu fyrirtækisins. Fyrir hvern innheimtuaðila sem við sendum til skaltu skrá lykilorð vefþjónustu hans á Innheimtuaðilum.
 Kerfisstjóri Business Central: veittu heimildasamstæðurnar sem nefndar eru í yfirliti Íslands þeim sem mega hlaða þjóðskrá, senda skil eða senda SMS.
 Byrjaðu á prófunarumhverfi Skattsins. Skiptu yfir í Raun þegar skil hafa verið athuguð frá upphafi til enda.
