@@ -15,6 +15,7 @@ This page is for the people who decide on the app and run it. It lists the versi
 ### Centara
 
 - **Centara is a new document exchange network**, next to Advania and Unimaze. Send posted sales invoices and credit memos as Peppol BIS 3.0 e-invoices, check an e-invoice at Centara without sending it, read the delivery status of what you sent, and check whether a company is registered on Peppol and which kinds of document it can receive.
+- **Answer invoices and orders through Centara** with a Peppol BIS 3 Invoice Response or Order Response.
 - **Receive invoices and credit notes from your Centara inbox** as incoming documents. Centara is told only when the incoming document, and the purchase document where the vendor is set up for one, has been created. If something fails, the document stays in the inbox until the cause is corrected or you decide to mark it as received.
 - **Document Exchange Setup** has a **Centara** group: choose **Production** or **Test**, enter the **Client ID** and the **Client Secret**, and choose **Test Centara Connection**.
 - An invoice to a customer without a kennitala in its registration number is refused before anything is sent.

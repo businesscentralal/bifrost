@@ -49,6 +49,9 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   á innleið.
 - **Svarað birgjanum.** Láttu birgi vita í gegnum Unimaze að reikningur hafi verið greiddur, eða hafnaðu
   honum með ástæðu og því sem birgirinn á að gera.
+- **Svarað reikningi eða pöntun** með reikningssvari (Invoice Response) eða pöntunarsvari (Order
+  Response) á Peppol BIS 3 sniði. Viðtakandinn þarf að hafa virkjað móttöku svara, og svari á öðrum
+  staðli er hafnað áður en nokkuð er sent.
 - **Athugað viðtakanda áður en þú sendir.** Sjáðu hvort viðskiptamaður getur tekið á móti rafrænum
   reikningum á netinu, og hvaða tegundum skjala.
 - **Notað Peppol-kóðalistana.** Flettu upp í viðmiðunargögnum Peppol BIS 3.0: löndum, gjaldmiðlum,
