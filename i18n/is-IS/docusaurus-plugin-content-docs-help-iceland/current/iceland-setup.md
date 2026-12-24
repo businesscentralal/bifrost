@@ -11,13 +11,13 @@ og Skilagrein er á þessari einu síðu.
 Opnaðu hana úr lista uppsettra forrita á [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Ein uppsetningarfærsla er til fyrir hvert fyrirtæki.
 Leiðsögnin **Uppsetning tenginga Bifröst Ísland**, sem ræst er úr **Uppsetning með hjálp**, sýnir
 valkosti þessarar síðu skref fyrir skref (gerðir biðlara, Umsjár-leyfið, sendandanúmerið og laun), svo þessi
-síða lýsir henni líka. Leiðsögnin tekur ekki við lykilorðum: sláðu þau inn hér eða í Uppsetningarleiðsögn
-Bifröst.
+síða lýsir henni líka. Leiðsögnin tekur ekki við lykilorðum: sláðu þau inn hér eða á **Uppsetning › Leyndarmál**
+í Uppsetningu Bifröst.
 
 Innskráningarupplýsingar birtast aldrei. Hver **Skrá**-aðgerð opnar faldan glugga, gildið fer beint í
-verndaða geymslu og síðan segir aðeins hvort gildi er **Geymt** eða **Ekki skráð**. Útsendar
-HTTP-beiðnir forritsins, og innskráningarupplýsingar allra Bifröst forrita, eru einnig stjórnað í
-[Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Ekkert fer til utanaðkomandi
+verndaða geymslu og síðan segir aðeins hvort gildi er **Geymt** eða **Ekki skráð**. Innskráningarupplýsingar
+allra Bifröst forrita eru líka á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst. Útsendar HTTP-beiðnir
+forritsins eru leyfðar í [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Ekkert fer til utanaðkomandi
 þjónustu fyrr en HTTP-beiðnir eru leyfðar þar.
 
 ## Laun {#payroll}

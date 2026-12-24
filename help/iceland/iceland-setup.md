@@ -11,12 +11,12 @@ Skilagrein is on this one page.
 Open it from the list of installed apps on [Bifrost Setup](/help/foundation/bifrost-setup/). There is one setup record per company. The **Bifrost Iceland Connector Setup**
 guide, started from **Assisted Setup**, shows the choices of this page step by step (the client types, the
 Umsjá license, the sender ID and payroll), so this page describes it too. The guide takes no passwords: enter them
-here or in the Bifrost Setup Wizard.
+here or on **Setup › Secrets** in Bifrost Setup.
 
 Credentials are never shown. Each **Set** action opens a masked dialog, the value goes straight to
-protected storage, and the page only reports whether a value is **Stored** or **Not set**. Outgoing HTTP
-requests for the app, and the credentials of every Bifröst app, are also managed in the
-[Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/). Nothing reaches an outside service until
+protected storage, and the page only reports whether a value is **Stored** or **Not set**. The credentials
+of every Bifröst app are also on **Setup › Secrets** in Bifrost Setup. Outgoing HTTP requests for the app
+are allowed in the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/). Nothing reaches an outside service until
 HTTP requests are allowed there.
 
 ## Payroll
