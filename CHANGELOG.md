@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 - Iceland payroll, English and Icelandic: which pension, rehabilitation fund and union percentages can be left out when the collector publishes a default, what is still kept per employee, what happens when a payslip is recalculated, and the new percentage columns on Payslip Lines. English 28.1.3 release note. No new object IDs.
+- License administrator access, English and Icelandic (Closes #163): the permissions page has a section on `BIFROST LicAdm ori`: it includes Microsoft's `LOGIN`, the API also needs `BIFROST API ori`, what the set does not give, and which sets not to assign to get past a startup permission error. The usage and billing page says that an assistant also needs `BIFROST API ori`. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic (Refs #625): supported formats and early refusals for statements, remittance advices and invoice responses; document identifiers for order responses, catalogues and invoice responses. English 28.0.3 release note. No new object IDs.
 - Síminn Pay card transactions on the bank reconciliation, English and Icelandic: the Statement import guide describes the bank account setup, what is imported and what stops the import, the calculated ending balance and a repeated import; the Statement Import Summary help has a section on Síminn Pay. Staging only; no new object IDs.
 - Iceland DocEx Centara, English and Icelandic: Invoice Response and Order Response can be sent through Centara; overview and 28.0.3 release notes.
