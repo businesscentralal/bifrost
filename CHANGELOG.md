@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- ODBC help, ODBC Write Mapping, English and Icelandic (Refs businesscentralal/bc-origo-bifrost-odbc#126): the SQL preview on the card, and how dates, times and empty values are written. For ODBC 28.0.1. No new object IDs.
 - Bifröst ODBC 28.0.0 is live on Microsoft AppSource (Gunnar, 23.12.2026): row in `data/versions.json` and in the release notes overview, English and Icelandic, the release date in the ODBC release notes, and the AppSource link in `data/apps.json`. No new object IDs.
 - Orchestrator guides, English and Icelandic: new page "Playbooks in daily use: examples" with six examples of what can be built (exchange rates, daily e-mail and weekly health check, purchase invoices from inbox to posted, outgoing bank payments, claim payments, rent invoices with a price index), the safety pattern they share and one example prompt each; linked from "What a playbook needs to work", "Language models in playbooks and Chat" and "Import documents". No new object IDs.
 - Orchestrator help, Playbook Card, English and Icelandic: the Transform Fields section lists the operations that are in the app (adds Parse JSON, Add, Subtract, Multiply, Round, Sum, Count, Default and Join Lists with their arguments; keeps Format Number and Format Date) and no longer describes Lookup, Filter Text and Argument 3, which are not in the app yet. No new object IDs.
