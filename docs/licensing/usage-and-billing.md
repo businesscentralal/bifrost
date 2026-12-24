@@ -35,4 +35,5 @@ messages were used) and the **reporting date** (the day the entry was reported).
 | [License fact box](/help/foundation/license-fact-box/) on Bifrost Setup | The license type, the remaining quota of each pool, the messages not yet reported and the last sync |
 
 Both require license administration permission (the `BIFROST LicAdm ori` permission set). An AI
-assistant can read the same figures through Bifröst.
+assistant can read the same figures through Bifröst when its user also has `BIFROST API ori`. See
+[License administrator access](/documentation/end-customers/permissions/#license-administrator-access).
