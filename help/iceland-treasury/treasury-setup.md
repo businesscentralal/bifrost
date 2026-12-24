@@ -88,9 +88,9 @@ password, the FactBox says so. Gjaldskil and InKasso use no certificate.
 | **Copy Certificate To...** | Copies the selected bank's company certificate and its password to another bank. Requires `BIFROST TAdmin ori` and asks before replacing an existing certificate at the destination. |
 | **Set Certificate** | Uploads the client certificate (a `.pfx` file) and asks for its password. The certificate is opened with the password before either is stored, so a wrong password is caught at once. Not available for Gjaldskil and InKasso. |
 | **Set Bank Certificate** | Íslandsbanki only. Uploads the bank's own public certificate. |
-| **Set API Key** | Landsbankinn only. Stores the company's API key. |
+| **Set API Key** | Landsbankinn and Kardio. Stores the company's API key. |
 | **Clear Company Secrets** | Removes every stored company secret of the selected bank, after you confirm. |
-| **Recreate Setup Data** | Creates the bank's statement import format and its bank export/import setup again where they are missing. Safe to run at any time. Not available for Gjaldskil and InKasso, which have no statements. |
+| **Recreate Setup Data** | Creates the bank's statement import format and its bank export/import setup again where they are missing. On the Kardio and Síminn Pay rows it also creates the card statement import format where it is missing. Safe to run at any time. Not available for Gjaldskil and InKasso, which have no statements. |
 | **Refresh Bank Statement Config** | Deletes and recreates the bank's statement import format and its bank export/import setup. Not available for Gjaldskil and InKasso. |
 | **Bank Payment Batches** | Opens [Bank Payment Batches](/help/iceland-treasury/bank-payment-batches/). |
 | **Bank Claims** | Opens [Bank Claims](/help/iceland-treasury/bank-claims/). |
@@ -115,6 +115,35 @@ password, the FactBox says so. Gjaldskil and InKasso use no certificate.
 
 The actions that do not apply to the selected bank are not available. See
 [Bank secrets](/help/iceland-treasury/treasury-secrets/) for where the values are kept.
+
+## Company cards {#company-cards}
+
+Kardio and Síminn Pay are rows on this page for company cards. Select the row and fill in only what that row shows. A user name and a password are not used for Kardio.
+
+### Kardio
+
+| Field or action | What to do |
+| --- | --- |
+| **Set API Key** | Stores the company's API key. The same action is used for Landsbankinn. The key is not shown again. |
+| **Environment** | Kardio has a choice: **Production**, **Test**, **Development** or **Default**. **Default** follows the company's environment. Only an administrator can change it. |
+| **Check Kardio Connection** | Checks the stored API key and shows success or an error. The key is never shown. |
+
+**Username** cannot be edited on the Kardio row, and **Set Company Password** is not available.
+
+### Síminn Pay
+
+The **Síminn Pay** group is shown when that row is selected. Síminn Pay has no **Environment** choice.
+
+The row also needs **Username** and **Set Company Password**. **Check Connection** refuses to run until those and the fields below are filled in. A stored value is not shown again.
+
+| Field or action | What to do |
+| --- | --- |
+| **Gateway URL** | The gateway address the company was given. Nothing is filled in for you. |
+| **Auth URL** | The identity address the company was given. |
+| **Issuer Key** | The issuer key assigned to the company. |
+| **Set Client ID** | Stores the client ID. |
+| **Set Client Secret** | Stores the client secret. |
+| **Check Connection** | Checks the stored credentials and shows success or a refusal. No secret is shown. |
 
 ## Common tasks
 
