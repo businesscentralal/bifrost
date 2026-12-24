@@ -125,7 +125,7 @@ að utanaðkomandi texti ráði aldrei hverju er leitað að. Skrifaðu `[@]` fy
 
 - Til að leyfa texta þar sem ekkert passar skaltu bæta við síðari vörpun með **Sjálfgefið gildi** sem les markslóð
   vörpunarinnar **Sækja með reglulegri segð**, til dæmis `@_row.found`, og skrifar í aðra markslóð.
-- Til að velja leið skaltu stilla skrefið á **Athugun** og bæta við árangursskilyrði, til dæmis `looksRight`
+- Til að velja leið skaltu stilla skrefið á **Athugun** og bæta við árangursskilyrði, til dæmis `valid`
   **Jafnt** `true`.
 - Mynstur sem tekur lengri tíma en eina sekúndu er stöðvað og röðin mistekst. Forðastu endurtekningu inni í endurtekningu,
   til dæmis `(a+)+$`.

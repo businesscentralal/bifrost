@@ -125,7 +125,7 @@ never decides what is matched. Write `[@]` for a pattern that starts with the ch
 
 - To allow a text without a match, add a later **Default** that reads the target of the **Regex Extract**, for example
   `@_row.found`, and writes another target.
-- To choose a path, set the step to **Check** and add a Success condition such as `looksRight` **Equals** `true`.
+- To choose a path, set the step to **Check** and add a Success condition such as `valid` **Equals** `true`.
 - A pattern that takes more than one second is stopped, and the row fails. Avoid repeats inside repeats, such as `(a+)+$`.
 - Error messages name the step and the target, but never the text that was searched.
 
