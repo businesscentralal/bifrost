@@ -152,6 +152,13 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
 - **Afhendingarseðill er til í tveimur sniðum.** Þú getur myndað hann sem Peppol BIS 3.0, sem er notað þegar
   þú nefnir ekki snið, eða sem Peppol BIS 2.0. IS e-reikningur BII1 á engan afhendingarseðil: beiðni um hann er
   hafnað áður en nokkuð er skrifað eða geymt.
+- Yfirlit og greiðslutilkynning eru aðeins til á Peppol BIS 3.0 sniði. Peppol BIS 2.0 og IS e-reikningur BII1
+  er hafnað áður en nokkuð er skrifað eða vistað.
+- Reikningssvar getur verið á Peppol BIS 3.0 eða Peppol BIS 2.0 sniði. IS e-reikningur BII1 er hafnað á sama
+  hátt, áður en nokkuð er skrifað eða vistað.
+- Pöntunarsvar, vörulisti og reikningssvar á Peppol BIS 3.0 sniði nota auðkennin sem Peppol gefur út fyrir
+  viðkomandi skjal. Vörulisti á IS e-reikningur BII1 eða Peppol BIS 2.0 sniði og reikningssvar á Peppol BIS 2.0
+  sniði nota auðkenni þess sniðs.
 - **UBL-útgáfan fylgir sniðinu sem þú velur.** BII1-skrá tilgreinir UBL 2.0 efst; Peppol-sniðin tvö
   tilgreina ekki UBL-útgáfu. Útgáfa sem fylgir gögnunum breytir þessu ekki.
 - **Þegar þú myndar vörulista er útgáfan sem fylgir gögnunum útgáfa vörulistans sjálfs.** Hún er 1 þegar
