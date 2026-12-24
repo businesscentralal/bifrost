@@ -24,13 +24,24 @@ hvort lykilorð sé geymt.
 
 ![Listi innheimtuaðila í skilagrein](/img/guides/is-is/iceland-skilagrein-collectors.png)
 
-Á síðunni um innheimtuaðila eru þrír dálkar fyrir nýju útgáfu Skilagreinar:
+Á síðunni um innheimtuaðila eru einnig dálkar fyrir nýju útgáfu Skilagreinar:
 
 - **Tekur við nýrri útgáfu** sýnir hvort innheimtuaðilinn hafi opnað fyrir nýju útgáfuna.
 - **Uppflettislóð** er slóð innheimtuaðilans fyrir nýju útgáfuna. Tóm slóð þýðir að innheimtuaðilinn
-  tekur enn eingöngu við skilagreinum sem XML.
+  hefur ekki opnað nýju útgáfuna.
+- **Auðkenni nýrrar útgáfu skráð** sýnir hvort biðlaraauðkenni og biðlaraleyndarmál fyrir nýju útgáfuna eru
+  skráð. Skráðu þau með **Skrá auðkenni nýrrar útgáfu**.
+- **Sendingarleið** sýnir hvernig skilagrein fer til innheimtuaðilans í dag: **XML**, **Ný útgáfa** eða
+  **Stöðvað**. **Ástæða sendingarleiðar** segir hvers vegna.
+- **Tengiliður vegna auðkenna** sýnir hvern á að biðja um auðkenni, þegar innheimtuaðilinn birtir tengilið.
+- **Samþykkt vistföng** sýnir einu vistföngin sem mega fá biðlaraleyndarmál innheimtuaðilans.
+- **Útgáfa í notkun** og **Stillingar nýrrar útgáfu** sýna hvaða útgáfa er í gildi í dag og hvort hægt var að
+  lesa stillingar innheimtuaðilans.
 - **Rennur út** er dagsetningin sem miðlæga þjónustan gefur upp fyrir færslu innheimtuaðilans, ef hún
   gefur upp dagsetningu.
+
+Hjálparsíðan [Innheimtuaðilar skilagreinar](/help/iceland/iceland-skilagrein/#what-the-route-means) útskýrir
+hverja leið og ástæðu, hvernig auðkenni eru skráð og hvenær þarf að samþykkja vistföng.
 
 Ef ekki tekst að lesa miðlægu listana eða þeir eru ógildir (til dæmis tómir, ófullkomnir eða með tvítekið
 númer) stöðvast uppflettingin með skýrum skilaboðum og næsta skrefi. Bifröst sýnir aldrei stuttan eða
@@ -44,7 +55,7 @@ færðu kóða, lýsingu og hver greiðir (starfsmaður eða launagreiðandi), �
 nota áfram gömlu kóðana.
 
 :::tip[Dæmi um fyrirmæli]
-“Teldu upp færslutegundir nýju útgáfu Skilagreinar og sýndu hverjar eiga gamlan eins stafs kóða.”
+„Teldu upp færslutegundir nýju útgáfu Skilagreinar og sýndu hverjar eiga gamlan eins stafs kóða.“
 :::
 
 ## Undirbúa og senda skil {#prepare-and-send-a-return}
@@ -63,7 +74,8 @@ handvirkt við aftur.
 Skilagrein fer til innheimtuaðila í fjórum aðskildum skrefum: búa til uppkast, lesa það, athuga það og
 senda það. Aðeins síðasta skrefið sendir skilagreinina; athugunin getur einnig sent uppkastið til
 innheimtuaðilans til skoðunar. Bifröst velur sjálfkrafa XML eða nýju útgáfu Skilagreinar og athugunin sýnir
-hvor leiðin á við í dag. Sendingarheimild og þjónustuuppsetning innheimtuaðila eru aðskildar frá
+hvor leiðin á við í dag. Ef hvorug er fær stöðvast athugun og sending áður en nokkuð er sent; sjá
+[Þegar sending er stöðvuð](#when-sending-is-stopped). Sendingarheimild og þjónustuuppsetning innheimtuaðila eru aðskildar frá
 launaútreikningi.
 
 Fyrir dæmin hér að neðan skaltu fyrst biðja aðstoðarmanninn að velja hermi innheimtuaðila í prófunarappinu.
@@ -208,11 +220,33 @@ ekkert til innheimtuaðilans og breytir ekki launagögnum. Til þess þarf sömu
 Athugun og bakfærsla í nýju útgáfunni hafa aðeins verið prófuð gegn hermi innheimtuaðila, ekki gegn
 raunverulegum innheimtuaðila.
 
+### Þegar sending er stöðvuð {#when-sending-is-stopped}
+
+Athugun og sending stöðvast, og ekkert er sent, þegar skilagreinin ætti að fara sem XML en XML-þjónusta
+innheimtuaðilans er óvirk eða án vistfangs. Svarið segir við hvern á að hafa samband.
+
+- Ef innheimtuaðilinn hefur opnað nýju útgáfuna skaltu biðja hann um auðkenni og skrá þau með **Skrá auðkenni
+  nýrrar útgáfu** á **Innheimtuaðilar**. Athugaðu uppkastið síðan aftur.
+- Ef hann hefur ekki opnað hana, eða ef ekki er hægt að nota nýju útgáfuna hjá honum í dag, skaltu spyrja hann
+  hvernig á að skila skilagreininni. Þú getur [flutt út skýrsluna](#export-an-uncovered-funds-report) og afhent
+  hana með öðrum hætti.
+
+Innheimtuaðili með óvirka XML-þjónustu getur samt tekið við skilagreinum í nýju útgáfunni þegar auðkenni hans eru
+skráð. Ef auðkenni eru skráð en ekki er hægt að lesa stillingar innheimtuaðilans, eða þær vísa á annan
+innheimtuaðila, stöðvast sendingin líka; Bifröst notar ekki XML í staðinn.
+
+Sending stöðvast einnig þegar innheimtuaðilinn gefur upp önnur vistföng fyrir nýju útgáfuna en þau sem eru
+samþykkt. Notandi með skrifréttindi á uppsetningu Íslands yfirfer þau þá og velur **Samþykkja vistföng nýrrar
+útgáfu**.
+
+Sending í nýju útgáfunni hefur aðeins verið prófuð gegn hermi innheimtuaðila, ekki gegn raunverulegum
+innheimtuaðila.
+
 ### Lykilorð og aukagreiðslur {#passwords-and-extra-amounts}
 
-Geymt lykilorð þarf aðeins fyrir innheimtuaðila sem krefst auðkenningar á vefþjónustu sinni. Skráðu það á
+Fyrir skilagreinar sem fara sem XML þarf geymt lykilorð aðeins hjá innheimtuaðila sem krefst auðkenningar á vefþjónustu sinni. Skráðu það á
 **Innheimtuaðilar** áður en þú sendir; án þess er sendingunni hafnað og ekkert er sent. Aðrir
-innheimtuaðilar þurfa ekkert lykilorð. Lykilorð er aldrei hluti af beiðninni sjálfri. Notandanafn hjá
+innheimtuaðilar þurfa ekkert lykilorð. Nýja útgáfan notar biðlaraauðkenni og biðlaraleyndarmál í stað lykilorðs. Lykilorð er aldrei hluti af beiðninni sjálfri. Notandanafn hjá
 innheimtuaðila er kennitala fyrirtækisins nema þú tilgreinir annað.
 
 Sumir innheimtuaðilar svara með aukagreiðslu sem þarf að staðfesta eða hafna. Bifröst býður staðfestingu
@@ -242,7 +276,8 @@ Septemberdæmin eiga við það ár; skiptu sýninúmerum stéttarfélags og inn
 Biddu aðstoðarmanninn að athuga hvaða stéttarfélög og sjóðir mánaðarins geta tekið við rafrænni
 skilagrein. Niðurstaðan sýnir innheimtuaðila og greinir á milli óvirkrar vefþjónustu og sjóðs sem
 vantar á lista þjónustunnar. Sjóður sem þegar hefur fengið skil með öðrum hætti er áfram sýnilegur,
-en er ekki lengur merktur með ólokin skil. Athugunin sendir enga skilagrein. Sjálfgefið sýnir hún aðeins sjóði sem voru notaðir í mánuðinum; biddu um alla sjóði til að sjá allan listann. Sjá [Fjöldi, sjóðir og prófað dæmi í launum](/iceland/usage/payroll-confirmations/#funds-used-in-the-month).
+en er ekki lengur merktur með ólokin skil. Athugunin sendir enga skilagrein. Hún skoðar aðeins XML-vefþjónustu innheimtuaðilans. Innheimtuaðili sem hún segir óvirkan
+getur samt tekið við skilagreinum þegar **Sendingarleið** á **Innheimtuaðilar** er **Ný útgáfa**. Sjálfgefið sýnir hún aðeins sjóði sem voru notaðir í mánuðinum; biddu um alla sjóði til að sjá allan listann. Sjá [Fjöldi, sjóðir og prófað dæmi í launum](/iceland/usage/payroll-confirmations/#funds-used-in-the-month).
 
 :::tip[Dæmi um fyrirmæli]
 „Hvaða stéttarfélög og sjóðir sem eru notuð í september 2026 geta ekki tekið við rafrænni skilagrein?“
@@ -261,8 +296,8 @@ Kennitölur eru huldar nema notandinn hafi heimild til launabókunar.
 :::
 
 Yfirfarðu skýrsluna og afhentu hana eftir þeirri leið sem samið hefur verið um við sjóðinn.
-Útflutningur býr til skrá; hann sendir hana ekki og greiðir engum. Rafræn sending til óvirks
-innheimtuaðila er stöðvuð með leiðbeiningum um þennan útflutning. Einnig má keyra iðgjaldaskýrsluna í Business Central.
+Útflutningur býr til skrá; hann sendir hana ekki og greiðir engum. Notaðu útflutninginn fyrir
+sjóð sem getur ekki tekið við skilagreininni rafrænt, til dæmis þegar [sending er stöðvuð](#when-sending-is-stopped). Einnig má keyra iðgjaldaskýrsluna í Business Central.
 
 ## Skrá skil með öðrum hætti {#record-delivery-by-other-means}
 
@@ -271,7 +306,7 @@ sjóðs sem skilað með öðrum hætti. Staðfestu valinn sjóð og mánuð. Ú
 stöðu og skil eins sjóðs merkja ekki aðra sjóði sama innheimtuaðila sem skilaða.
 
 :::tip[Dæmi um fyrirmæli]
-„Merktu september 2026skil stéttarfélags 9201 hjá innheimtuaðila 9100 sem skilað með öðrum hætti. Ég hef afhent skýrsluna utan þjónustu innheimtuaðila.“
+„Merktu skil stéttarfélags 9201 hjá innheimtuaðila 9100 fyrir september 2026 sem skilað með öðrum hætti. Ég hef afhent skýrsluna utan þjónustu innheimtuaðila.“
 :::
 
 Þessi staða læsir útreikningi, bókun og bakfærslu fyrir mánuð innheimtuaðilans. Hún uppfyllir einnig
@@ -284,7 +319,7 @@ eru leiðrétt. Aðrir sjóðir halda eigin stöðu; annar lokaður sjóður get
 Enduropnun í kerfinu afturkallar ekki skýrslu sem þegar var afhent. Semdu um leiðrétt skil við sjóðinn.
 
 :::tip[Dæmi um fyrirmæli]
-„Opnaðu aftur september 2026mánuð stéttarfélags 9201 hjá innheimtuaðila 9100 sem var skilað með öðrum hætti svo við getum leiðrétt laun.“
+„Opnaðu aftur september 2026 fyrir stéttarfélag 9201 hjá innheimtuaðila 9100, mánuð sem var skilað með öðrum hætti, svo við getum leiðrétt laun.“
 :::
 
 ## Greiða iðgjöld {#pay-the-contributions}

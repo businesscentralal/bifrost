@@ -84,7 +84,7 @@ Hún keyrir eigin framleiðslurökfræði Business Central. Niðurstöðurnar bi
 
 ### Stjórn
 
-Forritið vinnur sem innskráður notandi. Heimildarsöfn þess auka ekki aðgang að framleiðslugögnum. Að breyta stöðu pöntunar, ljúka henni, bóka framleiðslubókina og bakfæra bókun krefst sérstaks heimildarsafns, **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`).
+Forritið vinnur sem innskráður notandi. Heimildasamstæður þess auka ekki aðgang að framleiðslugögnum. Að breyta stöðu pöntunar, ljúka henni, bóka framleiðslubókina og bakfæra bókun krefst sérstakrar heimildasamstæðu, **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`).
 
 Aðgerðir sem bóka eða er ekki hægt að afturkalla segja hversu margar færslur þær myndu hafa áhrif á og gera ekkert fyrr en fjöldinn er staðfestur. Ef skref mistekst er vinnan dregin til baka og skýr villa kemur til baka á ensku eða íslensku.
 
@@ -102,4 +102,4 @@ Aðgerðir sem bóka eða er ekki hægt að afturkalla segja hversu margar færs
 
 - Microsoft Dynamics 365 Business Central Premium með uppsettri framleiðslu
 - Bifrost Foundation frá Origo (fæst sér í AppSource)
-- Heimildarsafnið **Bifröst - framleiðsla** (`BIFROST Mfg ori`) á notanda eða þjónustu sem kallar, og **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`) fyrir þá sem mega bóka
+- Heimildasamstæðan **Bifröst - framleiðsla** (`BIFROST Mfg ori`) á notanda eða þjónustu sem kallar, og **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`) fyrir þá sem mega bóka

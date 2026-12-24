@@ -26,7 +26,7 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
 - **Sent bókaða reikninga og kreditreikninga.** Sendu bókaðan sölureikning eða kreditreikning sem
   rafrænan reikning á Peppol BIS 3.0 sniði, með PDF-skjali ef þú vilt. Bókaða skjalið er merkt sent, og
   skjali sem þegar hefur verið sent er hafnað, svo það fari ekki út tvisvar fyrir mistök.
-  Aðstoðin eða verkferli (playbook) þarf aðeins númer bókaða skjalsins: forritið býr til rafræna
+  Aðstoðarmaðurinn eða keðja þarf aðeins númer bókaða skjalsins: forritið býr til rafræna
   reikninginn úr því og sendir hann í gegnum Advania eða Unimaze í einu skrefi.
 - **Fylgst með því sem þú sendir.** Sæktu afhendingarstöðu sendra reikninga og kreditreikninga inn í
   Business Central, svo bókaða skjalið sýni hvort það hafi verið afhent. Lestu sögu skjals og
@@ -49,6 +49,9 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   á innleið.
 - **Svarað birgjanum.** Láttu birgi vita í gegnum Unimaze eða InExchange að reikningur hafi verið greiddur, eða hafnaðu
   honum með ástæðu og því sem birgirinn á að gera.
+- **Svarað reikningi eða pöntun** með reikningssvari (Invoice Response) eða pöntunarsvari (Order
+  Response) á Peppol BIS 3 sniði. Viðtakandinn þarf að hafa virkjað móttöku svara, og svari á öðrum
+  staðli er hafnað áður en nokkuð er sent.
 - **Athugað viðtakanda áður en þú sendir.** Sjáðu hvort viðskiptamaður getur tekið á móti rafrænum
   reikningum á netinu, og hvaða tegundum skjala.
 - **Notað Peppol-kóðalistana.** Flettu upp í viðmiðunargögnum Peppol BIS 3.0: löndum, gjaldmiðlum,

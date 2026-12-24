@@ -18,7 +18,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 | --- | --- |
 | Umhverfi | Premium-sandkassi |
 | Fyrirtæki | Sýnifyrirtækið, eða hvaða fyrirtæki sem er með uppsetta framleiðslu |
-| Notandi | Notandi með SUPER, eða með `BIFROST Mfg ori` og `BIFROST MfgPost ori` auk heimildasafns Bifröst Foundation |
+| Notandi | Notandi með SUPER, eða með `BIFROST Mfg ori` og `BIFROST MfgPost ori` auk heimildasamstæðu Bifröst Foundation |
 
 Þessi viðbót geymir engin eigin leyndarmál og kallar ekki á neina ytri þjónustu. Allt sem hún gerir keyrir inni í Business Central.
 
@@ -29,8 +29,8 @@ description: "The scenarios Microsoft's validation team executes to certify this
 1. Setjið **Bifrost Foundation** upp og virkjið það — sjá uppsetningarleiðbeiningar Foundation-appsins.
 2. Notið fyrirtæki með uppsetta framleiðslu: vöru með áfyllingaraðferðina Framleiðslupöntun, vottaðan framleiðsluefnislista og vinnsluleið, og númeraröð framleiðslupantana. Sýnifyrirtækið hefur þetta.
 3. Setjið **Bifrost Manufacturing** upp.
-4. Úthlutið prófunarnotandanum heimildasöfnunum **Bifröst - framleiðsla** (`BIFROST Mfg ori`) og **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`), auk heimilda hans í Bifröst Foundation.
-5. Tengið gervigreindaraðstoð (til dæmis Copilot, ChatGPT eða Claude) við sandkassann í gegnum Bifröst MCP-þjóninn, eins og lýst er í [Tengdu gervigreindaraðstoðina þína](/setup/#connect-your-ai). Hver beiðni aðstoðarinnar er skráð á síðunni **Bifrost Messages** í Business Central.
+4. Úthlutið prófunarnotandanum heimildasamstæðunum **Bifröst - framleiðsla** (`BIFROST Mfg ori`) og **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`), auk heimilda hans í Bifröst Foundation.
+5. Tengið gervigreindaraðstoð (til dæmis Copilot, ChatGPT eða Claude) við sandkassann í gegnum Bifröst MCP-þjóninn, eins og lýst er í [Tengdu gervigreindaraðstoðina þína](/setup/#connect-your-ai). Hver beiðni aðstoðarinnar er skráð á síðunni **Bifröst skilaboð** í Business Central.
 
 ---
 
@@ -42,11 +42,11 @@ description: "The scenarios Microsoft's validation team executes to certify this
 1. Opnið **Extension Management**.
 2. Staðfestið að **Bifrost Manufacturing** sé á listanum og uppsett.
 3. Staðfestið að **Bifrost Foundation** sé uppsett.
-4. Opnið **Users**, veljið prófunarnotandann og staðfestið að hægt sé að úthluta heimildasöfnunum **Bifröst - framleiðsla** og **Bifröst - framleiðslubókun**.
+4. Opnið **Users**, veljið prófunarnotandann og staðfestið að hægt sé að úthluta heimildasamstæðunum **Bifröst - framleiðsla** og **Bifröst - framleiðslubókun**.
 
 ### Væntar niðurstöður
 - Viðbótin setur sig upp án villna.
-- Heimildasöfn hennar er hægt að úthluta notanda.
+- Heimildasamstæðum hennar er hægt að úthluta notanda.
 
 ---
 

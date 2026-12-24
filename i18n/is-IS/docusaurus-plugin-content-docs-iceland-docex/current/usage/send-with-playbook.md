@@ -65,12 +65,12 @@ flowchart TD
    :::
 
 4. **Bókaða skjalið sýnir niðurstöðuna.** Þegar netið tekur við skjalinu er **Auðkenni skjalaskipta**
-   fyllt út og **Staða skjalaskipta** verður **Sent í skjalaskiptaþjónustu**. Skjal er sent einu sinni: annarri
+   fyllt út og **Staða skjalaskipta** verður **Sent til skjalaskiptaþjónustu**. Skjal er sent einu sinni: annarri
    sendingu er hafnað áður en kallað er á netið og reitirnir breytast ekki.
 
 5. **Lestu afhendingarstöðuna síðar.** Keðja getur ekki beðið innan keyrslu þar til staðan breytist.
-   Notaðu aðra keðju, eða tímasetningu, sem les stöðuna hjá netinu fyrir skjöl sem eru enn **Sent í
-   skjalaskiptaþjónustu** eða **Bíður tengingar við viðtakanda**.
+   Notaðu aðra keðju, eða tímasetningu, sem les stöðuna hjá netinu fyrir skjöl sem eru enn **Sent til
+   skjalaskiptaþjónustu** eða **Tenging við viðtakanda bíður**.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -96,7 +96,7 @@ seinni leiðina þar.
 - **Hvað svar við sendingu sem tókst inniheldur.** Hvert net svarar á sinn hátt, svo skilyrðið fyrir
   því að sendingarskrefið hafi tekist er ólíkt. Innbyggða hjálpin við hverja aðgerð sýnir hvað svar
   hennar inniheldur. Ekki miða við almennt gildi á borð við „tókst“.
-- **Staða eftir sendingu.** Advania og Unimaze geta skilað **Bíður tengingar við viðtakanda** á undan
+- **Staða eftir sendingu.** Advania og Unimaze geta skilað stöðunni **Tenging við viðtakanda bíður** á undan
   **Afhent viðtakanda**.
 - **Prufusendingar.** Notaðu prófunarumhverfi netsins fyrst. Sum prófunarumhverfi leyfa aðeins fáar
   sendingar.

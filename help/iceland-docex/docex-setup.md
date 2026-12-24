@@ -39,6 +39,8 @@ You enter the credentials in the fields of each group. The fields are masked.
   dots, and the stored value is never shown.
 - Typing a new value replaces the stored one. Clearing a field removes the value after you confirm.
 
+![The Unimaze group with the environment set to Test. The user name and the password are stored and masked.](/img/iceland-docex/en-us/docex-setup.png)
+
 | Network | Values |
 | --- | --- |
 | Advania | The user name and password of the Advania web service user. |

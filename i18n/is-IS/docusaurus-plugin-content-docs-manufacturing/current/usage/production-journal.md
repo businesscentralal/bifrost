@@ -48,8 +48,8 @@ forskoðunina aftur. Tvær reglur gilda:
 
 - **Fjöldi kemur fyrst.** Beiðnin segir hversu margar bókarlínur hún myndi bóka og ekkert er bókað fyrr en
   fjöldinn er staðfestur.
-- **Bókun er sérstök heimild.** Notandinn þarf bókunarheimildarsafnið (`BIFROST MfgPost ori`) auk aðalsafnsins.
-  Án þess segir svarið frá því og nefnir heimildarsafnið sem stjórnandi þarf að úthluta.
+- **Bókun er sérstök heimild.** Notandinn þarf bókunarheimildasamstæðuna (`BIFROST MfgPost ori`) auk aðalheimildasamstæðunnar.
+  Án hennar segir svarið frá því og nefnir heimildasamstæðuna sem kerfisstjóri þarf að úthluta.
 
 Ef bókun mistekst er öll vinnan dregin til baka. Leiðréttu vöruna, uppsetninguna eða færsluna sem skilaboð
 Business Central nefna og reyndu aftur.

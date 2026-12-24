@@ -3,7 +3,7 @@ id: card-refund-ops
 title: "Endurgreiðslur korta"
 ---
 
-**Endurgreiðslur korta** sýnir endurgreiðslur og úrlausnir óvissra kortaskuldfærslna. Aðgerð er fyrst undirbúin; ekkert er sent til kortaþjónustunnar. Notandi með heimildasafnið `BIFROST TCharge ori` staðfestir hana síðan einu sinni.
+**Endurgreiðslur korta** sýnir endurgreiðslur og úrlausnir óvissra kortaskuldfærslna. Aðgerð er fyrst undirbúin; ekkert er sent til kortaþjónustunnar. Notandi með heimildasamstæðuna `BIFROST TCharge ori` staðfestir hana síðan einu sinni.
 
 Veldu undirbúna línu og veldu **Staðfesta og senda** til að senda hana til þjónustuaðilans. Peningar hreyfast hjá þjónustuaðilanum og Business Central getur ekki afturkallað það. Veldu **Hætta við undirbúning** til að fella niður undirbúna línu sem var aldrei staðfest; ekkert var sent.
 

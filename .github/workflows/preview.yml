@@ -90,6 +90,9 @@ jobs:
           path: build
 
       - name: Deploy preview and comment its URL on the PR
+        id: preview
+        # Azure allows a limited number of previews at a time. The build job is the check; a missing preview must not fail the PR.
+        continue-on-error: true
         uses: Azure/static-web-apps-deploy@v1
         with:
           azure_static_web_apps_api_token: ${{ secrets.SWA_API_TOKEN }}
@@ -100,6 +103,10 @@ jobs:
           output_location: ''
           skip_app_build: true
           skip_api_build: true
+
+      - name: Say that the preview is missing
+        if: steps.preview.outcome == 'failure'
+        run: echo "::warning title=No preview::The preview was not deployed. If Azure says that the maximum number of staging environments is reached, it can be deployed again when another PR has been closed."
 
   close:
     if: >-

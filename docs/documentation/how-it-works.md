@@ -173,7 +173,7 @@ say so. That is the edge of what is installed, not a fault.
 
 Operations come from apps, and they all join the same catalogue, behind the same permissions and
 the same log. Other Bifröst apps add domains of their own. Each has its own setup page, reached from
-the **Apps** group on Bifröst Setup, its own help, and keeps its credentials in the shared secret
+the **Apps** group on Bifrost Setup, its own help, and keeps its credentials in the shared secret
 store; see the [app list](/apps/).
 
 The assistant combines operations from different apps in one conversation.

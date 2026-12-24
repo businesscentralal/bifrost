@@ -82,6 +82,8 @@ Exchange Status** on the posted sales invoice or credit memo. To see the field, 
 document and choose **Show more** in **General**. On a posted sales invoice the field appears only after
 the invoice has been sent.
 
+![Posted sales invoice 103035 after it was sent, with Show more open. Document Exchange Status is Sent to Document Exchange Service.](/img/guides/en-us/iceland-docex-send-invoices-sent.png)
+
 :::tip[Example prompt]
 
 “Update the delivery status of the e-invoices we sent this week and tell me which have not been

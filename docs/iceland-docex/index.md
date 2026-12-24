@@ -48,6 +48,9 @@ with [How Bifröst works](/documentation/how-it-works/).*
   advices and statements, and keep it as an attachment on a document or as an incoming document.
 - **Answer the supplier.** Tell a supplier through Unimaze or InExchange that an invoice has been paid, or reject it with
   a reason and what the supplier should do.
+- **Answer an invoice or an order** with a Peppol BIS 3 Invoice Response or Order Response. The
+  receiver must have turned responses on, and a response in another standard is refused before
+  anything is sent.
 - **Check a recipient before you send.** See whether a customer can receive e-invoices on the network,
   and which kinds of document.
 - **Use the Peppol code lists.** Look up the Peppol BIS 3.0 reference data: countries, currencies,

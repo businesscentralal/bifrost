@@ -34,7 +34,7 @@ Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 
 1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.
 2. Settu upp Bifröst sjálfbærni á Business Central 29.0 eða nýrri. Sjálfbærniforrit Microsoft verður að vera uppsett. Láttu kerfisstjóra setja sjálfbærni upp í Business Central: mælieiningu losunar í uppsetningu sjálfbærni, eða að minnsta kosti einn sjálfbærnireikning, svo aðgerðirnar bjóðist. Bættu við flokkum, bókum og skorkortum eftir því sem þú notar þau. Það er enginn sérstakur rofi.
-3. Biddu kerfisstjórann um fullt heimildasett forritsins og þær heimildir í Business Central sem sjálfbærnivinnan krefst. Heimildasettið til lestrar getur ekki breytt neinu. Bókun krefst sérstakrar bókunarheimildar sem er ekki hluti af fullu heimildasetti eða lestrarsetti.
+3. Biddu kerfisstjórann um fulla heimildasamstæðu forritsins og þær heimildir í Business Central sem sjálfbærnivinnan krefst. Heimildasamstæðan til lestrar getur ekki breytt neinu. Bókun krefst sérstakrar bókunarheimildar sem er ekki hluti af fullu heimildasamstæðunni eða lestrarheimildasamstæðunni.
 4. Prófaðu vinnuna fyrst með sýnigögnum og yfirfarðu niðurstöðurnar í Business Central.
 
 ## Yfirfarðu áður en þú bókar {#review-before-posting}

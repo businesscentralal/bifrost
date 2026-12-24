@@ -44,7 +44,7 @@ endurhæfingarsjóði), einingar þjóðskrár og verðskrána.
 ![Uppsetning Bifröst Ísland með flokknum Laun og aðgerðinni Setja upp laun](/img/guides/is-is/iceland-iceland-setup-payroll-page.png)
 
 **Laun virk** í flokknum **Laun** á **Uppsetning Bifröst Ísland** sýnir hvort trúnaðarupplýsingar
-starfsmanna eru varðar af launaheimildasöfnunum. Reiturinn er aðeins til lestrar; honum er breytt í
+starfsmanna eru varðar af launaheimildasamstæðunum. Reiturinn er aðeins til lestrar; honum er breytt í
 uppsetningarleiðsögninni, þar sem launakóðar eru lagðir til.
 
 Síðan hefur tvær leiðsagnaraðgerðir, svo gættu að muninum:
@@ -74,7 +74,7 @@ breytir engu.
 
 **Vernd er ekki útreikningur.** **Laun virk** ver trúnaðarupplýsingarnar; stillingin veitir engum
 aðgang og hægt er að reikna laun án hennar. Hverjir mega lesa, reikna, bóka og skila launum ræðst af
-launaheimildasöfnunum; sjá [Laun](/iceland/usage/payroll/).
+launaheimildasamstæðunum; sjá [Laun](/iceland/usage/payroll/).
 
 :::tip[Dæmi um fyrirmæli]
 „Er kveikt á launavernd í þessu fyrirtæki? Segðu mér aðeins gildi Laun virk á uppsetningu Íslands; ekki breyta því.“
@@ -106,8 +106,7 @@ Veldu **Nova** sem SMS-veitu til að sjá stöðu innskráningarupplýsinga og s
 þess að lesa gildin aftur. Auður sendandi notar notandanafnið; skráður sendandi má vera allt að 11 stafir.
 **Hreinsa innskráningarupplýsingar Nova** fjarlægir bæði gildin eftir staðfestingu.
 Sending og stöðuathugun hafa samband við Nova; árangursrík sendingarsvörun staðfestir ekki afhendingu.
-Notaðu hermiveitu við staðbundnar athuganir og yfirfarðu afhendingarstöðu hvers móttakanda eftir
-heimila sendingu.
+Yfirfarðu afhendingarstöðu hvers móttakanda eftir heimila sendingu.
 
 ## Uppsetningarhamur og varin gögn {#setup-mode-and-protected-data}
 
