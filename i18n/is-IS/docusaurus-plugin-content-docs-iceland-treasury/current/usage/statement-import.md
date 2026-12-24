@@ -69,7 +69,7 @@ Central.
 
 ### Settu upp bankareikninginn fyrir kortið
 
-1. Settu Kardio upp sem kortaþjónustu í Bifröst.
+1. Settu Kardio upp sem kortaþjónustu. Reitirnir eru undir [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards).
 2. Stofnaðu bankareikning fyrir kortið og veldu `KARDIO-CARD-IN` í **Innflutningssnið bankayfirlits**. Ef sniðið
    vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Kardio á síðunni **Bifröst Ísland Fjárstýring - uppsetning**.
 3. Settu kortakóðann frá Kardio í reitinn **Númer bankareiknings**. Há- og lágstafir skipta ekki máli. Reiturinn
@@ -100,7 +100,7 @@ Central.
 
 Kardio sendir ekki stöðu yfirlits. **Lokastaða yfirlits** er **Staða síðasta yfirlits** að viðbættri samtölu allra lína
 á afstemmingunni. Ef síðasta staða er 10.000 og samtala línanna er -2.500 er lokastaðan 7.500. Talan er reiknuð út frá
-línunum og sannar því ekki að allar færslur hafi borist. Berðu hana saman við stöðuna hjá Kardio.
+línunum og sannar því ekki að allar færslur hafi borist. Berðu hana saman við stöðuna hjá Kardio. Veldu **Sýna samantekt** í tilkynningunni eftir innflutninginn til að opna samantektina.
 
 ![Innfærsla yfirlits — samantekt fyrir kort](/img/guides/is-is/iceland-treasury-statement-import-card-summary.png)
 
@@ -118,7 +118,7 @@ Business Central.
 
 ### Settu upp bankareikninginn fyrir Síminn Pay kort
 
-1. Settu Síminn Pay upp sem kortaþjónustu í Bifröst.
+1. Settu Síminn Pay upp sem kortaþjónustu. Reitirnir eru undir [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards).
 2. Stofnaðu bankareikning fyrir kortið og veldu `SIMINN-CARD-IN` í **Innflutningssnið bankayfirlits**. Ef sniðið
    vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Síminn Pay á síðunni **Bifröst Ísland Fjárstýring - uppsetning**.
 3. Settu kortakóðann frá Síminn Pay í reitinn **Númer bankareiknings**. Há- og lágstafir skipta ekki máli. Reiturinn

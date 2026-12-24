@@ -82,6 +82,8 @@ agencies Gjaldskil and InKasso issue only a user name and password.
 | 5 | For claims, set the bank's claim identifier on a **Payment Method** for each collection agreement. | Accountant or administrator |
 | 6 | Give each user or service the permission sets for what they may do at the bank (see [Permissions](#permissions)). Users who have their own login at a bank enter it on **Bifrost User Setup**, or with **Set My Bank Authorization** on **Bifrost Iceland Treasury Setup**. | Business Central administrator, then each user |
 
+Company cards use the same page: [Company cards](/help/iceland-treasury/treasury-setup/#company-cards) names **Set API Key**, **Environment** and **Check Kardio Connection** for Kardio, and **Gateway URL**, **Auth URL**, **Issuer Key**, **Set Client ID**, **Set Client Secret** and **Check Connection** for Síminn Pay.
+
 On **Bifrost Iceland Treasury Setup**, the **Information** FactBox keeps the secure connection status line
 and shows **User name**, **My authorization** and **Authentication** for the selected bank. The user name
 is your own or the company default, and a password is not shown. **Set My Bank Authorization** asks for

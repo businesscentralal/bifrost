@@ -2,7 +2,7 @@
 id: expense-cards
 title: "Færslur fyrirtækjakorta"
 sidebar_label: "Fyrirtækjakort"
-description: "Fluttu inn færslur fyrirtækjakorta frá Arion banka eða Landsbankanum, varpaðu þeim á reikninga og víddir og stofnaðu skjöl í Business Central."
+description: "Fluttu inn færslur fyrirtækjakorta frá Arion banka, Landsbankanum, Kardio eða Síminn Pay, varpaðu þeim á reikninga og víddir og stofnaðu skjöl í Business Central."
 ---
 
 # Færslur fyrirtækjakorta
