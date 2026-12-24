@@ -7,7 +7,7 @@ The **Bifrost Usage Entries** page lists the usage reported to the licensing ser
 company, day and charge type (a day can have several entries, one per report). Open it from **License Usage** on the [Bifrost Setup](/help/foundation/bifrost-setup/)
 page for your own tenant, or from **View Usage** on [Customer Management](/help/foundation/customer-management/)
 or [Partner Management](/help/foundation/partner-management/) for a customer or a Partner. The page
-requires licence administration permission.
+requires license administration permission.
 
 ## Filters
 
@@ -87,5 +87,5 @@ To show the fields that are hidden by default, personalize the page.
 | **Refresh** | Reloads the first page with the current filters, and every figure in **Usage Totals**. |
 | **Previous** / **Next** | Moves between pages. |
 
-Usage is reported once a day; choose **Sync** on Bifröst Setup to report today's messages now. See
+Usage is reported once a day; choose **Sync** on Bifrost Setup to report today's messages now. See
 [Usage and billing](/licensing/usage-and-billing/).

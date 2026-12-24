@@ -43,7 +43,7 @@ viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 - **Valið líkan fyrir hvern hóp.** Hvert mállíkan ber veitanda sinn, stillingar og hæfni: leiðbeiningar
   sem móta hvernig aðstoðarmaðurinn svarar. Söluteymi og fjármálateymi geta hvort um sig spjallað við
   líkan sem er sett upp fyrir þeirra vinnu.
-- **Notað líkan inni í sjálfvirku ferli.** Tímasett verk eða verkferill getur beðið mállíkan um eitt
+- **Notað líkan inni í sjálfvirku ferli.** Tímasett verk eða keðja getur beðið mállíkan um eitt
   svar, til dæmis til að flokka eða taka saman skjal. Sjálfvirkt ferli getur líka látið líkanið fletta
   upp gögnum til að finna svarið; sjá [Láttu sjálfvirkt ferli spyrja spurningar](#ask).
 
@@ -67,7 +67,7 @@ er það sem Foundation og hin forritin bjóða.
 Sjálfvirkt ferli getur gert meira en að biðja um eitt svar: það getur spurt spurningar og látið líkanið
 finna svarið í gögnunum þínum.
 
-- **Hvað það er.** Sjálfvirkt ferli, verkferill eða samþætting sendir spurningu, ef vill með texta og
+- **Hvað það er.** Sjálfvirkt ferli, keðja eða samþætting sendir spurningu, ef vill með texta og
   færslunni sem spurningin snýst um. Mállíkan finnur svarið með því að lesa Business Central í gegnum
   lesaðgerðir Bifröst. Það svarar, eða segist ekki geta sagt til um það.
 - **Dæmi.** *„Er þessi viðskiptamaður rétt uppsettur fyrir bókun sölureikninga?“* Svarið er úrskurður og,
@@ -75,7 +75,7 @@ finna svarið í gögnunum þínum.
 - **Hvaða réttindi.** Það keyrir sem notandinn sem sjálfvirka ferlið keyrir sem, innan heimilda hans og
   verndar Bifröst. Tímasett keyrsla notar notanda verkraðarinnar, sem þarf lesaðgang að öllu sem
   spurningin snertir.
-- **Aðeins lestur.** Það breytir aldrei gögnum. Það getur ekki ræst annað líkanskall eða verkferil.
+- **Aðeins lestur.** Það breytir aldrei gögnum. Það getur ekki ræst annað líkanskall eða keðju.
 - **Takmörk.** Það stöðvast eftir takmarkaðan fjölda uppflettinga og umferða og svarar þá með því sem það
   hefur. Keyrsla hefur engin tímamörk. Takmörkin eru sett fyrir hverja beiðni innan fastra hámarka;
   hjálpin með aðgerðinni sýnir þau.

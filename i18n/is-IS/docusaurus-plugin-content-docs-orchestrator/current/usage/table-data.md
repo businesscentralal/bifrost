@@ -95,7 +95,7 @@ Excel-forskoðunin vinnur með fyrirhugaðar línur áður en þær eru skrifað
    :::
 
 4. Leystu úr öllum höfnunum áður en haldið er áfram. Forskoðunin skilar útgáfu vörpunar og völdum fjölda til staðfestingar. Ef skilgreining eða gagnaval breytist þarf nýja forskoðun; ekki endurnýta eldri staðfestingu.
-5. Fyrir lítið gagnaval skaltu biðja um staðfesta afritun í forgrunni. Fyrir fleiri en 5.000 línur eru tvær leiðir, því keyrsla í forgrunni sem hefst úr biðröð, verkefni eða beinu kalli er hafnað yfir þeirri stærð. (Mörkin gilda ekki þegar aðstoðarmaður eða skref í verkferli kallar; tímamörk kallanda gilda áfram og takmörkuð vörpun yfir 5.000 línum krefst áfram uppsetningarhams.) Fyrir opna vörpun með uppsetningarham slökktan skal nota biðröð. Fyrir takmarkaða vörpun, eða með uppsetningarham virkan, skaltu afmarka upprunann við í mesta lagi 5.000 línur, forskoða þann hluta aftur og keyra hann í forgrunni (sjá athugasemdina hér á eftir). Yfirfarðu litla fyrstu keyrslu áður en afgangurinn er tekinn yfir.
+5. Fyrir lítið gagnaval skaltu biðja um staðfesta afritun í forgrunni. Fyrir fleiri en 5.000 línur eru tvær leiðir, því keyrsla í forgrunni sem hefst úr biðröð, verkefni eða beinu kalli er hafnað yfir þeirri stærð. (Mörkin gilda ekki þegar aðstoðarmaður eða skref í keðju kallar; tímamörk kallanda gilda áfram og takmörkuð vörpun yfir 5.000 línum krefst áfram uppsetningarhams.) Fyrir opna vörpun með uppsetningarham slökktan skal nota biðröð. Fyrir takmarkaða vörpun, eða með uppsetningarham virkan, skaltu afmarka upprunann við í mesta lagi 5.000 línur, forskoða þann hluta aftur og keyra hann í forgrunni (sjá athugasemdina hér á eftir). Yfirfarðu litla fyrstu keyrslu áður en afgangurinn er tekinn yfir.
 
    :::tip[Dæmi um fyrirmæli]
 

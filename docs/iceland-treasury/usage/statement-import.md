@@ -113,6 +113,7 @@ the balance in Kardio.
 
 A transaction that is already on an open or posted statement of the same bank account is skipped, unless **Allow
 Duplicated Transactions** is turned on for the reconciliation. This is also how Landsbankinn cards work.
+
 ## Import card transactions from Síminn Pay {#import-card-transactions-from-siminn-pay}
 
 You can reconcile a Síminn Pay company card in the same way as a bank account. Each card has its own bank account in
@@ -162,7 +163,6 @@ summary** on the notification to see both balances and the number of lines.
 
 A transaction that is already on an open or posted statement of the same bank account is skipped, unless **Allow
 Duplicated Transactions** is turned on for the reconciliation. This is also how Landsbankinn cards work.
-
 
 ## What the app does after the import
 

@@ -4,8 +4,8 @@ title: "Pending Customer Leave Requests"
 ---
 
 **Pending Customer Leave Requests** lists the requests your customers sent with **Request to Leave
-Partner**. It opens from the Bifröst Setup action of the same name, or from the notification *Pending
-customer leave request(s) are waiting for review*, and requires the Partner role and licence
+Partner**. It opens from the Bifrost Setup action of the same name, or from the notification *Pending
+customer leave request(s) are waiting for review*, and requires the Partner role and license
 administration permission.
 
 | Field | Description |

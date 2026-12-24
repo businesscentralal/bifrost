@@ -4,7 +4,7 @@ title: "Bifrost Vendor Onboarding"
 ---
 
 The **Bifrost Vendor Onboarding** wizard registers the current tenant as a Bifröst **Vendor**. It is
-available only to a tenant that Origo has approved as a Vendor, and only to users with licence
+available only to a tenant that Origo has approved as a Vendor, and only to users with license
 administration permission. It starts only from a **Sync** on the [Bifrost Setup](/help/foundation/bifrost-setup/)
 page: choose **Register as Vendor** on the notification that Sync raises, or **Onboard as Vendor**,
 which appears after the Sync. Opened any other way, for example by URL, the wizard refuses to open.
@@ -18,5 +18,5 @@ which appears after the Sync. Opened any other way, for example by URL, the wiza
 
 Choose **Finish** to register with the details of the company step; your changes go only into the Vendor
 registration, and Company Information is not changed. **Cancel** registers nothing. After registering,
-**Partner Management**, **Pending Partner Leave Requests** and **Deregister as Vendor** appear on Bifröst Setup. **Customer Management** is a Partner function:
+**Partner Management**, **Pending Partner Leave Requests** and **Deregister as Vendor** appear on Bifrost Setup. **Customer Management** is a Partner function:
 a Vendor sees its Partners' customers read-only through **View Customers** on Partner Management.

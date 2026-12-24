@@ -1,24 +1,24 @@
 ---
-title: "Nota ODBC-gögn í verkferlum"
+title: "Nota ODBC-gögn í keðjum"
 sidebar_position: 3
-description: "Láttu skref í verkferli lesa ODBC-gögn og senda þau áfram: gildi úr fyrstu línu, skref fyrir hverja línu eða stóra niðurstöðu sem skrá."
+description: "Láttu skref í keðju lesa ODBC-gögn og senda þau áfram: gildi úr fyrstu línu, skref fyrir hverja línu eða stóra niðurstöðu sem skrá."
 ---
 
-Skref í verkferli getur lesið gögn úr samþykktri ODBC-uppsprettu og sent niðurstöðuna áfram til skrefanna á eftir. Búðu verkferilinn til og keyrðu hann eins og lýst er í [Búa til og keyra verkferla](/orchestrator/usage/playbooks). Þessar leiðbeiningar fjalla aðeins um það sem er öðruvísi þegar gögnin koma úr ytri gagnagrunni.
+Skref í keðju getur lesið gögn úr samþykktri ODBC-uppsprettu og sent niðurstöðuna áfram til skrefanna á eftir. Búðu keðjuna til og keyrðu hana eins og lýst er í [Búa til og keyra keðjur](/orchestrator/usage/playbooks). Þessar leiðbeiningar fjalla aðeins um það sem er öðruvísi þegar gögnin koma úr ytri gagnagrunni.
 
-Uppsprettan þarf fyrst að vera uppsett og samþykkt. Sjá [Setja upp ODBC-uppsprettur](setup.md). Verkferillinn keyrir sem sá sem ræsir hann, eða sem notandinn sem tímasetning hans keyrir sem, þannig að sá notandi þarf heimild til að lesa uppsprettuna.
+Uppsprettan þarf fyrst að vera uppsett og samþykkt. Sjá [Setja upp ODBC-uppsprettur](setup.md). Keðjan keyrir sem sá sem ræsir hana, eða sem notandinn sem tímasetning hennar keyrir sem, þannig að sá notandi þarf heimild til að lesa uppsprettuna.
 
-## Lesa gögn í skrefi verkferils {#read-data-in-a-playbook-step}
+## Lesa gögn í skrefi keðju {#read-data-in-a-playbook-step}
 
 1. Biddu aðstoðarmanninn um að bæta við skrefi sem les þá dálka og línur sem þú þarft úr uppsprettunni, með síu og fáum línum.
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Bættu við skrefi í stöðuverkferilinn minn sem les fyrstu fimm birgðalínurnar úr GUIDE-STOCK gagnagrunninum, keyrðu hann einu sinni og segðu mér hversu margar línur komu til baka.“
+   „Bættu við skrefi í stöðukeðjuna mína sem les fyrstu fimm birgðalínurnar úr GUIDE-STOCK gagnagrunninum, keyrðu hana einu sinni og segðu mér hversu margar línur komu til baka.“
 
    :::
 
-2. Keyrðu verkferilinn einu sinni og athugaðu þær línur sem skrefið skilaði. Athugaðu, eins og við annan lestur, hvort niðurstaðan hafi verið stytt áður en þú treystir á hana.
+2. Keyrðu keðjuna einu sinni og athugaðu þær línur sem skrefið skilaði. Athugaðu, eins og við annan lestur, hvort niðurstaðan hafi verið stytt áður en þú treystir á hana.
 
 ## Nota gildi úr fyrstu línu {#use-a-value-from-the-first-row}
 
@@ -26,7 +26,7 @@ Uppsprettan þarf fyrst að vera uppsett og samþykkt. Sjá [Setja upp ODBC-upps
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Láttu næsta skref í þessum verkferli nota vörunúmerið úr fyrstu línunni sem kom til baka og slepptu því ef engar línur komu.“
+   „Láttu næsta skref í þessari keðju nota vörunúmerið úr fyrstu línunni sem kom til baka og slepptu því ef engar línur komu.“
 
    :::
 
@@ -42,7 +42,7 @@ Ef lesturinn skilar engum línum er engin fyrsta lína. Bættu við skilyrði sv
 
    :::
 
-Hafðu lesturinn lítinn þegar skref er endurtekið, því hver lína sem kemur til baka ræsir eina keyrslu í viðbót á skrefinu. Athugaðu fjölda lína áður en þú tímasetur verkferilinn.
+Hafðu lesturinn lítinn þegar skref er endurtekið, því hver lína sem kemur til baka ræsir eina keyrslu í viðbót á skrefinu. Athugaðu fjölda lína áður en þú tímasetur keðjuna.
 
 ## Senda stóra niðurstöðu í næsta skref {#hand-a-large-result-to-the-next-step}
 
@@ -58,11 +58,11 @@ Næsta skref fær tilvísun í skrána en ekki línurnar. Tilvísunin er tímabu
 
 Nákvæmt orðalag skrefs um fyrri niðurstöður er hluti af leiðbeiningum aðstoðarmannsins sjálfs og þú þarft ekki að skrifa það. Lýstu því sem þú vilt á látlausu máli og athugaðu forskoðun skrefsins áður en þú keyrir.
 
-## Dæmi um fyrirspurnir
+## Dæmi um fyrirmæli {#example-prompts}
 
 Skiptu út lýsingu uppsprettunnar fyrir þá sem kerfisstjórinn gaf þér.
 
-- **Lesa gögn í skrefi verkferils:** "Bættu við skrefi í stöðuverkferilinn minn sem les fyrstu fimm birgðalínurnar úr GUIDE-STOCK gagnagrunninum, keyrðu hann einu sinni og segðu mér hversu margar línur komu til baka."
-- **Nota gildi úr fyrstu línu:** "Láttu næsta skref í þessum verkferli nota vörunúmerið úr fyrstu línunni sem kom til baka og slepptu því ef engar línur komu."
-- **Endurtaka skref fyrir hverja línu:** "Endurtaktu athugunarskrefið einu sinni fyrir hverja línu sem birgðalesturinn skilaði og segðu mér hversu oft það keyrði."
-- **Senda stóra niðurstöðu í næsta skref:** "Láttu birgðalesturinn geyma niðurstöðuna sem skrá og senda þá skrá í næsta skref í stað línanna."
+- **Lesa gögn í skrefi keðju:** „Bættu við skrefi í stöðukeðjuna mína sem les fyrstu fimm birgðalínurnar úr GUIDE-STOCK gagnagrunninum, keyrðu hana einu sinni og segðu mér hversu margar línur komu til baka.“
+- **Nota gildi úr fyrstu línu:** „Láttu næsta skref í þessari keðju nota vörunúmerið úr fyrstu línunni sem kom til baka og slepptu því ef engar línur komu.“
+- **Endurtaka skref fyrir hverja línu:** „Endurtaktu athugunarskrefið einu sinni fyrir hverja línu sem birgðalesturinn skilaði og segðu mér hversu oft það keyrði.“
+- **Senda stóra niðurstöðu í næsta skref:** „Láttu birgðalesturinn geyma niðurstöðuna sem skrá og senda þá skrá í næsta skref í stað línanna.“

@@ -4,12 +4,12 @@ title: "Bifröst Ísland"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Íslensk þjónusta í Business Central úr aðstoð eða samþættingu — þjóðskrá, skil á VSK, staðgreiðslu og fjármagnstekjuskatti, gengi og vextir Seðlabankans, Skilagrein, island.is og SMS."
+description: "Íslensk þjónusta í Business Central frá aðstoðarmanni eða samþættingu — þjóðskrá, skil á VSK, staðgreiðslu og fjármagnstekjuskatti, gengi og vextir Seðlabankans, Skilagrein, island.is og SMS."
 ---
 
 # Bifröst Ísland
 
-**Notaðu íslensku þjónustuna sem þú átt nú þegar í samskiptum við úr Business Central, og úr aðstoðinni
+**Notaðu íslensku þjónustuna sem þú átt nú þegar í samskiptum við úr Business Central, og frá aðstoðarmanninum
 eða kerfinu sem þú notar nú þegar.** Bifröst Ísland gerir samþættingu, tímasettri keyrslu eða
 gervigreindaraðstoð kleift að fletta fólki og fyrirtækjum upp í þjóðskrá, skila skattframtölum til
 Skattsins, bóka uppgjör virðisaukaskatts, sækja gengi og aðra vexti hjá Seðlabanka Íslands, senda
@@ -30,7 +30,7 @@ Fylgdu launamánuðinum í þessari röð. Hlutverkið lýsir starfi viðkomandi
 | --- | --- | --- |
 | Setja upp laun | [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/), síðan [launaheimildir](/iceland/usage/payroll-access/) | Launafulltrúi með kerfisstjóra Business Central |
 | Vinna launamánuð | [Safna forsendum útreiknings](/iceland/usage/payroll-details/), síðan [fylgja launamánuðinum](/iceland/usage/payroll-month/): reikna, yfirfara og bóka launaseðla, síðan stofna og bóka færslubók. Skoða [launaseðla og PDF](/iceland/usage/payslips/) og [launakostnað](/iceland/usage/payroll-cost/) | Launafulltrúi; bókari við bókun og afstemmingu |
-| Afgreiða sérstakt tilvik | [Orlofstímar og orlofsskuldbinding](/iceland/usage/vacation-accrual/), [breyta óbókuðum launaseðli](/iceland/usage/payroll/#change-an-unposted-payslip) [bakfæra bókaðan seðil](/iceland/usage/payroll/#reverse-a-posted-payslip) eftir að þú [staðfestir fjöldann](/iceland/usage/payroll-confirmations/#confirm-the-count), eða fylgja [launaaðstæðum](/iceland/usage/payroll-situations/) við fjarvistir, upphaf eða lok starfs í miðjum mánuði, vikulaun, afturvirkar breytingar og hlunnindi | Launafulltrúi; bókari við bakfærslu |
+| Afgreiða sérstakt tilvik | [Orlofstímar og orlofsskuldbinding](/iceland/usage/vacation-accrual/), [breyta óbókuðum launaseðli](/iceland/usage/payroll/#change-an-unposted-payslip), [bakfæra bókaðan seðil](/iceland/usage/payroll/#reverse-a-posted-payslip) eftir að þú [staðfestir fjöldann](/iceland/usage/payroll-confirmations/#confirm-the-count), eða fylgja [launaaðstæðum](/iceland/usage/payroll-situations/) við fjarvistir, upphaf eða lok starfs í miðjum mánuði, vikulaun, afturvirkar breytingar og hlunnindi | Launafulltrúi; bókari við bakfærslu |
 | Skila fyrir mánuðinn | [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/) og [skil lífeyris og félagsgjalda](/iceland/usage/skilagrein/) | Launafulltrúi eða bókari með skilaheimild |
 | Ganga frá launaárinu | [Athuga árið og flytja út Launaframtal](/iceland/usage/payroll-year-end/) | Launafulltrúi og bókari |
 | Senda árleg skil | [Byggja launamiða](/iceland/usage/payroll-year-end/#build-annual-wage-statements), síðan [gagnaskil](/iceland/usage/gagnaskil/) | Launafulltrúi eða bókari með skilaheimild |
