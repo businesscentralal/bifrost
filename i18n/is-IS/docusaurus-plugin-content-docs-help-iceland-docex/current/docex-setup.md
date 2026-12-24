@@ -37,6 +37,8 @@ Hvert net hefur eigin flokk með reit fyrir umhverfi og reitum fyrir innskránin
   sem átta punktar og geymda gildið er aldrei sýnt.
 - Nýtt gildi kemur í stað þess sem geymt er. Ef reitur er hreinsaður er gildið fjarlægt eftir að þú staðfestir.
 
+![Flokkurinn Unimaze með umhverfið stillt á Prófun. Notandanafnið og lykilorðið eru geymd og falin.](/img/iceland-docex/is-is/docex-setup.png)
+
 | Net | Gildi |
 | --- | --- |
 | Advania | Notandanafn og lykilorð vefþjónustunotandans hjá Advania. |

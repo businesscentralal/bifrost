@@ -114,6 +114,8 @@ blocked.
 
    :::
 
+   ![The purchase invoice created from an incoming document. The e-invoice and the PDF are listed under Incoming Document Files.](/img/guides/en-us/iceland-docex-incoming-documents-invoice.png)
+
 7. Review the purchase invoice or the journal lines and post them as usual.
 
 ## Answer the supplier {#answer-the-supplier}

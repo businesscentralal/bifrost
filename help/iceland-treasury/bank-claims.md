@@ -21,7 +21,7 @@ the claim is read again, and when its payments are registered.
 | **Claim Date**, **Due Date** | The claim date and the due date. |
 | **Customer No.** | The customer the claim collects from. |
 | **Amount**, **Amount Paid** | The claim's amount and how much of it the registered payments cover. |
-| **Status** | **Submitted** (sent in a batch the bank has not answered yet), **Confirmed**, **Rejected**, **Partially Paid**, **Paid**, **Cancelled** or **Expired**. |
+| **Status** | **Draft** (reserved for a send, or sent without an answer that could be read), **Submitted** (sent in a batch the bank has not answered yet), **Confirmed**, **Rejected**, **Partially Paid**, **Paid**, **Cancelled** or **Expired**. |
 | **Payment Method Code** | The payment method, and so the collection agreement, the claim was created with. |
 | **Bank Account No.** | The Business Central bank account the claim is paid into: the balancing bank account of its payment method. |
 | **Posted** | For posting in Business Central. Bifröst does not post, so it is blank. |
@@ -54,6 +54,8 @@ FactBox shows the claim's account, date and status.
 
 - A claim is **Partially Paid** or **Paid** only from the payments registered against it, and **Expired**
   when the bank's cancellation date has passed.
+- A claim that stays **Draft** is not sent again, because the bank may already have it. Read it from the bank
+  before you release it. See [Create and send the claims](/iceland-treasury/usage/claims/#the-steps).
 - A cancelled claim reopens when the bank reports it open again, for example after it was reactivated in
   the online bank.
 - Every action on a claim is also on the [Bank Tracking Log](/help/iceland-treasury/bank-tracking-log/).

@@ -25,7 +25,7 @@ Treasury user can read it; changing it needs the permission set `BIFROST TAdmin 
 
 | Field | Description |
 | --- | --- |
-| **Max. Claims per Send** | How many claims go in one send. The bank's own limit applies when it is lower. `0` means the bank's limit. |
+| **Max. Claims per Send** | How many claims go to the bank in one operation, at most 100. A larger send is split into several operations. `0` means 100. |
 | **Max. Card Charges per Send** | How many card charges go in one send. `0` means the card provider's limit. |
 | **Max. Domestic Payments per Send** | How many domestic payments go in one send. `0` means the bank's limit. |
 | **Max. Foreign Payments per Send** | How many foreign payments go in one send. `0` means the bank's limit. |
