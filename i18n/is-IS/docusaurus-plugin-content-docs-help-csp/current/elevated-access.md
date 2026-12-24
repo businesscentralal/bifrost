@@ -1,9 +1,0 @@
----
-title: "CSP hækkaður aðgangur"
----
-
-Á síðunni **CSP hækkaður aðgangur** fylgist þú með heimildasettum sem hafa verið veitt í takmarkaðan tíma. Skrifvarði listinn sýnir stöðu, heimildasett, fyrirtæki, gildistíma, ástæðu og tilvísun í mál, ásamt því hver veitti aðganginn og hvenær.
-
-Skoðaðu **Rennur út** til að sjá hvenær aðgangi lýkur. **Athugasemd** vekur athygli á atriði sem þarf að bregðast við. Framlenging eða afturköllun aðgangs fer í gegnum nýja breytingarbeiðni; hún er ekki gerð með því að breyta listanum.
-
-Sjá ferlið í [Veittu hækkaðan aðgang í takmarkaðan tíma](/csp/usage/permission-recording/#grant-elevated-access-for-a-limited-time).
