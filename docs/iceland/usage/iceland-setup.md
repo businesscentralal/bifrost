@@ -106,7 +106,7 @@ Select **Nova** as the SMS provider to display its credential status and sender 
 status without reading them back. A blank Nova sender uses the user name; a supplied sender is limited
 to 11 characters. **Clear Nova Credentials** removes both stored values after confirmation.
 Sending and delivery-status checks contact Nova; a successful send response is not proof of delivery.
-Use the Mock provider for local checks, and review per-recipient delivery results after an authorised send.
+Review per-recipient delivery results after an authorised send.
 
 ## Setup Mode and protected data
 
