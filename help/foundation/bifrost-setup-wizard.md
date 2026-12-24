@@ -3,7 +3,7 @@ id: bifrost-setup-wizard
 title: "Bifrost Setup Wizard"
 ---
 
-The **Bifrost Setup Wizard** is the single destination for every Bifrost setup notification. No individual Bifröst application ever shows its own setup banner — when something needs attention (the licence agreement, outbound HTTP, credentials, the trial, the MCP server connection), [Bifrost Setup](/help/foundation/bifrost-setup/) points here, and the wizard walks through every application that is currently installed.
+The **Bifrost Setup Wizard** is the single destination for every Bifrost setup notification. No individual Bifröst application ever shows its own setup banner — when something needs attention (the license agreement, outbound HTTP, credentials, the trial, the MCP server connection), [Bifrost Setup](/help/foundation/bifrost-setup/) points here, and the wizard walks through every application that is currently installed.
 
 Open it from the Assisted Setup list, from **Setup Wizard** on Bifrost Setup, or from **Start setup wizard** on a Bifrost Setup notification. Every company runs it once: until the wizard is finished, Bifröst refuses all calls for the company.
 
@@ -16,7 +16,7 @@ Open it from the Assisted Setup list, from **Setup Wizard** on Bifrost Setup, or
 | **3. Credentials** | Not shown: the wizard goes from the HTTP step to the licensing step. Enter credentials from **Secrets** on Bifrost Setup - see [Credentials step](#credentials-step). |
 | **4. Licensing** | Depends on the environment - see [Licensing step](#licensing-step). |
 | **5. MCP server connection** | Shows the MCP server URL to add to your AI agent, the link an administrator (Global Administrator or Application Administrator in Microsoft Entra) uses to authorise the Origo Bifrost enterprise application, and links to the Bifröst connector in the AI agent stores. |
-| **6. Finish** | Choose **Finish** to approve the licence agreement for this company, register the company with the licensing service and, in an online production environment on a Prepaid license, activate the trial. On Subscription, **Finish** activates no trial. On an on-premises installation, or a DEV extension in an online sandbox, **Finish** activates the trial of the environment if it is not active yet. The assisted setup is then marked as complete. |
+| **6. Finish** | Choose **Finish** to approve the license agreement for this company, register the company with the licensing service and, in an online production environment on a Prepaid license, activate the trial. On Subscription, **Finish** activates no trial. On an on-premises installation, or a DEV extension in an online sandbox, **Finish** activates the trial of the environment if it is not active yet. The assisted setup is then marked as complete. |
 
 ### HTTP step
 
@@ -30,7 +30,7 @@ Outbound HTTP is required by most Bifröst applications — Bifröst Foundation 
 
 Every installed Bifröst application can register the credentials it needs with the shared secret store (see [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/)). The wizard does not show the [Credentials](/help/foundation/wizard-credentials/) step: enter the values from **Secrets** on Bifrost Setup.
 
-Missing credentials are never an error here or on Bifrost Setup — a credential that is not set disables the message types that depend on it, and can be entered later from **Secrets** on Bifrost Setup.
+Missing credentials are never an error here or on Bifrost Setup — a credential that is not set disables the operations that depend on it, and can be entered later from **Secrets** on Bifrost Setup.
 
 ### Licensing step
 
@@ -41,7 +41,7 @@ Missing credentials are never an error here or on Bifrost Setup — a credential
 | **Sandbox (online)** | **Sandbox Licensing**: licenses are not activated in a sandbox. See [Sandbox environments](/licensing/license-types/#sandbox-environments) for how a sandbox is licensed. |
 | **On-premises, or a DEV extension in an online sandbox** | **Activate Trial**: the trial of the environment is 90 days or 1,000 messages, whichever comes first, shared by every company in the environment. **Status** shows whether it is active and, after a refused or failed activation, why. **Activate Trial** sends the activation request and shows the result; no usage is reported. A refused or failed activation does not stop the wizard: **Finish** still completes, and you can activate the trial later here or on Bifrost Setup. |
 
-See [Licensing](/licensing/) for the licence model.
+See [Licensing](/licensing/) for the license model.
 
 ## Tips
 

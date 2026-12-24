@@ -6,7 +6,7 @@ title: "Bifrost Customer Registration"
 The **Bifrost Customer Registration** wizard registers the current tenant as a Bifröst **Customer** of a Partner
 that invited it. It starts only from a **Sync** on the [Bifrost Setup](/help/foundation/bifrost-setup/) page:
 choose **Register as Customer** on the notification that Sync raises when a Partner has invited the tenant.
-Opened any other way, for example by URL, the wizard refuses to open. It is available only to users with licence
+Opened any other way, for example by URL, the wizard refuses to open. It is available only to users with license
 administration permission, once the End-User License Agreement is approved for the company, and only while an
 invitation is pending. A sandbox cannot register.
 
