@@ -46,7 +46,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 
 ### Væntar niðurstöður
 - Viðbótin setur sig upp án villna.
-- Heimildasamstæður hennar er hægt að úthluta notanda.
+- Heimildasamstæðum hennar er hægt að úthluta notanda.
 
 ---
 

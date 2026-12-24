@@ -142,7 +142,7 @@ Minnkaðu umfang fyrirspurnarinnar og reyndu aftur:
 
 Sendu kerfisstjóra kóða uppsprettu, tíma og örugga samantekt villunnar. Ekki hafa lykilorð, tengistrengi, lykla eða fyrirspurnarniðurstöður með persónuupplýsingum í þjónustubeiðnum.
 
-Næst: kerfisstjórar geta yfirfarið [uppsetningu ODBC-uppspretta](setup.md); notendur geta afmarkað spurninguna betur og endurtekið lítinn lestur, eða [notað ODBC-gögn í verkferlum](use-in-playbooks.md).
+Næst: kerfisstjórar geta yfirfarið [uppsetningu ODBC-uppspretta](setup.md); notendur geta afmarkað spurninguna betur og endurtekið lítinn lestur, eða [notað ODBC-gögn í keðjum](use-in-playbooks.md).
 
 ## Dæmi um fyrirspurnir
 

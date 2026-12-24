@@ -26,11 +26,11 @@ Forritið fylgir fjórum reglum:
 
 Notandi er stoðþjónustu- eða CSP-notandi þegar hann hefur eitt af þessu:
 
-- heimildasamstæðan `BIFROST CSP ori`, sem les, undirbýr og framkvæmir breytingarbeiðnir;
-- heimildasamstæðan `BIFROST CSPFull ori`, sem inniheldur `BIFROST CSP ori` og lesheimildasamstæðuna;
-- heimildasamstæðan `SUPER` fyrir öll fyrirtæki (fyrirtækjareiturinn auður). `SUPER` sem er bundið við eitt fyrirtæki, og `SUPER (DATA)`, telja ekki.
+- heimildasamstæðuna `BIFROST CSP ori`, sem les, undirbýr og framkvæmir breytingarbeiðnir;
+- heimildasamstæðuna `BIFROST CSPFull ori`, sem inniheldur `BIFROST CSP ori` og lesheimildasamstæðuna;
+- heimildasamstæðuna `SUPER` fyrir öll fyrirtæki (fyrirtækjareiturinn auður). `SUPER` sem er bundið við eitt fyrirtæki, og `SUPER (DATA)`, telja ekki.
 
-`BIFROST CSPRead ori` opnar listann **CSP breytingarbeiðnir** til lestrar. Eitt og sér gerir það notanda ekki að stoðþjónustu- eða CSP-notanda.
+`BIFROST CSPRead ori` opnar listann **CSP breytingarbeiðnir** til lestrar. Ein og sér gerir hún notanda ekki að stoðþjónustu- eða CSP-notanda.
 
 `BIFROST Read ori` og `BIFROST Full ori` í Foundation innihalda ekki þessar heimildasamstæður. Stjórnandi úthlutar þeim beint, til þeirra sem þurfa þær.
 

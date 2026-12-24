@@ -74,7 +74,7 @@ varðandi verð.
 |---|---|---|
 | 1 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, og settu síðan upp **Bifrost Inventory**. | Kerfisstjóri Business Central |
 | 2 | Opnaðu **Uppsetning birgða** og yfirfarðu birgðasvið fyrirtækisins. Notaðu Tillögu að uppsetningu til að skoða tillögu áður en þú samþykkir hana eða veldu sviðin sjálf. | Kerfisstjóri Business Central |
-| 3 | Gakktu úr skugga um að fólk og þjónustur sem kalla á forritið hafi `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst; Bifröst birgðir bæta heimildum sínum við þau söfn. | Kerfisstjóri Business Central |
+| 3 | Gakktu úr skugga um að fólk og þjónustur sem kalla á forritið hafi `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst; Bifröst birgðir bæta heimildum sínum við þær heimildasamstæður. | Kerfisstjóri Business Central |
 | 4 | Úthlutaðu **Bókunarhlið birgða** (`BIFROST InvPost ori`) aðeins þeim sem mega bóka flutnings- og samsetningarpantanir, bóka eða forskoða endurflokkunar- og endurmatsbækur, keyra kostnaðarleiðréttingu eða bóka birgðakostnað í fjárhag. | Kerfisstjóri Business Central |
 | 5 | Athugaðu uppsetninguna í Business Central sem verkin þurfa: birgðageymslur og flutningsleiðir, samsetningaruppsetningu, vörurakningarkóta, bókarsniðmát og -keyrslur, birgðatímabil og bókunaruppsetningu. | Kerfisstjóri Business Central eða samstarfsaðili |
 
