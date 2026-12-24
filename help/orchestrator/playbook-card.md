@@ -49,8 +49,8 @@ in a new JSON object. It changes the playbook's data, without changing Business 
 | **Target Path** | Where to put the value in the result. Use dots to separate nested fields, and give each mapping a distinct target. |
 | **Source Path** | Where to read the value in the step's input, or an **@ path** to a value the run has already collected. Not needed for **Constant**. |
 | **Operation** | What is done with the value. See [Operations](#operations). |
-| **Argument 1** | Depends on the operation: the text, the second value, the precision, the property to add up, the fallback, the second list or the format. |
-| **Argument 2** | Depends on the operation: the replacement text, the rounding direction, a third list or the culture. |
+| **Argument 1** | Depends on the operation: the text, the second value, the precision, the property to add up, the fallback, the second list, the format, the date formula or the second date. |
+| **Argument 2** | Depends on the operation: the replacement text, the rounding direction, the precision of **Divide**, a third list or the culture. |
 
 To use the result of an earlier mapping in the same step, read `@_row.` followed by its target path.
 
@@ -67,16 +67,36 @@ then use the result in a later step as you would an operation's answer.
 | **Replace Text** | Replaces every match. Upper and lower case must match. | The text to find. It must not be empty. | The replacement text. |
 | **Parse JSON** | Turns text that holds JSON, for example the answer of a language model, into an object or a list that a later step can use. Text that is not a JSON object or list stops the step. | | |
 | **Add**, **Subtract**, **Multiply** | Calculates with the source number and a second value. | The second value: a number such as `0.5`, a path in the input or an **@ path**. | |
+| **Divide** | Divides the source number by a second value and rounds the result once. A zero divisor stops the row. | The second value, as for **Add**. | The precision, above zero, for example `0.00001`. It is required. |
+| **Min**, **Max** | Gives the smaller or the larger of two numbers. | The second value, as for **Add**. | |
+| **Absolute** | Gives the number without its sign. | | |
 | **Round** | Rounds the number. | The precision, above zero, for example `0.01`. | `=` to the nearest (when empty), `>` up or `<` down. |
 | **Sum** | Adds up one property of every entry in a list. An empty list gives 0. | The property to add up. | |
 | **Count** | Counts the entries in a list. An empty list gives 0. | | |
 | **Default** | Uses a fallback when the source is missing, null or empty text. | The fallback: text, or an **@ path**, which keeps its type. | |
 | **Join Lists** | Joins two or three lists in the order given. Duplicates are kept. | The second list. | A third list, if any. |
+| **Calculate Date** | Moves a date. The result is a date. | A date formula such as `-7D` or `CM+10D`, or an **@ path** to one. | |
+| **Days Between** | Counts the calendar days from the source date to a second date. The number is negative when the second date is earlier. | The second date: a date such as `2026-12-23`, a path in the input or an **@ path**. | |
 | **Format Number**, **Format Date** | Writes a number or a date as text. | A .NET format string such as `0.00` or `dd.MM.yyyy`, not a Business Central format such as `<Day,2>.<Month,2>.<Year4>`. | A .NET culture name such as `is-IS`, picked from the lookup, or an **@ path** to a culture name or a language code. Empty gives neutral text. |
 
 In a calculation, write numbers with a dot for decimals: `0.5`, not `0,5`. A value that is missing or is not a number
 stops the row, and the message names the step, the target path and the row. Put a **Default** mapping first when a
-value may be missing, and read its result with `@_row.`. There is no division, and one mapping does one operation.
+value may be missing, and read its result with `@_row.`. One mapping does one operation.
+
+**Divide** also uses **Argument 3**, the rounding direction: `=` to the nearest (when empty), `>` up or `<` down. For
+a percentage, multiply by 100 first and divide last. Only the last operation then rounds.
+
+Dates are written as `YYYY-MM-DD`, for example `2026-12-23`. **Calculate Date** and **Days Between** refuse a date with
+a time, because its day depends on the time zone. This differs from **Format Date**, which accepts a date with a time
+and writes it in UTC. Use `@_sys.today` for today. For seven days back, set **Source Path** to `@_sys.today` and
+**Argument 1** to `-7D`.
+
+A date formula uses the capital letters D (day), WD (weekday), W (week), M (month), Q (quarter), Y (year) and
+C (current), whatever the language of the user. **Days Between** counts calendar days and does not skip weekends or
+holidays. Holidays are handled by Bifröst Iceland; the help that is installed with the app names the message types to
+use.
+
+Power, root, logarithm, trigonometry and formulas written as text are not included.
 
 A formatted text is the same for every user, whatever their language and region. A date with time is written
 in UTC. **Verify** finds a format or culture that cannot be used.
