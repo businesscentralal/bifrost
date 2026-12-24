@@ -16,8 +16,8 @@ leigjandinn er í viðskiptum við **samstarfsaðila** Bifröst.
 | | **Fyrirframgreitt** | **Áskrift** |
 |---|---|---|
 | Hver | Allir leigjendur þegar Bifröst Foundation er sett upp, og allir leigjendur sem hafa engan samstarfsaðila | Leigjandi sem hefur samþykkt boð frá samstarfsaðila Bifröst (*viðskiptavinur*) |
-| Hvernig er greitt | Þú kaupir skilaboðakvóta fyrir fram og notar hann þar til hann klárast | Samstarfsaðilinn rukkar þig í hverjum mánuði fyrir skilaboðin sem þú notaðir |
-| Takmörk | Keyptur kvóti, fyrir hvern [pott](./license-types.md#two-pools), og valfrjáls **mánaðarlegur kvóti** sem þú setur sjálfur | Valfrjáls **mánaðarlegur kvóti** fyrir fyrirtæki og notendur, sem þú setur sjálfur - enginn kvóti er keyptur |
+| Hvernig er greitt | Í skýinu kaupir þú skilaboðakvóta fyrir fram og notar hann þar til hann klárast. [Á staðnum](./license-types.md#on-premises-installations) óskar þú eftir leyfi hjá Origo; enginn skilaboðakvóti er keyptur | Samstarfsaðilinn rukkar þig í hverjum mánuði fyrir skilaboðin sem þú notaðir |
+| Takmörk | Í skýinu keyptur kvóti, fyrir hvern [pott](./license-types.md#two-pools). Á staðnum fjöldi notenda sem leyfið heimilar. Valfrjáls **mánaðarlegur kvóti** sem þú setur sjálfur | Valfrjáls **mánaðarlegur kvóti** fyrir fyrirtæki og notendur, sem þú setur sjálfur - enginn kvóti er keyptur |
 | Prufuleyfi | 1.000 notendaskilaboð + 1.000 forritsskráningarskilaboð, einu sinni fyrir hvern leigjanda. [Á staðnum](./license-types.md#on-premises-installations): 90 dagar eða 1.000 skilaboð, einu sinni fyrir hvert umhverfi | Á ekki við - prufuleyfið er aðeins fyrir fyrirframgreitt leyfi. Mánaðarlegu kvótarnir gilda áfram og notkun er áfram talin |
 
 Ný uppsetning byrjar alltaf á **fyrirframgreiddu leyfi**: kerfisstjórinn samþykkir

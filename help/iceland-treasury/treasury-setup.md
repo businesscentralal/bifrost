@@ -97,7 +97,7 @@ password, the FactBox says so. Gjaldskil and InKasso use no certificate.
 | **Bank Claim Batches** | Opens [Bank Claim Batches](/help/iceland-treasury/bank-claim-batches/). |
 | **Bank Claim Payments** | Opens [Bank Claim Payments](/help/iceland-treasury/bank-claim-payments/). |
 | **Bank Tracking Log** | Opens the [Bank Tracking Log](/help/iceland-treasury/bank-tracking-log/). |
-| **Setup Wizard** | Opens the Bifrost Setup Wizard, which allows outgoing HTTP requests and walks through the credentials of every Bifröst app. |
+| **Setup Wizard** | Opens the Bifrost Setup Wizard, which allows outgoing HTTP requests. It does not ask for credentials: enter them on **Setup › Secrets** in Bifrost Setup. |
 | **Bifrost App Secrets** | Opens [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/). |
 | **Bifrost Setup** | Opens [Bifrost Setup](/help/foundation/bifrost-setup/). |
 

@@ -93,7 +93,7 @@ them with **Set New Version Credentials** on the same page. See [Skilagrein Coll
 | **Clear Skatturinn Passwords** | Removes the stored VAT, payroll and capital income tax passwords of the chosen environment. |
 | **App Secrets** | Opens [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/) filtered to this app, to see which credentials are stored, when they were entered and by whom. |
 | Refresh secure connection status | Checks the secure connection again and updates its status. |
-| **Bifrost Setup Wizard** | Opens the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), shared by all Bifröst apps: outgoing HTTP requests and the credentials of every app. |
+| **Bifrost Setup Wizard** | Opens the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), shared by all Bifröst apps, which allows outgoing HTTP requests. It does not ask for credentials: enter them on **Setup › Secrets** in Bifrost Setup. |
 | **Iceland Setup Wizard** | Opens the **Bifrost Iceland Connector Setup** wizard at its first step: the connector clients and payroll. |
 | **Set up payroll** | Opens the **Bifrost Iceland Connector Setup** wizard at its Payroll step; see [Payroll](#payroll). |
 | **Skilagrein Collectors** | Opens the list of collectors. |

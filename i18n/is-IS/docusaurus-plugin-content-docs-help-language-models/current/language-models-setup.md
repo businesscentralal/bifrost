@@ -62,7 +62,7 @@ mállíkan hefur sameiginlegan lykil fyrir allt fyrirtækið og persónulegan ly
 | **Mállíkön** | Opnar [lista yfir mállíkön](/help/language-models/bifrost-lang-model-list/). |
 | **API-lyklar** | Opnar [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/), síað á Bifröst mállíkön: alla lykla allra mállíkana og hvort gildi hafi verið skráð. Gildið sjálft er aldrei sýnt. |
 | **Uppsetningarleiðsögn** | Opnar uppsetningarleiðsögn mállíkana, *Setja upp Bifröst mállíkön*. Sjá [Uppsetning með leiðsögn](/language-models/#set-up-with-the-wizard). |
-| **Uppsetningarleiðsögn Bifröst** | Opnar [uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/), sem leyfir öllum Bifröst-forritum að ná út á netið og fer yfir auðkenni hvers forrits. |
+| **Uppsetningarleiðsögn Bifröst** | Opnar [uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/), sem leyfir öllum Bifröst-forritum að ná út á netið. Hún biður ekki um auðkenni: skráðu þau á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst. |
 
 ## Samband við veiturnar {#reaching-the-providers}
 

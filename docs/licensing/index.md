@@ -16,8 +16,8 @@ served by a Bifröst **Partner**.
 | | **Prepaid** | **Subscription** |
 |---|---|---|
 | Who | Every tenant when Bifröst Foundation is installed, and every tenant without a Partner | A tenant that has accepted an invitation from a Bifröst Partner (a *Customer*) |
-| How you pay | You buy message quota up front and use it until it runs out | Your Partner invoices you every month for the messages you used |
-| Limits | The purchased quota, per [pool](./license-types.md#two-pools), and optional **monthly quotas** you set yourself | Optional company and user **monthly quotas** you set yourself - there is no purchased quota |
+| How you pay | Online, you buy message quota up front and use it until it runs out. [On-premises](./license-types.md#on-premises-installations), you request a license from Origo; you do not buy message quota | Your Partner invoices you every month for the messages you used |
+| Limits | Online, the purchased quota, per [pool](./license-types.md#two-pools). On-premises, the number of users the license allows. Optional **monthly quotas** you set yourself | Optional company and user **monthly quotas** you set yourself - there is no purchased quota |
 | Trial | Once per tenant; its size is in [step 2, Set up Business Central](/setup/#business-central). [On-premises](./license-types.md#on-premises-installations): 90 days or 1,000 messages, once per environment | Does not apply - the trial is for Prepaid only. The monthly quotas still apply and usage is still counted |
 
 A new installation always starts on **Prepaid**: the administrator approves the license agreement
