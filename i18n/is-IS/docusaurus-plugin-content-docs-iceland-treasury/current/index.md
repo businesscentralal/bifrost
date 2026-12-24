@@ -47,6 +47,12 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   skjöl og færsluhirðingu hjá Landsbankanum, og seðla, kreditkort og gjaldeyrisreikninga hjá
   Arion banka. Sjá síður bankanna hér fyrir neðan.
 
+:::tip[Dæmi um fyrirmæli]
+
+„Hvaða greiðslubunkar og kröfur eru enn opin hjá öllum bönkunum okkar?“
+
+:::
+
 ## Svið {#capabilities}
 
 | Lén | Svið |

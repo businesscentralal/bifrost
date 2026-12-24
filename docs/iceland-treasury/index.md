@@ -48,6 +48,12 @@ with [How Bifröst works](/documentation/how-it-works/).*
   documents and card acquiring at Landsbankinn, and bills, credit cards and foreign-currency accounts at
   Arion banki. See the bank pages below.
 
+:::tip[Example prompt]
+
+“Which payment batches and claims are still open, across all our banks?”
+
+:::
+
 ## Capabilities
 
 | Domain | Capabilities |
