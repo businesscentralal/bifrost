@@ -34,6 +34,20 @@ Ekki þarf að laga athugasemd um stafasett: sumir stafir geta glatast í char- 
 
 Ef textinn segir að ekki hafi verið hægt að athuga ytri töfluna var kerfisskráin ekki lesin. Athugaðu þá [uppsprettuna](odbc-source.md) fyrst með **Sannreyna uppsetningu**. Ljúktu uppsetningarham Bifröst áður en þú keyrir athugunina.
 
+## SQL-forskoðun
+
+*Væntanlegt í ODBC 28.0.1; ekki í boði í eldri útgáfum.*
+
+Þegar **Athuga vörpun** hefur lesið gagnagerðir allra reita sýnir spjaldið setninguna fyrir eina línu. Hvert `?` stendur fyrir eitt gildi; gildin sjálf eru aldrei sýnd.
+
+## Hvernig gildi eru skrifuð
+
+*Væntanlegt í ODBC 28.0.1; ekki í boði í eldri útgáfum.*
+
+- Dagsetning með tíma er alltaf skrifuð í UTC, líka í datetime2-dálk.
+- Tóm dagsetning eða tómur tími verður NULL. Tómur texti helst tómur texti.
+- Gildi sem dálkurinn myndi námunda eða stytta er hafnað og sömuleiðis lokunardagsetningu. Engu er breytt á leiðinni.
+
 Ekki er hægt að gefa út vörpun í þessari útgáfu.
 
 Sjá heildarferlið í [Setja upp ODBC-uppsprettur](/odbc/usage/setup/).

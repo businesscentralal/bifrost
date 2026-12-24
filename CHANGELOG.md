@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- ODBC help, ODBC Write Mapping, English and Icelandic: the SQL preview on the card, and how dates, times and empty values are written. For ODBC 28.0.1. No new object IDs.
 - Iceland DocEx pictures, English and Icelandic: the Unimaze group on Document Exchange Setup with masked fields, the posted sales invoice after sending with **Document Exchange Status** shown, and the purchase invoice created from an incoming document, all on Document Exchange 28.0.3 with invented data. Icelandic only: two values of **Staða skjalaskipta** now read as in Business Central, **Sent til skjalaskiptaþjónustu** and **Tenging við viðtakanda bíður**. No new object IDs.
 - Bifröst ODBC 28.0.0 is live on Microsoft AppSource (Gunnar, 23.12.2026): row in `data/versions.json` and in the release notes overview, English and Icelandic, the release date in the ODBC release notes, and the AppSource link in `data/apps.json`. No new object IDs.
 - Orchestrator guides, English and Icelandic: new page "Playbooks in daily use: examples" with six examples of what can be built (exchange rates, daily e-mail and weekly health check, purchase invoices from inbox to posted, outgoing bank payments, claim payments, rent invoices with a price index), the safety pattern they share and one example prompt each; linked from "What a playbook needs to work", "Language models in playbooks and Chat" and "Import documents". No new object IDs.
