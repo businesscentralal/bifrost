@@ -49,7 +49,7 @@ gildir:
 
 | Gjaldfærslutegund | Notandinn er |
 |---|---|
-| **Þjónustuaðili** (Support) | notandi samstarfsaðila sem vinnur í leigjandanum þínum gegnum framselda samstarfsaðilaáskrift (hvaða sem er, t.d. Delegated Admin eða Delegated Helpdesk) |
+| **Þjónustuaðili** (Support) | notandi samstarfsaðila sem vinnur í leigjandanum þínum gegnum framselda samstarfsaðilaáskrift (Delegated Admin, Delegated Helpdesk, Dynamics 365 Admin Partner eða Delegated BC Admin) |
 | **Forritsskráning** (App Registration) | Microsoft Entra forrit (þjónustuaðili) |
 | **Innri** (Internal) | manneskja í leigjanda sem eigin samstarfsaðili bauð sem viðskiptavini - samstarfsaðilinn að nota Bifröst sjálfur |
 | **Sýniumhverfi** (Demo) | manneskja í leigjanda sem samstarfsaðilinn merkti sem **sýniumhverfi** þegar hann bauð honum |
@@ -83,9 +83,9 @@ leyfisathuganirnar eiga samskipti við leyfisþjónustuna.
 Fyrirframgreitt leyfi er tegund leyfis allra nýrra uppsetninga og allra leigjenda sem eru ekki
 viðskiptavinir samstarfsaðila.
 
-- **Prufuleyfi.** Prufuleyfi upp á **1.000 notendaskilaboð + 1.000 forritsskráningarskilaboð** er
+- **Prufuleyfi.** Prufuleyfi (stærð þess er í [skrefi 2, Settu upp Business Central](/setup/#business-central)) er
   virkjað einu sinni fyrir hvern Microsoft Entra leigjanda, þegar uppsetningarleiðsögninni lýkur í
-  SaaS-raunumhverfi (eða úr tilkynningunni um að virkja prufuleyfið). Þar til það hefur
+  SaaS-raunumhverfi, eða næst þegar **Samstilla** er valið á síðunni Uppsetning Bifröst. Þar til það hefur
   verið virkjað er gjaldskyldum köllum svarað með villu um að *prufuleyfið hafi ekki verið virkjað*.
   Prufuleyfið á aðeins við um fyrirframgreitt leyfi, ekki um [áskrift](#subscription).
 - **Keyptur kvóti.** Að prufuleyfinu loknu kaupir þú fleiri skilaboð í hvorn pott: hafðu samband við Business Central samstarfsaðilann þinn.

@@ -54,7 +54,7 @@ Not yet available on Microsoft AppSource.
   extra-payment confirmation, SMS sending and deletion of VAT test data are described as writes,
   rather than irreversible operations. Their actual effects and correction or resend options still
   matter. Posting the VAT settlement remains irreversible.
-- Requires Bifröst Foundation **28.0.22** or later.
+- Requires Bifröst Foundation **28.0.26** or later.
 
 ### Removed
 

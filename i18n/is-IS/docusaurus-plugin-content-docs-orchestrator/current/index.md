@@ -78,7 +78,7 @@ Hjálp hverrar síðu segir nánar frá:
 
 ### Heimildasamstæður {#permission-sets}
 
-| Safn | Fyrir |
+| Heimildasamstæða | Fyrir |
 |---|---|
 | `BIFROST Orchestr ori` | Fulla notkun forritsins: allt hér fyrir neðan |
 | `BIFROST OrchSet ori` | Kerfisstjórana sem viðhalda uppsetningunni, endurtekningarsniðmátum og leyndarmálum forritsins |

@@ -57,7 +57,7 @@ This version was not published on Microsoft AppSource. Its changes are part of 2
 ### Fixed
 
 - Irreversible operations no longer refuse a request because it includes the confirmation count.
-- An administrator with a restricted license can open Bifröst Setup while Warehouse is installed.
+- An administrator with a restricted license can open Bifrost Setup while Warehouse is installed.
 
 ## 28.3.2 — 29 October 2026
 

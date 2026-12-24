@@ -36,7 +36,7 @@ auðkenni fyrir hana er merktur með rauðu.
 | **Tengiliður vegna auðkenna** | Við hvern hjá innheimtuaðilanum á að hafa samband til að fá auðkenni fyrir nýju útgáfuna. Autt þegar innheimtuaðilinn birtir engan tengilið; notaðu þá **Símanúmer** og **Tölvupóstur** í sömu línu. |
 | **Stillingar nýrrar útgáfu** | Hvort hægt var að lesa stillingarnar sem innheimtuaðilinn birtir fyrir nýju útgáfuna: **Ekki í boði**, **Lesnar**, **Ekki tiltækar** eða **Vísa á annan innheimtuaðila**. |
 | **Uppflettislóð** | Slóðin þar sem innheimtuaðilinn birtir stillingar sínar fyrir nýju útgáfuna. Auð þegar hann hefur ekki opnað hana. |
-| **Samþykkt vistföng** | Einu vistföngin sem mega fá biðlaraleyndarmál eða aðgangsteikn innheimtuaðilans. Autt þar til fyrstu vistföngin eru vistuð. |
+| **Samþykkt vistföng** | Einu vistföngin sem mega fá biðlaraleyndarmál eða token innheimtuaðilans. Autt þar til fyrstu vistföngin eru vistuð. |
 | **Rennur út** | Hvenær færsla innheimtuaðilans rennur út, ef þjónustan gefur upp dagsetningu. |
 | **Staður** | Staður innheimtuaðilans. |
 | **Símanúmer** | Símanúmer innheimtuaðilans. |
