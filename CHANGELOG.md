@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland DocEx incoming documents, UBL rendering, English and Icelandic (Refs #625): supported formats and early refusals for statements, remittance advices and invoice responses; document identifiers for order responses, catalogues and invoice responses. English 28.0.3 release note. No new object IDs.
 - Iceland Treasury overview and Reversing tracking pages, English and Icelandic (Closes #477): example prompts directly under the text they illustrate, one on the overview and two on the reversal page. Staging only; no new object IDs.
 - Síminn Pay card transactions on the bank reconciliation, English and Icelandic: the Statement import guide describes the bank account setup, what is imported and what stops the import, the calculated ending balance and a repeated import; the Statement Import Summary help has a section on Síminn Pay. Staging only; no new object IDs.
 - Iceland DocEx Centara, English and Icelandic: Invoice Response and Order Response can be sent through Centara; overview and 28.0.3 release notes.
