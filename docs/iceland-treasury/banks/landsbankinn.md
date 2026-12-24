@@ -87,9 +87,14 @@ If you start using a new service later, add the permission to the same system ac
 
 - **Import Bank Statement** on a bank account reconciliation fetches the statement or the card
   transactions. The period starts the day after the last posted statement; the first time, it asks for
-  a [start date](/help/iceland-treasury/date-input-dialog/). The
-  [Statement Import Summary](/help/iceland-treasury/statement-import-summary/) then shows the lines
-  imported and the balances, and warns when they do not agree with the bank.
+  a [start date](/help/iceland-treasury/date-input-dialog/). Then choose **Show summary** on the
+  notification to open the [Statement Import Summary](/help/iceland-treasury/statement-import-summary/).
+  It shows the lines imported and the balances. For an account it also warns when the opening balance does
+  not match the previous statement.
+- **Card transactions** come without a balance from the bank. The summary shows the opening balance registered
+  on the reconciliation and a calculated ending balance: **Balance Last Statement** plus the total of all
+  statement lines. The import writes the result to **Statement Ending Balance**. Compare it with the card's
+  balance in the online bank.
 - Payment batches, claims and claim payments appear on the tracking pages reached from **Bifrost
   Iceland Treasury Setup**; see [Payments and claims](/iceland-treasury/payments-and-claims/).
 
@@ -126,7 +131,7 @@ The assistant reads the reconciliation; you start the import itself on the bank 
 
    :::
 
-4. Read the **Statement Import Summary**. If it warns, compare the calculated balance with the balance the bank reported before you go on.
+4. Choose **Show summary** on the notification and read the **Statement Import Summary**. If it warns, compare the calculated balance with the balance the bank reported before you go on.
 
    :::tip[Example prompt]
 
