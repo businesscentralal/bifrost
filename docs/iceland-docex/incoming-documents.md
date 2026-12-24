@@ -145,6 +145,9 @@ It uses Peppol BIS 3.0 when you do not name a format. You can also ask for Peppo
 Icelandic format, IS e-reikningur BII1. It renders invoices and credit notes, orders and order responses,
 despatch advices, and statements and remittance advices. A purchase order can be rendered straight from Business Central.
 
+- **A despatch advice has two formats.** You can write it as Peppol BIS 3.0, which is used when you name no
+  format, or as Peppol BIS 2.0. IS e-reikningur BII1 has no despatch advice: a request for one is refused before
+  anything is written or stored.
 - A statement and a remittance advice exist only as Peppol BIS 3.0. Peppol BIS 2.0 and IS e-reikningur BII1
   are refused before anything is written or stored.
 - An invoice response can be Peppol BIS 3.0 or Peppol BIS 2.0. IS e-reikningur BII1 is refused the same way,
