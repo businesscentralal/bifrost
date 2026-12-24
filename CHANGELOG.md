@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Orchestrator help, Playbook Card, English and Icelandic: the Transform Fields section has **Argument 3** in the field table, and describes Lookup, Filter Text, Parse XML and Write XML, with sections on looking up values from another table and on reading and writing XML. The playbook guide's summary of a Transform step follows. No new object IDs.
 - Iceland Skilagrein guide and collectors help, English and Icelandic (Closes #685): extra fields a fund asks for. You supply the values when the draft is prepared; values already stored on the contribution line are used when the fund asks for them; a missing or invalid field is named so you can correct it and check again. One line in the English 28.1.3 release notes. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic (Closes #708): how an order made straight from a purchase order shows a line discount in Peppol BIS 3.0 and in the two older formats. No new object IDs.
 - Bifrost Usage Entries help, English and Icelandic: new section on the **Usage Totals** FactBox: the figures for the filters, this month and how fresh they are, when each is recalculated, and how the figures set or clear **License Type Filter**. The **Environment Type Filter** is described. No new object IDs.
