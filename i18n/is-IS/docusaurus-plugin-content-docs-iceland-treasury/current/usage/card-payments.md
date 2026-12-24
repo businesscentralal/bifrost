@@ -116,7 +116,7 @@ aðra upphæð en hlekkurinn var gerður fyrir; starfsmaður ákveður hvað er 
 
 Endurgreiðsla og úrlausn óvissrar skuldfærslu eru gerðar í tveimur skrefum. Fyrst er aðgerðin **undirbúin**
 (af þér eða aðstoðarmanninum þínum); ekkert er sent til kortaþjónustunnar. Síðan **staðfestir** notandi með
-heimildasafnið `BIFROST TCharge ori` aðgerðina einu sinni á **Endurgreiðslur korta**. Aðeins staðfestingin hefur samband við þjónustuaðilann.
+heimildasamstæðuna `BIFROST TCharge ori` aðgerðina einu sinni á **Endurgreiðslur korta**. Aðeins staðfestingin hefur samband við þjónustuaðilann.
 
 1. Opnaðu **Endurgreiðslur korta**. Hver lína er endurgreiðsla eða úrlausn með upphæð, gjaldmiðli, stöðu og
    þeim sem undirbjó hana.

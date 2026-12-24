@@ -66,7 +66,7 @@ Settu **Bifrost Foundation** upp frá [AppSource](https://marketplace.microsoft.
 - **Greiðslur og jöfnun:** fylgdu [Greiðslum og jöfnun viðskiptamanna og lánardrottna](./standard-processes/customer-and-vendor-payments.md) til að jafna eða afjafna færslur, leggja til lánardrottnagreiðslur og lesa lánamörk, sölusögu og reikningsyfirlit. Önnur [hefðbundin ferli](./standard-processes/) standa við hliðina á henni.
 - **Aðstoðarmaður hjálpar við uppsetningu:** kveiktu tímabundið á [uppsetningarhami](./setup-mode.md).
 - **Mælaborð:** mælaborð sýnir lifandi gögn og breytir engu. Sjá [Hanna mælaborð fyrir forskoðun](./preview-dashboards.md).
-- **Síður þess í Business Central** (Bifrost Setup, Bifrost Messages, Reitaaðgangur og hinar) hafa hver sína eigin
+- **Síður þess í Business Central** (Bifrost Setup, Bifröst skilaboð, Reitaaðgangur og hinar) hafa hver sína eigin
   hjálparsíðu.
 - **Annað er eins fyrir öll Bifröst forrit:** hvernig það virkar, notkun, rekstur og heimildir eru undir
   [Hvernig það virkar](/documentation/how-it-works/); leyfi í [Leyfi](/licensing/) og [Verð](/price/).

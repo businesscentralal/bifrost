@@ -26,19 +26,19 @@ Forritið fylgir fjórum reglum:
 
 Notandi er stoðþjónustu- eða CSP-notandi þegar hann hefur eitt af þessu:
 
-- heimildasettið `BIFROST CSP ori`, sem les, undirbýr og framkvæmir breytingarbeiðnir;
-- heimildasettið `BIFROST CSPFull ori`, sem inniheldur `BIFROST CSP ori` og lessettið;
-- heimildasettið `SUPER` fyrir öll fyrirtæki (fyrirtækjareiturinn auður). `SUPER` sem er bundið við eitt fyrirtæki, og `SUPER (DATA)`, telja ekki.
+- heimildasamstæðan `BIFROST CSP ori`, sem les, undirbýr og framkvæmir breytingarbeiðnir;
+- heimildasamstæðan `BIFROST CSPFull ori`, sem inniheldur `BIFROST CSP ori` og lesheimildasamstæðuna;
+- heimildasamstæðan `SUPER` fyrir öll fyrirtæki (fyrirtækjareiturinn auður). `SUPER` sem er bundið við eitt fyrirtæki, og `SUPER (DATA)`, telja ekki.
 
 `BIFROST CSPRead ori` opnar listann **CSP breytingarbeiðnir** til lestrar. Eitt og sér gerir það notanda ekki að stoðþjónustu- eða CSP-notanda.
 
-`BIFROST Read ori` og `BIFROST Full ori` í Foundation innihalda ekki þessi sett. Stjórnandi úthlutar þeim beint, til þeirra sem þurfa þau.
+`BIFROST Read ori` og `BIFROST Full ori` í Foundation innihalda ekki þessar heimildasamstæður. Stjórnandi úthlutar þeim beint, til þeirra sem þurfa þær.
 
 ### Hvað lestur getur gert {#what-a-read-can-do}
 
 Lestur skilar gögnum og skrifar ekkert. Hann keyrir með heimildum þess sem kallar, svo Business Central ræður hvað hann má sjá. Til dæmis þarf stjórnendaheimildir Business Central fyrir notendur til að lesa heimildir annars notanda.
 
-- **Notendur og heimildir:** virkar heimildir notanda í fyrirtæki, fyrir alla hluti eða einn hlut. Fyrir einn hlut sérðu líka hvaðan hver heimild kemur: úr heimildasetti, öryggishópi, innbyggðri heimild eða leyfi notandans.
+- **Notendur og heimildir:** virkar heimildir notanda í fyrirtæki, fyrir alla hluti eða einn hlut. Fyrir einn hlut sérðu líka hvaðan hver heimild kemur: úr heimildasamstæðu, öryggishópi, innbyggðri heimild eða leyfi notandans.
 - **Umhverfi:** útgáfa Business Central og hýsing, uppsettar viðbætur og hvaða viðbætur þær eru háðar, fyrirtæki, eiginleikar og staða gagnauppfærslu, varðveislureglur og áskriftarleiðir með fjölda úthlutaðra notenda.
 - **Bilanagreining:** virkar lotur, núverandi gagnagrunnslæsingar og tillögur Business Central um vantandi vísa. Engin lota er stöðvuð, engri læsingu er sleppt og enginn vísir er stofnaður. SQL-fyrirspurnir og gildi læstra gagna eru ekki sýnd.
 - **Breytingarbeiðnir:** staða undirbúinnar breytingarbeiðni.
@@ -50,10 +50,10 @@ Sum gildi eru ekki aðgengileg forriti í Business Central á netinu, til dæmis
 
 Aðstoð eða samþætting getur undirbúið þessar breytingar:
 
-- **Heimildasett:** bæta heimildasetti við notanda eða fjarlægja það, fyrir öll fyrirtæki eða eitt fyrirtæki.
+- **Heimildasett:** bæta heimildasamstæðu við notanda eða fjarlægja hana, fyrir öll fyrirtæki eða eitt fyrirtæki.
 - **Staða notanda:** gera notanda virkan eða óvirkan.
 - **Stillingar notanda:** fullt nafn, netfang tengiliðar, tungumál, svæði, tímabelti, notandasnið og fyrirtæki.
-- **Afrita frá fyrirmyndarnotanda:** gefa notanda þau heimildasett og stillingar sem fyrirmyndarnotandinn hefur og notandann vantar.
+- **Afrita frá fyrirmyndarnotanda:** gefa notanda þær heimildasamstæður og stillingar sem fyrirmyndarnotandinn hefur og notandann vantar.
 - **Magnbreyting:** nokkrar þessara breytinga fyrir einn eða fleiri notendur í einni beiðni.
 - **Notkunarmörk:** mánaðarlegur kvóti fyrirtækis, upphafskvóti notanda, eða mánaðarlegur kvóti eins notanda. 0 þýðir ótakmarkað. Neikvæðu gildi er hafnað. Viðskiptavinurinn getur enn breytt sömu reitum á núverandi uppsetningarsíðum.
 
@@ -79,16 +79,16 @@ Aðild að öryggishópum er stýrt í Microsoft Entra ID og er ekki hluti af fo
 - **Hún er notuð einu sinni.** Beiðni sem er framkvæmd, hafnað, afturkölluð eða útrunnin er ekki hægt að framkvæma aftur.
 - **Hún verður að vera enn í gildi.** Ef notandinn eða heimildirnar breyttust eftir að beiðnin var undirbúin fær hún stöðuna Mistókst við **Framkvæma**. Undirbúðu hana aftur.
 - **Þínar eigin heimildir gilda.** Til að framkvæma þarftu `BIFROST CSP ori`, `BIFROST CSPFull ori` eða `SUPER`, og heimild Business Central sjálfs fyrir breytingunni, til dæmis til að stýra notendum og heimildum.
-- **Tveir einstaklingar þegar það skiptir máli.** Beiðni getur krafist þess að annar en sá sem bað um hana framkvæmi hana. Þetta er stillt sjálfkrafa þegar afritun frá fyrirmyndarnotanda myndi veita `SUPER` eða `SECURITY`, og sá sem biður um breytingu á heimildasetti getur krafist þess. Viðbót á `SUPER` eða `SECURITY` sýnir alltaf viðvörun.
+- **Tveir einstaklingar þegar það skiptir máli.** Beiðni getur krafist þess að annar en sá sem bað um hana framkvæmi hana. Þetta er stillt sjálfkrafa þegar afritun frá fyrirmyndarnotanda myndi veita `SUPER` eða `SECURITY`, og sá sem biður um breytingu á heimildasamstæðu getur krafist þess. Viðbót á `SUPER` eða `SECURITY` sýnir alltaf viðvörun.
 - **Varnir.** Síðasti virki notandinn með `SUPER` getur ekki misst `SUPER` eða orðið óvirkur. Ef þú gerir þinn eigin aðgang óvirkan þarf að staðfesta það sérstaklega þegar breytingin er undirbúin.
 - **Magnbreytingar.** Skrefi sem er ekki lengur gilt þegar beiðnin er framkvæmd er sleppt og það skráð sem mistókst. Hin skrefin eru framkvæmd og niðurstaðan sýnir hve mörg skref voru framkvæmd.
 
-Hver atburður er skráður í **CSP breytingarskrá**: stofnuð, sannreynd, framkvæmd, hafnað, afturkölluð, útrunnin, mistókst og synjað. Hver lína sýnir hver gerði hvað, hvenær og aðgangsleiðina: hvort einstaklingurinn komst inn með CSP-heimildasetti eða með `SUPER`. Ekki er hægt að breyta eða eyða línum í breytingarskránni úr forritinu.
+Hver atburður er skráður í **CSP breytingarskrá**: stofnuð, sannreynd, framkvæmd, hafnað, afturkölluð, útrunnin, mistókst og synjað. Hver lína sýnir hver gerði hvað, hvenær og aðgangsleiðina: hvort einstaklingurinn komst inn með CSP-heimildasamstæðu eða með `SUPER`. Ekki er hægt að breyta eða eyða línum í breytingarskránni úr forritinu.
 
 ## Notkunarleiðbeiningar {#usage-guide}
 
 - [Farðu yfir og staðfestu breytingarbeiðni](usage/review-change-requests.md): opnaðu, sannreyndu, framkvæmdu eða hafnaðu undirbúinni breytingu og fylgstu með opnum beiðnum.
-- [Stofnaðu notendur með hlutverkasniðmátum](usage/role-templates.md): geymdu heimildasett hlutverks á einum stað og gefðu nýjum notendum hlutverkið.
+- [Stofnaðu notendur með hlutverkasniðmátum](usage/role-templates.md): geymdu heimildasamstæður hlutverks á einum stað og gefðu nýjum notendum hlutverkið.
 - [Taktu upp heimildir og veittu hækkaðan aðgang](usage/permission-recording.md): finndu út hvers vegna notandi getur ekki opnað síðu, taktu upp verkefni og veittu tímabundinn aðgang.
 
 ## Það sem forritið gerir ekki {#what-the-app-does-not-do}

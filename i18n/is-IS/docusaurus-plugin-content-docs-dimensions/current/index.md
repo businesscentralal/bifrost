@@ -39,10 +39,10 @@ Forritið vinnur á bókuðum færslum, til dæmis fjárhags-, viðskiptamanna-,
 1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.
 2. Settu upp Bifröst víddir á Business Central 28.0 eða nýrri með Bifröst Foundation 28.0.22 eða nýrri. Það er enginn sérstakur rofi.
 3. Biddu kerfisstjórann um heimildirnar sem þú þarft:
-   - `BIFROST DIMRead ori` finnur færslur, forskoðar leiðréttingar og les leiðréttingarsöguna og uppsetninguna. Það getur engu breytt.
+   - `BIFROST DIMRead ori` finnur færslur, forskoðar leiðréttingar og les leiðréttingarsöguna og uppsetninguna. Hún getur engu breytt.
    - `BIFROST DIMFull ori` bætir við framkvæmd og afturköllun leiðréttinga og breytingum á uppsetningu.
-   - `BIFROST Read ori` og `BIFROST Full ori` í Foundation innihalda þessi sett.
-   - Hvorugt settið veitir aðgang að bókuðum gögnum Business Central. Til að finna eða forskoða bókaðar færslur og skjöl þarftu líka eigin lestrarheimild í Business Central, til dæmis `D365 READ`.
+   - `BIFROST Read ori` og `BIFROST Full ori` í Foundation innihalda þessar heimildasamstæður.
+   - Hvorug heimildasamstæðan veitir aðgang að bókuðum gögnum Business Central. Til að finna eða forskoða bókaðar færslur og skjöl þarftu líka eigin lestrarheimild í Business Central, til dæmis `D365 READ`.
 4. Yfirfarðu uppsetninguna. Sjálfgefið þarf hver leiðrétting ástæðu og leiðréttingar yfir 500 línum keyra í bakgrunni. Bættu víddum sem aldrei má leiðrétta á læsta listann.
 5. Prófaðu leiðréttingu fyrst með sýnigögnum og yfirfarðu niðurstöðurnar í Business Central.
 

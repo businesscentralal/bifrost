@@ -8,7 +8,11 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
  * Terms (agreed with Jóhann, 21.12.2026): Playbooks stays as the name, with "keðja/keðjur" in text
  * ("Playbooks (keðjur)" on first mention); agent = fulltrúi / gervigreindarfulltrúi; assistant = aðstoðarmaður (as in the docs);
  * permission set = heimildasamstæða; gate = hlið; preview = forskoðun;
+ * release notes = útgáfuskýringar; Production = raunumhverfi; setup wizard = uppsetningarleiðsögn;
+ * the Bifrost Messages page = Bifröst skilaboð;
  * token stays "token" in Icelandic (not tóki), uninflected: access token, refresh token.
+ * The vocabulary table in the documentation rules is the canonical list; this comment repeats the words used here.
+ * Names that the product shows (fields, pages, actions) are written as the product shows them.
  */
 export type Tr = <T>(en: T, is: T) => T;
 

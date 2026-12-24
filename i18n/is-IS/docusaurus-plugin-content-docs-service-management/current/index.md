@@ -33,7 +33,7 @@ Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 
 1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.
 2. Settu upp Bifröst þjónustustjórnun. Þjónustustjórnun er hluti af grunnforriti Business Central og krefst Premium-leyfis fyrir notendur sem vinna með hana. Láttu kerfisstjóra setja upp þjónustustjórnun í Business Central: þjónustuuppsetningu, númeraraðir, þjónustuvöruflokka, verðflokka, svæði, hæfni og samningssniðmát eftir því sem þú notar þau.
-3. Biddu kerfisstjórann um fullt heimildasett forritsins og þær heimildir í Business Central sem þjónustuvinnan krefst. Heimildasettið til lestrar getur ekki breytt neinu. Bókun krefst sérstakrar bókunarheimildar sem er ekki hluti af fullu heimildasetti eða lestrarsetti.
+3. Biddu kerfisstjórann um fulla heimildasamstæðu forritsins og þær heimildir í Business Central sem þjónustuvinnan krefst. Heimildasamstæðan til lestrar getur ekki breytt neinu. Bókun krefst sérstakrar bókunarheimildar sem er ekki hluti af fullu heimildasamstæðunni eða lestrarheimildasamstæðunni.
 4. Prófaðu vinnuna fyrst með sýnigögnum og yfirfarðu niðurstöðurnar í Business Central.
 
 ## Yfirfarðu áður en þú bókar eða breytir samningum {#review-before-posting-or-changing-contracts}
