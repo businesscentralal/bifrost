@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland Treasury company cards, English and Icelandic (Closes #671): the setup help names the Kardio and Síminn Pay fields by their captions, and **Set API Key** and **Recreate Setup Data** now say what they do for those rows. The overview links to that section. The Kardio import section names **Show summary**. The expense-card guide description names Kardio and Síminn Pay as sources. Staging only. No new object IDs.
 - Iceland DocEx pictures, English and Icelandic (Closes #720): the Incoming Documents list and card, the vendor card with **Incoming Doc. Posting Mode**, the Vendor VAT G/L Account Map and the posted sales invoice before it is sent are retaken on invented example data; the Icelandic pictures show Icelandic dates and amounts. The example invoice on Send e-invoices is now 103037. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic (Closes #728): which name of the supplier and the customer a catalogue shows in Peppol BIS 3.0 and in the two older formats. No new object IDs.
 - Foundation help and licensing, English and Icelandic: "license" in US spelling in the help text (product captions unchanged); the page name **Bifrost Setup** written as Business Central shows it; the setup wizard help says "operations"; the Icelandic license types page lists the same delegated partner plans as the English page, says that the trial is also activated on the next **Sync**, and points to the setup step for the size of the trial. No new object IDs.
