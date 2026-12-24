@@ -28,11 +28,14 @@ staðlaða innfærslu í Business Central.
 
    :::
 
-3. Eftir innfærsluna skaltu velja **Sýna samantekt** í tilkynningunni. Hjá sparisjóðunum sýnir síðan **Innfærsla yfirlits — samantekt**:
+3. Eftir innfærsluna skaltu velja **Sýna samantekt** í tilkynningunni. Fyrir bankareikning sýnir síðan **Innfærsla yfirlits — samantekt**:
    - **Niðurstaða**: bankareikninginn, yfirlitsnúmerið og hve margar afstemmingarlínur voru stofnaðar.
    - **Aðvörun**: til dæmis ef upphafsstaða reiknuð úr fyrstu línu stemmir ekki.
    - **Stöður**: reiknaða opnunarstöðu og lokastöðu, stöðu frá banka, ráðstöfunarfé, yfirdráttarheimild og upphæð sem bíður bókunar.
    - **Reikningur**: reikningsnúmer, IBAN, mynt, eiganda og stöðu eins og bankinn skilaði.
+
+   Innflutningur kortafærslna sýnir færri reiti. Sjá
+   [Innfærsla yfirlits — samantekt](/help/iceland-treasury/statement-import-summary/#card-imports-from-landsbankinn).
 
    :::tip[Dæmi um fyrirmæli]
 

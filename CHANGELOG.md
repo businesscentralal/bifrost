@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland Treasury statement import, English and Icelandic (Refs #410): imports from Íslandsbanki and of Landsbankinn cards show the notification with **Show summary**, and an ending balance the bank does not send is calculated and written to **Statement Ending Balance**. Changed: the Statement Import Summary help, the Íslandsbanki, Landsbankinn and Statement import guides, and scenario 6. No new object IDs.
 - One Icelandic word per concept, Icelandic only (Closes #648): permission set is "heimildasamstæða", the setup wizard is "uppsetningarleiðsögn", the Bifrost Messages page is "Bifröst skilaboð" and token stays "token". Names that the product shows are kept. The comment in `src/components/Site/lang.ts` points to the vocabulary table in the documentation rules. No English page changes. No new object IDs.
 - License administrator access, English and Icelandic (Closes #163): the permissions page has a section on `BIFROST LicAdm ori`: it includes Microsoft's `LOGIN`, the API also needs `BIFROST API ori`, what the set does not give, and which sets not to assign to get past a startup permission error. The usage and billing page says that an assistant also needs `BIFROST API ori`. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic (Refs #625): supported formats and early refusals for statements, remittance advices and invoice responses; document identifiers for order responses, catalogues and invoice responses. English 28.0.3 release note. No new object IDs.
