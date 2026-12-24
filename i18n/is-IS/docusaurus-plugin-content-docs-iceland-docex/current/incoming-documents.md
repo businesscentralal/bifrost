@@ -184,6 +184,13 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   eða vöruskilapöntun. Viðhengið er þá vistað á því skjali. Beiðni án tegundar, eða með tegund sem er ekki til, er
   hafnað áður en XML-skráin er mynduð eða geymd. Beiðni án tegundar var áður samþykkt og viðhengið vistað eins og
   skjalið væri tilboð. Beiðni sem tilgreinir tegund fyrir aðrar færslur, þar á meðal bókuð skjöl, er hafnað.
+- **Yfirlit og greiðslutilkynning verða að hafa línur.** Ef engar línur fylgja, hvort sem þeim er sleppt eða listinn
+  er tómur, er beiðninni hafnað með skilaboðum sem segja hvað þarf að leiðrétta, áður en nokkuð er myndað eða geymt.
+  Yfirlit sýnir debetsamtölu, kreditsamtölu og stöðu. Greiðslutilkynning sýnir debet og kredit í hverri línu og
+  heildargreiðsluna. Í báðum skjölunum eru samtölurnar nú þar sem UBL 2.1 staðallinn hefur þær.
+- **Greiðslutilkynning ber í mesta lagi eina greiðslu.** Fleiri en einni er hafnað með skilaboðum sem segja hvað þarf
+  að leiðrétta, áður en nokkuð er myndað eða geymt. Það má líka sleppa greiðslunni og þá er enginn greiðslumáti í
+  skránni. Greiðsla án kóða greiðslumáta er skrifuð með kóðanum 1 (ekki skilgreint).
 - **Hún er aðeins jafn rétt og gögnin sem hún fær.** Þegar gögnin koma úr PDF-skjali, skönnun eða ljósmynd skaltu bera
   rafræna reikninginn saman við frumritið áður en þú gerir innkaupaskjalið.
 

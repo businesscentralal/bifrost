@@ -32,6 +32,7 @@ This page is for the people who decide on the app and run it. It lists the versi
 - **Unimaze needs its connector app and a license.** Unimaze operations need the Unimaze connector app and a valid Bifröst license for the environment. Without them, a request is refused with a clear next step before anything is sent to Unimaze.
 - **Order totals and units.** A UBL order for a purchase order now carries its expected total from the lines (line amounts, invoice discount and amounts without VAT) instead of 0.00. Orders, order responses and catalogues send each unit as its international standard code, for example EA for a piece. A line without a unit gets C62, and a unit of measure without an international standard code is refused, naming the line and the unit.
 - **E-invoice XML.** Line allowances and charges, rounding, the tax point date and references to earlier invoices are written correctly, and orders carry their VAT total.
+- **Statements and remittance advices.** One without lines, and a remittance advice with more than one payment, is refused before anything is rendered or stored. A payment without a payment means code is written with code 1 (not defined). The totals are now where the UBL 2.1 standard has them.
 - **Requirements.** Bifröst Foundation 28.0.26 or later.
 
 ## 28.0.2 — 21 November 2026
