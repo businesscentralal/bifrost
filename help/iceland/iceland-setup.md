@@ -55,9 +55,9 @@ Umsjá is the service that delivers the national registry (Þjóðskrá). It nee
 
 | Field | Description |
 | --- | --- |
-| **SMS Client Type** | The gateway used to send SMS. Síminn is the gateway of this version. |
-| **Síminn Default Sender ID** | The sender shown on the text message when the request does not name one, up to 11 characters. |
-| **Credentials** | Whether the Síminn magnSMS user name and password are stored. |
+| **SMS Client Type** | The gateway used to send SMS: **Síminn** or **Nova**. The page shows the group of the gateway you choose. |
+| **Síminn Default Sender ID**, **Nova Default Sender ID** | The sender shown on the text message when the request does not name one, up to 11 characters. |
+| **Credentials** | Whether the user name and password of the chosen gateway are stored. |
 
 ## Skatturinn
 
@@ -79,7 +79,8 @@ income tax returns.
 | **Skilagrein Client Type** | Which connection the contribution returns use. |
 
 Each collector has its own web service password. Open **Skilagrein Collectors** and use **Set Web Service
-Password** on the collector; see [Skilagrein Collectors](/help/iceland/iceland-skilagrein/).
+Password** on the collector. The new version of Skilagrein uses a client ID and a client secret instead; store
+them with **Set New Version Credentials** on the same page. See [Skilagrein Collectors](/help/iceland/iceland-skilagrein/).
 
 ## Actions
 
@@ -87,6 +88,7 @@ Password** on the collector; see [Skilagrein Collectors](/help/iceland/iceland-s
 | --- | --- |
 | **Set User Name**, **Set Password**, **Clear Credentials** | Enter or remove the Umsjá user name and password. |
 | **Set Síminn User Name**, **Set Síminn Password**, **Clear Síminn Credentials** | Enter or remove the Síminn magnSMS user name and password. |
+| **Set Nova User Name**, **Set Nova Password**, **Clear Nova Credentials** | Enter or remove the Nova user name and password. |
 | **Set VAT Password**, **Set Payroll Password**, **Set Capital Income Tax Password** | Enter the password of that Skatturinn service for the environment chosen in **Skatturinn Client Type**. |
 | **Clear Skatturinn Passwords** | Removes the stored VAT, payroll and capital income tax passwords of the chosen environment. |
 | **App Secrets** | Opens [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/) filtered to this app, to see which credentials are stored, when they were entered and by whom. |
@@ -139,7 +141,7 @@ The customer enters any required secret on the Business Central page, using the 
 ```text
 We want to set up Bifrost Iceland in a Business Central sandbox first, beside Foundation.
 Business Central administrator: allow outgoing HTTP requests for the app in the Bifrost Setup Wizard. Nothing reaches an outside service until those requests are allowed.
-Business Central administrator: on Bifrost Iceland Setup, set Skatturinn Client Type to Test, enter the Umsjá Licence, and enter the Umsjá and Síminn magnSMS credentials with the Set actions. Enter the Síminn Default Sender ID if SMS will be used.
+Business Central administrator: on Bifrost Iceland Setup, set Skatturinn Client Type to Test, enter the Umsjá Licence, and enter the Umsjá credentials with the Set actions. If SMS will be used, choose Síminn or Nova in SMS Client Type and enter that gateway's credentials and default sender ID.
 Accountant or administrator: set Registration No. on Company Information to the company's kennitala. For each Skilagrein collector we send to, enter that collector's web service password on Skilagrein Collectors.
 Business Central administrator: assign the permission sets named in the Iceland overview to the people who may load the national registry, send returns or send SMS.
 Start with Skatturinn Test. Switch to Live only after a return has been checked from start to finish.

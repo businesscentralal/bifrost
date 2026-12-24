@@ -24,12 +24,23 @@ shows only whether a password is stored.
 
 ![Skilagrein collectors list](/img/guides/en-us/iceland-skilagrein-collectors.png)
 
-The collectors page has three columns for the new version of Skilagrein:
+The collectors page also has columns for the new version of Skilagrein:
 
 - **Accepts New Version** shows whether the collector has opened for the new version.
 - **Discovery Endpoint** is the address of the collector for the new version. An empty address means
-  the collector still takes returns as XML only.
+  the collector has not opened the new version.
+- **New Version Credentials Stored** shows whether the client ID and client secret for the new version are
+  stored. Store them with **Set New Version Credentials**.
+- **Submission Route** shows how a return goes to the collector today: **XML**, **New version** or
+  **Stopped**. **Route Reason** says why.
+- **Contact for Credentials** shows whom to ask for credentials, when the collector publishes a contact.
+- **Approved Addresses** shows the only addresses that may receive the collector's client secret.
+- **Version in Use** and **New Version Configuration** show the version that is valid today and whether the
+  collector's settings could be read.
 - **Expires At** is the date the central service gives for the collector entry, when it gives one.
+
+The help page [Skilagrein Collectors](/help/iceland/iceland-skilagrein/#what-the-route-means) explains each
+route and reason, how to store credentials and when to approve addresses.
 
 If the central lists cannot be read or are invalid (for example empty, incomplete or with a duplicate
 number), the lookup stops with a clear message and a next step. Bifröst never shows a short or empty
@@ -60,7 +71,8 @@ do not add the same contributions manually a second time.
 A contribution return goes to its collector in four separate steps: build a draft, read it, validate it
 and submit it. Only the last step submits the return; validating can also send the draft to the collector
 for checking. Bifröst chooses XML or the new version of Skilagrein automatically, and validation shows which
-one applies today. The sending permission and the collector service setup are separate from calculating
+one applies today. If neither can be used, validation and sending stop before anything is sent; see
+[When sending is stopped](#when-sending-is-stopped). The sending permission and the collector service setup are separate from calculating
 payroll.
 
 For the examples below, ask your assistant to select the test app's simulated collector first. Use only
@@ -84,6 +96,68 @@ Reversed payslips do not contribute to a draft. Contributions you enter yourself
 from payroll, make a separate draft for the company's own employer; control sums per fund that differ from
 the lines are refused. Building again from payroll updates that collector's open draft. A draft you build
 from contributions you enter yourself does not replace an earlier open draft for the same collector and month.
+
+### Extra fields a fund asks for {#extra-fields-a-fund-asks-for}
+
+Some funds ask for fields that are not on every contribution line. Those fields are sent only in the new
+version of Skilagrein. You give the values to your assistant when the draft is prepared. Bifröst does not
+look them up and never works them out from other data.
+
+1. Tell your assistant the extra fields when you build the draft: the fund, the contribution type, the
+   field and the value, and the employee when the value is for one person.
+
+   :::tip[Example prompt]
+   “Build the September 2026 contribution return draft for collector 9100 from payroll. For fund 1005 and contribution type L, include the extra field salary symbol with the value 001 for employee E1. Do not send anything.”
+   :::
+
+Use the test app's simulated collector for this example. These fields, like the rest of the new version,
+have been tested only against a simulated collector.
+
+**A draft built from payroll.** Each value names the fund, the contribution type and the field, and may
+name one employee. A value that names an employee is used on that employee's lines. A value that names no
+employee is used on the other lines of that fund and type. Where both exist, the employee's value is the
+one that is sent. The same fund, type, employee and field may be given only once. Building the draft again
+replaces these values. A reopened draft keeps the extra fields it already has.
+
+If a value matches no line, the answer names that item and nothing is built. Correct the fund, the
+contribution type or the employee, or leave the item out, and build again. If an item has no fund, no
+contribution type, no field or no value, the answer names the item and nothing is built. The answer does
+not repeat the value, because it can be personal data.
+
+**Lines you enter yourself.** Put the extra fields on each line. Give the list described above only when
+the draft is built from payroll. If you give that list together with lines you enter yourself, nothing is
+built.
+
+**Values already stored on the line.** When the fund asks for them, Bifröst sends the values already stored
+on the contribution line: days at sea, employment ratio, salary table, salary category, salary subcategory
+and additional amount. An empty value is left out. An additional amount of zero is sent only when you
+supplied that zero. A value you give as an extra field is sent instead of the stored one. The additional
+amount on the line is not the extra amount a collector later asks you to confirm.
+
+**What the check names.** When you validate or submit a return in the new version, Bifröst reads the fields
+the fund publishes, before the collector's own check and before anything is sent. A rule for the full
+contribution code is used instead of a rule for its one-letter code. The one-letter rule covers both the
+employee share and the employer share.
+
+A required field that is missing, a value in the wrong form, or a value the fund does not allow stops the
+check. The answer names the line — its place, the employee, the fund and the share — and the field. It
+does not repeat the value you gave. When the form is wrong, the answer says what the fund requires: a
+number with a decimal point, a date written as year-month-day, such as 2026-09-01, or the words true or
+false. When the fund allows only some values, the answer lists those values. Give the correct value, build
+the draft again and check it again. Nothing is sent until the check passes.
+
+A field you gave that the fund does not ask for is not sent. The answer says so and names the field and
+the lines, never the value. That note is information, not an error.
+
+If the list of fields cannot be read, checking and sending stop. Nothing is sent, and the return is not
+sent as XML instead. Check again when the list can be read.
+
+**When the return goes as XML.** The extra values are not sent, and the answer says so. That note is
+information, not an error.
+
+The values are personal data. Reading a stored return shows them only to someone with payroll access. If
+the extra fields on one line are longer than the line can store, nothing is built and the answer names the
+limit.
 
 ### Read people and totals {#read-people-and-totals}
 
@@ -116,6 +190,9 @@ collector's answer to the submitted return tells you whether it was accepted.
 A payroll line whose union or fund code is not a number cannot be reported to the collector. Validation
 names the payslip entry, the line and the code. Correct the code, recalculate the month and build the draft
 again.
+
+In the new version, the check also names a missing or invalid extra field a fund asks for. See
+[Extra fields a fund asks for](#extra-fields-a-fund-asks-for).
 
 ### Submit one draft {#submit-one-draft}
 
@@ -200,11 +277,34 @@ An unknown submission is handled differently; see [When the outcome is unknown](
 Checking and reversing in the new version have been tested only against a simulated collector, not against a
 live one.
 
+### When sending is stopped {#when-sending-is-stopped}
+
+Validation and sending stop, and nothing is sent, when the return would go as XML and the collector's XML
+service is inactive or has no address. The answer says whom to contact.
+
+- If the collector has opened the new version, ask it for credentials and store them with **Set New Version
+  Credentials** on **Skilagrein Collectors**. Then validate the draft again.
+- If it has not, or if its new version cannot be used today, ask the collector how to deliver the return. You can
+  [export the report](#export-an-uncovered-funds-report) and deliver it another way.
+
+A collector with an inactive XML service can still receive returns in the new version when its credentials are
+stored. If credentials are stored but the collector's settings cannot be read or name another collector, sending
+also stops; Bifröst does not use XML instead.
+
+Sending also stops when the collector gives other addresses for the new version than the approved ones. A user
+with write permission on Iceland Setup then checks them and chooses **Approve New Version Addresses**.
+
+Checking and sending also stop when the list of extra fields the funds ask for cannot be read. Nothing is
+sent, and the return is not sent as XML instead. See
+[Extra fields a fund asks for](#extra-fields-a-fund-asks-for).
+
+Sending in the new version has been tested only against a simulated collector, not against a live one.
+
 ### Passwords and extra amounts {#passwords-and-extra-amounts}
 
-A stored password is needed only for a collector whose web service requires authentication. Store it on
+For returns sent as XML, a stored password is needed only for a collector whose web service requires authentication. Store it on
 **Skilagrein Collectors** before you submit; without it the submission is refused and nothing is sent.
-Other collectors need no password. A password is never part of the request itself. The collector user name
+Other collectors need no password. The new version uses a client ID and a client secret instead of the password. A password is never part of the request itself. The collector user name
 is the company's registration number unless you give another.
 
 Some collectors answer with an extra amount (aukagreiðsla) to confirm or reject. Bifröst offers the
@@ -235,7 +335,8 @@ examples refer to that year; replace the sample union and collector numbers with
 Tell your assistant to check which unions and funds used in the month can receive an electronic
 contribution return. The result identifies their collectors and distinguishes an inactive web service
 from a fund missing from the service's list. A fund already reported by other means remains visible,
-but is no longer marked as missing. This check does not send a return. By default it lists only the funds used in the month; ask for all funds to see the complete list. See [Payroll counts, funds and a tested example](/iceland/usage/payroll-confirmations/#funds-used-in-the-month).
+but is no longer marked as missing. This check does not send a return. It looks only at the collector's XML web service. A collector it reports as
+inactive can still receive returns when **Submission Route** on **Skilagrein Collectors** is **New version**. By default it lists only the funds used in the month; ask for all funds to see the complete list. See [Payroll counts, funds and a tested example](/iceland/usage/payroll-confirmations/#funds-used-in-the-month).
 
 :::tip[Example prompt]
 “Which unions and funds used in September 2026 cannot receive an electronic contribution return?”
@@ -254,8 +355,8 @@ Kennitölur are masked unless the caller has payroll posting access.
 :::
 
 Review the report and arrange delivery by the method agreed with that fund. Exporting creates a
-file; it does not send it or pay anyone. An electronic send to an inactive collector is refused and
-directs you to this export instead. You can also run the contribution report in Business Central.
+file; it does not send it or pay anyone. Use the export for a fund that cannot receive the return
+electronically, for example when [sending is stopped](#when-sending-is-stopped). You can also run the contribution report in Business Central.
 
 ## Record delivery by other means {#record-delivery-by-other-means}
 

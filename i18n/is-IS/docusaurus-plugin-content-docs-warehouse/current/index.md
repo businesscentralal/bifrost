@@ -4,13 +4,13 @@ title: "Bifröst vöruhús"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Vöruhúsavinna í Business Central úr aðstoð eða samþættingu — móttökur, frágangur, tínsla, afhendingar og innihald hólfa."
+description: "Vöruhúsavinna í Business Central úr aðstoðarmanni eða samþættingu — móttökur, frágangur, tínsla, afhendingar og innihald hólfa."
 ---
 
 # Bifröst vöruhús
 
-**Vinndu vöruhúsaverkin í Business Central úr aðstoðinni eða kerfinu sem þú notar nú þegar.** Bifröst
-vöruhús gerir skannaforriti, vöruhúsakerfi, samþættingu eða gervigreindaraðstoð kleift að taka á móti
+**Vinndu vöruhúsaverkin í Business Central úr aðstoðarmanninum eða kerfinu sem þú notar nú þegar.** Bifröst
+vöruhús gerir skannaforriti, vöruhúsakerfi, samþættingu eða gervigreindaraðstoðarmanni kleift að taka á móti
 vörum, ganga frá þeim, tína þær og afhenda, og sjá hvað er í hverju hólfi.
 
 Hver aðgerð keyrir eigin vöruhúsarökfræði Business Central, nákvæmlega eins og ef starfsmaður í
@@ -60,22 +60,22 @@ Opnaðu **Setja upp Bifröst vöruhús** undir **Tengt** á Bifröst-síðunni e
 | Skref | Hvað | Hver |
 |---|---|---|
 | 1 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, og settu síðan upp **Bifrost Warehouse**. | Kerfisstjóri Business Central |
-| 2 | Gakktu úr skugga um að fólk og þjónustur sem kalla á forritið hafi `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst; Bifröst vöruhús bætir heimildum sínum við þau söfn. Lestur þarf `BIFROST Read ori`; til að stofna móttökur, afhendingar, tínslur og fráganga þarf `BIFROST Full ori`. | Kerfisstjóri Business Central |
+| 2 | Gakktu úr skugga um að fólk og þjónustur sem kalla á forritið hafi `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst; Bifröst vöruhús bætir heimildum sínum við þær heimildasamstæður. Lestur þarf `BIFROST Read ori`; til að stofna móttökur, afhendingar, tínslur og fráganga þarf `BIFROST Full ori`. | Kerfisstjóri Business Central |
 | 3 | Úthlutaðu **Bókunarhlið vörugeymslu** (`BIFROST WhsePost ori`) aðeins þeim sem mega bóka móttökur og afhendingar og skrá tínslur og fráganga. | Kerfisstjóri Business Central |
 | 4 | Úthlutaðu líka **Reikningshlið vörugeymslu** (`BIFROST WhseInv ori`) þeim sem mega reikningsfæra sölupöntunina þegar afhending er bókuð. | Kerfisstjóri Business Central |
 | 5 | Athugaðu uppsetninguna í Business Central sem verkin þurfa: birgðageymslur sem krefjast móttöku, afhendingar, tínslu og frágangs, hólf, starfsmenn vöruhúss og bókunaruppsetningu upprunaskjalanna. | Kerfisstjóri Business Central eða samstarfsaðili |
 
 ## Gott að vita {#good-to-know}
 
-- **Það vinnur sem þú.** Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og er skráð á **Bifrost Messages**.
+- **Það vinnur sem þú.** Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og er skráð á síðunni **Bifröst skilaboð**.
 - **Bókun er sérstök heimild.** Til að bóka móttökur og afhendingar og skrá tínslur og fráganga þarf
   `BIFROST WhsePost ori` til viðbótar við lestrar- og skrifheimildirnar, og til að reikningsfæra
   afhendingu þarf líka `BIFROST WhseInv ori`. Samþætting getur stofnað vöruhúsaskjöl án þess að geta
   bókað þau.
 - **Forskoðun breytir engu.** Forskoðun móttöku eða afhendingar sýnir færslurnar sem bókun myndi búa
   til og afturkallar svo allt.
-- **Vöruhúsaskjölum er aðeins breytt með þessum aðgerðum.** Aðstoð getur ekki breytt vöruhúsamóttökum,
-  -afhendingum eða vöruhúsavirkni í gegnum almennar gagnaaðgerðir Bifröst; hún notar aðgerðir þessa
+- **Vöruhúsaskjölum er aðeins breytt með þessum aðgerðum.** Aðstoðarmaður getur ekki breytt vöruhúsamóttökum,
+  -afhendingum eða vöruhúsavirkni í gegnum almennar gagnaaðgerðir Bifröst; hann notar aðgerðir þessa
   forrits, sem halda eigin athugunum Business Central.
 - **Skilaboðategundir.** Aðgerðirnar sem þetta forrit bætir við eru taldar upp með öllum hinum af
   MCP-verkfærunum (`list_domains`, `describe_domains`, `describe_message_type`) og á síðunni

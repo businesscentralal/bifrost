@@ -24,7 +24,7 @@ HTTP-beiðnir forritsins, og innskráningarupplýsingar allra Bifröst forrita, 
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Laun virk** | Aðeins til lestrar. Sýnir geymt val: hvort trúnaðarupplýsingar starfsmanna eru varðar af launaheimildasöfnunum. Stillingin veitir engan aðgang og hægt er að reikna laun án hennar. Breyttu henni með **Setja upp laun**. |
+| **Laun virk** | Aðeins til lestrar. Sýnir geymt val: hvort trúnaðarupplýsingar starfsmanna eru varðar af launaheimildasamstæðunum. Stillingin veitir engan aðgang og hægt er að reikna laun án hennar. Breyttu henni með **Setja upp laun**. |
 
 **Setja upp laun** opnar leiðsögnina **Uppsetning tenginga Bifröst Ísland** beint á launaskrefinu.
 Kveiktu eða slökktu á **Virkja laun?**, farðu yfir tillögur að launakóðum og veldu síðan **Áfram** og
@@ -56,9 +56,9 @@ Umsjá er þjónustan sem afhendir þjóðskrá (Þjóðskrá Íslands). Hún kr
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Tegund SMS biðlara** | Gáttin sem notuð er til að senda SMS. Síminn er gátt þessarar útgáfu. |
-| **Sjálfgefið sendandanúmer Símans** | Sendandinn sem birtist á smáskilaboðunum þegar beiðnin tilgreinir engan, að hámarki 11 stafir. |
-| **Innskráningarupplýsingar** | Hvort notandanafn og lykilorð Símans magnSMS eru geymd. |
+| **Tegund SMS biðlara** | Gáttin sem notuð er til að senda SMS: **Síminn** eða **Nova**. Síðan sýnir hóp þeirrar gáttar sem þú velur. |
+| **Sjálfgefið sendandanúmer Símans**, **Sjálfgefið sendandanúmer Nova** | Sendandinn sem birtist á smáskilaboðunum þegar beiðnin tilgreinir engan, að hámarki 11 stafir. |
+| **Innskráningarupplýsingar** | Hvort notandanafn og lykilorð gáttarinnar sem er valin eru geymd. |
 
 ## Skatturinn {#skatturinn}
 
@@ -67,7 +67,7 @@ fjármagnstekjuskatti.
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Tegund biðlara Skattsins** | **Raun** kallar á framleiðsluþjónustu Skattsins. **Prófun** kallar á prófunarumhverfi Skattsins. Raun- og prófunarumhverfið hafa hvort sitt lykilorð. Byrjaðu á **Prófun**. |
+| **Tegund biðlara Skattsins** | **Raun** kallar á þjónustu Skattsins í raunumhverfi. **Prófun** kallar á prófunarumhverfi Skattsins. Raun- og prófunarumhverfið hafa hvort sitt lykilorð. Byrjaðu á **Prófun**. |
 | **VSK lykilorð** | Hvort lykilorð vefþjónustu virðisaukaskatts er geymt. Kennitalan er lesin úr **Kennitala** í **Fyrirtækjaupplýsingum**, ekki af þessari síðu. |
 | **Staðgreiðslu lykilorð** | Hvort lykilorð vefþjónustu staðgreiðslu er geymt. |
 | **Lykilorð fjármagnstekjuskatts** | Hvort lykilorð fjármagnstekjuskatts er geymt. Sé það ekki geymt er staðgreiðslu lykilorðið notað í staðinn. |
@@ -80,7 +80,8 @@ fjármagnstekjuskatti.
 | **Tegund biðlara Skilagreinar** | Hvaða tengingu skilagreinar nota. |
 
 Hver innheimtuaðili hefur sitt eigið lykilorð fyrir vefþjónustu. Opnaðu **Innheimtuaðilar** og notaðu
-**Skrá lykilorð vefþjónustu** á innheimtuaðilanum; sjá
+**Skrá lykilorð vefþjónustu** á innheimtuaðilanum. Nýja útgáfa Skilagreinar notar biðlaraauðkenni og
+biðlaraleyndarmál í staðinn; skráðu þau með **Skrá auðkenni nýrrar útgáfu** á sömu síðu. Sjá
 [Innheimtuaðilar skilagreinar](/help/iceland/iceland-skilagrein/).
 
 ## Aðgerðir {#actions}
@@ -89,6 +90,7 @@ Hver innheimtuaðili hefur sitt eigið lykilorð fyrir vefþjónustu. Opnaðu **
 | --- | --- |
 | **Skrá notandanafn**, **Skrá lykilorð**, **Hreinsa innskráningarupplýsingar** | Sláðu inn eða fjarlægðu notandanafn og lykilorð Umsjár. |
 | **Skrá notandanafn Símans**, **Skrá lykilorð Símans**, **Hreinsa innskráningarupplýsingar Símans** | Sláðu inn eða fjarlægðu notandanafn og lykilorð Símans magnSMS. |
+| **Skrá notandanafn Nova**, **Skrá lykilorð Nova**, **Hreinsa innskráningarupplýsingar Nova** | Sláðu inn eða fjarlægðu notandanafn og lykilorð Nova. |
 | **Skrá VSK lykilorð**, **Skrá staðgreiðslu lykilorð**, **Skrá lykilorð fjármagnstekjuskatts** | Sláðu inn lykilorð viðkomandi þjónustu Skattsins fyrir umhverfið sem valið er í **Tegund biðlara Skattsins**. |
 | **Hreinsa lykilorð Skattsins** | Fjarlægir geymd lykilorð virðisaukaskatts, staðgreiðslu og fjármagnstekjuskatts valins umhverfis. |
 | Endurnýja stöðu öruggrar tengingar | Athugar öruggu tenginguna aftur og uppfærir stöðu hennar. |
@@ -117,7 +119,7 @@ Staðan sýnir aldrei heiti eða gildi leyndarmála.
   við hlið forvera þess. Sláðu öll lykilorð og leyfi inn aftur á þessari síðu.
 - Þegar **Tegund biðlara Skattsins** breytist breytast geymdu lykilorðin sem eru notuð. Lykilorð sem
   var fært inn fyrir **Prófun** virkar ekki fyrir **Raun**.
-- Hverjir mega senda skil, hlaða þjóðskrá eða senda SMS ræðst af heimildasöfnum; sjá
+- Hverjir mega senda skil, hlaða þjóðskrá eða senda SMS ræðst af heimildasamstæðum; sjá
   [Heimildir](/iceland/#permissions).
 - Annáll beiðna felur efni kalla á Umsjá, Skattinn og Skilagrein. Með því að kveikja á
   **Villuleitarstilling beiðna** í Uppsetningu Bifröst er efnið geymt í heild meðan þú leitar að villu;
@@ -140,9 +142,9 @@ Viðskiptavinurinn slær hvert leyndarmál inn á síðu Business Central með *
 ```text
 Við viljum setja upp Bifrost Iceland í sandkassa í Business Central fyrst, við hlið Foundation.
 Kerfisstjóri Business Central: leyfðu útsendar HTTP-beiðnir fyrir forritið í Uppsetningarleiðsögn Bifröst. Ekkert fer til utanaðkomandi þjónustu fyrr en þær beiðnir eru leyfðar.
-Kerfisstjóri Business Central: á Uppsetningu Bifröst Ísland skaltu setja Tegund biðlara Skattsins á Prófun, skrá Leyfisnúmer Umsjár og skrá innskráningu Umsjár og Símans magnSMS með Skrá-aðgerðunum. Skráðu Sjálfgefið sendandanúmer Símans ef SMS verða notuð.
+Kerfisstjóri Business Central: á Uppsetningu Bifröst Ísland skaltu setja Tegund biðlara Skattsins á Prófun, skrá Leyfisnúmer Umsjár og skrá innskráningu Umsjár með Skrá-aðgerðunum. Ef SMS verða notuð skaltu velja Síminn eða Nova í Tegund SMS biðlara og skrá innskráningu og sjálfgefið sendandanúmer þeirrar gáttar.
 Bókari eða kerfisstjóri: settu Kennitölu í Fyrirtækjaupplýsingum sem kennitölu fyrirtækisins. Fyrir hvern innheimtuaðila sem við sendum til skaltu skrá lykilorð vefþjónustu hans á Innheimtuaðilum.
-Kerfisstjóri Business Central: veittu heimildasöfnin sem nefnd eru í yfirliti Íslands þeim sem mega hlaða þjóðskrá, senda skil eða senda SMS.
+Kerfisstjóri Business Central: veittu heimildasamstæðurnar sem nefndar eru í yfirliti Íslands þeim sem mega hlaða þjóðskrá, senda skil eða senda SMS.
 Byrjaðu á prófunarumhverfi Skattsins. Skiptu yfir í Raun þegar skil hafa verið athuguð frá upphafi til enda.
 Viðskiptavinurinn slær hvert leyndarmál inn á síðu Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
 Ef uppsetningargildi vantar eða er óljóst, spurðu ráðgjafann þinn.
@@ -150,7 +152,7 @@ Ef uppsetningargildi vantar eða er óljóst, spurðu ráðgjafann þinn.
 
 ## Prófaðu þetta
 
-Tengdu aðstoðina við sandkassafyrirtækið fyrst. Ekki senda raunskil á meðan **Tegund biðlara Skattsins** er enn í skoðun.
+Tengdu aðstoðarmanninn við sandkassafyrirtækið fyrst. Ekki senda raunskil á meðan **Tegund biðlara Skattsins** er enn í skoðun.
 
 1. „Hvaða tegund biðlara Skattsins notar þetta fyrirtæki?“ Staðfestu að svarið sé **Prófun** áður en einhver skilar. Heimild: [Uppsetning](/iceland/#set-it-up).
 2. „Flettu þessu fyrirtæki upp í þjóðskrá eftir kennitölu.“ Notaðu kennitöluna sem þegar er í Fyrirtækjaupplýsingum; límdu hana ekki inn í spjall. Heimild: [Hvað þú getur gert](/iceland/#what-you-can-do).

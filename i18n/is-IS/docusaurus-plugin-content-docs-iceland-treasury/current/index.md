@@ -4,12 +4,12 @@ title: "Bifröst Ísland Fjárstýring"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Íslensku bankarnir þínir í Business Central, úr aðstoð eða samþættingu: yfirlit og bankaafstemming, greiðslubunkar, erlendar greiðslur, kröfur og greiðslur þeirra, hjá Arion banka, Íslandsbanka, Kviku banka, Landsbankanum og sparisjóðunum, og kröfur hjá innheimtufyrirtækjunum Gjaldskilum og InKasso."
+description: "Íslensku bankarnir þínir í Business Central, úr aðstoðarmanni eða samþættingu: yfirlit og bankaafstemming, greiðslubunkar, erlendar greiðslur, kröfur og greiðslur þeirra, hjá Arion banka, Íslandsbanka, Kviku banka, Landsbankanum og sparisjóðunum, og kröfur hjá innheimtufyrirtækjunum Gjaldskilum og InKasso."
 ---
 
 # Bifröst Ísland Fjárstýring
 
-**Vinndu með íslensku bönkunum þínum úr Business Central, og úr aðstoðinni eða kerfinu sem þú notar
+**Vinndu með íslensku bönkunum þínum úr Business Central, og úr aðstoðarmanninum eða kerfinu sem þú notar
 nú þegar.** Bifröst Ísland Fjárstýring gerir samþættingu, tímasettri keyrslu eða aðstoðarmanni kleift að
 lesa yfirlit inn í bankaafstemmingu, skrá greiðslubunka í bankanum, stofna kröfur og fylgja
 þeim eftir, og staðfesta út frá bankayfirliti að greiðsla hafi verið greidd, hjá Arion banka, Íslandsbanka,
@@ -47,6 +47,12 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   skjöl og færsluhirðingu hjá Landsbankanum, og seðla, kreditkort og gjaldeyrisreikninga hjá
   Arion banka. Sjá síður bankanna hér fyrir neðan.
 
+:::tip[Dæmi um fyrirmæli]
+
+„Hvaða greiðslubunkar og kröfur eru enn opin hjá öllum bönkunum okkar?“
+
+:::
+
 ## Svið {#capabilities}
 
 | Lén | Svið |
@@ -81,6 +87,8 @@ Gjaldskil og InKasso gefa aðeins út notandanafn og lykilorð.
 | 4 | Fyrir bankaafstemmingu: settu innflutningssnið bankans í **Innflutningssnið bankayfirlits** á hverjum bankareikningi í Business Central, og reikningsnúmerið í bankanum í **Númer bankareiknings**. | Bókari eða kerfisstjóri |
 | 5 | Fyrir kröfur: skráðu kröfuauðkenni bankans á greiðslumáta (síðan **Greiðsluhættir**) fyrir hvern innheimtusamning. | Bókari eða kerfisstjóri |
 | 6 | Úthlutaðu hverjum notanda eða þjónustu heimildasamstæðunum fyrir það sem hann má gera í bankanum (sjá [Heimildir](#permissions)). Notendur sem hafa eigin innskráningu í banka skrá hana á síðunni **Uppsetning notanda Bifröst**, eða með **Skrá mína bankaauðkenningu** á **Bifröst Ísland Fjárstýring - uppsetning**. | Kerfisstjóri Business Central, síðan hver notandi |
+
+Fyrirtækjakort nota sömu síðu: [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards) nefnir **Skrá API-lykil**, **Umhverfi** og **Prófa tengingu við Kardio** fyrir Kardio, og **Gáttarslóð**, **Auðkenningarslóð**, **Lykill útgefanda**, **Skrá auðkenni biðlara**, **Skrá leyndarmál biðlara** og **Prófa tengingu** fyrir Síminn Pay.
 
 Á **Bifröst Ísland Fjárstýring - uppsetning** heldur upplýsingareiturinn **Upplýsingar** stöðulínu öruggrar
 tengingar og sýnir **Notandanafn**, **Mín auðkenning** og **Auðkenning** fyrir valinn banka. Notandanafnið

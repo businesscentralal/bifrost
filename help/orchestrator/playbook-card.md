@@ -48,18 +48,74 @@ in a new JSON object. It changes the playbook's data, without changing Business 
 | --- | --- |
 | **Target Path** | Where to put the value in the result. Use dots to separate nested fields, and give each mapping a distinct target. |
 | **Source Path** | Where to read the value in the step's input, or an **@ path** to a value the run has already collected. Not needed for **Constant**. |
-| **Operation** | **Copy** keeps the value and its type; **Constant** uses **Argument 1** as text; **Negate** changes the sign of a numeric value; **Replace Text** replaces matching text, with case sensitivity; **Lookup** finds the value in a list from an earlier step and returns one property of the matching entry; **Filter Text** turns one property of a list into a Business Central filter that selects exactly those records; **Format Number** and **Format Date** write a number or a date as text. |
-| **Argument 1** | The text for **Constant**, or the text to find for **Replace Text**. The search text must not be empty. For **Lookup**, the list to search; for **Filter Text**, the property to read from each entry. For **Format Number** and **Format Date**, a .NET format string such as `0.00` or `dd.MM.yyyy`, not a Business Central format such as `<Day,2>.<Month,2>.<Year4>`. |
-| **Argument 2** | The replacement text for **Replace Text**. For **Lookup**, the property to match. For **Format Number** and **Format Date**, a .NET culture name such as `is-IS`, picked from the lookup, or an **@ path** to a culture name or a language code. Empty gives neutral text. |
-| **Argument 3** | For **Lookup**, the property to return. |
+| **Operation** | What is done with the value. See [Operations](#operations). |
+| **Argument 1** | Depends on the operation: the text, the second value, the precision, the property to add up, the fallback, the second list, the format, the date formula, the second date, the start position, the pattern, the list to search, the property to read, the paths that are always lists or the name of the outer element. |
+| **Argument 2** | Depends on the operation: the replacement text, the rounding direction, the precision of **Divide**, a third list, the culture, the length, the group of a pattern, the property to match or `RemovePrefixes`. |
+| **Argument 3** | Used by two operations: the rounding direction of **Divide**, and the property that **Lookup** returns. |
 
-A formatted text is the same for every user, whatever their language and region. A date with time is written
-in UTC. **Verify** finds a format or culture that cannot be used.
+To use the result of an earlier mapping in the same step, read `@_row.` followed by its target path.
 
 Add at least one mapping. Edit the step's input in the [Playbook Template Editor](/help/orchestrator/playbook-template-editor/),
 then use the result in a later step as you would an operation's answer.
 
-### Look up values from another table
+### Operations
+
+| Operation | What it does | Argument 1 | Argument 2 |
+| --- | --- | --- | --- |
+| **Copy** | Keeps the value and its type. | | |
+| **Constant** | Writes **Argument 1** as text. | The text. | |
+| **Negate** | Changes the sign of a number. Text that is not a number is left unchanged. | | |
+| **Replace Text** | Replaces every match. Upper and lower case must match. | The text to find. It must not be empty. | The replacement text. |
+| **Parse JSON** | Turns text that holds JSON, for example the answer of a language model, into an object or a list that a later step can use. Text that is not a JSON object or list stops the step. | | |
+| **Add**, **Subtract**, **Multiply** | Calculates with the source number and a second value. | The second value: a number such as `0.5`, a path in the input or an **@ path**. | |
+| **Divide** | Divides the source number by a second value and rounds the result once. A zero divisor stops the row. | The second value, as for **Add**. | The precision, above zero, for example `0.00001`. It is required. |
+| **Min**, **Max** | Gives the smaller or the larger of two numbers. | The second value, as for **Add**. | |
+| **Absolute** | Gives the number without its sign. | | |
+| **Round** | Rounds the number. | The precision, above zero, for example `0.01`. | `=` to the nearest (when empty), `>` up or `<` down. |
+| **Sum** | Adds up one property of every entry in a list. An empty list gives 0. | The property to add up. | |
+| **Count** | Counts the entries in a list. An empty list gives 0. | | |
+| **Default** | Uses a fallback when the source is missing, null or empty text. | The fallback: text, or an **@ path**, which keeps its type. | |
+| **Join Lists** | Joins two or three lists in the order given. Duplicates are kept. | The second list. | A third list, if any. |
+| **Calculate Date** | Moves a date. The result is a date. | A date formula such as `-7D` or `CM+10D`, or an **@ path** to one. | |
+| **Days Between** | Counts the calendar days from the source date to a second date. The number is negative when the second date is earlier. | The second date: a date such as `2026-12-23`, a path in the input or an **@ path**. | |
+| **Trim** | Removes white space at the start and end, also tabs, line breaks and non-breaking spaces. | | |
+| **Upper Case**, **Lower Case** | Writes the text in upper or lower case, whatever the language of the user. | | |
+| **Substring** | Cuts out a part of the text. A start after the end gives an empty text. | The start position, from 1. | The length. Empty means the rest of the text. |
+| **Regex Replace** | Replaces every match of a pattern. Without a match the text is unchanged. | The pattern. | The replacement, which can use `$1` or `${name}`. Empty removes the match. |
+| **Regex Extract** | Gives the first match of a pattern, or one group of it. Without a match the row stops, see below. | The pattern. | The number or name of a group. Empty means the whole match. |
+| **Regex Is Match** | Tells whether a pattern matches, as true or false. | The pattern. | |
+| **Lookup** | Finds the value in a list from an earlier step and gives one property of the matching entry. **Argument 3** names the property to return. See [Look up values from another table](#look-up-values-from-another-table). | The list to search, for example `@30.units`. | The property to match. |
+| **Filter Text** | Turns one property of every entry in a list into a Business Central filter that selects the records with those values. | The property to read from each entry. | |
+| **Parse XML** | Reads XML text into an object that a later step can use. See [Read and write XML](#read-and-write-xml). | The paths that are always lists, separated by commas. Can be empty. | Empty, or `RemovePrefixes`. |
+| **Write XML** | Writes an object or a value as XML text. | The name of the outer element. | |
+| **Format Number**, **Format Date** | Writes a number or a date as text. | A .NET format string such as `0.00` or `dd.MM.yyyy`, not a Business Central format such as `<Day,2>.<Month,2>.<Year4>`. | A .NET culture name such as `is-IS`, picked from the lookup, or an **@ path** to a culture name or a language code. Empty gives neutral text. |
+
+In a calculation, write numbers with a dot for decimals: `0.5`, not `0,5`. A value that is missing or is not a number
+stops the row, and the message names the step, the target path and the row. Put a **Default** mapping first when a
+value may be missing, and read its result with `@_row.`. One mapping does one operation.
+
+**Divide** also uses **Argument 3**, the rounding direction: `=` to the nearest (when empty), `>` up or `<` down. For
+a percentage, multiply by 100 first and divide last. Only the last operation then rounds.
+
+Dates are written as `YYYY-MM-DD`, for example `2026-12-23`. **Calculate Date** and **Days Between** refuse a date with
+a time, because its day depends on the time zone. This differs from **Format Date**, which accepts a date with a time
+and writes it in UTC. Use `@_sys.today` for today. For seven days back, set **Source Path** to `@_sys.today` and
+**Argument 1** to `-7D`.
+
+A date formula uses the capital letters D (day), WD (weekday), W (week), M (month), Q (quarter), Y (year) and
+C (current), whatever the language of the user. **Days Between** counts calendar days and does not skip weekends or
+holidays. Holidays are handled by Bifröst Iceland; the help that is installed with the app names the operations to
+use.
+
+Power, root, logarithm, trigonometry and formulas written as text are not included.
+
+A formatted text is the same for every user, whatever their language and region. A date with time is written
+in UTC. **Verify** finds a format or culture that cannot be used.
+
+The help that is installed with the app has a complete example that you can import and run. Ask your
+assistant to look it up.
+
+#### Look up values from another table {#look-up-values-from-another-table}
 
 Use **Filter Text** and **Lookup** together to read another table once instead of once for each line:
 
@@ -68,15 +124,46 @@ Use **Filter Text** and **Lookup** together to read another table once instead o
 3. A **Transform** step that repeats for each line uses **Lookup** to take the value from those records.
 
 **Lookup** compares the exact text, including upper and lower case. A value that is not in the list stops
-the step, and the message names the step, the row and the value. To allow a missing value, add a later
-**Default** mapping that reads `@_row.` followed by the target path of the lookup.
+the row, and the message names the step, the row and the value. To allow a missing value, add a later
+**Default** mapping that reads `@_row.` followed by the target path of the lookup and writes another target.
 
 **Filter Text** refuses an empty list, because an empty filter would select every record. It also refuses
-a filter longer than 40,000 characters or 2,000 terms, which is about 1,000 different values. Split a
-longer list over more steps.
+a filter longer than 40,000 characters or 2,000 terms. Most values take two terms, so the limit is about
+1,000 different values. The values must be text or codes, not numbers. Split a longer list over more steps.
 
-The help that is installed with the app has a complete example that you can import and run. Ask your
-assistant to look it up.
+#### Read and write XML {#read-and-write-xml}
+
+**Parse XML** reads XML text, for example from a webhook, into an object with the outer element as its only
+property. **Write XML** writes an object as XML text and puts the outer element named in **Argument 1** around
+it. To write a parsed document back, point **Source Path** at the content of the outer element, for example
+`@10.doc.Order` with `Order` in **Argument 1**. Nothing is fetched from a file or an address.
+
+- **Parse XML** gives every value as text: `0012` stays `0012`.
+- Attributes are in `_attr`, and the text of an element that has attributes is in `_text`.
+- One element gives an object and two give a list. Name the paths that must always be lists in **Argument 1**,
+  for example `Order.line,Order.tax`, so that a document with one line works like a document with three.
+- Prefixes such as `cbc:` stay in the names. `RemovePrefixes` in **Argument 2** removes them.
+- Text that is not valid XML, an empty text and a document type definition (DTD) are refused. The message does not quote
+  the content.
+
+#### Patterns {#patterns}
+
+Use the simple operations first: **Trim**, **Substring** and **Replace Text**. Use a pattern when the text to find
+has a form rather than a fixed value. A pattern is a .NET regular expression and is case sensitive; write `(?i)` first to
+ignore case. It is always written in the mapping: a pattern that starts with `@` is refused, so that text from outside
+never decides what is matched. Write `[@]` for a pattern that starts with the character @.
+
+| What you want | Operation | Argument 1 | Argument 2 | Result |
+| --- | --- | --- | --- | --- |
+| Turn the date `05/20/26` inside a text around | **Regex Replace** | `\b(\d{2})/(\d{2})/(\d{2})\b` | `$2.$1.$3` | `20.05.26` |
+| Get the invoice number from `Payment of invoice SR-10234` | **Regex Extract** | `SR-\d{5}` | | `SR-10234` |
+| Does this look like an invoice number? | **Regex Is Match** | `^SR-\d{5}$` | | true or false |
+
+- To allow a text without a match, add a later **Default** that reads the target of the **Regex Extract**, for example
+  `@_row.found`, and writes another target.
+- To choose a path, set the step to **Check** and add a Success condition such as `valid` **Equals** `true`.
+- A pattern that takes more than one second is stopped, and the row fails. Avoid repeats inside repeats, such as `(a+)+$`.
+- Error messages name the step and the target, but never the text that was searched.
 
 ## Schedule
 
@@ -118,6 +205,7 @@ for the FactBox.
 
 | Action | Description |
 | --- | --- |
+| **Verify** | Saves the open playbook record and checks the playbook without running it. A message shows each finding with what to do next, including saved rows whose step is missing, or says that no problems were found. See [Repair saved rows without a step](#orphaned-rows). |
 | **Run Now** | Runs the playbook immediately, in the foreground, with the **Initial Request JSON**. When the run ends, a message gives its status and **Last Execution** is updated. |
 | **Schedule** | Opens [Schedule Playbook](/help/orchestrator/schedule-playbook/), which creates an orchestrator entry that runs the playbook on a recurring schedule. Available only while the playbook is not scheduled. |
 | **Orchestrator Entry** | Opens the playbook's [orchestrator entry](/help/orchestrator/scheduled-entry-card/), where you change the schedule, block it or run it once. Available only when the playbook is scheduled. |

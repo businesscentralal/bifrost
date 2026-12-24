@@ -25,7 +25,7 @@ Allir notendur fjárstýringar geta lesið hana; til að breyta henni þarf heim
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Hámark krafna í sendingu** | Hve margar kröfur fara í eina sendingu. Hámark bankans gildir ef það er lægra. `0` þýðir hámark bankans. |
+| **Hámark krafna í sendingu** | Hve margar kröfur fara í bankann í einni aðgerð, í mesta lagi 100. Stærri sendingu er skipt í fleiri aðgerðir. `0` þýðir 100. |
 | **Hámark kortaskuldfærslna í sendingu** | Hve margar kortaskuldfærslur fara í eina sendingu. `0` þýðir hámark kortaþjónustunnar. |
 | **Hámark innlendra greiðslna í sendingu** | Hve margar innlendar greiðslur fara í eina sendingu. `0` þýðir hámark bankans. |
 | **Hámark erlendra greiðslna í sendingu** | Hve margar erlendar greiðslur fara í eina sendingu. `0` þýðir hámark bankans. |

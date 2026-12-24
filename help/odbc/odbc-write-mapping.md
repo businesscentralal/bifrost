@@ -34,6 +34,20 @@ A note about a code page does not have to be corrected: some characters can be l
 
 If the text says that the external table could not be checked, the catalogue was not read. Check the [source](odbc-source.md) with **Validate setup** first. End Bifröst setup mode before you run the check.
 
+## SQL preview
+
+*Coming in ODBC 28.0.1; not available in earlier versions.*
+
+When **Check mapping** has read the data types of all fields, the card shows the statement for one row. Each `?` stands for one value; the values themselves are never shown.
+
+## How values are written
+
+*Coming in ODBC 28.0.1; not available in earlier versions.*
+
+- A date and time is always written in UTC, also to a datetime2 column.
+- An empty date or time becomes NULL. Empty text stays empty text.
+- A value that its column would round or cut is refused, and so is a closing date. Nothing is changed on the way.
+
 Releasing a mapping is not available in this version.
 
 For the complete sequence, see [Set up ODBC sources](/odbc/usage/setup/).

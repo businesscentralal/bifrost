@@ -36,6 +36,13 @@ Not yet available on Microsoft AppSource.
   waiting to be deducted.
 - Select Nova for SMS, store its credentials through protected setup actions and review delivery
   results per recipient.
+- See on Skilagrein Collectors how a return goes to each collector today, why, and whom to contact for
+  credentials. Approve new addresses of a collector before anything is sent to them. A collector with an
+  inactive XML service can receive returns in the new version of Skilagrein when its credentials are stored.
+- When a fund asks for extra fields on a contribution return in the new version of Skilagrein, you supply
+  the values. Values already stored on the contribution line are used when the fund asks for them. A
+  missing or invalid field is named so you can correct it and check again. If the fund's list of fields
+  cannot be read, the return is not sent as XML instead.
 
 ### Changed
 
@@ -51,7 +58,7 @@ Not yet available on Microsoft AppSource.
   extra-payment confirmation, SMS sending and deletion of VAT test data are described as writes,
   rather than irreversible operations. Their actual effects and correction or resend options still
   matter. Posting the VAT settlement remains irreversible.
-- Requires Bifröst Foundation **28.0.22** or later.
+- Requires Bifröst Foundation **28.0.26** or later.
 
 ### Removed
 

@@ -15,7 +15,7 @@ Aðstoðarmaður eða verkferli getur notað uppsetta geymslutengingu til að bi
 
 :::
 
-Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga ekki heima í samtalinu eða skilgreiningu verkferlisins. Stjórnandi sér um þær á skráareikningnum.
+Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga ekki heima í samtalinu eða skilgreiningu verkferlisins. Kerfisstjóri sér um þær á skráareikningnum.
 
 :::tip[Dæmi um fyrirmæli]
 
@@ -39,7 +39,7 @@ Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga
 5. Keyrðu verkefnið einu sinni og lestu niðurstöðuna. Fyrir vistað verkferli skaltu fara yfir valda tengingu og áfangastað áður en þú byrjar.
 6. Birtu skráalistann á áfangastað aftur og athugaðu skrána sjálfa í geymslureikningnum. Eftir flutning skaltu athuga bæði upprunalega staðinn og áfangastaðinn. Opnaðu eða sæktu niðurstöðuna til að sannreyna innihaldið.
 
-**Grunnslóð** tengingarinnar bætist við skráarslóðir. Notaðu afstæðar slóðir innan fyrirhugaðrar möppu og fáðu stjórnanda til að stilla heimildir hjá veitanda. Breytingar á slóð koma ekki í stað aðgangsstýringar reiknings.
+**Grunnslóð** tengingarinnar bætist við skráarslóðir. Notaðu afstæðar slóðir innan fyrirhugaðrar möppu og fáðu kerfisstjóra til að stilla heimildir hjá veitanda. Breytingar á slóð koma ekki í stað aðgangsstýringar reiknings.
 
 :::tip[Dæmi um fyrirmæli]
 

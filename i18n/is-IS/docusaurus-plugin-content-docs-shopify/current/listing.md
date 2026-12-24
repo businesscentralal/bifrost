@@ -10,15 +10,15 @@ description: "Markaðslýsing á Bifröst Shopify fyrir Business Central."
 
 ## Samantekt í leitarniðurstöðu {#search-result-summary}
 
-Keyrðu Shopify verslun úr aðstoð eða samþættingu: pantanir, vörur, viðskiptavinir, verð, birgðir og sendingar.
+Keyrðu Shopify verslun úr aðstoðarmanni eða samþættingu: pantanir, vörur, viðskiptavinir, verð, birgðir og sendingar.
 
 ## Samantekt tilboðs {#offer-summary}
 
-Bifröst Shopify tengir aðstoð, tímasett ferli eða samþættingu við Shopify Connector frá Microsoft í Business Central. Sæktu pantanir, vörur og viðskiptavini, stofnaðu söluskjalið og kreditnótu endurgreiðslu og sendu verð, birgðir og bókaðar sendingar til baka í Shopify.
+Bifröst Shopify tengir aðstoðarmann, tímasett ferli eða samþættingu við Shopify Connector frá Microsoft í Business Central. Sæktu pantanir, vörur og viðskiptavini, stofnaðu söluskjalið og kreditnótu endurgreiðslu og sendu verð, birgðir og bókaðar sendingar til baka í Shopify.
 
 ## Heildarlýsing {#full-description}
 
-Sölu- og birgðateymi geta unnið Shopify verslun úr aðstoðinni sem þau nota nú þegar. Niðurstöðurnar sitja á síðum Shopify Connector og á hefðbundnum sölu- og birgðasíðum í Business Central.
+Sölu- og birgðateymi geta unnið Shopify verslun úr aðstoðarmanninum sem þau nota nú þegar. Niðurstöðurnar sitja á síðum Shopify Connector og á hefðbundnum sölu- og birgðasíðum í Business Central.
 
 Sæktu nýjar og breyttar pantanir fyrir eina verslun og stofnaðu síðan sölupöntun eða reikning fyrir innflutta pöntun. Svarið nefnir tegund skjalsins og stöðuna Open, Released, Pending Approval eða Pending Prepayment. Þegar verslunin er stillt á að stofna kreditnótur sjálfkrafa fyrir skil er þeirri beiðni um söluskjal hafnað áður en nokkru er breytt. Stofnaðu kreditnótu innfluttrar endurgreiðslu sem sér skref og farðu yfir hana áður en þú bókar.
 

@@ -56,7 +56,7 @@ This page is for the people who decide on the app and run it. It lists the versi
 - When processing a usage data import fails, the import and its file are kept, and the answer says how to delete or retry it. Processing now reports an error when its own lines are in error, even if the import header shows none.
 - When posting billing documents fails part-way, the answer lists which documents were posted, which failed and which were not tried. Documents that were already posted stay posted.
 - Refusal texts no longer end without a full stop in date format messages, and always name both accepted parameters where either may be given.
-- A license administrator with restricted rights can now open Bifröst Setup and see Subscription Billing listed there.
+- A license administrator with restricted rights can now open Bifrost Setup and see Subscription Billing listed there.
 
 ## 28.0.1 — 25 October 2026
 

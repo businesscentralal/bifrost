@@ -26,6 +26,35 @@ allowed.
 | **Secrets** | **Complete** when your own authorization or the company authorization is stored for this bank; **Missing** when neither is stored. Certificate status is shown separately. The values are never shown. |
 | **SOAP Signer** | You can change it only for Íslandsbanki, Kvika banki and Sparisjóðir; on other rows it is read-only. Leave it blank unless the bank tells you to use WSE2 or WSE3. Blank uses the bank's usual profile: WSE2 for Íslandsbanki and Kvika banki, WSE3 for the savings banks. |
 
+## Testing a card provider in a sandbox
+
+The read-only **Sandbox Test** column shows **Yes** when an unreleased card provider is enabled
+for testing with a transport that is confirmed to be non-production. This applies in an online
+(SaaS) sandbox, or in an on-premises development installation where the app is published as **Dev**.
+Bank rows always show **No**. This indicator describes the setup; it does not confirm a successful
+connection or a payment.
+
+To prepare a card-provider row for testing:
+
+1. Choose **Test** or **Development** in **Environment**. Both use the provider’s test host where
+   one exists. **Default** uses the production implementation and is refused for an unreleased
+   provider, as is **Production**.
+2. Turn on **Enabled**. If the sandbox and transport conditions are met, **Sandbox Test** shows
+   **Yes**. Enabling the row does not itself send a request to the provider.
+3. Turn off **Enabled** when you finish testing.
+
+A provider without a configured test host is refused before any request is sent. Keep its row
+disabled; do not switch it to production to get past that refusal.
+
+The two release safeguards show these messages exactly:
+
+- Outside an eligible sandbox or development installation: “This card provider is not released.”
+- In an eligible installation with a production transport: “An unreleased card provider can be used only with a Test, Development or Mock transport.”
+
+The additional test transport mentioned in that message makes no host call; it is not an
+**Environment** menu choice. Production companies are unchanged: an unreleased card provider cannot
+be enabled there. Released providers are outside this sandbox rule.
+
 ## Information
 
 The **Information** FactBox follows the selected bank. It keeps the secure connection status line and
@@ -59,9 +88,9 @@ password, the FactBox says so. Gjaldskil and InKasso use no certificate.
 | **Copy Certificate To...** | Copies the selected bank's company certificate and its password to another bank. Requires `BIFROST TAdmin ori` and asks before replacing an existing certificate at the destination. |
 | **Set Certificate** | Uploads the client certificate (a `.pfx` file) and asks for its password. The certificate is opened with the password before either is stored, so a wrong password is caught at once. Not available for Gjaldskil and InKasso. |
 | **Set Bank Certificate** | Íslandsbanki only. Uploads the bank's own public certificate. |
-| **Set API Key** | Landsbankinn only. Stores the company's API key. |
+| **Set API Key** | Landsbankinn and Kardio. Stores the company's API key. |
 | **Clear Company Secrets** | Removes every stored company secret of the selected bank, after you confirm. |
-| **Recreate Setup Data** | Creates the bank's statement import format and its bank export/import setup again where they are missing. Safe to run at any time. Not available for Gjaldskil and InKasso, which have no statements. |
+| **Recreate Setup Data** | Creates the bank's statement import format and its bank export/import setup again where they are missing. On the Kardio and Síminn Pay rows it also creates the card statement import format where it is missing. Safe to run at any time. Not available for Gjaldskil and InKasso, which have no statements. |
 | **Refresh Bank Statement Config** | Deletes and recreates the bank's statement import format and its bank export/import setup. Not available for Gjaldskil and InKasso. |
 | **Bank Payment Batches** | Opens [Bank Payment Batches](/help/iceland-treasury/bank-payment-batches/). |
 | **Bank Claims** | Opens [Bank Claims](/help/iceland-treasury/bank-claims/). |
@@ -86,6 +115,35 @@ password, the FactBox says so. Gjaldskil and InKasso use no certificate.
 
 The actions that do not apply to the selected bank are not available. See
 [Bank secrets](/help/iceland-treasury/treasury-secrets/) for where the values are kept.
+
+## Company cards {#company-cards}
+
+Kardio and Síminn Pay are rows on this page for company cards. Select the row and fill in only what that row shows. A user name and a password are not used for Kardio.
+
+### Kardio
+
+| Field or action | What to do |
+| --- | --- |
+| **Set API Key** | Stores the company's API key. The same action is used for Landsbankinn. The key is not shown again. |
+| **Environment** | Kardio has a choice: **Production**, **Test**, **Development** or **Default**. **Default** follows the company's environment. Only an administrator can change it. |
+| **Check Kardio Connection** | Checks the stored API key and shows success or an error. The key is never shown. |
+
+**Username** cannot be edited on the Kardio row, and **Set Company Password** is not available.
+
+### Síminn Pay
+
+The **Síminn Pay** group is shown when that row is selected. Síminn Pay has no **Environment** choice.
+
+The row also needs **Username** and **Set Company Password**. **Check Connection** refuses to run until those and the fields below are filled in. A stored value is not shown again.
+
+| Field or action | What to do |
+| --- | --- |
+| **Gateway URL** | The gateway address the company was given. Nothing is filled in for you. |
+| **Auth URL** | The identity address the company was given. |
+| **Issuer Key** | The issuer key assigned to the company. |
+| **Set Client ID** | Stores the client ID. |
+| **Set Client Secret** | Stores the client secret. |
+| **Check Connection** | Checks the stored credentials and shows success or a refusal. No secret is shown. |
 
 ## Common tasks
 

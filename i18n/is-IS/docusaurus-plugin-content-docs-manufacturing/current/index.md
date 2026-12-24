@@ -4,13 +4,13 @@ title: "Bifröst framleiðsla"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Framleiðslupantanir, framleiðsluefnislistar, vinnsluleiðir, framleiðslubók og leiðréttingar í Business Central úr aðstoð eða samþættingu."
+description: "Framleiðslupantanir, framleiðsluefnislistar, vinnsluleiðir, framleiðslubók og leiðréttingar í Business Central úr aðstoðarmanni eða samþættingu."
 ---
 
 # Bifröst framleiðsla
 
 **Stýrðu framleiðslunni í Business Central án þess að smella þig í gegnum hverja pöntun.** Bifröst
-framleiðsla gerir samþættingu, tímasettri keyrslu eða aðstoð kleift að vinna verkin sem liggja á bak við
+framleiðsla gerir samþættingu, tímasettri keyrslu eða aðstoðarmanni kleift að vinna verkin sem liggja á bak við
 aðgerðir framleiðslusíðna Microsoft: stofna og endurnýja framleiðslupantanir, votta framleiðsluefnislista
 og vinnsluleiðir, bóka afköst og notkun, ljúka pöntunum og leiðrétta það sem var bókað.
 
@@ -63,7 +63,7 @@ Business Central samstarfsaðilann þinn varðandi verð.
 |---|---|---|
 | 1 | Settu upp framleiðslu í Business Central eins og þú gerir í dag: vörur með framleiðsluefnislista eða vinnsluleið, vinnu- og vélamiðstöðvar og númeraröð framleiðslupantana. | Kerfisstjóri Business Central |
 | 2 | Settu upp **Bifrost Manufacturing** ásamt Bifröst Foundation. | Kerfisstjóri Business Central |
-| 3 | Gefðu hverjum notanda eða þjónustu sem kallar á það heimildarsafnið **Bifröst - framleiðsla** (`BIFROST Mfg ori`), ásamt Foundation-heimildum þeirra. Bættu **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`) aðeins við hjá þeim sem mega breyta stöðu pantana, ljúka þeim eða bóka í færslubækur. | Kerfisstjóri Business Central |
+| 3 | Gefðu hverjum notanda eða þjónustu sem kallar á það heimildasamstæðuna **Bifröst - framleiðsla** (`BIFROST Mfg ori`), ásamt Foundation-heimildum þeirra. Bættu **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`) aðeins við hjá þeim sem mega breyta stöðu pantana, ljúka þeim eða bóka í færslubækur. | Kerfisstjóri Business Central |
 
 Forritið hefur engar eigin síður: niðurstöðurnar birtast á stöðluðum framleiðslusíðum.
 
@@ -74,7 +74,7 @@ Forritið hefur engar eigin síður: niðurstöðurnar birtast á stöðluðum f
 
 ## Gott að vita
 
-- **Það vinnur sem þú.** Heimildarsöfnin leyfa notanda aðeins að keyra aðgerðir þessa forrits. Þau auka ekki
+- **Það vinnur sem þú.** Heimildasamstæðurnar leyfa notanda aðeins að keyra aðgerðir þessa forrits. Þær auka ekki
   aðgang að framleiðslugögnum; eigin heimildir notandans gilda áfram.
 - **Bókun er sérstök heimild.** Að breyta stöðu pöntunar, ljúka henni, bóka framleiðslubókina og bakfæra bókun
   krefst `BIFROST MfgPost ori` ofan á aðalheimildasamstæðuna, svo hægt er að veita skipulagningu og bókun ólíku fólki.
@@ -90,4 +90,4 @@ Forritið hefur engar eigin síður: niðurstöðurnar birtast á stöðluðum f
 Uppsettar aðgerðir og samningar þeirra eru lesnar úr Business Central sjálfu: MCP-verkfærin `list_domains`,
 `describe_domains` og `describe_message_type`, eða síðan **Bifrost Message Types**.
 
-- Heimildarsöfn: **Bifröst - framleiðsla** (`BIFROST Mfg ori`) og **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`), ofan á Foundation-heimildir notandans.
+- Heimildasamstæður: **Bifröst - framleiðsla** (`BIFROST Mfg ori`) og **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`), ofan á Foundation-heimildir notandans.

@@ -48,6 +48,12 @@ with [How Bifröst works](/documentation/how-it-works/).*
   documents and card acquiring at Landsbankinn, and bills, credit cards and foreign-currency accounts at
   Arion banki. See the bank pages below.
 
+:::tip[Example prompt]
+
+“Which payment batches and claims are still open, across all our banks?”
+
+:::
+
 ## Capabilities
 
 | Domain | Capabilities |
@@ -81,6 +87,8 @@ agencies Gjaldskil and InKasso issue only a user name and password.
 | 4 | For bank reconciliation, set the bank's import format as **Bank Statement Import Format** on each Business Central bank account, with the bank's account number in **Bank Account No.** | Accountant or administrator |
 | 5 | For claims, set the bank's claim identifier on a **Payment Method** for each collection agreement. | Accountant or administrator |
 | 6 | Give each user or service the permission sets for what they may do at the bank (see [Permissions](#permissions)). Users who have their own login at a bank enter it on **Bifrost User Setup**, or with **Set My Bank Authorization** on **Bifrost Iceland Treasury Setup**. | Business Central administrator, then each user |
+
+Company cards use the same page: [Company cards](/help/iceland-treasury/treasury-setup/#company-cards) names **Set API Key**, **Environment** and **Check Kardio Connection** for Kardio, and **Gateway URL**, **Auth URL**, **Issuer Key**, **Set Client ID**, **Set Client Secret** and **Check Connection** for Síminn Pay.
 
 On **Bifrost Iceland Treasury Setup**, the **Information** FactBox keeps the secure connection status line
 and shows **User name**, **My authorization** and **Authentication** for the selected bank. The user name

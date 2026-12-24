@@ -5,7 +5,7 @@ sidebar_position: 1
 ---
 
 **Uppsetning birgða** kveikir og slekkur á sviðum Bifröst birgða fyrir þetta fyrirtæki. Síðan er fyrir
-kerfisstjórann sem ákveður hvaða birgðaverk aðstoð og samþættingar mega vinna hér.
+kerfisstjórann sem ákveður hvaða birgðaverk aðstoðarmenn og samþættingar mega vinna hér.
 
 Leitaðu að **Uppsetning birgða** í Business Central, eða opnaðu síðuna úr lista uppsettra forrita á
 [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Ein uppsetningarfærsla er til fyrir hvert
@@ -16,9 +16,9 @@ sem síðan er opnuð.
 
 Hver reitur kveikir eða slekkur á einu sviði. **Slökkt er á öllum sviðum sjálfgefið**, og fyrirtæki án
 uppsetningarfærslu telst vera með slökkt á öllum sviðum. Þegar slökkt er á sviði eru aðgerðir þess ekki
-listaðar fyrir aðstoð í þessu fyrirtæki. Rofinn breytir aðeins þeim lista: aðgerð sem er kölluð er aldrei
+listaðar fyrir aðstoðarmann í þessu fyrirtæki. Rofinn breytir aðeins þeim lista: aðgerð sem er kölluð er aldrei
 hafnað vegna þess að slökkt er á sviðinu, og heimildir þess sem kallar í Business Central gilda áfram.
-Til að aðstoð sjái aðgerðir sviðs skaltu kveikja á því hér, eða nota
+Til að aðstoðarmaður sjái aðgerðir sviðs skaltu kveikja á því hér, eða nota
 [Tillögu að uppsetningu](#suggest-setup).
 
 Reitirnir birtast í þessari röð:
@@ -86,8 +86,8 @@ uppsett eða að fyrirtækið eigi engar vörur.
 - Að kveikja á sviði veitir enga heimild. Þau sem kalla þurfa áfram eigin heimildir í Business Central
   og `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst.
 - Bókun flutnings- og samsetningarpantana, bókun eða forskoðun endurflokkunar- og endurmatsbóka,
-  kostnaðarleiðrétting og bókun birgðakostnaðar í fjárhag þurfa auk þess heimildasafnið
-  **Bókunarhlið birgða** (`BIFROST InvPost ori`). Það safn leyfir notanda líka að opna þessa síðu og
+  kostnaðarleiðrétting og bókun birgðakostnaðar í fjárhag þurfa auk þess heimildasamstæðuna
+  **Bókunarhlið birgða** (`BIFROST InvPost ori`). Sú heimildasamstæða leyfir notanda líka að opna þessa síðu og
   breyta henni.
-- Aðstoð getur ekki breytt stillingum þessarar síðu í gegnum almennar gagnaaðgerðir Bifröst; breyttu
+- Aðstoðarmaður getur ekki breytt stillingum þessarar síðu í gegnum almennar gagnaaðgerðir Bifröst; breyttu
   þeim hér.

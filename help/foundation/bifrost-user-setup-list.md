@@ -43,7 +43,7 @@ When the user first uses Bifröst, the pre-added setup is kept as it is. Nobody 
 | **Group Code** | The group of this user or application. Empty uses the default group. Only a user who may change groups can change it. |
 | **Has Field Access Entry** | Read-only. Whether the user has Field Access lines of its own. Own lines replace all the field access rules of the group. |
 | **Effective Prompt Source** | Read-only. Whether the system prompt comes from the user, from the user's group or from the default group. |
-| **Charge Type** | Read-only. What this user's messages are charged as: **User**, **App Registration**, **Internal**, **Demo** or **Support**. Set when the user is set up and updated by **Sync** on Bifröst Setup and by the daily usage sync. A delegated partner user is **Support** on every license type; otherwise only **User** and **App Registration** are used on Trial. See [Charge types on Subscription](/licensing/license-types/#charge-types). |
+| **Charge Type** | Read-only. What this user's messages are charged as: **User**, **App Registration**, **Internal**, **Demo** or **Support**. Set when the user is set up and updated by **Sync** on Bifrost Setup and by the daily usage sync. A delegated partner user is **Support** on every license type; otherwise only **User** and **App Registration** are used on Trial. See [Charge types on Subscription](/licensing/license-types/#charge-types). |
 
 ## Tips
 

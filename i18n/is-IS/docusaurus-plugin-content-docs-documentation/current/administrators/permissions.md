@@ -73,7 +73,7 @@ er hér að neðan. Þetta er aðskilið frá því að aðgerð noti heimildir 
 |---|---|---|
 | `BIFROST API ori` | Hvern þann einstakling eða samþættingu sem kallar í Bifröst | Að kalla í Bifröst, eigin skilaboð notandans, minni og athugasemdir, og uppsetninguna sem Bifröst les til að svara (gjaldmiðlar, verð, VSK-bókunargrunnur). Hún veitir líka lestur breytingaskrárfærslna ([sjá ofar](#does-a-bifröst-permission-set-give-a-user-more-rights)). Engin önnur viðskiptagögn |
 | `BIFROST Read ori` | Þjónustufólk | Að skoða síður og annála Bifröst, og eigin skilaboð notandans. Hún breytir engum stillingum |
-| `BIFROST Full ori` | Umsjónarmenn Bifröst | Öll eigin gögn og síður Bifröst, þar á meðal skilaboð allra notenda. Ekki bókunar-, samþykktar-, leyfis-, þvingunar-, spjall- eða upprunahliðin: umsjónarmaður úthlutar þeim sérstaklega, líka sjálfum sér. Hún inniheldur þó hliðið fyrir innkomna vefkróka |
+| `BIFROST Full ori` | Kerfisstjórar Bifröst | Öll eigin gögn og síður Bifröst, þar á meðal skilaboð allra notenda. Ekki bókunar-, samþykktar-, leyfis-, þvingunar-, spjall- eða upprunahliðin: kerfisstjóri úthlutar þeim sérstaklega, líka sjálfum sér. Hún inniheldur þó hliðið fyrir innkomna vefkróka |
 
 **Hlið**: hvert opnar eina tegund aðgerða. Þau geyma engin gögn.
 
@@ -85,7 +85,7 @@ er hér að neðan. Þetta er aðskilið frá því að aðgerð noti heimildir 
 | `BIFROST Job Post ori` | Bókun verkbóka og reikningsgerð úr verkfærslum |
 | `BIFROST Res Post ori` | Bókun forðabóka |
 | `BIFROST ApprAdm ori` | Að senda skjöl til samþykktar og hætta við samþykktarbeiðnir |
-| `BIFROST LicAdm ori` | Leyfisaðgerðirnar á Uppsetningu Bifröst, og notkun |
+| `BIFROST LicAdm ori` | Leyfisaðgerðirnar á Uppsetningu Bifröst, og notkun. Sjá [Aðgangur leyfisstjóra](#license-administrator-access) |
 | `BIFROST Force ori` | Að þvinga breytingu framhjá breytingaskrárvernd þegar hún er stillt á **Með þvingunarheimild**, og, í öllum stillingum verndarinnar, að breyta [grunnstillingarreitum fyrirtækisins](/documentation/end-customers/data-access/#company-configuration-fields) meðan það er sett upp. Aðeins fyrir þá sem setja upp fyrirtæki |
 | `BIFROST Webhook ori` | Að taka á móti vefkrókum: fyrir auðkennið sem framsendir þá inn í Business Central |
 | `BIFROST Chat ori` | Að opna spjall Bifröst, sem [Bifröst mállíkön](/language-models/#permission-sets) bjóða |
@@ -120,7 +120,7 @@ Af þessu leiðir:
   til að bóka söluskjöl *og* `BIFROST GL Post ori`. Forskoðun bókunar þarf líka hliðið.
 - **Hlið virka í gegnum öryggishópa** eins og hver önnur heimildasamstæða: úthlutaðu hliðinu á hópinn. Nema
   `BIFROST ReqLgAdm ori`: úthlutaðu henni beint á notandann.
-- **`BIFROST Full ori` opnar ekkert bókunarhlið** (aðeins hliðið fyrir innkomna vefkróka). Umsjónarmaður sem bókar í
+- **`BIFROST Full ori` opnar ekkert bókunarhlið** (aðeins hliðið fyrir innkomna vefkróka). Kerfisstjóri sem bókar í
   gegnum Bifröst þarf líka bókunarhliðin.
 
 :::warning SUPER og Bifröst
@@ -142,7 +142,7 @@ með í gegnum Bifröst aðeins þær heimildasamstæður sem það þarf. Samþ
 | Bóki sölu- eða innkaupaskjal, færslubók fjárhags, bankaafstemmingu | bóka þau | `BIFROST GL Post ori` |
 | Bóki birgðabók | bóka birgðabækur | `BIFROST ItemPost ori` |
 | Sendi innkaupapöntun til samþykktar | nota samþykktir | `BIFROST ApprAdm ori` |
-| Lesi notkun eða leyfi | - | `BIFROST LicAdm ori` |
+| Lesi notkun eða leyfi | - | `BIFROST LicAdm ori`, ásamt `BIFROST API ori` |
 
 ## Algengar samsetningar {#typical-combinations}
 
@@ -155,10 +155,30 @@ með í gegnum Bifröst aðeins þær heimildasamstæður sem það þarf. Samþ
 | Samþætting (Entra forrit) | `BIFROST API ori`, og aðeins hlið þess sem hún gerir. Aldrei SUPER |
 | Auðkennið sem framsendir vefkróka | `BIFROST API ori`, `BIFROST Webhook ori` |
 | Þjónustufólk | `BIFROST Read ori` |
-| Umsjónarmaður Bifröst | `BIFROST Full ori`, `BIFROST LicAdm ori`; `BIFROST ReqLgAdm ori` aðeins meðan villuleitað er |
+| Leyfisstjóri | `BIFROST LicAdm ori`; líka `BIFROST API ori` til að lesa notkun eða leyfi í gegnum aðstoðarmann |
+| Kerfisstjóri Bifröst | `BIFROST Full ori`, `BIFROST LicAdm ori`; `BIFROST ReqLgAdm ori` aðeins meðan villuleitað er |
 
 Bættu við venjulegum heimildasamstæðum Business Central hvers notanda fyrir gögnin sem hann vinnur með, eins og fyrir
 biðlarann.
+
+## Aðgangur leyfisstjóra {#license-administrator-access}
+
+Úthlutaðu `BIFROST LicAdm ori` (Leyfistjórnun) til þeirra sem stjórna leyfum Bifröst, fyrir hvert fyrirtæki sem þeir
+þurfa að opna.
+
+- **Að opna fyrirtæki.** Samstæðan inniheldur heimildasamstæðuna `LOGIN` frá Microsoft, grunnheimildirnar sem þarf til
+  að opna fyrirtæki. Ekki þarf að úthluta `LOGIN` sérstaklega.
+- **Að nota API Bifröst.** Til að lesa notkun eða leyfi í gegnum aðstoðarmann eða samþættingu þarf líka
+  `BIFROST API ori`. `LOGIN` ein og sér veitir hvorki aðgang að API né leyfisstjórnun.
+- **Það sem samstæðan veitir ekki.** Hún opnar Uppsetningu Bifröst aðeins til lestrar, með leyfisaðgerðunum. Með henni
+  getur notandinn ekki breytt uppsetningunni, stýrt Bifröst, stjórnað notendum eða breytt viðskiptamönnum í Business
+  Central.
+- **Aðrar kröfur gilda áfram.** Samstæðan víkur ekki til hliðar kröfum um umhverfið, hlutverk fyrirtækisins,
+  [notendaleyfissamninginn](/licensing/eula/), HTTP-beiðnir eða leyfisþjónustuna.
+
+Ef leyfisstjóri fær heimildavillu þegar Business Central ræsist skaltu athuga hvort `BIFROST LicAdm ori` sé úthlutað
+fyrir fyrirtækið sem verið er að opna. Ekki úthluta `SUPER`, `D365 BASIC` eða `BIFROST Full ori` til að komast fram hjá
+villunni.
 
 ## Úthluta og athuga {#assign-and-check}
 

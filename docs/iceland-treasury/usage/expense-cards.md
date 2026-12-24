@@ -2,7 +2,7 @@
 id: expense-cards
 title: "Expense card transactions"
 sidebar_label: "Expense cards"
-description: "Import expense card transactions from Arion banki or Landsbankinn, map them to accounts and dimensions, and create documents in Business Central."
+description: "Import expense card transactions from Arion banki, Landsbankinn, Kardio or Síminn Pay, map them to accounts and dimensions, and create documents in Business Central."
 ---
 
 # Expense card transactions

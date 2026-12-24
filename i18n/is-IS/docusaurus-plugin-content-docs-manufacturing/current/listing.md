@@ -58,9 +58,9 @@ https://www.origo.is/
 
 ## Heildartexti lýsingar {#full-description-text}
 
-### Stýrðu framleiðslunni úr aðstoðinni sem þú notar nú þegar
+### Stýrðu framleiðslunni úr aðstoðarmanninum sem þú notar nú þegar
 
-Bifröst færir Business Central til aðstoðarinnar sem fólk notar nú þegar. **Bifröst framleiðsla** gerir aðstoðinni, tímasettri keyrslu eða samþættingu kleift að vinna verkin á bak við aðgerðir framleiðslusíðna Business Central: stofna framleiðslupöntun, endurnýja hana, færa hana milli staða, bóka afköst og notkun, ljúka henni og leiðrétta það sem var bókað.
+Bifröst færir Business Central til aðstoðarmannsins sem fólk notar nú þegar. **Bifröst framleiðsla** gerir aðstoðarmanninum, tímasettri keyrslu eða samþættingu kleift að vinna verkin á bak við aðgerðir framleiðslusíðna Business Central: stofna framleiðslupöntun, endurnýja hana, færa hana milli staða, bóka afköst og notkun, ljúka henni og leiðrétta það sem var bókað.
 
 Hún keyrir eigin framleiðslurökfræði Business Central. Niðurstöðurnar birtast á stöðluðum síðum, svo þú yfirfer þær þar sem þú gerir alltaf.
 
@@ -68,7 +68,7 @@ Hún keyrir eigin framleiðslurökfræði Business Central. Niðurstöðurnar bi
 
 **Framleiðsluskipuleggjendur og fjármáladeildir.** Stofna og endurnýja pantanir, athuga skort, votta nýjar útgáfur framleiðsluefnislista og vinnsluleiða og sinna undantekningum.
 
-**Teymi sem tengja aðstoð eða eigin samþættingu.** Hver aðgerð útskýrir sig úr Business Central: til hvers hún er, hverju hún þarf, hverju hún breytir og hvað getur farið úrskeiðis. Aðstoðin les þá hjálp og vinnur verkið.
+**Teymi sem tengja aðstoðarmann eða eigin samþættingu.** Hver aðgerð útskýrir sig úr Business Central: til hvers hún er, hverju hún þarf, hverju hún breytir og hvað getur farið úrskeiðis. Aðstoðarmaðurinn les þá hjálp og vinnur verkið.
 
 **Markgreinar:** stakframleiðsla og ferlaframleiðsla, matvæli og drykkjarvörur og öll fyrirtæki sem smíða það sem þau selja.
 
@@ -84,7 +84,7 @@ Hún keyrir eigin framleiðslurökfræði Business Central. Niðurstöðurnar bi
 
 ### Stjórn
 
-Forritið vinnur sem innskráður notandi. Heimildarsöfn þess auka ekki aðgang að framleiðslugögnum. Að breyta stöðu pöntunar, ljúka henni, bóka framleiðslubókina og bakfæra bókun krefst sérstaks heimildarsafns, **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`).
+Forritið vinnur sem innskráður notandi. Heimildasamstæður þess auka ekki aðgang að framleiðslugögnum. Að breyta stöðu pöntunar, ljúka henni, bóka framleiðslubókina og bakfæra bókun krefst sérstakrar heimildasamstæðu, **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`).
 
 Aðgerðir sem bóka eða er ekki hægt að afturkalla segja hversu margar færslur þær myndu hafa áhrif á og gera ekkert fyrr en fjöldinn er staðfestur. Ef skref mistekst er vinnan dregin til baka og skýr villa kemur til baka á ensku eða íslensku.
 
@@ -102,4 +102,4 @@ Aðgerðir sem bóka eða er ekki hægt að afturkalla segja hversu margar færs
 
 - Microsoft Dynamics 365 Business Central Premium með uppsettri framleiðslu
 - Bifrost Foundation frá Origo (fæst sér í AppSource)
-- Heimildarsafnið **Bifröst - framleiðsla** (`BIFROST Mfg ori`) á notanda eða þjónustu sem kallar, og **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`) fyrir þá sem mega bóka
+- Heimildasamstæðan **Bifröst - framleiðsla** (`BIFROST Mfg ori`) á notanda eða þjónustu sem kallar, og **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`) fyrir þá sem mega bóka

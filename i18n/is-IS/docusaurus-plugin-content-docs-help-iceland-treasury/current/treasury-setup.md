@@ -22,10 +22,39 @@ leyfðar.
 | Reitur | Lýsing |
 | --- | --- |
 | **Banki** | Bankinn eða innheimtufyrirtækið sem línan stillir. Sparisjóðirnir fjórir deila einni línu, **Sparisjóðir**. |
-| **Virkt** | Hvort kalla megi á bankann. Slökktu á reitnum til að stöðva allar aðgerðir bankans án þess að eyða stillingum hans. |
+| **Virkjað** | Hvort kalla megi á bankann. Slökktu á reitnum til að stöðva allar aðgerðir bankans án þess að eyða stillingum hans. |
 | **Notandanafn** | Notandanafn fyrirtækisins í bankanum. Notandi sem hefur eigin innskráningu skráir hana með **Skrá mína bankaauðkenningu**, sem vistar nafnið á síðunni **Uppsetning notanda Bifröst** fyrir þann notanda. Autt eigið nafn heldur þessu sjálfgefna nafni fyrirtækisins. |
 | **Leyndarmál** | **Fullskráð** þegar þín eigin auðkenning eða auðkenning fyrirtækisins er vistuð fyrir bankann; **Vantar** þegar hvorug er vistuð. Staða skírteinis er sýnd sér. Gildin eru aldrei sýnd. |
 | **SOAP-undirritari** | Aðeins hægt að breyta honum fyrir Íslandsbanka, Kviku banka og sparisjóðina; á öðrum línum er hann aðeins til lestrar. Hafðu hann auðan nema bankinn biðji þig um að nota WSE2 eða WSE3. Auður reitur notar venjulegt snið bankans: WSE2 fyrir Íslandsbanka og Kviku banka, WSE3 fyrir sparisjóðina. |
+
+## Prófun kortaþjónustu í sandkassa {#testing-a-card-provider-in-a-sandbox}
+
+Dálkurinn **Prófun í sandkassa** er aðeins til lestrar. Hann sýnir **Já** þegar óútgefin kortaþjónusta
+er virkjuð til prófunar með flutningsleið sem er staðfest að sé ekki raunumhverfi. Þetta á við í
+sandkassa í netþjónustu (SaaS) eða í þróunaruppsetningu á eigin þjóni þar sem forritið er birt sem
+**Dev**. Bankalínur sýna alltaf **Nei**. Dálkurinn lýsir uppsetningunni; hann staðfestir hvorki að
+tenging hafi tekist né að greiðsla hafi farið fram.
+
+Til að undirbúa línu kortaþjónustu fyrir prófun:
+
+1. Veldu **Prófun** eða **Þróun** í **Umhverfi**. Bæði nota prófunarhýsil þjónustunnar þar sem hann
+   er til. **Sjálfgefið** notar raunumhverfisútfærsluna og er hafnað fyrir óútgefna kortaþjónustu,
+   rétt eins og **Raunumhverfi**.
+2. Kveiktu á **Virkjað**. Ef skilyrðin um sandkassa og flutningsleið eru uppfyllt sýnir **Prófun í
+   sandkassa** gildið **Já**. Það að virkja línuna sendir eitt og sér enga beiðni til þjónustunnar.
+3. Slökktu á **Virkjað** þegar prófun er lokið.
+
+Ef prófunarhýsill hefur ekki verið settur upp fyrir þjónustuna er beiðninni hafnað áður en hún er
+send. Hafðu línuna óvirka; ekki skipta yfir í raunumhverfi til að komast fram hjá höfnuninni.
+
+Útgáfuvörnin sýnir þessi tvö skilaboð orðrétt:
+
+- Utan viðeigandi sandkassa eða þróunaruppsetningar: „Þessi kortaþjónusta hefur ekki verið gefin út.“
+- Í viðeigandi uppsetningu með flutningsleið í raunumhverfi: „Óútgefna kortaþjónustu má aðeins nota með prófunar-, þróunar- eða líkingarflutningsleið.“
+
+Síðasta flutningsleiðin í skilaboðunum er prófunarflutningsleið sem kallar ekki á neinn hýsil; hún er
+ekki valkostur í valmyndinni **Umhverfi**. Ekkert breytist fyrir fyrirtæki í raunumhverfi: þar er ekki
+hægt að virkja óútgefna kortaþjónustu. Útgefnar kortaþjónustur falla utan þessarar sandkassareglu.
 
 ## Upplýsingar {#information}
 
@@ -60,9 +89,9 @@ segir upplýsingareiturinn það. Gjaldskil og InKasso nota ekkert skírteini.
 | **Afrita skírteini í...** | Afritar skírteini fyrirtækisins og lykilorð þess af völdum banka yfir á annan banka. Krefst `BIFROST TAdmin ori` og spyr áður en skírteini á áfangastað er skipt út. |
 | **Skrá skírteini** | Hleður upp biðlaraskírteininu (`.pfx`-skjali) og biður um lykilorð þess. Skírteinið er opnað með lykilorðinu áður en nokkuð er vistað, svo rangt lykilorð kemur strax í ljós. Ekki í boði fyrir Gjaldskil og InKasso. |
 | **Skrá skírteini banka** | Aðeins Íslandsbanki. Hleður upp opinberu skírteini bankans. |
-| **Skrá API-lykil** | Aðeins Landsbankinn. Vistar API-lykil fyrirtækisins. |
+| **Skrá API-lykil** | Landsbankinn og Kardio. Vistar API-lykil fyrirtækisins. |
 | **Hreinsa leyndarmál fyrirtækis** | Fjarlægir öll vistuð leyndarmál fyrirtækisins fyrir valinn banka, eftir að þú staðfestir. |
-| **Endurbyggja uppsetningargögn** | Stofnar innflutningssnið bankayfirlits bankans og inn- og útflutningsuppsetningu hans aftur ef þau vantar. Óhætt að keyra hvenær sem er. Ekki í boði fyrir Gjaldskil og InKasso, sem hafa engin yfirlit. |
+| **Endurbyggja uppsetningargögn** | Stofnar innflutningssnið bankayfirlits bankans og inn- og útflutningsuppsetningu hans aftur ef þau vantar. Á línum Kardio og Síminn Pay stofnar aðgerðin einnig innflutningssnið kortayfirlits ef það vantar. Óhætt að keyra hvenær sem er. Ekki í boði fyrir Gjaldskil og InKasso, sem hafa engin yfirlit. |
 | **Endurnýja stillingar bankayfirlits** | Eyðir og stofnar aftur innflutningssnið bankayfirlits bankans og inn- og útflutningsuppsetningu hans. Ekki í boði fyrir Gjaldskil og InKasso. |
 | **Greiðslubunkar í banka** | Opnar [Greiðslubunkar í banka](/help/iceland-treasury/bank-payment-batches/). |
 | **Kröfur í banka** | Opnar [Kröfur í banka](/help/iceland-treasury/bank-claims/). |
@@ -87,6 +116,35 @@ segir upplýsingareiturinn það. Gjaldskil og InKasso nota ekkert skírteini.
 
 Aðgerðir sem eiga ekki við valinn banka eru ekki í boði. Sjá [Leyndarmál banka](/help/iceland-treasury/treasury-secrets/)
 um hvar gildin eru geymd.
+
+## Fyrirtækjakort {#company-cards}
+
+Kardio og Síminn Pay eru línur á þessari síðu fyrir fyrirtækjakort. Veldu línuna og skráðu aðeins það sem hún sýnir. Notandanafn og lykilorð eru ekki notuð fyrir Kardio.
+
+### Kardio
+
+| Reitur eða aðgerð | Hvað á að gera |
+| --- | --- |
+| **Skrá API-lykil** | Vistar API-lykil fyrirtækisins. Sama aðgerð gildir fyrir Landsbankann. Lykillinn er ekki sýndur aftur. |
+| **Umhverfi** | Kardio hefur val: **Raunumhverfi**, **Prófun**, **Þróun** eða **Sjálfgefið**. **Sjálfgefið** fylgir umhverfi fyrirtækisins. Aðeins kerfisstjóri getur breytt því. |
+| **Prófa tengingu við Kardio** | Prófar vistaða API-lykilinn og sýnir árangur eða villu. Lykillinn er aldrei sýndur. |
+
+Ekki er hægt að breyta **Notandanafni** á línu Kardio og **Skrá lykilorð fyrirtækis** er ekki í boði.
+
+### Síminn Pay
+
+Hópurinn **Síminn Pay** birtist þegar sú lína er valin. Síminn Pay hefur ekkert val í **Umhverfi**.
+
+Línan þarf einnig **Notandanafn** og **Skrá lykilorð fyrirtækis**. **Prófa tengingu** keyrir ekki fyrr en það og reitirnir hér að neðan eru útfylltir. Vistað gildi er ekki sýnt aftur.
+
+| Reitur eða aðgerð | Hvað á að gera |
+| --- | --- |
+| **Gáttarslóð** | Gáttarslóðin sem fyrirtækinu var gefin. Ekkert er útfyllt fyrir þig. |
+| **Auðkenningarslóð** | Auðkenningarslóðin sem fyrirtækinu var gefin. |
+| **Lykill útgefanda** | Lykill útgefanda sem Síminn Pay úthlutar fyrirtækinu. |
+| **Skrá auðkenni biðlara** | Vistar auðkenni biðlara. |
+| **Skrá leyndarmál biðlara** | Vistar leyndarmál biðlara. |
+| **Prófa tengingu** | Prófar vistuðu innskráningarupplýsingarnar og sýnir árangur eða höfnun. Ekkert leyndarmál er sýnt. |
 
 ## Algeng verk {#common-tasks}
 
@@ -116,7 +174,7 @@ Skírteinið og lykilorð þess eru afrituð saman. Ef áfangastaðurinn hefur �
 áður en því er skipt út; ef þú hættir við helst það óbreytt. Ekkert er afritað ef upprunabankinn hefur
 ekkert vistað skírteini. Veldu línu áfangastaðarins til að skoða upplýsingareitinn **Skírteini**.
 
-**Hætta að nota banka.** Slökktu á **Virkt**. Aðgerðir hans stöðvast en stillingarnar haldast, svo þú
+**Hætta að nota banka.** Slökktu á **Virkjað**. Aðgerðir hans stöðvast en stillingarnar haldast, svo þú
 getur kveikt á honum aftur síðar.
 
 **Endurnýja skírteini.** Veldu **Skrá skírteini** og hladdu upp nýja `.pfx`-skjalinu með lykilorði þess.

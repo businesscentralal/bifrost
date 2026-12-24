@@ -2,6 +2,9 @@
 
 <!-- What does this PR change, and why? Into `staging` unless it is an urgent fix. -->
 
+<!-- The reference to the app issue or pull request belongs here, not in CHANGELOG.md:
+     the changelog is public and names no repository. -->
+
 ## Review in the preview
 
 <!-- Preview: the address in the bot's comment on the staging pull request (or on this one, if it targets main).

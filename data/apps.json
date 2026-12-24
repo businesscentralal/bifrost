@@ -55,7 +55,7 @@
           },
           "askFor": {
             "en": "Review and approve the permissions using Open Authorization Page in step 5 of the Setup Wizard. Ask for completion of consent, not an administrator's credentials.",
-            "is": "Fara yfir og samþykkja heimildir með Opna heimildasíðu í skrefi 5 í uppsetningarleiðsögninni. Biddu um að samþykkið sé veitt, ekki um auðkenni stjórnandans."
+            "is": "Fara yfir og samþykkja heimildir með Opna heimildasíðu í skrefi 5 í uppsetningarleiðsögninni. Biddu um að samþykkið sé veitt, ekki um auðkenni kerfisstjórans."
           },
           "issuerUrl": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent"
         },
@@ -477,7 +477,7 @@
       "name": "Bifrost Inventory",
       "publisher": "Origo",
       "summary": "Run inventory work from an assistant or integration: transfers, assembly, reservations, availability, item references, categories, charges, counts, costing and inventory periods.",
-      "summary_is": "Vinndu birgðaverk úr aðstoð eða samþættingu: flutninga, samsetningu, frátektir, framboð, vörutilvísanir, vöruflokka, kostnaðarauka, talningar, kostnað og birgðatímabil.",
+      "summary_is": "Vinndu birgðaverk úr aðstoðarmanni eða samþættingu: flutninga, samsetningu, frátektir, framboð, vörutilvísanir, vöruflokka, kostnaðarauka, talningar, kostnað og birgðatímabil.",
       "domains": [
         "inventory"
       ],
@@ -537,7 +537,7 @@
       "name": "Bifrost Subscription Billing",
       "publisher": "Origo",
       "summary": "Run recurring billing from an assistant or integration: contracts, billing runs, usage data and deferrals in Microsoft's Subscription Billing app.",
-      "summary_is": "Keyrðu reglulega reikningagerð úr aðstoð eða samþættingu: samninga, reikningskeyrslur, notkunargögn og frestanir í Subscription Billing-forriti Microsoft.",
+      "summary_is": "Keyrðu reglulega reikningagerð úr aðstoðarmanni eða samþættingu: samninga, reikningskeyrslur, notkunargögn og frestanir í Subscription Billing-forriti Microsoft.",
       "domains": [
         "finance"
       ],
@@ -577,7 +577,7 @@
       "name": "Bifrost Warehouse",
       "publisher": "Origo",
       "summary": "Run warehouse work from an assistant or integration: receipts, put-aways, picks and shipments, with bin content and open warehouse activities.",
-      "summary_is": "Vinndu vöruhúsaverk úr aðstoð eða samþættingu: móttökur, frágang, tínslu og afhendingar, ásamt innihaldi hólfa og opnum vöruhúsaaðgerðum.",
+      "summary_is": "Vinndu vöruhúsaverk úr aðstoðarmanni eða samþættingu: móttökur, frágang, tínslu og afhendingar, ásamt innihaldi hólfa og opnum vöruhúsaaðgerðum.",
       "domains": [
         "inventory"
       ],
@@ -657,7 +657,7 @@
       "name": "Bifrost Iceland",
       "publisher": "Origo",
       "summary": "Use Icelandic services from an assistant or integration: the national registry, VAT, payroll and capital income tax returns, central bank rates, Skilagrein, island.is lookups and SMS.",
-      "summary_is": "Notaðu íslenska þjónustu úr aðstoð eða samþættingu: þjóðskrá, skil á VSK, staðgreiðslu og fjármagnstekjuskatti, gengi og vexti Seðlabankans, Skilagrein, island.is og SMS.",
+      "summary_is": "Notaðu íslenska þjónustu frá aðstoðarmanni eða samþættingu: þjóðskrá, skil á VSK, staðgreiðslu og fjármagnstekjuskatti, gengi og vexti Seðlabankans, Skilagrein, island.is og SMS.",
       "domains": [
         "finance",
         "integration"
@@ -745,8 +745,8 @@
             "is": "Notandanafn og lykilorð Símans magnSMS og Sjálfgefið sendandanúmer Símans"
           },
           "whose": {
-            "en": "The customer's Síminn magnSMS account. Síminn is the SMS gateway of this version.",
-            "is": "magnSMS-reikningur viðskiptavinarins hjá Símanum. Síminn er SMS-gátt þessarar útgáfu."
+            "en": "The customer's Síminn magnSMS account. Needed when SMS Client Type is Síminn.",
+            "is": "magnSMS-reikningur viðskiptavinarins hjá Símanum. Þarf þegar Tegund SMS biðlara er Síminn."
           },
           "whoAtCustomer": {
             "en": "Business Central administrator",
@@ -755,6 +755,24 @@
           "askFor": {
             "en": "The magnSMS user name and password, entered with Set Síminn User Name and Set Síminn Password, and the sender shown when a message names none (up to 11 characters).",
             "is": "Notandanafn og lykilorð magnSMS, skráð með Skrá notandanafn Símans og Skrá lykilorð Símans, og sendandinn sem birtist þegar skilaboð nefna engan (að hámarki 11 stafir)."
+          }
+        },
+        {
+          "value": {
+            "en": "Nova user name, password and Nova Default Sender ID",
+            "is": "Notandanafn og lykilorð Nova og Sjálfgefið sendandanúmer Nova"
+          },
+          "whose": {
+            "en": "The customer's Nova SMS account. Needed when SMS Client Type is Nova.",
+            "is": "SMS-reikningur viðskiptavinarins hjá Nova. Þarf þegar Tegund SMS biðlara er Nova."
+          },
+          "whoAtCustomer": {
+            "en": "Business Central administrator",
+            "is": "Kerfisstjóri Business Central"
+          },
+          "askFor": {
+            "en": "The Nova user name and password, entered with Set Nova User Name and Set Nova Password, and the sender shown when a message names none (up to 11 characters).",
+            "is": "Notandanafn og lykilorð Nova, skráð með Skrá notandanafn Nova og Skrá lykilorð Nova, og sendandinn sem birtist þegar skilaboð nefna engan (að hámarki 11 stafir)."
           }
         },
         {
@@ -847,8 +865,8 @@
       "appId": "54d53040-b92f-4745-8980-89573b6b0463",
       "name": "Bifrost Iceland DocEx",
       "publisher": "Origo",
-      "summary": "Send and receive Peppol e-invoices through Advania and Unimaze from an assistant or integration: posted invoices out, received invoices in as purchase documents, with delivery status.",
-      "summary_is": "Sendu og taktu á móti rafrænum Peppol-reikningum í gegnum Advania og Unimaze úr aðstoð eða samþættingu: bókaða reikninga út, móttekna reikninga inn sem innkaupaskjöl, með afhendingarstöðu.",
+      "summary": "Send and receive Peppol e-invoices through Advania, Unimaze and Centara from an assistant or integration: posted invoices out, received invoices in as purchase documents, with delivery status.",
+      "summary_is": "Sendu og taktu á móti rafrænum Peppol-reikningum í gegnum Advania, Unimaze og Centara frá aðstoðarmanni eða samþættingu: bókaða reikninga út, móttekna inn sem innkaupaskjöl, með afhendingarstöðu.",
       "domains": [
         "finance",
         "documents"
@@ -879,7 +897,7 @@
       "name": "Bifrost Iceland Treasury",
       "publisher": "Origo",
       "summary": "Work with Arion, Íslandsbanki, Kvika, Landsbankinn, savings banks, Gjaldskil and InKasso from an assistant or integration: statements to reconcile, payment batches to approve, claims and payments.",
-      "summary_is": "Vinndu með Arion, Íslandsbanka, Kviku, Landsbankanum, sparisjóðunum, Gjaldskilum og InKasso úr aðstoð eða samþættingu: yfirlit í bankaafstemmingu, greiðslubunkar til samþykktar, kröfur og greiðslur.",
+      "summary_is": "Vinndu með Arion, Íslandsbanka, Kviku, Landsbankanum, sparisjóðunum, Gjaldskilum og InKasso úr aðstoðarmanni eða samþættingu: yfirlit í afstemmingu, greiðslubunkar til samþykktar, kröfur og greiðslur.",
       "domains": [
         "finance",
         "integration"
@@ -1027,7 +1045,7 @@
       "name": "Bifrost Manufacturing",
       "publisher": "Origo",
       "summary": "Run production from an assistant or integration: production orders and their statuses, production BOMs and routings, where-used, availability, the production journal and corrections.",
-      "summary_is": "Stýrðu framleiðslunni úr aðstoð eða samþættingu: framleiðslupantanir og staða þeirra, framleiðsluefnislistar og vinnsluleiðir, notkunarstaðir, tiltækileiki, framleiðslubók og leiðréttingar.",
+      "summary_is": "Stýrðu framleiðslunni úr aðstoðarmanni eða samþættingu: framleiðslupantanir og staða þeirra, framleiðsluefnislistar og vinnsluleiðir, notkunarstaðir, tiltækileiki, framleiðslubók og leiðréttingar.",
       "domains": [
         "inventory"
       ],
@@ -1047,7 +1065,7 @@
       "name": "Bifrost Service Management",
       "publisher": "Origo",
       "summary": "Release, allocate, post and bill service orders, lend loaners and run service contract billing from an assistant or integration.",
-      "summary_is": "Gefðu út, úthlutaðu, bókaðu og reikningsfærðu þjónustupantanir, lánaðu lánstæki og keyrðu reikningagerð þjónustusamninga úr aðstoð eða samþættingu.",
+      "summary_is": "Gefðu út, úthlutaðu, bókaðu og reikningsfærðu þjónustupantanir, lánaðu lánstæki og keyrðu reikningagerð þjónustusamninga úr aðstoðarmanni eða samþættingu.",
       "domains": [
         "sales",
         "inventory"
@@ -1127,7 +1145,7 @@
       "name": "Bifrost Subcontracting",
       "publisher": "Origo",
       "summary": "Run Microsoft's Subcontracting app from an assistant or integration: the subcontracting worksheet, subcontracting purchase orders, dispatch lists, subcontractor prices and subcontracting WIP.",
-      "summary_is": "Stýrðu undirverktakaforriti Microsoft úr aðstoð eða samþættingu: undirverktakavinnublað, innkaupapantanir undirverktaka, afhendingarlistar, undirverktakaverð og verk í vinnslu hjá undirverktökum.",
+      "summary_is": "Stýrðu undirverktakaforriti Microsoft úr aðstoðarmanni eða samþættingu: undirverktakavinnublað, innkaupapantanir undirverktaka, afhendingarlistar, undirverktakaverð og verk í vinnslu hjá þeim.",
       "domains": [
         "inventory"
       ],
@@ -1193,14 +1211,14 @@
       "name": "Bifrost ODBC",
       "publisher": "Origo",
       "summary": "Read data from any ODBC data source next to your Business Central from an assistant or integration. Read-only.",
-      "summary_is": "Lestu gögn úr hvaða ODBC-gagnalind sem er við hlið Business Central úr aðstoð eða samþættingu. Aðeins lestur.",
+      "summary_is": "Lestu gögn úr hvaða ODBC-gagnalind sem er við hlið Business Central úr aðstoðarmanni eða samþættingu. Aðeins lestur.",
       "domains": [
         "integration"
       ],
       "foundationMinVersion": "28.0.22.0",
       "status": "available",
       "links": {
-        "appSource": null,
+        "appSource": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_odbc%7CPAPPID.a83ef9e7-287e-4a1d-922c-c30686c4fd5d",
         "docs": "https://docs.bifrost.origo.is/en-us/odbc/",
         "repository": null,
         "support": "https://www.origo.is/",

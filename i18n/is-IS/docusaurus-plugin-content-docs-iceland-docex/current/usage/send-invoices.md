@@ -63,16 +63,16 @@ viðskiptamannaspjaldinu.“
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Sendu bókaðan sölureikning 103033 sem rafrænan reikning um Unimaze.“
+   „Sendu bókaðan sölureikning 103037 sem rafrænan reikning um Unimaze.“
 
    :::
 
 3. Um Centara getur þú beðið aðstoðarmanninn að yfirfara rafræna reikninginn áður en hann er sendur.
    Yfirferðin telur upp allt sem þarf að leiðrétta og sendir ekkert.
-4. Þegar netið tekur við skjalinu verður **Staða skjalaskipta** á bókaða reikningnum **Sent í
+4. Þegar netið tekur við skjalinu verður **Staða skjalaskipta** á bókaða reikningnum **Sent til
    skjalaskiptaþjónustu**.
 
-![Bókaður sölureikningur 103033 áður en hann er sendur.](/img/guides/is-is/iceland-docex-send-invoices-posted.png)
+![Bókaður sölureikningur 103037 áður en hann er sendur.](/img/guides/is-is/iceland-docex-send-invoices-posted.png)
 
 Skjal er sent einu sinni. Bókuðu skjali sem þegar hefur verið sent er hafnað, og sending sem mistekst
 er ekki endurtekin sjálfkrafa.
@@ -84,6 +84,8 @@ bókaða sölureikningnum eða kreditreikningnum. Til að sjá reitinn opnar þ�
 **Sýna meira** í **Almennt**. Á bókuðum sölureikningi birtist reiturinn ekki fyrr en reikningurinn
 hefur verið sendur.
 
+![Bókaður sölureikningur 103035 eftir sendingu, með Sýna meira opið. Staða skjalaskipta er Sent til skjalaskiptaþjónustu.](/img/guides/is-is/iceland-docex-send-invoices-sent.png)
+
 :::tip[Dæmi um fyrirmæli]
 
 „Uppfærðu afhendingarstöðu rafrænu reikninganna sem við sendum í þessari viku og segðu mér hverjir hafa
@@ -94,13 +96,13 @@ ekki verið afhentir.“
 | Staða | Hvað hún þýðir |
 |---|---|
 | **Ekki sent** | Skjalið hefur ekki verið afhent skjalaskiptaneti. |
-| **Sent í skjalaskiptaþjónustu** | Netið tók við skjalinu. |
-| **Bíður tengingar við viðtakanda** | Netið er með skjalið og er enn að afhenda það. Á við um Advania og Unimaze. |
+| **Sent til skjalaskiptaþjónustu** | Netið tók við skjalinu. |
+| **Tenging við viðtakanda bíður** | Netið er með skjalið og er enn að afhenda það. Á við um Advania og Unimaze. |
 | **Afhent viðtakanda** | Skjalið er komið til viðtakanda. |
 | **Afhending mistókst** | Netið gat ekki afhent skjalið. |
 
-Þegar þú nefnir ekkert skjal eru aðeins skjöl athuguð sem eru enn með stöðuna **Sent í
-skjalaskiptaþjónustu** eða **Bíður tengingar við viðtakanda**. Tímasett keyrsla getur gert sömu athugun
+Þegar þú nefnir ekkert skjal eru aðeins skjöl athuguð sem eru enn með stöðuna **Sent til
+skjalaskiptaþjónustu** eða **Tenging við viðtakanda bíður**. Tímasett keyrsla getur gert sömu athugun
 fyrir þig. Um Advania og Unimaze getur þú líka beðið um sögu skjals hjá netinu.
 
 ## Algengar villur {#common-errors}

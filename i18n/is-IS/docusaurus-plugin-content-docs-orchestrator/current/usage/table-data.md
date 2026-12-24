@@ -95,7 +95,7 @@ Excel-forskoðunin vinnur með fyrirhugaðar línur áður en þær eru skrifað
    :::
 
 4. Leystu úr öllum höfnunum áður en haldið er áfram. Forskoðunin skilar útgáfu vörpunar og völdum fjölda til staðfestingar. Ef skilgreining eða gagnaval breytist þarf nýja forskoðun; ekki endurnýta eldri staðfestingu.
-5. Fyrir lítið gagnaval skaltu biðja um staðfesta afritun í forgrunni. Fyrir fleiri en 5.000 línur eru tvær leiðir, því keyrsla í forgrunni sem hefst úr biðröð, verkefni eða beinu kalli er hafnað yfir þeirri stærð. (Mörkin gilda ekki þegar aðstoðarmaður eða skref í verkferli kallar; tímamörk kallanda gilda áfram og takmörkuð vörpun yfir 5.000 línum krefst áfram uppsetningarhams.) Fyrir opna vörpun með uppsetningarham slökktan skal nota biðröð. Fyrir takmarkaða vörpun, eða með uppsetningarham virkan, skaltu afmarka upprunann við í mesta lagi 5.000 línur, forskoða þann hluta aftur og keyra hann í forgrunni (sjá athugasemdina hér á eftir). Yfirfarðu litla fyrstu keyrslu áður en afgangurinn er tekinn yfir.
+5. Fyrir lítið gagnaval skaltu biðja um staðfesta afritun í forgrunni. Fyrir fleiri en 5.000 línur eru tvær leiðir, því keyrsla í forgrunni sem hefst úr biðröð, verkefni eða beinu kalli er hafnað yfir þeirri stærð. (Mörkin gilda ekki þegar aðstoðarmaður eða skref í keðju kallar; tímamörk kallanda gilda áfram og takmörkuð vörpun yfir 5.000 línum krefst áfram uppsetningarhams.) Fyrir opna vörpun með uppsetningarham slökktan skal nota biðröð. Fyrir takmarkaða vörpun, eða með uppsetningarham virkan, skaltu afmarka upprunann við í mesta lagi 5.000 línur, forskoða þann hluta aftur og keyra hann í forgrunni (sjá athugasemdina hér á eftir). Yfirfarðu litla fyrstu keyrslu áður en afgangurinn er tekinn yfir.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -119,9 +119,9 @@ Afritun fylgir sömu reglum og þegar þú vinnur sjálf(ur) í Business Central
 
 - **Þínar eigin aðgangsheimildir gilda.** Afritunin les og skrifar aðeins það sem aðgangsheimildir þínar í Business Central leyfa. Hún veitir þér engan aðgang sem þú hefur ekki þegar og gagnaaðgangsreglur Bifrastar gilda áfram.
 - **Öryggis- og uppsetningartöflur eru aldrei viðtökutöflur.** Miðlægur listi yfir töflur fyrir öryggi, aðgangsheimildir, leyfi, innskráningu, gáttir og geymslu leyndarmála má ekki vera viðtökutafla, sama hver keyrir afritunina. Á listanum eru gáttir Iceland og Treasury. Treasury Card Token, Card Token Import og DocEx Credential Id eru áfram leyfilegar viðtökutöflur þegar aðgangsheimildir þínar leyfa það.
-- **Vörðum afmörkunum er hafnað.** Afmörkun eða röðun á uppruna má ekki nota reit sem þú mátt ekki lesa. Vörpun með slíkri afmörkun er hafnað áður en nokkuð er afritað. Það nægir ekki að fjarlægja afmörkunina ef vörpunin afritar enn varða reiti; þá þarf stjórnanda, eins og lýst er hér á eftir.
+- **Vörðum afmörkunum er hafnað.** Afmörkun eða röðun á uppruna má ekki nota reit sem þú mátt ekki lesa. Vörpun með slíkri afmörkun er hafnað áður en nokkuð er afritað. Það nægir ekki að fjarlægja afmörkunina ef vörpunin afritar enn varða reiti; þá þarf kerfisstjóra, eins og lýst er hér á eftir.
 - **Takmörkuðu vali er hafnað og ekkert er skrifað.** Ef færslurnar sem þú velur á síðunni innihalda varinn uppruna eða viðtökutöflu sem þú mátt ekki skrifa í er allri afritunni hafnað áður en nokkur færsla er skrifuð. Engin hlutaafritun á sér stað.
-- **Takmarkaðar varpanir krefjast stjórnanda í uppsetningarham.** Stjórnandi getur beðið aðstoðarmanninn um að keyra afritun í forgrunni í samþykktri uppsetningarlotu. Fyrir fleiri en 5.000 línur skal afmarka upprunann við í mesta lagi 5.000 línur, forskoða þann hluta aftur, keyra hann með nýrri staðfestingu og endurtaka fyrir hvern hluta. Afritun í biðröð er hafnað fyrir slíka vörpun og með uppsetningarham virkan er ekki hægt að setja neina afritun í biðröð, ekki einu sinni opna vörpun. Verk í biðröð athuga takmarkanir aftur þegar þau ræsast.
+- **Takmarkaðar varpanir krefjast kerfisstjóra í uppsetningarham.** Kerfisstjóri getur beðið aðstoðarmanninn um að keyra afritun í forgrunni í samþykktri uppsetningarlotu. Fyrir fleiri en 5.000 línur skal afmarka upprunann við í mesta lagi 5.000 línur, forskoða þann hluta aftur, keyra hann með nýrri staðfestingu og endurtaka fyrir hvern hluta. Afritun í biðröð er hafnað fyrir slíka vörpun og með uppsetningarham virkan er ekki hægt að setja neina afritun í biðröð, ekki einu sinni opna vörpun. Verk í biðröð athuga takmarkanir aftur þegar þau ræsast.
 
 ![Afritun töfluggagna hafnað án þess að nokkuð sé skrifað því valda vörpunin les varða töflu](/img/guides/is-is/orchestrator-copy-restricted-refusal.png)
 
@@ -129,9 +129,9 @@ Niðurstöður og keyrslusaga sýna fjölda og auðkenni uppsetningar og keyrsln
 
 ![Vörpunarspjald fyrir tilbúið dæmi um yfirtöku eldri gagna](/img/guides/is-is/orchestrator-copy-mapping-release.png)
 
-## Undirbúa gildistíma kortatákna {#card-token-expiry}
+## Undirbúa gildistíma kortalykla {#card-token-expiry}
 
-Við yfirtöku kortatákna þarf að útbúa gildismánuð og gildisár sem aðskilda **heiltölureiti** áður en þeim er varpað. Tilbúið dæmi **12/2030** þarf þannig þegar að vera mánuður **12** og ár **2030**. Hlutstrengur skilar texta og getur ekki skrifað beint í heiltölureit gildistíma.
+Við yfirtöku kortalykla þarf að útbúa gildismánuð og gildisár sem aðskilda **heiltölureiti** áður en þeim er varpað. Tilbúið dæmi **12/2030** þarf þannig þegar að vera mánuður **12** og ár **2030**. Hlutstrengur skilar texta og getur ekki skrifað beint í heiltölureit gildistíma.
 
 Yfirfarðu þessi viðtökugildi með eiganda gagnanna:
 
@@ -140,7 +140,7 @@ Yfirfarðu þessi viðtökugildi með eiganda gagnanna:
 | Kenni | Mynda nýtt kenni. |
 | Þjónustuaðili | Nota samþykktan þjónustuaðila, til dæmis ValitorPay. |
 | Viðskiptamaður | Afrita tilvísun og krefjast tengds viðskiptamanns sem er til. |
-| Kortatákn | Afrita eldri tákntilvísun án þess að sýna tákngildi í samtalinu. |
+| Kortalykill | Afrita eldri tilvísun í kortalykil án þess að sýna gildi kortalykla í samtalinu. |
 | Gildismánuður / gildisár | Afrita undirbúnu heiltölureitina tvo. |
 | Staða | Varpa eldri lokunarstöðu í **Lokað** og ólokaðri stöðu í **Virkt**. |
 | Uppruni skráningar | Merkja færslurnar sem yfirtöku eldri gagna. |

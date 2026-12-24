@@ -18,13 +18,13 @@ breytir verðinu.
 | **Verð á milljón inntakstákna** | Áætlað verð fyrir hverja milljón token sem eru send inn. |
 | **Verð á milljón úttakstákna** | Áætlað verð fyrir hverja milljón token sem berast. |
 | **Gjaldmiðill notkunar** | Gjaldmiðillinn sem kostnaðurinn er reiknaður í. |
-| **Inntakstákn þessa mánaðar** | Inntakstákn þessa líkans í þessum mánuði, í völdum gjaldmiðli, úr nákvæmu skránni og dagsamtölunum. |
-| **Úttakstákn þessa mánaðar** | Úttakstákn, talin á sama hátt. |
+| **Inntakstákn þessa mánaðar** | Token sem voru send inn til þessa líkans í þessum mánuði, í völdum gjaldmiðli, úr nákvæmu skránni og dagsamtölunum. |
+| **Úttakstákn þessa mánaðar** | Token sem bárust frá líkaninu, talin á sama hátt. |
 | **Kostnaður þessa mánaðar** | Áætlaður kostnaður þessa líkans í þessum mánuði, í völdum gjaldmiðli. Upphæðir í öðrum gjaldmiðli eru ekki lagðar við. |
 
-**Notkunarskrá** opnar lista yfir köllin: tákn inn og út, tákn í skyndiminni og röktákn þegar veitan
+**Notkunarskrá** opnar lista yfir köllin: token inn og út, token úr skyndiminni og token í röksemdafærslu þegar veitan
 skilar þeim, tímalengd, líkan, hvaðan kallið kom, hver spurði og hvort það tókst. Spurningin, svarið,
-skrár og lyklar eru ekki geymd. Ef veitan skilar ekki táknafjölda segir skráin það.
+skrár og lyklar eru ekki geymd. Ef veitan skilar ekki fjölda token segir skráin það.
 
 Á notkunarskránni:
 
@@ -34,7 +34,7 @@ skrár og lyklar eru ekki geymd. Ef veitan skilar ekki táknafjölda segir skrá
 | **Dagsamtöl** | Opnar þjöppuðu söguna. |
 | **Uppsetning þjöppunar** | **Þjappa eftir daga** (sjálfgefið 30) og **Geyma notanda í dagsamtölum** (sjálfgefið slökkt). |
 | **Þjappa notkun** | Tekur daga sem eru eldri en mörkin, skráir þá sem dagsamtöl og fjarlægir aðeins þær nákvæmu færslur, fyrir allt fyrirtækið. Að keyra hana aftur lætur dag sem er þegar þjappaður óbreyttan. Hægt er að setja hana á áætlun. |
-| **Varðveislureglur** | Opnar varðveislureglur Business Central. Forritið stingur upp á 90 dögum fyrir nákvæmu skrána og tveimur árum fyrir dagsamtöl, og skilur báðar reglur eftir óvirkar þar til stjórnandi kveikir á þeim. Þjappaðu fyrst ef dagsagan á að haldast. |
+| **Varðveislureglur** | Opnar varðveislureglur Business Central. Forritið stingur upp á 90 dögum fyrir nákvæmu skrána og tveimur árum fyrir dagsamtöl, og skilur báðar reglur eftir óvirkar þar til kerfisstjóri kveikir á þeim. Þjappaðu fyrst ef dagsagan á að haldast. |
 
 **Lesa mállíkananotkun Bifrastar** leyfir að skoða skrána og dagsamtölin. **Stýra mállíkananotkun**
 leyfir að keyra þjöppun. Full heimild Bifrastar innifelur þá stjórnun.
