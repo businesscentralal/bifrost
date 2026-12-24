@@ -144,15 +144,15 @@ Sendu kerfisstjóra kóða uppsprettu, tíma og örugga samantekt villunnar. Ekk
 
 Næst: kerfisstjórar geta yfirfarið [uppsetningu ODBC-uppspretta](setup.md); notendur geta afmarkað spurninguna betur og endurtekið lítinn lestur, eða [notað ODBC-gögn í keðjum](use-in-playbooks.md).
 
-## Dæmi um fyrirspurnir
+## Dæmi um fyrirmæli {#example-prompts}
 
 Sláðu þetta inn hjá aðstoðarmanninum þegar ODBC hefur verið sett upp. Skiptu út lýsingu uppsprettunnar fyrir þá sem kerfisstjórinn gaf þér.
 
-- **Sækja afmarkað gagnasafn:** "Sýndu mér töflurnar og dálkana í GUIDE-STOCK gagnagrunninum áður en þú lest nokkuð."
-- **Sækja afmarkað gagnasafn (lítill lestur):** "Lestu id-dálkinn fyrir fyrstu tvær línurnar í töflunni í GUIDE-STOCK gagnagrunninum."
-- **Litlar og stórar niðurstöður (stytt):** "Lestu nokkrar línur úr birgðatöflunni í GUIDE-STOCK. Gætu fleiri línur passað en þú sýndir mér? Segðu mér hvað ég ætti að gera næst."
-- **Litlar og stórar niðurstöður (geymt sem skrá):** "Lestu allar línurnar í birgðatöflunni í GUIDE-STOCK og geymdu niðurstöðuna sem skrá. Segðu mér hvort hún hafi verið of stór til að geyma."
-- **Litlar og stórar niðurstöður (nákvæm textaskrá):** "Láttu GUIDE-STOCK gagnagrunninn sjálfan búa til einn JSON-texta með númeri og lýsingu fyrstu tíu varanna og geymdu þann texta óbreyttan sem JSON-skrá. Segðu mér hvort eitthvað hafi verið skorið af."
-- **Texti í gömlum NAV- og Business Central-reitum:** "Lestu vörunúmer og minnispunkta fyrstu fimm varanna úr NAV-prufugagnagrunninum. Sýndu minnispunktana sem læsilegan texta."
-- **Texti í gömlum NAV- og Business Central-reitum (hrátt gildi):** "Lestu minnispunkta fyrstu vörunnar í NAV-prufugagnagrunninum aftur, en sýndu mér hráa geymda gildið í staðinn."
-- **Texti í gömlum NAV- og Business Central-reitum (textasnið):** "Lestu minnispunkta fyrstu vörunnar í NAV-prufugagnagrunninum sem Windows-texta og varðveittu íslenska stafi."
+- **Sækja afmarkað gagnasafn:** „Sýndu mér töflurnar og dálkana í GUIDE-STOCK gagnagrunninum áður en þú lest nokkuð.“
+- **Sækja afmarkað gagnasafn (lítill lestur):** „Lestu id-dálkinn fyrir fyrstu tvær línurnar í töflunni í GUIDE-STOCK gagnagrunninum.“
+- **Litlar og stórar niðurstöður (stytt):** „Lestu nokkrar línur úr birgðatöflunni í GUIDE-STOCK. Gætu fleiri línur passað en þú sýndir mér? Segðu mér hvað ég ætti að gera næst.“
+- **Litlar og stórar niðurstöður (geymt sem skrá):** „Lestu allar línurnar í birgðatöflunni í GUIDE-STOCK og geymdu niðurstöðuna sem skrá. Segðu mér hvort hún hafi verið of stór til að geyma.“
+- **Litlar og stórar niðurstöður (nákvæm textaskrá):** „Láttu GUIDE-STOCK gagnagrunninn sjálfan búa til einn JSON-texta með númeri og lýsingu fyrstu tíu varanna og geymdu þann texta óbreyttan sem JSON-skrá. Segðu mér hvort eitthvað hafi verið skorið af.“
+- **Texti í gömlum NAV- og Business Central-reitum:** „Lestu vörunúmer og minnispunkta fyrstu fimm varanna úr NAV-prufugagnagrunninum. Sýndu minnispunktana sem læsilegan texta.“
+- **Texti í gömlum NAV- og Business Central-reitum (hrátt gildi):** „Lestu minnispunkta fyrstu vörunnar í NAV-prufugagnagrunninum aftur, en sýndu mér hráa geymda gildið í staðinn.“
+- **Texti í gömlum NAV- og Business Central-reitum (textasnið):** „Lestu minnispunkta fyrstu vörunnar í NAV-prufugagnagrunninum sem Windows-texta og varðveittu íslenska stafi.“

@@ -6,7 +6,7 @@ description: "Láttu skref í keðju lesa ODBC-gögn og senda þau áfram: gildi
 
 Skref í keðju getur lesið gögn úr samþykktri ODBC-uppsprettu og sent niðurstöðuna áfram til skrefanna á eftir. Búðu keðjuna til og keyrðu hana eins og lýst er í [Búa til og keyra keðjur](/orchestrator/usage/playbooks). Þessar leiðbeiningar fjalla aðeins um það sem er öðruvísi þegar gögnin koma úr ytri gagnagrunni.
 
-Uppsprettan þarf fyrst að vera uppsett og samþykkt. Sjá [Setja upp ODBC-uppsprettur](setup.md). Verkferillinn keyrir sem sá sem ræsir hann, eða sem notandinn sem tímasetning hans keyrir sem, þannig að sá notandi þarf heimild til að lesa uppsprettuna.
+Uppsprettan þarf fyrst að vera uppsett og samþykkt. Sjá [Setja upp ODBC-uppsprettur](setup.md). Keðjan keyrir sem sá sem ræsir hana, eða sem notandinn sem tímasetning hennar keyrir sem, þannig að sá notandi þarf heimild til að lesa uppsprettuna.
 
 ## Lesa gögn í skrefi keðju {#read-data-in-a-playbook-step}
 
@@ -58,7 +58,7 @@ Næsta skref fær tilvísun í skrána en ekki línurnar. Tilvísunin er tímabu
 
 Nákvæmt orðalag skrefs um fyrri niðurstöður er hluti af leiðbeiningum aðstoðarmannsins sjálfs og þú þarft ekki að skrifa það. Lýstu því sem þú vilt á látlausu máli og athugaðu forskoðun skrefsins áður en þú keyrir.
 
-## Dæmi um fyrirspurnir
+## Dæmi um fyrirmæli {#example-prompts}
 
 Skiptu út lýsingu uppsprettunnar fyrir þá sem kerfisstjórinn gaf þér.
 
