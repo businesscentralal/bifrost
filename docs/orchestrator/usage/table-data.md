@@ -82,6 +82,37 @@ The Excel preview works on the proposed rows before they are written. JSON impor
 
 ![Excel actions for export and import of table records](/img/guides/en-us/orchestrator-table-data-import.png)
 
+### JSON file format
+
+The page saves JSON exports as **TableData.json**. The file contains one property per exported table, whose value is an array of records. Table and field keys use English names with spaces removed and some punctuation removed or replaced by underscores; keep the keys from your export, even when working in Icelandic.
+
+Each record contains:
+
+- `RecordSystemId`: the record's unique system identifier.
+- `PrimaryKeyFields`: an object containing the primary-key field names and values.
+- `Fields`: an object containing the other exported field names and values.
+- Optional `CreatedAt`, `CreatedBy`, `ModifiedAt` and `ModifiedBy` properties when audit fields are included and you can read them.
+
+This shortened example shows a synthetic payment term; an actual export can include more fields:
+
+```json
+{
+  "PaymentTerms": [
+    {
+      "RecordSystemId": "11111111-2222-4333-8444-555555555555",
+      "PrimaryKeyFields": {
+        "Code": "GUIDE-30D"
+      },
+      "Fields": {
+        "Description": "Net 30 days"
+      }
+    }
+  ]
+}
+```
+
+Start from your own export, preserve its structure and value types, and change only the intended records and fields. A playbook export is a separate file: use **Import Playbook**, as described in [Build and run playbooks](./playbooks.md#create-a-playbook-or-reuse-an-exported-one).
+
 ## Take over legacy data {#take-over-legacy-data}
 
 **Copy Table Mapping** replaces the retired Copy Plan and its playbook generator. Existing Copy Plan data is retained, but its old actions do nothing. Creating a mapping defines the copy; it does not move data.
