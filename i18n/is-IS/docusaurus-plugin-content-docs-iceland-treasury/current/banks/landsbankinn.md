@@ -90,8 +90,12 @@ Ef þú byrjar að nota nýja þjónustu síðar skaltu bæta heimildinni við s
 - **Flytja inn bankayfirlit** í afstemmingu bankareiknings sækir yfirlitið eða kortafærslurnar.
   Tímabilið hefst daginn eftir síðasta bókaða yfirlit; í fyrsta sinn er spurt um
   [upphafsdagsetningu](/help/iceland-treasury/date-input-dialog/).
-  [Innfærsla yfirlits — samantekt](/help/iceland-treasury/statement-import-summary/) sýnir síðan
-  innfærðar línur og stöður, og varar við ef þær stemma ekki við bankann.
+  Veldu síðan **Sýna samantekt** í tilkynningunni til að opna síðuna
+  [Innfærsla yfirlits — samantekt](/help/iceland-treasury/statement-import-summary/). Hún sýnir innfærðar
+  línur og stöður. Fyrir bankareikning varar hún líka við ef opnunarstaðan stemmir ekki við síðasta yfirlit.
+- **Kortafærslur** berast án stöðu frá bankanum. Samantektin sýnir opnunarstöðuna sem er skráð á afstemminguna
+  og reiknaða lokastöðu: **Staða síðasta yfirlits** að viðbættri samtölu allra yfirlitslína. Innflutningurinn
+  skráir útkomuna í reitinn **Lokastaða yfirlits**. Berðu hana saman við stöðu kortsins í netbankanum.
 - Greiðslubunkar, kröfur og greiðslur krafna birtast á rakningarsíðunum sem opnaðar eru úr **Bifröst
   Ísland Fjárstýring - uppsetning**; sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
 
@@ -128,7 +132,7 @@ Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á s�
 
    :::
 
-4. Lestu **Innfærsla yfirlits — samantekt**. Ef hún varar við skaltu bera reiknaða stöðu saman við stöðuna sem bankinn gaf upp áður en þú heldur áfram.
+4. Veldu **Sýna samantekt** í tilkynningunni og lestu síðuna **Innfærsla yfirlits — samantekt**. Ef hún varar við skaltu bera reiknaða stöðu saman við stöðuna sem bankinn gaf upp áður en þú heldur áfram.
 
    :::tip[Dæmi um fyrirmæli]
 

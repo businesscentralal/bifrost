@@ -152,10 +152,12 @@ kall til banka er líka skráð á síðunni **Annáll beiðna Bifröst**, með 
 1. Opnið „Afstemming bankareikninga“ og stofnið nýja afstemmingu fyrir bankareikninginn, með gærdaginn sem yfirlitsdag
 2. Veljið „Flytja inn bankayfirlit“
 3. Í „Veldu upphafsdagsetningu“, sláið inn dagsetningu mánuði aftur í tímann og veljið „Í lagi“
+4. Í tilkynningunni, veljið „Sýna samantekt“
 
 ### Væntar niðurstöður {#expected-results-5}
 - Lína bankans sýnir „Fullskráð“ undir „Leyndarmál“ fyrir innflutninginn
-- „Innfærsla yfirlits — samantekt“ opnast og sýnir bankareikninginn, fjölda innfærðra lína og stöðurnar
+- Tilkynningin sýnir yfirlitsnúmerið og fjölda lína
+- „Sýna samantekt“ opnar síðuna „Innfærsla yfirlits — samantekt“ sem sýnir bankareikninginn, fjölda innfærðra lína og stöðurnar
 - Afstemmingin hefur línu fyrir hverja færslu tímabilsins
 - Kallið er skráð á síðunni „Annáll beiðna Bifröst“ með lykilorðið falið
 
