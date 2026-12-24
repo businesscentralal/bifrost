@@ -10,7 +10,7 @@ description: "Tengdu skráareikninga Business Central við Bifröst og vinndu me
 # Bifröst Attachments
 
 Bifröst Attachments gerir aðstoðarmanni eða verkferli kleift að vinna með skrár í gegnum
-skráareikninga sem þú setur upp í Business Central. Stjórnendur velja reikning, tengil og valfrjálsa
+skráareikninga sem þú setur upp í Business Central. Kerfisstjórar velja reikning, tengil og valfrjálsa
 grunnslóð fyrir hverja geymslutengingu. Forritið býður einnig upp á aðgerðir fyrir skilgreiningar og
 færslur gagnaskipta í Business Central.
 
@@ -37,7 +37,7 @@ Nánar er fjallað um þetta í hjálp fyrir [uppsetningu viðhengja](/help/atta
 
 ## Heimildir og ábyrgð
 
-Stjórnandi úthlutar **Bifröst geymsla** fyrir geymsluaðgerðir og **Bifröst gagnaskipti** fyrir
+Kerfisstjóri úthlutar **Bifröst geymsla** fyrir geymsluaðgerðir og **Bifröst gagnaskipti** fyrir
 gagnaskipti, ásamt þeim Foundation heimildum sem starfið krefst. Skráareikningurinn þarf einnig
 viðeigandi heimildir hjá geymsluveitanda.
 

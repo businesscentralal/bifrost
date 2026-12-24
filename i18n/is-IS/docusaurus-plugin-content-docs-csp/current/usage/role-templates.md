@@ -5,8 +5,8 @@ description: "Geymdu heimildasamstæður hlutverks í hlutverkasniðmáti, og ge
 ---
 
 Hlutverkasniðmát er nafngreindur listi yfir heimildasamstæður fyrir hlutverk, til dæmis sölufólk eða
-samþykkjendur. Stoðþjónustu- eða CSP-notandi getur beðið aðstoðina sína að gefa einum eða fleiri notendum
-heimildasamstæður sniðmáts. Aðstoðin undirbýr breytingarbeiðni; einstaklingur í Business Central fer yfir hana
+samþykkjendur. Stoðþjónustu- eða CSP-notandi getur beðið aðstoðarmanninn sinn að gefa einum eða fleiri notendum
+heimildasamstæður sniðmáts. Aðstoðarmaðurinn undirbýr breytingarbeiðni; einstaklingur í Business Central fer yfir hana
 og framkvæmir, eins og lýst er í [Farðu yfir og staðfestu breytingarbeiðni](review-change-requests.md).
 
 ## Hvað er hlutverkasniðmát {#what-a-role-template-is}
@@ -41,7 +41,7 @@ heimildasamstæðum; næsta beiðni úr sniðmátinu notar nýju línurnar.
 
 ## Stofnaðu notanda úr sniðmáti {#onboard-a-user-from-a-template}
 
-1. Stoðþjónustu- eða CSP-notandinn biður aðstoðina að gefa einum eða fleiri notendum hlutverkið. Notendurnir
+1. Stoðþjónustu- eða CSP-notandinn biður aðstoðarmanninn að gefa einum eða fleiri notendum hlutverkið. Notendurnir
    verða að vera til í Business Central.
 
    :::tip[Dæmi um fyrirmæli]
@@ -50,7 +50,7 @@ heimildasamstæðum; næsta beiðni úr sniðmátinu notar nýju línurnar.
 
    :::
 
-2. Aðstoðin undirbýr eina magnbreytingu með einu skrefi fyrir hvern notanda og hverja heimildasamstæðu, og
+2. Aðstoðarmaðurinn undirbýr eina magnbreytingu með einu skrefi fyrir hvern notanda og hverja heimildasamstæðu, og
    skilar tenglinum. Ein beiðni getur haft að hámarki 50 skref.
 
    :::tip[Dæmi um fyrirmæli]

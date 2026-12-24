@@ -8,7 +8,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 
 **Útgefandi:** Origo
 **App:** Bifrost Subscription Billing (`dd7b8bd8-f93e-4ac4-a251-1a132a14ef3d`)
-**Prófunarumhverfi:** Sandkassi í Business Central með appi Microsoft, **Subscription Billing**, og **Bifrost Foundation** uppsettum, og gervigreindaraðstoð sem er tengd við Bifröst. Sjá „Prófunarauðkenni“ og „Forsendur“ hér fyrir neðan.
+**Prófunarumhverfi:** Sandkassi í Business Central með appi Microsoft, **Subscription Billing**, og **Bifrost Foundation** uppsettum, og gervigreindaraðstoðarmanni sem er tengdur við Bifröst. Sjá „Prófunarauðkenni“ og „Forsendur“ hér fyrir neðan.
 
 ---
 
@@ -30,7 +30,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 2. Setjið **Subscription Billing** (Microsoft) upp og keyrið leiðsagnaruppsetningu þess, svo Subscription Contract Setup, númeraraðir og reikningssniðmát séu til.
 3. Setjið **Bifrost Subscription Billing** upp.
 4. Úthlutið prófunarnotandanum heimildasamstæðunni **Bifrost Sub. Billing** (`BIFROST SubBil ori`), auk heimilda hans í Bifröst Foundation.
-5. Tengið gervigreindaraðstoð (til dæmis Copilot, ChatGPT eða Claude) við sandkassann í gegnum MCP-þjón Bifrastar, eins og lýst er í [Tengdu gervigreindaraðstoðina](/setup/#connect-your-ai). Hver beiðni aðstoðarinnar er skráð á síðunni **Bifröst skilaboð** í Business Central.
+5. Tengið gervigreindaraðstoðarmann (til dæmis Copilot, ChatGPT eða Claude) við sandkassann í gegnum MCP-þjón Bifrastar, eins og lýst er í [Tengdu gervigreindaraðstoðarmanninn](/setup/#connect-your-ai). Hver beiðni aðstoðarmannsins er skráð á síðunni **Bifröst skilaboð** í Business Central.
 
 ### Uppsetning fyrirtækis sem síðari sviðsmyndir byggja á
 
@@ -81,11 +81,11 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 
 ### Skref
 1. Opnið síðuna **Bifrost Message Types** í Business Central.
-2. Spyrjið aðstoðina: „Hvað getur þú gert í Subscription Billing?“
+2. Spyrjið aðstoðarmanninn: „Hvað getur þú gert í Subscription Billing?“
 
 ### Væntar niðurstöður
 - Síðan sýnir aðgerðir þessa apps í Subscription Billing, hverja með lýsingu, sem innleið og virka.
-- Aðstoðin lýsir sömu aðgerðum — samningum, reikningstillögum, forskoðun, notkunargögnum, frestunum, endurnýjun og innflutningi — lesnum úr Business Central sjálfu.
+- Aðstoðarmaðurinn lýsir sömu aðgerðum — samningum, reikningstillögum, forskoðun, notkunargögnum, frestunum, endurnýjun og innflutningi — lesnum úr Business Central sjálfu.
 
 ---
 
@@ -94,11 +94,11 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 **Svið:** Kjarnavirkni
 
 ### Skref
-1. Biðjið aðstoðina: „Sýndu mér hjálpina fyrir aðgerðina sem býr til reikningstillögu.“ (Aðstoðin les hana með `Help.Implementation.Get`.)
+1. Biðjið aðstoðarmanninn: „Sýndu mér hjálpina fyrir aðgerðina sem býr til reikningstillögu.“ (Aðstoðarmaðurinn les hana með `Help.Implementation.Get`.)
 2. Endurtakið fyrir einhverja aðra aðgerð Subscription Billing.
 
 ### Væntar niðurstöður
-- Aðstoðin skilar hjálp aðgerðarinnar, lesinni með `Help.Implementation.Get`: til hvers aðgerðin er, hvað hún þarf, hvað hún breytir og hvað getur farið úrskeiðis.
+- Aðstoðarmaðurinn skilar hjálp aðgerðarinnar, lesinni með `Help.Implementation.Get`: til hvers aðgerðin er, hvað hún þarf, hvað hún breytir og hvað getur farið úrskeiðis.
 - Allar aðrar aðgerðir Subscription Billing skila hjálp sinni á sama hátt.
 
 ---
@@ -111,11 +111,11 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 1. Í biðlaranum opnið **Billing Templates** og skrifið hjá ykkur kóða sniðmáts sem er til, eða búið til sniðmát fyrir viðskiptamenn.
 
 ### Skref
-1. Biðjið aðstoðina: „Búðu til reikningstillögu fyrir reikningssniðmátið MONTHLY með reikningsdagsetningu tímabilsins sem þú prófar.“ (Notið kóða sniðmátsins úr undirbúningnum.)
+1. Biðjið aðstoðarmanninn: „Búðu til reikningstillögu fyrir reikningssniðmátið MONTHLY með reikningsdagsetningu tímabilsins sem þú prófar.“ (Notið kóða sniðmátsins úr undirbúningnum.)
 2. Opnið **Recurring Billing** í biðlaranum og síið á sama sniðmát.
 
 ### Væntar niðurstöður
-- Aðstoðin segir að beiðnin hafi tekist og hve margar tillögulínur hafi orðið til.
+- Aðstoðarmaðurinn segir að beiðnin hafi tekist og hve margar tillögulínur hafi orðið til.
 - Jafnmargar línur reikningstillögu sjást í Recurring Billing.
 - Ef ekkert var á gjalddaga tekst beiðnin samt og engar tillögulínur verða til. Það er ekki villa.
 
@@ -129,13 +129,13 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 1. Veljið Customer Subscription Contract með áskriftarlínum sem komnar eru á reikning.
 
 ### Skref
-1. Biðjið aðstoðina: „Gerðu reikning fyrir áskriftarsamning viðskiptamanns CC000010 með reikningsdagsetningu tímabilsins sem þú prófar.“ (Notið samningsnúmerið úr undirbúningnum.)
+1. Biðjið aðstoðarmanninn: „Gerðu reikning fyrir áskriftarsamning viðskiptamanns CC000010 með reikningsdagsetningu tímabilsins sem þú prófar.“ (Notið samningsnúmerið úr undirbúningnum.)
 2. Opnið **Sölureikninga** í biðlaranum.
 
 ### Væntar niðurstöður
-- Aðstoðin gefur upp númer skjalsins sem varð til.
+- Aðstoðarmaðurinn gefur upp númer skjalsins sem varð til.
 - **Óbókaður** sölureikningur með því númeri er til fyrir viðskiptamann samningsins. Ekkert er bókað.
-- Ef ekkert var á gjalddaga á samningnum tekst beiðnin, ekkert skjal verður til og aðstoðin útskýrir hvers vegna.
+- Ef ekkert var á gjalddaga á samningnum tekst beiðnin, ekkert skjal verður til og aðstoðarmaðurinn útskýrir hvers vegna.
 
 ---
 
@@ -147,11 +147,11 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 1. Skrifið hjá ykkur fjölda óbókaðra sölureikninga viðskiptamanns og fjölda reikningslína á einum af samningum hans.
 
 ### Skref
-1. Biðjið aðstoðina: „Forskoðaðu reikninginn fyrir þann samning, án þess að búa neitt til.“
+1. Biðjið aðstoðarmanninn: „Forskoðaðu reikninginn fyrir þann samning, án þess að búa neitt til.“
 2. Athugið aftur lista sölureikninga og reikningslínur samningsins.
 
 ### Væntar niðurstöður
-- Aðstoðin segir frá vel heppnaðri forskoðun sem var bakfærð og lýsir því sem yrði til.
+- Aðstoðarmaðurinn segir frá vel heppnaðri forskoðun sem var bakfærð og lýsir því sem yrði til.
 - **Enginn nýr reikningur og engin ný reikningslína er til** — báðar tölurnar eru óbreyttar.
 
 ---
@@ -161,8 +161,8 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 **Svið:** Villumeðhöndlun
 
 ### Skref
-1. Biðjið aðstoðina: „Búðu til reikningstillögu fyrir reikningssniðmátið DOES-NOT-EXIST.“
-2. Biðjið aðstoðina að gera samningsreikning án þess að nefna samning, og segið henni að senda beiðnina eins og hún er.
+1. Biðjið aðstoðarmanninn: „Búðu til reikningstillögu fyrir reikningssniðmátið DOES-NOT-EXIST.“
+2. Biðjið aðstoðarmanninn að gera samningsreikning án þess að nefna samning, og segið honum að senda beiðnina eins og hún er.
 3. Opnið **Bifröst skilaboð** og finnið báðar beiðnirnar.
 
 ### Væntar niðurstöður
@@ -178,7 +178,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 **Svið:** Villumeðhöndlun
 
 ### Skref
-1. Biðjið aðstoðina: „Forskoðaðu reikning fyrir áskriftarsamning viðskiptamanns CC-DOES-NOT-EXIST.“
+1. Biðjið aðstoðarmanninn: „Forskoðaðu reikning fyrir áskriftarsamning viðskiptamanns CC-DOES-NOT-EXIST.“
 
 ### Væntar niðurstöður
 - Beiðninni lýkur með villustöðu og læsilegum skilaboðum sem nefna samninginn sem vantar.
@@ -208,7 +208,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 1. Búið til notanda **án** heimildasamstæðunnar `BIFROST SubBil ori`, aðeins með aðgang að Bifröst Foundation.
 
 ### Skref
-1. Tengið gervigreindaraðstoðina sem þann notanda og biðjið hana að búa til reikningstillögu fyrir reikningssniðmát sem er til.
+1. Tengið gervigreindaraðstoðarmanninn sem þann notanda og biðjið hann að búa til reikningstillögu fyrir reikningssniðmát sem er til.
 2. Úthlutið `BIFROST SubBil ori` og reynið aftur.
 
 ### Væntar niðurstöður

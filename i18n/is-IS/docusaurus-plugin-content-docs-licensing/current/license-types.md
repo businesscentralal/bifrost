@@ -124,7 +124,7 @@ Báðar tegundir leyfa geta sett þak á eigin mánaðarlega notkun:
   gjaldskyld skilaboð þess notanda í almanaksmánuðinum, hver sem gjaldfærslutegund þeirra er.
 
 Aðeins notendur með **BIFROST Full ori** eða **SUPER** geta breytt Mánaðarlegum skilaboðakvóta fyrirtækis.
-Leyfisstjórnandi án þessara heimilda sér reitinn skrifvarinn, einnig í breytingaham. Kvóti notanda er
+Leyfisstjóri án þessara heimilda sér reitinn skrifvarinn, einnig í breytingaham. Kvóti notanda er
 stilltur í Uppsetningu notanda Bifröst fyrir hvern notanda.
 
 `0` (sjálfgefið) þýðir engin takmörk. Þegar kvóta er náð er köllum hafnað með villu um uppurinn

@@ -4,12 +4,12 @@ title: "Bifröst Ísland Fjárstýring"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Íslensku bankarnir þínir í Business Central, úr aðstoð eða samþættingu: yfirlit og bankaafstemming, greiðslubunkar, erlendar greiðslur, kröfur og greiðslur þeirra, hjá Arion banka, Íslandsbanka, Kviku banka, Landsbankanum og sparisjóðunum, og kröfur hjá innheimtufyrirtækjunum Gjaldskilum og InKasso."
+description: "Íslensku bankarnir þínir í Business Central, úr aðstoðarmanni eða samþættingu: yfirlit og bankaafstemming, greiðslubunkar, erlendar greiðslur, kröfur og greiðslur þeirra, hjá Arion banka, Íslandsbanka, Kviku banka, Landsbankanum og sparisjóðunum, og kröfur hjá innheimtufyrirtækjunum Gjaldskilum og InKasso."
 ---
 
 # Bifröst Ísland Fjárstýring
 
-**Vinndu með íslensku bönkunum þínum úr Business Central, og úr aðstoðinni eða kerfinu sem þú notar
+**Vinndu með íslensku bönkunum þínum úr Business Central, og úr aðstoðarmanninum eða kerfinu sem þú notar
 nú þegar.** Bifröst Ísland Fjárstýring gerir samþættingu, tímasettri keyrslu eða aðstoðarmanni kleift að
 lesa yfirlit inn í bankaafstemmingu, skrá greiðslubunka í bankanum, stofna kröfur og fylgja
 þeim eftir, og staðfesta út frá bankayfirliti að greiðsla hafi verið greidd, hjá Arion banka, Íslandsbanka,

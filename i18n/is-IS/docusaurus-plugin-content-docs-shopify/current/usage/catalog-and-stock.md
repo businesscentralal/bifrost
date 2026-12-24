@@ -8,7 +8,7 @@ description: "Samstilla vörur og verð við Shopify verslun, senda birgðir á 
 
 # Vörur, verð, birgðir og viðskiptavinir
 
-Haltu því sem verslunin selur í takt við Business Central: vörum og verði, birgðum á hverjum birgðastað, viðskiptavinum og fyrirtækjum. Þú biður aðstoðina eða samþættinguna um hvert skref og ferð yfir niðurstöðuna á síðum Shopify Connector.
+Haltu því sem verslunin selur í takt við Business Central: vörum og verði, birgðum á hverjum birgðastað, viðskiptavinum og fyrirtækjum. Þú biður aðstoðarmanninn eða samþættinguna um hvert skref og ferð yfir niðurstöðuna á síðum Shopify Connector.
 
 ## Samstilla vörur og verð {#products-and-prices}
 

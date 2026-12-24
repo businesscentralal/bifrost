@@ -8,7 +8,7 @@ description: "Settu upp undirverktöku, reiknaðu og framkvæmdu vinnublaðið, 
 
 # Notkunardæmi undirverktaka
 
-Þessi dæmi hjálpa framleiðsluskipuleggjanda, innkaupafulltrúa eða stjórnanda framleiðslu að stýra undirverktöku með aðstoð eða samþættingu og yfirfara niðurstöðuna í Business Central. Ljúktu fyrst við [forsendurnar](./index.md#before-you-start). Dæmin nota sýnigögn; aðstoðin les tiltækar aðgerðir úr uppsettu umhverfi þínu.
+Þessi dæmi hjálpa framleiðsluskipuleggjanda, innkaupafulltrúa eða kerfisstjóra framleiðslu að stýra undirverktöku með aðstoðarmanni eða samþættingu og yfirfara niðurstöðuna í Business Central. Ljúktu fyrst við [forsendurnar](./index.md#before-you-start). Dæmin nota sýnigögn; aðstoðarmaðurinn les tiltækar aðgerðir úr uppsettu umhverfi þínu.
 
 ## Settu upp undirverktöku fyrir fyrirtæki {#configure-subcontracting-for-a-company}
 

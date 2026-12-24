@@ -4,12 +4,12 @@ title: "Bifröst sjálfbærni"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Losun, sjálfbærnireikningar, skorkort og sjálfbærnibækur í Business Central úr aðstoð eða samþættingu."
+description: "Losun, sjálfbærnireikningar, skorkort og sjálfbærnibækur í Business Central úr aðstoðarmanni eða samþættingu."
 ---
 
 # Bifröst sjálfbærni
 
-Bifröst sjálfbærni gerir fjármála- og sjálfbærniteymum kleift að nota sjálfbærniforrit Microsoft í Business Central úr aðstoð eða samþættingu: lesa losun og stöður reikninga, viðhalda reikningum, flokkum og markmiðum og undirbúa, athuga, forskoða og bóka sjálfbærnibækur. Hún notar staðlaða sjálfbærnirökfræði Business Central, svo niðurstöðurnar birtast á stöðluðum sjálfbærnisíðum.
+Bifröst sjálfbærni gerir fjármála- og sjálfbærniteymum kleift að nota sjálfbærniforrit Microsoft í Business Central úr aðstoðarmanni eða samþættingu: lesa losun og stöður reikninga, viðhalda reikningum, flokkum og markmiðum og undirbúa, athuga, forskoða og bóka sjálfbærnibækur. Hún notar staðlaða sjálfbærnirökfræði Business Central, svo niðurstöðurnar birtast á stöðluðum sjálfbærnisíðum.
 
 :::tip[Dæmi um fyrirmæli]
 „Sýndu stöðu og nettóbreytingu sjálfbærnireiknings GUIDE475 fyrir desember 2026.“
@@ -32,7 +32,7 @@ Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 
 ## Áður en þú byrjar {#before-you-start}
 
-1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.
+1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoðarmann þinn eða samþættingu.
 2. Settu upp Bifröst sjálfbærni á Business Central 29.0 eða nýrri. Sjálfbærniforrit Microsoft verður að vera uppsett. Láttu kerfisstjóra setja sjálfbærni upp í Business Central: mælieiningu losunar í uppsetningu sjálfbærni, eða að minnsta kosti einn sjálfbærnireikning, svo aðgerðirnar bjóðist. Bættu við flokkum, bókum og skorkortum eftir því sem þú notar þau. Það er enginn sérstakur rofi.
 3. Biddu kerfisstjórann um fulla heimildasamstæðu forritsins og þær heimildir í Business Central sem sjálfbærnivinnan krefst. Heimildasamstæðan til lestrar getur ekki breytt neinu. Bókun krefst sérstakrar bókunarheimildar sem er ekki hluti af fullu heimildasamstæðunni eða lestrarheimildasamstæðunni.
 4. Prófaðu vinnuna fyrst með sýnigögnum og yfirfarðu niðurstöðurnar í Business Central.

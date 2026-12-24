@@ -31,7 +31,7 @@ Ef kallarinn er ekki leyfður sýnir síðan þessa viðvörun: *Þetta er nýr 
 Veldu **Samþykkja** til að leyfa upprunann, eða **Hætta við** til að loka síðunni án þess að
 samþykkja hann. Þar til þú samþykkir hann er skilaboðum frá upprunanum hafnað. Ef kallarinn er ekki
 leyfður er **Samþykkja** hafnað þar til kallarinn er leyfður — annaðhvort með **Leyfa þennan kallara**
-ef þú hefur heimild, eða af stjórnanda á **Bifrastarkallarar**. Notandi án þeirrar heimildar sér
+ef þú hefur heimild, eða af kerfisstjóra á **Bifrastarkallarar**. Notandi án þeirrar heimildar sér
 viðvörunina og getur ekki samþykkt setuna.
 
 Ef slökkt er á **Leyft** fyrir kallara á **Bifrastarkallarar** fara allir upprunar setu sem samþykktir
