@@ -64,6 +64,12 @@ Kardio does not show whether a transaction is pending or declined, so such trans
 setup and for what happens when you import the same period again, see
 [Import card transactions from Kardio](/iceland-treasury/usage/statement-import/#import-card-transactions-from-kardio).
 
+## Card imports from Síminn Pay {#card-imports-from-siminn-pay}
+
+The summary shows the same fields as for Kardio. The ending balance is calculated here too, because Síminn Pay does not
+send it. Only approved transactions are imported. For the setup and for what stops the import, see
+[Import card transactions from Síminn Pay](/iceland-treasury/usage/statement-import/#import-card-transactions-from-siminn-pay).
+
 ## Good to know
 
 - Every imported statement is also checked against the open payments of the account. A payment the

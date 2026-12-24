@@ -64,6 +64,12 @@ Kardio sýnir ekki hvort færsla er í bið eða hvort henni var hafnað og þv�
 hvað gerist þegar sama tímabil er flutt inn aftur, sjá
 [Flytja inn kortafærslur frá Kardio](/iceland-treasury/usage/statement-import/#import-card-transactions-from-kardio).
 
+## Kortafærslur frá Síminn Pay {#card-imports-from-siminn-pay}
+
+Samantektin sýnir sömu reiti og fyrir Kardio. Lokastaðan er líka reiknuð hér því að Síminn Pay sendir hana ekki. Aðeins
+samþykktar færslur eru fluttar inn. Um uppsetninguna og hvað stöðvar innflutninginn, sjá
+[Flytja inn kortafærslur frá Síminn Pay](/iceland-treasury/usage/statement-import/#import-card-transactions-from-siminn-pay).
+
 ## Gott að vita {#good-to-know}
 
 - Hvert innflutt yfirlit er líka borið saman við opnar greiðslur reikningsins. Greiðsla sem yfirlitið

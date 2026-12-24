@@ -107,6 +107,58 @@ línunum og sannar því ekki að allar færslur hafi borist. Berðu hana saman 
 
 Færslu sem er þegar á opnu eða bókuðu yfirliti sama bankareiknings er sleppt, nema leyft sé að tvítaka færslur á
 afstemmingunni. Kort frá Landsbankanum virka eins.
+## Flytja inn kortafærslur frá Síminn Pay {#import-card-transactions-from-siminn-pay}
+
+Þú getur afstemmt fyrirtækjakort frá Síminn Pay á sama hátt og bankareikning. Hvert kort á sinn bankareikning í
+Business Central.
+
+### Settu upp bankareikninginn fyrir Síminn Pay kort
+
+1. Settu Síminn Pay upp sem kortaþjónustu í Bifröst.
+2. Stofnaðu bankareikning fyrir kortið og veldu `SIMINN-CARD-IN` í **Innflutningssnið bankayfirlits**. Ef sniðið
+   vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Síminn Pay á síðunni **Bifröst Ísland Fjárstýring - uppsetning**.
+3. Settu kortakóðann frá Síminn Pay í reitinn **Númer bankareiknings**. Há- og lágstafir skipta ekki máli. Reiturinn
+   tekur 30 stafi: ef kóðinn er lengri skaltu setja inn fyrstu 30 stafina. Innflutningurinn stöðvast ef þeir eiga við
+   fleiri en eitt kort með færslur á tímabilinu.
+4. Hafðu **gjaldmiðilskóðann** auðan ef kortið er í heimagjaldmiðli. Annars seturðu inn gjaldmiðil kortsins.
+5. Gefðu notandanum heimildasamstæðuna `BIFROST TCard ori` eða `BIFROST Full ori`.
+
+### Hvað er flutt inn frá Síminn Pay
+
+- Lesið er frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, þó aldrei lengra en til dagsins í
+  dag. Ef ekkert yfirlit hefur verið bókað á bankareikninginn er lesið eitt ár aftur í tímann frá þeirri dagsetningu.
+  Ekki er beðið um upphafsdag.
+- Aðeins samþykktar færslur eru fluttar inn. Færslum sem eru í bið, var hafnað, voru afturkallaðar eða bakfærðar er
+  sleppt.
+- Hver færsla verður ein lína með dagsetningu, upphæð, færsluauðkenni, söluaðila, korthafa og athugasemd. Kaup eru í
+  mínus og endurgreiðslur í plús. Dagsetningin miðast við UTC.
+- Upphæð línunnar er færsluupphæðin frá Síminn Pay. Þóknun og uppgjörsupphæð eru ekki hluti af henni. Þær sjást í
+  sundurliðun línunnar, uppgjörsupphæðin sem upprunaleg upphæð án gjaldmiðils.
+- Til að sjá allt sem innflutningurinn geymir frá Síminn Pay, til dæmis deild og flokk, velur þú línuna og síðan
+  **Sundurliðun** í valmyndinni **Bankayfirlitslínur**. Gildi sem er lengra en 250 stafir heldur áfram í tölusettum
+  línum.
+- Innflutningurinn stöðvast með villu og engar línur bætast við ef:
+  - færsla er í öðrum gjaldmiðli en bankareikningurinn. Upphæðum er aldrei umbreytt og því geta kaup erlendis stöðvað
+    innflutninginn.
+  - færslu vantar auðkenni, upphæð, gjaldmiðil eða dagsetningu, eða auðkennið er lengra en 50 stafir.
+  - staða færslu er óþekkt eða færslan er hvorki kaup (`DEBIT`) né endurgreiðsla (`CREDIT`).
+  - kaup á kortinu, eða endurgreiðslur á kortinu, eru bæði með jákvæðar og neikvæðar upphæðir.
+  - Síminn Pay skilar villu.
+- Ef ekkert er til að flytja inn koma kortakóðinn og tímabilið fram í skilaboðunum. Athugaðu kortakóðann ef þú áttir von
+  á færslum.
+
+### Lokastaða og samantekt fyrir Síminn Pay
+
+Síminn Pay sendir ekki stöðu yfirlits. **Lokastaða yfirlits** er **Staða síðasta yfirlits** að viðbættri samtölu allra
+lína á afstemmingunni. Ef síðasta staða er 10.000 og samtala línanna er -2.500 er lokastaðan 7.500. Talan er reiknuð út
+frá línunum og sannar því ekki að allar færslur hafi borist. Veldu **Sýna samantekt** í tilkynningunni til að sjá báðar
+stöðurnar og fjölda lína.
+
+### Flytja sama tímabil frá Síminn Pay inn aftur
+
+Færslu sem er þegar á opnu eða bókuðu yfirliti sama bankareiknings er sleppt, nema leyft sé að tvítaka færslur á
+afstemmingunni. Kort frá Landsbankanum virka eins.
+
 
 ## Hvað appið gerir eftir innfærsluna
 

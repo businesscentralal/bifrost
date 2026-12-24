@@ -110,6 +110,56 @@ the balance in Kardio.
 
 A transaction that is already on an open or posted statement of the same bank account is skipped, unless **Allow
 Duplicated Transactions** is turned on for the reconciliation. This is also how Landsbankinn cards work.
+## Import card transactions from Síminn Pay {#import-card-transactions-from-siminn-pay}
+
+You can reconcile a Síminn Pay company card in the same way as a bank account. Each card has its own bank account in
+Business Central.
+
+### Set up the bank account for a Síminn Pay card
+
+1. Set up Síminn Pay as a card provider in Bifröst.
+2. Create a bank account for the card and choose `SIMINN-CARD-IN` in **Bank Statement Import Format**. If the format is
+   missing, choose **Recreate Setup Data** on the Síminn Pay line on **Bifrost Iceland Treasury Setup**.
+3. Enter the card code from Síminn Pay in **Bank Account No.** Upper and lower case do not matter. The field holds 30
+   characters: for a longer code, enter the first 30. The import stops if they fit more than one card with transactions
+   in the period.
+4. Leave **Currency Code** blank if the card is in your local currency. Otherwise enter the currency of the card.
+5. Give the user the permission set `BIFROST TCard ori`, or `BIFROST Full ori`.
+
+### What is imported from Síminn Pay
+
+- The import reads from the day after the last posted statement to the statement date, and never later than today. If the
+  bank account has no posted statement, it reads one year back from that date. You are not asked for a start date.
+- Only transactions with the status Approved are imported. Pending, rejected, cancelled and reversed transactions are
+  left out.
+- Each transaction becomes one line with date, amount, transaction ID, merchant, card holder and comment. A purchase is
+  negative and a refund is positive. The date is the date in UTC.
+- The line amount is the transaction amount from Síminn Pay. The fee and the settlement amount are not part of it. You
+  can see them in the details of the line, the settlement amount as **Original Amount** without a currency.
+- To see everything the import keeps from Síminn Pay, such as department and category, select the line and choose
+  **Details** in the **Bank Statement Lines** menu. A value over 250 characters continues in numbered rows.
+- The import stops with an error and adds no lines if:
+  - a transaction is in another currency than the bank account. Amounts are never converted, so a purchase abroad can
+    stop the import.
+  - a transaction has no ID, amount, currency or date, or its ID is longer than 50 characters.
+  - a transaction has an unknown status, or is neither a purchase (`DEBIT`) nor a refund (`CREDIT`).
+  - purchases on the card, or refunds on the card, have both positive and negative amounts.
+  - Síminn Pay returns an error.
+- If there is nothing to import, the message names the card code and the period. Check the card code if you expected
+  transactions.
+
+### Ending balance and summary for Síminn Pay
+
+Síminn Pay does not send a statement balance. **Statement Ending Balance** is **Balance Last Statement** plus the total
+of all lines on the reconciliation. If the last balance is 10,000 and the lines total -2,500, the ending balance is
+7,500. The figure is calculated from the lines, so it does not prove that every transaction has arrived. Choose **Show
+summary** on the notification to see both balances and the number of lines.
+
+### Import the same Síminn Pay period again
+
+A transaction that is already on an open or posted statement of the same bank account is skipped, unless **Allow
+Duplicated Transactions** is turned on for the reconciliation. This is also how Landsbankinn cards work.
+
 
 ## What the app does after the import
 
