@@ -125,15 +125,13 @@ Staðan sýnir aldrei heiti eða gildi leyndarmála.
   **Villuleitarstilling beiðna** í Uppsetningu Bifröst er efnið geymt í heild meðan þú leitar að villu;
   slökktu á stillingunni aftur þegar því er lokið.
 
-Kerfisstjóri Business Central setur Bifrost Iceland upp við hlið Foundation, leyfir útsendar HTTP-beiðnir í Uppsetningarleiðsögn Bifröst og slær innskráningarupplýsingar inn á **Uppsetning Bifröst Ísland**. Bókari eða kerfisstjóri athugar **Kennitölu** í **Fyrirtækjaupplýsingum** og lykilorð innheimtuaðila í Skilagrein. Byrjaðu á **Prófun** hjá Skattinum. Ef gildi vantar, spurðu ráðgjafann þinn.
+Kerfisstjóri Business Central setur Bifrost Iceland upp við hlið Foundation, leyfir útsendar HTTP-beiðnir í Uppsetningarleiðsögn Bifröst og slær innskráningarupplýsingar inn á **Uppsetning Bifröst Ísland**. Bókari eða kerfisstjóri athugar **Kennitölu** í **Fyrirtækjaupplýsingum** og lykilorð innheimtuaðila í Skilagrein. Byrjaðu á **Prófun** hjá Skattinum.
 
 Gengi Seðlabanka Íslands, uppflettingar á island.is og íslensk viðmiðunargögn krefjast engrar utanaðkomandi innskráningar. Heimild: [Sæktu forritið](/iceland/#get-it).
 
 ::what-you-need{app="iceland"}
 
 Prófun og Raun hjá Skattinum hafa hvort sitt lykilorð. Byrjaðu á **Prófun**. Kennitalan er **Kennitala** í **Fyrirtækjaupplýsingum**, ekki lykilorð á þessari síðu. Sé lykilorð fjármagnstekjuskatts ekki geymt er staðgreiðslulykilorðið notað.
-
-Síða útgefanda er ekki nefnd í útgefnum leiðbeiningum; spurðu ráðgjafann þinn. Skjalfest heimild: [Uppsetning Bifröst Ísland](https://docs.bifrost.origo.is/is-is/help/iceland/iceland-setup/#umsja)
 
 Viðskiptavinurinn slær hvert leyndarmál inn á síðu Business Central með **Skrá**-aðgerðunum. Aldrei senda leyndarmál í tölvupósti eða spjalli. Síðan segir aðeins **Geymt** eða **Ekki skráð**.
 
@@ -147,7 +145,6 @@ Bókari eða kerfisstjóri: settu Kennitölu í Fyrirtækjaupplýsingum sem kenn
 Kerfisstjóri Business Central: veittu heimildasamstæðurnar sem nefndar eru í yfirliti Íslands þeim sem mega hlaða þjóðskrá, senda skil eða senda SMS.
 Byrjaðu á prófunarumhverfi Skattsins. Skiptu yfir í Raun þegar skil hafa verið athuguð frá upphafi til enda.
 Viðskiptavinurinn slær hvert leyndarmál inn á síðu Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
-Ef uppsetningargildi vantar eða er óljóst, spurðu ráðgjafann þinn.
 ```
 
 ## Prófaðu þetta

@@ -29,32 +29,7 @@ leyfðar.
 
 ## Prófun kortaþjónustu í sandkassa {#testing-a-card-provider-in-a-sandbox}
 
-Dálkurinn **Prófun í sandkassa** er aðeins til lestrar. Hann sýnir **Já** þegar óútgefin kortaþjónusta
-er virkjuð til prófunar með flutningsleið sem er staðfest að sé ekki raunumhverfi. Þetta á við í
-sandkassa í netþjónustu (SaaS) eða í þróunaruppsetningu á eigin þjóni þar sem forritið er birt sem
-**Dev**. Bankalínur sýna alltaf **Nei**. Dálkurinn lýsir uppsetningunni; hann staðfestir hvorki að
-tenging hafi tekist né að greiðsla hafi farið fram.
-
-Til að undirbúa línu kortaþjónustu fyrir prófun:
-
-1. Veldu **Prófun** eða **Þróun** í **Umhverfi**. Bæði nota prófunarhýsil þjónustunnar þar sem hann
-   er til. **Sjálfgefið** notar raunumhverfisútfærsluna og er hafnað fyrir óútgefna kortaþjónustu,
-   rétt eins og **Raunumhverfi**.
-2. Kveiktu á **Virkjað**. Ef skilyrðin um sandkassa og flutningsleið eru uppfyllt sýnir **Prófun í
-   sandkassa** gildið **Já**. Það að virkja línuna sendir eitt og sér enga beiðni til þjónustunnar.
-3. Slökktu á **Virkjað** þegar prófun er lokið.
-
-Ef prófunarhýsill hefur ekki verið settur upp fyrir þjónustuna er beiðninni hafnað áður en hún er
-send. Hafðu línuna óvirka; ekki skipta yfir í raunumhverfi til að komast fram hjá höfnuninni.
-
-Útgáfuvörnin sýnir þessi tvö skilaboð orðrétt:
-
-- Utan viðeigandi sandkassa eða þróunaruppsetningar: „Þessi kortaþjónusta hefur ekki verið gefin út.“
-- Í viðeigandi uppsetningu með flutningsleið í raunumhverfi: „Óútgefna kortaþjónustu má aðeins nota með prófunar-, þróunar- eða líkingarflutningsleið.“
-
-Síðasta flutningsleiðin í skilaboðunum er prófunarflutningsleið sem kallar ekki á neinn hýsil; hún er
-ekki valkostur í valmyndinni **Umhverfi**. Ekkert breytist fyrir fyrirtæki í raunumhverfi: þar er ekki
-hægt að virkja óútgefna kortaþjónustu. Útgefnar kortaþjónustur falla utan þessarar sandkassareglu.
+Dálkurinn **Prófun í sandkassa** er aðeins til lestrar og sýnir **Já** þegar óútgefin kortaþjónusta er virkjuð til prófunar í viðeigandi sandkassa eða þróunaruppsetningu með flutningsleið utan raunumhverfis; bankalínur sýna alltaf **Nei**. Hann lýsir uppsetningunni og staðfestir hvorki að tenging hafi tekist né að greiðsla hafi farið fram.
 
 ## Upplýsingar {#information}
 
