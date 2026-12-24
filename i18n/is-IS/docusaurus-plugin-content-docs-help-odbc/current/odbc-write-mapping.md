@@ -36,9 +36,13 @@ Ef textinn segir að ekki hafi verið hægt að athuga ytri töfluna var kerfiss
 
 ## SQL-forskoðun
 
+*Væntanlegt í ODBC 28.0.1; ekki í boði í eldri útgáfum.*
+
 Þegar **Athuga vörpun** hefur lesið gagnagerðir allra reita sýnir spjaldið setninguna fyrir eina línu. Hvert `?` stendur fyrir eitt gildi; gildin sjálf eru aldrei sýnd.
 
 ## Hvernig gildi eru skrifuð
+
+*Væntanlegt í ODBC 28.0.1; ekki í boði í eldri útgáfum.*
 
 - Dagsetning með tíma er alltaf skrifuð í UTC, líka í datetime2-dálk.
 - Tóm dagsetning eða tómur tími verður NULL. Tómur texti helst tómur texti.

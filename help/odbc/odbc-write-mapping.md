@@ -36,9 +36,13 @@ If the text says that the external table could not be checked, the catalogue was
 
 ## SQL preview
 
+*Coming in ODBC 28.0.1; not available in earlier versions.*
+
 When **Check mapping** has read the data types of all fields, the card shows the statement for one row. Each `?` stands for one value; the values themselves are never shown.
 
 ## How values are written
+
+*Coming in ODBC 28.0.1; not available in earlier versions.*
 
 - A date and time is always written in UTC, also to a datetime2 column.
 - An empty date or time becomes NULL. Empty text stays empty text.
