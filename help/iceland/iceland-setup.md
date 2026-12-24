@@ -55,9 +55,9 @@ Umsjá is the service that delivers the national registry (Þjóðskrá). It nee
 
 | Field | Description |
 | --- | --- |
-| **SMS Client Type** | The gateway used to send SMS. Síminn is the gateway of this version. |
-| **Síminn Default Sender ID** | The sender shown on the text message when the request does not name one, up to 11 characters. |
-| **Credentials** | Whether the Síminn magnSMS user name and password are stored. |
+| **SMS Client Type** | The gateway used to send SMS: **Síminn** or **Nova**. The page shows the group of the gateway you choose. |
+| **Síminn Default Sender ID**, **Nova Default Sender ID** | The sender shown on the text message when the request does not name one, up to 11 characters. |
+| **Credentials** | Whether the user name and password of the chosen gateway are stored. |
 
 ## Skatturinn
 
@@ -88,6 +88,7 @@ them with **Set New Version Credentials** on the same page. See [Skilagrein Coll
 | --- | --- |
 | **Set User Name**, **Set Password**, **Clear Credentials** | Enter or remove the Umsjá user name and password. |
 | **Set Síminn User Name**, **Set Síminn Password**, **Clear Síminn Credentials** | Enter or remove the Síminn magnSMS user name and password. |
+| **Set Nova User Name**, **Set Nova Password**, **Clear Nova Credentials** | Enter or remove the Nova user name and password. |
 | **Set VAT Password**, **Set Payroll Password**, **Set Capital Income Tax Password** | Enter the password of that Skatturinn service for the environment chosen in **Skatturinn Client Type**. |
 | **Clear Skatturinn Passwords** | Removes the stored VAT, payroll and capital income tax passwords of the chosen environment. |
 | **App Secrets** | Opens [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/) filtered to this app, to see which credentials are stored, when they were entered and by whom. |

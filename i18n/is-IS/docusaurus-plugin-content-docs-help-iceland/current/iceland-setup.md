@@ -56,9 +56,9 @@ Umsjá er þjónustan sem afhendir þjóðskrá (Þjóðskrá Íslands). Hún kr
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Tegund SMS biðlara** | Gáttin sem notuð er til að senda SMS. Síminn er gátt þessarar útgáfu. |
-| **Sjálfgefið sendandanúmer Símans** | Sendandinn sem birtist á smáskilaboðunum þegar beiðnin tilgreinir engan, að hámarki 11 stafir. |
-| **Innskráningarupplýsingar** | Hvort notandanafn og lykilorð Símans magnSMS eru geymd. |
+| **Tegund SMS biðlara** | Gáttin sem notuð er til að senda SMS: **Síminn** eða **Nova**. Síðan sýnir flokk þeirrar gáttar sem þú velur. |
+| **Sjálfgefið sendandanúmer Símans**, **Sjálfgefið sendandanúmer Nova** | Sendandinn sem birtist á smáskilaboðunum þegar beiðnin tilgreinir engan, að hámarki 11 stafir. |
+| **Innskráningarupplýsingar** | Hvort notandanafn og lykilorð gáttarinnar sem er valin eru geymd. |
 
 ## Skatturinn {#skatturinn}
 
@@ -67,7 +67,7 @@ fjármagnstekjuskatti.
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Tegund biðlara Skattsins** | **Raun** kallar á framleiðsluþjónustu Skattsins. **Prófun** kallar á prófunarumhverfi Skattsins. Raun- og prófunarumhverfið hafa hvort sitt lykilorð. Byrjaðu á **Prófun**. |
+| **Tegund biðlara Skattsins** | **Raun** kallar á þjónustu Skattsins í raunumhverfi. **Prófun** kallar á prófunarumhverfi Skattsins. Raun- og prófunarumhverfið hafa hvort sitt lykilorð. Byrjaðu á **Prófun**. |
 | **VSK lykilorð** | Hvort lykilorð vefþjónustu virðisaukaskatts er geymt. Kennitalan er lesin úr **Kennitala** í **Fyrirtækjaupplýsingum**, ekki af þessari síðu. |
 | **Staðgreiðslu lykilorð** | Hvort lykilorð vefþjónustu staðgreiðslu er geymt. |
 | **Lykilorð fjármagnstekjuskatts** | Hvort lykilorð fjármagnstekjuskatts er geymt. Sé það ekki geymt er staðgreiðslu lykilorðið notað í staðinn. |
@@ -90,6 +90,7 @@ biðlaraleyndarmál í staðinn; skráðu þau með **Skrá auðkenni nýrrar ú
 | --- | --- |
 | **Skrá notandanafn**, **Skrá lykilorð**, **Hreinsa innskráningarupplýsingar** | Sláðu inn eða fjarlægðu notandanafn og lykilorð Umsjár. |
 | **Skrá notandanafn Símans**, **Skrá lykilorð Símans**, **Hreinsa innskráningarupplýsingar Símans** | Sláðu inn eða fjarlægðu notandanafn og lykilorð Símans magnSMS. |
+| **Skrá notandanafn Nova**, **Skrá lykilorð Nova**, **Hreinsa innskráningarupplýsingar Nova** | Sláðu inn eða fjarlægðu notandanafn og lykilorð Nova. |
 | **Skrá VSK lykilorð**, **Skrá staðgreiðslu lykilorð**, **Skrá lykilorð fjármagnstekjuskatts** | Sláðu inn lykilorð viðkomandi þjónustu Skattsins fyrir umhverfið sem valið er í **Tegund biðlara Skattsins**. |
 | **Hreinsa lykilorð Skattsins** | Fjarlægir geymd lykilorð virðisaukaskatts, staðgreiðslu og fjármagnstekjuskatts valins umhverfis. |
 | Endurnýja stöðu öruggrar tengingar | Athugar öruggu tenginguna aftur og uppfærir stöðu hennar. |
@@ -151,7 +152,7 @@ Ef uppsetningargildi vantar eða er óljóst, spurðu ráðgjafann þinn.
 
 ## Prófaðu þetta
 
-Tengdu aðstoðina við sandkassafyrirtækið fyrst. Ekki senda raunskil á meðan **Tegund biðlara Skattsins** er enn í skoðun.
+Tengdu aðstoðarmanninn við sandkassafyrirtækið fyrst. Ekki senda raunskil á meðan **Tegund biðlara Skattsins** er enn í skoðun.
 
 1. „Hvaða tegund biðlara Skattsins notar þetta fyrirtæki?“ Staðfestu að svarið sé **Prófun** áður en einhver skilar. Heimild: [Uppsetning](/iceland/#set-it-up).
 2. „Flettu þessu fyrirtæki upp í þjóðskrá eftir kennitölu.“ Notaðu kennitöluna sem þegar er í Fyrirtækjaupplýsingum; límdu hana ekki inn í spjall. Heimild: [Hvað þú getur gert](/iceland/#what-you-can-do).

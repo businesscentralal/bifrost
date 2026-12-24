@@ -847,8 +847,8 @@
       "appId": "54d53040-b92f-4745-8980-89573b6b0463",
       "name": "Bifrost Iceland DocEx",
       "publisher": "Origo",
-      "summary": "Send and receive Peppol e-invoices through Advania and Unimaze from an assistant or integration: posted invoices out, received invoices in as purchase documents, with delivery status.",
-      "summary_is": "Sendu og taktu á móti rafrænum Peppol-reikningum í gegnum Advania og Unimaze úr aðstoð eða samþættingu: bókaða reikninga út, móttekna reikninga inn sem innkaupaskjöl, með afhendingarstöðu.",
+      "summary": "Send and receive Peppol e-invoices through Advania, Unimaze and Centara from an assistant or integration: posted invoices out, received invoices in as purchase documents, with delivery status.",
+      "summary_is": "Sendu og taktu á móti rafrænum Peppol-reikningum í gegnum Advania, Unimaze og Centara frá aðstoðarmanni eða samþættingu: bókaða reikninga út, móttekna reikninga inn sem innkaupaskjöl, með afhendingarstöðu.",
       "domains": [
         "finance",
         "documents"
