@@ -49,8 +49,8 @@ Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
 | **Markslóð** | Hvert gildið fer í niðurstöðunni. Notaðu punkta á milli hluta og eina markslóð fyrir hverja vörpun. |
 | **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. Þarf ekki fyrir **Fasti**. |
 | **Aðgerð** | Hvað er gert við gildið. Sjá [Aðgerðir í vörpunum](#operations). |
-| **Viðfang 1** | Fer eftir aðgerðinni: textinn, seinna gildið, nákvæmnin, eigindið sem á að leggja saman, varagildið, seinni listinn, sniðið, dagsetningarreglan eða seinni dagsetningin. |
-| **Viðfang 2** | Fer eftir aðgerðinni: nýi textinn, stefna námundunar, nákvæmni í **Deila**, þriðji listinn eða menningarheitið. |
+| **Viðfang 1** | Fer eftir aðgerðinni: textinn, seinna gildið, nákvæmnin, eigindið sem á að leggja saman, varagildið, seinni listinn, sniðið, dagsetningarreglan, seinni dagsetningin, upphafsstaðan eða mynstrið. |
+| **Viðfang 2** | Fer eftir aðgerðinni: nýi textinn, stefna námundunar, nákvæmni í **Deila**, þriðji listinn, menningarheitið, lengdin eða hópur í mynstri. |
 
 Til að nota niðurstöðu fyrri vörpunar í sama skrefi skaltu lesa `@_row.` og síðan markslóð hennar.
 
@@ -77,6 +77,12 @@ og notaðu síðan niðurstöðuna í síðara skrefi eins og svar aðgerðar.
 | **Sameina lista** | Sameinar tvo eða þrjá lista í þeirri röð sem þeir eru gefnir. Tvítekningar haldast. | Seinni listinn. | Þriðji listinn, ef hann er til. |
 | **Reikna dagsetningu** | Færir dagsetningu. Niðurstaðan er dagsetning. | Dagsetningarregla á borð við `-7D` eða `CM+10D`, eða **@-slóð** á hana. | |
 | **Dagar á milli** | Telur almanaksdaga frá upprunadagsetningunni að seinni dagsetningu. Talan er neikvæð þegar seinni dagsetningin er fyrr. | Seinni dagsetningin: dagsetning á borð við `2026-12-23`, slóð í inntakinu eða **@-slóð**. | |
+| **Snyrta** | Fjarlægir bil fremst og aftast, einnig dálkmerki, línuskil og föst bil. | | |
+| **Hástafir**, **Lágstafir** | Skrifar textann með hástöfum eða lágstöfum, óháð tungumáli notandans. | | |
+| **Hlutstrengur** | Klippir hluta úr textanum. Upphaf aftan við endann gefur auðan texta. | Upphafsstaðan, talin frá 1. | Lengdin. Autt merkir það sem eftir er af textanum. |
+| **Skipta út með reglulegri segð** | Skiptir út öllu sem passar við mynstur. Ef ekkert passar er textinn óbreyttur. | Mynstrið. | Nýi textinn, sem getur notað `$1` eða `${name}`. Autt fjarlægir það sem passar. |
+| **Sækja með reglulegri segð** | Skilar því fyrsta sem passar við mynstur, eða einum hópi þess. Ef ekkert passar stöðvast röðin, sjá hér að neðan. | Mynstrið. | Númer eða heiti hóps. Autt merkir alla samsvörunina. |
+| **Samsvarar reglulegri segð** | Segir hvort mynstur passar við textann, sem satt eða ósatt. | Mynstrið. | |
 | **Sníða tölu**, **Sníða dagsetningu** | Skrifar tölu eða dagsetningu sem texta. | .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. | .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
 
 Í útreikningi eru tölur skrifaðar með punkti sem tugabrotsmerki: `0.5`, ekki `0,5`. Gildi sem vantar eða er ekki tala
@@ -103,6 +109,27 @@ Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæ�
 
 Í hjálpinni sem fylgir uppsettu forriti er heilt dæmi á ensku sem hægt er að flytja inn og keyra. Biddu
 aðstoðarmanninn þinn að fletta því upp.
+
+#### Mynstur {#patterns}
+
+Notaðu einföldu aðgerðirnar fyrst: **Snyrta**, **Hlutstrengur** og **Skipta út texta**. Notaðu mynstur þegar textinn sem
+leitað er að hefur ákveðið form en ekki fast gildi. Mynstur er .NET regluleg segð og gerir greinarmun á há- og lágstöfum;
+skrifaðu `(?i)` fremst til að sleppa því. Mynstrið er alltaf skrifað í vörpunina: mynstri sem byrjar á `@` er hafnað, svo
+að utanaðkomandi texti ráði aldrei hverju er leitað að. Skrifaðu `[@]` fyrir mynstur sem byrjar á stafnum @.
+
+| Það sem þú vilt | Aðgerð | Viðfang 1 | Viðfang 2 | Niðurstaða |
+| --- | --- | --- | --- | --- |
+| Snúa við dagsetningunni `05/20/26` inni í texta | **Skipta út með reglulegri segð** | `\b(\d{2})/(\d{2})/(\d{2})\b` | `$2.$1.$3` | `20.05.26` |
+| Sækja reikningsnúmerið úr `Greiðsla á reikningi SR-10234` | **Sækja með reglulegri segð** | `SR-\d{5}` | | `SR-10234` |
+| Lítur þetta út eins og reikningsnúmer? | **Samsvarar reglulegri segð** | `^SR-\d{5}$` | | satt eða ósatt |
+
+- Til að leyfa texta þar sem ekkert passar skaltu bæta við síðari vörpun með **Sjálfgefið gildi** sem les markslóð
+  vörpunarinnar **Sækja með reglulegri segð**, til dæmis `@_row.found`, og skrifar í aðra markslóð.
+- Til að velja leið skaltu stilla skrefið á **Athugun** og bæta við árangursskilyrði, til dæmis `looksRight`
+  **Jafnt** `true`.
+- Mynstur sem tekur lengri tíma en eina sekúndu er stöðvað og röðin mistekst. Forðastu endurtekningu inni í endurtekningu,
+  til dæmis `(a+)+$`.
+- Villuboð nefna skrefið og markslóðina en aldrei textann sem leitað var í.
 
 ## Tímaáætlun {#schedule}
 

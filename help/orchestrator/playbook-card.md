@@ -49,8 +49,8 @@ in a new JSON object. It changes the playbook's data, without changing Business 
 | **Target Path** | Where to put the value in the result. Use dots to separate nested fields, and give each mapping a distinct target. |
 | **Source Path** | Where to read the value in the step's input, or an **@ path** to a value the run has already collected. Not needed for **Constant**. |
 | **Operation** | What is done with the value. See [Operations](#operations). |
-| **Argument 1** | Depends on the operation: the text, the second value, the precision, the property to add up, the fallback, the second list, the format, the date formula or the second date. |
-| **Argument 2** | Depends on the operation: the replacement text, the rounding direction, the precision of **Divide**, a third list or the culture. |
+| **Argument 1** | Depends on the operation: the text, the second value, the precision, the property to add up, the fallback, the second list, the format, the date formula, the second date, the start position or the pattern. |
+| **Argument 2** | Depends on the operation: the replacement text, the rounding direction, the precision of **Divide**, a third list, the culture, the length or the group of a pattern. |
 
 To use the result of an earlier mapping in the same step, read `@_row.` followed by its target path.
 
@@ -77,6 +77,12 @@ then use the result in a later step as you would an operation's answer.
 | **Join Lists** | Joins two or three lists in the order given. Duplicates are kept. | The second list. | A third list, if any. |
 | **Calculate Date** | Moves a date. The result is a date. | A date formula such as `-7D` or `CM+10D`, or an **@ path** to one. | |
 | **Days Between** | Counts the calendar days from the source date to a second date. The number is negative when the second date is earlier. | The second date: a date such as `2026-12-23`, a path in the input or an **@ path**. | |
+| **Trim** | Removes white space at the start and end, also tabs, line breaks and non-breaking spaces. | | |
+| **Upper Case**, **Lower Case** | Writes the text in upper or lower case, whatever the language of the user. | | |
+| **Substring** | Cuts out a part of the text. A start after the end gives an empty text. | The start position, from 1. | The length. Empty means the rest of the text. |
+| **Regex Replace** | Replaces every match of a pattern. Without a match the text is unchanged. | The pattern. | The replacement, which can use `$1` or `${name}`. Empty removes the match. |
+| **Regex Extract** | Gives the first match of a pattern, or one group of it. Without a match the row stops, see below. | The pattern. | The number or name of a group. Empty means the whole match. |
+| **Regex Is Match** | Tells whether a pattern matches, as true or false. | The pattern. | |
 | **Format Number**, **Format Date** | Writes a number or a date as text. | A .NET format string such as `0.00` or `dd.MM.yyyy`, not a Business Central format such as `<Day,2>.<Month,2>.<Year4>`. | A .NET culture name such as `is-IS`, picked from the lookup, or an **@ path** to a culture name or a language code. Empty gives neutral text. |
 
 In a calculation, write numbers with a dot for decimals: `0.5`, not `0,5`. A value that is missing or is not a number
@@ -103,6 +109,25 @@ in UTC. **Verify** finds a format or culture that cannot be used.
 
 The help that is installed with the app has a complete example that you can import and run. Ask your
 assistant to look it up.
+
+#### Patterns {#patterns}
+
+Use the simple operations first: **Trim**, **Substring** and **Replace Text**. Use a pattern when the text to find
+has a form rather than a fixed value. A pattern is a .NET regular expression and is case sensitive; write `(?i)` first to
+ignore case. It is always written in the mapping: a pattern that starts with `@` is refused, so that text from outside
+never decides what is matched. Write `[@]` for a pattern that starts with the character @.
+
+| What you want | Operation | Argument 1 | Argument 2 | Result |
+| --- | --- | --- | --- | --- |
+| Turn the date `05/20/26` inside a text around | **Regex Replace** | `\b(\d{2})/(\d{2})/(\d{2})\b` | `$2.$1.$3` | `20.05.26` |
+| Get the invoice number from `Payment of invoice SR-10234` | **Regex Extract** | `SR-\d{5}` | | `SR-10234` |
+| Does this look like an invoice number? | **Regex Is Match** | `^SR-\d{5}$` | | true or false |
+
+- To allow a text without a match, add a later **Default** that reads the target of the **Regex Extract**, for example
+  `@_row.found`, and writes another target.
+- To choose a path, set the step to **Check** and add a Success condition such as `looksRight` **Equals** `true`.
+- A pattern that takes more than one second is stopped, and the row fails. Avoid repeats inside repeats, such as `(a+)+$`.
+- Error messages name the step and the target, but never the text that was searched.
 
 ## Schedule
 
