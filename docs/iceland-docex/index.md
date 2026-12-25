@@ -111,8 +111,10 @@ Good to know about Centara:
   reason. Nothing is stored in Business Central, because it has no document to show the answer on.
   Centara is told that the answer was received when the inbox is read in the usual way. If you ask only
   to look at what is in the inbox, or ask that Centara is not told, the answer stays in the inbox.
-- An answer that matches no sent document stays in the Centara inbox. The reason why is reported each
-  time the inbox is read, until you decide to mark the answer as received.
+- An answer that cannot be read stays in the Centara inbox, whether it answers an invoice, a credit memo
+  or an order, and so does an answer to an invoice or a credit memo that matches no sent document. The
+  reason why is reported each time the inbox is read in the usual way, until you decide to mark the
+  answer as received.
 - Centara has no PDF of an answer.
 - Updating the delivery status also reads new answers. For a document that is already delivered, or whose
   delivery failed, an update that names no document finds only the answers Centara received in the last
