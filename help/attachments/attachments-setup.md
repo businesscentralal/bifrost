@@ -5,7 +5,8 @@ sidebar_position: 1
 ---
 
 **Bifrost Attachments Setup** brings together the storage connections and file account setup for
-this app. Open it from the **Apps** group on **Bifrost Setup**.
+this app. Open it from the **Apps** group on **Bifrost Setup**, or on the **Bifröst** page from **Setup**
+in the menu bar.
 
 The **Storage Connections** part shows the configured connections. Each connection binds a code to
 a Business Central file account. Open [Bifrost Storage Setup](/help/attachments/storage-setup/) to

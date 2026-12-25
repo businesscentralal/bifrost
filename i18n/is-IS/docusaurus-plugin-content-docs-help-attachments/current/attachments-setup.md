@@ -5,7 +5,8 @@ sidebar_position: 1
 ---
 
 **Uppsetning Bifröst viðhengja** safnar saman geymslutengingum og uppsetningu skráareikninga fyrir
-forritið. Opnaðu síðuna úr hópnum **Forrit** á **Uppsetning Bifröst**.
+forritið. Opnaðu síðuna úr hópnum **Forrit** á **Uppsetning Bifröst**, eða á síðunni **Bifröst** með
+hnappnum **Uppsetning** í valmyndastikunni.
 
 Hlutinn **Geymslutengingar** sýnir uppsettar tengingar. Hver tenging tengir kóða við skráareikning í
 Business Central. Opnaðu [Uppsetning Bifröst geymslu](/help/attachments/storage-setup/) til að viðhalda þeim.
