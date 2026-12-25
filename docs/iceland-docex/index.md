@@ -112,7 +112,9 @@ Good to know about Centara:
 - An answer that matches no sent document stays in the Centara inbox. The reason why is reported each
   time the inbox is read, until you decide to mark the answer as received.
 - Centara has no PDF of an answer.
-- Updating the delivery status also reads new answers. Centara lists a new document about 15 minutes
+- Updating the delivery status also reads new answers. For a document that is already delivered, or whose
+  delivery failed, an update that names no document finds only the answers Centara received in the last
+  30 days. Name the document to read an older answer. Centara lists a new document about 15 minutes
   after it was created, so a new answer can be missing until then.
 
 Set Centara up on [Document Exchange Setup](/help/iceland-docex/docex-setup/): choose the environment,
