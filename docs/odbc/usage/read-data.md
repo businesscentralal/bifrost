@@ -85,6 +85,8 @@ The file reference is temporary. Only the person who ran the read can use it, in
 
 Assistants can inspect source setup, test a connection, read metadata and run read-only queries. Changing the source's **Read only** setting does not give an assistant write access.
 
+*Coming in ODBC 28.0.1; not available in earlier versions.* Assistants write only through a released mapping on a separate write source. See [Write data](write-data.md).
+
 ## Text in old NAV and Business Central fields {#text-in-old-nav-and-business-central-fields}
 
 When the source is a NAV or Business Central database, notes and other text are often stored in BLOB fields, a field type that holds raw bytes rather than readable text.

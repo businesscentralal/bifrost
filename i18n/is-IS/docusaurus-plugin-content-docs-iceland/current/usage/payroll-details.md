@@ -10,6 +10,8 @@ description: "Taktu saman forsendur hvers útreiknings, geymdu reglulegar upplý
 
 Ein undantekning er til: við breytingu á **vistuðum óbókuðum launaseðli** má endurnýta forsendurnar sem voru vistaðar með honum. Ef öllum seðlinum er skipt út þarf allar forsendur aftur. Sjá [breytingu á óbókuðum launaseðli](/iceland/usage/payroll/#change-an-unposted-payslip).
 
+Einnig má sleppa sumum hlutföllum í lífeyrissjóð og til stéttarfélags þegar innheimtuaðilinn birtir sjálfgefið hlutfall. Þau eru tilgreind í töflunum hér að neðan og reglurnar eru í [Hvenær má sleppa hlutfalli](/iceland/usage/payroll/#default-percentages). Sjálfgefin hlutföll hafa aðeins verið prófuð gegn hermi innheimtuaðila, ekki gegn raunverulegum innheimtuaðila.
+
 Notaðu þennan gátlista áður en þú fylgir [launamánuði frá upphafi til enda](/iceland/usage/payroll-month/). Dæmin eiga við tilbúna starfsmanninn **GUIDE-531-EMP** og reiknaða dæmið fyrir september 2026. Þetta eru ekki sjálfgefin kjör eða hlutföll fyrir aðra starfsmenn.
 
 ## Gefðu alltaf upp
@@ -25,7 +27,7 @@ Notaðu þennan gátlista áður en þú fylgir [launamánuði frá upphafi til 
 | Hlutfall persónuafsláttar sem er nýtt hér | Upplýsingar starfsmanns um skattkort og skiptingu milli launagreiðenda | 100% |
 | Ónýttur persónuafsláttur inn í mánuðinn, einnig þegar hann er núll | Síðasti launaseðill og skattkortaupplýsingar starfsmanns | 0 kr.; ekki giska á eða reikna gildi sem vantar |
 | Frádráttarmörk lífeyrisiðgjalda | Viðeigandi skattareglur og yfirfarnar launaforsendur | Samtrygging 4%; séreign 4% |
-| Lífeyrissjóður, innheimtuaðili og iðgjaldshlutföll beggja aðila | Ráðningarkjör, vefur sjóðsins og sjóðalisti. Tvö sjóðsnúmer: númer sjóðsins hjá skilagrein.is (úr sjóðalista Skilagreinar) og númer Skattsins fyrir sama sjóð (úr birtum lista Skattsins yfir númer lífeyrissjóða). | Sjóður 9101, innheimtuaðili 9100, númer Skattsins samkvæmt lista; starfsmaður 4%, launagreiðandi 11,5% |
+| Skyldulífeyrissjóður og innheimtuaðili. Hlutföll starfsmanns og launagreiðanda þegar þau eru önnur en sjálfgefin hlutföll innheimtuaðilans eða hann birtir engin | Ráðningarkjör, vefur sjóðsins og sjóðalisti. Tvö sjóðsnúmer: númer sjóðsins hjá skilagrein.is (úr sjóðalista Skilagreinar) og númer Skattsins fyrir sama sjóð (úr birtum lista Skattsins yfir númer lífeyrissjóða). | Sjóður 9101, innheimtuaðili 9100, númer Skattsins samkvæmt lista; starfsmaður 4%, launagreiðandi 11,5% |
 | Útborgunarreikningur | Staðfestar bankaupplýsingar starfsmanns og bankareikningar starfsmanns | BANK-1 |
 | Forskoðun eða vistun og fjöldi launaseðla sem þú samþykkir að vista | Yfirfarið val þitt | Forskoða fyrst; vista einn launaseðil eftir yfirferð |
 
@@ -39,10 +41,10 @@ Starfsmaðurinn verður að vera til, virkur og án persónuverndarlokunar, með
 | Vikulaun eða laun á tveggja vikna fresti og hvaða greiðsla mánaðarins er reiknuð | Launadagatal og fyrri launaseðill | Tilgreindu aðra vikugreiðsluna; haltu forsendum persónuafsláttar mánaðarins samræmdum |
 | Aldursmörk lífeyrisiðgjalda | Viðeigandi sjóðsreglur og launaforsendur | 16–70 ára í þessu dæmi |
 | Yfirfærður persónuafsláttur maka | Skattkortaupplýsingar starfsmanns | Engin yfirfærsla í þessu dæmi |
-| Séreignarsjóður, innheimtuaðili, hlutur starfsmanns og hlutfall eða föst fjárhæð launagreiðanda | Samningur starfsmanns og vefur sjóðsins. Gefðu bæði númer sjóðsins hjá skilagrein.is og númer Skattsins fyrir sjóðinn. | Sjóður 9301, innheimtuaðili 9300, númer Skattsins samkvæmt lista; starfsmaður 4%, launagreiðandi 2% |
-| Endurhæfingarsjóður og hlutur launagreiðanda | Vefur sjóðsins og ráðningarkjör | VIRK-sjóður 9401, innheimtuaðili 9100; 0,1% |
-| Stéttarfélag, innheimtuaðili og félagsgjald | Kjarasamningur, vefur stéttarfélags og félagsaðild starfsmanns | Félag 9201, innheimtuaðili 9100; 0,7% |
-| Framlög launagreiðanda í sjóði stéttarfélags | Kjarasamningur og vefur stéttarfélags | Sjúkrasjóður 1%; orlofsheimilasjóður 0,25%; starfsmenntasjóður 0,3% |
+| Séreignarsjóður, innheimtuaðili og eigið hlutfall starfsmanns, sem þarf alltaf. Hlutfall launagreiðanda þegar það er annað en sjálfgefið hlutfall innheimtuaðilans eða hann birtir ekkert, eða föst fjárhæð | Samningur starfsmanns og vefur sjóðsins. Gefðu bæði númer sjóðsins hjá skilagrein.is og númer Skattsins fyrir sjóðinn. | Sjóður 9301, innheimtuaðili 9300, númer Skattsins samkvæmt lista; starfsmaður 4%, launagreiðandi 2% |
+| Endurhæfingarsjóður og innheimtuaðili. Hlutur launagreiðanda þegar hann er annar en sjálfgefið hlutfall innheimtuaðilans eða ekkert er birt | Vefur sjóðsins og ráðningarkjör | VIRK-sjóður 9401, innheimtuaðili 9100; 0,1% |
+| Stéttarfélag og innheimtuaðili. Félagsgjald þegar það er annað en sjálfgefið hlutfall innheimtuaðilans eða ekkert er birt | Kjarasamningur, vefur stéttarfélags og félagsaðild starfsmanns | Félag 9201, innheimtuaðili 9100; 0,7% |
+| Sjóðir stéttarfélags sem launagreiðandi greiðir í. Hlutfallið þegar það er annað en sjálfgefið hlutfall innheimtuaðilans eða ekkert er birt, eða fjárhæð | Kjarasamningur og vefur stéttarfélags | Sjúkrasjóður 1%; orlofsheimilasjóður 0,25%; starfsmenntasjóður 0,3% |
 | Orlofsprósenta, laun sem mynda stofn og hvort greiða eigi, leggja inn á orlofsreikning eða safna | Kjarasamningur og ráðningarsamningur | 10,17% af yfirvinnu eingöngu, greitt með launum |
 | Orlofstímar, ávinnsluaðferð, réttindi og upphafsstaða þegar orlof er áunnið | Samningur, fjarvistaskráning og fyrri laun | Notaðu sérstaka [orlofsleiðbeiningar](/iceland/usage/vacation-accrual/) við ávinnslu; í þessu dæmi er orlof greitt með launum |
 | Skattskyld hlunnindi, styrkir, skýringar og bifreiðaupplýsingar | Hlunnindasamningur, kostnaðargögn og síðasti launaseðill | Engin hlunnindi í þessu dæmi; tilgreindu bifreið við skráningu bifreiðahlunninda |
@@ -82,9 +84,17 @@ Stuttu fyrirmælin virka aðeins meðan aðstoðarmaðurinn hefur allar yfirfarn
 
 Aðstoðarmaðurinn ætti að biðja um það sem vantar. Höfnun útreiknings getur líka sýnt að gildi vanti eða séu ógild; leiðréttu þau áður en þú vistar.
 
-## Geymdu reglulegar upplýsingar í trúnaðarupplýsingum
+## Geymdu reglulegar upplýsingar í trúnaðarupplýsingum {#keep-recurring-details}
 
 Laun, starfshlutfall, lífeyrir, stéttarfélag, hlutfall persónuafsláttar og útborgunarreikningur geta verið geymd í **trúnaðarupplýsingum** starfsmanns. Notaðu fyrirliggjandi [launakóðatöflu og skráningarleiðbeiningar](/iceland/usage/payroll/#the-payroll-codes); ekki búðu til annað kóðasafn.
+
+Geymdu þetta á starfsmanninum þótt innheimtuaðilinn birti sjálfgefin hlutföll:
+
+- skyldulífeyrissjóðinn og innheimtuaðila hans;
+- hvaða launaliðir teljast til hvaða stofns;
+- skattgildin: hlutdeild í persónuafslætti, yfirfærðan afslátt, afslátt maka og frádráttar- og aldursmörk;
+- þegar við á: séreignarsjóð með eigin hlutfalli starfsmannsins, endurhæfingarsjóð og stéttarfélag, hvert með sínum innheimtuaðila;
+- umsamið hlutfall sem er annað en sjálfgefið hlutfall innheimtuaðilans.
 
 **Í dag gefur þú aðstoðarmanninum samt gildin.** Business Central heldur þessum starfsmannaupplýsingum lokuðum fyrir honum: vistun gerir ekki útreikningnum kleift að lesa þær sjálfkrafa. Skráðu eða uppfærðu þær á starfsmannaspjaldinu og gefðu aðstoðarmanninum síðan gildin sem eiga við. Önnur heimil heimild nýtist aðeins ef aðstoðarmaðurinn les hana í raun og sendir gildin með útreikningnum. Aðgangur að trúnaðarupplýsingum og heimild til launaútreiknings eru aðskildar heimildir; sjá [hver má sjá og breyta upplýsingunum](/iceland/usage/payroll/#who-can-see-payroll-details).
 
@@ -94,7 +104,8 @@ Laun, starfshlutfall, lífeyrir, stéttarfélag, hlutfall persónuafsláttar og 
 |---|---|
 | Forsendur tímabils vantar | Sæktu réttan mánuð og yfirfarðu skattþrep, persónuafslátt og tryggingagjaldshlutföll. Ekki nota tilbúin sjálfgefin gildi. |
 | Tímabil lokað | Yfirfarðu hvers vegna staðgreiðslu- eða innheimtutímabil er lokað. Fylgdu samþykktu ferli við enduropnun; hún afturkallar ekki skil sem hafa þegar verið send. |
-| Sjóðsnúmer eða skráningu vantar | Athugaðu númer sjóðs og innheimtuaðila í sjóðalistanum og skráningarupplýsingar sjóðsins. Gefðu aftur upp samþykktan sjóð og hlutföll. |
+| Sjóðsnúmer eða skráningu vantar | Athugaðu númer sjóðs og innheimtuaðila í sjóðalistanum og skráningarupplýsingar sjóðsins. Gefðu aftur upp samþykktan sjóð og innheimtuaðila. |
+| Hlutfall vantar og ekkert sjálfgefið er til | Lestu hvaða hlutfall vantar og hvers vegna, til dæmis að ekki tókst að lesa frá innheimtuaðilanum eða að hann birtir ekkert fyrir sjóðinn. Gefðu upp umsamið hlutfall. Gefðu aðeins upp 0 ef samið er um 0. |
 | Yfirfærðan persónuafslátt vantar | Tilgreindu ónýtta fjárhæð sérstaklega, líka þegar hún er núll. Hún verður að vera núll í janúar og má ekki vera neikvæð. |
 | Þegar bókað | Lestu bókaða launaseðilinn. Ekki breyta honum eða skrifa yfir hann; notaðu [bakfærsluferlið](/iceland/usage/payroll/#reverse-a-posted-payslip) þegar leiðrétting hefur verið samþykkt. Bakfærðu launaseðilinn og bakfærðu færslubókina sérstaklega með hefðbundinni bakfærsluaðgerð. |
 

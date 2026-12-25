@@ -68,6 +68,34 @@ Lína á síðunni **Keðjuatburðir Bifrastar** ræsir keðju þegar atburður 
 - Slökkt er á línu þegar hún hefur ræst um 1000 keyrslur á klukkustund. Þetta á ekki við línu sem keyrir strax með **Stöðva**. Atburðir sem falla ekki að afmörkuninni eru ekki taldir.
 - Eftir afritun fyrirtækis eða umhverfis er slökkt á öllum línum og afrituð verk keyra ekkert.
 
+### Athuga skjal fyrir útgáfu eða bókun {#check-a-document-before-release-or-posting}
+
+Fjórir atburðir athuga sölu- eða innkaupaskjal og geta stöðvað notandann áður en nokkuð gerist í skjalinu: **Söluskjal: fyrir útgáfu**, **Söluskjal: fyrir bókun**, **Innkaupaskjal: fyrir útgáfu** og **Innkaupaskjal: fyrir bókun**. Þegar keðjan endar á skrefinu **Stöðva með villu** er skjalið óbreytt: ekki gefið út, ekki bókað og ekkert númer er notað.
+
+- Einn atburður nær yfir allar tegundir skjala. Veldu tegundirnar með töfluafmörkuninni, til dæmis `WHERE(Document Type=CONST(Invoice))`.
+- Athugunin keyrir alltaf strax. Ef notandinn á óvistaða breytingu getur keðjan ekki svarað og **Ef athugun er ekki möguleg** ræður. Ekkert fer í biðröð.
+- Keðjan, og allar keðjur sem hún ræsir, mega aðeins vera með skref sem lesa. Leyfilegt er að spyrja mállíkan. Ekki er hægt að kveikja á línu með annarri keðju og þetta er athugað aftur í hverri keyrslu.
+- Keðjan fær tegund og númer skjalsins, númer viðskiptamanns eða lánardrottins og bókunardagsetningu, dagsetningu skjals og gjalddaga. Dagsetning sem er ekki fyllt út berst sem tómur texti.
+- Bókun á skjali sem er enn opið ræsir aðeins atburðinn **fyrir bókun**. Forskoðun bókunar ræsir engan atburð.
+- Bókun í bakgrunni gefur opið skjal fyrst út og ræsir þá atburðinn **fyrir útgáfu** og síðan **fyrir bókun** þegar verkið keyrir. Ef verkið er stöðvað er skjalið áfram útgefið.
+
+Engin athugun er gerð í tveimur tilvikum:
+
+- **Samþykktarverkflæði gefur skjalið út.** Atburðurinn **fyrir bókun** athugar það samt, svo notaðu hann ef fyrirtækið notar samþykktir. Innkaupapöntun sem er samþykkt og send lánardrottni er ekki athuguð áður en hún er send.
+- **Business Central býr skjalið til þegar bókaður reikningur eða kreditreikningur er afturkallaður eða leiðréttur.** Kreditreikningur sem notandi býr til er athugaður.
+
+#### Dæmi: gjalddagi verður að vera virkur dagur {#example-the-due-date-must-be-a-working-day}
+
+Dæmið þarf Bifröst Ísland, sem þekkir íslenska frídaga. Stofnaðu línu með atburðinum **Söluskjal: fyrir bókun**, töfluafmörkuninni `WHERE(Document Type=CONST(Invoice))` og **Ef athugun er ekki möguleg** stillt á **Stöðva**. Keðjan er með þrjú skref:
+
+1. Skrefið **Stöðva með villu** sem keyrir aðeins þegar gjalddaginn er tómur. Textinn segir að gjalddaga vanti og á hvaða reikning.
+2. Skref sem spyr Bifröst Ísland hvort gjalddaginn sé virkur dagur. Ef svo er lýkur keðjunni og reikningurinn er bókaður.
+3. Skrefið **Stöðva með villu** sem keyrir þegar svo er ekki. Textinn nefnir dagsetninguna og reikninginn og biður notandann að velja aðra dagsetningu.
+
+Hjálpin sem fylgir uppsettu Bifröst Orchestrator er með nákvæmar stillingar fyrir hvert skref.
+
+Notaðu fastar athuganir eins og þessa þar sem regla getur svarað. Notaðu mállíkan aðeins þegar meta þarf eitthvað, til dæmis hvort lýsing sé skiljanleg, því notandinn bíður eftir svarinu.
+
 ### Heimildir {#permissions}
 
 - Heimildasamstæðan **BIFROST EventAdm ori** setur upp atburði.

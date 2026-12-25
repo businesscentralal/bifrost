@@ -111,8 +111,9 @@ Centara is a document exchange network next to Advania, InExchange and Unimaze. 
   Nothing is sent.
 - **Follow the delivery status** of the documents you sent through Centara.
 - **Receive the buyer's answer to an invoice or credit memo** you sent, such as accepted, rejected or
-  paid, and see it on the posted document. Each new answer adds a line with the answer and its reason
-  to the Activity Log of the posted document. A rejection sets **Document Exchange Status** to
+  paid, and see it on the posted document. Business Central keeps the latest answer that Centara shows
+  for the document and adds a line with that answer and its reason to the Activity Log of the posted
+  document. An answer that a newer one replaced before Business Central read it gets no line. A rejection sets **Document Exchange Status** to
   **Delivery Failed**. The status stays so until a newer answer with a recognised code other than a
   rejection arrives, and then it follows the delivery status again. An answer with an unknown code does
   not change that. An answer that says paid posts no payment.
@@ -133,7 +134,8 @@ Good to know about Centara:
   already been sent is refused.
 - An answer to an order is only reported to the person or assistant that reads the inbox, with its
   reason. Nothing is stored in Business Central, because it has no document to show the answer on.
-  Once the answer has been read, Centara is told that it was received.
+  Centara is told that the answer was received when the inbox is read in the usual way. If you ask only
+  to look at what is in the inbox, or ask that Centara is not told, the answer stays in the inbox.
 - An answer that matches no sent document stays in the Centara inbox. The reason why is reported each
   time the inbox is read, until you decide to mark the answer as received.
 - Centara has no PDF of an answer.

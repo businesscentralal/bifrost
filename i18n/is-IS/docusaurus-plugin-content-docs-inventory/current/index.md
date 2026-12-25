@@ -82,7 +82,7 @@ Hjálp uppsetningarsíðunnar segir nánar frá: [Uppsetning birgða](/help/inve
 
 ## Notkunarleiðbeiningar {#usage-guide}
 
-- [Setja upp Bifröst birgðir](usage/inventory-setup.md): farðu í gegnum hjálpina og yfirfarðu tillögur að sviðum.
+- [Setja upp Bifröst birgðir](usage/inventory-setup.md): farðu í gegnum uppsetningarleiðsögnina og yfirfarðu tillögur að sviðum.
 - [Áætla og panta vörur](usage/planning-and-ordering.md): yfirfarðu tillögur áður en pantanir eru stofnaðar.
 - [Talningar, flutningar, frátektir og skil](usage/stock-counts-and-moves.md): athugaðu magn og fylgdu skjölum eftir til bókunar.
 

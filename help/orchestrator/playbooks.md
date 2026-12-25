@@ -68,6 +68,34 @@ A line on the page **Bifrost Playbook Events** starts a playbook when an event h
 - A line is turned off when it has started about 1000 runs in an hour. This does not apply to a line that runs at once with **Stop**. Events that do not match the filter are not counted.
 - After you copy a company or an environment, all lines are off and copied jobs run nothing.
 
+### Check a document before release or posting
+
+Four events check a sales or purchase document and can stop the user before anything happens to it: **Sales Document: Before Release**, **Sales Document: Before Posting**, **Purchase Document: Before Release** and **Purchase Document: Before Posting**. When the playbook ends in a **Stop with error** step, the document stays as it was: not released, not posted, and no number is used.
+
+- One event covers all document types. Choose the types with the table filter, for example `WHERE(Document Type=CONST(Invoice))`.
+- The check always runs at once. If the user has a change that is not saved, the playbook cannot answer and **If the Check Cannot Run** decides. Nothing is queued.
+- The playbook, and every playbook it starts, may only have steps that read. Asking a language model is allowed. A line with another playbook cannot be turned on, and the check is repeated at each run.
+- The playbook gets the document type and number, the customer or vendor number, and the posting, document and due dates. A date that is not filled in arrives as an empty text.
+- Posting a document that is still open gives **Before Posting** only. A posting preview gives no event.
+- Posting in the background releases an open document first, so that gives **Before Release**, and then **Before Posting** when the job runs. If the job is stopped, the document stays released.
+
+No check is made in two cases:
+
+- **An approval workflow releases the document.** **Before Posting** still checks it, so use that event if your company uses approvals. A purchase order that is approved and sent to the vendor is not checked before it is sent.
+- **Business Central makes the document to cancel or correct a posted invoice or credit memo.** A credit memo that a user makes is checked.
+
+#### Example: the due date must be a working day
+
+This example needs Bifröst Iceland, which knows the Icelandic public holidays. Create the line with the event **Sales Document: Before Posting**, the table filter `WHERE(Document Type=CONST(Invoice))` and **If the Check Cannot Run** set to **Stop**. The playbook has three steps:
+
+1. A **Stop with error** step that runs only when the due date is empty. Its text says that the due date is missing, and on which invoice.
+2. A step that asks Bifröst Iceland whether the due date is a working day. If it is, the playbook ends and the invoice is posted.
+3. A **Stop with error** step that runs when it is not. Its text names the date and the invoice and asks the user to choose another date.
+
+The help that is installed with Bifröst Orchestrator has the exact settings for each step.
+
+Use fixed checks like this one where a rule can answer. Use a language model only for judgement, for example whether a description makes sense, because the user waits for the answer.
+
 ### Permissions
 
 - **BIFROST EventAdm ori** sets up events.

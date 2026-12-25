@@ -14,7 +14,7 @@ Business Central. Opnaðu [Uppsetning Bifröst geymslu](/help/attachments/storag
 
 | Aðgerð | Hlutverk |
 | --- | --- |
-| **Leiðsagnarforrit geymsluuppsetningar** | Opnar leiðsögn Business Central fyrir nýjan skráargeymslureikning. |
+| **Uppsetningarleiðsögn geymslu** | Opnar leiðsögn Business Central fyrir nýjan skráargeymslureikning. |
 | **Uppsetning geymslu** | Opnar skráða skráareikninga. Aðgangsupplýsingar þeirra eru viðhaldnar í reikningsuppsetningu Business Central. |
 | **Uppsetning Bifröst geymslu** | Opnar lista forritsins yfir geymslutengingar. |
 | **Uppsetningarleiðsögn** | Opnar Bifröst leiðsögn sem leyfir HTTP-beiðnir fyrir uppsett Bifröst forrit. Hún biður ekki um auðkenni: skráðu þau á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst. |
@@ -38,7 +38,7 @@ Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Al
 ```text
 Við viljum setja upp Bifröst viðhengi með Foundation. Ráðlögð geymsla: Azure Blob.
 Kerfisstjóri: undirbúið valinn skráareikning fyrirtækisins og heimildir hjá veitu; skráið auðkenni í reikningsuppsetningu Business Central.
-Í Uppsetning Bifröst viðhengja er notað Leiðsagnarforrit geymsluuppsetningar eða Uppsetning geymslu fyrir reikning sem er til.
+Í Uppsetning Bifröst viðhengja er notuð Uppsetningarleiðsögn geymslu eða Uppsetning geymslu fyrir reikning sem er til.
 Stofnið Bifröst-geymslutengingu, veljið tengil og skráareikning, ákveðið valfrjálsa Grunnslóð og virkjið tenginguna.
 Aðgerðin Prófa tengingu staðfestir aðgengi; yfirfarið sérstaklega réttindi sem fyrirhuguð skráarverk þurfa.
 Úthlutið Bifröst geymsla og þeim Foundation-heimildum sem verkið þarf.
