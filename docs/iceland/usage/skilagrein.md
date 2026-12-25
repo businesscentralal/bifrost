@@ -148,8 +148,9 @@ sent as XML instead. Check again when the list can be read.
 information, not an error.
 
 The values are personal data. Reading a stored return shows them only to someone with payroll access. If
-the extra fields on one line are longer than the line can store, nothing is built and the answer names the
-limit.
+the extra fields on one line are together longer than the line can store, nothing is built and the answer
+names the limit. If one item in the list is too long on its own, the answer names that item, as it does for
+an item with a missing part, and does not give the limit.
 
 ### Read people and totals {#read-people-and-totals}
 
