@@ -58,7 +58,7 @@ A **Tax Code** row sets the VAT product posting group and is used before that of
 
 1. Open **Expense Card Transactions**.
 2. Under **Import Options**, choose the **Source**, **From Date** and **To Date**.
-3. Choose **Import** with **Create Documents for Selected Rows** turned off. Each transaction is a row with source, provider transaction id, status, date,
+3. Choose **Import**. It gets the transactions and creates no documents. Each transaction is a row with source, provider transaction id, status, date,
    merchant, amount, currency, card, user, category and team. A transaction that was imported before is not added again; while its status is **New**, it is updated if the provider has changed it.
 
    :::tip[Example prompt]
@@ -73,7 +73,7 @@ A **Tax Code** row sets the VAT product posting group and is used before that of
 
 If the provider has more than 100 transactions in the period, the import is refused. Choose a shorter period.
 
-![Expense Card Transactions, with document creation turned off](/img/guides/en-us/iceland-treasury-expense-cards-list.png)
+![Expense Card Transactions with the import options and two imported transactions](/img/guides/en-us/iceland-treasury-expense-cards-list.png)
 
 ![Expense Card Transaction](/img/guides/en-us/iceland-treasury-expense-cards-card.png)
 
@@ -103,8 +103,8 @@ Each transaction gets an incoming document and one unposted document:
 Where the provider delivers receipts, which Landsbankinn does, they are attached to the incoming document.
 If a mapping is missing for one of the rows, the action stops and the message says what to complete.
 
-**Import** with **Create Documents for Selected Rows** turned on does the same for the selected rows, without
-asking you to confirm.
+**Create Selected Documents** is the only action on this page that creates documents, and it always asks you to
+confirm first. **Import** never creates a document, whatever rows are selected.
 
 ## Post the documents
 

@@ -51,14 +51,21 @@ A line on the page **Bifrost Playbook Events** starts a playbook when an event h
 
 ### What happens
 
-- An event never stops a posting. If a line cannot start its playbook because of a fault in the line, a missing playbook or missing permissions, this is recorded in telemetry that goes to Origo, and the other lines go on. The one exception is a database error while the background job or its request is being saved.
+- A line that runs in the background never stops a posting. If such a line cannot start its playbook because of a fault in the line, a missing playbook or missing permissions, this is recorded in telemetry that goes to Origo, and the other lines go on. The one exception is a database error while the background job or its request is being saved.
 - If the posting is rolled back, no background run is started.
-- A run at once happens only when the event allows it and no change is waiting to be saved. Otherwise the run is queued. A failed run at once is shown in a notification.
+- A line that runs at once can stop what the user is doing with an error:
+  - When the playbook ends in a **Stop with error** step, the user always gets the text you wrote in that step.
+  - When the playbook cannot give an answer, **If the Check Cannot Run** decides. **Stop** (the default) shows an error with the line and the reason. **Continue** shows a notification and the user goes on. Examples are a step that fails, a missing permission, and a playbook that is missing or has no active step.
+  - When the user has a change that is not saved yet, the playbook cannot run at once. **Stop** stops the user, and **Continue** queues the run in the background.
+  - If several lines stop, the user gets one error with all the texts, and no background run is queued.
+- Stop cannot undo what was done before the event. A posted document stays posted, a document that was already sent stays sent, and the sender of a webhook gets an error and may deliver again.
+- The run and its step log are kept after the error, so you can see the reason later. **Turn All Events Off** lets users go on again.
+- A line that runs at once is refused when its playbook has no active step, or has a step that tries again later.
 - A background run is made as the user who caused the event. A restarted job runs as the user who restarts it. The request is the same and keeps the name of the first user.
 - A restart runs the whole playbook again from its first step. Earlier steps may already have saved changes, and a restart can make those changes a second time. Check what was saved before you restart the job.
 - A failed run leaves the job queue entry with the status Error. Deleting the entry deletes the request.
 - A playbook is not started again by its own chain of events, and a chain is at most 5 long.
-- A line is turned off when it has started about 1000 runs in an hour. Events that do not match the filter are not counted.
+- A line is turned off when it has started about 1000 runs in an hour. This does not apply to a line that runs at once with **Stop**. Events that do not match the filter are not counted.
 - After you copy a company or an environment, all lines are off and copied jobs run nothing.
 
 ### Permissions
