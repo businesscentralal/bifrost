@@ -113,8 +113,10 @@ Gott að vita um Centara:
   fær staðfestingu á móttöku svarsins þegar innhólfið er lesið á venjulegan hátt. Ef þú biður aðeins um að
   skoða það sem er í innhólfinu, eða biður um að Centara fái ekki staðfestingu, verður svarið eftir í
   innhólfinu.
-- Svar sem passar ekki við neitt sent skjal verður eftir í innhólfinu hjá Centara. Greint er frá ástæðunni
-  í hvert sinn sem innhólfið er lesið, þar til þú ákveður að merkja svarið móttekið.
+- Svar sem ekki er hægt að lesa verður eftir í innhólfinu hjá Centara, hvort sem það er svar við reikningi,
+  kreditreikningi eða pöntun, og eins svar við reikningi eða kreditreikningi sem passar ekki við neitt
+  sent skjal. Greint er frá ástæðunni í hvert sinn sem innhólfið er lesið á venjulegan hátt, þar til þú
+  ákveður að merkja svarið móttekið.
 - Centara á ekkert PDF af svari.
 - Þegar afhendingarstaða er uppfærð eru ný svör líka lesin. Ef skjal er þegar afhent, eða afhending þess
   mistókst, finnur uppfærsla sem nefnir ekkert skjal aðeins þau svör sem bárust Centara síðustu 30 daga.
