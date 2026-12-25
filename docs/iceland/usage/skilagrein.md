@@ -107,9 +107,9 @@ These fields, like the rest of the new version, have been tested only against a 
 
 **A draft built from payroll.** Each value names the fund, the contribution type and the field, and may
 name one employee. A value that names an employee is used on that employee's lines. A value that names no
-employee is used on the other lines of that fund and type. Where both exist, the employee's value is the
-one that is sent. The same fund, type, employee and field may be given only once. Building the draft again
-replaces these values. A reopened draft keeps the extra fields it already has.
+employee is used on every line of that fund and type. Where a line gets both for the same field, the
+employee's value is the one that is sent. The same fund, type, employee and field may be given only once.
+Building the draft again replaces these values. A reopened draft keeps the extra fields it already has.
 
 If a value matches no line, the answer names that item and nothing is built. Correct the fund, the
 contribution type or the employee, or leave the item out, and build again. If an item has no fund, no

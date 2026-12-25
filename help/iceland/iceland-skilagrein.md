@@ -126,8 +126,8 @@ they are approved:
   when the draft is prepared; Bifröst does not look them up. Values already stored on the contribution
   line, such as days at sea or the salary table, are used when the fund asks for them. If a field is
   missing or invalid, the answer names the line and the field, not the value you gave, so you can correct
-  it, build the draft again and check again. When the return goes as XML, those values are not sent, and
-  the answer says so. See
+  it, build the draft again and check again. When the return goes as XML, the extra fields you gave are
+  not sent, and the answer says so. See
   [Extra fields a fund asks for](/iceland/usage/skilagrein/#extra-fields-a-fund-asks-for).
 - An accepted return sent in the new version can be reversed as a whole; a return sent as XML cannot. See
   [Reverse an accepted return](/iceland/usage/skilagrein/#reverse-an-accepted-return).
