@@ -29,7 +29,7 @@ Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu inngangi
 
 ## Skrá skráareikning {#register-the-file-account}
 
-1. Í **Uppsetning Bifröst viðhengja** skaltu velja **Leiðsagnarforrit geymsluuppsetningar**.
+1. Í **Uppsetning Bifröst viðhengja** skaltu velja **Uppsetningarleiðsögn geymslu**.
 2. Veldu geymslutengilinn sem kerfisstjóri hefur undirbúið. Valkostir fara eftir þeim tenglum sem hafa verið settir upp í Business Central.
 3. Fylgdu skrefum tengilsins til að gefa reikningnum heiti og stilla hann. Kerfisstjóri færir inn aðgangsupplýsingar veitandans; þær eiga ekki heima í samtali við aðstoðarmann.
 4. Ljúktu leiðsögninni. Veldu **Uppsetning geymslu** og staðfestu að skráði reikningurinn birtist.

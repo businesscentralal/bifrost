@@ -16,7 +16,7 @@ Central. Opnaðu síðuna frá [Uppsetningu Bifröst viðhengja](/help/attachmen
 | **Virk** | Hvort hægt sé að nota tenginguna. |
 
 Opnaðu línu til að viðhalda henni á [tengingarspjaldinu](/help/attachments/storage-card/). Skráðu
-skráareikning með **Leiðsagnarforriti geymsluuppsetningar** á uppsetningarsíðu viðhengja áður en hann er valinn.
+skráareikning með **Uppsetningarleiðsögn geymslu** á uppsetningarsíðu viðhengja áður en hann er valinn.
 
 ## Uppsetningarleiðsögn viðhengja {#attachments-setup-wizard}
 

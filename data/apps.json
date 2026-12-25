@@ -324,7 +324,7 @@
           },
           "askFor": {
             "en": "Use Storage Setup Wizard, or review existing accounts with Storage Setup. The connector’s pages determine required credentials. The published guides name Azure Blob, Azure File Share and SharePoint; ask your consultant which fits.",
-            "is": "Notið Leiðsagnarforrit geymsluuppsetningar eða skoðið reikninga með Uppsetning geymslu. Síður tengilsins ráða hvaða auðkenni þarf. Birtu leiðbeiningarnar nefna Azure Blob, Azure File Share og SharePoint; spurðu ráðgjafann þinn hvað hentar."
+            "is": "Notið Uppsetningarleiðsögn geymslu eða skoðið reikninga með Uppsetning geymslu. Síður tengilsins ráða hvaða auðkenni þarf. Birtu leiðbeiningarnar nefna Azure Blob, Azure File Share og SharePoint; spurðu ráðgjafann þinn hvað hentar."
           }
         },
         {
