@@ -20,7 +20,15 @@ test('confirmed Attachments guidance preserves both packet languages and catalog
     assert.ok(help.includes(packet.match(/```text\n([\s\S]*?)\n```/)[1]));
     const prompts = packet.split('\n').filter(line => /^[123]\. /.test(line));
     assert.equal(prompts.length, 3);
-    assert.ok(help.trimEnd().endsWith(prompts.join('\n')));
+    // The page is living text: the Icelandic page writes the prompts in Icelandic quotation marks. The
+    // words of each confirmed prompt must still be there, as the three numbered lines under Try this.
+    const tail = help.split(/## (?:Try this|Prófaðu þetta)/)[1];
+    assert.ok(tail, 'Try this section');
+    assert.equal((tail.match(/^[123]\. /gm) || []).length, 3);
+    for (const line of prompts) {
+      const prompt = line.match(/[“„]([^“”]+)[“”]/)[1];
+      assert.ok(tail.includes(prompt), prompt);
+    }
     const values = catalogueValues(packet);
     assert.equal(app['tryFirst' + suffix], values.tryFirst);
     assert.deepEqual(app['examples' + suffix], {everyday: values['examples.everyday'], advanced: values['examples.advanced']});
