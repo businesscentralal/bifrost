@@ -29,7 +29,15 @@ Sjá [Uppsetningu tæknimanna](/help/projects/technician-setup/) um reiti og ré
 
 ## Val á forða {#choosing-the-resource}
 
-Hægt er að tilgreina forða sérstaklega fyrir heimsóknir, vörur skráðar úr bíl, undirritun viðskiptavinar, heimsóknarskýrslur og eftirfylgnibeiðnir. Innskráður notandi þarf að vera eigandi tímaskýrslna forðans. Ef notandinn á nákvæmlega einn forða er hann notaður þegar valinu er sleppt. Ef forðarnir eru fleiri skilar beiðnin valkostum notandans svo tæknimaðurinn geti valið áður en nokkuð er skráð. Óþekktum forða eða forða annars eiganda er hafnað.
+Hægt er að tilgreina forða sérstaklega fyrir heimsóknir, vörur skráðar úr bíl, undirritun viðskiptavinar, heimsóknarskýrslur og eftirfylgnibeiðnir. Innskráður notandi þarf að vera eigandi tímaskýrslna forðans. Óþekktum forða eða forða annars eiganda er hafnað.
+
+Þegar enginn forði er valinn gildir sama regla um skráningu heimsókna og vara, birgðir í bíl, eftirfylgnibeiðnir og dagskrá tæknimannsins, og þegar notandinn stofnar eigin tímaskýrslu:
+
+1. Forðinn í reitnum **Forðanr.** í [notandauppsetningu Bifröst](/help/foundation/bifrost-user-setup-editor/) er notaður.
+2. Ef reiturinn er auður eða vísar á forða sem er ekki lengur til er eini forði notandans notaður.
+3. Ef notandinn á fleiri en einn forða skilar beiðnin valkostum hans svo tæknimaðurinn geti valið áður en nokkuð er skráð.
+
+Ef notandauppsetningin vísar á forða annars eiganda er beiðninni hafnað þar til uppsetningin er leiðrétt eða forði er valinn. Það sama gerist þegar forðinn notar ekki tímaskýrslur en beiðnin þarf þær.
 
 Valinn forði ákvarðar hvaða tímaskýrsla og bíluppsetning eru notaðar. Fyrir heimsókn sem er þegar til þarf hann einnig að vera forði þeirrar heimsóknar; val á öðrum forða flytur ekki heimsóknina og veitir ekki aðgang að henni. Sama forðaval gildir þegar heimsókn er stöðvuð eða lokið og þegar beðið er um skýrslu, undirskrift eða eftirfylgni vegna hennar.
 
