@@ -1,6 +1,9 @@
 // The changelog is public and names no repository. This check fails on a qualified repository name, a GitHub link,
 // an app repository slug or a short form such as `core#1`. A plain `#123` points at this repository and may stay,
 // as may product words (Iceland, Orchestrator) and paths without `#`.
+// It also fails on a person's name, on the name of an app that is not on the site, and on an entry that is
+// written twice under the same heading (a leftover of a merge).
+import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath, pathToFileURL} from 'node:url';
@@ -23,6 +26,47 @@ export function findRepositoryNames(text) {
     [...line.matchAll(pattern)].map(match => ({line: index + 1, value: match[0]})));
 }
 
+// Names the changelog does not carry: people, and apps that are not on the site. This file is public too, so they
+// are kept as hashes: the first 16 hex digits of SHA-256 over the lower-cased word.
+// `node tools/check-changelog-repos.mjs hash "<word>"` prints the value to add.
+const BLOCKED_NAME_HASHES = new Set(['ceebe4612a1cd805', 'f932711440a71301']);
+export const nameHash = value => createHash('sha256').update(value.trim().toLowerCase()).digest('hex').slice(0, 16);
+
+export function findBlockedNames(text, hashes = BLOCKED_NAME_HASHES) {
+  return text.split('\n').flatMap((line, index) =>
+    (line.match(/\p{L}+/gu) ?? []).filter(word => hashes.has(nameHash(word))).map(value => ({line: index + 1, value})));
+}
+
+// An entry is a line that starts with "- ". The same entry twice under one "## " heading is reported at the repeat.
+export function findDuplicateEntries(text) {
+  const hits = [];
+  let seen = new Map();
+  text.split('\n').forEach((raw, index) => {
+    const line = raw.trimEnd();
+    if (line.startsWith('## ')) seen = new Map();
+    if (!line.startsWith('- ')) return;
+    if (seen.has(line)) hits.push({line: index + 1, first: seen.get(line)});
+    else seen.set(line, index + 1);
+  });
+  return hits;
+}
+
+export function nameFailureText(file, hits) {
+  return [
+    `${file} names a person or an app that is not on the site ${hits.length} time(s).`,
+    ...hits.map(hit => `  ${file}:${hit.line}: remove "${hit.value}"`),
+    'Write "confirmed DD.MM.YYYY" without the name, or leave the confirmation out when there is no date.',
+    'Leave out an entry that is only about an app that is not on the site.',
+  ].join('\n');
+}
+
+export function duplicateFailureText(file, hits) {
+  return [
+    `${file} has ${hits.length} entry or entries written twice.`,
+    ...hits.map(hit => `  ${file}:${hit.line}: the same entry is on line ${hit.first}; remove this one`),
+  ].join('\n');
+}
+
 export function failureText(file, hits) {
   return [
     `${file} names a repository ${hits.length} time(s). The changelog is public and names no repository.`,
@@ -33,12 +77,22 @@ export function failureText(file, hits) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  if (process.argv[2] === 'hash') {
+    console.log(nameHash(process.argv[3] ?? ''));
+    process.exit(0);
+  }
   const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
   const file = process.argv[2] ?? path.join(root, 'CHANGELOG.md');
-  const hits = findRepositoryNames(readFileSync(file, 'utf8'));
-  if (hits.length) {
-    console.error(failureText(path.basename(file), hits));
+  const text = readFileSync(file, 'utf8');
+  const name = path.basename(file);
+  const failures = [
+    [findRepositoryNames(text), failureText],
+    [findBlockedNames(text), nameFailureText],
+    [findDuplicateEntries(text), duplicateFailureText],
+  ].filter(([hits]) => hits.length).map(([hits, describe]) => describe(name, hits));
+  if (failures.length) {
+    console.error(failures.join('\n'));
     process.exit(1);
   }
-  console.log(`${path.basename(file)}: no repository names.`);
+  console.log(`${name}: no repository names, no names of people or of apps that are not on the site, no entry twice.`);
 }
