@@ -26,9 +26,13 @@ tryggingagjalds áður en reiknað er. Bifröst notar forsendurnar á tímabilin
 sem vantar. Sjá [Staðgreiðsluskilagrein](/iceland/payroll-withholding-return/).
 
 Gefðu aðstoðarmanninum forsendur þessa útreiknings: laun og hlunnindi, dagsetningar, starfshlutfall,
-starf, hlutdeild í persónuafslætti og yfirfærðan afslátt eða afslátt maka, lífeyrissjóði og hlutföll
-starfsmanns og launagreiðanda, séreign og félagsgjöld. Tilgreindu einnig frádráttarmörk og aldursmörk.
-Forsendurnar fylgja beiðninni; engar launauppsetningartöflur gefa hlutföll starfsmanns eða bókunarval.
+starf, hlutdeild í persónuafslætti og yfirfærðan afslátt eða afslátt maka, og lífeyrissjóði og
+stéttarfélag ásamt innheimtuaðilum þeirra. Tilgreindu einnig frádráttarmörk og aldursmörk. Gefðu upp
+hlutfall í lífeyrissjóð, endurhæfingarsjóð, félagsgjald eða sjóði stéttarfélags þegar það er annað en
+sjálfgefið hlutfall innheimtuaðilans eða þegar hann birtir ekkert; sjá
+[Hvenær má sleppa hlutfalli](#default-percentages). Alltaf þarf að gefa upp eigið séreignarhlutfall
+starfsmannsins. Forsendurnar fylgja beiðninni; engar launauppsetningartöflur gefa hlutföll starfsmanns
+eða bókunarval. Sjálfgefið hlutfall kemur frá innheimtuaðilanum.
 Hægt er að endurnýta vistaðar forsendur þegar óbókuðum launaseðli er breytt.
 
 Lífeyrissjóðir og stéttarfélög verða að vera í [Skilagrein-listunum](/iceland/usage/skilagrein/).
@@ -40,7 +44,9 @@ Sjá [Launaheimildir](/iceland/usage/payroll-access/) um nauðsynleg hlutverk.
 Upplýsingar sem haldast eins milli mánaða, svo sem laun, starfshlutfall, lífeyrissjóður og hlutföll,
 séreign, stéttarfélag og félagsgjöld, hlutfall persónuafsláttar og útborgunarreikningur, má geyma á
 starfsmanninum í stöðluðum **trúnaðarupplýsingum** Business Central. Hver upplýsing hefur sinn
-trúnaðarkóða.
+trúnaðarkóða. Ekki þarf að geyma hlutfall sem fylgir sjálfgefnu hlutfalli innheimtuaðilans; geymdu umsamið
+hlutfall sem er annað. [Hvað á að geyma á starfsmanninum](/iceland/usage/payroll-details/#keep-recurring-details)
+telur upp hitt.
 
 ### Stofna launakóðana {#create-the-payroll-codes}
 
@@ -154,6 +160,36 @@ leiðsögninni og breyta tölunum.
 4. Biddu um [forskoðun](#preview-a-payslip). Útreikningur krefst **BIF PAYROLL CALC ori**. Lestur
    með VIEW veitir ekki útreikningsheimild: tilraun til útreiknings með VIEW eitt og sér er hafnað
    og enginn launaseðill er stofnaður.
+
+### Hvenær má sleppa hlutfalli {#default-percentages}
+
+Innheimtuaðili getur birt sjálfgefin hlutföll fyrir sjóði sína í nýju útgáfunni hjá sér. Þegar hann gerir
+það má sleppa þessum hlutföllum í beiðninni:
+
+- hlut starfsmanns og hlut launagreiðanda í skyldulífeyrissjóð;
+- hlut launagreiðanda í séreign;
+- framlagi í endurhæfingarsjóð;
+- félagsgjaldi stéttarfélags;
+- framlagi launagreiðanda í sjóði stéttarfélags.
+
+Alltaf þarf að gefa upp sjóðinn eða stéttarfélagið og innheimtuaðilann. Eigið séreignarhlutfall
+starfsmannsins, stofnar og skattgildi koma aldrei úr sjálfgefnu gildi.
+
+| Hvað er í beiðninni | Hvað útreikningurinn gerir |
+|---|---|
+| Hlutfall, líka 0 | Notar hlutfallið sem er gefið upp. Ef það er annað en sjálfgefið hlutfall innheimtuaðilans kemur það fram í svarinu til upplýsingar. |
+| Fjárhæð fyrir séreignarframlag launagreiðanda eða sjóð stéttarfélags | Notar fjárhæðina í stað hlutfalls. Ekkert sjálfgefið hlutfall er notað. |
+| Hvorugt, og innheimtuaðilinn birtir sjálfgefið hlutfall | Notar sjálfgefið hlutfall innheimtuaðilans. |
+| Hvorugt, og ekkert sjálfgefið hlutfall er til | Hafnar útreikningnum, segir hvaða hlutfall vantar og hvers vegna, til dæmis að ekki tókst að lesa frá innheimtuaðilanum eða að hann birtir ekkert fyrir sjóðinn. Ekkert er vistað. |
+
+Endurhæfingarsjóður eða sjóður stéttarfélags án hlutfalls og fjárhæðar telst ekki lengur vera 0.
+Gefðu upp 0 ef nota á 0.
+
+Hlutfall sem er geymt í **Trúnaðarupplýsingum** er aðeins notað þegar aðstoðarmaðurinn sendir það. Það telst
+þá gefið upp í beiðninni.
+
+Sjálfgefin hlutföll hafa aðeins verið prófuð gegn hermi innheimtuaðila, ekki gegn raunverulegum
+innheimtuaðila.
 
 ### Hver má sjá og breyta upplýsingunum {#who-can-see-payroll-details}
 
@@ -277,7 +313,14 @@ vistuðu launaseðlana. Þú getur lesið þá eftir mánuði, starfsmanni, núm
 Hver lína sýnir lýsingu og fjárhæð, stofn og hlutfall þar sem við á og þann lífeyrissjóð,
 stéttarfélag eða innheimtuaðila sem hún tilheyrir. Kennitala kröfuhafa er falin. Svarið inniheldur
 aðeins þá starfsmenn sem þú hefur heimild til að sjá; ef starfsmenn mánaðarins eru margir les
-aðstoðarmaðurinn seðlana í skömmtum. Til að prenta eða senda launaseðil skaltu nota
+aðstoðarmaðurinn seðlana í skömmtum.
+
+Svarið sýnir líka hvaðan hvert hlutfall í lífeyrissjóð, endurhæfingarsjóð og til stéttarfélags kom: úr
+beiðninni eða sjálfgefið frá innheimtuaðilanum, og þá daginn sem það var lesið. **Launaseðilslínur** sýna það sama í
+**Uppruni hlutfalls** og dálkunum við hliðina; sjá [Launaseðilslínur](/help/iceland/paye-employee-entries/).
+Prentaður launaseðill og PDF-skjal sýna ekki upprunann.
+
+Til að prenta eða senda launaseðil skaltu nota
 [Launaseðla](/iceland/usage/payslips/).
 
 ## Safna áunninni samningsbundinni uppbót {#accrue-an-agreed-bonus}
@@ -350,9 +393,30 @@ Sjá [áunna uppbótarstöðu í Launakostnaði](/iceland/usage/payroll-cost/#ac
 
 Línur halda auðkenni sínu við breytingar. Breyting á einum reit heldur öðrum óbreyttum. Viðbót á línu
 sem er þegar til er hafnað nema sérstaklega sé beðið um að uppfæra hana. Við fulla endurnýjun þurfa
-allar forsendur að fylgja aftur. Skjalanúmer og bókunardagsetning haldast föst við breytingu á seðli.
+allar forsendur að fylgja aftur; hlutfall sem þá er sleppt er lesið úr núgildandi sjálfgefnu hlutfalli innheimtuaðilans. Skjalanúmer og bókunardagsetning haldast föst við breytingu á seðli.
 Að minnsta kosti ein tekju- eða hlunnindalína verður að vera eftir; eyðing alls útreiknings er sérstakt val.
 Ekki er hægt að breyta bókuðum eða bakfærðum seðli. Lokuð staðgreiðslu- eða innheimtutímabil hindra einnig breytingar.
+
+### Hvað verður um hlutföllin {#percentages-when-recalculated}
+
+Óbókaður launaseðill heldur hlutföllum sínum og uppruna þeirra þegar hann er endurreiknaður eða annarri
+línu er breytt. Ef sjálfgefið hlutfall innheimtuaðila hefur breyst síðan kemur það fram í svarinu og seðillinn
+heldur eldra hlutfallinu.
+
+| Breyting | Hlutfall sem er notað |
+|---|---|
+| Þú gefur upp nýtt hlutfall | Það sem þú gefur upp. |
+| Þú skiptir öllum launaseðlinum út | Hlutfallið sem er gefið upp, annars núgildandi sjálfgefið hlutfall innheimtuaðilans. |
+| Þú skiptir um sjóð, stéttarfélag eða innheimtuaðila | Sjálfgefið hlutfall frá þeim eldri helst ekki. Sjálfgefið hlutfall þess nýja er lesið; ef það er ekki til er útreikningnum hafnað þar til þú gefur upp hlutfall. Hlutfall sem þú gafst upp áður helst þar til þú gefur upp nýtt. |
+| Þú breytir gildi í **Trúnaðarupplýsingum** | Engin áhrif fyrr en aðstoðarmaðurinn sendir nýja gildið. |
+| Þú reiknar nýjan mánuð | Hlutfallið sem er gefið upp, annars núgildandi sjálfgefið hlutfall innheimtuaðilans. |
+
+Launaseðlar sem voru vistaðir fyrir þessa útgáfu halda tölum sínum við endurreikning, líka framlag í
+endurhæfingarsjóð eða sjóð stéttarfélags sem taldist 0.
+
+**Dæmi með tilbúnum tölum:** launaseðill fyrir september var vistaður með 4% sjálfgefnu hlutfalli innheimtuaðila.
+Innheimtuaðilinn breytir síðan hlutfallinu í 4,5%. Endurreikningur september notar áfram 4% og svarið segir að
+sjálfgefna hlutfallið sé nú 4,5%. Launaseðill fyrir október notar 4,5% ef ekkert hlutfall er gefið upp.
 
 ## Eyða útreikningi {#delete-a-calculation}
 
