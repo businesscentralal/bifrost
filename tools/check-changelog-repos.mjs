@@ -1,7 +1,7 @@
 // The changelog is public and names no repository. This check fails on a qualified repository name, a GitHub link,
 // an app repository slug or a short form such as `core#1`. A plain `#123` points at this repository and may stay,
 // as may product words (Iceland, Orchestrator) and paths without `#`.
-// It also fails on a person's name, on the name of an app that is not on the site, and on an entry that is
+// It also fails on a name on its list (people, and apps that are not on the site), and on an entry that is
 // written twice under the same heading (a leftover of a merge).
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -10,7 +10,7 @@ import {fileURLToPath, pathToFileURL} from 'node:url';
 
 const aliases = [
   'attachments', 'bifrost', 'bifrost-support', 'core', 'csp', 'dimensions', 'docex', 'foundation', 'iceland',
-  'iceland-docex', 'iceland-treasury', 'inventory', 'language-models', 'manufacturing', 'maventa', 'odbc',
+  'iceland-docex', 'iceland-treasury', 'inventory', 'language-models', 'manufacturing', 'odbc',
   'orchestrator', 'projects', 'quality-management', 'service-management', 'shopify', 'subcontracting',
   'subscription-billing', 'sustainability', 'treasury', 'warehouse',
 ];
@@ -28,8 +28,12 @@ export function findRepositoryNames(text) {
 
 // Names the changelog does not carry: people, and apps that are not on the site. This file is public too, so they
 // are kept as hashes: the first 16 hex digits of SHA-256 over the lower-cased word.
-// `node tools/check-changelog-repos.mjs hash "<word>"` prints the value to add.
-const BLOCKED_NAME_HASHES = new Set(['ceebe4612a1cd805', 'f932711440a71301']);
+// A name is one word; add each form it is written in. A short form of a repository of such an app (`name#1`) is
+// caught here too. `node tools/check-changelog-repos.mjs hash "<word>"` prints the value to add.
+export const BLOCKED_NAME_HASHES = new Set([
+  'ceebe4612a1cd805', '01b266b07ccb3016',
+  'f932711440a71301', '76543e2359385d88', 'cbc62794911ff31b', 'dc0d200aaebbf548', '96dd98d8b3acd3ca',
+]);
 export const nameHash = value => createHash('sha256').update(value.trim().toLowerCase()).digest('hex').slice(0, 16);
 
 export function findBlockedNames(text, hashes = BLOCKED_NAME_HASHES) {
@@ -53,7 +57,7 @@ export function findDuplicateEntries(text) {
 
 export function nameFailureText(file, hits) {
   return [
-    `${file} names a person or an app that is not on the site ${hits.length} time(s).`,
+    `${file} has a name that the changelog does not carry (a person, or an app that is not on the site) ${hits.length} time(s).`,
     ...hits.map(hit => `  ${file}:${hit.line}: remove "${hit.value}"`),
     'Write "confirmed DD.MM.YYYY" without the name, or leave the confirmation out when there is no date.',
     'Leave out an entry that is only about an app that is not on the site.',
@@ -94,5 +98,5 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     console.error(failures.join('\n'));
     process.exit(1);
   }
-  console.log(`${name}: no repository names, no names of people or of apps that are not on the site, no entry twice.`);
+  console.log(`${name}: no repository names, no name on the list of people and apps that are not on the site, no entry twice.`);
 }

@@ -5,7 +5,7 @@ import {mkdtempSync, rmSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {findBlockedNames, findDuplicateEntries, findRepositoryNames, nameHash} from './check-changelog-repos.mjs';
+import {BLOCKED_NAME_HASHES, findBlockedNames, findDuplicateEntries, findRepositoryNames, nameHash} from './check-changelog-repos.mjs';
 
 const hits = text => findRepositoryNames(text).map(hit => hit.value);
 const script = fileURLToPath(new URL('./check-changelog-repos.mjs', import.meta.url));
@@ -70,6 +70,8 @@ test('a blocked name is reported with its line, and other words pass', () => {
 });
 
 test('the real list is used when none is given, and a clean line passes it', () => {
+  assert.equal(BLOCKED_NAME_HASHES.size, 7);
+  for (const hash of BLOCKED_NAME_HASHES) assert.match(hash, /^[0-9a-f]{16}$/);
   assert.deepEqual(findBlockedNames('- Foundation 28.0.24 live on AppSource (confirmed 13.12.2026).'), []);
 });
 
