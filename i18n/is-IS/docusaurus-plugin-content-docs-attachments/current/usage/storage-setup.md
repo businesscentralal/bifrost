@@ -13,7 +13,7 @@ Skráareikningur geymir stillingar fyrir veitandann. Geymslutenging í Bifröst 
 
 ## Opna uppsetningu viðhengja {#open-attachments-setup}
 
-1. Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning Bifröst viðhengja** í **Forrit**. Einnig má opna síðuna úr **Tengt** á **Bifröst** síðunni.
+1. Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning Bifröst viðhengja** í **Forrit**. Einnig má opna hana á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**.
 2. Ef uppsetningu er ólokið skaltu velja **Uppsetningarleiðsögn** og ljúka sameiginlegri uppsetningu Bifröst. Kerfisstjóri þarf að leyfa nauðsynlegar HTTP-beiðnir.
 3. Farðu aftur í **Uppsetning Bifröst viðhengja**. Hlutinn **Geymslutengingar** sýnir tengingar sem þegar hafa verið settar upp.
 
