@@ -10,7 +10,7 @@ An assistant can send Business Central records to a table in an external SQL Ser
 
 Two roles take part:
 
-- An administrator with the permission set `BIFROST ODBCAdm ori` sets up the write source and releases the mapping.
+- An administrator with the permission set `BIFROST ODBCAdm ori` enables writes and releases the mapping. Creating the write source also needs `BIFROST ODBCFull ori`.
 - A user with `BIFROST ODBCWrt ori` previews and confirms a write. That user also needs permission to read the Business Central table.
 
 Neither permission set is part of the other ODBC or Foundation roles. Assign them only to the people who need them.
@@ -102,7 +102,7 @@ See [ODBC Write Mapping](/help/odbc/odbc-write-mapping/) for every field on the 
 
    :::
 
-2. Look at the rows that are left out. A record is left out when a value does not fit its column, for example a name that is too long. Nothing is shortened or rounded. Correct the record and make a new preview if it should be included.
+2. Look at the rows that are left out. A record is left out when a value does not fit its column, for example a number with more decimals than the column holds. Nothing is shortened or rounded. Correct the record and make a new preview if it should be included.
 
    :::tip[Example prompt]
 

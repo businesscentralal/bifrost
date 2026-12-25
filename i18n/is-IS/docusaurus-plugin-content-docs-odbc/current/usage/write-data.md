@@ -10,7 +10,7 @@ Aðstoðarmaður getur sent færslur úr Business Central í töflu í ytri SQL 
 
 Tvö hlutverk koma að þessu:
 
-- Kerfisstjóri með heimildasamstæðuna `BIFROST ODBCAdm ori` setur upp skrifuppsprettuna og gefur vörpunina út.
+- Kerfisstjóri með heimildasamstæðuna `BIFROST ODBCAdm ori` virkjar skrif og gefur vörpunina út. Til að stofna skrifuppsprettuna þarf líka `BIFROST ODBCFull ori`.
 - Notandi með `BIFROST ODBCWrt ori` forskoðar skrif og staðfestir þau. Hann þarf líka heimild til að lesa Business Central-töfluna.
 
 Hvorug heimildasamstæðan er hluti af öðrum hlutverkum í ODBC eða Foundation. Úthlutaðu þeim aðeins til þeirra sem þurfa þær.
@@ -56,13 +56,13 @@ Dálkarnir sem þú sendir verða að tilheyra Business Central. Ef annað forri
 
 ## Setja upp skrifuppsprettuna {#set-up-the-write-source}
 
-Skrifuppspretta er aðskilin frá uppsprettunni sem þú lest úr. Aðstoðarmenn geta ekki lesið um hana.
+Skrifuppspretta er aðskilin frá uppsprettunni sem þú lest úr. Aðstoðarmenn geta ekki lesið gögn í gegnum hana.
 
 1. Opnaðu **ODBC-uppsprettur** og stofnaðu nýja uppsprettu. Stilltu **Tilgang** á **Skrif**. Ekki er hægt að breyta tilganginum síðar.
 2. Veldu **Relay-tengingu**, fylltu út **Gagnagrunnsalias** og veldu **Setja dulkóðunarlykil miðlara**, eins og lýst er í [Setja upp ODBC-uppsprettur](setup.md). Skrifuppspretta þarf alias; tengistreng sem er geymdur í Business Central er hafnað.
 3. Taktu hakið af **Eingöngu lestur**. Það er á í öllum nýjum uppsprettum og ekkert er skrifað meðan það er á, jafnvel þótt **Skrif virk** sé á. Hafðu það áfram á í uppsprettunum sem þú lest úr.
 4. Kveiktu á **Skrif virk**. Aðeins notandi með `BIFROST ODBCAdm ori` getur gert það, í vefbiðlaranum. Breyting á alias, relay-tengingu eða flutningsleið slekkur á því aftur.
-5. Yfirfarðu **Bið eftir útkomu (mín.)**. Þetta er sá tími sem Business Central bíður eftir að svar tapast áður en línur sem finnast ekki teljast óskrifaðar. Sjálfgefið gildi er 15 mínútur. Hækkaðu það ef miðlarinn tekur við eldri beiðnum en hann gerir sjálfgefið.
+5. Yfirfarðu **Bið eftir útkomu (mín.)**. Þegar svar tapast bíður Business Central í þennan tíma áður en línur sem finnast ekki teljast óskrifaðar. Sjálfgefið gildi er 15 mínútur. Hækkaðu það ef miðlarinn tekur við eldri beiðnum en hann gerir sjálfgefið.
 6. Veldu **Sannreyna uppsetningu** og biddu síðan aðstoðarmanninn um að lesa stillingarnar til baka.
 
    :::tip[Dæmi um fyrirmæli]
@@ -86,7 +86,7 @@ Skrifuppspretta er aðskilin frá uppsprettunni sem þú lest úr. Aðstoðarmen
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Hvaða ODBC-skrifvarpanir hafa verið gefnar út? Sýndu fyrir hverja þeirra Business Central-töfluna, ytri töfluna, dálkana og hvaða reiti ég má afmarka eftir.“
+   „Hvaða ODBC-skrifvarpanir hafa verið gefnar út? Sýndu fyrir hverja þeirra Business Central-töfluna, ytri töfluna, dálkana og eftir hvaða reitum ég má afmarka.“
 
    :::
 
@@ -102,7 +102,7 @@ Skrifuppspretta er aðskilin frá uppsprettunni sem þú lest úr. Aðstoðarmen
 
    :::
 
-2. Skoðaðu línurnar sem eru skildar eftir. Færsla er skilin eftir þegar gildi passar ekki í dálkinn sinn, til dæmis of langt heiti. Ekkert er stytt eða námundað. Lagaðu færsluna og gerðu nýja forskoðun ef hún á að fara með.
+2. Skoðaðu línurnar sem eru skildar eftir. Færsla er skilin eftir þegar gildi passar ekki í dálkinn sinn, til dæmis tala með fleiri aukastafi en dálkurinn rúmar. Ekkert er stytt eða námundað. Lagaðu færsluna og gerðu nýja forskoðun ef hún á að fara með.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -175,7 +175,7 @@ Tvær stöður þarfnast þess að einhver skoði málið:
 
 :::
 
-Öllum stöðum er lýst í [ODBC-skrifkeyrsla](/help/odbc/odbc-write-run/).
+Öllum stöðum er lýst í [ODBC-skrifkeyrslu](/help/odbc/odbc-write-run/).
 
 ## Úrræðaleit
 
