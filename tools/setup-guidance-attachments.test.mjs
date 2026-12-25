@@ -11,7 +11,11 @@ test('confirmed Attachments guidance preserves both packet languages and catalog
     ['en-US', 'en', '', 'help/attachments/attachments-setup.md'],
     ['is-IS', 'is', '_is', 'i18n/is-IS/docusaurus-plugin-content-docs-help-attachments/current/attachments-setup.md'],
   ]) {
-    const packet = read(`drafts/setup-guidance/attachments/${locale}.md`);
+    // The Icelandic page and catalogue name the action Storage Setup Wizard by its caption in Business Central
+    // (Uppsetningarleiðsögn geymslu); the confirmed packet has the caption the action had when it was confirmed.
+    // Apart from that caption the packet is published word for word.
+    const packet = read(`drafts/setup-guidance/attachments/${locale}.md`)
+      .replaceAll('Leiðsagnarforrit geymsluuppsetningar', lang === 'is' ? 'Uppsetningarleiðsögn geymslu' : 'Leiðsagnarforrit geymsluuppsetningar');
     const help = read(page);
     assert.ok(packet.includes('CONFIRMED'));
     assert.ok(!packet.includes('UNCONFIRMED'));

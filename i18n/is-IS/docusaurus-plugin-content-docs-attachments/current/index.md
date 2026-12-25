@@ -20,7 +20,7 @@ Forritið byggir á [Bifröst Foundation](/foundation/) og fæst á [Microsoft A
 
 1. Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning Bifröst viðhengja** í hópnum **Forrit**.
 2. Veldu **Uppsetningarleiðsögn** til að leyfa uppsettum Bifröst forritum að senda HTTP-beiðnir.
-3. Notaðu **Leiðsagnarforrit geymsluuppsetningar** til að skrá skráareikning í Business Central eða
+3. Notaðu **Uppsetningarleiðsögn geymslu** til að skrá skráareikning í Business Central eða
    **Uppsetning geymslu** til að skoða reikninga sem eru þegar uppsettir fyrir fyrirtækið.
 4. Opnaðu **Uppsetning Bifröst geymslu**, stofnaðu tengingu og veldu tengil og skráareikning.
 5. Stilltu valfrjálsa **Grunnslóð**, virkjaðu tenginguna og veldu **Prófa tengingu** á spjaldi hennar.
