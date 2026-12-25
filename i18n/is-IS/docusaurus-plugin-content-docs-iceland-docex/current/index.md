@@ -138,8 +138,10 @@ Gott að vita um Centara:
 - Svar sem passar ekki við neitt sent skjal verður eftir í innhólfinu hjá Centara. Greint er frá ástæðunni
   í hvert sinn sem innhólfið er lesið, þar til þú ákveður að merkja svarið móttekið.
 - Centara á ekkert PDF af svari.
-- Þegar afhendingarstaða er uppfærð eru ný svör líka lesin. Centara birtir nýtt skjal í listum um
-  15 mínútum eftir að það er stofnað og því getur nýtt svar vantað þangað til.
+- Þegar afhendingarstaða er uppfærð eru ný svör líka lesin. Ef skjal er þegar afhent, eða afhending þess
+  mistókst, finnur uppfærsla sem nefnir ekkert skjal aðeins þau svör sem bárust Centara síðustu 30 daga.
+  Nefndu skjalið til að lesa eldra svar. Centara birtir nýtt skjal í listum um 15 mínútum eftir að það er
+  stofnað og því getur nýtt svar vantað þangað til.
 
 Settu Centara upp í [Uppsetning skjalaskipta](/help/iceland-docex/docex-setup/): veldu umhverfið, sláðu
 inn **Biðlaraauðkenni** og **Biðlaraleyndarmál**, og veldu **Prófa Centara tengingu**.

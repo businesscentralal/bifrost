@@ -112,10 +112,10 @@ og reiknar þau aldrei út frá öðrum gögnum.
 
 **Uppkast úr launum.** Hvert gildi nefnir sjóð, færslutegund og reit, og má nefna einn starfsmann. Gildi
 sem nefnir starfsmann er notað á línum þess starfsmanns. Gildi sem nefnir engan starfsmann er notað á
-öðrum línum sama sjóðs og sömu færslutegundar. Þar sem bæði eru til er gildi starfsmannsins sent. Sami
-sjóður, sama færslutegund, sami starfsmaður og sami reitur mega aðeins koma fyrir einu sinni. Ef uppkastið
-er búið til aftur koma nýju gildin í stað hinna fyrri. Uppkast sem er opnað aftur heldur viðbótarreitunum
-sem það hefur þegar.
+öllum línum sama sjóðs og sömu færslutegundar. Þar sem lína fær bæði fyrir sama reit er gildi
+starfsmannsins sent. Sami sjóður, sama færslutegund, sami starfsmaður og sami reitur mega aðeins koma fyrir
+einu sinni. Ef uppkastið er búið til aftur koma nýju gildin í stað hinna fyrri. Uppkast sem er opnað aftur
+heldur viðbótarreitunum sem það hefur þegar.
 
 Ef gildi passar við enga línu nefnir svarið þann lið og ekkert er búið til. Leiðréttu sjóðinn, færslutegundina
 eða starfsmanninn, eða slepptu liðnum, og búðu til aftur. Ef liður hefur engan sjóð, enga færslutegund, engan
