@@ -85,6 +85,8 @@ Tilvísun í skrána er tímabundin. Aðeins sá sem keyrði lesturinn getur not
 
 Aðstoðarmenn geta skoðað uppsetningu uppsprettu, prófað tengingu, lesið lýsigögn og keyrt lesfyrirspurnir. Breyting á **Eingöngu lestur** veitir aðstoðarmanni ekki skrifaðgang.
 
+*Væntanlegt í ODBC 28.0.1; ekki í boði í eldri útgáfum.* Aðstoðarmenn skrifa aðeins um útgefna vörpun á sérstakri skrifuppsprettu. Sjá [Skrifa gögn](write-data.md).
+
 ## Texti í gömlum NAV- og Business Central-reitum {#text-in-old-nav-and-business-central-fields}
 
 Þegar uppspretta er NAV- eða Business Central-gagnagrunnur eru minnispunktar og annar texti oft geymdur í BLOB-reitum, reitategund sem geymir hrá bæti en ekki læsilegan texta.
