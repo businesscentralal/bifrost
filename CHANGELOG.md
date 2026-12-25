@@ -1,7 +1,7 @@
 # Changelog
 
 ## [Unreleased]
-- Projects field service guide and Technician Setup help, English and Icelandic: which resource is used when none is chosen: the **Resource No.** in the user's Bifröst user setup first, then the user's only owned resource, otherwise a choice; and when the user setup's resource is refused. No new object IDs.
+- Projects field service guide and Technician Setup help, English and Icelandic: which resource is used when none is chosen: the **Resource No.** in the user's Bifröst user setup first, then the user's only owned resource, otherwise a choice; and when the user setup's resource is refused. Visit sign-off and visit reports do not use the user setup's resource, so a user who owns several must choose one. No new object IDs.
 - Iceland DocEx overview, English and Icelandic: an answer from Centara that cannot be read, to an invoice, a credit memo or an order, stays in the Centara inbox, and the reason is reported when the inbox is read in the usual way. No new object IDs.
 - Attachments storage setup, Icelandic only (Closes #745): the four pictures that showed the old caption of the Attachments setup wizard are retaken and show **Uppsetningarleiðsögn geymslu**. No English picture and no text page changes. No new object IDs.
 - Inventory and Attachments, Icelandic only: the pages name two actions by their new Icelandic captions, **Uppsetningarleiðsögn** on the Inventory setup page and **Uppsetningarleiðsögn geymslu** on the Attachments setup page, and call the Inventory setup wizard "uppsetningarleiðsögn". The Attachments setup-guidance test maps the caption of the confirmed packet to the new one. No English page changes. No new object IDs.

@@ -39,7 +39,9 @@ Hægt er að tilgreina forða sérstaklega fyrir heimsóknir, vörur skráðar �
 
 Ef notandauppsetningin vísar á forða annars eiganda er beiðninni hafnað þar til uppsetningin er leiðrétt eða forði er valinn. Það sama gerist þegar forðinn notar ekki tímaskýrslur en beiðnin þarf þær.
 
-Valinn forði ákvarðar hvaða tímaskýrsla og bíluppsetning eru notaðar. Fyrir heimsókn sem er þegar til þarf hann einnig að vera forði þeirrar heimsóknar; val á öðrum forða flytur ekki heimsóknina og veitir ekki aðgang að henni. Sama forðaval gildir þegar heimsókn er stöðvuð eða lokið og þegar beðið er um skýrslu, undirskrift eða eftirfylgni vegna hennar.
+Undirritun heimsóknar og heimsóknarskýrslur nota ekki forðann í notandauppsetningunni. Notandi sem á fleiri en einn forða verður að velja forða í beiðninni, jafnvel þótt notandauppsetningin tilgreini forða.
+
+Valinn forði ákvarðar hvaða tímaskýrsla og bíluppsetning eru notaðar. Fyrir heimsókn sem er þegar til þarf hann einnig að vera forði þeirrar heimsóknar; val á öðrum forða flytur ekki heimsóknina og veitir ekki aðgang að henni. Sama forðaval gildir þegar heimsókn er stöðvuð eða lokið og þegar beðið er um eftirfylgni vegna hennar. Þegar beðið er um skýrslu eða undirskrift verður notandi sem á fleiri en einn forða að velja forða heimsóknarinnar í beiðninni.
 
 :::tip[Dæmi um fyrirmæli]
 „Sýndu hvaða forða í minni eigu ég get notað í vettvangsheimsóknir.“
