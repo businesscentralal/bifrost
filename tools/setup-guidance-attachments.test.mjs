@@ -13,9 +13,14 @@ test('confirmed Attachments guidance preserves both packet languages and catalog
   ]) {
     // The Icelandic page and catalogue name the action Storage Setup Wizard by its caption in Business Central
     // (Uppsetningarleiðsögn geymslu); the confirmed packet has the caption the action had when it was confirmed.
-    // Apart from that caption the packet is published word for word.
-    const packet = read(`drafts/setup-guidance/attachments/${locale}.md`)
-      .replaceAll('Leiðsagnarforrit geymsluuppsetningar', lang === 'is' ? 'Uppsetningarleiðsögn geymslu' : 'Leiðsagnarforrit geymsluuppsetningar');
+    // The new caption is feminine, so "er notað" before it becomes "er notuð".
+    // Apart from that the packet is published word for word.
+    const confirmed = read(`drafts/setup-guidance/attachments/${locale}.md`);
+    const packet = lang === 'is'
+      ? confirmed
+        .replaceAll('er notað Leiðsagnarforrit geymsluuppsetningar', 'er notuð Uppsetningarleiðsögn geymslu')
+        .replaceAll('Leiðsagnarforrit geymsluuppsetningar', 'Uppsetningarleiðsögn geymslu')
+      : confirmed;
     const help = read(page);
     assert.ok(packet.includes('CONFIRMED'));
     assert.ok(!packet.includes('UNCONFIRMED'));
