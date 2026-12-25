@@ -13,7 +13,7 @@ read-only; use the list's actions to move a transaction through review and posti
 | Fields | What they tell you |
 | --- | --- |
 | **Source**, **Provider Txn Id** | The provider and the provider's identifier of the transaction; use both to distinguish transactions. |
-| **Status**, **Private** | The processing state (**New**, **Document Created**, **Journal Created**, **Invoice Created**, **Posted** or **Ignored**) and whether the spending is private. |
+| **Status**, **Private** | The processing state (**New**, **Journal Created**, **Invoice Created**, **Posted** or **Ignored**) and whether the spending is private. |
 | **Transaction Date**, **Merchant Name**, **Total Amount**, **Total Currency** | When, where and how much was spent, in the provider's currency. |
 | **Card Code**, **User Code**, **Category Code**, **Team Code** | Provider codes used by the accounting mappings. |
 | **Incoming Document Entry No.**, **Posted Document No.** | The document created or posted from the transaction. |
@@ -23,23 +23,23 @@ read-only; use the list's actions to move a transaction through review and posti
 
 ## Import options
 
-The **Import Options** group at the top of the list controls the **Import** action and how documents are created.
+The **Import Options** group at the top of the list controls the **Import** action and how **Create Selected Documents** creates documents.
 
 | Field | Purpose |
 | --- | --- |
 | **Source**, **From Date**, **To Date** | The provider and the period that **Import** retrieves transactions for. |
-| **Create Documents for Selected Rows** | When on, **Import** retrieves nothing and creates documents for the selected rows instead. |
 | **Post As** | Whether a document is created as a general journal line or as a purchase invoice. |
 | **Journal Template Name**, **Journal Batch Name** | The journal that a general journal line is created in. |
 
 ## Actions
 
 - **Import** retrieves transactions for the **Source**, **From Date** and **To Date** under **Import Options**.
-  Check the source and period before importing; this contacts that provider.
+  It creates no documents. Check the source and period before importing; this contacts that provider.
 - **Mappings** opens [Expense Card Mappings](/help/iceland-treasury/expense-card-mappings/).
 - **Toggle Private** and **Ignore** work on rows with status **New**. **Return to Review** works on
   **Ignored** rows and makes them **New** again.
-- **Create Selected Documents** prepares the accounting document without posting it. For a journal line,
+- **Create Selected Documents** asks you to confirm the number of selected rows, and then prepares the
+  accounting documents without posting them. For a journal line,
   choose **Journal Template Name** and **Journal Batch Name** first. Check the document's vendor, accounts,
   VAT and dimensions before proceeding.
 - **Post Selected Documents** posts the prepared documents of the selected rows. It needs the permission set

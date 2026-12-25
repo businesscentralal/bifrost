@@ -13,7 +13,7 @@ listans til að færa færslu í gegnum yfirferð og bókun.
 | Reitir | Hvað þeir segja |
 | --- | --- |
 | **Uppruni**, **Færsluauðkenni þjónustuveitu** | Þjónustuveitan og auðkenni hennar á færslunni; notaðu bæði til að aðgreina færslur. |
-| **Staða**, **Einkanotkun** | Vinnslustaða (**Ný**, **Skjal stofnað**, **Bókarlína stofnuð**, **Reikningur stofnaður**, **Bókuð** eða **Hunsuð**) og hvort útgjöldin séu einkanotkun. |
+| **Staða**, **Einkanotkun** | Vinnslustaða (**Ný**, **Bókarlína stofnuð**, **Reikningur stofnaður**, **Bókuð** eða **Hunsuð**) og hvort útgjöldin séu einkanotkun. |
 | **Dagsetning færslu**, **Söluaðili**, **Heildarupphæð**, **Gjaldmiðill heildar** | Hvenær, hvar og hve mikið var greitt, í gjaldmiðli þjónustuveitu. |
 | **Kortakóði**, **Notandakóði**, **Flokkunarkóði**, **Teymiskóði** | Kóðar þjónustuveitu sem notaðir eru við bókunarvarpanir. |
 | **Færslunr. móttekins skjals**, **Bókað fylgiskjalsnr.** | Skjal sem var stofnað eða bókað út frá færslunni. |
@@ -23,23 +23,22 @@ listans til að færa færslu í gegnum yfirferð og bókun.
 
 ## Innflutningsvalkostir {#import-options}
 
-Flokkurinn **Innflutningsvalkostir** efst á listanum stýrir aðgerðinni **Flytja inn** og því hvernig skjöl eru stofnuð.
+Flokkurinn **Innflutningsvalkostir** efst á listanum stýrir aðgerðinni **Flytja inn** og því hvernig **Stofna valin skjöl** stofnar skjöl.
 
 | Reitur | Tilgangur |
 | --- | --- |
 | **Uppruni**, **Frá dagsetningu**, **Til dagsetningar** | Þjónustuveitan og tímabilið sem **Flytja inn** sækir færslur fyrir. |
-| **Stofna skjöl fyrir valdar færslur** | Þegar kveikt er á reitnum sækir **Flytja inn** ekkert heldur stofnar skjöl fyrir valdar línur. |
 | **Bóka sem** | Hvort skjal er stofnað sem færslubókarlína eða innkaupareikningur. |
 | **Heiti bókarsniðmáts**, **Heiti bókarkeyrslu** | Færslubókin sem færslubókarlína er stofnuð í. |
 
 ## Aðgerðir {#actions}
 
 - **Flytja inn** sækir færslur fyrir **Uppruna**, **Frá dagsetningu** og **Til dagsetningar** undir
-  **Innflutningsvalkostir**. Athugaðu uppruna og tímabil fyrst; aðgerðin hefur samband við veituna.
+  **Innflutningsvalkostir**. Aðgerðin stofnar engin skjöl. Athugaðu uppruna og tímabil fyrst; aðgerðin hefur samband við veituna.
 - **Varpanir** opnar [Varpanir fyrirtækjakorta](/help/iceland-treasury/expense-card-mappings/).
 - **Breyta einkanotkun** og **Hunsa** virka á línur með stöðuna **Ný**. **Aftur í yfirferð** virkar á
   línur með stöðuna **Hunsuð** og gerir þær **Nýjar** aftur.
-- **Stofna valin skjöl** undirbýr bókhaldsskjal án bókunar. Fyrir færslubókarlínu velur þú fyrst
+- **Stofna valin skjöl** biður þig að staðfesta fjölda valinna lína og undirbýr síðan bókhaldsskjöl án bókunar. Fyrir færslubókarlínu velur þú fyrst
   **Heiti bókarsniðmáts** og **Heiti bókarkeyrslu**. Athugaðu lánardrottin, reikninga, VSK og víddir skjalsins.
 - **Bóka valin skjöl** bókar undirbúin skjöl valinna lína. Aðgerðin krefst heimildasamstæðunnar
   `BIFROST TCrdPost ori` og eigin bókunarheimilda í Business Central. Þegar um færslubókarlínur er að ræða
