@@ -20,7 +20,7 @@ A source is a saved connection in Business Central to an approved external datab
 | **Transport** | The method Business Central uses to reach the local database agent. Choose **Relay** for the relay setup described below. |
 | **Relay connection** | The saved relay connection that reaches the intended agent. Prepare it before selecting it here. |
 | **Blob container** | An optional private container for large transfers between Business Central and the agent. Both sides must use the same container. |
-| **Read only** | Keep this enabled for reading external data. Statements that change data are refused. Clearing it does not give an assistant permission to write. The database account must also have read-only access. |
+| **Read only** | Keep this enabled for reading external data. Statements that change data are refused. Clearing it does not give an assistant permission to write. The database account must also have read-only access. *Coming in ODBC 28.0.1; not available in earlier versions.* A write source is separate: turn **Read only** off there. See [Write data](write-data.md). |
 | **Blocked** | Prevents the source from being used, including connection tests and reads. Keep a new source blocked until its setup is ready; block it again during maintenance. |
 | **Row cap** | The maximum number of rows a query may return. A lower requested limit can reduce the result further. Reaching a limit can leave matching rows out, so a limited result is not necessarily the whole answer. |
 | **Inline result limit (KB)** | The largest result returned directly to the assistant. A larger result is held as a temporary file in Business Central for the assistant to retrieve. This changes how the result is delivered, not how many rows may be read. |
