@@ -57,7 +57,7 @@ Línur af tegundunum **Korthafi**, **Teymi/deild** og **Vídd þjónustuveitu** 
 
 1. Opnaðu **Færslur fyrirtækjakorta**.
 2. Veldu undir **Innflutningsvalkostir** **Uppruna**, **Frá dagsetningu** og **Til dagsetningar**.
-3. Veldu **Flytja inn** með **Stofna skjöl fyrir valdar færslur** slökkt. Hver færsla er lína með uppruna, færsluauðkenni þjónustuveitu, stöðu, dagsetningu,
+3. Veldu **Flytja inn**. Aðgerðin sækir færslurnar og stofnar engin skjöl. Hver færsla er lína með uppruna, færsluauðkenni þjónustuveitu, stöðu, dagsetningu,
    söluaðila, upphæð, gjaldmiðli, korti, notanda, flokki og teymi. Færslu sem þegar hefur verið flutt inn er ekki bætt við aftur; á meðan staða hennar er **Ný** er hún uppfærð ef þjónustuveitan hefur breytt henni.
 
    :::tip[Dæmi um fyrirmæli]
@@ -72,7 +72,7 @@ Línur af tegundunum **Korthafi**, **Teymi/deild** og **Vídd þjónustuveitu** 
 
 Ef þjónustuveitan er með fleiri en 100 færslur á tímabilinu er innflutningnum hafnað. Veldu styttra tímabil.
 
-![Færslur fyrirtækjakorta, með skjalastofnun slökkt](/img/guides/is-is/iceland-treasury-expense-cards-list.png)
+![Færslur fyrirtækjakorta með innflutningsvalkostum og tveimur innfluttum færslum](/img/guides/is-is/iceland-treasury-expense-cards-list.png)
 
 ![Færsla fyrirtækjakorts](/img/guides/is-is/iceland-treasury-expense-cards-card.png)
 
@@ -102,8 +102,8 @@ Hver færsla fær skjal á innleið og eitt óbókað skjal:
 Þegar þjónustuveitan afhendir kvittanir, eins og Landsbankinn gerir, eru þær hengdar við skjalið á innleið.
 Ef vörpun vantar fyrir einhverja línuna stöðvast aðgerðin og skilaboðin segja hvað þarf að ljúka við.
 
-**Flytja inn** með kveikt á **Stofna skjöl fyrir valdar færslur** gerir það sama fyrir valdar línur, án þess
-að biðja þig um staðfestingu.
+**Stofna valin skjöl** er eina aðgerðin á síðunni sem stofnar skjöl og hún biður alltaf um staðfestingu
+fyrst. **Flytja inn** stofnar aldrei skjal, sama hvaða línur eru valdar.
 
 ## Bókaðu skjölin
 
