@@ -154,7 +154,9 @@ send sem XML í staðinn. Athugaðu aftur þegar hægt er að lesa listann.
 upplýsingar, ekki villa.
 
 Gildin eru persónuupplýsingar. Þegar geymd skilagrein er lesin sjást þau aðeins hjá þeim sem hefur aðgang
-að launum. Ef viðbótarreitir einnar línu eru lengri en línan rúmar er ekkert búið til og svarið nefnir mörkin.
+að launum. Ef viðbótarreitir einnar línu eru samanlagt lengri en línan rúmar er ekkert búið til og svarið
+nefnir mörkin. Ef einn liður í listanum er of langur einn og sér nefnir svarið þann lið, eins og þegar eitthvað
+vantar í lið, og gefur mörkin ekki upp.
 
 ### Lesa einstaklinga og samtölur {#read-people-and-totals}
 

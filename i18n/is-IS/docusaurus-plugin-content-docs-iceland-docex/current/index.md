@@ -87,8 +87,9 @@ Centara er skjalaskiptanet við hlið Advania og Unimaze. Um Centara getur þú:
   upp allar villur. Ekkert er sent.
 - **Fylgst með afhendingarstöðu** skjalanna sem þú sendir um Centara.
 - **Tekið á móti svari kaupandans við reikningi eða kreditreikningi** sem þú sendir, til dæmis
-  samþykkt, hafnað eða greitt, og séð það á bókaða skjalinu. Hvert nýtt svar bætir línu með svarinu og
-  ástæðu þess í aðgerðaskrá bókaða skjalsins. Höfnun setur **Staða skjalaskipta** í
+  samþykkt, hafnað eða greitt, og séð það á bókaða skjalinu. Business Central geymir nýjasta svarið sem
+  Centara sýnir fyrir skjalið og bætir línu með því svari og ástæðu þess í aðgerðaskrá bókaða skjalsins.
+  Svar sem nýrra svar leysti af hólmi áður en Business Central las það fær enga línu. Höfnun setur **Staða skjalaskipta** í
   **Afhending mistókst**. Staðan helst þannig þar til nýrra svar með þekktum kóða, annað en höfnun,
   berst og þá fylgir hún aftur afhendingarstöðunni. Svar með óþekktum kóða breytir því ekki. Svar um að
   reikningurinn sé greiddur bókar enga greiðslu.
@@ -108,8 +109,10 @@ Gott að vita um Centara:
 - Skjal er sent einu sinni. Sending sem mistekst er ekki endurtekin sjálfkrafa, og bókuðu skjali sem
   þegar hefur verið sent er hafnað.
 - Svar við pöntun er aðeins birt þeim einstaklingi eða aðstoðarmanni sem les innhólfið, ásamt ástæðu
-  þess. Ekkert er vistað í Business Central, því þar er ekkert skjal til að sýna svarið á. Þegar svarið
-  hefur verið lesið fær Centara staðfestingu á móttöku.
+  þess. Ekkert er vistað í Business Central, því þar er ekkert skjal til að sýna svarið á. Centara
+  fær staðfestingu á móttöku svarsins þegar innhólfið er lesið á venjulegan hátt. Ef þú biður aðeins um að
+  skoða það sem er í innhólfinu, eða biður um að Centara fái ekki staðfestingu, verður svarið eftir í
+  innhólfinu.
 - Svar sem passar ekki við neitt sent skjal verður eftir í innhólfinu hjá Centara. Greint er frá ástæðunni
   í hvert sinn sem innhólfið er lesið, þar til þú ákveður að merkja svarið móttekið.
 - Centara á ekkert PDF af svari.
