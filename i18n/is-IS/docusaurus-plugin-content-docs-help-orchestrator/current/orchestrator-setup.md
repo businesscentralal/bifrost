@@ -105,6 +105,6 @@ Ef eitthvað er óljóst, spurðu ráðgjafann þinn.
 
 Spurning 2 sendir raunverulega tilkynningu: staðfestið réttan viðtakanda og heimild áður en nokkuð er keyrt.
 
-1. “Er Telegram-vélmennið sett upp fyrir þetta fyrirtæki?”
-2. “Sendu mér Telegram-skilaboð sem segja: Halló frá Business Central!”
-3. “Sýndu tilkynningastillingar þessa verks undir eftirliti.”
+1. „Er Telegram-vélmennið sett upp fyrir þetta fyrirtæki?“
+2. „Sendu mér Telegram-skilaboð sem segja: Halló frá Business Central!“
+3. „Sýndu tilkynningastillingar þessa verks undir eftirliti.“
