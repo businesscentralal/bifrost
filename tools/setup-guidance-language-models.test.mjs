@@ -69,26 +69,21 @@ test('confirmed language-models packet is complete in both locales and published
     assert.ok(page.includes(packet.match(/```text\n[\s\S]*?\n```/)[0]), 'copyable kick-off must match confirmation');
     const prompts = packet.match(/^[123]\. .*$/gm);
     assert.equal(prompts.length, 3);
-    // The page is living text: the Icelandic page writes the prompts in Icelandic quotation marks. The
-    // words of each confirmed prompt must still be there, as the three numbered lines under Try this.
-    const tail = page.split(/## (?:Try this|Prófaðu þetta)/)[1];
-    assert.ok(tail, 'Try this section');
-    assert.equal((tail.match(/^[123]\. /gm) || []).length, 3, 'three prompts under Try this');
-    for (const line of prompts) {
-      const prompt = line.match(/[“„]([^“”]+)[“”]/)[1];
-      assert.ok(tail.includes(prompt), prompt);
+    // The Icelandic page writes the prompts in Icelandic quotation marks („ “), the packet in English ones.
+    // Apart from the marks, the page must still end with the three confirmed prompts, in order.
+    const plain = (text) => text.replace(/[„“”]/g, '"');
+    assert.ok(plain(page.trimEnd()).endsWith(plain(prompts.join('\n'))), 'three confirmed prompts must end the page');
+    // The Icelandic page names the two key actions by their captions in Business Central (Setja inn …),
+    // where the packet says Skrá …. Apart from those two captions the paragraph is published word for word.
+    const captions = lang === 'is'
+      ? [['Skrá sameiginlegan API-lykil', 'Setja inn sameiginlegan API-lykil'], ['Skrá persónulegan API-lykil', 'Setja inn persónulegan API-lykil']]
+      : [];
+    let shared = packet.split('\n\n').find(paragraph => paragraph.startsWith(lang === 'en' ? 'For providers other than Copilot' : 'Fyrir aðrar veitur en Copilot')).split(' [Source]')[0];
+    for (const [from, to] of captions) {
+      assert.ok(shared.includes(from), locale + ': packet no longer says ' + from);
+      shared = shared.replace(from, to);
     }
-    // The Icelandic page names the two key actions by their captions in Business Central, which differ from
-    // the words of the packet, so the paragraph is checked for its facts and not word for word.
-    const lead = lang === 'en' ? 'For providers other than Copilot' : 'Fyrir aðrar veitur en Copilot';
-    assert.ok(packet.split('\n\n').some(paragraph => paragraph.startsWith(lead)));
-    const shared = page.split('\n\n').find(paragraph => paragraph.startsWith(lead));
-    assert.ok(shared, 'shared key and endpoint instructions must be preserved');
-    for (const fact of lang === 'en'
-      ? ['Set Shared API Key (BIFROST ChatSvc ori)', 'Set Personal API Key', 'A personal key takes priority', 'only whether a key is stored', 'Azure OpenAI and Custom LLM', 'Base URL, Chat Path and Models Path', 'not by an AI agent']
-      : ['Setja inn sameiginlegan API-lykil (BIFROST ChatSvc ori)', 'Setja inn persónulegan API-lykil', 'Persónulegur lykill hefur forgang', 'aðeins hvort lykill sé skráður', 'Azure OpenAI og Sérsniðið LLM', 'Grunnslóð, Spjallslóð og Líkanaslóð', 'ekki af gervigreindarfulltrúa']) {
-      assert.ok(shared.includes(fact), `${locale}: ${fact}`);
-    }
+    assert.ok(page.includes(shared), 'shared key and endpoint instructions must be preserved');
   }
 });
 
