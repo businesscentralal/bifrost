@@ -155,7 +155,7 @@ An on-premises installation has its own trial and license.
 - **After the trial.** Calls are refused until an administrator chooses **Request License** on Bifrost
   Setup and Origo approves the request. A running trial continues while the request is reviewed.
 - **License.** An approved license is limited by the number of users it allows, not by purchased
-  message pools.
+  message pools. Once the license is in use, Business Central shows the license type **Subscription**.
 
 ## Checking the license {#checking-the-licence}
 

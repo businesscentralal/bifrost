@@ -84,7 +84,7 @@ The **Activate trial** action in the fact box is shown only while a trial has no
 - **On a SaaS installation from AppSource,** it is shown in a production environment while the trial has
   not been activated. The action opens the setup wizard at the licensing step. On the **Trial** license
   type, **Valid** then says **Trial not started**, and a click on that value opens the wizard at the same
-  step. A sandbox and an evaluation company need no trial, so the action is not shown there.
+  step. A sandbox needs no trial, so the action is not shown there.
 
 ## End-User License Agreement
 

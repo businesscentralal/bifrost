@@ -83,7 +83,7 @@ Aðgerðin **Virkja prufuleyfi** í upplýsingareitnum birtist aðeins á meðan
 - **Í SaaS-uppsetningu úr AppSource** birtist hún í raunumhverfi á meðan prufuleyfið hefur ekki verið
   virkjað. Aðgerðin opnar uppsetningarleiðsögnina á leyfisskrefinu. Á leyfistegundinni **Prufuleyfi** segir
   **Gilt** þá **Prufuleyfi ekki virkjað**, og smellur á það gildi opnar leiðsögnina á sama skrefi. Sandkassi
-  og matsfyrirtæki þurfa ekkert prufuleyfi og þar birtist aðgerðin því ekki.
+  þarf ekkert prufuleyfi og þar birtist aðgerðin því ekki.
 
 ## Notendaleyfissamningur {#end-user-license-agreement}
 

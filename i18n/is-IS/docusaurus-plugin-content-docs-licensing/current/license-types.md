@@ -56,7 +56,7 @@ gildir:
 | **Notandi** (User) | allir aðrir - venjuleg notkun viðskiptavinar |
 
 Innri og Sýniumhverfi eiga aðeins við um fólk sem annars væri **Notandi**; forritsskráning eða
-framseldur notandi samstarfsaðila heldur Forritsskráningu eða Þjónustuaðila. Í leyfistegundinni
+framseldur notandi samstarfsaðila heldur Forritsskráningu eða Þjónustuaðila. Á leyfistegundinni
 **Prufuleyfi** eru aðeins Notandi og Forritsskráning notuð.
 
 Gjaldfærslutegundin er ákvörðuð þegar notandi byrjar að nota Bifröst í fyrirtæki og endurmetin fyrir
@@ -120,7 +120,7 @@ Báðar tegundir leyfa geta sett þak á eigin mánaðarlega notkun:
 
 - **Mánaðarlegur skilaboðakvóti fyrirtækis** á síðunni Uppsetning Bifröst - gjaldskyld skilaboð
   fyrirtækisins í almanaksmánuðinum. Í áskrift telur hann allar gjaldfærslutegundir nema
-  **Forritsskráningu**, svo köll milli þjónusta stöðva aldrei notendurna þína; í leyfistegundinni
+  **Forritsskráningu**, svo köll milli þjónusta stöðva aldrei notendurna þína; á leyfistegundinni
   **Prufuleyfi** telur hann báða pottana;
 - **Mánaðarlegur skilaboðakvóti notanda** í Uppsetningu notanda Bifröst fyrir hvern notanda -
   gjaldskyld skilaboð þess notanda í almanaksmánuðinum, hver sem gjaldfærslutegund þeirra er.
@@ -162,7 +162,7 @@ Uppsetning á staðnum (í eigin umhverfi) hefur eigið prufuleyfi og leyfi.
   Uppsetningu Bifröst og Origo samþykkir beiðnina. Prufuleyfi sem er í gangi heldur áfram á meðan
   farið er yfir beiðnina.
 - **Leyfi.** Samþykkt leyfi takmarkast af fjölda notenda sem það leyfir, ekki af keyptum
-  skilaboðapottum.
+  skilaboðapottum. Þegar leyfið er komið í notkun sýnir Business Central leyfistegundina **Áskrift**.
 
 ## Staða leyfisins skoðuð {#checking-the-licence}
 
