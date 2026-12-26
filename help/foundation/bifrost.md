@@ -17,7 +17,7 @@ The **Bifröst** page is your daily overview of Bifröst in the current company.
 
 ## Status
 
-**License Type** shows the company's license type. On an on-premises installation, **Licence State** also shows the locally verified state. **Setup Mode Until** shows when the current setup window ends; blank means Setup Mode is inactive. Start or change Setup Mode on [Bifrost Setup](/help/foundation/bifrost-setup/#setup-mode).
+**License Type** shows the company's license type. On an on-premises installation, **License State** also shows the locally verified state. **Setup Mode Until** shows when the current setup window ends; blank means Setup Mode is inactive. Start or change Setup Mode on [Bifrost Setup](/help/foundation/bifrost-setup/#setup-mode).
 
 **Request Debug Mode** warns when full, unmasked request and response bodies are being stored. Change this setting on Bifrost Setup, and switch it off after troubleshooting.
 
@@ -52,11 +52,11 @@ The screenshots show the actions available in one installation. The entries you 
 | **Bifrost Messages** | A split button. Choose the button itself to inspect the queue in [Bifrost Messages](/help/foundation/bifrost-messages/). Choose the arrow for **Request Log** to investigate outbound requests, **Message Types** to see [which operations are enabled for you](/help/foundation/bifrost-message-types/), and **Delete Log**. |
 | **Setup** | [Bifrost Setup](/help/foundation/bifrost-setup/). Setup pages from installed Bifröst apps are under **Related > Setup**. They appear in this promoted group only after a release of the respective app adds them. |
 | **Tools** | **Company Memory**, **User Memory**, **Bifrost Translations** and **Bifrost Integration**. |
-| **Licence** | **Connection Status**, **License Usage** and the partner and customer management pages, for license administrators. |
+| **License** | **Connection Status**, **License Usage** and the partner and customer management pages, for license administrators. |
 | **Apps** | **Find Apps** opens the [Bifrost Apps](/help/foundation/bifrost-apps/) list. |
 | **Connectors** | Links that help you find Bifröst in your assistant's store. |
 
-**Related** also gives access to these pages: Bifrost Setup and the setup pages of installed apps are in its **Setup** group, and memory, translations and integration in its **Tools** group. You only see the entries that apply to your installation and permissions. **Licence** is shown to license administrators on an AppSource installation in Business Central online, and **Connectors** when the store links are available.
+**Related** also gives access to these pages: Bifrost Setup and the setup pages of installed apps are in its **Setup** group, and memory, translations and integration in its **Tools** group. You only see the entries that apply to your installation and permissions. **License** is shown to license administrators on an AppSource installation in Business Central online, and **Connectors** when the store links are available.
 
 The [Active Background Tasks](/help/foundation/active-tasks-fact-box/) and [Background Sessions](/help/foundation/bg-sessions-fact-box/) FactBoxes help you monitor work in progress.
 
