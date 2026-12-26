@@ -102,7 +102,7 @@ Hver atburður er skráður í **CSP breytingarskrá**: stofnuð, sannreynd, fra
 ## Áður en þú byrjar {#before-you-start}
 
 1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoðarmann þinn eða samþættingu.
-2. Settu upp Bifröst CSP á Business Central 28.0 eða nýrra með Bifröst Foundation 28.0.24 eða nýrra.
+2. Settu upp Bifröst CSP á Business Central 28.0 eða nýrra með Bifröst Foundation 28.0.26.0 eða nýrra.
 3. Úthlutaðu `BIFROST CSP ori` eða `BIFROST CSPFull ori` til stoðþjónustu- og CSP-notenda sem undirbúa og framkvæma breytingar, og `BIFROST CSPRead ori` til þeirra sem fylgjast aðeins með beiðnunum. Notendur með `SUPER` fyrir öll fyrirtæki þurfa ekkert viðbótarsett.
 4. Ákveðið hver framkvæmir breytingar hjá viðskiptavininum og gangið úr skugga um að hann hafi heimild Business Central sjálfs til að stýra notendum og heimildum.
 5. Prófaðu breytingu á prófunarnotanda fyrst og skoðaðu niðurstöðuna og línurnar í breytingarskránni í Business Central.
