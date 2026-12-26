@@ -48,17 +48,21 @@ permission sets listed at the end of this page.
 3. Install the "Bifrost Projects" extension
 
 ### Steps
-1. Open "Bifrost Setup" from the search bar and find "Bifrost Projects" in the list of installed apps
-2. Search for "Projects Setup" and open the page that belongs to Bifrost Projects (it has the "General" and "Field service" groups)
+1. Open "Bifrost Setup" from the search bar, choose "Apps" and then "Find Apps", and find "Bifrost Projects" in the list
+2. Search for "Projects Setup" and open the page that belongs to Bifrost Projects (it has the "General", "Domains" and "Field service" groups)
 3. Verify that "Enabled" is selected
-4. Verify the default values in "Field service": "Rounding Minutes" = 1, "Client Time Tolerance Hours" = 24, "Allow Unplanned Tasks" not selected
-5. Choose the help icon on the page
+4. Verify that none of the six switches under "Domains" is selected: "Project operations", "Time sheets", "Time sheet usage", "Field service and van", "Follow-up requests" and "Reports and statistics"
+5. Select all six switches under "Domains"
+6. Verify the default values in "Field service": "Rounding Minutes" = 1, "Client Time Tolerance Hours" = 24, "Allow Unplanned Tasks" not selected
+7. Choose the help icon on the page
 
 ### Expected Results
 - Step 1: Bifrost Projects is listed as installed
 - Step 3: Projects is enabled for the company after installation
-- Step 4: The field service fields show their defaults
-- Step 5: The help page for Projects Setup opens on docs.bifrost.origo.is
+- Step 4: Every domain is off after installation
+- Step 5: All six domains are on; the later scenarios need them
+- Step 6: The field service fields show their defaults
+- Step 7: The help page for Projects Setup opens on docs.bifrost.origo.is
 
 ---
 

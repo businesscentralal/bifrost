@@ -135,7 +135,7 @@ later. For the price, contact your Business Central partner.
 | Step | What | Who |
 |---|---|---|
 | 1 | Install Bifröst Foundation and complete its setup, then install **Bifrost Projects**. | Business Central administrator |
-| 2 | Open **Projects Setup** and check that **Enabled** is on for this company. It is on when the app is installed. | Business Central administrator |
+| 2 | Open **Projects Setup**, check that **Enabled** is on for this company, and under **Domains** turn on what the company uses: **Project operations**, **Time sheets**, **Time sheet usage**, **Field service and van**, **Follow-up requests** and **Reports and statistics**. **Enabled** is on when the app is installed, but every domain is off until you turn it on, and an operation whose domain is off is not available. The guide **Set up Bifrost Projects**, which you open from the page, sets the same switches. After an update the domains can already be on; see [Domains](/help/projects/projects/#domains). | Business Central administrator |
 | 3 | Assign the permission sets below to the people and services that use the app. | Business Central administrator |
 | 4 | Check the Business Central setup the work needs: project number series and posting groups, WIP methods, project journal templates and batches, and **Archive Projects** in Business Central's own project setup if projects are to be archived. | Business Central administrator or partner |
 | 5 | For time sheets: the time sheet settings in **Resources Setup**, and resources that use time sheets, each with a time sheet owner and an approver. | Business Central administrator |
