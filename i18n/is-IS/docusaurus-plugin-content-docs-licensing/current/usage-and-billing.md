@@ -9,7 +9,7 @@ description: "Hver rukkar leigjandann þinn, hvernig notkun hans er tilkynnt og 
 
 | Tegund leyfis | Rukkað af | Byggir á |
 |---|---|---|
-| **Fyrirframgreitt** | Seljandi kvótans (spurðu Business Central samstarfsaðilann þinn) | Í skýinu skilaboðakvótanum sem þú kaupir, fyrir hvern pott. [Leyfi á staðnum](./license-types.md#on-premises-installations) takmarkast af fjölda notenda, ekki af keyptum kvóta. |
+| **Prufuleyfi** | Seljandi kvótans (spurðu Business Central samstarfsaðilann þinn) | Í skýinu skilaboðunum sem þú kaupir eftir prufuna, fyrir hvern pott. [Leyfi á staðnum](./license-types.md#on-premises-installations) takmarkast af fjölda notenda, ekki af keyptum kvóta. |
 | **Áskrift** | **Samstarfsaðila** þínum hjá Bifröst | Skilaboðunum sem leigjandinn þinn notaði í mánuðinum, eftir [gjaldfærslutegund](./license-types.md#charge-types), á því verði sem samið var um við samstarfsaðilann. |
 
 ## Hvernig notkun er tilkynnt

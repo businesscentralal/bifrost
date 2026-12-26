@@ -2,7 +2,7 @@
 id: license-types
 title: "Tegundir leyfa"
 sidebar_position: 2
-description: "Fyrirframgreitt leyfi og áskriftarleyfi, prufuleyfið, skilaboðapottarnir tveir, vikmörk, lokun og mánaðarlegur kvóti, og hvernig leyfismálum sandkassa og uppsetninga á staðnum er háttað."
+description: "Leyfistegundirnar Prufuleyfi og Áskrift, prufuskilaboðin, skilaboðapottarnir tveir, vikmörk, lokun og mánaðarlegur kvóti, og hvernig leyfismálum sandkassa og uppsetninga á staðnum er háttað."
 ---
 
 ## Hvað er talið {#what-is-counted}
@@ -56,8 +56,8 @@ gildir:
 | **Notandi** (User) | allir aðrir - venjuleg notkun viðskiptavinar |
 
 Innri og Sýniumhverfi eiga aðeins við um fólk sem annars væri **Notandi**; forritsskráning eða
-framseldur notandi samstarfsaðila heldur Forritsskráningu eða Þjónustuaðila. Í **fyrirframgreiddu
-leyfi** eru aðeins Notandi og Forritsskráning notuð.
+framseldur notandi samstarfsaðila heldur Forritsskráningu eða Þjónustuaðila. Á leyfistegundinni
+**Prufuleyfi** eru aðeins Notandi og Forritsskráning notuð.
 
 Gjaldfærslutegundin er ákvörðuð þegar notandi byrjar að nota Bifröst í fyrirtæki og endurmetin fyrir
 alla notendur fyrirtækisins með **daglegu notkunarsamstillingunni** (sem fyrsta gjaldskylda kall
@@ -78,18 +78,19 @@ hafnað þar til leiðsögninni hefur verið lokið.
 Einnig þarf að leyfa útleið HTTP-beiðnir fyrir Bifröst Foundation (leiðsögnin sér um það), því
 leyfisathuganirnar eiga samskipti við leyfisþjónustuna.
 
-## Fyrirframgreitt leyfi {#prepaid}
+## Prufuleyfi {#prepaid}
 
-Fyrirframgreitt leyfi er tegund leyfis allra nýrra uppsetninga og allra leigjenda sem eru ekki
-viðskiptavinir samstarfsaðila.
+**Prufuleyfi** er tegund leyfis allra nýrra uppsetninga og allra leigjenda sem eru ekki
+viðskiptavinir samstarfsaðila. Leigjandi byrjar með prufuskilaboðin. Skilaboð sem eru keypt eftir
+prufuna tilheyra sömu leyfistegund.
 
-- **Prufuleyfi.** Í skýinu er prufuleyfi (stærð þess er í [skrefi 2, Settu upp Business Central](/setup/#business-central))
-  virkjað einu sinni fyrir hvern Microsoft Entra leigjanda, þegar uppsetningarleiðsögninni lýkur í
-  SaaS-raunumhverfi, eða næst þegar **Samstilla** er valið á síðunni Uppsetning Bifröst. Þar til það hefur
-  verið virkjað er gjaldskyldum köllum svarað með villu um að *prufuleyfið hafi ekki verið virkjað*.
-  Prufuleyfið á aðeins við um fyrirframgreitt leyfi, ekki um [áskrift](#subscription).
-  Prufuleyfi [uppsetninga á staðnum](#on-premises-installations) er annars konar.
-- **Keyptur kvóti.** Í skýinu kaupir þú að prufuleyfinu loknu fleiri skilaboð í hvorn pott: hafðu samband við Business Central samstarfsaðilann þinn.
+- **Prufuskilaboð.** Í skýinu eru prufuskilaboðin (fjöldi þeirra er í [skrefi 2, Settu upp Business Central](/setup/#business-central))
+  virkjuð einu sinni fyrir hvern Microsoft Entra leigjanda, þegar uppsetningarleiðsögninni lýkur í
+  SaaS-raunumhverfi, eða næst þegar **Samstilla** er valið á síðunni Uppsetning Bifröst. Þar til þau hafa
+  verið virkjuð er gjaldskyldum köllum svarað með villu um að *prufuleyfið hafi ekki verið virkjað*.
+  Prufuskilaboðin tilheyra aðeins leyfistegundinni **Prufuleyfi**, ekki [áskrift](#subscription).
+  Prufan í [uppsetningum á staðnum](#on-premises-installations) er annars konar.
+- **Keyptur kvóti.** Í skýinu kaupir þú að prufunni lokinni fleiri skilaboð í hvorn pott: hafðu samband við Business Central samstarfsaðilann þinn.
   Uppsetning Bifröst sýnir tilkynningu þegar annar hvor potturinn fer undir 200 skilaboð.
 - **Vikmörk.** Þegar pottur nær núlli er enn hægt að nota **100 skilaboð** í vikmörk; svörin bera þá
   viðvörun. Þegar vikmörkin eru líka uppurin er potturinn tæmdur.
@@ -110,7 +111,7 @@ leigjandann: öll fyrirtæki hans eru á áskrift, líka fyrirtæki sem byrja a�
   prufuleyfi og ekkert þarf að virkja. [Mánaðarlegir kvótar](#monthly-quotas) fyrirtækis og
   notanda gilda áfram og notkun er áfram talin.
 
-Þegar sambandinu við samstarfsaðilann lýkur fer leigjandinn aftur á **fyrirframgreitt leyfi**. Breytingin tekur gildi þegar leyfisstjóri velur **Samstilla** á
+Þegar sambandinu við samstarfsaðilann lýkur fer leigjandinn aftur á leyfistegundina **Prufuleyfi**. Breytingin tekur gildi þegar leyfisstjóri velur **Samstilla** á
 síðunni Uppsetning Bifröst.
 
 ## Mánaðarlegir kvótar {#monthly-quotas}
@@ -119,8 +120,8 @@ Báðar tegundir leyfa geta sett þak á eigin mánaðarlega notkun:
 
 - **Mánaðarlegur skilaboðakvóti fyrirtækis** á síðunni Uppsetning Bifröst - gjaldskyld skilaboð
   fyrirtækisins í almanaksmánuðinum. Í áskrift telur hann allar gjaldfærslutegundir nema
-  **Forritsskráningu**, svo köll milli þjónusta stöðva aldrei notendurna þína; í fyrirframgreiddu
-  leyfi telur hann báða pottana;
+  **Forritsskráningu**, svo köll milli þjónusta stöðva aldrei notendurna þína; á leyfistegundinni
+  **Prufuleyfi** telur hann báða pottana;
 - **Mánaðarlegur skilaboðakvóti notanda** í Uppsetningu notanda Bifröst fyrir hvern notanda -
   gjaldskyld skilaboð þess notanda í almanaksmánuðinum, hver sem gjaldfærslutegund þeirra er.
 
@@ -131,7 +132,7 @@ stilltur í Uppsetningu notanda Bifröst fyrir hvern notanda.
 `0` (sjálfgefið) þýðir engin takmörk. Þegar kvóta er náð er köllum hafnað með villu um uppurinn
 mánaðarlegan kvóta fram að næsta almanaksmánuði; svarið tilgreinir hvaða kvóti (`user` eða
 `company`) stöðvaði kallið. Kvóti notanda er athugaður á undan kvóta fyrirtækis, og báðir á undan
-keyptum pottum leigjanda með fyrirframgreitt leyfi. Þegar 100 eða færri skilaboð eru eftir af
+skilaboðapottum leigjanda á leyfistegundinni **Prufuleyfi**. Þegar 100 eða færri skilaboð eru eftir af
 mánaðarlegum kvóta bera árangursrík svör viðvörun.
 
 ### Hvernig mánaðarlegu kvótarnir eru taldir {#how-monthly-quotas-are-counted}
@@ -161,7 +162,7 @@ Uppsetning á staðnum (í eigin umhverfi) hefur eigið prufuleyfi og leyfi.
   Uppsetningu Bifröst og Origo samþykkir beiðnina. Prufuleyfi sem er í gangi heldur áfram á meðan
   farið er yfir beiðnina.
 - **Leyfi.** Samþykkt leyfi takmarkast af fjölda notenda sem það leyfir, ekki af keyptum
-  skilaboðapottum.
+  skilaboðapottum. Þegar leyfið er komið í notkun sýnir Business Central leyfistegundina **Áskrift**.
 
 ## Staða leyfisins skoðuð {#checking-the-licence}
 
