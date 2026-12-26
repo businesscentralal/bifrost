@@ -139,7 +139,7 @@ Foundation 28.0.15.0 eða nýrra. Um verð: Hafðu samband við Business Central
 | Skref | Hvað | Hver |
 |---|---|---|
 | 1 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, settu síðan upp **Bifrost Projects**. | Kerfisstjóri Business Central |
-| 2 | Opnaðu **Uppsetning verkefna** og athugaðu að kveikt sé á **Virkt** fyrir þetta fyrirtæki. Kveikt er á því þegar forritið er sett upp. | Kerfisstjóri Business Central |
+| 2 | Opnaðu **Uppsetning verkefna**, athugaðu að kveikt sé á **Virkt** fyrir þetta fyrirtæki og kveiktu undir **Svið** á því sem fyrirtækið notar: **Verkefnaaðgerðir**, **Tímaskýrslur**, **Notkun á tímaskýrslum**, **Vettvangsþjónusta og bíll**, **Eftirfylgnibeiðnir** og **Skýrslur og tölfræði**. Kveikt er á **Virkt** þegar forritið er sett upp, en slökkt er á öllum sviðum þar til þú kveikir á þeim, og aðgerð á sviði sem slökkt er á er ekki í boði. Leiðsögnin **Setja upp Bifröst verkefni**, sem þú opnar af síðunni, stillir sömu rofa. Eftir uppfærslu getur þegar verið kveikt á sviðunum; sjá [Svið](/help/projects/projects/#domains). | Kerfisstjóri Business Central |
 | 3 | Úthlutaðu heimildasamstæðunum hér fyrir neðan til fólks og þjónusta sem nota forritið. | Kerfisstjóri Business Central |
 | 4 | Athugaðu uppsetninguna sem vinnan þarf í Business Central: númeraraðir og bókunarflokka verkefna, VÍV-aðferðir, sniðmát og keyrslur verkbóka, og **Setja verkefni í safn** í verkefnagrunni Business Central ef setja á verkefni í safn. | Kerfisstjóri Business Central eða samstarfsaðili |
 | 5 | Fyrir tímaskýrslur: stillingar tímaskýrslna í **Forðagrunni**, og forða sem nota tímaskýrslur, hvern með eiganda tímaskýrslu og samþykkjanda. | Kerfisstjóri Business Central |
