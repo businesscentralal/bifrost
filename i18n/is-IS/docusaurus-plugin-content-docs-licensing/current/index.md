@@ -4,7 +4,7 @@ title: "Leyfi"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Hvernig leyfismálum Bifröst er háttað: fyrirframgreitt leyfi og áskriftarleyfi, og hvernig leigjandi færist á milli þeirra."
+description: "Hvernig leyfismálum Bifröst er háttað: leyfistegundirnar Prufuleyfi og Áskrift, og hvernig leigjandi færist á milli þeirra."
 ---
 
 Hvert kall í Bifröst sem vinnur raunverulegt verk er talið sem ein **skilaboð**. Hvernig leigjandi
@@ -13,14 +13,14 @@ leigjandinn er í viðskiptum við **samstarfsaðila** Bifröst.
 
 ## Tvær tegundir leyfa
 
-| | **Fyrirframgreitt** | **Áskrift** |
+| | **Prufuleyfi** | **Áskrift** |
 |---|---|---|
 | Hver | Allir leigjendur þegar Bifröst Foundation er sett upp, og allir leigjendur sem hafa engan samstarfsaðila | Leigjandi sem hefur samþykkt boð frá samstarfsaðila Bifröst (*viðskiptavinur*) |
-| Hvernig er greitt | Í skýinu kaupir þú skilaboðakvóta fyrir fram og notar hann þar til hann klárast. [Á staðnum](./license-types.md#on-premises-installations) óskar þú eftir leyfi hjá Origo; enginn skilaboðakvóti er keyptur | Samstarfsaðilinn rukkar þig í hverjum mánuði fyrir skilaboðin sem þú notaðir |
+| Hvernig er greitt | Í skýinu byrjar þú með prufuskilaboðin. Skilaboð sem eru keypt eftir prufuna tilheyra sömu leyfistegund og þú notar þau þar til þau klárast. [Á staðnum](./license-types.md#on-premises-installations) óskar þú eftir leyfi hjá Origo; enginn skilaboðakvóti er keyptur | Samstarfsaðilinn rukkar þig í hverjum mánuði fyrir skilaboðin sem þú notaðir |
 | Takmörk | Í skýinu keyptur kvóti, fyrir hvern [pott](./license-types.md#two-pools). Á staðnum fjöldi notenda sem leyfið heimilar. Valfrjáls **mánaðarlegur kvóti** sem þú setur sjálfur | Valfrjáls **mánaðarlegur kvóti** fyrir fyrirtæki og notendur, sem þú setur sjálfur - enginn kvóti er keyptur |
-| Prufuleyfi | 1.000 notendaskilaboð + 1.000 forritsskráningarskilaboð, einu sinni fyrir hvern leigjanda. [Á staðnum](./license-types.md#on-premises-installations): 90 dagar eða 1.000 skilaboð, einu sinni fyrir hvert umhverfi | Á ekki við - prufuleyfið er aðeins fyrir fyrirframgreitt leyfi. Mánaðarlegu kvótarnir gilda áfram og notkun er áfram talin |
+| Prufuskilaboð | Virkjuð einu sinni fyrir hvern leigjanda; fjöldi þeirra er í [skrefi 2, Settu upp Business Central](/setup/#business-central). [Á staðnum](./license-types.md#on-premises-installations): 90 dagar eða 1.000 skilaboð, einu sinni fyrir hvert umhverfi | Eiga ekki við - prufuskilaboðin tilheyra aðeins leyfistegundinni **Prufuleyfi**. Mánaðarlegu kvótarnir gilda áfram og notkun er áfram talin |
 
-Ný uppsetning byrjar alltaf á **fyrirframgreiddu leyfi**: kerfisstjórinn samþykkir
+Ný uppsetning byrjar alltaf á leyfistegundinni **Prufuleyfi**: kerfisstjórinn samþykkir
 notendaleyfissamninginn (EULA) og virkjar prufuleyfið í
 [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Í uppsetningu á staðnum
 ræsir **Virkja prufuleyfi** eða **Ljúka** í leiðsögninni
@@ -33,17 +33,17 @@ uppsetningar á staðnum.
 ## Hvernig leigjandi færist á milli tegunda leyfa {#how-a-tenant-moves-between-license-types}
 
 Leigjandi fer á **áskriftarleyfi** þegar hann þiggur boð frá samstarfsaðila Bifröst og fer aftur á
-**fyrirframgreitt leyfi** þegar því sambandi lýkur. Tegund leyfis gildir fyrir **allan
+leyfistegundina **Prufuleyfi** þegar því sambandi lýkur. Tegund leyfis gildir fyrir **allan
 leigjandann**: þegar leigjandi þiggur boð fara öll fyrirtæki hans á áskrift, líka fyrirtæki sem
 stofnuð eru síðar.
 
 ```mermaid
 stateDiagram-v2
-    state "Fyrirframgreitt" as Prepaid
+    state "Prufuleyfi" as Trial
     state "Áskrift" as Subscription
-    [*] --> Prepaid: Bifröst sett upp, notendaleyfissamningur samþykktur, prufuleyfi virkjað
-    Prepaid --> Subscription: þiggur boð samstarfsaðila
-    Subscription --> Prepaid: sambandinu við samstarfsaðilann lýkur
+    [*] --> Trial: Bifröst sett upp, notendaleyfissamningur samþykktur, prufuleyfi virkjað
+    Trial --> Subscription: þiggur boð samstarfsaðila
+    Subscription --> Trial: sambandinu við samstarfsaðilann lýkur
 ```
 
 Breyting á sambandi leigjandans við samstarfsaðila tekur gildi þegar leyfisstjóri velur
@@ -51,6 +51,6 @@ Breyting á sambandi leigjandans við samstarfsaðila tekur gildi þegar leyfiss
 
 ## Í þessum hluta
 
-- [Tegundir leyfa](./license-types.md) - fyrirframgreitt leyfi, áskrift, sandkassi og uppsetning á staðnum í smáatriðum
+- [Tegundir leyfa](./license-types.md) - Prufuleyfi, Áskrift, sandkassi og uppsetning á staðnum í smáatriðum
 - [Notkunarskilmálar](./eula.md) og [Persónuvernd](./privacy.md)
 - [Notkun og reikningsfærsla](./usage-and-billing.md) - hvernig notkun þín er tilkynnt og hvar þú sérð hana
