@@ -2,7 +2,7 @@
 title: Setja upp Bifröst áskriftareikningagerð
 ---
 
-Opnaðu **Leiðsögn um uppsetningu** og veldu **Setja upp Bifröst áskriftareikningagerð**. Leiðsögnin kynnir áskriftarsamninga og línur, reikningagerð, notkun, verðuppfærslur, endurnýjanir, frestanir, greiningu og flutning. Hún notar heimildir innskráðs notanda.
+Opnaðu **Uppsetning með hjálp** og veldu **Setja upp Bifröst áskriftareikningagerð**. Leiðsögnin kynnir áskriftarsamninga og línur, reikningagerð, notkun, verðuppfærslur, endurnýjanir, frestanir, greiningu og flutning. Hún notar heimildir innskráðs notanda.
 
 1. Veldu **Sýna aðgerðir** til að opna lista yfir uppsettar skilaboðategundir Bifröst. **Skjölun** opnar skjölun áskriftareikningagerðar.
 2. Farðu yfir aðgang. `BIFROST SubBil ori` leyfir aðgerðir innan núverandi aðgangs notandans að viðskiptagögnum. Úthlutaðu `BIFROST SubPost ori` sérstaklega fyrir bókun. Notendur þurfa einnig viðeigandi heimildir Foundation. **Opna notendur** og **Opna heimildasamstæður** opna stöðluðu síðurnar; leiðsögnin úthlutar engum heimildum.

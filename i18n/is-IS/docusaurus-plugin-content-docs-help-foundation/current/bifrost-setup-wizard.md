@@ -5,7 +5,7 @@ title: "Uppsetningarleiðsögn Bifröst"
 
 **Uppsetningarleiðsögn Bifröst** er eini áfangastaður allra uppsetningartilkynninga Bifröst. Ekkert einstakt Bifröst-forrit sýnir eigin uppsetningartilkynningu — þegar eitthvað þarfnast athygli (leyfissamningurinn, útleiðar HTTP, auðkenni, prufuleyfið, tengingin við MCP-þjóninn) vísar [Uppsetning Bifröst](/help/foundation/bifrost-setup/) hingað og leiðsögnin fer yfir öll forrit sem eru uppsett.
 
-Opnaðu hana úr listanum Aðstoðuð uppsetning, með **Uppsetningarleiðsögn** á Uppsetning Bifröst eða með **Hefja uppsetningarleiðsögn** í tilkynningu á Uppsetning Bifröst. Hvert fyrirtæki keyrir hana einu sinni: þar til leiðsögninni er lokið hafnar Bifröst öllum köllum fyrirtækisins.
+Opnaðu hana úr listanum Uppsetning með hjálp, með **Uppsetningarleiðsögn** á Uppsetning Bifröst eða með **Hefja uppsetningarleiðsögn** í tilkynningu á Uppsetning Bifröst. Hvert fyrirtæki keyrir hana einu sinni: þar til leiðsögninni er lokið hafnar Bifröst öllum köllum fyrirtækisins.
 
 ## Skref
 
