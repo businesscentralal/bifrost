@@ -152,6 +152,16 @@ despatch advices, and statements and remittance advices. A purchase order can be
   are refused before anything is written or stored.
 - An invoice response can be Peppol BIS 3.0 or Peppol BIS 2.0. IS e-reikningur BII1 is refused the same way,
   before anything is written or stored.
+- **Which kinds of invoice and credit note you can render depends on the format you choose.** Peppol BIS 3.0
+  does not allow every kind:
+  - A self-billed invoice or credit note, one that the buyer issues on the seller's behalf, cannot be rendered
+    in Peppol BIS 3.0.
+  - A partial invoice is accepted in Peppol BIS 3.0 only when both parties are German.
+  - A corrected invoice is accepted in Peppol BIS 3.0 only when both parties are German or both are Slovak.
+
+  A kind that the chosen format does not allow for these parties is refused with a message that says what is
+  allowed, before anything is rendered or stored. Your assistant can read the exact list for each format from
+  the help of the installed app.
 - An order response, a catalogue and an invoice response in Peppol BIS 3.0 use the identifiers Peppol
   publishes for that document. A catalogue in IS e-reikningur BII1 or Peppol BIS 2.0, and an invoice response
   in Peppol BIS 2.0, use the identifiers of that format.

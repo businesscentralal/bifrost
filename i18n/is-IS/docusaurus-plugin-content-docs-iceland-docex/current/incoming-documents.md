@@ -156,6 +156,17 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   er hafnað áður en nokkuð er skrifað eða vistað.
 - Reikningssvar getur verið á Peppol BIS 3.0 eða Peppol BIS 2.0 sniði. IS e-reikningur BII1 er hafnað á sama
   hátt, áður en nokkuð er skrifað eða vistað.
+- **Hvaða tegundir reikninga og kreditreikninga þú getur myndað fer eftir sniðinu sem þú velur.** Peppol BIS 3.0
+  leyfir ekki allar tegundir:
+  - Reikning eða kreditreikning sem kaupandinn gefur út fyrir hönd seljandans (e. self-billing) er ekki hægt að
+    mynda á Peppol BIS 3.0 sniði.
+  - Hlutareikningur er aðeins samþykktur á Peppol BIS 3.0 sniði þegar báðir aðilar eru þýskir.
+  - Leiðréttur reikningur er aðeins samþykktur á Peppol BIS 3.0 sniði þegar báðir aðilar eru þýskir eða báðir
+    slóvakískir.
+
+  Tegund sem valda sniðið leyfir ekki fyrir þessa aðila er hafnað með skilaboðum sem segja hvað er leyft, áður
+  en nokkuð er myndað eða vistað. Aðstoðarmaðurinn þinn getur lesið nákvæman lista fyrir hvert snið í hjálp
+  uppsetta forritsins.
 - Pöntunarsvar, vörulisti og reikningssvar á Peppol BIS 3.0 sniði nota auðkennin sem Peppol gefur út fyrir
   viðkomandi skjal. Vörulisti á IS e-reikningur BII1 eða Peppol BIS 2.0 sniði og reikningssvar á Peppol BIS 2.0
   sniði nota auðkenni þess sniðs.
