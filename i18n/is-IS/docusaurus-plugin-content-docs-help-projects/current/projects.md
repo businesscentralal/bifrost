@@ -8,7 +8,7 @@ sidebar_position: 1
 megi vinna með verkefni í þessu fyrirtæki, og hvernig vettvangsheimsóknir skrá tíma, ferðir og akstur.
 Síðan er fyrir kerfisstjórann sem setur forritið upp.
 
-Opnaðu síðuna úr lista uppsettra forrita á [Uppsetning Bifröst](/help/foundation/bifrost-setup/), eða
+Opnaðu síðuna á [síðunni **Bifröst**](/help/foundation/bifrost/), með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**, eða
 leitaðu að **Uppsetning verkefna** í Business Central. Business Central er líka með staðlaða síðu fyrir
 eigin verkefnastillingar sem getur borið sama heiti; þessi síða hefur flokkana **Almennt** og
 **Vettvangsþjónusta** sem lýst er hér fyrir neðan. Ein uppsetningarfærsla er til fyrir hvert fyrirtæki.

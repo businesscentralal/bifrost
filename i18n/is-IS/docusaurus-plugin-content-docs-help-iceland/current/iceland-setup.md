@@ -8,7 +8,7 @@ sidebar_position: 1
 notar og slær inn innskráningarupplýsingarnar sem þjónusturnar þurfa. Allt fyrir Umsjá, Símann, Skattinn
 og Skilagrein er á þessari einu síðu.
 
-Opnaðu hana úr lista uppsettra forrita á [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Ein uppsetningarfærsla er til fyrir hvert fyrirtæki.
+Opnaðu hana úr flokknum **Forrit** á [Uppsetning Bifröst](/help/foundation/bifrost-setup/), eða á [síðunni **Bifröst**](/help/foundation/bifrost/) með hnappnum **Uppsetning** í valmyndastikunni. Ein uppsetningarfærsla er til fyrir hvert fyrirtæki.
 Leiðsögnin **Uppsetning tenginga Bifröst Ísland**, sem ræst er úr **Uppsetning með hjálp**, sýnir
 valkosti þessarar síðu skref fyrir skref (gerðir biðlara, Umsjár-leyfið, sendandanúmerið og laun), svo þessi
 síða lýsir henni líka. Leiðsögnin tekur ekki við lykilorðum: sláðu þau inn hér eða á **Uppsetning › Leyndarmál**

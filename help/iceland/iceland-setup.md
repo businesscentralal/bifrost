@@ -8,7 +8,7 @@ sidebar_position: 1
 uses and enters the credentials the services need. Everything for Umsjá, Síminn, Skatturinn and
 Skilagrein is on this one page.
 
-Open it from the list of installed apps on [Bifrost Setup](/help/foundation/bifrost-setup/). There is one setup record per company. The **Bifrost Iceland Connector Setup**
+Open it from the **Apps** group on [Bifrost Setup](/help/foundation/bifrost-setup/), or on the [**Bifröst** page](/help/foundation/bifrost/) from **Setup** in the menu bar. There is one setup record per company. The **Bifrost Iceland Connector Setup**
 guide, started from **Assisted Setup**, shows the choices of this page step by step (the client types, the
 Umsjá license, the sender ID and payroll), so this page describes it too. The guide takes no passwords: enter them
 here or on **Setup › Secrets** in Bifrost Setup.

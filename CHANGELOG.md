@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Administrator guide, *How it works*, and the help of Bifrost Setup, Inventory Setup, Projects Setup and Bifrost Iceland Setup, English and Icelandic: an app with a setup page adds its setup action to the **Bifröst** page, under **Setup** in the menu bar and under **Related**; only some apps also add one to the **Apps** group on Bifrost Setup. The Inventory, Projects and Iceland help no longer point to a list of installed apps on Bifrost Setup. No new object IDs.
 - Foundation help, English only: the Bifröst page and the License fact box name **License**, **License State** and **Last License Check Error** as Business Central now shows them. Two pictures that no page used are removed. No new object IDs.
 - Subscription Billing setup guide and wizard help, English and Icelandic: the setup wizard has three steps, Welcome, Access and Finish. The step about outbound HTTP is gone from the text, because the wizard no longer has it. No new object IDs.
 - Warehouse, Inventory, Iceland DocEx and Subscription Billing guides, English and Icelandic: each app's setup action is named where the **Bifröst** page shows it, under **Setup** in the menu bar and under **Related**. The Subscription Billing guide names the action **Set up Subscription Billing** instead of a section of the page. No new object IDs.
