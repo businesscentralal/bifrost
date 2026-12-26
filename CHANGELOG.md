@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland DocEx incoming documents, UBL rendering, English and Icelandic (Closes #630): which kinds of invoice and credit note can be rendered depends on the format. In Peppol BIS 3.0 a self-billed invoice or credit note cannot be rendered, a partial invoice needs two German parties and a corrected invoice two German or two Slovak parties; a kind that is not allowed is refused, with a message that says what is allowed, before anything is rendered or stored. No new object IDs.
 - Administrator guide, *How it works*, and the help of Bifrost Setup, Inventory Setup, Projects Setup and Bifrost Iceland Setup, English and Icelandic: an app with a setup page adds its setup action to the **Bifröst** page, under **Setup** in the menu bar and under **Related**; only some apps also add one to the **Apps** group on Bifrost Setup. The Inventory, Projects and Iceland help no longer point to a list of installed apps on Bifrost Setup. No new object IDs.
 - Foundation help, English only: the Bifröst page and the License fact box name **License**, **License State** and **Last License Check Error** as Business Central now shows them. Two pictures that no page used are removed. No new object IDs.
 - Subscription Billing setup guide and wizard help, English and Icelandic: the setup wizard has three steps, Welcome, Access and Finish. The step about outbound HTTP is gone from the text, because the wizard no longer has it. No new object IDs.
