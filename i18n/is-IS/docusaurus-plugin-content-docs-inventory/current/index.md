@@ -4,13 +4,13 @@ title: "Bifröst birgðir"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Birgðavinna í Business Central úr aðstoð eða samþættingu — flutningar, samsetning, vörurakning, frátektir, framboð, vörutilvísanir og vöruflokkar, talningar, kostnaður og tímabil."
+description: "Birgðavinna í Business Central úr aðstoðarmanni eða samþættingu — flutningar, samsetning, vörurakning, frátektir, framboð, vörutilvísanir og vöruflokkar, talningar, kostnaður og tímabil."
 ---
 
 # Bifröst birgðir
 
-**Vinndu birgðaverkin í Business Central úr aðstoðinni eða kerfinu sem þú notar nú þegar.** Bifröst
-birgðir gera vöruhúsakerfi, samþættingu eða gervigreindaraðstoð kleift að flytja birgðir milli
+**Vinndu birgðaverkin í Business Central úr aðstoðarmanninum eða kerfinu sem þú notar nú þegar.** Bifröst
+birgðir gera vöruhúsakerfi, samþættingu eða gervigreindaraðstoðarmanni kleift að flytja birgðir milli
 birgðageymslna, setja saman vörur, finna vörur eftir strikamerki eða tilvísun, athuga framboð, taka frá
 birgðir, telja birgðir og loka tímabilinu.
 
@@ -64,8 +64,8 @@ samsetningarpöntunum, vörubókum, vörufærslum og vöruspjaldinu.
 ## Sæktu forritið {#get-it}
 
 Settu **Bifrost Inventory** upp við hlið Bifröst Foundation, af [AppSource](https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_inventory%7CPAPPID.02701c94-c962-4825-92c7-ef9f70311a2b) eða í gegnum Business
-Central samstarfsaðilann þinn. Það þarf Business Central 28.3 eða nýrra, Essentials eða Premium, og
-Bifröst Foundation 28.0.3.530 eða nýrra. Hafðu samband við Business Central samstarfsaðilann þinn
+Central samstarfsaðilann þinn. Það þarf Business Central 28.0 eða nýrra, Essentials eða Premium, og
+Bifröst Foundation 28.0.26.0 eða nýrra. Hafðu samband við Business Central samstarfsaðilann þinn
 varðandi verð.
 
 ## Uppsetning {#set-it-up}
@@ -74,7 +74,7 @@ varðandi verð.
 |---|---|---|
 | 1 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, og settu síðan upp **Bifrost Inventory**. | Kerfisstjóri Business Central |
 | 2 | Opnaðu **Uppsetning birgða** og yfirfarðu birgðasvið fyrirtækisins. Notaðu Tillögu að uppsetningu til að skoða tillögu áður en þú samþykkir hana eða veldu sviðin sjálf. | Kerfisstjóri Business Central |
-| 3 | Gakktu úr skugga um að fólk og þjónustur sem kalla á forritið hafi `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst; Bifröst birgðir bæta heimildum sínum við þau söfn. | Kerfisstjóri Business Central |
+| 3 | Gakktu úr skugga um að fólk og þjónustur sem kalla á forritið hafi `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst; Bifröst birgðir bæta heimildum sínum við þær heimildasamstæður. | Kerfisstjóri Business Central |
 | 4 | Úthlutaðu **Bókunarhlið birgða** (`BIFROST InvPost ori`) aðeins þeim sem mega bóka flutnings- og samsetningarpantanir, bóka eða forskoða endurflokkunar- og endurmatsbækur, keyra kostnaðarleiðréttingu eða bóka birgðakostnað í fjárhag. | Kerfisstjóri Business Central |
 | 5 | Athugaðu uppsetninguna í Business Central sem verkin þurfa: birgðageymslur og flutningsleiðir, samsetningaruppsetningu, vörurakningarkóta, bókarsniðmát og -keyrslur, birgðatímabil og bókunaruppsetningu. | Kerfisstjóri Business Central eða samstarfsaðili |
 
@@ -82,14 +82,13 @@ Hjálp uppsetningarsíðunnar segir nánar frá: [Uppsetning birgða](/help/inve
 
 ## Notkunarleiðbeiningar {#usage-guide}
 
-- [Setja upp Bifröst birgðir](usage/inventory-setup.md): farðu í gegnum hjálpina og yfirfarðu tillögur að sviðum.
+- [Setja upp Bifröst birgðir](usage/inventory-setup.md): farðu í gegnum uppsetningarleiðsögnina og yfirfarðu tillögur að sviðum.
 - [Áætla og panta vörur](usage/planning-and-ordering.md): yfirfarðu tillögur áður en pantanir eru stofnaðar.
 - [Talningar, flutningar, frátektir og skil](usage/stock-counts-and-moves.md): athugaðu magn og fylgdu skjölum eftir til bókunar.
 
 ## Gott að vita {#good-to-know}
 
-- **Það vinnur sem þú.** Hvert kall keyrir með eigin heimildum þess sem kallar í Business Central og
-  er skráð á **Bifrost Messages**.
+- **Það vinnur sem þú.** Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og er skráð á síðunni **Bifröst skilaboð**.
 - **Bókun er sérstök heimild.** Til að bóka flutnings- og samsetningarpantanir, bóka eða forskoða
   endurflokkunar- og endurmatsbækur, keyra kostnaðarleiðréttingu og bóka birgðakostnað í fjárhag þarf
   `BIFROST InvPost ori` til viðbótar við lestrar- og skrifheimildirnar. Samþætting getur stofnað og
@@ -97,9 +96,9 @@ Hjálp uppsetningarsíðunnar segir nánar frá: [Uppsetning birgða](/help/inve
 - **Slökkva má á hverju sviði.** Svið sem slökkt er á í **Uppsetning birgða** er ekki á lista
   aðstoðarmanna í því fyrirtæki. Rofinn stýrir því hvað er sýnt; heimildir Business Central
   stýra aðgangi þegar aðgerð er kölluð.
-- **Sumum töflum er aðeins breytt með þessum aðgerðum.** Aðstoð getur ekki breytt vörueigindagögnum,
+- **Sumum töflum er aðeins breytt með þessum aðgerðum.** Aðstoðarmaður getur ekki breytt vörueigindagögnum,
   vörurakningarlínum, frátektarfærslum, vöruflokkum, úthlutun kostnaðarauka eða Uppsetningu birgða í gegnum almennar gagnaaðgerðir
-  Bifröst; hún notar aðgerðir þessa forrits, sem halda eigin athugunum Business Central.
+  Bifröst; hann notar aðgerðir þessa forrits, sem halda eigin athugunum Business Central.
 - **Skilaboðategundir.** Aðgerðirnar sem þetta forrit bætir við eru taldar upp með öllum hinum af
   MCP-verkfærunum (`list_domains`, `describe_domains`, `describe_message_type`) og á síðunni
-  **Bifrost Message Types**, og hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.
+  **Bifröst-skilaboðagerðir**, og hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.

@@ -28,6 +28,8 @@ Hér lærirðu að setja endurtekið verk í Business Central upp sem keðju og 
 
 Skref af gerðinni **Aðgerð** lítur á ósatt árangursskilyrði sem villu. Fyrir **Athugun** er það svar sem velur framhaldsleið. Umbreyting undirbýr gögn fyrir síðari skref í stað þess að skrifa í færslur Business Central. Sjá nánar [Keðjuskref](/help/orchestrator/playbook-steps/), [Ritil keðjusniðmáts](/help/orchestrator/playbook-template-editor/) og [Sniðmát beiðni](/help/orchestrator/playbook-step-template-fact-box/).
 
+Hver keyrsla veit líka af fyrri keyrslu keðjunnar og síðustu vel heppnuðu keyrslu hennar: hvort þær tókust og hvenær þær hófust og lauk. Skref getur notað þetta til að vinna aðeins með það sem hefur breyst frá síðustu vel heppnuðu keyrslu. Notaðu upphaf þeirrar keyrslu sem viðmið, svo færslur sem breyttust á meðan hún vann gleymist ekki, og gættu þess að skrefið þoli að sjá sömu færslu tvisvar. Fyrsta keyrslan hefur enga fyrri keyrslu til samanburðar, svo gefðu keðjunni leið sem hleður öllu í þeirri keyrslu.
+
 ![Sniðmát beiðni valins skrefs á spjaldi keðju](/img/guides/is-is/orchestrator-playbooks-template-editor.png)
 
 ![Skref keðju þar sem annað skrefið er valið](/img/guides/is-is/orchestrator-playbooks-steps.png)
@@ -43,7 +45,7 @@ Skref af gerðinni **Aðgerð** lítur á ósatt árangursskilyrði sem villu. F
 
 ![Upphafs- og árangursskilyrði valins skrefs](/img/guides/is-is/orchestrator-playbooks-conditions.png)
 
-## Keyra einu sinni og skoða niðurstöðuna
+## Keyra einu sinni og skoða niðurstöðuna {#run-once-and-read-the-result}
 
 1. Yfirfarðu skref, inntak og fyrirhugaðar gagnabreytingar. **Keyra núna** framkvæmir keðjuna; aðgerðin er ekki forskoðun á allri keðjunni.
 
@@ -60,6 +62,12 @@ Skref af gerðinni **Aðgerð** lítur á ósatt árangursskilyrði sem villu. F
    „Keyrðu stöðuathugunarkeðjuna núna og segðu mér hversu mörg skref voru keyrð.“
 
    :::
+
+   Keyrslur sömu keðju mega skarast. Reitirnir um síðustu keyrslu keðjunnar fylgja þá keyrslunni sem **byrjaði** síðast, þótt eldri keyrslu ljúki á eftir henni.
+
+   Ef gagnagrunnslás stöðvar **Keyra núna** utan skrefs birtist villa. Skoðaðu keyrsluskrána áður en þú keyrir keðjuna aftur.
+
+   Þegar aðstoðarmaður eða samþætting biður um keyrsluna og bíður eftir svari getur gagnagrunnslás stöðvað hana utan skrefs. Svarið greinir þá frá villu, tilgreinir keyrsluna og stöðu hennar ef keyrslan vistaðist og segir hvort eitthvert skref hafi verið keyrt. Ekkert skref er keyrt aftur sjálfkrafa: skoðaðu keyrsluskrána áður en þú biður aftur um keyrsluna. Þótt skref hafi verið keyrt merkir það ekki að breytingar þess hafi vistast.
 
 3. Veldu **Keyrsluskrá** og opnaðu keyrsluna. Athugaðu stöðu, upphafs- og lokatíma og villuupplýsingar.
 
@@ -78,7 +86,7 @@ Sjá [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/), [keyrsluspja
 
 ![Skrefaskrá og svar valins skrefs í keyrsluupplýsingum](/img/guides/is-is/orchestrator-playbooks-step-logs.png)
 
-## Tímasetja yfirfarna keðju
+## Tímasetja yfirfarna keðju {#schedule-the-checked-routine}
 
 1. Þegar niðurstaða handvirkrar keyrslu er rétt skaltu velja **Tímasetja** á keðjuspjaldinu.
 2. Veldu endurtekningarsniðmát og yfirfarðu flokk, endurprófunarreglur og tilkynningar í [Tímasetja keðju](/help/orchestrator/schedule-playbook/) og staðfestu.
@@ -93,3 +101,11 @@ Sjá [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/), [keyrsluspja
 4. Fylgdu [leiðbeiningum um eftirlit með vinnsluröðum](./job-queue-supervision.md) til að skoða endurkeyrslur, tilkynningar og vinnsluraðafærsluna sjálfa.
 
 Tímasett keyrsla notar heimildir notandans sem keyrir vinnsluröðina. Ef keðjan þarf skýrslustillingar eða tilkynningar skaltu undirbúa [forstillingar og tilkynningar](./notifications-and-credentials.md) fyrir þann notanda áður en hún er tímasett.
+
+## Viðhalda keðju fyrir næstu keyrslu {#maintain-playbook}
+
+Hafðu **Bóka eftir skref** virkt nema samhæf skref þurfi að vistast eða afturkallast saman fyrir hvern hlut. Yfirfarðu [takmarkanir hópunar](/help/orchestrator/playbook-steps/#commit-after-step) og sannreyndu keðjuna fyrir keyrslu.
+
+Notaðu **Eyða óvirkum skrefum** aðeins eftir að hafa yfirfarið skrefanúmer í staðfestingunni. Lagaðu fyrst tilvísanir í niðurstöður þeirra. Fyrir eldri skilyrði eða reitaumbreytingar án skrefs skaltu nota **Sannreyna**, síðan **Fjarlægja munaðarlausar línur** á spjaldinu. Þegar nýtt skref býður **Tengja þær** eða **Eyða þeim** skaltu yfirfara gömlu línurnar áður en þú velur. Sjá [viðgerð vistaðra lína](/help/orchestrator/playbook-card/#orphaned-rows). Keyrslusagan helst.
+
+Til að gera hlé á tímasettri keðju skaltu biðja kerfisstjóra að loka **vinnsluraðarafærslunni** á spjaldinu. Opnaðu hana aftur til að halda áfram, eftir yfirferð áætlunar. Til að leggja keðjuna af skal halda færslunni lokaðri og yfirfara tímasetninguna áður en nokkuð er fjarlægt; eyðing keðjunnar ein og sér er ekki hléstýringin.

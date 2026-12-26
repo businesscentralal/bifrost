@@ -15,7 +15,7 @@ Aðstoðarmaður eða verkferli getur notað uppsetta geymslutengingu til að bi
 
 :::
 
-Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga ekki heima í samtalinu eða skilgreiningu verkferlisins. Stjórnandi sér um þær á skráareikningnum.
+Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga ekki heima í samtalinu eða skilgreiningu verkferlisins. Kerfisstjóri sér um þær á skráareikningnum.
 
 :::tip[Dæmi um fyrirmæli]
 
@@ -39,7 +39,7 @@ Byrjaðu á nýrri tilraunaskrá í sérstakri möppu. Aðgangsupplýsingar eiga
 5. Keyrðu verkefnið einu sinni og lestu niðurstöðuna. Fyrir vistað verkferli skaltu fara yfir valda tengingu og áfangastað áður en þú byrjar.
 6. Birtu skráalistann á áfangastað aftur og athugaðu skrána sjálfa í geymslureikningnum. Eftir flutning skaltu athuga bæði upprunalega staðinn og áfangastaðinn. Opnaðu eða sæktu niðurstöðuna til að sannreyna innihaldið.
 
-**Grunnslóð** tengingarinnar bætist við skráarslóðir. Notaðu afstæðar slóðir innan fyrirhugaðrar möppu og fáðu stjórnanda til að stilla heimildir hjá veitanda. Breytingar á slóð koma ekki í stað aðgangsstýringar reiknings.
+**Grunnslóð** tengingarinnar bætist við skráarslóðir. Notaðu afstæðar slóðir innan fyrirhugaðrar möppu og fáðu kerfisstjóra til að stilla heimildir hjá veitanda. Breytingar á slóð koma ekki í stað aðgangsstýringar reiknings.
 
 :::tip[Dæmi um fyrirmæli]
 
@@ -51,9 +51,45 @@ Kveiktu á tengingunni og settu grunnslóð áður en verkferli notar hana. Mynd
 
 ![Virk geymslutenging með grunnslóðina guides og fyrirtækisbundinn sýnishornsreikning](/img/guides/is-is/attachments-files-in-routines-connection-enabled.png)
 
+## Finna skrárnar sem þú þarft {#find-the-files-you-need}
+
+Biddu aðstoðarmanninn að birta skrár í möppunni þar sem tengingin byrjar, eða í einni undirmöppu hennar. Listinn nær aðeins yfir það eina stig. Skrár í dýpri undirmöppum eru ekki með.
+
+Til að þrengja listann skaltu gefa mynstur fyrir skráarheiti, til dæmis `*.csv` fyrir allar CSV-skrár. Hástafir og lágstafir skipta ekki máli. Þú getur gefið fleiri en eitt mynstur í sömu beiðni, til dæmis CSV- og textaskrár saman sem `*.csv|*.txt`. Mynstur virkar bæði á upphafsmöppuna og á undirmöppu, svo þú getur sameinað undirmöppu og mynstur. Mynstur sem passar ekki við neina skrá skilar tómum lista.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Hvaða CSV- og textaskrár eru í möppunni GUIDE-TEST/incoming?“
+
+:::
+
+Þú getur líka takmarkað listann við 1 til 10000 skrár. Hámarkið er valfrjálst: án þess er hver skrá sem finnst birt. Svarið segir þér þegar listinn er ekki tæmandi, annaðhvort af því að hámarkinu var náð eða af því að geymslan hafði fleiri niðurstöður en ein skráning les. Þrengdu þá möppuna eða mynstrið og birtu listann aftur.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Birtu í mesta lagi 50 CSV-skrár í GUIDE-TEST/incoming og segðu mér hvort listinn sé tæmandi.“
+
+:::
+
+Listanum er raðað eftir skráarheiti, óháð hástöfum og lágstöfum, og síðan eftir fullri slóð. Hver skrá í listanum hefur slóð sem þú getur notað óbreytta til að lesa, flytja inn, afrita í tímabundna geymslu eða eyða skránni.
+
+Ef mynstur eða hámark er ekki gilt er beiðninni hafnað með skýringu og ekkert er birt. Sendu mynstur eins og `*.csv`, heila tölu frá 1 til 10000, eða slepptu öðru hvoru.
+
+## Breyta geymslunni síðast {#change-storage-last}
+
+Breytingar í geymslu eru ekki afturkallaðar með Business Central. Ef verkferli breytir bæði gögnum í Business Central og geymslu, til dæmis flytur inn skrá og fjarlægir hana svo, skaltu ljúka öllum skrefum í Business Central fyrst. Eyddu, færðu eða skrifaðu skrána sem allra síðasta skref, eftir að allar breytingar í Business Central hafa tekist.
+
+Ef eyðingu er hafnað kemur villa í svarinu og skráin verður eftir í geymslunni. Skrá sem liggur að baki viðhengi er alltaf hafnað; meðhöndlaðu hana í gegnum [viðhengjaferlið](stored-attachments.md).
+
+:::tip[Dæmi um fyrirmæli]
+
+„Eyddu guide-rates.csv úr GUIDE-TEST, en aðeins eftir að þú hefur athugað gagnaskiptafærsluna fyrir hana.“
+
+:::
+
 ## Athuga villu áður en reynt er aftur {#check-a-failure-before-retrying}
 
-Óvirk tenging, óaðgengilegur reikningur, skrá sem vantar eða ónógar heimildir geta stöðvað aðgerð. Skoðaðu niðurstöðuna og viðeigandi færslu í beiðnaskrá Bifröst og leiðréttu síðan orsökina. Ef niðurstaðan er óljós skaltu skoða skráalistann áður en þú reynir aftur svo að lokið verk sé ekki endurtekið.
+Óvirk tenging, óaðgengilegur reikningur, skrá sem vantar eða ónógar heimildir geta stöðvað aðgerð. Skoðaðu niðurstöðuna og viðeigandi færslu í beiðnaskrá Bifröst og leiðréttu síðan orsökina. Ef niðurstaðan er óljós, til dæmis eftir eyðingu sem svaraði ekki skýrt, skaltu skoða skráalistann áður en þú reynir aftur svo að lokið verk sé ekki endurtekið.
 
 Fyrir skrár sem tengjast færslu í Business Central skaltu nota [viðhengjaferlið](stored-attachments.md). Fyrir skipulagðan inn- og útflutning skaltu nota [gagnaskipti](data-exchange.md).
 

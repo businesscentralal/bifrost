@@ -19,12 +19,12 @@ xAI or Google Gemini) and carries the skill: the instructions sent with every ch
 | Field | Description |
 | --- | --- |
 | **Language Models** | How many language models are set up in this company. Choose the number to open the [language model list](/help/language-models/bifrost-lang-model-list/). |
-| **Default Language Model** | The model a routine uses when it asks for an answer without naming a model, and the person who runs it has no model on their Bifröst user setup. Shows `(none)` when no model is the default. The chat does not use it: each person chats with the model on their own user setup. |
+| **Default Language Model** | The model a routine uses when it asks for an answer without naming a model and no other model applies. The routine first tries the model on the person's own user setup, then the one on their Bifröst group, then the one on the default group, and uses the Default Language Model only when none of them has a model. Shows `(none)` when no model is the default. The chat does not use it: a person without their own model chats with the model on their Bifröst group, otherwise the one on the default group. |
 
 ## MCP Tool Server
 
 The chat offers Bifröst's operations to the language model as tools (Model Context Protocol), so the model
-can read and change Business Central data for you, with your own permissions.
+can read and change Business Central data for you, within the limits your administrator sets.
 
 | Field | Description |
 | --- | --- |
@@ -62,7 +62,7 @@ a shared key for the whole company and a personal key for each user.
 | **Language Models** | Opens the [language model list](/help/language-models/bifrost-lang-model-list/). |
 | **API Keys** | Opens [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/) filtered to Bifrost Language Models: every key of every language model and whether a value has been entered. The value itself is never shown. |
 | **Setup Wizard** | Opens the Language Models setup wizard, *Set up Bifrost Language Models*. See [Set up with the wizard](/language-models/#set-up-with-the-wizard). |
-| **Bifrost Setup Wizard** | Opens the [Bifrost setup wizard](/help/foundation/bifrost-setup-wizard/), which allows every Bifröst app to reach the internet and walks through the credentials of every app. |
+| **Bifrost Setup Wizard** | Opens the [Bifrost setup wizard](/help/foundation/bifrost-setup-wizard/), which allows every Bifröst app to reach the internet. It does not ask for credentials: enter them on **Setup › Secrets** in Bifrost Setup. |
 
 ## Reaching the providers
 

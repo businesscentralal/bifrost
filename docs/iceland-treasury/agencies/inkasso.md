@@ -47,8 +47,56 @@ Bifröst does not register payments, read statements or fetch currency rates at 
 - Claims, claim batches and claim payments appear on the tracking pages reached from **Bifrost Iceland
   Treasury Setup**, with **InKasso** as the bank, exactly like claims at a bank; see
   [Payments and claims](/iceland-treasury/payments-and-claims/).
+
+  :::tip[Example prompt]
+
+  “Which claims at InKasso are still open?”
+
+  :::
+
 - The **Customer Ledger Entry Details** FactBox shows the claim that collects an entry.
 - Every call to InKasso is logged on the **Bifrost Request Log**, with the password masked.
+
+## Step by step: set up and follow claims
+
+1. Open **Bifrost Iceland Treasury Setup** and check that the InKasso row is enabled and that **Secrets** shows **Complete**.
+2. Open **Payment Methods**. For each collection agreement with InKasso, enter the claim identifier and the last claim number used. The claim account starts with the bank number `09`.
+3. This guide covers following claims, not creating them: the claims you have created under this agreement are followed from step 4. See [Payments and claims](/iceland-treasury/payments-and-claims/).
+4. Open **Bank Claim Batches** to see whether InKasso accepted the batch and the outcome of each claim.
+
+   :::tip[Example prompt]
+
+   “Was the last batch of claims accepted by InKasso?”
+
+   :::
+
+5. Open **Bank Claims** to follow a claim, and **Bank Claim Payments** to see the payments InKasso reported.
+
+   :::tip[Example prompt]
+
+   “Which claims have expired?”
+
+   :::
+
+   :::tip[Example prompt]
+
+   “Which open claims at InKasso are more than 30 days past their due date?”
+
+   :::
+
+   :::tip[Example prompt]
+
+   “Show me the payments InKasso reported on our claims this month.”
+
+   :::
+
+6. On a customer ledger entry, the **Customer Ledger Entry Details** FactBox shows the claim that collects it.
+
+   :::tip[Example prompt]
+
+   “Which customers have an open claim over 100,000 ISK?”
+
+   :::
 
 ## Next steps
 

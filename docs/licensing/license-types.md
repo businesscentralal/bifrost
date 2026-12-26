@@ -2,7 +2,7 @@
 id: license-types
 title: "License types"
 sidebar_position: 2
-description: "Prepaid and Subscription licensing, the trial, the two message pools, grace, blocking and monthly quotas, and how sandboxes and on-premises installations are licensed."
+description: "Trial and Subscription licensing, the trial messages, the two message pools, grace, blocking and monthly quotas, and how sandboxes and on-premises installations are licensed."
 ---
 
 ## What is counted
@@ -22,12 +22,13 @@ These calls are never counted and never refused for quota:
 - discovery and self-description - the list of operations, what an operation does, who am I;
 - reading and writing memory records;
 - session handling, such as approving a session source;
-- incoming webhook calls;
 - reading change-log history and restoring field values.
 
 They are free only when they belong to a Bifröst application from Origo. An operation that
 another publisher's app adds is chargeable whatever it does. Free calls still need the approved EULA -
 see [Before the first call](#before-the-first-call).
+
+Incoming webhook calls are not free. A successful incoming webhook call counts as one chargeable message and is subject to the license and quota gates. When a gate refuses the call, the answer to the webhook says that the call was not accepted.
 
 ### Two pools
 
@@ -54,8 +55,8 @@ rule that matches wins:
 | **User** | anyone else - regular customer usage |
 
 Internal and Demo apply only to people who would otherwise be **User**; an application registration
-or a delegated partner user keeps App Registration or Support. On **Prepaid** only User and App
-Registration are used.
+or a delegated partner user keeps App Registration or Support. On the **Trial** license type only
+User and App Registration are used.
 
 The charge type is set when a user starts using Bifröst in a company, and re-evaluated for every
 user of the company by the **daily usage sync** (started by the first chargeable call of the day)
@@ -74,16 +75,19 @@ Bifrost Setup page; calls are then refused again until the wizard is completed.
 Outbound HTTP must also be allowed for Bifröst Foundation (the wizard does this): the license
 checks talk to the licensing service.
 
-## Prepaid
+## Trial {#prepaid}
 
-Prepaid is the license type of every new installation and of every tenant that is not the Customer
-of a Partner.
+**Trial** is the license type of every new installation and of every tenant that is not the Customer
+of a Partner. A tenant starts with the trial messages. Messages bought after the trial belong to the
+same license type.
 
-- **Trial.** A trial ([its size](/setup/business-central/#run-the-setup-wizard)) is activated once per
+- **Trial messages.** Online, the trial messages (how many is in [step 2, Set up Business Central](/setup/#business-central)) are activated once per
   Microsoft Entra tenant, when the Setup Wizard finishes in a SaaS production environment, or on the
-  next **Sync** on Bifrost Setup. Until it is activated, chargeable calls are answered with
-  a *trial has not been started* error.
-- **Purchased quota.** After the trial you buy more messages per pool: contact your Business Central partner. Bifrost Setup
+  next **Sync** on Bifrost Setup. Until they are activated, chargeable calls are answered with
+  a *trial has not been started* error. The trial messages belong to the **Trial** license type only, not to
+  [Subscription](#subscription). The trial on [on-premises installations](#on-premises-installations)
+  is different.
+- **Purchased quota.** Online, after the trial you buy more messages per pool: contact your Business Central partner. Bifrost Setup
   shows a notification when either pool drops below 200 messages.
 - **Grace.** When a pool reaches zero, a grace of **100 messages** still runs; the responses carry a
   warning. When the grace is used up, the pool is exhausted.
@@ -100,8 +104,11 @@ company of the tenant is on Subscription, including companies that start using B
 - **Invoicing.** The Partner invoices the Customer for the messages it used each month. There is no
   purchased quota: the pools are counted, not limited. The [monthly quotas](#monthly-quotas) are the
   Customer's way to cap its bill.
+- **No trial activation.** Trial activation does not apply to Subscription: calls do not wait for a
+  trial, and there is nothing to activate. The company and user [monthly quotas](#monthly-quotas)
+  still apply, and usage is still counted.
 
-When the relationship with the Partner ends, the tenant returns to **Prepaid**. The change takes effect when a license administrator chooses **Sync** on
+When the relationship with the Partner ends, the tenant returns to the **Trial** license type. The change takes effect when a license administrator chooses **Sync** on
 Bifrost Setup.
 
 ## Monthly quotas
@@ -110,7 +117,7 @@ Both license types can cap their own monthly usage:
 
 - **Company Monthly Message Quota** on the Bifrost Setup page - the chargeable messages of the company
   in the calendar month. On Subscription it counts every charge type except **App Registration**, so
-  service-to-service calls never stop your users; on Prepaid it counts both pools;
+  service-to-service calls never stop your users; on the **Trial** license type it counts both pools;
 - **User Monthly Message Quota** on each user's Bifrost User Setup - that user's chargeable messages in the
   calendar month, whatever their charge type.
 
@@ -121,7 +128,7 @@ each user's Bifrost User Setup.
 `0` (the default) means no limit. When a quota is reached, calls are refused with a
 monthly-quota-exhausted error until the next calendar month; the response names which quota (`user`
 or `company`) stopped the call. The user quota is checked before the company quota, and both before
-a Prepaid tenant's purchased pools. When a monthly quota has 100 or fewer messages left, successful
+the message pools of a tenant on the **Trial** license type. When a monthly quota has 100 or fewer messages left, successful
 responses carry a warning.
 
 ### How the monthly quotas are counted {#how-monthly-quotas-are-counted}
@@ -139,9 +146,16 @@ Ask your Business Central partner how Bifröst is licensed in sandbox environmen
 
 ## On-premises installations
 
-On-premises installations are **Prepaid only**. There is no trial; Origo supplies the connection to
-the licensing service together with the on-premises license, and the purchased quota works as
-described under [Prepaid](#prepaid).
+An on-premises installation has its own trial and license.
+
+- **Trial.** **Activate Trial**, or **Finish**, in the
+  [Setup Wizard](/help/foundation/bifrost-setup-wizard/) starts the trial. It lasts **90 days or 1,000
+  messages**, whichever comes first, shared by all companies in the environment. It cannot be started
+  again.
+- **After the trial.** Calls are refused until an administrator chooses **Request License** on Bifrost
+  Setup and Origo approves the request. A running trial continues while the request is reviewed.
+- **License.** An approved license is limited by the number of users it allows, not by purchased
+  message pools. Once the license is in use, Business Central shows the license type **Subscription**.
 
 ## Checking the license {#checking-the-licence}
 

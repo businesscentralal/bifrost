@@ -18,7 +18,7 @@ title: "Mælaborð Bifröst"
 | **Uppfæra sjálfkrafa við opnun** | Vistuð stilling mælaborðs. Við opnun eða endurhleðslu eru núverandi gögn þín notuð eins og lýst er í [Uppfærslu gagna](#data-refresh). |
 | **Síðast uppfært** | Hvenær gögnin voru síðast uppfærð. |
 | **Staða síðustu uppfærslu** | Niðurstaða síðustu uppfærslu. |
-| **Hlaðið upp** | Hvenær mælaborðið var síðast skrifað. |
+| **Hlaðið upp þann** | Hvenær mælaborðið var síðast skrifað. |
 | **Hlaðið upp af** | Notandinn sem skrifaði mælaborðið síðast. |
 
 ## Aðgerðir {#actions}
@@ -52,6 +52,10 @@ Til að skoða mælaborð þarf aðeins heimildasamstæðuna `BIFROST Read ori`.
 Mælaborð sýnir gögnin sem þú átt nú þegar þegar þú opnar það eða endurhleður; enginn gagnagjafi er keyrður. Gögn uppfærast aðeins þegar þú velur **Uppfæra** í skoðaranum (eða með **Í beinni**), einu sinni við fyrstu opnun þegar þú átt engin gögn í mælaborðinu, eða einu sinni þegar mælaborðið er með nýrri útgáfu en gögnin þín. Gögnin eru þín eigin: þau eru búin til með þínum heimildum og aðrir notendur sjá þau ekki. Mælaborðslistinn hefur ekki aðgerðina Uppfæra; notaðu **Opna mælaborð**.
 
 Hleðslusvæðið sýnir núverandi gagnagjafa og fjölda gagnasafna sem hafa hlaðist. Það hverfur án þess að skilja eftir autt svæði þegar allir gagnagjafar hafa hlaðist án villna. Ef villa kemur upp eða þú hættir við helst svæðið sýnilegt með stöðunni og nöfnum gagnagjafa sem brugðust. Uppfæra og Í beinni sýna svæðið aftur á meðan ný gögn hlaðast.
+
+Fyrir hvern gagnagjafa sem lýkur sýnir svæðið fjölda síðna, línur og tíma í millisekúndum. **Hætta við** heldur gagnagjöfum sem þegar hafa hlaðist og telur upp þá sem hlóðust ekki. Aðeins ein uppfærsla keyrir í einu: **Uppfæra** og **Í beinni** ræsa ekkert á meðan uppfærsla stendur yfir og næsta uppfærsla í beinni er á dagskrá einu bili eftir að sú fyrri lauk.
+
+Útflutningur í Excel takmarkast aðeins af Excel sjálfu: blað rúmar 1.048.576 línur að haus meðtöldum og 16.384 dálka. Stærri tafla er hafnað og skilaboðin nefna hana. Stórir útflutningar eru geymdir tímabundið og eytt eftir notkun.
 
 ## PDF og klemmuspjald {#pdf-and-clipboard}
 

@@ -10,11 +10,11 @@ the same invitations. Choose the Partner you want to work with.
 
 | Field | Description |
 | --- | --- |
-| **Friendly Name** | The name the Partner gave your tenant. |
+| **Partner** | The registered company name of the Partner that sent the invitation. When it cannot be read, the hash of the Partner tenant is shown instead. |
 | **Partner Tenant Id Hash** | The Partner that sent the invitation. |
 | **Invited At** | When the invitation was sent (UTC). |
 
 Select a row and choose **Accept**. Your tenant then moves to the **Subscription** license and the
-Partner invoices your usage. Only a licence administrator can accept an invitation.
+Partner invoices your usage. Only a license administrator can accept an invitation.
 
 See [License types](/licensing/license-types/#subscription).

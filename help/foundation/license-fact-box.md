@@ -23,15 +23,17 @@ installation.
 
 | Field | Description |
 | --- | --- |
-| **License Type** | **Trial** or **Subscription**. See [License types](/licensing/license-types/). |
-| **Licence State** | Not activated, trial, licensed, grace period, expired or mocked. |
+| **License Type** | **Trial** or **Subscription**. On these installations it shows **Subscription** once a license is in use. See [License types](/licensing/license-types/). |
+| **License State** | Not activated, trial, pending approval, licensed, grace period, expired or mocked. **Pending approval** means that a license has been requested and the request is being reviewed. |
+| **Local Trial** | Whether the local trial is **Active**, **Not started** or **Expired**. A license request that is pending or refused does not start the 90 days or the 1,000 messages again. The field is hidden once a license is in use: when **License State** is licensed or grace period. |
 | **Confirmed Until** | When the last successful license check stays valid. After that, the grace period starts. |
 | **Grace Until** | When the license expires if another license check does not succeed. |
 | **Bifrost Users** | The Bifrost User Setup count and, when available, the number of users the license allows. |
-| **Last Licence Check Error** | The reason code of the last license check that did not succeed. |
+| **Last License Check Error** | The reason code of the last license check that did not succeed. |
 | **Trial Ends** | The date the local trial ends: 90 days after it started, or earlier when the message limit is reached. |
 | **Trial Messages** | The messages used out of the 1,000 that the local trial allows, for example **37 / 1,000**. |
 | **Trial Limit Reached** | Which limit ended the local trial: the 1,000 messages, the 90 days, both, or a trial counter that cannot be read. |
+| **Next Step** | Shown only when **License State** is expired. It says that the trial is used up and cannot be started again, and to choose **Request License** on Bifrost Setup. |
 
 The tenant hash, monthly usage, unreported messages and last usage sync are hidden. The **Connection
 Status** and **License Usage** actions on Bifrost Setup are hidden too. **Sync** remains available to
@@ -41,7 +43,7 @@ refresh the license.
 
 **Trial Ends**, **Trial Messages** and **Trial Limit Reached** appear only on these installations, and
 only after a local trial has started. They are hidden on a SaaS installation from AppSource, on a
-Subscription and when no trial has started. **Trial Limit Reached** appears only once the trial has
+Subscription, while a license request is pending approval and when no trial has started. **Trial Limit Reached** appears only once the trial has
 ended.
 
 - **When the trial ends.** A local trial allows 1,000 messages or 90 days, whichever comes first.
@@ -51,8 +53,9 @@ ended.
   **Time limit reached (90 days)** or **Both limits reached (1,000 messages, 90 days)**, and the license
   state shows expired. If the trial counter cannot be read, **Trial Messages** and **Trial Ends** show
   **Unknown** and **Trial Limit Reached** says **Trial counter cannot be read**.
-- **What to do next.** Register with a Partner for a Subscription. Licensing is a Trial first, then a
-  Subscription once you link a Partner. See [License types](/licensing/license-types/).
+- **What to do next.** Calls are refused until an administrator chooses **Request License** on Bifrost
+  Setup and Origo approves the request. A running trial continues while the request is reviewed. See
+  [License types](/licensing/license-types/#on-premises-installations).
 
 ## SaaS installations from AppSource
 
@@ -67,6 +70,21 @@ Choosing a usage figure opens the usage entries filtered to the company, month a
 remaining value means the pool is using its grace of 100 messages. On Subscription the pools are
 counted but not limited; your Partner invoices the usage. Choose **Sync** to report pending usage and
 refresh the values.
+
+## Activate trial
+
+The **Activate trial** action in the fact box is shown only while a trial has not been activated.
+
+- **On an on-premises installation, or a DEV extension in an online sandbox,** it is shown while
+  **License State** is not activated. When the license agreement is approved for the company, the action
+  starts the local trial at once and shows the new license state, or says why the trial is not available.
+  When the agreement is not approved yet, it opens the
+  [setup wizard](/help/foundation/bifrost-setup-wizard/) at the licensing step. It cannot start a trial
+  again after the trial has expired: see **Next Step**.
+- **On a SaaS installation from AppSource,** it is shown in a production environment while the trial has
+  not been activated. The action opens the setup wizard at the licensing step. On the **Trial** license
+  type, **Valid** then says **Trial not started**, and a click on that value opens the wizard at the same
+  step. A sandbox needs no trial, so the action is not shown there.
 
 ## End-User License Agreement
 

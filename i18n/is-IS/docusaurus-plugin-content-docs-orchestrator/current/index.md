@@ -76,29 +76,28 @@ Hjálp hverrar síðu segir nánar frá:
 [Bifröst keðjur](/help/orchestrator/playbooks/) og
 [Spjald vinnsluraðarafærslu](/help/orchestrator/scheduled-entry-card/).
 
-### Heimildasöfn {#permission-sets}
+### Heimildasamstæður {#permission-sets}
 
-| Safn | Fyrir |
+| Heimildasamstæða | Fyrir |
 |---|---|
 | `BIFROST Orchestr ori` | Fulla notkun forritsins: allt hér fyrir neðan |
-| `BIFROST OrchSet ori` | Kerfisstjórana sem viðhalda uppsetningunni, auðkennum biðlara, endurtekningarsniðmátum og leyndarmálum forritsins |
+| `BIFROST OrchSet ori` | Kerfisstjórana sem viðhalda uppsetningunni, endurtekningarsniðmátum og leyndarmálum forritsins |
 | `BIFROST OrchMgt ori` | Þau sem fylgjast með, keyra og endurræsa verk undir eftirliti, án þess að breyta uppsetningunni |
 | `BIFROST PlaybAdm ori` | Þau sem smíða, keyra og tímasetja keðjur |
 | `BIFROST PlaybVw ori` | Þau sem aðeins skoða keðjur og keyrsluskrá þeirra |
 
-Úthlutaðu þeim ásamt þeim Bifröst-söfnum sem fólk notar Bifröst með; sjá
-[Heimildasöfn og hlið](/documentation/end-customers/permissions/). Til að tímasetja verk þarf líka
+Úthlutaðu þeim ásamt þeim Bifröst-heimildasamstæðum sem fólk notar Bifröst með; sjá
+[Heimildasamstæður og hlið](/documentation/end-customers/permissions/). Til að tímasetja verk þarf líka
 hefðbundnar vinnsluraðaheimildir Business Central.
 
 ## Gott að vita {#good-to-know}
 
-- **Keðja keyrir með heimildum notandans sem keyrir hana**; tímasett keðja með heimildum notandans sem
-  vinnsluraðafærsla hennar keyrir sem. Hvert skref er skráð á **Bifrost Messages** auk keyrsluskrár
+- **Keðja keyrir sem notandinn sem keyrir hana**; tímasett keðja sem notandinn sem
+  vinnsluraðafærsla hennar keyrir sem. Hvert skref er skráð á síðunni **Bifröst skilaboð** auk keyrsluskrár
   keðjunnar.
 - **Prófaðu keðju áður en þú tímasetur hana**, í sandkassa, með tilviki þar sem eitthvað er að gera,
   tilviki þar sem ekkert er að gera og tilviki með röngu inntaki.
-- **Leyndarmál eru í leyndarmálageymslu Bifröst.** Telegram-vélmennislykillinn og biðlaraauðkenni og
-  leyniorð hvers auðkennispars biðlara eru aldrei sýnd á síðu eða geymd í töflu.
+- **Leyndarmál eru í leyndarmálageymslu Bifröst.** Telegram-vélmennislykillinn er aldrei sýndur á síðu eða geymdur í töflu.
 - **Hver keyrir verk og hvert tilkynningar þess fara er stillt í Business Central.**
   Gervigreindarfulltrúi getur ekki breytt notanda vinnsluraðafærslu eða viðtakanda tilkynninga hennar í
   gegnum almennar gagnaaðgerðir Bifröst; því er breytt á færsluspjaldinu og uppsetningarsíðunni.
@@ -115,4 +114,9 @@ hefðbundnar vinnsluraðaheimildir Business Central.
 - [Hafa eftirlit með vinnsluröðum](./usage/job-queue-supervision.md)
 - [Búa til og keyra keðjur](./usage/playbooks.md)
 - [Vinna með töflugögn](./usage/table-data.md)
-- [Auðkenni, skýrsluforstillingar og tilkynningar](./usage/notifications-and-credentials.md)
+- [Skýrsluforstillingar og tilkynningar](./usage/notifications-and-credentials.md)
+- [Það sem keðja þarf til að virka](./usage/what-a-playbook-needs.md)
+- [Flytja inn skrá með keðju](./usage/file-import.md)
+- [Flytja inn skjöl (XML, PDF og PNG) með keðju](./usage/import-documents.md)
+- [Afstemma yfirlit lánardrottins með keðju](./usage/reconcile-vendor-statement.md)
+- [Flytja gögn út í skrá með keðju](./usage/export-data-to-file.md)

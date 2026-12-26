@@ -7,7 +7,7 @@ description: "Stofnaðu gæðaskoðun, skráðu mælingar og veldu hvort leiðr�
 
 # Skoða mótteknar vörur
 
-Þessar leiðbeiningar eru fyrir þig sem skoðar sendingu með aðstoð eða samþættingu og yfirfer skoðunina í Business Central. Þú skráir mælingar, lýkur skoðuninni og varðveitir rekjanlega sögu þegar skoða þarf vörurnar aftur.
+Þessar leiðbeiningar eru fyrir þig sem skoðar sendingu með aðstoðarmanni eða samþættingu og yfirfer skoðunina í Business Central. Þú skráir mælingar, lýkur skoðuninni og varðveitir rekjanlega sögu þegar skoða þarf vörurnar aftur.
 
 ## Áður en þú byrjar {#before-you-start}
 
@@ -18,13 +18,13 @@ Hafðu innkaupapöntun, tilvísun í móttöku, vöru, móttekið magn og lotu- 
 ## Stofna skoðun við móttöku {#create-an-inspection-on-receipt}
 
 1. Opnaðu innkaupapöntunina og athugaðu lánardrottin, vöru, birgðastað og magn til móttöku. Taktu á móti vörunum samkvæmt venjulegu innkaupa- eða vöruhúsaferli. Ef móttökuferlið hefur þegar stofnað skoðun skaltu opna hana áður en þú óskar eftir annarri.
-2. Gefðu aðstoðinni skjalið og línuna sem auðkenna mótteknu vörurnar. Biddu hana um að stofna gæðaskoðun fyrir þann uppruna með samþykktu sniðmáti eða uppsettum stofnunarreglum.
+2. Gefðu aðstoðarmanninum skjalið og línuna sem auðkenna mótteknu vörurnar. Biddu hann um að stofna gæðaskoðun fyrir þann uppruna með samþykktu sniðmáti eða uppsettum stofnunarreglum.
 
    :::tip[Dæmi um fyrirmæli]
    „Stofnaðu gæðaskoðun fyrir vörurnar sem voru mótteknar á bókaðri innkaupamóttöku GUIDE-474-RECEIPT með sniðmáti GUIDE-474-QM. Sýndu uppruna hennar, vöru og móttekið magn.“
    :::
 
-3. Finndu **Gæðaeftirlit** með leitinni í Business Central og opnaðu skoðunina sem aðstoðin skilaði. Berðu númer hennar, upprunaskjal, vöru, magn, birgðastað og rekjanleikaupplýsingar saman við sendinguna.
+3. Finndu **Gæðaeftirlit** með leitinni í Business Central og opnaðu skoðunina sem aðstoðarmaðurinn skilaði. Berðu númer hennar, upprunaskjal, vöru, magn, birgðastað og rekjanleikaupplýsingar saman við sendinguna.
 
    :::tip[Dæmi um fyrirmæli]
    „Sýndu mér niðurstöður gæðaeftirlits fyrir móttöku GUIDE-474-RECEIPT.“
@@ -41,7 +41,7 @@ Hafðu innkaupapöntun, tilvísun í móttöku, vöru, móttekið magn og lotu- 
 ## Skrá niðurstöður og ljúka skoðun {#record-results-and-finish}
 
 1. Opnaðu rétta útgáfu skoðunarinnar og athugaðu að hún sé opin.
-2. Framkvæmdu mælinguna og biddu aðstoðina um að skrá hana fyrir rétta prófun. Notaðu prófunarkóðann á skoðuninni svo ekki sé ruglað saman prófunum með svipuð heiti.
+2. Framkvæmdu mælinguna og biddu aðstoðarmanninn um að skrá hana fyrir rétta prófun. Notaðu prófunarkóðann á skoðuninni svo ekki sé ruglað saman prófunum með svipuð heiti.
 
    :::tip[Dæmi um fyrirmæli]
    „Skráðu 20 gráðu hita í prófun GUIDE-474-TEMP á gæðaeftirliti GUIDE-474-QI.“
@@ -53,7 +53,7 @@ Hafðu innkaupapöntun, tilvísun í móttöku, vöru, móttekið magn og lotu- 
    „Taktu saman hvaða prófanir stóðust ekki í gæðaeftirliti GUIDE-474-QI og leggðu til hvað við þurfum að athuga áður en við samþykkjum vörurnar.“
    :::
 
-4. Farðu yfir samþykkt og hafnað magn, heildarniðurstöðu og nauðsynlegan vörurekjanleika. Biddu aðstoðina um að ljúka skoðuninni þegar athugunum er lokið.
+4. Farðu yfir samþykkt og hafnað magn, heildarniðurstöðu og nauðsynlegan vörurekjanleika. Biddu aðstoðarmanninn um að ljúka skoðuninni þegar athugunum er lokið.
 
    :::tip[Dæmi um fyrirmæli]
    „Ljúktu gæðaeftirliti GUIDE-474-QI eftir að hafa athugað vistaðar niðurstöður, samþykkt og hafnað magn og nauðsynlegan rekjanleika. Sýndu stöðuna á eftir.“
@@ -85,7 +85,7 @@ Síðari endurskoðun kemur í veg fyrir að eldri lokin skoðun sé opnuð aftu
 
 Athugaðu hvaða endurskoðun var stofnuð áður en beiðnin er endurtekin: hver heppnuð beiðni um endurskoðun stofnar aðra útgáfu. Geymdu skoðunarnúmer og **Númer endur-eftirlits** með móttökugögnum svo starfsfólk vöruhúss noti rétta niðurstöðu.
 
-Ef allar prófanir stóðust á aðstoðin að segja það og greina á milli prófunarniðurstaðna og magns sem var hafnað. Yfirfarðu skráðar mælingar í Business Central áður en skoðuninni er lokið.
+Ef allar prófanir stóðust á aðstoðarmaðurinn að segja það og greina á milli prófunarniðurstaðna og magns sem var hafnað. Yfirfarðu skráðar mælingar í Business Central áður en skoðuninni er lokið.
 
 Sjá stutt yfirlit yfir ferlið í [notkunardæmunum](../user-scenarios.md).
 

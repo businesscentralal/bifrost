@@ -4,13 +4,13 @@ title: "Bifröst vöruhús"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Vöruhúsavinna í Business Central úr aðstoð eða samþættingu — móttökur, frágangur, tínsla, afhendingar og innihald hólfa."
+description: "Vöruhúsavinna í Business Central úr aðstoðarmanni eða samþættingu — móttökur, frágangur, tínsla, afhendingar og innihald hólfa."
 ---
 
 # Bifröst vöruhús
 
-**Vinndu vöruhúsaverkin í Business Central úr aðstoðinni eða kerfinu sem þú notar nú þegar.** Bifröst
-vöruhús gerir skannaforriti, vöruhúsakerfi, samþættingu eða gervigreindaraðstoð kleift að taka á móti
+**Vinndu vöruhúsaverkin í Business Central úr aðstoðarmanninum eða kerfinu sem þú notar nú þegar.** Bifröst
+vöruhús gerir skannaforriti, vöruhúsakerfi, samþættingu eða gervigreindaraðstoðarmanni kleift að taka á móti
 vörum, ganga frá þeim, tína þær og afhenda, og sjá hvað er í hverju hólfi.
 
 Hver aðgerð keyrir eigin vöruhúsarökfræði Business Central, nákvæmlega eins og ef starfsmaður í
@@ -33,6 +33,8 @@ innihaldi hólfa.
   tíndar.
 - **Afhent vörur.** Stofnaðu vöruhúsaafhendingar úr útgefnum sölupöntunum og millifærslupöntunum,
   forskoðaðu bókunina og bókaðu afhendinguna, með eða án þess að reikningsfæra sölupöntunina.
+- **Prentað skjöl.** Sæktu vöruhúsatínslu, frágang, hreyfingu, móttöku, afhendingu eða bókað skjal sem
+  PDF í gegnum skýrsluval vöruhúss, án þess að breyta prentunarteljaranum.
 
 :::tip[Dæmi um fyrirmæli]
 „Sýndu innihald hólfa fyrir GUIDE-474-BOX í birgðageymslu G474-WH og útskýrðu hvaða magn er tiltækt til tínslu.“
@@ -47,38 +49,37 @@ innihaldi hólfa.
 ## Sæktu forritið {#get-it}
 
 Settu **Bifrost Warehouse** upp við hlið Bifröst Foundation, af [AppSource](https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_warehouse%7CPAPPID.47acac54-3873-496f-9e88-157f36413e89) eða í gegnum Business
-Central samstarfsaðilann þinn. Það þarf Business Central 28.3 eða nýrra, Essentials eða Premium, og
-Bifröst Foundation 28.0.3.530 eða nýrra. Hafðu samband við Business Central samstarfsaðilann þinn
+Central samstarfsaðilann þinn. Það þarf Business Central 28.0 eða nýrra, Essentials eða Premium, og
+Bifröst Foundation 28.0.26.0 eða nýrra. Hafðu samband við Business Central samstarfsaðilann þinn
 varðandi verð.
 
 ## Uppsetning {#set-it-up}
 
-Opnaðu **Setja upp Bifröst vöruhús** undir **Tengt** á Bifröst-síðunni eða úr **Uppsetning með hjálp**. Sjá [uppsetningarleiðbeiningar](./usage/warehouse-setup.md) og [hjálp leiðsagnarinnar](/help/warehouse/warehouse-setup-wizard/).
+Opnaðu **Setja upp Bifröst vöruhús** á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**, eða úr **Uppsetning með hjálp**. Sjá [uppsetningarleiðbeiningar](./usage/warehouse-setup.md) og [hjálp leiðsagnarinnar](/help/warehouse/warehouse-setup-wizard/).
 
 | Skref | Hvað | Hver |
 |---|---|---|
 | 1 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, og settu síðan upp **Bifrost Warehouse**. | Kerfisstjóri Business Central |
-| 2 | Gakktu úr skugga um að fólk og þjónustur sem kalla á forritið hafi `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst; Bifröst vöruhús bætir heimildum sínum við þau söfn. Lestur þarf `BIFROST Read ori`; til að stofna móttökur, afhendingar, tínslur og fráganga þarf `BIFROST Full ori`. | Kerfisstjóri Business Central |
+| 2 | Gakktu úr skugga um að fólk og þjónustur sem kalla á forritið hafi `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst; Bifröst vöruhús bætir heimildum sínum við þær heimildasamstæður. Lestur þarf `BIFROST Read ori`; til að stofna móttökur, afhendingar, tínslur og fráganga þarf `BIFROST Full ori`. | Kerfisstjóri Business Central |
 | 3 | Úthlutaðu **Bókunarhlið vörugeymslu** (`BIFROST WhsePost ori`) aðeins þeim sem mega bóka móttökur og afhendingar og skrá tínslur og fráganga. | Kerfisstjóri Business Central |
 | 4 | Úthlutaðu líka **Reikningshlið vörugeymslu** (`BIFROST WhseInv ori`) þeim sem mega reikningsfæra sölupöntunina þegar afhending er bókuð. | Kerfisstjóri Business Central |
 | 5 | Athugaðu uppsetninguna í Business Central sem verkin þurfa: birgðageymslur sem krefjast móttöku, afhendingar, tínslu og frágangs, hólf, starfsmenn vöruhúss og bókunaruppsetningu upprunaskjalanna. | Kerfisstjóri Business Central eða samstarfsaðili |
 
 ## Gott að vita {#good-to-know}
 
-- **Það vinnur sem þú.** Hvert kall keyrir með eigin heimildum þess sem kallar í Business Central og
-  er skráð á **Bifrost Messages**.
+- **Það vinnur sem þú.** Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og er skráð á síðunni **Bifröst skilaboð**.
 - **Bókun er sérstök heimild.** Til að bóka móttökur og afhendingar og skrá tínslur og fráganga þarf
   `BIFROST WhsePost ori` til viðbótar við lestrar- og skrifheimildirnar, og til að reikningsfæra
   afhendingu þarf líka `BIFROST WhseInv ori`. Samþætting getur stofnað vöruhúsaskjöl án þess að geta
   bókað þau.
 - **Forskoðun breytir engu.** Forskoðun móttöku eða afhendingar sýnir færslurnar sem bókun myndi búa
   til og afturkallar svo allt.
-- **Vöruhúsaskjölum er aðeins breytt með þessum aðgerðum.** Aðstoð getur ekki breytt vöruhúsamóttökum,
-  -afhendingum eða vöruhúsavirkni í gegnum almennar gagnaaðgerðir Bifröst; hún notar aðgerðir þessa
+- **Vöruhúsaskjölum er aðeins breytt með þessum aðgerðum.** Aðstoðarmaður getur ekki breytt vöruhúsamóttökum,
+  -afhendingum eða vöruhúsavirkni í gegnum almennar gagnaaðgerðir Bifröst; hann notar aðgerðir þessa
   forrits, sem halda eigin athugunum Business Central.
 - **Skilaboðategundir.** Aðgerðirnar sem þetta forrit bætir við eru taldar upp með öllum hinum af
   MCP-verkfærunum (`list_domains`, `describe_domains`, `describe_message_type`) og á síðunni
-  **Bifrost Message Types**, og hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.
+  **Bifröst-skilaboðagerðir**, og hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.
 
 ## Notkunarleiðbeiningar
 

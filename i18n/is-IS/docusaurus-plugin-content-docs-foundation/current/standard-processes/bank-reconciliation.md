@@ -9,22 +9,22 @@ Biddu aðstoðarmanninn að undirbúa og jafna bankaafstemmingu með Bifröst Fo
 
 ## Áður en þú byrjar {#before-you-start}
 
-1. Ljúktu [uppsetningu Bifrastar](/setup/) og tengdu aðstoðarmanninn. Sá sem sendir beiðnina þarf `BIFROST API ori`, aðgang að viðeigandi viðskiptagögnum og samþykki fyrir uppruna setu ef stjórnandi krefst þess.
+1. Ljúktu [uppsetningu Bifrastar](/setup/) og tengdu aðstoðarmanninn. Sá sem sendir beiðnina þarf `BIFROST API ori`, aðgang að viðeigandi viðskiptagögnum og samþykki fyrir uppruna setu ef kerfisstjóri krefst þess.
 2. Stofnaðu bankareikning, settu upp bankabókunarflokk hans og bókaðu viðskiptin sem á að stemma af. Tilgreindu bankareikning og yfirlit skýrt í hverri beiðni.
-3. Stilltu **Innflutningssnið bankayfirlits** á bankareikningnum ef flytja á inn yfirlit. Foundation notar það snið; innflutningur frá bönkum einstakra landa fer eftir uppsettum forritum. Án sniðs verður til tóm afstemming sem þú fyllir út í Business Central.
-4. Til að bóka með Bifröst þarf einnig `BIFROST GL Post ori` og viðeigandi bókunarheimildir í Business Central. Lestur og jöfnun bóka engar færslur. Biddu stjórnanda að yfirfara [heimildasamstæður og hlið](/documentation/end-customers/permissions/).
+3. Ákveddu hvernig yfirlitslínurnar komast í afstemminguna. Aðstoðarmaðurinn les ekki inn bankayfirlitsskrá. Lestu skrá inn í Business Central, með **Flytja inn bankayfirlit** í afstemmingu bankareikningsins, eða láttu bankatengingu sækja yfirlitið. Bankatenging fylgir uppsettu forriti, til dæmis [Bifröst Iceland Treasury](/iceland-treasury/usage/statement-import/). Í báðum tilvikum tilgreinir **Innflutningssnið bankayfirlits** á bankareikningnum sniðið. Án sniðs stofnar aðstoðarmaðurinn tóma afstemmingu sem þú fyllir út í Business Central.
+4. Til að bóka með Bifröst þarf einnig `BIFROST GL Post ori` og viðeigandi bókunarheimildir í Business Central. Lestur og jöfnun bóka engar færslur. Biddu kerfisstjóra að yfirfara [heimildasamstæður og hlið](/documentation/end-customers/permissions/).
 
 ![Heimildasamstæðan sem þarf til að bóka bankaafstemmingu](/img/guides/is-is/bank-reconciliation-permissions.png)
 
 ## Stofna eða endurnýta afstemmingu {#create-or-reuse-a-reconciliation}
 
-Biddu aðstoðarmanninn að hefja bankaafstemmingu fyrir bankareikninginn og gefðu honum dagsetningu yfirlitsins. Bifröst endurnýtir opna afstemmingu reikningsins aðeins ef hún hefur engar yfirlitslínur; annars er ný afstemming stofnuð. Línur eru síðan fluttar inn ef innflutningssnið bankayfirlits er tilgreint.
+Biddu aðstoðarmanninn að hefja bankaafstemmingu fyrir bankareikninginn og gefðu honum dagsetningu yfirlitsins. Bifröst endurnýtir opna afstemmingu reikningsins aðeins ef hún hefur engar yfirlitslínur; annars er ný afstemming stofnuð. Ef bankareikningurinn hefur **Innflutningssnið bankayfirlits** keyrir Bifröst þann innflutning þegar afstemmingin er hafin. Það hentar sniði sem sækir yfirlitið um bankatengingu. Bifröst tekur ekki við yfirlitsskrá. Ef snið reikningsins les skrá skaltu ekki byrja hjá aðstoðarmanninum: stofnaðu afstemminguna og lestu skrána inn í Business Central og biddu aðstoðarmanninn síðan að halda áfram með hana.
 
 :::tip[Dæmi um fyrirmæli]
-„Hefjaðu bankaafstemmingu fyrir bankareikninginn DOCSBANK með dagsetningu yfirlits 31. janúar 2027.“
+„Stofnaðu bankaafstemmingu fyrir bankareikninginn DOCSBANK með dagsetningu yfirlits 31. janúar 2027.“
 :::
 
-Opnaðu **Afstemming bankareikninga** í Business Central og athugaðu reikning, yfirlitsnúmer og dagsetningu. Þetta ferli er fyrir **Bankaafstemmingu**, ekki **Greiðslujöfnun**.
+Opnaðu **Afstemming bankareikninga** í Business Central og athugaðu reikning, yfirlitsnúmer og dagsetningu. Þetta ferli er fyrir **Bankaafstemmingu**, ekki **Greiðslujöfnun**. Greiðsluafstemmingarbækur eru aðeins unnar í Business Central, ekki með aðstoðarmanninum.
 
 ![Afstemming sem var stofnuð fyrir prufubankareikninginn Docs Test Bank](/img/guides/is-is/bank-reconciliation-list.png)
 
@@ -81,7 +81,7 @@ Bókun er óafturkræf. Yfirfarðu dagsetningu yfirlits, lokastöðu, jafnaðar 
 „Athugaðu hvort hægt sé að bóka yfirlit 1 fyrir DOCSBANK og sýndu mér staðfestinguna áður en þú bókar.“
 :::
 
-Bifröst biður sjálfgefið um staðfestingu. Þar koma fram bankareikningur, yfirlit og fjöldi **yfirlitslína**, þar með taldar ójafnaðar línur. Yfirfarðu umfangið áður en þú staðfestir. Ef línufjöldinn breytist skaltu yfirfara nýju staðfestinguna áður en þú heldur áfram. Stjórnandi stillir kröfu um staðfestingu í uppsetningu Bifrastar.
+Bifröst biður sjálfgefið um staðfestingu. Þar koma fram bankareikningur, yfirlit og fjöldi **yfirlitslína**, þar með taldar ójafnaðar línur. Yfirfarðu umfangið áður en þú staðfestir. Ef línufjöldinn breytist skaltu yfirfara nýju staðfestinguna áður en þú heldur áfram. Kerfisstjóri stillir kröfu um staðfestingu í uppsetningu Bifrastar.
 
 ![Staðfesting sem sýnir bankayfirlitið og þrjár línur þess](/img/guides/is-is/bank-reconciliation-confirmation.png)
 
@@ -91,10 +91,10 @@ Bókunarreglur Business Central gilda áfram. Leiðréttu vandamálið sem er ti
 |---|---|
 | Dagsetningu yfirlits vantar eða yfirlitið er tómt | Færðu inn dagsetningu yfirlits og undirbúðu yfirlitslínurnar. |
 | Röng tegund yfirlits | Opnaðu bankaafstemmingu í stað greiðslujöfnunar. |
-| Yfirlitsnúmer er þegar í notkun | Biddu stjórnanda bókhalds að athuga síðasta yfirlitsnúmer bankareikningsins. |
+| Yfirlitsnúmer er þegar í notkun | Biddu kerfisstjóra bókhalds að athuga síðasta yfirlitsnúmer bankareikningsins. |
 | Lokastaða stenst ekki afstemmingu | Athugaðu samtölur bankayfirlitsins og færslurnar sem eru teknar með. |
 | Mismunur er eftir en mótreikning vantar | Leiðréttu jöfnunina eða færðu inn réttan reikning. |
-| Heimild eða samþykki vantar | Biddu stjórnanda að athuga aðgang, heimild til fjárhagsbókunar eða samþykki setu sem bíður afgreiðslu. |
+| Heimild eða samþykki vantar | Biddu kerfisstjóra að athuga aðgang, heimild til fjárhagsbókunar eða samþykki setu sem bíður afgreiðslu. |
 
 Ógild gildi í beiðninni eru athuguð áður en afstemmingin er vistuð. Ef aðstoðarmaðurinn tilgreinir fleiri en eitt vandamál skaltu leiðrétta þau öll. Jöfnun sem tekst er enn undirbúningur; hún er ekki bókun.
 

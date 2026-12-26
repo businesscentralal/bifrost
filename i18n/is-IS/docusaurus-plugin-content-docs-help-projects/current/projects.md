@@ -8,9 +8,9 @@ sidebar_position: 1
 megi vinna með verkefni í þessu fyrirtæki, og hvernig vettvangsheimsóknir skrá tíma, ferðir og akstur.
 Síðan er fyrir kerfisstjórann sem setur forritið upp.
 
-Opnaðu síðuna úr lista uppsettra forrita á [Uppsetning Bifröst](/help/foundation/bifrost-setup/), eða
+Opnaðu síðuna á [síðunni **Bifröst**](/help/foundation/bifrost/), með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**, eða
 leitaðu að **Uppsetning verkefna** í Business Central. Business Central er líka með staðlaða síðu fyrir
-eigin verkefnastillingar sem getur borið sama heiti; þessi síða hefur flokkana **Almennt** og
+eigin verkefnastillingar sem getur borið sama heiti; þessi síða hefur flokkana **Almennt**, **Svið** og
 **Vettvangsþjónusta** sem lýst er hér fyrir neðan. Ein uppsetningarfærsla er til fyrir hvert fyrirtæki.
 Hún verður til þegar forritið er sett upp, eða í fyrsta sinn sem síðan er opnuð.
 
@@ -20,7 +20,25 @@ Hún verður til þegar forritið er sett upp, eða í fyrsta sinn sem síðan e
 
 | Reitur | Hvað hann gerir |
 | --- | --- |
-| **Virkt** | Þegar kveikt er á reitnum geta aðstoðarmenn og samþættingar notað verkefnaaðgerðirnar í þessu fyrirtæki: verkefni, verkhluta og áætlunarlínur, stöðu, afrit, vistaðar útgáfur, tilboð, notkun, VÍV, tölfræði, skýrslur, ráðstöfun forða og eftirfylgnibeiðnir. Þegar slökkt er á honum eru þessar aðgerðir ekki í boði, og kall á einhverja þeirra fær villu sem segir að slökkt sé á verkefnum og að kveikt sé á þeim hér. Kveikt er á reitnum þegar uppsetningarfærslan verður til. |
+| **Virkt** | Þegar kveikt er á reitnum geta aðstoðarmenn og samþættingar notað verkefnaaðgerðirnar í þessu fyrirtæki: verkefni, verkhluta og áætlunarlínur, stöðu, afrit, vistaðar útgáfur, tilboð, notkun, VÍV, tölfræði, skýrslur, ráðstöfun forða og eftirfylgnibeiðnir. Þegar slökkt er á honum eru þessar aðgerðir ekki í boði, og kall á einhverja þeirra fær villu sem segir að slökkt sé á verkefnum og að kveikt sé á þeim hér. Kveikt er á reitnum þegar uppsetningarfærslan verður til. Hver aðgerð þarf einnig að kveikt sé á rofa hennar undir [Svið](#domains). |
+
+## Svið {#domains}
+
+Hver rofi ræður því hvort einn flokkur aðgerða forritsins er í boði fyrir aðstoðarmenn og samþættingar í
+þessu fyrirtæki. Aðgerð á sviði sem slökkt er á er ekki í boði, og kall á hana fær villu sem nefnir sviðið
+og segir að kerfisstjóri kveiki á því hér eða í **Setja upp Bifröst verkefni**. Eftir nýja
+uppsetningu er slökkt á öllum sviðum þar til þú kveikir á þeim. Þegar forritið er uppfært úr útgáfu án
+sviða er kveikt á öllum sviðum í fyrirtæki þar sem kveikt var á **Virkt**. Þar sem slökkt var á **Virkt**
+er áfram slökkt á öllum sviðum, einnig tímaskýrslum, notkun og vettvangsheimsóknum, þar til þú kveikir á þeim.
+
+| Reitur | Hvað hann kveikir á |
+| --- | --- |
+| **Verkefnaaðgerðir** | Verkefni, verkhlutar, áætlunarlínur, innkaup vegna verkefna, vörunotkun sem er bókuð beint á verkefni, VÍV, notkunartengingar, vörukostnaður og tilboð. |
+| **Tímaskýrslur** | Tímaskýrslur, samþykkt þeirra og fjarvistir. |
+| **Notkun á tímaskýrslum** | Skráning, samþykkt, flutningur og bakfærsla notkunar á tímaskýrslum. |
+| **Vettvangsþjónusta og bíll** | Heimsóknir, dagur tæknimannsins, bílabirgðir, heimsóknarskýrslur og undirritun. |
+| **Eftirfylgnibeiðnir** | Eftirfylgnibeiðnir. |
+| **Skýrslur og tölfræði** | Verkefnatölfræði, áætlun á móti rauntölum, skýrslur, ráðstöfun forða og afkastageta. |
 
 ## Vettvangsþjónusta {#field-service}
 
@@ -39,8 +57,8 @@ eða ferð á verkhluta, og lokar heimsókninni.
 ## Gott að vita {#good-to-know}
 
 - **Virkt hefur ekki áhrif á tímaskýrslur.** Stofnun, innsending, samþykkt, bókun og safnvistun
-  tímaskýrslna, notkunarlínur og vettvangsheimsóknir eru óháðar þessum reit. Þær ráðast af heimildum
-  notandans til tímaskýrslna og af heimildasöfnum forritsins.
+  tímaskýrslna, notkunarlínur og vettvangsheimsóknir eru óháðar þessum reit. Þær ráðast af rofa sínum undir
+  **Svið**, af heimildum notandans til tímaskýrslna og af heimildasamstæðum forritsins.
 - **Að kveikja á reitnum veitir engar heimildir.** Notendur þurfa áfram eigin heimildir í Business Central
   til verkefna og `BIFROST Read ori` eða `BIFROST Full ori` frá Bifröst. Aðgerð sem notandinn hefur ekki
   heimild til er ekki boðin aðstoðarmanninum.

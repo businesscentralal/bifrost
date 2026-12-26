@@ -8,9 +8,9 @@ sidebar_position: 1
 work with projects in this company, and how field visits record time, travel and mileage. It is for the
 administrator who sets the app up.
 
-Open it from the list of installed apps on [Bifrost Setup](/help/foundation/bifrost-setup/), or search for
+Open it on the [**Bifröst** page](/help/foundation/bifrost/), from **Setup** in the menu bar or from **Related**, or search for
 **Projects Setup** in Business Central. Business Central has a standard page with the same name for its own
-project settings; this one has the **General** and **Field service** groups described below. There is one
+project settings; this one has the **General**, **Domains** and **Field service** groups described below. There is one
 setup record per company. It is created when the app is installed, or the first time the page opens.
 
 ![Projects Setup](/img/projects/en-us/projects.png)
@@ -19,7 +19,25 @@ setup record per company. It is created when the app is installed, or the first 
 
 | Field | What it does |
 | --- | --- |
-| **Enabled** | When on, assistants and integrations can use the project operations in this company: projects, tasks and planning lines, status, copies, archives, quotes, usage, WIP, statistics, reports, resource allocation and follow-up requests. When off, those operations are not offered, and a call to one of them answers with an error that says Projects is turned off and that it is turned on here. On when the setup record is created. |
+| **Enabled** | When on, assistants and integrations can use the project operations in this company: projects, tasks and planning lines, status, copies, archives, quotes, usage, WIP, statistics, reports, resource allocation and follow-up requests. When off, those operations are not offered, and a call to one of them answers with an error that says Projects is turned off and that it is turned on here. On when the setup record is created. Each operation also needs its switch under [Domains](#domains). |
+
+## Domains
+
+Each switch decides whether one group of the app's operations is available to assistants and integrations in
+this company. An operation whose domain is off is not offered, and a call to it answers with an error that
+names the domain and says that an administrator turns it on here or in **Set up Bifrost Projects**. After a
+new installation, every domain is off until you turn it on. When the app is updated
+from a version without domains, a company where **Enabled** was on gets every domain on. Where **Enabled**
+was off, every domain stays off, also time sheets, usage and field visits, until you turn it on.
+
+| Field | What it turns on |
+| --- | --- |
+| **Project operations** | Projects, project tasks, planning lines, purchasing for projects, item usage posted directly to a project, WIP, usage links, item costs and quotes. |
+| **Time sheets** | Time sheets, their approval, and absence. |
+| **Time sheet usage** | Registering, approving, transferring and reversing usage on time sheets. |
+| **Field service and van** | Visits, the technician's day, van stock, visit reports and sign-off. |
+| **Follow-up requests** | Follow-up requests. |
+| **Reports and statistics** | Project statistics, budget against actual, reports, resource allocation and capacity. |
 
 ## Field service
 
@@ -38,8 +56,8 @@ travel on a project task, and completing the visit.
 ## Good to know
 
 - **Time sheets are not affected by Enabled.** Creating, submitting, approving, posting and archiving time
-  sheets, usage lines and field visits do not depend on this field. They depend on the caller's
-  permissions to time sheets and to the app's permission sets.
+  sheets, usage lines and field visits do not depend on this field. They depend on their switch under
+  **Domains**, and on the caller's permissions to time sheets and to the app's permission sets.
 - **Turning it on grants no permission.** Callers still need their own Business Central permissions to
   projects and Bifröst's `BIFROST Read ori` or `BIFROST Full ori`. An operation the caller has no
   permission for is not offered to the assistant.

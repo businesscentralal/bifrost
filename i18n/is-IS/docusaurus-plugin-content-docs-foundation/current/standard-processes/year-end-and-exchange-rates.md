@@ -11,7 +11,7 @@ Bifröst Foundation gerir bókurum kleift að vinna með aðstoðarmanni við he
 
 ## Áður en þú byrjar {#before-you-start}
 
-Athugaðu fyrirtækið og heimildir þínar áður en þú biður aðstoðarmanninn að halda áfram. Hann vinnur innan aðgangs þíns í Business Central. Bæði forskoðun og bókun gengisleiðréttingar krefjast einnig heimildar til fjárhagsbókunar í Bifröst.
+Athugaðu fyrirtækið og heimildir þínar áður en þú biður aðstoðarmanninn að halda áfram. Hann vinnur innan þeirra marka sem kerfisstjórinn setur. Bæði forskoðun og bókun gengisleiðréttingar krefjast einnig heimildar til fjárhagsbókunar í Bifröst.
 
 Fyrir áramótauppgjör þarf reikningsár í **Fjárhagstímabilum** með bókuðum rekstrarfærslum. Lokaðu reikningsárinu fyrst. Lokadagurinn verður að vera síðasti dagur þess reikningsárs og upphaf næsta reikningsárs þarf að vera skráð í Fjárhagstímabilum.
 
@@ -111,7 +111,7 @@ Bókun breytir bókhaldinu. Yfirfarðu niðurstöðuna áður en önnur keyrsla 
 | Nauðsynlegar víddir vantar | Taktu með víddirnar sem tilgreindar eru í höfnuninni og undirbúðu lokun aftur. |
 | Annar skýrslugjaldmiðill kemur í veg fyrir undirbúning færslubókar | Notaðu hefðbundið áramótauppgjör Business Central með bókaranum þínum. Þessi leið stofnar ekki lokafærslubókarlínur til yfirferðar við þessa uppsetningu. |
 | Uppsetning gjaldmiðils eða gengis er ófullnægjandi | Athugaðu valda gjaldmiðla, dagsett gengi, bókunarflokka og reikninga fyrir gengishagnað og gengistap. Forskoðaðu síðan aftur. |
-| Bókunarheimild eða staðfestingu vantar | Biddu stjórnanda að athuga aðgang þinn og bókunarstillingar Bifröst. Yfirfarðu og samþykktu núverandi bókunarval. |
+| Bókunarheimild eða staðfestingu vantar | Biddu kerfisstjóra að athuga aðgang þinn og bókunarstillingar Bifröst. Yfirfarðu og samþykktu núverandi bókunarval. |
 | Business Central hafnar vinnslunni | Lestu skýringuna sem kom til baka og leiðréttu bókhaldsuppsetninguna áður en reynt er aftur. |
 
 Haltu áfram með [yfirferð og bókun færslubókar](./journal-preparation.md) eða farðu aftur í [yfirlit Foundation](../index.md).

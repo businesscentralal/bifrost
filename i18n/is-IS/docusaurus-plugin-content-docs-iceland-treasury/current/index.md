@@ -4,12 +4,12 @@ title: "Bifröst Ísland Fjárstýring"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Íslensku bankarnir þínir í Business Central, úr aðstoð eða samþættingu: yfirlit og bankaafstemming, greiðslubunkar, erlendar greiðslur, kröfur og greiðslur þeirra, hjá Arion banka, Íslandsbanka, Kviku banka, Landsbankanum og sparisjóðunum, og kröfur hjá innheimtufyrirtækjunum Gjaldskilum og InKasso."
+description: "Íslensku bankarnir þínir í Business Central, úr aðstoðarmanni eða samþættingu: yfirlit og bankaafstemming, greiðslubunkar, erlendar greiðslur, kröfur og greiðslur þeirra, hjá Arion banka, Íslandsbanka, Kviku banka, Landsbankanum og sparisjóðunum, og kröfur hjá innheimtufyrirtækjunum Gjaldskilum og InKasso."
 ---
 
 # Bifröst Ísland Fjárstýring
 
-**Vinndu með íslensku bönkunum þínum úr Business Central, og úr aðstoðinni eða kerfinu sem þú notar
+**Vinndu með íslensku bönkunum þínum úr Business Central, og úr aðstoðarmanninum eða kerfinu sem þú notar
 nú þegar.** Bifröst Ísland Fjárstýring gerir samþættingu, tímasettri keyrslu eða aðstoðarmanni kleift að
 lesa yfirlit inn í bankaafstemmingu, skrá greiðslubunka í bankanum, stofna kröfur og fylgja
 þeim eftir, og staðfesta út frá bankayfirliti að greiðsla hafi verið greidd, hjá Arion banka, Íslandsbanka,
@@ -47,6 +47,12 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   skjöl og færsluhirðingu hjá Landsbankanum, og seðla, kreditkort og gjaldeyrisreikninga hjá
   Arion banka. Sjá síður bankanna hér fyrir neðan.
 
+:::tip[Dæmi um fyrirmæli]
+
+„Hvaða greiðslubunkar og kröfur eru enn opin hjá öllum bönkunum okkar?“
+
+:::
+
 ## Svið {#capabilities}
 
 | Lén | Svið |
@@ -64,7 +70,7 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
 
 Settu **Bifrost Iceland Treasury** upp við hlið Bifröst Foundation, af AppSource eða í gegnum
 samstarfsaðilann þinn fyrir Business Central. Forritið er fyrir fyrirtæki á Íslandi. Það krefst
-Business Central 28.0 eða nýrra, Essentials eða Premium, og Bifröst Foundation 28.0.2.523 eða nýrra.
+Business Central 28.0 eða nýrra, Essentials eða Premium, og Bifröst Foundation 28.0.26.0 eða nýrra.
 Hafðu samband við samstarfsaðilann þinn fyrir Business Central varðandi verð.
 
 Þú þarft einnig samning við hvern banka um vefþjónusturnar sem þú notar, og notandanafnið, lykilorðið og
@@ -81,6 +87,8 @@ Gjaldskil og InKasso gefa aðeins út notandanafn og lykilorð.
 | 4 | Fyrir bankaafstemmingu: settu innflutningssnið bankans í **Innflutningssnið bankayfirlits** á hverjum bankareikningi í Business Central, og reikningsnúmerið í bankanum í **Númer bankareiknings**. | Bókari eða kerfisstjóri |
 | 5 | Fyrir kröfur: skráðu kröfuauðkenni bankans á greiðslumáta (síðan **Greiðsluhættir**) fyrir hvern innheimtusamning. | Bókari eða kerfisstjóri |
 | 6 | Úthlutaðu hverjum notanda eða þjónustu heimildasamstæðunum fyrir það sem hann má gera í bankanum (sjá [Heimildir](#permissions)). Notendur sem hafa eigin innskráningu í banka skrá hana á síðunni **Uppsetning notanda Bifröst**, eða með **Skrá mína bankaauðkenningu** á **Bifröst Ísland Fjárstýring - uppsetning**. | Kerfisstjóri Business Central, síðan hver notandi |
+
+Fyrirtækjakort nota sömu síðu: [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards) nefnir **Skrá API-lykil**, **Umhverfi** og **Prófa tengingu við Kardio** fyrir Kardio, og **Gáttarslóð**, **Auðkenningarslóð**, **Lykill útgefanda**, **Skrá auðkenni biðlara**, **Skrá leyndarmál biðlara** og **Prófa tengingu** fyrir Síminn Pay.
 
 Á **Bifröst Ísland Fjárstýring - uppsetning** heldur upplýsingareiturinn **Upplýsingar** stöðulínu öruggrar
 tengingar og sýnir **Notandanafn**, **Mín auðkenning** og **Auðkenning** fyrir valinn banka. Notandanafnið
@@ -121,9 +129,10 @@ samstæðu.
 | `BIFROST TStmt ori` | Yfirlit, reikningar, yfirlit gjaldeyrisreikninga og móttekin rafræn skjöl hjá Landsbankanum | Já | Já |
 | `BIFROST TBill ori` | Ógreiddir reikningar, seðlar og greiðsluseðlar | Já | Nei |
 | `BIFROST TCard ori` | Kort, bókhaldslyklar korta og færsluhirðing | Já | Nei |
+| `BIFROST TCrdPost ori` | Bókun skjala sem stofnuð eru úr [færslum fyrirtækjakorta](/iceland-treasury/usage/expense-cards/). Inniheldur `BIFROST TCard ori` og veitir engar bókunarheimildir í Business Central | Nei | Nei |
 | `BIFROST TDoc ori` | Rafræn skjöl | Já | Nei |
 | `BIFROST TAsset ori` | Eignasöfn og eignafærslur | Já | Nei |
-| `BIFROST TReverse ori` | Að bakfæra rakningu greiðslna og krafna | Nei | Nei |
+| `BIFROST TReverse ori` | [Að bakfæra rakningu greiðslna og krafna](/iceland-treasury/tracking-reversal/) | Nei | Nei |
 | `BIFROST TAdmin ori` | Breytingar á uppsetningu banka og leyndarmálum fyrirtækisins | Nei | Nei |
 
 Greiðslur krefjast alltaf `BIFROST TPay ori` eða `BIFROST TFrgPay ori`, veitt af ásetningi, líka fyrir
@@ -141,26 +150,28 @@ API-lykil í banka án þeirrar samstæðu.
   vefþjónustunotandanum, nema heitið byrji á `*`. Þá sjá allir notendur netbanka fyrirtækisins hann,
   líka sá sem samþykkir greiðslur. Ekki er hægt að endurnefna bunka: skráðu hann aftur.
 - **Forritið vinnur sem þú.** Kall notar eigin innskráningu notandans í bankann ef hann hefur skráð hana,
-  annars innskráningu fyrirtækisins. Hvert kall keyrir með eigin heimildum kallandans í Business Central
+  annars innskráningu fyrirtækisins. Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur,
   og er skráð á síðunni **Bifröst skilaboð**, og hvert kall til banka er skráð á síðunni **Annáll beiðna
   Bifröst** með lykilorðin falin.
 - **Leyndarmál eru í varinni geymslu.** Lykilorð, skírteini og API-lyklar eru slegin inn einu sinni í
   huldum glugga og birtast aldrei aftur; uppsetningarsíðan segir aðeins hvort þau eru vistuð og hvenær
   skírteinið rennur út.
 - **Bifröst skrifar rakninguna.** Rakningarsíðurnar eru aðeins til lestrar. Þær hafa reiti fyrir
-  bókun í Business Central (fylgiskjalsnúmer, bókunardagsetningu, færslubók) sem Bifröst fyllir ekki út:
-  Bifröst bókar ekki greiðslur eða greiðslur krafna.
+  bókun í Business Central (fylgiskjalsnúmer, bókunardagsetningu, færslubók). Bifröst Ísland Fjárstýring
+  bókar ekki sjálf greiðslur eða greiðslur krafna, svo reitirnir eru auðir þar til keðja eða fulltrúi
+  bókar þær í gegnum Bifröst. Sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/#posting).
 - **Ertu að flytja þig úr eldri forritum Origo fyrir Arion banka eða Landsbankann?** Settu Bifröst Ísland
   Fjárstýringu upp við hlið eldra forritsins. Kröfur þess, bunkar, stillingar og heimildaúthlutanir eru
   teknar yfir við uppsetningu og síðan geturðu fjarlægt það. Vistuð lykilorð og skírteini flytjast ekki:
   skráðu þau aftur.
 - **Skilaboðategundir.** Aðgerðirnar sem þetta forrit bætir við eru taldar upp með öllum hinum af
   MCP-tólunum (`list_domains`, `describe_domains`, `describe_message_type`) og á síðunni
-  **Skilaboðategundir Bifröst**, og hver þeirra útskýrir sig sjálf í gegnum `Help.Implementation.Get`.
+  **Bifröst-skilaboðagerðir**, og hver þeirra útskýrir sig sjálf í gegnum `Help.Implementation.Get`.
 
 ## Næstu skref {#next-steps}
 
 - [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/): hvernig greiðslu og kröfu er fylgt eftir
+- [Notkunarleiðbeiningar](/iceland-treasury/usage/): innfærsla yfirlits, kortagreiðslur og greiðsluhlekkir, færslur fyrirtækjakorta
 - [Arion banki](/iceland-treasury/banks/arion/) · [Íslandsbanki](/iceland-treasury/banks/islandsbanki/) · [Kvika banki](/iceland-treasury/banks/kvika/) · [Landsbankinn](/iceland-treasury/banks/landsbankinn/) · [Sparisjóðir](/iceland-treasury/banks/sparisjodir/)
 - Innheimtufyrirtæki: [Gjaldskil](/iceland-treasury/agencies/gjaldskil/) · [InKasso](/iceland-treasury/agencies/inkasso/)
 - [Notendasviðsmyndir fyrir AppSource](/iceland-treasury/user-scenarios/) · [Texti AppSource-skráningar](/iceland-treasury/listing/)

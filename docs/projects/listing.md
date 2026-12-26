@@ -99,8 +99,8 @@ field service.
 ### How it works
 
 1. Install Bifrost Foundation and Bifrost Projects, and connect your assistant to Bifröst.
-2. Check **Projects Setup** and assign the permission sets for project work, time sheets and field
-   service.
+2. Check **Projects Setup**, turn on under **Domains** what the company uses, and assign the permission
+   sets for project work, time sheets and field service.
 3. Ask your assistant to do the work: "Create a project for the new office fit-out with three tasks",
    "Show me the time sheet lines waiting for my approval", "Start work on task 1000 of project P-1020".
 4. The results appear on the standard Business Central pages, and every call is logged in Business

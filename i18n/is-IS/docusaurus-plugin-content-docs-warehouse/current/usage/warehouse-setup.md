@@ -9,11 +9,11 @@ Staðlaðar vöruhúsasíður í skjámyndunum sýna ensk reita- og aðgerðahei
 
 ## Keyra uppsetningarleiðsögnina
 
-1. Settu upp Bifröst Foundation og ljúktu [uppsetningu fyrirtækis](/setup/get-the-app/). Settu síðan upp **Bifrost Warehouse**.
-2. Opnaðu **Bifröst**, veldu **Tengt** og síðan **Setja upp Bifröst vöruhús**. Einnig má opna leiðsögnina úr **Uppsetning með hjálp** (**Assisted Setup**).
-3. Veldu **Áfram** og athugaðu **HTTP virkt**. Ef HTTP er óvirkt velur kerfisstjóri **Virkja HTTP í Bifröst uppsetningu**, kemur aftur í þessa leiðsögn og velur **Staðfesta**.
+1. Settu upp Bifröst Foundation og ljúktu [uppsetningu fyrirtækis](/setup/#get-the-app). Settu síðan upp **Bifrost Warehouse**.
+2. Opnaðu **Bifröst**, veldu **Uppsetning** í valmyndastikunni og síðan **Setja upp Bifröst vöruhús**. Sama aðgerð er undir **Tengt**. Einnig má opna leiðsögnina úr **Uppsetning með hjálp** (**Assisted Setup**).
+3. Veldu **Áfram**. Bifröst vöruhús sendir engar eigin HTTP-beiðnir út á við, svo ekki þarf að virkja **Leyfa HttpClient-beiðnir** fyrir það. Veldu **Áfram** aftur.
 4. Lestu **Aðgangur notenda** og úthlutaðu viðeigandi heimildum sérstaklega. Leiðsögnin býður upp á **Opna notendur** og **Opna heimildasamstæður** en úthlutar ekki aðgangi.
-5. Farðu yfir lokaskrefið og veldu **Ljúka**. Það skráir að leiðsögninni sé lokið; athugaðu sjálf/ur HTTP-stöðuna áður en forritið er notað.
+5. Farðu yfir lokaskrefið og veldu **Ljúka**. Það skráir að leiðsögninni sé lokið.
 
 ![Fyrsta skref uppsetningarleiðsagnar Bifröst vöruhúss](/img/guides/is-is/warehouse-warehouse-setup-wizard.png)
 

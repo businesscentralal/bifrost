@@ -2,7 +2,7 @@
 id: license-types
 title: "Tegundir leyfa"
 sidebar_position: 2
-description: "Fyrirframgreitt leyfi og áskriftarleyfi, prufuleyfið, skilaboðapottarnir tveir, vikmörk, lokun og mánaðarlegur kvóti, og hvernig leyfismálum sandkassa og uppsetninga á staðnum er háttað."
+description: "Leyfistegundirnar Prufuleyfi og Áskrift, prufuskilaboðin, skilaboðapottarnir tveir, vikmörk, lokun og mánaðarlegur kvóti, og hvernig leyfismálum sandkassa og uppsetninga á staðnum er háttað."
 ---
 
 ## Hvað er talið {#what-is-counted}
@@ -22,12 +22,13 @@ Hvert gjaldskylt kall kostar nákvæmlega ein skilaboð, óháð því hvað þa
 - uppgötvun og sjálfslýsing - listinn yfir skilaboðategundir, samningur tegundar, hver er ég;
 - lestur og skrif minnisfærslna;
 - meðhöndlun setu, t.d. samþykkt á uppruna setu;
-- innkomin vefkrókaköll;
 - lestur breytingasögu og endurheimt gilda í reitum.
 
 Þau eru aðeins gjaldfrjáls þegar þau tilheyra Bifröst-forriti frá Origo. Skilaboðategund sem annar
 útgefandi bætir við er gjaldskyld hvað sem hún gerir. Gjaldfrjáls köll krefjast samt samþykkts
 notendaleyfissamnings - sjá [Fyrir fyrsta kallið](#before-the-first-call).
+
+Innkomin vefkrókaköll eru ekki gjaldfrjáls. Vel heppnað innkomið vefkrókakall telst sem ein gjaldskyld skilaboð og lýtur leyfis- og kvótahliðum. Þegar hlið hafnar kallinu kemur fram í svari vefkróksins að kallinu hafi verið hafnað.
 
 ### Tveir pottar {#two-pools}
 
@@ -48,15 +49,15 @@ gildir:
 
 | Gjaldfærslutegund | Notandinn er |
 |---|---|
-| **Þjónustuaðili** (Support) | notandi samstarfsaðila sem vinnur í leigjandanum þínum gegnum framselda samstarfsaðilaáskrift (hvaða sem er, t.d. Delegated Admin eða Delegated Helpdesk) |
+| **Þjónustuaðili** (Support) | notandi samstarfsaðila sem vinnur í leigjandanum þínum gegnum framselda samstarfsaðilaáskrift (Delegated Admin, Delegated Helpdesk, Dynamics 365 Admin Partner eða Delegated BC Admin) |
 | **Forritsskráning** (App Registration) | Microsoft Entra forrit (þjónustuaðili) |
 | **Innri** (Internal) | manneskja í leigjanda sem eigin samstarfsaðili bauð sem viðskiptavini - samstarfsaðilinn að nota Bifröst sjálfur |
 | **Sýniumhverfi** (Demo) | manneskja í leigjanda sem samstarfsaðilinn merkti sem **sýniumhverfi** þegar hann bauð honum |
 | **Notandi** (User) | allir aðrir - venjuleg notkun viðskiptavinar |
 
 Innri og Sýniumhverfi eiga aðeins við um fólk sem annars væri **Notandi**; forritsskráning eða
-framseldur notandi samstarfsaðila heldur Forritsskráningu eða Þjónustuaðila. Í **fyrirframgreiddu
-leyfi** eru aðeins Notandi og Forritsskráning notuð.
+framseldur notandi samstarfsaðila heldur Forritsskráningu eða Þjónustuaðila. Á leyfistegundinni
+**Prufuleyfi** eru aðeins Notandi og Forritsskráning notuð.
 
 Gjaldfærslutegundin er ákvörðuð þegar notandi byrjar að nota Bifröst í fyrirtæki og endurmetin fyrir
 alla notendur fyrirtækisins með **daglegu notkunarsamstillingunni** (sem fyrsta gjaldskylda kall
@@ -77,16 +78,19 @@ hafnað þar til leiðsögninni hefur verið lokið.
 Einnig þarf að leyfa útleið HTTP-beiðnir fyrir Bifröst Foundation (leiðsögnin sér um það), því
 leyfisathuganirnar eiga samskipti við leyfisþjónustuna.
 
-## Fyrirframgreitt leyfi {#prepaid}
+## Prufuleyfi {#prepaid}
 
-Fyrirframgreitt leyfi er tegund leyfis allra nýrra uppsetninga og allra leigjenda sem eru ekki
-viðskiptavinir samstarfsaðila.
+**Prufuleyfi** er tegund leyfis allra nýrra uppsetninga og allra leigjenda sem eru ekki
+viðskiptavinir samstarfsaðila. Leigjandi byrjar með prufuskilaboðin. Skilaboð sem eru keypt eftir
+prufuna tilheyra sömu leyfistegund.
 
-- **Prufuleyfi.** Prufuleyfi upp á **1.000 notendaskilaboð + 1.000 forritsskráningarskilaboð** er
-  virkjað einu sinni fyrir hvern Microsoft Entra leigjanda, þegar uppsetningarleiðsögninni lýkur í
-  SaaS-framleiðsluumhverfi (eða úr tilkynningunni um að virkja prufuleyfið). Þar til það hefur
-  verið virkjað er gjaldskyldum köllum svarað með villu um að *prufuleyfið hafi ekki verið virkjað*.
-- **Keyptur kvóti.** Að prufuleyfinu loknu kaupir þú fleiri skilaboð í hvorn pott: hafðu samband við Business Central samstarfsaðilann þinn.
+- **Prufuskilaboð.** Í skýinu eru prufuskilaboðin (fjöldi þeirra er í [skrefi 2, Settu upp Business Central](/setup/#business-central))
+  virkjuð einu sinni fyrir hvern Microsoft Entra leigjanda, þegar uppsetningarleiðsögninni lýkur í
+  SaaS-raunumhverfi, eða næst þegar **Samstilla** er valið á síðunni Uppsetning Bifröst. Þar til þau hafa
+  verið virkjuð er gjaldskyldum köllum svarað með villu um að *prufuleyfið hafi ekki verið virkjað*.
+  Prufuskilaboðin tilheyra aðeins leyfistegundinni **Prufuleyfi**, ekki [áskrift](#subscription).
+  Prufan í [uppsetningum á staðnum](#on-premises-installations) er annars konar.
+- **Keyptur kvóti.** Í skýinu kaupir þú að prufunni lokinni fleiri skilaboð í hvorn pott: hafðu samband við Business Central samstarfsaðilann þinn.
   Uppsetning Bifröst sýnir tilkynningu þegar annar hvor potturinn fer undir 200 skilaboð.
 - **Vikmörk.** Þegar pottur nær núlli er enn hægt að nota **100 skilaboð** í vikmörk; svörin bera þá
   viðvörun. Þegar vikmörkin eru líka uppurin er potturinn tæmdur.
@@ -103,8 +107,11 @@ leigjandann: öll fyrirtæki hans eru á áskrift, líka fyrirtæki sem byrja a�
 - **Reikningsfærsla.** Samstarfsaðilinn rukkar viðskiptavininn fyrir skilaboðin sem hann notaði í
   hverjum mánuði. Enginn kvóti er keyptur: pottarnir eru taldir en ekki takmarkaðir.
   [Mánaðarlegu kvótarnir](#monthly-quotas) eru leið viðskiptavinarins til að setja þak á reikninginn.
+- **Engin virkjun prufuleyfis.** Virkjun prufuleyfis á ekki við um áskrift: köll bíða ekki eftir
+  prufuleyfi og ekkert þarf að virkja. [Mánaðarlegir kvótar](#monthly-quotas) fyrirtækis og
+  notanda gilda áfram og notkun er áfram talin.
 
-Þegar sambandinu við samstarfsaðilann lýkur fer leigjandinn aftur á **fyrirframgreitt leyfi**. Breytingin tekur gildi þegar leyfisstjóri velur **Samstilla** á
+Þegar sambandinu við samstarfsaðilann lýkur fer leigjandinn aftur á leyfistegundina **Prufuleyfi**. Breytingin tekur gildi þegar leyfisstjóri velur **Samstilla** á
 síðunni Uppsetning Bifröst.
 
 ## Mánaðarlegir kvótar {#monthly-quotas}
@@ -113,19 +120,19 @@ Báðar tegundir leyfa geta sett þak á eigin mánaðarlega notkun:
 
 - **Mánaðarlegur skilaboðakvóti fyrirtækis** á síðunni Uppsetning Bifröst - gjaldskyld skilaboð
   fyrirtækisins í almanaksmánuðinum. Í áskrift telur hann allar gjaldfærslutegundir nema
-  **Forritsskráningu**, svo köll milli þjónusta stöðva aldrei notendurna þína; í fyrirframgreiddu
-  leyfi telur hann báða pottana;
+  **Forritsskráningu**, svo köll milli þjónusta stöðva aldrei notendurna þína; á leyfistegundinni
+  **Prufuleyfi** telur hann báða pottana;
 - **Mánaðarlegur skilaboðakvóti notanda** í Uppsetningu notanda Bifröst fyrir hvern notanda -
   gjaldskyld skilaboð þess notanda í almanaksmánuðinum, hver sem gjaldfærslutegund þeirra er.
 
 Aðeins notendur með **BIFROST Full ori** eða **SUPER** geta breytt Mánaðarlegum skilaboðakvóta fyrirtækis.
-Leyfisstjórnandi án þessara heimilda sér reitinn skrifvarinn, einnig í breytingaham. Kvóti notanda er
+Leyfisstjóri án þessara heimilda sér reitinn skrifvarinn, einnig í breytingaham. Kvóti notanda er
 stilltur í Uppsetningu notanda Bifröst fyrir hvern notanda.
 
 `0` (sjálfgefið) þýðir engin takmörk. Þegar kvóta er náð er köllum hafnað með villu um uppurinn
 mánaðarlegan kvóta fram að næsta almanaksmánuði; svarið tilgreinir hvaða kvóti (`user` eða
 `company`) stöðvaði kallið. Kvóti notanda er athugaður á undan kvóta fyrirtækis, og báðir á undan
-keyptum pottum leigjanda með fyrirframgreitt leyfi. Þegar 100 eða færri skilaboð eru eftir af
+skilaboðapottum leigjanda á leyfistegundinni **Prufuleyfi**. Þegar 100 eða færri skilaboð eru eftir af
 mánaðarlegum kvóta bera árangursrík svör viðvörun.
 
 ### Hvernig mánaðarlegu kvótarnir eru taldir {#how-monthly-quotas-are-counted}
@@ -145,9 +152,17 @@ Spurðu Business Central samstarfsaðilann þinn hvernig leyfismálum Bifröst e
 
 ## Uppsetningar á staðnum {#on-premises-installations}
 
-Uppsetningar á staðnum (í eigin umhverfi) eru **eingöngu með fyrirframgreitt leyfi**. Þar er ekkert
-prufuleyfi; Origo afhendir tenginguna við leyfisþjónustuna ásamt leyfinu fyrir uppsetningu á
-staðnum, og keypti kvótinn virkar eins og lýst er undir [Fyrirframgreitt leyfi](#prepaid).
+Uppsetning á staðnum (í eigin umhverfi) hefur eigið prufuleyfi og leyfi.
+
+- **Prufuleyfi.** **Virkja prufuleyfi** eða **Ljúka** í
+  [uppsetningarleiðsögninni](/help/foundation/bifrost-setup-wizard/) ræsir prufuleyfið. Það gildir í
+  **90 daga eða fyrir 1.000 skilaboð**, hvort sem kemur fyrr, og er sameiginlegt öllum fyrirtækjum í
+  umhverfinu. Ekki er hægt að ræsa það aftur.
+- **Að prufuleyfinu loknu.** Köllum er hafnað þar til kerfisstjóri velur **Óska eftir leyfi** í
+  Uppsetningu Bifröst og Origo samþykkir beiðnina. Prufuleyfi sem er í gangi heldur áfram á meðan
+  farið er yfir beiðnina.
+- **Leyfi.** Samþykkt leyfi takmarkast af fjölda notenda sem það leyfir, ekki af keyptum
+  skilaboðapottum. Þegar leyfið er komið í notkun sýnir Business Central leyfistegundina **Áskrift**.
 
 ## Staða leyfisins skoðuð {#checking-the-licence}
 
@@ -157,4 +172,4 @@ staðnum, og keypti kvótinn virkar eins og lýst er undir [Fyrirframgreitt leyf
 - Gervigreindaraðstoðarmaður getur lesið sömu stöðu, og notkun leigjandans í yfirstandandi
   mánuði, í gegnum Bifröst. Uppsettar skilaboðategundir og samningar þeirra eru lesnir úr Business
   Central sjálfu: með MCP-tólunum `describe_domains` og `describe_message_type` eða á síðunni
-  Bifrost Message Types.
+  Bifröst-skilaboðagerðir.

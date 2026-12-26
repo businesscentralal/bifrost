@@ -9,7 +9,7 @@ description: "Who invoices your tenant, how its usage is reported, and where you
 
 | License type | Invoiced by | Based on |
 |---|---|---|
-| **Prepaid** | The seller of your quota (ask your Business Central partner) | The message quota you buy, per pool. |
+| **Trial** | The seller of your quota (ask your Business Central partner) | Online, the messages you buy after the trial, per pool. An [on-premises license](./license-types.md#on-premises-installations) is limited by users, not by purchased quota. |
 | **Subscription** | Your Bifröst **Partner** | The messages your tenant used in the month, per [charge type](./license-types.md#charge-types), at the prices agreed with your Partner. |
 
 ## How usage is reported
@@ -35,4 +35,5 @@ messages were used) and the **reporting date** (the day the entry was reported).
 | [License fact box](/help/foundation/license-fact-box/) on Bifrost Setup | The license type, the remaining quota of each pool, the messages not yet reported and the last sync |
 
 Both require license administration permission (the `BIFROST LicAdm ori` permission set). An AI
-assistant can read the same figures through Bifröst.
+assistant can read the same figures through Bifröst when its user also has `BIFROST API ori`. See
+[License administrator access](/documentation/end-customers/permissions/#license-administrator-access).

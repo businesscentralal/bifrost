@@ -9,7 +9,7 @@ Upplýsingareiturinn **Sniðmát beiðni** á spjaldinu [Bifröst keðja](/help/
 
 Gildi sem er skrifað sem `@` og slóð á eftir er fyllt út þegar skrefið keyrir, úr því sem keðjan hefur safnað fram að því: til dæmis upphafsbeiðninni, gildum sem fyrri skref vistuðu eða núverandi hlut þegar skrefið ítrar yfir fylki. Stakt skref með autt sniðmát sendir upphafsbeiðni keðjunnar.
 
-Til að sjá hvaða færibreytur aðgerð tekur við skaltu biðja um lýsingu hennar með `Help.Implementation.Get` eða fletta henni upp á síðunni **Bifrost Message Types**.
+Til að sjá hvaða færibreytur aðgerð tekur við skaltu biðja um lýsingu hennar með `Help.Implementation.Get` eða fletta henni upp á síðunni **Bifröst-skilaboðagerðir**.
 
 ## Aðgerðir {#actions}
 

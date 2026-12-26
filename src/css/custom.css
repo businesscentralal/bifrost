@@ -4,36 +4,39 @@
  * light background and stays readable when inverted for dark mode.
  */
 
-:root {
-  --ifm-color-primary: #008377;
-  --ifm-color-primary-dark: #00766b;
-  --ifm-color-primary-darker: #006f65;
-  --ifm-color-primary-darkest: #005c53;
-  --ifm-color-primary-light: #009083;
-  --ifm-color-primary-lighter: #009789;
-  --ifm-color-primary-lightest: #00aa9b;
-  --ifm-code-font-size: 92%;
-  --ifm-heading-font-weight: 650;
-  --bifrost-ink: #1d1f21;
-  --bifrost-surface: #ffffff;
-  --bifrost-border: rgba(29, 31, 33, 0.12);
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.08);
-}
+/*
+ * Origo look, light only (redesign 21.12.2026). Colours from the Bifröst logo and origo.is:
+ * deep teal #026B76 (logo), teal #0BB7A7, mint #86DED5 (logo), peach #FFE9CF, near-black #0F1015.
+ * TT Norms Pro is Origo's typeface; until its web licence for this site is confirmed, the stack falls
+ * back to the system sans-serif.
+ */
 
-[data-theme='dark'] {
-  --ifm-color-primary: #2fd4c1;
-  --ifm-color-primary-dark: #1cc7b3;
-  --ifm-color-primary-darker: #1abca9;
-  --ifm-color-primary-darkest: #159b8b;
-  --ifm-color-primary-light: #4bdac9;
-  --ifm-color-primary-lighter: #58dccd;
-  --ifm-color-primary-lightest: #7ee4d8;
-  --ifm-background-color: #16181a;
-  --ifm-background-surface-color: #1d2022;
-  --bifrost-ink: #f2f4f5;
-  --bifrost-surface: #1d2022;
-  --bifrost-border: rgba(255, 255, 255, 0.12);
-  --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.1);
+:root {
+  --ifm-color-primary: #026b76;
+  --ifm-color-primary-dark: #02606a;
+  --ifm-color-primary-darker: #025a64;
+  --ifm-color-primary-darkest: #014a52;
+  --ifm-color-primary-light: #027682;
+  --ifm-color-primary-lighter: #037c88;
+  --ifm-color-primary-lightest: #038c9a;
+  --ifm-font-family-base: 'TT Norms Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-background-color: #f8fafb;
+  --ifm-navbar-background-color: rgba(248, 250, 251, 0.94);
+  --ifm-footer-background-color: #0f1015;
+  --ifm-code-font-size: 92%;
+  --ifm-heading-font-weight: 700;
+  --ifm-button-border-radius: 999px;
+  --ifm-card-border-radius: 16px;
+  --bifrost-ink: #0f1015;
+  --bifrost-surface: #ffffff;
+  --bifrost-section: #f2f4f5;
+  --bifrost-border: #dde2e5;
+  --bifrost-teal: #0bb7a7;
+  --bifrost-mint: #86ded5;
+  --bifrost-peach: #ffe9cf;
+  --bifrost-orange: #ffb582;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.08);
 }
 
 .navbar__title {
@@ -342,4 +345,125 @@ a.bifrostCard:focus-visible,
     padding: 1.25rem 1rem 1rem;
     border-radius: 18px;
   }
+}
+
+/* Origo look: shared pieces ------------------------------------------------ */
+
+.navbar {
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--bifrost-border);
+  box-shadow: none;
+}
+
+.navbar__logo img {
+  height: 30px;
+  width: auto;
+}
+
+.navbar__brand {
+  flex-shrink: 0;
+}
+
+.button {
+  font-weight: 600;
+}
+
+.button--secondary {
+  background: transparent;
+  border: 1.5px solid var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+.button--secondary:hover {
+  background: #e3f6f4;
+  color: var(--ifm-color-primary-darkest);
+}
+
+.bifrostCard,
+.bifrostPath,
+.bifrostStep {
+  border-radius: 16px;
+}
+
+.footer--dark {
+  --ifm-footer-link-color: #cfd6da;
+  --ifm-footer-title-color: #ffffff;
+}
+
+.footer__logo {
+  height: 36px;
+  width: auto;
+}
+
+.navbar__item.navCta {
+  margin-left: 0.5rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  background: var(--ifm-color-primary);
+  color: #fff;
+  font-weight: 600;
+}
+
+.navbar__item.navCta:hover {
+  background: var(--ifm-color-primary-darkest);
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar__item.navCtaGhost {
+  background: transparent;
+  color: var(--ifm-color-primary);
+  border: 1.5px solid var(--ifm-color-primary);
+}
+
+.navbar__item.navCtaGhost:hover {
+  background: #e3f6f4;
+  color: var(--ifm-color-primary);
+}
+
+.navCta svg {
+  display: none;
+}
+
+@media (max-width: 1600px) {
+  .navbar__item.navCtaGhost { display: none; }
+}
+
+@media (max-width: 1400px) {
+  .navbar__item.navCta { display: none; }
+}
+
+@media (min-width: 997px) and (max-width: 1200px) {
+  .navbar__search { display: none; }
+}
+
+/* Footer, like the approved mock-up: near-black, logo on top, short columns. */
+.footer {
+  padding: 3rem max(5vw, 16px) 2rem;
+}
+
+.footer__logo {
+  height: 40px;
+  margin-bottom: 0.25rem;
+}
+
+.footer__title {
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer__link-item {
+  font-size: 0.95rem;
+  line-height: 2;
+}
+
+.footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+}
+
+.footer__copyright {
+  font-size: 0.85rem;
+  color: #8d959c;
 }

@@ -21,7 +21,7 @@ Every setup notification of the Bifröst family appears here, never on another a
 | _Bifrost … license quota is running low_ | Shown when a Trial pool has fewer than 200 messages left. |
 | _Request Debug Mode is ON_ | A reminder to switch off **Request Debug Mode** after troubleshooting. |
 
-There is no notification for missing credentials: a credential that has not been entered disables the message types that need it. Enter credentials from **Secrets** or in the wizard.
+There is no notification for missing credentials: a credential that has not been entered disables the message types that need it. Enter credentials on **Setup › Secrets**; the setup wizard does not ask for them.
 
 ## Fields
 
@@ -38,7 +38,7 @@ There is no notification for missing credentials: a credential that has not been
 | **Request Debug Mode** | Stores full, unmasked request and response bodies in the [Request Log](/help/foundation/bifrost-request-log/). Use only while troubleshooting. Requires the `BIFROST ReqLgAdm ori` permission set. |
 | **Respect Data Sensitivity** | Shown under *Show more*. Whether the fields classified on [Bifrost Field Sensitivities](/help/foundation/bifrost-field-accesses/#field-sensitivities) are hidden from every user: **Off** (default) hides nothing, **Sensitive** hides the Sensitive fields, **Sensitive + Personal** hides both. A **None** line in Field Access opens a hidden field for one user. |
 | **Require Confirmation for Irreversible Messages** | Shown under *Show more*. On (default): a request that cannot be undone must state how many records it expects to change. A stated number is always checked, and when it does not match, nothing is run. An administrator can turn the requirement off for the company. |
-| **Company Monthly Message Quota** | The most chargeable messages the company may use in a calendar month, on either license type. `0` means no limit. Not enforced in a sandbox. When the quota is reached, calls are refused until the next month. On Subscription it does not count App Registration messages. Counted from the Bifrost Messages of the month, so keep at least 31 days of Bifrost Messages in the retention policy. See [How the monthly quotas are counted](/licensing/license-types/#how-monthly-quotas-are-counted). Only users with BIFROST Full ori or SUPER can change Company Monthly Message Quota on the Bifröst Setup card. A license administrator without either setup role can view the quota but cannot change it, including in edit mode. A forced save is refused and leaves the stored quota unchanged. |
+| **Company Monthly Message Quota** | The most chargeable messages the company may use in a calendar month, on either license type. `0` means no limit. Not enforced in a sandbox. When the quota is reached, calls are refused until the next month. On Subscription it does not count App Registration messages. Counted from the Bifrost Messages of the month, so keep at least 31 days of Bifrost Messages in the retention policy. See [How the monthly quotas are counted](/licensing/license-types/#how-monthly-quotas-are-counted). Only users with BIFROST Full ori or SUPER can change Company Monthly Message Quota on the Bifrost Setup card. A license administrator without either setup role can view the quota but cannot change it, including in edit mode. A forced save is refused and leaves the stored quota unchanged. |
 | **Initial User Monthly Message Quota** | Shown under *Show more*. The monthly message quota that each new Bifröst user setup gets. `0` means no limit. Changing it does not change existing users. |
 
 The **Environment** group (online only) shows the **Environment Name**, **Company Id**, **Entra Tenant Id**, the **Task API Url** and **Queue API Url** of this company, and a **Connection Prompt** you can paste into an AI assistant to connect it to this environment.
@@ -83,7 +83,7 @@ published into an online production environment uses this AppSource display.
 | Connectors | **Anthropic Claude**, **Microsoft Copilot**, **OpenAI ChatGPT** | Open the Bifröst connector in each AI assistant's store. |
 | Memory | **Memory**, **User Memory** | Company- and user-scoped memory records. |
 | | **Bifrost Translations**, **Bifrost Integration** | Translations and the integration log. |
-| Apps | **Find Apps** | Opens the Bifröst Apps list in Business Central, which shows every application built on Bifröst, which ones are installed, whether a newer version is on AppSource, and links to AppSource, the documentation and the release notes; see [Bifröst Apps](/help/foundation/bifrost-apps/). Installed Bifröst applications add their own setup action to this group. |
+| Apps | **Find Apps** | Opens the Bifröst Apps list in Business Central, which shows every application built on Bifröst, which ones are installed, whether a newer version is on AppSource, and links to AppSource, the documentation and the release notes; see [Bifröst Apps](/help/foundation/bifrost-apps/). Some installed Bifröst apps add their own setup action to this group. Every app with a setup page adds one under **Setup** on the [**Bifröst** page](/help/foundation/bifrost/). |
 
 ## Setup Mode {#setup-mode}
 

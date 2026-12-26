@@ -12,7 +12,7 @@ description: "Spjallaðu við Business Central við hliðina á færslunni sem �
 **Spjallaðu við Business Central þar sem þú vinnur nú þegar.** Bifröst mállíkön (Bifrost Language
 Models) setja spjall við hliðina á viðskiptamanninum, vörunni, skjalinu eða færslunum sem þú ert með
 opin. Aðstoðarmaðurinn veit hvaða færslu þú ert að skoða, les lifandi gögn úr Business Central til að
-svara og vinnur sem þú, innan þinna heimilda. Þú velur mállíkanið sem hann notar: Copilot, OpenAI,
+svara og vinnur sem þú, innan þeirra marka sem kerfisstjórinn setur. Þú velur mállíkanið sem hann notar: Copilot, OpenAI,
 Azure OpenAI, Anthropic, Google Gemini, xAI eða líkan sem þú hýsir sjálf(ur).
 
 Þessi síða er fyrir þau sem ákveða að nota forritið og setja það upp. Bifröst mállíkön eru
@@ -23,6 +23,8 @@ viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 
 - [Setja upp mállíkön](/language-models/usage/model-setup/): nota leiðsögnina, stilla mállíkan og úthluta spjallaðgangi.
 - [Notkun, mörk og skrár](/language-models/usage/usage-and-limits/): skoða köll, stilla þjöppun og varðveita sögu.
+- [Mállíkön í keðjum og spjalli](/language-models/usage/models-in-playbooks/): hvað hvort um sig þarf, hvaða líkan er notað og hvert gögnin fara.
+- [Mælt með: Microsoft Foundry í þínu eigin Azure](/language-models/usage/microsoft-foundry/): hvers vegna, hvað Microsoft segir um gögnin og hvernig á að tengja það.
 - [Bifröst spjall í Business Central](/language-models/chat/): nota mállíkanið samhliða færslunum þínum.
 
 ## Hvað þú getur gert {#what-you-can-do}
@@ -41,7 +43,7 @@ viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 - **Valið líkan fyrir hvern hóp.** Hvert mállíkan ber veitanda sinn, stillingar og hæfni: leiðbeiningar
   sem móta hvernig aðstoðarmaðurinn svarar. Söluteymi og fjármálateymi geta hvort um sig spjallað við
   líkan sem er sett upp fyrir þeirra vinnu.
-- **Notað líkan inni í sjálfvirku ferli.** Tímasett verk eða verkferill getur beðið mállíkan um eitt
+- **Notað líkan inni í sjálfvirku ferli.** Tímasett verk eða keðja getur beðið mállíkan um eitt
   svar, til dæmis til að flokka eða taka saman skjal. Sjálfvirkt ferli getur líka látið líkanið fletta
   upp gögnum til að finna svarið; sjá [Láttu sjálfvirkt ferli spyrja spurningar](#ask).
 
@@ -65,7 +67,7 @@ er það sem Foundation og hin forritin bjóða.
 Sjálfvirkt ferli getur gert meira en að biðja um eitt svar: það getur spurt spurningar og látið líkanið
 finna svarið í gögnunum þínum.
 
-- **Hvað það er.** Sjálfvirkt ferli, verkferill eða samþætting sendir spurningu, ef vill með texta og
+- **Hvað það er.** Sjálfvirkt ferli, keðja eða samþætting sendir spurningu, ef vill með texta og
   færslunni sem spurningin snýst um. Mállíkan finnur svarið með því að lesa Business Central í gegnum
   lesaðgerðir Bifröst. Það svarar, eða segist ekki geta sagt til um það.
 - **Dæmi.** *„Er þessi viðskiptamaður rétt uppsettur fyrir bókun sölureikninga?“* Svarið er úrskurður og,
@@ -73,7 +75,7 @@ finna svarið í gögnunum þínum.
 - **Hvaða réttindi.** Það keyrir sem notandinn sem sjálfvirka ferlið keyrir sem, innan heimilda hans og
   verndar Bifröst. Tímasett keyrsla notar notanda verkraðarinnar, sem þarf lesaðgang að öllu sem
   spurningin snertir.
-- **Aðeins lestur.** Það breytir aldrei gögnum. Það getur ekki ræst annað líkanskall eða verkferil.
+- **Aðeins lestur.** Það breytir aldrei gögnum. Það getur ekki ræst annað líkanskall eða keðju.
 - **Takmörk.** Það stöðvast eftir takmarkaðan fjölda uppflettinga og umferða og svarar þá með því sem það
   hefur. Keyrsla hefur engin tímamörk. Takmörkin eru sett fyrir hverja beiðni innan fastra hámarka;
   hjálpin með aðgerðinni sýnir þau.
@@ -103,7 +105,7 @@ spjallið.
 
 ### Uppsetning með leiðsögn {#set-up-with-the-wizard}
 
-Fljótlegast er að nota leiðsögnina **Setja upp Bifröst mállíkön** í **Aðstoðuð uppsetning**. Hún opnast líka með **Uppsetningarleiðsögn** á **Uppsetning Bifröst mállíkana**. Hún leiðir kerfisstjóra Business Central í gegnum skrefin hér fyrir neðan, frá velkomusíðu til **Ljúka**:
+Fljótlegast er að nota leiðsögnina **Setja upp Bifröst mállíkön** í **Uppsetning með hjálp**. Hún opnast líka með **Uppsetningarleiðsögn** á **Uppsetning Bifröst mállíkana**. Hún leiðir kerfisstjóra Business Central í gegnum skrefin hér fyrir neðan, frá velkomusíðu til **Ljúka**:
 
 1. **HTTP fyrir þetta forrit.** Leiðsögnin sýnir hvort forritið má ná í veiturnar um netið. Ef ekki, opnar **Virkja HTTP í Bifröst uppsetningu** uppsetningarleiðsögn Bifröst, sem kveikir á því fyrir öll Bifröst-forrit. Copilot þarf það ekki.
 2. **Mállíkan.** Veldu Copilot, sem mælt er með, eða aðra veitu. Hér má líka velja **Sjálfgefið mállíkan**. Fyrir Copilot útskýrir leiðsögnin hvernig kveikt er á **Bifröst Copilot** í **Copilot og eiginleikar fulltrúa**, og **Frumstilla Copilot** býr til tilbúið líkan. Fyrir aðra veitu opnar hún mállíkönin og API-lykla þeirra.
@@ -118,7 +120,7 @@ Einnig má setja forritið upp skref fyrir skref:
 |---|---|---|
 | 1 | Veldu veitu. Copilot þarf ekkert utan Business Central. Fyrir aðra veitu skaltu hafa API-lykil hennar tilbúinn, og fyrir Azure OpenAI eða eigið líkan slóð þess. | Kerfisstjóri Business Central |
 | 2 | Keyrðu uppsetningarleiðsögn Bifröst (**Uppsetningarleiðsögn** á **Uppsetning Bifröst**) ef það hefur ekki verið gert síðan forritið var sett upp. Hún leyfir forritinu að ná í veiturnar um netið. | Kerfisstjóri Business Central |
-| 3 | Á **Uppsetning Bifröst** skaltu velja **Uppsetning Bifröst mállíkana** í flokknum **Forrit** og síðan **Mállíkön**. Búðu til mállíkan með kóða, veitu og hæfni. Fyrir Copilot býr **Frumstilla Copilot sjálfgildi** á listanum til tilbúið líkan. | Kerfisstjóri Business Central |
+| 3 | Á **Uppsetning Bifröst** skaltu velja **Uppsetning Bifröst mállíkana** í flokknum **Forrit** og síðan **Mállíkön**. Búðu til mállíkan með kóða, veitu og hæfni. Fyrir Copilot býr **Frumstilla Copilot-sjálfgildi** á listanum til tilbúið líkan. | Kerfisstjóri Business Central |
 | 4 | Skráðu API-lykilinn á spjaldi mállíkansins: sameiginlegan lykil fyrir allt fyrirtækið, eða persónulegan lykil sem hver notandi skráir. | Kerfisstjóri, eða hver notandi |
 | 5 | Úthlutaðu heimildasamstæðunum (hér fyrir neðan) og veldu **Kóða mállíkans** sem hver og einn spjallar við í notandauppsetningu Bifröst. | Kerfisstjóri Business Central |
 | 6 | Opnaðu viðskiptamann, vöru eða sölupöntun: **Spjalla með Bifröst** birtist í upplýsingareitasvæðinu. | Hver notandi |
@@ -146,8 +148,8 @@ Hjálp hverrar síðu segir nánar frá:
 
 ## Gott að vita {#good-to-know}
 
-- **Hann vinnur sem þú.** Aðstoðarmaðurinn getur aðeins lesið og breytt því sem þínar eigin heimildir í
-  Business Central og varnir Bifröst leyfa. Hvert kall sem hann gerir fyrir þig eru Bifröst-skilaboð: þau
+- **Hann vinnur sem þú.** Aðstoðarmaðurinn vinnur innan þeirra marka sem kerfisstjórinn setur:
+  heimildaathugana Business Central og varna Bifröst. Hvert kall sem hann gerir fyrir þig eru Bifröst-skilaboð: þau
   eru skráð á **Bifröst skilaboð** og talin eins og öll önnur (sjá
   [Notkun og reikningsfærsla](/licensing/usage-and-billing/)).
 - **Ekkert spjall fyrr en þrennt er til staðar:** heimildasamstæðan `BIFROST Chat ori`, mállíkan valið í

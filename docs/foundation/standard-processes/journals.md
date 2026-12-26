@@ -14,9 +14,16 @@ Use this guide when an assistant prepares journal entries and you need to check 
    :::tip[Example prompt]
    “Add a 150.00 line to general journal batch W8A356 on the GENERAL template for account W8A356-EXP with balancing account W8A356-BAL, posting date 10 December 2026 and document number W8A356-1. Do not post it.”
    :::
-3. Review the created lines in **General Journals**, **Item Journals**, **Project Journals** or **Resource Journals**. Check quantities, amounts, balancing accounts and dimensions as appropriate.
+3. A general journal line can carry the supplier's invoice date as its document date. The due date and the payment discount date are then calculated from that date under the payment terms, not from the posting date. State the posting date before the document date, because changing a line's posting date resets its document date.
+4. Review the created lines in **General Journals**, **Item Journals**, **Project Journals** or **Resource Journals**. Check quantities, amounts, balancing accounts and dimensions as appropriate.
 
 Creation adds lines to an existing batch. It does not create the batch or post anything. Business Central supplies the usual defaults for new lines; Bifröst validates dependent fields in a fixed order so that account, date and amount validation follows the journal's rules. Review the result rather than assuming that every default is the one you intended.
+
+### Create many lines from a staged file
+
+For large volumes, the integration can send a staged JSON file instead of the lines themselves. Each record names the line fields it sets, including extension fields, applies-to fields and dimensions. Every record is checked before anything is deleted or inserted. If one record is refused, nothing is created and the file is kept. After a successful call the file is deleted, so it cannot create the same lines twice. The created lines can also be returned as a staged file.
+
+There is no fixed limit on the number of records, but run time grows faster than the number of lines. On a test tenant, general journal creation took 14 to 23 seconds for 1,000 records and about two minutes for 3,000. Split large volumes into several files.
 
 ![A dedicated general journal batch containing the newly created synthetic expense and offset lines.](/img/guides/en-us/journals-created.png)
 
@@ -53,6 +60,10 @@ See [Permission sets and gates](/documentation/end-customers/permissions/) and [
 ![After adding the offset line, the journal check reports zero lines with issues.](/img/guides/en-us/journals-check-fixed.png)
 
 Check does not post the lines. The general journal check includes a native batch validation after the line checks succeed. A successful check describes the current state; subsequent changes can still prevent posting.
+
+### Supplier invoice numbers on general journal lines
+
+An integration can send the supplier's invoice number as **External Document No.** on each general journal line. When **Ext. Doc. No. Mandatory** is on in the general ledger setup, the journal check finds lines where the number is missing and lines where the same number is used more than once for the same vendor, and reports them as errors so that you can correct them before posting. When the batch is posted, the number is carried to the **Vendor Ledger Entry**, so that you can match the entry to the supplier's invoice.
 
 ## Preview the ledger entries
 

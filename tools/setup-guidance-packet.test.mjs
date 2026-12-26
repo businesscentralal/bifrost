@@ -9,36 +9,78 @@ const read = (path) => readFileSync(new URL(path, root), 'utf8');
 const en = read('drafts/setup-guidance/iceland/en-US.md');
 const is = read('drafts/setup-guidance/iceland/is-IS.md');
 
-test('accepts the Iceland draft in English and Icelandic', () => {
-  assert.deepEqual(packetErrors(en, 'en-US'), []);
-  assert.deepEqual(packetErrors(is, 'is-IS'), []);
+test('accepts the confirmed Iceland packet in English and Icelandic', () => {
+  assert.deepEqual(packetErrors(en, 'en-US', {confirmed: true}), []);
+  assert.deepEqual(packetErrors(is, 'is-IS', {confirmed: true}), []);
 });
 
 test('rejects a packet that drops the secrets rule', () => {
   const broken = en.split('Never send secrets by email or chat').join('Send secrets however you like');
-  assert.ok(packetErrors(broken, 'en-US').some((error) => error.includes('Never send secrets')));
+  assert.ok(packetErrors(broken, 'en-US', {confirmed: true}).some((error) => error.includes('Never send secrets')));
 });
 
 test('rejects a tryFirst value past 120 characters', () => {
   const values = catalogueValues(en);
   const tooLong = en.replace(values.tryFirst, 'A'.repeat(121));
-  assert.ok(packetErrors(tooLong, 'en-US').some((error) => error.includes('tryFirst is 121')));
+  assert.ok(packetErrors(tooLong, 'en-US', {confirmed: true}).some((error) => error.includes('tryFirst is 121')));
 });
 
-test('keeps Iceland catalogue values out of the live registry', () => {
-  const apps = JSON.parse(read('data/apps.json')).apps;
-  const iceland = apps.find((app) => app.name === 'Bifrost Iceland');
-  assert.ok(iceland, 'Bifrost Iceland is in the catalogue');
-  for (const field of ['tryFirst', 'tryFirst_is', 'examples', 'examples_is', 'scenario', 'scenario_is', 'whatYouNeed']) {
-    assert.equal(iceland[field], undefined, field);
+// The setup page and the catalogue are living text. Since the packet was confirmed they have a row for
+// Nova, a kick-off message without the consultant line and other vocabulary in Icelandic, so the rows
+// and the kick-off message are not compared with the packet word for word. What must stay true is
+// checked here.
+test('publishes the confirmed Iceland catalogue values and every prerequisite row', () => {
+  const app = JSON.parse(read('data/apps.json')).apps.find(a => a.name === 'Bifrost Iceland');
+  for (const [packet, suffix] of [[en, ''], [is, '_is']]) {
+    const values = catalogueValues(packet);
+    assert.equal(app['tryFirst' + suffix], values.tryFirst);
+    assert.deepEqual(app['examples' + suffix], {everyday: values['examples.everyday'], advanced: values['examples.advanced']});
+    assert.equal(app['scenario' + suffix], values.scenario);
+  }
+  const skatturinn = [];
+  for (const word of ['Licence', 'Umsjá user name', 'Síminn', 'Nova', 'VAT Password', 'Payroll Password', 'Capital Income Tax Password', 'Skilagrein']) {
+    const row = app.whatYouNeed.find(r => r.value.en.includes(word));
+    assert.ok(row, word);
+    if (word.endsWith('Password')) skatturinn.push(row);
+  }
+  for (const row of app.whatYouNeed) {
+    for (const field of ['value', 'whose', 'whoAtCustomer', 'askFor']) {
+      assert.ok(row[field].en && row[field].is, field);
+    }
+  }
+  for (const row of skatturinn) {
+    assert.deepEqual(row.whose, skatturinn[0].whose);
+    assert.deepEqual(row.whoAtCustomer, skatturinn[0].whoAtCustomer);
+  }
+  assert.ok(skatturinn[0].whose.en.includes('**Test** and **Live**') || skatturinn[0].whose.en.includes('Test and Live'));
+});
+
+test('publishes both setup pages with a safe kick-off, the three prompts and the Skatturinn facts', () => {
+  for (const [packet, page, guard, fallback, company, secrets, testFirst] of [
+    [en, 'help/iceland/iceland-setup.md', 'Start with **Test**', 'the payroll password is used', '**Company Information**',
+      'Never send secrets by email or chat.', 'Skatturinn Client Type to Test'],
+    [is, 'i18n/is-IS/docusaurus-plugin-content-docs-help-iceland/current/iceland-setup.md', 'Byrjaðu á **Prófun**', 'staðgreiðslulykilorðið notað', '**Fyrirtækjaupplýsingum**',
+      'Aldrei senda leyndarmál í tölvupósti eða spjalli.', 'Tegund biðlara Skattsins á Prófun'],
+  ]) {
+    const help = read(page);
+    assert.ok(help.includes('::what-you-need{app="iceland"}'));
+    assert.ok(!help.includes('UNCONFIRMED'));
+    for (const fact of [guard, fallback, company]) assert.ok(help.includes(fact), fact);
+    const kickOff = help.match(/```text\n([\s\S]*?)\n```/);
+    assert.ok(kickOff, 'kick-off message');
+    for (const fact of [secrets, testFirst]) assert.ok(kickOff[1].includes(fact), fact);
+    const tail = help.split(/## (?:Try this|Prófaðu þetta)/)[1];
+    assert.equal((tail.match(/^[123]\. /gm) || []).length, 3);
+    for (const line of packet.split('\n').filter(l => /^[123]\. /.test(l))) {
+      const prompt = line.match(/[“„]([^“”]+)[“”]/)[1];
+      assert.ok(tail.includes(prompt), prompt);
+    }
   }
 });
 
-test('does not publish the What you need section on the setup help page yet', () => {
-  const page = read('help/iceland/iceland-setup.md');
-  const pageIs = read('i18n/is-IS/docusaurus-plugin-content-docs-help-iceland/current/iceland-setup.md');
-  assert.equal(page.includes('## What you need'), false);
-  assert.equal(pageIs.includes('## Hvað þú þarft'), false);
+test('confirmed-packet validation refuses stale draft status and a missing prompt', () => {
+  assert.ok(packetErrors(en.replace('CONFIRMED', 'UNCONFIRMED'), 'en-US', {confirmed: true}).length);
+  assert.ok(packetErrors(en.replace(/^3\..*$/m, ''), 'en-US', {confirmed: true}).some(e => e.includes('Try this count')));
 });
 
 for (const area of ['iceland-docex', 'iceland-treasury']) {

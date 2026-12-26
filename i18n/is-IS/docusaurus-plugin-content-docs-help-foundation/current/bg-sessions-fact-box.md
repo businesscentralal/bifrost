@@ -18,4 +18,4 @@ Upplýsingareiturinn **Bakgrunnslotur** birtist á síðunni [Bifröst](/help/fo
 | Aðgerð | Lýsing |
 | --- | --- |
 | **Stöðva lotu** | Stöðvar valda bakgrunnslotu. Staðfesting er nauðsynleg áður en henni er hætt við. |
-| **Uppfæra** | Endurhleður listann til að sýna núverandi stöðu bakgrunnslota. |
+| **Endurhlaða** | Endurhleður listann til að sýna núverandi stöðu bakgrunnslota. |

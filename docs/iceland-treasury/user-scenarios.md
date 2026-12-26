@@ -29,7 +29,7 @@ Scenarios 1 to 5 and 8 need no credentials.
 ## AI assistant
 
 Scenario 7 is run through an AI assistant (for example Copilot, ChatGPT or Claude) connected to the
-sandbox through the Bifröst MCP server, as described in [Connect your assistant](/setup/connect-your-ai/).
+sandbox through the Bifröst MCP server, as described in [Connect your assistant](/setup/#connect-your-ai).
 Every request the assistant makes is logged on the **Bifrost Messages** page in Business Central, where
 the tester can check its status and result. Every call to a bank is also logged on the **Bifrost Request
 Log**, with the passwords masked.
@@ -151,10 +151,12 @@ Log**, with the passwords masked.
 1. Open "Bank Account Reconciliations" and create a new reconciliation for that bank account, with yesterday as the statement date
 2. Choose "Import Bank Statement"
 3. In "Select Start Date", enter a date one month back and choose "OK"
+4. In the notification, choose "Show summary"
 
 ### Expected Results
 - The bank's row shows "Complete" under "Secrets" before the import
-- The "Statement Import Summary" opens, showing the bank account, the number of lines imported and the balances
+- The notification shows the statement number and the number of lines
+- "Show summary" opens the "Statement Import Summary", showing the bank account, the number of lines imported and the balances
 - The reconciliation has a line for each transaction of the period
 - The call is logged on the "Bifrost Request Log" with the password masked
 

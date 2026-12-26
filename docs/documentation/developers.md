@@ -16,10 +16,10 @@ operations. This page takes you from an empty Entra tenant to a first call; the 
 ## Before you start
 
 An administrator has to have run the setup wizard in each company you will call, in
-[step 2 of Set it up](/setup/business-central/). Until it has run, Bifröst refuses calls for that company.
+[step 2 of Set it up](/setup/#business-central). Until it has run, Bifröst refuses calls for that company.
 
-An integration does not need [step 3, Consent once](/setup/consent/), or the steps
-[For each user](/setup/pick-your-assistant/): those are for AI assistants. It signs in with its own Entra application.
+An integration does not need [step 3, Consent once](/setup/#consent), or the steps
+[For each user](/setup/#pick-your-assistant): those are for AI assistants. It signs in with its own Entra application.
 
 ## Register your integration
 
@@ -121,7 +121,7 @@ messages, for example through `BIFROST Read ori`.
 
 ## Drive it from an AI agent
 
-Connect an AI assistant through the Bifröst MCP server: see [Connect your assistant](/setup/connect-your-ai/).
+Connect an AI assistant through the Bifröst MCP server: see [Connect your assistant](/setup/#connect-your-ai).
 The assistant reads the installed operations and their descriptions from Business Central itself.
 
 ## Find what an operation does

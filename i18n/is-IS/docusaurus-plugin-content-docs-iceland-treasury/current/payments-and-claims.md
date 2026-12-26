@@ -21,6 +21,19 @@ bankans þar til hún er greidd, og hvar þú sérð hvert skref í Business Cen
    Bifröst fer yfir bunkann áður en kallað er á bankann: bunka með *STP* í heitinu er hafnað, og
    sömuleiðis framvirkri greiðsludagsetningu sem er liðin. Ef engin dagsetning er gefin er bunkinn fyrir
    daginn í dag.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða greiðslubunkar voru stofnaðir í þessari viku?“
+
+   :::
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða greiðslur í bunkanum vantar bankareikning lánardrottins?“
+
+   :::
+
 2. **Samþykktu og greiddu hann í bankanum.** Hjá Arion banka, Íslandsbanka og Landsbankanum bíður bunkinn nú í
    netbanka bankans. Starfsmaður fyrirtækisins sem má samþykkja greiðslur þar samþykkir hann og bankinn
    greiðir. Hjá Kviku banka og sparisjóðunum fer það eftir heimildunum sem bankinn veitir vefþjónustunotandanum þínum
@@ -31,6 +44,13 @@ bankans þar til hún er greidd, og hvar þú sérð hvert skref í Business Cen
    hafnaði sýnir villuna, og hægt er að skrá hafnaðar greiðslur aftur sem nýjan bunka.
    Íslandsbanki hættir að svara fyrir innlendan bunka þegar hann hefur verið samþykktur; staða hans verður
    **Óþekkt** og yfirlitið sýnir hvenær hann er greiddur.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hefur bankinn lokið við síðasta greiðslubunkann sem við sendum?“
+
+   :::
+
 4. **Sjáðu að hún er greidd.** Greiðsla er greidd þegar yfirlit reikningsins sem greitt er af sýnir
    hana. Hvert yfirlit sem Bifröst les, og hver innflutningur í bankaafstemmingu, er borið saman við
    opnar greiðslur þess reiknings: samsvarandi úttekt merkir greiðsluna **Greidd**, með tilvísun
@@ -60,6 +80,12 @@ bankans þar til hún er greidd, og hvar þú sérð hvert skref í Business Cen
 - [Ferilskrá bankaaðgerða](/help/iceland-treasury/bank-tracking-log/): hver aðgerð í banka, með stöðunni
   eftir hana.
 
+![Greiðslubunkar í banka](/img/guides/is-is/iceland-treasury-payments-and-claims-batches.png)
+
+![Greiðslur í banka](/img/guides/is-is/iceland-treasury-payments-and-claims-lines.png)
+
+![Ferilskrá bankaaðgerða](/img/guides/is-is/iceland-treasury-payments-and-claims-tracking.png)
+
 ## Krafa frá upphafi til enda {#a-claim-start-to-finish}
 
 1. **Settu upp innheimtusamninginn.** Hver innheimtusamningur við banka eða innheimtufyrirtæki er
@@ -76,11 +102,30 @@ bankans þar til hún er greidd, og hvar þú sérð hvert skref í Business Cen
 3. **Fylgstu með henni.** Krafan og færslur hennar eru geymdar í Business Central, og viðskiptamannafærslan
    sýnir kröfureikning, kröfudag og stöðu kröfunnar í upplýsingareit sínum. Þegar kröfunni er breytt eða
    hún felld niður í bankanum uppfærist hún.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða opnu kröfur eru meira en 30 daga fram yfir gjalddaga?“
+
+   :::
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða kröfur hafa verið felldar niður?“
+
+   :::
+
 4. **Skráðu greiðslurnar.** Þegar greiðslur krafna eru lesnar í bankanum er hver greiðsla skráð einu
    sinni, á kröfuna sína. Krafa verður **Greidd að hluta** eða **Greidd** aðeins út frá greiðslunum sem
    eru skráðar á hana, og **Útrunnin** þegar niðurfellingardagur bankans er liðinn. Þegar bankinn gefur
    niðurfellda kröfu aftur upp sem opna, til dæmis af því að hún var endurvakin í netbankanum, opnast
    krafan aftur.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða kröfur voru greiddar í þessum mánuði og hverjar eru enn opnar?“
+
+   :::
 
 Innheimtufyrirtæki fer eins með kröfur og banki, og kröfur þess birtast á sömu síðum, með
 innheimtufyrirtækið sem banka.
@@ -92,13 +137,21 @@ innheimtufyrirtækið sem banka.
 - [Greiðslur krafna í banka](/help/iceland-treasury/bank-claim-payments/): hver greiðsla sem bankarnir og innheimtufyrirtækin tilkynntu.
 - Upplýsingareiturinn [Upplýsingar um viðskiptamannafærslu](/help/iceland-treasury/customer-ledger-factbox/).
 
+![Kröfur í banka](/img/guides/is-is/iceland-treasury-payments-and-claims-claims.png)
+
+![Viðskiptamannafærslur með kröfunni í upplýsingareitnum](/img/guides/is-is/iceland-treasury-payments-and-claims-ledger.png)
+
 ## Bókun {#posting}
 
 Rakningarsíðurnar hafa reiti fyrir bókun í Business Central: fylgiskjalsnúmer, bókunardagsetningu,
-sniðmát, keyrslu og línu færslubókar, og **Bókað**. Bifröst Ísland Fjárstýring bókar ekki greiðslur eða
-greiðslur krafna, svo þessir reitir eru auðir. Bókaðu greiðslur og greiðslur krafna í Business Central
-eins og þú gerir í dag. Bankareikningurinn sem hver bunki er greiddur af, og sem hver krafa er greidd inn
-á, er sýndur svo auðvelt sé að finna þær.
+sniðmát, keyrslu og línu færslubókar, og **Bókað**. Bifröst Ísland Fjárstýring stofnar ekki sjálf
+færslubókarlínur fyrir greiðslur og greiðslur krafna og bókar þær ekki sjálf. Keðja eða fulltrúi getur sett línurnar í færslubók og bókað þær í
+gegnum Bifröst, og bókunin fyllir þá út þessa reiti. Sjá
+[Greiðslur til lánardrottna frá greiðslubók til bókaðrar niðurstöðu bankans](/iceland-treasury/usage/vendor-payments/)
+og [Kröfur frá opnum reikningum til bókaðra greiðslna](/iceland-treasury/usage/claims/). Þar til þú
+notar slíkt ferli eru reitirnir auðir, og þú bókar greiðslur og greiðslur krafna í Business Central eins
+og þú gerir í dag. Bankareikningurinn sem hver bunki er greiddur af, og sem hver krafa er greidd inn á,
+er sýndur svo auðvelt sé að finna þær.
 
 ## Næstu skref {#next-steps}
 
@@ -107,3 +160,4 @@ eins og þú gerir í dag. Bankareikningurinn sem hver bunki er greiddur af, og 
   [Sparisjóðir](/iceland-treasury/banks/sparisjodir/)
 - Innheimtufyrirtækin: [Gjaldskil](/iceland-treasury/agencies/gjaldskil/) · [InKasso](/iceland-treasury/agencies/inkasso/)
 - [Heimildasamstæður](/iceland-treasury/#permissions) fyrir greiðslur og kröfur
+- [Notkunarleiðbeiningar](/iceland-treasury/usage/): [innfærsla yfirlits](/iceland-treasury/usage/statement-import/), [kortagreiðslur](/iceland-treasury/usage/card-payments/), [fyrirtækjakort](/iceland-treasury/usage/expense-cards/)

@@ -4,32 +4,32 @@ sidebar_position: 1
 description: "Opnaðu undirbúna breytingu í Business Central, athugaðu hana með Sannreyna og framkvæmdu, hafnaðu eða afturkallaðu hana, og fylgstu með opnum beiðnum."
 ---
 
-Stoðþjónustu- og CSP-notendur undirbúa breytingar á notendum, heimildum og umhverfinu með aðstoð eða
+Stoðþjónustu- og CSP-notendur undirbúa breytingar á notendum, heimildum og umhverfinu með aðstoðarmanni eða
 samþættingu. Ekkert breytist fyrr en einstaklingur hjá viðskiptavininum opnar beiðnina í Business Central,
 athugar hana og velur **Framkvæma**. Þessi síða er fyrir þann einstakling.
 
 ## Hver undirbýr og hver framkvæmir {#who-prepares-and-who-applies}
 
-- **Beiðandinn** er stoðþjónustu- eða CSP-notandi. Aðstoðin undirbýr breytinguna fyrir hann og skilar
+- **Beiðandinn** er stoðþjónustu- eða CSP-notandi. Aðstoðarmaðurinn undirbýr breytinguna fyrir hann og skilar
   tengli á beiðnina. Beiðandinn getur fylgst með beiðninni og afturkallað hana meðan hún er opin.
 
   :::tip[Dæmi um fyrirmæli]
 
-  „Undirbúðu breytingu sem gefur notandanum GUIDE-USER-A heimildasettið fyrir sölupantanir í þessu fyrirtæki. Ég framkvæmi hana sjálfur.“
+  „Undirbúðu breytingu sem gefur notandanum GUIDE-USER-A heimildasamstæðuna fyrir sölupantanir í þessu fyrirtæki. Ég framkvæmi hana sjálfur.“
 
   :::
 
-- **Sá sem framkvæmir** er yfirleitt stjórnandi hjá viðskiptavininum. Hann þarf `BIFROST CSP ori`,
+- **Sá sem framkvæmir** er yfirleitt kerfisstjóri hjá viðskiptavininum. Hann þarf `BIFROST CSP ori`,
   `BIFROST CSPFull ori` eða `SUPER` fyrir öll fyrirtæki, og heimild Business Central sjálfs fyrir
   breytingunni, til dæmis til að stýra notendum og heimildum.
 - Sumar beiðnir verður **annar en beiðandinn** að framkvæma. Reiturinn **Krefjast annars staðfestanda**
   sýnir það.
 
-Sjá [Hvernig aðgangur virkar](../index.md#how-access-works) um heimildasettin.
+Sjá [Hvernig aðgangur virkar](../index.md#how-access-works) um heimildasamstæðurnar.
 
 ## Opnaðu beiðnina {#open-the-request}
 
-1. Opnaðu tengilinn frá aðstoðinni. Hann opnar síðuna **CSP breytingarstaðfesting** fyrir beiðnina.
+1. Opnaðu tengilinn frá aðstoðarmanninum. Tengillinn opnar síðuna **CSP breytingarstaðfesting** fyrir beiðnina.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -46,6 +46,8 @@ Hausinn sýnir **Tegund** breytingarinnar, **Viðfang**, **Staða**, hver bað u
 (**Beðið um af**, **Beðið um þann**) og hvenær beiðnin rennur út (**Rennur út**). Flokkurinn
 **Viðvörun** birtist þegar breytingin krefst sérstakrar aðgátar, til dæmis þegar hún bætir við `SUPER`
 eða `SECURITY`.
+
+**Birtingarnafn beiðanda** og **Birtingarnafn staðfestanda** sýna fullt nafn notandans við hlið notandanafnsins. Nöfnin eru lesin af notandafærslunni þegar síðan er opnuð og eru ekki vistuð með beiðninni. Reitirnir eru tómir þegar ekkert nafn eða engin notandafærsla er til eða þú hefur ekki aðgang að notendum. Fullt nafn er persónuupplýsingar.
 
 ![Undirbúnar prufubeiðnir á síðunni CSP breytingarbeiðnir](/img/guides/is-is/csp-review-change-requests-list.png)
 
@@ -128,7 +130,7 @@ Staða beiðninnar sýnir niðurstöðuna:
 
 - Ekki er hægt að opna aftur útrunna eða mistekna beiðni. Biddu beiðandann að undirbúa hana aftur.
 
-Aðstoðin undirbýr og les beiðnir. Aðeins einstaklingur í Business Central getur framkvæmt þær.
+Aðstoðarmaðurinn undirbýr og les beiðnir. Aðeins einstaklingur í Business Central getur framkvæmt þær.
 
 ## Næstu skref {#next-steps}
 
