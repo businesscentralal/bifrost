@@ -29,9 +29,19 @@ See [Technician Setup](/help/projects/technician-setup/) for the fields and perm
 
 ## Choosing the resource
 
-Visits, parts recorded from a van, customer sign-off, visit reports and follow-up requests can identify the resource explicitly. It must be a resource whose time-sheet owner is the signed-in user. With exactly one owned resource, leaving the choice out uses that resource. With several, the request returns the owned choices so the technician can select one before anything is written. An unknown resource or one owned by someone else is refused.
+Visits, parts recorded from a van, customer sign-off, visit reports and follow-up requests can identify the resource explicitly. It must be a resource whose time-sheet owner is the signed-in user. An unknown resource or one owned by someone else is refused.
 
-The chosen resource determines the time sheet and van setup used. For an existing visit, it must also match that visit's resource; choosing another resource does not transfer a visit or grant access to it. The same resource choice applies when stopping or completing the visit and when requesting its report, signature or follow-up work.
+When no resource is chosen, the same rule applies to recording visits and parts, van stock, follow-up requests, the technician's planned day and creating the user's own time sheet:
+
+1. The **Resource No.** in the user's [Bifröst user setup](/help/foundation/bifrost-user-setup-editor/) is used.
+2. If that field is blank, or names a resource that no longer exists, the user's only owned resource is used.
+3. If the user owns several, the request returns the owned choices so the technician can select one before anything is written.
+
+If the user setup names a resource owned by someone else, the request is refused until the setup is corrected or a resource is chosen. The same happens when that resource does not use time sheets and the request needs them.
+
+Visit sign-off and visit reports do not use the resource in the user setup. A user who owns several resources must choose one in the request, even when the user setup names one.
+
+The chosen resource determines the time sheet and van setup used. For an existing visit, it must also match that visit's resource; choosing another resource does not transfer a visit or grant access to it. The same resource choice applies when stopping or completing the visit and when requesting follow-up work. For its report or signature, a user who owns several resources must choose the visit's resource in the request.
 
 :::tip[Example prompt]
 “Show which of my resources I can use for field visits.”
