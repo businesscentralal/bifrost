@@ -83,7 +83,7 @@ published into an online production environment uses this AppSource display.
 | Connectors | **Anthropic Claude**, **Microsoft Copilot**, **OpenAI ChatGPT** | Open the Bifröst connector in each AI assistant's store. |
 | Memory | **Memory**, **User Memory** | Company- and user-scoped memory records. |
 | | **Bifrost Translations**, **Bifrost Integration** | Translations and the integration log. |
-| Apps | **Find Apps** | Opens the Bifröst Apps list in Business Central, which shows every application built on Bifröst, which ones are installed, whether a newer version is on AppSource, and links to AppSource, the documentation and the release notes; see [Bifröst Apps](/help/foundation/bifrost-apps/). Installed Bifröst applications add their own setup action to this group. |
+| Apps | **Find Apps** | Opens the Bifröst Apps list in Business Central, which shows every application built on Bifröst, which ones are installed, whether a newer version is on AppSource, and links to AppSource, the documentation and the release notes; see [Bifröst Apps](/help/foundation/bifrost-apps/). Some installed Bifröst apps add their own setup action to this group. Every app with a setup page adds one under **Setup** on the [**Bifröst** page](/help/foundation/bifrost/). |
 
 ## Setup Mode {#setup-mode}
 

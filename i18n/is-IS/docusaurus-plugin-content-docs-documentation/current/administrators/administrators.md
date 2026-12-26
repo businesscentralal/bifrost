@@ -153,7 +153,7 @@ Samþættingar fylla báðar; yfirleitt skoðarðu þær aðeins.
 ## Önnur Bifröst forrit {#other-bifröst-apps}
 
 Hvert Bifröst forrit bætir við eigin sviðum. Forrit með eigin uppsetningarsíðu bætir aðgerð fyrir hana á síðuna
-**Bifröst**, undir **Uppsetning** í valmyndastikunni og undir **Tengt**. Sum forrit bæta henni líka við flokkinn
+**Bifröst**, undir **Uppsetning** í valmyndastikunni og undir **Tengt**. Sum forrit bæta aðgerðinni líka við flokkinn
 **Forrit** á Uppsetningu Bifröst. **Forrit › Finna forrit** opnar
 listann Bifröst-forrit í Business Central, sem sýnir hver forrit eru uppsett og hvort nýrri útgáfa sé á AppSource; opinberi [forritalistinn](/apps/) er einnig á þessum vef.
 
