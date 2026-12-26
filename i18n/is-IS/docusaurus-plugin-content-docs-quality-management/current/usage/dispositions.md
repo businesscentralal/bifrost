@@ -31,6 +31,21 @@ Fáðu kerfisstjóra til að undirbúa birgðastaði, hólf, færslubókarbunka 
 | Neikvæð birgðaleiðrétting | Vörufærslubókarlínur eða bókaðar færslur ef óskað var eftir tafarlausri bókun | Við bókun; birgðir lækka. |
 | Skil til lánardrottins | Óbókuð innkaupaskilapöntun | Við hefðbundna bókun innkaupaskila. |
 
+### Mörk magns {#quantity-limits}
+
+Of miklu magni er hafnað áður en nokkuð er undirbúið eða bókað. Skýringin tilgreinir hæsta magn sem er leyft.
+
+| Vinna | Hæsta magn |
+| --- | --- |
+| Neikvæð birgðaleiðrétting | Birgðirnar, þó ekki meira en skoðað magn ef það er hærra en 0. |
+| Breyting á lotu-, rað- eða pakkanúmeri eða ný fyrningardagsetning | Birgðirnar. |
+| Millilagerfærsla | Skoðað magn, ef það er hærra en 0. |
+
+- Ef skoðað magn (upprunamagn) skoðunarinnar er 0 setur það engin mörk. Þá gilda aðeins birgðamörkin um neikvæða birgðaleiðréttingu og skoðunin setur millilagerfærslu engin mörk.
+- Hægt er að afskrifa meira en hafnað magn þegar magnið er tilgreint, til dæmis heila lotu sem var skoðuð með úrtaki.
+- Birgðir eru taldar á birgðastaðnum og í hólfinu fyrir vöruna, afbrigðið og rakningarnúmerið. Frátekningar, tínslur og línur sem bíða í færslubók eru ekki dregnar frá.
+- Birgðamörkin eru þau sömu fyrir undirbúna og bókaða vinnu. Aðeins er hægt að undirbúa færslubókarlínur þegar vörurnar eru í birgðum. Mörkin eru ekki athuguð aftur þegar undirbúnar línur eru bókaðar, svo farðu yfir þær saman.
+
 ## Frágangur og flutningur {#put-away-and-move}
 
 1. Veldu skoðunina og segðu aðstoðarmanninum hvort nota eigi samþykkt eða hafnað magn. Fyrir flutning skaltu tilgreina birgðastað eða hólf á áfangastað, til dæmis aðskilið skoðunar- eða sóttkvíarhólf.
