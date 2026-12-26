@@ -83,7 +83,7 @@ payroll is set with the payroll permission sets; see [Payroll](/iceland/usage/pa
 
 ## Connection status and the price list
 
-You can also open **Bifrost Iceland Setup** from **Related** on the Bifröst overview, immediately after **Bifrost Setup**.
+You can also open **Bifrost Iceland Setup** on the **Bifröst** page, from **Setup** in the menu bar or from **Related**, immediately after **Bifrost Setup**.
 The read-only connection-status line shows **Connected** only when the connection works and all required
 settings are available. **Not connected** means the connection or required secrets need attention;
 **Not connected (not an AppSource install)** is expected on a local server or a development installation.
