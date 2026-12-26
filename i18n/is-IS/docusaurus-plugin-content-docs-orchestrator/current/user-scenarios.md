@@ -46,7 +46,7 @@ tengdur við sandkassann í gegnum MCP-þjón Bifröst, eins og lýst er í
 ### Skref {#steps}
 1. Opnið síðuna „Uppsetning Bifröst“ úr leitarstikunni
 2. Ef síðan sýnir tilkynninguna um HTTP-biðlarabeiðnir, veljið „Hefja uppsetningarleiðsögn“ í henni og ljúkið leiðsögninni
-3. Opnið síðuna „Aðstoðuð uppsetning“ úr leitarstikunni og ræsið „Uppsetning Bifröst stjórnanda“
+3. Opnið síðuna „Uppsetning með hjálp“ úr leitarstikunni og ræsið „Uppsetning Bifröst stjórnanda“
 4. Staðfestið að skref 1 (Velkomin í Bifröst stjórnanda) birtist og veljið „Áfram“
 5. Staðfestið að skref 2 (Virkja HTTP-biðlarabeiðnir) sýni núverandi stöðu
 6. Ef þær eru ekki virkar, veljið „Virkja HTTP-biðlarabeiðnir“ og síðan „Staðfesta“

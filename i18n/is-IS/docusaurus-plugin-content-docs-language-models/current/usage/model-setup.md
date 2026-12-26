@@ -16,7 +16,7 @@ Veldu veitanda og líkan sem fyrirtækið hefur samþykkt fyrir gögn sín. Copi
 
 ## Keyra uppsetningarleiðsögn {#run-the-setup-wizard}
 
-1. Opnaðu **Uppsetningu með hjálp** og veldu **Setja upp Bifröst mállíkön**. Þú getur einnig opnað leiðsögnina úr [Uppsetningu Bifröst mállíkana](/help/language-models/language-models-setup/), sem þú finnur í flokknum **Forrit** í **Bifröst uppsetningu**.
+1. Opnaðu **Uppsetning með hjálp** og veldu **Setja upp Bifröst mállíkön**. Þú getur einnig opnað leiðsögnina úr [Uppsetningu Bifröst mállíkana](/help/language-models/language-models-setup/), sem þú finnur í flokknum **Forrit** í **Bifröst uppsetningu**.
 2. Veldu **Áfram** á upphafsskrefinu. Í **HTTP fyrir þetta forrit** skaltu athuga **HTTP virkt**. Ef slökkt er á því velur kerfisstjóri **Virkja HTTP í Bifröst uppsetningu** og fer aftur í leiðsögnina til að athuga stöðuna.
 3. Í **Mállíkan** velurðu **Copilot (mælt með)** eða **Annar veitandi**. Fyrir Copilot velurðu **Frumstilla Copilot** og athugar stöðu getu. Fyrir annan veitanda opnarðu **Mállíkön**, býrð til mállíkan eins og lýst er hér fyrir neðan og skráir lykil þess á spjaldinu.
 4. Veldu **Sjálfgefið mállíkan** fyrir beiðnir sem tilgreina ekki mállíkan. Hver spjallnotandi þarf samt mállíkan í eigin notandauppsetningu.
