@@ -75,7 +75,7 @@ Fylgdu launamánuðinum í þessari röð. Hlutverkið lýsir starfi viðkomandi
 
 Settu **Bifrost Iceland** upp við hlið Bifröst Foundation, af [AppSource](https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_iceland%7CPAPPID.e1276ba8-3405-4589-ba68-51d725992ef6) eða í gegnum Business Central
 samstarfsaðilann þinn. Forritið er fyrir fyrirtæki á Íslandi. Það þarf Business Central 28.0 eða nýrra,
-Essentials eða Premium, íslenska staðfærslu Microsoft (IS Core) og Bifröst Foundation 28.0.2.523 eða
+Essentials eða Premium, íslenska staðfærslu Microsoft (IS Core) og Bifröst Foundation 28.0.26.0 eða
 nýrra. Hafðu samband við Business Central samstarfsaðilann þinn varðandi verð.
 
 Sumar þjónustur krefjast eigin samnings: leyfis fyrir Umsjá, lykilorða vefþjónusta frá Skattinum,

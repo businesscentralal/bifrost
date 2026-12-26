@@ -71,7 +71,7 @@ with [How Bifröst works](/documentation/how-it-works/).*
 
 Install **Bifrost Iceland Treasury** next to Bifröst Foundation, from AppSource or through your Business
 Central partner. It is for companies in Iceland. It needs Business Central 28.0 or later, Essentials or
-Premium, and Bifröst Foundation 28.0.2.523 or later. For the price, contact your Business Central partner.
+Premium, and Bifröst Foundation 28.0.26.0 or later. For the price, contact your Business Central partner.
 
 You also need an agreement with each bank for the web services you use, and the user name, password and
 client certificate the bank issues for them (and an API key at Landsbankinn). The claim collection

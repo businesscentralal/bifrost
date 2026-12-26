@@ -127,7 +127,7 @@ These guides describe the work in order; the linked help pages explain individua
 ## Get it
 
 Install **Bifrost Projects** next to Bifröst Foundation, from AppSource or through your Business Central
-partner. It needs Business Central 28.0 or later, Essentials or Premium, and Bifröst Foundation 28.0.15.0 or
+partner. It needs Business Central 28.0 or later, Essentials or Premium, and Bifröst Foundation 28.0.26.0 or
 later. For the price, contact your Business Central partner.
 
 ## Set it up

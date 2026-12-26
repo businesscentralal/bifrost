@@ -17,7 +17,7 @@ The [usage guide](./usage/plan-and-order.md) walks through the same work on the 
 
 ## What you can do
 
-- **Configure subcontracting.** Save the subcontracting worksheet template and batch on Manufacturing Setup, and optionally the company defaults for subcontracting purchase orders: whether they get a production order information line, where the component direct unit cost comes from, the component transfer lead time and the default component location. On Business Central 29 or later this also completes Microsoft's subcontracting assisted setup. A repeated call with the same values changes nothing.
+- **Configure subcontracting.** Save the subcontracting worksheet template and batch on Manufacturing Setup, and optionally the company defaults for subcontracting purchase orders: whether they get a production order information line, where the component direct unit cost comes from, the component transfer lead time and the default component location. This also completes Microsoft's subcontracting assisted setup. A repeated call with the same values changes nothing.
 - **Calculate the subcontracting worksheet.** Fill one worksheet batch with proposed lines from released production order operations at subcontracting work centers. The batch is cleared first.
 - **Review a worksheet line.** Read one worksheet line with its item, its work center and the production order operation behind it in one answer. Nothing changes.
 - **Create subcontracting purchase orders.** Carry out the accepted lines of one worksheet batch. Business Central creates the purchase orders and removes those lines; lines that are not accepted stay on the worksheet.
@@ -33,7 +33,7 @@ The [usage guide](./usage/plan-and-order.md) walks through the same work on the 
 ## Before you start
 
 1. Follow [Set it up](/setup/) to prepare Foundation and connect your assistant or integration.
-2. Install Microsoft's Subcontracting app and Bifröst Subcontracting on Business Central 28.5 or later, with Bifröst Foundation 28.0.19 or later. Subcontracting is first available in Business Central 28.5, so the app cannot be installed on earlier versions.
+2. Install Microsoft's Subcontracting app and Bifröst Subcontracting on Business Central 29.0 or later, with Bifröst Foundation 28.0.26.0 or later.
 3. Ask your administrator for the permissions you need:
    - `BIFROST SC Read ori` reads worksheet lines and produces dispatch lists. It cannot change anything.
    - `BIFROST SC Full ori` adds configuring subcontracting, calculating and carrying out the worksheet, applying prices and adjusting and reopening WIP.
