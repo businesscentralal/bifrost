@@ -19,10 +19,9 @@ In **Subscription Contract Setup**, set at least one of the subscription, custom
 
 1. Open **Assisted Setup** and choose **Set up Bifrost Subscription Billing**. You can also start it on the **Bifröst** page: choose **Setup** in the menu bar, then **Set up Subscription Billing**. The same action is under **Related**.
 2. On the welcome step, choose **Show operations** to inspect the available operations. Opening this list does not create a contract or run billing. Return to the wizard when finished.
-3. Choose **Next** and check **HTTP enabled**. If it is off, an administrator can choose **Enable HTTP in Bifrost Setup**. Return and choose **Verify** to refresh the status. The Subscription Billing wizard does not enable HTTP itself.
-4. Choose **Next** and review access. Users need their Foundation permissions and `BIFROST SubBil ori`. This grants access to the operations within the user’s existing access to business data.
-5. Give `BIFROST SubPost ori` separately to people who may post billing documents. **Open Users** and **Open Permission Sets** open the standard access pages; the wizard assigns no permissions.
-6. Review the summary and choose **Finish**. This marks the assisted setup complete. You can run it again. Closing it early leaves its earlier completion state unchanged.
+3. Choose **Next** and review access. Users need their Foundation permissions and `BIFROST SubBil ori`. This grants access to the operations within the user’s existing access to business data.
+4. Give `BIFROST SubPost ori` separately to people who may post billing documents. **Open Users** and **Open Permission Sets** open the standard access pages; the wizard assigns no permissions.
+5. Choose **Next**, review the summary and choose **Finish**. This marks the assisted setup complete. You can run it again. Closing it early leaves its earlier completion state unchanged.
 
 ![Subscription Billing setup wizard](/img/guides/en-us/subscription-billing-setup-wizard.png)
 
