@@ -132,7 +132,7 @@ Leiðbeiningarnar fylgja röð vinnunnar; tengdar hjálparsíður útskýra eins
 
 Settu **Bifrost Projects** upp við hlið Bifröst Foundation, af AppSource eða í gegnum Business Central
 samstarfsaðilann þinn. Forritið þarf Business Central 28.0 eða nýrra, Essentials eða Premium, og Bifröst
-Foundation 28.0.15.0 eða nýrra. Um verð: Hafðu samband við Business Central samstarfsaðilann þinn.
+Foundation 28.0.26.0 eða nýrra. Um verð: Hafðu samband við Business Central samstarfsaðilann þinn.
 
 ## Uppsetning {#set-it-up}
 

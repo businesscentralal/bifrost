@@ -102,7 +102,7 @@ Every event is recorded in the **CSP Change Audit**: created, validated, applied
 ## Before you start
 
 1. Follow [Set it up](/setup/) to prepare Foundation and connect your assistant or integration.
-2. Install Bifröst CSP on Business Central 28.0 or later with Bifröst Foundation 28.0.24 or later.
+2. Install Bifröst CSP on Business Central 28.0 or later with Bifröst Foundation 28.0.26.0 or later.
 3. Assign `BIFROST CSP ori` or `BIFROST CSPFull ori` to the support and CSP users who prepare and apply changes, and `BIFROST CSPRead ori` to anyone who only follows the requests. Users with `SUPER` for all companies need no extra set.
 4. Agree who applies changes on the customer side, and make sure they have Business Central's own permission to manage users and permissions.
 5. Try a change on a test user first, and check the result and the audit rows in Business Central.

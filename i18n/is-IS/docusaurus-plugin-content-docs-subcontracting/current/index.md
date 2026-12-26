@@ -33,7 +33,7 @@ Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 ## Áður en þú byrjar {#before-you-start}
 
 1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoðarmann þinn eða samþættingu.
-2. Settu upp undirverktakaforrit Microsoft og Bifröst undirverktaka í Business Central 28.5 eða nýrri, með Bifröst Foundation 28.0.19 eða nýrri. Undirverktakaforritið kom fyrst í Business Central 28.5, svo ekki er hægt að setja forritið upp í eldri útgáfum.
+2. Settu upp undirverktakaforrit Microsoft og Bifröst undirverktaka í Business Central 28.5 eða nýrri, með Bifröst Foundation 28.0.26.0 eða nýrri. Undirverktakaforritið kom fyrst í Business Central 28.5, svo ekki er hægt að setja forritið upp í eldri útgáfum.
 3. Biddu kerfisstjóra um heimildirnar sem þú þarft:
    - `BIFROST SC Read ori` les vinnublaðslínur og útbýr afhendingarlista. Hún getur engu breytt.
    - `BIFROST SC Full ori` bætir við uppsetningu undirverktöku, útreikningi og framkvæmd vinnublaðsins, verðbeitingu og leiðréttingu og enduropnun verka í vinnslu.

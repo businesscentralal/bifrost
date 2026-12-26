@@ -70,7 +70,7 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
 
 Settu **Bifrost Iceland Treasury** upp við hlið Bifröst Foundation, af AppSource eða í gegnum
 samstarfsaðilann þinn fyrir Business Central. Forritið er fyrir fyrirtæki á Íslandi. Það krefst
-Business Central 28.0 eða nýrra, Essentials eða Premium, og Bifröst Foundation 28.0.2.523 eða nýrra.
+Business Central 28.0 eða nýrra, Essentials eða Premium, og Bifröst Foundation 28.0.26.0 eða nýrra.
 Hafðu samband við samstarfsaðilann þinn fyrir Business Central varðandi verð.
 
 Þú þarft einnig samning við hvern banka um vefþjónusturnar sem þú notar, og notandanafnið, lykilorðið og

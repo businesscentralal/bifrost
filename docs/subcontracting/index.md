@@ -33,7 +33,7 @@ The [usage guide](./usage/plan-and-order.md) walks through the same work on the 
 ## Before you start
 
 1. Follow [Set it up](/setup/) to prepare Foundation and connect your assistant or integration.
-2. Install Microsoft's Subcontracting app and Bifröst Subcontracting on Business Central 28.5 or later, with Bifröst Foundation 28.0.19 or later. Subcontracting is first available in Business Central 28.5, so the app cannot be installed on earlier versions.
+2. Install Microsoft's Subcontracting app and Bifröst Subcontracting on Business Central 28.5 or later, with Bifröst Foundation 28.0.26.0 or later. Subcontracting is first available in Business Central 28.5, so the app cannot be installed on earlier versions.
 3. Ask your administrator for the permissions you need:
    - `BIFROST SC Read ori` reads worksheet lines and produces dispatch lists. It cannot change anything.
    - `BIFROST SC Full ori` adds configuring subcontracting, calculating and carrying out the worksheet, applying prices and adjusting and reopening WIP.
