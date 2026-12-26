@@ -166,7 +166,7 @@ API-lykil í banka án þeirrar samstæðu.
   skráðu þau aftur.
 - **Skilaboðategundir.** Aðgerðirnar sem þetta forrit bætir við eru taldar upp með öllum hinum af
   MCP-tólunum (`list_domains`, `describe_domains`, `describe_message_type`) og á síðunni
-  **Skilaboðategundir Bifröst**, og hver þeirra útskýrir sig sjálf í gegnum `Help.Implementation.Get`.
+  **Bifröst-skilaboðagerðir**, og hver þeirra útskýrir sig sjálf í gegnum `Help.Implementation.Get`.
 
 ## Næstu skref {#next-steps}
 

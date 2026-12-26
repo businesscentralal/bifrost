@@ -79,7 +79,7 @@ Opnaðu **Setja upp Bifröst vöruhús** á síðunni **Bifröst**, með hnappnu
   forrits, sem halda eigin athugunum Business Central.
 - **Skilaboðategundir.** Aðgerðirnar sem þetta forrit bætir við eru taldar upp með öllum hinum af
   MCP-verkfærunum (`list_domains`, `describe_domains`, `describe_message_type`) og á síðunni
-  **Bifrost Message Types**, og hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.
+  **Bifröst-skilaboðagerðir**, og hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.
 
 ## Notkunarleiðbeiningar
 

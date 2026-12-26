@@ -40,4 +40,4 @@ Hvort tveggja krefst heimildar til leyfisstjórnunar (heimildasamstæðan `BIFRO
 Gervigreindaraðstoðarmaður getur lesið sömu tölur í gegnum Bifröst þegar notandi hans hefur líka
 `BIFROST API ori`. Sjá [Aðgangur leyfisstjóra](/documentation/end-customers/permissions/#license-administrator-access). Uppsettar skilaboðategundir og
 samningar þeirra eru lesnir úr Business Central sjálfu: með MCP-tólunum `describe_domains` og
-`describe_message_type` eða á síðunni Bifrost Message Types.
+`describe_message_type` eða á síðunni Bifröst-skilaboðagerðir.
