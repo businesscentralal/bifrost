@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Attachments storage setup, English and Icelandic: two pictures in each language (the empty setup page and the first step of the file account guide) are cropped at the top to the same size as the other pictures of the guide, so the cut line of page chrome above the page title is gone. No text changes. No new object IDs.
 - Bifrost Setup Wizard help, English and Icelandic: on an on-premises installation, or a DEV extension in an online sandbox, **Activate Trial** and **Finish** start the trial on the installation itself, without sending anything to the licensing service; the licensing step also names **Activated On**, and says that an expired trial cannot be started again. No new object IDs.
 - Iceland setup guide, Icelandic only: the section *Connection status and the price list* describes the connection-status line and the refresh action in the same words as the English page, and says that the connection is available only to an AppSource installation in Business Central online. No English page changes. No new object IDs.
 - Projects Setup help, English and Icelandic: the **Domains** group and its six switches are described, with what an operation answers when its domain is off. Icelandic pages show three names as Business Central does in Icelandic: the page **Bifröst-skilaboðagerðir** on the pages that named it in English, and the permission sets **Bifröst - áskriftir** and **Bókun áskriftarreikninga** on the Subscription Billing pages. No new object IDs.
