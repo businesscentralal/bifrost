@@ -13,7 +13,7 @@ This page is for the administrator who gives people and integrations access to B
 permission sets, and how the **gates** among them work on top of each user's own Business Central permissions. Which
 tables and fields an agent may read and change is in
 [Control what agents read and change](/documentation/end-customers/data-access/). The short version is in
-[Give people and apps permission](/setup/business-central/#give-people-and-apps-permission).
+[step 2, Set up Business Central](/setup/#business-central).
 
 Permission sets are assigned in Business Central, on **Users** and **Microsoft Entra Applications**, by a user who may
 assign permissions.
@@ -86,7 +86,7 @@ On **Permission Sets**, search for *BIFROST* to see them all.
 | `BIFROST Job Post ori` | Posting project journals and invoicing from project ledger entries |
 | `BIFROST Res Post ori` | Posting resource journals |
 | `BIFROST ApprAdm ori` | Sending documents for approval and cancelling approval requests |
-| `BIFROST LicAdm ori` | The licensing actions on Bifrost Setup, and usage |
+| `BIFROST LicAdm ori` | The licensing actions on Bifrost Setup, and usage. See [License administrator access](#license-administrator-access) |
 | `BIFROST Force ori` | Forcing a change past the ChangeLog Write Guard when it is set to **Via force**, and, in every guard setting, changing the [company configuration fields](/documentation/end-customers/data-access/#company-configuration-fields) while a company is set up. Only for the people who set up companies |
 | `BIFROST Webhook ori` | Receiving inbound webhooks: for the identity that forwards them into Business Central |
 | `BIFROST Chat ori` | Opening Bifröst chat, which [Bifröst Language Models](/language-models/#permission-sets) provides |
@@ -143,7 +143,7 @@ missing 'BIFROST GL Post ori' permission set*, and tells the user to ask an admi
 | Post a sales or purchase document, a general journal, a bank reconciliation | post them | `BIFROST GL Post ori` |
 | Post an item journal | post item journals | `BIFROST ItemPost ori` |
 | Send a purchase order for approval | use approvals | `BIFROST ApprAdm ori` |
-| Read usage or licensing | - | `BIFROST LicAdm ori` |
+| Read usage or licensing | - | `BIFROST LicAdm ori`, together with `BIFROST API ori` |
 
 ## Typical combinations
 
@@ -156,9 +156,28 @@ missing 'BIFROST GL Post ori' permission set*, and tells the user to ask an admi
 | An integration (Entra application) | `BIFROST API ori`, and only the gates of what it does. Never SUPER |
 | The identity that forwards webhooks | `BIFROST API ori`, `BIFROST Webhook ori` |
 | Support staff | `BIFROST Read ori` |
+| A license administrator | `BIFROST LicAdm ori`; also `BIFROST API ori` to read usage or licensing through an assistant |
 | A Bifröst administrator | `BIFROST Full ori`, `BIFROST LicAdm ori`; `BIFROST ReqLgAdm ori` only while debugging |
 
 Add each user's ordinary Business Central permission sets for the data they work with, as for the client.
+
+## License administrator access
+
+Assign `BIFROST LicAdm ori` (License Admin) to the people who manage Bifröst licenses, for each company they need to
+open.
+
+- **Opening a company.** The set includes Microsoft's `LOGIN` permission set, the base permissions needed to open a
+  company. You do not need to assign `LOGIN` separately.
+- **Using the Bifröst API.** Reading usage or licensing through an assistant or an integration also requires
+  `BIFROST API ori`. `LOGIN` alone gives neither access to the API nor license administration.
+- **What the set does not give.** It opens Bifrost Setup read-only, with the licensing actions. It does not let the user
+  change the setup, administer Bifröst, manage users or change customer records in Business Central.
+- **Other requirements still apply.** The set does not override the requirements for the environment, the company's
+  role, the [license agreement](/licensing/eula/), HTTP requests or the licensing service.
+
+If a license administrator gets a permission error when Business Central starts, check that `BIFROST LicAdm ori` is
+assigned for the company being opened. Do not assign `SUPER`, `D365 BASIC` or `BIFROST Full ori` to work around the
+error.
 
 ## Assign and check
 

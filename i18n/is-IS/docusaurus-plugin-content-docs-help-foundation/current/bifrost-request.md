@@ -1,9 +1,9 @@
 ---
 id: bifrost-request
-title: "Bifröst beiðni"
+title: "Beiðni Bifröst"
 ---
 
-Upplýsingareiturinn **Bifröst beiðni** birtist hægra megin á [Bifröst skilaboð](/help/foundation/bifrost-messages/) listanum. Hann sýnir komandi beiðnigögn (gagnafarm) valins Bifröst skilaboðs. Innihaldið er skrifvarið í þessum upplýsingareit.
+Upplýsingareiturinn **Beiðni Bifröst** birtist hægra megin á [Bifröst skilaboð](/help/foundation/bifrost-messages/) listanum. Hann sýnir komandi beiðnigögn (gagnafarm) valins Bifröst skilaboðs. Innihaldið er skrifvarið í þessum upplýsingareit.
 
 ## Aðgerðir
 

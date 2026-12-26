@@ -5,37 +5,14 @@ slug: /data-setup
 title: "Skref 4: Settu upp gögnin þín"
 sidebar_label: "4. Settu upp gögnin þín"
 description: "Veldu hvaða reiti fulltrúar eiga ekki að fá, farðu yfir uppsetningarsíðuna, og ákveddu hve lengi annálar eru geymdir."
+unlisted: true
 ---
+
+import SetupRedirect from '@site/src/components/Site/SetupRedirect';
 
 # Skref 4: Settu upp gögnin þín
 
-**Hvern þarf:** Kerfisstjóra Business Central, ásamt þeim sem á gögnin.
+{/* Endurhönnun 21.12.2026: þetta skref er nú hluti af síðunni Uppsetning (src/components/Site/setupStepsIs.tsx).
+Síðan heldur slóð sinni vegna tengla úr Business Central, uppsetningarleiðsögninni og öðrum síðum. */}
 
-Hverri stillingu hér að neðan er breytt á mínútu. Hvað á að vega áður en þú velur er í
-[Leiðbeiningum fyrir kerfisstjóra](/documentation/end-customers/administrators/).
-
-## Takmarkaðu reiti sem fulltrúar eiga ekki að fá {#restrict-fields-agents-should-not-get}
-
-Á **Uppsetningu Bifröst** velurðu **Uppsetning › Reitaaðgangur**, síðan **Nýtt fyrir notanda...** til að bæta við línum
-fyrir notanda eða Entra forrit. Hvaða tegund línu á að velja, og hvað hver gerir:
-[Reitaaðgangur](/documentation/end-customers/data-access/#field-access).
-
-![Yfirlit reitaaðgangs Bifröst](/img/guides/is-is/field-access-overview.png)
-
-## Farðu yfir uppsetningarsíðuna {#go-through-the-setup-page}
-
-Hverjum reit á **Uppsetningu Bifröst** er lýst í [Uppsetning Bifröst](/help/foundation/bifrost-setup/).
-Ákveddu **Breytingaskrárvernd** af yfirvegun, ásamt breytingaskránni (**Uppsetning › Uppsetning breytingaskrár**): sjá
-[Breytingaskrárverndin](/documentation/end-customers/data-access/#the-changelog-write-guard).
-
-![Hlutinn Almennt á Uppsetningu Bifröst](/img/guides/is-is/setup-general.png)
-
-## Ákveddu hve lengi annálar eru geymdir {#set-how-long-logs-are-kept}
-
-Á **Uppsetningu Bifröst** opnarðu **Uppsetning › Varðveislureglur** og setur tímabil fyrir annála Bifröst, og byrjar á
-**Bifröst skilaboðum**. Áður en þú velur:
-[Annálar og varðveisla](/documentation/end-customers/administrators/#logs-and-retention).
-
-![Varðveislureglur](/img/guides/is-is/retention-policies.png)
-
-**Næst:** [Skref 5: Prófaðu og bjóddu notendunum](/setup/first-call/)
+<SetupRedirect step="data-setup" />

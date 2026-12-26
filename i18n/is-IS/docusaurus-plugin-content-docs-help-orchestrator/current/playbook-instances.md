@@ -10,12 +10,16 @@ hér þegar þú þarft að vita hvort keðja keyrði eða hvers vegna hún mist
 breyta. Opnaðu línu til að sjá keyrsluna skref fyrir skref á
 [Upplýsingar um keðjukeyrslu](/help/orchestrator/playbook-instance-card/).
 
-Opnaðu skrána með **Keyrsluskrá keðju** á
-[Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/), eða með **Keyrsluskrá** á keðju,
+Opnaðu skrána með **Keyrsluskrá keðju** á hnappnum **Bifröst skilaboð** í valmyndastikunni á síðunni **Bifröst**,
+hjá **Annál beiðna** (sjá [Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/)), eða með **Keyrsluskrá** á keðju,
 sem síar hana á þá keðju.
 
 Dálkurinn **Staða** er litaður: keyrslur sem lauk eru grænar, keyrslur sem mistókust rauðar og keyrslur
 í gangi gular.
+
+Keyrsla með stöðuna _Bíður_ er á milli tilrauna skrefs sem er
+[reynt aftur þar til því er lokið](/help/orchestrator/playbook-steps/#try-again-until-done). Veldu hana og
+síðan **Stöðva keyrslu sem bíður** til að stöðva hana.
 
 ## Reitir {#fields}
 

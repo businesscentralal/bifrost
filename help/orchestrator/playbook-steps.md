@@ -27,6 +27,10 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Next Step No. (Success)** | The step to continue with when the step succeeds. `0` completes the playbook. A disabled or skipped step also continues here. |
 | **Next Step No. (Failure)** | The step to continue with when the step fails. `0` ends the playbook. |
 | **Stop On Item Error** | Stops the playbook when one item of an iteration fails, instead of continuing with the remaining items. |
+| **Commit After Step** | Saves this step immediately when on (the default). Turn off only to group compatible steps; see [Save compatible steps together](#commit-after-step). |
+| **Retry Until Done** | Tries the step again until its **Done** conditions are true. See [Try again until done](#try-again-until-done). |
+| **Retry Every (Minutes)** | The number of minutes between attempts, from 1 to 1440. |
+| **Max Attempts** | The largest number of attempts, from 2 to 1000. The first run of the step is attempt 1. |
 | **Disabled** | The playbook skips the step without running it. |
 
 A **Transform** step cannot use paging.
@@ -38,6 +42,30 @@ A **Transform** step cannot use paging.
 - **Branch on the outcome:** set **Next Step No. (Success)** and **Next Step No. (Failure)** to different steps, and add Success conditions if the operation's answer, not just its completion, decides the branch.
 - **Process a list:** point **Iterate Source Step No.** and **Iterate Array Path** at the array an earlier step returned.
 - **Check a change:** choose **Run Now** on the card and read the **Last Run** column.
+
+## Try again until done
+
+Some answers take time. An e-invoice is delivered minutes or hours after it is sent, and a bank batch is
+processed later. A step can ask again at an interval until the answer says it is done.
+
+1. Send in one step, and ask for the status in the next. Only the status step is tried again, so nothing
+   is sent twice.
+2. On the status step, turn on **Retry Until Done** and set **Retry Every (Minutes)** and **Max Attempts**.
+   The attempts together can span at most 7 days.
+3. Add a [condition](/help/orchestrator/playbook-conditions/) of type **Done** that reads the answer, for
+   example that the delivery status is _delivered_.
+4. Choose **Verify** on the card.
+
+Between attempts the run has the status _Waiting_, and the job queue continues it. Earlier steps do not run
+again. When the Done conditions are true, the playbook continues. If the step fails, or the attempts are
+used up, the step takes its failure branch.
+
+Only a **Message** step that is safe to repeat can wait: one that reads, or one whose operation is declared
+safe to repeat. A step that repeats over an array cannot. If the playbook is changed while a run waits,
+that run fails, so change a playbook when no run is waiting.
+
+To stop a waiting run, use **Stop Waiting Run** in the
+[Playbook Execution Log](/help/orchestrator/playbook-instances/).
 
 ## Confirm from a preview
 
@@ -72,3 +100,15 @@ When a rule cannot be written as a filter ("is this customer set up correctly?")
 - **Run it without a timeout:** a run started with **Run Now**, on a schedule or by queuing it has no client timeout. An assistant or system that starts a playbook and waits for the answer can time out first; for long runs it should queue the playbook instead of waiting.
 - **Safe to schedule:** a verdict playbook writes nothing, so it is safe to schedule once you have tried it. A playbook that acts on the verdict adds its own write step, which you control separately.
 - **For an assistant:** an assistant connected to Bifröst reads the installed operations and their worked examples live, with `list_domains`, `describe_domains` and `describe_message_type`.
+
+## Save compatible steps together {#commit-after-step}
+
+**Commit After Step** is on by default: each step saves its changes before the next step runs. Turn it off only when consecutive compatible **Message** steps must succeed together for each item. The last step in the group keeps it on. If a member fails or its success conditions fail, that item's group is rolled back; earlier members are logged as rolled back and later members as not run. Other items follow the configured error handling.
+
+Posting operations, operations that save independently and operations without a declared effect cannot be grouped. Group members must use the same iteration and cannot be inside a paged block. Steps with **Commit After Step** off must leave both next-step fields at zero; the last member supplies the group’s success and failure paths. The final enabled step must commit. Choose **Verify** before running and resolve its findings.
+
+## Remove disabled steps {#delete-disabled-steps}
+
+Choose **Delete Disabled Steps** in **Steps** and review the count and step numbers before confirming. Conditions and transform mappings belonging to those steps are removed; execution history stays. The action reconnects valid navigation paths, but refuses loops or remaining references to removed output. Correct those references and verify the playbook before trying again.
+
+![Confirmation lists the disabled step to remove](/img/guides/en-us/orchestrator-delete-disabled-release.png)

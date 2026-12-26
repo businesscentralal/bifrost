@@ -10,7 +10,7 @@ description: "Áskriftarreikningagerð Microsoft gerð aðgengileg utan frá —
 # Bifröst Subscription Billing
 
 **Keyrðu reglulega reikningagerð án þess að smella í gegnum hvern samning.** Bifröst Subscription
-Billing gerir samþættingu, tímasettu ferli eða aðstoð kleift að vinna verkin sem búa á bak við
+Billing gerir samþættingu, tímasettu ferli eða aðstoðarmanni kleift að vinna verkin sem búa á bak við
 aðgerðahnappana í forriti Microsoft, **Subscription Billing**.
 
 :::tip[Dæmi um fyrirmæli]
@@ -66,22 +66,22 @@ Central samstarfsaðilann þinn varðandi verð.
 | 1 | Settu upp forrit Microsoft, **Subscription Billing**, og keyrðu leiðsagnaruppsetningu þess, svo Subscription Contract Setup, númeraraðir og að minnsta kosti eitt reikningssniðmát séu til. | Kerfisstjóri Business Central |
 | 2 | Ljúktu bókunaruppsetningunni sem Subscription Billing þarf áður en reikningar og frestanir geta bókast: almennri bókunaruppsetningu, VSK-bókunaruppsetningu, uppsetningu upprunakóða og færslubók fyrir losun frestana. | Kerfisstjóri Business Central eða samstarfsaðili |
 | 3 | Settu **Bifrost Subscription Billing** upp við hlið Bifröst Foundation. | Kerfisstjóri Business Central |
-| 4 | Gefðu hverjum notanda eða þjónustu sem kallar á forritið heimildasafnið **Bifrost Sub. Billing** (`BIFROST SubBil ori`), við hlið heimilda þeirra í Foundation. Bættu **Bókun áskriftareikninga** (`BIFROST SubPost ori`) aðeins við hjá þeim sem mega bóka reikningsskjöl. | Kerfisstjóri Business Central |
+| 4 | Gefðu hverjum notanda eða þjónustu sem kallar á forritið heimildasamstæðuna **Bifröst - áskriftir** (`BIFROST SubBil ori`), við hlið heimilda þeirra í Foundation. Bættu **Bókun áskriftarreikninga** (`BIFROST SubPost ori`) aðeins við hjá þeim sem mega bóka reikningsskjöl. | Kerfisstjóri Business Central |
 
 Byrjaðu á [uppsetningu](usage/setup.md) og haltu svo áfram í [Reikningstillögur og reikninga](usage/billing.md) eða [Reikningagerð eftir notkun](usage/usage-based-billing.md). Forritið hefur leiðsögn um uppsetningu og aðgerðasíðu. Niðurstöður reikningagerðar birtast á stöðluðu síðum áskriftareikningagerðar. Í [hjálp við uppsetningu](/help/subscription-billing/subscription-billing-setup/) er útskýrt hvernig leiðsögnin er notuð.
 
 ## Gott að vita {#good-to-know}
 
-- **Það vinnur sem þú.** Heimildasöfnin leyfa notanda aðeins að keyra aðgerðir þessa forrits. Þau
+- **Það vinnur sem þú.** Heimildasamstæðurnar leyfa notanda aðeins að keyra aðgerðir þessa forrits. Þær
   víkka ekki aðgang að gögnum Subscription Billing; eigin heimildir notandans gilda áfram.
 - **Bókun er sérstök heimild.** Til að bóka reikningsskjöl þarf `BIFROST SubPost ori` ofan á
-  heimildasafn reikningagerðar, svo hægt sé að fela mismunandi fólki að stofna skjöl og bóka þau.
+  heimildasamstæðu reikningagerðar, svo hægt sé að fela mismunandi fólki að stofna skjöl og bóka þau.
   Innkaupareikningur er aðeins bókaður með reikningsnúmeri lánardrottins sjálfs.
 - **Afturköllun aðeins fyrir bókun.** Fjarlægja má tillögu og skjöl reikningskeyrslu á meðan ekkert
   er bókað. Bókaður reikningur er felldur niður eða leiðréttur með stöðluðum aðgerðum Business
   Central.
-- **Gjaldmiðli samnings er breytt á samningnum.** Aðstoð getur ekki breytt gjaldmiðli
-  áskriftarsamnings með almennu gagnaaðgerðunum; hún uppfærir í staðinn gengi á línum samningsins.
+- **Gjaldmiðli samnings er breytt á samningnum.** Aðstoðarmaður getur ekki breytt gjaldmiðli
+  áskriftarsamnings með almennu gagnaaðgerðunum; hann uppfærir í staðinn gengi á línum samningsins.
 - **Losun frestana bókar í fjárhag, fyrir alla samninga, fram að vinnudagsetningu.** Ekki er hægt
   að senda dagsetninguna inn utan frá. Athugaðu vinnudagsetninguna áður en þú keyrir þetta í
   raunumhverfi.
@@ -92,7 +92,7 @@ Byrjaðu á [uppsetningu](usage/setup.md) og haltu svo áfram í [Reikningstill�
 ## Tilvísun {#reference}
 
 Uppsettar skilaboðategundir og samningar þeirra eru lesnir úr Business Central sjálfu: með
-MCP-verkfærunum `list_domains`, `describe_domains` og `describe_message_type`, eða á síðunni **Bifrost Message
-Types**.
+MCP-verkfærunum `list_domains`, `describe_domains` og `describe_message_type`, eða á síðunni
+**Bifröst-skilaboðagerðir**.
 
-- Heimildasöfn: **Bifrost Sub. Billing** (`BIFROST SubBil ori`) og **Bókun áskriftareikninga** (`BIFROST SubPost ori`), ofan á heimildir kallandans í Foundation.
+- Heimildasamstæður: **Bifröst - áskriftir** (`BIFROST SubBil ori`) og **Bókun áskriftarreikninga** (`BIFROST SubPost ori`), ofan á heimildir kallandans í Foundation.

@@ -10,6 +10,33 @@ description: "What changed in each version of Bifröst Iceland DocEx published o
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Iceland DocEx published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.0.3 — DATE
+
+### Centara
+
+- **Centara is a new document exchange network**, next to Advania and Unimaze. Send posted sales invoices and credit memos as Peppol BIS 3.0 e-invoices, check an e-invoice at Centara without sending it, read the delivery status of what you sent, and check whether a company is registered on Peppol and which kinds of document it can receive.
+- **Answer invoices and orders through Centara** with a Peppol BIS 3 Invoice Response or Order Response.
+- **Receive the buyer's answer to an invoice or credit memo** you sent through Centara and see it on the posted document. A rejection sets **Document Exchange Status** to **Delivery Failed**.
+- **Receive invoices and credit notes from your Centara inbox** as incoming documents. Centara is told only when the incoming document, and the purchase document where the vendor is set up for one, has been created. If something fails, the document stays in the inbox until the cause is corrected or you decide to mark it as received.
+- **Document Exchange Setup** has a **Centara** group: choose **Production** or **Test**, enter the **Client ID** and the **Client Secret**, and choose **Test Centara Connection**.
+- An invoice to a customer without a kennitala in its registration number is refused before anything is sent.
+- A document can be up to 20 MB with its files embedded, in practice about 15 MB of files. Files sent with an invoice or a credit note can be PDF, PNG, JPEG, CSV, XLSX or ODS.
+
+### Document Exchange Setup
+
+- **Credentials are entered in fields on the page.** Each network group has masked fields for its user name or client ID and for its password, API key or client secret. A stored secret shows as eight dots and is never shown again. Typing a new value replaces the stored one, and clearing a field removes the value after you confirm. The separate actions for entering each value are gone.
+- **Bifröst page.** **Document Exchange Setup** is under **Related** on the **Bifröst** page, right after **Bifrost Setup**.
+
+### Other changes
+
+- **Icelandic search phrases.** Every operation carries everyday Icelandic search phrases, for example "senda reikning" or "sækja PDF", so an assistant finds the right one when you ask in Icelandic.
+- **Unimaze needs its connector app and a license.** Unimaze operations need the Unimaze connector app and a valid Bifröst license for the environment. Without them, a request is refused with a clear next step before anything is sent to Unimaze.
+- **Order totals and units.** A UBL order for a purchase order now carries its expected total from the lines (line amounts, invoice discount and amounts without VAT) instead of 0.00. Orders, order responses and catalogues send each unit as its international standard code, for example EA for a piece. A line without a unit gets C62, and a unit of measure without an international standard code is refused, naming the line and the unit.
+- **UBL formats.** Statements and remittance advices use only Peppol BIS 3.0; invoice responses use Peppol BIS 3.0 or 2.0. Unsupported formats are refused before anything is written or stored. Order responses, catalogues and invoice responses in Peppol BIS 3.0 use Peppol's identifiers for each document; catalogues in IS e-reikningur BII1 or Peppol BIS 2.0, and invoice responses in Peppol BIS 2.0, use that format's identifiers.
+- **Catalogue validity period.** A catalogue now shows the period it is valid for. Peppol BIS 3.0 needs a start date, an end date or both; an unreadable date and a period that ends before it starts are refused in every format.
+- **E-invoice XML.** Line allowances and charges, rounding, the tax point date and references to earlier invoices are written correctly, and orders carry their VAT total.
+- **Requirements.** Bifröst Foundation 28.0.26 or later.
+
 ## 28.0.2 — 21 November 2026
 
 ### Bug-fix release

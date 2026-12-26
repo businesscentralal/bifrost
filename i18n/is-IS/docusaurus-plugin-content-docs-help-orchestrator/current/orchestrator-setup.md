@@ -5,12 +5,12 @@ sidebar_label: "Uppsetning Bifröst stjórnanda"
 sidebar_position: 17
 ---
 
-Opnaðu **Bifröst > Tengt > Uppsetning Bifröst stjórnanda** til að stilla stjórnandann. Aðgerðin er á eftir **Uppsetning Bifröst**. Þar á eftir eru **Bifröst keðjur** og **Verkfæri**, með **Keyrsluskrá keðju**, **Töflugögn**, **Vinnublað töflugagna**, **Töfluafritun - vörpun** og **Afritunaráætlanir**. **Uppsetning Bifröst > Forrit** heldur uppsetningaraðgerðinni; keðjur og verkfæri eru nú á síðunni **Bifröst**.
+Opnaðu **Bifröst > Uppsetning > Uppsetning Bifröst stjórnanda** til að stilla stjórnandann (hnappurinn **Uppsetning** í valmyndastikunni, eða **Tengt > Uppsetning > Annað**). Aðgerðin er á eftir **Uppsetning Bifröst** og **Bifröst keðjur** koma þar á eftir. **Keyrsluskrá keðju** er hjá **Annál beiðna**: hún er á hnappnum **Bifröst skilaboð** í valmyndastikunni. **Töflugögn** og **Töfluafritun - vörpun** eru í hópnum **Verkfæri** á síðunni **Bifröst**, með minni fyrirtækis, minni notanda, þýðingum og samþættingu; notaðu hnappinn **Verkfæri** í valmyndastikunni. **Vinnublað töflugagna** er falið á síðunni Bifröst því **Töflugögn** koma í þess stað. Ef þú þarft vinnublaðið skaltu opna **Bifröst keðjur** og síðan **Tengt > Verkfæri > Vinnublað töflugagna**. **Uppsetning Bifröst > Forrit** heldur uppsetningaraðgerðinni.
 
 **Uppsetning Bifröst stjórnanda** er uppsetningarsíða Bifröst stjórnanda, fyrir kerfisstjórann sem setur
 forritið upp. Þar eru stillingar stjórnunarvinnsluraðafærslunnar sem fylgist með og endurræsir verkin
 sem eru undir eftirliti, staða Telegram-vélmennislykilsins og listi yfir vinnsluraðarfærslurnar.
-Keðjur, auðkenni biðlara, keyrsluskrá keðja og leyndarmál forritsins eru opnuð héðan.
+Keðjur, keyrsluskrá keðja og leyndarmál forritsins eru opnuð héðan.
 
 Opnaðu síðuna með **Uppsetning Bifröst stjórnanda** í flokknum **Forrit** á
 [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Ein uppsetningarfærsla er fyrir hvert fyrirtæki;
@@ -25,6 +25,7 @@ eftir að setja upp er sýnt á Uppsetning Bifröst.
 | **Skrá virkni vinnsluraða** | Skráir í aðgerðaskrá hvað Bifröst stjórnandinn gerir við hverja færslu undir eftirliti; **Aðgerðaskrá** á færsluspjaldinu sýnir hana. |
 | **Notendaauðkenni** | Notandinn sem á stjórnunarvinnsluraðafærsluna. Hann verður að hafa heimild til að keyra vinnsluraðafærslur. Sé reiturinn auður er núverandi notandi notaður. Aðeins sýnt í staðbundinni uppsetningu. Gervigreindarfulltrúi getur ekki breytt þessum reit í gegnum Bifröst; breyttu honum hér. |
 | **Staða vinnsluraðara** | Hvort stjórnunarvinnsluraðafærslan sé í gangi. Veldu gildið til að opna þá vinnsluraðafærslu; sé hún ekki til býðst þér að tímasetja hana. |
+| **Hámarksfjöldi færslna í heildarkeyrslu** | Mesti fjöldi upprunafærslna sem ein töfluafritun í heildarkeyrslu (allt eða ekkert) má taka. Sjálfgefið gildi er 100.000. Afritun sem velur fleiri færslur er hafnað áður en nokkuð er skrifað. |
 | **Senda fjarmælingar** | Sendir fjarmælingar fyrir hverja keyrslu. |
 
 ## Telegram {#telegram}
@@ -47,9 +48,8 @@ stjórnandi hefur eftirlit með, ásamt hlut, áætlun, tilkynningu og stöðu. 
 | **Endurræsa vinnsluröð** | Endurræsir stjórnunarvinnsluraðafærsluna. Notaðu hana þegar **Staða vinnsluraðara** sýnir að hún sé ekki í gangi. |
 | **Skrá Telegram-vélmennislykil** | Opnar gluggann [Skrá leyndarmál](/help/foundation/set-secret-dialog/) þar sem þú slærð inn vélmennislykilinn. |
 | **Hreinsa Telegram-vélmennislykil** | Fjarlægir geymda vélmennislykilinn þegar þú hefur staðfest. |
-| **Uppsetningarleiðsögn** | Opnar [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/), sem leyfir HTTP-beiðnir fyrir öll Bifröst-forrit og fer yfir auðkenni hvers forrits. |
+| **Uppsetningarleiðsögn** | Opnar [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/), sem leyfir HTTP-beiðnir fyrir öll Bifröst-forrit og fer yfir uppsetningu hvers forrits. |
 | **Bifröst keðjur** | Opnar [Bifröst keðjur](/help/orchestrator/playbooks/). |
-| **Auðkenni biðlara** | Opnar [Auðkenni biðlara](/help/orchestrator/credentials-list/), auðkennispörin sem notuð eru fyrir ytri þjónustur. |
 | **Keyrsluskrá keðju** | Opnar [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/). |
 | **Leyndarmál forrits** | Opnar [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/) síað á Bifröst stjórnanda: öll leyndarmál sem forritið þarf og hvort gildi hafi verið skráð. |
 | **Vinnsluraðafærslur** | Opnar staðlaða listann [Vinnsluraðafærslur](/help/orchestrator/job-queue-entries/). |
@@ -57,10 +57,8 @@ stjórnandi hefur eftirlit með, ásamt hlut, áætlun, tilkynningu og stöðu. 
 
 ## Leyndarmál {#secrets}
 
-Bifröst stjórnandi geymir leyndarmál sín í leyndarmálageymslu Bifröst, aldrei á síðu eða í töflu:
-Telegram-vélmennislykilinn, og biðlaraauðkenni og leyniorð hvers
-[auðkennispars biðlara](/help/orchestrator/credentials-card/). Þau eru geymd fyrir þetta fyrirtæki og
-aldrei sýnd aftur. Skráðu þau hér, á spjaldi auðkenna biðlara eða í Uppsetningarleiðsögn Bifröst.
+Bifröst stjórnandi geymir Telegram-vélmennislykilinn í leyndarmálageymslu Bifröst fyrir þetta fyrirtæki,
+aldrei á síðu eða í töflu. Skráðu hann hér eða á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst; gildið er aldrei sýnt aftur.
 
 ## Fyrstu skref {#getting-started}
 
@@ -72,8 +70,7 @@ aldrei sýnd aftur. Skráðu þau hér, á spjaldi auðkenna biðlara eða í Up
 3. Opnaðu þessa síðu og athugaðu að **Staða vinnsluraðara** sýni vinnsluröðina í gangi.
 4. Ef þú vilt Telegram-tilkynningar skaltu velja **Skrá Telegram-vélmennislykil**. Hver sem fær þær þarf
    **Telegram-spjallauðkenni** í [Ritli notandauppsetningar](/help/foundation/bifrost-user-setup-editor/).
-5. Bættu við þeim auðkennum biðlara sem færslurnar þurfa, og settu vinnsluraðafærslurnar sem á að fylgjast
-   með undir Bifröst stjórnanda með **Bæta við Bifröst stjórnandann** á
+5. Settu vinnsluraðafærslurnar sem á að fylgjast með undir Bifröst stjórnanda með **Bæta við Bifröst stjórnandann** á
    [Vinnsluraðafærslur](/help/orchestrator/job-queue-entries/).
 
 ## Ábendingar {#tips}
@@ -83,7 +80,7 @@ aldrei sýnd aftur. Skráðu þau hér, á spjaldi auðkenna biðlara eða í Up
 - Telegram-vélmennislykilinn þarf aðeins þegar vinnsluraðarfærsla eða tímasett keðja notar
   tilkynningagerðina _Telegram_, eða þegar aðstoðarmaður sendir Telegram-skilaboð.
 
-Aðeins Telegram. Biðlaraauðkenni, tölvupóstur og önnur uppsetning stjórnanda eru utan þessara leiðbeininga.
+Aðeins Telegram. Tölvupóstur og önnur uppsetning stjórnanda eru utan þessara leiðbeininga.
 
 ::what-you-need{app="orchestrator"}
 
@@ -108,6 +105,6 @@ Ef eitthvað er óljóst, spurðu ráðgjafann þinn.
 
 Spurning 2 sendir raunverulega tilkynningu: staðfestið réttan viðtakanda og heimild áður en nokkuð er keyrt.
 
-1. “Er Telegram-vélmennið sett upp fyrir þetta fyrirtæki?”
-2. “Sendu mér Telegram-skilaboð sem segja: Halló frá Business Central!”
-3. “Sýndu tilkynningastillingar þessa verks undir eftirliti.”
+1. „Er Telegram-vélmennið sett upp fyrir þetta fyrirtæki?“
+2. „Sendu mér Telegram-skilaboð sem segja: Halló frá Business Central!“
+3. „Sýndu tilkynningastillingar þessa verks undir eftirliti.“

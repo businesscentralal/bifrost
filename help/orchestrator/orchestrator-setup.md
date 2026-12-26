@@ -5,12 +5,12 @@ sidebar_label: "Bifrost Orchestrator Setup"
 sidebar_position: 17
 ---
 
-Open **Bifröst > Related > Bifrost Orchestrator Setup** to configure Orchestrator. The action follows **Bifrost Setup**. **Bifrost Playbooks** and **Tools** follow it; Tools contains **Playbook Execution Log**, **Table Data**, **Table Data Worksheet**, **Copy Tables Mapping** and **Copy Plans**. **Bifrost Setup > Apps** retains the setup entry; playbooks and tools are now on **Bifröst**.
+Open **Bifröst > Setup > Bifrost Orchestrator Setup** to configure Orchestrator (the **Setup** button on the menu bar, or **Related > Setup > Other**). The action follows **Bifrost Setup**, and **Bifrost Playbooks** follows it. **Playbook Execution Log** sits with **Request Log**: it is on the **Bifrost Messages** button on the menu bar. **Table Data** and **Copy Tables Mapping** are in the **Tools** group of **Bifröst**, next to Company Memory, User Memory, Translations and Integration; use the **Tools** button on the menu bar. **Table Data Worksheet** is hidden on the Bifröst page, because **Table Data** replaces it. If you need the worksheet, open **Bifrost Playbooks**, then **Related > Tools > Table Data Worksheet**. **Bifrost Setup > Apps** retains the setup entry.
 
 **Bifrost Orchestrator Setup** is the setup page of Bifrost Orchestrator, for the administrator who sets
 the app up. It holds the settings of the management job queue entry that monitors and restarts the
 supervised jobs, the status of the Telegram bot token, and the list of orchestrator entries. Playbooks,
-client credentials, the playbook execution log and the app's secrets are opened from here.
+the playbook execution log and the app's secrets are opened from here.
 
 Open it with **Bifrost Orchestrator Setup** in the **Apps** group on
 [Bifrost Setup](/help/foundation/bifrost-setup/). There is one setup record per company; it is created
@@ -25,6 +25,7 @@ setting up is shown on Bifrost Setup.
 | **Log Job Queue Activity** | Records what Bifrost Orchestrator does with each supervised entry in the activity log, which **Activity Log** on the entry card shows. |
 | **User ID** | The user that owns the management job queue entry. That user must be allowed to run job queue entries. If it is blank, the current user is used. Shown on-premises only. An AI agent cannot change this field through Bifröst; change it here. |
 | **Job Queue Orchestrator Status** | Whether the management job queue entry is running. Choose the value to open that job queue entry; if there is none, you are offered to schedule it. |
+| **Atomic Max Rows** | The largest number of source rows one whole-run (all-or-nothing) table copy may handle. The default is 100,000. A copy that selects more rows is refused before it writes anything. |
 | **Emit Telemetry** | Emits telemetry for every run. |
 
 ## Telegram
@@ -47,9 +48,8 @@ Orchestrator supervises, with its object, schedule, notification and status. Ope
 | **Restart Job Queue** | Restarts the management job queue entry. Use it when **Job Queue Orchestrator Status** shows that it is not running. |
 | **Set Telegram Bot Token** | Opens the [Set Secret](/help/foundation/set-secret-dialog/) dialog, where you enter the bot token. |
 | **Clear Telegram Bot Token** | Removes the stored bot token after you confirm. |
-| **Setup Wizard** | Opens the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), which allows HTTP requests for all Bifröst apps and walks through the credentials of every app. |
+| **Setup Wizard** | Opens the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), which allows HTTP requests for all Bifröst apps and walks through each app’s setup. |
 | **Bifrost Playbooks** | Opens [Bifrost Playbooks](/help/orchestrator/playbooks/). |
-| **Client Credentials** | Opens [Client Credentials](/help/orchestrator/credentials-list/), the credential pairs used for external services. |
 | **Playbook Execution Log** | Opens the [Playbook Execution Log](/help/orchestrator/playbook-instances/). |
 | **App Secrets** | Opens [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/) filtered to Bifrost Orchestrator: every secret the app needs and whether a value has been entered. |
 | **Job Queue Entries** | Opens the standard [Job Queue Entries](/help/orchestrator/job-queue-entries/) list. |
@@ -57,10 +57,8 @@ Orchestrator supervises, with its object, schedule, notification and status. Ope
 
 ## Secrets
 
-Bifrost Orchestrator keeps its secrets in the Bifröst secret store, never on a page or in a table: the
-Telegram bot token, and the client ID and client secret of each
-[client credential pair](/help/orchestrator/credentials-card/). They are stored for this company and
-never shown again. Enter them here, on the client credentials card, or in the Bifrost Setup Wizard.
+Bifrost Orchestrator keeps the Telegram bot token in the Bifröst secret store for this company,
+never on a page or in a table. Enter it here or on **Setup › Secrets** in Bifrost Setup; its value is never shown again.
 
 ## Getting started
 
@@ -71,8 +69,7 @@ never shown again. Enter them here, on the client credentials card, or in the Bi
 3. Open this page and check that **Job Queue Orchestrator Status** shows the job queue running.
 4. If you want Telegram notifications, choose **Set Telegram Bot Token**. Each person who receives them
    needs a **Telegram Chat ID** in the [User Setup Editor](/help/foundation/bifrost-user-setup-editor/).
-5. Add the client credentials your entries need, and put the job queue entries you want supervised
-   under Bifrost Orchestrator with **Add to Bifrost Orchestrator** on
+5. Put the job queue entries you want supervised under Bifrost Orchestrator with **Add to Bifrost Orchestrator** on
    [Job Queue Entries](/help/orchestrator/job-queue-entries/).
 
 ## Tips
@@ -82,7 +79,7 @@ never shown again. Enter them here, on the client credentials card, or in the Bi
 - The Telegram bot token is needed only when an orchestrator entry or a scheduled playbook uses the
   _Telegram_ notification type, or when an assistant sends Telegram messages.
 
-Telegram only. Client credential pairs, email and other Orchestrator setup are outside this guidance.
+Telegram only. Email and other Orchestrator setup are outside this guidance.
 
 ::what-you-need{app="orchestrator"}
 

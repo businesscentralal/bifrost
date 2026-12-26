@@ -15,19 +15,22 @@ Veldu línu til að sjá beiðni hennar og svar í upplýsingareitnum [Valið sk
 | --- | --- |
 | **Skrefnúmer** | Skrefið sem keyrði. |
 | **Ítrunarnúmer** | Númer hlutarins þegar skrefið ítrar yfir fylki; `0` fyrir eitt kall. |
-| **Skilaboðagerð** | Aðgerðin sem skrefið keyrði. |
+| **Tegund skrefs** | Hvort skrefið kallaði á aðgerð (**Skilaboð**) eða umbreytti gögnum staðbundið (**Umbreyting**). |
+| **Skilaboðagerð** | Aðgerðin sem skref af tegundinni **Skilaboð** keyrði. Autt fyrir skref af tegundinni **Umbreyting**. |
 | **Staða** | Niðurstaða skrefsins: _Lokið_ (grænt), _Mistókst_ (rautt) eða _Hætt við_ þegar hlut var sleppt af því að fyrra skref mistókst fyrir hann eða hámarki ítrana var náð. |
 | **Tímalengd** | Hversu lengi skrefið tók. |
 | **Villuboð** | Villuboðin, þegar skrefið mistókst. |
+| **Staðfesting** | Fyrir skref sem er stillt til að staðfesta út frá forskoðun sinni: fjöldinn í forskoðuninni og fjöldinn sem var notaður til að staðfesta, eða hvers vegna staðfestingu var hafnað. |
 
 ## Aðgerðir {#actions}
 
 | Aðgerð | Lýsing |
 | --- | --- |
-| **Sækja beiðni** | Sækir beiðnina sem skrefið sendi, sem JSON-skrá. |
-| **Sækja svar** | Sækir svarið sem aðgerðin skilaði, sem JSON-skrá. |
+| **Sækja beiðni** | Sækir beiðni aðgerðarinnar eða inntak umbreytingarinnar, sem JSON-skrá. |
+| **Sækja svar** | Sækir svar aðgerðarinnar eða niðurstöðu umbreytingarinnar, sem JSON-skrá. |
 | **Sækja vinnusvæði** | Sækir gildin sem keðjan hafði safnað þegar skrefið mistókst. Aðeins í boði á línum sem mistókust. |
 
 ## Algeng verk {#common-tasks}
 
-- **Finna orsök villu:** leitaðu að fyrstu rauðu línunni, lestu **Villuboð** og berðu síðan beiðnina í upplýsingareitnum **Valið skref** saman við það sem aðgerðin býst við.
+- **Finna orsök villu:** leitaðu að fyrstu rauðu línunni, lestu **Villuboð** og berðu síðan beiðnina í upplýsingareitnum **Valið skref** saman við það sem aðgerðin eða umbreytingin býst við.
+- **Yfirfara staðfestingu:** lestu **Staðfesting** ásamt **Staða** og **Villuboð**. Athugasemdin skráir fjöldann sem var notaður til að staðfesta; staðan sýnir hvort skrefinu lauk með árangri.

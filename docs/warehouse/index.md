@@ -31,7 +31,7 @@ and put-aways, their registered and posted documents, and bin contents.
 - **Pick goods.** Create the pick for a warehouse shipment and register it when the goods are picked.
 - **Ship goods.** Create warehouse shipments from released sales orders and transfer orders, preview the
   posting and post the shipment, with or without invoicing the sales order.
-- **Print documents (coming in an upcoming release).** Get a warehouse pick, put-away, movement, receipt, shipment or posted document as a
+- **Print documents.** Get a warehouse pick, put-away, movement, receipt, shipment or posted document as a
   PDF through the warehouse report selection, without changing the print count.
 
 :::tip[Example prompt]
@@ -52,7 +52,7 @@ Foundation 28.0.3.530 or later. For the price, contact your Business Central par
 
 ## Set it up
 
-Open **Set up Bifrost Warehouse** from **Related** on the Bifröst page or from **Assisted Setup**. See the [setup guide](./usage/warehouse-setup.md) and [wizard help](/help/warehouse/warehouse-setup-wizard/).
+Open **Set up Bifrost Warehouse** on the **Bifröst** page, from **Setup** in the menu bar or from **Related**, or from **Assisted Setup**. See the [setup guide](./usage/warehouse-setup.md) and [wizard help](/help/warehouse/warehouse-setup-wizard/).
 
 | Step | What | Who |
 |---|---|---|
@@ -64,8 +64,7 @@ Open **Set up Bifrost Warehouse** from **Related** on the Bifröst page or from 
 
 ## Good to know
 
-- **It acts as you.** Every call runs with the caller's own Business Central permissions and is
-  logged on **Bifrost Messages**.
+- **It acts as you.** Every call runs as the caller, within the limits the administrator sets, and is logged on **Bifrost Messages**.
 - **Posting is a separate permission.** Posting receipts and shipments and registering picks and
   put-aways need `BIFROST WhsePost ori` on top of the read and write sets, and invoicing a shipment
   also needs `BIFROST WhseInv ori`. Creating warehouse documents can be given to an integration that

@@ -22,7 +22,7 @@ lestrar og Bifröst skrifar hana.
 | **Banki** | Bankinn eða innheimtufyrirtækið sem bunkinn var sendur til. |
 | **Aðgerð** | **Stofna**, **Breyta** eða **Fella niður**. |
 | **Aðgerðarauðkenni** | Auðkenni bunkans í bankanum, notað til að lesa niðurstöðu hans. |
-| **Staða pakka** | **Í vinnslu**, **Lokið**, **Lokið með villum**, **Ekki staðfest**, **Hætt við** eða **Í bið**. |
+| **Staða bunka** | **Í vinnslu**, **Lokið**, **Lokið með villum**, **Ekki staðfest**, **Hætt við** eða **Í bið**. |
 | **Fjöldi krafna** | Hversu margar kröfur eru í bunkanum. |
 | **Sent**, **Lokið** | Hvenær bunkinn var sendur, og hvenær bankinn lauk honum. |
 | **Síðast kannað**, **Fjöldi kannana** | Hvenær og hversu oft Bifröst las niðurstöðu bunkans. |

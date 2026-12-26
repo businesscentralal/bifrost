@@ -3,7 +3,7 @@ id: bifrost-groups
 title: "Hópar Bifröst"
 ---
 
-Notaðu **Hópa Bifröst** til að samnýta reglur um reitaaðgang, óvirkar aðgerðir og kerfisleiðbeiningar fyrir notendur og forritsaðganga. Hópur geymir sameiginlegar Bifröst-stillingar fyrir meðlimi sína. Stjórnendur sjá um hópa og hver meðlimur getur tilheyrt einum hópi.
+Notaðu **Hópa Bifröst** til að samnýta reglur um reitaaðgang, óvirkar aðgerðir og kerfisleiðbeiningar fyrir notendur og forritsaðganga. Hópur geymir sameiginlegar Bifröst-stillingar fyrir meðlimi sína. Kerfisstjórar sjá um hópa og hver meðlimur getur tilheyrt einum hópi.
 
 ## Opna hópa {#open-groups}
 
@@ -11,7 +11,7 @@ Notaðu **Hópa Bifröst** til að samnýta reglur um reitaaðgang, óvirkar að
 2. Veldu **Hópar** undir aðgerðunum í **Uppsetning**.
 3. Opnaðu hóp til að sjá spjaldið **Hópur Bifröst**. Listarnir **Reitaaðgangur hóps** og **Óvirkar skilaboðategundir** eru á spjaldinu.
 
-Þú þarft heimild til að stjórna hópum Bifröst. Ef aðgangi að síðunni er hafnað skaltu biðja stjórnanda Bifröst um að gera breytinguna.
+Þú þarft heimild til að stjórna hópum Bifröst. Ef aðgangi að síðunni er hafnað skaltu biðja kerfisstjóra Bifröst um að gera breytinguna.
 
 ## Stofna hóp {#create-a-group}
 
@@ -24,7 +24,19 @@ Notaðu **Hópa Bifröst** til að samnýta reglur um reitaaðgang, óvirkar að
 | **Kóði** | Auðkennir hópinn. Til að nota annan kóða skaltu stofna annan hóp og færa meðlimina. |
 | **Heiti** | Lýsir því fyrir hverja hópurinn er. |
 | **Sjálfgefið** | Velur sjálfgefinn hóp. Þegar annar hópur er valinn fellur þessi stilling niður á þeim fyrri. |
+| **Tungumálakóði** | Tungumál meðlima hópsins þegar skilaboð tilgreina ekkert tungumál. Hafðu reitinn auðan til að nota næsta skref í röðinni hér að neðan. |
 | **Kerfisleiðbeiningar** | Sameiginlegar leiðbeiningar fyrir aðstoðarmanninn. Eigin leiðbeiningar meðlims hafa forgang. Ef þær eru auðar eru leiðbeiningar úthlutaða hópsins notaðar og þar á eftir leiðbeiningar sjálfgefna hópsins. |
+
+
+### Hvaða tungumál er notað {#which-language-is-used}
+
+Ef beiðni tilgreinir tungumál gildir það alltaf. Annars notar Bifröst fyrsta tungumálakóðann sem finnst, í þessari röð:
+
+1. **Tungumálakóði** í eigin uppsetningu notandans í [Ritli notandauppsetningar](/help/foundation/bifrost-user-setup-editor/).
+2. **Tungumálakóði** úthlutaða hóps notandans.
+3. **Tungumálakóði** sjálfgefna hópsins.
+4. Sjálfgefinn tungumálakóði í **Uppsetningu Bifröst**, síðan tungumál fyrirtækisins í upplýsingum um fyrirtæki.
+5. Enska (Bandaríkin), 1033.
 
 ## Úthluta meðlimum {#assign-members}
 

@@ -11,7 +11,7 @@ For accountants preparing a year-end or a currency revaluation, Bifröst Foundat
 
 ## Before you start
 
-Check the company and your permissions before asking the assistant to proceed. It works within your Business Central access. Exchange rate preview and posting also require permission to post to the general ledger in Bifröst.
+Check the company and your permissions before asking the assistant to proceed. It works within the limits your administrator sets. Exchange rate preview and posting also require permission to post to the general ledger in Bifröst.
 
 For year-end close, prepare a fiscal year in **Accounting Periods** with posted income statement entries. Close the fiscal year first. The closing date must be the last day of that fiscal year, with the next fiscal year's start recorded in Accounting Periods.
 

@@ -42,8 +42,7 @@ creates both instances and both navbar entries.
 | `csp` | Bifrost CSP | `bc-origo-bifrost-csp` |
 | `subcontracting` | Bifrost Subcontracting | `bc-origo-bifrost-subcontracting` |
 
-The site documents published apps and the apps being prepared for AppSource (Attachments, Orchestrator,
-Inventory, Subscription Billing, Warehouse, Iceland, Iceland DocEx, Iceland Treasury, Projects, ODBC, Shopify, Sustainability, Dimensions, CSP and Subcontracting are listed as coming soon). Every other unpublished app remains blocked.
+The site documents the apps published on AppSource and the apps being prepared for it. Every other unpublished app remains blocked.
 Every listed app has a docs instance; a help instance exists only for an app with help pages, one page per
 Business Central page that carries `ContextSensitiveHelpPage`, and no index page.
 
@@ -130,13 +129,14 @@ npm run serve              # serve the combined build at http://localhost:3000
 `npm run build` runs three steps: an English build into `build/en-us`, an
 Icelandic build into `build/is-is`, and `tools/build-root.mjs`, which writes the
 root `index.html` (redirects by browser language, defaulting to English), a
-`404.html` that sends any unknown locale prefix to the English site, and
+`404.html` that sends any unknown locale prefix to the English site and shows
+Icelandic text for a missing page under `/is-is/`, and
 `llms.txt` — the machine-readable index for AI agents, written at the site root
 and inside each locale. `llms.txt` is generated, not committed: it carries
 absolute URLs and is only correct once `SITE_URL` and `BASE_URL` are known.
-Both English (`/en-us/`) and Icelandic (`/is-is/`) are built. The English site
-keeps its language menu hidden; the existing Icelandic menu still links back
-to English.
+Both English (`/en-us/`) and Icelandic (`/is-is/`) are built. Both locales
+show an EN | IS language switch that keeps the current page when changing
+language.
 
 If a local build fails in `DocItem` with `Cannot read properties of undefined
 (reading 'id')`, stale Docusaurus/webpack cache can be the cause. Clear the

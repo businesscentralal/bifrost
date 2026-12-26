@@ -59,6 +59,13 @@ what you set up, and what you see in Business Central afterwards.
   imported and the balances, and warns when they do not agree with the bank.
 - Payment batches, claims, claim batches and claim payments appear on the tracking pages reached from
   **Bifrost Iceland Treasury Setup**; see [Payments and claims](/iceland-treasury/payments-and-claims/).
+
+  :::tip[Example prompt]
+
+  “Which of our payment batches are still waiting for approval at the bank?”
+
+  :::
+
 - The **Customer Ledger Entry Details** FactBox shows the claim that collects an entry.
 - Every call to the bank is logged on the **Bifrost Request Log**, with passwords masked.
 
@@ -70,6 +77,44 @@ assignments, which move to the matching permission sets of this app. Then you ca
 app. Data already in Bifröst Iceland Treasury is never overwritten.
 
 Passwords and certificates do not carry over. Enter them once after the switch.
+
+## Step by step: import your first statement
+
+The assistant reads the reconciliation; you start the import itself on the bank reconciliation page.
+
+1. Open **Bifrost Iceland Treasury Setup** and check that the Arion banki row is enabled and that **Secrets** shows **Complete**.
+2. Open the bank account card in Business Central. Check that **Bank Account No.** is the Arion banki account and that **Bank Statement Import Format** is `ARION-FEED-IN`.
+3. Open **Bank Acc. Reconciliations**, choose the bank account and choose **Import Bank Statement**. The first time, enter the start date when it asks.
+
+   :::tip[Example prompt]
+
+   “How many lines are in the open bank reconciliation for our Arion banki account?”
+
+   :::
+
+4. Read the **Statement Import Summary**. If it warns, compare the calculated balance with the balance the bank reported before you go on.
+
+   :::tip[Example prompt]
+
+   “Does the balance on the imported statement agree with the balance the bank reported?”
+
+   :::
+
+5. Close the summary and reconcile the lines as usual, with **Match Automatically** or by hand.
+
+   :::tip[Example prompt]
+
+   “Show me the lines in this bank reconciliation that have not been matched yet.”
+
+   :::
+
+6. Open **Bank Payment Batches** to see that payments shown on the statement are marked **Paid**.
+
+   :::tip[Example prompt]
+
+   “Which payments from last week are now marked as paid?”
+
+   :::
 
 ## Next steps
 

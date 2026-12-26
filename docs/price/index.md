@@ -1,14 +1,14 @@
 ---
 id: index
-title: "Price"
-sidebar_label: "Price"
+title: "Pricing"
+sidebar_label: "Pricing"
 sidebar_position: 1
 slug: /
 displayed_sidebar: null
 description: "Bifröst prices: contact your Business Central partner. Partners: contact The App Channel."
 ---
 
-# Price
+# Pricing
 
 Contact your Business Central partner.
 

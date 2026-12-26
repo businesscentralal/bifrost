@@ -9,4 +9,12 @@ sidebar_position: 26
 
 Breytingar vistast á skrefið um leið og þú skrifar. Þegar þú lokar ritlinum sýnir upplýsingareiturinn uppfært sniðmát. Ef ekki má breyta keðjunni opnast ritillinn óbreytanlegur.
 
-Sniðmátið er JSON-beiðnin sem skrefið sendir á aðgerð sína. Gildi sem eru skrifuð sem `@` og slóð á eftir eru fyllt út þegar skrefið keyrir, eins og lýst er fyrir upplýsingareitinn [Sniðmát beiðni](/help/orchestrator/playbook-step-template-fact-box/).
+## Reitir {#fields}
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Tegund skrefs** | Skrifvarinn: **Skilaboð** fyrir beiðni til aðgerðar eða **Umbreyting** fyrir undirbúning gagna á staðnum. Breyttu henni í hlutanum **Skref** á keðjuspjaldinu. |
+
+Í skrefi af tegundinni **Skilaboð** er sniðmátið JSON-beiðnin sem send er á aðgerðina. Í skrefi af tegundinni **Umbreyting** heitir ritillinn **Inntak umbreytingar**: sniðmátið leggur til gögnin fyrir vörpunina í [Reitaumbreytingum](/help/orchestrator/playbook-card/#transform-fields) á spjaldinu.
+
+Í báðum tilvikum eru gildi sem eru skrifuð sem `@` og slóð á eftir fyllt út þegar skrefið keyrir, eins og lýst er fyrir upplýsingareitinn [Sniðmát beiðni](/help/orchestrator/playbook-step-template-fact-box/). Þegar þú hefur breytt inntakinu skaltu fara aftur á spjaldið og yfirfara skrefið og varpanir þess.

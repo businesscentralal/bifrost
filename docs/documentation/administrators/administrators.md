@@ -16,10 +16,11 @@ in the in-product help.
 
 ## Permissions
 
-An AI agent can do at most what the identity it runs as can do in Business Central, and often less.
-Bifröst never gives a caller more than Business Central already allows, apart from reading the change log
-entries and some setup ([which, and why](/documentation/end-customers/permissions/#does-a-bifröst-permission-set-give-a-user-more-rights)),
-and Field Access, the ChangeLog Write Guard and the posting permission sets can narrow it further.
+An AI agent works within the limits you set. It runs as an identity in Business Central, and two layers
+decide what it may do: Business Central's permissions and license, and the Bifröst permission sets and gates.
+Bifröst operations run with the app's own permissions, so an operation can create or change a record that the
+user could not edit directly in the client ([how this works](/documentation/end-customers/permissions/#does-a-bifröst-permission-set-give-a-user-more-rights)).
+Field Access, the ChangeLog Write Guard and the posting permission sets narrow what an agent may do.
 
 import PermissionLayers from '@site/src/components/PermissionLayers';
 
@@ -43,7 +44,7 @@ To let an assistant help you set Bifröst up, turn on [Setup Mode](/foundation/s
 **Setup › User Setup** lists every user of Bifröst in the company. Open a user to set:
 
 - **Approval Type:** whether a new agent or tool must be approved once before it can act for the user
-  (see [Decide which tools may act for a user](/setup/business-central/#decide-which-tools-may-act-for-a-user)).
+  (see [step 2, Set up Business Central](/setup/#business-central)).
 - **User Monthly Message Quota:** the user's monthly limit.
 - **Charge Type** (read-only): how the user's messages are counted. **User** for people, **App Registration** for
   integrations.
@@ -103,8 +104,8 @@ Values are stored for the company (or the company and user), never shown again, 
 
 ![Bifrost App Secrets](/img/guides/en-us/secrets.png)
 
-The list fills when you install Bifröst apps that connect to other systems. On-premises, the setup wizard asks for
-their secrets in one optional step. Online, set them on **Setup › Secrets**.
+The list fills when you install Bifröst apps that connect to other systems. The setup wizard does not ask for
+their secrets: it goes from step 2 to step 4. Set them on **Setup › Secrets**, online and on-premises.
 
 ## The other settings on Bifrost Setup
 
@@ -142,19 +143,20 @@ Both are filled by integrations; you normally only look at them.
 
 ## Other Bifröst apps
 
-Each Bifröst app adds capabilities of its own. Once installed, each adds an action to the
-**Apps** group on Bifrost Setup, which opens its own setup page. **Apps › Find Apps** opens the Bifröst Apps list in Business Central, which shows which apps are installed and whether a newer version is on AppSource; the public [list of apps](/apps/) is also on this site.
+Each Bifröst app adds capabilities of its own. An app that has a setup page adds an action for it on the
+**Bifröst** page, under **Setup** in the menu bar and under **Related**. Some apps also add one to the
+**Apps** group on Bifrost Setup. **Apps › Find Apps** opens the Bifröst Apps list in Business Central, which shows which apps are installed and whether a newer version is on AppSource; the public [list of apps](/apps/) is also on this site.
 
 ![The Apps group](/img/guides/en-us/menu-apps.png)
 
 **After installing an app, run the setup wizard again** (**Licensing › Setup Wizard**). It shows whether outbound HTTP
-is on for the new app (choose **Enable HTTP for all apps** in step 2), and on-premises it asks for the credentials.
-Online, enter them on **Setup › Secrets**.
+is on for the new app (choose **Enable HTTP for all apps** in step 2). It then goes to
+step 4: enter the credentials on **Setup › Secrets**, online and on-premises.
 
 **Apps from other publishers.** An app built on Bifröst adds operations written by its publisher. Their descriptions
 are the publisher's own statements: Origo does not verify that an operation does exactly what it says, and an app
 passing automated checks is not a security review or a guarantee of correct behaviour. What Bifröst enforces for every
-operation, whoever wrote it: it runs as the signed-in user with that user's permissions, posting needs a gate you
+operation, whoever wrote it: it runs as the signed-in user, posting needs a gate you
 grant, Field Access applies to Bifröst's own data operations, and every call is logged. Install apps only from
 publishers you trust, try them in a sandbox first, and give the users who call them only the permissions they need.
 
@@ -171,8 +173,8 @@ it does it.
 
 ## Usage and limits
 
-Bifröst counts **messages**: one for each successful call that does work. The help, memory, session, webhook
-and change-log calls of Bifröst are not counted.
+Bifröst counts **messages**: one for each successful call that does work. The help, memory, session
+and change-log calls of Bifröst are not counted. Incoming webhook calls are counted: see [Free calls](/licensing/license-types/#free-calls).
 
 - **Limits you can set.** A monthly message quota per company and per user stops usage at a level you choose.
   Only users with `BIFROST Full ori` or SUPER can change the company quota. The fields, what `0` means and what happens when a quota is reached: [Monthly quotas](/licensing/license-types/#monthly-quotas).
@@ -180,7 +182,7 @@ and change-log calls of Bifröst are not counted.
   figures at once; a background task does the same every day.
 
 How licensing works, and what happens when a quota runs out: [Licensing](/licensing/).
-Prices: [Price](/price/).
+Prices: [Pricing](/price/).
 
 ## Keep an eye on it
 
@@ -199,11 +201,11 @@ find a call, open **Bifrost Messages** and filter on the user and the time.
 
 | What you hear or see | Why | What to do |
 |---|---|---|
-| The assistant has no Business Central tools at all | The Bifröst connector is not switched on in that chat | The user switches it on; see [Connect your assistant](/setup/connect-your-ai/#claude) |
-| No environments or companies appear when the assistant connects | The one-time consent for the *Origo Bifrost* enterprise application in your Microsoft Entra ID is missing | [Step 3: Consent once for your organisation](/setup/consent/) |
+| The assistant has no Business Central tools at all | The Bifröst connector is not switched on in that chat | The user switches it on; see [Connect your assistant](/setup/?ai=claude#connect-your-ai) |
+| No environments or companies appear when the assistant connects | The one-time consent for the *Origo Bifrost* enterprise application in your Microsoft Entra ID is missing | [Step 3: Consent once for your organisation](/setup/#consent) |
 | Adding the connector does not find the sign-in options, or sign-in fails | The Bifröst MCP server address is wrong, or the sign-in itself fails | Check the address from wizard step 5. If it is right, contact your Business Central partner and pass on the exact error |
 | *Who am I?* answers with another user | The user signed in to the connector with another account | In the connector, the user chooses **Disconnect**, then connects again with their Business Central account |
-| The tool must be approved first, with a link | The user's **Approval Type** requires each new tool (session source) to be approved once | The user opens the link and approves it (with `BIFROST SrcApOwn ori`), or sends it to you and you approve it on the same page (with `BIFROST SrcApAdm ori`); see [Approve Session Source](/help/foundation/session-source-approval/). The setting: [Decide which tools may act for a user](/setup/business-central/#decide-which-tools-may-act-for-a-user) |
+| The tool must be approved first, with a link | The user's **Approval Type** requires each new tool (session source) to be approved once | The user opens the link and approves it (with `BIFROST SrcApOwn ori`), or sends it to you and you approve it on the same page (with `BIFROST SrcApAdm ori`); see [Approve Session Source](/help/foundation/session-source-approval/). The setting: [step 2, Set up Business Central](/setup/#business-central) |
 | *The operation is not available* | The app that provides it is not installed in this company, a secret it needs is not set, or it is switched off for this user: Bifröst offers an operation only to a user with the permissions it needs | Install the app from the [list of apps](/apps/) and run the setup wizard again; set the secret on **Setup › Secrets**; check the user's permission sets ([Permission sets and gates](/documentation/end-customers/permissions/)) |
 | It cannot do that yet | No installed app has an operation for that task | Look in the [list of apps](/apps/), or see [Missing something?](/documentation/how-it-works/#what-it-covers-and-how-it-grows) |
 | It cannot call Bifröst at all | The user has no `BIFROST API ori` | Assign it; see [Assign and check](/documentation/end-customers/permissions/#assign-and-check) |
@@ -215,11 +217,11 @@ find a call, open **Bifrost Messages** and filter on the user and the time.
 | *The field is write-restricted or not permitted* | A Field Access row that closes the field, a default protection, or data Bifröst always protects | Check the user's rows on **Bifrost Field Access Overview**; see [Field Access](/documentation/end-customers/data-access/#field-access) and [Sensitive fields](/documentation/end-customers/data-access/#sensitive-fields) |
 | *The field belongs to the company configuration* | One of the [company configuration fields](/documentation/end-customers/data-access/#company-configuration-fields) | Set up the company as a user with `BIFROST Force ori`, and ask the agent to force the change |
 | The table cannot be read or changed | One of the [tables Bifröst always protects](/documentation/end-customers/data-access/#what-bifröst-always-protects), or the user has no permission to it in Business Central | Use the Business Central page instead, or give the permission |
-| Bifröst refuses calls for the company | The setup wizard has not been finished in this company, or the license agreement was revoked | Run the setup wizard (**Licensing › Setup Wizard**) and choose **Finish**; see [Run the setup wizard](/setup/business-central/#run-the-setup-wizard) |
-| *Bifrost trial has not been started* | Online in production, the trial starts when the setup wizard is finished | Finish the setup wizard, or choose **Licensing › Sync**; see [Prepaid](/licensing/license-types/#prepaid) |
+| Bifröst refuses calls for the company | The setup wizard has not been finished in this company, or the license agreement was revoked | Run the setup wizard (**Licensing › Setup Wizard**) and choose **Finish**; see [step 2, Set up Business Central](/setup/#business-central) |
+| *Bifrost trial has not been started* | Online in production on the **Trial** license type, the trial is activated when the setup wizard is finished. A Subscription license needs no trial | Finish the setup wizard, or choose **Licensing › Sync**; see [Trial](/licensing/license-types/#prepaid) |
 | The allowance is used up | The user's or the company's monthly message quota is reached | Raise the quota, or wait for the next calendar month; see [Monthly quotas](/licensing/license-types/#monthly-quotas) |
-| Calls are refused, and the License pane shows no messages left | The prepaid messages are used up | Contact your Business Central partner; see [Prepaid](/licensing/license-types/#prepaid) |
-| Answers carry a warning about the quota, or Bifrost Setup says the license quota is running low | A monthly quota or a prepaid pool is close to its end | Look at the License pane and **License Usage**; see [Monthly quotas](/licensing/license-types/#monthly-quotas) and [Prepaid](/licensing/license-types/#prepaid) |
+| Calls are refused, and the License pane shows no messages left | The trial messages, and any messages bought after the trial, are used up | Contact your Business Central partner; see [Trial](/licensing/license-types/#prepaid) |
+| Answers carry a warning about the quota, or Bifrost Setup says the license quota is running low | A monthly quota, or a message pool on the **Trial** license type, is close to its end | Look at the License pane and **License Usage**; see [Monthly quotas](/licensing/license-types/#monthly-quotas) and [Trial](/licensing/license-types/#prepaid) |
 | Something was posted that should not have been, or a call failed with a technical error | - | Find the call on **Bifrost Messages**: the request, the answer and the caller. A failed call's answer says what went wrong |
 | The License pane looks out of date | - | **Licensing › Sync**, then **Licensing › Connection Status** |
 | A new Bifröst app does not work | Outbound HTTP is off for it, or its secrets are not set | Run the setup wizard again; check **Setup › Secrets** |

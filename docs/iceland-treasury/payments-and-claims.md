@@ -20,6 +20,19 @@ bank until it is paid, and where you see each step in Business Central.
    payment batches to Arion banki, Íslandsbanki or Landsbankinn.
    Bifröst checks the batch before it calls the bank: a name that contains *STP* is refused, and so is a
    date of forward payment in the past. When no date is given, the batch is for today.
+
+   :::tip[Example prompt]
+
+   “Which payment batches were created this week?”
+
+   :::
+
+   :::tip[Example prompt]
+
+   “Which payments in the batch are missing a vendor bank account?”
+
+   :::
+
 2. **Approve and pay it at the bank.** At Arion banki, Íslandsbanki and Landsbankinn the batch now waits in the bank's
    online banking. A person at your company with the right to approve payments there approves it and the
    bank pays it. At Kvika banki and the savings banks whether it waits depends on the rights the bank gives your web-service
@@ -30,6 +43,13 @@ bank until it is paid, and where you see each step in Business Central.
    bank refused shows its error, and the refused payments can be registered again as a new batch.
    Íslandsbanki stops answering for a domestic batch once it is approved; its status becomes **Unknown**
    and the statement shows when it is paid.
+
+   :::tip[Example prompt]
+
+   “Has the bank completed the last payment batch we sent?”
+
+   :::
+
 4. **See that it is paid.** A payment is paid when the statement of the account it is paid from shows
    it. Every statement Bifröst reads, and every bank reconciliation import, is checked against the open
    payments of that account: a matching debit marks the payment **Paid**, with the statement reference,
@@ -59,6 +79,12 @@ bank until it is paid, and where you see each step in Business Central.
 - [Bank Tracking Log](/help/iceland-treasury/bank-tracking-log/): every action at a bank, with the
   status after it.
 
+![Bank Payment Batches](/img/guides/en-us/iceland-treasury-payments-and-claims-batches.png)
+
+![Bank Payments](/img/guides/en-us/iceland-treasury-payments-and-claims-lines.png)
+
+![Bank Tracking Log](/img/guides/en-us/iceland-treasury-payments-and-claims-tracking.png)
+
 ## A claim, start to finish
 
 1. **Set up the collection agreement.** Each collection agreement with a bank or a claim collection
@@ -74,10 +100,29 @@ bank until it is paid, and where you see each step in Business Central.
 3. **Follow it.** The claim and its ledger entries are kept in Business Central, and the customer ledger
    entry shows the claim's account, date and status in its FactBox. Changing or cancelling the claim at
    the bank updates it.
+
+   :::tip[Example prompt]
+
+   “Which open claims are more than 30 days past their due date?”
+
+   :::
+
+   :::tip[Example prompt]
+
+   “Which claims have been cancelled?”
+
+   :::
+
 4. **Register the payments.** Reading the claim payments at the bank registers each payment once,
    against its claim. A claim is **Partially Paid** or **Paid** only from the payments registered against
    it, and **Expired** when the bank's cancellation date has passed. When the bank reports a cancelled
    claim as open again, for example because it was reactivated in the online bank, the claim reopens.
+
+   :::tip[Example prompt]
+
+   “Which claims were paid this month, and which are still open?”
+
+   :::
 
 A claim collection agency handles claims the same way as a bank, and its claims show on the same pages,
 with the agency as the bank.
@@ -89,13 +134,21 @@ with the agency as the bank.
 - [Bank Claim Payments](/help/iceland-treasury/bank-claim-payments/): every payment the banks and agencies reported.
 - The [Customer Ledger Entry Details FactBox](/help/iceland-treasury/customer-ledger-factbox/).
 
+![Bank Claims](/img/guides/en-us/iceland-treasury-payments-and-claims-claims.png)
+
+![Customer Ledger Entries with the claim in the details FactBox](/img/guides/en-us/iceland-treasury-payments-and-claims-ledger.png)
+
 ## Posting
 
 The tracking pages have fields for posting in Business Central: document number, posting date,
-journal template, batch and line, and **Posted**. Bifröst Iceland Treasury does not post payments or
-claim payments, so these fields are blank. Post payments and claim payments in Business Central as you
-do today. The bank account each batch is paid from, and each claim is paid into, is shown so you can
-find them.
+journal template, batch and line, and **Posted**. For payments and claim payments, Bifröst Iceland Treasury does not create journal
+lines or post by itself. A playbook or an agent can put the lines in a journal and post them through
+Bifröst, and posting then fills in these fields. See
+[Vendor payments from the journal to the posted bank result](/iceland-treasury/usage/vendor-payments/)
+and [Claims from open invoices to posted payments](/iceland-treasury/usage/claims/). Until you use such a
+routine the fields are blank, and you post payments and claim payments in Business Central as you do
+today. The bank account each batch is paid from, and each claim is paid into, is shown so you can find
+them.
 
 ## Next steps
 
@@ -104,3 +157,4 @@ find them.
   [Sparisjóðir](/iceland-treasury/banks/sparisjodir/)
 - The claim collection agencies: [Gjaldskil](/iceland-treasury/agencies/gjaldskil/) · [InKasso](/iceland-treasury/agencies/inkasso/)
 - [Permission sets](/iceland-treasury/#permissions) for payments and claims
+- [Usage guide](/iceland-treasury/usage/): [statement import](/iceland-treasury/usage/statement-import/), [card payments](/iceland-treasury/usage/card-payments/), [expense cards](/iceland-treasury/usage/expense-cards/)

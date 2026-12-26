@@ -13,7 +13,7 @@ A file account holds the provider configuration. A Bifröst storage connection s
 
 ## Open Attachments setup
 
-1. Open **Bifrost Setup** and choose **Bifrost Attachments Setup** in **Apps**. You can also open it from **Related** on the **Bifröst** page.
+1. Open **Bifrost Setup** and choose **Bifrost Attachments Setup** in **Apps**. You can also open it on the **Bifröst** page, from **Setup** in the menu bar or from **Related**.
 2. If setup is incomplete, choose **Setup Wizard** and complete the shared Bifröst setup. An administrator must allow the required HTTP requests.
 3. Return to **Bifrost Attachments Setup**. Its **Storage Connections** section shows the connections already configured.
 

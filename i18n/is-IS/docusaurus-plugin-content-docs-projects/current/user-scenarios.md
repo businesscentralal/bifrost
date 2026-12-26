@@ -24,8 +24,8 @@ byggir á, er sett upp af AppSource í sama sandkassa.
 
 Flestar sviðsmyndir eru keyrðar í gegnum aðstoðarmann (til dæmis Copilot, ChatGPT eða Claude) sem er
 tengdur við sandkassann með MCP-þjóni Bifröst, eins og lýst er í
-[Tengdu aðstoðarmanninn](/setup/connect-your-ai/). Hver beiðni aðstoðarmannsins er skráð á síðunni
-**Bifrost Messages** í Business Central, þar sem prófandinn getur skoðað stöðu hennar og niðurstöðu.
+[Tengdu aðstoðarmanninn](/setup/#connect-your-ai). Hver beiðni aðstoðarmannsins er skráð á síðunni
+**Bifröst skilaboð** í Business Central, þar sem prófandinn getur skoðað stöðu hennar og niðurstöðu.
 Niðurstöðurnar eru staðfestar á stöðluðum síðum Business Central.
 
 ---
@@ -34,7 +34,7 @@ Niðurstöðurnar eru staðfestar á stöðluðum síðum Business Central.
 
 Sviðsmynd 4 þarf tvo notendur í Business Central, því enginn getur samþykkt eigin tímaskýrslu:
 **starfsmann** sem á tímaskýrsluna og **samþykkjanda**. Hinar sviðsmyndirnar eru keyrðar sem einn
-notandi. Úthlutaðu heimildasöfnunum sem eru talin upp neðst á síðunni.
+notandi. Úthlutaðu heimildasamstæðunum sem eru taldar upp neðst á síðunni.
 
 ---
 
@@ -48,17 +48,21 @@ notandi. Úthlutaðu heimildasöfnunum sem eru talin upp neðst á síðunni.
 3. Settu upp viðbótina „Bifrost Projects“
 
 ### Skref {#steps}
-1. Opnaðu „Uppsetning Bifröst“ úr leitarstikunni og finndu „Bifrost Projects“ í lista uppsettra forrita
-2. Leitaðu að „Uppsetning verkefna“ og opnaðu síðuna sem tilheyrir Bifrost Projects (hún hefur flokkana „Almennt“ og „Vettvangsþjónusta“)
+1. Opnaðu „Uppsetning Bifröst“ úr leitarstikunni, veldu „Forrit“ og síðan „Finna forrit“, og finndu „Bifrost Projects“ í listanum
+2. Leitaðu að „Uppsetning verkefna“ og opnaðu síðuna sem tilheyrir Bifrost Projects (hún hefur flokkana „Almennt“, „Svið“ og „Vettvangsþjónusta“)
 3. Staðfestu að hakað sé við „Virkt“
-4. Staðfestu sjálfgildin í „Vettvangsþjónusta“: „Námundun í mínútum“ = 1, „Vikmörk biðlaratíma (klst.)“ = 24, ekki hakað við „Leyfa óáætlaða verkþætti“
-5. Veldu hjálpartáknið á síðunni
+4. Staðfestu að ekki sé hakað við neinn af rofunum sex undir „Svið“: „Verkefnaaðgerðir“, „Tímaskýrslur“, „Notkun á tímaskýrslum“, „Vettvangsþjónusta og bíll“, „Eftirfylgnibeiðnir“ og „Skýrslur og tölfræði“
+5. Hakaðu við alla sex rofana undir „Svið“
+6. Staðfestu sjálfgildin í „Vettvangsþjónusta“: „Námundun í mínútum“ = 1, „Vikmörk biðlaratíma (klst.)“ = 24, ekki hakað við „Leyfa óáætlaða verkþætti“
+7. Veldu hjálpartáknið á síðunni
 
 ### Væntar niðurstöður {#expected-results}
 - Skref 1: Bifrost Projects er skráð sem uppsett
 - Skref 3: Kveikt er á verkefnum fyrir fyrirtækið eftir uppsetningu
-- Skref 4: Reitir vettvangsþjónustu sýna sjálfgildi sín
-- Skref 5: Hjálparsíðan fyrir Uppsetning verkefna opnast á docs.bifrost.origo.is
+- Skref 4: Slökkt er á öllum sviðum eftir uppsetningu
+- Skref 5: Kveikt er á öllum sex sviðunum; síðari sviðsmyndir þurfa þau
+- Skref 6: Reitir vettvangsþjónustu sýna sjálfgildi sín
+- Skref 7: Hjálparsíðan fyrir Uppsetning verkefna opnast á docs.bifrost.origo.is
 
 ---
 
@@ -211,12 +215,12 @@ notandi. Úthlutaðu heimildasöfnunum sem eru talin upp neðst á síðunni.
 
 ---
 
-## Heimildasöfn {#permission-sets}
+## Heimildasamstæður {#permission-sets}
 
-Sviðsmyndirnar hér fyrir ofan nota þessi úthlutanlegu heimildasöfn, til viðbótar við heimildasöfn Bifrost
+Sviðsmyndirnar hér fyrir ofan nota þessar úthlutanlegu heimildasamstæður, til viðbótar við heimildasamstæður Bifrost
 Foundation:
 
-| Heimildasafn | Veitir | Úthlutað með |
+| Heimildasamstæða | Veitir | Úthlutað með |
 | --- | --- | --- |
 | `PROJ TS SELF ori` | Eigin tímaskýrslur notandans | `BIFROST Read ori` |
 | `PROJ TS APPROVER ori` | Samþykkt og höfnun tímaskýrslna sem beinast að notandanum | `BIFROST Read ori` |

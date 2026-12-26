@@ -12,16 +12,16 @@ Síðan **Bifröst skilaboð** sýnir öll Bifröst skilaboð sem kerfið hefur 
 | **Kenni** | Einkvæmt auðkenni (GUID) skilaboðanna. |
 | **Útgáfa** | Útgáfa Bifröst forskriftar (t.d. 1.0). |
 | **Tegund** | Skilaboðagerð sem ákvarðar hvernig unnið er úr skilaboðunum. |
-| **Staða** | Núverandi vinnslustaða: _Vinnslu lokið_, _Vinnsla í gangi_, _Vinnsla ekki í gangi_, eða _Engin vinnsla áætluð_. |
+| **Staða** | Núverandi vinnslustaða: _Bakgrunnsverkefni lokið_, _Bakgrunnsverkefni er í gangi_, _Bakgrunnsverkefni er ekki í gangi_ eða _Ekkert bakgrunnsverkefni áætlað_. |
 | **Uppruni** | Ytra kerfið eða forritið sem sendi skilaboðin. |
-| **Efni** | Frjáls texti sem lýsir innihaldi skilaboðanna. |
+| **Viðfangsefni** | Frjáls texti sem lýsir innihaldi skilaboðanna. |
 | **Tungumál** | Tungumálið sem skilaboðin verða unnin á. |
 | **Dagsetning og tími** | Hvenær skilaboðin voru móttekin. |
 | **Síðast breytt** | Hvenær skilaboðin voru síðast uppfærð í kerfinu. |
 | **Efnistegund gagna** | MIME-tegund gagnafarms (t.d. `application/json`). |
 | **Lengd gagna beiðni** | Stærð (bæti) komandi gagnafarms. Falið sjálfgefið. |
 | **Lengd svargagna** | Stærð (bæti) svargagna eftir vinnslu. Falið sjálfgefið. |
-| **Kenni verks** | Auðkenni bakgrunnsverksins. Falið sjálfgefið. |
+| **Kenni bakgrunnsverkefnis** | Auðkenni bakgrunnsverksins. Falið sjálfgefið. |
 
 ## Aðgerðir
 
@@ -29,9 +29,9 @@ Síðan **Bifröst skilaboð** sýnir öll Bifröst skilaboð sem kerfið hefur 
 
 | Aðgerð | Lýsing |
 | --- | --- |
-| **Reyna vinnslu aftur** | Enduráætlar bakgrunnsvinnsluna til að vinna aftur úr völdum skilaboðum. Notaðu þegar vinnsla hefur mistókst. |
+| **Reyna vinnslu aftur** | Enduráætlar bakgrunnsvinnsluna til að vinna aftur úr völdum skilaboðum. Notaðu þegar vinnsla hefur mistekist. |
 | **Keyra vinnslu** | Vinnur úr völdum skilaboðum samstillt í núverandi lotu í stað þess að bíða eftir áætluðu bakgrunnsvinnslunni. |
-| **Hætta við vinnslu** | Hættir við áætlaða bakgrunnsvinnslu. Verkefnið er fjarlægt úr verkáætlun. |
+| **Hætta við bakgrunnsverkefni** | Hættir við áætlaða bakgrunnsvinnslu. Verkefnið er fjarlægt úr verkáætlun. |
 
 ### Beiðni
 
@@ -48,5 +48,5 @@ Síðan **Bifröst skilaboð** sýnir öll Bifröst skilaboð sem kerfið hefur 
 
 ## Upplýsingareitir
 
--   **Gögn beiðni** – sýnir komandi gagnafarm valins skilaboðs. Sjá [Bifröst beiðni](/help/foundation/bifrost-request/).
--   **Svargögn** – sýnir svargögnin eftir vinnslu. Sjá [Bifröst svar](/help/foundation/bifrost-response/).
+-   **Gögn beiðni** – sýnir komandi gagnafarm valins skilaboðs. Sjá [Beiðni Bifröst](/help/foundation/bifrost-request/).
+-   **Svargögn** – sýnir svargögnin eftir vinnslu. Sjá [Svar Bifröst](/help/foundation/bifrost-response/).

@@ -4,7 +4,7 @@ title: "Forskoðun notandauppsetningar"
 ---
 
 Upplýsingareiturinn **Forskoðun notandauppsetningar** sýnir yfirlit yfir uppsetningu Bifröst fyrir valinn
-notanda. Hann birtist á [Bifröst notandauppsetning](/help/foundation/bifrost-user-setup-list/) og í
+notanda. Hann birtist á [Uppsetning notanda Bifröst](/help/foundation/bifrost-user-setup-list/) og í
 [Ritli notandauppsetningar](/help/foundation/bifrost-user-setup-editor/). Hann sýnir heiti tengdra færslna, ekki
 aðeins kóða, svo þú getir yfirfarið uppsetninguna í fljótu bragði.
 
@@ -12,7 +12,6 @@ aðeins kóða, svo þú getir yfirfarið uppsetninguna í fljótu bragði.
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Kerfisleiðbeiningar** | Forskoðun á kerfisleiðbeiningum notandans. |
 | **Gjaldskyld skilaboð í þessum mánuði** | Gjaldskyld skilaboð notandans í núverandi fyrirtæki frá fyrsta degi mánaðarins til dagsins í dag. Veldu fjöldann til að sjá skilaboðin. |
 | **Gjaldskyld skilaboð í síðasta mánuði** | Gjaldskyld skilaboð notandans í núverandi fyrirtæki í öllum síðasta almanaksmánuði. Veldu fjöldann til að sjá skilaboðin. |
 | **Fjárhagsreikningur**, **Starfsmaður**, **Viðskiptamaður**, **Lánardrottinn**, **Forði**, **Sölumaður**, **Tengiliður**, **Birgðageymsla** | Heiti tengdu færslnanna. |
@@ -26,4 +25,4 @@ aðeins kóða, svo þú getir yfirfarið uppsetninguna í fljótu bragði.
 ## Sjá einnig {#see-also}
 
 -   [Ritill notandauppsetningar](/help/foundation/bifrost-user-setup-editor/) – Öll uppsetning notandans
--   [Bifröst notandauppsetning](/help/foundation/bifrost-user-setup-list/) – Uppsetning allra notenda
+-   [Uppsetning notanda Bifröst](/help/foundation/bifrost-user-setup-list/) – Uppsetning allra notenda

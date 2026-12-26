@@ -15,10 +15,11 @@ krefjast líka `BIFROST LicAdm ori`. Hverri Bifröst-síðu í Business Central 
 
 ## Heimildir {#permissions}
 
-Gervigreindarfulltrúi getur í mesta lagi gert það sem auðkennið sem hann keyrir sem getur gert í Business Central, og oft
-minna. Bifröst gefur kallanda aldrei meira en Business Central leyfir þegar, fyrir utan lestur
-breytingaskrárfærslna og hluta uppsetningar ([hverra, og hvers vegna](/documentation/end-customers/permissions/#does-a-bifröst-permission-set-give-a-user-more-rights)),
-og reitaaðgangur, breytingaskrárverndin og bókunarheimildasamstæðurnar geta þrengt það enn frekar.
+Gervigreindarfulltrúi vinnur innan þeirra marka sem þú setur. Hann keyrir sem auðkenni í Business Central og tvö lög
+ráða því hvað hann má: heimildir og leyfi Business Central, og heimildasamstæður og hlið Bifröst.
+Aðgerðir Bifröst keyra með eigin heimildum forritsins, svo aðgerð getur stofnað eða breytt færslu sem
+notandinn gæti ekki breytt beint í biðlaranum ([svona virkar það](/documentation/end-customers/permissions/#does-a-bifröst-permission-set-give-a-user-more-rights)).
+Reitaaðgangur, breytingaskrárverndin og bókunarheimildasamstæðurnar þrengja það sem fulltrúi má gera.
 
 import PermissionLayers from '@site/src/components/PermissionLayers';
 
@@ -42,7 +43,7 @@ Til að láta aðstoðarmann hjálpa þér að setja Bifröst upp skaltu kveikja
 **Uppsetning › Uppsetning notenda** telur upp hvern notanda Bifröst í fyrirtækinu. Opnaðu notanda til að stilla:
 
 - **Tegund samþykktar:** hvort samþykkja þurfi nýjan fulltrúa eða verkfæri einu sinni áður en það getur starfað fyrir
-  notandann (sjá [Ákveddu hvaða verkfæri mega starfa fyrir notanda](/setup/business-central/#decide-which-tools-may-act-for-a-user)).
+  notandann (sjá [skref 2, Settu upp Business Central](/setup/#business-central)).
 - **Mánaðarlegur skilaboðakvóti notanda:** mánaðarleg mörk notandans.
 - **Gjaldfærslutegund** (aðeins til lestrar): hvernig skilaboð notandans eru talin. **User** fyrir fólk,
   **App Registration** fyrir samþættingar.
@@ -105,13 +106,13 @@ aldrei afrituð milli fyrirtækja.
 
 ![Leyndarmál forrita Bifröst](/img/guides/is-is/secrets.png)
 
-Listinn fyllist þegar þú setur upp Bifröst forrit sem tengjast öðrum kerfum. Í staðbundinni uppsetningu biður
-uppsetningarleiðsögnin um leyndarmál þeirra í einu valfrjálsu skrefi. Í skýinu skráirðu þau á **Uppsetning › Leyndarmál**.
+Listinn fyllist þegar þú setur upp Bifröst forrit sem tengjast öðrum kerfum. Uppsetningarleiðsögnin
+biður ekki um leyndarmál þeirra: hún fer úr skrefi 2 í skref 4. Skráðu þau á **Uppsetning › Leyndarmál**, bæði í skýinu og á staðnum.
 
 **Forrit frá öðrum útgefendum.** Forrit sem byggir á Bifröst bætir við aðgerðum sem útgefandi þess skrifar. Lýsingar
 þeirra eru yfirlýsingar útgefandans sjálfs: Origo staðfestir ekki að aðgerð geri nákvæmlega það sem hún segir, og þótt
 forrit standist sjálfvirkar athuganir er það hvorki öryggisúttekt né trygging fyrir réttri hegðun. Það sem Bifröst
-framfylgir fyrir hverja aðgerð, hver sem skrifaði hana: hún keyrir sem innskráði notandinn með heimildum hans, bókun
+framfylgir fyrir hverja aðgerð, hver sem skrifaði hana: hún keyrir sem innskráði notandinn, bókun
 þarf hlið sem þú veitir, reitaaðgangur gildir um eigin gagnaaðgerðir Bifröst, og hvert kall er skráð. Settu aðeins upp
 forrit frá útgefendum sem þú treystir, prófaðu þau fyrst í sandkassa, og gefðu notendunum sem kalla á þau aðeins þær
 heimildir sem þeir þurfa.
@@ -151,15 +152,16 @@ Samþættingar fylla báðar; yfirleitt skoðarðu þær aðeins.
 
 ## Önnur Bifröst forrit {#other-bifröst-apps}
 
-Hvert Bifröst forrit bætir við eigin sviðum. Þegar það er uppsett bætir hvert þeirra aðgerð við flokkinn **Forrit** á
-Uppsetningu Bifröst, sem opnar eigin uppsetningarsíðu þess. **Forrit › Finna forrit** opnar
+Hvert Bifröst forrit bætir við eigin sviðum. Forrit með eigin uppsetningarsíðu bætir aðgerð fyrir hana á síðuna
+**Bifröst**, undir **Uppsetning** í valmyndastikunni og undir **Tengt**. Sum forrit bæta aðgerðinni líka við flokkinn
+**Forrit** á Uppsetningu Bifröst. **Forrit › Finna forrit** opnar
 listann Bifröst-forrit í Business Central, sem sýnir hver forrit eru uppsett og hvort nýrri útgáfa sé á AppSource; opinberi [forritalistinn](/apps/) er einnig á þessum vef.
 
 ![Flokkurinn Forrit](/img/guides/is-is/menu-apps.png)
 
 **Eftir að forrit er sett upp skaltu keyra uppsetningarleiðsögnina aftur** (**Leyfi › Uppsetningarleiðsögn**). Hún sýnir
-hvort útleið HTTP sé virk fyrir nýja forritið (veldu **Virkja HTTP fyrir öll forrit** í skrefi 2), og í staðbundinni
-uppsetningu biður hún um auðkennin. Í skýinu skráirðu þau á **Uppsetning › Leyndarmál**.
+hvort útleið HTTP sé virk fyrir nýja forritið (veldu **Virkja HTTP fyrir öll forrit** í skrefi 2). Síðan fer hún í
+skref 4: skráðu auðkennin á **Uppsetning › Leyndarmál**, bæði í skýinu og á staðnum.
 
 ## Notendaleyfissamningurinn og leiðsögnin {#the-license-agreement-and-the-wizard}
 
@@ -174,8 +176,8 @@ Central spyr áður en það gerir það.
 
 ## Notkun og mörk {#usage-and-limits}
 
-Bifröst telur **skilaboð**: ein fyrir hvert vel heppnað kall sem vinnur verk. Hjálpar-, minnis-, setu-, vefkróka- og
-breytingaskrárköll Bifröst eru ekki talin.
+Bifröst telur **skilaboð**: ein fyrir hvert vel heppnað kall sem vinnur verk. Hjálpar-, minnis-, setu- og
+breytingaskrárköll Bifröst eru ekki talin. Innkomin vefkrókaköll eru talin: sjá [Gjaldfrjáls köll](/licensing/license-types/#free-calls).
 
 - **Mörk sem þú getur sett.** Mánaðarlegur skilaboðakvóti fyrir hvert fyrirtæki og hvern notanda stöðvar notkun við mörk
   sem þú velur. Aðeins notendur með `BIFROST Full ori` eða SUPER geta breytt kvóta fyrirtækisins. Reitirnir, hvað `0` þýðir og hvað gerist þegar kvóta er náð: [Mánaðarlegir kvótar](/licensing/license-types/#monthly-quotas).
@@ -201,11 +203,11 @@ Til að finna kall opnarðu **Bifröst skilaboð** og síar á notandann og tím
 
 | Það sem þú heyrir eða sérð | Af hverju | Hvað á að gera |
 |---|---|---|
-| Aðstoðarmaðurinn hefur alls engin Business Central verkfæri | Ekki er kveikt á Bifröst-tengingunni í þessu spjalli | Notandinn kveikir á henni; sjá [Tengdu aðstoðarmanninn](/setup/connect-your-ai/#claude) |
-| Engin umhverfi eða fyrirtæki birtast þegar aðstoðarmaðurinn tengist | Samþykkið fyrir fyrirtækjaforritið *Origo Bifrost*, sem gefið er einu sinni í Microsoft Entra ID, vantar | [Skref 3: Samþykktu einu sinni](/setup/consent/) |
+| Aðstoðarmaðurinn hefur alls engin Business Central verkfæri | Ekki er kveikt á Bifröst-tengingunni í þessu spjalli | Notandinn kveikir á henni; sjá [Tengdu aðstoðarmanninn](/setup/?ai=claude#connect-your-ai) |
+| Engin umhverfi eða fyrirtæki birtast þegar aðstoðarmaðurinn tengist | Samþykkið fyrir fyrirtækjaforritið *Origo Bifrost*, sem gefið er einu sinni í Microsoft Entra ID, vantar | [Skref 3: Samþykki einu sinni](/setup/#consent) |
 | Innskráningarleiðirnar finnast ekki þegar tengingunni er bætt við, eða innskráning mistekst | Slóð Bifröst MCP-þjónsins er röng, eða innskráningin sjálf mistekst | Athugaðu slóðina úr skrefi 5 í leiðsögninni. Sé hún rétt, hafðu samband við Business Central samstarfsaðilann þinn og sendu villuboðin óbreytt |
 | *Hver er ég?* svarar með öðrum notanda | Notandinn skráði sig inn í tenginguna með öðrum reikningi | Í tengingunni velur notandinn **Disconnect** og tengist svo aftur með Business Central reikningnum sínum |
-| Það þarf fyrst að samþykkja verkfærið, með tengli | **Tegund samþykktar** notandans krefst þess að hvert nýtt verkfæri (uppruni setu) sé samþykkt einu sinni | Notandinn opnar tengilinn og samþykkir (með `BIFROST SrcApOwn ori`), eða sendir þér hann og þú samþykkir á sömu síðu (með `BIFROST SrcApAdm ori`); sjá [Samþykkja uppruna setu](/help/foundation/session-source-approval/). Stillingin: [Ákveddu hvaða verkfæri mega starfa fyrir notanda](/setup/business-central/#decide-which-tools-may-act-for-a-user) |
+| Það þarf fyrst að samþykkja verkfærið, með tengli | **Tegund samþykktar** notandans krefst þess að hvert nýtt verkfæri (uppruni setu) sé samþykkt einu sinni | Notandinn opnar tengilinn og samþykkir (með `BIFROST SrcApOwn ori`), eða sendir þér hann og þú samþykkir á sömu síðu (með `BIFROST SrcApAdm ori`); sjá [Samþykkja uppruna setu](/help/foundation/session-source-approval/). Stillingin: [skref 2, Settu upp Business Central](/setup/#business-central) |
 | *Aðgerðin er ekki í boði* | Forritið sem býður hana er ekki uppsett í þessu fyrirtæki, leyndarmál sem hún þarf er ekki skráð, eða slökkt er á henni fyrir þennan notanda: Bifröst býður aðgerð aðeins notanda sem hefur heimildirnar sem hún þarf | Settu forritið upp af [forritalistanum](/apps/) og keyrðu uppsetningarleiðsögnina aftur; skráðu leyndarmálið á **Uppsetning › Leyndarmál**; athugaðu heimildasamstæður notandans ([Heimildasamstæður og hlið](/documentation/end-customers/permissions/)) |
 | Hann getur það ekki enn | Ekkert uppsett forrit hefur aðgerð fyrir það verk | Skoðaðu [forritalistann](/apps/), eða sjá [Vantar eitthvað?](/documentation/how-it-works/#what-it-covers-and-how-it-grows) |
 | Hann getur alls ekki kallað í Bifröst | Notandinn hefur ekki `BIFROST API ori` | Úthlutaðu henni; sjá [Úthluta og athuga](/documentation/end-customers/permissions/#assign-and-check) |
@@ -217,11 +219,11 @@ Til að finna kall opnarðu **Bifröst skilaboð** og síar á notandann og tím
 | *Reiturinn er lokaður fyrir skrifum eða ekki leyfður* | Lína í reitaaðgangi sem lokar reitnum, sjálfgefin vernd, eða gögn sem Bifröst ver alltaf | Skoðaðu línur notandans á **Yfirliti reitaaðgangs Bifröst**; sjá [Reitaaðgangur](/documentation/end-customers/data-access/#field-access) og [Viðkvæmir reitir](/documentation/end-customers/data-access/#sensitive-fields) |
 | *Reiturinn tilheyrir grunnstillingu fyrirtækisins* | Einn af [grunnstillingarreitum fyrirtækisins](/documentation/end-customers/data-access/#company-configuration-fields) | Settu fyrirtækið upp sem notandi með `BIFROST Force ori` og biddu fulltrúann að þvinga breytinguna |
 | Ekki er hægt að lesa eða breyta töflunni | Ein af [töflunum sem Bifröst ver alltaf](/documentation/end-customers/data-access/#what-bifröst-always-protects), eða notandinn hefur ekki heimild á hana í Business Central | Notaðu síðu Business Central í staðinn, eða veittu heimildina |
-| Bifröst hafnar köllum fyrir fyrirtækið | Uppsetningarleiðsögninni hefur ekki verið lokið í þessu fyrirtæki, eða samþykki notendaleyfissamningsins var afturkallað | Keyrðu uppsetningarleiðsögnina (**Leyfi › Uppsetningarleiðsögn**) og veldu **Ljúka**; sjá [Keyrðu uppsetningarleiðsögnina](/setup/business-central/#run-the-setup-wizard) |
-| *Prufuleyfi Bifröst hefur ekki verið virkjað* | Í framleiðsluumhverfi í skýinu er prufuleyfið virkjað þegar uppsetningarleiðsögninni lýkur | Ljúktu uppsetningarleiðsögninni, eða veldu **Leyfi › Samstilla**; sjá [Fyrirframgreitt leyfi](/licensing/license-types/#prepaid) |
+| Bifröst hafnar köllum fyrir fyrirtækið | Uppsetningarleiðsögninni hefur ekki verið lokið í þessu fyrirtæki, eða samþykki notendaleyfissamningsins var afturkallað | Keyrðu uppsetningarleiðsögnina (**Leyfi › Uppsetningarleiðsögn**) og veldu **Ljúka**; sjá [skref 2, Settu upp Business Central](/setup/#business-central) |
+| *Prufuleyfi Bifröst hefur ekki verið virkjað* | Í raunumhverfi í skýinu á leyfistegundinni **Prufuleyfi** er prufan virkjuð þegar uppsetningarleiðsögninni lýkur. Áskrift þarf enga prufu | Ljúktu uppsetningarleiðsögninni, eða veldu **Leyfi › Samstilla**; sjá [Prufuleyfi](/licensing/license-types/#prepaid) |
 | Heimildin er uppurin | Mánaðarlegum skilaboðakvóta notandans eða fyrirtækisins er náð | Hækkaðu kvótann, eða bíddu næsta almanaksmánaðar; sjá [Mánaðarlegir kvótar](/licensing/license-types/#monthly-quotas) |
-| Köllum er hafnað, og svæðið Leyfi sýnir engin skilaboð eftir | Fyrirframgreiddu skilaboðin eru uppurin | Hafðu samband við Business Central samstarfsaðilann þinn; sjá [Fyrirframgreitt leyfi](/licensing/license-types/#prepaid) |
-| Svör bera viðvörun um kvótann, eða Uppsetning Bifröst segir að leyfiskvótinn sé að klárast | Mánaðarlegur kvóti eða fyrirframgreiddur pottur er að verða búinn | Skoðaðu svæðið Leyfi og **Leyfisnotkun**; sjá [Mánaðarlegir kvótar](/licensing/license-types/#monthly-quotas) og [Fyrirframgreitt leyfi](/licensing/license-types/#prepaid) |
+| Köllum er hafnað, og svæðið Leyfi sýnir engin skilaboð eftir | Prufuskilaboðin, og skilaboð sem voru keypt eftir prufuna, eru uppurin | Hafðu samband við Business Central samstarfsaðilann þinn; sjá [Prufuleyfi](/licensing/license-types/#prepaid) |
+| Svör bera viðvörun um kvótann, eða Uppsetning Bifröst segir að leyfiskvótinn sé að klárast | Mánaðarlegur kvóti, eða skilaboðapottur á leyfistegundinni **Prufuleyfi**, er að verða búinn | Skoðaðu svæðið Leyfi og **Leyfisnotkun**; sjá [Mánaðarlegir kvótar](/licensing/license-types/#monthly-quotas) og [Prufuleyfi](/licensing/license-types/#prepaid) |
 | Eitthvað var bókað sem hefði ekki átt að bóka, eða kall mistókst með tæknilegri villu | - | Finndu kallið á **Bifröst skilaboðum**: beiðnina, svarið og kallandann. Svar kalls sem mistókst segir hvað fór úrskeiðis |
 | Svæðið Leyfi virðist úrelt | - | **Leyfi › Samstilla**, síðan **Leyfi › Tengingastaða** |
 | Nýtt Bifröst forrit virkar ekki | Útleið HTTP er ekki virk fyrir það, eða leyndarmál þess eru ekki skráð | Keyrðu uppsetningarleiðsögnina aftur; athugaðu **Uppsetning › Leyndarmál** |

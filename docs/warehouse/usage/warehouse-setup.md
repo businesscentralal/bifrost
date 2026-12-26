@@ -7,11 +7,11 @@ Set up access to Bifröst Warehouse, then check that your location supports the 
 
 ## Run the setup guide
 
-1. Install Bifröst Foundation and complete its [company setup](/setup/get-the-app/), then install **Bifrost Warehouse**.
-2. Open **Bifröst**, choose **Related**, then **Set up Bifrost Warehouse**. You can also open it from **Assisted Setup**.
-3. Choose **Next** to check **HTTP enabled**. If it is off, an administrator uses **Enable HTTP in Bifrost Setup**, returns to this guide and chooses **Verify**.
+1. Install Bifröst Foundation and complete its [company setup](/setup/#get-the-app), then install **Bifrost Warehouse**.
+2. Open **Bifröst**, choose **Setup** in the menu bar, then **Set up Bifrost Warehouse**. The same action is under **Related**. You can also open it from **Assisted Setup**.
+3. Choose **Next**. Bifrost Warehouse makes no outbound HTTP calls of its own, so **Allow HttpClient Requests** does not have to be enabled for it. Choose **Next** again.
 4. Read **User access** and assign the appropriate permissions separately. The guide provides **Open Users** and **Open Permission Sets** shortcuts; it does not assign access.
-5. Review the final step and choose **Finish**. Completion records that you finished the guide; check the HTTP status yourself before using the app.
+5. Review the final step and choose **Finish**. Completion records that you finished the guide.
 
 ![Warehouse setup guide showing the first step](/img/guides/en-us/warehouse-warehouse-setup-wizard.png)
 
