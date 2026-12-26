@@ -50,13 +50,13 @@ The screenshots show the actions available in one installation. The entries you 
 | --- | --- |
 | **Dashboards** | [Bifrost Dashboards](/help/foundation/bifrost-dashboards/). |
 | **Bifrost Messages** | A split button. Choose the button itself to inspect the queue in [Bifrost Messages](/help/foundation/bifrost-messages/). Choose the arrow for **Request Log** to investigate outbound requests, **Message Types** to see [which operations are enabled for you](/help/foundation/bifrost-message-types/), and **Delete Log**. |
-| **Setup** | [Bifrost Setup](/help/foundation/bifrost-setup/). Setup pages from installed Bifröst apps are under **Related > Setup**. They appear in this promoted group only after a release of the respective app adds them. |
+| **Setup** | [Bifrost Setup](/help/foundation/bifrost-setup/). An installed Bifröst app that has a setup page adds its setup action to this group and to **Related > Setup**. |
 | **Tools** | **Company Memory**, **User Memory**, **Bifrost Translations** and **Bifrost Integration**. |
 | **License** | **Connection Status**, **License Usage** and the partner and customer management pages, for license administrators. |
 | **Apps** | **Find Apps** opens the [Bifrost Apps](/help/foundation/bifrost-apps/) list. |
 | **Connectors** | Links that help you find Bifröst in your assistant's store. |
 
-**Related** also gives access to these pages: Bifrost Setup and the setup pages of installed apps are in its **Setup** group, and memory, translations and integration in its **Tools** group. You only see the entries that apply to your installation and permissions. **License** is shown to license administrators on an AppSource installation in Business Central online, and **Connectors** when the store links are available.
+**Related** also gives access to these pages: Bifrost Setup and the setup pages of installed apps are in its **Setup** group, and memory, translations and integration in its **Tools** group. You only see the entries that apply to your installation and permissions. **License** is shown to license administrators on an AppSource installation in Business Central online, and **Connectors** when the store links are available. Under **Related** the same links are in the group **AI Connector Stores**.
 
 The [Active Background Tasks](/help/foundation/active-tasks-fact-box/) and [Background Sessions](/help/foundation/bg-sessions-fact-box/) FactBoxes help you monitor work in progress.
 
