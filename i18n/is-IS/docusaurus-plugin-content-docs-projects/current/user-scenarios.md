@@ -48,17 +48,21 @@ notandi. Úthlutaðu heimildasamstæðunum sem eru taldar upp neðst á síðunn
 3. Settu upp viðbótina „Bifrost Projects“
 
 ### Skref {#steps}
-1. Opnaðu „Uppsetning Bifröst“ úr leitarstikunni og finndu „Bifrost Projects“ í lista uppsettra forrita
-2. Leitaðu að „Uppsetning verkefna“ og opnaðu síðuna sem tilheyrir Bifrost Projects (hún hefur flokkana „Almennt“ og „Vettvangsþjónusta“)
+1. Opnaðu „Uppsetning Bifröst“ úr leitarstikunni, veldu „Forrit“ og síðan „Finna forrit“, og finndu „Bifrost Projects“ í listanum
+2. Leitaðu að „Uppsetning verkefna“ og opnaðu síðuna sem tilheyrir Bifrost Projects (hún hefur flokkana „Almennt“, „Svið“ og „Vettvangsþjónusta“)
 3. Staðfestu að hakað sé við „Virkt“
-4. Staðfestu sjálfgildin í „Vettvangsþjónusta“: „Námundun í mínútum“ = 1, „Vikmörk biðlaratíma (klst.)“ = 24, ekki hakað við „Leyfa óáætlaða verkþætti“
-5. Veldu hjálpartáknið á síðunni
+4. Staðfestu að ekki sé hakað við neinn af rofunum sex undir „Svið“: „Verkefnaaðgerðir“, „Tímaskýrslur“, „Notkun á tímaskýrslum“, „Vettvangsþjónusta og bíll“, „Eftirfylgnibeiðnir“ og „Skýrslur og tölfræði“
+5. Hakaðu við alla sex rofana undir „Svið“
+6. Staðfestu sjálfgildin í „Vettvangsþjónusta“: „Námundun í mínútum“ = 1, „Vikmörk biðlaratíma (klst.)“ = 24, ekki hakað við „Leyfa óáætlaða verkþætti“
+7. Veldu hjálpartáknið á síðunni
 
 ### Væntar niðurstöður {#expected-results}
 - Skref 1: Bifrost Projects er skráð sem uppsett
 - Skref 3: Kveikt er á verkefnum fyrir fyrirtækið eftir uppsetningu
-- Skref 4: Reitir vettvangsþjónustu sýna sjálfgildi sín
-- Skref 5: Hjálparsíðan fyrir Uppsetning verkefna opnast á docs.bifrost.origo.is
+- Skref 4: Slökkt er á öllum sviðum eftir uppsetningu
+- Skref 5: Kveikt er á öllum sex sviðunum; síðari sviðsmyndir þurfa þau
+- Skref 6: Reitir vettvangsþjónustu sýna sjálfgildi sín
+- Skref 7: Hjálparsíðan fyrir Uppsetning verkefna opnast á docs.bifrost.origo.is
 
 ---
 
