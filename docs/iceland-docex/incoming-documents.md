@@ -265,6 +265,13 @@ despatch advices, and statements and remittance advices. A purchase order can be
   order. The attachment is then filed on that document. A request without the kind, or with a kind that does not
   exist, is refused before the XML is rendered or stored. A request without the kind was accepted before, and the
   attachment was filed as if the document were a quote. For other records, posted documents included, naming a kind is refused.
+- **A statement and a remittance advice need lines.** Without lines, whether they are left out or empty, the
+  request is refused with a message that says what to correct, before anything is rendered or stored. A statement
+  shows the total debit, the total credit and the balance. A remittance advice shows debit and credit on each line
+  and the total payment. In both, the totals are now where the UBL 2.1 standard has them.
+- **A remittance advice carries at most one payment.** More than one is refused with a message that says what to
+  correct, before anything is rendered or stored. You may also leave the payment out, and the file then has no
+  payment means. A payment without a payment means code is written with code 1 (not defined).
 - **It is only as right as the data it is given.** When the data comes from a PDF, a scan or a photo, check the
   e-invoice against the original before you create the purchase document.
 

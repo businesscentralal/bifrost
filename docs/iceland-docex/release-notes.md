@@ -35,6 +35,7 @@ This page is for the people who decide on the app and run it. It lists the versi
 - **UBL formats.** Statements and remittance advices use only Peppol BIS 3.0; invoice responses use Peppol BIS 3.0 or 2.0. Unsupported formats are refused before anything is written or stored. Order responses, catalogues and invoice responses in Peppol BIS 3.0 use Peppol's identifiers for each document; catalogues in IS e-reikningur BII1 or Peppol BIS 2.0, and invoice responses in Peppol BIS 2.0, use that format's identifiers.
 - **Catalogue validity period.** A catalogue now shows the period it is valid for. Peppol BIS 3.0 needs a start date, an end date or both; an unreadable date and a period that ends before it starts are refused in every format.
 - **E-invoice XML.** Line allowances and charges, rounding, the tax point date and references to earlier invoices are written correctly, and orders carry their VAT total.
+- **Statements and remittance advices.** One without lines, and a remittance advice with more than one payment, is refused before anything is rendered or stored. A payment without a payment means code is written with code 1 (not defined). The totals are now where the UBL 2.1 standard has them.
 - **Requirements.** Bifröst Foundation 28.0.26 or later.
 
 ## 28.0.2 — 21 November 2026
