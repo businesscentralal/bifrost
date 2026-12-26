@@ -31,6 +31,20 @@ Ask your administrator to prepare the locations, bins, journal batches and wareh
 | Negative adjustment | Item journal lines, or posted entries if immediate posting was requested | At posting; stock is reduced. |
 | Vendor return | Unposted purchase return order | Through the normal purchase return posting procedure. |
 
+### Quantity limits
+
+A quantity that is too large is refused before anything is prepared or posted. The explanation names the highest quantity that is accepted.
+
+| Work | Highest quantity |
+| --- | --- |
+| Negative adjustment | The stock on hand, and no more than the inspected quantity. |
+| Lot, serial or package number change, or a new expiration date | The stock on hand. |
+| Transfer | The inspected quantity. |
+
+- You can write off more than the failed quantity when you state the quantity, for example a whole lot that was inspected by sample.
+- Stock on hand is counted at the location and bin for the item, variant and tracking number. Reservations, picks and lines that wait in a journal are not subtracted.
+- The stock limit is the same for prepared and posted work. Journal lines can be prepared only when the goods are in stock. The limit is not checked again when you post prepared lines, so review them together.
+
 ## Put-away and move
 
 1. Select the inspection and tell the assistant whether to use the passed or failed quantity. For a move, identify the destination location or bin, for example a separate inspection or quarantine bin.
