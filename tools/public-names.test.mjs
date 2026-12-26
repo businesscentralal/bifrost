@@ -151,3 +151,51 @@ test('push events with an empty GITHUB_BASE_REF use the pushed branch as the bas
   }
   assert.ok(['origin/staging', 'staging'].includes(resolve({GITHUB_BASE_REF: '', GITHUB_REF_NAME: ''})), 'empty env falls back to staging');
 });
+
+// The TableData.json example is a file format, with an exact allowance in each locale.
+import {publicNameErrors, sourceRoute} from './check-public-names.mjs';
+const tableDataFiles = ['docs/orchestrator/usage/table-data.md',
+  'i18n/is-IS/docusaurus-plugin-content-docs-orchestrator/current/usage/table-data.md'];
+const tableDataExample = '```json\n{"PaymentTerms":[{"RecordSystemId":"00000000-0000-0000-0000-000000000000",'
+  + '"PrimaryKeyFields":{"Code":"GUIDE-30D"},"Fields":{"Description":"Guide example"}}]}\n```';
+
+for (const built of [false, true]) {
+  const mode = built ? 'rendered' : 'source';
+  function auditExamples(t, change = text => text, otherPage = false) {
+    const root = mkdtempSync(path.join(tmpdir(), 'table-data-public-names-'));
+    t.after(() => rmSync(root, {recursive: true, force: true}));
+    const allHits = tableDataFiles.flatMap(file => {
+      mkdirSync(path.dirname(path.join(root, file)), {recursive: true});
+      writeFileSync(path.join(root, file), tableDataExample);
+      const target = otherPage ? file.replace('table-data.md', 'another-page.md') : file;
+      const text = change(tableDataExample);
+      const content = built ? htmlReaderContent('<pre><code class="language-json">'
+        + text.split('\n').slice(1, -1).join('\n').replaceAll('"', '&quot;') + '</code></pre>') : text;
+      return findPublicNames(content, built ? sourceRoute(target) : target);
+    });
+    return publicNameErrors(allHits, {}, {root, built});
+  }
+  test(`${mode}: exact TableData.json example allowed in English and Icelandic`, t => {
+    assert.deepEqual(auditExamples(t), []);
+  });
+  test(`${mode}: exported-file keys on another page still fail`, t => {
+    const errors = auditExamples(t, text => text, true);
+    for (const file of tableDataFiles) {
+      const target = file.replace('table-data.md', 'another-page.md');
+      assert.ok(errors.some(error => error.startsWith(`${built ? sourceRoute(target) : target} | parameter | PaymentTerms:`)));
+    }
+  });
+  test(`${mode}: a seventh key on the allowed page fails`, t => {
+    assert.match(auditExamples(t, text => text.replace('"Fields":{', '"customerNo":"10000","Fields":{')).join(), /parameter \| customerNo:.*0/);
+  });
+  test(`${mode}: a repeated allowed key fails`, t => {
+    assert.match(auditExamples(t, text => text.replace('"Fields":{', '"Code":"duplicate","Fields":{')).join(), /parameter \| Code: 2 occurrence\(s\), 1 exported-file/);
+  });
+  test(`${mode}: a missing allowed key is stale and fails`, t => {
+    assert.match(auditExamples(t, text => text.replace('"Description":"Guide example"', '')).join(), /parameter \| Description: stale exported-file allowance/);
+  });
+  test(`${mode}: a message-type name in the allowed example still fails`, t => {
+    assert.match(auditExamples(t, text => text.replace('Guide example', 'Customer.Get')).join(), /message type \| Customer.Get:.*0/);
+    assert.match(auditExamples(t, text => text.replace('"Description":', '"Customer.Get":')).join(), /message type \| Customer.Get:.*0/);
+  });
+}
