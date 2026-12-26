@@ -84,11 +84,12 @@ launaheimildasamstæðunum; sjá [Laun](/iceland/usage/payroll/).
 
 ## Tengistaða og verðskrá {#connection-status-and-the-price-list}
 
-Einnig má opna **Uppsetning Bifröst Ísland** á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**, strax á eftir **Uppsetning Bifröst**. Lesreiturinn **Lykilhirsla** sýnir **Tengt** aðeins þegar forritið nær í hirsluna og öll
-nauðsynleg leyndarmál eru til. **Ekki tengt** merkir að athuga þurfi tengingu eða leyndarmál;
+Einnig má opna **Uppsetning Bifröst Ísland** á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**, strax á eftir **Uppsetning Bifröst**.
+Lesreiturinn með tengistöðunni sýnir **Tengt** aðeins þegar tengingin virkar og allar nauðsynlegar
+stillingar eru tiltækar. **Ekki tengt** merkir að athuga þurfi tenginguna eða nauðsynleg leyndarmál;
 **Ekki tengt (ekki AppSource uppsetning)** er eðlilegt á staðbundnum þjóni eða þróunaruppsetningu.
-**Endurnýja lykilhirslu** athugar stöðuna aftur án þess að sýna heiti eða gildi leyndarmála.
-Staðbundnar uppsetningar og þróunaruppsetningar lesa ekki lykilhirslu forritsins.
+Notaðu endurnýjunaraðgerðina til að athuga stöðuna aftur án þess að sýna heiti eða gildi leyndarmála.
+Þessi tenging er aðeins í boði í AppSource-uppsetningu í Business Central í skýinu.
 
 **Verðskrá** er stjórnunarsíða Origo sem er aðeins aðgengileg í heimiluðu raunumhverfi Origo með
 **BIFROST Full** eða **SUPER** aðgangi. Utan þeirra skilyrða er eðlilegt að aðgerðin sjáist ekki.
@@ -98,7 +99,7 @@ Veldu **Loka** eða **Opna** til að breyta aðgengi. Ef annar notandi hefur bre
 hana aftur áður en þú breytir; síðan hafnar yfirskrift á úreltri línu.
 
 :::tip[Dæmi um fyrirmæli]
-„Útskýrðu hvers vegna lykilhirsla er ótengd í staðbundinni þróunaruppsetningu og hvort Verðskrá eigi að vera tiltæk. Ekki tengjast þjónustuveitu.“
+„Útskýrðu hvers vegna tenging forritsins er ekki tiltæk í staðbundinni þróunaruppsetningu og hvort Verðskrá eigi að vera tiltæk. Ekki tengjast þjónustuveitu.“
 :::
 
 ## Nova SMS {#nova-sms}
