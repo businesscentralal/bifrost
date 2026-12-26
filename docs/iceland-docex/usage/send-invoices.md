@@ -21,7 +21,7 @@ before you switch to **Production**.
    [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/). Nothing reaches a network until HTTP
    requests are allowed.
 2. Open **Bifrost Setup** and choose **Document Exchange Setup** in the **Apps** group. The same page
-   opens from the **Bifröst** page, under **Related**, **Document Exchange Setup**. The help for the
+   opens on the **Bifröst** page, from **Setup** in the menu bar or from **Related**. The help for the
    page is [Document Exchange Setup](/help/iceland-docex/docex-setup/).
 3. For the network you use, choose the test environment, enter the credentials in the fields of that
    network's group and run the connection test. The credential fields are masked. A stored password,

@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Warehouse, Inventory, Iceland DocEx and Subscription Billing guides, English and Icelandic: each app's setup action is named where the **Bifröst** page shows it, under **Setup** in the menu bar and under **Related**. The Subscription Billing guide names the action **Set up Subscription Billing** instead of a section of the page. No new object IDs.
 - Projects field service guide and Technician Setup help, English and Icelandic: which resource is used when none is chosen: the **Resource No.** in the user's Bifröst user setup first, then the user's only owned resource, otherwise a choice; and when the user setup's resource is refused. Visit sign-off and visit reports do not use the user setup's resource, so a user who owns several must choose one. No new object IDs.
 - Iceland DocEx overview, English and Icelandic: an answer from Centara that cannot be read, to an invoice, a credit memo or an order, stays in the Centara inbox, and the reason is reported when the inbox is read in the usual way. No new object IDs.
 - Attachments storage setup, Icelandic only (Closes #745): the four pictures that showed the old caption of the Attachments setup wizard are retaken and show **Uppsetningarleiðsögn geymslu**. No English picture and no text page changes. No new object IDs.

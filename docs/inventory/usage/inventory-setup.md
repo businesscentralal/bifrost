@@ -17,7 +17,7 @@ permission sets. Decide who may read, change and post inventory documents.
 ## Follow the setup wizard
 
 1. Search for **Inventory Setup**. This is the Bifröst page with inventory area switches. You can also
-   open it from **Related** on the **Bifröst** page.
+   open it on the **Bifröst** page, from **Setup** in the menu bar or from **Related**.
 2. Choose **Setup Wizard**. On **Welcome**, review the inventory work the app supports, then choose
    **Next**.
 3. On **HTTP**, review **Allow HttpClient Requests**. If it needs attention, use the link to the

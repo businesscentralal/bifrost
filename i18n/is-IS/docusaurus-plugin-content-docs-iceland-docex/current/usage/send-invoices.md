@@ -22,7 +22,7 @@ skiptir yfir í **Raunumhverfi**.
    [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Ekkert fer til
    skjalaskiptanets fyrr en HTTP-beiðnir eru leyfðar.
 2. Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning skjalaskipta** í flokknum **Forrit**. Sama síða
-   opnast af síðunni **Bifröst**, undir **Tengt**, **Uppsetning skjalaskipta**. Hjálpin við síðuna er
+   opnast á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**. Hjálpin við síðuna er
    [Uppsetning skjalaskipta](/help/iceland-docex/docex-setup/).
 3. Fyrir netið sem þú notar velur þú prófunarumhverfið, slærð innskráningarupplýsingarnar inn í reitina
    í flokki netsins og prófar tenginguna. Reitirnir eru faldir. Geymt lykilorð, API lykill eða

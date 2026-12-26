@@ -18,7 +18,7 @@ sérð um aðgang notenda. Ákveddu hverjir mega lesa, breyta og bóka birgðask
 ## Farðu í gegnum uppsetningarleiðsögnina
 
 1. Leitaðu að **Uppsetning birgða**. Hér er átt við Bifröst síðuna með rofum fyrir birgðasvið.
-   Þú getur líka opnað hana undir **Tengt** á síðunni **Bifröst**.
+   Þú getur líka opnað hana á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**.
 2. Veldu **Uppsetningarleiðsögn**. Farðu yfir birgðaverkin undir **Velkomin** og veldu **Áfram**.
 3. Undir **HTTP** skaltu athuga **Leyfa HttpClient-beiðnir**. Ef stillingin þarfnast athugunar skaltu
    opna uppsetningu Foundation með tenglinum og biðja kerfisstjóra um að ganga frá stillingu
