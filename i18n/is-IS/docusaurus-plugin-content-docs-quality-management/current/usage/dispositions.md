@@ -58,6 +58,8 @@ Stofnun frágangs skráir hann ekki og bókar ekki. Að gefa innri frágang út 
 3. Opnaðu hverja millilagerfærslu sem varð til. Athugaðu uppruna- og áfangabirgðastaði, vöru, magn, hólf og rekjanleikaupplýsingar.
 4. Gefðu færsluna út og afgreiddu afhendingu og móttöku samkvæmt venjulegu millilagerfærsluferli eftir yfirferð.
 
+Þú getur tilgreint hólfið á áfangastaðnum sem vörurnar eiga að fara í, til dæmis sóttkvíarhólf. Það er sett á hverja millifærslulínu sem áætlað hólf. Með vöruhúsamóttöku gengur hólfið í haus móttökunnar fyrir. Ef ekkert hólf er tilgreint notar Business Central sjálfgefið hólf vörunnar á áfangastaðnum eða skilur hólfið eftir autt. Beiðninni er hafnað og ekkert er stofnað ef hólfið er ekki til á áfangastaðnum eða ef áfangastaðurinn krefst ekki hólfa eða notar stýrða frágang og tínslu.
+
 **Athugaðu:** millilagerfærslurnar eru óbókaðar og hafa ekki verið afhentar. Stofnun þeirra flytur ekki birgðir. Athugaðu hvort færsla hafi þegar verið stofnuð áður en þú reynir aftur, því önnur heppnuð beiðni getur stofnað aðra færslu.
 
 ![Óafgreidd tillaga að millilagerfærslu fyrir þrjár tilbúnar einingar.](/img/guides/is-is/quality-management-dispositions-transfer.png)

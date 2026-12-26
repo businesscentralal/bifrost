@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Quality Management, *Separate, move or return inspected stock*, English and Icelandic: a transfer can name the destination bin (Refs businesscentralal/bc-origo-bifrost-quality-management#87).
 - Release-notes overview, English and Icelandic (Refs #588): show CSP 28.0.1, released 18 December 2026; both build chains now reject missing or stale released-app rows against the published version and date. No new object IDs.
 
 - Fix the site build on main: the public-name check reads the pushed branch when `GITHUB_BASE_REF` is empty (from #554, Refs #370).
