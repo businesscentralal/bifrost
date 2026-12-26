@@ -4,14 +4,14 @@ title: "Bifröst Iceland DocEx"
 sidebar_label: "Overview"
 sidebar_position: 1
 slug: /
-description: "Send and receive electronic invoices in Business Central through Advania, Unimaze and Centara, in the Peppol BIS 3.0 format, from an assistant, an integration or a routine."
+description: "Send and receive electronic invoices in Business Central through Advania, InExchange, Unimaze and Centara, in the Peppol BIS 3.0 format, from an assistant, an integration or a routine."
 ---
 
 # Bifröst Iceland DocEx
 
 **Send and receive electronic invoices from Business Central, and let your assistant do the routine
-work.** Bifröst Iceland DocEx connects Business Central to the Advania, Unimaze and Centara document
-exchange networks. An assistant, an integration or a scheduled routine can send a posted sales invoice or credit
+work.** Bifröst Iceland DocEx connects Business Central to the Advania, InExchange, Unimaze and Centara
+document exchange networks. An assistant, an integration or a scheduled routine can send a posted sales invoice or credit
 memo as a Peppol BIS 3.0 e-invoice, bring received invoices in as incoming documents and turn them
 into purchase invoices or journal lines, and keep the delivery status of every sent document up to date.
 
@@ -46,7 +46,7 @@ with [How Bifröst works](/documentation/how-it-works/).*
   [Incoming documents from start to finish](/iceland-docex/incoming-documents/).
 - **Create e-invoice XML.** Create Peppol BIS 3.0 XML (UBL) for invoices, credit notes, orders, despatch
   advices and statements, and keep it as an attachment on a document or as an incoming document.
-- **Answer the supplier.** Tell a supplier through Unimaze that an invoice has been paid, or reject it with
+- **Answer the supplier.** Tell a supplier through Unimaze or InExchange that an invoice has been paid, or reject it with
   a reason and what the supplier should do.
 - **Answer an invoice or an order** with a Peppol BIS 3 Invoice Response or Order Response. The
   receiver must have turned responses on, and a response in another standard is refused before
@@ -74,11 +74,36 @@ with [How Bifröst works](/documentation/how-it-works/).*
 |---|---|
 | **Sales** | Send posted sales invoices and credit memos as e-invoices, keep their delivery status on the posted documents, check that a customer can receive e-invoices |
 | **Purchase** | Receive e-invoices and credit notes as incoming documents with their files, turn a PDF, scan or photo of an invoice into an e-invoice, create purchase invoices, credit memos or general journal lines from them, tell the supplier an invoice is paid or rejected |
-| **Integration** | Electronic document exchange through Advania, Unimaze and Centara, Peppol BIS 3.0 e-invoices and reference data, UBL XML for invoices, credit notes, orders, despatch advices and statements |
+| **Integration** | Electronic document exchange through Advania, InExchange, Unimaze and Centara, Peppol BIS 3.0 e-invoices and reference data, UBL XML for invoices, credit notes, orders, despatch advices and statements |
+
+## InExchange {#inexchange}
+
+InExchange is a document exchange network next to Advania, Unimaze and Centara. Through InExchange you
+can:
+
+- **Send posted sales invoices and credit memos** as Peppol BIS 3.0 e-invoices. When InExchange accepts
+  a document, the posted document is marked as sent and keeps InExchange's identifier for it.
+- **Check an e-invoice without sending it.** InExchange checks the e-invoice and lists the problems.
+  Nothing is sent.
+- **Follow the delivery status** of the documents you sent through InExchange, and send a failed
+  invoice again.
+- **Receive invoices** as incoming documents. An invoice is marked as handled at InExchange only after
+  the incoming document, and the purchase document where the vendor is set up for one, has been created.
+- **Answer the supplier.** Tell a supplier that a received invoice has been paid, or reject an invoice
+  or a credit note. A rejection is final: a second rejection of the same document is refused.
+  The answer can be sent only if the supplier accepts invoice replies on Peppol. If not, nothing is sent and you contact the supplier another way.
+- **Check a recipient before you send.** Look up a company by its e-invoice address, its business ID or
+  its name.
+- **Choose what you receive.** On **Document Exchange Setup** you tick the kinds of document the company
+  receives through InExchange and register them on the network.
+
+Set InExchange up on [Document Exchange Setup](/help/iceland-docex/docex-setup/#inexchange): choose the
+environment, enter the **Company UUID** and the **User API Key**, and choose **Test InExchange
+Connection**.
 
 ## Centara {#centara}
 
-Centara is a document exchange network next to Advania and Unimaze. Through Centara you can:
+Centara is a document exchange network next to Advania, InExchange and Unimaze. Through Centara you can:
 
 - **Send posted sales invoices and credit memos** as Peppol BIS 3.0 e-invoices. When Centara accepts a
   document, the posted document is marked as sent and keeps Centara's identifier for it.
@@ -130,9 +155,10 @@ Install **Bifrost Iceland DocEx** next to Bifröst Foundation, from AppSource or
 Central partner. It is for companies in Iceland. It needs Business Central 28.0 or later, Essentials or
 Premium, and Bifröst Foundation. For the price, contact your Business Central partner.
 
-You also need an agreement with at least one document exchange network: **Advania**, **Unimaze** or
-**Centara**. Advania and Unimaze give you a user name and password (or an API key). Centara gives you a
-client ID and a client secret. The Peppol code lists need none.
+You also need an agreement with at least one document exchange network: **Advania**, **InExchange**,
+**Unimaze** or **Centara**. Advania and Unimaze give you a user name and password (or an API key).
+InExchange gives you a company UUID and a user API key. Centara gives you a client ID and a client
+secret. The Peppol code lists need none.
 
 ## Set it up
 
@@ -140,7 +166,7 @@ client ID and a client secret. The Peppol code lists need none.
 |---|---|---|
 | 1 | Install Bifröst Foundation and complete its setup, then install **Bifrost Iceland DocEx**. | Business Central administrator |
 | 2 | In the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), allow outgoing HTTP requests for the app. Nothing reaches a network until HTTP requests are allowed. | Business Central administrator |
-| 3 | Open **Bifrost Setup** and choose **Document Exchange Setup** in the **Apps** group. For each network you use, choose the test environment, enter the credentials in the fields of its group and choose **Test Advania Connection**, **Test Unimaze Connection** or **Test Centara Connection**. | Business Central administrator |
+| 3 | Open **Bifrost Setup** and choose **Document Exchange Setup** in the **Apps** group. For each network you use, choose the test environment, enter the credentials in the fields of its group and choose **Test Advania Connection**, **Test InExchange Connection**, **Test Unimaze Connection** or **Test Centara Connection**. | Business Central administrator |
 | 4 | Make sure **Registration No.** on **Company Information** holds the company's kennitala, and **VAT Registration No.** its VAT number. The networks know the company by them. | Accountant or administrator |
 | 5 | If you receive invoices: choose **Update BII Data Exchange Definitions**, give each vendor its kennitala in **Registration No.**, and decide how lines are posted: Business Central's **Text-to-Account Mapping**, the **VAT G/L Account Map** and the **BIS30 Code Map**. Choose **Incoming Doc. Posting Mode** on vendors whose invoices should become journal lines. | Accountant or Business Central partner |
 | 6 | Give the people and services that send or receive documents `BIFROST Full ori`. | Business Central administrator |

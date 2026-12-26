@@ -191,7 +191,7 @@ const appSections = [
   ['subscription-billing', 'Bifröst Subscription Billing — contracts, the billing run, usage data, deferrals and migration'],
   ['orchestrator', 'Bifröst Orchestrator — supervised scheduled jobs with restart and notifications, and playbooks that chain operations'],
   ['iceland', 'Bifröst Iceland — the national registry, VAT, payroll and capital income tax returns, central bank rates, Skilagrein, island.is lookups and SMS'],
-  ['iceland-docex', 'Bifröst Iceland DocEx — send and receive Peppol e-invoices through Advania, Unimaze and Centara, incoming documents into purchase invoices or journal lines, delivery status and the Peppol code lists'],
+  ['iceland-docex', 'Bifröst Iceland DocEx — send and receive Peppol e-invoices through Advania, InExchange, Unimaze and Centara, incoming documents into purchase invoices or journal lines, delivery status and the Peppol code lists'],
   ['iceland-treasury', 'Bifröst Iceland Treasury — Arion banki, Íslandsbanki, Kvika banki, Landsbankinn, the savings banks and the claim collection agencies Gjaldskil and InKasso: statements into bank reconciliation, payment batches for approval at the bank, foreign payments, claims and their payments, and tracking'],
   ['projects', 'Bifröst Projects — projects, tasks and planning lines, status, copies and archives, quotes, usage, WIP, statistics and reports, resource allocation and time sheets from submission and approval to posting'],
   ['manufacturing', 'Bifröst Manufacturing — production orders and their statuses, production BOMs and routings, where-used, availability and statistics, the production journal and corrections'],

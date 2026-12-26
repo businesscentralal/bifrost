@@ -14,7 +14,7 @@ connected to Bifröst. See "Test Credentials" and "AI assistant" below.
 
 ## Test Credentials
 
-This extension exchanges documents through the Advania, Unimaze and Centara networks.
+This extension exchanges documents through the Advania, InExchange, Unimaze and Centara networks.
 
 **Provide:** Test credentials for the Unimaze test environment for two test parties, a sender and a
 receiver, each with the kennitala the party is registered with. Origo supplies them with the submission.

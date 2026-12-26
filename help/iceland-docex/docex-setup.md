@@ -19,6 +19,7 @@ Each network has its own group with an **Environment** field and its credential 
 | Group | Fields |
 | --- | --- |
 | **Advania** | **Advania Environment** (Production or Test), **Username**, **Password**, **Advania Web UI User Name** |
+| **InExchange** | **InExchange Environment** (Production or Test), **Company UUID**, **User API Key**, **Software Key**, and the **Receiving profile** fields |
 | **Unimaze** | **Unimaze Environment** (Production or Test), **Username**, **Password or API Key** |
 | **Centara** | **Centara Environment** (Production or Test), **Client ID**, **Client Secret** |
 
@@ -32,8 +33,9 @@ Each network has its own group with an **Environment** field and its credential 
 
 You enter the credentials in the fields of each group. The fields are masked.
 
-- **Username** and **Client ID** are identifiers: the eye icon shows the stored value.
-- **Password**, **Password or API Key** and **Client Secret** are secrets: a stored secret shows as eight
+- **Username**, **Company UUID** and **Client ID** are identifiers: the eye icon shows the stored value.
+- **Password**, **User API Key**, **Software Key**, **Password or API Key** and **Client Secret** are
+  secrets: a stored secret shows as eight
   dots, and the stored value is never shown.
 - Typing a new value replaces the stored one. Clearing a field removes the value after you confirm.
 
@@ -43,6 +45,7 @@ You enter the credentials in the fields of each group. The fields are masked.
 | --- | --- |
 | Advania | The user name and password of the Advania web service user. |
 | Unimaze | The user name and password. To sign in with an API key instead, leave the user name empty and enter the key in **Password or API Key**. |
+| InExchange | The company UUID and the user API key from InExchange. Leave **Software Key** empty and the app uses its own key, which needs the secure connection. Fill it in only if Origo gives you a key. |
 | Centara | The client ID and client secret from Centara's customer portal. Centara needs no API key. |
 
 Credentials are kept in the Bifröst secret store. They are not copied from an earlier app or an upgrade:
@@ -57,6 +60,11 @@ enter them again after installing.
 | | **Open Advania Web UI** | Opens the Advania web interface in the browser with single sign-on. |
 | **Unimaze** | **Clear Credentials** | Removes the user name and the password or API key for the selected environment, after you confirm. |
 | | **Test Unimaze Connection** | Signs in to Unimaze and shows the company's party on the network, found by the **Registration No.** on **Company Information**, and how many messages are in the inbox and unread, or says why the connection failed and what to check. |
+| **InExchange** | **Clear Credentials** | Removes the company UUID, the user API key and the software key for the selected environment, after you confirm. |
+| | **Test InExchange Connection** | Signs in to InExchange and shows the name of the company the credentials belong to, or says why the connection failed. It also reads what the company is registered to receive and updates the **Receiving profile** fields. |
+| | **Read Receiving Profiles** | Reads what the company is registered to receive and sets the **Receiving profile** fields to match. Ticks you have not registered are removed. Nothing is changed on the network. |
+| | **Preview Receiving Profiles** | Shows what **Register Receiving Profiles** would add. Nothing is sent. |
+| | **Register Receiving Profiles** | Registers the kinds of document you ticked that are not registered yet. Existing registrations are kept. |
 | **Centara** | **Clear Credentials** | Removes the client ID and client secret for the selected environment, after you confirm. |
 | | **Test Centara Connection** | Signs in to Centara with the client ID and client secret and reads one sent document, and says whether the connection succeeded or why it failed. |
 | **General** | Refresh secure connection status | Checks the secure connection again and updates its status. |
@@ -67,6 +75,21 @@ enter them again after installing.
 | | **VAT G/L Account Map** | Opens the [Vendor VAT G/L Account Map](/help/iceland-docex/vend-vat-gl-map/). |
 
 ![The message after Test Unimaze Connection: connected to the Unimaze Test environment as the company's party, with the number of messages in the inbox and how many are not yet in Business Central](/img/iceland-docex/en-us/test-unimaze-connection.png)
+
+## InExchange receiving profile {#inexchange}
+
+The **Receiving profile** fields in the **InExchange** group decide which kinds of document other
+companies can send you through InExchange: **Orders**, **Order replies**, **Catalogues**, **Catalogue
+replies**, **Despatch advices**, **Reminders**, **Invoice replies** and **Invoices and credit notes**.
+
+1. Choose **Read Receiving Profiles**. The fields show what is registered today.
+2. Tick the kinds of document you want to receive.
+3. Choose **Preview Receiving Profiles** to see what would be added, in **Receiving Profile Result**.
+4. Choose **Register Receiving Profiles**. Only what is missing is added, and existing registrations are
+   kept. Registering changes how other companies reach yours on Peppol, so check the preview first.
+
+Removing a tick does not remove a registration. Only invoices and credit notes become incoming documents.
+Your assistant can read the other kinds, but they are not stored in Business Central.
 
 ## Copying a company to a sandbox
 
@@ -98,7 +121,8 @@ network succeeds and **Bifrost Setup** shows a notification with **Start setup w
 2. Make sure **Registration No.** on **Company Information** holds the company's kennitala.
 3. Choose **Test** as the environment of each network you use.
 4. Enter the credentials in the fields of that network's group.
-5. Choose **Test Advania Connection**, **Test Unimaze Connection** or **Test Centara Connection** and read
+5. Choose **Test Advania Connection**, **Test InExchange Connection**, **Test Unimaze Connection** or
+   **Test Centara Connection** and read
    the result.
 6. If you receive invoices, choose **Update BII Data Exchange Definitions** and fill in the
    [BIS30 Code Map](/help/iceland-docex/bis30-code-map/) and the

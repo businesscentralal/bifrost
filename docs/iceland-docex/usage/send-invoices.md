@@ -11,8 +11,8 @@ description: "Check that a customer can receive an e-invoice, send a posted sale
 assistant to send it and to tell you whether it was delivered. The result is kept on the posted
 document, in **Document Exchange Status**. The same steps apply to a posted sales credit memo.
 
-You need an agreement with one of the networks on **Document Exchange Setup**: **Advania**, **Unimaze**
-or **Centara**. Start on that network's test environment and send one document from start to finish
+You need an agreement with one of the networks on **Document Exchange Setup**: **Advania**, **InExchange**,
+**Unimaze** or **Centara**. Start on that network's test environment and send one document from start to finish
 before you switch to **Production**.
 
 ## Before you start {#before-you-start}
@@ -27,6 +27,8 @@ before you switch to **Production**.
    network's group and run the connection test. The credential fields are masked. A stored password,
    API key or client secret shows as eight dots, and the stored value is never shown again.
    - **Advania:** environment **Test**, **Username** and **Password**, then **Test Advania Connection**.
+   - **InExchange:** environment **Test**, **Company UUID** and **User API Key**, then **Test InExchange
+     Connection**.
    - **Unimaze:** environment **Test**, **Username** and **Password or API Key**, then **Test Unimaze
      Connection**.
    - **Centara:** environment **Test**, **Client ID** and **Client Secret**, then **Test Centara
@@ -63,7 +65,7 @@ the registration number or send the invoice another way.
 
    :::
 
-3. Through Centara you can ask the assistant to check the e-invoice before it is sent. The check
+3. Through InExchange and Centara you can ask the assistant to check the e-invoice before it is sent. The check
    lists everything that needs correcting and sends nothing.
 
    :::tip[Example prompt]
@@ -102,14 +104,16 @@ delivered.”
 | **Sent to Document Exchange Service** | The network accepted the document. |
 | **Pending Connection to Recipient** | The network has the document and is still delivering it. Used by Advania and Unimaze. |
 | **Delivered to Recipient** | The recipient's side has the document. |
-| **Delivery Failed** | The network could not deliver the document. |
+| **Delivery Failed** | The network could not deliver the document. With InExchange it can also mean that the customer rejected the invoice. |
 
 When you name no document, only documents that are still **Sent to Document Exchange Service** or
 **Pending Connection to Recipient** are checked. A scheduled routine can do the same check for you.
-Through Advania and Unimaze you can also ask for the history of a document on the network.
+Through Advania, InExchange and Unimaze you can also ask for the history of a document on the network.
 
 ## Common errors {#common-errors}
 
+- **Delivery through InExchange failed.** Ask your assistant to send the invoice again. This works only
+  when InExchange accepted the invoice and then reported it as failed.
 - **Already sent.** The send is refused, and the assistant tells you the current **Document Exchange
   Status**. The
   posted document is unchanged. Check with the recipient whether the document arrived, and ask a

@@ -14,10 +14,10 @@ description: "The marketplace listing copy for this extension: offer name, summa
 Bifrost Iceland DocEx
 
 ## Search Result Summary (max 50 chars) {#search-result-summary-max-50-chars}
-Rafrænir reikningar um Advania, Unimaze og Centara
+Rafrænir reikningar: Advania, InExchange og fleiri
 
 ## Offer Summary (max 100 chars) {#offer-summary-max-100-chars}
-Sendu og taktu á móti rafrænum Peppol-reikningum í Business Central um Advania, Unimaze og Centara.
+Sendu og taktu á móti Peppol-reikningum í Business Central: Advania, InExchange, Unimaze, Centara.
 
 ## Search Keywords {#search-keywords}
 1. Rafrænn reikningur
@@ -73,7 +73,7 @@ https://docs.bifrost.origo.is/is-is/licensing/eula/
 
 **Bifrost Iceland DocEx** gerir aðstoðarmanninum þínum, samþættingum og tímasettum keyrslum kleift að senda og
 taka á móti rafrænum reikningum í Business Central. Forritið tengir Business Central við skjalaskiptanet
-Advania, Unimaze og Centara á Íslandi, á Peppol BIS 3.0 sniði.
+Advania, InExchange, Unimaze og Centara á Íslandi, á Peppol BIS 3.0 sniði.
 
 ### Hvað það gerir {#what-it-does}
 
@@ -87,7 +87,7 @@ Advania, Unimaze og Centara á Íslandi, á Peppol BIS 3.0 sniði.
 - **Gerir úr þeim innkaupaskjöl eða færslubókarlínur.** Lánardrottinn finnst eftir kennitölu,
   Peppol-kóðum er varpað yfir í þína kóða, línur eru bókaðar á þá reikninga sem þú ákveður eftir
   lánardrottni og VSK-prósentu, og upphæðin stemmir við þá upphæð sem birgirinn biður um að fá greidda.
-- **Svarar birgjanum.** Láttu birgi vita í gegnum Unimaze að reikningur hafi verið greiddur, eða hafnaðu
+- **Svarar birgjanum.** Láttu birgi vita í gegnum Unimaze eða InExchange að reikningur hafi verið greiddur, eða hafnaðu
   honum með ástæðu.
 - **Athugar viðtakanda áður en þú sendir**, og flettir upp í kóðalistum Peppol BIS 3.0.
 
@@ -111,5 +111,5 @@ heimildum notandans í Business Central og er skráð í fyrirtækinu.
 - Microsoft Dynamics 365 Business Central 28.0 eða nýrra (Essentials eða Premium), fyrir fyrirtæki á
   Íslandi
 - Bifrost Foundation (fáanlegt sér á AppSource)
-- Samningur við Advania, Unimaze eða Centara um skjalaskipti
+- Samningur við Advania, InExchange, Unimaze eða Centara um skjalaskipti
 - Hafðu samband við Business Central samstarfsaðilann þinn varðandi verð

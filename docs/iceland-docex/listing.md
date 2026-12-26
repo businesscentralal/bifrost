@@ -14,10 +14,10 @@ description: "The marketplace listing copy for this extension: offer name, summa
 Bifrost Iceland DocEx
 
 ## Search Result Summary (max 50 chars)
-E-invoices via Advania, Unimaze and Centara
+E-invoices: Advania, InExchange, Unimaze, Centara
 
 ## Offer Summary (max 100 chars)
-Send and receive Peppol e-invoices in Business Central via Advania, Unimaze and Centara.
+Send and receive Peppol e-invoices in Business Central: Advania, InExchange, Unimaze, Centara.
 
 ## Search Keywords
 1. E-invoice
@@ -72,7 +72,7 @@ https://docs.bifrost.origo.is/en-us/licensing/eula/
 ## Full description text
 
 **Bifrost Iceland DocEx** lets your assistant, your integrations and your routines send and receive
-electronic invoices in Business Central. It connects Business Central to the Advania, Unimaze and Centara
+electronic invoices in Business Central. It connects Business Central to the Advania, InExchange, Unimaze and Centara
 document exchange networks in Iceland, in the Peppol BIS 3.0 format.
 
 ### What it does
@@ -87,7 +87,7 @@ document exchange networks in Iceland, in the Peppol BIS 3.0 format.
 - **Turn them into purchase documents or journal lines.** The vendor is found by its kennitala, Peppol
   codes are translated into your own codes, lines are posted to the accounts you decide per vendor and
   VAT percentage, and the total matches the amount the supplier asks to be paid.
-- **Answer the supplier.** Tell a supplier through Unimaze that an invoice has been paid, or reject it
+- **Answer the supplier.** Tell a supplier through Unimaze or InExchange that an invoice has been paid, or reject it
   with a reason.
 - **Check a recipient before you send**, and look up the Peppol BIS 3.0 code lists.
 
@@ -110,5 +110,5 @@ Business Central permissions and is logged in the company.
 
 - Microsoft Dynamics 365 Business Central 28.0 or later (Essentials or Premium), for companies in Iceland
 - Bifrost Foundation (available separately on AppSource)
-- An agreement with Advania, Unimaze or Centara for document exchange
+- An agreement with Advania, InExchange, Unimaze or Centara for document exchange
 - For the price, contact your Business Central partner
