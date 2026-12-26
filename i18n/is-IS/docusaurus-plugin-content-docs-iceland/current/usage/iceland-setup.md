@@ -84,7 +84,7 @@ launaheimildasamstæðunum; sjá [Laun](/iceland/usage/payroll/).
 
 ## Tengistaða og verðskrá {#connection-status-and-the-price-list}
 
-Einnig má opna **Uppsetningu Bifröst Ísland** úr **Tengt** valmynd á yfirlitssíðu Bifröst, strax á eftir **Uppsetning Bifröst**. Lesreiturinn **Lykilhirsla** sýnir **Tengt** aðeins þegar forritið nær í hirsluna og öll
+Einnig má opna **Uppsetningu Bifröst Ísland** á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**, strax á eftir **Uppsetning Bifröst**. Lesreiturinn **Lykilhirsla** sýnir **Tengt** aðeins þegar forritið nær í hirsluna og öll
 nauðsynleg leyndarmál eru til. **Ótengt** merkir að athuga þurfi tengingu eða leyndarmál;
 **Ótengt (ekki AppSource-uppsetning)** er eðlilegt á staðbundnum þjóni eða þróunaruppsetningu.
 **Endurnýja lykilhirslu** athugar stöðuna aftur án þess að sýna heiti eða gildi leyndarmála.
