@@ -29,7 +29,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 1. Setjið **Bifrost Foundation** upp og virkjið það — sjá uppsetningarleiðbeiningar Foundation-appsins.
 2. Setjið **Subscription Billing** (Microsoft) upp og keyrið leiðsagnaruppsetningu þess, svo Subscription Contract Setup, númeraraðir og reikningssniðmát séu til.
 3. Setjið **Bifrost Subscription Billing** upp.
-4. Úthlutið prófunarnotandanum heimildasamstæðunni **Bifrost Sub. Billing** (`BIFROST SubBil ori`), auk heimilda hans í Bifröst Foundation.
+4. Úthlutið prófunarnotandanum heimildasamstæðunni **Bifröst - áskriftir** (`BIFROST SubBil ori`), auk heimilda hans í Bifröst Foundation.
 5. Tengið gervigreindaraðstoðarmann (til dæmis Copilot, ChatGPT eða Claude) við sandkassann í gegnum MCP-þjón Bifrastar, eins og lýst er í [Tengdu gervigreindaraðstoðarmanninn](/setup/#connect-your-ai). Hver beiðni aðstoðarmannsins er skráð á síðunni **Bifröst skilaboð** í Business Central.
 
 ### Uppsetning fyrirtækis sem síðari sviðsmyndir byggja á
@@ -67,7 +67,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 1. Opnið **Extension Management**.
 2. Staðfestið að **Bifrost Subscription Billing** sé á listanum og uppsett.
 3. Staðfestið að forsendan **Bifrost Foundation** sé uppsett og birtist fyrir ofan.
-4. Opnið **Notendur**, veljið prófunarnotandann og staðfestið að hægt sé að úthluta heimildasamstæðunni **Bifrost Sub. Billing**.
+4. Opnið **Notendur**, veljið prófunarnotandann og staðfestið að hægt sé að úthluta heimildasamstæðunni **Bifröst - áskriftir**.
 
 ### Væntar niðurstöður
 - Viðbótin setst upp án villna.
@@ -80,7 +80,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 **Svið:** Kjarnavirkni
 
 ### Skref
-1. Opnið síðuna **Bifrost Message Types** í Business Central.
+1. Opnið síðuna **Bifröst-skilaboðagerðir** í Business Central.
 2. Spyrjið aðstoðarmanninn: „Hvað getur þú gert í Subscription Billing?“
 
 ### Væntar niðurstöður
@@ -191,7 +191,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 **Svið:** Kjarnavirkni
 
 ### Skref
-1. Farið yfir aðgerðir Subscription Billing á síðunni **Bifrost Message Types** úr sviðsmynd 2.
+1. Farið yfir aðgerðir Subscription Billing á síðunni **Bifröst-skilaboðagerðir** úr sviðsmynd 2.
 
 ### Væntar niðurstöður
 - Engin aðgerð eyðir áskrift eða áskriftarsamningi. Áskrift lýkur með lokadagsetningu.
@@ -224,7 +224,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 ### Skref
 1. Opnið **Extension Management**.
 2. Fjarlægið **Bifrost Subscription Billing**.
-3. Opnið síðuna **Bifrost Message Types** aftur.
+3. Opnið síðuna **Bifröst-skilaboðagerðir** aftur.
 
 ### Væntar niðurstöður
 - Viðbótin er fjarlægð án villu.

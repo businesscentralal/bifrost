@@ -55,7 +55,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 **Svið:** Kjarnavirkni
 
 ### Skref
-1. Opnið síðuna **Bifrost Message Types** í Business Central.
+1. Opnið síðuna **Bifröst-skilaboðagerðir** í Business Central.
 2. Spyrjið aðstoðarmanninn: „Hvað getur þú gert í framleiðslu?“
 
 ### Væntar niðurstöður

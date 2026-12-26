@@ -88,6 +88,6 @@ Forritið hefur engar eigin síður: niðurstöðurnar birtast á stöðluðum f
 ## Tilvísun
 
 Uppsettar aðgerðir og samningar þeirra eru lesnar úr Business Central sjálfu: MCP-verkfærin `list_domains`,
-`describe_domains` og `describe_message_type`, eða síðan **Bifrost Message Types**.
+`describe_domains` og `describe_message_type`, eða síðan **Bifröst-skilaboðagerðir**.
 
 - Heimildasamstæður: **Bifröst - framleiðsla** (`BIFROST Mfg ori`) og **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`), ofan á Foundation-heimildir notandans.

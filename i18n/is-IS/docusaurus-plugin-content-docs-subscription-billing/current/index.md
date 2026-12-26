@@ -66,7 +66,7 @@ Central samstarfsaðilann þinn varðandi verð.
 | 1 | Settu upp forrit Microsoft, **Subscription Billing**, og keyrðu leiðsagnaruppsetningu þess, svo Subscription Contract Setup, númeraraðir og að minnsta kosti eitt reikningssniðmát séu til. | Kerfisstjóri Business Central |
 | 2 | Ljúktu bókunaruppsetningunni sem Subscription Billing þarf áður en reikningar og frestanir geta bókast: almennri bókunaruppsetningu, VSK-bókunaruppsetningu, uppsetningu upprunakóða og færslubók fyrir losun frestana. | Kerfisstjóri Business Central eða samstarfsaðili |
 | 3 | Settu **Bifrost Subscription Billing** upp við hlið Bifröst Foundation. | Kerfisstjóri Business Central |
-| 4 | Gefðu hverjum notanda eða þjónustu sem kallar á forritið heimildasamstæðuna **Bifrost Sub. Billing** (`BIFROST SubBil ori`), við hlið heimilda þeirra í Foundation. Bættu **Bókun áskriftareikninga** (`BIFROST SubPost ori`) aðeins við hjá þeim sem mega bóka reikningsskjöl. | Kerfisstjóri Business Central |
+| 4 | Gefðu hverjum notanda eða þjónustu sem kallar á forritið heimildasamstæðuna **Bifröst - áskriftir** (`BIFROST SubBil ori`), við hlið heimilda þeirra í Foundation. Bættu **Bókun áskriftarreikninga** (`BIFROST SubPost ori`) aðeins við hjá þeim sem mega bóka reikningsskjöl. | Kerfisstjóri Business Central |
 
 Byrjaðu á [uppsetningu](usage/setup.md) og haltu svo áfram í [Reikningstillögur og reikninga](usage/billing.md) eða [Reikningagerð eftir notkun](usage/usage-based-billing.md). Forritið hefur leiðsögn um uppsetningu og aðgerðasíðu. Niðurstöður reikningagerðar birtast á stöðluðu síðum áskriftareikningagerðar. Í [hjálp við uppsetningu](/help/subscription-billing/subscription-billing-setup/) er útskýrt hvernig leiðsögnin er notuð.
 
@@ -95,4 +95,4 @@ Uppsettar skilaboðategundir og samningar þeirra eru lesnir úr Business Centra
 MCP-verkfærunum `list_domains`, `describe_domains` og `describe_message_type`, eða á síðunni **Bifrost Message
 Types**.
 
-- Heimildasamstæður: **Bifrost Sub. Billing** (`BIFROST SubBil ori`) og **Bókun áskriftareikninga** (`BIFROST SubPost ori`), ofan á heimildir kallandans í Foundation.
+- Heimildasamstæður: **Bifröst - áskriftir** (`BIFROST SubBil ori`) og **Bókun áskriftarreikninga** (`BIFROST SubPost ori`), ofan á heimildir kallandans í Foundation.
