@@ -28,13 +28,14 @@ Hver rofi ræður því hvort einn flokkur aðgerða forritsins er í boði fyri
 þessu fyrirtæki. Aðgerð á sviði sem slökkt er á er ekki í boði, og kall á hana fær villu sem nefnir sviðið
 og segir að kerfisstjóri kveiki á því hér eða í **Setja upp Bifröst verkefni**. Eftir nýja
 uppsetningu er slökkt á öllum sviðum þar til þú kveikir á þeim. Þegar forritið er uppfært úr útgáfu án
-sviða er kveikt á öllum sviðum í fyrirtæki þar sem kveikt var á **Virkt**.
+sviða er kveikt á öllum sviðum í fyrirtæki þar sem kveikt var á **Virkt**. Þar sem slökkt var á **Virkt**
+er áfram slökkt á öllum sviðum, einnig tímaskýrslum, notkun og vettvangsheimsóknum, þar til þú kveikir á þeim.
 
 | Reitur | Hvað hann kveikir á |
 | --- | --- |
-| **Verkefnaaðgerðir** | Verkefni, verkhlutar, áætlunarlínur, VÍV, notkunartengingar, vörukostnaður og tilboð. |
+| **Verkefnaaðgerðir** | Verkefni, verkhlutar, áætlunarlínur, innkaup vegna verkefna, vörunotkun sem er bókuð beint á verkefni, VÍV, notkunartengingar, vörukostnaður og tilboð. |
 | **Tímaskýrslur** | Tímaskýrslur, samþykkt þeirra og fjarvistir. |
-| **Notkun á tímaskýrslum** | Skráning, samþykkt, flutningur og bakfærsla notkunar. |
+| **Notkun á tímaskýrslum** | Skráning, samþykkt, flutningur og bakfærsla notkunar á tímaskýrslum. |
 | **Vettvangsþjónusta og bíll** | Heimsóknir, dagur tæknimannsins, bílabirgðir, heimsóknarskýrslur og undirritun. |
 | **Eftirfylgnibeiðnir** | Eftirfylgnibeiðnir. |
 | **Skýrslur og tölfræði** | Verkefnatölfræði, áætlun á móti rauntölum, skýrslur, ráðstöfun forða og afkastageta. |

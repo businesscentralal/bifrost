@@ -27,13 +27,14 @@ Each switch decides whether one group of the app's operations is available to as
 this company. An operation whose domain is off is not offered, and a call to it answers with an error that
 names the domain and says that an administrator turns it on here or in **Set up Bifrost Projects**. After a
 new installation, every domain is off until you turn it on. When the app is updated
-from a version without domains, a company where **Enabled** was on gets every domain on.
+from a version without domains, a company where **Enabled** was on gets every domain on. Where **Enabled**
+was off, every domain stays off, also time sheets, usage and field visits, until you turn it on.
 
 | Field | What it turns on |
 | --- | --- |
-| **Project operations** | Projects, project tasks, planning lines, WIP, usage links, item costs and quotes. |
+| **Project operations** | Projects, project tasks, planning lines, purchasing for projects, item usage posted directly to a project, WIP, usage links, item costs and quotes. |
 | **Time sheets** | Time sheets, their approval, and absence. |
-| **Time sheet usage** | Registering, approving, transferring and reversing usage. |
+| **Time sheet usage** | Registering, approving, transferring and reversing usage on time sheets. |
 | **Field service and van** | Visits, the technician's day, van stock, visit reports and sign-off. |
 | **Follow-up requests** | Follow-up requests. |
 | **Reports and statistics** | Project statistics, budget against actual, reports, resource allocation and capacity. |

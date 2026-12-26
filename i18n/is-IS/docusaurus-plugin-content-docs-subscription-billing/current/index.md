@@ -92,7 +92,7 @@ Byrjaðu á [uppsetningu](usage/setup.md) og haltu svo áfram í [Reikningstill�
 ## Tilvísun {#reference}
 
 Uppsettar skilaboðategundir og samningar þeirra eru lesnir úr Business Central sjálfu: með
-MCP-verkfærunum `list_domains`, `describe_domains` og `describe_message_type`, eða á síðunni **Bifrost Message
-Types**.
+MCP-verkfærunum `list_domains`, `describe_domains` og `describe_message_type`, eða á síðunni
+**Bifröst-skilaboðagerðir**.
 
 - Heimildasamstæður: **Bifröst - áskriftir** (`BIFROST SubBil ori`) og **Bókun áskriftarreikninga** (`BIFROST SubPost ori`), ofan á heimildir kallandans í Foundation.
