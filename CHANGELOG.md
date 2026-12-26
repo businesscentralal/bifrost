@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Foundation help, English only: the Bifröst page and the License fact box name **License**, **License State** and **Last License Check Error** as Business Central now shows them. Two pictures that no page used are removed. No new object IDs.
 - Subscription Billing setup guide and wizard help, English and Icelandic: the setup wizard has three steps, Welcome, Access and Finish. The step about outbound HTTP is gone from the text, because the wizard no longer has it. No new object IDs.
 - Warehouse, Inventory, Iceland DocEx and Subscription Billing guides, English and Icelandic: each app's setup action is named where the **Bifröst** page shows it, under **Setup** in the menu bar and under **Related**. The Subscription Billing guide names the action **Set up Subscription Billing** instead of a section of the page. No new object IDs.
 - Projects field service guide and Technician Setup help, English and Icelandic: which resource is used when none is chosen: the **Resource No.** in the user's Bifröst user setup first, then the user's only owned resource, otherwise a choice; and when the user setup's resource is refused. Visit sign-off and visit reports do not use the user setup's resource, so a user who owns several must choose one. No new object IDs.

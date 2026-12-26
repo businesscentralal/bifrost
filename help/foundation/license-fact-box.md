@@ -24,11 +24,11 @@ installation.
 | Field | Description |
 | --- | --- |
 | **License Type** | **Trial** or **Subscription**. See [License types](/licensing/license-types/). |
-| **Licence State** | Not activated, trial, licensed, grace period, expired or mocked. |
+| **License State** | Not activated, trial, licensed, grace period, expired or mocked. |
 | **Confirmed Until** | When the last successful license check stays valid. After that, the grace period starts. |
 | **Grace Until** | When the license expires if another license check does not succeed. |
 | **Bifrost Users** | The Bifrost User Setup count and, when available, the number of users the license allows. |
-| **Last Licence Check Error** | The reason code of the last license check that did not succeed. |
+| **Last License Check Error** | The reason code of the last license check that did not succeed. |
 | **Trial Ends** | The date the local trial ends: 90 days after it started, or earlier when the message limit is reached. |
 | **Trial Messages** | The messages used out of the 1,000 that the local trial allows, for example **37 / 1,000**. |
 | **Trial Limit Reached** | Which limit ended the local trial: the 1,000 messages, the 90 days, both, or a trial counter that cannot be read. |
