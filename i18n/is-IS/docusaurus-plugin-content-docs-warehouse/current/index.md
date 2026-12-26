@@ -55,7 +55,7 @@ varðandi verð.
 
 ## Uppsetning {#set-it-up}
 
-Opnaðu **Setja upp Bifröst vöruhús** undir **Tengt** á Bifröst-síðunni eða úr **Uppsetning með hjálp**. Sjá [uppsetningarleiðbeiningar](./usage/warehouse-setup.md) og [hjálp leiðsagnarinnar](/help/warehouse/warehouse-setup-wizard/).
+Opnaðu **Setja upp Bifröst vöruhús** á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**, eða úr **Uppsetning með hjálp**. Sjá [uppsetningarleiðbeiningar](./usage/warehouse-setup.md) og [hjálp leiðsagnarinnar](/help/warehouse/warehouse-setup-wizard/).
 
 | Skref | Hvað | Hver |
 |---|---|---|

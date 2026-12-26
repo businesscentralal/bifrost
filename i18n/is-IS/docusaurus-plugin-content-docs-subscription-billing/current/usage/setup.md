@@ -17,7 +17,7 @@ Settu upp **Subscription Billing** frá Microsoft og **Bifröst Foundation**, s�
 
 ## Keyra leiðsögn um uppsetningu {#run-the-assisted-setup}
 
-1. Opnaðu **Uppsetning með hjálp** og veldu **Setja upp Bifröst áskriftareikningagerð**. Einnig er hægt að hefja leiðsögnina í hluta áskriftareikningagerðar á síðunni **Bifröst**.
+1. Opnaðu **Uppsetning með hjálp** og veldu **Setja upp Bifröst áskriftareikningagerð**. Einnig er hægt að hefja leiðsögnina á síðunni **Bifröst**: veldu **Uppsetning** í valmyndastikunni og síðan **Setja upp áskriftareikningagerð**. Sama aðgerð er undir **Tengt**.
 2. Veldu **Sýna aðgerðir** í upphafsskrefinu til að skoða tiltækar aðgerðir. Það eitt að opna listann stofnar hvorki samning né keyrir reikningagerð. Farðu aftur í leiðsögnina að skoðun lokinni.
 3. Veldu **Áfram** og athugaðu **HTTP virkt**. Ef slökkt er getur kerfisstjóri valið **Virkja HTTP í uppsetningu Bifröst**. Farðu aftur og veldu **Staðfesta** til að lesa stöðuna að nýju. Leiðsögn áskriftareikningagerðar virkjar ekki HTTP sjálf.
 4. Veldu **Áfram** og farðu yfir aðgang. Notendur þurfa heimildir Foundation og heimildasamstæðuna `BIFROST SubBil ori`. Hún veitir aðgang að aðgerðunum innan núverandi aðgangs notandans að viðskiptagögnum.
