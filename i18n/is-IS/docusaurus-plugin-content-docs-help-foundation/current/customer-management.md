@@ -11,7 +11,7 @@ hlutverks samstarfsaðila og leyfisstjórnunarheimildar.
 
 Söluaðili opnar hana aðeins með **Skoða viðskiptavini** á [Umsjón samstarfsaðila](/help/foundation/partner-management/),
 fyrir viðskiptavini valins samstarfsaðila. Sú sýn er aðeins til lestrar: **Bjóða viðskiptavin** og
-**Segja upp viðskiptavini** eru ekki í boði. Söluaðili sem er ekki einnig samstarfsaðili sér ekki
+**Segja upp viðskiptavini** eru ekki í boði. Söluaðili sem er ekki einnig samstarfsaðili sér
 **Umsjón viðskiptavina** á hvorugri síðunni.
 
 Reiturinn **Yfirlit** efst á síðunni sýnir hvers viðskiptavinir eru á listanum.

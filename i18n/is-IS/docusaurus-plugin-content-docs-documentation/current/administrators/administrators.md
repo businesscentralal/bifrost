@@ -70,7 +70,8 @@ og aðgang.
 - **[Bifröst skilaboð](/help/foundation/bifrost-messages/)** (**Skilaboð › Bifröst skilaboð**) geyma hvert kall sem
   Bifröst fær, með beiðninni, svarinu og kallandanum, og geyma því þau gögn sem köllin skiluðu.
 - **[Annáll beiðna](/help/foundation/bifrost-request-log/)** (**Skilaboð › Annáll beiðna**) geymir köllin sem Bifröst
-  forrit gera til annarra kerfa, hulin nema villuleitarstilling sé á. Hann fær sjálfkrafa eins mánaðar varðveislureglu.
+  forrit gera til annarra kerfa, hulin nema villuleitarstilling sé á. Hann fær eins mánaðar varðveislureglu þegar kerfisstjóri opnar
+  **Varðveislureglur** á Uppsetningu Bifröst eða virkjar ráðlögðu reglurnar.
 
   ![Annáll beiðna Bifröst](/img/guides/is-is/request-log.png)
 

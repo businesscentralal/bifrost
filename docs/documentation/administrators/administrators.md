@@ -71,7 +71,8 @@ and access.
 - **[Bifrost Messages](/help/foundation/bifrost-messages/)** (**Messages › Bifrost Messages**) keeps every call
   Bifröst receives, with the request, the response and the caller, so it holds whatever data those calls returned.
 - **[Request Log](/help/foundation/bifrost-request-log/)** (**Messages › Request Log**) keeps the calls Bifröst apps
-  make to other systems, masked unless debug mode is on. It is given a one-month retention policy automatically.
+  make to other systems, masked unless debug mode is on. It gets a one-month retention policy when an administrator opens
+  **Retention Policies** from Bifrost Setup or enables the recommended policies.
 
   ![Bifrost Request Log](/img/guides/en-us/request-log.png)
 

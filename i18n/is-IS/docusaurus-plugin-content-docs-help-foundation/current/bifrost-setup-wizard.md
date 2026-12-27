@@ -54,7 +54,7 @@ Annálstöflur Bifröst stækka þar til varðveisluregla hreinsar þær. Í sí
 | Tímabundin geymsla fyrir skrár sem hlaðið er upp | 1 viku |
 | Annáll beiðna Bifröst | 1 mánuð |
 
-Virkri reglu sem fyrir er er ekki breytt. Óvirk regla sem hefur tímabil eða línur er virkjuð og tímabili hennar er ekki breytt. Þú getur aðeins kveikt á þessu með heimildasamstæðunni Retention Pol. Admin eða SUPER. Annars getur kerfisstjóri valið **Virkja ráðlagðar varðveislureglur** á [Uppsetningu Bifröst](/help/foundation/bifrost-setup/) síðar.
+Virkri reglu sem fyrir er er ekki breytt. Óvirk regla sem hefur tímabil eða línur er virkjuð og tímabili hennar er ekki breytt. Óvirkri reglu sem hefur hvorugt er ekki breytt. Þú getur aðeins kveikt á þessu með heimildasamstæðunni Retention Pol. Admin eða SUPER. Annars getur kerfisstjóri valið **Virkja ráðlagðar varðveislureglur** á [Uppsetningu Bifröst](/help/foundation/bifrost-setup/) síðar.
 
 ## Ábendingar
 

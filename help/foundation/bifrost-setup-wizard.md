@@ -54,7 +54,7 @@ The Bifröst log tables grow until a retention policy cleans them up. The last s
 | Temporary storage for uploaded files | 1 week |
 | Bifrost Request Log | 1 month |
 
-A policy that is already enabled is kept as it is. A disabled policy that has a period or lines is enabled, and its period is not changed. You can turn the option on only with the Retention Pol. Admin permission set or SUPER. Without it, an administrator can choose **Enable Recommended Retention Policies** on [Bifrost Setup](/help/foundation/bifrost-setup/) later.
+A policy that is already enabled is kept as it is. A disabled policy that has a period or lines is enabled, and its period is not changed. A disabled policy with neither is left as it is. You can turn the option on only with the Retention Pol. Admin permission set or SUPER. Without it, an administrator can choose **Enable Recommended Retention Policies** on [Bifrost Setup](/help/foundation/bifrost-setup/) later.
 
 ## Tips
 
