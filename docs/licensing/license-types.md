@@ -93,7 +93,8 @@ same license type.
   warning. When the grace is used up, the pool is exhausted.
 - **Blocking.** An exhausted pool refuses calls with the quota-exhausted error - unless the
   licensing agreement for the tenant says the pool should keep running, in which case calls
-  continue, are still counted, and keep returning the warning.
+  continue, are still counted, and keep returning the warning. The status that an AI assistant reads
+  shows whether an exhausted pool blocks calls (see [Checking the license](#checking-the-licence)).
 
 ## Subscription
 
