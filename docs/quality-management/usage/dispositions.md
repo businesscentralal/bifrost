@@ -73,6 +73,8 @@ Creating a put-away does not register or post it. Releasing an internal put-away
 3. Open each returned transfer order. Check transfer-from and transfer-to locations, item, quantity, bins and tracking details.
 4. Release, ship and receive the order through your normal transfer procedure after review.
 
+You can name the bin at the destination where the goods should go, for example a quarantine bin. It is set on every transfer line as the planned bin. With a warehouse receipt, the bin on the receipt header comes first. If you name no bin, Business Central uses the item's default bin at the destination, or leaves the bin empty. The request is refused, and nothing is created, if the bin does not exist at the destination, or if the destination does not require bins or uses directed put-away and pick.
+
 **Check:** the created transfer orders are unposted and unshipped. Creating them does not move the stock. Check for an existing order before retrying, because another successful request can create another order.
 
 ![Unshipped transfer proposal for three synthetic units.](/img/guides/en-us/quality-management-dispositions-transfer.png)
