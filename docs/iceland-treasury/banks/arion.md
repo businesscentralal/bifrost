@@ -80,7 +80,7 @@ Passwords and certificates do not carry over. Enter them once after the switch.
 
 ## Step by step: import your first statement
 
-The assistant reads the reconciliation; you start the import itself on the bank reconciliation page.
+You can start the import on the bank reconciliation page, as in the steps below. An assistant can also start it: when you ask it to start a bank reconciliation for the bank account, Bifröst fetches the statement from Arion banki with the account's import format. The fetch reads from the day after the last posted statement to the statement date, and never later than yesterday. If the bank account has no posted statement, it reads one year back, or the number of days set for transaction import on the bank account when one is set. Nobody is asked for a start date then. See [Reconcile a bank account](/foundation/standard-processes/bank-reconciliation/).
 
 1. Open **Bifrost Iceland Treasury Setup** and check that the Arion banki row is enabled and that **Secrets** shows **Complete**.
 2. Open the bank account card in Business Central. Check that **Bank Account No.** is the Arion banki account and that **Bank Statement Import Format** is `ARION-FEED-IN`.

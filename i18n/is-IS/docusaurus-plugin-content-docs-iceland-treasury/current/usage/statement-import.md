@@ -8,19 +8,19 @@ description: "Færðu bankayfirlit frá íslenska bankanum þínum inn í bankaa
 # Innfærsla bankayfirlits í bankaafstemmingu
 
 Notaðu þessar leiðbeiningar til að sækja yfirlit frá bankanum í **bankaafstemmingu** og afstemma það. Þetta virkar eins hjá
-öllum bönkum sem forritið styður. Hver banki hefur sitt innlestrarsnið og forritið bætir við því sem það þarf ofan á
+öllum bönkum sem forritið styður. Hver banki hefur sitt innflutningssnið og forritið bætir við því sem það þarf ofan á
 staðlaða innfærslu í Business Central.
 
 ## Áður en þú byrjar
 
 - Bankinn er settur upp á [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/) (sjá [Uppsetning](/iceland-treasury/#set-it-up)).
-- Bankareikningurinn í Business Central hefur **innlestrarsnið bankayfirlits** bankans og **bankareikningsnúmer** hans.
+- Bankareikningurinn í Business Central hefur **Innflutningssnið bankayfirlits** bankans og **bankareikningsnúmer** hans.
 - Þú hefur heimildasamstæðuna `BIFROST TStmt ori` eða `BIFROST Full ori`.
 
 ## Skref
 
-1. Opnaðu **bankaafstemmingar** og veldu bankareikninginn.
-2. Veldu **Lesa inn bankayfirlit**. Business Central sækir yfirlitið frá bankanum með innlestrarsniði reikningsins.
+1. Opnaðu **Afstemming bankareikninga** og veldu bankareikninginn.
+2. Veldu **Flytja inn bankayfirlit**. Business Central sækir yfirlitið frá bankanum með innflutningssniði reikningsins.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -180,7 +180,7 @@ sem þú lest, svo þú þarft ekki að merkja neitt handvirkt. Sjá [Greiðslur
 - Yfirlit er aðeins fært inn í bankaafstemminguna; Bifröst bókar það ekki.
 - Aðvörun á samantektinni stöðvar ekki innfærsluna. Berðu saman reiknuðu stöðuna og stöðuna frá bankanum áður en þú bókar.
 - Innfærsla sendir ekkert til bankans; hún les aðeins.
-- Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
+- Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér að ofan. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn sækir Bifröst yfirlitið til bankans með innflutningssniði reikningsins. Fyrir bankareikning hjá Arion banka, Íslandsbanka, Kviku banka, Landsbankanum eða sparisjóði er lesið frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann, eða hjá Arion banka þann fjölda daga sem skráður er fyrir innflutning færslna á bankareikningnum ef hann er skráður. Þá er ekki spurt um upphafsdagsetningu. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
 
 ## Næstu skref
 

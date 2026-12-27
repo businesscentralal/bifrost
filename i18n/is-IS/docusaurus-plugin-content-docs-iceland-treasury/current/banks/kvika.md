@@ -70,11 +70,11 @@ Bifröst skráir ekki bunka erlendra greiðslna í Kviku banka.
 
 ## Skref fyrir skref: fyrsta yfirlitið
 
-Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
+Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér á eftir. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn sækir Bifröst yfirlitið til Kviku banka með innflutningssniði reikningsins. Lesið er frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann. Þá er ekki spurt um upphafsdagsetningu. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
 
 1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Kvika banki sé virk og að **Leyndarmál** sýni **Fullskráð**.
 2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Kviku banka og að **Innflutningssnið bankayfirlits** sé `KVIKA-FEED-IN`.
-3. Opnaðu **bankaafstemmingar**, veldu bankareikninginn og veldu **Lesa inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
+3. Opnaðu **Afstemming bankareikninga**, veldu bankareikninginn og veldu **Flytja inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
 
    :::tip[Dæmi um fyrirmæli]
 
