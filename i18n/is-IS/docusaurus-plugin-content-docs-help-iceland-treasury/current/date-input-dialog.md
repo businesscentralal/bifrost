@@ -26,4 +26,5 @@ Veldu daginn eftir síðustu færsluna sem þú hefur þegar stemmt af í Busine
   [Innfærsla yfirlits — samantekt](/help/iceland-treasury/statement-import-summary/) varar þig við.
 
 Þegar innflutningurinn keyrir í bakgrunni, til dæmis úr tímasettri keyrslu, getur hann ekki spurt: þá
-hefst hann einu ári fyrir yfirlitsdaginn.
+hefst hann einu ári fyrir yfirlitsdaginn. Fyrir reikning hjá Arion banka hefst hann í staðinn þeim fjölda daga fyrir
+yfirlitsdaginn sem skráður er fyrir innflutning færslna á bankareikningnum, ef fjöldi er skráður.

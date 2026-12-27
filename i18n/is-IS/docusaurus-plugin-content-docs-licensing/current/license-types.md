@@ -96,7 +96,8 @@ prufuna tilheyra sömu leyfistegund.
   viðvörun. Þegar vikmörkin eru líka uppurin er potturinn tæmdur.
 - **Lokun.** Tæmdur pottur hafnar köllum með villunni um uppurinn kvóta - nema leyfissamningur
   leigjandans kveði á um að potturinn skuli halda áfram. Þá halda köllin áfram, eru áfram talin og
-  skila áfram viðvöruninni. Leyfisstaðan sýnir hvort lokað er fyrir köll þegar kvótinn er uppurinn.
+  skila áfram viðvöruninni. Staðan sem gervigreindaraðstoðarmaður
+  les fyrir leyfisstjóra sýnir hvort tæmdur pottur lokar fyrir köll (sjá *Staða leyfisins skoðuð* hér neðar).
 
 ## Áskrift {#subscription}
 
