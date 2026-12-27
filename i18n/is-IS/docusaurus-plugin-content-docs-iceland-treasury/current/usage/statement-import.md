@@ -180,7 +180,13 @@ sem þú lest, svo þú þarft ekki að merkja neitt handvirkt. Sjá [Greiðslur
 - Yfirlit er aðeins fært inn í bankaafstemminguna; Bifröst bókar það ekki.
 - Aðvörun á samantektinni stöðvar ekki innfærsluna. Berðu saman reiknuðu stöðuna og stöðuna frá bankanum áður en þú bókar.
 - Innfærsla sendir ekkert til bankans; hún les aðeins.
-- Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér að ofan. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn og gefur honum dagsetningu yfirlitsins sækir Bifröst yfirlitið til bankans með innflutningssniði reikningsins. Fyrir reikningsyfirlit frá Arion banka, Íslandsbanka, Kviku banka, Landsbankanum eða sparisjóði er lesið frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann, eða hjá Arion banka þann fjölda daga sem skráður er fyrir innflutning færslna á bankareikningnum, ef fjöldi er skráður. Aðstoðarmaður sem tengist Business Central utan frá er ekki spurður um upphafsdagsetningu. Í [Bifröst-spjalli](/language-models/chat/) inni í Business Central skaltu flytja fyrsta yfirlit bankareiknings inn á síðu bankaafstemmingarinnar. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
+- Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér að ofan. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn og gefur honum dagsetningu yfirlitsins sækir Bifröst yfirlitið til bankans með innflutningssniði reikningsins. Fyrir reikningsyfirlit frá Arion banka, Íslandsbanka, Kviku banka, Landsbankanum eða sparisjóði er lesið frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann, eða hjá Arion banka þann fjölda daga sem skráður er fyrir innflutning færslna á bankareikningnum, ef fjöldi er skráður. Innflutningur kortafærslna les til dagsetningar yfirlitsins, aldrei lengra en til dagsins í dag, og spyr ekki um upphafsdagsetningu. Aðstoðarmaður sem tengist Business Central utan frá er ekki spurður um upphafsdagsetningu. Í [Bifröst-spjalli](/language-models/chat/) inni í Business Central skaltu flytja fyrsta yfirlit bankareiknings inn á síðu bankaafstemmingarinnar. Biddu aðeins einu sinni um þetta. Ef fyrsta beiðnin flutti inn línur bætir önnur beiðni fyrir sama bankareikning ekki við þá afstemmingu: hún stofnar aðra afstemmingu og keyrir innflutninginn aftur. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Stofnaðu bankaafstemmingu fyrir bankareikninginn BANK-01 með dagsetningu yfirlits 31. janúar 2027.“
+
+  :::
 
 ## Næstu skref
 

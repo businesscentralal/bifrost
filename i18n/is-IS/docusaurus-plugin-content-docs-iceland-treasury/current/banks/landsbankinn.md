@@ -88,8 +88,9 @@ Ef þú byrjar að nota nýja þjónustu síðar skaltu bæta heimildinni við s
 ## Hvað þú sérð í Business Central {#what-you-see-in-business-central}
 
 - **Flytja inn bankayfirlit** í afstemmingu bankareiknings sækir yfirlitið eða kortafærslurnar.
-  Tímabilið hefst daginn eftir síðasta bókaða yfirlit; í fyrsta sinn er spurt um
-  [upphafsdagsetningu](/help/iceland-treasury/date-input-dialog/).
+  Tímabilið hefst daginn eftir síðasta bókaða yfirlit. Í fyrsta sinn er spurt um
+  [upphafsdagsetningu](/help/iceland-treasury/date-input-dialog/) fyrir reikningsyfirlit; innflutningur
+  kortafærslna spyr ekki og les eitt ár aftur í tímann.
   Veldu síðan **Sýna samantekt** í tilkynningunni til að opna síðuna
   [Innfærsla yfirlits — samantekt](/help/iceland-treasury/statement-import-summary/). Hún sýnir innfærðar
   línur og stöður. Fyrir bankareikning varar hún líka við ef opnunarstaðan stemmir ekki við síðasta yfirlit.
@@ -120,7 +121,13 @@ Lykilorð, skírteini og API-lyklar flytjast ekki. Skráðu þau einu sinni efti
 
 ## Skref fyrir skref: fyrsta yfirlitið
 
-Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér á eftir. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn og gefur honum dagsetningu yfirlitsins sækir Bifröst yfirlitið til Landsbankans með innflutningssniði reikningsins. Fyrir reikningsyfirlit (`LBI-FEED-IN`) er lesið frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann. Aðstoðarmaður sem tengist Business Central utan frá er ekki spurður um upphafsdagsetningu. Í [Bifröst-spjalli](/language-models/chat/) inni í Business Central skaltu flytja fyrsta yfirlit bankareiknings inn á síðu bankaafstemmingarinnar. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
+Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér á eftir. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn og gefur honum dagsetningu yfirlitsins sækir Bifröst yfirlitið til Landsbankans með innflutningssniði reikningsins. Fyrir reikningsyfirlit (`LBI-FEED-IN`) er lesið frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann. Fyrir kort (`LBI-CARD-IN`) er lesið sama tímabil, en aldrei lengra en til dagsins í dag, og ekki er spurt um upphafsdagsetningu, hvorki á síðunni né hjá aðstoðarmanni. Aðstoðarmaður sem tengist Business Central utan frá er ekki spurður um upphafsdagsetningu. Í [Bifröst-spjalli](/language-models/chat/) inni í Business Central skaltu flytja fyrsta yfirlit bankareiknings inn á síðu bankaafstemmingarinnar. Biddu aðeins einu sinni um þetta. Ef fyrsta beiðnin flutti inn línur bætir önnur beiðni fyrir sama bankareikning ekki við þá afstemmingu: hún stofnar aðra afstemmingu og keyrir innflutninginn aftur. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
+
+:::tip[Dæmi um fyrirmæli]
+
+„Stofnaðu bankaafstemmingu fyrir bankareikninginn BANK-01 með dagsetningu yfirlits 31. janúar 2027.“
+
+:::
 
 1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Landsbankinn sé virk og að **Leyndarmál** sýni **Fullskráð**.
 2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Landsbankanum og að **Innflutningssnið bankayfirlits** sé `LBI-FEED-IN`.
