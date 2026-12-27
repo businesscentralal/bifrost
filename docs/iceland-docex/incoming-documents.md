@@ -152,6 +152,10 @@ despatch advices, and statements and remittance advices. A purchase order can be
   one, it is accepted, but it is not checked and not written to the file. For every other document, a currency is
   still required when you supply the data yourself. An order made straight from a purchase order in Business
   Central takes the currency of that purchase order, or the local currency when the purchase order names none.
+- **A despatch advice is refused when one of these values is missing** (from version 28.0.3). In Peppol BIS 3.0:
+  the electronic address of the customer, and on every line the delivered quantity, its unit, the seller's item
+  number and the number of the order line that is despatched. In Peppol BIS 2.0: the delivered quantity on
+  every line. The refusal names each of them that is missing, and nothing is rendered or stored.
 - A statement and a remittance advice exist only as Peppol BIS 3.0. Peppol BIS 2.0 and IS e-reikningur BII1
   are refused before anything is written or stored.
 - An invoice response can be Peppol BIS 3.0 or Peppol BIS 2.0. IS e-reikningur BII1 is refused the same way,
