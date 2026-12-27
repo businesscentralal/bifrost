@@ -183,6 +183,11 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   hefur engan sérstakan reit fyrir annað heiti aðila í vörulista. Skráða heitið er notað þegar þú gefur það upp,
   annars venjulegt heiti aðilans. Vörulistar á Peppol BIS 2.0 og IS e-reikningur BII1 sniði sýna áfram venjulegt
   heiti aðilans.
+- **Reikningur eða kreditreikningur á Peppol BIS 3.0 sniði ber skráð heiti birgjans og viðskiptamannsins.**
+  Skráða heitið er notað þegar þú gefur það upp, annars venjulegt heiti aðilans. Þegar birgirinn eða
+  viðskiptamaðurinn hefur hvorugt heitið er skjalið samt myndað og í svarinu er viðvörun um hvern aðila sem
+  hefur ekkert heiti, því að viðtakandinn gæti hafnað skjalinu. Þetta á aðeins við um Peppol BIS 3.0: á Peppol
+  BIS 2.0 og IS e-reikningur BII1 sniði er skráða heitið aðeins skrifað þegar þú gefur það upp.
 - **Vörulisti getur sagt til um hve lengi hann gildir** (frá útgáfu 28.0.3). Gefðu upp fyrsta dag tímabilsins,
   síðasta daginn eða báða og þeir eru skrifaðir í vörulistann. Peppol BIS 3.0 þarf að minnsta kosti aðra
   dagsetninguna. Peppol BIS 2.0 og IS e-reikningur BII1 myndast líka án gildistíma.
