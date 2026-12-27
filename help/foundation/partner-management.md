@@ -4,7 +4,8 @@ title: "Bifrost Partner Management"
 ---
 
 On **Bifrost Partner Management** a Vendor invites and manages its Partners. It opens from **Partner
-Management** on the [Bifrost Setup](/help/foundation/bifrost-setup/) page and requires the Vendor role
+Management** on the [Bifrost Setup](/help/foundation/bifrost-setup/) page or the
+[Bifröst](/help/foundation/bifrost/) page, and requires the Vendor role
 and license administration permission.
 
 ## Columns

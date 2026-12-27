@@ -90,7 +90,8 @@ annál beiðna. Kveiktu aðeins á henni meðan villuleitað er, og slökktu aft
 
 :::caution Athugaðu
 - **Varðveislan er þín að stilla.** Notaðu **Uppsetning › Varðveislureglur**. **Bifröst skilaboð hafa ekkert
-  varðveislutímabil fyrr en þú setur það**, svo skilaboð eru geymd þangað til.
+  varðveislutímabil fyrr en þú setur það**, svo skilaboð eru geymd þangað til. **Virkja ráðlagðar
+  varðveislureglur** á Uppsetningu Bifröst gefur þeim þrjá mánuði ef engin regla er til fyrir þau.
 - **Geymdu að minnsta kosti 31 dag** af Bifröst skilaboðum ef þú notar mánaðarlega skilaboðakvóta.
 - **Aðgangurinn er þinn að stilla.** Hver sem hefur `BIFROST Full ori` (eða SUPER) getur opnað öll skilaboð á Bifröst
   skilaboðum. Sá sem hefur `BIFROST Read ori` sér aðeins eigin skilaboð. Gefðu `BIFROST Full ori` aðeins þeim sem

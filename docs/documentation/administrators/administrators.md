@@ -89,7 +89,8 @@ request log. Turn it on only while troubleshooting, and off again afterwards. Ch
 
 :::caution Be aware
 - **Retention is yours to set.** Use **Setup › Retention Policies**. **Bifrost Messages has no retention period
-  until you set one**, so messages are kept until you do.
+  until you set one**, so messages are kept until you do. **Enable Recommended Retention Policies** on Bifrost
+  Setup gives it three months when it has no policy yet.
 - **Keep at least 31 days** of Bifrost Messages if you use monthly message quotas.
 - **Access is yours to set.** Anyone with `BIFROST Full ori` (or SUPER) can open every message on Bifrost
   Messages. A holder of `BIFROST Read ori` sees only their own messages. Give `BIFROST Full ori` only to the people

@@ -16,7 +16,7 @@ Opnaðu hana úr listanum Uppsetning með hjálp, með **Uppsetningarleiðsögn*
 | **3. Auðkenni** | Birtist ekki: leiðsögnin fer beint af HTTP-skrefinu á leyfisskrefið. Skráðu auðkenni með **Leyndarmál** á Uppsetning Bifröst - sjá [Auðkennaskref](#credentials-step). |
 | **4. Leyfi** | Fer eftir umhverfinu - sjá [Leyfisskref](#licensing-step). |
 | **5. MCP-þjónustenging og heimild forrits** | Sýnir vefslóð MCP-þjónsins sem þú bætir við gervigreindarfulltrúann þinn, tengilinn sem kerfisstjóri (Altækur kerfisstjóri eða Forritsstjóri í Microsoft Entra) notar til að heimila Origo Bifrost-fyrirtækjaforritið og tengla á Bifröst-tenginguna í verslunum gervigreindarfulltrúa. |
-| **6. Uppsetningu lokið** | Veldu **Ljúka** til að samþykkja leyfissamninginn fyrir þetta fyrirtæki, skrá fyrirtækið hjá leyfisþjónustunni og, í raunumhverfi í skýinu á leyfistegundinni **Prufuleyfi**, virkja prufuna. Á áskrift virkjar **Ljúka** enga prufu. Í uppsetningu á staðnum, eða í DEV-viðbót í sandkassa í skýinu, samþykkir **Ljúka** leyfissamninginn, skráir fyrirtækið ekki hjá leyfisþjónustunni og virkjar prufuleyfi umhverfisins ef það hefur ekki verið virkjað. Í matsfyrirtæki utan raunumhverfis (fyrirtæki sem er merkt sem matsfyrirtæki og ber heiti sýnifyrirtækis frá Microsoft) samþykkir **Ljúka** ekki leyfissamninginn, skráir ekki fyrirtækið og virkjar ekkert prufuleyfi, enda er þess ekki þörf þar. Aðstoðaða uppsetningin er þá merkt sem lokið. |
+| **6. Uppsetningu lokið** | Veldu **Ljúka** til að samþykkja leyfissamninginn fyrir þetta fyrirtæki, skrá fyrirtækið hjá leyfisþjónustunni og, í raunumhverfi í skýinu á leyfistegundinni **Prufuleyfi**, virkja prufuna. Á áskrift virkjar **Ljúka** enga prufu. Í uppsetningu á staðnum, eða í DEV-viðbót í sandkassa í skýinu, samþykkir **Ljúka** leyfissamninginn, skráir fyrirtækið ekki hjá leyfisþjónustunni og virkjar prufuleyfi umhverfisins ef það hefur ekki verið virkjað. Í matsfyrirtæki utan raunumhverfis (fyrirtæki sem er merkt sem matsfyrirtæki og ber heiti sýnifyrirtækis frá Microsoft) samþykkir **Ljúka** ekki leyfissamninginn, skráir ekki fyrirtækið og virkjar ekkert prufuleyfi, enda er þess ekki þörf þar. Ef kveikt er á **Virkja ráðlagðar varðveislureglur** býr **Ljúka** þær einnig til og virkjar þær - sjá [Varðveislureglur](#retention-policies). Aðstoðaða uppsetningin er þá merkt sem lokið. |
 
 ### HTTP-skref {#http-step}
 
@@ -42,6 +42,19 @@ Auðkenni sem vantar eru aldrei villa, hvorki hér né á Uppsetning Bifröst �
 | **Á staðnum, eða DEV-viðbót í sandkassa í skýinu** | Prufuleyfi umhverfisins gildir í 90 daga eða fyrir 1.000 skilaboð, hvort sem kemur fyrr, og öll fyrirtæki umhverfisins deila því. **Virkja prufuleyfi** virkjar það í uppsetningunni sjálfri: ekkert er sent til leyfisþjónustunnar og engin notkun er tilkynnt. Aðgerðin sést þar til prufuleyfið hefur verið virkjað; ef þú velur hana ekki virkjar **Ljúka** prufuleyfið. **Virkjað þann** sýnir hvenær prufuleyfið byrjaði og **Staða** sýnir stöðu leyfis í umhverfinu. Prufuleyfi sem er útrunnið er ekki hægt að virkja aftur: veldu **Óska eftir leyfi** á Uppsetning Bifröst til að halda áfram. **Ljúka** lýkur óháð stöðu leyfis. |
 
 Sjá [Leyfi](/licensing/) um leyfislíkanið.
+
+### Varðveislureglur {#retention-policies}
+
+Annálstöflur Bifröst stækka þar til varðveisluregla hreinsar þær. Í síðasta skrefinu er boðið upp á **Virkja ráðlagðar varðveislureglur**. Slökkt er á því í hvert sinn sem leiðsögnin er opnuð. Þegar kveikt er á því býr **Ljúka** til þessar reglur í fyrirtækinu og virkjar þær:
+
+| Tafla | Geymt í |
+| --- | --- |
+| Bifröst skilaboð, Samþætting Bifröst og Tilkynning Bifröst | 3 mánuði |
+| Eyðingaskrá Bifröst | 6 mánuði |
+| Tímabundin geymsla fyrir skrár sem hlaðið er upp | 1 viku |
+| Annáll beiðna Bifröst | 1 mánuð |
+
+Virkri reglu sem fyrir er er ekki breytt. Óvirk regla sem hefur tímabil eða línur er virkjuð og tímabili hennar er ekki breytt. Þú getur aðeins kveikt á þessu með heimildasamstæðunni Retention Pol. Admin eða SUPER. Annars getur kerfisstjóri valið **Virkja ráðlagðar varðveislureglur** á [Uppsetningu Bifröst](/help/foundation/bifrost-setup/) síðar.
 
 ## Ábendingar
 
