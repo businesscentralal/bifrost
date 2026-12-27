@@ -21,7 +21,7 @@ Biddu aðstoðarmanninn að undirbúa og jafna bankaafstemmingu með Bifröst Fo
 Biddu aðstoðarmanninn að hefja bankaafstemmingu fyrir bankareikninginn og gefðu honum dagsetningu yfirlitsins. Bifröst endurnýtir opna afstemmingu reikningsins aðeins ef hún hefur engar yfirlitslínur; annars er ný afstemming stofnuð. Ef bankareikningurinn hefur **Innflutningssnið bankayfirlits** keyrir Bifröst þann innflutning þegar afstemmingin er hafin. Það hentar sniði sem sækir yfirlitið um bankatengingu. Bifröst tekur ekki við yfirlitsskrá. Ef snið reikningsins les skrá skaltu ekki byrja hjá aðstoðarmanninum: stofnaðu afstemminguna og lestu skrána inn í Business Central og biddu aðstoðarmanninn síðan að halda áfram með hana.
 
 :::tip[Dæmi um fyrirmæli]
-„Stofnaðu bankaafstemmingu fyrir bankareikninginn DOCSBANK með dagsetningu yfirlits 31. janúar 2027.“
+„Hefðu bankaafstemmingu fyrir bankareikninginn DOCSBANK með dagsetningu yfirlits 31. janúar 2027.“
 :::
 
 Opnaðu **Afstemming bankareikninga** í Business Central og athugaðu reikning, yfirlitsnúmer og dagsetningu. Þetta ferli er fyrir **Bankaafstemmingu**, ekki **Greiðslujöfnun**. Greiðsluafstemmingarbækur eru aðeins unnar í Business Central, ekki með aðstoðarmanninum.

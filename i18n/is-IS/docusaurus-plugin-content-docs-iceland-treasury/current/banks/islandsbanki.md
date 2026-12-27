@@ -84,7 +84,7 @@ greiddar.
 
 :::tip[Dæmi um fyrirmæli]
 
-„Stofnaðu bankaafstemmingu fyrir bankareikninginn BANK-01 með dagsetningu yfirlits 31. janúar 2027.“
+„Hefðu bankaafstemmingu fyrir bankareikninginn BANK-01 með dagsetningu yfirlits 31. janúar 2027.“
 
 :::
 
