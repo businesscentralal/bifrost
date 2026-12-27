@@ -119,7 +119,7 @@ Passwords, certificates and API keys do not carry over. Enter them once after th
 
 ## Step by step: import your first statement
 
-The assistant reads the reconciliation; you start the import itself on the bank reconciliation page.
+You can start the import on the bank reconciliation page, as in the steps below. An assistant can also start it: when you ask it to start a bank reconciliation for the bank account and give it the statement date, Bifröst fetches the statement from Landsbankinn with the account's import format. For an account statement (`LBI-FEED-IN`), the fetch reads from the day after the last posted statement to the statement date, and never later than yesterday. If the bank account has no posted statement, it reads one year back. An assistant that is connected from outside Business Central is not asked for a start date. In [Bifrost Chat](/language-models/chat/) inside Business Central, import the first statement of a bank account on the bank reconciliation page. See [Reconcile a bank account](/foundation/standard-processes/bank-reconciliation/).
 
 1. Open **Bifrost Iceland Treasury Setup** and check that the Landsbankinn row is enabled and that **Secrets** shows **Complete**.
 2. Open the bank account card in Business Central. Check that **Bank Account No.** is the Landsbankinn account and that **Bank Statement Import Format** is `LBI-FEED-IN`.
