@@ -97,7 +97,7 @@ prufuna tilheyra sömu leyfistegund.
 - **Lokun.** Tæmdur pottur hafnar köllum með villunni um uppurinn kvóta - nema leyfissamningur
   leigjandans kveði á um að potturinn skuli halda áfram. Þá halda köllin áfram, eru áfram talin og
   skila áfram viðvöruninni. Staðan sem gervigreindaraðstoðarmaður
-  les sýnir hvort tæmdur pottur lokar fyrir köll (sjá [Staða leyfisins skoðuð](#checking-the-licence)).
+  les fyrir leyfisstjóra sýnir hvort tæmdur pottur lokar fyrir köll (sjá [Staða leyfisins skoðuð](#checking-the-licence)).
 
 ## Áskrift {#subscription}
 
