@@ -80,11 +80,11 @@ Lykilorð og skírteini flytjast ekki. Skráðu þau einu sinni eftir skiptin.
 
 ## Skref fyrir skref: fyrsta yfirlitið
 
-Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
+Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér á eftir. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn og gefur honum dagsetningu yfirlitsins sækir Bifröst yfirlitið til Arion banka með innflutningssniði reikningsins. Lesið er frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann, eða þann fjölda daga sem skráður er fyrir innflutning færslna á bankareikningnum, ef fjöldi er skráður. Aðstoðarmaður sem tengist Business Central utan frá er ekki spurður um upphafsdagsetningu. Í [Bifröst-spjalli](/language-models/chat/) inni í Business Central skaltu flytja fyrsta yfirlit bankareiknings inn á síðu bankaafstemmingarinnar. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
 
 1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Arion banki sé virk og að **Leyndarmál** sýni **Fullskráð**.
 2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Arion banka og að **Innflutningssnið bankayfirlits** sé `ARION-FEED-IN`.
-3. Opnaðu **bankaafstemmingar**, veldu bankareikninginn og veldu **Lesa inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
+3. Opnaðu **Afstemming bankareikninga**, veldu bankareikninginn og veldu **Flytja inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
 
    :::tip[Dæmi um fyrirmæli]
 

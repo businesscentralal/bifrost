@@ -26,4 +26,5 @@ Choose the day after the last transaction you have already reconciled in Busines
   [Statement Import Summary](/help/iceland-treasury/statement-import-summary/) warns you.
 
 When the import runs in the background, for example from a routine, it cannot ask: it starts one year
-before the statement date.
+before the statement date. For an Arion banki account it starts the number of days set for transaction import on the
+bank account before the statement date instead, when a number is set.
