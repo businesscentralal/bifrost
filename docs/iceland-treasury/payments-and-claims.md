@@ -67,17 +67,23 @@ bank until it is paid, and where you see each step in Business Central.
 - **Bifröst checks whether the record is already being paid.** When a payment names a posted
   purchase invoice, a vendor or employee ledger entry, or a payment journal line, Bifröst looks for live
   payments of the same record before it calls the bank. It does so at every bank, for domestic and
-  foreign payments. A payment is live while it is **Pending**, or **Paid** and not yet posted, and it has
-  not been reversed.
+  foreign payments. A posted purchase invoice and its vendor ledger entry count as the same record. A
+  payment is live while it is **Pending**, or **Paid** and not marked **Posted** on the payment, and it
+  has not been reversed. **Posted** is filled in when the payment is posted through Bifröst (see
+  [Posting](#posting)); a paid payment that you post yourself stays live.
   - A ledger entry can be paid in parts. The request is refused when the live payments and the new
-    payment together are more than the remaining amount of the entry. When the payment and the entry are
-    in different currencies, any live payment of the entry refuses the new one.
-  - A payment journal line that is on a live payment is refused.
-  - Two payments in one request that pay the same record are counted together in the same way.
-  - One refused payment refuses the whole request, and nothing is sent to the bank. The refusal names the
-    live payment: the bank, the batch, the line and its status. Read the result of that payment first. If
-    the bank does not have it, [reverse its tracking record](/iceland-treasury/tracking-reversal/) and
-    send the payment again.
+    payment together are more than the remaining amount of the entry. When the new payment or a live
+    payment is in another currency than the entry, any live payment of the entry refuses the new one.
+  - A payment journal line that is on a live payment is refused. The ledger entries that the line is
+    applied to are checked in the same way.
+  - Payments in one request that pay the same ledger entry are counted together in the same way, and a
+    payment journal line can be named only once in a request.
+  - One refused payment refuses the whole request, and nothing is sent to the bank.
+  - When a live payment is the reason, the refusal names it: the bank, the batch, the line and its
+    status. Read the result of that payment first. If the bank does not have it,
+    [reverse its tracking record](/iceland-treasury/tracking-reversal/) and send the payment again. When
+    another payment of the same request is the reason, the refusal names that payment: remove one of the
+    two, or lower the amounts to what is owed.
   - A payment with the status **Error**, **Cancelled** or **Removed at bank** does not stop a new one.
   - When the bank has paid an entry and the posting of that payment was reversed afterwards, a new
     payment is refused, and a person decides what is owed.

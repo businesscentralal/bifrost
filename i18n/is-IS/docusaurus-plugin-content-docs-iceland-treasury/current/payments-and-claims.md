@@ -68,17 +68,23 @@ bankans þar til hún er greidd, og hvar þú sérð hvert skref í Business Cen
 - **Bifröst athugar hvort þegar er verið að greiða það sama.** Þegar greiðsla tilgreinir bókaðan
   innkaupareikning, lánardrottna- eða starfsmannafærslu eða línu í greiðslubók leitar Bifröst að virkum
   greiðslum fyrir það sama áður en kallað er á bankann. Það á við um alla banka, bæði innlendar og
-  erlendar greiðslur. Greiðsla er virk á meðan hún er **Óframkvæmd**, eða **Greidd** og ekki enn bókuð,
-  og hefur ekki verið bakfærð.
+  erlendar greiðslur. Bókaður innkaupareikningur og lánardrottnafærsla hans teljast það sama. Greiðsla er
+  virk á meðan hún er **Óframkvæmd**, eða **Greidd** og ekki merkt **Bókað** á greiðslunni, og hefur
+  ekki verið bakfærð. **Bókað** er fyllt út þegar greiðslan er bókuð með Bifröst (sjá
+  [Bókun](#posting)); greidd greiðsla sem þú bókar án Bifröst er áfram virk.
   - Færslu má greiða í hlutum. Beiðninni er hafnað þegar virku greiðslurnar og nýja greiðslan eru
-    samanlagt hærri en eftirstöðvar færslunnar. Þegar greiðslan og færslan eru ekki í sama gjaldmiðli
-    nægir ein virk greiðsla á færslunni til að nýju greiðslunni sé hafnað.
-  - Línu í greiðslubók sem er á virkri greiðslu er hafnað.
-  - Tvær greiðslur í sömu beiðni sem greiða það sama eru lagðar saman á sama hátt.
-  - Ef einni greiðslu er hafnað er allri beiðninni hafnað og ekkert er sent til bankans. Í höfnuninni
-    kemur fram hvaða greiðsla er virk: bankinn, bunkinn, línan og staða hennar. Lestu fyrst niðurstöðu
-    þeirrar greiðslu. Ef bankinn er ekki með hana skaltu
+    samanlagt hærri en eftirstöðvar færslunnar. Þegar nýja greiðslan eða virk greiðsla er í öðrum
+    gjaldmiðli en færslan nægir ein virk greiðsla á færslunni til að nýju greiðslunni sé hafnað.
+  - Línu í greiðslubók sem er á virkri greiðslu er hafnað. Færslurnar sem línan er jöfnuð við eru
+    athugaðar á sama hátt.
+  - Greiðslur í sömu beiðni sem greiða sömu færslu eru lagðar saman á sama hátt og línu í greiðslubók má
+    aðeins tilgreina einu sinni í hverri beiðni.
+  - Ef einni greiðslu er hafnað er allri beiðninni hafnað og ekkert er sent til bankans.
+  - Þegar virk greiðsla er ástæðan kemur hún fram í höfnuninni: bankinn, bunkinn, línan og staða hennar.
+    Lestu fyrst niðurstöðu þeirrar greiðslu. Ef bankinn er ekki með hana skaltu
     [bakfæra rakningarfærslu hennar](/iceland-treasury/tracking-reversal/) og senda greiðsluna aftur.
+    Þegar önnur greiðsla í sömu beiðni er ástæðan kemur sú greiðsla fram í höfnuninni: fjarlægðu aðra
+    þeirra eða lækkaðu upphæðirnar í það sem er útistandandi.
   - Greiðsla með stöðuna **Villa**, **Eytt** eða **Fjarlægð í banka** stöðvar ekki nýja greiðslu.
   - Þegar bankinn hefur greitt færslu og bókun þeirrar greiðslu var bakfærð eftir það er nýrri greiðslu
     hafnað og manneskja ákveður hvað er útistandandi.
