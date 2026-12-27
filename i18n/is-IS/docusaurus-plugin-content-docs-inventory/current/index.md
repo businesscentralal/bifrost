@@ -23,9 +23,9 @@ samsetningarpöntunum, vörubókum, vörufærslum og vöruspjaldinu.
 
 ## Hvað þú getur gert {#what-you-can-do}
 
-- **Flutt birgðir milli birgðageymslna.** Stofnaðu, losaðu, opnaðu aftur og bókaðu
+- **Flutt birgðir milli birgðageymslna.** Stofnaðu, gefðu út, opnaðu aftur og bókaðu
   flutningspantanir, forskoðaðu bókunina fyrst og lestu tölfræði þeirra.
-- **Sett saman vörur.** Stofnaðu samsetningarpantanir, endurnýjaðu línur þeirra, losaðu, opnaðu
+- **Sett saman vörur.** Stofnaðu samsetningarpantanir, endurnýjaðu línur þeirra, gefðu út, opnaðu
   aftur, forskoðaðu og bókaðu þær, og afturkallaðu bókaða samsetningu.
 - **Séð lotur, raðnúmer og pakka.** Lestu vörurakningu á skjalalínu eða opnar færslur vöru og sjáðu
   hve mikið er eftir af hverri lotu, hverju raðnúmeri eða pakka.
@@ -92,7 +92,7 @@ Hjálp uppsetningarsíðunnar segir nánar frá: [Uppsetning birgða](/help/inve
 - **Bókun er sérstök heimild.** Til að bóka flutnings- og samsetningarpantanir, bóka eða forskoða
   endurflokkunar- og endurmatsbækur, keyra kostnaðarleiðréttingu og bóka birgðakostnað í fjárhag þarf
   `BIFROST InvPost ori` til viðbótar við lestrar- og skrifheimildirnar. Samþætting getur stofnað og
-  losað skjöl án þess að geta bókað þau.
+  gefið út skjöl án þess að geta bókað þau.
 - **Slökkva má á hverju sviði.** Svið sem slökkt er á í **Uppsetning birgða** er ekki á lista
   aðstoðarmanna í því fyrirtæki. Rofinn stýrir því hvað er sýnt; heimildir Business Central
   stýra aðgangi þegar aðgerð er kölluð.

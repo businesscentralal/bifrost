@@ -20,8 +20,8 @@ viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 ## Hvað þú getur gert {#what-you-can-do}
 
 - **Breytt föstu ferli í keðju.** Keðja er listi af skrefum, hvert þeirra aðgerð í Business Central,
-  þar sem svar eins skrefs nærir það næsta: finndu pantanir sem eru komnar fram yfir dagsetningu, losaðu
-  þær og láttu réttan aðila vita. Enginn kóði.
+  þar sem svar eins skrefs nærir það næsta: finndu pantanir sem eru komnar fram yfir dagsetningu, gefðu
+  þær út og láttu réttan aðila vita. Enginn kóði.
 - **Keyrt hana þegar hún á að keyra.** Með **Keyra núna**, eftir tímaáætlun í gegnum vinnsluröðina, eða
   þegar aðstoðarmaður eða annað kerfi biður um það.
 - **Hætt að vakta vinnsluröðina.** Bifröst stjórnandi hefur eftirlit með vinnsluraðafærslum, endurræsir

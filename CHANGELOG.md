@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland DocEx incoming documents, UBL rendering, English and Icelandic, and the 28.0.3 release notes: a despatch advice without a value it cannot be written without is refused, and the page lists the values for Peppol BIS 3.0 and Peppol BIS 2.0. No new object IDs.
+- Inventory and Orchestrator, Icelandic only: releasing an order is "gefa út", as in Business Central, and the help of Inventory Setup names the area **Eigindir** (Attributes). No English page changes. No new object IDs.
 - Bank account reconciliation guide and the Iceland Treasury statement import guide and five bank pages, Icelandic only: the example prompt for starting a bank reconciliation uses the same verb as the text around it and as the English prompt ("Hefðu bankaafstemmingu"). No English page changes. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic (Closes #763): an invoice or credit note in Peppol BIS 3.0 carries the registered name of the supplier and the customer, or the party's ordinary name when no registered name is supplied. When a party has neither name, the document is still rendered, and the answer warns about it. In Peppol BIS 2.0 and IS e-reikningur BII1 the registered name is written only when it is supplied. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic, and the 28.0.3 release notes (Closes #766): a despatch advice needs no currency from version 28.0.3; a currency that is supplied is accepted, but not checked and not written to the file. The other documents still need a currency when you supply the data, and an order made straight from a purchase order takes that order's currency. No new object IDs.

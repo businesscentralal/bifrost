@@ -157,6 +157,10 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   önnur skjöl þarf áfram að gefa upp gjaldmiðil þegar gögnin koma frá þér. Pöntun sem er mynduð beint úr
   innkaupapöntun í Business Central fær gjaldmiðil innkaupapöntunarinnar, eða staðbundna gjaldmiðilinn þegar
   innkaupapöntunin tilgreinir engan.
+- **Afhendingarseðill þarf þessi gildi** (frá útgáfu 28.0.3). Á Peppol BIS 3.0 sniði: rafrænt heimilisfang
+  viðskiptamannsins og í hverri línu afhent magn, einingu þess, vörunúmer seljanda og númer pöntunarlínunnar
+  sem er afhent. Á Peppol BIS 2.0 sniði: afhent magn í hverri línu. Afhendingarseðli sem vantar eitthvert
+  þessara gilda er hafnað, í höfnuninni kemur fram hvert gildi sem vantar og ekkert er myndað eða vistað.
 - Yfirlit og greiðslutilkynning eru aðeins til á Peppol BIS 3.0 sniði. Peppol BIS 2.0 og IS e-reikningur BII1
   er hafnað áður en nokkuð er skrifað eða vistað.
 - Reikningssvar getur verið á Peppol BIS 3.0 eða Peppol BIS 2.0 sniði. IS e-reikningur BII1 er hafnað á sama

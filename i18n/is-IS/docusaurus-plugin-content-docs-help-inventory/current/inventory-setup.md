@@ -25,7 +25,7 @@ Reitirnir birtast í þessari röð:
 
 | Reitur | Kveikir eða slekkur á |
 | --- | --- |
-| **Eiginleikar** | Lestri vörueiginda, eigindagildum á vörum og skilgreiningu nýrra eiginda. |
+| **Eigindir** | Lestri vörueiginda, eigindagildum á vörum og skilgreiningu nýrra eiginda. |
 | **Flutningspantanir** | Stofnun, losun, enduropnun, forskoðun og bókun flutningspantana og tölfræði þeirra. |
 | **Samsetning** | Stofnun, endurnýjun, losun, enduropnun, forskoðun og bókun samsetningarpantana, tölfræði þeirra og afturköllun bókaðra samsetninga. |
 | **Frátektir** | Lestri, stofnun og afturköllun frátekta, sjálfvirkri frátekt sölulínu og lestri pöntunarrakningarkeðju línu. |
@@ -76,7 +76,7 @@ eða kostnaðarauka. Til að slökkva á sviði skaltu taka hakið úr reitnum �
 | **Vörurakning** | Að minnsta kosti ein vara notar rakningarkóða. |
 | **Kostnaðarauki** | Að minnsta kosti einn kostnaðarauki er uppsettur. |
 | **Birgðatímabil** | Að minnsta kosti eitt birgðatímabil er uppsett. |
-| **Eiginleikar**, **Frátektir**, **Birgðatalning**, **Kostnaður**, **Endurflokkun**, **Vörujöfnun**, **Vöruverð**, **Vörutilvísun**, **Framboð**, **Vöruskipti**, **Vöruflokkur**, **Innkaupaskil**, **Vörulistavörur** og **Áætlun** | Fyrirtækið á að minnsta kosti eina vöru. |
+| **Eigindir**, **Frátektir**, **Birgðatalning**, **Kostnaður**, **Endurflokkun**, **Vörujöfnun**, **Vöruverð**, **Vörutilvísun**, **Framboð**, **Vöruskipti**, **Vöruflokkur**, **Innkaupaskil**, **Vörulistavörur** og **Áætlun** | Fyrirtækið á að minnsta kosti eina vöru. |
 
 Þegar sviði er haldið óvirku segir ástæðan hvað vantar, til dæmis að engin flutningsstaðsetning sé
 uppsett eða að fyrirtækið eigi engar vörur.
