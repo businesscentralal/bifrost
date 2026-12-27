@@ -26,8 +26,8 @@ Reitirnir birtast í þessari röð:
 | Reitur | Kveikir eða slekkur á |
 | --- | --- |
 | **Eigindir** | Lestri vörueiginda, eigindagildum á vörum og skilgreiningu nýrra eiginda. |
-| **Flutningspantanir** | Stofnun, losun, enduropnun, forskoðun og bókun flutningspantana og tölfræði þeirra. |
-| **Samsetning** | Stofnun, endurnýjun, losun, enduropnun, forskoðun og bókun samsetningarpantana, tölfræði þeirra og afturköllun bókaðra samsetninga. |
+| **Flutningspantanir** | Stofnun, útgáfu, enduropnun, forskoðun og bókun flutningspantana og tölfræði þeirra. |
+| **Samsetning** | Stofnun, endurnýjun, útgáfu, enduropnun, forskoðun og bókun samsetningarpantana, tölfræði þeirra og afturköllun bókaðra samsetninga. |
 | **Frátektir** | Lestri, stofnun og afturköllun frátekta, sjálfvirkri frátekt sölulínu og lestri pöntunarrakningarkeðju línu. |
 | **Vörurakning** | Lestri lotu-, rað- og pakkarakningar á línu eða vöru, og eftirstandandi magni á hverja lotu, raðnúmer eða pakka. |
 | **Birgðatalning** | Útreikningi, skráningu, forskoðun og bókun birgðatalningarbóka. |
