@@ -14,7 +14,7 @@ staðlaða innfærslu í Business Central.
 ## Áður en þú byrjar
 
 - Bankinn er settur upp á [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/) (sjá [Uppsetning](/iceland-treasury/#set-it-up)).
-- Bankareikningurinn í Business Central hefur **Innflutningssnið bankayfirlits** bankans og **bankareikningsnúmer** hans.
+- Bankareikningurinn í Business Central hefur **Innflutningssnið bankayfirlits** bankans og reikningsnúmerið í bankanum í **Númer bankareiknings**.
 - Þú hefur heimildasamstæðuna `BIFROST TStmt ori` eða `BIFROST Full ori`.
 
 ## Skref
@@ -180,7 +180,7 @@ sem þú lest, svo þú þarft ekki að merkja neitt handvirkt. Sjá [Greiðslur
 - Yfirlit er aðeins fært inn í bankaafstemminguna; Bifröst bókar það ekki.
 - Aðvörun á samantektinni stöðvar ekki innfærsluna. Berðu saman reiknuðu stöðuna og stöðuna frá bankanum áður en þú bókar.
 - Innfærsla sendir ekkert til bankans; hún les aðeins.
-- Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér að ofan. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn sækir Bifröst yfirlitið til bankans með innflutningssniði reikningsins. Fyrir bankareikning hjá Arion banka, Íslandsbanka, Kviku banka, Landsbankanum eða sparisjóði er lesið frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann, eða hjá Arion banka þann fjölda daga sem skráður er fyrir innflutning færslna á bankareikningnum ef hann er skráður. Þá er ekki spurt um upphafsdagsetningu. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
+- Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér að ofan. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn og gefur honum dagsetningu yfirlitsins sækir Bifröst yfirlitið til bankans með innflutningssniði reikningsins. Fyrir reikningsyfirlit frá Arion banka, Íslandsbanka, Kviku banka, Landsbankanum eða sparisjóði er lesið frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann, eða hjá Arion banka þann fjölda daga sem skráður er fyrir innflutning færslna á bankareikningnum ef hann er skráður. Aðstoðarmaður sem tengist utan frá Business Central er ekki spurður um upphafsdagsetningu. Í [Bifröst-spjalli](/language-models/chat/) inni í Business Central skaltu flytja fyrsta yfirlit bankareiknings inn á síðu bankaafstemmingarinnar. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
 
 ## Næstu skref
 
