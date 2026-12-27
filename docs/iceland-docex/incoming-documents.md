@@ -148,6 +148,10 @@ despatch advices, and statements and remittance advices. A purchase order can be
 - **A despatch advice has two formats.** You can write it as Peppol BIS 3.0, which is used when you name no
   format, or as Peppol BIS 2.0. IS e-reikningur BII1 has no despatch advice: a request for one is refused before
   anything is written or stored.
+- **A despatch advice needs no currency** (from version 28.0.3), in Peppol BIS 3.0 or Peppol BIS 2.0. If you supply
+  one, it is accepted, but it is not checked and not written to the file. For every other document, a currency is
+  still required when you supply the data yourself. An order made straight from a purchase order in Business
+  Central takes the currency of that purchase order, or the local currency when the purchase order names none.
 - A statement and a remittance advice exist only as Peppol BIS 3.0. Peppol BIS 2.0 and IS e-reikningur BII1
   are refused before anything is written or stored.
 - An invoice response can be Peppol BIS 3.0 or Peppol BIS 2.0. IS e-reikningur BII1 is refused the same way,
