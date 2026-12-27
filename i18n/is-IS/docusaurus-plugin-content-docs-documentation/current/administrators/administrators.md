@@ -70,7 +70,8 @@ og aðgang.
 - **[Bifröst skilaboð](/help/foundation/bifrost-messages/)** (**Skilaboð › Bifröst skilaboð**) geyma hvert kall sem
   Bifröst fær, með beiðninni, svarinu og kallandanum, og geyma því þau gögn sem köllin skiluðu.
 - **[Annáll beiðna](/help/foundation/bifrost-request-log/)** (**Skilaboð › Annáll beiðna**) geymir köllin sem Bifröst
-  forrit gera til annarra kerfa, hulin nema villuleitarstilling sé á. Hann fær sjálfkrafa eins mánaðar varðveislureglu.
+  forrit gera til annarra kerfa, hulin nema villuleitarstilling sé á. Hann fær eins mánaðar varðveislureglu þegar kerfisstjóri opnar
+  **Varðveislureglur** á Uppsetningu Bifröst eða virkjar ráðlögðu reglurnar.
 
   ![Annáll beiðna Bifröst](/img/guides/is-is/request-log.png)
 
@@ -90,7 +91,8 @@ annál beiðna. Kveiktu aðeins á henni meðan villuleitað er, og slökktu aft
 
 :::caution Athugaðu
 - **Varðveislan er þín að stilla.** Notaðu **Uppsetning › Varðveislureglur**. **Bifröst skilaboð hafa ekkert
-  varðveislutímabil fyrr en þú setur það**, svo skilaboð eru geymd þangað til.
+  varðveislutímabil fyrr en þú setur það**, svo skilaboð eru geymd þangað til. **Virkja ráðlagðar
+  varðveislureglur** á Uppsetningu Bifröst gefur þeim þrjá mánuði ef engin regla er til fyrir þau.
 - **Geymdu að minnsta kosti 31 dag** af Bifröst skilaboðum ef þú notar mánaðarlega skilaboðakvóta.
 - **Aðgangurinn er þinn að stilla.** Hver sem hefur `BIFROST Full ori` (eða SUPER) getur opnað öll skilaboð á Bifröst
   skilaboðum. Sá sem hefur `BIFROST Read ori` sér aðeins eigin skilaboð. Gefðu `BIFROST Full ori` aðeins þeim sem

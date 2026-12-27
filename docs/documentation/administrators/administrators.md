@@ -71,7 +71,8 @@ and access.
 - **[Bifrost Messages](/help/foundation/bifrost-messages/)** (**Messages › Bifrost Messages**) keeps every call
   Bifröst receives, with the request, the response and the caller, so it holds whatever data those calls returned.
 - **[Request Log](/help/foundation/bifrost-request-log/)** (**Messages › Request Log**) keeps the calls Bifröst apps
-  make to other systems, masked unless debug mode is on. It is given a one-month retention policy automatically.
+  make to other systems, masked unless debug mode is on. It gets a one-month retention policy when an administrator opens
+  **Retention Policies** from Bifrost Setup or enables the recommended policies.
 
   ![Bifrost Request Log](/img/guides/en-us/request-log.png)
 
@@ -89,7 +90,8 @@ request log. Turn it on only while troubleshooting, and off again afterwards. Ch
 
 :::caution Be aware
 - **Retention is yours to set.** Use **Setup › Retention Policies**. **Bifrost Messages has no retention period
-  until you set one**, so messages are kept until you do.
+  until you set one**, so messages are kept until you do. **Enable Recommended Retention Policies** on Bifrost
+  Setup gives it three months when it has no policy yet.
 - **Keep at least 31 days** of Bifrost Messages if you use monthly message quotas.
 - **Access is yours to set.** Anyone with `BIFROST Full ori` (or SUPER) can open every message on Bifrost
   Messages. A holder of `BIFROST Read ori` sees only their own messages. Give `BIFROST Full ori` only to the people

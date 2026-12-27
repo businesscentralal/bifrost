@@ -16,7 +16,7 @@ Open it from the Assisted Setup list, from **Setup Wizard** on Bifrost Setup, or
 | **3. Credentials** | Not shown: the wizard goes from the HTTP step to the licensing step. Enter credentials from **Secrets** on Bifrost Setup - see [Credentials step](#credentials-step). |
 | **4. Licensing** | Depends on the environment - see [Licensing step](#licensing-step). |
 | **5. MCP server connection** | Shows the MCP server URL to add to your AI agent, the link an administrator (Global Administrator or Application Administrator in Microsoft Entra) uses to authorise the Origo Bifrost enterprise application, and links to the Bifröst connector in the AI agent stores. |
-| **6. Finish** | Choose **Finish** to approve the license agreement for this company, register the company with the licensing service and, in an online production environment on the **Trial** license type, activate the trial. On Subscription, **Finish** activates no trial. On an on-premises installation, or a DEV extension in an online sandbox, **Finish** approves the license agreement, does not register the company with the licensing service, and starts the trial of the environment if it has not been started. In an evaluation company outside production (a company that is marked as an evaluation company and has the name of a Microsoft demonstration company), **Finish** does not approve the license agreement, register the company or start a trial, because none of that is required there. The assisted setup is then marked as complete. |
+| **6. Finish** | Choose **Finish** to approve the license agreement for this company, register the company with the licensing service and, in an online production environment on the **Trial** license type, activate the trial. On Subscription, **Finish** activates no trial. On an on-premises installation, or a DEV extension in an online sandbox, **Finish** approves the license agreement, does not register the company with the licensing service, and starts the trial of the environment if it has not been started. In an evaluation company outside production (a company that is marked as an evaluation company and has the name of a Microsoft demonstration company), **Finish** does not approve the license agreement, register the company or start a trial, because none of that is required there. If **Enable recommended retention policies** is turned on, **Finish** also creates and enables them - see [Retention policies](#retention-policies). The assisted setup is then marked as complete. |
 
 ### HTTP step
 
@@ -42,6 +42,19 @@ Missing credentials are never an error here or on Bifrost Setup — a credential
 | **On-premises, or a DEV extension in an online sandbox** | The trial of the environment is 90 days or 1,000 messages, whichever comes first, shared by every company in the environment. **Activate Trial** starts it on the installation itself: nothing is sent to the licensing service, and no usage is reported. The action is shown until the trial has been started; if you do not choose it, **Finish** starts the trial. **Activated On** shows when the trial started, and **Status** shows the license state of the environment. A trial that has expired cannot be started again: choose **Request License** on Bifrost Setup to continue. **Finish** completes whatever the license state is. |
 
 See [Licensing](/licensing/) for the license model.
+
+### Retention policies
+
+The Bifröst log tables grow until a retention policy cleans them up. The last step offers **Enable recommended retention policies**. It is off each time the wizard opens. When it is on, **Finish** creates and enables these policies in the company:
+
+| Table | Kept for |
+| --- | --- |
+| Bifrost Message, Bifrost Integration and Bifrost Note | 3 months |
+| Bifrost Delete Log | 6 months |
+| Temporary storage for uploaded files | 1 week |
+| Bifrost Request Log | 1 month |
+
+A policy that is already enabled is kept as it is. A disabled policy that has a period or lines is enabled, and its period is not changed. A disabled policy with neither is left as it is. You can turn the option on only with the Retention Pol. Admin permission set or SUPER. Without it, an administrator can choose **Enable Recommended Retention Policies** on [Bifrost Setup](/help/foundation/bifrost-setup/) later.
 
 ## Tips
 
