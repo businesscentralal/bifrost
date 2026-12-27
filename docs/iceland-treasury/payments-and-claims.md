@@ -61,9 +61,26 @@ bank until it is paid, and where you see each step in Business Central.
 - **One withdrawal for the batch.** The bank can take the batch total from the paying account in one
   withdrawal (one statement line), or one withdrawal per payment (one line each, the default).
 - **What the payment is for.** A payment can name the Business Central record it pays: a posted purchase
-  invoice, a vendor or customer ledger entry, a vendor, a payment journal line, a G/L account or a bank
-  account. Bifröst checks that the record exists before it calls the bank, and keeps it on the payment.
-  It is never sent to the bank.
+  invoice, a vendor or employee ledger entry, a payment journal line, a vendor, a customer, an employee,
+  a G/L account or a bank account. Bifröst checks that the record exists before it calls the bank, and
+  keeps it on the payment. It is never sent to the bank.
+- **Bifröst checks whether the record is already being paid.** When a payment names a posted
+  purchase invoice, a vendor or employee ledger entry, or a payment journal line, Bifröst looks for live
+  payments of the same record before it calls the bank. It does so at every bank, for domestic and
+  foreign payments. A payment is live while it is **Pending**, or **Paid** and not yet posted, and it has
+  not been reversed.
+  - A ledger entry can be paid in parts. The request is refused when the live payments and the new
+    payment together are more than the remaining amount of the entry. When the payment and the entry are
+    in different currencies, any live payment of the entry refuses the new one.
+  - A payment journal line that is on a live payment is refused.
+  - Two payments in one request that pay the same record are counted together in the same way.
+  - One refused payment refuses the whole request, and nothing is sent to the bank. The refusal names the
+    live payment: the bank, the batch, the line and its status. Read the result of that payment first. If
+    the bank does not have it, [reverse its tracking record](/iceland-treasury/tracking-reversal/) and
+    send the payment again.
+  - A payment with the status **Error**, **Cancelled** or **Removed at bank** does not stop a new one.
+  - When the bank has paid an entry and the posting of that payment was reversed afterwards, a new
+    payment is refused, and a person decides what is owed.
 - **Foreign payments need a Central Bank category key** (*flokkunarlykill*) for each payment, which
   tells the Central Bank of Iceland what the payment is for. Landsbankinn takes the three-letter keys,
   for example `VAR` for goods, `THJ` for services, `INN` for a transfer to an account in your own name
