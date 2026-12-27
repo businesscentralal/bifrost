@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland annual returns guide, English and Icelandic: a wage statement gets a missing fund kennitala from the skilagrein.is fund list, and a refused build lists every payslip and fund to correct. No new object IDs.
 - Quality Management, *Separate, move or return inspected stock*, English and Icelandic: a transfer can name the destination bin.
 - App overview pages, English and Icelandic: the pages of CSP, Dimensions, Iceland, Iceland Treasury, Inventory, Projects, Subcontracting and Warehouse name Bifröst Foundation 28.0.26.0 as the lowest version, which is what each app requires now. The Inventory and Warehouse pages name Business Central 28.0 as the lowest version, and the Subcontracting overview and user scenarios name Business Central 29.0 and no longer describe an installation on 28.5. The Projects listing page says in *How it works* that the domains are turned on. No new object IDs.
 - Attachments storage setup, English and Icelandic: two pictures in each language (the empty setup page and the first step of the file account guide) are cropped at the top to the same size as the other pictures of the guide, so the cut line of page chrome above the page title is gone. No text changes. No new object IDs.
