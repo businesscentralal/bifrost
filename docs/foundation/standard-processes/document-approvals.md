@@ -21,18 +21,29 @@ Ask your administrator to check the following:
 
 - **Enable a Business Central approval workflow** for each document type whose posting must require approval. For example, enable the **Purchase Invoice Approval Workflow** from **Workflows** for purchase invoices. Even if Bifröst creates the approval entries, do not rely on the entries alone to prevent posting without an enabled workflow.
 - **Approval users:** the requester and each approver must be set up in Business Central's **Approval User Setup**. Check the approver assignments, the order in which approval is needed, and the purchase or sales approval limits in local currency. An approver's limit must cover the amount assigned to them, unless unlimited approval is enabled.
-- **Document and workflow setup:** agree which documents require approval. Bifröst supports sales documents, purchase documents and incoming documents. A request that belongs to a standard Business Central workflow continues to follow that workflow.
+- **Document and workflow setup:** agree which documents require approval. Bifröst supports sales documents, purchase documents and incoming documents. A request sent with the standard Business Central action follows the workflow and goes to the approver it names. A request sent through Bifröst goes to the approver the sender names instead.
 - **Bifröst access:** complete [Bifrost Setup](/help/foundation/bifrost-setup/) and give users the [permissions](/documentation/end-customers/permissions/) needed for their work and the related documents.
 
 | Permission or role | What it allows |
 |---|---|
 | **Approval Admin** | Sending and cancelling approval requests through Bifröst. For sending, the requester also needs permission to change the document. |
 | **Approval Log Read** | Reading the Bifröst approval log, subject to access to the related document. |
-| Assigned approver or **Approval Administrator** in **Approval User Setup** | Approving, rejecting or delegating an open entry. Having Approval Admin or having sent the request does not by itself make you its approver. |
+| Assigned approver or **Approval Administrator** in **Approval User Setup** | Approving, rejecting or delegating an open entry. Having Approval Admin or having sent the request does not by itself make you its approver, but a sender with Approval Admin can name themselves as the approver. |
 
 ![A purchase invoice approval workflow enabled in the Workflows list.](/img/guides/en-us/document-approvals-workflow.png)
 
 ![Approval Admin and Approval Log Read permission sets in Business Central.](/img/guides/en-us/document-approvals-permissions.png)
+
+### For administrators: who can choose the approver {#who-can-choose-the-approver}
+
+The **Approval Admin** permission set lets a user decide who approves a document. Consider the following before you assign it:
+
+- **The sender chooses the approver.** A user with Approval Admin can name any user in **Approval User Setup** when sending a document for approval through Bifröst, including themselves. The approver that a Business Central approval workflow names is then not asked.
+- **Approval limits are checked when the request is sent.** For sales and purchase documents, the limit of the named approver must cover the amount, or the approver must have unlimited approval. Otherwise the request is refused. If you name yourself, your own limit applies.
+  - The limit is compared with the amount of each approval, not with the document total. When a request covers selected lines, only those lines count.
+  - Incoming documents have no approval-limit check.
+  - When an entry is delegated through Bifröst, the new approver must be in **Approval User Setup**, but their limit is not checked. Choose delegates with that in mind.
+- **Give Approval Admin only to people who may both choose the approver and approve the document themselves.** Users who only send and approve through the Business Central workflow do not need it. An entry can be approved by its assigned approver or by a user marked **Approval Administrator** in **Approval User Setup**, and neither needs the permission set to approve.
 
 ## Request approval
 
@@ -58,7 +69,7 @@ Bifröst records the request and its context in the approval log. Sending for ap
 
 ### Choose how to route approval
 
-Bifröst can assign several approvals to the same document. You can combine approvals for selected lines with an approval for the total instead of assigning the entire document to a single approver or using fixed workflow assignments.
+Bifröst can assign several approvals to the same document. You can combine approvals for selected lines with an approval for the total instead of assigning the entire document to a single approver. The sender names the approvers for each request; the approver named in a workflow is not asked.
 
 | Routing | Example |
 |---|---|

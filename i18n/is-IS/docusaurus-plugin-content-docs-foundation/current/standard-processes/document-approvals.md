@@ -21,18 +21,29 @@ Biddu kerfisstjóra að yfirfara eftirfarandi:
 
 - **Virkjaðu samþykktarverkflæði í Business Central** fyrir hverja skjalategund sem þarf að samþykkja fyrir bókun. Fyrir innkaupareikninga skaltu til dæmis virkja samþykktarverkflæði innkaupareikninga á síðunni **Verkflæði**. Jafnvel þegar Bifröst stofnar samþykktarfærslurnar skaltu ekki treysta á að þær einar stöðvi bókun án virks verkflæðis.
 - **Samþykktarnotendur:** bæði sendandi og allir samþykkjendur þurfa að vera skráðir á síðunni **Notandauppsetning samþykktar** í Business Central. Athugið hverjum er úthlutað samþykkt, í hvaða röð samþykkja á og hver samþykktarmörk innkaupa eða sölu eru í staðbundinni mynt. Heimild samþykkjanda þarf að ná yfir fjárhæðina sem honum er falin, nema ótakmörkuð samþykkt sé virk.
-- **Uppsetning skjala og verkflæðis:** ákveðið hvaða skjöl þurfa samþykki. Bifröst styður söluskjöl, innkaupaskjöl og innkomin skjöl. Beiðni sem tilheyrir hefðbundnu verkflæði Business Central fylgir áfram því verkflæði.
+- **Uppsetning skjala og verkflæðis:** ákveðið hvaða skjöl þurfa samþykki. Bifröst styður söluskjöl, innkaupaskjöl og innkomin skjöl. Beiðni sem er send með hefðbundinni aðgerð í Business Central fylgir verkflæðinu og fer til samþykkjandans sem þar er tilgreindur. Beiðni sem er send með Bifröst fer hins vegar til þess samþykkjanda sem sendandinn tilgreinir.
 - **Aðgangur að Bifröst:** ljúkið [uppsetningu Bifröst](/help/foundation/bifrost-setup/) og veitið notendum þær [heimildir](/documentation/end-customers/permissions/) sem þeir þurfa fyrir vinnuna og tengd skjöl.
 
 | Heimildasamstæða eða hlutverk | Það sem heimildin nær til |
 |---|---|
 | **Samþykktarstjórnun** | Að senda og afturkalla samþykktarbeiðnir með Bifröst. Við sendingu þarf sendandi einnig heimild til að breyta skjalinu. |
 | **Samþykktarannáll - Lesaðgangur** | Að lesa samþykktarskrá Bifröst, með fyrirvara um aðgang að tengdu skjali. |
-| Tilgreindur samþykkjandi eða notandi merktur **Samþykktastjórnandi** í notandauppsetningu samþykktar | Að samþykkja, hafna eða úthluta opinni færslu á annan notanda. Samþykktarstjórnun eða það að hafa sent beiðnina veitir ekki eitt og sér rétt til að samþykkja hana. |
+| Tilgreindur samþykkjandi eða notandi merktur **Samþykktastjórnandi** í notandauppsetningu samþykktar | Að samþykkja, hafna eða úthluta opinni færslu á annan notanda. Samþykktarstjórnun eða það að hafa sent beiðnina veitir ekki eitt og sér rétt til að samþykkja hana, en sendandi með Samþykktarstjórnun getur tilgreint sjálfan sig sem samþykkjanda. |
 
 ![Virkt samþykktarverkflæði innkaupareikninga í verkflæðislistanum.](/img/guides/is-is/document-approvals-workflow.png)
 
 ![Heimildasamstæðurnar Samþykktarstjórnun og Samþykktarannáll - Lesaðgangur í Business Central.](/img/guides/is-is/document-approvals-permissions.png)
+
+### Fyrir kerfisstjóra: hver getur valið samþykkjanda {#who-can-choose-the-approver}
+
+Með heimildasamstæðunni **Samþykktarstjórnun** getur notandi ákveðið hver samþykkir skjal. Hafðu eftirfarandi í huga áður en þú úthlutar henni:
+
+- **Sendandinn velur samþykkjandann.** Notandi með Samþykktarstjórnun getur tilgreint hvaða notanda sem er á síðunni **Notandauppsetning samþykktar** þegar hann sendir skjal til samþykktar með Bifröst, einnig sjálfan sig. Samþykkjandinn sem samþykktarverkflæði Business Central tilgreinir er þá ekki spurður.
+- **Samþykktarmörk eru athuguð þegar beiðnin er send.** Í sölu- og innkaupaskjölum þurfa samþykktarmörk tilgreinds samþykkjanda að ná yfir fjárhæðina, nema ótakmörkuð samþykkt sé virk. Annars er beiðninni hafnað. Ef þú tilgreinir þig gilda þín eigin samþykktarmörk.
+  - Mörkin eru borin saman við fjárhæð hverrar samþykktar, ekki heildarfjárhæð skjalsins. Þegar beiðni nær aðeins til valinna lína teljast eingöngu þær línur með.
+  - Samþykktarmörk eru ekki athuguð fyrir innkomin skjöl.
+  - Þegar færslu er úthlutað á annan notanda með Bifröst þarf nýi samþykkjandinn að vera skráður á síðunni **Notandauppsetning samþykktar**, en samþykktarmörk hans eru ekki athuguð. Hafðu það í huga þegar þú velur hver tekur við færslunni.
+- **Veittu Samþykktarstjórnun aðeins þeim sem mega bæði velja samþykkjandann og samþykkja skjalið sjálfir.** Notendur sem senda og samþykkja eingöngu í gegnum verkflæði Business Central þurfa hana ekki. Tilgreindur samþykkjandi færslu eða notandi merktur **Samþykktastjórnandi** á síðunni **Notandauppsetning samþykktar** getur samþykkt hana og hvorugur þarf heimildasamstæðuna til þess.
 
 ## Óska eftir samþykki {#request-approval}
 
@@ -58,7 +69,7 @@ Bifröst skráir beiðnina og samhengi hennar í samþykktarskrána. Skjalið er
 
 ### Velja hver samþykkir og í hvaða röð {#choose-how-to-route-approval}
 
-Bifröst getur úthlutað fleiri en einni samþykkt fyrir sama skjal. Þú getur látið samþykkja valdar línur og heildarfjárhæðina í sitt hvoru lagi í stað þess að fela einum samþykkjanda allt skjalið eða fylgja fastri úthlutun úr verkflæði.
+Bifröst getur úthlutað fleiri en einni samþykkt fyrir sama skjal. Þú getur látið samþykkja valdar línur og heildarfjárhæðina í sitt hvoru lagi í stað þess að fela einum samþykkjanda allt skjalið. Sendandinn tilgreinir samþykkjendur í hverri beiðni og samþykkjandinn sem verkflæði tilgreinir er ekki spurður.
 
 | Leið | Dæmi |
 |---|---|
