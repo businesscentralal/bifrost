@@ -77,7 +77,7 @@ published into an online production environment uses this AppSource display.
 | Licensing | **Setup Wizard** | Opens the [Setup Wizard](/help/foundation/bifrost-setup-wizard/). |
 | | **Sync** | Reports pending usage to the licensing service and refreshes the license status. The daily background task only reports usage. |
 | | **Revoke EULA Approval** | Withdraws the license agreement approval for this company; calls are refused until the wizard is run again. |
-| | **Connection Status** | Shown for an AppSource installation on Business Central online, including a DEV extension in online production. Hidden for an on-premises installation and for a DEV extension in an online sandbox. Whether the licensing service can be reached, which connection secrets are available, whether an exhausted pool blocks messages, and the purchased and reported totals of the tenant. |
+| | **Connection Status** | Shown for an AppSource installation on Business Central online, including a DEV extension in online production. Hidden for an on-premises installation and for a DEV extension in an online sandbox. Shows the environment, whether the connection secrets can be read, and which of them are present. |
 | | **License Usage** | Shown and hidden in the same cases as **Connection Status**. The usage entries of your tenant - see [Bifrost Usage Entries](/help/foundation/license-usage/). |
 | Actions | **Start Setup Mode…** | Opens the **Setup Mode** wizard - see [Setup Mode](#setup-mode). Bifröst administrators only. |
 | Connectors | **Anthropic Claude**, **Microsoft Copilot**, **OpenAI ChatGPT** | Open the Bifröst connector in each AI assistant's store. |

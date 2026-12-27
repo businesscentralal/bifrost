@@ -33,7 +33,7 @@ title: "Mælaborð Bifröst"
 
 ## Skoðari mælaborðs {#the-dashboard-viewer}
 
-**Opna mælaborð** sýnir mælaborðið með hópnum **Nánar** sem endurtekur lýsinguna, tíma síðustu uppfærslu og stöðu hennar. Notaðu aðgerðastiku Business Central fyrir **Uppfæra**, **Vista sem PDF** og **Allur skjárinn**. Uppfæra og Vista sem PDF eru líka tiltækar í Allur skjárinn. Á tækjastiku skoðarans eru **Í beinni** og **Afrita graf**.
+**Opna mælaborð** sýnir mælaborðið með hópnum **Nánar** sem endurtekur lýsinguna, tíma síðustu uppfærslu og stöðu hennar. Notaðu valmyndastiku Business Central fyrir **Uppfæra**, **Vista sem PDF** og **Allur skjárinn**. Uppfæra og Vista sem PDF eru líka tiltækar í Allur skjárinn. Á tækjastiku skoðarans eru **Í beinni** og **Afrita graf**.
 
 | Aðgerð | Lýsing |
 | --- | --- |

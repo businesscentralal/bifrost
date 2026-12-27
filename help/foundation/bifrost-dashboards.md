@@ -33,7 +33,7 @@ title: "Bifrost Dashboards"
 
 ## The dashboard viewer
 
-**Open Dashboard** shows the dashboard with a **Details** group that repeats the description, the time of the last refresh and its status. Use the Business Central action bar for **Refresh**, **Save as PDF** and **Full Screen**. Refresh and Save as PDF are also available in Full Screen. The viewer toolbar contains **Live** and **Copy chart**.
+**Open Dashboard** shows the dashboard with a **Details** group that repeats the description, the time of the last refresh and its status. Use the Business Central menu bar for **Refresh**, **Save as PDF** and **Full Screen**. Refresh and Save as PDF are also available in Full Screen. The viewer toolbar contains **Live** and **Copy chart**.
 
 | Action | Description |
 | --- | --- |
