@@ -177,6 +177,11 @@ despatch advices, and statements and remittance advices. A purchase order can be
   has no separate field for another party name in a catalogue. The registered name is used when you supply it,
   otherwise the party's ordinary name. Catalogues in Peppol BIS 2.0 and IS e-reikningur BII1 still show the
   ordinary party name.
+- **An invoice or credit note in Peppol BIS 3.0 carries the registered name of the supplier and the customer.**
+  The registered name is used when you supply it, otherwise the party's ordinary name. When the supplier or the
+  customer has neither name, the document is still rendered, and the answer warns about each party without a
+  name, because the receiver may reject the document. This applies to Peppol BIS 3.0 only: in Peppol BIS 2.0 and
+  IS e-reikningur BII1 the registered name is written only when you supply it.
 - **A catalogue can say how long it is valid** (from version 28.0.3). Give the first day of the period, the last
   day or both, and they are written in the catalogue. Peppol BIS 3.0 needs at least one of the two dates. Peppol
   BIS 2.0 and IS e-reikningur BII1 also render without a period.
