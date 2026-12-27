@@ -88,11 +88,17 @@ Bifröst does not register foreign payment batches at the savings banks.
 
 ## Step by step: import your first statement
 
-You can start the import on the bank reconciliation page, as in the steps below. An assistant can also start it: when you ask it to start a bank reconciliation for the bank account and give it the statement date, Bifröst fetches the statement from the savings bank with the account's import format. The fetch reads from the day after the last posted statement to the statement date, and never later than yesterday. If the bank account has no posted statement, it reads one year back. An assistant that is connected from outside Business Central is not asked for a start date. In [Bifrost Chat](/language-models/chat/) inside Business Central, import the first statement of a bank account on the bank reconciliation page. See [Reconcile a bank account](/foundation/standard-processes/bank-reconciliation/).
+You can start the import on the bank reconciliation page, as in the steps below. An assistant can also start it: when you ask it to start a bank reconciliation for the bank account and give it the statement date, Bifröst fetches the statement from the savings bank with the account's import format. The fetch reads from the day after the last posted statement to the statement date, and never later than yesterday. If the bank account has no posted statement, it reads one year back. An assistant that is connected from outside Business Central is not asked for a start date. In [Bifrost Chat](/language-models/chat/) inside Business Central, import the first statement of a bank account on the bank reconciliation page. Ask for this once. When the first request has imported lines, a second request for the same bank account does not add to that reconciliation: it creates another one and runs the import again. See [Reconcile a bank account](/foundation/standard-processes/bank-reconciliation/).
+
+:::tip[Example prompt]
+
+“Start a bank reconciliation for bank account BANK-01 with statement date 31 January 2027.”
+
+:::
 
 1. Open **Bifrost Iceland Treasury Setup** and check that the Sparisjóðir row is enabled and that **Secrets** shows **Complete**.
 2. Open the bank account card in Business Central. Check that **Bank Account No.** is the savings bank account and that **Bank Statement Import Format** is `SPAR-FEED-IN`.
-3. Open **Bank Acc. Reconciliations**, choose the bank account and choose **Import Bank Statement**. The first time, enter the start date when it asks.
+3. Open **Bank Account Reconciliations**, choose the bank account and choose **Import Bank Statement**. The first time, enter the start date when it asks.
 
    :::tip[Example prompt]
 

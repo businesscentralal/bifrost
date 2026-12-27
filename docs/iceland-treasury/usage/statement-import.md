@@ -19,7 +19,7 @@ adds what it needs on top of the standard Business Central import.
 
 ## Steps
 
-1. Open **Bank Acc. Reconciliations** and choose the bank account.
+1. Open **Bank Account Reconciliations** and choose the bank account.
 2. Choose **Import Bank Statement**. Business Central fetches the statement from the bank with the account's
    import format.
 
@@ -182,7 +182,13 @@ check that runs for every statement you read, so you do not have to mark anythin
 - A statement is imported into the bank reconciliation only; Bifröst does not post it.
 - A warning on the summary does not stop the import. Compare the calculated and the reported balance before you post.
 - Nothing is sent to the bank by an import; it only reads.
-- You can start the import on the bank reconciliation page, as in the steps above. An assistant can also start it: when you ask it to start a bank reconciliation for the bank account and give it the statement date, Bifröst fetches the statement from the bank with the account's import format. For an account statement from Arion banki, Íslandsbanki, Kvika banki, Landsbankinn or a savings bank, the fetch reads from the day after the last posted statement to the statement date, and never later than yesterday. If the bank account has no posted statement, it reads one year back, or at Arion banki the number of days set for transaction import on the bank account when one is set. An assistant that is connected from outside Business Central is not asked for a start date. In [Bifrost Chat](/language-models/chat/) inside Business Central, import the first statement of a bank account on the bank reconciliation page. See [Reconcile a bank account](/foundation/standard-processes/bank-reconciliation/).
+- You can start the import on the bank reconciliation page, as in the steps above. An assistant can also start it: when you ask it to start a bank reconciliation for the bank account and give it the statement date, Bifröst fetches the statement from the bank with the account's import format. For an account statement from Arion banki, Íslandsbanki, Kvika banki, Landsbankinn or a savings bank, the fetch reads from the day after the last posted statement to the statement date, and never later than yesterday. If the bank account has no posted statement, it reads one year back, or at Arion banki the number of days set for transaction import on the bank account when one is set. A card import from Landsbankinn, Kardio or Síminn Pay reads up to the statement date, never later than today, and does not ask for a start date. A credit card import from Arion banki follows the same rules as an account statement from Arion banki. An assistant that is connected from outside Business Central is not asked for a start date. In [Bifrost Chat](/language-models/chat/) inside Business Central, import the first statement of a bank account on the bank reconciliation page. Ask for this once. When the first request has imported lines, a second request for the same bank account does not add to that reconciliation: it creates another one and runs the import again. See [Reconcile a bank account](/foundation/standard-processes/bank-reconciliation/).
+
+  :::tip[Example prompt]
+
+  “Start a bank reconciliation for bank account BANK-01 with statement date 31 January 2027.”
+
+  :::
 
 ## Next steps
 

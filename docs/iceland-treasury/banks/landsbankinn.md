@@ -86,8 +86,9 @@ If you start using a new service later, add the permission to the same system ac
 ## What you see in Business Central
 
 - **Import Bank Statement** on a bank account reconciliation fetches the statement or the card
-  transactions. The period starts the day after the last posted statement; the first time, it asks for
-  a [start date](/help/iceland-treasury/date-input-dialog/). Then choose **Show summary** on the
+  transactions. The period starts the day after the last posted statement. The first time, an account
+  statement asks for a [start date](/help/iceland-treasury/date-input-dialog/); a card import does not ask
+  and reads one year back. Then choose **Show summary** on the
   notification to open the [Statement Import Summary](/help/iceland-treasury/statement-import-summary/).
   It shows the lines imported and the balances. For an account it also warns when the opening balance does
   not match the previous statement.
@@ -119,11 +120,17 @@ Passwords, certificates and API keys do not carry over. Enter them once after th
 
 ## Step by step: import your first statement
 
-You can start the import on the bank reconciliation page, as in the steps below. An assistant can also start it: when you ask it to start a bank reconciliation for the bank account and give it the statement date, Bifröst fetches the statement from Landsbankinn with the account's import format. For an account statement (`LBI-FEED-IN`), the fetch reads from the day after the last posted statement to the statement date, and never later than yesterday. If the bank account has no posted statement, it reads one year back. An assistant that is connected from outside Business Central is not asked for a start date. In [Bifrost Chat](/language-models/chat/) inside Business Central, import the first statement of a bank account on the bank reconciliation page. See [Reconcile a bank account](/foundation/standard-processes/bank-reconciliation/).
+You can start the import on the bank reconciliation page, as in the steps below. An assistant can also start it: when you ask it to start a bank reconciliation for the bank account and give it the statement date, Bifröst fetches the statement from Landsbankinn with the account's import format. For an account statement (`LBI-FEED-IN`), the fetch reads from the day after the last posted statement to the statement date, and never later than yesterday. If the bank account has no posted statement, it reads one year back. For a card (`LBI-CARD-IN`), the period starts the same way but can run up to today, and you are never asked for a start date. An assistant that is connected from outside Business Central is not asked for a start date. In [Bifrost Chat](/language-models/chat/) inside Business Central, import the first statement of a bank account on the bank reconciliation page. Ask for this once. When the first request has imported lines, a second request for the same bank account does not add to that reconciliation: it creates another one and runs the import again. See [Reconcile a bank account](/foundation/standard-processes/bank-reconciliation/).
+
+:::tip[Example prompt]
+
+“Start a bank reconciliation for bank account BANK-01 with statement date 31 January 2027.”
+
+:::
 
 1. Open **Bifrost Iceland Treasury Setup** and check that the Landsbankinn row is enabled and that **Secrets** shows **Complete**.
 2. Open the bank account card in Business Central. Check that **Bank Account No.** is the Landsbankinn account and that **Bank Statement Import Format** is `LBI-FEED-IN`.
-3. Open **Bank Acc. Reconciliations**, choose the bank account and choose **Import Bank Statement**. The first time, enter the start date when it asks.
+3. Open **Bank Account Reconciliations**, choose the bank account and choose **Import Bank Statement**. The first time, enter the start date when it asks.
 
    :::tip[Example prompt]
 
