@@ -69,8 +69,8 @@ bank until it is paid, and where you see each step in Business Central.
   payments of the same record before it calls the bank. It does so at every bank, for domestic and
   foreign payments. A posted purchase invoice and its vendor ledger entry count as the same record. A
   payment is live while it is **Pending**, or **Paid** and not marked **Posted** on the payment, and it
-  has not been reversed. **Posted** is filled in when the payment is posted through Bifröst (see
-  [Posting](#posting)); a paid payment that you post yourself stays live.
+  has not been reversed. **Posted** is filled in when a journal line linked to the payment is posted
+  (see [Posting](#posting)); a paid payment that you post from another journal line stays live.
   - A ledger entry can be paid in parts. The request is refused when the live payments and the new
     payment together are more than the remaining amount of the entry. When the new payment or a live
     payment is in another currency than the entry, any live payment of the entry refuses the new one.
