@@ -24,7 +24,15 @@ Hér lærirðu að setja endurtekið verk í Business Central upp sem keðju og 
 3. Veldu skrefið og opnaðu inntak þess úr **Sniðmát beiðni**. Yfirfarðu það eða breyttu því í ritlinum. Valið skref ræður því hvaða sniðmát og skilyrði birtast.
 4. Stilltu næsta skref við árangur og mistök. Númerið núll lýkur þeirri leið. Yfirfarðu báðar leiðir áður en þú keyrir keðjuna.
 5. Ef skref endurtekur aðgerð fyrir niðurstöður fyrra skrefs skaltu athuga hvaða skref leggur til safnið og hvort villa í einu atriði eigi að stöðva keyrsluna.
-6. Gerðu ókláruð skref óvirk svo þau keyri ekki. Yfirfarðu áhrif þess á leiðina sem eftir stendur.
+6. Ef seinna skref les gildi úr svari þessa skrefs skaltu biðja aðstoðarmanninn að láta skrefið geyma gildið. Hvað skref geymir er ekki stillt á spjaldinu; sjá [Nota niðurstöðuna í síðara skrefi](./transform-data.md#use-the-result).
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Láttu skref 10 í keðjunni GUIDE-CLAIM geyma viðskiptamannsnúmerið fyrir seinni skref, sannreyndu svo keðjuna og segðu mér hvað kemur fram.“
+
+   :::
+
+7. Gerðu ókláruð skref óvirk svo þau keyri ekki. Yfirfarðu áhrif þess á leiðina sem eftir stendur.
 
 Skref af tegundinni **Aðgerð** lítur á ósatt árangursskilyrði sem villu. Fyrir **Athugun** er það svar sem velur framhaldsleið. Umbreyting undirbýr gögn fyrir síðari skref í stað þess að skrifa í færslur Business Central; sjá [Umbreyta gögnum í keðju](./transform-data.md). Sjá nánar [Keðjuskref](/help/orchestrator/playbook-steps/), [Ritil keðjusniðmáts](/help/orchestrator/playbook-template-editor/) og [Sniðmát beiðni](/help/orchestrator/playbook-step-template-fact-box/).
 

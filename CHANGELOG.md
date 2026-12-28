@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Language Models setup guide, English and Icelandic: **Test Connection** contacts the provider, except for Azure OpenAI, where it checks that an address and a key are entered, and for Copilot, where it checks that the capability is turned on. Orchestrator playbook guides, English and Icelandic: a step must keep a value that a later step reads, and the assistant sets what a step keeps. No new object IDs.
 - Subscription Billing, overview, setup guide and setup help, English and Icelandic (Refs #795): a user who already has execute on all codeunits can run the operations without `BIFROST SubBil ori`, posting billing documents still needs `BIFROST SubPost ori`, and an administrator stops such a user in **Disabled Message Types** on the user's Bifröst group. No new object IDs.
 - Site, both languages: on a narrow screen a chart keeps its own size and scrolls sideways inside its own frame, so the text in it stays readable on a phone. The page itself does not scroll sideways.
 - CSP, permission recording guide, help and overview, English and Icelandic: the user who records needs the permission set `BIFROST CSPRec ori`, and a support or CSP user prepares the proposal. No new object IDs.

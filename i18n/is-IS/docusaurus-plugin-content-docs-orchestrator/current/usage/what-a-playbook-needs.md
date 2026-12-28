@@ -71,6 +71,16 @@ settu lesskref á undan henni. Dæmi eru í [Umbreyta gögnum í keðju](./trans
 
 - Seinna skref getur notað hvaða gildi sem er úr svari fyrra skrefs og úr beiðninni sem keyrslan var
   ræst með.
+- Fyrra skrefið þarf að geyma gildi sem seinna skref les. Hvað skref geymir er ekki stillt á spjaldinu:
+  biddu aðstoðarmanninn að láta skrefið geyma gildin sem þú þarft. **Sannreyna** segir frá seinna skrefi
+  sem les gildi sem skrefið geymir ekki.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Láttu skref 10 í keðjunni GUIDE-CLAIM geyma viðskiptamannsnúmerið fyrir seinni skref, sannreyndu svo keðjuna og segðu mér hvað kemur fram.“
+
+  :::
+
 - Stór gögn ferðast ekki í svörunum. Skref skrifar þau í skrá í tímabundinni geymslu og skilar auðkenni,
   og næsta skref tekur við auðkenninu.
 - Skrá í tímabundinni geymslu tilheyrir notandanum sem kallar og er ætluð til notkunar einu sinni.
