@@ -41,8 +41,7 @@ The **Approval Admin** permission set lets a user decide who approves a document
 - **The sender chooses the approver.** A user with Approval Admin can name any user in **Approval User Setup** when sending a document for approval through Bifröst, including themselves. The approver that a Business Central approval workflow names is then not asked.
 - **Approval limits are checked when the request is sent.** For sales and purchase documents, the limit of the named approver must cover the amount, or the approver must have unlimited approval. Otherwise the request is refused. If you name yourself, your own limit applies.
   - The limit is compared with the amount of each approval, not with the document total. When a request covers selected lines, only those lines count.
-  - Incoming documents have no approval-limit check.
-  - When an entry is delegated through Bifröst, the new approver must be in **Approval User Setup**, but their limit is not checked. Choose delegates with that in mind.
+  - Choose approvers and delegates whose approval limit covers the amount.
 - **Give Approval Admin only to people who may both choose the approver and approve the document themselves.** Users who only send and approve through the Business Central workflow do not need it. An entry can be approved by its assigned approver or by a user marked **Approval Administrator** in **Approval User Setup**, and neither needs the permission set to approve.
 
 ## Request approval
