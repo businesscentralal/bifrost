@@ -85,7 +85,7 @@ Hjálp hverrar síðu segir nánar frá:
 
 | Heimildasamstæða | Fyrir |
 |---|---|
-| `BIFROST Orchestr ori` | Fulla notkun forritsins: allt hér fyrir neðan |
+| `BIFROST Orchestr ori` | Fulla notkun forritsins: allt hér fyrir neðan, nema samstæðurnar sem engin önnur inniheldur |
 | `BIFROST OrchSet ori` | Kerfisstjórana sem viðhalda uppsetningunni, endurtekningarsniðmátum og leyndarmálum forritsins |
 | `BIFROST OrchMgt ori` | Þau sem fylgjast með, keyra og endurræsa verk undir eftirliti, án þess að breyta uppsetningunni |
 | `BIFROST PlaybAdm ori` | Þau sem smíða, keyra og tímasetja keðjur |

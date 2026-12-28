@@ -84,7 +84,7 @@ The help of each page has the details:
 
 | Set | For |
 |---|---|
-| `BIFROST Orchestr ori` | Full use of the app: everything below |
+| `BIFROST Orchestr ori` | Full use of the app: everything below, except the sets that no other set includes |
 | `BIFROST OrchSet ori` | The administrators who maintain the setup, the recurring templates and the app's secrets |
 | `BIFROST OrchMgt ori` | The people who monitor, run and restart supervised jobs, without changing the setup |
 | `BIFROST PlaybAdm ori` | The people who build, run and schedule playbooks |

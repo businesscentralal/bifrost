@@ -52,20 +52,22 @@ Veldu atburðinn eftir því hvaða stund þú átt við:
 - **Bókuð skjöl.** Einn atburður fyrir hvert bókað skjal, svo að bókun sem afhendir og reikningsfærir
   gefur tvo. Forskoðun bókunar gefur engan. Fyrirframgreiðslureikningar og
   fyrirframgreiðslukreditreikningar gefa engan.
-- **Útgáfa og enduropnun.** Útgáfa sem notandi eða verk gerir. Útgáfan sem bókun gerir sjálf gefur
-  engan atburð.
+- **Útgáfa og enduropnun.** Skjal er gefið út eða enduropnað, af notanda, verki eða
+  samþykktarverkflæði. Útgáfan sem bókun gerir sjálf gefur engan atburð.
 - **Samþykktir.** **Samþykktar óskað** kemur einu sinni fyrir hverja samþykktarfærslu þegar hún verður
   opin; það gefur engan nýjan atburð að framselja færslu. **Samþykkt veitt** og **Samþykki hafnað**
   koma fyrir færsluna sem samþykkjandinn svaraði.
 - **Sent skjal.** Skjal sem fer í gegnum forstillingu skjalasendingar þar sem **Bifröst keðja** er
   valin sem rafrænt skjal. Valkostirnir eru sölutilboð, pöntunarstaðfesting, bókaður sölureikningur,
-  bókaður sölukreditreikningur, bókuð söluafhending og innkaupapöntun.
+  bókaður sölukreditreikningur, bókuð söluafhending og innkaupapöntun. Slík forstilling þarf línu sem
+  kveikt er á: án hennar er sendingu með forstillingunni hafnað.
 - **Færslur.** Færsla í töflu sem þú velur er stofnuð, henni breytt, eytt eða hún endurnefnd, hvort
   sem notandi, innlestur eða verk gerði það. Ekki er hægt að velja töflur Bifrastar sjálfrar, töflur
   notenda og heimilda eða aðrar kerfistöflur.
 - **Vefkrókur.** Annað kerfi sendir vefkrók til Bifrastar.
 - **Athuganir fyrir útgáfu og bókun.** Keðjan er spurð áður en sölu- eða innkaupaskjal er gefið út eða
-  bókað og getur stöðvað það. Sjá
+  bókað og getur stöðvað það. Ef fyrirtækið notar samþykktarverkflæði skaltu nota atburðina
+  **fyrir bókun**. Sjá
   [Athuga skjal fyrir útgáfu eða bókun](/help/orchestrator/playbooks/#check-a-document-before-release-or-posting).
 
 Spyrðu aðstoðarmanninn hvaða atburðir eru uppsettir og hvernig hver þeirra getur keyrt.
@@ -91,9 +93,11 @@ Spyrðu aðstoðarmanninn hvaða atburðir eru uppsettir og hvernig hver þeirra
 4. Í **Töflusía** skaltu velja hnappinn og setja síu ef aðeins sumar færslur eiga að ræsa keðjuna:
    einn viðskiptamaður, ein tegund skjals, upphæðir yfir mörkum. Sían er prófuð með gildunum eins og
    þau eru þegar atburðurinn verður. Ekki er hægt að nota reiknaða reiti, og vefkrókur hefur enga
-   færslu til að sía. Fyrir færsluatburð skaltu fyrst velja töfluna í **Uppsetning**.
+   færslu til að sía. Fyrir færsluatburð skaltu fyrst velja töfluna í **Uppsetning**. Lína með
+   **Skjal sent** getur aðeins haft síu þegar þú hefur valið **Skjal**.
 5. Með **Færibreytur** getur þú gefið keðjunni meira inntak: fastan texta, tölu eða satt/ósatt, eða
-   gildi úr atburðinum (**Úr atburðinum**). Skráðu aldrei lykilorð eða lykil sem færibreytu.
+   gildi úr atburðinum (**Úr atburðinum**), skrifað sem `@data.` og heiti gildisins. Skráðu aldrei
+   lykilorð eða lykil sem færibreytu.
 6. Í **Keyrsla** skaltu velja **Í bakgrunni** eða **Strax**. Flestir atburðir leyfa aðeins
    **Í bakgrunni**. Fyrir línu sem keyrir strax skaltu stilla **Ef athugun er ekki möguleg**. Hvoru
    tveggja er lýst í [Í bakgrunni eða strax](#in-the-background-or-at-once).
@@ -107,12 +111,13 @@ Spyrðu aðstoðarmanninn hvaða atburðir eru uppsettir og hvernig hver þeirra
 60 sekúndur þegar þú velur atburðinn, svo að nokkrar breytingar sem einn notandi gerir á sömu færslu
 gefi eina keyrslu en ekki eina fyrir hverja breytingu.
 
-Lína fyrir færsluatburð tekur gildi í nýjum lotum þegar engin önnur virk lína vaktaði töfluna áður:
-innskráðir notendur þurfa að skrá sig inn aftur. Það virkar strax að slökkva á línu.
+Lína fyrir færsluatburð tekur gildi í nýjum lotum þegar engin önnur virk lína vaktaði töfluna þegar
+fyrir sams konar breytingu: innskráðir notendur þurfa að skrá sig inn aftur. Það virkar strax að
+slökkva á línu. Ekki er hægt að kveikja á línu fyrir færsluatburð á meðan uppsetningarhamur er virkur.
 
 ### Með aðstoðarmanni {#with-an-assistant}
 
-Aðstoðarmaður getur undirbúið línu og prófað hana, en hann getur ekki kveikt á henni. Það gerir
+Aðstoðarmaður getur undirbúið línu og sýnt hvað hún myndi senda, en hann getur ekki kveikt á henni. Það gerir
 manneskja á síðunni. Notandi aðstoðarmannsins þarf `BIFROST EventAdm ori` til að stofna línu eða breyta
 henni.
 
@@ -150,11 +155,15 @@ notandinn verður einskis var. Ef bókunin sjálf er afturkölluð er engin keyr
 - Keyrslan er gerð sem notandinn sem olli atburðinum, með heimildum þess notanda.
 - Sá notandi þarf réttindi til að setja verk í vinnsluröðina. Heimildasamstæðan `BIFROST EventUse ori`
   veitir þau. Notandi án þeirra er ekki stöðvaður, en ræsir enga bakgrunnskeyrslu.
+- Til að keyrslan takist þarf notandinn líka réttindi til að keyra keðjur og réttindi að því sem
+  keðjan gerir.
 - Keyrsla sem mistekst skilur vinnsluraðarfærsluna eftir með stöðuna Villa. **Vinnsluröð** og
   **Atburðaskrá vinnsluraðar** á síðunni opna færslur línunnar sem er valin. Endurræsing færslu keyrir
-  alla keðjuna aftur frá fyrsta skrefi, svo athugaðu fyrst hvað misheppnaða keyrslan vistaði.
+  alla keðjuna aftur frá fyrsta skrefi, sem notandinn sem endurræsir hana, svo athugaðu fyrst hvað
+  misheppnaða keyrslan vistaði.
 
-**Strax.** Keðjan keyrir á meðan notandinn bíður og svar hennar ræður hvað gerist:
+**Strax.** Keðjan keyrir á meðan notandinn bíður, með heimildum þess notanda, og svar hennar ræður
+hvað gerist:
 
 | Niðurstaða | Það sem notandinn sér |
 |---|---|
@@ -163,8 +172,8 @@ notandinn verður einskis var. Ef bókunin sjálf er afturkölluð er engin keyr
 | Keðjan getur ekki gefið svar og **Ef athugun er ekki möguleg** er **Stöðva** | Villu sem nefnir línuna og ástæðuna |
 | Keðjan getur ekki gefið svar og valið er **Halda áfram** | Tilkynningu, og notandinn heldur áfram |
 
-„Getur ekki gefið svar“ þýðir til dæmis að skref mistekst, heimild vantar, mállíkan svarar ekki eða
-keðjuna vantar. Þegar notandinn á breytingu sem er ekki vistuð enn getur keðjan heldur ekki keyrt
+„Getur ekki gefið svar“ þýðir til dæmis að skref mistekst, notandinn má ekki keyra keðjur eða vantar
+heimild að því sem keðjan gerir, mállíkan svarar ekki eða keðjuna vantar. Þegar notandinn á breytingu sem er ekki vistuð enn getur keðjan heldur ekki keyrt
 strax: lína með **Stöðva** stöðvar notandann og lína með **Halda áfram** keyrir í bakgrunni í staðinn.
 Athuganirnar fjórar fyrir útgáfu og bókun keyra aldrei í bakgrunni.
 
@@ -204,8 +213,8 @@ Heiti og númer eru tilbúningur. Prófaðu hverja línu fyrst í sandkassa.
    **Síðasta keyrsla** og **Síðasta niðurstaða** í línunni.
 
 Keyrslan er gerð sem notandinn sem bókar reikninginn. Hver notandi sem bókar innkaupareikninga þarf því
-`BIFROST EventUse ori` og réttindi að því sem keðjan gerir, hér að lesa bókaða innkaupareikninga og
-senda skilaboðin.
+`BIFROST EventUse ori`, réttindi til að keyra keðjur og réttindi að því sem keðjan gerir, hér að lesa
+bókaða innkaupareikninga og senda skilaboðin.
 
 Spyrðu aðstoðarmanninn hvernig síðustu keyrslur línunnar gengu.
 
@@ -245,7 +254,8 @@ eitthvað, því notandinn bíður eftir svarinu.
 
 1. Bifröst þarf þegar að taka við vefkrókum frá hinu kerfinu. Business Central samstarfsaðilinn þinn
    setur áframsendinguna upp. Auðkennið sem áframsendir þá þarf `BIFROST Webhook ori`, og fyrir
-   bakgrunnskeyrslu einnig `BIFROST EventUse ori` og réttindi að því sem keðjan gerir.
+   bakgrunnskeyrslu einnig `BIFROST EventUse ori`, réttindi til að keyra keðjur og réttindi að því sem
+   keðjan gerir.
 2. Stofnaðu línuna og veldu **Uppsetning**. Með **Uppruni** og **Tegund** tekur línan aðeins þá
    vefkróka sem þú átt við. Há- og lágstafir skipta máli nema sían byrji á `@`.
 3. Keðjan fær uppruna, tegund, hausa og meginmál vefkróksins. Meginmál í JSON má nota beint; meginmál
@@ -253,8 +263,8 @@ eitthvað, því notandinn bíður eftir svarinu.
 4. Farðu með innihaldið sem gögn utan frá. Láttu keðjuna athuga það sem hún fær áður en hún breytir
    nokkru og láttu texta úr vefkróki aldrei ráða því hvað keðjan gerir.
 
-Hausum sem bera lykla eða vafrakökur, til dæmis `Authorization`, er sleppt. Allir aðrir hausar og
-meginmálið geymast með keyrslunni, svo sendandinn má ekki setja lykil neins staðar annars staðar.
+Algengum hausum fyrir lykla og vafrakökur, til dæmis `Authorization`, er sleppt. Meginmálið og aðrir
+hausar geymast með keyrslunni, svo sendandinn má ekki setja lykil þar.
 
 Ef línan keyrir strax og stöðvar fær sendandinn villu og gæti sent aftur. Notaðu **Í bakgrunni**, eða
 **Halda áfram**, þegar misheppnuð keyrsla má ekki berast sendandanum.
@@ -263,7 +273,7 @@ Biddu aðstoðarmanninn að sýna hvað lína myndi senda fyrir vefkrók.
 
 :::tip[Dæmi um fyrirmæli]
 
-„Sýndu hvað atburðarlínan GUIDE-HOOK myndi senda keðjunni sinni fyrir dæmi um vefkrók frá upprunanum guide-shop.“
+„Sýndu hvað atburðarlínan GUIDE-HOOK myndi senda keðjunni sinni fyrir dæmi um vefkrók af tegundinni order.created frá upprunanum guide-shop.“
 
 :::
 
@@ -271,9 +281,11 @@ Biddu aðstoðarmanninn að sýna hvað lína myndi senda fyrir vefkrók.
 
 **Slökkva á öllum atburðum** á síðunni slekkur á öllum línum og setur atburðarkeyrslur sem bíða í
 vinnsluröðinni í bið. Notaðu aðgerðina þegar lína stöðvar notendur sem ættu að geta haldið áfram, eða
-þegar keðjur ræsast sem ættu ekki að gera það.
+þegar keðjur ræsast sem ættu ekki að gera það. Á meðan slökkt er á línunum er sendingu með
+forstillingu skjalasendingar sem er stillt á **Bifröst keðja** hafnað, svo veldu aðra forstillingu þar
+til kveikt er á línu aftur.
 
-Forritið slekkur líka sjálft á línum:
+Forritið takmarkar líka sjálft hvað atburðir geta ræst:
 
 - Slökkt er á línu sem hefur ræst um 1000 keyrslur á klukkustund. Þetta á ekki við línu sem keyrir
   strax með **Stöðva**, því athugun sem slökkt er á án þess að nokkur viti væri engin athugun.
@@ -291,8 +303,8 @@ Ekki er hægt að eyða keðju sem virk lína notar. Slökktu fyrst á línunni.
 | `BIFROST EventAdm ori` | Þau sem setja upp atburðarlínur og breyta þeim |
 | `BIFROST EventUse ori` | Notendur sem eiga að geta ræst bakgrunnskeyrslur með vinnu sinni. Valfrjáls: án hennar er notandinn ekki stöðvaður og engin bakgrunnskeyrsla ræsist |
 
-Hvorug samstæðan er hluti af annarri samstæðu Bifröst stjórnanda og hvorug veitir réttindi að því sem
-keðja gerir. Úthlutaðu þeim með þeim samstæðum sem fólk hefur þegar; sjá
+Hvorug samstæðan er hluti af annarri samstæðu Bifröst stjórnanda og hvorug veitir réttindi til að
+keyra keðjur eða að því sem keðja gerir. Úthlutaðu þeim með þeim samstæðum sem fólk hefur þegar; sjá
 [Heimildasamstæður](../index.md#permission-sets).
 
 ## Næstu skref {#next-steps}

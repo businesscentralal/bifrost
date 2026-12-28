@@ -51,21 +51,23 @@ Choose the event by the moment you mean:
 
 - **Documents posted.** One event for each posted document, so a posting that ships and invoices gives
   two. A posting preview gives none. Prepayment invoices and prepayment credit memos give none.
-- **Released and reopened.** A release that a user or a job makes. The release that posting makes by
-  itself gives no event.
+- **Released and reopened.** A document is released or reopened, by a user, a job or an approval
+  workflow. The release that posting makes by itself gives no event.
 - **Approvals.** **Approval Requested** comes once for each approval entry when it becomes open;
   delegating an entry gives no new event. **Approval Approved** and **Approval Rejected** come for the
   entry that the approver answered.
 - **Document sent.** A document that goes through a document sending profile whose
   **Electronic Document** is set to **Bifröst Playbook**. The choices are sales quote, order
   confirmation, posted sales invoice, posted sales credit memo, posted sales shipment and purchase
-  order.
+  order. Such a profile needs a line that is turned on: without one, sending with the profile is
+  refused.
 - **Records.** A record of a table you choose is inserted, modified, deleted or renamed, whether a
   person, an import or a job did it. Tables of Bifröst itself, users and permissions, and other system
   tables cannot be chosen.
 - **Webhook.** Another system delivers a webhook to Bifröst.
 - **Checks before release and posting.** The playbook is asked before a sales or purchase document is
-  released or posted, and can stop it. See
+  released or posted, and can stop it. If your company uses approval workflows, use the
+  **Before Posting** events. See
   [Check a document before release or posting](/help/orchestrator/playbooks/#check-a-document-before-release-or-posting).
 
 Ask your assistant which events are installed and how each of them can run.
@@ -91,9 +93,11 @@ Ask your assistant which events are installed and how each of them can run.
 4. In **Table Filter**, choose the button and set a filter if only some records should start the
    playbook: one customer, one document type, amounts over a limit. The filter is checked with the
    values at the moment of the event. Calculated fields cannot be used, and a webhook has no record to
-   filter on. For a record event, choose the table in **Setup** first.
+   filter on. For a record event, choose the table in **Setup** first. A **Document Sent** line can
+   have a filter only when you have chosen a **Document**.
 5. With **Parameters** you can give the playbook more input: a fixed text, number or true/false value,
-   or a value from the event (**From the Event**). Never enter a password or a key as a parameter.
+   or a value from the event (**From the Event**), written as `@data.` and the name of the value.
+   Never enter a password or a key as a parameter.
 6. In **Run**, choose **Async** to run the playbook in the background or **Sync** to run it at once.
    Most events only allow **Async**. For a line that runs at once, set **If the Check Cannot Run**.
    Both are explained in [In the background or at once](#in-the-background-or-at-once).
@@ -107,12 +111,13 @@ Ask your assistant which events are installed and how each of them can run.
 60 seconds when you choose the event, so that several changes that one user makes to the same record
 give one run and not one for each change.
 
-A line for a record event takes effect in new sessions when no other enabled line watched that table
-before: users who are signed in must sign in again. Turning a line off works at once.
+A line for a record event takes effect in new sessions when no other enabled line already watched
+that table for the same kind of change: users who are signed in must sign in again. Turning a line off
+works at once. A line for a record event cannot be turned on while Setup Mode is active.
 
 ### With an assistant {#with-an-assistant}
 
-An assistant can prepare a line and try it out, but it cannot turn it on. A person does that on the
+An assistant can prepare a line and show what it would send, but it cannot turn it on. A person does that on the
 page. The assistant's user needs `BIFROST EventAdm ori` to create or change a line.
 
 1. Tell your assistant which event should start which playbook, and for which records.
@@ -149,11 +154,15 @@ lines go on and the user notices nothing. If the posting itself is rolled back, 
 - The run is made as the user who caused the event, with that user's permissions.
 - That user needs the rights to put a job in the job queue. The permission set `BIFROST EventUse ori`
   gives them. A user without them is not stopped, but starts no background run.
+- For the run to succeed, the user also needs the right to run playbooks and the rights for what the
+  playbook does.
 - A run that fails leaves its job queue entry with the status Error. **Job Queue** and
   **Job Queue Log** on the page open the entries of the selected line. Restarting an entry runs the
-  whole playbook again from its first step, so check first what the failed run already saved.
+  whole playbook again from its first step, as the user who restarts it, so check first what the
+  failed run already saved.
 
-**At once (Sync).** The playbook runs while the user waits, and its answer decides what happens:
+**At once (Sync).** The playbook runs while the user waits, with that user's permissions, and its
+answer decides what happens:
 
 | Result | What the user sees |
 |---|---|
@@ -162,8 +171,9 @@ lines go on and the user notices nothing. If the posting itself is rolled back, 
 | The playbook cannot give an answer, and **If the Check Cannot Run** is **Stop** | An error that names the line and the reason |
 | The playbook cannot give an answer, and it is **Continue** | A notification, and the user goes on |
 
-"Cannot give an answer" means, for example, that a step fails, a permission is missing, a language
-model does not answer, or the playbook is missing. When the user has a change that is not saved yet,
+"Cannot give an answer" means, for example, that a step fails, the user may not run playbooks or
+lacks a permission for what the playbook does, a language model does not answer, or the playbook is
+missing. When the user has a change that is not saved yet,
 the playbook cannot run at once either: a line with **Stop** stops the user, and a line with
 **Continue** runs in the background instead. The four checks before release and posting never run in
 the background.
@@ -204,8 +214,8 @@ The names and numbers are invented. Try each line in a sandbox first.
    **Last Run** and **Last Result** on the line.
 
 The run is made as the user who posts the invoice. Every user who posts purchase invoices therefore
-needs `BIFROST EventUse ori` and the rights for what the playbook does, here to read posted purchase
-invoices and to send the message.
+needs `BIFROST EventUse ori`, the right to run playbooks and the rights for what the playbook does,
+here to read posted purchase invoices and to send the message.
 
 Ask your assistant how the last runs of the line went.
 
@@ -245,7 +255,8 @@ needed, because the user waits for the answer.
 
 1. Bifröst must already receive webhooks from the other system. Your Business Central partner sets up
    the forwarding. The identity that forwards them needs `BIFROST Webhook ori`, and for a background
-   run also `BIFROST EventUse ori` and the rights for what the playbook does.
+   run also `BIFROST EventUse ori`, the right to run playbooks and the rights for what the playbook
+   does.
 2. Create the line and choose **Setup**. With a **Source** and a **Type** the line takes only the
    webhooks you mean. Upper and lower case count unless the filter starts with `@`.
 3. The playbook gets the source, the type, the headers and the body of the webhook. A body in JSON can
@@ -254,8 +265,8 @@ needed, because the user waits for the answer.
 4. Treat the content as data from outside. Let the playbook check what it gets before it changes
    anything, and never let text from a webhook decide what the playbook does.
 
-Headers that carry keys or cookies, such as `Authorization`, are left out. All other headers and the
-body are kept with the run, so the sender must not put a key anywhere else.
+Common headers for keys and cookies, such as `Authorization`, are left out. The body and the other
+headers are kept with the run, so the sender must not put a key in them.
 
 If the line runs at once and stops, the sender gets an error and may deliver again. Use **Async**, or
 **Continue**, when a failed run must not reach the sender.
@@ -264,7 +275,7 @@ Ask your assistant to show what a line would send for a webhook.
 
 :::tip[Example prompt]
 
-“Show what the event line GUIDE-HOOK would send to its playbook for an example webhook from the source guide-shop.”
+“Show what the event line GUIDE-HOOK would send to its playbook for an example webhook of the type order.created from the source guide-shop.”
 
 :::
 
@@ -272,9 +283,10 @@ Ask your assistant to show what a line would send for a webhook.
 
 **Turn All Events Off** on the page turns every line off and puts the event runs that wait in the job
 queue on hold. Use it when a line stops users who should be able to go on, or when playbooks start
-that should not.
+that should not. While the lines are off, sending with a document sending profile that is set to
+**Bifröst Playbook** is refused, so choose another profile until a line is on again.
 
-The app also turns lines off by itself:
+The app also limits what events can start:
 
 - A line that has started about 1000 runs in an hour is turned off. This does not apply to a line that
   runs at once with **Stop**, because a check that is turned off without anyone knowing would not be a
@@ -293,7 +305,8 @@ A playbook that an enabled line uses cannot be deleted. Turn the line off first.
 | `BIFROST EventAdm ori` | The people who set up and change event lines |
 | `BIFROST EventUse ori` | The users whose work should start background runs. Optional: without it the user is not stopped, and no background run starts |
 
-Neither set is part of another Orchestrator set, and neither gives rights to what a playbook does.
+Neither set is part of another Orchestrator set, and neither gives the right to run playbooks or
+rights to what a playbook does.
 Assign them next to the sets people already have; see
 [Permission sets](../index.md#permission-sets).
 
