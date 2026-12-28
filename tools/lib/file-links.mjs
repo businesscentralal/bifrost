@@ -1,10 +1,13 @@
 /**
  * File links in a page that has no Icelandic copy.
  *
- * A page without an Icelandic copy is shown in English on the Icelandic site. A link from it to a
- * file (`./usage/x.md`, `../y.md`, `x.md`) is then resolved against English file paths, while the
- * Icelandic site knows the target by its Icelandic file, so the link is left as written and answers
- * 404 on /is-is/. A site path (`/app/usage/x/`) works in both languages.
+ * A page without an Icelandic copy is shown in English on the Icelandic site. A link from it that
+ * starts with `./` or `../` is resolved against the folder of the English file only, while the
+ * Icelandic site knows a target that has an Icelandic copy by its Icelandic file. The link is then
+ * left as written and answers 404 on /is-is/. A bare link (`x.md`, `usage/x.md`) is also tried against
+ * the content folders, so it resolves from a page at the top of its instance and can fail from a page
+ * in a subfolder. The check asks for a site path (`/app/usage/x/`) in every case: one rule, and it
+ * works in both languages wherever the page is.
  */
 import path from 'node:path';
 

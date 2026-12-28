@@ -5,7 +5,8 @@
  * navbar/footer in docusaurus.config.ts. The query string and anchor of a link are ignored.
  * Also fails on a link to a setup redirect page (<SetupRedirect step="x" />): link to /setup/#x (#650).
  * Also fails on a file link (`./x.md`, `../x.md`, `x.md`) in a page that has no Icelandic copy: the
- * page is shown in English on the Icelandic site, where such a link answers 404. Use a site path.
+ * page is shown in English on the Icelandic site, where `./x.md` and `../x.md` answer 404 when the
+ * target has an Icelandic copy, and `x.md` can too, depending on the folder. Use a site path.
  *
  *   node tools/check-links.mjs
  */

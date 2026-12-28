@@ -1,6 +1,8 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import path from 'node:path';
 import {sitePath} from './lib/site-path.mjs';
+import {fileLinks, icelandicCopy} from './lib/file-links.mjs';
 
 test('a site URL maps to the locale-less path', () => {
   assert.equal(sitePath('https://docs.bifrost.origo.is/en-us/foundation/'), '/foundation/');
@@ -38,12 +40,13 @@ test('a dropdown link without the switcher markers is still reported', () => {
   assert.deepEqual(crossLocaleLinks(other, 'en-us'), ['/en-us/apps/', 'https://docs.bifrost.origo.is/en-us/apps/']);
 });
 
-import path from 'node:path';
-import {fileLinks, icelandicCopy} from './lib/file-links.mjs';
-
 test('relative links to a Markdown file are file links', () => {
   const text = 'See [a](./usage/a.md), [b](../b.mdx#part), [c](usage/c.md) and [d](<./d.md>).';
   assert.deepEqual(fileLinks(text), ['./usage/a.md', '../b.mdx#part', 'usage/c.md', './d.md']);
+});
+test('a title, a query string, an anchor and an upper-case extension do not hide a file link', () => {
+  const text = '[a](./a.md "Title") [b](b.MD?x=1#part) [c](../c.mdx#part)';
+  assert.deepEqual(fileLinks(text), ['./a.md', 'b.MD?x=1#part', '../c.mdx#part']);
 });
 test('site paths, outside addresses, anchors, images and code are not file links', () => {
   const text = [

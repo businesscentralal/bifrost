@@ -1,7 +1,7 @@
 # Changelog
 
 ## [Unreleased]
-- Site checks: `npm run check:links` fails on a file link (`./x.md`, `../x.md`, `x.md`) in a page that has no Icelandic copy, such as the release notes. The page is shown in English on the Icelandic site, where such a link answers 404; a site path works in both languages.
+- Site checks: `npm run check:links` fails on a file link (`./x.md`, `../x.md`, `x.md`) in a page that has no Icelandic copy, such as the release notes. The page is shown in English on the Icelandic site, where a link that starts with `./` or `../` answers 404 when its target has an Icelandic copy, and a bare `x.md` can too, depending on the folder; a site path works in both languages.
 - CSP, permission recording guide and help, English and Icelandic: the user who records also needs a Business Central license that lets them open the page, and the guide says what a proposal holds: permission sets that come with the installed apps where they give what is missing, and a new permission set for the rest. The links in the CSP release notes are site addresses. No new object IDs.
 - Subscription Billing, overview, setup guide and setup help, English and Icelandic (Refs #795): a user who already has execute on all codeunits can run the operations without `BIFROST SubBil ori`, posting billing documents still needs `BIFROST SubPost ori`, and an administrator stops such a user in **Disabled Message Types** on the user's Bifröst group. No new object IDs.
 - Site, both languages: on a narrow screen a chart keeps its own size and scrolls sideways inside its own frame, so the text in it stays readable on a phone. The page itself does not scroll sideways.
