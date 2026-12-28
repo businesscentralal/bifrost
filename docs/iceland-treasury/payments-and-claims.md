@@ -44,6 +44,13 @@ bank until it is paid, and where you see each step in Business Central.
   invoice, a vendor or customer ledger entry, a vendor, a payment journal line, a G/L account or a bank
   account. Bifröst checks that the record exists before it calls the bank, and keeps it on the payment.
   It is never sent to the bank.
+- **When the bank's answer is lost.** A payment that names a vendor or employee ledger entry, a posted
+  purchase invoice or a payment journal line is recorded before the bank is called. If the bank then
+  gives no clear answer, the batch stays in Business Central with the status **Unknown** and a new payment
+  of the same entry is refused, because the bank may already have the first one. Look for the batch in the
+  online bank. If the bank has it, leave it. If the bank does not have it, release the batch; then the
+  payment can be sent again. A payment without such a record is not protected: look in the online bank
+  before you send it again.
 - **Foreign payments need a Central Bank category key** (*flokkunarlykill*) for each payment, which
   tells the Central Bank of Iceland what the payment is for. Landsbankinn takes the three-letter keys,
   for example `VAR` for goods, `THJ` for services, `INN` for a transfer to an account in your own name
