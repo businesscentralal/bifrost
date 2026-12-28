@@ -56,21 +56,68 @@ líkansins sem þú setur upp.
 4. Athugaðu hvort líkanið sem þú vilt sé í boði á því svæði með þeirri gerð uppsetningar. Það á ekki
    við um öll líkön.
 
+## Settu líkanið upp í Azure {#deploy-the-model}
+
+Þetta gerir þú í Azure, áður en nokkuð er skráð í Business Central. Síður Microsoft lýsa hverju skrefi
+og nefna Azure-hlutverkin sem þarf. Þær eru á ensku.
+
+1. Stofnaðu Foundry-auðlindina og verkefni á svæðinu sem þú valdir. Sjá
+   [Quickstart: Set up Microsoft Foundry resources](https://learn.microsoft.com/en-us/azure/foundry/tutorials/quickstart-create-foundry-resources).
+2. Settu líkanið upp í Foundry-gáttinni. Sjá
+   [Deploy Microsoft Foundry Models in the Foundry portal](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/deploy-foundry-models).
+   Á síðu líkansins skaltu velja **Deploy > Custom settings**, ekki **Default settings**, og athuga
+   gerð uppsetningarinnar áður en þú setur líkanið upp. Gerð uppsetningar ræður því hvar fyrirspurnir
+   og svör eru unnin, og líkanið í dæmi Microsoft styður Global Standard.
+3. Skráðu hjá þér heiti uppsetningarinnar. Sjálfgefið er það heiti líkansins og þú getur breytt því.
+   Beiðnir eru sendar á uppsetningu eftir heiti hennar, svo þetta er heitið sem Bifröst þarf.
+
+[Endpoints for Microsoft Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/endpoints)
+skýrir slóðir og lykla auðlindar.
+
+Þessi síða fjallar um líkön sem svara á Azure OpenAI-slóð auðlindarinnar. Kallað er á Claude-líkön í
+Foundry á annarri slóð og með öðru sniði; sjá
+[Deploy and use Claude models in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-claude).
+Veitandinn **Azure OpenAI** í Bifröst er ekki gerður fyrir þau.
+
+## Hvar gildin eru {#where-to-find-the-values}
+
+| Reitur í Bifröst | Hvað á að skrá | Hvar þú finnur það |
+|---|---|---|
+| **Grunnslóð** | `https://<resource-name>.openai.azure.com`, með heiti Foundry-auðlindarinnar þinnar og engu á eftir | Heiti auðlindarinnar sést í Azure-gáttinni |
+| **Líkan** | Heiti uppsetningarinnar. Það er ekki heiti líkansins ef þú breyttir því | Foundry-gáttin: **Build > Models** |
+| Lykillinn, með **Setja inn sameiginlegan API-lykil** | Lykill auðlindarinnar | Foundry-gáttin: **Build > Models**, upplýsingasíða uppsetningarinnar. Eða Azure-gáttin: Foundry-auðlindin, **Resource Management > Keys and Endpoint** (sjá [Create a Foundry resource](https://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource)) |
+
+Tvær slóðir sem virðast réttar en eru það ekki:
+
+- **Endapunktur verkefnisins**, `https://<resource-name>.services.ai.azure.com/api/projects/<project-name>`.
+  Flýtileiðbeiningar Microsoft segja þér að afrita hann til að nota í kóða. Ekki skrá hann í
+  **Grunnslóð**.
+- **Slóð sem endar á `/openai/v1/`.** Bifröst bætir slóðarhlutanum við sjálf, svo skráðu slóðina án
+  hans.
+
 ## Tengdu það við Bifröst
 
 1. Opnaðu **Mállíkön** í Business Central og stofnaðu nýtt mállíkan. Sjá
    [Setja upp mállíkön](./model-setup.md#add-a-language-model).
 2. Veldu **Azure OpenAI** í **Spjallveitandi**.
 3. Settu slóð Foundry-auðlindarinnar þinnar í **Grunnslóð**. Settu heiti uppsetningar líkansins í
-   **Líkan**.
-4. Hafðu **Spjallslóð** auða nema uppsetningin þín noti annan endapunkt. Fyrir líkan á Responses API
-   skaltu setja slóðina sem endar á `/responses`, með API-útgáfu hennar. Microsoft geymir þá beiðnina og
-   svarið í auðlindinni þinni, sjálfgefið í 30 daga. Sjá
+   **Líkan**. Sjá [Hvar gildin eru](#where-to-find-the-values).
+4. Hafðu **Spjallslóð** og **Líkanaslóð** auðar. Spjaldið merkir báða reitina sem reiti sem á að
+   fylla út fyrir þennan veitanda, en báðir eru valfrjálsir. Með auða **Spjallslóð** kallar Bifröst á
+   chat completions-endapunkt uppsetningarinnar þinnar. **Líkanaslóð** er aðeins fyrir uppflettinguna
+   í **Líkan**; án hennar slærðu inn heiti uppsetningarinnar. Sjá
    [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/).
-5. Veldu **Setja inn sameiginlegan API-lykil** og sláðu inn lykil auðlindarinnar. Lykillinn er geymdur í
+5. Aðeins fyrir líkan á Responses API: skráðu `/openai/v1/responses` í **Spjallslóð**. Þetta er slóðin
+   sem Microsoft lýsir núna og hún tekur enga API-útgáfu. Microsoft geymir þá beiðnina og svarið í
+   auðlindinni þinni, sjálfgefið í 30 daga.
+6. Veldu **Setja inn sameiginlegan API-lykil** og sláðu inn lykil auðlindarinnar. Lykillinn er geymdur í
    leyndarmálageymslu Bifröst og er aldrei sýndur.
-6. Veldu **Prófa tengingu**, og síðan **Prófa** með prófunarspurningu sem inniheldur engin viðkvæm gögn.
-7. Úthlutaðu líkaninu til notendanna sem spjalla, og nefndu það í keðjuskrefunum sem eiga að nota það.
+7. Veldu **Prófa tengingu**, og síðan **Prófa** með prófunarspurningu sem inniheldur engin viðkvæm gögn.
+   Fyrir Azure OpenAI athugar **Prófa tengingu** hvort slóð og lykill hafi verið skráð. **Prófa** opnar
+   spjall með þessu líkani og sendir spurninguna þína til uppsetningarinnar, svo svar sýnir að slóðin,
+   heiti uppsetningarinnar og lykillinn eru rétt. Ef þú átt persónulegan lykil fyrir líkanið er það
+   lykillinn sem er prófaður.
+8. Úthlutaðu líkaninu til notendanna sem spjalla, og nefndu það í keðjuskrefunum sem eiga að nota það.
 
 :::tip[Dæmi um fyrirmæli]
 
@@ -78,8 +125,11 @@ líkansins sem þú setur upp.
 
 :::
 
-Hafðu lykilinn í sem fæstra höndum, skiptu um hann í Azure eftir þinni eigin áætlun og settu
-útgjaldamörk eða viðvörun á auðlindina.
+**Bifröst skráir sig inn með API-lykli.** Fyrir raunvinnslu mælir Microsoft með lykillausri
+innskráningu með Microsoft Entra ID, því lykill veitir fullan aðgang að auðlindinni og það þarf að
+skipta um hann handvirkt. Bifröst skráir sig ekki inn á líkanið með Microsoft Entra ID. Hafðu því
+lykilinn í sem fæstra höndum, skiptu um hann í Azure eftir þinni eigin áætlun og settu útgjaldamörk
+eða viðvörun á auðlindina.
 
 ## Næstu skref
 
