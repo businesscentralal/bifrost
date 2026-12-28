@@ -180,8 +180,8 @@ aðeins gærdaginn.
 
 **Þegar líkanið svarar ekki.** Enginn tölvupóstur er búinn til. Settu árangursskilyrði á stöðu svarsins
 á skrefið sem spyr líkanið, og láttu **Næsta skref (misbrestur)** vísa á skref sem sendir tölurnar
-óuppsettar. Slíkri keyrslu lýkur sem misheppnaðri, svo hún er ekki síðasta keyrsla sem tókst og næsti
-tölvupóstur nær aftur yfir daga hennar.
+óuppsettar. Slíkri keyrslu lýkur sem misheppnaðri. Ef þú lest frá síðustu keyrslu sem tókst nær næsti
+tölvupóstur aftur yfir daga hennar.
 
 **Hvenær hún keyrir.** Á hverjum morgni, eða á virkum dögum.
 

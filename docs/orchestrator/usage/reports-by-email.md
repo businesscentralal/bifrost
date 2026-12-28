@@ -79,9 +79,8 @@ flowchart LR
 figures of two customers can never meet in the same question to the model or in the same e-mail.
 
 **When a round fails.** Give the model step and the draft step a success condition on the status of
-their answer. A step whose success condition does not hold takes its failure path, or ends the run when it has none,
-and **Verify** warns
-about an **Action** step that has none. If the model does not answer, or the draft is refused, that
+their answer. A step whose success condition does not hold takes its failure path, or ends the run when it has none.
+**Verify** warns about an **Action** step without a success condition. If the model does not answer, or the draft is refused, that
 customer gets no e-mail; a draft without a recipient is refused. The other customers go on. The
 execution log of the smaller playbook shows which customers failed and why. A failed round does not by
 itself fail the step that started it: give that step a success condition on the status of the round if
@@ -172,7 +171,7 @@ yesterday only.
 
 **When the model does not answer.** No e-mail is made. Give the model step a success condition on the
 status of its answer, and a **Next Step No. (Failure)** that sends the plain figures. Such a run ends as
-failed, so it is not the last successful run, and the next e-mail covers its days again.
+failed. If you read from the last successful run, the next e-mail covers its days again.
 
 **When it runs.** Every morning, or on working days.
 
