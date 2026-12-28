@@ -249,7 +249,7 @@ needed, because the user waits for the answer.
 |---|---|
 | **Event** | **Webhook Received** |
 | **Setup** | **Source**: `guide-shop`. **Type**: `order.created` |
-| **Parameters** | `orderNo`, **From the Event**, the order number in the body of the webhook |
+| **Parameters** | One parameter of the type **From the Event**: the order number in the body of the webhook |
 | **Run** | **Async** |
 | **Playbook** | Reads the order number and does the work |
 

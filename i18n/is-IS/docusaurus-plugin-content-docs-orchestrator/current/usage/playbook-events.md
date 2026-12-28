@@ -248,7 +248,7 @@ eitthvað, því notandinn bíður eftir svarinu.
 |---|---|
 | **Atburður** | **Vefkrókur móttekinn** |
 | **Uppsetning** | **Uppruni**: `guide-shop`. **Tegund**: `order.created` |
-| **Færibreytur** | `orderNo`, **Úr atburðinum**, pöntunarnúmerið í meginmáli vefkróksins |
+| **Færibreytur** | Ein færibreyta af tegundinni **Úr atburðinum**: pöntunarnúmerið í meginmáli vefkróksins |
 | **Keyrsla** | **Í bakgrunni** |
 | **Keðja** | Les pöntunarnúmerið og vinnur verkið |
 
