@@ -36,7 +36,7 @@ in their own session and company.
 
 The user who records needs the permission set `BIFROST CSPRec ori` (**Bifrost CSP Recording**). An
 administrator assigns it before the user opens the recording. The set does not make the user a support
-or CSP user. `BIFROST CSP ori` includes it.
+or CSP user. `BIFROST CSP ori` and `BIFROST CSPFull ori` include it.
 
 1. The support or CSP user asks the assistant to prepare a recording for the user, with a short
    description of the task. The recording is created with status **Requested**.
@@ -55,13 +55,15 @@ or CSP user. `BIFROST CSP ori` includes it.
 4. **Recorded Permissions** lists every object the task used, with the read, insert, modify, delete and
    execute permission the task needed (None, Direct or Indirect). **Recorded Objects** shows how many.
 
+   The support or CSP user can ask the assistant about the result.
+
    :::tip[Example prompt]
 
-   “What did my recording find, and is any access missing?”
+   “What did GUIDE-USER-A’s recording find, and is any access missing?”
 
    :::
 
-5. Choose **Prepare proposal**. Business Central compares the recording with the user's current permissions
+5. The support or CSP user opens the same link and chooses **Prepare proposal**. Business Central compares the recording with the user's current permissions
    and prepares one change request: a new permission set with what is missing, and its assignment to the
    user. The confirmation page opens,
    and the change request is linked on the recording. If nothing is missing, no request is created.

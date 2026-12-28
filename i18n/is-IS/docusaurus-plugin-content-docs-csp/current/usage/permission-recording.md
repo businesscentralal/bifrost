@@ -37,7 +37,7 @@ Upptaka notar heimildaupptöku Business Central sjálfs. Aðeins notandinn sem v
 
 Notandinn sem tekur upp þarf heimildasamstæðuna `BIFROST CSPRec ori` (**Bifröst CSP upptaka**).
 Kerfisstjóri úthlutar henni áður en notandinn opnar upptökuna. Samstæðan gerir notandann ekki að
-stoðþjónustu- eða CSP-notanda. `BIFROST CSP ori` inniheldur hana.
+stoðþjónustu- eða CSP-notanda. `BIFROST CSP ori` og `BIFROST CSPFull ori` innihalda hana.
 
 1. Stoðþjónustu- eða CSP-notandinn biður aðstoðarmanninn að undirbúa upptöku fyrir notandann, með stuttri lýsingu
    á verkefninu. Upptakan er stofnuð með stöðuna **Óskað**.
@@ -56,13 +56,15 @@ stoðþjónustu- eða CSP-notanda. `BIFROST CSP ori` inniheldur hana.
    eyðingar- og keyrsluheimildinni sem verkefnið þurfti (Engin, Bein eða Óbein). **Skráðir hlutir** sýnir
    hve margir þeir eru.
 
+   Stoðþjónustu- eða CSP-notandinn getur spurt aðstoðarmanninn um niðurstöðuna.
+
    :::tip[Dæmi um fyrirmæli]
 
-   „Hvað fann upptakan mín og vantar einhverjar heimildir?“
+   „Hvað fann upptaka GUIDE-USER-A og vantar einhverjar heimildir?“
 
    :::
 
-5. Veldu **Undirbúa tillögu**. Business Central ber upptökuna saman við núverandi heimildir notandans og
+5. Stoðþjónustu- eða CSP-notandinn opnar sama tengil og velur **Undirbúa tillögu**. Business Central ber upptökuna saman við núverandi heimildir notandans og
    undirbýr eina breytingarbeiðni: nýja heimildasamstæðu með því sem vantar og úthlutun hennar til notandans.
    Staðfestingarsíðan opnast og breytingarbeiðnin er tengd upptökunni. Ef ekkert vantar er engin beiðni
    stofnuð.
