@@ -79,7 +79,8 @@ flowchart LR
 figures of two customers can never meet in the same question to the model or in the same e-mail.
 
 **When a round fails.** Give the model step and the draft step a success condition on the status of
-their answer. A step whose success condition does not hold takes its failure path, and **Verify** warns
+their answer. A step whose success condition does not hold takes its failure path, or ends the run when it has none,
+and **Verify** warns
 about an **Action** step that has none. If the model does not answer, or the draft is refused, that
 customer gets no e-mail; a draft without a recipient is refused. The other customers go on. The
 execution log of the smaller playbook shows which customers failed and why. A failed round does not by
@@ -159,7 +160,8 @@ flowchart LR
 
 **Who gets it.** With **Run Now**, you. On a schedule, the user the job queue entry runs as, so give
 that user the e-mail address the report should go to. If that user has no **User Setup** or no e-mail
-address there, the draft step fails and no e-mail is made.
+address there, no e-mail is made. Give the draft step a success condition on the status of its answer,
+so that the run shows it.
 
 **Mondays and holidays.** On a Monday, yesterday is a Sunday, and the day after a public holiday it is
 the holiday. The e-mail then shows what was posted on that day, which is often nothing, and Friday's
@@ -169,7 +171,8 @@ last successful run started, so take the date from it. The first run has no earl
 yesterday only.
 
 **When the model does not answer.** No e-mail is made. Give the model step a success condition on the
-status of its answer, and a **Next Step No. (Failure)** that sends the plain figures.
+status of its answer, and a **Next Step No. (Failure)** that sends the plain figures. Such a run ends as
+failed, so it is not the last successful run, and the next e-mail covers its days again.
 
 **When it runs.** Every morning, or on working days.
 

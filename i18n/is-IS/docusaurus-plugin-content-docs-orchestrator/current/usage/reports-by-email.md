@@ -85,7 +85,7 @@ eða í sama tölvupósti.
 
 **Þegar umferð bregst.** Settu árangursskilyrði á stöðu svarsins, bæði á skrefið sem spyr líkanið og
 skrefið sem býr til drögin. Skref með árangursskilyrði sem stenst ekki heldur áfram í
-**Næsta skref (misbrestur)**, og **Sannreyna** varar við skrefi þar sem **Tegund skrefs** er **Aðgerð**
+**Næsta skref (misbrestur)**, eða lýkur keyrslunni ef ekkert slíkt skref er skráð, og **Sannreyna** varar við skrefi þar sem **Tegund skrefs** er **Aðgerð**
 og ekkert árangursskilyrði er til staðar. Ef líkanið svarar ekki, eða
 drögunum er hafnað, fær sá viðskiptamaður engan tölvupóst; drögum án viðtakanda er hafnað. Hinir
 viðskiptamennirnir halda áfram. Keyrsluskrá minni
@@ -168,8 +168,8 @@ flowchart LR
 
 **Hver fær hann.** Með **Keyra núna**, þú. Samkvæmt tímaáætlun, notandinn sem vinnsluraðarfærslan keyrir
 sem, svo skráðu á þann notanda netfangið sem skýrslan á að fara á. Ef sá notandi er ekki með
-**Notandauppsetning**, eða ekkert netfang þar, bregst skrefið sem býr til drögin og enginn tölvupóstur
-er búinn til.
+**Notandauppsetning**, eða ekkert netfang þar, er enginn tölvupóstur búinn til. Settu árangursskilyrði
+á stöðu svarsins á skrefið sem býr til drögin, svo að keyrslan sýni það.
 
 **Mánudagar og frídagar.** Á mánudegi er gærdagurinn sunnudagur, og daginn eftir almennan frídag er
 hann frídagurinn. Tölvupósturinn sýnir þá það sem var bókað þann dag, sem er oft ekkert, og sala
@@ -180,7 +180,8 @@ aðeins gærdaginn.
 
 **Þegar líkanið svarar ekki.** Enginn tölvupóstur er búinn til. Settu árangursskilyrði á stöðu svarsins
 á skrefið sem spyr líkanið, og láttu **Næsta skref (misbrestur)** vísa á skref sem sendir tölurnar
-óuppsettar.
+óuppsettar. Slíkri keyrslu lýkur sem misheppnaðri, svo hún er ekki síðasta keyrsla sem tókst og næsti
+tölvupóstur nær aftur yfir daga hennar.
 
 **Hvenær hún keyrir.** Á hverjum morgni, eða á virkum dögum.
 
