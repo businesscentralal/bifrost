@@ -84,8 +84,8 @@ prepared and confirmed it. Put such a step before the steps that send, post or d
 4. In **Confirmation Files**, name each file that an earlier step made and a later step uses. The step
    that makes the file must keep its file reference in its **Result Log Paths**. Write the path to the
    reference in the playbook's workspace: the number of that step, a period and the name the reference
-   is stored under. Separate several paths with commas. For a step that repeats over an array, name
-   the step and the name once, and the file of every item is kept. Your assistant can set this up and
+   is stored under. Separate several paths with commas. For a step that repeats over an array, give
+   the step and the stored name once, and the file of every item is kept. Your assistant can set this up and
    tell you the name.
 5. Set **Expires after (hours)**, and set **Next Step No. (Success)** to the step that runs after a
    confirmation.

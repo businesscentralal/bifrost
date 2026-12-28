@@ -171,7 +171,7 @@ Eftir **Hafna** hefur keyrslan stöðuna _Hafnað_, ekkert síðara skref keyrir
 Aðstoðarmaður getur skráð ástæðu með svarinu, allt að 2.048 stafi. **Staðfesta** og **Hafna** í
 Business Central skrá enga ástæðu.
 
-Þegar tíminn er liðinn getur enginn staðfest keyrsluna. Næst þegar stjórnunarverk Bifröst stjórnandans keyrir,
+Þegar tíminn er liðinn getur enginn staðfest keyrsluna. Næst þegar stjórnunarvinnsla Bifröst stjórnandans keyrir,
 eða þegar einhver reynir að svara, er henni lokað með stöðuna _Hætt við_. **Villuboð** segja þá hvenær
 staðfestingin rann út, ekkert síðara skref keyrir og geymdu skránum er eytt.
 
