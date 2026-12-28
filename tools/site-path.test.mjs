@@ -37,3 +37,34 @@ test('a dropdown link without the switcher markers is still reported', () => {
     '<a href="https://docs.bifrost.origo.is/en-us/apps/" target="_blank" class="dropdown__link">Apps</a>';
   assert.deepEqual(crossLocaleLinks(other, 'en-us'), ['/en-us/apps/', 'https://docs.bifrost.origo.is/en-us/apps/']);
 });
+
+import path from 'node:path';
+import {fileLinks, icelandicCopy} from './lib/file-links.mjs';
+
+test('relative links to a Markdown file are file links', () => {
+  const text = 'See [a](./usage/a.md), [b](../b.mdx#part), [c](usage/c.md) and [d](<./d.md>).';
+  assert.deepEqual(fileLinks(text), ['./usage/a.md', '../b.mdx#part', 'usage/c.md', './d.md']);
+});
+test('site paths, outside addresses, anchors, images and code are not file links', () => {
+  const text = [
+    '[a](/csp/usage/a/) [b](https://example.com/x.md) [c](#part) ![d](./d.png) [e](mailto:x@example.com)',
+    'Write `[f](./f.md)` in the page.',
+    '```md',
+    '[g](./g.md)',
+    '```',
+  ].join('\n');
+  assert.deepEqual(fileLinks(text), []);
+});
+test('the Icelandic copy of a docs or help page', () => {
+  const at = (...p) => path.join('/site', ...p);
+  assert.equal(
+    icelandicCopy('/site', at('docs', 'csp', 'usage', 'a.md')),
+    at('i18n', 'is-IS', 'docusaurus-plugin-content-docs-csp', 'current', 'usage', 'a.md'),
+  );
+  assert.equal(
+    icelandicCopy('/site', at('help', 'csp', 'a.md')),
+    at('i18n', 'is-IS', 'docusaurus-plugin-content-docs-help-csp', 'current', 'a.md'),
+  );
+  assert.equal(icelandicCopy('/site', at('i18n', 'is-IS', 'x', 'current', 'a.md')), undefined);
+  assert.equal(icelandicCopy('/site', at('src', 'pages', 'index.tsx')), undefined);
+});
