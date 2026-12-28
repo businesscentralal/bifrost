@@ -41,6 +41,8 @@ The operations list describes what is installed. Contract lines, proposals, invo
 
 **Currency Code** on customer and vendor subscription contracts cannot be changed through an ordinary assistant edit. Change the currency on the subscription contract card in Business Central, where you can enter and review the exchange rate. Updating exchange rates through Bifröst recalculates the contract lines in their existing currency; it does not select a different contract currency. Review the contract and line amounts after the change.
 
+An exception for bringing contracts in from another system is coming in an upcoming release. It is not available in version 28.0.4 or earlier. Once it is released, an approved assistant can, while [Setup Mode](/foundation/setup-mode/) is on, set the currency of a contract that has no lines yet, so set the currency first and add the lines afterwards. On a contract that already has lines the assistant will only be able to clear the currency, which returns the lines to their local currency amounts. A change of **Bill-to Customer No.** or **Pay-to Vendor No.** that would bring another currency to such a contract will be refused as well.
+
 :::tip[Example prompt]
 “Show the billing schedule for the subscription contract I select without changing it.”
 :::
