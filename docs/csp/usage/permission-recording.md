@@ -34,6 +34,10 @@ clear which objects the task touches, record the task.
 A recording uses Business Central's own permission recorder. Only the user who does the task records it,
 in their own session and company.
 
+The user who records needs the permission set `BIFROST CSPRec ori` (**Bifrost CSP Recording**). An
+administrator assigns it before the user opens the recording. The set does not make the user a support
+or CSP user. `BIFROST CSP ori` includes it.
+
 1. The support or CSP user asks the assistant to prepare a recording for the user, with a short
    description of the task. The recording is created with status **Requested**.
 

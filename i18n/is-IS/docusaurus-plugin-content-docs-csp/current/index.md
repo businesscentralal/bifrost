@@ -32,6 +32,8 @@ Notandi er stoðþjónustu- eða CSP-notandi þegar hann hefur eitt af þessu:
 
 `BIFROST CSPRead ori` opnar listann **CSP breytingarbeiðnir** til lestrar. Ein og sér gerir hún notanda ekki að stoðþjónustu- eða CSP-notanda.
 
+`BIFROST CSPRec ori` er fyrir notanda sem tekur upp heimildir eigin verkefnis. Ein og sér gerir hún notanda ekki heldur að stoðþjónustu- eða CSP-notanda. Sjá [Taktu upp hvaða heimildir verkefni þarf](./usage/permission-recording.md#record-what-permissions-a-task-needs).
+
 `BIFROST Read ori` og `BIFROST Full ori` í Foundation innihalda ekki þessar heimildasamstæður. Kerfisstjóri úthlutar þeim beint, til þeirra sem þurfa þær.
 
 ### Hvað lestur getur gert {#what-a-read-can-do}

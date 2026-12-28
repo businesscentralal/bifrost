@@ -35,6 +35,10 @@ ekki er ljóst hvaða hluti verkefnið snertir skaltu taka verkefnið upp.
 Upptaka notar heimildaupptöku Business Central sjálfs. Aðeins notandinn sem vinnur verkefnið tekur það upp,
 í eigin lotu og fyrirtæki.
 
+Notandinn sem tekur upp þarf heimildasamstæðuna `BIFROST CSPRec ori` (**Bifröst CSP upptaka**).
+Kerfisstjóri úthlutar henni áður en notandinn opnar upptökuna. Samstæðan gerir notandann ekki að
+stoðþjónustu- eða CSP-notanda. `BIFROST CSP ori` inniheldur hana.
+
 1. Stoðþjónustu- eða CSP-notandinn biður aðstoðarmanninn að undirbúa upptöku fyrir notandann, með stuttri lýsingu
    á verkefninu. Upptakan er stofnuð með stöðuna **Óskað**.
 

@@ -32,6 +32,8 @@ A user is a support or CSP user when the user holds one of these:
 
 `BIFROST CSPRead ori` opens the **CSP Change Requests** list read-only. On its own it does not make a user a support or CSP user.
 
+`BIFROST CSPRec ori` is for a user who records the permissions of their own task. On its own it does not make a user a support or CSP user either. See [Record what permissions a task needs](./usage/permission-recording.md#record-what-permissions-a-task-needs).
+
 Foundation's `BIFROST Read ori` and `BIFROST Full ori` do not include these sets. An administrator assigns them directly, to the people who need them.
 
 ### What a read can do
