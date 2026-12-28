@@ -20,7 +20,14 @@ title: "Eyðingaskrá Bifröst"
 
 | Aðgerð | Lýsing |
 | --- | --- |
-| **Flytja út JSON** | Sækir JSON-mynd sem vistuð var fyrir valda færslu. Aðeins virkt þegar færslan inniheldur geymd gögn (stillt í **Vista færslu** í [uppsetningu eyðingaskráningar](/help/foundation/bifrost-delete-setup/)). |
+| **Flytja út JSON** | Sækir JSON-mynd sem vistuð var fyrir valda færslu. Aðeins virkt þegar færslan inniheldur geymd gögn (stillt í **Vista færslu** í [uppsetningu eyðingaskráningar](/help/foundation/bifrost-delete-setup/)). Skráin fylgir sömu takmörkunum og skilaboðagerðin `Deleted.Records.Get`, einnig fyrir kerfisstjóra. |
+
+### Hverju er sleppt í Flytja út JSON
+
+-   Reitum sem þú mátt ekki lesa er sleppt: reitum sem eru lokaðir í Reitaaðgangi Bifröst, reitum sem Bifröst lokar sjálfgefið og reitum sem vísa í töflu sem þú getur ekki lesið. Reitum sem eru ekki lengur í töflunni er líka sleppt. Eigindið `fieldsOmitted` gefur þá almenna skýringu.
+-   Ef þú mátt ekki lesa töfluna eða færsluna er ekkert sótt og skilaboð segja hvers vegna.
+-   Sumar töflur, til dæmis töflur tölvupósts, eru lokaðar öllum. Vistuðu gögnin eru áfram í skránni.
+-   Kerfisstjóri getur opnað töflu eða reit sem er sjálfgefið lokaður með línu af gerðinni **Engin** í Reitaaðgangi Bifröst.
 
 ## Ábendingar
 
