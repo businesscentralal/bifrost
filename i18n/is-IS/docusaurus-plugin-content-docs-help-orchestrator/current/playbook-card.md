@@ -113,7 +113,8 @@ Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæ�
 **Sannreyna** finnur snið og menningarheiti sem ekki er hægt að nota.
 
 Í hjálpinni sem fylgir uppsettu forriti er heilt dæmi á ensku sem hægt er að flytja inn og keyra. Biddu
-aðstoðarmanninn þinn að fletta því upp.
+aðstoðarmanninn þinn að fletta því upp. Í leiðbeiningunum [Umbreyta gögnum í keðju](/orchestrator/usage/transform-data/) eru
+unnin dæmi.
 
 #### Sækja gildi úr annarri töflu {#look-up-values-from-another-table}
 
@@ -167,6 +168,20 @@ að utanaðkomandi texti ráði aldrei hverju er leitað að. Skrifaðu `[@]` fy
 - Mynstur sem tekur lengri tíma en eina sekúndu er stöðvað og röðin mistekst. Forðastu endurtekningu inni í endurtekningu,
   til dæmis `(a+)+$`.
 - Villuboð nefna skrefið og markslóðina en aldrei textann sem leitað var í.
+
+**Dæmi: íslenskt bílnúmer í frjálsum texta.** Venjulegt bílnúmer er tveir bókstafir og þrír tölustafir (AB123) eða þrír
+bókstafir og tveir tölustafir (ABC12). Textinn er í `text` í inntaki skrefsins.
+
+| Markslóð | Upprunaslóð | Aðgerð | Viðfang 1 | Viðfang 2 |
+| --- | --- | --- | --- | --- |
+| `found` | `text` | **Sækja með reglulegri segð** | `\b[A-Z]{2}[ -]?[A-Z0-9][ -]?[0-9]{2}\b` | |
+| `plate` | `@_row.found` | **Sjálfgefið gildi** | `NONE` | |
+| `number` | `@_row.plate` | **Skipta út með reglulegri segð** | `[ -]` | |
+
+Bæði `AB-123` og `AB 123` gefa `AB123` í `number`, og texti án bílnúmers gefur `NONE`. Aðeins fyrsta samsvörunin kemur til
+baka, bókstafirnir þurfa að vera hástafir, og annar texti getur haft sama form, til dæmis `VW 201`: flettu númerinu upp
+áður en þú notar það. Ef slíkur texti kemur á undan finnst bílnúmerið á eftir honum ekki. Einkamerki er frjáls texti og finnst ekki með mynstri. Sjá
+[Umbreyta gögnum í keðju](/orchestrator/usage/transform-data/#registration-number).
 
 ## Tímaáætlun {#schedule}
 
