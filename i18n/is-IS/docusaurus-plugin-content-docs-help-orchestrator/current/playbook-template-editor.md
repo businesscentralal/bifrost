@@ -13,7 +13,7 @@ Breytingar vistast á skrefið um leið og þú skrifar. Þegar þú lokar ritli
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Tegund skrefs** | Skrifvarinn: **Skilaboð** fyrir beiðni til aðgerðar eða **Umbreyting** fyrir undirbúning gagna á staðnum. Breyttu henni í hlutanum **Skref** á keðjuspjaldinu. |
+| **Gerð skrefs** | Skrifvarinn: **Skilaboð** fyrir beiðni til aðgerðar eða **Umbreyting** fyrir undirbúning gagna á staðnum. Breyttu henni í hlutanum **Skref** á keðjuspjaldinu. |
 
 Í skrefi af tegundinni **Skilaboð** er sniðmátið JSON-beiðnin sem send er á aðgerðina. Í skrefi af tegundinni **Umbreyting** heitir ritillinn **Inntak umbreytingar**: sniðmátið leggur til gögnin fyrir vörpunina í [Reitaumbreytingum](/help/orchestrator/playbook-card/#transform-fields) á spjaldinu.
 

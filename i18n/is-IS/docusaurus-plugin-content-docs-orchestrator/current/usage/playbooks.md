@@ -84,7 +84,7 @@ Sjá [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/), [keyrsluspja
 
 ### Láta manneskju staðfesta áður en keðjan heldur áfram {#confirm-before-it-goes-on}
 
-Keðja getur stöðvast eftir að hún hefur undirbúið verk sitt og haldið fyrst áfram þegar sá sem ræsti hana staðfestir. Bættu við skrefi með **Tegund skrefs** stillta á **Bíða eftir staðfestingu** á undan skrefunum sem senda, bóka eða eyða. Sjá [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) um stillingar skrefsins og hvað **Sannreyna** athugar.
+Keðja getur stöðvast eftir að hún hefur undirbúið verk sitt og haldið fyrst áfram þegar sá sem ræsti hana staðfestir. Bættu við skrefi með **Gerð skrefs** stillta á **Bíða eftir staðfestingu** á undan skrefunum sem senda, bóka eða eyða. Sjá [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) um stillingar skrefsins og hvað **Sannreyna** athugar.
 
 1. Ræstu keðjuna. Keyrslan stöðvast á skrefinu með stöðuna _Bíður staðfestingar_.
 2. Opnaðu **Keyrsluskrá**, veldu yfirlitið **Bíður staðfestingar** og lestu titil og texta keyrslunnar og listann yfir tilbúnar skrár. Biddu aðstoðarmanninn að sýna þér raðirnar í tilbúinni skrá.

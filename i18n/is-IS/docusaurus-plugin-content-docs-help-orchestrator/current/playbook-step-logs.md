@@ -15,7 +15,7 @@ Veldu línu til að sjá beiðni hennar og svar í upplýsingareitnum [Valið sk
 | --- | --- |
 | **Skrefnúmer** | Skrefið sem keyrði. |
 | **Ítrunarnúmer** | Númer hlutarins þegar skrefið ítrar yfir fylki; `0` fyrir eitt kall. |
-| **Tegund skrefs** | Hvort skrefið kallaði á aðgerð (**Skilaboð**) eða umbreytti gögnum staðbundið (**Umbreyting**). |
+| **Gerð skrefs** | Hvort skrefið kallaði á aðgerð (**Skilaboð**) eða umbreytti gögnum staðbundið (**Umbreyting**). |
 | **Skilaboðagerð** | Aðgerðin sem skref af tegundinni **Skilaboð** keyrði. Autt fyrir skref af tegundinni **Umbreyting**. |
 | **Staða** | Niðurstaða skrefsins: _Lokið_ (grænt), _Mistókst_ (rautt) eða _Hætt við_ þegar hlut var sleppt af því að fyrra skref mistókst fyrir hann eða hámarki ítrana var náð. |
 | **Tímalengd** | Hversu lengi skrefið tók. |

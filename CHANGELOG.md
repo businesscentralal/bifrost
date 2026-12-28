@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Orchestrator help, English and Icelandic: the Playbook Steps help describes the step kind **Stop with error** and the field **Error Text**. Icelandic only: the field Step Kind is called **Gerð skrefs**, as the app shows it, on the help pages and in the playbook guide. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic, and the 28.0.3 release notes: an invoice response, and an order response in IS e-reikningur BII1, need no currency. No new object IDs.
 - Document approvals guide, English and Icelandic: the section for administrators advises choosing approvers and delegates whose approval limit covers the amount. No new object IDs.
 - Iceland Treasury, Payments and claims, English and Icelandic: when the bank's answer to a payment request did not arrive, look in the online bank before sending the request again. No new object IDs.
