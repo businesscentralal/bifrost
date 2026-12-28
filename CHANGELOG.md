@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland DocEx incoming documents, UBL rendering, English and Icelandic, and the 28.0.3 release notes: an invoice response, and an order response in IS e-reikningur BII1, need no currency. No new object IDs.
 - Document approvals guide, English and Icelandic: the section for administrators advises choosing approvers and delegates whose approval limit covers the amount. No new object IDs.
 - Iceland Treasury, Payments and claims, English and Icelandic: when the bank's answer to a payment request did not arrive, look in the online bank before sending the request again. No new object IDs.
 - Orchestrator, English and Icelandic: the new step kind **Wait for Confirmation** is described in the help of Playbook Steps (settings, what **Verify** checks, who may confirm or reject, what happens to the kept files, expiry and an example), of the Playbook Execution Log and of Playbook Execution Detail, and in the playbook guide, with example prompts. The permission set for rejecting a run that another user started is listed on the overview and in *What a playbook needs*. One line in the 28.0.9 release notes. No new object IDs.
