@@ -74,6 +74,13 @@ Byrjaðu á [uppsetningu](usage/setup.md) og haltu svo áfram í [Reikningstill�
 
 - **Það vinnur sem þú.** Heimildasamstæðurnar leyfa notanda aðeins að keyra aðgerðir þessa forrits. Þær
   víkka ekki aðgang að gögnum Subscription Billing; eigin heimildir notandans gilda áfram.
+- **Heimildasamstæðan ein heldur notanda ekki úti.** Notandi sem hefur þegar keyrsluheimild á allar
+  kóðaeiningar (`BIFROST API ori`, eða D365-heimildasamstæðu á borð við `D365 BUS FULL ACCESS`) getur
+  keyrt aðgerðirnar án `BIFROST SubBil ori`, á gögnum sem sá notandi má breyta í Business Central. Til
+  að bóka reikningsskjöl þarf áfram `BIFROST SubPost ori`. Til að stöðva slíkan notanda bætir
+  kerfisstjóri aðgerðunum við **Óvirkar skilaboðategundir** í
+  [Bifröst-hópi](/help/foundation/bifrost-groups/#disable-or-restore-an-operation) notandans. Hópur
+  notandans erfir ekki lista sjálfgefna hópsins.
 - **Bókun er sérstök heimild.** Til að bóka reikningsskjöl þarf `BIFROST SubPost ori` ofan á
   heimildasamstæðu reikningagerðar, svo hægt sé að fela mismunandi fólki að stofna skjöl og bóka þau.
   Innkaupareikningur er aðeins bókaður með reikningsnúmeri lánardrottins sjálfs.

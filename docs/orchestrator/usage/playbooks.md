@@ -24,7 +24,15 @@ There is no separate template gallery on the card. An imported playbook supplies
 3. Select the step and open its input from **Request Template**. Review or edit it in the template editor. The selected step determines which template and conditions you see.
 4. Set the next step for success and failure. A next-step number of zero ends that path. Check both paths before you run the playbook.
 5. If a step repeats over earlier results, check which earlier step provides the collection and whether an item error should stop the run.
-6. Disable unfinished steps rather than letting them run. Review the effect on the remaining path.
+6. If a later step reads a value from this step's answer, ask your assistant to make the step keep that value. What a step keeps is not set on the card; see [Use the result in a later step](./transform-data.md#use-the-result).
+
+   :::tip[Example prompt]
+
+   “In the playbook GUIDE-CLAIM, make step 10 keep the customer number for the later steps, then verify the playbook and tell me what it reports.”
+
+   :::
+
+7. Disable unfinished steps rather than letting them run. Review the effect on the remaining path.
 
 An **Action** step treats a false success condition as a failure. For a **Check** step it is an answer to branch on. A transform prepares data for later steps rather than writing Business Central records; see [Transform data in a playbook](./transform-data.md). Use the [steps help](/help/orchestrator/playbook-steps/), [template editor help](/help/orchestrator/playbook-template-editor/) and [request template help](/help/orchestrator/playbook-step-template-fact-box/) for the detailed controls.
 
