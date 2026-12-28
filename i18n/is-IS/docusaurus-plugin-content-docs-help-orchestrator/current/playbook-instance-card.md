@@ -75,6 +75,11 @@ með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum**, getur hafnað h
 
 Flokkurinn **Villa** birtist aðeins þegar keyrslunni lauk með villu. **Villuboð** geymir villuboðin.
 
+Þegar skrefi er hafnað með lista yfir vandamál enda villuboðin á fyrsta vandamálinu og fjölda hinna, til
+dæmis _Lánardrottinn "V-9300" er læstur. (1 til viðbótar)_. Til að sjá allan listann velurðu línuna sem
+mistókst í **Atburðaskrá skrefa** og lest **Svar móttekið** í upplýsingareitnum **Valið skref**. Villuboðin eru
+vistuð á tungumáli keyrslunnar og eru ekki þýdd fyrir lesanda sem notar annað tungumál.
+
 ## Atburðaskrá skrefa {#step-log}
 
 Hlutinn **Atburðaskrá skrefa** sýnir hvert skref sem keyrslan keyrði, með einni línu fyrir hvern hlut

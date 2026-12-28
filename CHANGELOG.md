@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Orchestrator, English and Icelandic: the help of Playbook Execution Detail and Playbook Step Log says that the error text of a step refused with a list of problems gives the first problem and the number of others, and where the whole list is. One line in the 28.0.9 release notes. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic, and the 28.0.3 release notes: an invoice response, and an order response in IS e-reikningur BII1, need no currency. No new object IDs.
 - Document approvals guide, English and Icelandic: the section for administrators advises choosing approvers and delegates whose approval limit covers the amount. No new object IDs.
 - Iceland Treasury, Payments and claims, English and Icelandic: when the bank's answer to a payment request did not arrive, look in the online bank before sending the request again. No new object IDs.
