@@ -67,6 +67,7 @@ function checkLinks(files) {
   try {
     const site = {
       'tools/check-links.mjs': read('./check-links.mjs'),
+      'tools/lib/file-links.mjs': read('./lib/file-links.mjs'),
       'apps.ts': "{id: 'setup', title: 'Set it up'}",
       'docusaurus.config.ts': '',
       'docs/setup/index.md': '---\nslug: /\n---\n',
@@ -94,6 +95,19 @@ test('link check: a missing page fails in an Icelandic page', () => {
   const result = checkLinks({[icelandic]: '[a](/setup/no-such-page/)'});
   assert.equal(result.status, 1);
   assert.match(result.output, /page\.md: \/setup\/no-such-page\/$/m);
+});
+
+test('link check: a file link fails in a page with no Icelandic copy, and passes in a page that has one', () => {
+  for (const link of ['./company/consent.md', '../setup/index.md', 'company/consent.md#part']) {
+    const result = checkLinks({'docs/setup/page.md': `[a](${link})`});
+    assert.equal(result.status, 1, link);
+    assert.match(result.output, /file link\(s\) in a page with no Icelandic copy/);
+    assert.ok(result.output.includes(`page.md: ${link}`), result.output);
+  }
+  const withCopy = checkLinks({'docs/setup/page.md': '[a](./company/consent.md)', [icelandic]: '[a](./company/consent.md)'});
+  assert.equal(withCopy.status, 0, withCopy.output);
+  const sitePath = checkLinks({'docs/setup/page.md': '[a](/setup/#consent) and `[b](./x.md)` as text'});
+  assert.equal(sitePath.status, 0, sitePath.output);
 });
 
 test('link check: a link to a setup redirect page fails in docs, Icelandic pages and components', () => {

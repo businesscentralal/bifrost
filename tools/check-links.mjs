@@ -4,12 +4,16 @@
  * Covers docs/ and help/ pages, their Icelandic versions in i18n/is-IS, src/ components and the
  * navbar/footer in docusaurus.config.ts. The query string and anchor of a link are ignored.
  * Also fails on a link to a setup redirect page (<SetupRedirect step="x" />): link to /setup/#x (#650).
+ * Also fails on a file link (`./x.md`, `../x.md`, `x.md`) in a page that has no Icelandic copy: the
+ * page is shown in English on the Icelandic site, where `./x.md` and `../x.md` answer 404 when the
+ * target has an Icelandic copy, and `x.md` can too, depending on the folder. Use a site path.
  *
  *   node tools/check-links.mjs
  */
-import {readdir, readFile} from 'node:fs/promises';
+import {access, readdir, readFile} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {fileLinks, icelandicCopy} from './lib/file-links.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -71,8 +75,13 @@ const sources = [
 const skip = /^\/(img|skills|certificates|apps\.json|llms)/;
 const broken = [];
 const redirected = [];
+const fileLinked = [];
 for (const file of sources) {
   const text = await readFile(file, 'utf8');
+  const copy = icelandicCopy(root, file);
+  if (copy && !(await access(copy).then(() => true, () => false))) {
+    for (const link of fileLinks(text)) fileLinked.push(`${path.relative(root, file)}: ${link}`);
+  }
   const links = [
     ...[...text.matchAll(/\]\((\/[^)\s#?]*)/g)].map((m) => m[1]),
     ...[...text.matchAll(/\bto[=:]\s*['"`{]+(\/[^'"`}#?\s$]*)/g)].map((m) => m[1]),
@@ -91,5 +100,8 @@ if (broken.length) {
 if (redirected.length) {
   console.error(`check-links: ${redirected.length} link(s) to setup redirect pages:\n  ${redirected.join('\n  ')}`);
 }
-if (broken.length || redirected.length) process.exit(1);
+if (fileLinked.length) {
+  console.error(`check-links: ${fileLinked.length} file link(s) in a page with no Icelandic copy (use a site path such as /app/page/):\n  ${fileLinked.join('\n  ')}`);
+}
+if (broken.length || redirected.length || fileLinked.length) process.exit(1);
 console.log(`check-links: all site links resolve (${routes.size} pages).`);
