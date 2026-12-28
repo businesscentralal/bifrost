@@ -111,8 +111,8 @@ Spyrðu aðstoðarmanninn hvaða atburðir eru uppsettir og hvernig hver þeirra
 60 sekúndur þegar þú velur atburðinn, svo að nokkrar breytingar sem einn notandi gerir á sömu færslu
 gefi eina keyrslu en ekki eina fyrir hverja breytingu.
 
-Lína fyrir færsluatburð tekur gildi í nýjum lotum þegar engin önnur virk lína vaktaði töfluna þegar
-fyrir sams konar breytingu: innskráðir notendur þurfa að skrá sig inn aftur. Það virkar strax að
+Lína fyrir færsluatburð tekur gildi í nýjum lotum ef engin önnur virk lína vaktaði töfluna fyrir
+sams konar breytingu: innskráðir notendur þurfa að skrá sig inn aftur. Það virkar strax að
 slökkva á línu. Ekki er hægt að kveikja á línu fyrir færsluatburð á meðan uppsetningarhamur er virkur.
 
 ### Með aðstoðarmanni {#with-an-assistant}
@@ -172,8 +172,8 @@ hvað gerist:
 | Keðjan getur ekki gefið svar og **Ef athugun er ekki möguleg** er **Stöðva** | Villu sem nefnir línuna og ástæðuna |
 | Keðjan getur ekki gefið svar og valið er **Halda áfram** | Tilkynningu, og notandinn heldur áfram |
 
-„Getur ekki gefið svar“ þýðir til dæmis að skref mistekst, notandinn má ekki keyra keðjur eða vantar
-heimild að því sem keðjan gerir, mállíkan svarar ekki eða keðjuna vantar. Þegar notandinn á breytingu sem er ekki vistuð enn getur keðjan heldur ekki keyrt
+„Getur ekki gefið svar“ þýðir til dæmis að skref mistekst, notandinn má ekki keyra keðjur eða hefur
+ekki heimild fyrir því sem keðjan gerir, mállíkan svarar ekki eða keðjuna vantar. Þegar notandinn á breytingu sem er ekki vistuð enn getur keðjan heldur ekki keyrt
 strax: lína með **Stöðva** stöðvar notandann og lína með **Halda áfram** keyrir í bakgrunni í staðinn.
 Athuganirnar fjórar fyrir útgáfu og bókun keyra aldrei í bakgrunni.
 
