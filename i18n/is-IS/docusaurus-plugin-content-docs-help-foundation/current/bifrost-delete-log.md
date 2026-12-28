@@ -20,7 +20,7 @@ title: "Eyðingaskrá Bifröst"
 
 | Aðgerð | Lýsing |
 | --- | --- |
-| **Flytja út JSON** | Sækir JSON-mynd sem vistuð var fyrir valda færslu. Aðeins virkt þegar færslan inniheldur geymd gögn (stillt í **Vista færslu** í [uppsetningu eyðingaskráningar](/help/foundation/bifrost-delete-setup/)). Skráin fylgir sömu takmörkunum og skilaboðagerðin `Deleted.Records.Get`, einnig fyrir kerfisstjóra. |
+| **Flytja út JSON** | Sækir JSON-mynd sem vistuð var fyrir valda færslu. Aðeins virkt þegar færslan inniheldur geymd gögn (stillt í **Vista færslu** í [uppsetningu eyðingaskráningar](/help/foundation/bifrost-delete-setup/)). Skráin inniheldur aðeins það sem þú mátt lesa í gegnum Bifröst. Þetta á einnig við um kerfisstjóra. |
 
 ### Hverju er sleppt í Flytja út JSON
 

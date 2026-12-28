@@ -20,7 +20,7 @@ The **Bifrost Delete Log** is a read-only audit log that records every deletion 
 
 | Action | Description |
 | --- | --- |
-| **Export JSON** | Downloads the JSON snapshot stored for the selected entry. Only enabled when the entry contains stored record data (configured via **Store Record** in the [Delete Setup](/help/foundation/bifrost-delete-setup/)). The file follows the same restrictions as the `Deleted.Records.Get` message type, for administrators too. |
+| **Export JSON** | Downloads the JSON snapshot stored for the selected entry. Only enabled when the entry contains stored record data (configured via **Store Record** in the [Delete Setup](/help/foundation/bifrost-delete-setup/)). The file holds only what you may read through Bifrost. This applies to administrators too. |
 
 ### What Export JSON leaves out
 
