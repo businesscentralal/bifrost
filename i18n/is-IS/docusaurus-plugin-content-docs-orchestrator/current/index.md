@@ -85,6 +85,7 @@ Hjálp hverrar síðu segir nánar frá:
 | `BIFROST OrchMgt ori` | Þau sem fylgjast með, keyra og endurræsa verk undir eftirliti, án þess að breyta uppsetningunni |
 | `BIFROST PlaybAdm ori` | Þau sem smíða, keyra og tímasetja keðjur |
 | `BIFROST PlaybVw ori` | Þau sem aðeins skoða keðjur og keyrsluskrá þeirra |
+| `BIFROST PlaybRej ori` | Þau sem mega hafna keðjukeyrslu sem annar notandi ræsti og bíður staðfestingar. Hún inniheldur `BIFROST PlaybVw ori` og er úthlutað sérstaklega |
 
 Úthlutaðu þeim ásamt þeim Bifröst-heimildasamstæðum sem fólk notar Bifröst með; sjá
 [Heimildasamstæður og hlið](/documentation/end-customers/permissions/). Til að tímasetja verk þarf líka

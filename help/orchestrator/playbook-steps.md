@@ -16,7 +16,11 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Step No.** | The sequence number of the step. |
 | **Last Run** | The outcome of the step in the most recent run: ✓ completed, ✗ failed, – skipped, · not run. Blank when the playbook has not run. |
 | **Description** | What the step does. |
-| **Step Kind** | **Message** calls a Bifröst operation. **Transform** prepares data locally using the **Transform Fields** part on the card. Choosing **Transform** clears **Message Type**. |
+| **Confirmation Title** | On a **Wait for Confirmation** step: the title the reader sees before answering. See [Wait for confirmation](#wait-for-confirmation). |
+| **Confirmation Text** | On a **Wait for Confirmation** step: the explanation shown under the title. |
+| **Confirmation Files** | On a **Wait for Confirmation** step: the files that are kept with the run while it waits, as workspace paths separated by commas. |
+| **Expires after (hours)** | On a **Wait for Confirmation** step: how long the run waits for an answer, from 1 to 720 hours (30 days). The default is 24. |
+| **Step Kind** | **Message** calls a Bifröst operation. **Transform** prepares data locally using the **Transform Fields** part on the card. **Wait for Confirmation** stops the run until the person who started it has confirmed what the playbook prepared; see [Wait for confirmation](#wait-for-confirmation). Choosing **Transform** or **Wait for Confirmation** clears **Message Type**. |
 | **Message Type** | The operation a **Message** step runs. The operations installed in Business Central are listed on the **Bifrost Message Types** page. |
 | **Iterate Array Path** | The JSON path to an array in an earlier step's response. The step then runs once for each item. Leave it empty for a single call. |
 | **Iterate Source Step No.** | The earlier step whose response contains that array. |
@@ -67,10 +71,129 @@ that run fails, so change a playbook when no run is waiting.
 To stop a waiting run, use **Stop Waiting Run** in the
 [Playbook Execution Log](/help/orchestrator/playbook-instances/).
 
+## Wait for confirmation {#wait-for-confirmation}
+
+A playbook can prepare its work, stop, and go on only when the person who started it has read what it
+prepared and confirmed it. Put such a step before the steps that send, post or delete.
+
+1. Put the steps that read and prepare first.
+2. Add a line with **Step Kind** set to **Wait for Confirmation**. The step calls no operation.
+3. Write **Confirmation Title** and **Confirmation Text**. They tell the reader what is waiting and what a
+   confirmation starts. A reference to a value from an earlier step is filled in when the run stops at
+   the step.
+4. In **Confirmation Files**, name each file that an earlier step made and a later step uses. Write the
+   path to its file reference in the playbook's workspace: the number of the step that made the file, a
+   period and the field of that step's result that holds the reference. Separate several paths with
+   commas. For a step that repeats over an array, name the step and the field once, and the file of
+   every item is kept. Your assistant can tell you the name of the field.
+5. Set **Expires after (hours)**, and set **Next Step No. (Success)** to the step that runs after a
+   confirmation.
+6. Choose **Verify** on the card.
+
+**Verify** reports an error for a confirmation step that repeats over an array, uses paging or is inside
+a paged block, belongs to a group of steps that are [saved together](#commit-after-step), has
+**Retry Until Done** on, or expires outside 1 to 720 hours. The step can still keep files that an
+earlier repeating step made. A playbook with a confirmation step cannot be a step of another playbook,
+and cannot be on an [event line](/help/orchestrator/playbooks/) that runs at once. **Verify** reports
+both, and such a run is refused when it starts. Start the playbook directly, queue or schedule it, or
+let the event line run in the background.
+
+When a later step uses a file from before the wait that **Confirmation Files** does not name,
+**Verify** warns and names both steps. Add the path of that file, because a file that is not kept with
+the run can expire while the run waits.
+
+### While the run waits
+
+The run has the status _Waiting for Confirmation_. The steps before it have run and are saved. No job
+continues the run: only an answer, or the end of the time in **Expires after (hours)**, ends the wait.
+**Run Now** tells you that the playbook waits for an answer in the execution log.
+
+The files named in **Confirmation Files** are moved out of Bifröst's staged files and kept with the run,
+all of them or none. If a path holds no file reference, or a file is missing or belongs to another
+user, the run fails at this step and no file is moved. Correct the path and start a new run.
+
+### Read what was prepared
+
+Open the [Playbook Execution Log](/help/orchestrator/playbook-instances/) and choose the view
+**Waiting for Confirmation**. For the selected run, the **Confirmation** group shows the title, the text
+and **Expires At**. The user who started the run also sees **Workspace**: the values the playbook has
+collected, with secrets masked. **Prepared Files** lists each kept file with its name, content type,
+size and number of rows.
+
+The content of a file is not shown on a page. The user who started the run can ask an assistant to
+read the rows, one page of rows at a time. Rows can be read from a file that holds a list of rows as
+JSON. For any other file, the assistant gets the name, the type and the size.
+
+:::tip[Example prompt]
+
+“Run the playbook GUIDE-CONFIRM. When it waits for confirmation, show me the title, the text and the first 100 rows of the prepared file, then the next 100. Do not confirm it until I say so.”
+
+:::
+
+### Confirm or reject
+
+- **Confirm:** only the user who started the run can confirm it, with **Confirm** in the execution log
+  or through an assistant that is signed in as that user. A queued or scheduled run belongs to the
+  user its job runs as.
+- **Reject:** the user who started the run can reject it in the same two ways. A user with the
+  permission set **Bifrost Reject Prepared Runs** can also reject it with **Reject** in the execution
+  log. That user sees the title, the text and the list of files, and not the workspace.
+- An assistant that is signed in as another user is told that the run is unknown or is not waiting.
+- The answer is given by a person, or by an assistant on that person's behalf. A playbook step or a
+  background job cannot answer.
+
+:::tip[Example prompt]
+
+“Reject that run. The reason is that one customer is missing from the file.”
+
+:::
+
+After **Confirm**:
+
+- The run goes on with the step in **Next Step No. (Success)**, with the values it had collected. The
+  steps before the wait do not run again.
+- The kept files go back to Bifröst's staged files, unchanged, with new file references. The run uses
+  the new references in every later step. From then on the files are kept as long as other staged
+  files.
+- In Business Central the run goes on as a background job when you may create job queue entries.
+  Otherwise a message tells you that it goes on in your own session.
+- Through an assistant the run goes on while the assistant waits, or as a background job when you
+  ask for that.
+- A confirmation is refused when the playbook was changed while the run waited. Reject the run, or
+  let it expire, and start a new one.
+
+After **Reject**, the run has the status _Rejected_, no later step runs and the kept files are deleted.
+An assistant can record a reason with the answer, up to 2,048 characters. **Confirm** and **Reject** in
+Business Central record no reason.
+
+When the time is up, nobody can confirm the run. It is closed with the status _Cancelled_,
+**Error Text** says when the confirmation expired, no later step runs and the kept files are deleted.
+
+If the session that continues a confirmed run ends before the run does, the run fails and is not
+started again by itself. Read the step log and check the records before you start a new run.
+
+The answer is kept with the run: who answered, when, the reason and where the answer came from. See
+**Confirmation Answer** on [Playbook Execution Detail](/help/orchestrator/playbook-instance-card/). It
+is kept for as long as the run is kept. A retention policy for the execution log leaves out the runs
+that wait for confirmation, and deletes a run that was answered like any other run.
+
+### Example: review a file, then count its rows {#example-review-a-file}
+
+A playbook to try the step with, in a demo company:
+
+1. The first step reads three customers.
+2. The second stores the rows as a staged file.
+3. A **Wait for Confirmation** step names that file in **Confirmation Files** and expires after 24 hours.
+4. After the confirmation, the next step reads the file again, and two **Transform** steps turn it into
+   rows and count them. The count is 3.
+
+Nothing is sent or posted. If you reject the run, none of the steps after the wait run.
+
 ## Confirm from a preview
 
 A step can confirm an operation automatically from the count in its preview. This lets a scheduled
 playbook proceed within a limit you have chosen, without waiting for someone to confirm each run.
+No person is asked here; to have a person confirm, see [Wait for confirmation](#wait-for-confirmation).
 
 1. Have the assistant configure the **Message** step's request to confirm from its preview. Setting
    **Max Count** alone does not enable this behaviour. The assistant can read the installed operation's

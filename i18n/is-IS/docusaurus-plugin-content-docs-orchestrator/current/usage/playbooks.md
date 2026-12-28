@@ -82,6 +82,29 @@ Hver keyrsla veit líka af fyrri keyrslu keðjunnar og síðustu vel heppnuðu k
 
 Sjá [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/), [keyrsluspjaldið](/help/orchestrator/playbook-instance-card/) og [skrefaskrána](/help/orchestrator/playbook-step-logs/). Endurkeyrsla getur endurtekið fyrri aðgerðir. Leystu því orsök villunnar og athugaðu færslurnar fyrst.
 
+### Láta manneskju staðfesta áður en keðjan heldur áfram {#confirm-before-it-goes-on}
+
+Keðja getur stöðvast eftir að hún hefur undirbúið verk sitt og haldið fyrst áfram þegar sá sem ræsti hana staðfestir. Bættu við skrefi með **Tegund skrefs** stillta á **Bíða eftir staðfestingu** á undan skrefunum sem senda, bóka eða eyða. Sjá [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) um stillingar skrefsins og hvað **Sannreyna** athugar.
+
+1. Ræstu keðjuna. Keyrslan stöðvast á skrefinu með stöðuna _Bíður staðfestingar_.
+2. Opnaðu **Keyrsluskrá**, veldu yfirlitið **Bíður staðfestingar** og lestu titil, texta og tilbúnar skrár keyrslunnar. Biddu aðstoðarmanninn að sýna þér raðirnar í tilbúinni skrá.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Sýndu mér fyrstu 100 raðirnar í skránni sem keyrsla GUIDE-CONFIRM, sem bíður staðfestingar, undirbjó.“
+
+   :::
+
+3. Veldu **Staðfesta** til að láta keyrsluna halda áfram, eða **Hafna** til að ljúka henni án þess að síðara skref keyri. Þú getur líka sagt aðstoðarmanninum hvað þú ákveður.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Staðfestu keyrslu GUIDE-CONFIRM sem bíður og segðu mér hvernig henni lauk.“
+
+   :::
+
+Aðeins notandinn sem ræsti keyrsluna getur staðfest hana. Keyrslu sem enginn svarar áður en tíminn er liðinn er lokað og ekkert síðara skref keyrir.
+
 ![Keyrsluupplýsingar keðju með stöðu og talningum](/img/guides/is-is/orchestrator-playbooks-instance.png)
 
 ![Skrefaskrá og svar valins skrefs í keyrsluupplýsingum](/img/guides/is-is/orchestrator-playbooks-step-logs.png)

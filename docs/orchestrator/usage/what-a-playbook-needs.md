@@ -39,6 +39,7 @@ available.
 |---|---|
 | The person who builds, runs and schedules playbooks | `BIFROST PlaybAdm ori` |
 | The person who only reads playbooks and their execution log | `BIFROST PlaybVw ori` |
+| The person who may reject a run that another user started and that waits for confirmation | `BIFROST PlaybRej ori` |
 | The user the playbook runs as | The Bifröst permission sets and gates for every operation in the playbook, for example the gate for posting to the general ledger |
 
 A playbook runs as the user who runs it; a scheduled playbook, as the user its job queue entry runs as.
