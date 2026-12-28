@@ -33,7 +33,7 @@ skrifað, en það á ekki að reikna. Sjá
 
 1. Opnaðu keðjuna á spjaldinu **Bifröst keðja**.
 2. Bættu við skrefi í **Skref** og veldu **Umbreyting** í **Gerð skrefs**. **Skilaboðagerð** er áfram
-   auð.
+   auð. Settu númer næsta skrefs í **Næsta skref (árangur)**; 0 lýkur keðjunni.
 3. Gefðu skrefinu inntak. Veldu skrefið, veldu **Breyta** í upplýsingareitnum **Sniðmát beiðni** og
    skrifaðu gildin sem skrefið vinnur með. Gildi sem byrjar á `@` er lesið úr keyrslunni: til dæmis
    gefur `{"amount":"@10.amount"}` skrefinu upphæðina sem skref 10 geymdi.
@@ -48,8 +48,10 @@ skrifað, en það á ekki að reikna. Sjá
 6. Veldu **Sannreyna** á spjaldinu. Aðgerðin athugar línurnar án þess að keyra neitt.
 
 Til að umbreyta hverri færslu í lista skaltu fylla út **Upprunaskref ítrunar** og **Slóð fylkis til
-ítrunar** á skrefinu. Skrefið keyrir þá línurnar sínar einu sinni fyrir hverja færslu, og hver færsla er
-inntakið. Kveiktu á **Stöðva við villu hlutar** nema færsla sem mistekst megi vanta í niðurstöðuna.
+ítrunar** á skrefinu. **Slóð fylkis til ítrunar** er slóðin á listann í svari þess skrefs, ekki heitið
+sem það geymir; fyrir niðurstöðu umbreytingarskrefs sem endurtekur sig yfir lista er hún `result`.
+Skrefið keyrir þá línurnar sínar einu sinni fyrir hverja færslu, og hver færsla er inntakið. Kveiktu á
+**Stöðva við villu hlutar** nema færsla sem mistekst megi vanta í niðurstöðuna.
 
 ### Nota niðurstöðuna í síðara skrefi {#use-the-result}
 
@@ -57,16 +59,19 @@ inntakið. Kveiktu á **Stöðva við villu hlutar** nema færsla sem mistekst m
   `@20.total`. Til þess þarf skrefið að geyma gildið. Hvað skref geymir er stillt í
   **Niðurstöðuskráningarslóðir** þess, sem eru ekki sýndar á spjaldinu: biddu aðstoðarmanninn að geyma
   gildin sem þú þarft. **Sannreyna** segir frá síðara skrefi sem les gildi sem skrefið geymir ekki.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Láttu skref 20 í keðjunni GUIDE-CLAIM geyma gildin total og count fyrir síðari skref, sannreyndu svo keðjuna og segðu mér hvað kemur fram.“
+
+  :::
+
 - **Skref sem keyrir fyrir hverja færslu í lista.** Öllum niðurstöðunum er skilað sem einum lista, og
   síðara skref les hann sem `@`, númer skrefsins og `.result`, til dæmis `@20.result`.
 - **Skilyrði á skrefinu sjálfu** les heitið beint. Stilltu **Tegund skrefs** á **Athugun** og bættu við
-  skilyrði af gerðinni **Árangur**, til dæmis `percent` **Stærra en** `10`, til að velja leiðina.
-
-:::tip[Dæmi um fyrirmæli]
-
-„Láttu skref 20 í keðjunni GUIDE-CLAIM geyma gildin total og count fyrir síðari skref, sannreyndu svo keðjuna og segðu mér hvað kemur fram.“
-
-:::
+  skilyrði af gerðinni **Árangur**, til dæmis `percent` **Stærra en** `10`. Þegar svarið er nei heldur
+  keyrslan áfram í **Næsta skref (misbrestur)**; 0 lýkur keyrslunni. Í skrefi sem endurtekur sig yfir
+  lista er skilyrðið metið fyrir hverja færslu, og færslu sem svarar nei vantar í niðurstöðuna.
 
 ## Dæmi {#examples}
 
@@ -87,7 +92,8 @@ Inntak: `amount` er 1999.5 og `discount` er 250.
 - Skrifaðu tölur með punkti fyrir aukastafi: `0.24`, ekki `0,24`.
 - Fyrir prósentu skaltu margfalda fyrst með 100 og deila síðast. **Deila** þarf alltaf nákvæmni í
   **Viðfang 2** og námundar einu sinni, svo prósentan heldur aukastöfunum.
-- **Viðfang 1** getur verið tala, heiti í inntakinu eða **@-slóð**.
+- Í **Draga frá**, **Margfalda** og **Deila** getur **Viðfang 1** verið tala, heiti í inntakinu eða
+  **@-slóð**. Í **Námunda** er það alltaf tala.
 
 ### Listi: leggja saman, telja og sameina {#lists}
 
@@ -111,7 +117,7 @@ sinni fyrir hverja línu, en það er seinlegt. Lestu hana einu sinni fyrir þæ
 
 | Skref | Hvað það gerir | Markslóð | Upprunaslóð | Aðgerð | Viðfang 1 | Viðfang 2 | Viðfang 3 |
 |---|---|---|---|---|---|---|---|
-| 20, **Umbreyting** | Safnar einingarkóðum línanna í eina afmörkun | `codes` | `@10.lines` | **Afmörkunartexti** | `unit` | | |
+| 20, **Umbreyting** | Safnar einingarkóðum línanna í eina afmörkun og geymir hana sem `codes` | `codes` | `@10.lines` | **Afmörkunartexti** | `unit` | | |
 | 30, **Skilaboð** | Les einingarnar með afmörkuninni `@20.codes` og geymir þær sem `units` | | | | | | |
 | 40, **Umbreyting**, fyrir hverja línu | Finnur einingu línunnar | `found` | `unit` | **Fletta upp** | `@30.units` | `code` | `name` |
 | 40 | Notar varagildi þegar einingin er ekki í listanum | `name` | `@_row.found` | **Sjálfgefið gildi** | `Unknown` | | |
@@ -138,7 +144,8 @@ Inntak: `due` er `2026-12-01`. Keyrslan er 28. desember 2026.
 | `last` | `@_sys.today` | **Reikna dagsetningu** | `-CM-1D` | `2026-11-30` |
 | `late` | `due` | **Dagar á milli** | `@_sys.today` | 27 |
 
-- Dagsetningar eru skrifaðar sem ár, mánuður og dagur: `2026-12-01`. Dagsetningu með tíma er hafnað.
+- Dagsetningar eru skrifaðar sem ár, mánuður og dagur: `2026-12-01`. **Reikna dagsetningu** og **Dagar á
+  milli** hafna dagsetningu með tíma.
 - Dagsetningarregla notar hástafi, sama hvert tungumál notandans er: D, WD, W, M, Q, Y og C.
 - **Dagar á milli** telur almanaksdaga frá upprunadagsetningunni til seinni dagsetningarinnar. Aðgerðin
   sleppir hvorki helgum né frídögum.
@@ -173,8 +180,8 @@ Inntak: `text` er `Tjón á bifreið AB-123 við Hafnargötu`.
 | `number` | `@_row.plate` | **Skipta út með reglulegri segð** | `[ -]` | | `AB123` |
 
 Þegar ekkert bílnúmer er í textanum eru `plate` og `number` bæði `NONE`. Stilltu **Tegund skrefs** á
-**Athugun** og bættu við skilyrði af gerðinni **Árangur**, `number` **Ekki jafnt** `NONE`, svo að keðjan
-fari aðra leið þegar ekkert fannst.
+**Athugun** og bættu við skilyrði af gerðinni **Árangur**, `number` **Ekki jafnt** `NONE`. Settu í
+**Næsta skref (misbrestur)** númer skrefsins sem tekur við texta án númers; 0 lýkur keyrslunni.
 
 - Án línunnar með **Sjálfgefið gildi** stöðvast keyrslan þegar ekkert númer er í textanum. Sú lína
   verður að lesa nákvæmlega markslóð línunnar með **Sækja með reglulegri segð** og skrifa í aðra
@@ -182,7 +189,7 @@ fari aðra leið þegar ekkert fannst.
 - Aðeins fyrsta samsvörunin kemur til baka.
 - Bókstafirnir þurfa að vera hástafir: `ab123` finnst ekki.
 - Annar texti getur haft sama form, til dæmis `VW 201`. Flettu númerinu upp í gögnunum þínum áður en þú
-  notar það.
+  notar það. Ef slíkur texti kemur á undan finnst bílnúmerið á eftir honum ekki.
 - Ekki breyta textanum í hástafi fyrst. Þá myndu venjuleg orð með tölu á eftir samsvara mynstrinu.
 
 Meira um mynstur er í hjálpinni: [Mynstur](/help/orchestrator/playbook-card/#patterns).
@@ -232,7 +239,7 @@ Sjá [Lesa og skrifa XML](/help/orchestrator/playbook-card/#read-and-write-xml) 
 
 **Viðfang 1** er .NET-snið og **Viðfang 2** er .NET-menningarheiti sem þú getur valið úr
 uppflettingunni. Textinn er eins fyrir alla notendur, sama hvert tungumál þeirra og svæði er. Sníddu
-gildi síðast: niðurstaðan er texti og það er ekki hægt að reikna með henni.
+gildi síðast: niðurstaðan er texti, svo ekki reikna með henni.
 
 ### Sjálfgefið gildi þegar gildi vantar {#default}
 
@@ -246,29 +253,36 @@ Inntak: `price` er 500 og `qty` vantar.
 **Sjálfgefið gildi** notar varagildið þegar upprunann vantar, hann er null eða tómur texti. Núll er
 látið standa. Hafðu línuna á undan línunni sem reiknar og lestu niðurstöðu hennar með `@_row.`.
 
+Ef gildið kemur úr fyrra skrefi og getur vantað skaltu skrifa **@-slóð** þess í **Upprunaslóð**
+línunnar með **Sjálfgefið gildi**, til dæmis `@10.qty`. Gildi sem vantar og er lesið í **Sniðmát
+beiðni** stöðvar skrefið áður en línurnar keyra.
+
 ## Hvað stöðvar keyrslu {#what-stops-a-run}
 
-Lína sem getur ekki gefið niðurstöðu stöðvar skrefið. Villuboðin nefna skrefið, markslóðina og röðina.
+Lína sem getur ekki gefið niðurstöðu stöðvar skrefið. Flest villuboð nefna skrefið, markslóðina og
+röðina. Atburðaskrá skrefa sýnir hvaða skref og færsla mistókst.
 
 | Hvað gerist | Hvað á að gera |
 |---|---|
-| Gildi vantar, eða er ekki tala þar sem tölu þarf | Hafðu línu með **Sjálfgefið gildi** á undan |
+| Gildi vantar | Hafðu línu með **Sjálfgefið gildi** á undan |
+| Gildi er ekki tala þar sem tölu þarf | Leiðréttu það í fyrra skrefinu eða hreinsaðu textann fyrst. Skrifaðu aukastafi með punkti |
 | Deilt er með núlli | Athugaðu deilinn í fyrra skrefi af tegundinni **Athugun** |
 | **Sækja með reglulegri segð** eða **Fletta upp** finnur ekkert | Bættu við síðari línu með **Sjálfgefið gildi** sem les markslóð hennar |
 | Textinn sem **Þátta JSON** eða **Þátta XML** fær er ekki gildur | Skoðaðu í atburðaskrá skrefa hvað fyrra skrefið skilaði |
-| **Afmörkunartexti** fær tóman lista | Slepptu lestrarskrefinu með skilyrði þegar engar línur eru |
-| Dagsetning er með tíma, eða er ekki dagsetning | Sendu dagsetninguna sem ár, mánuð og dag |
+| **Afmörkunartexti** fær tóman lista | Slepptu bæði skrefinu með **Afmörkunartexti** og lestrarskrefinu þegar engar línur eru: settu skilyrði af gerðinni **Upphaf** á hvort um sig, til dæmis `10.lines` **Er til** |
+| **Reikna dagsetningu** eða **Dagar á milli** fær dagsetningu með tíma, eða texta sem er ekki dagsetning | Sendu dagsetninguna sem ár, mánuð og dag |
 | Mynstur tekur lengri tíma en eina sekúndu | Einfaldaðu mynstrið |
 
 Skref sem keyrir fyrir hverja færslu í lista stöðvast við fyrstu færsluna sem mistekst þegar kveikt er á
 **Stöðva við villu hlutar**. Þegar slökkt er á því heldur keyrslan áfram og færslurnar sem mistókust
-vantar í niðurstöðuna, svo að síðari summa nær aðeins yfir færslurnar sem tókust. Færslurnar sem
-mistókust eru í atburðaskrá skrefa.
+vantar í niðurstöðuna, svo að síðari summa nær aðeins yfir færslurnar sem tókust. Keyrslan endar samt
+sem misheppnuð, og færslurnar sem mistókust eru í atburðaskrá skrefa.
 
 **Sannreyna** finnur þetta fyrir keyrslu: skref án lína, markslóð sem er auð eða skarast við aðra,
-uppruna sem er ekki í inntaki skrefsins, tilvísun í fyrri línu sem er ekki til, viðfang sem vantar eða
+uppruna sem er ekki í inntaki skrefs sem keyrir einu sinni, tilvísun í fyrri línu sem er ekki til, viðfang sem vantar eða
 er ógilt, snið eða menningarheiti sem ekki er hægt að nota, og síðara skref sem les gildi sem skrefið
-geymir ekki. Sannreyna getur ekki vitað hvað gögnin munu innihalda og finnur því hvorki gildi sem vantar
+geymir ekki. Í skrefi sem endurtekur sig yfir lista getur Sannreyna yfirleitt ekki athugað heitin í
+færslunum. Sannreyna getur ekki vitað hvað gögnin munu innihalda og finnur því hvorki gildi sem vantar
 né texta án samsvörunar.
 
 ## Með aðstoðarmanni {#with-an-assistant}
@@ -278,7 +292,7 @@ koma út, og biddu hann að sannreyna áður en nokkuð keyrir.
 
 :::tip[Dæmi um fyrirmæli]
 
-„Bættu umbreytingarskrefi við keðjuna GUIDE-CLAIM á eftir skrefi 10 sem finnur íslenskt bílnúmer í lýsingu tjónsins. Þegar ekkert númer finnst á keðjan að fara villuleiðina. Sannreyndu keðjuna og sýndu mér línurnar áður en nokkuð keyrir.“
+„Bættu umbreytingarskrefi við keðjuna GUIDE-CLAIM á eftir skrefi 10 sem finnur íslenskt bílnúmer í lýsingu tjónsins. Þegar ekkert númer finnst á keðjan að fara misbrestsleiðina. Sannreyndu keðjuna og sýndu mér línurnar áður en nokkuð keyrir.“
 
 :::
 
@@ -288,7 +302,7 @@ koma út, og biddu hann að sannreyna áður en nokkuð keyrir.
 
 :::
 
-## Næstu skref
+## Næstu skref {#next-steps}
 
 - [Aðgerðir í vörpunum](/help/orchestrator/playbook-card/#operations): allar aðgerðir og viðföng þeirra
 - [Það sem keðja þarf til að virka](./what-a-playbook-needs.md)

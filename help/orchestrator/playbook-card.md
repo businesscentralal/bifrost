@@ -114,7 +114,7 @@ in UTC. **Verify** finds a format or culture that cannot be used.
 
 The help that is installed with the app has a complete example that you can import and run. Ask your
 assistant to look it up. The guide [Transform data in a playbook](/orchestrator/usage/transform-data/) has worked
-examples for each kind of operation.
+examples.
 
 #### Look up values from another table {#look-up-values-from-another-table}
 
@@ -177,7 +177,7 @@ three digits (AB123) or three letters and two digits (ABC12). The text is in `te
 
 `AB-123` and `AB 123` both give `AB123` in `number`, and a text without a registration number gives `NONE`. Only the first
 match is returned, the letters must be capitals, and other text can have the same form, for example `VW 201`: look the
-number up before you use it. A private plate is free text and cannot be found with a pattern. See
+number up before you use it. If such text comes first, the registration number after it is not found. A private plate is free text and cannot be found with a pattern. See
 [Transform data in a playbook](/orchestrator/usage/transform-data/#registration-number).
 
 ## Schedule

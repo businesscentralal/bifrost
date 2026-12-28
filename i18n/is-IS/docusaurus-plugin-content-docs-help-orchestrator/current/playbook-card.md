@@ -114,7 +114,7 @@ Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæ�
 
 Í hjálpinni sem fylgir uppsettu forriti er heilt dæmi á ensku sem hægt er að flytja inn og keyra. Biddu
 aðstoðarmanninn þinn að fletta því upp. Í leiðbeiningunum [Umbreyta gögnum í keðju](/orchestrator/usage/transform-data/) eru
-dæmi um hverja tegund aðgerða.
+unnin dæmi.
 
 #### Sækja gildi úr annarri töflu {#look-up-values-from-another-table}
 
@@ -180,7 +180,7 @@ bókstafir og tveir tölustafir (ABC12). Textinn er í `text` í inntaki skrefsi
 
 Bæði `AB-123` og `AB 123` gefa `AB123` í `number`, og texti án bílnúmers gefur `NONE`. Aðeins fyrsta samsvörunin kemur til
 baka, bókstafirnir þurfa að vera hástafir, og annar texti getur haft sama form, til dæmis `VW 201`: flettu númerinu upp
-áður en þú notar það. Einkamerki er frjáls texti og finnst ekki með mynstri. Sjá
+áður en þú notar það. Ef slíkur texti kemur á undan finnst bílnúmerið á eftir honum ekki. Einkamerki er frjáls texti og finnst ekki með mynstri. Sjá
 [Umbreyta gögnum í keðju](/orchestrator/usage/transform-data/#registration-number).
 
 ## Tímaáætlun {#schedule}
