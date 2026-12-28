@@ -81,7 +81,7 @@ export default function Playbooks(): ReactNode {
         <section className={s.band} id="examples">
           <div className={s.wrap}>
             <h2>{t('Guides and examples with flow charts', 'Leiðbeiningar og dæmi með flæðiritum')}</h2>
-            <p className={s.lead}>{t('Each page in the documentation has at least one flow chart, and example prompts for your assistant.', 'Hver síða í skjöluninni hefur að minnsta kosti eitt flæðirit og dæmi um fyrirmæli fyrir aðstoðarmanninn þinn.')}</p>
+            <p className={s.lead}>{t('Each page below has at least one flow chart and an example prompt for your assistant.', 'Á hverri síðu hér að neðan er að minnsta kosti eitt flæðirit og dæmi um fyrirmæli fyrir aðstoðarmanninn þinn.')}</p>
             <div className={s.cat} style={{marginTop: 20}}>
               {examples.map((e) => (
                 <Link key={e.to} to={e.to} className={s.app}><span className={s.appTop}><b>{e.label}</b></span><p>{e.about}</p></Link>
