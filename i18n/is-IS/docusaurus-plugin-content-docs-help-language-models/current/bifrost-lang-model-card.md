@@ -59,9 +59,9 @@ Copilot keyrir á auðlindum sem Microsoft rekur, svo þessir reitir eru ekki no
 | **Hámarksfjöldi tákna** | Lengsta svar sem líkanið má gefa; talið í token. `0` notar sjálfgildi veitunnar. |
 | **Samhengistákn** | Hversu mikið samtal líkanið getur tekið við í einu, samhengisgluggi þess; talið í token. Bifröst notar það til að ákveða hversu mikið af fyrra samtali er sent með hverri spurningu; núverandi spurning er alltaf send. Autt (`0`) notar sjálfgildi veitunnar: 32.000 token fyrir sérsniðið LLM, 128.000 fyrir OpenAI, Azure OpenAI, xAI og Google Gemini, og 200.000 fyrir Anthropic. Stilltu það á samhengisglugga líkansins þegar þú notar líkan með minni eða stærri glugga en það, til dæmis líkan sem þú keyrir sjálf(ur). |
 | **Stærðarmörk viðhengja í bætum** | Mesta magn gagna, í bætum, sem skrárnar sem fylgja einni spurningu mega samtals vera. Autt (`0`) leyfir 100 MB. Spurningu með stærri skrár er hafnað áður en veitan er kölluð, svo ekkert er rukkað. |
-| **Spjallslóð** | Slóð spjallendapunktsins, fyrir veitur sem þurfa hana (Azure OpenAI og sérsniðið LLM). Skildu hana eftir auða fyrir `/v1/chat/completions`. |
-| **Líkanaslóð** | Slóðin sem telur upp líkön veitunnar, fyrir veitur sem þurfa hana. Skildu hana eftir auða fyrir `/v1/models`. |
-| **Líkan** | Líkan veitunnar sem á að nota. Skildu það eftir autt fyrir sjálfgefið líkan veitunnar. Fyrir veitur sem geta talið upp líkön sín opnar uppflettingin **Tiltæk líkön**, líkönin sem veitan býður; veldu eitt til að fylla reitinn út. |
+| **Spjallslóð** | Fyrir Azure OpenAI: slóð spjallendapunktsins. Hún er valfrjáls. Hafðu hana auða til að kalla á chat completions-endapunkt uppsetningarinnar sem er nefnd í **Líkan**; fyrir líkan á Responses API skráirðu `/openai/v1/responses`. Reiturinn er lokaður fyrir aðrar veitur; kallað er á sérsniðið LLM á `/v1/chat/completions`. |
+| **Líkanaslóð** | Fyrir Azure OpenAI: slóðin sem telur upp líkön auðlindarinnar, fyrir uppflettinguna í **Líkan**. Hún er valfrjáls. Þegar hún er auð hefur uppflettingin engin líkön að sýna og þú slærð heiti uppsetningarinnar inn í **Líkan**. |
+| **Líkan** | Líkan veitunnar sem á að nota. Skildu það eftir autt fyrir sjálfgefið líkan veitunnar. Fyrir Azure OpenAI skráirðu heiti uppsetningarinnar. Fyrir veitur sem geta talið upp líkön sín opnar uppflettingin **Tiltæk líkön**, líkönin sem veitan býður; veldu eitt til að fylla reitinn út. |
 
 Grunnslóð, spjallslóð og líkanaslóð ráða því hvert beiðnir, og API-lykillinn, eru sendar. Þeim er
 aðeins hægt að breyta hér á spjaldinu, eða af einhverjum sem vinnur í Business Central.
@@ -94,7 +94,7 @@ leiðbeiningum í kerfisleiðbeiningum [notandauppsetningar Bifröst](/help/foun
 | --- | --- |
 | **Notkunarskrá** | Opnar skráð köll þessa mállíkans, með leiðbeiningum um notkun, dagsamtölum, þjöppun og varðveislu. |
 | **Flytja inn sjálfgildi** | Fyllir hæfnina með sjálfgefinni hæfni veitunnar, og spyr áður en hún skrifar yfir hæfni sem er fyrir. Í boði fyrir veitur sem hafa slíka. |
-| **Prófa tengingu** | Kallar á veituna með lyklinum sem gildir fyrir þig og segir hvort líkanið svari. |
+| **Prófa tengingu** | Athugar veituna með lyklinum sem gildir fyrir þig og segir þér niðurstöðuna. Fyrir Azure OpenAI er athugað hvort slóð og lykill hafi verið skráð; **Prófa** sýnir hvort líkanið svarar. |
 | **Prófa** | Opnar spjall við þetta mállíkan, svo þú getir prófað það áður en þú úthlutar því nokkrum. |
 | **Sækja API-lykil** | Opnar síðu veitunnar þar sem þú færð API-lykil. |
 | **Setja inn persónulegan API-lykil** | Skráðu þinn eigin lykil fyrir þetta líkan, í glugga sem felur innsláttinn. |
@@ -106,8 +106,7 @@ Ef mállíkan fær nýtt heiti halda lyklarnir sér. Ef því er eytt eru báði
 
 ## Algeng verk {#common-tasks}
 
-- **Setja upp líkan sem þú hýsir sjálf(ur):** veldu **Sérsniðið LLM**, skráðu **Grunnslóð**,
-  **Spjallslóð** og **Líkan**, stilltu **Samhengistákn** á samhengisglugga líkansins, skráðu lykilinn og
+- **Setja upp líkan sem þú hýsir sjálf(ur):** veldu **Sérsniðið LLM**, skráðu **Grunnslóð** og **Líkan**, stilltu **Samhengistákn** á samhengisglugga líkansins, skráðu lykilinn og
   veldu síðan **Prófa tengingu**.
 - **Gefa teymi eigin aðstoðarmann:** búðu til líkan með hæfni fyrir vinnu teymisins og veldu það síðan í
   **Kóði mállíkans** í notandauppsetningu Bifröst hjá hverjum í teyminu.
