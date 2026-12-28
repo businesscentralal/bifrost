@@ -22,7 +22,7 @@ The **Bifrost Note Card** displays the full details of a single notification, in
 | --- | --- |
 | **Mark as Read** | Sets the notification as read. |
 | **Mark as Unread** | Sets the notification back to unread. |
-| **Navigate** | Opens the related business record (when a related table is linked). |
+| **Show Related Record** | Opens the related business record (when a related table is linked). |
 
 ## See Also
 

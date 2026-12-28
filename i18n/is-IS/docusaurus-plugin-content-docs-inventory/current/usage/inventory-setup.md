@@ -1,7 +1,7 @@
 ---
 title: "Setja upp Bifröst birgðir"
 sidebar_position: 1
-description: "Farðu í gegnum uppsetningarhjálpina, yfirfarðu tillögur að birgðasviðum og veittu notendum viðeigandi aðgang."
+description: "Farðu í gegnum uppsetningarleiðsögnina, yfirfarðu tillögur að birgðasviðum og veittu notendum viðeigandi aðgang."
 ---
 
 Settu upp Bifröst birgðir í fyrirtækinu sem þú ætlar að vinna í. Þessi skref eru fyrir kerfisstjóra
@@ -15,14 +15,14 @@ Settu upp Bifröst Foundation og Bifröst birgðir og ljúktu
 Þú þarft heimild til að breyta uppsetningu birgða og heimild til að úthluta heimildasamstæðum ef þú
 sérð um aðgang notenda. Ákveddu hverjir mega lesa, breyta og bóka birgðaskjöl.
 
-## Farðu í gegnum uppsetningarhjálpina
+## Farðu í gegnum uppsetningarleiðsögnina
 
 1. Leitaðu að **Uppsetning birgða**. Hér er átt við Bifröst síðuna með rofum fyrir birgðasvið.
-   Þú getur líka opnað hana undir **Tengt** á síðunni **Bifröst**.
-2. Veldu **Uppsetningarhjálp**. Farðu yfir birgðaverkin undir **Velkomin** og veldu **Áfram**.
+   Þú getur líka opnað hana á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**.
+2. Veldu **Uppsetningarleiðsögn**. Farðu yfir birgðaverkin undir **Velkomin** og veldu **Áfram**.
 3. Undir **HTTP** skaltu athuga **Leyfa HttpClient-beiðnir**. Ef stillingin þarfnast athugunar skaltu
    opna uppsetningu Foundation með tenglinum og biðja kerfisstjóra um að ganga frá stillingu
-   viðbótarinnar. Hjálpin sýnir stöðuna; hún virkjar ekki stillinguna þegar þú heldur áfram.
+   viðbótarinnar. Leiðsögnin sýnir stöðuna; hún virkjar ekki stillinguna þegar þú heldur áfram.
 4. Undir **Aðgangur** skaltu fara yfir heimildasamstæðurnar. Úthlutaðu **BIFROST Read ori** til þeirra
    sem lesa og **BIFROST Full ori** til þeirra sem breyta færslum, ásamt Business Central heimildum
    fyrir verkin. Bættu **Bókunarhlið birgða** (**BIFROST InvPost ori**) aðeins við hjá þeim sem þurfa
@@ -31,10 +31,10 @@ sérð um aðgang notenda. Ákveddu hverjir mega lesa, breyta og bóka birgðask
    skoða tillögu eða opnaðu **Uppsetning birgða** til að velja sviðin sjálf.
 6. Haltu áfram í síðasta skrefið og veldu **Ljúka** til að merkja leiðsögðu uppsetninguna sem lokið.
 
-Það að opna hjálpina eða hætta við úthlutar hvorki heimildum né virkjar svið. Þegar þú samþykkir
-tillögu að uppsetningu er það sérstök breyting sem helst þótt þú lokir hjálpinni síðar.
+Það að opna leiðsögnina eða hætta við úthlutar hvorki heimildum né virkjar svið. Þegar þú samþykkir
+tillögu að uppsetningu er það sérstök breyting sem helst þótt þú lokir leiðsögninni síðar.
 
-![Uppsetningarhjálp birgða](/img/guides/is-is/inventory-inventory-setup-wizard.png)
+![Uppsetningarleiðsögn birgða](/img/guides/is-is/inventory-inventory-setup-wizard.png)
 
 ## Yfirfarðu uppsetningu birgða
 

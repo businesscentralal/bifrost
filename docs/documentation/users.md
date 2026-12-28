@@ -13,35 +13,15 @@ Someone in your company has connected an AI assistant, such as Copilot or Claude
 Central, and told you that you can now ask it to do things. Bifröst is the part that turns your
 request into something Business Central does. This page is what that means for you.
 
+import {UserStart, ChatExample, WhenItSaysNo, GoodHabits} from '@site/src/components/Site/UsersParts';
+
 ## Before you start
 
-- **Where to ask.** In the AI assistant your company connected, for example Microsoft Copilot or
-  Claude. Your administrator tells you which one, and how to open it.
-- **Connect once.** Add Bifröst to your assistant and sign in with your work account; the steps are
-  in [For each user](/setup/pick-your-assistant/).
-- **The first time**, Bifröst may give you a link to approve the assistant before it can act for
-  you. Open it, or send it to your administrator. The assistant itself may also ask before it uses
-  a Bifröst tool, as Claude does with **Allow once**: allow it when you recognise the request.
-- **A first question to try:** *"Who am I in Business Central?"* The answer should be your own user
-  and company. If the company is wrong, ask it to switch company; if the user is wrong, stop and
-  tell your administrator. For more questions to try, by role, see
-  [What you can do with Bifröst](/try-it-out/use-cases/).
+<UserStart />
 
 ## What a conversation looks like
 
-> **You:** Post the sales order for Adatum from yesterday.
->
-> **Assistant:** I found sales order 1023 for Adatum Corporation, dated 17 September, 3 lines,
-> ISK 412,500. Shall I show you what posting it would do first?
->
-> **You:** Yes, show me.
->
-> **Assistant:** Posting would create invoice lines for the 3 items, a customer entry of ISK 412,500
-> and the matching G/L and VAT entries. Shall I post it?
->
-> **You:** Yes.
->
-> **Assistant:** Posted. Invoice 103045 was created.
+<ChatExample />
 
 Here is a real answer, in Claude, to a question about stock:
 
@@ -126,13 +106,13 @@ your administrator. After that it works as usual.
 ## Who can use it
 
 Anyone whose Business Central user has been given the Bifröst permissions by an administrator. The
-assistant then works with exactly that user's rights. There is no separate Bifröst login and nothing
+assistant then works as that user, within the limits the administrator sets. There is no separate Bifröst login and nothing
 to install; you only add Bifröst to your assistant once. If the assistant cannot reach Business Central at all, ask your
 administrator. Your administrator helps you first; your company's Business Central partner supports Bifröst.
 
 ## What it will not do
 
-- **Anything you are not allowed to do.** The assistant acts as you, with your permissions. If you
+- **Anything your Bifröst setup does not allow.** The assistant acts as you, within the limits your administrator sets. If you
   cannot post invoices in Business Central, neither can it.
 - **Work around Business Central.** Posting rules, validations and the audit trail apply as they
   do in the Business Central client.
@@ -141,23 +121,14 @@ administrator. Your administrator helps you first; your company's Business Centr
 - **Act for you from an assistant nobody has approved**, if your company requires approval. A new
   assistant then has to be approved once before it can act as you.
 
-**It can really post, send and delete**, with your rights. The assistant is still software that can
+**It can really post, send and delete**, as you. The assistant is still software that can
 misunderstand you: say *"show me first"*, and read what it proposes before you say yes.
 
 ## When it says no
 
-| The assistant says | What it means | Who to ask |
-| --- | --- | --- |
-| It has no Business Central tools, or answers as if Bifröst were not there | The Bifröst connector is not switched on in this chat. Switch it on (in Claude: **+**, then **Connectors**) and ask again. | You |
-| The operation is not available | The app that provides it is not installed, it is not fully set up, or it needs a permission you do not have. | Your administrator |
-| It cannot do that yet | There is no operation for that task in the apps you have. It is not a fault: another app may have it, or it can be built; see [Missing something?](/documentation/how-it-works/#what-it-covers-and-how-it-grows). | Your administrator or partner |
-| You do not have permission | You do not have that permission in Business Central, and the assistant has exactly your rights. | Your administrator |
-| Posting is refused, although you can post in Business Central | Posting through an assistant needs its own permission, which your administrator gives separately. Showing what posting would do needs it too. Until then, post it yourself in Business Central. | Your administrator |
-| Part of the answer is missing | Those fields are restricted for you. | Your administrator, if you need them |
-| The tool must be approved first, with a link | Your company requires new assistants to be approved once. Open the link, or send it to your administrator. | You, or your administrator |
-| The allowance is used up | A limit is reached: your own or the company's monthly limit (it starts again on the 1st of next month), or the messages your company has bought. | Your administrator |
-| Bifröst refuses calls for the company | The setup wizard has not been finished in this company, or the trial is not active yet. | Your administrator |
-| Something was posted that should not have been | The assistant did what it was asked, with your rights. Reverse it in Business Central as you would any posting and tell your administrator; every request and answer is logged, so it can be traced. | Your administrator |
+Choose what the assistant says to see what it means and who to ask.
+
+<WhenItSaysNo />
 
 If the assistant fails with what looks like a technical error, ask it to show you the error text.
 Bifröst's answer says what went wrong in plain words. Send that text, with the time, to your administrator: they can
@@ -166,13 +137,7 @@ above are in [Troubleshooting](/documentation/end-customers/administrators/#trou
 
 ## Good habits
 
-- **Start each chat with the Connection Prompt** your administrator gives you, and check the company in the first
-  answer.
-- **Say "show me first"** before anything that posts, sends or deletes.
-- **Ask for links** and open the records when the answer matters.
-- **Keep chats to one task**: a long chat makes it easier for the assistant to mix things up.
-- **Tell your administrator** when the assistant does something unexpected. Bifrost Messages shows exactly what
-  happened.
+<GoodHabits />
 
 ## Next
 

@@ -1,30 +1,32 @@
 ---
 id: bifrost-notes
-title: "Bifröst tilkynningar"
+title: "Tilkynningar Bifröst"
 ---
 
-Síðan **Bifröst tilkynningar** er innhólf notandans fyrir öll skilaboð og tilkynningar sem berast í gegnum Bifröst kerfið. Hér sérðu ný og ólesin skilaboð, getur opnað þau, og svarað.
+Síðan **Tilkynningar Bifröst** er tilkynningainnhólfið þitt. Hún sýnir allar tilkynningar sem stílaðar eru á þig, þær nýjustu efst. Notaðu hana til að fylgjast með samþykktartilkynningum, kerfisviðvörunum og skilaboðum frá öðrum notendum eða samþættingum.
 
-## Reitir
+## Reitir {#fields}
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Efni** | Efnislína tilkynningarinnar. |
-| **Sendandi** | Nafn sendanda. |
-| **Dagsetning** | Hvenær tilkynningin barst. |
-| **Lesið** | Hvort tilkynningin hefur verið opnuð. |
-| **Tegund** | Tegund tilkynningar (skilaboð, kerfisvilla, viðvörun, o.s.frv.). |
+| **Viðtakandi** | Hver fær tilkynninguna. |
+| **Sendandi** | Hver sendi tilkynninguna. |
+| **Efni** | Titill tilkynningarinnar. |
+| **Tegund tilkynningar** | Flokkurinn (t.d. ný færsla, samþykkt, gjaldfallin). |
+| **Lesið** | Hvort þú hefur lesið tilkynninguna. |
+| **Stofnað** | Hvenær tilkynningin var stofnuð. |
 
-## Aðgerðir
+## Aðgerðir {#actions}
 
 | Aðgerð | Lýsing |
 | --- | --- |
-| **Opna** | Opnar valda tilkynningu á [tilkynningaspjaldi](/help/foundation/bifrost-note-card/). |
-| **Merkja sem lesnar** | Merkir allar valdar tilkynningar sem lesnar. |
-| **Eyða** | Eyðir völdum tilkynningum. |
+| **Merkja sem lesið** | Merkir valdar tilkynningar sem lesnar. |
+| **Merkja sem ólesið** | Merkir valdar tilkynningar sem ólesnar. |
+| **Sýna tengda færslu** | Opnar viðskiptafærsluna sem tilkynningin tengist. |
 
-## Sjá einnig
+## Sjá einnig {#see-also}
 
--   [Tilkynningaspjald](/help/foundation/bifrost-note-card/) – Nákvæmar upplýsingar um eina tilkynningu
+-   [Tilkynningaspjald](/help/foundation/bifrost-note-card/) – Allar upplýsingar um eina tilkynningu
+-   [Uppsetning Bifröst](/help/foundation/bifrost-setup/) – Stillingar forritsins
 
 - [Tilkynningar og drög að tölvupósti](/foundation/standard-processes/notifications-and-email-drafts/)

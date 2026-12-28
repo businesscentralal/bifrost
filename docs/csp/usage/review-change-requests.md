@@ -46,6 +46,8 @@ The header shows the **Type** of change, the **Target**, the **Status**, who ask
 (**Requested By**, **Requested At**) and when the request ends (**Expires At**). A **Warning** group
 appears when the change needs extra care, for example when it adds `SUPER` or `SECURITY`.
 
+**Requested By Display Name** and **Confirmed By Display Name** show the full name of the user beside the user name. They are read from the user record when the page opens and are not stored with the request. They are empty when there is no name, no user record or you have no access to users. A full name is personal data.
+
 ![Prepared demo requests in CSP Change Requests](/img/guides/en-us/csp-review-change-requests-list.png)
 
 ![A demo permission request on CSP Change Confirmation](/img/guides/en-us/csp-review-change-requests-confirm.png)

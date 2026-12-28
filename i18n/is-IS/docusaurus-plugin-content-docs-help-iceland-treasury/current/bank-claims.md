@@ -21,14 +21,14 @@ niður í bankanum, þegar krafan er lesin aftur og þegar greiðslur hennar eru
 | **Kröfudagur**, **Eindagi** | Kröfudagurinn og eindaginn. |
 | **Viðskiptamannanúmer** | Viðskiptamaðurinn sem krafan innheimtir hjá. |
 | **Upphæð**, **Greidd upphæð** | Upphæð kröfunnar og hversu mikið af henni skráðar greiðslur ná yfir. |
-| **Staða** | **Send** (send í bunka sem bankinn hefur ekki svarað enn), **Staðfest**, **Hafnað**, **Greidd að hluta**, **Greidd**, **Felld niður** eða **Útrunnin**. |
+| **Staða** | **Drög** (frátekin fyrir sendingu, eða send án þess að læsilegt svar bærist), **Send** (send í bunka sem bankinn hefur ekki svarað enn), **Staðfest**, **Hafnað**, **Greidd að hluta**, **Greidd**, **Felld niður** eða **Útrunnin**. |
 | **Greiðslumátakóði** | Greiðslumátinn, og þar með innheimtusamningurinn, sem krafan var stofnuð með. |
 | **Bankareikningur** | Bankareikningurinn í Business Central sem krafan er greidd inn á: mótreikningur greiðslumátans. |
 | **Bókað** | Fyrir bókun í Business Central. Bifröst bókar ekki, svo reiturinn er auður. |
 | **Kennitala kröfuhafa** | Kennitala kröfuhafans. |
 | **Kröfunúmer**, **Auðkenni kröfu**, **Tilvísun**, **Reikningsnúmer**, **Auðkenni kröfu hjá banka** | Númer kröfunnar, kröfuauðkenni innheimtusamningsins, tilvísun og reikningsnúmer sem send voru til bankans, og auðkenni kröfunnar í bankanum. |
 | **Villuskilaboð** | Hvers vegna bankinn hafnaði kröfunni. |
-| **Pakkafærslunúmer** | Bunkinn sem krafan var send í, á síðunni [Kröfubunkar í banka](/help/iceland-treasury/bank-claim-batches/). |
+| **Bunkafærslunúmer** | Bunkinn sem krafan var send í, á síðunni [Kröfubunkar í banka](/help/iceland-treasury/bank-claim-batches/). |
 | **Stofnað**, **Síðast breytt**, **Síðast athuguð** | Hvenær krafan var stofnuð, síðast breytt og síðast lesin í bankanum. |
 
 ## Færslur {#ledger-entries}
@@ -54,6 +54,8 @@ upplýsingareitur hennar sýnir kröfureikning, kröfudag og stöðu kröfunnar.
 
 - Krafa verður **Greidd að hluta** eða **Greidd** aðeins út frá greiðslunum sem eru skráðar á hana, og
   **Útrunnin** þegar niðurfellingardagur bankans er liðinn.
+- Krafa sem heldur stöðunni **Drög** er ekki send aftur, því bankinn gæti þegar verið með hana. Lestu hana úr
+  bankanum áður en þú losar hana. Sjá [Stofnaðu og sendu kröfurnar](/iceland-treasury/usage/claims/#the-steps).
 - Niðurfelld krafa opnast aftur þegar bankinn gefur hana upp sem opna, til dæmis eftir að hún var
   endurvakin í netbankanum.
 - Hver aðgerð á kröfu er líka í [Ferilskrá bankaaðgerða](/help/iceland-treasury/bank-tracking-log/).

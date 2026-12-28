@@ -80,7 +80,7 @@ ofan.
 | 1 | Settu upp mállíkan: kóða, veitu og hæfni, leiðbeiningarnar sem eru sendar með hverju spjalli. Sjá [Uppsetning Bifröst mállíkana](/help/language-models/language-models-setup/) og [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/). | Kerfisstjóri |
 | 2 | Gefðu líkaninu leið til að svara. Fyrir OpenAI, Azure OpenAI, Anthropic, Google Gemini, xAI eða eigið líkan: API-lykil, annaðhvort sameiginlegan lykil fyrir fyrirtækið eða persónulegan lykil fyrir hvern notanda, skráðan á spjaldi líkansins. Fyrir Copilot: engan lykil, sjá hér fyrir neðan. | Kerfisstjóri, eða hver notandi fyrir persónulegan lykil |
 | 3 | Úthlutaðu heimildasamstæðunum: `BIFROST Chat ori` og `BIFROST LLM Rd ori` öllum sem spjalla, og líka `BIFROST LLM Chat ori` þegar veita líkansins er ekki Copilot. | Kerfisstjóri |
-| 4 | Veldu líkanið í **Kóði mállíkans** í notandauppsetningu Bifröst hjá hverjum og einum. | Kerfisstjóri, eða notandinn |
+| 4 | Veldu líkanið í **Kóði mállíkans** á Bifröst hópnum (einu sinni fyrir alla í honum) eða í notandauppsetningu Bifröst hjá hverjum og einum. | Kerfisstjóri, eða notandinn |
 
 Hæfnin á mállíkansspjaldinu gildir aðeins fyrir Bifröst-spjall inni í Business Central. Hún er aldrei
 send til ytri aðstoðarmanns tengds Bifröst. Sjá [Hvað „hæfni“ merkir](/faq/#terms-language-model-skill)
@@ -88,16 +88,18 @@ fyrir muninn á henni, Claude Skills og verkefnaeiginleikum annarra aðstoðarma
 
 ![Kóði mállíkans í notandauppsetningu Bifröst, með spjallið tilbúið við hliðina](/img/language-models/is-is/chat-user-setup.png)
 
-Þegar þú hefur breytt **Kóða mállíkans** skaltu loka síðunni og opna hana aftur: spjallið les líkanið þegar
+Spjallið notar fyrsta líkanið sem það finnur í þessari röð: **Kóða mállíkans** í eigin uppsetningu notandans, kóðann á hópnum sem notandinn tilheyrir og loks kóðann á sjálfgefna hópnum. Kóði á sjálfgefna hópnum gefur öllum notendum, sem hafa engan eigin kóða og engan á hópnum sínum, aðgang að spjalli. Eigin kóði notandans gildir alltaf fremur. Í notandauppsetningu Bifröst sýna **Gildandi kóði mállíkans** og **Uppruni kóða mállíkans** (Notandi, Hópur eða Sjálfgefið) hvað gildir; uppsetningarleiðsögnin sýnir það líka og erft líkan er ekki vistað á notandanum.
+
+Þegar þú hefur breytt **Kóða mállíkans** á notanda eða hópi skaltu loka síðunni og opna hana aftur: spjallið les líkanið þegar
 síðan opnast.
 
 **Copilot** keyrir á auðlindum sem Microsoft rekur, svo það þarf hvorki API-lykil né `BIFROST LLM Chat ori`.
 Það þarf Business Central á netinu, og kerfisstjóri þarf að kveikja á **Bifröst Copilot** á síðunni **Copilot
-og eiginleikar fulltrúa**. **Frumstilla Copilot sjálfgildi** á listanum **Bifröst mállíkön** býr til tilbúið
+og eiginleikar fulltrúa**. **Frumstilla Copilot-sjálfgildi** á listanum **Bifröst mállíkön** býr til tilbúið
 Copilot-líkan.
 
-Þau sem spjalla þurfa líka Bifröst-heimildasamstæðurnar fyrir gögnin sem þau vinna með. Aðstoðarmaðurinn getur
-ekki gert meira en þau sjálf; sjá [Heimildasamstæður og hlið](/documentation/end-customers/permissions/).
+Þau sem spjalla þurfa líka Bifröst-heimildasamstæðurnar fyrir gögnin sem þau vinna með. Sjá
+[Heimildasamstæður og hlið](/documentation/end-customers/permissions/).
 
 ## Spurðu spurningar {#ask-a-question}
 
@@ -122,8 +124,8 @@ Skrifaðu í reitinn neðst í spjallinu og veldu **Senda**, eða ýttu á Enter
 
   :::
 
-- **Hann vinnur sem þú.** Hver lestur og hver breyting er gerð með þínum eigin heimildum í Business Central og
-  innan varna Bifröst, og hvert kall er skráð á **Bifröst skilaboð** eins og öll önnur köll í Bifröst.
+- **Hann vinnur sem þú.** Hver lestur og hver breyting er gerð sem þú, innan þeirra marka sem kerfisstjórinn setur,
+  og hvert kall er skráð á **Bifröst skilaboð** eins og öll önnur köll í Bifröst.
 - **Hann spyr áður en hann skrifar.** Áður en aðstoðarmaðurinn stofnar eða breytir færslu segir hann hvað hann
   ætlar að gera og bíður eftir staðfestingu frá þér.
 
@@ -166,7 +168,7 @@ reikningum.“*
 | Það sem þú sérð | Hvað þú gerir |
 |---|---|
 | Spjallið birtist ekki á síðu | Eitt skrefanna í [Áður en þú byrjar](#before-you-start) vantar: heimildasamstæðu, **Kóða mállíkans** í notandauppsetningu þinni eða lykil fyrir líkanið. Opnaðu notandauppsetningu Bifröst: þar birtist spjallið alltaf. Það segist vera óvirkt þegar ekkert líkan er valið og biður um lykil þegar líkanið hefur engan. |
-| *Spjalla með Bifröst er óvirkt. Úthlutaðu mállíkani með veitanda í Bifröst notandauppsetningu til að virkja spjall.* | Veldu **Kóða mállíkans** í notandauppsetningu Bifröst, lokaðu síðunni og opnaðu hana aftur. Ef kóði er þegar valinn skaltu spyrja kerfisstjórann hvort líkanið hafi veitu. |
+| *Spjalla með Bifröst er óvirkt. Úthlutaðu mállíkani með veitanda í Bifröst notandauppsetningu eða á Bifröst hópnum þínum til að virkja spjall.* | Veldu **Kóða mállíkans** í notandauppsetningu Bifröst eða á Bifröst hópnum þínum (eða sjálfgefna hópnum), lokaðu síðunni og opnaðu hana aftur. Fyrir Bifröst mállíkön 28.0.8 nefna skilaboðin aðeins notandauppsetninguna og aðeins hún gildir. Ef kóði er þegar valinn skaltu spyrja kerfisstjórann hvort líkanið hafi veitu. |
 | *Copilot er ekki virkjað fyrir Bifröst spjall. Biddu kerfisstjóra um að virkja það á síðunni Copilot og eiginleikar fulltrúa.* | Kerfisstjóri kveikir á **Bifröst Copilot** á síðunni **Copilot og eiginleikar fulltrúa**. Copilot er aðeins í boði í Business Central á netinu. |
 | *LLM API skilaði stöðu 401* eða *403* | Veitan hafnaði API-lyklinum. Kerfisstjórinn skráir sameiginlega lykilinn aftur, eða þú skráir persónulega lykilinn þinn aftur, á spjaldi mállíkansins og velur svo **Prófa tengingu**. |
 | *LLM API skilaði stöðu 429* | Hámark eða kvóti veitunnar fyrir lykilinn er uppurinn. Bíddu og reyndu aftur, eða hækkaðu hámarkið hjá veitunni. |
@@ -182,4 +184,4 @@ reikningum.“*
 - [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/): veita, líkan, lykill, samhengistákn og hæfni
 - [Notkun og reikningsfærsla](/licensing/usage-and-billing/): hvernig köll spjallsins eru talin
 
-Stjórnendur finna skref fyrir skref leiðbeiningar í [Setja upp mállíkön](/language-models/usage/model-setup/) og [Notkun, mörk og skrár](/language-models/usage/usage-and-limits/).
+Kerfisstjórar finna skref fyrir skref leiðbeiningar í [Setja upp mállíkön](/language-models/usage/model-setup/) og [Notkun, mörk og skrár](/language-models/usage/usage-and-limits/).

@@ -42,7 +42,7 @@ E-commerce
 
 ## Requirements and languages {#requirements-and-languages}
 
-- Microsoft Dynamics 365 Business Central, Essentials or Premium, version 28, with Microsoft's Shopify Connector installed and a shop connected.
+- Microsoft Dynamics 365 Business Central, Essentials or Premium, version 29, with Microsoft's Shopify Connector installed and a shop connected.
 - Bifröst Foundation and the permissions described in the [overview](./index.md#before-you-start).
 - English (United States) and Icelandic (Iceland).
 

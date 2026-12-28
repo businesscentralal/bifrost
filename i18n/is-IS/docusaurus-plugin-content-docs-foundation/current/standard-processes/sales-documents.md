@@ -14,8 +14,8 @@ Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-
 1. Athugaðu bókunarflokka, greiðsluskilmála, gjaldmiðil og víddir viðskiptamanns. Viðskiptamaðurinn má ekki vera lokaður fyrir þeim aðgerðum sem þú ætlar að framkvæma.
 2. Athugaðu vörur eða reikninga á línunum, bókunarflokka þeirra og viðeigandi grunn fyrir almenna bókun, VSK-bókun og birgðabókun. Settu upp númeraraðir fyrir þær tegundir skjala sem þú notar.
 3. Gakktu úr skugga um að bókunardagsetning sé leyfileg og að kröfur birgðageymslunnar um vöruhúsavinnslu séu uppfylltar.
-4. Fáðu nauðsynleg [aðgangsréttindi](/documentation/end-customers/permissions/) hjá stjórnanda. Undirbúningur skjals og bókun þess krefjast ólíkra réttinda.
-5. Fyrir PDF-skjal skaltu athuga **Skýrsluval - Sala** og skýrsluval viðskiptamanns. Fyrir tölvupóst þarf stjórnandi einnig að hafa sett upp tölvupóstreikning og viðeigandi **Forstillingu skjalasendingar**.
+4. Fáðu nauðsynleg [aðgangsréttindi](/documentation/end-customers/permissions/) hjá kerfisstjóra. Undirbúningur skjals og bókun þess krefjast ólíkra réttinda.
+5. Fyrir PDF-skjal skaltu athuga **Skýrsluval - Sala** og skýrsluval viðskiptamanns. Fyrir tölvupóst þarf kerfisstjóri einnig að hafa sett upp tölvupóstreikning og viðeigandi **Forstillingu skjalasendingar**.
 
 Dæmin hér nota viðskiptamanninn **Docs Test Customer** og vöruna **Docs Test Item**. Í þínu fyrirtæki skaltu nota viðskiptamanninn og vöruna sem salan á við.
 
@@ -93,7 +93,7 @@ Við afritun skaltu tilgreina bæði upprunaskjal og fyrirhugað markskjal. Fyri
 
 ![Sölupöntun sem varð til þegar samþykktu tilboði var breytt í pöntun.](/img/guides/is-is/sales-documents-make-order.png)
 
-## Forskoðaðu bókun og bókaðu síðan
+## Forskoðaðu bókun og bókaðu síðan {#preview-posting-then-post}
 
 1. Biddu um forskoðun bókunar á sölupöntun, sölureikningi, sölukreditreikningi eða söluskilapöntun. Tilboð og standandi pantanir þurfa fyrst að verða að pöntun eða öðru skjali sem hægt er að bóka.
 
@@ -135,7 +135,7 @@ Bókunarvalið á myndinni er í Business Central. Þegar þú vinnur í gegnum 
 
 ![Viðskiptamannafærslur síaðar á Docs Test Customer, þar á meðal bókaði reikningurinn.](/img/guides/is-is/sales-documents-customer-ledger.png)
 
-## Afturkallaðu eða leiðréttu bókað skjal
+## Afturkallaðu eða leiðréttu bókað skjal {#cancel-or-correct-a-posted-document}
 
 | Beiðni | Skjöl sem verða til | Næsta verk |
 |---|---|---|
@@ -218,7 +218,7 @@ Ekki senda aftur eingöngu vegna þess að svar aðstoðarmannsins barst ekki: �
 
 - Business Central-leyfið þitt og nauðsynleg Bifröst-réttindi gilda. Bókun krefst réttinda til fjárhagsbókunar og birgðabókunar þegar það á við.
 - Töflu- og reitaréttindi, reitaaðgangur Bifröst og uppsettar ritvarnir gilda um breytingar. Niðurstaða getur sleppt reitum sem þú mátt ekki lesa.
-- Kröfur um samþykki, fyrirframgreiðslu, bókunartímabil og vöruhúsavinnslu gilda áfram, ásamt takmörkunum viðskiptamanns og vöru. Fáðu stjórnanda til að leysa ástæðu höfnunar.
+- Kröfur um samþykki, fyrirframgreiðslu, bókunartímabil og vöruhúsavinnslu gilda áfram, ásamt takmörkunum viðskiptamanns og vöru. Fáðu kerfisstjóra til að leysa ástæðu höfnunar.
 - Stofnun, breyting, útgáfa, bókun og sending eru aðskilin skref. Villa í síðara skrefi afturkallar ekki fyrri verk sem tókust.
 
 Farðu aftur í [Hefðbundin ferli](./index.md) til að velja annað verk eða skoðaðu [undirbúning færslubóka](./journal-preparation.md) fyrir vinnu sem á heima í færslubók.

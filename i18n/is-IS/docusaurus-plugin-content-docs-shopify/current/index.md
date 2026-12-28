@@ -4,12 +4,12 @@ title: "Bifröst Shopify"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Shopify pantanir, vörur, viðskiptavinir, verð, birgðir og sendingar úr aðstoð eða samþættingu."
+description: "Shopify pantanir, vörur, viðskiptavinir, verð, birgðir og sendingar úr aðstoðarmanni eða samþættingu."
 ---
 
 # Bifröst Shopify
 
-**Tengdu Shopify verslun við aðstoðina sem þú notar nú þegar.** Bifröst Shopify lætur aðstoð, tímasett ferli eða samþættingu vinna Shopify verkin sem sitja á versluninni í Business Central: sækja pantanir, vörur og viðskiptavini, stofna söluskjalið og kreditnótuna og senda verð, birgðir og sendingar til baka í Shopify.
+**Tengdu Shopify verslun við aðstoðarmanninn sem þú notar nú þegar.** Bifröst Shopify lætur aðstoðarmann, tímasett ferli eða samþættingu vinna Shopify verkin sem sitja á versluninni í Business Central: sækja pantanir, vörur og viðskiptavini, stofna söluskjalið og kreditnótuna og senda verð, birgðir og sendingar til baka í Shopify.
 
 :::tip[Dæmi um fyrirmæli]
 „Hvaða innfluttu pantanir úr verslun GUIDE eru enn án söluskjals?“
@@ -38,7 +38,7 @@ description: "Shopify pantanir, vörur, viðskiptavinir, verð, birgðir og send
 
 ## Áður en þú byrjar {#before-you-start}
 
-1. Fylgdu [Settu það upp](/setup/) til að undirbúa Bifröst Foundation og tengja aðstoðina eða samþættinguna.
+1. Fylgdu [Settu það upp](/setup/) til að undirbúa Bifröst Foundation og tengja aðstoðarmanninn eða samþættinguna.
 2. Settu upp **Shopify Connector** frá Microsoft. Stofnaðu verslunina, virkjaðu hana og tengdu hana við Shopify. Stilltu vörusamstillingu, innflutning viðskiptavina og ferli skila og endurgreiðslna eins og fyrirtækið vinnur.
 3. Settu upp **Bifrost Shopify** við hlið Bifröst Foundation.
 4. Gefðu hverjum þeim sem má breyta Shopify gögnum heimildasamstæðuna **Bifröst Shopify allur aðgangur** (`SHOPIFY Full ori`), auk Foundation heimilda og Microsoft Shopify heimilda fyrir skjölin sem viðkomandi snertir. Notaðu **Bifröst Shopify lestur** (`SHOPIFY Read ori`) þegar ekki má breyta gögnum.
@@ -58,6 +58,6 @@ Forritið hefur engar eigin síður. Farðu yfir verslun, pantanir, vörur og vi
 
 ## Sækja forritið {#get-it}
 
-Settu upp **Bifrost Shopify** við hlið Bifröst Foundation og **Shopify Connector** frá Microsoft. Business Central samstarfsaðilinn þinn setur það upp. Það þarf Business Central Essentials eða Premium, útgáfu 28, með Shopify Connector uppsettum og verslun tengda. Varðandi verð, hafðu samband við Business Central samstarfsaðilann þinn.
+Settu upp **Bifrost Shopify** við hlið Bifröst Foundation og **Shopify Connector** frá Microsoft. Business Central samstarfsaðilinn þinn setur það upp. Það þarf Business Central Essentials eða Premium, útgáfu 29, með Shopify Connector uppsettum og verslun tengda. Varðandi verð, hafðu samband við Business Central samstarfsaðilann þinn.
 
 Næst: fylgdu [notkunarleiðbeiningunum](./usage/index.md) eða [notkunardæmunum](./user-scenarios.md).

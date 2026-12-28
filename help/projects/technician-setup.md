@@ -12,6 +12,10 @@ Search for **Technician Setup** in Business Central to open it. Add one line per
 
 ![Technician Setup](/img/projects/en-us/technician-setup.png)
 
+## More than one resource
+
+A user can own more than one technician resource. Each resource has its own setup line and van location. Visits, van parts, visit sign-off and reports, and follow-up requests can specify which owned resource to use. If no resource is chosen for a visit, van parts or a follow-up request, the **Resource No.** in the user's Bifröst user setup is used. If that is blank and the user owns several, the request asks for a choice before writing. Visit sign-off and reports do not use the user setup's resource: a user who owns several must choose one in the request, even when the user setup names one. Choosing a resource owned by someone else is refused. See [Choosing the resource](/projects/usage/field-service/#choosing-the-resource).
+
 ## Fields
 
 | Field | What it does |

@@ -31,7 +31,7 @@ Sviðsmyndir 1 til 5 og 8 þurfa engin auðkenni.
 
 Sviðsmynd 7 er keyrð í gegnum aðstoðarmann (til dæmis Copilot, ChatGPT eða Claude) sem er tengdur við
 prófunarumhverfið í gegnum Bifröst MCP-þjóninn, eins og lýst er í
-[Tengdu aðstoðarmanninn](/setup/connect-your-ai/). Hver beiðni aðstoðarmannsins er skráð á síðunni
+[Tengdu aðstoðarmanninn](/setup/#connect-your-ai). Hver beiðni aðstoðarmannsins er skráð á síðunni
 **Bifröst skilaboð** í Business Central, þar sem prófandinn getur skoðað stöðu hennar og niðurstöðu. Hvert
 kall til banka er líka skráð á síðunni **Annáll beiðna Bifröst**, með lykilorðin falin.
 
@@ -152,10 +152,12 @@ kall til banka er líka skráð á síðunni **Annáll beiðna Bifröst**, með 
 1. Opnið „Afstemming bankareikninga“ og stofnið nýja afstemmingu fyrir bankareikninginn, með gærdaginn sem yfirlitsdag
 2. Veljið „Flytja inn bankayfirlit“
 3. Í „Veldu upphafsdagsetningu“, sláið inn dagsetningu mánuði aftur í tímann og veljið „Í lagi“
+4. Í tilkynningunni, veljið „Sýna samantekt“
 
 ### Væntar niðurstöður {#expected-results-5}
 - Lína bankans sýnir „Fullskráð“ undir „Leyndarmál“ fyrir innflutninginn
-- „Innfærsla yfirlits — samantekt“ opnast og sýnir bankareikninginn, fjölda innfærðra lína og stöðurnar
+- Tilkynningin sýnir yfirlitsnúmerið og fjölda lína
+- „Sýna samantekt“ opnar síðuna „Innfærsla yfirlits — samantekt“ sem sýnir bankareikninginn, fjölda innfærðra lína og stöðurnar
 - Afstemmingin hefur línu fyrir hverja færslu tímabilsins
 - Kallið er skráð á síðunni „Annáll beiðna Bifröst“ með lykilorðið falið
 

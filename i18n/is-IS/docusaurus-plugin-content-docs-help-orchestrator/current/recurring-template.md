@@ -11,7 +11,9 @@ milli keyrslna og tímabelti. Þegar [vinnsluraðarfærsla](/help/orchestrator/s
 endurtekningarreita.
 
 Opnaðu spjaldið af listanum [Endurtekningarsniðmát vinnsluraða](/help/orchestrator/recurring-templates/).
-Áætlunin er yfirfarin þegar þú lokar spjaldinu, svo ekki er hægt að vista ófullgerða áætlun.
+Áætlunin er yfirfarin þegar þú samþykkir spjaldið. Nýtt tómt spjald lokast án fyrirspurnar. Fyrir vistað sniðmát án áætlunar velurðu hvort loka eigi samt: **Nei** fer aftur í breytingar, **Já** lokar án þess að ljúka áætluninni. Við afturköllun spjaldsins kemur spurningin ekki upp.
+
+![Staðfesting þegar vistað sniðmát hefur enga tímaáætlun](/img/guides/is-is/orchestrator-recurring-close-release.png)
 
 ## Almennt {#general}
 

@@ -3,7 +3,7 @@ id: bifrost-app-secrets
 title: "Leyndarmál forrita Bifröst"
 ---
 
-**Leyndarmál forrita Bifröst** telur upp leyndarmálin - lykilorð, lykla og tóka - sem uppsett
+**Leyndarmál forrita Bifröst** telur upp leyndarmálin - lykilorð, lykla og *token* - sem uppsett
 Bifröst-forrit þurfa, og hvort gildi hafi verið vistað. Gildið sjálft er aldrei sýnt. Opnaðu síðuna
 úr **Leyndarmál** á síðunni [Uppsetning Bifröst](/help/foundation/bifrost-setup/) til að sjá öll
 forrit, eða af uppsetningarsíðu forrits til að sjá aðeins það forrit.

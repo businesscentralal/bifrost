@@ -10,7 +10,7 @@ description: "Approve an assistant's session in Business Central, understand who
 
 When your assistant says **approval required**, open its approval link in Business Central and approve the session source you trust. A session source identifies the assistant or integration asking to work as you. Approval lets you decide which sources may make business requests using your account; your usual Business Central permissions still apply.
 
-This approval is separate from signing in to the connector and allowing the assistant to use a tool. See [Connect your assistant](/setup/connect-your-ai/) for those steps.
+This approval is separate from signing in to the connector and allowing the assistant to use a tool. See [Connect your assistant](/setup/#connect-your-ai) for those steps.
 
 ## Choose automatic or manual approval {#choose-approval}
 

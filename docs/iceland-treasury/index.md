@@ -48,6 +48,12 @@ with [How Bifröst works](/documentation/how-it-works/).*
   documents and card acquiring at Landsbankinn, and bills, credit cards and foreign-currency accounts at
   Arion banki. See the bank pages below.
 
+:::tip[Example prompt]
+
+“Which payment batches and claims are still open, across all our banks?”
+
+:::
+
 ## Capabilities
 
 | Domain | Capabilities |
@@ -65,7 +71,7 @@ with [How Bifröst works](/documentation/how-it-works/).*
 
 Install **Bifrost Iceland Treasury** next to Bifröst Foundation, from AppSource or through your Business
 Central partner. It is for companies in Iceland. It needs Business Central 28.0 or later, Essentials or
-Premium, and Bifröst Foundation 28.0.2.523 or later. For the price, contact your Business Central partner.
+Premium, and Bifröst Foundation 28.0.26.0 or later. For the price, contact your Business Central partner.
 
 You also need an agreement with each bank for the web services you use, and the user name, password and
 client certificate the bank issues for them (and an API key at Landsbankinn). The claim collection
@@ -81,6 +87,8 @@ agencies Gjaldskil and InKasso issue only a user name and password.
 | 4 | For bank reconciliation, set the bank's import format as **Bank Statement Import Format** on each Business Central bank account, with the bank's account number in **Bank Account No.** | Accountant or administrator |
 | 5 | For claims, set the bank's claim identifier on a **Payment Method** for each collection agreement. | Accountant or administrator |
 | 6 | Give each user or service the permission sets for what they may do at the bank (see [Permissions](#permissions)). Users who have their own login at a bank enter it on **Bifrost User Setup**, or with **Set My Bank Authorization** on **Bifrost Iceland Treasury Setup**. | Business Central administrator, then each user |
+
+Company cards use the same page: [Company cards](/help/iceland-treasury/treasury-setup/#company-cards) names **Set API Key**, **Environment** and **Check Kardio Connection** for Kardio, and **Gateway URL**, **Auth URL**, **Issuer Key**, **Set Client ID**, **Set Client Secret** and **Check Connection** for Síminn Pay.
 
 On **Bifrost Iceland Treasury Setup**, the **Information** FactBox keeps the secure connection status line
 and shows **User name**, **My authorization** and **Authentication** for the selected bank. The user name
@@ -120,6 +128,7 @@ own.
 | `BIFROST TStmt ori` | Statements, accounts, foreign-currency statements and received electronic documents at Landsbankinn | Yes | Yes |
 | `BIFROST TBill ori` | Unpaid invoices, bills and payment slips | Yes | No |
 | `BIFROST TCard ori` | Cards, card ledger keys and card acquiring | Yes | No |
+| `BIFROST TCrdPost ori` | Posting the documents created from [expense card transactions](/iceland-treasury/usage/expense-cards/). Includes `BIFROST TCard ori` and gives no posting rights in Business Central | No | No |
 | `BIFROST TDoc ori` | Electronic documents | Yes | No |
 | `BIFROST TAsset ori` | Portfolios and asset transactions | Yes | No |
 | `BIFROST TReverse ori` | [Reversing payment and claim tracking](/iceland-treasury/tracking-reversal/) | No | No |
@@ -139,15 +148,15 @@ for everyone else it opens read-only. Users enter their own bank password and AP
   only to the web service user, unless its name starts with `*`. Then every user of the company's online
   bank sees it, including the person who approves payments. A batch cannot be renamed: register it again.
 - **It acts as you.** A call uses the user's own bank login when they have entered one, and the
-  company's otherwise. Every call runs with the caller's own Business Central permissions and is logged
-  on **Bifrost Messages**, and every call to a bank is logged on the **Bifrost Request Log** with the
+  company's otherwise. Every call runs as the caller, within the limits the administrator sets, and is logged on **Bifrost Messages**, and every call to a bank is logged on the **Bifrost Request Log** with the
   passwords masked.
 - **Secrets stay in protected storage.** Passwords, certificates and API keys are entered once in a
   masked dialog and never shown again; the setup page only says whether they are stored and when the
   certificate expires.
 - **Tracking is written by Bifröst.** The tracking pages are read-only. They have fields for posting in
-  Business Central (document number, posting date, journal), which Bifröst does not fill: Bifröst does
-  not post payments or claim payments.
+  Business Central (document number, posting date, journal). Bifröst Iceland Treasury does not post
+  payments or claim payments by itself, so the fields are blank until a playbook or an agent posts them
+  through Bifröst. See [Payments and claims](/iceland-treasury/payments-and-claims/#posting).
 - **Moving from Origo's earlier apps for Arion banki or Landsbankinn?** Install Bifröst Iceland Treasury
   next to the earlier app. Its claims, batches, settings and permission assignments are taken over on
   install, then you can remove it. Stored passwords and certificates do not carry over: enter them again.
@@ -158,6 +167,7 @@ for everyone else it opens read-only. Users enter their own bank password and AP
 ## Next steps
 
 - [Payments and claims](/iceland-treasury/payments-and-claims/): how a payment and a claim are followed
+- [Usage guide](/iceland-treasury/usage/): statement import, card payments and payment links, expense card transactions
 - [Arion banki](/iceland-treasury/banks/arion/) · [Íslandsbanki](/iceland-treasury/banks/islandsbanki/) · [Kvika banki](/iceland-treasury/banks/kvika/) · [Landsbankinn](/iceland-treasury/banks/landsbankinn/) · [Sparisjóðir](/iceland-treasury/banks/sparisjodir/)
 - Claim collection agencies: [Gjaldskil](/iceland-treasury/agencies/gjaldskil/) · [InKasso](/iceland-treasury/agencies/inkasso/)
 - [AppSource user scenarios](/iceland-treasury/user-scenarios/) · [AppSource listing text](/iceland-treasury/listing/)
