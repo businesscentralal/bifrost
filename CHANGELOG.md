@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Sales documents and Purchase documents guides, English and Icelandic: a new section, *Create many lines from a staged file*: one call creates the document and all its lines from a staged file, what is checked first, and what a record cannot set. No new object IDs.
 - Site, both languages: on a narrow screen a chart keeps its own size and scrolls sideways inside its own frame, so the text in it stays readable on a phone. The page itself does not scroll sideways.
 - CSP, permission recording guide, help and overview, English and Icelandic: the user who records needs the permission set `BIFROST CSPRec ori`, and a support or CSP user prepares the proposal. No new object IDs.
 - Orchestrator, English and Icelandic: a new guide, *Transform data in a playbook*, with a flow chart, how to set up a Transform step and use its result, worked examples (amounts, lists, look-ups, dates, text, an Icelandic vehicle registration number, the answer of a language model, XML, formats, defaults), and what stops a run. The registration number example is also in the help of the playbook card. The overview, the other playbook guides and the Playbooks page link to it. No new object IDs.

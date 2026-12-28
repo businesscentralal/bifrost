@@ -34,6 +34,16 @@ A document can start with only a header, but it needs lines before release or po
 
 ![An open purchase order for Docs Test Vendor with a Docs Test Item line and quantity two.](/img/guides/en-us/purchase-documents-created-order.png)
 
+### Create many lines from a staged file
+
+For large volumes, the integration can send a staged JSON file instead of the lines themselves. One call then creates the document and all its lines. Each record names the line fields it sets, including extension fields and dimensions. Every record is checked before the document is created. If one record is refused, nothing is created, no document number is used and the file is kept. After a successful call the file is deleted, so it cannot create the same document twice. The created lines can also be returned as a staged file.
+
+- State the line type in every record. A record without a type becomes a comment line and needs a description.
+- Quantities and amounts that only posting or a calculation fills in, such as received and invoiced quantities, cannot be set from the file.
+- If Business Central stops the creation after the checks, the document and its lines are not created. A number series that allows gaps can then have used one number.
+
+There is no fixed limit on the number of records, but large documents take longer to create.
+
 ## Release, reopen, copy and make order
 
 **Release** makes a prepared document **Released**. Before changing commercial details that require an open document, choose **Reopen**, which returns it to **Open**. The limited edits described in the linked reference do not require reopening. An open approval request prevents these actions; complete or withdraw the approval request through your company's approval process first. Release does not replace a required approval.
