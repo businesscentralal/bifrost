@@ -87,7 +87,7 @@ See [execution log](/help/orchestrator/playbook-instances/), [instance card](/he
 A playbook can stop after it has prepared its work and go on only when the person who started it confirms. Add a step with **Step Kind** set to **Wait for Confirmation** before the steps that send, post or delete. See [Wait for confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) for the settings of the step and what **Verify** checks.
 
 1. Start the playbook. The run stops at the step with the status _Waiting for Confirmation_.
-2. Open **Execution Log**, choose the view **Waiting for Confirmation** and read the title, the text and the prepared files of the run. Ask your assistant to show you the rows of a prepared file.
+2. Open **Execution Log**, choose the view **Waiting for Confirmation** and read the title, the text and the list of prepared files of the run. Ask your assistant to show you the rows of a prepared file.
 
    :::tip[Example prompt]
 

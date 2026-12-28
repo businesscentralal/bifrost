@@ -84,7 +84,7 @@ The help of each page has the details:
 | `BIFROST OrchMgt ori` | The people who monitor, run and restart supervised jobs, without changing the setup |
 | `BIFROST PlaybAdm ori` | The people who build, run and schedule playbooks |
 | `BIFROST PlaybVw ori` | The people who only view playbooks and their execution log |
-| `BIFROST PlaybRej ori` | The people who may reject a playbook run that another user started and that waits for confirmation. It includes `BIFROST PlaybVw ori` and is assigned on its own |
+| `BIFROST PlaybRej ori` | The people who may reject a playbook run that another user started and that waits for confirmation. It includes `BIFROST PlaybVw ori`, and no other set includes it |
 
 Assign them together with the Bifröst sets people use Bifröst with; see
 [Permission sets and gates](/documentation/end-customers/permissions/). Scheduling jobs also needs the

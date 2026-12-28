@@ -64,11 +64,12 @@ Milli tilrauna hefur keyrslan stöðuna _Bíður_ og verkröðin heldur henni á
 Þegar Lokið-skilyrðin eru sönn heldur keðjan áfram. Ef skrefið mistekst eða tilraunirnar klárast fer skrefið
 sína misbrestsleið.
 
-Aðeins skref sem óhætt er að endurtaka getur beðið: skref sem les, eða skref með aðgerð sem er skráð
-endurtakanleg. Skref sem endurtekur sig yfir fylki getur það ekki. Ef keðjunni er breytt meðan keyrsla bíður
-mistekst sú keyrsla, svo breyttu keðju þegar engin keyrsla bíður.
+Aðeins er hægt að reyna aftur skref af tegundinni **Skilaboð** sem óhætt er að endurtaka: skref sem les,
+eða skref með aðgerð sem er skráð endurtakanleg. Skref sem endurtekur sig yfir fylki er ekki hægt að reyna
+aftur. Ef keðjunni er breytt meðan keyrsla hefur stöðuna _Bíður_ mistekst sú keyrsla, svo breyttu keðju
+þegar engin keyrsla bíður.
 
-Til að stöðva keyrslu sem bíður skaltu nota **Stöðva keyrslu sem bíður** í
+Til að stöðva keyrslu með stöðuna _Bíður_ skaltu nota **Stöðva keyrslu sem bíður** í
 [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/).
 
 ## Bíða eftir staðfestingu {#wait-for-confirmation}
@@ -83,10 +84,11 @@ sem hún undirbjó og staðfest það. Settu slíkt skref á undan skrefunum sem
    staðfesting setur af stað. Tilvísun í gildi úr fyrra skrefi er fyllt út þegar keyrslan stöðvast á
    skrefinu.
 4. Tilgreindu í **Skrár til staðfestingar** hverja skrá sem fyrra skref bjó til og síðara skref notar.
-   Skrifaðu slóðina að tilvísun skrárinnar í vinnusvæði keðjunnar: númer skrefsins sem bjó skrána til,
-   punkt og reitinn í niðurstöðu þess skrefs sem geymir tilvísunina. Aðskildu fleiri slóðir með
-   kommum. Fyrir skref sem endurtekur sig yfir fylki nægir að tilgreina skrefið og reitinn einu sinni,
-   og þá er skrá hvers hlutar geymd. Aðstoðarmaðurinn þinn getur sagt þér heiti reitsins.
+   Skrefið sem býr skrána til þarf að geyma tilvísun hennar með **Niðurstöðuskráningarslóðir**. Skrifaðu
+   slóðina að tilvísuninni í vinnusvæði keðjunnar: númer þess skrefs, punkt og heitið sem tilvísunin er
+   geymd undir. Aðskildu fleiri slóðir með kommum. Fyrir skref sem endurtekur sig yfir fylki nægir að
+   tilgreina skrefið og heitið einu sinni, og þá er skrá hvers hlutar geymd. Aðstoðarmaðurinn þinn
+   getur sett þetta upp og sagt þér heitið.
 5. Fylltu út **Rennur út eftir (klst.)** og settu í **Næsta skref (árangur)** skrefið sem keyrir eftir
    staðfestingu.
 6. Veldu **Sannreyna** á spjaldinu.
@@ -97,16 +99,17 @@ kveikt á **Reyna þar til lokið** eða rennur út utan 1 til 720 klukkustunda.
 skrár sem fyrra skref bjó til í endurtekningu. Keðja með staðfestingarskref getur ekki verið skref í
 annarri keðju og ekki verið á [atburðarlínu](/help/orchestrator/playbooks/) sem keyrir strax.
 **Sannreyna** segir frá hvoru tveggja, og slíkri keyrslu er hafnað þegar hún er ræst. Ræstu keðjuna
-beint, settu hana í vinnsluröð eða tímasettu hana, eða láttu atburðarlínuna keyra í bakgrunni.
+beint, settu hana í biðröð eða tímasettu hana, eða láttu atburðarlínuna keyra í bakgrunni.
 
-Þegar síðara skref notar skrá frá því fyrir biðina sem **Skrár til staðfestingar** tilgreinir ekki
-gefur **Sannreyna** viðvörun og nefnir bæði skrefin. Bættu slóð þeirrar skrár við, því skrá sem er ekki
-geymd með keyrslunni getur runnið út meðan keyrslan bíður.
+Tilgreindu hverja skrá frá því fyrir biðina sem síðara skref notar, því skrá sem er ekki geymd með
+keyrslunni getur runnið út meðan keyrslan bíður. **Sannreyna** getur varað við skrá sem er ekki
+tilgreind og nefnir þá bæði skrefin.
 
 ### Meðan keyrslan bíður {#while-the-run-waits}
 
 Keyrslan hefur stöðuna _Bíður staðfestingar_. Skrefin á undan hafa keyrt og eru vistuð. Ekkert verk
-heldur keyrslunni áfram: aðeins svar, eða lok tímans í **Rennur út eftir (klst.)**, lýkur biðinni.
+heldur keyrslunni áfram: hún bíður eftir svari þar til tíminn í **Rennur út eftir (klst.)** er liðinn.
+Ef keðjunni er eytt er keyrslunni lokað með stöðuna _Hætt við_ og geymdu skránum eytt.
 **Keyra núna** segir þér að keðjan bíði eftir svari í keyrsluskránni.
 
 Skrárnar sem **Skrár til staðfestingar** tilgreinir eru færðar úr safni tímabundinna skráa Bifrastar og
@@ -135,7 +138,7 @@ Fyrir aðrar skrár fær aðstoðarmaðurinn heitið, gerðina og stærðina.
 ### Staðfesta eða hafna {#confirm-or-reject}
 
 - **Staðfesta:** aðeins notandinn sem ræsti keyrsluna getur staðfest hana, með **Staðfesta** í
-  keyrsluskránni eða með aðstoðarmanni sem er skráður inn sem sá notandi. Keyrsla úr vinnsluröð eða
+  keyrsluskránni eða með aðstoðarmanni sem er skráður inn sem sá notandi. Keyrsla úr biðröð eða
   tímasett keyrsla tilheyrir notandanum sem verkið keyrir sem.
 - **Hafna:** notandinn sem ræsti keyrsluna getur hafnað henni á sömu tvo vegu. Notandi með
   heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum** getur einnig hafnað henni með **Hafna** í
@@ -168,8 +171,9 @@ Eftir **Hafna** hefur keyrslan stöðuna _Hafnað_, ekkert síðara skref keyrir
 Aðstoðarmaður getur skráð ástæðu með svarinu, allt að 2.048 stafi. **Staðfesta** og **Hafna** í
 Business Central skrá enga ástæðu.
 
-Þegar tíminn er liðinn getur enginn staðfest keyrsluna. Henni er lokað með stöðuna _Hætt við_,
-**Villuboð** segja hvenær staðfestingin rann út, ekkert síðara skref keyrir og geymdu skránum er eytt.
+Þegar tíminn er liðinn getur enginn staðfest keyrsluna. Næst þegar stjórnunarverk Bifröst stjórnandans keyrir,
+eða þegar einhver reynir að svara, er henni lokað með stöðuna _Hætt við_. **Villuboð** segja þá hvenær
+staðfestingin rann út, ekkert síðara skref keyrir og geymdu skránum er eytt.
 
 Ef setunni sem heldur staðfestri keyrslu áfram lýkur áður en keyrslunni lýkur mistekst keyrslan og hún
 er ekki ræst aftur af sjálfu sér. Lestu atburðaskrá skrefa og athugaðu færslurnar áður en þú ræsir nýja

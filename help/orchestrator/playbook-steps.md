@@ -64,11 +64,11 @@ Between attempts the run has the status _Waiting_, and the job queue continues i
 again. When the Done conditions are true, the playbook continues. If the step fails, or the attempts are
 used up, the step takes its failure branch.
 
-Only a **Message** step that is safe to repeat can wait: one that reads, or one whose operation is declared
-safe to repeat. A step that repeats over an array cannot. If the playbook is changed while a run waits,
-that run fails, so change a playbook when no run is waiting.
+Only a **Message** step that is safe to repeat can be tried again: one that reads, or one whose operation is
+declared safe to repeat. A step that repeats over an array cannot. If the playbook is changed while a run
+has the status _Waiting_, that run fails, so change a playbook when no run is waiting.
 
-To stop a waiting run, use **Stop Waiting Run** in the
+To stop a run with the status _Waiting_, use **Stop Waiting Run** in the
 [Playbook Execution Log](/help/orchestrator/playbook-instances/).
 
 ## Wait for confirmation {#wait-for-confirmation}
@@ -81,11 +81,12 @@ prepared and confirmed it. Put such a step before the steps that send, post or d
 3. Write **Confirmation Title** and **Confirmation Text**. They tell the reader what is waiting and what a
    confirmation starts. A reference to a value from an earlier step is filled in when the run stops at
    the step.
-4. In **Confirmation Files**, name each file that an earlier step made and a later step uses. Write the
-   path to its file reference in the playbook's workspace: the number of the step that made the file, a
-   period and the field of that step's result that holds the reference. Separate several paths with
-   commas. For a step that repeats over an array, name the step and the field once, and the file of
-   every item is kept. Your assistant can tell you the name of the field.
+4. In **Confirmation Files**, name each file that an earlier step made and a later step uses. The step
+   that makes the file must keep its file reference in its **Result Log Paths**. Write the path to the
+   reference in the playbook's workspace: the number of that step, a period and the name the reference
+   is stored under. Separate several paths with commas. For a step that repeats over an array, name
+   the step and the name once, and the file of every item is kept. Your assistant can set this up and
+   tell you the name.
 5. Set **Expires after (hours)**, and set **Next Step No. (Success)** to the step that runs after a
    confirmation.
 6. Choose **Verify** on the card.
@@ -98,14 +99,15 @@ and cannot be on an [event line](/help/orchestrator/playbooks/) that runs at onc
 both, and such a run is refused when it starts. Start the playbook directly, queue or schedule it, or
 let the event line run in the background.
 
-When a later step uses a file from before the wait that **Confirmation Files** does not name,
-**Verify** warns and names both steps. Add the path of that file, because a file that is not kept with
-the run can expire while the run waits.
+Name every file from before the wait that a later step uses, because a file that is not kept with
+the run can expire while the run waits. **Verify** can warn about a file that is not named; the
+warning names both steps.
 
 ### While the run waits
 
 The run has the status _Waiting for Confirmation_. The steps before it have run and are saved. No job
-continues the run: only an answer, or the end of the time in **Expires after (hours)**, ends the wait.
+continues the run: it waits for an answer until the time in **Expires after (hours)** is up. If the
+playbook is deleted, the run is closed with the status _Cancelled_ and the kept files are deleted.
 **Run Now** tells you that the playbook waits for an answer in the execution log.
 
 The files named in **Confirmation Files** are moved out of Bifröst's staged files and kept with the run,
@@ -166,8 +168,9 @@ After **Reject**, the run has the status _Rejected_, no later step runs and the 
 An assistant can record a reason with the answer, up to 2,048 characters. **Confirm** and **Reject** in
 Business Central record no reason.
 
-When the time is up, nobody can confirm the run. It is closed with the status _Cancelled_,
-**Error Text** says when the confirmation expired, no later step runs and the kept files are deleted.
+When the time is up, nobody can confirm the run. The next time the Orchestrator's management job
+runs, or when someone tries to answer, the run is closed with the status _Cancelled_. **Error Text**
+then says when the confirmation expired, no later step runs and the kept files are deleted.
 
 If the session that continues a confirmed run ends before the run does, the run fails and is not
 started again by itself. Read the step log and check the records before you start a new run.

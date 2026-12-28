@@ -31,8 +31,8 @@ hefur stöðuna _Hafnað_ og keyrsla sem enginn svaraði í tæka tíð hefur st
 
 ## Staðfesting {#confirmation}
 
-Flokkurinn sýnir staðfestingu valinnar keyrslu. Að **Keyrslur sem bíða** frátöldu er hann auður þegar
-sú keyrsla bíður ekki staðfestingar.
+Flokkurinn sýnir staðfestingu valinnar keyrslu. Að frátöldum reitnum **Keyrslur sem bíða** er hann auður
+þegar sú keyrsla bíður ekki staðfestingar.
 
 | Reitur | Lýsing |
 | --- | --- |
