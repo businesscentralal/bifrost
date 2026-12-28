@@ -16,7 +16,7 @@ núna**, eftir tímaáætlun, þegar aðstoðarmaður eða annað kerfi biður u
 af [Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/). Veldu **Nýtt**, eða opnaðu
 línu, til að vinna á spjaldinu [Bifröst keðja](/help/orchestrator/playbook-card/).
 
-Til að undirbúa gögn í skrefi af gerðinni **Umbreyting** bætir þú við vörpunum í [Reitaumbreytingum](/help/orchestrator/playbook-card/#transform-fields).
+Til að undirbúa gögn í skrefi af gerðinni **Umbreyting** bætir þú við vörpunum í [Reitaumbreytingum](/help/orchestrator/playbook-card/#transform-fields). Dæmi eru í leiðbeiningunum [Umbreyta gögnum í keðju](/orchestrator/usage/transform-data/).
 
 ## Reitir {#fields}
 

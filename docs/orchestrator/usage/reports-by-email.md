@@ -147,7 +147,8 @@ flowchart LR
   Y["Work out the dates"] --> T["Add up the posted sales"] --> M["The model writes a table and a bar graph"] --> D["E-mail draft to the user the playbook runs as"] --> S["Send"]
 ```
 
-1. **The dates.** A **Transform** step works out yesterday's date from today's.
+1. **The dates.** A **Transform** step works out yesterday's date from today's. See
+   [Transform data in a playbook](./transform-data.md#dates).
 2. **The figures.** Fixed steps add up the posted sales invoices and sales credit memos with that
    posting date: the total, and the total for each item or each customer.
 3. **The model.** One call with the date and the figures. Ask for a table, and for the bar graph as
