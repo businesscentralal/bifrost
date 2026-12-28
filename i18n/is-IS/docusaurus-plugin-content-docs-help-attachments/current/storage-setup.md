@@ -21,8 +21,8 @@ skráareikning með **Uppsetningarleiðsögn geymslu** á uppsetningarsíðu vi�
 ## Eyða tengingu eða breyta kóða hennar {#delete-a-connection-or-change-its-code}
 
 Ekki er hægt að eyða tengingu sem viðhengi geyma innihald sitt í og ekki er hægt að breyta reitnum
-**Kóði** á henni. Í skilaboðunum kemur fram hve mörg viðhengi nota tenginguna. Biddu fyrst aðstoðarmanninn að endurheimta
-þau viðhengi, sem færir innihald þeirra aftur í Business Central, eða eyddu þeim. Ef tengingin er óvirk
+**Kóði** á henni. Í skilaboðunum kemur fram hve mörg viðhengi nota tenginguna. Biddu aðstoðarmanninn fyrst að endurheimta
+þau viðhengi, en þá færist innihald þeirra aftur í Business Central, eða eyddu þeim. Ef tengingin er óvirk
 skaltu virkja hana áður en viðhengin eru endurheimt.
 
 ## Uppsetningarleiðsögn viðhengja {#attachments-setup-wizard}

@@ -36,7 +36,7 @@ og engin fleiri skref keyra.
 
 ## Svar við staðfestingu {#confirmation-answer}
 
-Flokkurinn sýnir svarið við skrefi af tegundinni
+Flokkurinn sýnir svarið við skrefi af gerðinni
 [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation). Það er geymt jafn
 lengi og keyrslan.
 

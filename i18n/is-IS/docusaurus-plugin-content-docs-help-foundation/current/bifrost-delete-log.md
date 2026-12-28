@@ -20,17 +20,13 @@ title: "Eyðingaskrá Bifröst"
 
 | Aðgerð | Lýsing |
 | --- | --- |
-| **Flytja út JSON** | Sækir JSON-mynd sem vistuð var fyrir valda færslu. Aðeins virkt þegar færslan inniheldur geymd gögn (stillt í **Vista færslu** í [uppsetningu eyðingaskráningar](/help/foundation/bifrost-delete-setup/)). **Væntanlegt:** skráin mun aðeins innihalda það sem þú mátt lesa í gegnum Bifröst. Þetta mun einnig eiga við um kerfisstjóra. |
+| **Flytja út JSON** | Sækir JSON-mynd sem vistuð var fyrir valda færslu. Aðeins virkt þegar færslan inniheldur geymd gögn (stillt í **Vista færslu** í [uppsetningu eyðingaskráningar](/help/foundation/bifrost-delete-setup/)). Skráin inniheldur aðeins það sem þú mátt lesa í gegnum Bifröst. Þetta á einnig við um kerfisstjóra. |
 
-### Hverju er sleppt í Flytja út JSON (væntanlegt)
-
-:::note
-Væntanleg virkni: þessar takmarkanir á útflutningi eru ekki tiltækar í núverandi útgáfu. Núverandi útgáfa sækir vistuðu gögnin óbreytt.
-:::
+### Hverju er sleppt í Flytja út JSON
 
 -   Reitum sem þú mátt ekki lesa er sleppt: reitum sem eru lokaðir í Reitaaðgangi Bifröst, reitum sem Bifröst lokar sjálfgefið og reitum sem vísa í töflu sem þú getur ekki lesið. Reitum sem eru ekki lengur í töflunni er líka sleppt. Þá er almenn skýring í skránni.
 -   Ef þú mátt ekki lesa töfluna eða færsluna er ekkert sótt og skilaboð segja hvers vegna.
--   Sumar töflur, til dæmis töflur tölvupósts, eru lokaðar öllum. Vistuðu gögnin eru áfram í skránni.
+-   Sumar töflur, til dæmis töflur tölvupósts, eru lokaðar öllum. Vistuðu gögnin eru áfram í eyðingaskránni.
 -   Kerfisstjóri getur opnað töflu eða reit sem er sjálfgefið lokaður með línu af gerðinni **Engin** í Reitaaðgangi Bifröst.
 
 ## Ábendingar

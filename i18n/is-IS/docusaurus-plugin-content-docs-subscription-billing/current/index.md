@@ -80,7 +80,8 @@ Byrjaðu á [uppsetningu](usage/setup.md) og haltu svo áfram í [Reikningstill�
 - **Afturköllun aðeins fyrir bókun.** Fjarlægja má tillögu og skjöl reikningskeyrslu á meðan ekkert
   er bókað. Bókaður reikningur er felldur niður eða leiðréttur með stöðluðum aðgerðum Business
   Central.
-- **Gjaldmiðli samnings er breytt á samningnum.** Aðstoðarmaður getur ekki breytt gjaldmiðli
+- **Gjaldmiðli samnings er breytt á samningnum.** Utan
+  [uppsetningarhams](/subscription-billing/usage/setup/#contract-currency) getur aðstoðarmaður ekki breytt gjaldmiðli
   áskriftarsamnings með almennu gagnaaðgerðunum; hann uppfærir í staðinn gengi á línum samningsins.
 - **Losun frestana bókar í fjárhag, fyrir alla samninga, fram að vinnudagsetningu.** Ekki er hægt
   að senda dagsetninguna inn utan frá. Athugaðu vinnudagsetninguna áður en þú keyrir þetta í

@@ -40,7 +40,7 @@ Sjá [Skilyrði skrefa](/help/orchestrator/playbook-conditions/) um alla dálka.
 
 ## Reitaumbreytingar {#transform-fields}
 
-**Reitaumbreytingar** sýna varpanir skrefsins sem er valið í **Skref**. Notaðu þær með skrefi af tegundinni
+**Reitaumbreytingar** sýna varpanir skrefsins sem er valið í **Skref**. Notaðu þær með skrefi af gerðinni
 **Umbreyting** til að undirbúa gögn fyrir síðara skref. Hver vörpun setur gildi á markslóð í nýjum JSON-hlut.
 Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
 
@@ -120,9 +120,9 @@ aðstoðarmanninn þinn að fletta því upp.
 Notaðu **Afmörkunartexti** og **Fletta upp** saman til að lesa aðra töflu einu sinni í stað þess að lesa
 hana fyrir hverja línu:
 
-1. Skref af tegundinni **Umbreyting** með **Afmörkunartexti** safnar kóðum línanna í eina afmörkun.
-2. Skref af tegundinni **Skilaboð** les færslurnar með þeirri afmörkun.
-3. Skref af tegundinni **Umbreyting** sem er endurtekið fyrir hverja línu notar **Fletta upp** til að sækja gildið í þær færslur.
+1. Skref af gerðinni **Umbreyting** með **Afmörkunartexti** safnar kóðum línanna í eina afmörkun.
+2. Skref af gerðinni **Skilaboð** les færslurnar með þeirri afmörkun.
+3. Skref af gerðinni **Umbreyting** sem er endurtekið fyrir hverja línu notar **Fletta upp** til að sækja gildið í þær færslur.
 
 **Fletta upp** ber saman nákvæman texta, einnig há- og lágstafi. Gildi sem er ekki í listanum stöðvar röðina og
 skilaboðin nefna skrefið, röðina og gildið. Ef gildi má vanta skaltu bæta við síðari vörpun með
@@ -182,8 +182,8 @@ að utanaðkomandi texti ráði aldrei hverju er leitað að. Skrifaðu `[@]` fy
 
 ## Sniðmát beiðna {#request-templates}
 
-Skref af tegundinni **Skilaboð** byggir beiðni sína á sniðmátinu sem er sýnt í upplýsingareitnum
-**Sniðmát beiðni**. Í skrefi af tegundinni **Umbreyting** leggur sama sniðmát til inntakið fyrir reitavarpanir þess.
+Skref af gerðinni **Skilaboð** byggir beiðni sína á sniðmátinu sem er sýnt í upplýsingareitnum
+**Sniðmát beiðni**. Í skrefi af gerðinni **Umbreyting** leggur sama sniðmát til inntakið fyrir reitavarpanir þess.
 Sniðmát getur notað gildi sem keyrslan hefur safnað með **@-slóð**:
 
 - Tilvísun í fyrra skref getur endurnýtt gildi úr svari þess, til dæmis númer viðskiptamanns.
