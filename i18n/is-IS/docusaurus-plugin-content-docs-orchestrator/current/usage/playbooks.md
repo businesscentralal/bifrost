@@ -131,6 +131,8 @@ Aðeins notandinn sem ræsti keyrsluna getur staðfest hana. Sá notandi getur l
 3. Nú sést á spjaldinu að keðjan er tímasett. Veldu **Vinnsluraðarstjórafærsla** til að skoða eða breyta áætluninni. Ekki er hægt að velja Tímasetja meðan áætlun er þegar til.
 4. Fylgdu [leiðbeiningum um eftirlit með vinnsluröðum](./job-queue-supervision.md) til að skoða endurkeyrslur, tilkynningar og vinnsluraðafærsluna sjálfa.
 
+Um skýrslu sem tímasett keðja býr til og sendir í tölvupósti, sjá [Skýrslur í tölvupósti með keðju](./reports-by-email.md).
+
 Tímasett keyrsla notar heimildir notandans sem keyrir vinnsluröðina. Ef keðjan þarf skýrslustillingar eða tilkynningar skaltu undirbúa [forstillingar og tilkynningar](./notifications-and-credentials.md) fyrir þann notanda áður en hún er tímasett.
 
 ## Viðhalda keðju fyrir næstu keyrslu {#maintain-playbook}

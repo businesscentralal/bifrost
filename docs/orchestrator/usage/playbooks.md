@@ -131,6 +131,8 @@ Only the user who started the run can confirm it. That user can also reject it, 
 3. The card now shows **Scheduled**. Choose **Orchestrator Entry** to inspect or change the schedule; the Schedule action is disabled while a schedule already exists.
 4. Follow [job queue supervision](./job-queue-supervision.md) to review retries, notifications and the underlying job queue entry.
 
+For a report that a scheduled playbook builds and e-mails, see [Reports by e-mail with a playbook](./reports-by-email.md).
+
 A scheduled run uses the permissions of its job queue user. If the routine needs report options or notifications, prepare [report presets and notification setup](./notifications-and-credentials.md) for that user before scheduling it.
 
 ## Maintain a playbook before its next run {#maintain-playbook}

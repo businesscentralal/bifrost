@@ -95,6 +95,9 @@ tölvupóstreikning í Business Central.
 
 :::
 
+Um skýrslu með tölum, til þín eða til viðskiptamanna, sjá
+[Skýrslur í tölvupósti með keðju](./reports-by-email.md).
+
 ## 3. Innkaupareikningar, frá innhólfi til bókunar {#purchase-invoices}
 
 **Hvað hún gerir.** Ein lítil keðja fyrir hvert stig. Hvert stig tekur það sem er tilbúið, svo skjal sem
@@ -239,5 +242,6 @@ Bifröst Ísland og Bifröst Subscription Billing.
 
 - [Það sem keðja þarf til að virka](./what-a-playbook-needs.md)
 - [Búa til og keyra keðjur](./playbooks.md)
+- [Skýrslur í tölvupósti með keðju: dæmi](./reports-by-email.md)
 - [Mállíkön í keðjum og spjalli](/language-models/usage/models-in-playbooks/)
 - [Flytja inn skjöl (XML, PDF og PNG)](./import-documents.md)

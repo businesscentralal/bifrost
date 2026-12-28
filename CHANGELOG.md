@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Orchestrator, English and Icelandic: a new guide, *Reports by e-mail with a playbook: examples*, with two worked examples and flow charts: a monthly statement to each customer and yesterday's sales to the user the playbook runs as. Linked from the other playbook guides, the language model guide and the Playbooks page. No new object IDs.
 - Orchestrator playbook guide, English and Icelandic: a flow chart of the confirmation step (confirm, reject, no answer), and who may reject a waiting run. The Playbooks page links to the guides and examples with flow charts. No new object IDs.
 - Orchestrator help, English and Icelandic: the Playbook Steps help describes the step kind **Stop with error** and the field **Error Text**. Icelandic only: the field Step Kind is called **Gerð skrefs**, as the app shows it, on the help pages and in the playbook guide. No new object IDs.
 - Document approvals guide, Icelandic only: delegating an approval entry is "framselja" throughout, as in the heading of that section, and the approval administrator is "samþykktastjórnandi". No English page changes. No new object IDs.
