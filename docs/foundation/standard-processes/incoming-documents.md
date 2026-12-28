@@ -38,6 +38,29 @@ Review the result on the **Incoming Documents** page. Open the document and chec
 
 ![Incoming Documents filtered to the new document, with the main and supporting attachments in the overview.](/img/guides/en-us/incoming-documents-list.png)
 
+## Check the result before you create anything
+
+Ask the assistant to preview an incoming document before it is processed. The preview reads the main attachment and runs the same mapping as the processing, shows what would be created, and then rolls everything back. No document or journal line is created, and the incoming document and its messages do not change.
+
+:::tip[Example prompt]
+“Preview this incoming document. What would be created, and is there anything I must fix first?”
+:::
+
+The answer shows:
+
+- whether the document can be processed;
+- the header and the lines, for example the vendor, the dates, the totals, the accounts or items, and the dimensions;
+- every problem, for example a vendor or an item that was not found, or a total that differs from the file. These are the same messages as the processing would give. A missing approval, or a restriction on the document, is listed first.
+
+Correct the setup or the document and ask for the preview again until it shows no problems. When a line or a vendor is not found, the assistant still shows the values that were read from the file, but no dimensions.
+
+Know these limits:
+
+- You need the same permissions as for processing the document.
+- A mapping that saves data by itself cannot be previewed.
+- The preview cannot undo two things: a document number may be used up if its number series allows gaps, and a custom mapping may have called an outside service.
+- The preview cannot run inside a playbook step that keeps its changes unsaved until the playbook ends.
+
 ## Turn the document into a purchase document
 
 Before you ask the assistant to process the document, check the setup it relies on:
