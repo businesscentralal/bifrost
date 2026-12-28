@@ -153,7 +153,9 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   þú nefnir ekki snið, eða sem Peppol BIS 2.0. IS e-reikningur BII1 á engan afhendingarseðil: beiðni um hann er
   hafnað áður en nokkuð er skrifað eða geymt.
 - **Afhendingarseðill þarf engan gjaldmiðil** (frá útgáfu 28.0.3), hvorki á Peppol BIS 3.0 né Peppol BIS 2.0 sniði.
-  Ef þú gefur upp gjaldmiðil er tekið við honum, en hann er hvorki yfirfarinn né skrifaður í skrána. Fyrir öll
+  Ef þú gefur upp gjaldmiðil er tekið við honum, en hann er hvorki yfirfarinn né skrifaður í skrána.
+  Reikningssvar þarf heldur engan gjaldmiðil, og ekki pöntunarsvar á IS e-reikningur BII1 sniði (frá útgáfu
+  28.0.3). Fyrir öll
   önnur skjöl þarf áfram að gefa upp gjaldmiðil þegar gögnin koma frá þér. Pöntun sem er mynduð beint úr
   innkaupapöntun í Business Central fær gjaldmiðil innkaupapöntunarinnar, eða staðbundna gjaldmiðilinn þegar
   innkaupapöntunin tilgreinir engan.

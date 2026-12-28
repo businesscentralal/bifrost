@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland DocEx incoming documents, UBL rendering, English and Icelandic, and the 28.0.3 release notes: an invoice response, and an order response in IS e-reikningur BII1, need no currency. No new object IDs.
 - Iceland Treasury, Payments and claims, English and Icelandic: when the bank's answer to a payment request did not arrive, look in the online bank before sending the request again. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic, and the 28.0.3 release notes: a despatch advice without a value it cannot be written without is refused, and the page lists the values for Peppol BIS 3.0 and Peppol BIS 2.0. No new object IDs.
 - Inventory and Orchestrator, Icelandic only: releasing an order is "gefa út", as in Business Central, and the help of Inventory Setup names the area **Eigindir** (Attributes). No English page changes. No new object IDs.
