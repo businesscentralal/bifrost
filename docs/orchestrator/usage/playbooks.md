@@ -133,6 +133,8 @@ Only the user who started the run can confirm it. That user can also reject it, 
 
 For a report that a scheduled playbook builds and e-mails, see [Reports by e-mail with a playbook](./reports-by-email.md).
 
+A playbook can also start when something happens in Business Central, for example when a document is posted or a record changes. See [Start a playbook when something happens](./playbook-events.md).
+
 A scheduled run uses the permissions of its job queue user. If the routine needs report options or notifications, prepare [report presets and notification setup](./notifications-and-credentials.md) for that user before scheduling it.
 
 ## Maintain a playbook before its next run {#maintain-playbook}
