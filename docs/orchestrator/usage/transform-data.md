@@ -71,7 +71,9 @@ may be left out of the result.
 - **A condition on the step itself** reads the name directly. Set **Step Type** to **Check** and add a
   **Success** condition, for example `percent` **Greater Than** `10`. When the answer is no, the run
   continues with **Next Step No. (Failure)**; 0 ends the run. In a step that repeats over a list, the
-  condition is judged for each entry, and an entry that answers no is left out of the result.
+  condition is judged for each entry. With **Stop On Item Error** off, an entry that answers no is left
+  out of the result. With it on, the step stops at the first no, gives no result and continues with
+  **Next Step No. (Failure)**.
 
 ## Examples {#examples}
 

@@ -71,7 +71,9 @@ Skrefið keyrir þá línurnar sínar einu sinni fyrir hverja færslu, og hver f
 - **Skilyrði á skrefinu sjálfu** les heitið beint. Stilltu **Tegund skrefs** á **Athugun** og bættu við
   skilyrði af gerðinni **Árangur**, til dæmis `percent` **Stærra en** `10`. Þegar svarið er nei heldur
   keyrslan áfram í **Næsta skref (misbrestur)**; 0 lýkur keyrslunni. Í skrefi sem endurtekur sig yfir
-  lista er skilyrðið metið fyrir hverja færslu, og færslu sem svarar nei vantar í niðurstöðuna.
+  lista er skilyrðið metið fyrir hverja færslu. Þegar slökkt er á **Stöðva við villu hlutar** vantar
+  færslu sem svarar nei í niðurstöðuna. Þegar kveikt er á því stöðvast skrefið við fyrsta nei, skilar
+  engri niðurstöðu og keyrslan heldur áfram í **Næsta skref (misbrestur)**.
 
 ## Dæmi {#examples}
 
