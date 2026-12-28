@@ -73,6 +73,13 @@ Start with the [setup guide](usage/setup.md), then follow [Billing proposals and
 
 - **It acts as you.** The permission sets let a user run this app's operations only. They do not
   widen access to Subscription Billing data; the user's own permissions still apply.
+- **Without the permission set, most users are refused.** A user who has `BIFROST Read ori` but not
+  `BIFROST SubBil ori` gets a permission error and nothing is written. A user who already has execute
+  on all codeunits (a D365 permission set such as `D365 BUS FULL ACCESS`, or `BIFROST API ori`) is not
+  stopped by its absence, on data that user may change in Business Central. To stop such a user, an
+  administrator adds the operations to **Disabled Message Types** on the user's
+  [Bifröst group](/help/foundation/bifrost-groups/#disable-or-restore-an-operation). A user's own group
+  does not inherit the default group's list.
 - **Posting is a separate permission.** Posting billing documents needs `BIFROST SubPost ori` on top
   of the billing permission set, so creating documents and posting them can be given to different
   people. A vendor invoice is posted only with the vendor's own invoice number.

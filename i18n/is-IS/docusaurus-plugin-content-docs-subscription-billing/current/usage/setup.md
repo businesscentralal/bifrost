@@ -19,8 +19,8 @@ Settu upp **Subscription Billing** frá Microsoft og **Bifröst Foundation**, s�
 
 1. Opnaðu **Uppsetning með hjálp** og veldu **Setja upp Bifröst áskriftareikningagerð**. Einnig er hægt að hefja leiðsögnina á síðunni **Bifröst**: veldu **Uppsetning** í valmyndastikunni og síðan **Setja upp áskriftareikningagerð**. Sama aðgerð er undir **Tengt**.
 2. Veldu **Sýna aðgerðir** í upphafsskrefinu til að skoða tiltækar aðgerðir. Það eitt að opna listann stofnar hvorki samning né keyrir reikningagerð. Farðu aftur í leiðsögnina að skoðun lokinni.
-3. Veldu **Áfram** og farðu yfir aðgang. Notendur þurfa heimildir Foundation og heimildasamstæðuna `BIFROST SubBil ori`. Hún veitir aðgang að aðgerðunum innan núverandi aðgangs notandans að viðskiptagögnum.
-4. Úthlutaðu `BIFROST SubPost ori` sérstaklega til þeirra sem mega bóka reikningsskjöl. **Opna notendur** og **Opna heimildasamstæður** opna stöðluðu aðgangssíðurnar; leiðsögnin úthlutar engum heimildum.
+3. Veldu **Áfram** og farðu yfir aðgang. Notendur þurfa heimildir Foundation og heimildasamstæðuna `BIFROST SubBil ori`. Hún veitir aðgang að aðgerðunum innan núverandi aðgangs notandans að viðskiptagögnum. Notandi sem hefur þegar keyrsluheimild á allar kóðaeiningar (D365-heimildasamstæðu á borð við `D365 BUS FULL ACCESS`, eða `BIFROST API ori`) getur keyrt aðgerðirnar án hennar, á gögnum sem sá notandi má breyta í Business Central. Til að stöðva slíkan notanda skaltu bæta aðgerðunum við **Óvirkar skilaboðategundir** í [Bifröst-hópi](/help/foundation/bifrost-groups/#disable-or-restore-an-operation) notandans; hópur notandans erfir ekki lista sjálfgefna hópsins.
+4. Úthlutaðu `BIFROST SubPost ori` sérstaklega til þeirra sem mega bóka reikningsskjöl. Bókun krefst hennar alltaf. **Opna notendur** og **Opna heimildasamstæður** opna stöðluðu aðgangssíðurnar; leiðsögnin úthlutar engum heimildum.
 5. Veldu **Áfram**, farðu yfir samantektina og veldu **Ljúka**. Þá er leiðsögnin merkt sem lokið. Hægt er að keyra hana aftur. Ef henni er lokað fyrr helst fyrri lokastaða óbreytt.
 
 ![Leiðsögn um uppsetningu áskriftareikningagerðar](/img/guides/is-is/subscription-billing-setup-wizard.png)
