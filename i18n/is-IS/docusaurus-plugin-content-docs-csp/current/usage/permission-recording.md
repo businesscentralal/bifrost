@@ -37,7 +37,8 @@ Upptaka notar heimildaupptöku Business Central sjálfs. Aðeins notandinn sem v
 
 Notandinn sem tekur upp þarf heimildasamstæðuna `BIFROST CSPRec ori` (**Bifröst CSP upptaka**).
 Kerfisstjóri úthlutar henni áður en notandinn opnar upptökuna. Samstæðan gerir notandann ekki að
-stoðþjónustu- eða CSP-notanda. `BIFROST CSP ori` og `BIFROST CSPFull ori` innihalda hana.
+stoðþjónustu- eða CSP-notanda. `BIFROST CSP ori` og `BIFROST CSPFull ori` innihalda hana. Notandinn
+þarf einnig Business Central leyfi sem leyfir honum að opna síðuna.
 
 1. Stoðþjónustu- eða CSP-notandinn biður aðstoðarmanninn að undirbúa upptöku fyrir notandann, með stuttri lýsingu
    á verkefninu. Upptakan er stofnuð með stöðuna **Óskað**.
@@ -65,7 +66,10 @@ stoðþjónustu- eða CSP-notanda. `BIFROST CSP ori` og `BIFROST CSPFull ori` in
    :::
 
 5. Stoðþjónustu- eða CSP-notandinn opnar sama tengil og velur **Undirbúa tillögu**. Business Central ber upptökuna saman við núverandi heimildir notandans og
-   undirbýr eina breytingarbeiðni: nýja heimildasamstæðu með því sem vantar og úthlutun hennar til notandans.
+   undirbýr eina breytingarbeiðni. Fyrst er leitað að heimildasamstæðum sem fylgja uppsettum forritum,
+   mest tveimur, sem veita það sem vantar, og lagt til að þeim verði úthlutað til notandans. Það sem þær
+   ná ekki yfir fer í nýja heimildasamstæðu sem er einnig úthlutað til notandans. Heimildasamstæður sem
+   veita víðtækan aðgang, til dæmis `SUPER` og `SECURITY`, eru ekki lagðar til.
    Staðfestingarsíðan opnast og breytingarbeiðnin er tengd upptökunni. Ef ekkert vantar er engin beiðni
    stofnuð.
 6. Kerfisstjóri fer yfir beiðnina og framkvæmir hana eins og lýst er í

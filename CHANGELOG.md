@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- CSP, permission recording guide and help, English and Icelandic: the user who records also needs a Business Central license that lets them open the page, and the guide says what a proposal holds: permission sets that come with the installed apps where they give what is missing, and a new permission set for the rest. The links in the CSP release notes are site addresses. No new object IDs.
 - Site, both languages: on a narrow screen a chart keeps its own size and scrolls sideways inside its own frame, so the text in it stays readable on a phone. The page itself does not scroll sideways.
 - CSP, permission recording guide, help and overview, English and Icelandic: the user who records needs the permission set `BIFROST CSPRec ori`, and a support or CSP user prepares the proposal. No new object IDs.
 - Orchestrator, English and Icelandic: a new guide, *Transform data in a playbook*, with a flow chart, how to set up a Transform step and use its result, worked examples (amounts, lists, look-ups, dates, text, an Icelandic vehicle registration number, the answer of a language model, XML, formats, defaults), and what stops a run. The registration number example is also in the help of the playbook card. The overview, the other playbook guides and the Playbooks page link to it. No new object IDs.
