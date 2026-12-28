@@ -10,7 +10,7 @@ Open **Bifröst > Setup > Bifrost Orchestrator Setup** to configure Orchestrator
 A **playbook** is a routine that Bifrost Orchestrator runs step by step. Each step either calls a Bifröst
 operation in Business Central or transforms data locally. The result of a step can fill in the input
 of a later step, and a step can repeat for every element of an array or decide which step runs next. A playbook can run when you
-choose **Run Now**, on a schedule, or when an assistant or another system asks for it.
+choose **Run Now**, on a schedule, when an assistant or another system asks for it, or when an [event](#playbook-events) happens.
 
 **Bifrost Playbooks** lists the playbooks of the company with the outcome of their most recent run. It
 is opened from [Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/). Choose **New**, or
@@ -37,9 +37,7 @@ Copy Plan is retired. Its navigation and playbook generator are removed; existin
 
 ## Playbook events
 
-This feature is not yet in the version on Microsoft AppSource.
-
-A line on the page **Bifrost Playbook Events** starts a playbook when an event happens in another app.
+A line on the page **Bifrost Playbook Events** starts a playbook when an event happens: a document is posted, released or sent, an approval is requested, a record changes or a webhook arrives. The guide [Start a playbook when something happens](/orchestrator/usage/playbook-events/) lists the events and has worked examples.
 
 ### Set up a line
 
