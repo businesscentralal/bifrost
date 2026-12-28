@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Document approvals guide, English and Icelandic: the section for administrators advises choosing approvers and delegates whose approval limit covers the amount, in place of two sentences about incoming documents and delegation. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic, and the 28.0.3 release notes: a despatch advice without a value it cannot be written without is refused, and the page lists the values for Peppol BIS 3.0 and Peppol BIS 2.0. No new object IDs.
 - Inventory and Orchestrator, Icelandic only: releasing an order is "gefa út", as in Business Central, and the help of Inventory Setup names the area **Eigindir** (Attributes). No English page changes. No new object IDs.
 - Iceland Treasury, Payments and claims and the help of Bank Payment Batches, English and Icelandic: a payment that names an invoice, a ledger entry or a payment journal line that is already on a live payment is refused before the bank is called; part payments still go while they fit the remaining amount. The list of records a payment can name now has the employee ledger entry, the customer and the employee, and no longer the customer ledger entry. No new object IDs.
