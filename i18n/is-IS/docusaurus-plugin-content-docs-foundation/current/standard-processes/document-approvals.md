@@ -41,8 +41,7 @@ Með heimildasamstæðunni **Samþykktarstjórnun** getur notandi ákveðið hve
 - **Sendandinn velur samþykkjandann.** Notandi með Samþykktarstjórnun getur tilgreint hvaða notanda sem er á síðunni **Notandauppsetning samþykktar** þegar hann sendir skjal til samþykktar með Bifröst, einnig sjálfan sig. Samþykkjandinn sem samþykktarverkflæði Business Central tilgreinir er þá ekki spurður.
 - **Samþykktarmörk eru athuguð þegar beiðnin er send.** Í sölu- og innkaupaskjölum þurfa samþykktarmörk tilgreinds samþykkjanda að ná yfir fjárhæðina, nema ótakmörkuð samþykkt sé virk. Annars er beiðninni hafnað. Ef þú tilgreinir þig gilda þín eigin samþykktarmörk.
   - Mörkin eru borin saman við fjárhæð hverrar samþykktar, ekki heildarfjárhæð skjalsins. Þegar beiðni nær aðeins til valinna lína teljast eingöngu þær línur með.
-  - Samþykktarmörk eru ekki athuguð fyrir innkomin skjöl.
-  - Þegar færslu er úthlutað á annan notanda með Bifröst þarf nýi samþykkjandinn að vera skráður á síðunni **Notandauppsetning samþykktar**, en samþykktarmörk hans eru ekki athuguð. Hafðu það í huga þegar þú velur hver tekur við færslunni.
+  - Veldu samþykkjendur, og þá sem færsla er framseld til, þannig að samþykktarmörk þeirra nái yfir fjárhæðina.
 - **Veittu Samþykktarstjórnun aðeins þeim sem mega bæði velja samþykkjandann og samþykkja skjalið sjálfir.** Notendur sem senda og samþykkja eingöngu í gegnum verkflæði Business Central þurfa hana ekki. Tilgreindur samþykkjandi færslu eða notandi merktur **Samþykktastjórnandi** á síðunni **Notandauppsetning samþykktar** getur samþykkt hana og hvorugur þarf heimildasamstæðuna til þess.
 
 ## Óska eftir samþykki {#request-approval}
