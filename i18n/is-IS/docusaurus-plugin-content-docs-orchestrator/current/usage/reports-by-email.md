@@ -40,8 +40,10 @@ flowchart LR
    innfelldar myndir. Biddu líkanið um súlur úr töflureitum með bakgrunnslit og breidd, og eingöngu um
    innfelldan stíl (inline styles).
 
-Drögin eru búin til með tölvupóstsreikningnum sem Business Central notar fyrir sviðsmynd tölvupóstsins
-og þau tilheyra notandanum sem keðjan keyrir sem. Sjá
+Drögin eru búin til með tölvupóstreikningnum sem Business Central notar fyrir sviðsmynd tölvupóstsins
+og þau tilheyra notandanum sem keðjan keyrir sem. Samkvæmt tímaáætlun er það notandi
+vinnsluraðarfærslunnar, svo gakktu úr skugga um að sá sem á að lesa drögin sjái þau í
+**Úthólf tölvupósts**. Sjá
 [Undirbúðu og yfirfarðu drög að tölvupósti](/foundation/standard-processes/notifications-and-email-drafts/#prepare-and-review-an-email-draft).
 
 Keðja sem keyrir samkvæmt tímaáætlun þarf mállíkan frá öðrum veitanda en Copilot. Sjá
@@ -81,12 +83,18 @@ flowchart LR
 gögn eins viðskiptamanns geta tölur tveggja viðskiptamanna aldrei lent í sömu spurningu til líkansins
 eða í sama tölvupósti.
 
-**Þegar umferð bregst.** Ef líkanið svarar ekki, eða drögunum er hafnað, fær sá viðskiptamaður engan
-tölvupóst. Drögum án viðtakanda er hafnað. Hinir viðskiptamennirnir halda áfram. Keyrsluskrá minni
+**Þegar umferð bregst.** Settu árangursskilyrði á stöðu svarsins, bæði á skrefið sem spyr líkanið og
+skrefið sem býr til drögin. Skref með árangursskilyrði sem stenst ekki heldur áfram í
+**Næsta skref (misbrestur)**, og **Sannreyna** varar við skrefi þar sem **Tegund skrefs** er **Aðgerð**
+og ekkert árangursskilyrði er til staðar. Ef líkanið svarar ekki, eða
+drögunum er hafnað, fær sá viðskiptamaður engan tölvupóst; drögum án viðtakanda er hafnað. Hinir
+viðskiptamennirnir halda áfram. Keyrsluskrá minni
 keðjunnar sýnir hvaða viðskiptamenn brugðust og hvers vegna. Umferð sem bregst lætur skrefið sem ræsti
 hana ekki bregðast af sjálfu sér: settu árangursskilyrði á stöðu umferðarinnar á það skref ef
 aðalkeyrslan á að sýna bilunina, og kveiktu á **Stöðva við villu hlutar** ef keyrslan á að stöðvast
 þar.
+
+**Eftir sendingu.** Skoðaðu **Úthólf tölvupósts**. Tölvupóstur sem ekki tókst að senda er enn þar.
 
 **Áður en þú keyrir hana aftur.** Keðjan heldur enga skrá yfir hverjir hafa fengið yfirlitið. Önnur
 keyrsla í sama mánuði býr til annan tölvupóst fyrir hvern viðskiptamann á listanum. Eftir keyrslu sem
@@ -94,23 +102,23 @@ stöðvaðist á miðri leið skaltu fyrst skoða keyrsluskrána og **Úthólf t
 þá viðskiptamenn sem vantar.
 
 **Hvenær hún keyrir.** Notaðu [endurtekningarsniðmát](/help/orchestrator/recurring-template/) með
-**Formúla næsta keyrsludags** `CM+10D` og **Upphafstími**. Eftir hverja keyrslu er sú næsta 10. dag
-næsta mánaðar, einnig þegar keyrslan sjálf er þann 10. Tímasettu keðjuna á meðan enn er slökkt á
-sendingarskrefinu, veldu svo **Vinnsluraðarstjórafærsla** á keðjuspjaldinu og lestu
-**Fyrsti tími til keyrslu** til að sjá hvenær fyrsta keyrslan kemur. Fyrsta keyrsla á öðrum degi en
-þeim 10. býr þá aðeins til drög.
+**Formúla næsta keyrsludags** `CM+10D` og **Upphafstími**. Fyrsta keyrslan kemur daginn sem þú
+tímasetur keðjuna: strax ef **Upphafstími** er liðinn, annars á þeim tíma. Eftir hverja keyrslu er sú
+næsta 10. dag næsta mánaðar, einnig þegar keyrslan sjálf er þann 10. Tímasettu því keðjuna þann 10., á
+meðan enn er slökkt á sendingarskrefinu. Sú fyrsta keyrsla býr aðeins til drög. Lestu þau og sendu þau,
+og kveiktu svo á sendingarskrefinu fyrir mánuðina sem á eftir koma.
 
 **Hvað manneskja gerir áfram.** Les drögin og sendir þau, á meðan slökkt er á sendingarskrefinu. Svarar
 viðskiptamönnum sem svara póstinum.
 
-**Þarf:** Bifröst Foundation, Bifröst Orchestrator, Bifröst Language Models með uppsettu líkani og
-tölvupóstsreikning í Business Central. Notandinn sem keðjan keyrir sem þarf heimildasamstæðurnar í
+**Þarf:** Bifröst Foundation, Bifröst Orchestrator, Bifröst Language Models með uppsettu mállíkani og
+tölvupóstreikning í Business Central. Notandinn sem keðjan keyrir sem þarf heimildasamstæðurnar í
 [Það sem þú þarft](/language-models/usage/models-in-playbooks/#what-you-need) og heimild til að lesa
 viðskiptamenn og viðskiptamannafærslur.
 
 :::tip[Dæmi um fyrirmæli]
 
-„Búðu til keðjuna GUIDE-STATEMENT sem býr til drög að tölvupósti fyrir hvern viðskiptamann sem á viðskiptamannafærslur í síðasta mánuði og er með netfang á viðskiptamannaspjaldinu. Hver drög sýna upphafsstöðu, færslur mánaðarins og lokastöðu sem HTML-töflu. Notaðu eitt kall til líkansins fyrir hvern viðskiptamann og segðu líkaninu að nota tölurnar eins og þær eru gefnar og svara eingöngu með HTML. Sendu ekkert. Sannreyndu keðjuna og sýndu mér skrefin.“
+„Búðu til keðjuna GUIDE-STATEMENT sem býr til drög að tölvupósti fyrir hvern viðskiptamann sem á viðskiptamannafærslur í síðasta mánuði og er með netfang á viðskiptamannaspjaldinu. Hver drög sýna upphafsstöðu, færslur mánaðarins og lokastöðu sem HTML-töflu. Notaðu eitt kall til líkansins fyrir hvern viðskiptamann og segðu líkaninu að nota tölurnar eins og þær eru gefnar og svara eingöngu með HTML. Leyfðu mér líka að keyra hana fyrir eitt viðskiptamannsnúmer. Sendu ekkert. Sannreyndu keðjuna og sýndu mér skrefin.“
 
 :::
 
@@ -122,7 +130,13 @@ viðskiptamenn og viðskiptamannafærslur.
 
 :::tip[Dæmi um fyrirmæli]
 
-„Drögin úr GUIDE-STATEMENT eru rétt. Bættu við lokaskrefi sem sendir hver drög og tímasettu keðjuna 10. hvers mánaðar kl. 08:00.“
+„Tímasettu GUIDE-STATEMENT þannig að hún keyri 10. hvers mánaðar kl. 08:00. Ekki bæta við skrefi sem sendir.“
+
+:::
+
+:::tip[Dæmi um fyrirmæli]
+
+„Drögin úr GUIDE-STATEMENT eru rétt. Bættu við lokaskrefi sem sendir hver drög.“
 
 :::
 
@@ -160,20 +174,21 @@ er búinn til.
 **Mánudagar og frídagar.** Á mánudegi er gærdagurinn sunnudagur, og daginn eftir almennan frídag er
 hann frídagurinn. Tölvupósturinn sýnir þá það sem var bókað þann dag, sem er oft ekkert, og sala
 föstudagsins er ekki í neinum tölvupósti þegar keðjan keyrir ekki á laugardegi. Til að ná öllum dögum
-skaltu í staðinn lesa frá degi síðustu keyrslu sem tókst til og með gærdeginum: hver keyrsla veit
-hvenær síðasta keyrsla sem tókst hófst. Fyrsta keyrslan á sér enga fyrri keyrslu, svo láttu hana taka
+skaltu í staðinn lesa frá degi síðustu keyrslu sem tókst til og með gærdeginum: hver keyrsla þekkir
+dagsetningu og tíma þegar síðasta keyrsla sem tókst hófst, svo taktu dagsetninguna úr því. Fyrsta keyrslan á sér enga fyrri keyrslu, svo láttu hana taka
 aðeins gærdaginn.
 
-**Þegar líkanið svarar ekki.** Skrefið bregst og enginn tölvupóstur er búinn til. Gefðu skrefinu
-misbrestsleið sem sendir tölurnar óuppsettar.
+**Þegar líkanið svarar ekki.** Enginn tölvupóstur er búinn til. Settu árangursskilyrði á stöðu svarsins
+á skrefið sem spyr líkanið, og láttu **Næsta skref (misbrestur)** vísa á skref sem sendir tölurnar
+óuppsettar.
 
 **Hvenær hún keyrir.** Á hverjum morgni, eða á virkum dögum.
 
 **Hvað manneskja gerir áfram.** Les tölvupóstinn.
 
-**Þarf:** Bifröst Foundation, Bifröst Orchestrator, Bifröst Language Models með uppsettu líkani og
-tölvupóstsreikning í Business Central. Dagsetningarútreikningur í skrefi af gerðinni **Umbreyting**
-þarf Bifröst Orchestrator 28.0.9 eða nýrri.
+**Þarf:** Bifröst Foundation, Bifröst Orchestrator, Bifröst Language Models með uppsettu mállíkani og
+tölvupóstreikning í Business Central. Dagsetningarútreikningur í skrefi af gerðinni **Umbreyting**, og
+lestur á því hvenær síðasta keyrsla sem tókst hófst, þurfa Bifröst Orchestrator 28.0.9 eða nýrri.
 
 :::tip[Dæmi um fyrirmæli]
 

@@ -39,7 +39,8 @@ flowchart LR
    width, and for inline styles only.
 
 The draft is made with the e-mail account that Business Central uses for the e-mail scenario, and it
-belongs to the user the playbook runs as. See
+belongs to the user the playbook runs as. On a schedule that is the user of the job queue entry, so
+check that the person who is to read the drafts can see them in **Email Outbox**. See
 [Prepare and review an email draft](/foundation/standard-processes/notifications-and-email-drafts/#prepare-and-review-an-email-draft).
 
 A playbook that runs on a schedule needs a language model from a provider other than Copilot. See
@@ -77,11 +78,15 @@ flowchart LR
 **One customer, one model call, one e-mail.** Because each round holds the data of one customer only,
 figures of two customers can never meet in the same question to the model or in the same e-mail.
 
-**When a round fails.** If the model does not answer, or the draft is refused, that customer gets no
-e-mail. A draft without a recipient is refused. The other customers go on. The execution log of the
-smaller playbook shows which customers failed and why. A failed round does not by itself fail the step
-that started it: give that step a success condition on the status of the round if the main run should
-show the failure, and set **Stop On Item Error** if the run should stop there.
+**When a round fails.** Give the model step and the draft step a success condition on the status of
+their answer. A step whose success condition does not hold takes its failure path, and **Verify** warns
+about an **Action** step that has none. If the model does not answer, or the draft is refused, that
+customer gets no e-mail; a draft without a recipient is refused. The other customers go on. The
+execution log of the smaller playbook shows which customers failed and why. A failed round does not by
+itself fail the step that started it: give that step a success condition on the status of the round if
+the main run should show the failure, and set **Stop On Item Error** if the run should stop there.
+
+**After sending.** Look in **Email Outbox**. An e-mail that could not be sent is still there.
 
 **Before you run it again.** The playbook keeps no list of who has received the statement. A second run
 in the same month makes a second e-mail for every customer on the list. After a run that stopped
@@ -89,11 +94,11 @@ halfway, look in the execution log and in **Email Outbox** first, and run only f
 are missing.
 
 **When it runs.** Use a [recurring template](/help/orchestrator/recurring-template/) with
-**Next Run Date Formula** `CM+10D` and a **Starting Time**. After each run, the next one is on the 10th
-of the following month, also when the run itself is on the 10th. Schedule the playbook while the send
-step is still off, then choose **Orchestrator Entry** on the playbook card and read
-**Earliest Start Date/Time** to see when the first run comes. A first run on another day than the 10th
-then only makes drafts.
+**Next Run Date Formula** `CM+10D` and a **Starting Time**. The first run comes on the day you schedule
+the playbook: at once when the **Starting Time** has passed, otherwise at that time. After each run, the
+next one is on the 10th of the following month, also when the run itself is on the 10th. So schedule
+the playbook on the 10th, while the send step is still off. That first run makes drafts only. Read them
+and send them yourself, and then turn the send step on for the months that follow.
 
 **What a person still does.** Reads the drafts and sends them, as long as the send step is off. Answers
 the customers who reply.
@@ -105,7 +110,7 @@ customers and customer ledger entries.
 
 :::tip[Example prompt]
 
-“Build a playbook GUIDE-STATEMENT that makes an e-mail draft for each customer with customer ledger entries last month and an e-mail address on the customer card. Each draft shows the opening balance, the entries of the month and the closing balance as an HTML table. Use one model call per customer, and tell the model to use the figures as given and to answer with HTML only. Do not send anything. Verify it and show me the steps.”
+“Build a playbook GUIDE-STATEMENT that makes an e-mail draft for each customer with customer ledger entries last month and an e-mail address on the customer card. Each draft shows the opening balance, the entries of the month and the closing balance as an HTML table. Use one model call per customer, and tell the model to use the figures as given and to answer with HTML only. Let me also run it for one customer number. Do not send anything. Verify it and show me the steps.”
 
 :::
 
@@ -117,7 +122,13 @@ customers and customer ledger entries.
 
 :::tip[Example prompt]
 
-“The drafts of GUIDE-STATEMENT are right. Add a last step that sends each draft, and schedule the playbook for the 10th of each month at 08:00.”
+“Schedule GUIDE-STATEMENT to run on the 10th of each month at 08:00. Do not add a step that sends.”
+
+:::
+
+:::tip[Example prompt]
+
+“The drafts of GUIDE-STATEMENT are right. Add a last step that sends each draft.”
 
 :::
 
@@ -153,19 +164,20 @@ address there, the draft step fails and no e-mail is made.
 **Mondays and holidays.** On a Monday, yesterday is a Sunday, and the day after a public holiday it is
 the holiday. The e-mail then shows what was posted on that day, which is often nothing, and Friday's
 sales are in no e-mail when the playbook does not run on Saturday. To cover every day, read from the day
-of the last successful run up to and including yesterday instead: each run knows when its last
-successful run started. The first run has no earlier run, so let it take yesterday only.
+of the last successful run up to and including yesterday instead: each run knows the date and time its
+last successful run started, so take the date from it. The first run has no earlier run, so let it take
+yesterday only.
 
-**When the model does not answer.** The step fails and no e-mail is made. Give the step a failure path
-that sends the plain figures.
+**When the model does not answer.** No e-mail is made. Give the model step a success condition on the
+status of its answer, and a **Next Step No. (Failure)** that sends the plain figures.
 
 **When it runs.** Every morning, or on working days.
 
 **What a person still does.** Reads the e-mail.
 
 **Needs:** Bifröst Foundation, Bifröst Orchestrator, Bifröst Language Models with a model set up, and an
-e-mail account in Business Central. A date calculation in a **Transform** step needs Bifröst Orchestrator
-28.0.9 or later.
+e-mail account in Business Central. A date calculation in a **Transform** step, and reading when the
+last successful run started, need Bifröst Orchestrator 28.0.9 or later.
 
 :::tip[Example prompt]
 
