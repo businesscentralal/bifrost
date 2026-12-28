@@ -111,7 +111,7 @@ flowchart LR
 
    :::
 
-Aðeins notandinn sem ræsti keyrsluna getur staðfest hana. Sá notandi getur líka hafnað henni, og það getur einnig notandi með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum**, með **Hafna** í keyrsluskránni. Keyrslu sem enginn svarar áður en tíminn er liðinn er lokað með stöðuna _Hætt við_ og ekkert síðara skref keyrir. Í öllum þremur tilvikum hafa skrefin á undan biðinni keyrt og eru vistuð.
+Aðeins notandinn sem ræsti keyrsluna getur staðfest hana. Sá notandi getur líka hafnað henni, og það getur einnig notandi með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum**, með **Hafna** í keyrsluskránni. Keyrslu sem enginn svarar áður en tíminn er liðinn er lokað með stöðuna _Hætt við_ og ekkert síðara skref keyrir. Í öllum þremur tilvikum hafa skrefin á undan biðinni keyrt og eru vistuð. Skránum sem geymdar eru með keyrslunni er eytt þegar henni er hafnað eða hætt er við hana.
 
 ![Keyrsluupplýsingar keðju með stöðu og talningum](/img/guides/is-is/orchestrator-playbooks-instance.png)
 

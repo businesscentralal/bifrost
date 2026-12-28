@@ -21,7 +21,7 @@ export default function Playbooks(): ReactNode {
     {to: '/orchestrator/usage/what-a-playbook-needs/', label: t('What a playbook needs to work', 'Það sem keðja þarf til að virka'), about: t('The apps, the permissions and the building blocks.', 'Forritin, heimildirnar og byggingareiningarnar.')},
     {to: '/orchestrator/usage/file-import/', label: t('Import a file', 'Flytja inn skrá'), about: t('A CSV or XML file into Business Central tables: preview, then everything or nothing.', 'CSV- eða XML-skrá inn í töflur Business Central: forskoðun, svo allt eða ekkert.')},
     {to: '/orchestrator/usage/import-documents/', label: t('Import documents', 'Flytja inn skjöl'), about: t('An XML e-document, a PDF or a picture becomes a Business Central document.', 'Rafrænt XML-skjal, PDF-skjal eða mynd verður að skjali í Business Central.')},
-    {to: '/orchestrator/usage/reconcile-vendor-statement/', label: t('Reconcile a vendor statement', 'Afstemma yfirlit lánardrottins'), about: t('Compare each line of the statement with the vendor ledger entries. It only reads and reports.', 'Berðu hverja línu yfirlitsins saman við lánardrottnafærslurnar. Hún les aðeins og gefur skýrslu.')},
+    {to: '/orchestrator/usage/reconcile-vendor-statement/', label: t('Reconcile a vendor statement', 'Afstemma yfirlit lánardrottins'), about: t('Compare each line of the statement with the vendor ledger entries. The playbook only reads and reports.', 'Berðu hverja línu yfirlitsins saman við lánardrottnafærslurnar. Keðjan les aðeins og gefur skýrslu.')},
     {to: '/orchestrator/usage/export-data-to-file/', label: t('Export data to a file', 'Flytja gögn út í skrá'), about: t('Write Business Central records to an XML, CSV or JSON file for the next step.', 'Skrifaðu færslur úr Business Central í XML-, CSV- eða JSON-skrá fyrir næsta skref.')},
     {to: '/iceland-treasury/usage/claims/', label: t('Claims', 'Kröfur'), about: t('From open invoices to posted payments.', 'Frá opnum reikningum til bókaðra greiðslna.')},
     {to: '/iceland-treasury/usage/card-charges/', label: t('Card charges', 'Kortaskuldfærslur'), about: t('From open invoices to the posted settlement.', 'Frá opnum reikningum til bókaðs uppgjörs.')},
@@ -80,8 +80,8 @@ export default function Playbooks(): ReactNode {
         </section>
         <section className={s.band} id="examples">
           <div className={s.wrap}>
-            <h2>{t('Worked examples in the documentation', 'Dæmi með flæðiritum í skjöluninni')}</h2>
-            <p className={s.lead}>{t('The guides show the workflow as a flow chart, the steps in order with example prompts, and what each step needs.', 'Leiðbeiningarnar sýna verkflæðið sem flæðirit, skrefin í röð með dæmum um fyrirmæli, og hvað hvert skref þarf.')}</p>
+            <h2>{t('Guides and examples with flow charts', 'Leiðbeiningar og dæmi með flæðiritum')}</h2>
+            <p className={s.lead}>{t('Each page in the documentation has at least one flow chart, and example prompts for your assistant.', 'Hver síða í skjöluninni hefur að minnsta kosti eitt flæðirit og dæmi um fyrirmæli fyrir aðstoðarmanninn þinn.')}</p>
             <div className={s.cat} style={{marginTop: 20}}>
               {examples.map((e) => (
                 <Link key={e.to} to={e.to} className={s.app}><span className={s.appTop}><b>{e.label}</b></span><p>{e.about}</p></Link>

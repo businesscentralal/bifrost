@@ -111,7 +111,7 @@ flowchart LR
 
    :::
 
-Only the user who started the run can confirm it. That user can also reject it, and so can a user with the permission set **Bifrost Reject Prepared Runs**, with **Reject** in the execution log. A run that nobody answers before its time is up is closed with the status _Cancelled_, and no later step runs. The steps before the wait have run and are saved in all three cases.
+Only the user who started the run can confirm it. That user can also reject it, and so can a user with the permission set **Bifrost Reject Prepared Runs**, with **Reject** in the execution log. A run that nobody answers before its time is up is closed with the status _Cancelled_, and no later step runs. The steps before the wait have run and are saved in all three cases. The files kept with the run are deleted when it is rejected or cancelled.
 
 ![Playbook execution detail with status and counters](/img/guides/en-us/orchestrator-playbooks-instance.png)
 
