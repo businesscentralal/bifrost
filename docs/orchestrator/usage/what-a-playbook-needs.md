@@ -71,6 +71,16 @@ read step before it. For worked examples, see [Transform data in a playbook](./t
 
 - A later step can use any value from the answer of an earlier step, and from the request the run was
   started with.
+- The earlier step must keep a value that a later step reads. What a step keeps is not set on the card:
+  ask your assistant to make the step keep the values you need. **Verify** reports a later step that
+  reads a value the step does not keep. A list that a later step repeats over does not need to be kept.
+
+  :::tip[Example prompt]
+
+  “In the playbook GUIDE-CLAIM, make step 10 keep the customer number for the later steps, then verify the playbook and tell me what it reports.”
+
+  :::
+
 - Large data does not travel in the answers. A step writes it to a file in temporary storage and returns
   an identifier, and the next step takes the identifier.
 - A file in temporary storage is the calling user's own and is meant to be used once. The step that uses
