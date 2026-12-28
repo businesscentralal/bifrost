@@ -25,6 +25,7 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Næsta skref (árangur)** | Skrefið sem haldið er áfram í þegar skrefið tekst. `0` lýkur keðjunni. Óvirkt eða sleppt skref heldur líka áfram hingað. |
 | **Næsta skref (misbrestur)** | Skrefið sem haldið er áfram í þegar skrefið mistekst. `0` lýkur keðjunni. |
 | **Stöðva við villu hlutar** | Stöðvar keðjuna þegar einn hlutur í ítrun mistekst, í stað þess að halda áfram með hina hlutina. |
+| **Hætta við fyrsta árangur** | Fyrir endurtekið athugunarskref (**Check**) sem sendir skeyti: fyrsti hluturinn sem heppnast lýkur skrefinu og ekki er kallað fyrir hlutina á eftir honum. Ef færsla finnst ekki, eða árangursskilyrði er ekki uppfyllt, er næsti hlutur reyndur; allar aðrar villur láta skrefið mistakast. Síðari skref lesa hlutinn sem heppnaðist með `@<step>.first.item` og `@<step>.first.response`. |
 | **Óvirkt** | Keðjan sleppir skrefinu án þess að keyra það. |
 
 ## Algeng verk {#common-tasks}
