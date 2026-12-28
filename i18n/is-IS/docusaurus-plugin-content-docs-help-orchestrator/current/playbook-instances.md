@@ -21,7 +21,7 @@ Keyrsla með stöðuna _Bíður_ er á milli tilrauna skrefs sem er
 [reynt aftur þar til því er lokið](/help/orchestrator/playbook-steps/#try-again-until-done). Veldu hana og
 síðan **Stöðva keyrslu sem bíður** til að stöðva hana.
 
-Keyrsla með stöðuna _Bíður staðfestingar_ hefur stöðvast á skrefi af tegundinni
+Keyrsla með stöðuna _Bíður staðfestingar_ hefur stöðvast á skrefi af gerðinni
 [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) og heldur fyrst
 áfram þegar notandinn sem ræsti hana staðfestir hana. Veldu yfirlitið **Bíður staðfestingar** til að sjá
 þessar keyrslur. Veldu keyrslu, lestu flokkinn **Staðfesting** og veldu **Staðfesta** eða **Hafna**.

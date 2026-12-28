@@ -16,13 +16,13 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Skrefnúmer** | Raðnúmer skrefsins. |
 | **Síðasta keyrsla** | Niðurstaða skrefsins í síðustu keyrslu: ✓ lokið, ✗ mistókst, – sleppt, · ekki keyrt. Autt þegar keðjan hefur ekki keyrt. |
 | **Lýsing** | Hvað skrefið gerir. |
-| **Titill staðfestingar** | Í skrefi af tegundinni **Bíða eftir staðfestingu**: titillinn sem lesandinn sér áður en hann svarar. Sjá [Bíða eftir staðfestingu](#wait-for-confirmation). |
-| **Texti staðfestingar** | Í skrefi af tegundinni **Bíða eftir staðfestingu**: skýringin sem birtist undir titlinum. |
-| **Skrár til staðfestingar** | Í skrefi af tegundinni **Bíða eftir staðfestingu**: skrárnar sem eru geymdar með keyrslunni meðan hún bíður, sem slóðir í vinnusvæðinu, aðskildar með kommum. |
-| **Rennur út eftir (klst.)** | Í skrefi af tegundinni **Bíða eftir staðfestingu**: hve lengi keyrslan bíður eftir svari, frá 1 upp í 720 klukkustundir (30 daga). Sjálfgefið er 24. |
+| **Titill staðfestingar** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: titillinn sem lesandinn sér áður en hann svarar. Sjá [Bíða eftir staðfestingu](#wait-for-confirmation). |
+| **Texti staðfestingar** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: skýringin sem birtist undir titlinum. |
+| **Skrár til staðfestingar** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: skrárnar sem eru geymdar með keyrslunni meðan hún bíður, sem slóðir í vinnusvæðinu, aðskildar með kommum. |
+| **Rennur út eftir (klst.)** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: hve lengi keyrslan bíður eftir svari, frá 1 upp í 720 klukkustundir (30 daga). Sjálfgefið er 24. |
 | **Gerð skrefs** | **Skilaboð** kallar á Bifröst-aðgerð. **Umbreyting** undirbýr gögn staðbundið með hlutanum **Reitaumbreytingar** á spjaldinu. **Stöðva með villu** lýkur keyrslunni strax sem misheppnaðri, með textanum í **Villutexti**; ekkert síðara skref keyrir og skref sem þegar hafa keyrt eru ekki afturkölluð. **Bíða eftir staðfestingu** stöðvar keyrsluna þar til sá sem ræsti hana hefur staðfest það sem keðjan undirbjó; sjá [Bíða eftir staðfestingu](#wait-for-confirmation). Ef **Umbreyting**, **Stöðva með villu** eða **Bíða eftir staðfestingu** er valin hreinsast **Skilaboðagerð**. |
 | **Villutexti** | Í skrefinu **Stöðva með villu**: villan sem keyrslunni lýkur með. Textinn getur vísað í beiðnina og í svör fyrri skrefa á sama hátt og sniðmát beiðni. Skrefið kallar ekki á aðgerð. Láttu **Næsta skref (misbrestur)** í skrefi af tegundinni **Athugun** vísa á það, eða settu á það skilyrði af tegundinni **Upphaf**, svo að það keyri aðeins þegar keyrslan á að stöðvast. |
-| **Skilaboðagerð** | Aðgerðin sem skref af tegundinni **Skilaboð** keyrir. Aðgerðirnar sem eru uppsettar í Business Central eru taldar upp á síðunni **Bifröst-skilaboðagerðir**. |
+| **Skilaboðagerð** | Aðgerðin sem skref af gerðinni **Skilaboð** keyrir. Aðgerðirnar sem eru uppsettar í Business Central eru taldar upp á síðunni **Bifröst-skilaboðagerðir**. |
 | **Slóð fylkis til ítrunar** | JSON-slóð að fylki í svari fyrra skrefs. Skrefið keyrir þá einu sinni fyrir hvern hlut. Skildu eftir autt fyrir eitt kall. |
 | **Upprunaskref ítrunar** | Fyrra skrefið sem inniheldur fylkið í svari sínu. |
 | **Tegund skrefs** | **Aðgerð**: ósatt árangursskilyrði telst villa. **Athugun**: skilyrðið er einfaldlega svarið og fellir ekki keyrsluna. |
@@ -38,7 +38,7 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Hámarksfjöldi tilrauna** | Mesti fjöldi tilrauna, frá 2 upp í 1000. Fyrsta keyrsla skrefsins er tilraun 1. |
 | **Óvirkt** | Keðjan sleppir skrefinu án þess að keyra það. |
 
-Skref af tegundinni **Umbreyting** getur ekki notað síðuskiptingu.
+Skref af gerðinni **Umbreyting** getur ekki notað síðuskiptingu.
 
 ## Algeng verk {#common-tasks}
 
@@ -65,7 +65,7 @@ Milli tilrauna hefur keyrslan stöðuna _Bíður_ og verkröðin heldur henni á
 Þegar Lokið-skilyrðin eru sönn heldur keðjan áfram. Ef skrefið mistekst eða tilraunirnar klárast fer skrefið
 sína misbrestsleið.
 
-Aðeins er hægt að reyna aftur skref af tegundinni **Skilaboð** sem óhætt er að endurtaka: skref sem les,
+Aðeins er hægt að reyna aftur skref af gerðinni **Skilaboð** sem óhætt er að endurtaka: skref sem les,
 eða skref með aðgerð sem er skráð endurtakanleg. Skref sem endurtekur sig yfir fylki er ekki hægt að reyna
 aftur. Ef keðjunni er breytt meðan keyrsla hefur stöðuna _Bíður_ mistekst sú keyrsla, svo breyttu keðju
 þegar engin keyrsla bíður.
@@ -191,9 +191,9 @@ Keðja til að prófa skrefið með, í sýnifyrirtæki:
 
 1. Fyrsta skrefið les þrjá viðskiptamenn.
 2. Annað skrefið vistar raðirnar sem tímabundna skrá.
-3. Skref af tegundinni **Bíða eftir staðfestingu** tilgreinir þá skrá í **Skrár til staðfestingar** og
+3. Skref af gerðinni **Bíða eftir staðfestingu** tilgreinir þá skrá í **Skrár til staðfestingar** og
    rennur út eftir 24 klukkustundir.
-4. Eftir staðfestinguna les næsta skref skrána aftur og tvö skref af tegundinni **Umbreyting** breyta
+4. Eftir staðfestinguna les næsta skref skrána aftur og tvö skref af gerðinni **Umbreyting** breyta
    henni í raðir og telja þær. Fjöldinn er 3.
 
 Ekkert er sent eða bókað. Ef þú hafnar keyrslunni keyrir ekkert skrefanna á eftir biðinni.
@@ -237,7 +237,7 @@ skrefsins, ekki um samtölu allra hluta.
 
 ## Vista samhæf skref saman {#commit-after-step}
 
-**Bóka eftir skref** er sjálfgefið virkt: hvert skref vistar breytingar sínar áður en næsta skref keyrir. Slökktu aðeins þegar samfelld samhæf **Skeyti**-skref þurfa að takast saman fyrir hvern hlut. Síðasta skref hópsins hefur stillinguna virka. Ef skref eða árangursskilyrði þess bregst eru breytingar hópsins fyrir þann hlut afturkallaðar; fyrri skref eru skráð sem afturkölluð og síðari skref sem ókeyrð. Aðrir hlutir fylgja stilltri villumeðhöndlun.
+**Bóka eftir skref** er sjálfgefið virkt: hvert skref vistar breytingar sínar áður en næsta skref keyrir. Slökktu aðeins þegar samfelld samhæf skref af gerðinni **Skilaboð** þurfa að takast saman fyrir hvern hlut. Síðasta skref hópsins hefur stillinguna virka. Ef skref eða árangursskilyrði þess bregst eru breytingar hópsins fyrir þann hlut afturkallaðar; fyrri skref eru skráð sem afturkölluð og síðari skref sem ókeyrð. Aðrir hlutir fylgja stilltri villumeðhöndlun.
 
 Ekki má hópa bókunaraðgerðir, aðgerðir sem vista sjálfar eða aðgerðir án skilgreindra áhrifa. Skref hópsins þurfa sömu ítrun og mega ekki vera innan síðuskipts hluta. Skref þar sem **Bóka eftir skref** er óvirkt þurfa að hafa báða næsta-skrefs reiti núll; síðasta skrefið ákveður leiðir hópsins við árangur og mistök. Síðasta virka skrefið verður að vista. Veldu **Sannreyna** fyrir keyrslu og leystu úr ábendingum.
 
