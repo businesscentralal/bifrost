@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Site, both languages: a chart that is wider than the text column keeps its own size and scrolls sideways inside its own frame on every screen width, not only on a narrow screen.
 - CSP, permission recording guide and help, English and Icelandic: the user who records also needs a Business Central license that lets them open the page, and the guide says what a proposal holds: permission sets that come with the installed apps where they give what is missing, and a new permission set for the rest. The links in the CSP release notes are site addresses. No new object IDs.
 - Subscription Billing, overview, setup guide and setup help, English and Icelandic (Refs #795): a user who already has execute on all codeunits can run the operations without `BIFROST SubBil ori`, posting billing documents still needs `BIFROST SubPost ori`, and an administrator stops such a user in **Disabled Message Types** on the user's Bifröst group. No new object IDs.
 - Site, both languages: on a narrow screen a chart keeps its own size and scrolls sideways inside its own frame, so the text in it stays readable on a phone. The page itself does not scroll sideways.
