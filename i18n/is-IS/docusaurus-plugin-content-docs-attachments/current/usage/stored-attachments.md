@@ -70,7 +70,7 @@ Innkomið skjal getur notað aðalviðhengi úr geymslu við skilgreinda gagnask
 
 ## Ef ekki er hægt að opna skrána {#if-the-file-cannot-be-opened}
 
-Athugaðu að tengingin sé virk og að reikningurinn og skráin séu enn tiltæk. Fáðu stjórnanda til að prófa tenginguna og athuga aðgangsheimildir. Ekki eyða viðhenginu eingöngu til að reyna aftur að opna það.
+Athugaðu að tengingin sé virk og að reikningurinn og skráin séu enn tiltæk. Fáðu kerfisstjóra til að prófa tenginguna og athuga aðgangsheimildir. Ekki eyða viðhenginu eingöngu til að reyna aftur að opna það.
 
 :::tip[Dæmi um fyrirmæli]
 

@@ -15,7 +15,7 @@ Dæmin nota verk sem heitir **Docs Test Project** og viðskiptamann sem heitir *
 2. Athugaðu að áætlunarlínurnar sem á að reikningsfæra séu **samningslínur**: **Línutegund** þeirra er **Reikningshæf** eða **Bæði áætlun og reikningshæf**. Línur sem eru aðeins **Áætlun** eru aldrei reikningsfærðar.
 3. Athugaðu magnið sem á að reikningsfæra. Reikningur krefst jákvæðs gildis í **Magn til að færa á reikning**; kreditreikningur krefst neikvæðs **Magns** og neikvæðs **Magns til að færa á reikning**. Magnið takmarkast ekki við þá notkun sem þú hefur bókað.
 4. Athugaðu bókunarflokka viðskiptamannsins og VSK-vörubókunarflokk á línunum, og að númeraraðir séu til fyrir sölureikninga og kreditreikninga.
-5. Fáðu [aðgangsréttindi](/documentation/end-customers/permissions/) hjá stjórnanda til að bóka verkefnavinnu. Þau þarf til að stofna söluskjalið.
+5. Fáðu [aðgangsréttindi](/documentation/end-customers/permissions/) hjá kerfisstjóra til að bóka verkefnavinnu. Þau þarf til að stofna söluskjalið.
 
 Opnaðu **Áætlunarlínur verks** fyrir verkið og berðu saman magn, línuupphæðir og **Reikningsfærð upphæð (SGM)** við það sem þú býst við að reikningsfæra.
 
@@ -87,7 +87,7 @@ Ekkert er stofnað þegar beiðni er hafnað. Skilaboðin segja hvað þarf að 
 | Skilaboð | Hvað á að gera |
 |---|---|
 | Verkið finnst ekki. | Athugaðu verknúmerið. |
-| Verkið er læst (**Læst** er **All**). | Opnaðu verkið og breyttu **Læst**, eða biddu stjórnanda um það. |
+| Verkið er læst (**Læst** er **All**). | Opnaðu verkið og breyttu **Læst**, eða biddu kerfisstjóra um það. |
 | Engar reikningshæfar áætlunarlínur fundust. | Athugaðu að línurnar séu samningslínur með magn til að færa á reikning, innan verkhlutasíunnar sem þú gafst upp. Fyrir kreditreikning þarf magnið að vera neikvætt. |
 | Tímabundin læsing truflaði beiðnina. | Bíddu í nokkrar sekúndur og sendu sömu beiðni aftur. |
 

@@ -15,7 +15,7 @@ Með Bifröst Foundation geturðu athugað birgðastöðu og framboð vöru, fle
 | Hvert er söluverðið? | Verð fyrir viðkomandi viðskiptamann og aðstæður eða almennar verðupplýsingar. | Söluverðlistar og vöruspjald. |
 | Hvert er næsta skjalsnúmer? | Númer sem er aðeins skoðað eða númer sem hefur verið tekið úr röðinni. | Númeraraðir og línur þeirra. |
 
-Hafðu vöruna, birgðageymsluna og afbrigðið á hreinu. Til að fá verð fyrir viðskiptamann þarftu einnig að tilgreina viðskiptamanninn, magn og afhendingardag. Stjórnandi þarf að hafa sett upp söluverð, þar á meðal **VSK-viðskiptabókunarflokk (verð)** í **Sölu- og kröfuuppsetningu**. Til að sækja númer þarftu númeraröð sem er þegar til og dagsetninguna sem á að gilda. Heimildir þínar verða að leyfa aðgerðina. Til að taka númer þarftu einnig breytingarheimild á línu númeraraðarinnar.
+Hafðu vöruna, birgðageymsluna og afbrigðið á hreinu. Til að fá verð fyrir viðskiptamann þarftu einnig að tilgreina viðskiptamanninn, magn og afhendingardag. Kerfisstjóri þarf að hafa sett upp söluverð, þar á meðal **VSK-viðskiptabókunarflokk (verð)** í **Sölu- og kröfuuppsetningu**. Til að sækja númer þarftu númeraröð sem er þegar til og dagsetninguna sem á að gilda. Heimildir þínar verða að leyfa aðgerðina. Til að taka númer þarftu einnig breytingarheimild á línu númeraraðarinnar.
 
 ## Birgðir og reiknað framboð {#stock-and-calculated-availability}
 
@@ -100,4 +100,4 @@ Eftir að eitt númer hefur verið tekið sýna báðar síðurnar **DOC0001** s
 
 Fyrirspurnir um birgðir, framboð og verð lesa fyrirliggjandi gögn. Þær bóka ekki færslur, bæta ekki á birgðir, taka ekki frá vörur og staðfesta ekki söluverð. Úthlutun númers er annars eðlis: hún breytir stöðu númeraraðar þótt ekkert skjal sé stofnað.
 
-Um breytingar á birgðum er fjallað í [Undirbúa og yfirfara færslubækur](./journal-preparation.md). Önnur verkefni eru undir [Hefðbundnum ferlum](./index.md). Stjórnandi getur skoðað [Heimildir](/documentation/end-customers/permissions/) ef aðgerð er ekki tiltæk.
+Um breytingar á birgðum er fjallað í [Undirbúa og yfirfara færslubækur](./journal-preparation.md). Önnur verkefni eru undir [Hefðbundnum ferlum](./index.md). Kerfisstjóri getur skoðað [Heimildir](/documentation/end-customers/permissions/) ef aðgerð er ekki tiltæk.

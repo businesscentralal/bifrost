@@ -20,7 +20,10 @@ test('confirmed Telegram guidance preserves both packet languages and catalogue 
     assert.ok(help.includes(packet.match(/```text\n([\s\S]*?)\n```/)[1]));
     const prompts = packet.split('\n').filter(line => /^[123]\. /.test(line));
     assert.equal(prompts.length, 3);
-    assert.ok(help.trimEnd().endsWith(prompts.join('\n')));
+    // The Icelandic page writes the prompts in Icelandic quotation marks („ “), the packet in English ones.
+    // Apart from the marks, the page must still end with the three confirmed prompts, in order.
+    const plain = (text) => text.replace(/[„“”]/g, '"');
+    assert.ok(plain(help.trimEnd()).endsWith(plain(prompts.join('\n'))), 'three confirmed prompts must end the page');
     const values = catalogueValues(packet);
     assert.equal(app['tryFirst' + suffix], values.tryFirst);
     assert.deepEqual(app['examples' + suffix], {everyday: values['examples.everyday'], advanced: values['examples.advanced']});

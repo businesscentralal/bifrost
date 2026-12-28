@@ -132,15 +132,15 @@ Leiðbeiningarnar fylgja röð vinnunnar; tengdar hjálparsíður útskýra eins
 
 Settu **Bifrost Projects** upp við hlið Bifröst Foundation, af AppSource eða í gegnum Business Central
 samstarfsaðilann þinn. Forritið þarf Business Central 28.0 eða nýrra, Essentials eða Premium, og Bifröst
-Foundation 28.0.15.0 eða nýrra. Um verð: Hafðu samband við Business Central samstarfsaðilann þinn.
+Foundation 28.0.26.0 eða nýrra. Um verð: Hafðu samband við Business Central samstarfsaðilann þinn.
 
 ## Uppsetning {#set-it-up}
 
 | Skref | Hvað | Hver |
 |---|---|---|
 | 1 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, settu síðan upp **Bifrost Projects**. | Kerfisstjóri Business Central |
-| 2 | Opnaðu **Uppsetning verkefna** og athugaðu að kveikt sé á **Virkt** fyrir þetta fyrirtæki. Kveikt er á því þegar forritið er sett upp. | Kerfisstjóri Business Central |
-| 3 | Úthlutaðu heimildasöfnunum hér fyrir neðan til fólks og þjónusta sem nota forritið. | Kerfisstjóri Business Central |
+| 2 | Opnaðu **Uppsetning verkefna**, athugaðu að kveikt sé á **Virkt** fyrir þetta fyrirtæki og kveiktu undir **Svið** á því sem fyrirtækið notar: **Verkefnaaðgerðir**, **Tímaskýrslur**, **Notkun á tímaskýrslum**, **Vettvangsþjónusta og bíll**, **Eftirfylgnibeiðnir** og **Skýrslur og tölfræði**. Kveikt er á **Virkt** þegar forritið er sett upp, en slökkt er á öllum sviðum þar til þú kveikir á þeim, og aðgerð á sviði sem slökkt er á er ekki í boði. Leiðsögnin **Setja upp Bifröst verkefni**, sem þú opnar af síðunni, stillir sömu rofa. Eftir uppfærslu getur þegar verið kveikt á sviðunum; sjá [Svið](/help/projects/projects/#domains). | Kerfisstjóri Business Central |
+| 3 | Úthlutaðu heimildasamstæðunum hér fyrir neðan til fólks og þjónusta sem nota forritið. | Kerfisstjóri Business Central |
 | 4 | Athugaðu uppsetninguna sem vinnan þarf í Business Central: númeraraðir og bókunarflokka verkefna, VÍV-aðferðir, sniðmát og keyrslur verkbóka, og **Setja verkefni í safn** í verkefnagrunni Business Central ef setja á verkefni í safn. | Kerfisstjóri Business Central eða samstarfsaðili |
 | 5 | Fyrir tímaskýrslur: stillingar tímaskýrslna í **Forðagrunni**, og forða sem nota tímaskýrslur, hvern með eiganda tímaskýrslu og samþykkjanda. | Kerfisstjóri Business Central |
 | 6 | Fyrir vettvangsþjónustu: á **Uppsetning verkefna**, vinnutegund ferða, akstursforða, námundun og hvort tæknimenn megi vinna á verkhlutum sem þeir eru ekki áætlaðir á. Settu hvern bíl upp sem staðsetningu og tengdu hann við tæknimanninn á **Uppsetning tæknimanna**. Forðar tæknimanna ættu að hafa klukkustundir sem mælieiningu. | Kerfisstjóri Business Central |
@@ -150,13 +150,13 @@ Hjálp hverrar síðu segir nánar frá: [Uppsetning verkefna](/help/projects/pr
 [Notkunarlínur tímaskýrslna](/help/projects/ts-usage-lines/) og
 [Eftirfylgnibeiðnir verkefna](/help/projects/follow-up-requests/).
 
-### Heimildasöfn {#permission-sets}
+### Heimildasamstæður {#permission-sets}
 
 Bifröst verkefni bæta aðgerðum sínum við `BIFROST Read ori` og `BIFROST Full ori` frá Bifröst.
-Verkefnavinna þarf annað hvort heimildasafnið ásamt eigin heimildum viðkomandi til verkefna í Business Central.
-Tímaskýrslur, notkun og vettvangsþjónusta þurfa auk þess eitt af þessum heimildasöfnum:
+Verkefnavinna þarf aðra hvora heimildasamstæðuna ásamt eigin heimildum viðkomandi til verkefna í Business Central.
+Tímaskýrslur, notkun og vettvangsþjónusta þurfa auk þess eina af þessum heimildasamstæðum:
 
-| Heimildasafn | Fyrir | Úthlutað með |
+| Heimildasamstæða | Fyrir | Úthlutað með |
 |---|---|---|
 | `PROJ TS SELF ori` | Starfsmenn sem halda eigin tímaskýrslur | `BIFROST Read ori` |
 | `PROJ TS APPROVER ori` | Samþykkjendur sem samþykkja eða hafna tímaskýrslum sem beinast að þeim | `BIFROST Read ori` |
@@ -167,13 +167,13 @@ Tímaskýrslur, notkun og vettvangsþjónusta þurfa auk þess eitt af þessum h
 | `PROJ VISIT ori` | Aðeins heimsóknir, fyrir þá sem hafa þegar `PROJ TS SELF ori` | `BIFROST Read ori` og `PROJ TS SELF ori` |
 
 `PROJ TS ADMIN ori` veitir líka beinan aðgang að tímaskýrslum, safni þeirra, verkbókarlínum og
-fjarvistum starfsmanna í Business Central, svo úthlutaðu því aðeins þeim sem sjá um tímaskýrslur. Sjá
-[Heimildasöfn og hlið](/documentation/end-customers/permissions/) um hvernig heimildasöfn Bifröst virka.
+fjarvistum starfsmanna í Business Central, svo úthlutaðu henni aðeins þeim sem sjá um tímaskýrslur. Sjá
+[Heimildasamstæður og hlið](/documentation/end-customers/permissions/) um hvernig heimildasamstæður Bifröst virka.
 
 ## Gott að vita {#good-to-know}
 
-- **Það vinnur sem þú.** Hvert kall keyrir með eigin heimildum notandans í Business Central og er skráð á
-  **Bifrost Messages**. Aðgerð sem notandinn hefur ekki heimild til er ekki boðin aðstoðarmanninum.
+- **Það vinnur sem þú.** Hvert kall keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og er skráð á síðunni
+  **Bifröst skilaboð**. Aðgerð sem notandinn hefur ekki heimild til er ekki boðin aðstoðarmanninum.
 - **Bókun þarf `BIFROST Full ori`.** Bókun VÍV, bakfærsla bókaðs VÍV, bókun vörunotkunar og að setja
   útgáfu verkefnis í safn þurfa `BIFROST Full ori` til viðbótar við heimildir notandans í Business
   Central. `BIFROST Read ori` nægir til að lesa verkefni, tölfræði, skýrslur og vistaðar útgáfur.
@@ -199,4 +199,4 @@ fjarvistum starfsmanna í Business Central, svo úthlutaðu því aðeins þeim 
   MCP-tólunum (`list_domains`, `describe_domains`, `describe_message_type`) og á Uppsetning Bifröst, og
   hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.
 
-[Útgáfuupplýsingar](./release-notes) · [Texti AppSource-skráningar](./listing) · [Prófunarsviðsmyndir AppSource](./user-scenarios)
+[Útgáfuskýringar](./release-notes) · [Texti AppSource-skráningar](./listing) · [Prófunarsviðsmyndir AppSource](./user-scenarios)

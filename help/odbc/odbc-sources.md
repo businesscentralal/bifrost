@@ -7,4 +7,6 @@ This list identifies the external data sources configured for the company. Searc
 
 [Open the source card](odbc-source.md).
 
+**Write mappings** opens the [write mappings](odbc-write-mappings.md). Only a user with `BIFROST ODBCAdm ori` or `BIFROST ODBCWrt ori` sees it.
+
 For the complete sequence, see [Set up ODBC sources](/odbc/usage/setup/).

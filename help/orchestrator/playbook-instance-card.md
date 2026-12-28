@@ -15,10 +15,53 @@ and received. The card is read-only. Open it from the
 | Field | Description |
 | --- | --- |
 | **Playbook Code** | The playbook that ran. |
-| **Status** | The status of the run: _Running_, _Completed_, _Failed_ or _Cancelled_. |
+| **Status** | The status of the run: _Running_, _Waiting_, _Waiting for Confirmation_, _Completed_, _Failed_, _Cancelled_ or _Rejected_. |
 | **Started At** | When the run started. |
 | **Completed At** | When the run ended. |
 | **Total Duration** | How long the run took. |
+
+## Attempts
+
+The **Attempts** group appears when a step of the run is
+[tried again until done](/help/orchestrator/playbook-steps/#try-again-until-done).
+
+| Field | Description |
+| --- | --- |
+| **Waiting Step No.** | The step that is tried again. |
+| **Attempts So Far** | The number of attempts made. |
+| **Next Attempt At** | When the next attempt is due. Blank when the run is not waiting. |
+
+Choose **Stop Waiting Run** to stop a run with the status _Waiting_. It then has the status _Cancelled_, and
+no more steps run.
+
+## Confirmation Answer
+
+The group shows the answer to a
+[Wait for Confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) step. It is kept for
+as long as the run is kept.
+
+| Field | Description |
+| --- | --- |
+| **Answered By** | The ID of the user who confirmed or rejected the run. |
+| **Answered At** | When the answer was given. |
+| **Answer Reason** | The reason recorded with the answer. An assistant can record one; **Confirm** and **Reject** on the page record none. |
+| **Answer Source** | Whether the answer came from the execution log or through an assistant. |
+
+## Confirmation
+
+The **Confirmation** group appears while the run has the status _Waiting for Confirmation_.
+
+| Field | Description |
+| --- | --- |
+| **Title** | The title the playbook prepared. |
+| **Text** | The explanation the playbook prepared. |
+| **Expires At** | When the time to answer ends. |
+| **Workspace** | The values the playbook has collected, with secrets masked. Shown only to the user who started the run. |
+| **Prepared Files** | The files kept with the run: **File Name**, **Content Type**, **Size** in bytes and **Rows**. The content of a file is not shown. |
+
+Choose **Confirm** to let the run go on, or **Reject** to end it without running a later step. Only the
+user who started the run can confirm it. That user, or a user with the permission set
+**Bifrost Reject Prepared Runs**, can reject it.
 
 ## Counters
 

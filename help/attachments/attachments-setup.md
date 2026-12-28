@@ -5,7 +5,8 @@ sidebar_position: 1
 ---
 
 **Bifrost Attachments Setup** brings together the storage connections and file account setup for
-this app. Open it from the **Apps** group on **Bifrost Setup**.
+this app. Open it from the **Apps** group on **Bifrost Setup**, or on the **Bifröst** page from **Setup**
+in the menu bar.
 
 The **Storage Connections** part shows the configured connections. Each connection binds a code to
 a Business Central file account. Open [Bifrost Storage Setup](/help/attachments/storage-setup/) to
@@ -18,7 +19,7 @@ maintain them.
 | **Storage Setup Wizard** | Opens Business Central's guided setup for a new file storage account. |
 | **Storage Setup** | Opens the registered file accounts. Maintain their credentials in Business Central's account setup. |
 | **Bifrost Storage Setup** | Opens the app's list of storage connections. |
-| **Setup Wizard** | Opens the Bifröst setup wizard, which allows HTTP requests for the installed Bifröst apps and guides their credential setup. |
+| **Setup Wizard** | Opens the Bifröst setup wizard, which allows HTTP requests for the installed Bifröst apps. It does not ask for credentials: enter them on **Setup › Secrets** in Bifrost Setup. |
 | **Purge Upload Sessions** | Removes abandoned upload sessions and their stored chunks. |
 
 Use **Purge Upload Sessions** when abandoned uploads need cleaning up. It deletes temporary upload

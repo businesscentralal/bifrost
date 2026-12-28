@@ -6,7 +6,8 @@
  *
  *   build/index.html   forwards to the English site
  *   build/404.html     catches everything else, including unknown locale
- *                      prefixes such as /da-dk/help/foundation/
+ *                      prefixes such as /da-dk/help/foundation/; in Icelandic
+ *                      under /is-is/ when Icelandic is published
  *   build/versions.json  data/versions.json: the latest AppSource version per released app
  *   build/apps.json    a locale-agnostic copy of data/apps.json, alongside the
  *                      per-locale /en-us/apps.json and /is-is/apps.json that
@@ -32,7 +33,7 @@ const buildDir = path.join(root, 'build');
 
 const BASE_URL = (process.env.BASE_URL ?? '/').replace(/\/?$/, '/');
 
-const page = (title, script) => `<!doctype html>
+const page = (title, script, bodyScript = '') => `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -53,7 +54,8 @@ const page = (title, script) => `<!doctype html>
   <p>
     <a href="${BASE_URL}en-us/">English documentation</a>
   </p>
-</main>
+</main>${bodyScript && `
+<script>${bodyScript}</script>`}
 </body>
 </html>
 `;
@@ -109,6 +111,21 @@ const rescueLocale = `
   }
 `;
 
+/**
+ * The host serves the same 404 under /is-is/, so the page turns Icelandic there (#650). It runs
+ * after <main>, and only when Icelandic is published; everywhere else the page stays English.
+ */
+const icelandicNotFound = `
+  if (offerIcelandic && /^is-is(\\/|$)/.test(rest)) {
+    document.documentElement.lang = 'is';
+    document.title = 'Bifröst — síða fannst ekki';
+    document.querySelector('main h1').textContent = 'Síða fannst ekki';
+    var home = document.querySelector('main a');
+    home.textContent = 'Íslensk forsíða';
+    home.setAttribute('href', base + 'is-is/');
+  }
+`;
+
 for (const locale of OFFER_ICELANDIC ? ['en-us', 'is-is'] : ['en-us']) {
   if (!(await exists(path.join(buildDir, locale, 'index.html')))) {
     throw new Error(
@@ -118,7 +135,7 @@ for (const locale of OFFER_ICELANDIC ? ['en-us', 'is-is'] : ['en-us']) {
 }
 
 await writeFile(path.join(buildDir, 'index.html'), page('Bifröst', chooseLocale), 'utf8');
-await writeFile(path.join(buildDir, '404.html'), page('Bifröst — page not found', rescueLocale), 'utf8');
+await writeFile(path.join(buildDir, '404.html'), page('Bifröst — page not found', rescueLocale, icelandicNotFound), 'utf8');
 
 /** Every folder under build/en-us that holds an index.html, as a path relative to it. */
 async function pagePaths(dir, rel = '') {
@@ -174,7 +191,7 @@ const appSections = [
   ['subscription-billing', 'Bifröst Subscription Billing — contracts, the billing run, usage data, deferrals and migration'],
   ['orchestrator', 'Bifröst Orchestrator — supervised scheduled jobs with restart and notifications, and playbooks that chain operations'],
   ['iceland', 'Bifröst Iceland — the national registry, VAT, payroll and capital income tax returns, central bank rates, Skilagrein, island.is lookups and SMS'],
-  ['iceland-docex', 'Bifröst Iceland DocEx — send and receive Peppol e-invoices through Advania and Unimaze, incoming documents into purchase invoices or journal lines, delivery status and the Peppol code lists'],
+  ['iceland-docex', 'Bifröst Iceland DocEx — send and receive Peppol e-invoices through Advania, Unimaze and Centara, incoming documents into purchase invoices or journal lines, delivery status and the Peppol code lists'],
   ['iceland-treasury', 'Bifröst Iceland Treasury — Arion banki, Íslandsbanki, Kvika banki, Landsbankinn, the savings banks and the claim collection agencies Gjaldskil and InKasso: statements into bank reconciliation, payment batches for approval at the bank, foreign payments, claims and their payments, and tracking'],
   ['projects', 'Bifröst Projects — projects, tasks and planning lines, status, copies and archives, quotes, usage, WIP, statistics and reports, resource allocation and time sheets from submission and approval to posting'],
   ['manufacturing', 'Bifröst Manufacturing — production orders and their statuses, production BOMs and routings, where-used, availability and statistics, the production journal and corrections'],
@@ -234,9 +251,9 @@ const llms = [
   'For helping a person rather than calling the API yourself.',
   '',
   `- [Set it up](${en}setup/): the company's one-time steps and each user's steps, and who does what.`,
-  `- [Consent once](${en}setup/consent/): the MCP server address and the one-time Entra consent.`,
-  `- [Connect your assistant](${en}setup/connect-your-ai/): adding Bifröst to Claude, Copilot, ChatGPT or another assistant.`,
-  `- [Ask your first question](${en}setup/first-question/): the Connection Prompt that tells the assistant which company to work in.`,
+  `- [Consent once](${en}setup/#consent): the MCP server address and the one-time Entra consent.`,
+  `- [Connect your assistant](${en}setup/#connect-your-ai): adding Bifröst to Claude, Copilot, ChatGPT or another assistant.`,
+  `- [Ask your first question](${en}setup/#first-question): the Connection Prompt that tells the assistant which company to work in.`,
   `- [How Bifröst works](${en}documentation/how-it-works/): the concepts, once: domains and operations.`,
   `- [For users](${en}documentation/end-customers/users/), [for administrators](${en}documentation/end-customers/administrators/) and [for developers](${en}documentation/end-customers/developers/).`,
   `- [Try it out](${en}try-it-out/): trying it in a sandbox, with first questions to ask.`,

@@ -1,27 +1,28 @@
 ---
 id: bifrost-memory
-title: "Bifröst minni"
+title: "Minni Bifröst"
 ---
 
-Síðan **Bifröst minni** sýnir allt fyrirtækjaminni (company memory) sem er vistað í Bifröst kerfinu. Þetta minni er samnýtt af öllum notendum í fyrirtækinu og inniheldur sameiginlegar upplýsingar og stillingar.
+Síðan **Minni Bifröst** heldur utan um minni fyrirtækisins sem skilaboðagerðir Bifröst nota, og spjallið þegar forrit sem býður spjall er uppsett. Þetta eru varanlegar þekkingarfærslur sem gervigreindin hefur aðgang að fyrir alla notendur fyrirtækisins, svo samhengi og upplýsingar um fyrirtækið eru sameiginleg.
 
-## Reitir
+## Reitir {#fields}
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Lykill** | Auðkenni minnisskrárinnar. |
-| **Gildi** | Innihald minnisskrárinnar. |
-| **Síðast breytt** | Dagsetning síðustu breytingar. |
-| **Breytt af** | Notandinn sem gerði síðustu breytingu. |
+| **Kenni** | Einkvæmt kenni (GUID) minnisfærslunnar. Falið sjálfgefið. |
+| **Lýsing** | Stutt lýsing á því hvað minnisfærslan inniheldur. |
+| **Breytt** | Dagsetning og tími síðustu breytingar á minninu. |
+| **Stærð gagna** | Stærð geymdu gagnanna í bætum. |
 
-## Aðgerðir
+## Aðgerðir {#actions}
 
 | Aðgerð | Lýsing |
 | --- | --- |
-| **Nýtt** | Býr til nýja minnisskrá. |
-| **Breyta** | Breytir innihaldi valinnar skráar. |
-| **Eyða** | Eyðir valinni minnisskrá. |
+| **Flytja inn** | Flytur efni minnis inn úr skrá. |
+| **Flytja út** | Flytur valda minnisfærslu út í skrá. |
+| **Eyða** | Eyðir valinni minnisfærslu. |
 
-## Sjá einnig
+## Sjá einnig {#see-also}
 
--   [Notandaminni](/help/foundation/bifrost-user-memory/) – Persónulegt minni hvers notanda
+-   [Notandaminni](/help/foundation/bifrost-user-memory/) – Persónulegar minnisfærslur
+-   [Uppsetning Bifröst](/help/foundation/bifrost-setup/) – Stillingar forritsins

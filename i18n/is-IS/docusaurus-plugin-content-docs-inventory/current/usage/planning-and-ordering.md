@@ -75,7 +75,7 @@ og framkvæma á venjulegu áætlunarvinnublaði í stað þess að láta stofna
 | --- | --- |
 | **Innkaupapöntun** | Birgir, móttökubirgðageymsla, vara og mælieining, magn, beinn kostnaður og væntanleg móttökudagsetning. Stofnun pöntunar móttekur hvorki né reikningsfærir vörurnar. |
 | **Flutningspöntun** | Uppruna- og ákvörðunarbirgðageymsla, flutningsbirgðageymsla eða val um beinan flutning, vara, magn og sendingar- og móttökudagsetningar. Fylgdu [skrefum fyrir flutninga](stock-counts-and-moves.md#transfer-stock-between-locations) þegar allt er tilbúið. |
-| **Samsetningarpöntun** | Fullunnin vara og magn, birgðageymsla, gjalddagi, íhlutamagn og framboð. Yfirfarðu notkun íhluta og frálag áður en þú losar eða bókar. |
+| **Samsetningarpöntun** | Fullunnin vara og magn, birgðageymsla, gjalddagi, íhlutamagn og framboð. Yfirfarðu notkun íhluta og frálag áður en þú gefur út eða bókar. |
 
 :::tip[Dæmi um fyrirmæli]
 „Yfirfarðu samsetningartillöguna fyrir GUIDE-474-KIT og segðu mér hvort íhlutirnir séu tiltækir áður en við stofnum samsetningarpöntun.“

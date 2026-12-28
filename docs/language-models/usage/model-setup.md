@@ -10,7 +10,7 @@ This guide is for administrators who want to choose a language model and get peo
 
 ## Before you start
 
-Install Bifröst Language Models and complete the [company setup](/setup/business-central/). You need permission to maintain language models; assigning permission sets to other people also requires permission to administer users. See [Permission sets](#permission-sets).
+Install Bifröst Language Models and complete the [company setup](/setup/#business-central). You need permission to maintain language models; assigning permission sets to other people also requires permission to administer users. See [Permission sets](#permission-sets).
 
 Choose a provider and a model that your organisation approves for its data. Copilot requires Business Central online and an enabled **Bifrost Copilot** capability. Other providers need their connection settings and an API key. The [language model card help](/help/language-models/bifrost-lang-model-card/) explains the provider-specific fields.
 

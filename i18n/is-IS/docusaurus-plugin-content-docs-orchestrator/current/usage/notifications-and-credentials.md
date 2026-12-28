@@ -1,29 +1,10 @@
 ---
-title: "Auðkenni, skýrsluforstillingar og tilkynningar"
+title: "Skýrsluforstillingar og tilkynningar"
 sidebar_position: 4
-description: "Undirbúa auðkenni biðlara, vista eigin skýrsluvalkosti og stilla tilkynningar vinnsluraða."
+description: "Vista eigin skýrsluvalkosti og stilla tilkynningar vinnsluraða."
 ---
 
-Hér lærirðu að undirbúa það sem verk undir eftirliti eða keðja þarf: tilvísun í auðkenni biðlara, vistaða skýrsluvalkosti og viðtakendur tilkynninga. Fáðu kerfisstjóra til að sjá um auðkenni og uppsetningu tilkynninga. Vistaðu skýrsluforstillingar sem sá notandi sem á að keyra skýrsluna.
-
-## Undirbúa tilvísun í auðkenni biðlara
-
-1. Opnaðu **Uppsetning Bifröst stjórnanda** og veldu **Auðkenni biðlara**.
-2. Stofnaðu færslu með kóða og lýsingu á tilgangi hennar. Opnaðu spjaldið.
-3. Kerfisstjóri með viðeigandi heimildir velur **Skrá auðkenni biðlara** og **Skrá leyniorð biðlara** til að skrá gildin sem þjónustan gaf út. Ekki setja gildin í lýsinguna eða skjámynd.
-4. Athugaðu að báðir stöðureitir sýni **Skráð**. Spjaldið sýnir hvort gildi hafi verið skráð, ekki gildin sjálf.
-
-   :::tip[Dæmi um fyrirmæli]
-
-   „Hvaða auðkenni þjónusta eru til og hafa gildin verið færð inn?“
-
-   :::
-
-5. Veldu færsluna í **Kóði biðlaraauðkenningar** á þeirri færslu undir eftirliti sem þarf hana.
-
-Það að stofna tilvísunina eitt og sér setur ekki upp virka tengingu. Sjá [Auðkenni biðlara](/help/orchestrator/credentials-list/) og [Spjald auðkenni biðlara](/help/orchestrator/credentials-card/). Breytt auðkenni geta haft áhrif á öll verk sem nota tilvísunina.
-
-![Auðkenni þjónusta með stöðu þeirra](/img/guides/is-is/orchestrator-notifications-and-credentials-credentials-list.png)
+Hér lærirðu að undirbúa það sem verk undir eftirliti eða keðja þarf: vistaða skýrsluvalkosti og viðtakendur tilkynninga. Fáðu kerfisstjóra til að sjá um uppsetningu tilkynninga. Vistaðu skýrsluforstillingar sem sá notandi sem á að keyra skýrsluna.
 
 ## Vista afmarkanir og valkosti skýrslu
 
@@ -76,5 +57,19 @@ Uppsetningin er sameiginleg fyrir verk fyrirtækisins, en viðtakandi er valinn 
 :::
 
 ![Uppsetning stjórnanda með stöðu Telegram-lykils](/img/guides/is-is/orchestrator-notifications-and-credentials-telegram-setup.png)
+
+## Sækja skýrslu sem er vistuð til síðari nota {#staged-report-output}
+
+Skýrsla skilar yfirleitt skránni beint. Biðlari eða aðstoðarmaður getur í staðinn beðið Bifröst um að vista myndaða skrá til síðari nota og skila tilvísun, heiti, sniði, efnisgerð og stærð. Skrá yfir **1 MiB (1.048.576 bætum)** er vistuð sjálfkrafa, einnig þegar óskað var eftir beinu svari. Biðlarar þurfa að geta tekið við báðum svörum. Skrá yfir **25 MB** er hafnað og ekkert vistað; þrengdu skýrslusíur eða skiptu verkinu upp.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Vistaðu skýrsluna Viðskiptamenn - Listi sem PDF til síðari nota. Sýndu skráarheiti, stærð og tilvísun og haltu tilvísuninni fyrir síðara skref í keðju.“
+
+:::
+
+Skráin er í **safni tímabundinna skráa Bifrastar**. Síðari aðgerð sem tekur við tímabundnum skrám sækir bætin úr safninu með tilvísuninni úr svarinu, sem notandinn sem stofnaði skrána. Engin almenn niðurhalsaðgerð er í stjórnandanum; biddu um beint skýrslusvar þegar þú þarft að yfirfara litla skrá. Tilvísun er ekki skjalið sjálft. Í keðju þarf að varðveita tilvísunina í niðurstöðuslóðum skrefs svo síðara skref geti notað hana; forðastu að afrita efni skjalsins í annála.
+
+Yfirfarðu skrána áður en hún er send eða notuð í tímasettri vinnslu. Vistun skýrslu sendir hana ekki til viðtakanda.
 
 Sjá einstakar stillingar í [Uppsetningu Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/). Næst skaltu [setja verk undir eftirlit](./job-queue-supervision.md) eða [tímasetja keðju](./playbooks.md) og yfirfara tilkynningarnar áður en keyrsla hefst.

@@ -9,7 +9,7 @@ description: "Hver rukkar leigjandann þinn, hvernig notkun hans er tilkynnt og 
 
 | Tegund leyfis | Rukkað af | Byggir á |
 |---|---|---|
-| **Fyrirframgreitt** | Seljandi kvótans (spurðu Business Central samstarfsaðilann þinn) | Skilaboðakvótanum sem þú kaupir, fyrir hvern pott. |
+| **Prufuleyfi** | Seljandi kvótans (spurðu Business Central samstarfsaðilann þinn) | Í skýinu skilaboðunum sem þú kaupir eftir prufuna, fyrir hvern pott. [Leyfi á staðnum](./license-types.md#on-premises-installations) takmarkast af fjölda notenda, ekki af keyptum kvóta. |
 | **Áskrift** | **Samstarfsaðila** þínum hjá Bifröst | Skilaboðunum sem leigjandinn þinn notaði í mánuðinum, eftir [gjaldfærslutegund](./license-types.md#charge-types), á því verði sem samið var um við samstarfsaðilann. |
 
 ## Hvernig notkun er tilkynnt
@@ -36,7 +36,8 @@ skilaboðin voru notuð) og **skráningardag** (daginn sem færslan var tilkynnt
 | [Leyfisnotkun](/help/foundation/license-usage/) | Notkunarfærslur eigin fyrirtækja |
 | [Upplýsingareiturinn Leyfi](/help/foundation/license-fact-box/) á Uppsetningu Bifröst | Tegund leyfis, eftirstöðvar kvóta hvors potts, skilaboð sem enn hafa ekki verið tilkynnt og síðustu samstillingu |
 
-Hvort tveggja krefst heimildar til leyfisstjórnunar (heimildasafnið `BIFROST LicAdm ori`).
-Gervigreindaraðstoðarmaður getur lesið sömu tölur í gegnum Bifröst; uppsettar skilaboðategundir og
+Hvort tveggja krefst heimildar til leyfisstjórnunar (heimildasamstæðan `BIFROST LicAdm ori`).
+Gervigreindaraðstoðarmaður getur lesið sömu tölur í gegnum Bifröst þegar notandi hans hefur líka
+`BIFROST API ori`. Sjá [Aðgangur leyfisstjóra](/documentation/end-customers/permissions/#license-administrator-access). Uppsettar skilaboðategundir og
 samningar þeirra eru lesnir úr Business Central sjálfu: með MCP-tólunum `describe_domains` og
-`describe_message_type` eða á síðunni Bifrost Message Types.
+`describe_message_type` eða á síðunni Bifröst-skilaboðagerðir.

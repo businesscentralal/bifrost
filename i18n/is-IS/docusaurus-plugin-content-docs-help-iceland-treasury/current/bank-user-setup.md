@@ -24,7 +24,7 @@ Opnaðu **Uppsetning notanda Bifröst** og svo þinn eigin notanda.
 
 | Reitur | Lýsing |
 | --- | --- |
-| **... notandanafn** | Þitt eigið notandanafn í bankanum eða hjá innheimtufyrirtækinu, til dæmis **Arion banki notandanafn**. Hafðu það autt til að nota notandanafn fyrirtækisins. Flokkarnir **Gjaldskil** og **InKasso** virka eins. |
+| **... notandanafn** | Þitt eigið notandanafn í bankanum eða hjá innheimtufyrirtækinu, til dæmis **Notandanafn hjá Arion banka**. Hafðu það autt til að nota notandanafn fyrirtækisins. Flokkarnir **Gjaldskil** og **InKasso** virka eins. |
 | **Persónulegt lykilorð geymt** | Hvort þitt eigið lykilorð sé vistað. Gildið er aldrei sýnt. |
 | **Persónulegur API-lykill geymdur** | Aðeins Landsbankinn. Hvort þinn eigin API-lykill sé vistaður. |
 

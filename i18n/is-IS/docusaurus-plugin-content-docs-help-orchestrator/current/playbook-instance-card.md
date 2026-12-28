@@ -15,10 +15,53 @@ vegna keyrsla mistókst eða hvað skref sendi og fékk. Spjaldinu er ekki hægt
 | Reitur | Lýsing |
 | --- | --- |
 | **Kóði keðju** | Keðjan sem keyrði. |
-| **Staða** | Staða keyrslunnar: _Í keyrslu_, _Lokið_, _Mistókst_ eða _Hætt við_. |
+| **Staða** | Staða keyrslunnar: _Í keyrslu_, _Bíður_, _Bíður staðfestingar_, _Lokið_, _Mistókst_, _Hætt við_ eða _Hafnað_. |
 | **Byrjaði** | Hvenær keyrslan hófst. |
 | **Lauk** | Hvenær keyrslunni lauk. |
 | **Heildartími** | Hve langan tíma keyrslan tók. |
+
+## Tilraunir {#attempts}
+
+Flokkurinn **Tilraunir** birtist þegar skref í keyrslunni er
+[reynt aftur þar til því er lokið](/help/orchestrator/playbook-steps/#try-again-until-done).
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Skref sem bíður** | Skrefið sem er reynt aftur. |
+| **Tilraunir hingað til** | Fjöldi tilrauna sem hafa verið gerðar. |
+| **Næsta tilraun** | Hvenær næsta tilraun er áætluð. Autt þegar keyrslan bíður ekki. |
+
+Veldu **Stöðva keyrslu sem bíður** til að stöðva keyrslu með stöðuna _Bíður_. Hún fær þá stöðuna _Hætt við_
+og engin fleiri skref keyra.
+
+## Svar við staðfestingu {#confirmation-answer}
+
+Flokkurinn sýnir svarið við skrefi af gerðinni
+[Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation). Það er geymt jafn
+lengi og keyrslan.
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Svarað af** | Auðkenni notandans sem staðfesti keyrsluna eða hafnaði henni. |
+| **Svarað** | Hvenær svarið var gefið. |
+| **Ástæða svars** | Ástæðan sem var skráð með svarinu. Aðstoðarmaður getur skráð ástæðu; **Staðfesta** og **Hafna** á síðunni skrá enga. |
+| **Uppruni svars** | Hvort svarið kom úr keyrsluskránni eða með aðstoðarmanni. |
+
+## Staðfesting {#confirmation}
+
+Flokkurinn **Staðfesting** birtist meðan keyrslan hefur stöðuna _Bíður staðfestingar_.
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Titill** | Titillinn sem keðjan undirbjó. |
+| **Texti** | Skýringin sem keðjan undirbjó. |
+| **Rennur út** | Hvenær svarfrestinum lýkur. |
+| **Vinnusvæði** | Gildin sem keðjan hefur safnað, með leyndarmál hulin. Aðeins sýnt notandanum sem ræsti keyrsluna. |
+| **Tilbúnar skrár** | Skrárnar sem eru geymdar með keyrslunni: **Skráarheiti**, **Efnisgerð**, **Stærð** í bætum og **Raðir**. Innihald skrár er ekki sýnt. |
+
+Veldu **Staðfesta** til að láta keyrsluna halda áfram, eða **Hafna** til að ljúka henni án þess að
+síðara skref keyri. Aðeins notandinn sem ræsti keyrsluna getur staðfest hana. Sá notandi, eða notandi
+með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum**, getur hafnað henni.
 
 ## Teljarar {#counters}
 

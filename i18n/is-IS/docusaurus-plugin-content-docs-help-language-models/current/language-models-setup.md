@@ -19,12 +19,12 @@ Google Gemini) og ber hæfnina: leiðbeiningarnar sem eru sendar með hverju spj
 | Reitur | Lýsing |
 | --- | --- |
 | **Mállíkön** | Hversu mörg mállíkön eru sett upp í þessu fyrirtæki. Veldu töluna til að opna [lista yfir mállíkön](/help/language-models/bifrost-lang-model-list/). |
-| **Sjálfgefið mállíkan** | Líkanið sem sjálfvirkt ferli notar þegar það biður um svar án þess að nefna líkan og sá sem keyrir það hefur ekkert líkan í notandauppsetningu Bifröst. Sýnir `(ekkert)` þegar ekkert líkan er sjálfgefið. Spjallið notar það ekki: hver og einn spjallar við líkanið í sinni eigin notandauppsetningu. |
+| **Sjálfgefið mállíkan** | Líkanið sem sjálfvirkt ferli notar þegar það biður um svar án þess að nefna líkan og ekkert annað líkan á við. Ferlið reynir fyrst líkanið í notandauppsetningu viðkomandi, síðan það á Bifröst hópnum hans, síðan það á sjálfgefna hópnum, og notar sjálfgefna mállíkanið aðeins þegar ekkert þeirra hefur líkan. Sýnir `(ekkert)` þegar ekkert líkan er sjálfgefið. Spjallið notar það ekki: sá sem hefur ekkert eigið líkan spjallar við líkanið á Bifröst hópnum sínum, annars það á sjálfgefna hópnum. |
 
 ## MCP verkfæraþjónn {#mcp-tool-server}
 
 Spjallið býður mállíkaninu aðgerðir Bifröst sem verkfæri (Model Context Protocol), svo líkanið geti lesið
-og breytt gögnum í Business Central fyrir þig, með þínum eigin heimildum.
+og breytt gögnum í Business Central fyrir þig, innan þeirra marka sem kerfisstjórinn setur.
 
 | Reitur | Lýsing |
 | --- | --- |
@@ -39,11 +39,11 @@ Til að breyta þessum reitum þarf skrifheimild á mörk spurninga. Bæði `BIF
 | Reitur | Lýsing |
 | --- | --- |
 | **Hámark verkfærakalla í spurningu** | Flest verkfærakköll sem ein spurning má nota, frá 1 til 999. Staðalgildið er 40. |
-| **Sjálfgefin verkfærakköll í spurningu** | Verkfæraköllin sem spurning má nota þegar hún setur engin mörk. 1 eða fleiri, og ekki yfir hámarkinu. Staðalgildið er 15. |
+| **Sjálfgefinn fjöldi verkfærakalla í spurningu** | Verkfæraköllin sem spurning má nota þegar hún setur engin mörk. 1 eða fleiri, og ekki yfir hámarkinu. Staðalgildið er 15. |
 | **Hámark umferða í spurningu** | Flestar beiðnir til veitunnar (umferðir) sem ein spurning má nota, frá 1 til 999. Staðalgildið er 20. |
-| **Sjálfgefnar umferðir í spurningu** | Umferðirnar sem spurning má nota þegar hún setur engin mörk. 1 eða fleiri, og ekki yfir hámarkinu. Staðalgildið er 10. |
+| **Sjálfgefinn fjöldi umferða í spurningu** | Umferðirnar sem spurning má nota þegar hún setur engin mörk. 1 eða fleiri, og ekki yfir hámarkinu. Staðalgildið er 10. |
 | **Hámark stafa í verkfæraniðurstöðu** | Flestir stafir einnar verkfæraniðurstöðu sem eru sendir líkaninu, 1 eða fleiri. Staðalgildið er 20.000. |
-| **Sjálfgefnir stafir í verkfæraniðurstöðu** | Stafir einnar verkfæraniðurstöðu sem eru sendir líkaninu þegar spurningin setur engin mörk. 1 eða fleiri, og ekki yfir hámarkinu. Staðalgildið er 8.000. |
+| **Sjálfgefinn fjöldi stafa í verkfæraniðurstöðu** | Stafir einnar verkfæraniðurstöðu sem eru sendir líkaninu þegar spurningin setur engin mörk. 1 eða fleiri, og ekki yfir hámarkinu. Staðalgildið er 8.000. |
 
 ## API-lyklar {#api-keys}
 
@@ -62,7 +62,7 @@ mállíkan hefur sameiginlegan lykil fyrir allt fyrirtækið og persónulegan ly
 | **Mállíkön** | Opnar [lista yfir mállíkön](/help/language-models/bifrost-lang-model-list/). |
 | **API-lyklar** | Opnar [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/), síað á Bifröst mállíkön: alla lykla allra mállíkana og hvort gildi hafi verið skráð. Gildið sjálft er aldrei sýnt. |
 | **Uppsetningarleiðsögn** | Opnar uppsetningarleiðsögn mállíkana, *Setja upp Bifröst mállíkön*. Sjá [Uppsetning með leiðsögn](/language-models/#set-up-with-the-wizard). |
-| **Uppsetningarleiðsögn Bifröst** | Opnar [uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/), sem leyfir öllum Bifröst-forritum að ná út á netið og fer yfir auðkenni hvers forrits. |
+| **Uppsetningarleiðsögn Bifröst** | Opnar [uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/), sem leyfir öllum Bifröst-forritum að ná út á netið. Hún biður ekki um auðkenni: skráðu þau á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst. |
 
 ## Samband við veiturnar {#reaching-the-providers}
 
@@ -77,7 +77,7 @@ að HTTP-beiðnir séu ekki leyfðar fyrir viðbótina.
 1. Á **Uppsetning Bifröst** skaltu velja **Uppsetningarleiðsögn Bifröst** ef hún hefur ekki verið keyrð síðan
    forritið var sett upp.
 2. Opnaðu **Uppsetning Bifröst mállíkana** og veldu **Mállíkön**. Búðu til mállíkan með spjallveitanda
-   og hæfni, eða veldu **Frumstilla Copilot sjálfgildi** til að fá tilbúið Copilot-líkan.
+   og hæfni, eða veldu **Frumstilla Copilot-sjálfgildi** til að fá tilbúið Copilot-líkan.
 3. Skráðu sameiginlega API-lykilinn á spjaldi líkansins, eða láttu hvern notanda skrá persónulegan lykil.
 4. Gefðu hverjum sem má spjalla heimildasamstæðurnar `BIFROST Chat ori` og `BIFROST LLM Rd ori`, og
    `BIFROST LLM Chat ori` fyrir aðra veitu en Copilot.
@@ -89,11 +89,11 @@ að HTTP-beiðnir séu ekki leyfðar fyrir viðbótina.
 
 ::what-you-need{app="language-models"}
 
-Notið Sækja API-lykil á völdu líkani; engin föst útgefandaslóð er nefnd. Spurðu ráðgjafann þinn. [Source](/help/language-models/bifrost-lang-model-card/).
+Notið Sækja API-lykil á völdu líkani; engin föst útgefandaslóð er nefnd. Spurðu ráðgjafann þinn. [Heimild](/help/language-models/bifrost-lang-model-card/).
 
-Birt hjálp líkanaspjaldsins lýsir uppsetningu eigin líkans og Samhengistáknum. [Source](/help/language-models/bifrost-lang-model-card/).
+Birt hjálp líkanaspjaldsins lýsir uppsetningu eigin líkans og Samhengistáknum. [Heimild](/help/language-models/bifrost-lang-model-card/).
 
-Fyrir aðrar veitur en Copilot er lykill skráður með Skrá sameiginlegan API-lykil (BIFROST ChatSvc ori) eða Skrá persónulegan API-lykil. Persónulegur lykill hefur forgang yfir sameiginlegan lykil. Spjaldið sýnir aðeins hvort lykill sé skráður. Fyrir Azure OpenAI og Sérsniðið LLM er eigin Grunnslóð skráð; sjálfgildi veitunnar gilda þar sem þau eru skjalfest. Skiljið Líkan eftir autt fyrir sjálfgefið líkan veitunnar eða veljið fyrirhugað líkan. Grunnslóð, Spjallslóð og Líkanaslóð eru breytt í Business Central, ekki af gervigreindarfulltrúa. [Source](/help/language-models/bifrost-lang-model-card/).
+Fyrir aðrar veitur en Copilot er lykill skráður með Setja inn sameiginlegan API-lykil (BIFROST ChatSvc ori) eða Setja inn persónulegan API-lykil. Persónulegur lykill hefur forgang yfir sameiginlegan lykil. Spjaldið sýnir aðeins hvort lykill sé skráður. Fyrir Azure OpenAI og Sérsniðið LLM er eigin Grunnslóð skráð; sjálfgildi veitunnar gilda þar sem þau eru skjalfest. Skiljið Líkan eftir autt fyrir sjálfgefið líkan veitunnar eða veljið fyrirhugað líkan. Grunnslóð, Spjallslóð og Líkanaslóð eru breytt í Business Central, ekki af gervigreindarfulltrúa. [Heimild](/help/language-models/bifrost-lang-model-card/).
 
 Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
 
@@ -112,6 +112,6 @@ Ef eitthvað er óljóst, spurðu ráðgjafann þinn.
 
 ## Prófaðu þetta
 
-1. “Hvaða mállíkan er valið í Bifröst-notandauppsetningunni minni?”
-2. “Hvaða hæfni er stillt fyrir þetta mállíkan?”
+1. „Hvaða mállíkan er valið í Bifröst-notandauppsetningunni minni?“
+2. „Hvaða hæfni er stillt fyrir þetta mállíkan?“
 3. „Hjá hvaða veitanda er fjármálaaðstoðarmaðurinn okkar og hvaða líkan notar hann?“

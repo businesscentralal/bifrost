@@ -169,8 +169,8 @@ fyrir það, og það er mikið:
 ### Hvert forrit færir mörkin {#every-app-moves-the-edge}
 
 Aðgerðir koma úr forritum, og þær sameinast allar í sömu skrá, á bak við sömu heimildir og sama annál. Önnur Bifröst
-forrit bæta við eigin lénum. Hvert þeirra hefur sína eigin uppsetningarsíðu, sem er opnuð úr flokknum **Forrit** á
-Uppsetningu Bifröst, sína eigin hjálp, og geymir auðkenni sín í sameiginlegu leyndarmálageymslunni; sjá
+forrit bæta við eigin lénum. Forrit með eigin uppsetningarsíðu bætir henni við undir **Uppsetning** á síðunni
+**Bifröst**. Hvert forrit hefur sína eigin hjálp og geymir auðkenni sín í sameiginlegu leyndarmálageymslunni; sjá
 [forritalistann](/apps/).
 
 Aðstoðarmaðurinn sameinar aðgerðir úr mismunandi forritum í einu samtali.

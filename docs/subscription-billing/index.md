@@ -73,12 +73,20 @@ Start with the [setup guide](usage/setup.md), then follow [Billing proposals and
 
 - **It acts as you.** The permission sets let a user run this app's operations only. They do not
   widen access to Subscription Billing data; the user's own permissions still apply.
+- **The permission set alone does not keep a user out.** A user who already has execute on all
+  codeunits (`BIFROST API ori`, or a D365 permission set such as `D365 BUS FULL ACCESS`) can run the
+  operations without `BIFROST SubBil ori`, on data that user may change in Business Central. Posting
+  billing documents still needs `BIFROST SubPost ori`. To stop such a user, an administrator adds the
+  operations to **Disabled Message Types** on the user's
+  [Bifröst group](/help/foundation/bifrost-groups/#disable-or-restore-an-operation). A user's own group
+  does not inherit the default group's list.
 - **Posting is a separate permission.** Posting billing documents needs `BIFROST SubPost ori` on top
   of the billing permission set, so creating documents and posting them can be given to different
   people. A vendor invoice is posted only with the vendor's own invoice number.
 - **Undo only before posting.** A billing run's proposal and documents can be removed while nothing
   is posted. A posted invoice is cancelled or corrected with the standard Business Central actions.
-- **Changing a contract's currency happens on the contract.** An assistant cannot change the
+- **Changing a contract's currency happens on the contract.** Outside
+  [Setup Mode](/subscription-billing/usage/setup/#contract-currency), an assistant cannot change the
   currency of a subscription contract through the general data operations; it updates the exchange
   rates on the contract's lines instead.
 - **Deferral release posts to the general ledger, for every contract, up to the work date.** The
