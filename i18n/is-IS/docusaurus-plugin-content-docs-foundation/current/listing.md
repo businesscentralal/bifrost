@@ -63,7 +63,7 @@ störfum, án þess að smíða eigin samþættingar.
 ### Kröfur og verð {#requirements-and-pricing}
 
 - Virkt Microsoft Dynamics 365 Business Central-umhverfi.
-- **Prufuleyfi án endurgjalds:** sjá [uppsetningu prufuleyfis og skilaboðakvóta](/setup/business-central/).
+- **Prufuleyfi án endurgjalds:** sjá [uppsetningu prufuleyfis og skilaboðakvóta](/setup/#business-central).
 - Hafðu samband við Business Central-samstarfsaðilann þinn um verð. Ef þú ert samstarfsaðili, hafðu samband við The
   App Channel.
 

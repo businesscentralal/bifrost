@@ -7,7 +7,7 @@ description: "Undirbúðu sjálfbærnifærslubókarlínur, athugaðu og forskoð
 
 # Sjálfbærnifærslubækur
 
-Hér lærir þú að undirbúa losun til bókunar, yfirfara væntanlegar færslur og staðfesta niðurstöðuna í Business Central. Aðstoðarmaðurinn vinnur með stöðluðu sjálfbærnifærslubókina. Þú yfirferður sömu keyrslu á síðunni **Færslubók fyrir sjálfbærni**. Ljúktu fyrst við [uppsetningu og úthlutun heimilda](../index.md#before-you-start) og undirbúðu [reikninga og flokka](./emissions-and-goals.md#maintain-categories-and-accounts).
+Hér lærir þú að undirbúa losun til bókunar, yfirfara væntanlegar færslur og staðfesta niðurstöðuna í Business Central. Aðstoðarmaðurinn vinnur með stöðluðu sjálfbærnifærslubókina. Þú ferð yfir sömu keyrslu á síðunni **Færslubók fyrir sjálfbærni**. Ljúktu fyrst við [uppsetningu og úthlutun heimilda](../index.md#before-you-start) og undirbúðu [reikninga og flokka](./emissions-and-goals.md#maintain-categories-and-accounts).
 
 ## Undirbúðu keyrsluna {#prepare-the-batch}
 
@@ -60,7 +60,7 @@ Forskoðunin notar bókunarvinnslu Business Central án þess að vista færslur
 
 ## Staðfestu bókun og yfirfarðu færslur {#confirm-posting-and-review-the-ledger}
 
-1. Gættu þess að þú hafir sérstaka heimild til að bóka sjálfbærnifærslur. Fullt viðhaldsheimildasett forritsins veitir eitt og sér ekki bókunarheimild.
+1. Gættu þess að þú hafir sérstaka heimild til að bóka sjálfbærnifærslur. Full viðhaldsheimildasamstæða forritsins veitir ein og sér ekki bókunarheimild.
 2. Biddu aðstoðarmanninn um að bóka keyrsluna sem þú yfirfórst og staðfestu línufjöldann úr forskoðuninni.
 
    :::tip[Dæmi um fyrirmæli]

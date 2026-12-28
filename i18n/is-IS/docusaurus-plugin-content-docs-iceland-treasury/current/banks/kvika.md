@@ -58,8 +58,59 @@ Bifröst skráir ekki bunka erlendra greiðslna í Kviku banka.
 - Greiðslubunkar, kröfur, kröfubunkar og greiðslur krafna birtast á rakningarsíðunum sem opnaðar eru úr
   **Bifröst Ísland Fjárstýring - uppsetning**; sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
   Yfirlit sem sýnir greiðslu merkir hana greidda.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Hvaða greiðslubunkar bíða enn samþykkis í bankanum?“
+
+  :::
+
 - Upplýsingareiturinn **Upplýsingar um viðskiptamannafærslu** sýnir kröfuna sem innheimtir færsluna.
 - Hvert kall til bankans er skráð á síðunni **Annáll beiðna Bifröst**, með lykilorðin falin.
+
+## Skref fyrir skref: fyrsta yfirlitið
+
+Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér á eftir. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn og gefur honum dagsetningu yfirlitsins sækir Bifröst yfirlitið til Kviku banka með innflutningssniði reikningsins. Lesið er frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann. Aðstoðarmaður sem tengist Business Central utan frá er ekki spurður um upphafsdagsetningu. Í [Bifröst-spjalli](/language-models/chat/) inni í Business Central skaltu flytja fyrsta yfirlit bankareiknings inn á síðu bankaafstemmingarinnar. Biddu aðeins einu sinni um þetta. Ef fyrsta beiðnin flutti inn línur bætir önnur beiðni fyrir sama bankareikning ekki við þá afstemmingu: hún stofnar aðra afstemmingu og keyrir innflutninginn aftur. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
+
+:::tip[Dæmi um fyrirmæli]
+
+„Hefðu bankaafstemmingu fyrir bankareikninginn BANK-01 með dagsetningu yfirlits 31. janúar 2027.“
+
+:::
+
+1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Kvika banki sé virk og að **Leyndarmál** sýni **Fullskráð**.
+2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Kviku banka og að **Innflutningssnið bankayfirlits** sé `KVIKA-FEED-IN`.
+3. Opnaðu **Afstemming bankareikninga**, veldu bankareikninginn og veldu **Flytja inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hversu margar línur eru í opnu bankaafstemmingunni fyrir reikninginn okkar hjá Kviku banka?“
+
+   :::
+
+4. Lestu **Innfærsla yfirlits — samantekt**. Ef hún varar við skaltu bera reiknaða stöðu saman við stöðuna sem bankinn gaf upp áður en þú heldur áfram.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Stemmir staðan á innfærða yfirlitinu við stöðuna sem bankinn gaf upp?“
+
+   :::
+
+5. Lokaðu samantektinni og afstemmdu línurnar eins og venjulega, með **Para sjálfvirkt** eða handvirkt.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Sýndu mér línurnar í þessari bankaafstemmingu sem hafa ekki enn verið paraðar.“
+
+   :::
+
+6. Opnaðu **Greiðslubunka í banka** og athugaðu að greiðslur sem koma fram á yfirlitinu séu merktar **Greitt**.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða greiðslur frá síðustu viku eru núna merktar sem greiddar?“
+
+   :::
 
 ## Næstu skref {#next-steps}
 

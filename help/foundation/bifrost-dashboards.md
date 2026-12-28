@@ -33,7 +33,7 @@ title: "Bifrost Dashboards"
 
 ## The dashboard viewer
 
-**Open Dashboard** shows the dashboard with a **Details** group that repeats the description, the time of the last refresh and its status. Use the Business Central action bar for **Refresh**, **Save as PDF** and **Full Screen**. Refresh and Save as PDF are also available in Full Screen. The viewer toolbar contains **Live** and **Copy chart**.
+**Open Dashboard** shows the dashboard with a **Details** group that repeats the description, the time of the last refresh and its status. Use the Business Central menu bar for **Refresh**, **Save as PDF** and **Full Screen**. Refresh and Save as PDF are also available in Full Screen. The viewer toolbar contains **Live** and **Copy chart**.
 
 | Action | Description |
 | --- | --- |
@@ -52,6 +52,10 @@ Viewing a dashboard needs only the `BIFROST Read ori` permission set. A dashboar
 A dashboard shows the data you already have when you open or reload it; no data source runs. Data refreshes only when you choose **Refresh** in the viewer (or through **Live** refresh), once on the first open when you have no data for the dashboard yet, or once when the dashboard has a newer version than your data. Your data is your own: it is made with your permissions and other users do not see it. The dashboard list has no Refresh action; use **Open Dashboard**.
 
 The loading panel shows the current source and completed dataset count. It disappears without leaving a gap when every source succeeds. If loading fails or you cancel, the panel stays visible with the status and any failed source names. Refresh and Live show the panel again while the next set of data loads.
+
+For each source that finishes, the panel shows its pages, rows and time in milliseconds. **Cancel** keeps the sources that already loaded and lists the sources that did not load. Only one refresh runs at a time: **Refresh** and **Live** start nothing while a refresh is running, and the next **Live** refresh is due one interval after the previous one ended.
+
+An Excel export is limited only by Excel itself: a sheet can hold 1,048,576 rows including the header row and 16,384 columns. A table that is larger is refused and the message names it. Large exports are staged temporarily and the staged file is deleted after use.
 
 ## PDF and clipboard
 

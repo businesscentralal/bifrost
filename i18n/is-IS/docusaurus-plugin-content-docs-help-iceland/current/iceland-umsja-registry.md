@@ -12,7 +12,7 @@ Opnaðu hana með **Einingar þjóðskrár** á [Uppsetning Bifröst Ísland](/h
 leitaðu að henni. Afritið er **sameiginlegt öllum fyrirtækjum í umhverfinu**, svo hvert fyrirtæki sér
 sömu færslur. Listinn fyllist þegar þjóðskrá er hlaðið frá Umsjá, sem krefst Umsjár-leyfisins og
 innskráningarupplýsinganna af [Uppsetning Bifröst Ísland](/help/iceland/iceland-setup/) og
-heimildasafnsins `BIFROST NatReg ori`.
+heimildasamstæðunnar `BIFROST NatReg ori`.
 
 Full hleðsla sækir mjög stóra skrá og tekur nokkrar mínútur, svo hún er ræst í gegnum biðröð Bifröst en
 ekki sem bein köll. Mánaðarlegar breytingar eru hlaðnar á sama hátt.

@@ -10,6 +10,14 @@ description: "What changed in each version of Bifröst Foundation published on M
 
 This page is for Business Central administrators and users who want to know what changed in Bifröst Foundation. It lists the versions published on Microsoft AppSource, newest first. To see which version you have installed, open **Extension Management** in Business Central and look for **Bifrost Foundation**.
 
+## 28.0.26 — December 2026
+
+### Added
+- **Language for Bifröst messages per user and group.** A Bifröst group and a user in the User Setup Editor can each have a **Language Code**. When a request does not name a language, Bifröst uses the user's code, then the assigned group's, then the default group's, then Bifrost Setup, the company's language and finally English (United States). A language named in the request always wins. The User Setup Editor shows the effective language and where it comes from.
+
+### Changed
+- **Required vendor invoice and credit memo numbers.** When the purchase setup requires a vendor invoice number, posting a purchase invoice, credit memo, or an order or return order that invoices is refused with a clear message naming the missing **Vendor Invoice No.** or **Vendor Cr. Memo No.** until that field is filled in.
+
 ## 28.0.24 — 13 December 2026
 
 ### Added
@@ -384,7 +392,7 @@ This version also includes the changes made since 28.0.10.
 ## 28.0.0 — 4 October 2026
 
 ### First version on Microsoft AppSource
-- **Your Business Central, available to the AI you already use.** Foundation lets AI assistants and other systems answer from live data, carry out tasks and run routines in Business Central, as the signed-in user and within that user's permissions.
+- **Your Business Central, available to the AI you already use.** Foundation lets AI assistants and other systems answer from live data, carry out tasks and run routines in Business Central, as the signed-in user and within the limits the administrator sets.
 - **Operations that do the work.** Each operation is a complete Business Central task built on Business Central's own logic: sales and purchase documents from the first line to posting, payments applied to customer and vendor entries, journals, bank reconciliation, financial reports, projects, approvals and more.
 - **Operations explain themselves.** Each operation tells the assistant what it is for, what it needs, what it changes and what can go wrong. The installed operations are listed by the MCP tools and by the help operations `Help.MessageTypes.Get` and `Help.Implementation.Get`.
 - **Control made for agents.** Posting gates, fields hidden from agents, the change log guard, monthly quotas, and one log of every call in your own company.

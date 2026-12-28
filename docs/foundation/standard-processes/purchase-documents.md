@@ -77,7 +77,7 @@ Neither conversion posts the order. A quote or blanket order must become an orde
    “Show me a posting preview for purchase invoice GUIDE-472-PI and summarise the entries. Do not post.”
    :::
 
-2. Resolve missing setup, blocked vendors or items, dimension errors and date restrictions. A successful preview does not mean that workflow approval has been granted.
+2. Resolve missing setup, blocked vendors or items, dimension errors and date restrictions. When the purchase setup requires a vendor invoice number, posting a purchase invoice, credit memo, or an order or return order that invoices is refused with a clear message naming the missing **Vendor Invoice No.** or **Vendor Cr. Memo No.** until that field is filled in. A successful preview does not mean that workflow approval has been granted.
 3. Complete any required approval and release the document. Review the intended receipt, invoice or return quantities.
 4. Confirm the document and the intended posting before asking the assistant to post. For an order, decide whether to receive, invoice, or do both. For a return order, decide whether to ship the return, credit it, or do both. If neither part is specified, the result follows the document's posting settings; do not rely on an assumed default.
 

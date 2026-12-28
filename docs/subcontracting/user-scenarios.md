@@ -16,7 +16,7 @@ These scenarios help a production planner, buyer or manufacturing administrator 
 2. Optionally include the company defaults: a production order information line on subcontracting purchase orders, the component direct unit cost (**Standard** or **Prod. Order Component**), a component transfer lead time such as **2D**, and the default component location (**Purchase**, **Company** or **Manufacturing**).
 3. Open **Manufacturing Setup** and check the values.
 
-**Result:** the template, batch and defaults are saved. On Business Central 29 or later, Microsoft's subcontracting assisted setup is marked complete. On Business Central 28.5, which has no such assisted setup, only the values are saved and you get a warning that says so.
+**Result:** the template, batch and defaults are saved. Microsoft's subcontracting assisted setup is marked complete.
 
 ## Plan and order subcontracted operations
 

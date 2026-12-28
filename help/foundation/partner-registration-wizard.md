@@ -6,7 +6,7 @@ title: "Bifrost Partner Registration"
 The **Bifrost Partner Registration** wizard registers the current tenant as a Bifröst **Partner** of the
 Vendor that invited it. It starts only from a **Sync** on the [Bifrost Setup](/help/foundation/bifrost-setup/)
 page: choose **Register as Partner** on the notification that Sync raises when a Vendor has invited the tenant.
-Opened any other way, for example by URL, the wizard refuses to open. It is available only to users with licence
+Opened any other way, for example by URL, the wizard refuses to open. It is available only to users with license
 administration permission, once the End-User License Agreement is approved for the company, and only when exactly
 one Partner invitation is pending. A sandbox cannot register.
 
@@ -19,4 +19,4 @@ one Partner invitation is pending. A sandbox cannot register.
 
 Choose **Finish** to register with the details of the company step: the invitation is accepted and the whole
 tenant becomes a Partner of that Vendor. Your changes go only into the Partner registration, and Company
-Information is not changed. **Customer Management** then appears on Bifröst Setup. **Cancel** registers nothing.
+Information is not changed. **Customer Management** then appears on Bifrost Setup. **Cancel** registers nothing.

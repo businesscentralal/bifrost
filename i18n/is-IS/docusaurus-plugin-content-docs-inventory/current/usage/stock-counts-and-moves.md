@@ -45,7 +45,7 @@ Ef ekki er hægt að ljúka pöntun skaltu athuga óskráðar línur og óloknar
 1. Opnaðu eða stofnaðu **Flutningspöntun**. Athugaðu **Flutningur-frá kóði**, **Flutningur-til kóði**,
    flutningsbirgðageymslu eða val um beinan flutning og sendingar- og móttökudagsetningar.
 2. Yfirfarðu vörulínur, magn, mælieiningar, hólf og nauðsynlega rakningu. Athugaðu tiltækt magn í
-   upprunabirgðageymslu og losaðu pöntunina þegar hún er tilbúin.
+   upprunabirgðageymslu og gefðu pöntunina út þegar hún er tilbúin.
 
    :::tip[Dæmi um fyrirmæli]
    „Sýndu mér vörur og magn á flutningnum GUIDE-474-TRANSFER og útskýrðu hvað á eftir að senda og móttaka.“

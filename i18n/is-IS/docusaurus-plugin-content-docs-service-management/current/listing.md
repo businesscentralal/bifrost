@@ -10,15 +10,15 @@ description: "Lýsing á Bifröst þjónustustjórnun fyrir Business Central á 
 
 ## Samantekt í leitarniðurstöðum
 
-Keyrðu þjónustupantanir, bókun og þjónustusamninga úr aðstoð eða samþættingu.
+Keyrðu þjónustupantanir, bókun og þjónustusamninga úr aðstoðarmanni eða samþættingu.
 
 ## Samantekt tilboðs
 
-Bifröst þjónustustjórnun tengir aðstoð eða samþættingu við þjónustustjórnun í Business Central. Gefðu út og opnaðu aftur þjónustupantanir, úthlutaðu auðlindum, breyttu tilboðum, bókaðu og afturkallaðu þjónustuvinnu, lánaðu lánstæki og keyrðu reikningagerð þjónustusamninga með stöðluðum ferlum Business Central.
+Bifröst þjónustustjórnun tengir aðstoðarmann eða samþættingu við þjónustustjórnun í Business Central. Gefðu út og opnaðu aftur þjónustupantanir, úthlutaðu auðlindum, breyttu tilboðum, bókaðu og afturkallaðu þjónustuvinnu, lánaðu lánstæki og keyrðu reikningagerð þjónustusamninga með stöðluðum ferlum Business Central.
 
 ## Ítarleg lýsing
 
-Þjónustuteymi geta fylgt þjónustuvinnu frá tilboði til reiknings án þess að yfirgefa aðstoðina sem þau nota nú þegar. Niðurstöðurnar eru áfram sýnilegar á stöðluðum síðum þjónustustjórnunar í Business Central.
+Þjónustuteymi geta fylgt þjónustuvinnu frá tilboði til reiknings án þess að yfirgefa aðstoðarmanninn sem þau nota nú þegar. Niðurstöðurnar eru áfram sýnilegar á stöðluðum síðum þjónustustjórnunar í Business Central.
 
 Gefðu út eða opnaðu aftur þjónustupöntun, úthlutaðu auðlind eða auðlindahópi á þjónustuhlutalínu og breyttu þjónustutilboði í pöntun. Biddu um tillögur um auðlindir, raðaðar eftir hæfni, þjónustusvæði og lausum tímum, eða um tillögur að lausnum á bilunum. Leiðréttu verð út frá þjónustuverðflokki, með forskoðun og endurstillingu.
 
