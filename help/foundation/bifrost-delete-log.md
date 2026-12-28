@@ -24,7 +24,7 @@ The **Bifrost Delete Log** is a read-only audit log that records every deletion 
 
 ### What Export JSON leaves out
 
--   Fields that you may not read are left out: fields closed in Bifrost Field Access, fields that Bifrost closes by default, and fields that refer to a table you cannot read. Fields that the table no longer has are left out too. The property `fieldsOmitted` then gives a general reason.
+-   Fields that you may not read are left out: fields closed in Bifrost Field Access, fields that Bifrost closes by default, and fields that refer to a table you cannot read. Fields that the table no longer has are left out too. The file then says so in general words.
 -   If you may not read the table or the entry, nothing is downloaded and a message says why.
 -   Some tables, such as the email tables, are closed for everyone. The stored data stays in the log.
 -   An administrator can open a table or field that is closed by default with a row of type **None** in Bifrost Field Access.
