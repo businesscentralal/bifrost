@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Site, both languages: on a narrow screen a chart keeps its own size and scrolls sideways inside its own frame, so the text in it stays readable on a phone. The page itself does not scroll sideways.
 - CSP, permission recording guide, help and overview, English and Icelandic: the user who records needs the permission set `BIFROST CSPRec ori`, and a support or CSP user prepares the proposal. No new object IDs.
 - Orchestrator, English and Icelandic: a new guide, *Transform data in a playbook*, with a flow chart, how to set up a Transform step and use its result, worked examples (amounts, lists, look-ups, dates, text, an Icelandic vehicle registration number, the answer of a language model, XML, formats, defaults), and what stops a run. The registration number example is also in the help of the playbook card. The overview, the other playbook guides and the Playbooks page link to it. No new object IDs.
 - Language Models, Microsoft Foundry guide, English and Icelandic: how to deploy the model in Azure, with links to Microsoft's pages; a table of where to find the address, the deployment name and the key; which addresses not to enter; **Chat Path** and **Models Path** are optional for Azure OpenAI, and the path for the Responses API is corrected; Bifröst signs in with an API key. The help of the language model card describes both path fields, **Model** and **Test Connection** for Azure OpenAI, and no longer tells you to enter a **Chat Path** for Custom LLM. No new object IDs.

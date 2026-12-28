@@ -467,3 +467,17 @@ a.bifrostCard:focus-visible,
   font-size: 0.85rem;
   color: #8d959c;
 }
+
+/* Charts (Mermaid). On a narrow screen a wide chart keeps its own size and scrolls
+   sideways inside its own frame; the page itself does not scroll sideways. Mermaid
+   sets the chart's natural width as an inline max-width, which caps the width below. */
+.docusaurus-mermaid-container {
+  overflow-x: auto;
+}
+
+/* Screen only: paper cannot scroll, so a printed chart is still scaled to fit. */
+@media screen and (max-width: 996px) {
+  .docusaurus-mermaid-container > svg[width='100%'] {
+    width: 3000px;
+  }
+}
