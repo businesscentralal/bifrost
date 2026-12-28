@@ -39,6 +39,7 @@ tiltæk.
 |---|---|
 | Sá sem býr til, keyrir og tímasetur keðjur | `BIFROST PlaybAdm ori` |
 | Sá sem aðeins les keðjur og keyrsluskrá þeirra | `BIFROST PlaybVw ori` |
+| Sá sem má hafna keyrslu sem annar notandi ræsti og sem bíður staðfestingar | `BIFROST PlaybRej ori` |
 | Notandinn sem keðjan keyrir sem | Heimildasamstæður og hlið Bifröst fyrir hverja aðgerð í keðjunni, til dæmis hliðið fyrir bókun í fjárhag |
 
 Keðja keyrir sem notandinn sem keyrir hana; tímasett keðja sem notandinn sem vinnsluraðarfærsla hennar

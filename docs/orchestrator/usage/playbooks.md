@@ -82,6 +82,29 @@ See [Step Conditions](/help/orchestrator/playbook-conditions/) for comparison op
 
 See [execution log](/help/orchestrator/playbook-instances/), [instance card](/help/orchestrator/playbook-instance-card/) and [step logs](/help/orchestrator/playbook-step-logs/). Running again can repeat earlier actions, so correct the cause and check the records first.
 
+### Let a person confirm before the playbook goes on {#confirm-before-it-goes-on}
+
+A playbook can stop after it has prepared its work and go on only when the person who started it confirms. Add a step with **Step Kind** set to **Wait for Confirmation** before the steps that send, post or delete. See [Wait for confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) for the settings of the step and what **Verify** checks.
+
+1. Start the playbook. The run stops at the step with the status _Waiting for Confirmation_.
+2. Open **Execution Log**, choose the view **Waiting for Confirmation** and read the title, the text and the list of prepared files of the run. Ask your assistant to show you the rows of a prepared file.
+
+   :::tip[Example prompt]
+
+   “Show me the first 100 rows of the file that the waiting run of GUIDE-CONFIRM prepared.”
+
+   :::
+
+3. Choose **Confirm** to let the run go on, or **Reject** to end it without running a later step. You can also tell your assistant your decision.
+
+   :::tip[Example prompt]
+
+   “Confirm the waiting run of GUIDE-CONFIRM and tell me how it ended.”
+
+   :::
+
+Only the user who started the run can confirm it. A run that nobody answers before its time is up is closed, and no later step runs.
+
 ![Playbook execution detail with status and counters](/img/guides/en-us/orchestrator-playbooks-instance.png)
 
 ![Step log and response of the selected step in the execution detail](/img/guides/en-us/orchestrator-playbooks-step-logs.png)
