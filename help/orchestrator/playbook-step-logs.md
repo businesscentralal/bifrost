@@ -15,8 +15,8 @@ Select a line to see its request and response in the [Selected Step](/help/orche
 | --- | --- |
 | **Step No.** | The step that ran. |
 | **Iteration No.** | The item number when the step iterates over an array; `0` for a single call. |
-| **Step Kind** | The kind of the step: **Message** called an operation, **Transform** prepared data locally, **Stop with error** ended the run, and **Wait for Confirmation** stopped the run until it was confirmed. |
-| **Message Type** | The operation a **Message** step ran. Blank for a **Transform** step. |
+| **Step Kind** | The kind of the step: **Message** called an operation, **Transform** prepared data locally, and **Stop with error** ended the run as failed. A **Wait for Confirmation** step that stops the run gets no line: its answer is on [Playbook Execution Detail](/help/orchestrator/playbook-instance-card/#confirmation-answer). |
+| **Message Type** | The operation a **Message** step ran. Blank for the other kinds of step. |
 | **Status** | The outcome of the step: _Completed_ (green), _Failed_ (red), or _Cancelled_ when an item was skipped because an earlier step failed for it or the iteration limit was reached. |
 | **Duration** | How long the step took. |
 | **Error Text** | The error message, when the step failed. |

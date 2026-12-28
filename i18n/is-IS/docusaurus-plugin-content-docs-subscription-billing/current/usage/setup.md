@@ -37,7 +37,7 @@ Listinn sýnir uppsettar aðgerðir. Samningslínur, reikningstillögur, reiknin
 
 ![Lýsingar reikningaaðgerða á aðgerðasíðunni](/img/guides/is-is/subscription-billing-setup-operations.png)
 
-## Gjaldmiðill samnings
+## Gjaldmiðill samnings {#contract-currency}
 
 Ekki er hægt að breyta **Gjaldmiðilskóði** á áskriftarsamningum viðskiptamanna og lánardrottna með venjulegri breytingu í gegnum aðstoðarmann. Breyttu gjaldmiðlinum á spjaldi áskriftarsamnings í Business Central, þar sem hægt er að skrá og yfirfara gengið. Gengisuppfærsla í gegnum Bifröst endurreiknar samningslínur í þeim gjaldmiðli sem fyrir er; hún velur ekki annan gjaldmiðil samnings. Yfirfarðu upphæðir samningsins og línanna eftir breytinguna.
 

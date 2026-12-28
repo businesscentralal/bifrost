@@ -205,7 +205,7 @@ haldið áfram innan marka sem þú hefur valið, án þess að bíða eftir að
 Hér er engin manneskja spurð; sjá [Bíða eftir staðfestingu](#wait-for-confirmation) til að láta manneskju
 staðfesta.
 
-1. Láttu aðstoðarmanninn stilla beiðni skrefsins (tegund **Skilaboð**) þannig að hún staðfesti út frá
+1. Láttu aðstoðarmanninn stilla beiðni skrefsins (gerð **Skilaboð**) þannig að hún staðfesti út frá
    forskoðun sinni. **Hámarksfjöldi** einn og sér kveikir ekki á þessari hegðun. Aðstoðarmaðurinn getur
    lesið kröfur uppsettu aðgerðarinnar í lifandi hjálp Bifröst.
 2. Settu í **Hámarksfjöldi** það mesta sem skrefið má staðfesta sjálft. Gildið verður að vera jákvæð heiltala.

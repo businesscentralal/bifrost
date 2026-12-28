@@ -78,7 +78,8 @@ Start with the [setup guide](usage/setup.md), then follow [Billing proposals and
   people. A vendor invoice is posted only with the vendor's own invoice number.
 - **Undo only before posting.** A billing run's proposal and documents can be removed while nothing
   is posted. A posted invoice is cancelled or corrected with the standard Business Central actions.
-- **Changing a contract's currency happens on the contract.** An assistant cannot change the
+- **Changing a contract's currency happens on the contract.** Outside
+  [Setup Mode](/subscription-billing/usage/setup/#contract-currency), an assistant cannot change the
   currency of a subscription contract through the general data operations; it updates the exchange
   rates on the contract's lines instead.
 - **Deferral release posts to the general ledger, for every contract, up to the work date.** The
