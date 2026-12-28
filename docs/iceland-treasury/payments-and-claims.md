@@ -85,6 +85,8 @@ bank until it is paid, and where you see each step in Business Central.
     another payment of the same request is the reason, the refusal names that payment: remove one of the
     two, or lower the amounts to what is owed.
   - A payment with the status **Error**, **Cancelled** or **Removed at bank** does not stop a new one.
+  - When the bank's answer to a payment request did not reach you, for example because the call timed
+    out, look in the online bank before you send the request again.
   - When the bank has paid an entry and the posting of that payment was reversed afterwards, a new
     payment is refused, and a person decides what is owed.
 - **Foreign payments need a Central Bank category key** (*flokkunarlykill*) for each payment, which

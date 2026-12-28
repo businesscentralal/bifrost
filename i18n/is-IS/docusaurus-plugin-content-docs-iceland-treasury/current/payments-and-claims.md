@@ -86,6 +86,8 @@ bankans þar til hún er greidd, og hvar þú sérð hvert skref í Business Cen
     Þegar önnur greiðsla í sömu beiðni er ástæðan kemur sú greiðsla fram í höfnuninni: fjarlægðu aðra
     þeirra eða lækkaðu upphæðirnar í það sem er útistandandi.
   - Greiðsla með stöðuna **Villa**, **Eytt** eða **Fjarlægð í banka** stöðvar ekki nýja greiðslu.
+  - Ef svar bankans við greiðslubeiðni barst þér ekki, til dæmis vegna þess að kallið rann út á tíma,
+    skaltu líta í netbankann áður en þú sendir beiðnina aftur.
   - Þegar bankinn hefur greitt færslu og bókun þeirrar greiðslu var bakfærð eftir það er nýrri greiðslu
     hafnað og manneskja ákveður hvað er útistandandi.
 - **Erlendar greiðslur þurfa flokkunarlykil Seðlabankans** fyrir hverja greiðslu, sem segir Seðlabanka
