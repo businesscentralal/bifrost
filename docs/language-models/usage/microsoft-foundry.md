@@ -55,21 +55,65 @@ model you deploy.
    region. **Global Standard** is a Global type, not the same as **Standard**.
 4. Check that the model you want is offered in that region with that deployment type. Not every model is.
 
+## Deploy the model {#deploy-the-model}
+
+You do this in Azure, before anything is entered in Business Central. Microsoft's pages describe each
+step and name the Azure roles you need.
+
+1. Create the Foundry resource and a project in the region you chose. See
+   [Quickstart: Set up Microsoft Foundry resources](https://learn.microsoft.com/en-us/azure/foundry/tutorials/quickstart-create-foundry-resources).
+2. Deploy the model in the Foundry portal. See
+   [Deploy Microsoft Foundry Models in the Foundry portal](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/deploy-foundry-models).
+   On the model's page, choose **Deploy > Custom settings**, not **Default settings**, and check the
+   deployment type before you deploy. The deployment type decides where prompts and answers are
+   processed, and the example on Microsoft's page uses Global Standard.
+3. Note the name of the deployment. By default it is the name of the model, and you can change it.
+   Requests are sent to a deployment by its name, so this is the name Bifröst needs.
+
+[Endpoints for Microsoft Foundry Models](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/endpoints)
+explains the addresses and the keys of a resource.
+
+This page is about models that answer on the Azure OpenAI address of the resource. Claude models in
+Foundry are called on another address, in another format; see
+[Deploy and use Claude models in Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-claude).
+The provider **Azure OpenAI** in Bifröst is not made for them.
+
+## Where to find the values {#where-to-find-the-values}
+
+| Field in Bifröst | What to enter | Where you find it |
+|---|---|---|
+| **Base URL** | `https://<resource-name>.openai.azure.com`, with the name of your Foundry resource and nothing after it | The name of the resource is shown in the Azure portal |
+| **Model** | The name of the deployment. It is not the name of the model if you changed it | Foundry portal: **Build > Models** |
+| The key, with **Set Shared API Key** | A key of the resource | Foundry portal: **Build > Models**, the detail page of the deployment. Or the Azure portal: the Foundry resource, **Resource Management > Keys and Endpoint** (see [Create a Foundry resource](https://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource)) |
+
+Two addresses that look right and are not:
+
+- **The project endpoint**, `https://<resource-name>.services.ai.azure.com/api/projects/<project-name>`.
+  Microsoft's quickstart tells you to copy it for use in code. Do not enter it in **Base URL**.
+- **An address that ends in `/openai/v1/`.** Bifröst adds the path itself, so enter the address without
+  it.
+
 ## Connect it to Bifröst
 
 1. In Business Central, open **Language Models** and choose **New**. See
    [Set up language models](./model-setup.md#add-a-language-model).
 2. Choose the **Chat Provider** **Azure OpenAI**.
 3. In **Base URL**, enter the address of your Foundry resource. In **Model**, enter the name of your
-   deployment.
-4. Leave **Chat Path** empty unless your deployment uses another endpoint. For a model on the Responses
-   API, enter the path that ends in `/responses`, with its API version. Microsoft then stores the request
-   and the answer in your resource, by default for 30 days. See the
+   deployment. See [Where to find the values](#where-to-find-the-values).
+4. Leave **Chat Path** and **Models Path** empty. The card marks both as fields to fill in for this
+   provider, but both are optional. With an empty **Chat Path**, Bifröst calls the chat completions
+   endpoint of your deployment. **Models Path** is only for the lookup in **Model**; without it you type
+   the name of the deployment. See the
    [language model card](/help/language-models/bifrost-lang-model-card/).
-5. Choose **Set Shared API Key** and enter a key of the resource. The key is kept in Bifröst's secret
+5. Only for a model on the Responses API: enter `/openai/v1/responses` in **Chat Path**. This is the
+   path Microsoft documents now, and it takes no API version. Microsoft then stores the request and the
+   answer in your resource, by default for 30 days.
+6. Choose **Set Shared API Key** and enter a key of the resource. The key is kept in Bifröst's secret
    store and is never shown.
-6. Choose **Test Connection**, then **Try It** with a test question that holds no sensitive data.
-7. Assign the model to the users who chat, and name it in the playbook steps that should use it.
+7. Choose **Test Connection**, then **Try It** with a test question that holds no sensitive data.
+   **Try It** opens a chat with this model and sends your question to the deployment, so an answer
+   shows that the address, the name of the deployment and the key are right.
+8. Assign the model to the users who chat, and name it in the playbook steps that should use it.
 
 :::tip[Example prompt]
 
@@ -77,8 +121,11 @@ model you deploy.
 
 :::
 
-Keep the key in as few hands as possible, rotate it in Azure on your own schedule, and set a spending
-limit or an alert on the resource.
+**Bifröst signs in with an API key.** For production workloads Microsoft recommends keyless sign-in
+with Microsoft Entra ID, because a key gives full access to the resource and has to be rotated by hand.
+Bifröst does not sign in to the model with Microsoft Entra ID. So keep the key in as few hands as
+possible, rotate it in Azure on your own schedule, and set a spending limit or an alert on the
+resource.
 
 ## Next steps
 
