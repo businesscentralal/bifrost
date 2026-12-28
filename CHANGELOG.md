@@ -1,7 +1,7 @@
 # Changelog
 
 ## [Unreleased]
-- Subscription Billing, user scenario 10, overview, setup guide and setup help, English and Icelandic (Refs #795): the permission scenario names the permission sets of its test user; a user who already has execute on all codeunits is not stopped by the absence of `BIFROST SubBil ori`, posting still needs `BIFROST SubPost ori`, and an administrator stops such a user in **Disabled Message Types** on the user's Bifröst group. No new object IDs.
+- Subscription Billing, overview, setup guide and setup help, English and Icelandic (Refs #795): a user who already has execute on all codeunits can run the operations without `BIFROST SubBil ori`, posting billing documents still needs `BIFROST SubPost ori`, and an administrator stops such a user in **Disabled Message Types** on the user's Bifröst group. No new object IDs.
 - Site, both languages: on a narrow screen a chart keeps its own size and scrolls sideways inside its own frame, so the text in it stays readable on a phone. The page itself does not scroll sideways.
 - CSP, permission recording guide, help and overview, English and Icelandic: the user who records needs the permission set `BIFROST CSPRec ori`, and a support or CSP user prepares the proposal. No new object IDs.
 - Orchestrator, English and Icelandic: a new guide, *Transform data in a playbook*, with a flow chart, how to set up a Transform step and use its result, worked examples (amounts, lists, look-ups, dates, text, an Icelandic vehicle registration number, the answer of a language model, XML, formats, defaults), and what stops a run. The registration number example is also in the help of the playbook card. The overview, the other playbook guides and the Playbooks page link to it. No new object IDs.

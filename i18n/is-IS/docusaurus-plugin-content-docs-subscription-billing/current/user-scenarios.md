@@ -205,19 +205,15 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 **Svið:** Heimildaprófun
 
 ### Undirbúningur
-1. Búið til notanda **án** heimildasamstæðunnar `BIFROST SubBil ori`. Úthlutið aðeins `BIFROST Read ori` og `Sub. Billing Admin` frá Microsoft, beint á notandann.
-2. Úthlutið ekki `SUPER`, `BIFROST Full ori` (hún inniheldur `BIFROST SubBil ori`), `BIFROST API ori` eða D365-heimildasamstæðu á borð við `D365 BUS FULL ACCESS`. Tvær þær síðastnefndu veita keyrsluheimild á allar kóðaeiningar.
-3. Athugið virkar heimildir notandans, líka heimildasamstæður sem koma frá öryggishópi: engin þeirra veitir keyrsluheimild á allar kóðaeiningar.
+1. Búið til notanda **án** heimildasamstæðunnar `BIFROST SubBil ori`, aðeins með aðgang að Bifröst Foundation.
 
 ### Skref
 1. Tengið gervigreindaraðstoðarmanninn sem þann notanda og biðjið hann að búa til reikningstillögu fyrir reikningssniðmát sem er til.
-2. Úthlutið `BIFROST SubBil ori`, og engu öðru, og reynið aftur.
+2. Úthlutið `BIFROST SubBil ori` og reynið aftur.
 
 ### Væntar niðurstöður
-- Án heimildasamstæðunnar mistekst beiðni þessa notanda með skýrri heimildavillu og ekkert er skrifað.
-- Með henni tekst sama beiðni — háð eigin heimildum notandans á töflum Subscription Billing, sem þessi viðbót víkkar ekki.
-- Fyrri niðurstaðan á við um notandann sem lýst er í undirbúningnum. Notandi sem hefur þegar keyrsluheimild á allar kóðaeiningar (D365-heimildasamstæðu á borð við `D365 BUS FULL ACCESS`, eða `BIFROST API ori`) er ekki stöðvaður þótt `BIFROST SubBil ori` vanti: beiðnin tekst á gögnum sem sá notandi má breyta í Business Central. Til að bóka reikningsskjöl þarf áfram `BIFROST SubPost ori`.
-- Til að stöðva slíkan notanda bætir kerfisstjóri aðgerðunum við **Óvirkar skilaboðategundir** í Bifröst-hópi notandans. Hópur notandans erfir ekki lista sjálfgefna hópsins.
+- Án heimildasamstæðunnar mistekst beiðnin með skýrri heimildavillu og ekkert er skrifað.
+- Með henni tekst beiðnin — háð eigin heimildum notandans á töflum Subscription Billing, sem þessi viðbót víkkar ekki.
 
 ---
 

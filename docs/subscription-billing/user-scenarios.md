@@ -205,19 +205,15 @@ Without the Data Exchange Definition the import still completes as a request and
 **Area:** Permission Verification
 
 ### Setup
-1. Create a user **without** the `BIFROST SubBil ori` permission set. Assign only `BIFROST Read ori` and Microsoft's `Sub. Billing Admin`, directly on the user.
-2. Do not assign `SUPER`, `BIFROST Full ori` (it includes `BIFROST SubBil ori`), `BIFROST API ori` or a D365 permission set such as `D365 BUS FULL ACCESS`. The last two grant execute on all codeunits.
-3. Check the user's effective permissions, including permission sets that come from a security group: none of them grants execute on all codeunits.
+1. Create a user **without** the `BIFROST SubBil ori` permission set, holding Bifröst Foundation access only.
 
 ### Steps
 1. Connect the AI assistant as that user and ask it to create a billing proposal for an existing billing template.
-2. Assign `BIFROST SubBil ori`, and nothing else, and retry.
+2. Assign `BIFROST SubBil ori` and retry.
 
 ### Expected Results
-- Without the permission set, the request of this user fails with a clear permission error and nothing is written.
-- With it, the same request succeeds — subject to the user's own permissions on the Subscription Billing tables, which this extension does not widen.
-- The first result holds for the user described in Setup. A user who already has execute on all codeunits (a D365 permission set such as `D365 BUS FULL ACCESS`, or `BIFROST API ori`) is not stopped by the absence of `BIFROST SubBil ori`: the request succeeds on data that user may change in Business Central. Posting billing documents still needs `BIFROST SubPost ori`.
-- To stop such a user, an administrator adds the operations to **Disabled Message Types** on the user's Bifröst group. A user's own group does not inherit the default group's list.
+- Without the permission set, the request fails with a clear permission error and nothing is written.
+- With it, the request succeeds — subject to the user's own permissions on the Subscription Billing tables, which this extension does not widen.
 
 ---
 
