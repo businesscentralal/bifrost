@@ -96,6 +96,9 @@ e-mail account in Business Central.
 
 :::
 
+For a report with figures, to yourself or to customers, see
+[Reports by e-mail with a playbook](./reports-by-email.md).
+
 ## 3. Purchase invoices, from inbox to posted {#purchase-invoices}
 
 **What it does.** One small playbook for each stage. Each stage picks up whatever is ready, so a document
@@ -239,5 +242,6 @@ Iceland and Bifröst Subscription Billing.
 
 - [What a playbook needs to work](./what-a-playbook-needs.md)
 - [Build and run playbooks](./playbooks.md)
+- [Reports by e-mail with a playbook: examples](./reports-by-email.md)
 - [Language models in playbooks and Chat](/language-models/usage/models-in-playbooks/)
 - [Import documents (XML, PDF and PNG)](./import-documents.md)
