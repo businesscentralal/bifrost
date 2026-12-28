@@ -42,6 +42,8 @@ Listinn sýnir uppsettar aðgerðir. Samningslínur, reikningstillögur, reiknin
 
 Ekki er hægt að breyta **Gjaldmiðilskóði** á áskriftarsamningum viðskiptamanna og lánardrottna með venjulegri breytingu í gegnum aðstoðarmann. Breyttu gjaldmiðlinum á spjaldi áskriftarsamnings í Business Central, þar sem hægt er að skrá og yfirfara gengið. Gengisuppfærsla í gegnum Bifröst endurreiknar samningslínur í þeim gjaldmiðli sem fyrir er; hún velur ekki annan gjaldmiðil samnings. Yfirfarðu upphæðir samningsins og línanna eftir breytinguna.
 
+[Uppsetningarhamur](/foundation/setup-mode/) er undantekning, ætluð til að flytja samninga inn úr öðru kerfi. Á meðan hann er virkur getur samþykktur aðstoðarmaður skráð gjaldmiðil á samning sem er ekki enn með línur. Skráðu því gjaldmiðilinn fyrst og bættu línunum við á eftir. Á samningi sem er þegar með línur getur aðstoðarmaðurinn aðeins hreinsað gjaldmiðilinn og þá fara línurnar aftur í upphæðir í staðbundnum gjaldmiðli. Breytingu á **Nr. viðskm. sem reikn.færist á** eða **Nr. lánardrottins sem greitt er til** er líka hafnað ef hún myndi setja annan gjaldmiðil á slíkan samning.
+
 :::tip[Dæmi um fyrirmæli]
 „Sýndu reikningsáætlun áskriftarsamningsins sem ég vel án þess að breyta honum.“
 :::
