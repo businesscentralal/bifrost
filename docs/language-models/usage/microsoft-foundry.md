@@ -66,7 +66,7 @@ step and name the Azure roles you need.
    [Deploy Microsoft Foundry Models in the Foundry portal](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/deploy-foundry-models).
    On the model's page, choose **Deploy > Custom settings**, not **Default settings**, and check the
    deployment type before you deploy. The deployment type decides where prompts and answers are
-   processed, and the example on Microsoft's page uses Global Standard.
+   processed, and the model in Microsoft's example supports Global Standard.
 3. Note the name of the deployment. By default it is the name of the model, and you can change it.
    Requests are sent to a deployment by its name, so this is the name Bifröst needs.
 
@@ -110,9 +110,11 @@ Two addresses that look right and are not:
    answer in your resource, by default for 30 days.
 6. Choose **Set Shared API Key** and enter a key of the resource. The key is kept in Bifröst's secret
    store and is never shown.
-7. Choose **Test Connection**, then **Try It** with a test question that holds no sensitive data.
-   **Try It** opens a chat with this model and sends your question to the deployment, so an answer
-   shows that the address, the name of the deployment and the key are right.
+7. Choose **Test Connection**, then **Try It** with a test question that holds no sensitive data. For
+   Azure OpenAI, **Test Connection** checks that an address and a key are entered. **Try It** opens a
+   chat with this model and sends your question to the deployment, so an answer shows that the address,
+   the name of the deployment and the key are right. If you have a personal key for the model, that key
+   is the one tested.
 8. Assign the model to the users who chat, and name it in the playbook steps that should use it.
 
 :::tip[Example prompt]

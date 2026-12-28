@@ -67,7 +67,7 @@ og nefna Azure-hlutverkin sem þarf. Þær eru á ensku.
    [Deploy Microsoft Foundry Models in the Foundry portal](https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/deploy-foundry-models).
    Á síðu líkansins skaltu velja **Deploy > Custom settings**, ekki **Default settings**, og athuga
    gerð uppsetningarinnar áður en þú setur líkanið upp. Gerð uppsetningar ræður því hvar fyrirspurnir
-   og svör eru unnin, og dæmið á síðu Microsoft notar Global Standard.
+   og svör eru unnin, og líkanið í dæmi Microsoft styður Global Standard.
 3. Skráðu hjá þér heiti uppsetningarinnar. Sjálfgefið er það heiti líkansins og þú getur breytt því.
    Beiðnir eru sendar á uppsetningu eftir heiti hennar, svo þetta er heitið sem Bifröst þarf.
 
@@ -87,7 +87,7 @@ Veitandinn **Azure OpenAI** í Bifröst er ekki gerður fyrir þau.
 | **Líkan** | Heiti uppsetningarinnar. Það er ekki heiti líkansins ef þú breyttir því | Foundry-gáttin: **Build > Models** |
 | Lykillinn, með **Setja inn sameiginlegan API-lykil** | Lykill auðlindarinnar | Foundry-gáttin: **Build > Models**, upplýsingasíða uppsetningarinnar. Eða Azure-gáttin: Foundry-auðlindin, **Resource Management > Keys and Endpoint** (sjá [Create a Foundry resource](https://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource)) |
 
-Tvær slóðir sem líta rétt út en eru það ekki:
+Tvær slóðir sem virðast réttar en eru það ekki:
 
 - **Endapunktur verkefnisins**, `https://<resource-name>.services.ai.azure.com/api/projects/<project-name>`.
   Flýtileiðbeiningar Microsoft segja þér að afrita hann til að nota í kóða. Ekki skrá hann í
@@ -113,8 +113,10 @@ Tvær slóðir sem líta rétt út en eru það ekki:
 6. Veldu **Setja inn sameiginlegan API-lykil** og sláðu inn lykil auðlindarinnar. Lykillinn er geymdur í
    leyndarmálageymslu Bifröst og er aldrei sýndur.
 7. Veldu **Prófa tengingu**, og síðan **Prófa** með prófunarspurningu sem inniheldur engin viðkvæm gögn.
-   **Prófa** opnar spjall með þessu líkani og sendir spurninguna þína til uppsetningarinnar, svo svar
-   sýnir að slóðin, heiti uppsetningarinnar og lykillinn eru rétt.
+   Fyrir Azure OpenAI athugar **Prófa tengingu** hvort slóð og lykill hafi verið skráð. **Prófa** opnar
+   spjall með þessu líkani og sendir spurninguna þína til uppsetningarinnar, svo svar sýnir að slóðin,
+   heiti uppsetningarinnar og lykillinn eru rétt. Ef þú átt persónulegan lykil fyrir líkanið er það
+   lykillinn sem er prófaður.
 8. Úthlutaðu líkaninu til notendanna sem spjalla, og nefndu það í keðjuskrefunum sem eiga að nota það.
 
 :::tip[Dæmi um fyrirmæli]
