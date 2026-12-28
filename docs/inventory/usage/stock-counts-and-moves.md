@@ -68,6 +68,17 @@ separately. Check the locations and warehouse requirements before using it to mo
 
 ![A posted transfer receipt](/img/guides/en-us/inventory-stock-counts-and-moves-posted-transfer.png)
 
+### Create many lines from a staged file
+
+For large transfers, the integration can send a staged JSON file instead of the lines themselves. One call then creates the transfer order and all its lines. Each record names the line fields it sets, including extension fields and dimensions. Every record is checked before the order is created. If one record is refused, nothing is created, no document number is used and the file is kept. After a successful call the file is deleted, so it cannot create the same order twice. The created lines can also be returned as a staged file.
+
+- State the item and the quantity in every record.
+- The locations and the direct transfer choice come from the order, not from the file.
+- Quantities that only posting or a calculation fills in, such as shipped and received quantities, cannot be set from the file.
+- If Business Central stops the creation after the checks, the order and its lines are not created. A number series that allows gaps can then have used one number.
+
+There is no fixed limit on the number of records, but large orders take longer to create.
+
 ## Review reservations and availability
 
 1. Open the sales, purchase, transfer or assembly line you want to investigate and choose its
