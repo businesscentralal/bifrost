@@ -473,11 +473,11 @@ a.bifrostCard:focus-visible,
    sets the chart's natural width as an inline max-width, which caps the width below. */
 .docusaurus-mermaid-container {
   overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
 }
 
-@media (max-width: 996px) {
-  .docusaurus-mermaid-container > svg {
+/* Screen only: paper cannot scroll, so a printed chart is still scaled to fit. */
+@media screen and (max-width: 996px) {
+  .docusaurus-mermaid-container > svg[width='100%'] {
     width: 3000px;
   }
 }
