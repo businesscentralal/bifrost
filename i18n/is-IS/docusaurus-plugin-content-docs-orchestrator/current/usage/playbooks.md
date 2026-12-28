@@ -24,11 +24,11 @@ Hér lærirðu að setja endurtekið verk í Business Central upp sem keðju og 
 3. Veldu skrefið og opnaðu inntak þess úr **Sniðmát beiðni**. Yfirfarðu það eða breyttu því í ritlinum. Valið skref ræður því hvaða sniðmát og skilyrði birtast.
 4. Stilltu næsta skref við árangur og mistök. Númerið núll lýkur þeirri leið. Yfirfarðu báðar leiðir áður en þú keyrir keðjuna.
 5. Ef skref endurtekur aðgerð fyrir niðurstöður fyrra skrefs skaltu athuga hvaða skref leggur til safnið og hvort villa í einu atriði eigi að stöðva keyrsluna.
-6. Ef seinna skref les gildi úr svari þessa skrefs skaltu biðja aðstoðarmanninn að láta skrefið geyma gildið. Hvað skref geymir er ekki stillt á spjaldinu; sjá [Nota niðurstöðuna í síðara skrefi](./transform-data.md#use-the-result).
+6. Ef síðara skref les gildi úr svari þessa skrefs skaltu biðja aðstoðarmanninn að láta skrefið geyma gildið. Hvað skref geymir er ekki stillt á spjaldinu; sjá [Nota niðurstöðuna í síðara skrefi](./transform-data.md#use-the-result).
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Láttu skref 10 í keðjunni GUIDE-CLAIM geyma viðskiptamannsnúmerið fyrir seinni skref, sannreyndu svo keðjuna og segðu mér hvað kemur fram.“
+   „Láttu skref 10 í keðjunni GUIDE-CLAIM geyma viðskiptamannsnúmerið fyrir síðari skref, sannreyndu svo keðjuna og segðu mér hvað kemur fram.“
 
    :::
 

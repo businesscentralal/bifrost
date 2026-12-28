@@ -73,7 +73,7 @@ settu lesskref á undan henni. Dæmi eru í [Umbreyta gögnum í keðju](./trans
   ræst með.
 - Fyrra skrefið þarf að geyma gildi sem seinna skref les. Hvað skref geymir er ekki stillt á spjaldinu:
   biddu aðstoðarmanninn að láta skrefið geyma gildin sem þú þarft. **Sannreyna** segir frá seinna skrefi
-  sem les gildi sem skrefið geymir ekki.
+  sem les gildi sem skrefið geymir ekki. Ekki þarf að geyma lista sem seinna skref endurtekur sig yfir.
 
   :::tip[Dæmi um fyrirmæli]
 
