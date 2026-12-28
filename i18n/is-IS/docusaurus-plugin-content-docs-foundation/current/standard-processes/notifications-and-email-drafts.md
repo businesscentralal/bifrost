@@ -53,7 +53,7 @@ Sjá almennar aðgangskröfur í [Heimildum](/documentation/end-customers/permis
 
 ![Samþykktartilkynning sýnir efni, meginmál og aðgerðina Sýna tengda færslu; notandakenni eru hulin.](/img/guides/is-is/notifications-and-email-drafts-note-card.png)
 
-Það að lesa tilkynningu, opna spjaldið eða merkja hana sem lesna samþykkir ekki skjalið. Notaðu samþykktarferli skjalsins til að samþykkja, hafna eða úthluta beiðninni öðrum.
+Það að lesa tilkynningu, opna spjaldið eða merkja hana sem lesna samþykkir ekki skjalið. Notaðu samþykktarferli skjalsins til að samþykkja beiðnina, hafna henni eða framselja hana öðrum.
 
 ### Haltu samtalinu áfram {#continue-the-conversation}
 

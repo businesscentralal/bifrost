@@ -143,7 +143,7 @@ Skrifaðu athugasemd um það sem þarf að leiðrétta. Fyrir Bifröst-beiðni 
 
 ### Framselja samþykkt {#delegate}
 
-Framseldu opna færslu öðrum samþykkjanda ef annar á að afgreiða hana. Nýi samþykkjandinn þarf að vera skráður á síðunni **Notandauppsetning samþykktar**. Endurnýjaðu færsluna og athugaðu að **Kenni samþykkjanda** vísi nú á þann notanda. Framsalið breytir ábyrgð á afgreiðslunni; hún samþykkir hvorki skjalið né gefur það út.
+Framseldu opna færslu öðrum samþykkjanda ef annar á að afgreiða hana. Nýi samþykkjandinn þarf að vera skráður á síðunni **Notandauppsetning samþykktar**. Endurnýjaðu færsluna og athugaðu að **Kenni samþykkjanda** vísi nú á þann notanda. Framsalið breytir ábyrgð á afgreiðslunni; það samþykkir hvorki skjalið né gefur það út.
 
 Í samhliða dæminu hér að ofan er fyrsta línan hjá W8A299-A. Eftir framsal sér W8A299-FIN um sömu opnu færsluna; önnur línan er óbreytt.
 
@@ -173,7 +173,7 @@ Samþykktarfærslur Business Central sýna notendur, fjárhæðir og ákvarðani
 „Sýndu samþykktarferil reiknings W8A299-PHONE og hverjir eiga að samþykkja hann.“
 :::
 
-Sama eftirfylgni á við þegar þú notar Samþykkja eða Hafna á venjulegum síðum Business Central. Fyrir Bifröst-beiðni utan hefðbundins verkflæðis gefur Samþykkja skjalið út þegar það er að fullu samþykkt, og Hafna opnar skjalið aftur og afturkallar þær færslur sömu beiðni sem eftir eru. Úthlutun getur sent nýjum samþykkjanda tilkynningu þegar tilkynningaraðferð hans er Bifrost. Færslum sem tilheyra hefðbundnu verkflæði er ekki fylgt eftir.
+Sama eftirfylgni á við þegar þú notar Samþykkja eða Hafna á venjulegum síðum Business Central. Fyrir Bifröst-beiðni utan hefðbundins verkflæðis gefur Samþykkja skjalið út þegar það er að fullu samþykkt, og Hafna opnar skjalið aftur og afturkallar þær færslur sömu beiðni sem eftir eru. Framsal getur sent nýjum samþykkjanda tilkynningu þegar tilkynningaraðferð hans er Bifrost. Færslum sem tilheyra hefðbundnu verkflæði er ekki fylgt eftir.
 
 Eftir bókun geturðu skoðað ákvarðanir í bókuðum samþykktarfærslum við hlið bókaða skjalsins. Vísaðu einnig til upprunalegu samþykktarbeiðninnar þegar þú biður aðstoðarmanninn um samhengi fyrri beiðni. Samþykktarskráin kemur ekki í stað þess að athuga núverandi stöðu skjalsins.
 
