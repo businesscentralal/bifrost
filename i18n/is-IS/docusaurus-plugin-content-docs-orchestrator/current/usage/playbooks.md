@@ -133,6 +133,8 @@ Aðeins notandinn sem ræsti keyrsluna getur staðfest hana. Sá notandi getur l
 
 Um skýrslu sem tímasett keðja býr til og sendir í tölvupósti, sjá [Skýrslur í tölvupósti með keðju](./reports-by-email.md).
 
+Keðja getur líka ræst þegar eitthvað gerist í Business Central, til dæmis þegar skjal er bókað eða færsla breytist. Sjá [Ræsa keðju þegar eitthvað gerist](./playbook-events.md).
+
 Tímasett keyrsla notar heimildir notandans sem keyrir vinnsluröðina. Ef keðjan þarf skýrslustillingar eða tilkynningar skaltu undirbúa [forstillingar og tilkynningar](./notifications-and-credentials.md) fyrir þann notanda áður en hún er tímasett.
 
 ## Viðhalda keðju fyrir næstu keyrslu {#maintain-playbook}

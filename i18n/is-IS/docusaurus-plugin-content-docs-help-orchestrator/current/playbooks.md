@@ -10,7 +10,7 @@ Opnaðu **Bifröst > Uppsetning > Uppsetning Bifröst stjórnanda** til að stil
 **Keðja** er fast ferli sem Bifröst stjórnandi keyrir skref fyrir skref. Hvert skref kallar annaðhvort á
 Bifröst-aðgerð í Business Central eða umbreytir gögnum á staðnum. Niðurstaða skrefs getur fyllt út inntak síðara skrefs,
 og skref getur verið endurtekið fyrir hvert stak í fylki eða ráðið hvaða skref keyrir næst. Keðja getur keyrt þegar þú velur **Keyra
-núna**, eftir tímaáætlun, eða þegar aðstoðarmaður eða annað kerfi biður um það.
+núna**, eftir tímaáætlun, þegar aðstoðarmaður eða annað kerfi biður um það, eða þegar [atburður](#playbook-events) verður.
 
 **Bifröst keðjur** sýnir keðjur fyrirtækisins ásamt niðurstöðu síðustu keyrslu þeirra. Listinn er opnaður
 af [Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/). Veldu **Nýtt**, eða opnaðu
@@ -37,9 +37,7 @@ Afritunaráætlun hefur verið aflögð. Leiðsögn í hana og myndun keðju haf
 
 ## Keðjuatburðir {#playbook-events}
 
-Þessi virkni er ekki enn komin í útgáfuna á Microsoft AppSource.
-
-Lína á síðunni **Keðjuatburðir Bifrastar** ræsir keðju þegar atburður verður í öðru forriti.
+Lína á síðunni **Keðjuatburðir Bifrastar** ræsir keðju þegar atburður verður: skjal er bókað, gefið út eða sent, samþykktar er óskað, færsla breytist eða vefkrókur berst. Leiðbeiningarnar [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/) telja atburðina upp og sýna dæmi.
 
 ### Uppsetning línu {#set-up-a-line}
 
