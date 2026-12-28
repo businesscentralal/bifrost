@@ -132,3 +132,4 @@ hefðbundnar vinnsluraðaheimildir Business Central.
 - [Keðjur í daglegri notkun: dæmi](./usage/playbooks-in-daily-use.md)
 - [Skýrslur í tölvupósti með keðju: dæmi](./usage/reports-by-email.md)
 - [Ræsa keðju þegar eitthvað gerist](./usage/playbook-events.md)
+- [Umbreyta gögnum í keðju](./usage/transform-data.md)

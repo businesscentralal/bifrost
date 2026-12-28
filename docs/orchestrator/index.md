@@ -131,3 +131,4 @@ standard Business Central job queue permissions.
 - [Playbooks in daily use: examples](./usage/playbooks-in-daily-use.md)
 - [Reports by e-mail with a playbook: examples](./usage/reports-by-email.md)
 - [Start a playbook when something happens](./usage/playbook-events.md)
+- [Transform data in a playbook](./usage/transform-data.md)

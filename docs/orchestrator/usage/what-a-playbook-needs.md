@@ -65,7 +65,7 @@ flowchart LR
 | **Act** | A step calls an operation that creates, changes, posts or sends | Yes |
 
 A transform works on the data the run has already collected. It cannot read from Business Central; put a
-read step before it.
+read step before it. For worked examples, see [Transform data in a playbook](./transform-data.md).
 
 ## Pass data between steps
 

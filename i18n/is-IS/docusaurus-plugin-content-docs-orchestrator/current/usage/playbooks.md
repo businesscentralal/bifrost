@@ -26,7 +26,7 @@ Hér lærirðu að setja endurtekið verk í Business Central upp sem keðju og 
 5. Ef skref endurtekur aðgerð fyrir niðurstöður fyrra skrefs skaltu athuga hvaða skref leggur til safnið og hvort villa í einu atriði eigi að stöðva keyrsluna.
 6. Gerðu ókláruð skref óvirk svo þau keyri ekki. Yfirfarðu áhrif þess á leiðina sem eftir stendur.
 
-Skref af tegundinni **Aðgerð** lítur á ósatt árangursskilyrði sem villu. Fyrir **Athugun** er það svar sem velur framhaldsleið. Umbreyting undirbýr gögn fyrir síðari skref í stað þess að skrifa í færslur Business Central. Sjá nánar [Keðjuskref](/help/orchestrator/playbook-steps/), [Ritil keðjusniðmáts](/help/orchestrator/playbook-template-editor/) og [Sniðmát beiðni](/help/orchestrator/playbook-step-template-fact-box/).
+Skref af tegundinni **Aðgerð** lítur á ósatt árangursskilyrði sem villu. Fyrir **Athugun** er það svar sem velur framhaldsleið. Umbreyting undirbýr gögn fyrir síðari skref í stað þess að skrifa í færslur Business Central; sjá [Umbreyta gögnum í keðju](./transform-data.md). Sjá nánar [Keðjuskref](/help/orchestrator/playbook-steps/), [Ritil keðjusniðmáts](/help/orchestrator/playbook-template-editor/) og [Sniðmát beiðni](/help/orchestrator/playbook-step-template-fact-box/).
 
 Hver keyrsla veit líka af fyrri keyrslu keðjunnar og síðustu vel heppnuðu keyrslu hennar: hvort þær tókust og hvenær þær hófust og lauk. Skref getur notað þetta til að vinna aðeins með það sem hefur breyst frá síðustu vel heppnuðu keyrslu. Notaðu upphaf þeirrar keyrslu sem viðmið, svo færslur sem breyttust á meðan hún vann gleymist ekki, og gættu þess að skrefið þoli að sjá sömu færslu tvisvar. Fyrsta keyrslan hefur enga fyrri keyrslu til samanburðar, svo gefðu keðjunni leið sem hleður öllu í þeirri keyrslu.
 
