@@ -21,7 +21,7 @@ Opnaðu spjaldið af listanum [Bifröst keðjur](/help/orchestrator/playbooks/).
 
 ## Skref {#steps}
 
-Hlutinn **Skref** sýnir skrefin í þeirri röð sem þau keyra. Veldu **Skilaboð** í **Tegund skrefs** til að kalla á
+Hlutinn **Skref** sýnir skrefin í þeirri röð sem þau keyra. Veldu **Skilaboð** í **Gerð skrefs** til að kalla á
 aðgerð (dálkurinn **Skilaboðagerð**) eða **Umbreyting** til að undirbúa gögn á staðnum. Fyrir hvert skref velur þú hvort það endurtaki sig fyrir hvert stak í fylki úr fyrra skrefi,
 hvort það sé athugun eða aðgerð, og hvaða skref tekur við eftir árangur og eftir misbrest. Skref sem
 endurtaka sig yfir fylki eru inndregin og óvirk skref eru dempuð. Dálkurinn **Síðasta keyrsla** sýnir

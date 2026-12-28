@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Orchestrator help, English and Icelandic: the Playbook Steps help describes the step kind **Stop with error** and the field **Error Text**. Icelandic only: the field Step Kind is called **Gerð skrefs**, as the app shows it, on the help pages and in the playbook guide. No new object IDs.
 - Document approvals guide, Icelandic only: delegating an approval entry is "framselja" throughout, as in the heading of that section, and the approval administrator is "samþykktastjórnandi". No English page changes. No new object IDs.
 - Attachments, help of Bifrost Storage Setup, English and Icelandic: a connection that attachments keep their content in cannot be deleted and its code cannot be changed; restore or delete those attachments first. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic, and the 28.0.3 release notes: an invoice response, and an order response in IS e-reikningur BII1, need no currency. No new object IDs.

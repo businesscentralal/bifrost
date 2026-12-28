@@ -20,11 +20,12 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Texti staðfestingar** | Í skrefi af tegundinni **Bíða eftir staðfestingu**: skýringin sem birtist undir titlinum. |
 | **Skrár til staðfestingar** | Í skrefi af tegundinni **Bíða eftir staðfestingu**: skrárnar sem eru geymdar með keyrslunni meðan hún bíður, sem slóðir í vinnusvæðinu, aðskildar með kommum. |
 | **Rennur út eftir (klst.)** | Í skrefi af tegundinni **Bíða eftir staðfestingu**: hve lengi keyrslan bíður eftir svari, frá 1 upp í 720 klukkustundir (30 daga). Sjálfgefið er 24. |
-| **Tegund skrefs** (Skilaboð, Umbreyting eða Bíða eftir staðfestingu) | **Skilaboð** kallar á Bifröst-aðgerð. **Umbreyting** undirbýr gögn staðbundið með hlutanum **Reitaumbreytingar** á spjaldinu. **Bíða eftir staðfestingu** stöðvar keyrsluna þar til sá sem ræsti hana hefur staðfest það sem keðjan undirbjó; sjá [Bíða eftir staðfestingu](#wait-for-confirmation). Ef **Umbreyting** eða **Bíða eftir staðfestingu** er valin hreinsast **Skilaboðagerð**. |
+| **Gerð skrefs** | **Skilaboð** kallar á Bifröst-aðgerð. **Umbreyting** undirbýr gögn staðbundið með hlutanum **Reitaumbreytingar** á spjaldinu. **Stöðva með villu** lýkur keyrslunni strax sem misheppnaðri, með textanum í **Villutexti**; ekkert síðara skref keyrir og skref sem þegar hafa keyrt eru ekki afturkölluð. **Bíða eftir staðfestingu** stöðvar keyrsluna þar til sá sem ræsti hana hefur staðfest það sem keðjan undirbjó; sjá [Bíða eftir staðfestingu](#wait-for-confirmation). Ef **Umbreyting**, **Stöðva með villu** eða **Bíða eftir staðfestingu** er valin hreinsast **Skilaboðagerð**. |
+| **Villutexti** | Í skrefinu **Stöðva með villu**: villan sem keyrslunni lýkur með. Textinn getur vísað í beiðnina og í svör fyrri skrefa á sama hátt og sniðmát beiðni. Skrefið kallar ekki á aðgerð. Láttu **Næsta skref (misbrestur)** í skrefi af tegundinni **Athugun** vísa á það, eða settu á það skilyrði af tegundinni **Upphaf**, svo að það keyri aðeins þegar keyrslan á að stöðvast. |
 | **Skilaboðagerð** | Aðgerðin sem skref af tegundinni **Skilaboð** keyrir. Aðgerðirnar sem eru uppsettar í Business Central eru taldar upp á síðunni **Bifröst-skilaboðagerðir**. |
 | **Slóð fylkis til ítrunar** | JSON-slóð að fylki í svari fyrra skrefs. Skrefið keyrir þá einu sinni fyrir hvern hlut. Skildu eftir autt fyrir eitt kall. |
 | **Upprunaskref ítrunar** | Fyrra skrefið sem inniheldur fylkið í svari sínu. |
-| **Tegund skrefs** (Aðgerð eða Athugun) | **Aðgerð**: ósatt árangursskilyrði telst villa. **Athugun**: skilyrðið er einfaldlega svarið og fellir ekki keyrsluna. |
+| **Tegund skrefs** | **Aðgerð**: ósatt árangursskilyrði telst villa. **Athugun**: skilyrðið er einfaldlega svarið og fellir ekki keyrsluna. |
 | **Slóðir samantektar** | Slóðir í svari sem afritast í keyrsluskýrslu þessa skrefs. Hafðu listann stuttan; hann fer í skýrsluna, ekki í síðari skref. |
 | **Hámarksfjöldi** | Hæsti fjöldi sem skrefið má staðfesta sjálfkrafa út frá forskoðun. Settu jákvæða heiltölu þegar beiðnin er stillt til að staðfesta út frá forskoðun sinni; annars er reiturinn hafður auður. Sjá [Staðfesta út frá forskoðun](#confirm-from-a-preview). |
 | **Undanskilja frá stöðu keyrslu** | Heldur skrefinu utan við stöðu keyrslu og skýrslu. Notist fyrir skýrsluskrefin sjálf. |
@@ -41,8 +42,8 @@ Skref af tegundinni **Umbreyting** getur ekki notað síðuskiptingu.
 
 ## Algeng verk {#common-tasks}
 
-- **Bæta við aðgerðarskrefi:** skráðu nýja línu með **Tegund skrefs** stillta á **Skilaboð**, veldu aðgerðina í **Skilaboðagerð** og skrifaðu beiðni hennar í upplýsingareitinn **Sniðmát beiðni**.
-- **Undirbúa gögn fyrir síðara skref:** veldu **Umbreyting** í **Tegund skrefs**, breyttu inntaki skrefsins í upplýsingareitnum **Sniðmát beiðni** og bættu við vörpunum í [Reitaumbreytingar](/help/orchestrator/playbook-card/#transform-fields).
+- **Bæta við aðgerðarskrefi:** skráðu nýja línu með **Gerð skrefs** stillta á **Skilaboð**, veldu aðgerðina í **Skilaboðagerð** og skrifaðu beiðni hennar í upplýsingareitinn **Sniðmát beiðni**.
+- **Undirbúa gögn fyrir síðara skref:** veldu **Umbreyting** í **Gerð skrefs**, breyttu inntaki skrefsins í upplýsingareitnum **Sniðmát beiðni** og bættu við vörpunum í [Reitaumbreytingar](/help/orchestrator/playbook-card/#transform-fields).
 - **Greina eftir niðurstöðu:** settu ólík skref í **Næsta skref (árangur)** og **Næsta skref (misbrestur)**, og bættu við árangursskilyrðum ef svar aðgerðarinnar, ekki aðeins það að henni ljúki, á að ráða leiðinni.
 - **Vinna úr lista:** láttu **Upprunaskref ítrunar** og **Slóð fylkis til ítrunar** vísa á fylkið sem fyrra skref skilaði.
 - **Prófa breytingu:** veldu **Keyra núna** á spjaldinu og skoðaðu dálkinn **Síðasta keyrsla**.
@@ -78,7 +79,7 @@ Keðja getur undirbúið verk sitt, stöðvast og haldið fyrst áfram þegar s�
 sem hún undirbjó og staðfest það. Settu slíkt skref á undan skrefunum sem senda, bóka eða eyða.
 
 1. Hafðu skrefin sem lesa og undirbúa fremst.
-2. Bættu við línu með **Tegund skrefs** stillta á **Bíða eftir staðfestingu**. Skrefið kallar ekki á
+2. Bættu við línu með **Gerð skrefs** stillta á **Bíða eftir staðfestingu**. Skrefið kallar ekki á
    neina aðgerð.
 3. Skrifaðu **Titill staðfestingar** og **Texti staðfestingar**. Þar sér lesandinn hvað bíður og hvað
    staðfesting setur af stað. Tilvísun í gildi úr fyrra skrefi er fyllt út þegar keyrslan stöðvast á
@@ -225,7 +226,7 @@ skrefsins, ekki um samtölu allra hluta.
 
 Þegar ekki er hægt að skrifa reglu sem síu („er þessi viðskiptamaður rétt uppsettur?“) getur **Athugun** beðið mállíkan um úrskurð (stenst, stenst ekki eða óvíst) og látið líkanið fletta upp gögnum. Líkanið les eingöngu og getur ekki breytt gögnum. Hvað uppflettingin getur og getur ekki er lýst undir [Bifröst mállíkön](/language-models/).
 
-- **Gerð skrefsins:** **Athugun** sem endurtekur sig fyrir hverja færslu fyrra skrefs, þar sem **Upprunaskref ítrunar** og **Slóð fylkis til ítrunar** vísa á færslur þess skrefs. Árangursskilyrðin eru að svarið barst, að svarið passaði við umbeðið form og að úrskurðurinn sé „stenst“.
+- **Uppbygging skrefsins:** **Athugun** sem endurtekur sig fyrir hverja færslu fyrra skrefs, þar sem **Upprunaskref ítrunar** og **Slóð fylkis til ítrunar** vísa á færslur þess skrefs. Árangursskilyrðin eru að svarið barst, að svarið passaði við umbeðið form og að úrskurðurinn sé „stenst“.
 - **Hvað hver niðurstaða þýðir:** „stenst“ þýðir að hluturinn tókst. „Stenst ekki“ eða „óvíst“ þýðir að hluturinn er athugaður og þarfnast athygli: athugunin svaraði nei og keyrslan mistekst ekki. Ef líkanið gat ekki keyrt er hluturinn villa og telst misbrestur keyrslunnar.
 - **Geymdu niðurstöðurnar:** notaðu **Niðurstöðuskráningarslóðir** til að geyma úrskurðinn og athugasemdirnar, og ástæðu þess að keyrsla stöðvaðist, fyrir hvern hlut.
 - **Skýrðu frá fjölda:** taktu fjölda hluta eftir niðurstöðu úr talningu skrefsins í skýrslu keyrslunnar. **Slóðir samantektar** á endurteknu skrefi geyma aðeins síðasta hlutinn.
