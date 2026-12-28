@@ -18,6 +18,13 @@ Central. Opnaðu síðuna frá [Uppsetningu Bifröst viðhengja](/help/attachmen
 Opnaðu línu til að viðhalda henni á [tengingarspjaldinu](/help/attachments/storage-card/). Skráðu
 skráareikning með **Uppsetningarleiðsögn geymslu** á uppsetningarsíðu viðhengja áður en hann er valinn.
 
+## Eyða tengingu eða breyta kóða hennar {#delete-a-connection-or-change-its-code}
+
+Ekki er hægt að eyða tengingu sem viðhengi geyma innihald sitt í og ekki er hægt að breyta reitnum
+**Kóði** á henni. Í skilaboðunum kemur fram hve mörg viðhengi nota tenginguna. Biddu fyrst aðstoðarmanninn að endurheimta
+þau viðhengi, sem færir innihald þeirra aftur í Business Central, eða eyddu þeim. Ef tengingin er óvirk
+skaltu virkja hana áður en viðhengin eru endurheimt.
+
 ## Uppsetningarleiðsögn viðhengja {#attachments-setup-wizard}
 
 Uppsetningarleiðsögn viðhengja opnar einnig þessa hjálp. Hún kannar hvort HTTP-beiðnir séu virkar

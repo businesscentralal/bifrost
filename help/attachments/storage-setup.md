@@ -18,6 +18,13 @@ Open it from [Bifrost Attachments Setup](/help/attachments/attachments-setup/).
 Open a row to maintain it on the [connection card](/help/attachments/storage-card/). Register a file
 account through **Storage Setup Wizard** on the Attachments setup page before selecting it.
 
+## Delete a connection or change its code
+
+A connection that attachments keep their content in cannot be deleted, and its **Code** cannot be
+changed. The message says how many attachments use the connection. First ask your assistant to restore
+those attachments, which brings their content back into Business Central, or delete them. If the
+connection is disabled, enable it before the attachments are restored.
+
 ## Attachments setup wizard
 
 The Attachments setup wizard also opens help here. It checks whether HTTP requests are enabled for
