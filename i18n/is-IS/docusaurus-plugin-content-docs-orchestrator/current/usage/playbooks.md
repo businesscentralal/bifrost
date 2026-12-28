@@ -86,6 +86,14 @@ Sjá [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/), [keyrsluspja
 
 Keðja getur stöðvast eftir að hún hefur undirbúið verk sitt og haldið fyrst áfram þegar sá sem ræsti hana staðfestir. Bættu við skrefi með **Gerð skrefs** stillta á **Bíða eftir staðfestingu** á undan skrefunum sem senda, bóka eða eyða. Sjá [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) um stillingar skrefsins og hvað **Sannreyna** athugar.
 
+```mermaid
+flowchart LR
+  P["Skref lesa og undirbúa"] --> W["Bíður staðfestingar"]
+  W -- "Staðfesta" --> G["Keyrslan heldur áfram í næsta skrefi"]
+  W -- "Hafna" --> R["Hafnað: ekkert síðara skref keyrir"]
+  W -. "ekkert svar áður en tíminn er liðinn" .-> X["Hætt við: ekkert síðara skref keyrir"]
+```
+
 1. Ræstu keðjuna. Keyrslan stöðvast á skrefinu með stöðuna _Bíður staðfestingar_.
 2. Opnaðu **Keyrsluskrá**, veldu yfirlitið **Bíður staðfestingar** og lestu titil og texta keyrslunnar og listann yfir tilbúnar skrár. Biddu aðstoðarmanninn að sýna þér raðirnar í tilbúinni skrá.
 
@@ -103,7 +111,7 @@ Keðja getur stöðvast eftir að hún hefur undirbúið verk sitt og haldið fy
 
    :::
 
-Aðeins notandinn sem ræsti keyrsluna getur staðfest hana. Keyrslu sem enginn svarar áður en tíminn er liðinn er lokað og ekkert síðara skref keyrir.
+Aðeins notandinn sem ræsti keyrsluna getur staðfest hana. Sá notandi getur líka hafnað henni, og það getur einnig notandi með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum**, með **Hafna** í keyrsluskránni. Keyrslu sem enginn svarar áður en tíminn er liðinn er lokað með stöðuna _Hætt við_ og ekkert síðara skref keyrir. Í öllum þremur tilvikum hafa skrefin á undan biðinni keyrt og eru vistuð.
 
 ![Keyrsluupplýsingar keðju með stöðu og talningum](/img/guides/is-is/orchestrator-playbooks-instance.png)
 

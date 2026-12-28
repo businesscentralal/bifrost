@@ -86,6 +86,14 @@ See [execution log](/help/orchestrator/playbook-instances/), [instance card](/he
 
 A playbook can stop after it has prepared its work and go on only when the person who started it confirms. Add a step with **Step Kind** set to **Wait for Confirmation** before the steps that send, post or delete. See [Wait for confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) for the settings of the step and what **Verify** checks.
 
+```mermaid
+flowchart LR
+  P["Steps read and prepare"] --> W["Waiting for Confirmation"]
+  W -- "Confirm" --> G["The run goes on with the next step"]
+  W -- "Reject" --> R["Rejected: no later step runs"]
+  W -. "no answer before the time is up" .-> X["Cancelled: no later step runs"]
+```
+
 1. Start the playbook. The run stops at the step with the status _Waiting for Confirmation_.
 2. Open **Execution Log**, choose the view **Waiting for Confirmation** and read the title, the text and the list of prepared files of the run. Ask your assistant to show you the rows of a prepared file.
 
@@ -103,7 +111,7 @@ A playbook can stop after it has prepared its work and go on only when the perso
 
    :::
 
-Only the user who started the run can confirm it. A run that nobody answers before its time is up is closed, and no later step runs.
+Only the user who started the run can confirm it. That user can also reject it, and so can a user with the permission set **Bifrost Reject Prepared Runs**, with **Reject** in the execution log. A run that nobody answers before its time is up is closed with the status _Cancelled_, and no later step runs. The steps before the wait have run and are saved in all three cases.
 
 ![Playbook execution detail with status and counters](/img/guides/en-us/orchestrator-playbooks-instance.png)
 
