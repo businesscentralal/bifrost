@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Document approvals guide, Icelandic only: delegating an approval entry is "framselja" throughout, as in the heading of that section, and the approval administrator is "samþykktastjórnandi". No English page changes. No new object IDs.
 - Iceland DocEx incoming documents, UBL rendering, English and Icelandic, and the 28.0.3 release notes: an invoice response, and an order response in IS e-reikningur BII1, need no currency. No new object IDs.
 - Document approvals guide, English and Icelandic: the section for administrators advises choosing approvers and delegates whose approval limit covers the amount. No new object IDs.
 - Iceland Treasury, Payments and claims, English and Icelandic: when the bank's answer to a payment request did not arrive, look in the online bank before sending the request again. No new object IDs.
