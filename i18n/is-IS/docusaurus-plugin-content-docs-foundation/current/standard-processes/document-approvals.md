@@ -28,7 +28,7 @@ Biddu kerfisstjóra að yfirfara eftirfarandi:
 |---|---|
 | **Samþykktarstjórnun** | Að senda og afturkalla samþykktarbeiðnir með Bifröst. Við sendingu þarf sendandi einnig heimild til að breyta skjalinu. |
 | **Samþykktarannáll - Lesaðgangur** | Að lesa samþykktarskrá Bifröst, með fyrirvara um aðgang að tengdu skjali. |
-| Tilgreindur samþykkjandi eða notandi merktur **Samþykktastjórnandi** í notandauppsetningu samþykktar | Að samþykkja, hafna eða úthluta opinni færslu á annan notanda. Samþykktarstjórnun eða það að hafa sent beiðnina veitir ekki eitt og sér rétt til að samþykkja hana, en sendandi með Samþykktarstjórnun getur tilgreint sjálfan sig sem samþykkjanda. |
+| Tilgreindur samþykkjandi eða notandi merktur **Samþykktastjórnandi** í notandauppsetningu samþykktar | Að samþykkja eða hafna opinni færslu eða framselja hana öðrum notanda. Samþykktarstjórnun eða það að hafa sent beiðnina veitir ekki eitt og sér rétt til að samþykkja hana, en sendandi með Samþykktarstjórnun getur tilgreint sjálfan sig sem samþykkjanda. |
 
 ![Virkt samþykktarverkflæði innkaupareikninga í verkflæðislistanum.](/img/guides/is-is/document-approvals-workflow.png)
 
@@ -143,7 +143,7 @@ Skrifaðu athugasemd um það sem þarf að leiðrétta. Fyrir Bifröst-beiðni 
 
 ### Framselja samþykkt {#delegate}
 
-Úthlutaðu opinni færslu á annan samþykkjanda ef annar á að afgreiða hana. Nýi samþykkjandinn þarf að vera skráður á síðunni **Notandauppsetning samþykktar**. Endurnýjaðu færsluna og athugaðu að **Kenni samþykkjanda** vísi nú á þann notanda. Úthlutunin breytir ábyrgð á afgreiðslunni; hún samþykkir hvorki skjalið né gefur það út.
+Framseldu opna færslu öðrum samþykkjanda ef annar á að afgreiða hana. Nýi samþykkjandinn þarf að vera skráður á síðunni **Notandauppsetning samþykktar**. Endurnýjaðu færsluna og athugaðu að **Kenni samþykkjanda** vísi nú á þann notanda. Framsalið breytir ábyrgð á afgreiðslunni; það samþykkir hvorki skjalið né gefur það út.
 
 Í samhliða dæminu hér að ofan er fyrsta línan hjá W8A299-A. Eftir framsal sér W8A299-FIN um sömu opnu færsluna; önnur línan er óbreytt.
 
@@ -173,7 +173,7 @@ Samþykktarfærslur Business Central sýna notendur, fjárhæðir og ákvarðani
 „Sýndu samþykktarferil reiknings W8A299-PHONE og hverjir eiga að samþykkja hann.“
 :::
 
-Sama eftirfylgni á við þegar þú notar Samþykkja eða Hafna á venjulegum síðum Business Central. Fyrir Bifröst-beiðni utan hefðbundins verkflæðis gefur Samþykkja skjalið út þegar það er að fullu samþykkt, og Hafna opnar skjalið aftur og afturkallar þær færslur sömu beiðni sem eftir eru. Úthlutun getur sent nýjum samþykkjanda tilkynningu þegar tilkynningaraðferð hans er Bifrost. Færslum sem tilheyra hefðbundnu verkflæði er ekki fylgt eftir.
+Sama eftirfylgni á við þegar þú notar Samþykkja eða Hafna á venjulegum síðum Business Central. Fyrir Bifröst-beiðni utan hefðbundins verkflæðis gefur Samþykkja skjalið út þegar það er að fullu samþykkt, og Hafna opnar skjalið aftur og afturkallar þær færslur sömu beiðni sem eftir eru. Framsal getur sent nýjum samþykkjanda tilkynningu þegar tilkynningaraðferð hans er Bifrost. Færslum sem tilheyra hefðbundnu verkflæði er ekki fylgt eftir.
 
 Eftir bókun geturðu skoðað ákvarðanir í bókuðum samþykktarfærslum við hlið bókaða skjalsins. Vísaðu einnig til upprunalegu samþykktarbeiðninnar þegar þú biður aðstoðarmanninn um samhengi fyrri beiðni. Samþykktarskráin kemur ekki í stað þess að athuga núverandi stöðu skjalsins.
 
@@ -193,9 +193,9 @@ Sjá [Tilkynningar og drög að tölvupósti í Hefðbundnum ferlum](index.md#ch
 
 | Það sem kemur í veg fyrir aðgerðina | Það sem þú athugar næst |
 |---|---|
-| Færslan er ekki lengur opin. | Endurnýjaðu færslurnar. Einhver gæti þegar hafa samþykkt, hafnað, úthlutað eða afturkallað beiðnina. |
-| Þú ert hvorki tilgreindur samþykkjandi né samþykktarstjóri. | Biddu tilgreindan samþykkjanda að afgreiða beiðnina eða kerfisstjóra að yfirfara úthlutunina. |
-| Nýi samþykkjandinn er ekki skráður. | Láttu kerfisstjóra bæta við eða leiðrétta notandauppsetningu viðkomandi áður en þú úthlutar færslunni. |
+| Færslan er ekki lengur opin. | Endurnýjaðu færslurnar. Einhver gæti þegar hafa samþykkt, hafnað, framselt eða afturkallað beiðnina. |
+| Þú ert hvorki tilgreindur samþykkjandi né samþykktastjórnandi. | Biddu tilgreindan samþykkjanda að afgreiða beiðnina eða kerfisstjóra að yfirfara úthlutunina. |
+| Nýi samþykkjandinn er ekki skráður. | Láttu kerfisstjóra bæta við eða leiðrétta notandauppsetningu viðkomandi áður en þú framselur færsluna. |
 | Sendandi eða samþykkjandi vantar í uppsetningu, eða fjárhæðin er yfir samþykktarmörkum. | Leiðréttu uppsetninguna eða veldu samþykkjanda með næga heimild. |
 | Þú mátt ekki lesa eða breyta tengdu skjali. | Biddu kerfisstjóra að yfirfara heimildir þínar að skjalinu. |
 | Ekkert er til að samþykkja eða engin opin beiðni til að afturkalla. | Athugaðu skjalið og fyrirliggjandi samþykktarfærslur áður en þú sendir nýja beiðni. |
