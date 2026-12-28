@@ -37,7 +37,7 @@ in their own session and company.
 The user who records needs the permission set `BIFROST CSPRec ori` (**Bifrost CSP Recording**). An
 administrator assigns it before the user opens the recording. The set does not make the user a support
 or CSP user. `BIFROST CSP ori` and `BIFROST CSPFull ori` include it. The user also needs a Business
-Central license that lets them open the page.
+Central license that lets them open the **CSP Permission Recording** page.
 
 1. The support or CSP user asks the assistant to prepare a recording for the user, with a short
    description of the task. The recording is created with status **Requested**.
@@ -66,7 +66,7 @@ Central license that lets them open the page.
 
 5. The support or CSP user opens the same link and chooses **Prepare proposal**. Business Central compares the recording with the user's current permissions
    and prepares one change request. It first looks for permission sets that come with the installed
-   apps, at most two, that give what is missing, and proposes to assign them to the user. What they do
+   apps, at most two, that give as much as possible of what is missing, and proposes to assign them to the user. What they do
    not cover goes into a new permission set, which is assigned to the user as well. Permission sets that
    give wide access, such as `SUPER` and `SECURITY`, are not proposed. The confirmation page opens,
    and the change request is linked on the recording. If nothing is missing, no request is created.
