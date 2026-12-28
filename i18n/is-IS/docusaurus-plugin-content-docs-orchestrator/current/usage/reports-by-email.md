@@ -156,7 +156,7 @@ flowchart LR
 ```
 
 1. **Dagsetningarnar.** Skref af gerðinni **Umbreyting** finnur dagsetningu gærdagsins út frá deginum
-   í dag.
+   í dag. Sjá [Umbreyta gögnum í keðju](./transform-data.md#dates).
 2. **Tölurnar.** Föst skref leggja saman bókaða sölureikninga og sölukreditreikninga með þá
    bókunardagsetningu: heildina, og heildina fyrir hverja vöru eða hvern viðskiptamann.
 3. **Líkanið.** Eitt kall með dagsetningunni og tölunum. Biddu um töflu, og um súluritið sem töflureiti

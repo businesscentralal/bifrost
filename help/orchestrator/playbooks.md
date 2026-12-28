@@ -16,7 +16,7 @@ choose **Run Now**, on a schedule, when an assistant or another system asks for 
 is opened from [Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/). Choose **New**, or
 open a line, to work on the [Bifrost Playbook](/help/orchestrator/playbook-card/) card.
 
-To prepare data in a **Transform** step, add mappings in [Transform Fields](/help/orchestrator/playbook-card/#transform-fields).
+To prepare data in a **Transform** step, add mappings in [Transform Fields](/help/orchestrator/playbook-card/#transform-fields). The guide [Transform data in a playbook](/orchestrator/usage/transform-data/) has worked examples.
 
 ## Fields
 

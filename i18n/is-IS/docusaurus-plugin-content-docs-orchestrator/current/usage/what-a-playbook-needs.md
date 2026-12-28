@@ -65,7 +65,7 @@ flowchart LR
 | **Framkvæma** | Skref kallar á aðgerð sem stofnar, breytir, bókar eða sendir | Já |
 
 Umbreyting vinnur með gögnin sem keyrslan hefur þegar safnað. Hún getur ekki lesið úr Business Central;
-settu lesskref á undan henni.
+settu lesskref á undan henni. Dæmi eru í [Umbreyta gögnum í keðju](./transform-data.md).
 
 ## Gögn milli skrefa
 
