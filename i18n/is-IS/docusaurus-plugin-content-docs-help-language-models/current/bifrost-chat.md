@@ -39,9 +39,9 @@ villuboð koma, nema í notandauppsetningu Bifröst hjá þér: þar birtist spj
 
 | Skilyrði | Hver sér um það |
 | --- | --- |
-| Heimildasamstæðan `BIFROST Chat ori`, ásamt `BIFROST LLM Rd ori`, og `BIFROST LLM Chat ori` fyrir aðra veitu en Copilot | Kerfisstjórinn þinn |
+| Heimildasamstæðan `BIFROST Chat ori`, ásamt `BIFROST LLM Rd ori`, og `BIFROST LLM Chat ori` fyrir annan veitanda en Copilot | Kerfisstjórinn þinn |
 | Mállíkan valið í **Kóði mállíkans** í notandauppsetningu Bifröst hjá þér, á hópnum þínum eða á sjálfgefna hópnum (þinn eigin kóði gildir fremur) | Kerfisstjórinn þinn, eða þú |
-| Líkan sem getur svarað: API-lykill fyrir veitu þess (sameiginlegur eða þinn eigin), eða kveikt á Copilot | Kerfisstjórinn þinn, eða þú |
+| Líkan sem getur svarað: API-lykill fyrir veitanda þess (sameiginlegur eða þinn eigin), eða kveikt á Copilot | Kerfisstjórinn þinn, eða þú |
 
 ## Hvernig hann svarar {#how-it-answers}
 
@@ -79,5 +79,5 @@ skref.
 ## Sjá einnig {#see-also}
 
 - [Spjalla með Bifröst í Business Central](/language-models/chat/): fyrstu skref, spurningar og hvað á að gera þegar eitthvað fer úrskeiðis
-- [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/): veita, líkan, lykill og hæfni
+- [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/): veitandi, líkan, lykill og hæfni
 - [Bifröst mállíkön](/language-models/): hvað forritið gerir og hvernig það er sett upp
