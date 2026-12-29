@@ -66,7 +66,7 @@ Central samstarfsaðilann þinn varðandi verð.
 | 1 | Settu upp forrit Microsoft, **Subscription Billing**, og keyrðu leiðsagnaruppsetningu þess, svo Subscription Contract Setup, númeraraðir og að minnsta kosti eitt reikningssniðmát séu til. | Kerfisstjóri Business Central |
 | 2 | Ljúktu bókunaruppsetningunni sem Subscription Billing þarf áður en reikningar og frestanir geta bókast: almennri bókunaruppsetningu, VSK-bókunaruppsetningu, uppsetningu upprunakóða og færslubók fyrir losun frestana. | Kerfisstjóri Business Central eða samstarfsaðili |
 | 3 | Settu **Bifrost Subscription Billing** upp við hlið Bifröst Foundation. | Kerfisstjóri Business Central |
-| 4 | Gefðu hverjum notanda eða þjónustu sem kallar á forritið heimildasamstæðuna **Bifröst - áskriftir** (`BIFROST SubBil ori`), við hlið heimilda þeirra í Foundation. Bættu **Bókun áskriftarreikninga** (`BIFROST SubPost ori`) aðeins við hjá þeim sem mega bóka reikningsskjöl. | Kerfisstjóri Business Central |
+| 4 | Gefðu hverjum notanda eða þjónustu sem kallar á forritið heimildasamstæðuna **Bifröst - áskriftir** (`BIFROST SubBil ori`), við hlið heimilda þeirra í Foundation. Bættu **Bókun áskriftarreikninga** (`BIFROST SubPost ori`) aðeins við hjá þeim sem mega bóka: bóka reikningsskjöl, stofna þau með bókun eða losa frestanir. | Kerfisstjóri Business Central |
 
 Byrjaðu á [uppsetningu](usage/setup.md) og haltu svo áfram í [Reikningstillögur og reikninga](usage/billing.md) eða [Reikningagerð eftir notkun](usage/usage-based-billing.md). Forritið hefur leiðsögn um uppsetningu og aðgerðasíðu. Niðurstöður reikningagerðar birtast á stöðluðu síðum áskriftareikningagerðar. Í [hjálp við uppsetningu](/help/subscription-billing/subscription-billing-setup/) er útskýrt hvernig leiðsögnin er notuð.
 
@@ -77,13 +77,15 @@ Byrjaðu á [uppsetningu](usage/setup.md) og haltu svo áfram í [Reikningstill�
 - **Heimildasamstæðan ein heldur notanda ekki úti.** Notandi sem hefur þegar keyrsluheimild á allar
   kóðaeiningar (`BIFROST API ori`, eða D365-heimildasamstæðu á borð við `D365 BUS FULL ACCESS`) getur
   keyrt aðgerðirnar án `BIFROST SubBil ori`, á gögnum sem sá notandi má breyta í Business Central. Til
-  að bóka reikningsskjöl þarf áfram `BIFROST SubPost ori`. Til að stöðva slíkan notanda bætir
+  að bóka þarf áfram `BIFROST SubPost ori`. Til að stöðva slíkan notanda bætir
   kerfisstjóri aðgerðunum við **Óvirkar skilaboðategundir** í
   [Bifröst-hópi](/help/foundation/bifrost-groups/#disable-or-restore-an-operation) notandans. Hópur
   notandans erfir ekki lista sjálfgefna hópsins.
-- **Bókun er sérstök heimild.** Til að bóka reikningsskjöl þarf `BIFROST SubPost ori` ofan á
-  heimildasamstæðu reikningagerðar, svo hægt sé að fela mismunandi fólki að stofna skjöl og bóka þau.
-  Innkaupareikningur er aðeins bókaður með reikningsnúmeri lánardrottins sjálfs.
+- **Bókun er sérstök heimild.** Þrennt þarf `BIFROST SubPost ori` ofan á heimildasamstæðu
+  reikningagerðar: að bóka reikningsskjöl, að stofna reikningsskjöl með bókun og að losa frestanir.
+  Þannig er hægt að fela mismunandi fólki að stofna skjöl og bóka þau: notandi án
+  heimildasamstæðunnar stofnar skjölin án bókunar. Innkaupareikningur er aðeins bókaður með
+  reikningsnúmeri lánardrottins sjálfs.
 - **Afturköllun aðeins fyrir bókun.** Fjarlægja má tillögu og skjöl reikningskeyrslu á meðan ekkert
   er bókað. Bókaður reikningur er felldur niður eða leiðréttur með stöðluðum aðgerðum Business
   Central.
@@ -92,7 +94,7 @@ Byrjaðu á [uppsetningu](usage/setup.md) og haltu svo áfram í [Reikningstill�
   áskriftarsamnings með almennu gagnaaðgerðunum; hann uppfærir í staðinn gengi á línum samningsins.
 - **Losun frestana bókar í fjárhag, fyrir alla samninga, fram að vinnudagsetningu.** Ekki er hægt
   að senda dagsetninguna inn utan frá. Athugaðu vinnudagsetninguna áður en þú keyrir þetta í
-  raunumhverfi.
+  raunumhverfi. Til að losa frestanir þarf `BIFROST SubPost ori`.
 - **Ef skref mistekst** er vinnan bakfærð og skýr villa kemur til baka, nema í magnkeyrslum
   reikningagerðar, vinnslu notkunargagna og innflutnings, sem halda því sem var gert fyrir villuna og
   segja frá því. Allt keyrir inni í Business Central; engin ytri þjónusta eða auðkenni koma við sögu.

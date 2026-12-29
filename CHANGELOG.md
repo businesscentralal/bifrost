@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Subscription Billing, overview, setup guide, billing guide and setup help, English and Icelandic: the posting permission set `BIFROST SubPost ori` is needed to post billing documents, to create billing documents with posting on, and to release deferrals. No new object IDs.
 - Site checks: `npm run check:links` fails on a file link (`./x.md`, `../x.md`, `x.md`) in a page that has no Icelandic copy, such as the release notes. The page is shown in English on the Icelandic site, where a link that starts with `./` or `../` answers 404 when its target has an Icelandic copy, and a bare `x.md` can too, depending on the folder; a site path works in both languages.
 - Site, both languages: a chart that is wider than the text column keeps its own size and scrolls sideways inside its own frame on every screen width, so the text in it stays readable, also on a phone. The page itself does not scroll sideways.
 - Language Models setup guide, English and Icelandic: **Test Connection** contacts the provider, except for Azure OpenAI, where it checks that an address and a key are entered, and for Copilot, where it checks that the capability is turned on; the chat guide and the help of the language model card say the same. Orchestrator playbook guides, English and Icelandic: a step must keep a value that a later step reads, and the assistant sets what a step keeps. No new object IDs.

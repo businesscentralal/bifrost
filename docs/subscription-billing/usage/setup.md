@@ -22,7 +22,7 @@ In **Subscription Contract Setup**, set at least one of the subscription, custom
 3. Choose **Next** and review access. Users need their Foundation permissions and `BIFROST SubBil ori`. This grants access to the operations within the user’s existing access to business data.
 
    A user who already has execute on all codeunits (`BIFROST API ori`, or a D365 permission set such as `D365 BUS FULL ACCESS`) can run the operations without it, on data that user may change in Business Central. To stop such a user, add the operations to **Disabled Message Types** on the user’s [Bifröst group](/help/foundation/bifrost-groups/#disable-or-restore-an-operation); a user’s own group does not inherit the default group’s list.
-4. Give `BIFROST SubPost ori` separately to people who may post billing documents. Posting billing documents still needs it, also for a user with execute on all codeunits. **Open Users** and **Open Permission Sets** open the standard access pages; the wizard assigns no permissions.
+4. Give `BIFROST SubPost ori` separately to people who may post. Posting billing documents, creating billing documents with posting on and releasing deferrals need it, also for a user with execute on all codeunits. **Open Users** and **Open Permission Sets** open the standard access pages; the wizard assigns no permissions.
 5. Choose **Next**, review the summary and choose **Finish**. This marks the assisted setup complete. You can run it again. Closing it early leaves its earlier completion state unchanged.
 
 ![Subscription Billing setup wizard](/img/guides/en-us/subscription-billing-setup-wizard.png)

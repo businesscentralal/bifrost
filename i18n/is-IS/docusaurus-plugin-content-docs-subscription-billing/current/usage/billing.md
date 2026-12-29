@@ -41,7 +41,7 @@ Fyrir einn samning skaltu tilgreina samningsnúmer, reikningsdagsetningu og tím
 „Stofnaðu reikning fyrir þennan samning og reikningstímabil og sýndu mér hann án bókunar.“
 :::
 
-Fyrir reikningstillögu eru skjöl stofnuð úr óreikningsfærðum línum hennar. Láttu bókun bíða þar til yfirferð er lokið. Skjöl eru að jafnaði flokkuð eftir samningi. Ef keyrsla mistekst geta fyrri skjöl hennar verið til áfram. Athugaðu skjalanúmerin í svarinu og reikningana áður en þú reynir aftur.
+Fyrir reikningstillögu eru skjöl stofnuð úr óreikningsfærðum línum hennar. Láttu bókun bíða þar til yfirferð er lokið; til að stofna skjölin með bókun þarf sérstöku bókunarheimildina sem lýst er í [uppsetningu](setup.md). Skjöl eru að jafnaði flokkuð eftir samningi. Ef keyrsla mistekst geta fyrri skjöl hennar verið til áfram. Athugaðu skjalanúmerin í svarinu og reikningana áður en þú reynir aftur.
 
 :::tip[Dæmi um fyrirmæli]
 „Stofnaðu reikningana fyrir reikningstillöguna sem ég yfirfór. Ekki bóka þá og sýndu skjalanúmerin.“
