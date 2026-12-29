@@ -110,6 +110,22 @@ Upphleðsla í hlutum sem var hafnað er áfram opin með hlutunum sínum, svo h
 
 :::
 
+### Vinna eina línuskilgreiningu í einu {#process-one-line-definition-at-a-time}
+
+Línuskilgreining er hluti skrárinnar með eigin vörpunum, til dæmis haus og línur.
+
+Línuskilgreiningu sem þegar hefur verið unnin er hafnað, svo færslurnar úr henni verða ekki til tvisvar. Þegar unnið hefur verið úr einni línuskilgreiningu skaltu vinna úr hinum einni í einu. Höfnunin segir hverjar eru eftir.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Hausinn í færslunni fyrir guide-order.csv hefur þegar verið unninn. Hvaða línuskilgreiningar eru eftir? Vinndu úr þeim einni í einu.“
+
+:::
+
+Þegar unnið hefur verið úr öllum línuskilgreiningum með vörpun er vinnslu færslunnar lokið. Til að keyra hana aftur skaltu flytja skrána inn aftur. Nýr innflutningur geymir ekkert um fyrri keyrslu, svo athugaðu eða leiðréttu færslurnar úr fyrri keyrslunni áður en þú flytur skrána inn og vinnur úr henni aftur.
+
+Hver línuskilgreining með vörpun þarf kóða til að hægt sé að vinna þær eina í einu; að vinna úr þeim öllum saman í nýrri færslu virkar þó að eina þeirra vanti kóða.
+
 ## Skráarstærð og minni {#file-size-and-memory}
 
 Haltu þessum mörkum aðskildum; þau eru ekki ein mörk:
