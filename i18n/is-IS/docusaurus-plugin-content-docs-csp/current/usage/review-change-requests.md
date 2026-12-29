@@ -37,7 +37,8 @@ Sjá [Hvernig aðgangur virkar](../index.md#how-access-works) um heimildasamstæ
 
    :::
 
-2. Eða leitaðu að **CSP breytingarbeiðnir**. Veldu **Bíða ákvörðunar** til að sjá beiðnir sem bíða svars,
+2. Eða opnaðu **CSP breytingarbeiðnir**: leitaðu að síðunni eða veldu **CSP** í valmyndastikunni á síðunni
+   **Bifröst**. Veldu **Bíða ákvörðunar** til að sjá beiðnir sem bíða svars,
    **Mínar beiðnir** til að sjá þær sem þú undirbjóst, eða **Allar beiðnir**.
 3. Veldu beiðni. Hlutinn **Forskoðun** sýnir línur breytingarinnar: hverju er breytt og gildið fyrir og
    eftir.
