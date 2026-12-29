@@ -93,19 +93,19 @@ Notið Sækja API-lykil á völdu líkani; engin föst útgefandaslóð er nefnd
 
 Birt hjálp líkanaspjaldsins lýsir uppsetningu eigin líkans og Samhengistáknum. [Heimild](/help/language-models/bifrost-lang-model-card/).
 
-Fyrir aðra veitendur en Copilot er lykill skráður með Setja inn sameiginlegan API-lykil (BIFROST ChatSvc ori) eða Setja inn persónulegan API-lykil. Persónulegur lykill hefur forgang yfir sameiginlegan lykil. Spjaldið sýnir aðeins hvort lykill sé skráður. Fyrir Azure OpenAI og Sérsniðið LLM er eigin Grunnslóð skráð; sjálfgildi veitandans gilda þar sem þau eru skjalfest. Skiljið Líkan eftir autt fyrir sjálfgefið líkan veitandans eða veljið fyrirhugað líkan. Grunnslóð, Spjallslóð og Líkanaslóð eru breytt í Business Central, ekki af gervigreindarfulltrúa. [Heimild](/help/language-models/bifrost-lang-model-card/).
+Fyrir aðrar veitur en Copilot er lykill skráður með Setja inn sameiginlegan API-lykil (BIFROST ChatSvc ori) eða Setja inn persónulegan API-lykil. Persónulegur lykill hefur forgang yfir sameiginlegan lykil. Spjaldið sýnir aðeins hvort lykill sé skráður. Fyrir Azure OpenAI og Sérsniðið LLM er eigin Grunnslóð skráð; sjálfgildi veitunnar gilda þar sem þau eru skjalfest. Skiljið Líkan eftir autt fyrir sjálfgefið líkan veitunnar eða veljið fyrirhugað líkan. Grunnslóð, Spjallslóð og Líkanaslóð eru breytt í Business Central, ekki af gervigreindarfulltrúa. [Heimild](/help/language-models/bifrost-lang-model-card/).
 
 Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
 
 ## Ræsingarskilaboð
 
 ```text
-Við viljum setja upp Bifröst mállíkön með Foundation fyrir hvaða virkan mállíkanaveitanda sem er, þar á meðal Copilot.
-Kerfisstjóri með BIFROST LLM ori til að búa til og breyta mállíkönum: veljið veitanda og hæfni, fyrir aðra veitendur en Copilot fáið tilskilinn lykil og upplýsingar um eigin endapunkt ef þarf, og leyfið HTTP-beiðnir með Uppsetningarleiðsögn Bifröst.
+Við viljum setja upp Bifröst mállíkön með Foundation fyrir hvaða virka mállíkanaveitu sem er, þar á meðal Copilot.
+Kerfisstjóri með BIFROST LLM ori til að búa til og breyta mállíkönum: veljið veitu og hæfni, fyrir aðrar veitur en Copilot fáið tilskilinn lykil og upplýsingar um eigin endapunkt ef þarf, og leyfið HTTP-beiðnir með Uppsetningarleiðsögn Bifröst.
 Fyrir Copilot: engan utanaðkomandi lykil eða uppsetningu þarf; notið Business Central í skýinu, virkið Bifröst Copilot og athugið stöðuna með Frumstilla Copilot í leiðsögninni.
-Fyrir aðra veitendur, kerfisstjóri með BIFROST ChatSvc ori: skráið sameiginlegan lykil, eða látið hvern notanda skrá persónulegan lykil, á mállíkanaspjaldinu.
-Úthlutið BIFROST Chat ori og BIFROST LLM Rd ori til allra sem spjalla, auk BIFROST LLM Chat ori fyrir aðra veitendur en Copilot, og veljið líkan í Bifröst-notandauppsetningu.
-Líkanaspjaldið býður Prófa tengingu og Prófa; semjið um prófun hjá veitanda áður en hún er keyrð.
+Fyrir aðrar veitur, kerfisstjóri með BIFROST ChatSvc ori: skráið sameiginlegan lykil, eða látið hvern notanda skrá persónulegan lykil, á mállíkanaspjaldinu.
+Úthlutið BIFROST Chat ori og BIFROST LLM Rd ori til allra sem spjalla, auk BIFROST LLM Chat ori fyrir aðrar veitur en Copilot, og veljið líkan í Bifröst-notandauppsetningu.
+Líkanaspjaldið býður Prófa tengingu og Prófa; semjið um prófun hjá veitu áður en hún er keyrð.
 Viðskiptavinurinn skráir öll leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál í tölvupósti eða spjalli.
 Ef eitthvað er óljóst, spurðu ráðgjafann þinn.
 ```
