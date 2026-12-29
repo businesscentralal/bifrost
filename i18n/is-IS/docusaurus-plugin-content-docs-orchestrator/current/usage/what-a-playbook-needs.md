@@ -71,8 +71,8 @@ settu lesskref á undan henni. Dæmi eru í [Umbreyta gögnum í keðju](./trans
 
 - Seinna skref getur notað hvaða gildi sem er úr svari fyrra skrefs og úr beiðninni sem keyrslan var
   ræst með.
-- Fyrra skrefið þarf að geyma gildi sem seinna skref les. Hvað skref geymir er ekki stillt á spjaldinu:
-  biddu aðstoðarmanninn að láta skrefið geyma gildin sem þú þarft. **Sannreyna** segir frá seinna skrefi
+- Fyrra skrefið þarf að geyma gildi sem seinna skref les. Hvað skref geymir er stillt í **Niðurstöðuskráningarslóðir**
+  á skrefinu: fylltu reitinn út eða biddu aðstoðarmanninn að láta skrefið geyma gildin sem þú þarft. **Sannreyna** segir frá seinna skrefi
   sem les gildi sem skrefið geymir ekki. Ekki þarf að geyma lista sem seinna skref endurtekur sig yfir.
 
   :::tip[Dæmi um fyrirmæli]

@@ -37,6 +37,7 @@ This version is not yet available on Microsoft AppSource.
 - **Copy Fields Mapping** now uses the same field rules as assistant-authored mappings, including constant values, validation choices and value translations. Existing definitions are converted on upgrade.
 - Assistants can see whether Orchestrator setup is ready and which setup step is still needed. Scheduling guidance directs an administrator to the entry card to pause, resume or retire scheduled playbooks.
 - On **Bifröst**, **Bifrost Orchestrator Setup** and **Bifrost Playbooks** are under **Setup** in the menu bar. **Playbook Execution Log** sits with **Request Log**, and **Table Data** and **Copy Tables Mapping** are in **Tools**. **Table Data Worksheet** is hidden and opens from **Bifrost Playbooks > Related > Tools**.
+- The Steps part of the playbook card shows **Result Log Paths** next to **Summary Paths**, so you can see and set which values a step keeps for later steps.
 - Bifröst Orchestrator now needs Bifröst Foundation 28.0.26 or later.
 
 ### Fixed
