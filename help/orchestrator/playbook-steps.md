@@ -26,12 +26,14 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Iterate Array Path** | The JSON path to an array in an earlier step's response. The step then runs once for each item. Leave it empty for a single call. |
 | **Iterate Source Step No.** | The earlier step whose response contains that array. |
 | **Step Type** | **Action**: a false success condition counts as a failure. **Check**: the condition is simply the answer and does not fail the run. |
+| **Result Log Paths** | The values from the response that the step keeps for later steps. Each is the path in the response, `>` and the name to keep it under; separate several with commas. A later step reads a kept value as `@`, the step number, a period and the name, for example `@20.total`. See [Use the result in a later step](/orchestrator/usage/transform-data/#use-the-result). |
 | **Summary Paths** | Response paths copied into the run report for this step. Keep the list short; it feeds the report, not the later steps. |
 | **Max Count** | The largest count the step may confirm automatically from a preview. Set a positive whole number when the request is configured to confirm from its preview; otherwise leave it blank. See [Confirm from a preview](#confirm-from-a-preview). |
 | **Exclude From Run Status** | Leaves the step out of the run status and the report. Use it for the reporting steps themselves. |
 | **Next Step No. (Success)** | The step to continue with when the step succeeds. `0` completes the playbook. A disabled or skipped step also continues here. |
 | **Next Step No. (Failure)** | The step to continue with when the step fails. `0` ends the playbook. |
 | **Stop On Item Error** | Stops the playbook when one item of an iteration fails, instead of continuing with the remaining items. |
+| **Stop At First Success** | For a repeating **Check** step that sends a message: the first item that succeeds ends the step, and the items after it are not called. A record that is not found, or a Success condition that is not met, tries the next item; any other error fails the step. Later steps read the hit as `@<step>.first.item` and `@<step>.first.response`. |
 | **Commit After Step** | Saves this step immediately when on (the default). Turn off only to group compatible steps; see [Save compatible steps together](#commit-after-step). |
 | **Retry Until Done** | Tries the step again until its **Done** conditions are true. See [Try again until done](#try-again-until-done). |
 | **Retry Every (Minutes)** | The number of minutes between attempts, from 1 to 1440. |

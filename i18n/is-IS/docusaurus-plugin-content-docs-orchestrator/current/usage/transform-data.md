@@ -57,7 +57,7 @@ Skrefið keyrir þá línurnar sínar einu sinni fyrir hverja færslu, og hver f
 
 - **Skref sem keyrir einu sinni.** Síðara skref les `@`, númer skrefsins, punkt og heitið, til dæmis
   `@20.total`. Til þess þarf skrefið að geyma gildið. Hvað skref geymir er stillt í
-  **Niðurstöðuskráningarslóðir** þess, sem eru ekki sýndar á spjaldinu: biddu aðstoðarmanninn að geyma
+  **Niðurstöðuskráningarslóðir** á skrefinu: fylltu reitinn út eða biddu aðstoðarmanninn að geyma
   gildin sem þú þarft. **Sannreyna** segir frá síðara skrefi sem les gildi sem skrefið geymir ekki.
 
   :::tip[Dæmi um fyrirmæli]

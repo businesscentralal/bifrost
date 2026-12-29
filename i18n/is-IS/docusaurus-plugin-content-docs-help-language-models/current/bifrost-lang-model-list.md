@@ -3,7 +3,7 @@ id: bifrost-lang-model-list
 title: "Bifröst mállíkön"
 ---
 
-Síðan **Bifröst mállíkön** sýnir mállíkön þessa fyrirtækis. Hvert þeirra tengir spjallið við veitu og
+Síðan **Bifröst mállíkön** sýnir mállíkön þessa fyrirtækis. Hvert þeirra tengir spjallið við veitanda og
 ber hæfni, leiðbeiningarnar sem eru sendar með hverju spjalli. Opnaðu líkan til að breyta því á
 [spjaldi mállíkansins](/help/language-models/bifrost-lang-model-card/).
 
@@ -25,7 +25,7 @@ ber hæfni, leiðbeiningarnar sem eru sendar með hverju spjalli. Opnaðu líkan
 
 ## Algeng verk {#common-tasks}
 
-- **Búa til mállíkan:** veldu **Nýtt**, skráðu kóða, lýsingu og veitu, og skrifaðu síðan hæfnina eða
+- **Búa til mállíkan:** veldu **Nýtt**, skráðu kóða, lýsingu og veitanda, og skrifaðu síðan hæfnina eða
   notaðu **Flytja inn sjálfgildi** á spjaldinu.
 - **Byrja með Copilot:** veldu **Frumstilla Copilot-sjálfgildi** og athugaðu að **Bifröst Copilot** sé
   virkt á síðunni **Copilot og eiginleikar fulltrúa**.

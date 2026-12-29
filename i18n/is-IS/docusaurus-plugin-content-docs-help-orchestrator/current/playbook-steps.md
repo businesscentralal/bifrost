@@ -26,12 +26,14 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Slóð fylkis til ítrunar** | JSON-slóð að fylki í svari fyrra skrefs. Skrefið keyrir þá einu sinni fyrir hvern hlut. Skildu eftir autt fyrir eitt kall. |
 | **Upprunaskref ítrunar** | Fyrra skrefið sem inniheldur fylkið í svari sínu. |
 | **Tegund skrefs** | **Aðgerð**: ósatt árangursskilyrði telst villa. **Athugun**: skilyrðið er einfaldlega svarið og fellir ekki keyrsluna. |
+| **Niðurstöðuskráningarslóðir** | Gildi úr svarinu sem skrefið geymir fyrir síðari skref. Hvert þeirra er slóðin í svarinu, `>` og heitið sem það er geymt undir; aðskildu fleiri með kommum. Síðara skref les geymt gildi sem `@`, númer skrefsins, punkt og heitið, til dæmis `@20.total`. Sjá [Nota niðurstöðuna í síðara skrefi](/orchestrator/usage/transform-data/#use-the-result). |
 | **Slóðir samantektar** | Slóðir í svari sem afritast í keyrsluskýrslu þessa skrefs. Hafðu listann stuttan; hann fer í skýrsluna, ekki í síðari skref. |
 | **Hámarksfjöldi** | Hæsti fjöldi sem skrefið má staðfesta sjálfkrafa út frá forskoðun. Settu jákvæða heiltölu þegar beiðnin er stillt til að staðfesta út frá forskoðun sinni; annars er reiturinn hafður auður. Sjá [Staðfesta út frá forskoðun](#confirm-from-a-preview). |
 | **Undanskilja frá stöðu keyrslu** | Heldur skrefinu utan við stöðu keyrslu og skýrslu. Notist fyrir skýrsluskrefin sjálf. |
 | **Næsta skref (árangur)** | Skrefið sem haldið er áfram í þegar skrefið tekst. `0` lýkur keðjunni. Óvirkt eða sleppt skref heldur líka áfram hingað. |
 | **Næsta skref (misbrestur)** | Skrefið sem haldið er áfram í þegar skrefið mistekst. `0` lýkur keðjunni. |
 | **Stöðva við villu hlutar** | Stöðvar keðjuna þegar einn hlutur í ítrun mistekst, í stað þess að halda áfram með hina hlutina. |
+| **Hætta við fyrsta árangur** | Fyrir endurtekið athugunarskref (**Check**) sem sendir skeyti: fyrsti hluturinn sem heppnast lýkur skrefinu og ekki er kallað fyrir hlutina á eftir honum. Ef færsla finnst ekki, eða árangursskilyrði er ekki uppfyllt, er næsti hlutur reyndur; allar aðrar villur láta skrefið mistakast. Síðari skref lesa hlutinn sem heppnaðist með `@<step>.first.item` og `@<step>.first.response`. |
 | **Bóka eftir skref** | Vistar skrefið strax þegar virkt (sjálfgefið). Slökktu aðeins til að hópa samhæf skref; sjá [Vista samhæf skref saman](#commit-after-step). |
 | **Reyna þar til lokið** | Reynir skrefið aftur þar til **Lokið**-skilyrði þess eru sönn. Sjá [Reyna aftur þar til lokið er](#try-again-until-done). |
 | **Reyna á (mínútna) fresti** | Fjöldi mínútna milli tilrauna, frá 1 upp í 1440. |
