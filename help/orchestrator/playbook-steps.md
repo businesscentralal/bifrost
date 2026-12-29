@@ -32,6 +32,7 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Next Step No. (Success)** | The step to continue with when the step succeeds. `0` completes the playbook. A disabled or skipped step also continues here. |
 | **Next Step No. (Failure)** | The step to continue with when the step fails. `0` ends the playbook. |
 | **Stop On Item Error** | Stops the playbook when one item of an iteration fails, instead of continuing with the remaining items. |
+| **Stop At First Success** | For a repeating **Check** step that sends a message: the first item that succeeds ends the step, and the items after it are not called. A record that is not found, or a Success condition that is not met, tries the next item; any other error fails the step. Later steps read the hit as `@<step>.first.item` and `@<step>.first.response`. |
 | **Commit After Step** | Saves this step immediately when on (the default). Turn off only to group compatible steps; see [Save compatible steps together](#commit-after-step). |
 | **Retry Until Done** | Tries the step again until its **Done** conditions are true. See [Try again until done](#try-again-until-done). |
 | **Retry Every (Minutes)** | The number of minutes between attempts, from 1 to 1440. |

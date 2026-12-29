@@ -32,6 +32,7 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Næsta skref (árangur)** | Skrefið sem haldið er áfram í þegar skrefið tekst. `0` lýkur keðjunni. Óvirkt eða sleppt skref heldur líka áfram hingað. |
 | **Næsta skref (misbrestur)** | Skrefið sem haldið er áfram í þegar skrefið mistekst. `0` lýkur keðjunni. |
 | **Stöðva við villu hlutar** | Stöðvar keðjuna þegar einn hlutur í ítrun mistekst, í stað þess að halda áfram með hina hlutina. |
+| **Hætta við fyrsta árangur** | Fyrir endurtekið athugunarskref (**Check**) sem sendir skeyti: fyrsti hluturinn sem heppnast lýkur skrefinu og ekki er kallað fyrir hlutina á eftir honum. Ef færsla finnst ekki, eða árangursskilyrði er ekki uppfyllt, er næsti hlutur reyndur; allar aðrar villur láta skrefið mistakast. Síðari skref lesa hlutinn sem heppnaðist með `@<step>.first.item` og `@<step>.first.response`. |
 | **Bóka eftir skref** | Vistar skrefið strax þegar virkt (sjálfgefið). Slökktu aðeins til að hópa samhæf skref; sjá [Vista samhæf skref saman](#commit-after-step). |
 | **Reyna þar til lokið** | Reynir skrefið aftur þar til **Lokið**-skilyrði þess eru sönn. Sjá [Reyna aftur þar til lokið er](#try-again-until-done). |
 | **Reyna á (mínútna) fresti** | Fjöldi mínútna milli tilrauna, frá 1 upp í 1440. |

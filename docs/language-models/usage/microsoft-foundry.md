@@ -100,10 +100,9 @@ Two addresses that look right and are not:
 2. Choose the **Chat Provider** **Azure OpenAI**.
 3. In **Base URL**, enter the address of your Foundry resource. In **Model**, enter the name of your
    deployment. See [Where to find the values](#where-to-find-the-values).
-4. Leave **Chat Path** and **Models Path** empty. The card marks both as fields to fill in for this
-   provider, but both are optional. With an empty **Chat Path**, Bifröst calls the chat completions
-   endpoint of your deployment. **Models Path** is only for the lookup in **Model**; without it you type
-   the name of the deployment. See the
+4. Leave **Chat Path** and **Models Path** empty. Both are optional. With an empty **Chat Path**,
+   Bifröst calls the chat completions endpoint of your deployment. **Models Path** is only for the
+   lookup in **Model**; without it you type the name of the deployment. See the
    [language model card](/help/language-models/bifrost-lang-model-card/).
 5. Only for a model on the Responses API: enter `/openai/v1/responses` in **Chat Path**. This is the
    path Microsoft documents now, and it takes no API version. Microsoft then stores the request and the

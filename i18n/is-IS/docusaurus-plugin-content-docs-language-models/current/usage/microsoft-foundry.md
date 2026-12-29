@@ -102,10 +102,9 @@ Tvær slóðir sem virðast réttar en eru það ekki:
 2. Veldu **Azure OpenAI** í **Spjallveitandi**.
 3. Settu slóð Foundry-auðlindarinnar þinnar í **Grunnslóð**. Settu heiti uppsetningar líkansins í
    **Líkan**. Sjá [Hvar gildin eru](#where-to-find-the-values).
-4. Hafðu **Spjallslóð** og **Líkanaslóð** auðar. Spjaldið merkir báða reitina sem reiti sem á að
-   fylla út fyrir þennan veitanda, en báðir eru valfrjálsir. Með auða **Spjallslóð** kallar Bifröst á
-   chat completions-endapunkt uppsetningarinnar þinnar. **Líkanaslóð** er aðeins fyrir uppflettinguna
-   í **Líkan**; án hennar slærðu inn heiti uppsetningarinnar. Sjá
+4. Hafðu **Spjallslóð** og **Líkanaslóð** auðar. Báðir reitirnir eru valfrjálsir. Með auða
+   **Spjallslóð** kallar Bifröst á chat completions-endapunkt uppsetningarinnar þinnar. **Líkanaslóð**
+   er aðeins fyrir uppflettinguna í **Líkan**; án hennar slærðu inn heiti uppsetningarinnar. Sjá
    [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/).
 5. Aðeins fyrir líkan á Responses API: skráðu `/openai/v1/responses` í **Spjallslóð**. Þetta er slóðin
    sem Microsoft lýsir núna og hún tekur enga API-útgáfu. Microsoft geymir þá beiðnina og svarið í
