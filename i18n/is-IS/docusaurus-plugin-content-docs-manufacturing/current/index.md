@@ -82,6 +82,11 @@ Forritið hefur engar eigin síður: niðurstöðurnar birtast á stöðluðum f
   ekkert fyrr en fjöldinn er staðfestur.
 - **Opna aftur má einu sinni.** Lokna pöntun má opna aftur einu sinni, og aðeins þegar engin afköst eða
   verðmatsdagsetning hindra það.
+- **Uppsetningarhamur opnar stöðu framleiðsluefnislista og vinnsluleiða.** Á meðan
+  [uppsetningarhamur](/foundation/setup-mode/) er virkur getur samþykktur aðstoðarmaður skrifað reitinn **Staða** á
+  framleiðsluefnislista, vinnsluleið og útgáfum þeirra um leið og aðra reiti færslunnar. Business Central keyrir áfram
+  staðfestingarathuganir sínar. Útgáfu má loka með þessum hætti, en framleiðsluefnislistanum eða vinnsluleiðinni
+  sjálfri er aðeins hægt að loka á viðkomandi síðu í Business Central. Staða framleiðslupöntunar er áfram lokuð.
 - **Ef skref mistekst** er vinnan dregin til baka og skýr villa kemur til baka, á ensku eða íslensku. Allt
   keyrir innan Business Central; engin ytri þjónusta eða aðgangsupplýsingar koma við sögu.
 
