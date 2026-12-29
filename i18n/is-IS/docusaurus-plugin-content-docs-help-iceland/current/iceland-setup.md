@@ -99,7 +99,7 @@ biðlaraleyndarmál í staðinn; skráðu þau með **Skrá auðkenni nýrrar ú
 | **Uppsetningarleiðsögn Íslands** | Opnar leiðsögnina **Uppsetning tenginga Bifröst Ísland** á fyrsta skrefi: biðlarar tenginga og laun. |
 | **Setja upp laun** | Opnar leiðsögnina **Uppsetning tenginga Bifröst Ísland** á launaskrefinu; sjá [Laun](#payroll). |
 | **Innheimtuaðilar** | Opnar lista innheimtuaðila. |
-| **Einingar þjóðskrár** | Birtist þegar biðlari Umsjár er virkur. Opnar staðbundið afrit af þjóðskrá; sjá [Einingar þjóðskrár](/help/iceland/iceland-umsja-registry/). |
+| **Einingar þjóðskrár** | Birtist þegar heimildir þínar leyfa þér að opna listann. Opnar staðbundið afrit af þjóðskrá; sjá [Einingar þjóðskrár](/help/iceland/iceland-umsja-registry/). |
 
 ## Staða öruggrar tengingar {#secure-connection-status}
 

@@ -26,7 +26,7 @@ in [Review and confirm a change request](review-change-requests.md).
 
 ## Create a template and its lines
 
-1. Search for **CSP Role Templates** and choose **New**.
+1. On the **Bifröst** page, choose **CSP** in the menu bar and then **CSP Role Templates**. Choose **New**.
 2. Fill in **Code** and **Description**, for example `GUIDE-SALES` and *Sales staff*.
 3. In **Permission Sets**, add one line for each permission set the role needs. Choose the permission set
    and, if the role is for one company only, the **Company**.

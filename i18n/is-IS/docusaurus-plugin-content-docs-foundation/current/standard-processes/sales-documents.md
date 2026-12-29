@@ -56,6 +56,16 @@ Ef svar aðstoðarmannsins berst ekki skaltu athuga hvort skjalið sé þegar ti
 
 ![Sölupöntun fyrir Docs Test Customer með línu fyrir Docs Test Item.](/img/guides/is-is/sales-documents-created.png)
 
+### Stofna margar línur úr vistaðri skrá {#create-many-lines-from-a-staged-file}
+
+Þegar línurnar eru margar getur samþættingin sent vistaða JSON-skrá í stað línanna sjálfra. Eitt kall stofnar þá skjalið og allar línur þess. Hver færsla tilgreinir reitina sem hún setur á línuna, þar á meðal viðbótarreiti og víddir. Allar færslur eru athugaðar áður en skjalið er stofnað. Ef einni færslu er hafnað er ekkert stofnað, ekkert skjalsnúmer notað og skráin geymd. Eftir kall sem tekst er skránni eytt, svo hún getur ekki stofnað sama skjalið tvisvar. Stofnuðu línunum má einnig skila sem vistaðri skrá.
+
+- Tilgreindu tegund línunnar í hverri færslu. Færsla án tegundar er lesin sem athugasemdarlína og þarf lýsingu. Ef hún er líka með númer eða magn er öllu skjalinu hafnað.
+- Magn og fjárhæðir sem aðeins bókun eða útreikningur fyllir út, til dæmis afhent og reikningsfært magn, er ekki hægt að setja úr skránni.
+- Ef Business Central stöðvar stofnunina eftir athuganirnar verða skjalið og línur þess ekki til og skráin er geymd. Númeraröð sem leyfir eyður getur þá hafa notað eitt númer.
+
+Fjöldi færslna er ekki takmarkaður með föstu hámarki, en lengri tíma tekur að stofna stór skjöl.
+
 ## Gefðu út, opnaðu aftur, afritaðu eða stofnaðu pöntun
 
 | Verk | Hvað á að yfirfara á eftir |
