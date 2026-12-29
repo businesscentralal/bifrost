@@ -52,14 +52,16 @@ Svarið sýnir:
 - hausinn og línurnar, til dæmis lánardrottin, dagsetningar, samtölur, reikninga eða vörur og víddir;
 - öll vandamál, til dæmis lánardrottin eða vöru sem fannst ekki eða samtölu sem er önnur en í skránni. Þetta eru sömu skilaboð og vinnslan gæfi. Samþykki sem vantar, eða takmörkun á skjalinu, kemur fremst.
 
-Leiðréttu uppsetninguna eða skjalið og biddu aftur um forskoðun þar til engin vandamál eru eftir. Þegar lína eða lánardrottinn finnst ekki sýnir aðstoðarmaðurinn samt gildin sem lesin voru úr skránni, en engar víddir.
+Leiðréttu uppsetninguna eða skjalið og biddu aftur um forskoðun þar til hún sýnir að hægt sé að vinna skjalið. Viðvörun stöðvar ekki vinnsluna, en lestu hana fyrst. Þegar lánardrottinn eða vara finnst ekki sýnir aðstoðarmaðurinn samt önnur gildi sem lesin voru úr skránni, en engar víddir.
 
 Hafðu þessi takmörk í huga:
 
 - Þú þarft sömu heimildir og til að vinna skjalið.
 - Ekki er hægt að forskoða vörpun sem vistar gögn sjálf.
-- Forskoðunin getur ekki tekið tvennt til baka: skjalanúmer getur eyðst ef númeraröð þess leyfir göt og sérsniðin vörpun getur hafa kallað á ytri þjónustu.
-- Ekki er hægt að keyra forskoðunina í leikbókarskrefi sem heldur breytingum óvistuðum þar til leikbókinni lýkur.
+- Forskoðunin getur ekki tekið tvennt til baka: skjalanúmer getur farið forgörðum ef númeraröðin leyfir göt og sérsniðin vörpun getur hafa kallað á ytri þjónustu.
+- Ekki er hægt að keyra forskoðunina í keðjuskrefi sem tilheyrir hópi skrefa sem vistast saman; sjá [Vista samhæf skref saman](/help/orchestrator/playbook-steps/#commit-after-step).
+- Skjali án gagnaskiptagerðar, eða skjali sem er bókað eða þegar tengt við annað skjal, er hafnað og þá fæst enginn listi yfir vandamál.
+- Þegar skráin gefur af sér nokkur skjöl er aðeins það fyrsta sýnt, ásamt viðvörun sem gefur fjöldann.
 
 ## Breyta skjalinu í innkaupaskjal {#turn-the-document-into-a-purchase-document}
 
