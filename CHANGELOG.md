@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Attachments, data exchange guide, English and Icelandic (Closes #791): processing an entry one line definition at a time, what is refused, when the entry is finished and the code each line definition needs. No new object IDs.
 - Language Models, Icelandic only: a provider is "veitandi" on the guide and help pages, as the app shows it; the kick-off text and the paragraph on keys in the help of the setup page keep their confirmed wording. The chat guide quotes the message of a disabled chat as the app shows it. Microsoft Foundry guide, English and Icelandic: step 4 no longer says that the card marks **Chat Path** and **Models Path** as fields to fill in. No new object IDs.
 - Site checks: `npm run check:links` fails on a file link (`./x.md`, `../x.md`, `x.md`) in a page that has no Icelandic copy, such as the release notes. The page is shown in English on the Icelandic site, where a link that starts with `./` or `../` answers 404 when its target has an Icelandic copy, and a bare `x.md` can too, depending on the folder; a site path works in both languages.
 - Site, both languages: a chart that is wider than the text column keeps its own size and scrolls sideways inside its own frame on every screen width, so the text in it stays readable, also on a phone. The page itself does not scroll sideways.
