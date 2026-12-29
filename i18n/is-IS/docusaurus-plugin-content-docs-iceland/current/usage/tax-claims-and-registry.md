@@ -49,7 +49,8 @@ fjölskyldutengslum og ástæðu útfalls þegar færsla er ekki lengur í gildi
 staðbundna afritið. Þjóðskrá hefur persónuupplýsingar og er sameiginleg öllum fyrirtækjum í umhverfinu;
 veittu aðgang aðeins þeim sem þurfa hann.
 
-Opnaðu **Einingar þjóðskrár** í leit til að skoða staðbundna listann.
+Opnaðu **Einingar þjóðskrár** á **Uppsetning Bifröst Ísland** til að skoða staðbundna listann. Listinn
+finnst ekki í leitinni.
 
 ![Einingar þjóðskrár](/img/guides/is-is/iceland-tax-claims-and-registry-registry-list.png)
 
