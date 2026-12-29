@@ -42,6 +42,24 @@ Listinn stjórnar því hvaða forrit ná til Business Central í gegnum MCP. Ha
 gagnvart biðlara sem kallar beint á Cloud Events; sá biðlari þarf áfram heimilað Entra-auðkenni,
 samþykkt Bifröst-forrit og samþykki uppruna setu fyrir hvern notanda.
 
+## Uppruni seta {#session-sources}
+
+**Uppruni seta** sýnir samþykktan uppruna seta og uppruna sem bíður, fyrir alla notendur. Þessi hjálparsíða opnast einnig þaðan. Opnaðu listann með **Uppruni seta** undir **Uppsetning** á [síðunni **Bifröst**](/help/foundation/bifrost/) eða með **Uppruni seta** á [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Listinn finnst ekki í leitinni. Aðeins samþykktarstjóri getur opnað hann, til dæmis notandi með heimildasamstæðuna `BIFROST SrcApAdm ori`.
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Notandi** | Notandinn sem uppruni setunnar tilheyrir. |
+| **Uppruni** | Uppruni skilaboða setunnar. |
+| **Kóði kallara** | Kallarinn sem uppruni setunnar var skráður undir. |
+| **Lýsing** | Lýsingin sem var skráð fyrir uppruna setunnar. |
+| **Samþykkt þann** | Hvenær uppruni setunnar var samþykktur. Autt gildi þýðir að uppruninn bíður samþykktar. |
+| **Samþykkt af** | Notandinn sem samþykkti uppruna setunnar. Berðu saman við **Notandi** til að sjá hvort notandinn samþykkti upprunann sjálfur. |
+
+| Aðgerð | Lýsing |
+| --- | --- |
+| **Samþykkja** | Samþykkir valinn uppruna setu sem bíður, fyrir notanda hans. Ef kallari upprunans er ekki leyfður skaltu fyrst leyfa hann á **Bifrastarkallarar**. |
+| **Afturkalla** | Eftir að þú staðfestir bíður samþykktur uppruni setu aftur samþykktar, og uppruni setu sem bíður er fjarlægður af listanum. |
+
 ## Bifrastarkallarar {#bifrost-callers}
 
 **Bifrastarkallarar** sýnir kallarana (gervigreindarforritin) sem mega fá samþykkt setu í núverandi fyrirtæki.

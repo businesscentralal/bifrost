@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Foundation help, English and Icelandic: the help of the Bifröst page has **My Bifrost Dashboards** and **Session Sources** and says that an app can add its own menu group; the help of Bifrost Dashboards has dashboard groups (the two group fields, **Set Dashboard Group**, **Dashboard Groups**) and a section on My Bifrost Dashboards; the help of Approve Session Source has a section on the Session Sources list, which is not found in search, and Bifrost Setup has a row for it. No new object IDs.
 - ODBC, Inventory and CSP, guides and help, English and Icelandic: the pages that are no longer found in search open from the **Bifröst** page. ODBC: **Bifrost ODBC Setup**, **ODBC Relay Connections** and **ODBC Blob Containers** under **Setup**, write mappings and write runs from **ODBC Sources**; only `BIFROST ODBCAdm ori` shows **Write mappings**. Inventory: **Inventory Setup** under **Setup**. CSP: the group **CSP** in the menu bar; **CSP Change Requests** stays in search. No new object IDs.
 - Iceland Treasury, overview dashboard guide, English and Icelandic: the dashboard list opens from **Dashboards** on the **Bifröst** page; search finds **My Bifrost Dashboards**, which has **All Dashboards**. No new object IDs.
 - Foundation, Incoming documents, English and Icelandic: a new section, *Check the result before you create anything*, on previewing an incoming document before it is processed, what the answer shows and its limits.
