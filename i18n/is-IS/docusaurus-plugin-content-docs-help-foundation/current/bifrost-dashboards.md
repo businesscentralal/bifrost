@@ -12,6 +12,8 @@ title: "Mælaborð Bifröst"
 | **Kóði** | Kóðinn sem auðkennir mælaborðið. |
 | **Heiti** | Heiti mælaborðsins. |
 | **Lýsing** | Hvað mælaborðið sýnir. |
+| **Flokkskóði** | Mælaborðaflokkurinn sem mælaborðið tilheyrir. Auður ef það er ekki í flokki. |
+| **Lýsing flokks** | Lýsing mælaborðaflokksins. |
 | **Virkt** | Hvort hægt er að uppfæra gögn mælaborðsins. |
 | **Útgáfa** | Hversu oft mælaborðið hefur verið skrifað. |
 | **Lágmarkstími milli uppfærslna (sek.)** | Stysti tími milli tveggja uppfærslna. Uppfærsla innan þess tíma skilar vistuðu gögnunum. |
@@ -28,8 +30,36 @@ title: "Mælaborð Bifröst"
 | **Opna mælaborð** | Sýnir valið mælaborð í skoðaranum. |
 | **Útgáfuferill** | Opnar [Útgáfur mælaborðs](/help/foundation/bifrost-dashboard-versions/) til að skoða, endurheimta, sækja eða fjarlægja vistaðar skilgreiningar. Vistaðar skilgreiningar haldast eftir að mælaborð er fjarlægt. |
 | **Bæta við mín mælaborð** | Bætir völdum mælaborðum við Mín Bifröst mælaborð. |
+| **Velja mælaborðaflokk** | Setur valin mælaborð í mælaborðaflokk. Hafðu flokkskóðann auðan til að hreinsa flokk þeirra. Krefst heimildasamstæðunnar `BIFROST Dash ori`. Sjá [Mælaborðaflokkar](#dashboard-groups). |
 | **Fjarlægja mælaborð** | Fjarlægir valið mælaborð og gagnagjafa þess. Vistaðar skilgreiningar haldast í **Útgáfuferli**. Krefst heimildasamstæðunnar `BIFROST Dash ori`. |
 | **Gagnagjafar** | Sýnir gagnagjafana sem fylla valið mælaborð. Sjá [Gagnagjafar mælaborðs](/help/foundation/bifrost-dashboard-data-sources/). |
+| **Mælaborðaflokkar** | Opnar lista yfir mælaborðaflokka. |
+
+## Mælaborðaflokkar {#dashboard-groups}
+
+Mælaborðaflokkar halda listunum skipulögðum. Flokkur hefur kóða og lýsingu og mælaborð tilheyrir einum flokki eða engum. Flokkurinn raðar aðeins: hann veitir hvorki né fjarlægir aðgang að mælaborði. Það er munurinn á þeim og Hópum Bifröst, sem stýra aðgangi.
+
+- **Stofna flokk:** veldu **Mælaborðaflokkar** á síðunni Mælaborð Bifröst og bættu við línu með kóða og lýsingu. Engir flokkar fylgja Bifröst.
+- **Endurnefna flokk:** breyttu kóða hans. Mælaborðin í flokknum fylgja með.
+- **Eyða flokki:** settu mælaborð hans fyrst í annan flokk eða hreinsaðu flokk þeirra. Ekki er hægt að eyða flokki sem er í notkun; skilaboðin segja hve mörg mælaborð nota hann.
+- **Finna mælaborð í flokki:** afmarkaðu á **Flokkskóði** í Mælaborð Bifröst eða Mín Bifröst mælaborð. Í Mín Bifröst mælaborð er dálkurinn falinn því fyrirsögnin sýnir flokkinn; bættu **Flokkskóði** við sem afmörkun.
+
+Mín Bifröst mælaborð sýnir mælaborðin þín undir einni fyrirsögn fyrir hvern flokk, sem þú getur fellt saman og opnað; mælaborð án flokks koma síðast undir **Án flokks**. Ef ekkert af mælaborðunum þínum er í flokki er listinn flatur.
+
+Þegar flokki er breytt verður ekki til ný útgáfa af mælaborðinu og gögn þess hreinsast ekki. Þegar eldri útgáfa er endurheimt helst núverandi flokkur. Mælaborð sem er búið til með **Endurheimta sem** fær þann flokk sem upprunalega mælaborðið er í núna. Ef upprunalega mælaborðið hefur verið fjarlægt er nýja mælaborðið ekki í neinum flokki. Þú þarft heimildasamstæðuna `BIFROST Dash ori` til að viðhalda flokkum; allir sem geta skoðað mælaborð sjá þá.
+
+## Mín Bifröst mælaborð {#my-dashboards}
+
+**Mín Bifröst mælaborð** er þinn eigin listi yfir mælaborðin sem þú notar. Hver notandi á sinn eigin lista og nýr listi er tómur. Leitaðu að **Mín Bifröst mælaborð** eða veldu aðgerðina við hliðina á **Mælaborð** á [síðunni **Bifröst**](/help/foundation/bifrost/). Þessi hjálparsíða opnast einnig þaðan.
+
+| Aðgerð | Lýsing |
+| --- | --- |
+| **Opna mælaborð**, **Gagnagjafar** | Virka eins og á heildarlistanum. |
+| **Bæta við mælaborðum** | Opnar heildarlistann. Veldu eitt eða fleiri mælaborð og veldu **Í lagi** til að bæta þeim á listann þinn. |
+| **Fjarlægja úr mínum mælaborðum** | Fjarlægir valin mælaborð af listanum þínum. Mælaborðin sjálf og listar annarra notenda breytast ekki. |
+| **Öll mælaborð** | Opnar Mælaborð Bifröst, heildarlistann. |
+
+**Bæta við mín mælaborð** á heildarlistanum bætir líka völdum mælaborðum við. Ef eitt af völdu mælaborðunum er þegar á listanum þínum nefna skilaboðin það og engu er bætt við. Þegar mælaborð er fjarlægt fyrir alla hverfur það líka af lista hvers notanda. Heimildasamstæðan `BIFROST DashView ori` nægir til að halda þínum eigin lista. Aðstoðarmaður sem vistar mælaborð fyrir þig getur bætt því á listann þinn um leið.
 
 ## Skoðari mælaborðs {#the-dashboard-viewer}
 
@@ -70,6 +100,7 @@ Veldu graf áður en þú notar **Afrita graf**; annars er fyrsta grafið afrita
 ## Algeng verkefni {#common-tasks}
 
 - **Sjá mælaborð:** veldu það og veldu **Opna mælaborð**.
+- **Setja mælaborð í flokk:** veldu þau, veldu **Velja mælaborðaflokk** og veldu flokkinn.
 - **Deila mælaborði með gögnunum:** opnaðu það, uppfærðu og veldu **Vista sem PDF**. Gögnin fylgja PDF-skjalinu sem viðhengi.
 - **Uppfæra tölurnar:** opnaðu mælaborðið og veldu **Uppfæra** í skoðaranum. Ef lágmarkstíminn er ekki liðinn færðu vistuðu gögnin.
 - **Kanna hvaðan tölurnar koma:** veldu **Gagnagjafar**.

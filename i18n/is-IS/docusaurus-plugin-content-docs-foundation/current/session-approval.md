@@ -71,7 +71,7 @@ Aðstoðarmaðurinn athugar samþykki aftur öðru hverju. Samþykki sem þú ve
 | `BIFROST SrcApOwn ori` | Samþykkja eigin uppruna setu. |
 | `BIFROST SrcApAdm ori` | Stjórnunarheimild fyrir samþykki setu. |
 
-Hver notandi samþykkir sínar eigin setur á samþykkissíðunni: hún sýnir uppruna innskráða notandans. Kerfisstjóri getur aðstoðað með heimildir og kallara; síðan býður ekki upp á að velja uppruna annars notanda. Sjá [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) áður en aðgangi er úthlutað.
+Hver notandi samþykkir sínar eigin setur á samþykkissíðunni: hún sýnir uppruna innskráða notandans. Kerfisstjóri getur aðstoðað með heimildir og kallara; síðan býður ekki upp á að velja uppruna annars notanda. Samþykktarstjóri getur einnig samþykkt uppruna sem bíður fyrir annan notanda á síðunni [Uppruni seta](/help/foundation/session-source-approval/#session-sources). Sjá [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) áður en aðgangi er úthlutað.
 
 :::tip[Dæmi um fyrirmæli]
 „Má ég samþykkja mína eigin setu aðstoðarmannsins í þessu fyrirtæki, eða þarf kerfisstjóri að gera það?“
@@ -95,7 +95,7 @@ Meðan fyrirtækið er í **Uppsetningarham** þarf hver ný seta handvirkt sam�
 2. Slökktu á **Leyft** fyrir viðkomandi kallara.
 3. Allir upprunar setu sem voru samþykktir undir þeim kallara í þessu fyrirtæki fara aftur í bið eftir samþykki. Ef kveikt er á kallaranum aftur eru þeir ekki samþykktir sjálfkrafa; hver notandi þarf að samþykkja aftur.
 
-Þetta hefur áhrif á alla uppruna sem voru samþykktir undir þeim kallara, ekki aðeins þína setu. Í Business Central er sem stendur engin síða sem sýnir samþykkta uppruna þína eða tekur samþykki eins uppruna til baka. Þessi aðgerð á kallara nær ekki til uppruna án skráðs kallara.
+Þetta hefur áhrif á alla uppruna sem voru samþykktir undir þeim kallara, ekki aðeins þína setu. Til að taka til baka samþykki eins uppruna opnar samþykktarstjóri [Uppruna seta](/help/foundation/session-source-approval/#session-sources), velur upprunann og velur **Afturkalla**. Uppruninn bíður þá aftur samþykktar. Þessi aðgerð á kallara nær ekki til uppruna án skráðs kallara.
 
 ## Fáðu skýringu á stöðvaðri beiðni {#explain-stopped-request}
 

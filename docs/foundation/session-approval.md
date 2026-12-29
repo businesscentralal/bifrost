@@ -71,7 +71,7 @@ The assistant checks approval again from time to time. An approval made in the b
 | `BIFROST SrcApOwn ori` | Approve your own session sources. |
 | `BIFROST SrcApAdm ori` | Administrative session approval permission. |
 
-Each user approves their own sessions through the approval page: it shows the signed-in user's sources. An administrator can help with permissions and callers; the page does not offer a way to select another user's source. See [Permission sets and gates](/documentation/end-customers/permissions/) before assigning access.
+Each user approves their own sessions through the approval page: it shows the signed-in user's sources. An administrator can help with permissions and callers; the page does not offer a way to select another user's source. An approval administrator can also approve a waiting source for another user on [Session Sources](/help/foundation/session-source-approval/#session-sources). See [Permission sets and gates](/documentation/end-customers/permissions/) before assigning access.
 
 :::tip[Example prompt]
 “Can I approve my own assistant session in this company, or do I need an administrator to do it?”
@@ -95,7 +95,7 @@ While the company is in **Setup Mode**, every new session needs manual approval,
 2. Turn off **Allowed** for the caller concerned.
 3. Every session source approved under that caller in this company returns to waiting for approval. Turning the caller on again does not re-approve those sources; each user must approve again.
 
-This affects all sources approved under that caller, not just your session. Business Central currently has no page for listing your approved sources or withdrawing a single source's approval. This caller action does not cover a source without a recorded caller.
+This affects all sources approved under that caller, not just your session. To take back the approval of a single source, an approval administrator opens [Session Sources](/help/foundation/session-source-approval/#session-sources), selects the source and chooses **Revoke**. The source then waits for approval again. This caller action does not cover a source without a recorded caller.
 
 ## Explain why a request was stopped {#explain-stopped-request}
 
