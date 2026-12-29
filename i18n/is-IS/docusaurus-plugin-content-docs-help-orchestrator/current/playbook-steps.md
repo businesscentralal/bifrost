@@ -26,7 +26,7 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Slóð fylkis til ítrunar** | JSON-slóð að fylki í svari fyrra skrefs. Skrefið keyrir þá einu sinni fyrir hvern hlut. Skildu eftir autt fyrir eitt kall. |
 | **Upprunaskref ítrunar** | Fyrra skrefið sem inniheldur fylkið í svari sínu. |
 | **Tegund skrefs** | **Aðgerð**: ósatt árangursskilyrði telst villa. **Athugun**: skilyrðið er einfaldlega svarið og fellir ekki keyrsluna. |
-| **Niðurstöðuskráningarslóðir** | Gildi úr svarinu sem skrefið geymir fyrir síðari skref, sem pör á forminu source>target aðskilin með kommum. Til dæmis les síðara skref gildið úr `result.no>customerNo` á skrefi 10 sem `@10.customerNo`. |
+| **Niðurstöðuskráningarslóðir** | Gildi úr svarinu sem skrefið geymir fyrir síðari skref. Hvert þeirra er slóðin í svarinu, `>` og heitið sem það er geymt undir; aðskildu fleiri með kommum. Síðara skref les geymt gildi sem `@`, númer skrefsins, punkt og heitið, til dæmis `@20.total`. Sjá [Nota niðurstöðuna í síðara skrefi](/orchestrator/usage/transform-data/#use-the-result). |
 | **Slóðir samantektar** | Slóðir í svari sem afritast í keyrsluskýrslu þessa skrefs. Hafðu listann stuttan; hann fer í skýrsluna, ekki í síðari skref. |
 | **Hámarksfjöldi** | Hæsti fjöldi sem skrefið má staðfesta sjálfkrafa út frá forskoðun. Settu jákvæða heiltölu þegar beiðnin er stillt til að staðfesta út frá forskoðun sinni; annars er reiturinn hafður auður. Sjá [Staðfesta út frá forskoðun](#confirm-from-a-preview). |
 | **Undanskilja frá stöðu keyrslu** | Heldur skrefinu utan við stöðu keyrslu og skýrslu. Notist fyrir skýrsluskrefin sjálf. |
