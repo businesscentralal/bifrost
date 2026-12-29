@@ -56,8 +56,8 @@ may be left out of the result.
 ### Use the result in a later step {#use-the-result}
 
 - **A step that runs once.** A later step reads `@`, the step number, a dot and the name, for example
-  `@20.total`. The step must keep the value for this. What a step keeps is set in its **Result Log
-  Paths**, which is not shown on the card: ask your assistant to keep the values you need. **Verify**
+  `@20.total`. The step must keep the value for this. What a step keeps is set in **Result Log
+  Paths** on the step: fill it in, or ask your assistant to keep the values you need. **Verify**
   reports a later step that reads a value the step does not keep.
 
   :::tip[Example prompt]
