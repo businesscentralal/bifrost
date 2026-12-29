@@ -71,8 +71,8 @@ read step before it. For worked examples, see [Transform data in a playbook](./t
 
 - A later step can use any value from the answer of an earlier step, and from the request the run was
   started with.
-- The earlier step must keep a value that a later step reads. What a step keeps is not set on the card:
-  ask your assistant to make the step keep the values you need. **Verify** reports a later step that
+- The earlier step must keep a value that a later step reads. What a step keeps is set in **Result Log Paths**
+  on the step: fill it in, or ask your assistant to make the step keep the values you need. **Verify** reports a later step that
   reads a value the step does not keep. A list that a later step repeats over does not need to be kept.
 
   :::tip[Example prompt]

@@ -24,7 +24,7 @@ There is no separate template gallery on the card. An imported playbook supplies
 3. Select the step and open its input from **Request Template**. Review or edit it in the template editor. The selected step determines which template and conditions you see.
 4. Set the next step for success and failure. A next-step number of zero ends that path. Check both paths before you run the playbook.
 5. If a step repeats over earlier results, check which earlier step provides the collection and whether an item error should stop the run.
-6. If a later step reads a value from this step's answer, ask your assistant to make the step keep that value. What a step keeps is not set on the card; see [Use the result in a later step](./transform-data.md#use-the-result).
+6. If a later step reads a value from this step's answer, the step must keep that value: fill in **Result Log Paths** on the step, or ask your assistant to make the step keep it; see [Use the result in a later step](./transform-data.md#use-the-result).
 
    :::tip[Example prompt]
 
