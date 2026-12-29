@@ -42,6 +42,26 @@ The list controls which hosts reach Business Central through the MCP. It is not 
 against a client that calls Cloud Events directly; that client still needs an authorised Entra
 identity, the approved Bifröst app, and the per-user session source approval.
 
+## Session Sources {#session-sources}
+
+**Session Sources** lists the approved and pending session sources of all users. This help page opens from it as well. Open the list with **Session Sources** under **Setup** on the [**Bifröst** page](/help/foundation/bifrost/), or with **Session Sources** on [Bifrost Setup](/help/foundation/bifrost-setup/). The list is not found in search. Only an approval administrator can open it, for example a user with the `BIFROST SrcApAdm ori` permission set.
+
+| Field | Description |
+| --- | --- |
+| **User** | The user the session source belongs to. |
+| **Source** | The message source of the session. |
+| **Caller Code** | The caller the session source was recorded under. |
+| **Description** | The description entered for the session source. |
+| **Approved At** | When the session source was approved. Blank means that the source is pending. |
+| **Approved By** | The user who approved the session source. Compare it with **User** to see whether the user approved the source themselves. |
+| **Setup Mode** | Whether the session source was approved during [Setup Mode](/foundation/setup-mode/) and has setup access until the end time. |
+| **Setup Mode Until** | When setup access ends for this session source. |
+
+| Action | Description |
+| --- | --- |
+| **Approve** | Approves the selected pending session source for its user. If the caller of the source is not allowed, allow it on **Bifrost Callers** first. |
+| **Revoke** | After you confirm, an approved session source is pending again, and a pending session source is removed from the list. |
+
 ## Bifrost Callers {#bifrost-callers}
 
 **Bifrost Callers** lists the callers (AI hosts) that may get session approvals in the current company. This

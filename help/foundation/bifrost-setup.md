@@ -65,6 +65,7 @@ published into an online production environment uses this AppSource display.
 | Messages | **Message Types** | Opens [Bifrost Message Types](/help/foundation/bifrost-message-types/), including Availability and Groups FactBoxes. |
 | | **Bifrost Messages** | The messages in the queue. |
 | | **Request Log** | Your outbound HTTP requests - see [Bifrost Request Log](/help/foundation/bifrost-request-log/). |
+| | **Session Sources** | The approved and pending session sources of all users. Only an approval administrator can open the list. See [Session Sources](/help/foundation/session-source-approval/#session-sources). |
 | | **Delete Log** / **Delete Setup** | The audit log of deleted records and its setup. |
 | Setup | **User Setup** | Per-user setup: linked records, group, system prompt, monthly message quota - see [User Setup](/help/foundation/bifrost-user-setup-list/). |
 | | **Callers** | Opens the **Bifrost Callers** list for this company: which AI hosts (callers) may get session source approvals here. The list is not shown in Tell Me; open it from this action. See [Bifrost Callers](/help/foundation/session-source-approval/#bifrost-callers). |

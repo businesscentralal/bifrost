@@ -13,8 +13,9 @@ gera einu sinni fyrir hvert fyrirtæki. Í [yfirlitinu](/iceland/) kemur fram hv
 
 ![Uppsetningarleiðsögn Bifröst Ísland, fyrsta skref](/img/guides/is-is/iceland-iceland-setup-setup-wizard.png)
 
-1. Leitaðu að **Uppsetning tenginga Bifröst Ísland** (eða ræstu hana úr **Uppsetning með hjálp**, eða
-   með **Uppsetningarleiðsögn Íslands** á **Uppsetning Bifröst Ísland**).
+1. Opnaðu **Uppsetning Bifröst Ísland** og veldu **Uppsetningarleiðsögn Íslands**, eða opnaðu
+   **Uppsetning með hjálp** og veldu **Setja upp tengingar Bifröst Ísland**. Báðar leiðir opna
+   **Uppsetning tenginga Bifröst Ísland**.
 2. Fyrsta skrefið segir að HTTP-útleið og geymdar innskráningarupplýsingar séu stilltar einu sinni fyrir
    öll Bifröst-forrit. Gerðu það fyrst ef það hefur ekki verið gert, því íslensku tengingarnar ná ekki til
    neinnar þjónustu án þess: leyfðu HTTP-beiðnir í

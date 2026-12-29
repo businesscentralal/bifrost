@@ -49,7 +49,8 @@ or company, address, family relations and the fade reason when an entry is no lo
 All** removes the local copy. The registry holds personal data and is shared by every company in the
 environment; give access only to those who need it.
 
-Open **National Registry Entries** from search to review the local list.
+Open **National Registry Entries** from **Bifrost Iceland Setup** to review the local list. The list is
+not found in search.
 
 ![National registry entries](/img/guides/en-us/iceland-tax-claims-and-registry-registry-list.png)
 

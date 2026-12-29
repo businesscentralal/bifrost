@@ -52,8 +52,8 @@ telur upp hitt.
 
 ![Skrefið Laun í uppsetningarleiðsögn Bifröst Ísland](/img/guides/is-is/iceland-payroll-wizard-payroll.png)
 
-1. Leitaðu að **Uppsetning tenginga Bifröst Ísland** og veldu **Áfram** þar til þú kemur að skrefinu
-   **Laun**. Sjá [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/) um fyrri skrefin.
+1. Veldu **Uppsetningarleiðsögn Íslands** á **Uppsetning Bifröst Ísland**. Veldu **Áfram** í **Uppsetning
+   tenginga Bifröst Ísland** þar til þú kemur að skrefinu **Laun**. Sjá [Uppsetning Bifröst Ísland](/iceland/usage/iceland-setup/) um fyrri skrefin.
 2. Kveiktu á **Virkja laun?**. Skrefið sýnir tillögur að kóðum með lýsingu, sniði gildis og dæmi.
    Hreinsaðu **Taka með** fyrir kóða sem þú vilt ekki og breyttu tillögu að lýsingu ef þarf.
    **Þegar til** merkir kóða sem fyrirtækið á þegar; fyrirliggjandi kóðum og lýsingum þeirra er haldið.

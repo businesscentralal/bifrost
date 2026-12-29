@@ -48,13 +48,16 @@ The screenshots show the actions available in one installation. The entries you 
 
 | Entry | What it opens |
 | --- | --- |
-| **Dashboards** | [Bifrost Dashboards](/help/foundation/bifrost-dashboards/). |
+| **Dashboards** | [Bifrost Dashboards](/help/foundation/bifrost-dashboards/), the list of all dashboards. |
+| **My Bifrost Dashboards** | [Your own list of dashboards](/help/foundation/bifrost-dashboards/#my-dashboards). |
 | **Bifrost Messages** | A split button. Choose the button itself to inspect the queue in [Bifrost Messages](/help/foundation/bifrost-messages/). Choose the arrow for **Request Log** to investigate outbound requests, **Message Types** to see [which operations are enabled for you](/help/foundation/bifrost-message-types/), and **Delete Log**. |
-| **Setup** | [Bifrost Setup](/help/foundation/bifrost-setup/). An installed Bifröst app that has a setup page adds its setup action to this group and to **Related > Setup**. |
+| **Setup** | [Bifrost Setup](/help/foundation/bifrost-setup/). **Session Sources** opens the [session sources of all users](/help/foundation/session-source-approval/#session-sources); only an approval administrator sees it, and the list is not found in search. An installed Bifröst app that has a setup page adds its setup action to this group and to **Related > Setup**, and can add other pages of the app there. |
 | **Tools** | **Company Memory**, **User Memory**, **Bifrost Translations** and **Bifrost Integration**. |
 | **License** | **Connection Status** and **License Usage**, for license administrators in Business Central online. The partner and customer management pages, only in a company that is registered for them. |
 | **Apps** | **Find Apps** opens the [Bifrost Apps](/help/foundation/bifrost-apps/) list. |
 | **Connectors** | Links that help you find Bifröst in your assistant's store. |
+
+An installed Bifröst app can also add a group of its own to the menu bar. Bifröst CSP, for example, adds the group **CSP** with its lists.
 
 **Related** also gives access to these pages: Bifrost Setup and the setup pages of installed apps are in its **Setup** group, and memory, translations and integration in its **Tools** group. You only see the entries that apply to your installation and permissions. **Connection Status** and **License Usage** are shown to license administrators in Business Central online, but not on an on-premises installation or for a DEV extension in an online sandbox. The partner and customer management pages are shown only in a company that is registered for them, and opening them requires license administration permission. **Connectors** is shown in a production environment in Business Central online. Under **Related** the same links are in the group **AI Connector Stores**.
 
