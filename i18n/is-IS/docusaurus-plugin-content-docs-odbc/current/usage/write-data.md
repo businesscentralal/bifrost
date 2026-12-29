@@ -145,11 +145,11 @@ Tengingin getur rofnað eftir að línurnar voru sendar en áður en svarið bar
 
    :::
 
-4. Gerðu nýja forskoðun á færslunum í óþekkta bunkanum og staðfestu hana. Það er óhætt: línur eru uppfærðar eftir lykli og því bætist engin lína við tvisvar. Línurnar bera núverandi gildi úr Business Central.
+4. Gerðu nýja forskoðun með sama vali og í þeim skrifum og staðfestu hana. Business Central sýnir ekki hvaða færslur eru í hvaða bunka og því skaltu senda þær allar aftur. Það er óhætt: línur eru uppfærðar eftir lykli og því bætist engin lína við tvisvar. Línurnar bera núverandi gildi úr Business Central.
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Gerðu nýja forskoðun með vörpuninni GUIDE-CUST fyrir viðskiptamenn 10000 til 30000, sömu færslur og í skrifunum þar sem útkoman er óþekkt. Sýndu mér línufjöldann og sendu ekkert enn.“
+   „Gerðu nýja forskoðun með vörpuninni GUIDE-CUST fyrir viðskiptamenn 10000 til 30000, sama val og í skrifunum þar sem útkoman er óþekkt. Sýndu mér línufjöldann og sendu ekkert enn.“
 
    :::
 

@@ -145,11 +145,11 @@ The connection can fail after the rows were sent but before the answer came back
 
    :::
 
-4. Make a new preview of the records in the unknown batch, and confirm it. This is safe: rows are updated by their key, so no row is added twice. The rows carry the current values from Business Central.
+4. Make a new preview with the same selection as in that write, and confirm it. Business Central does not show which records are in which batch, so send them all again. This is safe: rows are updated by their key, so no row is added twice. The rows carry the current values from Business Central.
 
    :::tip[Example prompt]
 
-   “Make a new preview with the mapping GUIDE-CUST for customers 10000 to 30000, the same records as in the write with the unknown outcome. Show me the number of rows, and do not send anything yet.”
+   “Make a new preview with the mapping GUIDE-CUST for customers 10000 to 30000, the same selection as in the write with the unknown outcome. Show me the number of rows, and do not send anything yet.”
 
    :::
 

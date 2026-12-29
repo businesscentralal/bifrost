@@ -3,6 +3,8 @@ title: "ODBC Write Mapping"
 sidebar_position: 9
 ---
 
+*Coming in ODBC 28.0.1; not available in earlier versions.*
+
 The card maps one Business Central table to one SQL Server table.
 
 1. Choose a source table, and set a table filter if only some records may be sent.
@@ -36,18 +38,16 @@ If the text says that the external table could not be checked, the catalogue was
 
 ## SQL preview
 
-*Coming in ODBC 28.0.1; not available in earlier versions.*
-
 When **Check mapping** has read the data types of all fields, the card shows the statement for one row. Each `?` stands for one value; the values themselves are never shown.
 
 ## How values are written
-
-*Coming in ODBC 28.0.1; not available in earlier versions.*
 
 - A date and time is always written in UTC, also to a datetime2 column.
 - An empty date or time becomes NULL. Empty text stays empty text.
 - A value that its column would round or cut is refused, and so is a closing date. Nothing is changed on the way.
 
-Releasing a mapping is not available in this version.
+## Release
 
-For the complete sequence, see [Set up ODBC sources](/odbc/usage/setup/).
+Choose **Release** when **Check mapping** finds nothing to correct. Only a user with `BIFROST ODBCAdm ori` can release, in the Web Client. Users with `BIFROST ODBCWrt ori` can then preview and confirm writes with the mapping.
+
+For the complete sequence, see [Write data](/odbc/usage/write-data/).

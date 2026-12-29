@@ -3,6 +3,8 @@ title: "ODBC-skrifvörpun"
 sidebar_position: 9
 ---
 
+*Væntanlegt í ODBC 28.0.1; ekki í boði í eldri útgáfum.*
+
 Spjaldið varpar einni Business Central-töflu í eina SQL Server-töflu.
 
 1. Veldu upprunatöflu og stilltu töfluafmörkun ef aðeins má senda sumar færslur.
@@ -36,18 +38,16 @@ Ef textinn segir að ekki hafi verið hægt að athuga ytri töfluna var kerfiss
 
 ## SQL-forskoðun
 
-*Væntanlegt í ODBC 28.0.1; ekki í boði í eldri útgáfum.*
-
 Þegar **Athuga vörpun** hefur lesið gagnagerðir allra reita sýnir spjaldið setninguna fyrir eina línu. Hvert `?` stendur fyrir eitt gildi; gildin sjálf eru aldrei sýnd.
 
 ## Hvernig gildi eru skrifuð
-
-*Væntanlegt í ODBC 28.0.1; ekki í boði í eldri útgáfum.*
 
 - Dagsetning með tíma er alltaf skrifuð í UTC, líka í datetime2-dálk.
 - Tóm dagsetning eða tómur tími verður NULL. Tómur texti helst tómur texti.
 - Gildi sem dálkurinn myndi námunda eða stytta er hafnað og sömuleiðis lokunardagsetningu. Engu er breytt á leiðinni.
 
-Ekki er hægt að gefa út vörpun í þessari útgáfu.
+## Gefa út
 
-Sjá heildarferlið í [Setja upp ODBC-uppsprettur](/odbc/usage/setup/).
+Veldu **Gefa út** þegar **Athuga vörpun** finnur ekkert sem þarf að laga. Aðeins notandi með `BIFROST ODBCAdm ori` getur gefið út, í vefbiðlaranum. Notendur með `BIFROST ODBCWrt ori` geta þá forskoðað og staðfest skrif með vörpuninni.
+
+Sjá heildarferlið í [Skrifa gögn](/odbc/usage/write-data/).
