@@ -13,8 +13,8 @@ once per company. The [overview](/iceland/) lists what each service needs from y
 
 ![The Bifröst Iceland setup wizard, welcome step](/img/guides/en-us/iceland-iceland-setup-setup-wizard.png)
 
-1. Search for **Bifrost Iceland Connector Setup** (or start it from **Assisted Setup**, or with
-   **Iceland Setup Wizard** on **Bifrost Iceland Setup**).
+1. Open **Bifrost Iceland Setup** and choose **Iceland Setup Wizard**, or start **Bifrost Iceland
+   Connector Setup** from **Assisted Setup**.
 2. The first step explains that outgoing HTTP requests and stored credentials are set once for all
    Bifröst apps. Do that first if you have not, because the Icelandic connections cannot reach any
    service without it: allow HTTP requests in the

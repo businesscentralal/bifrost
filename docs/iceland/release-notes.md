@@ -61,6 +61,10 @@ Not yet available on Microsoft AppSource.
   extra-payment confirmation, SMS sending and deletion of VAT test data are described as writes,
   rather than irreversible operations. Their actual effects and correction or resend options still
   matter. Posting the VAT settlement remains irreversible.
+- **National Registry Entries** and **Car Benefit Data** are no longer found in search. Car Benefit Data
+  opens from **Setup** on the **Bifröst** page. National Registry Entries opens from **Bifrost Iceland
+  Setup**, where the action no longer depends on the Umsjá connection being set up. You see each action
+  when your permissions let you open its page.
 - Requires Bifröst Foundation **28.0.26** or later.
 
 ### Removed
