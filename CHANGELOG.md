@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 - Iceland Treasury, overview dashboard guide, English and Icelandic: the dashboard list opens from **Dashboards** on the **Bifröst** page; search finds **My Bifrost Dashboards**, which has **All Dashboards**. No new object IDs.
+- Foundation, Incoming documents, English and Icelandic: a new section, *Check the result before you create anything*, on previewing an incoming document before it is processed, what the answer shows and its limits.
 - Orchestrator, English and Icelandic: the Steps part of the playbook card shows **Result Log Paths** (Orchestrator 28.0.9), so the help of Playbook Steps has a row for the field, and the guides *Transform data in a playbook*, *What a playbook needs* and *Build and run playbooks* say that you fill it in on the step or ask your assistant. Icelandic only: an AI provider is "veitandi" in the set-up steps and on the Control and safety page; the chat guide of Language Models says the older message applies before version 28.0.8; a typo in the Subscription Billing billing guide. No new object IDs.
 - Attachments, data exchange guide, English and Icelandic (Closes #791): processing an entry one line definition at a time, what is refused, when the entry is finished and the code each line definition needs. No new object IDs.
 - Language Models, Microsoft Foundry guide, setup guide, chat guide and help of the language model card, English and Icelandic: **Test Connection** for Azure OpenAI sends one short message to the deployment and says what to check when it fails. No new object IDs.
