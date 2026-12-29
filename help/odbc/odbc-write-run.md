@@ -44,7 +44,7 @@ If a batch cannot be made ready, for example because a record has been deleted, 
 2. Resume the run if it still has Pending batches.
 3. Make a new preview with the same selection as in this run, and run it. Rows are updated by key, so no row is added twice.
 
-The Unknown batch stays Unknown in the old run.
+The new run does not change the status of the old batch. A late success answer to its original attempt can still change it to Confirmed.
 
 The wait is **Outcome wait (min)** on the [ODBC source](odbc-source.md), and never shorter than the timeout plus one minute. It is a precaution and does not prove that the first attempt has ended.
 

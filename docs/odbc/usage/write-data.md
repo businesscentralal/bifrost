@@ -153,7 +153,7 @@ The connection can fail after the rows were sent but before the answer came back
 
    :::
 
-The batch keeps the status **Unknown** in the old run. If the new write gets no answer either, find the cause first, for example a missing permission in the database or an agent that is not running.
+The new write does not change the status of the old batch. A late success answer to its original attempt can still change it to **Confirmed**. If the new write gets no answer either, find the cause first, for example a missing permission in the database or an agent that is not running.
 
 See [ODBC Write Run](/help/odbc/odbc-write-run/) for every status.
 

@@ -153,7 +153,7 @@ Tengingin getur rofnað eftir að línurnar voru sendar en áður en svarið bar
 
    :::
 
-Bunkinn heldur stöðunni **Óþekkt** í gömlu keyrslunni. Ef nýju skrifin fá ekki heldur svar skaltu fyrst finna orsökina, til dæmis heimild sem vantar í gagnagrunninum eða miðlara sem er ekki í gangi.
+Nýju skrifin breyta ekki stöðu gamla bunkans. Berist seint svar um að upphaflegu skrifin hafi tekist getur staða hans þó enn breyst í **Staðfest**. Ef nýju skrifin fá ekki heldur svar skaltu fyrst finna orsökina, til dæmis heimild sem vantar í gagnagrunninum eða miðlara sem er ekki í gangi.
 
 Öllum stöðum er lýst í [ODBC-skrifkeyrslu](/help/odbc/odbc-write-run/).
 
