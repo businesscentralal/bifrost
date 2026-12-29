@@ -85,7 +85,7 @@ export default function ControlAndSafety(): ReactNode {
               <div className={`${s.box} ${s.ctl}`}><h3>{t('What Origo keeps', 'Hvað Origo geymir')}</h3><p>{t('Only licensing data and a hashed identifier of your tenant, to track your usage allowance. See', 'Aðeins leyfisgögn og tætt auðkenni umhverfisins ykkar, til að fylgjast með notkunarheimild. Sjá')} <Link to="/licensing/privacy/">{t('Privacy', 'Persónuvernd')}</Link>.</p></div>
               <div className={`${s.box} ${s.ctl}`}><h3>{t('Tested', 'Prófað')}</h3><p>{t('An independent security company, Syndis, has penetration tested Bifröst. See', 'Óháð öryggisfyrirtæki, Syndis, hefur innbrotsprófað Bifröst. Sjá')} <Link to="/security/#assurance">{t('Security', 'Öryggi')}</Link>.</p></div>
             </div>
-            <p className={s.small} style={{marginTop: 12}}>{t("What the AI provider does with the data is under your company's agreement with that provider.", 'Hvað gervigreindarveitan gerir við gögnin fer eftir samningi fyrirtækisins við þá veitu.')}</p>
+            <p className={s.small} style={{marginTop: 12}}>{t("What the AI provider does with the data is under your company's agreement with that provider.", 'Hvað veitandi gervigreindarinnar gerir við gögnin fer eftir samningi fyrirtækisins við þann veitanda.')}</p>
           </div>
         </section>
 
