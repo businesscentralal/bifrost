@@ -51,7 +51,7 @@ Skjámyndirnar sýna aðgerðir sem eru tiltækar í einni uppsetningu. Færslur
 | **Mælaborð** | [Mælaborð Bifröst](/help/foundation/bifrost-dashboards/). |
 | **Bifröst skilaboð** | Skiptur hnappur. Veldu hnappinn sjálfan til að skoða biðröðina í [Bifröst skilaboðum](/help/foundation/bifrost-messages/). Veldu örina fyrir **Annál beiðna** til að rannsaka útleiðarbeiðnir, **Skilaboðagerðir** til að sjá [hvaða aðgerðir eru virkar fyrir þig](/help/foundation/bifrost-message-types/) og **Eyðingarannál**. |
 | **Uppsetning** | [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Uppsett Bifröst-forrit sem hefur uppsetningarsíðu bætir uppsetningaraðgerð sinni við þennan flokk og við **Tengt > Uppsetning**. |
-| **Verkfæri** | **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst** og **Samþætting Bifröst**. |
+| **Verkfæri** | **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst** og **Samþætting Bifröst**. Uppsett Bifröst-forrit getur bætt eigin síðum við hér, til dæmis síðunni **Notkunarlínur tímaskýrslna** úr Bifröst verkefnum. |
 | **Leyfi** | **Tengingastaða** og **Leyfisnotkun**, fyrir leyfisstjóra í Business Central í skýinu. Síður fyrir umsjón samstarfsaðila og viðskiptavina, aðeins í fyrirtæki sem er skráð til að nota þær. |
 | **Forrit** | **Finna forrit** opnar listann [Bifröst-forrit](/help/foundation/bifrost-apps/). |
 | **Tengingar** | Tenglar sem hjálpa þér að finna Bifröst í verslun aðstoðarmannsins. |

@@ -51,7 +51,7 @@ The screenshots show the actions available in one installation. The entries you 
 | **Dashboards** | [Bifrost Dashboards](/help/foundation/bifrost-dashboards/). |
 | **Bifrost Messages** | A split button. Choose the button itself to inspect the queue in [Bifrost Messages](/help/foundation/bifrost-messages/). Choose the arrow for **Request Log** to investigate outbound requests, **Message Types** to see [which operations are enabled for you](/help/foundation/bifrost-message-types/), and **Delete Log**. |
 | **Setup** | [Bifrost Setup](/help/foundation/bifrost-setup/). An installed Bifröst app that has a setup page adds its setup action to this group and to **Related > Setup**. |
-| **Tools** | **Company Memory**, **User Memory**, **Bifrost Translations** and **Bifrost Integration**. |
+| **Tools** | **Company Memory**, **User Memory**, **Bifrost Translations** and **Bifrost Integration**. An installed Bifröst app can add its own pages here, such as **Time Sheet Usage Lines** from Bifröst Projects. |
 | **License** | **Connection Status** and **License Usage**, for license administrators in Business Central online. The partner and customer management pages, only in a company that is registered for them. |
 | **Apps** | **Find Apps** opens the [Bifrost Apps](/help/foundation/bifrost-apps/) list. |
 | **Connectors** | Links that help you find Bifröst in your assistant's store. |

@@ -49,7 +49,7 @@ notandi. Úthlutaðu heimildasamstæðunum sem eru taldar upp neðst á síðunn
 
 ### Skref {#steps}
 1. Opnaðu „Uppsetning Bifröst“ úr leitarstikunni, veldu „Forrit“ og síðan „Finna forrit“, og finndu „Bifrost Projects“ í listanum
-2. Leitaðu að „Uppsetning verkefna“ og opnaðu síðuna sem tilheyrir Bifrost Projects (hún hefur flokkana „Almennt“, „Svið“ og „Vettvangsþjónusta“)
+2. Leitaðu að „Bifröst“, opnaðu síðuna og veldu „Uppsetning“ og síðan „Uppsetning verkefna“ (hún hefur flokkana „Almennt“, „Svið“ og „Vettvangsþjónusta“)
 3. Staðfestu að hakað sé við „Virkt“
 4. Staðfestu að ekki sé hakað við neinn af rofunum sex undir „Svið“: „Verkefnaaðgerðir“, „Tímaskýrslur“, „Notkun á tímaskýrslum“, „Vettvangsþjónusta og bíll“, „Eftirfylgnibeiðnir“ og „Skýrslur og tölfræði“
 5. Hakaðu við alla sex rofana undir „Svið“
@@ -156,7 +156,7 @@ notandi. Úthlutaðu heimildasamstæðunum sem eru taldar upp neðst á síðunn
 2. Biddu aðstoðarmanninn: „Stöðvaðu heimsóknina núna.“
 3. Biddu aðstoðarmanninn: „Ljúktu heimsókninni á verkefninu TEST-PROJ, verkhluta 1000, ég ók 42 km, skipt var um dæluna.“
 4. Opnaðu tímaskýrslu starfsmannsins
-5. Opnaðu „Notkunarlínur tímaskýrslna“
+5. Opnaðu „Notkunarlínur tímaskýrslna“ undir „Verkfæri“ á síðunni „Bifröst“
 
 ### Væntar niðurstöður {#expected-results-4}
 - Skref 1: Aðstoðarmaðurinn staðfestir að heimsókn sé í gangi, hafin fyrir klukkustund
