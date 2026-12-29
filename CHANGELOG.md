@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland, guides, help and the 28.1.3 release notes, English and Icelandic: **National Registry Entries** and **Car Benefit Data** are not found in search; Car Benefit Data opens from **Setup** on the **Bifröst** page and National Registry Entries from **Bifrost Iceland Setup**, shown with the right to the page. The setup guide is started from **Bifrost Iceland Setup** or from **Assisted Setup**, where it is listed as **Set up Bifrost Iceland connectors**, not from search. No new object IDs.
 - ODBC, Inventory and CSP, guides and help, English and Icelandic: the pages that are no longer found in search open from the **Bifröst** page. ODBC: **Bifrost ODBC Setup**, **ODBC Relay Connections** and **ODBC Blob Containers** under **Setup**, write mappings and write runs from **ODBC Sources**; only `BIFROST ODBCAdm ori` shows **Write mappings**. Inventory: **Inventory Setup** under **Setup**. CSP: the group **CSP** in the menu bar; **CSP Change Requests** stays in search. No new object IDs.
 - Iceland Treasury, overview dashboard guide, English and Icelandic: the dashboard list opens from **Dashboards** on the **Bifröst** page; search finds **My Bifrost Dashboards**, which has **All Dashboards**. No new object IDs.
 - Foundation, Incoming documents, English and Icelandic: a new section, *Check the result before you create anything*, on previewing an incoming document before it is processed, what the answer shows and its limits.

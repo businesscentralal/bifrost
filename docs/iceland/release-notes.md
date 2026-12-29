@@ -35,6 +35,8 @@ Not yet available on Microsoft AppSource.
 - Leave out pension, rehabilitation fund, union dues and union fund percentages when the collector publishes
   a default. A percentage you give always wins, and the payslip lines show where each percentage came from.
   Without a default the calculation is refused and says why. Tested only against a simulated collector.
+- Keep the company cars that employees use privately in **Car Benefit Data**. Open it from **Setup** on
+  the **Bifröst** page. You see the action when your permissions let you open the page.
 - Preview and import late-tax claim files, review skipped or duplicate lines, and list the claims
   waiting to be deducted.
 - Select Nova for SMS, store its credentials through protected setup actions and review delivery
@@ -61,6 +63,9 @@ Not yet available on Microsoft AppSource.
   extra-payment confirmation, SMS sending and deletion of VAT test data are described as writes,
   rather than irreversible operations. Their actual effects and correction or resend options still
   matter. Posting the VAT settlement remains irreversible.
+- **National Registry Entries** is no longer found in search. Open it from **Bifrost Iceland Setup**,
+  where the action no longer depends on the Umsjá connection being set up. You see the action when your
+  permissions let you open the page.
 - Requires Bifröst Foundation **28.0.26** or later.
 
 ### Removed
