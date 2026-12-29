@@ -42,11 +42,11 @@ Mælaborðaflokkar halda listunum skipulögðum. Flokkur hefur kóða og lýsing
 - **Stofna flokk:** veldu **Mælaborðaflokkar** á síðunni Mælaborð Bifröst og bættu við línu með kóða og lýsingu. Engir flokkar fylgja Bifröst.
 - **Endurnefna flokk:** breyttu kóða hans. Mælaborðin í flokknum fylgja með.
 - **Eyða flokki:** settu mælaborð hans fyrst í annan flokk eða hreinsaðu flokk þeirra. Ekki er hægt að eyða flokki sem er í notkun; skilaboðin segja hve mörg mælaborð nota hann.
-- **Finna mælaborð í flokki:** afmarkaðu á **Flokkskóði** í Mælaborð Bifröst eða Mín Bifröst mælaborð.
+- **Finna mælaborð í flokki:** afmarkaðu á **Flokkskóði** í Mælaborð Bifröst eða Mín Bifröst mælaborð. Í Mín Bifröst mælaborð er dálkurinn falinn því fyrirsögnin sýnir flokkinn; bættu **Flokkskóði** við sem afmörkun.
 
 Mín Bifröst mælaborð sýnir mælaborðin þín undir einni fyrirsögn fyrir hvern flokk, sem þú getur fellt saman og opnað; mælaborð án flokks koma síðast undir **Án flokks**. Ef ekkert af mælaborðunum þínum er í flokki er listinn flatur.
 
-Þegar flokki er breytt verður ekki til ný útgáfa af mælaborðinu og gögn þess hreinsast ekki. Þegar eldri útgáfa er endurheimt helst núverandi flokkur. Mælaborð sem er búið til með **Endurheimta sem** fær þann flokk sem upprunalega mælaborðið er í núna. Þú þarft heimildasamstæðuna `BIFROST Dash ori` til að viðhalda flokkum; allir sem geta skoðað mælaborð sjá þá.
+Þegar flokki er breytt verður ekki til ný útgáfa af mælaborðinu og gögn þess hreinsast ekki. Þegar eldri útgáfa er endurheimt helst núverandi flokkur. Mælaborð sem er búið til með **Endurheimta sem** fær þann flokk sem upprunalega mælaborðið er í núna. Ef upprunalega mælaborðið hefur verið fjarlægt er nýja mælaborðið ekki í neinum flokki. Þú þarft heimildasamstæðuna `BIFROST Dash ori` til að viðhalda flokkum; allir sem geta skoðað mælaborð sjá þá.
 
 ## Mín Bifröst mælaborð {#my-dashboards}
 
@@ -59,7 +59,7 @@ Mín Bifröst mælaborð sýnir mælaborðin þín undir einni fyrirsögn fyrir 
 | **Fjarlægja úr mínum mælaborðum** | Fjarlægir valin mælaborð af listanum þínum. Mælaborðin sjálf og listar annarra notenda breytast ekki. |
 | **Öll mælaborð** | Opnar Mælaborð Bifröst, heildarlistann. |
 
-**Bæta við mín mælaborð** á heildarlistanum bætir líka völdum mælaborðum við. Mælaborði sem er þegar á listanum þínum er hafnað með heiti þess. Þegar mælaborð er fjarlægt fyrir alla hverfur það líka af lista hvers notanda. Heimildasamstæðan `BIFROST DashView ori` nægir til að halda þínum eigin lista. Aðstoðarmaður sem vistar mælaborð fyrir þig getur bætt því á listann þinn um leið.
+**Bæta við mín mælaborð** á heildarlistanum bætir líka völdum mælaborðum við. Ef eitt af völdu mælaborðunum er þegar á listanum þínum nefna skilaboðin það og engu er bætt við. Þegar mælaborð er fjarlægt fyrir alla hverfur það líka af lista hvers notanda. Heimildasamstæðan `BIFROST DashView ori` nægir til að halda þínum eigin lista. Aðstoðarmaður sem vistar mælaborð fyrir þig getur bætt því á listann þinn um leið.
 
 ## Skoðari mælaborðs {#the-dashboard-viewer}
 

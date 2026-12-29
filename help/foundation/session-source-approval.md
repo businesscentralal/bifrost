@@ -54,6 +54,8 @@ identity, the approved Bifröst app, and the per-user session source approval.
 | **Description** | The description entered for the session source. |
 | **Approved At** | When the session source was approved. Blank means that the source is pending. |
 | **Approved By** | The user who approved the session source. Compare it with **User** to see whether the user approved the source themselves. |
+| **Setup Mode** | Whether the session source was approved during [Setup Mode](/foundation/setup-mode/) and has setup access until the end time. |
+| **Setup Mode Until** | When setup access ends for this session source. |
 
 | Action | Description |
 | --- | --- |

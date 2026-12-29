@@ -42,11 +42,11 @@ Dashboard groups keep the lists tidy. A group has a code and a description, and 
 - **Create a group:** choose **Dashboard Groups** on the Bifrost Dashboards page and add a line with a code and a description. Bifrost comes without any groups.
 - **Rename a group:** change its code. The dashboards in the group follow.
 - **Delete a group:** first give its dashboards another group, or clear their group. A group that is in use cannot be deleted; the message says how many dashboards use it.
-- **Find the dashboards of a group:** filter on **Group Code** in Bifrost Dashboards or My Bifrost Dashboards.
+- **Find the dashboards of a group:** filter on **Group Code** in Bifrost Dashboards or My Bifrost Dashboards. In My Bifrost Dashboards the column is hidden, because the heading shows the group; add **Group Code** as a filter in the filter pane.
 
 My Bifrost Dashboards shows your dashboards under one heading per group, which you can collapse and expand; dashboards without a group come last under **No group**. When none of your dashboards has a group, the list is flat.
 
-Changing the group does not create a new version of the dashboard and does not clear its data. Restoring an older version keeps the current group. A dashboard made with **Restore As** gets the group that the original dashboard has now. You need the `BIFROST Dash ori` permission set to maintain groups; everyone who can view dashboards can see them.
+Changing the group does not create a new version of the dashboard and does not clear its data. Restoring an older version keeps the current group. A dashboard made with **Restore As** gets the group that the original dashboard has now. If the original has been removed, the new dashboard has no group. You need the `BIFROST Dash ori` permission set to maintain groups; everyone who can view dashboards can see them.
 
 ## My Bifrost Dashboards {#my-dashboards}
 
@@ -59,7 +59,7 @@ Changing the group does not create a new version of the dashboard and does not c
 | **Remove from My Dashboards** | Removes the selected dashboards from your list. The dashboards themselves and other users' lists do not change. |
 | **All Dashboards** | Opens Bifrost Dashboards, the full list. |
 
-**Add to My Dashboards** on the full list adds the selected dashboards too. A dashboard that is already in your list is refused with its name. When a dashboard is removed for everyone, it also leaves every user's list. The `BIFROST DashView ori` permission set is enough to keep your own list. An assistant that saves a dashboard for you can add it to your list at the same time.
+**Add to My Dashboards** on the full list adds the selected dashboards too. If one of the selected dashboards is already in your list, the message names it and none is added. When a dashboard is removed for everyone, it also leaves every user's list. The `BIFROST DashView ori` permission set is enough to keep your own list. An assistant that saves a dashboard for you can add it to your list at the same time.
 
 ## The dashboard viewer
 

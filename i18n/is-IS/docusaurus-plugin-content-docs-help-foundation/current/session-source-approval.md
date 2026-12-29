@@ -54,6 +54,8 @@ samþykkt Bifröst-forrit og samþykki uppruna setu fyrir hvern notanda.
 | **Lýsing** | Lýsingin sem var skráð fyrir uppruna setunnar. |
 | **Samþykkt þann** | Hvenær uppruni setunnar var samþykktur. Autt gildi þýðir að uppruninn bíður samþykktar. |
 | **Samþykkt af** | Notandinn sem samþykkti uppruna setunnar. Berðu saman við **Notandi** til að sjá hvort notandinn samþykkti upprunann sjálfur. |
+| **Uppsetningarhamur** | Hvort uppruni setunnar var samþykktur í [uppsetningarham](/foundation/setup-mode/) og hefur uppsetningaraðgang fram að lokatímanum. |
+| **Uppsetningarhamur til** | Hvenær uppsetningaraðgangi lýkur fyrir þennan uppruna setu. |
 
 | Aðgerð | Lýsing |
 | --- | --- |
