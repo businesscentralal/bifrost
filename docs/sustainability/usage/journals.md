@@ -31,6 +31,12 @@ Use this guide to prepare emissions for posting, review the expected entries and
 
 Adding the same lines again creates more lines. If the response is interrupted, inspect the batch before asking to add them again.
 
+### Add many lines from a staged file
+
+For large volumes, the integration can send a staged JSON file instead of the lines themselves. Each record names the line fields it sets, including fields such as document type and extension fields. A posting date and an account are required. As with single lines, a record holds either emissions, water or waste values, or formula inputs, never both. Dimensions in a record replace the default dimensions of the account.
+
+Every record is checked before anything is added. If one record is refused, nothing is added, the answer names the record and the field, and the file is kept. After a successful call the file is deleted, so it cannot add the same lines twice. The added lines can also be returned as a staged file.
+
 ## Check and correct
 
 1. Ask the assistant to check the entire batch.

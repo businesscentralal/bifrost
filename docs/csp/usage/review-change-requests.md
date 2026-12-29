@@ -37,7 +37,8 @@ See [How access works](../index.md#how-access-works) for the permission sets.
 
    :::
 
-2. Or search for **CSP Change Requests**. Choose **Waiting for a Decision** to see the requests that still
+2. Or open **CSP Change Requests**: search for it, or choose **CSP** in the menu bar of the **Bifröst**
+   page. Choose **Waiting for a Decision** to see the requests that still
    need an answer, **My Requests** to see the ones you prepared, or **All Requests**.
 3. Select a request. The **Preview** part shows the lines of the change: what is changed and the value
    before and after.
