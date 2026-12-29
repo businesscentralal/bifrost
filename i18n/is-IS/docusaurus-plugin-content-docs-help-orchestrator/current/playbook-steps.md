@@ -26,6 +26,7 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Slóð fylkis til ítrunar** | JSON-slóð að fylki í svari fyrra skrefs. Skrefið keyrir þá einu sinni fyrir hvern hlut. Skildu eftir autt fyrir eitt kall. |
 | **Upprunaskref ítrunar** | Fyrra skrefið sem inniheldur fylkið í svari sínu. |
 | **Tegund skrefs** | **Aðgerð**: ósatt árangursskilyrði telst villa. **Athugun**: skilyrðið er einfaldlega svarið og fellir ekki keyrsluna. |
+| **Niðurstöðuskráningarslóðir** | Gildi úr svarinu sem skrefið geymir fyrir síðari skref, sem pör á forminu source>target aðskilin með kommum. Til dæmis les síðara skref gildið úr `result.no>customerNo` á skrefi 10 sem `@10.customerNo`. |
 | **Slóðir samantektar** | Slóðir í svari sem afritast í keyrsluskýrslu þessa skrefs. Hafðu listann stuttan; hann fer í skýrsluna, ekki í síðari skref. |
 | **Hámarksfjöldi** | Hæsti fjöldi sem skrefið má staðfesta sjálfkrafa út frá forskoðun. Settu jákvæða heiltölu þegar beiðnin er stillt til að staðfesta út frá forskoðun sinni; annars er reiturinn hafður auður. Sjá [Staðfesta út frá forskoðun](#confirm-from-a-preview). |
 | **Undanskilja frá stöðu keyrslu** | Heldur skrefinu utan við stöðu keyrslu og skýrslu. Notist fyrir skýrsluskrefin sjálf. |
@@ -229,7 +230,7 @@ skrefsins, ekki um samtölu allra hluta.
 
 - **Uppbygging skrefsins:** **Athugun** sem endurtekur sig fyrir hverja færslu fyrra skrefs, þar sem **Upprunaskref ítrunar** og **Slóð fylkis til ítrunar** vísa á færslur þess skrefs. Árangursskilyrðin eru að svarið barst, að svarið passaði við umbeðið form og að úrskurðurinn sé „stenst“.
 - **Hvað hver niðurstaða þýðir:** „stenst“ þýðir að hluturinn tókst. „Stenst ekki“ eða „óvíst“ þýðir að hluturinn er athugaður og þarfnast athygli: athugunin svaraði nei og keyrslan mistekst ekki. Ef líkanið gat ekki keyrt er hluturinn villa og telst misbrestur keyrslunnar.
-- **Geymdu niðurstöðurnar:** biddu aðstoðarmanninn að láta skrefið geyma úrskurðinn og athugasemdirnar, og ástæðu þess að keyrsla stöðvaðist, fyrir hvern hlut. Hvað skref geymir er stillt í **Niðurstöðuskráningarslóðir** þess, sem eru ekki sýndar á spjaldinu.
+- **Geymdu niðurstöðurnar:** notaðu **Niðurstöðuskráningarslóðir** til að geyma úrskurðinn og athugasemdirnar, og ástæðu þess að keyrsla stöðvaðist, fyrir hvern hlut.
 - **Skýrðu frá fjölda:** taktu fjölda hluta eftir niðurstöðu úr talningu skrefsins í skýrslu keyrslunnar. **Slóðir samantektar** á endurteknu skrefi geyma aðeins síðasta hlutinn.
 - **Hugaðu að kostnaði:** hver hlutur er ein keyrsla líkans og hver uppflettun sem hún gerir er talin skilaboð (sjá [Notkun og reikningsfærsla](/licensing/usage-and-billing/)). Kostnaðurinn vex með fjölda færslna sem fyrra skrefið les, svo takmarkaðu það sem það les.
 - **Keyrðu án tímamarka:** keyrsla sem er ræst með **Keyra núna**, samkvæmt tímaáætlun eða með því að setja hana í biðröð hefur engin tímamörk biðlara. Aðstoðarmaður eða kerfi sem ræsir keðju og bíður eftir svari getur farið yfir tímamörk fyrst; fyrir langar keyrslur ætti það að setja keðjuna í biðröð í stað þess að bíða.

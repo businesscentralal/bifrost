@@ -26,6 +26,7 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Iterate Array Path** | The JSON path to an array in an earlier step's response. The step then runs once for each item. Leave it empty for a single call. |
 | **Iterate Source Step No.** | The earlier step whose response contains that array. |
 | **Step Type** | **Action**: a false success condition counts as a failure. **Check**: the condition is simply the answer and does not fail the run. |
+| **Result Log Paths** | The values from the response that the step keeps for later steps, as source>target pairs separated by commas. For example, `result.no>customerNo` on step 10 is read by a later step as `@10.customerNo`. |
 | **Summary Paths** | Response paths copied into the run report for this step. Keep the list short; it feeds the report, not the later steps. |
 | **Max Count** | The largest count the step may confirm automatically from a preview. Set a positive whole number when the request is configured to confirm from its preview; otherwise leave it blank. See [Confirm from a preview](#confirm-from-a-preview). |
 | **Exclude From Run Status** | Leaves the step out of the run status and the report. Use it for the reporting steps themselves. |
@@ -222,7 +223,7 @@ When a rule cannot be written as a filter ("is this customer set up correctly?")
 
 - **Shape of the step:** a **Check** step that repeats for each record of an earlier step, with **Iterate Source Step No.** and **Iterate Array Path** pointing at that step's records. Its Success conditions are that the answer was delivered, that the answer matched the requested shape, and that the verdict is pass.
 - **What each outcome means:** pass means the item succeeded. Fail or unknown means the item is checked and needs attention: the Check answered no, and the run does not fail. If the model could not run, the item is an error and counts as a failure of the run.
-- **Keep the findings:** ask your assistant to make the step keep the verdict and the findings, and the reason a run stopped, for each item. What a step keeps is set in its **Result Log Paths**, which is not shown on the card.
+- **Keep the findings:** use **Result Log Paths** to keep the verdict and the findings, and the reason a run stopped, for each item.
 - **Report the counts:** take the number of items per outcome from the step's item counts in the run report. **Summary Paths** on a repeating step keeps only the last item.
 - **Mind the cost:** each item is one model run, and each lookup it makes is a counted message (see [Usage and billing](/licensing/usage-and-billing/)). The cost grows with the number of records the earlier step reads, so limit what that step reads.
 - **Run it without a timeout:** a run started with **Run Now**, on a schedule or by queuing it has no client timeout. An assistant or system that starts a playbook and waits for the answer can time out first; for long runs it should queue the playbook instead of waiting.
