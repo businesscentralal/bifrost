@@ -94,7 +94,7 @@ the system prompt of their [Bifröst user setup](/help/foundation/bifrost-user-s
 | --- | --- |
 | **Usage log** | Opens the recorded calls for this language model, with the usage guide, daily totals, compression and retention. |
 | **Import Defaults** | Fills the skill with the provider's default skill, after asking before it overwrites a skill you have. Available for providers that have one. |
-| **Test Connection** | Checks the provider with the key that applies to you and tells you the result. For Azure OpenAI, the check is that an address and a key are entered; **Try It** shows whether the model answers. For Copilot, the check is that the capability is turned on. |
+| **Test Connection** | Checks the provider with the key that applies to you and tells you the result. For Azure OpenAI, it sends one short message to the deployment, which uses a few tokens, and says what to check if that fails. For Copilot, the check is that the capability is turned on. |
 | **Try It** | Opens a chat with this language model, so you can check it before you assign it to anyone. |
 | **Get API Key** | Opens the provider's page where you get an API key. |
 | **Set Personal API Key** | Enter your own key for this model, in a masked dialog. |

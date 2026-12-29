@@ -94,7 +94,7 @@ leiðbeiningum í kerfisleiðbeiningum [notandauppsetningar Bifröst](/help/foun
 | --- | --- |
 | **Notkunarskrá** | Opnar skráð köll þessa mállíkans, með leiðbeiningum um notkun, dagsamtölum, þjöppun og varðveislu. |
 | **Flytja inn sjálfgildi** | Fyllir hæfnina með sjálfgefinni hæfni veitandans, og spyr áður en hún skrifar yfir hæfni sem er fyrir. Í boði fyrir veitendur sem hafa slíka. |
-| **Prófa tengingu** | Athugar veitandann með lyklinum sem gildir fyrir þig og segir þér niðurstöðuna. Fyrir Azure OpenAI er athugað hvort slóð og lykill hafi verið skráð; **Prófa** sýnir hvort líkanið svarar. Fyrir Copilot er athugað hvort getan sé virk. |
+| **Prófa tengingu** | Athugar veitandann með lyklinum sem gildir fyrir þig og segir þér niðurstöðuna. Fyrir Azure OpenAI eru ein stutt skilaboð send til uppsetningarinnar, sem notar fáein tákn, og sagt er hvað þarf að athuga ef það mistekst. Fyrir Copilot er athugað hvort getan sé virk. |
 | **Prófa** | Opnar spjall við þetta mállíkan, svo þú getir prófað það áður en þú úthlutar því nokkrum. |
 | **Sækja API-lykil** | Opnar síðu veitandans þar sem þú færð API-lykil. |
 | **Setja inn persónulegan API-lykil** | Skráðu þinn eigin lykil fyrir þetta líkan, í glugga sem felur innsláttinn. |
