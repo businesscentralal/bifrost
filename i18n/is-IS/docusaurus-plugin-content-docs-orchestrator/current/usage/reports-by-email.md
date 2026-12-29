@@ -49,6 +49,34 @@ vinnsluraðarfærslunnar, svo gakktu úr skugga um að sá sem á að lesa drög
 Keðja sem keyrir samkvæmt tímaáætlun þarf mállíkan frá öðrum veitanda en Copilot. Sjá
 [Hvaða líkan er notað](/language-models/usage/models-in-playbooks/#which-model-is-used).
 
+### Hver má láta Bifröst senda drög {#who-may-send-a-draft}
+
+Þegar aðstoðarmaður eða keðja sendir drög að tölvupósti athugar Bifröst fyrir hvaða notanda er unnið.
+Drögin eru send fyrir:
+
+- notandann sem stofnaði drögin;
+- notanda sem hefur verið úthlutað heimildasamstæðunni `BIFROST EmailSnd ori`
+  (**Bifröst senda drög annarra**), beint eða í gegnum öryggishóp;
+- notanda með `SUPER`.
+
+Fyrir alla aðra er sendingunni hafnað og drögin haldast óbreytt.
+
+Keðja sem býr til drög og sendir þau þarf ekkert til viðbótar þegar sami notandi keyrir hana alla. Þegar
+einn notandi býr til drögin og annar sendir þau þarf sá sem sendir heimildasamstæðuna. Sá sem staðfestir
+keyrslu sem sendir drög sem annar notandi stofnaði þarf hana líka; sjá
+[Láta manneskju staðfesta áður en keðjan heldur áfram](./playbooks.md#confirm-before-it-goes-on).
+
+Fyrir kerfisstjórann:
+
+- **Úthlutaðu heimildasamstæðunni sjálfri.** Eigin heimildasamstæða sem inniheldur hana gildir ekki.
+- **Athugaðu fyrirtækið.** Úthlutun fyrir eitt fyrirtæki gildir aðeins í því fyrirtæki. Úthlutun án
+  fyrirtækis gildir í öllum fyrirtækjum.
+- **Eftir uppfærslu sem bætir heimildasamstæðunni við.** Finndu uppsetningar og keðjur þar sem einn
+  notandi býr til drög og annar sendir þau, og úthlutaðu þeim sem sendir heimildasamstæðunni.
+
+Reglan gildir þegar aðstoðarmaður eða keðja sendir drögin. Heimildasamstæðan veitir engan frekari aðgang
+að drögum á síðunni **Úthólf tölvupósts**: sú síða tilheyrir Business Central og fylgir heimildum þess.
+
 ## 1. Mánaðarlegt yfirlit viðskiptamanns {#monthly-customer-statement}
 
 **Hvað hún gerir.** Þann 10. hvers mánaðar býr hún til einn tölvupóst fyrir hvern viðskiptamann sem á

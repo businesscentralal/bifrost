@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Orchestrator, English and Icelandic: the guide *Reports by e-mail with a playbook* says for whom an assistant or a playbook may send an e-mail draft, and what the administrator does after the update. The permission set `BIFROST EmailSnd ori` is in the tables of the overview and of *What a playbook needs*, the Foundation guide on e-mail drafts links to the rule, and the 28.0.9 release notes have the change (Closes #805). No new object IDs.
 - Iceland Treasury, overview dashboard guide, English and Icelandic: the dashboard list opens from **Dashboards** on the **Bifröst** page; search finds **My Bifrost Dashboards**, which has **All Dashboards**. No new object IDs.
 - Orchestrator, English and Icelandic: the Steps part of the playbook card shows **Result Log Paths** (Orchestrator 28.0.9), so the help of Playbook Steps has a row for the field, and the guides *Transform data in a playbook*, *What a playbook needs* and *Build and run playbooks* say that you fill it in on the step or ask your assistant. Icelandic only: an AI provider is "veitandi" in the set-up steps and on the Control and safety page; the chat guide of Language Models says the older message applies before version 28.0.8; a typo in the Subscription Billing billing guide. No new object IDs.
 - Attachments, data exchange guide, English and Icelandic (Closes #791): processing an entry one line definition at a time, what is refused, when the entry is finished and the code each line definition needs. No new object IDs.

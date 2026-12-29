@@ -46,6 +46,34 @@ check that the person who is to read the drafts can see them in **Email Outbox**
 A playbook that runs on a schedule needs a language model from a provider other than Copilot. See
 [Which model is used](/language-models/usage/models-in-playbooks/#which-model-is-used).
 
+### Who may have Bifröst send a draft {#who-may-send-a-draft}
+
+When an assistant or a playbook sends an e-mail draft, Bifröst checks which user it works for. It
+sends the draft for:
+
+- the user who created the draft;
+- a user who is assigned the permission set `BIFROST EmailSnd ori` (**Bifrost Send Others' Drafts**),
+  directly or through a security group;
+- a user with `SUPER`.
+
+For everyone else, sending is refused and the draft stays unchanged.
+
+A playbook that makes a draft and sends it needs nothing extra when the same user runs all of it. When
+one user drafts and another sends, the user who sends needs the set. A person who confirms a run that
+sends a draft another user created needs the set too; see
+[Let a person confirm before the playbook goes on](./playbooks.md#confirm-before-it-goes-on).
+
+For the administrator:
+
+- **Assign the set itself.** A permission set of your own that includes it does not count.
+- **Check the company.** An assignment for one company counts in that company only. An assignment
+  without a company counts in all companies.
+- **After an update that brings this set.** Find the setups and playbooks where one user drafts and
+  another sends, and assign the set to the user who sends.
+
+The rule applies when an assistant or a playbook sends the draft. The set gives no extra access to
+drafts in **Email Outbox**: that page belongs to Business Central and follows its permissions.
+
 ## 1. Monthly customer statement {#monthly-customer-statement}
 
 **What it does.** On the 10th of each month it makes one e-mail for each customer that has customer

@@ -90,6 +90,7 @@ The help of each page has the details:
 | `BIFROST PlaybAdm ori` | The people who build, run and schedule playbooks |
 | `BIFROST PlaybVw ori` | The people who only view playbooks and their execution log |
 | `BIFROST PlaybRej ori` | The people who may reject a playbook run that another user started and that waits for confirmation. It includes `BIFROST PlaybVw ori`, and no other set includes it |
+| `BIFROST EmailSnd ori` | The users who have an assistant or a playbook send an e-mail draft that another user created. No other set includes it. See [Who may have Bifröst send a draft](./usage/reports-by-email.md#who-may-send-a-draft) |
 | `BIFROST EventAdm ori` | The people who set up the events that start playbooks. No other set includes it |
 | `BIFROST EventUse ori` | The users whose work should start playbooks in the background. It gives the rights to put a job in the job queue. Optional: without it the user is not stopped, and no background run starts. No other set includes it |
 

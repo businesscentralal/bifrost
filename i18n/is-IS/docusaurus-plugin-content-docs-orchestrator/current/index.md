@@ -91,6 +91,7 @@ Hjálp hverrar síðu segir nánar frá:
 | `BIFROST PlaybAdm ori` | Þau sem smíða, keyra og tímasetja keðjur |
 | `BIFROST PlaybVw ori` | Þau sem aðeins skoða keðjur og keyrsluskrá þeirra |
 | `BIFROST PlaybRej ori` | Þau sem mega hafna keðjukeyrslu sem annar notandi ræsti og sem bíður staðfestingar. Hún inniheldur `BIFROST PlaybVw ori` og engin önnur heimildasamstæða inniheldur hana |
+| `BIFROST EmailSnd ori` | Notendur sem láta aðstoðarmann eða keðju senda drög að tölvupósti sem annar notandi stofnaði. Engin önnur heimildasamstæða inniheldur hana. Sjá [Hver má láta Bifröst senda drög](./usage/reports-by-email.md#who-may-send-a-draft) |
 | `BIFROST EventAdm ori` | Þau sem setja upp atburðina sem ræsa keðjur. Engin önnur heimildasamstæða inniheldur hana |
 | `BIFROST EventUse ori` | Notendur sem eiga að geta ræst keðjur í bakgrunni með vinnu sinni. Hún veitir réttindi til að setja verk í vinnsluröðina. Valfrjáls: án hennar er notandinn ekki stöðvaður og engin bakgrunnskeyrsla ræsist. Engin önnur heimildasamstæða inniheldur hana |
 
