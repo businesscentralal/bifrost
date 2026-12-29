@@ -43,7 +43,7 @@ flowchart LR
 
 ## Use it
 
-1. On the [**Bifröst** page](/help/foundation/bifrost/), choose **Dashboards**. Select the Treasury overview and choose **Open Dashboard**.
+1. On the [**Bifröst** page](/help/foundation/bifrost/), choose **Dashboards**. You can also search for **My Bifrost Dashboards** and choose **All Dashboards**. Select the Treasury overview and choose **Open Dashboard**.
 2. Choose **Refresh** to read the figures again. The data is your own: it is read with your permissions,
    and other users do not see it.
 3. Read the totals first. For a large run the dashboard shows the totals for everything and the first
