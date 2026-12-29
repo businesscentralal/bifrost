@@ -43,7 +43,7 @@ flowchart LR
 
 ## Notaðu það
 
-1. Leitaðu að **Mælaborð Bifröst**, veldu yfirlit Fjárstýringar og veldu **Opna mælaborð**.
+1. Veldu **Mælaborð** á [síðunni **Bifröst**](/help/foundation/bifrost/). Veldu yfirlit Fjárstýringar og síðan **Opna mælaborð**.
 2. Veldu **Uppfæra** til að lesa tölurnar aftur. Gögnin eru þín eigin: þau eru lesin með þínum
    heimildum og aðrir notendur sjá þau ekki.
 3. Lestu samtölurnar fyrst. Í stórri keyrslu sýnir mælaborðið samtölur fyrir allt og fyrstu línurnar,
