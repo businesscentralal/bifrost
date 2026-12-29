@@ -7,8 +7,8 @@ sidebar_position: 1
 **Inventory Setup** turns the areas of Bifrost Inventory on or off for this company. It is for the
 administrator who decides which inventory work assistants and integrations may do here.
 
-Search for **Inventory Setup** in Business Central, or open it on the [**Bifröst** page](/help/foundation/bifrost/),
-from **Setup** in the menu bar or from **Related**. There is one setup record per company; it is created
+Open it on the [**Bifröst** page](/help/foundation/bifrost/), from **Setup** in the menu bar or from
+**Related**. The page is not found in search. There is one setup record per company; it is created
 when the app is installed, when a new company is created, or the first time the page opens.
 
 ## Domains

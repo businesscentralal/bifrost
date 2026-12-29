@@ -26,7 +26,7 @@ og framkvæmir, eins og lýst er í [Farðu yfir og staðfestu breytingarbeiðni
 
 ## Stofnaðu sniðmát og línur þess {#create-a-template-and-its-lines}
 
-1. Leitaðu að **CSP hlutverkasniðmát** og veldu **Nýtt**.
+1. Veldu **CSP** í valmyndastikunni á síðunni **Bifröst** og síðan **CSP hlutverkasniðmát**. Veldu **Nýtt**.
 2. Fylltu út **Kóði** og **Lýsing**, til dæmis `GUIDE-SALES` og *Sölufólk*.
 3. Í **Heimildasett** skaltu bæta við einni línu fyrir hverja heimildasamstæðu sem hlutverkið þarf. Veldu
    heimildasamstæðuna og, ef hlutverkið er aðeins fyrir eitt fyrirtæki, **Fyrirtæki**.

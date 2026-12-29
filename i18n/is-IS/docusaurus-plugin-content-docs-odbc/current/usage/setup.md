@@ -5,7 +5,7 @@ sidebar_position: 1
 
 Þessar leiðbeiningar eru fyrir kerfisstjóra sem tengja samþykktan ytri gagnagrunn. Að lokum verður til uppspretta sem aðstoðarmaður getur lesið innan þeirra aðgangsmarka og takmarkana sem þú velur.
 
-Notaðu **Leit** (Alt+Q) til að opna síðurnar hér að neðan. Einnig má velja **Uppsetning Bifröst ODBC** á síðunni **Bifröst** til að opna **ODBC-uppsprettur**.
+ODBC-síðurnar finnast ekki í leitinni. Opnaðu þær á [síðunni **Bifröst**](/help/foundation/bifrost/), með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**: **Uppsetning Bifröst ODBC** opnar **ODBC-uppsprettur**, og **ODBC relay-tengingar** og **ODBC blob-gámar** opna hina listana tvo. Þú sérð aðgerð aðeins þegar þú mátt opna síðuna sem hún opnar.
 
 ## Dæmi um fyrirmæli {#example-prompts}
 
@@ -64,7 +64,7 @@ Berðu gátsummuna úr skipuninni saman við birta gildið í `LocalSQLAgent.zip
 
 Fáðu Azure-kerfisstjóra til að stofna hybrid-tengingu með aðskildum sendiaðgangi fyrir Business Central og hlustunaraðgangi fyrir staðbundna miðlarann. Miðlarinn þarf dulkóðaðan aðgang út á við að Azure Relay. Kerfisstjórinn afhendir sýnilegar tengiupplýsingar og sendir aðgangsupplýsingar um samþykkta örugga leið.
 
-1. Leitaðu að **ODBC relay-tengingar** og veldu **Nýtt**.
+1. Veldu **Uppsetning** og síðan **ODBC relay-tengingar** á síðunni **Bifröst**. Veldu **Nýtt**.
 2. Færðu inn **Kóða** og **Lýsingu** sem auðkenna tenginguna.
 3. Fylltu út **Azure Relay nafnrými**, **Heiti hybrid-tengingar** og **Heiti SAS-lykils** samkvæmt upplýsingum kerfisstjórans.
 4. Veldu **Setja SAS-lykil**, færðu lykilinn inn í falda reitinn og staðfestu. Ekki setja hann í lýsingu eða annan sýnilegan reit.
@@ -82,7 +82,7 @@ Sjá hjálp fyrir [ODBC relay-tengingar](/help/odbc/odbc-relay-connections/) og 
 
 Lokaður Azure Blob-gámur getur flutt stærri gögn. Azure-kerfisstjóri þarf fyrst að stofna gáminn og útvega aðgang til lestrar, upphleðslu og hreinsunar. Haltu þessari tímabundnu geymslu aðskildri frá viðskiptaskjölum og gerðu ráð fyrir endurnýjun aðgangsupplýsinga.
 
-1. Leitaðu að **ODBC blob-gámar** og veldu **Nýtt**.
+1. Veldu **Uppsetning** og síðan **ODBC blob-gámar** á síðunni **Bifröst**. Veldu **Nýtt**.
 2. Færðu inn **Kóða**, **Lýsingu**, **Geymslureikning** og **Gám**. Notaðu heiti tilfanga en ekki heilan tengistreng.
 3. Veldu **Auðkenningartegund** sem samsvarar aðgangsupplýsingunum.
 4. Veldu **Setja leyndarmál**, færðu gildið inn í falda reitinn og staðfestu.
@@ -109,7 +109,7 @@ Uppspretta getur notað tengistreng sem er vistaður í Business Central eða vi
 
 ## Bæta við uppsprettu og færa inn leyndarmál {#add-the-source-and-enter-secrets}
 
-1. Leitaðu að **ODBC-uppsprettur** og veldu **Nýtt**.
+1. Veldu **Uppsetning** og síðan **Uppsetning Bifröst ODBC** á síðunni **Bifröst** til að opna **ODBC-uppsprettur**. Veldu **Nýtt**.
 2. Færðu inn **Kóða** og **Lýsingu**. Hafðu **Læst** virkt meðan uppsetningu er lokið, veldu **Flutningsleið** og síðan **Relay-tengingu** og, ef við á, **Blob-gám**.
 3. Hafðu **Eingöngu lestur** virkt. Stilltu **Hámark lína**, **Tímamörk (sek.)** og **Hámark beinnar niðurstöðu (KB)** fyrir fyrirhugaðan lestur samkvæmt kaflanum [Uppsprettur](#sources).
 4. Ef notaður er tengistrengur skaltu hafa **Gagnagrunnsalias** autt og velja **Setja tengistreng**. Færðu tengistreng eða DSN frá kerfisstjóra inn í falda reitinn og staðfestu. **Tengistrengur til** sýnir að gildi sé vistað en staðfestir ekki að tengingin virki.
