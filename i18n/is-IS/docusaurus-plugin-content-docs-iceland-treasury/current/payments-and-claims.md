@@ -97,8 +97,8 @@ bankans þar til hún er greidd, og hvar þú sérð hvert skref í Business Cen
   hann skaltu láta hann vera. Ef bankinn er ekki með hann skaltu losa bunkann; þá er hægt að senda
   greiðsluna aftur. Ef bankinn tók við bunkanum en sagði ekki hvað varð um eina af greiðslunum skaltu
   leita að greiðslunni í netbankanum. Losaðu aðeins þá greiðslu og aðeins ef bankinn er ekki með hana.
-  Losaðu aldrei allan bunkann: þá losna líka greiðslurnar sem bankinn er með. Greiðsla án slíkrar færslu
-  er ekki varin: líttu í netbankann áður en þú sendir hana aftur.
+  Losaðu þá aldrei allan bunkann. Ef um aðra greiðslu er að ræða skaltu líta í netbankann áður en þú
+  sendir hana aftur.
 - **Erlendar greiðslur þurfa flokkunarlykil Seðlabankans** fyrir hverja greiðslu, sem segir Seðlabanka
   Íslands til hvers greiðslan er. Landsbankinn tekur þriggja stafa bókstafalykla, til dæmis `VAR` fyrir
   vörur, `THJ` fyrir þjónustu, `INN` fyrir millifærslu á reikning í eigin nafni og `LAU` fyrir laun.
