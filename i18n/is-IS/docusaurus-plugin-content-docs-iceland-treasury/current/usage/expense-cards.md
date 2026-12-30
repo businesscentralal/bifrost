@@ -45,7 +45,7 @@ fyrir sjálfgefna vörpun sem gildir fyrir allar þjónustuveitur. Línur af teg
 
 | Skjal | Varpanir sem það þarf |
 | --- | --- |
-| Færslubókarlína | Lína af tegundinni **Flokkur** með kostnaðarreikningnum og lína af tegundinni **Kort** með mótreikningnum. Ef engin flokkslína finnst er reikningur kortalínunnar notaður, og síðan reikningur korthafalínunnar. Ef kortalínan hefur engan mótreikning er mótreikningur korthafalínunnar notaður. Mótreikningurinn má ekki vera starfsmaður. |
+| Færslubókarlína | Lína af tegundinni **Flokkur** með kostnaðarreikningnum og lína af tegundinni **Kort** með mótreikningnum. Ef engin flokkslína finnst er reikningur kortalínunnar notaður, og síðan reikningur korthafalínunnar. Ef kortalínan hefur engan mótreikning er mótreikningur korthafalínunnar notaður. Mótreikningurinn má ekki vera starfsmaður. Bankareikningur með gjaldmiðilskóða verður að vera í gjaldmiðli kortafærslunnar. |
 | Færslubókarlína fyrir einkanotkun | Lína af tegundinni **Korthafi** með **Starfsmannsnr.**, og mótreikningurinn eins og fyrir aðrar færslubókarlínur. Línan fer á reikning starfsmannsins en ekki á kostnaðarreikning. |
 | Innkaupareikningur | Það sama og færslubókarlína, og einnig lína af tegundinni **Söluaðili** með **Lánardrottinsnr.** og lína af tegundinni **Uppsetning uppruna** með **Greiðsluháttarkóða**. Mótreikningur þess greiðsluháttar verður að vera sami fjárhagsreikningur og mótreikningur kortsins, og sá reikningur má ekki vera lokaður og verður að leyfa beina bókun. |
 
@@ -98,6 +98,9 @@ Hver færsla fær skjal á innleið og eitt óbókað skjal:
 - **Færslubók fjárhags** stofnar eina bókarlínu í keyrslunni og staðan verður **Bókarlína stofnuð**.
 - **Innkaupareikningur** stofnar einn innkaupareikning á lánardrottin söluaðilans og staðan verður
   **Reikningur stofnaður**. Færsla sem er merkt **Einkanotkun** getur ekki orðið innkaupareikningur. Veldu **Færslubók fjárhags** fyrir hana.
+
+Skjalið er í gjaldmiðli kortafærslunnar, líka þegar lánardrottinn, viðskiptamaður eða starfsmaður er með annan
+gjaldmiðil. Færsla án gjaldmiðils er í staðbundnum gjaldmiðli.
 
 Þegar þjónustuveitan afhendir kvittanir, eins og Landsbankinn gerir, eru þær hengdar við skjalið á innleið.
 Ef vörpun vantar fyrir einhverja línuna stöðvast aðgerðin og skilaboðin segja hvað þarf að ljúka við.

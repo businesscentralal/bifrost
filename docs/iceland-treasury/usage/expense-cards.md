@@ -46,7 +46,7 @@ What a document needs before it can be created:
 
 | Document | Mappings it needs |
 | --- | --- |
-| A general journal line | A **Category** row with the expense account, and a **Card** row with the balancing account. Without a Category row, the account of the Card row is used, then that of the Card Holder row. Without a balancing account on the Card row, that of the Card Holder row is used. The balancing account cannot be an employee. |
+| A general journal line | A **Category** row with the expense account, and a **Card** row with the balancing account. Without a Category row, the account of the Card row is used, then that of the Card Holder row. Without a balancing account on the Card row, that of the Card Holder row is used. The balancing account cannot be an employee. A bank account that has a currency code must have the currency of the card transaction. |
 | A journal line for private use | A **Card Holder** row with **Employee No.**, and the balancing account as for any journal line. The line goes to the employee's account and not to an expense account. |
 | A purchase invoice | The same as a journal line, and also a **Merchant** row with **Vendor No.** and a **Source Setup** row with **Payment Method Code**. The balancing account of that payment method must be the same G/L account as the balancing account of the card, and that account must not be blocked and must allow direct posting. |
 
@@ -99,6 +99,9 @@ Each transaction gets an incoming document and one unposted document:
 - **General Journal** creates one journal line in the batch, and the status becomes **Journal Created**.
 - **Purchase Invoice** creates one purchase invoice for the vendor of the merchant, and the status becomes
   **Invoice Created**. A transaction marked **Private** cannot become a purchase invoice. Choose **General Journal** for it.
+
+The document is in the currency of the card transaction, also when the vendor, customer or employee has another
+currency. A transaction without a currency is in the local currency.
 
 Where the provider delivers receipts, which Landsbankinn does, they are attached to the incoming document.
 If a mapping is missing for one of the rows, the action stops and the message says what to complete.
