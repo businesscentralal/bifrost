@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- ODBC, *Write data* guide and the help of ODBC Write Mappings, English and Icelandic: the write mappings and the write runs open from **ODBC Sources**; the help no longer says that the list of mappings opens from search. No new object IDs.
 - Projects, English and Icelandic: the help of Projects Setup, Technician Setup and Time Sheet Usage Lines, the field service guide and scenarios 1 and 5 say that these pages open from the **Bifröst** page and are not found in search. No new object IDs.
 - Subscription Billing, user scenarios, English and Icelandic (Closes #795): scenario 10 tests the posting permission. Without `BIFROST SubPost ori` an unposted invoice is not posted, and the message is quoted as the app gives it; with the set it is posted. Cleanup step 1 follows this. No new object IDs.
 - Foundation help, English and Icelandic: the help of the Bifröst page has **My Bifrost Dashboards** and **Session Sources** and says that an app can add its own menu group; the help of Bifrost Dashboards has dashboard groups (the two group fields, **Set Dashboard Group**, **Dashboard Groups**) and a section on My Bifrost Dashboards; the help of Approve Session Source has a section on the Session Sources list, which is not found in search, and Bifrost Setup has a row for it; the guide *Approve your assistant's session* no longer says that no page lists the approved sources. No new object IDs.
