@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Projects, English and Icelandic (Closes #861): a new guide, *Start a playbook from project work*, on the events **Field Visit Completed**, **Follow-up Request Status Changed** and **Time Sheet Usage Status Changed**: when each one comes, what the playbook gets, an example filter, and what the user sees when a playbook cannot start or fails. Links from the Projects overview, the field visit and time sheet guides and the Orchestrator guide on playbook events; English release notes for Projects 28.1.4, marked as not yet available on Microsoft AppSource. No new object IDs.
 - Foundation help of the Bifröst page and Bifrost Dashboards, English and Icelandic, and the Foundation 28.0.26 release notes (Closes #850): **My Bifrost Dashboards** is found in search and is not an action on the **Bifröst** page. No new object IDs.
 - Release notes, English: Iceland Treasury 28.0.5 has a shorter line on masking in the Bifrost Request Log. No new object IDs.
 - Release notes, English: new sections for Subscription Billing 28.0.5 and Iceland Treasury 28.0.5, each marked as not yet available on Microsoft AppSource; Inventory 28.3.5 has the line on transfer orders from a staged file; the Foundation heading reads "28.0.26 — DATE" like the other versions that are not yet available. The help of Bifrost Iceland Treasury Setup, the Iceland Treasury overview and the Íslandsbanki, Kvika banki and Sparisjóðir pages, English and Icelandic, no longer name **SOAP Signer**, which is not on the page. No new object IDs.

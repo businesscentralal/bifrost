@@ -100,4 +100,4 @@ Technicians can request work but cannot decide it. New follow-up task numbers us
 
 ## Next steps
 
-Use [Projects, tasks and planning lines](projects-and-planning.md) to plan and invoice the follow-up work. Return to the [Projects overview](../index.md) for the app's other workflows.
+Use [Projects, tasks and planning lines](projects-and-planning.md) to plan and invoice the follow-up work. To start a playbook when a visit is completed or a follow-up request gets a new status, see [Start a playbook from project work](playbook-events.md). Return to the [Projects overview](../index.md) for the app's other workflows.
