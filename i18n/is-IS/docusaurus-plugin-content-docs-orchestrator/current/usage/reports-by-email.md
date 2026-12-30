@@ -145,8 +145,8 @@ keðjunnar sýnir hvaða viðskiptamenn brugðust og hvers vegna. Umferð sem br
 hana ekki bregðast af sjálfu sér og hinir viðskiptamennirnir fá samt drögin sín. Frá og með útgáfu
 28.0.9 lýkur aðalkeyrslunni engu að síður með stöðunni **Mistókst** og villa hennar nefnir skrefið og
 ástæðuna. Settu árangursskilyrði á stöðu umferðarinnar á skrefið ef skrefið sjálft á að sýna bilunina,
-og kveiktu líka á **Stöðva við villu hlutar** ef keyrslan á að stöðvast þar. Í eldri útgáfum þarf
-aðalkeyrslan það skilyrði til að ljúka með stöðunni **Mistókst**.
+og kveiktu líka á **Stöðva við villu hlutar** ef keyrslan á að stöðvast þar. Í eldri útgáfum gat
+niðurstaða aðalkeyrslunnar ráðist af gildum sem keðjan sem var keyrð skildi eftir.
 
 **Eftir sendingu.** Skoðaðu **Úthólf tölvupósts**. Tölvupóstur sem ekki tókst að senda er enn þar.
 

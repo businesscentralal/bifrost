@@ -139,8 +139,8 @@ execution log of the smaller playbook shows which customers failed and why. A fa
 itself fail the step that started it, and the other customers still get their drafts. From version
 28.0.9 the main run ends as **Failed** all the same, and its error names the step and the reason. Give
 the step a success condition on the status of the round if the step itself should show the failure, and
-set **Stop On Item Error** as well if the run should stop there. In earlier versions the main run needs
-that condition to end as **Failed**.
+set **Stop On Item Error** as well if the run should stop there. In earlier versions, the main run's
+result could depend on values left by the called playbook.
 
 **After sending.** Look in **Email Outbox**. An e-mail that could not be sent is still there.
 
