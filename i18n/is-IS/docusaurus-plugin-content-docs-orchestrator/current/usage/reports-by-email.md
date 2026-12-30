@@ -63,6 +63,34 @@ gildi. Settu gildin sem þær þurfa í
 [**Upphafsbeiðni JSON**](/help/orchestrator/playbook-card/#initial-request) á keðjuspjaldinu: keyrsla
 sem hefst án eigin beiðni fær þau.
 
+### Hver má láta Bifröst senda drög {#who-may-send-a-draft}
+
+Þegar aðstoðarmaður eða keðja sendir drög að tölvupósti athugar Bifröst fyrir hvaða notanda er unnið.
+Drögin eru send fyrir:
+
+- notandann sem stofnaði drögin;
+- notanda sem hefur verið úthlutað heimildasamstæðunni `BIFROST EmailSnd ori`
+  (**Bifröst senda drög annarra**), beint eða í gegnum öryggishóp;
+- notanda með `SUPER`.
+
+Fyrir alla aðra er sendingunni hafnað og drögin haldast óbreytt.
+
+Keðja sem býr til drög og sendir þau þarf ekkert til viðbótar þegar sami notandi keyrir hana alla. Þegar
+einn notandi býr til drögin og annar sendir þau þarf sá sem sendir heimildasamstæðuna. Sá sem staðfestir
+keyrslu sem sendir drög sem annar notandi stofnaði þarf hana líka; sjá
+[Láta manneskju staðfesta áður en keðjan heldur áfram](./playbooks.md#confirm-before-it-goes-on).
+
+Fyrir kerfisstjórann:
+
+- **Úthlutaðu heimildasamstæðunni sjálfri.** Eigin heimildasamstæða sem inniheldur hana gildir ekki.
+- **Athugaðu fyrirtækið.** Úthlutun fyrir eitt fyrirtæki gildir aðeins í því fyrirtæki. Úthlutun án
+  fyrirtækis gildir í öllum fyrirtækjum.
+- **Eftir uppfærslu sem bætir heimildasamstæðunni við.** Finndu uppsetningar og keðjur þar sem einn
+  notandi býr til drög og annar sendir þau, og úthlutaðu þeim sem sendir heimildasamstæðunni.
+
+Reglan gildir þegar aðstoðarmaður eða keðja sendir drögin. Heimildasamstæðan veitir engan frekari aðgang
+að drögum á síðunni **Úthólf tölvupósts**: sú síða tilheyrir Business Central og fylgir heimildum þess.
+
 ## 1. Mánaðarlegt yfirlit viðskiptamanns {#monthly-customer-statement}
 
 **Hvað hún gerir.** Þann 10. hvers mánaðar býr hún til einn tölvupóst fyrir hvern viðskiptamann sem á
@@ -128,9 +156,11 @@ stöðvaðist á miðri leið skaltu fyrst skoða keyrsluskrána og **Úthólf t
 
 **Hvenær hún keyrir.** Notaðu [endurtekningarsniðmát](/help/orchestrator/recurring-template/) með
 **Formúla næsta keyrsludags** `CM+10D` og **Upphafstími**. Fyrsta keyrslan kemur daginn sem þú
-tímasetur keðjuna: strax ef **Upphafstími** er liðinn, annars á þeim tíma. Stjórnunarvinnsla Bifröst
-Orchestrator hefst kl. 08:00 hvern dag, svo að keðja sem er tímasett fyrr um daginn bíður fram að því
-eftir fyrstu keyrslunni. Eftir hverja keyrslu er sú
+tímasetur keðjuna: strax ef **Upphafstími** er liðinn, annars á þeim tíma. Ef stjórnunarvinnsla Bifröst
+Orchestrator er með **Upphafstími** eða **Lokatími** bíður keðja sem er tímasett utan þess tíma eftir
+fyrstu keyrslunni þar til stjórnunarvinnslan keyrir. Stjórnunarvinnsla sem var búin til fyrir útgáfu
+28.0.9 er með **Upphafstími** 08:00 nema einhver hafi breytt því; sjá hjálpina fyrir
+[Tímasetja keðju](/help/orchestrator/schedule-playbook/). Eftir hverja keyrslu er sú
 næsta 10. dag næsta mánaðar, einnig þegar keyrslan sjálf er þann 10. Tímasettu því keðjuna þann 10., á
 meðan enn er slökkt á sendingarskrefinu. Sú fyrsta keyrsla býr aðeins til drög. Lestu þau og sendu þau,
 og kveiktu svo á sendingarskrefinu fyrir mánuðina sem á eftir koma.

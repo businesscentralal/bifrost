@@ -60,6 +60,34 @@ subject or a language. **Run Now** and a scheduled run send none. Put the values
 [**Initial Request JSON**](/help/orchestrator/playbook-card/#initial-request) on the playbook card: a
 run that is started without a request of its own gets those.
 
+### Who may have Bifröst send a draft {#who-may-send-a-draft}
+
+When an assistant or a playbook sends an e-mail draft, Bifröst checks which user it works for. It
+sends the draft for:
+
+- the user who created the draft;
+- a user who is assigned the permission set `BIFROST EmailSnd ori` (**Bifrost Send Others' Drafts**),
+  directly or through a security group;
+- a user with `SUPER`.
+
+For everyone else, sending is refused and the draft stays unchanged.
+
+A playbook that makes a draft and sends it needs nothing extra when the same user runs all of it. When
+one user drafts and another sends, the user who sends needs the set. A person who confirms a run that
+sends a draft another user created needs the set too; see
+[Let a person confirm before the playbook goes on](./playbooks.md#confirm-before-it-goes-on).
+
+For the administrator:
+
+- **Assign the set itself.** A permission set of your own that includes it does not count.
+- **Check the company.** An assignment for one company counts in that company only. An assignment
+  without a company counts in all companies.
+- **After an update that brings this set.** Find the setups and playbooks where one user drafts and
+  another sends, and assign the set to the user who sends.
+
+The rule applies when an assistant or a playbook sends the draft. The set gives no extra access to
+drafts in **Email Outbox**: that page belongs to Business Central and follows its permissions.
+
 ## 1. Monthly customer statement {#monthly-customer-statement}
 
 **What it does.** On the 10th of each month it makes one e-mail for each customer that has customer
@@ -121,9 +149,11 @@ are missing.
 
 **When it runs.** Use a [recurring template](/help/orchestrator/recurring-template/) with
 **Next Run Date Formula** `CM+10D` and a **Starting Time**. The first run comes on the day you schedule
-the playbook: at once when the **Starting Time** has passed, otherwise at that time. The management
-job queue entry of Bifröst Orchestrator starts at 08:00 each day, so a playbook that is scheduled earlier
-in the day waits until then for its first run. After each run, the
+the playbook: at once when the **Starting Time** has passed, otherwise at that time. If the management
+job queue entry of Bifröst Orchestrator has a **Starting Time** or an **Ending Time**, a playbook that is
+scheduled outside those hours waits for its first run until the management job runs. A management job
+that was created before version 28.0.9 has a **Starting Time** of 08:00 unless someone changed it; see
+the help of [Schedule Playbook](/help/orchestrator/schedule-playbook/). After each run, the
 next one is on the 10th of the following month, also when the run itself is on the 10th. So schedule
 the playbook on the 10th, while the send step is still off. That first run makes drafts only. Read them
 and send them yourself, and then turn the send step on for the months that follow.
