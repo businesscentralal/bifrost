@@ -47,17 +47,19 @@ flowchart LR
 
 Drögin eru búin til með tölvupóstreikningnum sem Business Central notar fyrir sviðsmynd tölvupóstsins
 og þau tilheyra notandanum sem keðjan keyrir sem. Samkvæmt tímaáætlun er það notandi
-vinnsluraðarfærslunnar. Nema **Notendaauðkenni** sé skráð á tímasetta færslu keðjunnar (reiturinn sést
-aðeins í staðbundinni uppsetningu) er það notandinn sem ræsti stjórnunarvinnslu Bifröst Orchestrator.
-Gakktu úr skugga um að sá sem á að lesa drögin sjái þau í **Úthólf tölvupósts**. Sjá
+vinnsluraðarfærslunnar. Yfirleitt er það notandinn sem stjórnunarvinnsla Bifröst Orchestrator keyrir
+sem: sá sem ræsti hana. Ef einhver velur **Áætla núna** á tímasettri færslu keðjunnar er það sá notandi.
+Í staðbundinni uppsetningu ræður **Notendaauðkenni** á tímasettu færslunni eða í
+**Uppsetning Bifröst stjórnanda** í staðinn; það sem er á tímasettu færslunni gengur fyrir. Gakktu úr
+skugga um að sá sem á að lesa drögin sjái þau í **Úthólf tölvupósts**. Sjá
 [Undirbúðu og yfirfarðu drög að tölvupósti](/foundation/standard-processes/notifications-and-email-drafts/#prepare-and-review-an-email-draft).
 
 Keðja sem keyrir samkvæmt tímaáætlun þarf mállíkan frá öðrum veitanda en Copilot. Sjá
 [Hvaða líkan er notað](/language-models/usage/models-in-playbooks/#which-model-is-used).
 
-**Gildi fyrir keyrslu.** Manneskja eða aðstoðarmaður sem ræsir keyrslu getur gefið henni gildi, til
-dæmis viðskiptamannsnúmer, efnislínu eða tungumál. Keyrslu samkvæmt tímaáætlun ræsir enginn sem getur
-gefið þau. Settu gildin sem hún þarf í
+**Gildi fyrir keyrslu.** Aðstoðarmaður sem ræsir keyrslu getur gefið henni gildi, til dæmis
+viðskiptamannsnúmer, efnislínu eða tungumál. **Keyra núna** og keyrsla samkvæmt tímaáætlun senda engin
+gildi. Settu gildin sem þær þurfa í
 [**Upphafsbeiðni JSON**](/help/orchestrator/playbook-card/#initial-request) á keðjuspjaldinu: keyrsla
 sem hefst án eigin beiðni fær þau.
 
@@ -177,8 +179,8 @@ sá listar það sem manneskja þarf að gera, þessi skilar tölum.
 
 ```mermaid
 flowchart LR
-  Y["Finna dagsetningarnar"] --> A["Athuga að notandinn sé með netfang"] --> T["Leggja saman bókaða sölu"] --> M["Líkanið skrifar töflu og súlurit"] --> K["Yfirfara svarið"] --> D["Drög að tölvupósti til notandans sem keðjan keyrir sem"] --> S["Senda"]
-  T -. "ekkert var bókað" .-> N["Einföld drög, ekkert kall til líkansins"]
+  Y["Finna dagsetningarnar"] --> A["Athuga að notandinn sé með netfang"] --> Q["Var einhver sala?"] --> T["Leggja saman bókaða sölu"] --> M["Líkanið skrifar töflu og súlurit"] --> K["Yfirfara svarið"] --> D["Drög að tölvupósti til notandans sem keðjan keyrir sem"] --> S["Senda"]
+  Q -. "ekkert var bókað" .-> N["Einföld drög, ekkert kall til líkansins"]
 ```
 
 1. **Dagsetningarnar.** Skref af gerðinni **Umbreyting** finnur dagsetningu gærdagsins út frá deginum
@@ -187,12 +189,13 @@ flowchart LR
    þú spyrð aðstoðarmanninn „Hver er ég í Business Central?“. Netfangið kemur úr því svari:
    **Tölvupóstur** í **Notandauppsetning** þess notanda. Athugun á því kemur á undan tölunum. Ef
    netfangið vantar lýkur skref af gerðinni **Stöðva með villu** keyrslunni með textanum þínum, áður en
-   nokkuð er lesið og áður en kallað er á líkanið.
+   nokkrar tölur eru lesnar og áður en kallað er á líkanið.
 3. **Tölurnar.** Föst skref leggja saman sölureikninga og sölukreditreikninga sem voru bókaðir með þá
    bókunardagsetningu, án VSK og í þínum eigin gjaldmiðli: heildina úr viðskiptamannafærslunum og
    heildina fyrir hverja vöru úr virðisfærslunum. Reikningur sem er bókaður beint úr færslubók er líka
-   viðskiptamannafærsla af tegundinni Reikningur. Teldu aðeins færslur með upprunakóta sölu (**Sales**)
-   úr uppsetningu upprunakóta (**Source Code Setup**); án þeirrar afmörkunar er heildin röng.
+   viðskiptamannafærsla af tegundinni Reikningur. Teldu aðeins færslur með upprunakóða sölu (**Sales**)
+   úr uppsetningu upprunakóða (**Source Code Setup**); án þeirrar afmörkunar eru þeir reikningar líka í
+   heildinni.
 4. **Eftir vöru, með efri mörkum.** Sýndu eina línu fyrir hverja vöru og línu fyrir aðra sölu: heildina
    að frádregnum vörunum, fyrir línur sem eru ekki vörur. Ákveddu hve margar línur einn tölvupóstur
    rúmar, til dæmis 100. Fari fjöldinn yfir það lýkur skref af gerðinni **Stöðva með villu** keyrslunni
@@ -217,9 +220,9 @@ skaltu í staðinn lesa frá degi síðustu keyrslu sem tókst til og með gærd
 dagsetningu og tíma þegar síðasta keyrsla sem tókst hófst, svo taktu dagsetninguna úr því. Fyrsta keyrslan á sér enga fyrri keyrslu, svo láttu hana taka
 aðeins gærdaginn.
 
-**Þegar líkanið svarar ekki, eða svar þess stenst ekki athugunina.** Enginn tölvupóstur er búinn til. Settu árangursskilyrði á stöðu svarsins
-á skrefið sem spyr líkanið, og láttu **Næsta skref (misbrestur)** vísa á skref sem sendir tölurnar
-óuppsettar. Slíkri keyrslu lýkur sem misheppnaðri. Ef þú lest frá síðustu keyrslu sem tókst nær næsti
+**Þegar líkanið svarar ekki, eða svar þess stenst ekki athugunina.** Enginn tölvupóstur er búinn til. Settu árangursskilyrði bæði á
+skrefið sem spyr líkanið og skrefið sem yfirfer svarið, og láttu **Næsta skref (misbrestur)** á þeim vísa
+á skref sem sendir tölurnar óuppsettar. Slíkri keyrslu lýkur sem misheppnaðri. Ef þú lest frá síðustu keyrslu sem tókst nær næsti
 tölvupóstur aftur yfir daga hennar.
 
 **Hvenær hún keyrir.** Á hverjum morgni, eða á virkum dögum.
@@ -229,7 +232,7 @@ tölvupóstur aftur yfir daga hennar.
 **Þarf:** Bifröst Foundation, Bifröst Orchestrator, Bifröst Language Models með uppsettu mállíkani og
 tölvupóstreikning í Business Central. Notandinn sem keðjan keyrir sem þarf heimildasamstæðurnar í
 [Það sem þú þarft](/language-models/usage/models-in-playbooks/#what-you-need) og heimild til að lesa
-viðskiptamannafærslur, virðisfærslur, vörur og uppsetningu upprunakóta (**Source Code Setup**).
+viðskiptamannafærslur, virðisfærslur, vörur og uppsetningu upprunakóða (**Source Code Setup**).
 Dagsetningarútreikningur í skrefi af gerðinni **Umbreyting**, og lestur á því hvenær síðasta keyrsla sem
 tókst hófst, þurfa Bifröst Orchestrator 28.0.9 eða nýrri.
 

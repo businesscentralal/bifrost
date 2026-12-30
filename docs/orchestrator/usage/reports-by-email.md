@@ -44,17 +44,19 @@ flowchart LR
    width, and for inline styles only.
 
 The draft is made with the e-mail account that Business Central uses for the e-mail scenario, and it
-belongs to the user the playbook runs as. On a schedule that is the user of the job queue entry. Unless
-a **User ID** is set on the playbook's scheduled entry (the field is shown on-premises only), that is
-the user who started the management job queue entry of Bifröst Orchestrator. Check that the person who
-is to read the drafts can see them in **Email Outbox**. See
+belongs to the user the playbook runs as. On a schedule that is the user of the job queue entry.
+Normally it is the user the management job queue entry of Bifröst Orchestrator runs as: the one who
+started it. If someone chooses **Schedule Now** on the playbook's scheduled entry, it is that person.
+On-premises, a **User ID** on the scheduled entry or on **Bifrost Orchestrator Setup** decides instead;
+the one on the scheduled entry comes first. Check that the person who is to read the drafts can see them
+in **Email Outbox**. See
 [Prepare and review an email draft](/foundation/standard-processes/notifications-and-email-drafts/#prepare-and-review-an-email-draft).
 
 A playbook that runs on a schedule needs a language model from a provider other than Copilot. See
 [Which model is used](/language-models/usage/models-in-playbooks/#which-model-is-used).
 
-**Values for a run.** A person or an assistant who starts a run can give it values, such as a customer
-number, a subject or a language. A scheduled run has no caller. Put the values it needs in
+**Values for a run.** An assistant that starts a run can give it values, such as a customer number, a
+subject or a language. **Run Now** and a scheduled run send none. Put the values they need in
 [**Initial Request JSON**](/help/orchestrator/playbook-card/#initial-request) on the playbook card: a
 run that is started without a request of its own gets those.
 
@@ -170,8 +172,8 @@ that one lists what a person has to do, this one reports figures.
 
 ```mermaid
 flowchart LR
-  Y["Work out the dates"] --> A["Check that the user has an e-mail address"] --> T["Add up the posted sales"] --> M["The model writes a table and a bar graph"] --> K["Check the answer"] --> D["E-mail draft to the user the playbook runs as"] --> S["Send"]
-  T -. "nothing was posted" .-> N["Plain draft, no model call"]
+  Y["Work out the dates"] --> A["Check that the user has an e-mail address"] --> Q["Were there any sales?"] --> T["Add up the posted sales"] --> M["The model writes a table and a bar graph"] --> K["Check the answer"] --> D["E-mail draft to the user the playbook runs as"] --> S["Send"]
+  Q -. "nothing was posted" .-> N["Plain draft, no model call"]
 ```
 
 1. **The dates.** A **Transform** step works out yesterday's date from today's. See
@@ -179,13 +181,14 @@ flowchart LR
 2. **The recipient.** When a run starts, the playbook looks up who it runs as, as when you ask your
    assistant “Who am I in Business Central?”. The e-mail address comes from that answer: the **E-Mail**
    on **User Setup** of that user. A check on it comes before the figures. Without an address, a
-   **Stop with error** step ends the run with your text, before anything is read and before the model
-   is called.
+   **Stop with error** step ends the run with your text, before any figures are read and before the
+   model is called.
 3. **The figures.** Fixed steps add up the sales invoices and sales credit memos that were posted with
    that posting date, without VAT and in your local currency: the total from the customer ledger
    entries, and the total for each item from the value entries. An invoice that is posted straight from
    a journal is a customer ledger entry of type Invoice too. Count only the entries that have the
-   **Sales** source code of **Source Code Setup**; without that filter the total is wrong.
+   **Sales** source code of **Source Code Setup**; without that filter the total includes those
+   invoices too.
 4. **By item, with an upper limit.** Report one row for each item, and a row for other sales: the total
    less the items, for lines that are not items. Decide how many rows one e-mail can hold, for
    example 100. Above that, a **Stop with error** step ends the run with a text that says so; the
@@ -210,8 +213,8 @@ of the last successful run up to and including yesterday instead: each run knows
 last successful run started, so take the date from it. The first run has no earlier run, so let it take
 yesterday only.
 
-**When the model does not answer, or its answer does not pass the check.** No e-mail is made. Give the model step a success condition on the
-status of its answer, and a **Next Step No. (Failure)** that sends the plain figures. Such a run ends as
+**When the model does not answer, or its answer does not pass the check.** No e-mail is made. Give the model step and the step that checks
+the answer a success condition, and a **Next Step No. (Failure)** that sends the plain figures. Such a run ends as
 failed. If you read from the last successful run, the next e-mail covers its days again.
 
 **When it runs.** Every morning, or on working days.
