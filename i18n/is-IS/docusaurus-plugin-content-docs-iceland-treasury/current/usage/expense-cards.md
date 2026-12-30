@@ -21,7 +21,7 @@ lánardrottna og víddir, stofna óbókuð skjöl úr þeim, bóka skjölin og t
 
 ## Varpaðu færslunum
 
-Opnaðu **Varpanir fyrirtækjakorta**. Hver lína varpar gildi frá kortaþjónustunni á Business Central. Hafðu **Uppruna** auðan
+Á síðunni [**Bifröst**](/help/foundation/bifrost/) velurðu **Uppsetning** og síðan **Varpanir fyrirtækjakorta**. Síðan finnst ekki í leit. Hver lína varpar gildi frá kortaþjónustunni á Business Central. Hafðu **Uppruna** auðan
 fyrir sjálfgefna vörpun sem gildir fyrir allar þjónustuveitur. Línur af tegundinni **Söluaðili** og **Uppsetning uppruna**
 þurfa alltaf **Uppruna**.
 
