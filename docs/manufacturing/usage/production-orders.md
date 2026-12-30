@@ -101,6 +101,9 @@ Ask for a document of the order and you get it as a PDF:
 
 The job card, the material requisition and the shortage list use the report your company has chosen on the
 page **Report Selection - Production**, with its layout. The picking list always uses the standard report.
+If the layout is an Excel layout, the PDF uses the report's Word layout instead, or an RDLC layout when the
+report has no Word layout. This applies to that PDF only. The layout your company has chosen does not change.
+
 You can ask for another language with a code from the page **Languages**.
 
 Printing changes nothing in Business Central. When there is nothing to print, for example a shortage list for

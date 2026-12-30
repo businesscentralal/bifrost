@@ -103,6 +103,9 @@ Biddu um skjal fyrir pöntunina og þú færð það sem PDF:
 
 Verkspjaldið, efniskaupatillagan og vöntunarlistinn nota skýrsluna sem fyrirtækið hefur valið á síðunni
 **Skýrsluval – Framleiðsla**, með útliti hennar. Tínslulistinn notar alltaf stöðluðu skýrsluna.
+Ef útlitið er Excel-útlit notar PDF-skjalið Word-útlit skýrslunnar í staðinn, eða RDLC-útlit ef skýrslan á
+ekkert Word-útlit. Þetta gildir aðeins um þetta PDF-skjal. Útlitið sem fyrirtækið hefur valið breytist ekki.
+
 Þú getur beðið um annað tungumál með kóða af síðunni **Tungumál**.
 
 Prentun breytir engu í Business Central. Ef ekkert er til að prenta, til dæmis vöntunarlisti fyrir pöntun sem
