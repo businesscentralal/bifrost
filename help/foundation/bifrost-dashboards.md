@@ -46,6 +46,8 @@ Dashboard groups keep the lists tidy. A group has a code and a description, and 
 
 My Bifrost Dashboards shows your dashboards under one heading per group, which you can collapse and expand; dashboards without a group come last under **No group**. When none of your dashboards has a group, the list is flat.
 
+![My Bifrost Dashboards with a heading for each dashboard group](/img/help/foundation/bifrost-dashboards-groups-1033.png)
+
 Changing the group does not create a new version of the dashboard and does not clear its data. Restoring an older version keeps the current group. A dashboard made with **Restore As** gets the group that the original dashboard has now. If the original has been removed, the new dashboard has no group. You need the `BIFROST Dash ori` permission set to maintain groups; everyone who can view dashboards can see them.
 
 ## My Bifrost Dashboards {#my-dashboards}

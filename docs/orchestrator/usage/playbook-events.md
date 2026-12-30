@@ -80,7 +80,7 @@ Ask your assistant which events are installed and how each of them can run.
 
 ## Set up a line {#set-up-a-line}
 
-1. Search for **Bifrost Playbook Events** and open the page.
+1. On the [**Bifröst** page](/help/foundation/bifrost/), choose **Setup** and then **Playbook Events**. The page **Bifrost Playbook Events** is not found in search. You can also choose **Playbook Events** on **Bifrost Orchestrator Setup**, on **Bifrost Playbooks** and on the playbook card; from the card, the page shows only the lines of that playbook. The action is shown to users with permission to open the page.
 2. On a new line, enter a **Code** and a **Description**, and choose the **Event** and the **Playbook**.
 3. If the event has settings of its own, choose **Setup**:
 

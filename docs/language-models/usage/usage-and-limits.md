@@ -14,7 +14,7 @@ Set up a [language model](/language-models/usage/model-setup/). To read usage, a
 
 ## Choose the right limit
 
-**LLM Usage Setup** controls compression of recorded usage. It does not set a spending budget or a token quota.
+**LLM Usage Setup** controls whether calls are recorded and how recorded usage is compressed. Recording is off by default: turn on **Record LLM Usage** to record new calls. The page does not set a spending budget or a token quota.
 
 - On the language model card, **Max Tokens** limits response length and **Context Tokens** controls how much conversation the model can receive. Review the provider-specific fields in the [card help](/help/language-models/bifrost-lang-model-card/).
 - For a routine that asks a model to look data up, **Bifrost Language Models Setup** contains company caps and defaults for tool calls, rounds, result size and duration. A round is a request to the model provider. Defaults apply when the routine does not choose a limit, and cannot exceed the company caps. See [setup help](/help/language-models/language-models-setup/).
@@ -23,7 +23,7 @@ Set up a [language model](/language-models/usage/model-setup/). To read usage, a
 
 ## Read the usage log
 
-1. Open a language model card and choose **Usage log** to see its calls, or search for **LLM Usage Log** to review the company history.
+1. Open a language model card and choose **Usage log** to see its calls. To review the company history, open the [**Bifröst** page](/help/foundation/bifrost/) and choose **Apps** and then **LLM Usage Log**. The usage pages are not found in search, and the **Bifröst** page shows each of these actions only to users who can use its page.
 2. Filter by date, language model, user or invocation source. Check **Success** and the error information before interpreting token counts.
 
    :::tip[Example prompt]
@@ -58,7 +58,7 @@ Usage records hold call metadata, not prompts, answers, file contents or API key
 
 Compression replaces older detailed calls with daily totals. Decide how much detail your company needs before running it.
 
-1. On **LLM Usage Log**, choose **Compression setup**, or search for **LLM Usage Setup**.
+1. On **LLM Usage Log**, choose **Compression setup**, or choose **Setup** and then **LLM Usage Setup** on the **Bifröst** page.
 2. Set **Compress After Days**. The default is 30 days and the minimum is one day.
 
    :::tip[Example prompt]

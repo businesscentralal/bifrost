@@ -39,11 +39,13 @@ tiltæk.
 |---|---|
 | Sá sem býr til, keyrir og tímasetur keðjur | `BIFROST PlaybAdm ori` |
 | Sá sem aðeins les keðjur og keyrsluskrá þeirra | `BIFROST PlaybVw ori` |
+| Sá sem má staðfesta keyrslu, eða hafna henni, sem annar notandi ræsti og sem bíður staðfestingar | `BIFROST PlaybCnf ori` og heimildir fyrir skrefunum á eftir biðinni |
 | Sá sem má hafna keyrslu sem annar notandi ræsti og sem bíður staðfestingar | `BIFROST PlaybRej ori` |
 | Notandinn sem keðjan keyrir sem | Heimildasamstæður og hlið Bifröst fyrir hverja aðgerð í keðjunni, til dæmis hliðið fyrir bókun í fjárhag |
 
 Keðja keyrir sem notandinn sem keyrir hana; tímasett keðja sem notandinn sem vinnsluraðarfærsla hennar
-keyrir sem. Veittu þeim notanda það sem skrefin þurfa og ekki meira. Í töflur sem kerfisstjórinn ver,
+keyrir sem. Eftir [staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) notar afgangur
+keyrslunnar heimildir þess sem staðfesti. Veittu hvorum notanda það sem skrefin hans þurfa og ekki meira. Í töflur sem kerfisstjórinn ver,
 til dæmis uppsetningartöflur, er aðeins hægt að skrifa í samþykktri lotu í uppsetningarham. Sjá
 [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) og
 [Stjórnaðu því hvað fulltrúar lesa og breyta](/documentation/end-customers/data-access/).

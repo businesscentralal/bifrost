@@ -23,14 +23,30 @@ síðan **Stöðva keyrslu sem bíður** til að stöðva hana.
 
 Keyrsla með stöðuna _Bíður staðfestingar_ hefur stöðvast á skrefi af gerðinni
 [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) og heldur fyrst
-áfram þegar notandinn sem ræsti hana staðfestir hana. Veldu yfirlitið **Bíður staðfestingar** til að sjá
-þessar keyrslur. Veldu keyrslu, lestu flokkinn **Staðfesting** og veldu **Staðfesta** eða **Hafna**.
-Aðeins notandinn sem ræsti keyrsluna getur staðfest hana. Sá notandi, eða notandi með
-heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum**, getur hafnað henni. Keyrsla sem var hafnað
-hefur stöðuna _Hafnað_ og keyrsla sem enginn svaraði í tæka tíð hefur stöðuna _Hætt við_.
+áfram þegar hún er staðfest. Veldu yfirlitið **Bíður staðfestingar** til að sjá þessar keyrslur. Veldu
+keyrslu, lestu flokkinn **Staðfesting** og veldu **Staðfesta** eða **Hafna**. Notandinn sem ræsti
+keyrsluna, eða notandi með heimildasamstæðuna **Bifröst staðfesta tilbúnar keyrslur**, getur staðfest hana
+eða hafnað henni. Notandi með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum** getur aðeins hafnað
+henni. Afgangur keyrslunnar notar heimildir þess sem staðfestir; sjá
+[Staðfesta eða hafna](/help/orchestrator/playbook-steps/#confirm-or-reject). Keyrsla sem var hafnað hefur
+stöðuna _Hafnað_ og keyrsla sem enginn svaraði í tæka tíð hefur stöðuna _Hætt við_.
 
 Þegar skrefið [spyr um gildi](/help/orchestrator/playbook-steps/#ask-for-a-value) opnar **Staðfesta** glugga
 þar sem þú velur gildið eða skrifar það. Ef hætt er við bíður keyrslan áfram.
+
+## Keyrslur til staðfestingar á síðunni Bifröst {#runs-to-confirm}
+
+Hlutinn **Keðjukeyrslur** á síðunni [Bifröst](/help/foundation/bifrost/) sýnir **Keyrslur til staðfestingar**:
+fjölda keyrslna sem bíða staðfestingar, eru ekki útrunnar og þú mátt staðfesta. Það eru keyrslurnar sem þú
+ræstir og, með heimildasamstæðunni **Bifröst staðfesta tilbúnar keyrslur**, einnig keyrslur sem aðrir
+notendur ræstu. Keyrslur sem þú mátt aðeins hafna eru ekki taldar með.
+
+Veldu töluna til að opna þennan lista með nákvæmlega þeim keyrslum. Hlutinn er falinn fyrir notanda sem má
+ekki lesa keðjukeyrslur.
+
+**Keyrslur sem bíða** á þessari síðu er önnur talning: þar er talin hver keyrsla sem bíður staðfestingar í
+listanum eins og hann er afmarkaður núna, líka keyrslur sem þú mátt ekki staðfesta. Þegar þú opnar
+listann úr **Keyrslur til staðfestingar** getur talan því verið hærri en fjöldi keyrslna sem þú sérð.
 
 ## Staðfesting {#confirmation}
 
@@ -43,7 +59,7 @@ Flokkurinn sýnir staðfestingu valinnar keyrslu. Að frátöldum reitnum **Keyr
 | **Titill** | Titillinn sem keðjan undirbjó. |
 | **Texti** | Skýringin sem keðjan undirbjó. |
 | **Rennur út** | Hvenær svarfrestinum lýkur. |
-| **Vinnusvæði** | Gildin sem keðjan hefur safnað, með leyndarmál hulin. Aðeins sýnt notandanum sem ræsti keyrsluna. |
+| **Vinnusvæði** | Gildin sem keðjan hefur safnað, með leyndarmál hulin. Sýnt notandanum sem ræsti keyrsluna og notendum sem mega staðfesta hana. |
 | **Tilbúnar skrár** | Skrárnar sem eru geymdar með keyrslunni: **Skráarheiti**, **Efnisgerð**, **Stærð** í bætum og **Raðir**. Innihald skrár er ekki sýnt. |
 
 ## Reitir {#fields}

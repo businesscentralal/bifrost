@@ -46,6 +46,8 @@ Mælaborðaflokkar halda listunum skipulögðum. Flokkur hefur kóða og lýsing
 
 Mín Bifröst mælaborð sýnir mælaborðin þín undir einni fyrirsögn fyrir hvern flokk, sem þú getur fellt saman og opnað; mælaborð án flokks koma síðast undir **Án flokks**. Ef ekkert af mælaborðunum þínum er í flokki er listinn flatur.
 
+![Mín Bifröst mælaborð með fyrirsögn fyrir hvern mælaborðaflokk](/img/help/foundation/bifrost-dashboards-groups-1039.png)
+
 Þegar flokki er breytt verður ekki til ný útgáfa af mælaborðinu og gögn þess hreinsast ekki. Þegar eldri útgáfa er endurheimt helst núverandi flokkur. Mælaborð sem er búið til með **Endurheimta sem** fær þann flokk sem upprunalega mælaborðið er í núna. Ef upprunalega mælaborðið hefur verið fjarlægt er nýja mælaborðið ekki í neinum flokki. Þú þarft heimildasamstæðuna `BIFROST Dash ori` til að viðhalda flokkum; allir sem geta skoðað mælaborð sjá þá.
 
 ## Mín Bifröst mælaborð {#my-dashboards}
