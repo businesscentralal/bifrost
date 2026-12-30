@@ -24,7 +24,7 @@ setting up is shown on Bifrost Setup.
 | **Job Queue Category Code** | The job queue category of the management job queue entry. Mandatory. |
 | **Log Job Queue Activity** | Records what Bifrost Orchestrator does with each supervised entry in the activity log, which **Activity Log** on the entry card shows. |
 | **User ID** | The user that owns the management job queue entry. That user must be allowed to run job queue entries. If it is blank, the current user is used. Shown on-premises only. An AI agent cannot change this field through Bifröst; change it here. |
-| **Job Queue Orchestrator Status** | Whether the management job queue entry is running. Choose the value to open that job queue entry; if there is none, you are offered to schedule it. |
+| **Job Queue Orchestrator Status** | Whether the management job queue entry is running. Choose the value to open that job queue entry; if there is none, you are offered to schedule it. The hours of the job are its **Starting Time** and **Ending Time**. |
 | **Atomic Max Rows** | The largest number of source rows one whole-run (all-or-nothing) table copy may handle. The default is 100,000. A copy that selects more rows is refused before it writes anything. |
 | **Emit Telemetry** | Emits telemetry for every run. |
 
@@ -45,7 +45,7 @@ Orchestrator supervises, with its object, schedule, notification and status. Ope
 
 | Action | Description |
 | --- | --- |
-| **Restart Job Queue** | Restarts the management job queue entry. Use it when **Job Queue Orchestrator Status** shows that it is not running. |
+| **Restart Job Queue** | Restarts the management job queue entry. Use it when **Job Queue Orchestrator Status** shows that it is not running. The entry keeps its **Starting Time** and **Ending Time**. A new entry has neither and runs around the clock. |
 | **Set Telegram Bot Token** | Opens the [Set Secret](/help/foundation/set-secret-dialog/) dialog, where you enter the bot token. |
 | **Clear Telegram Bot Token** | Removes the stored bot token after you confirm. |
 | **Setup Wizard** | Opens the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), which allows HTTP requests for all Bifröst apps and walks through each app’s setup. |

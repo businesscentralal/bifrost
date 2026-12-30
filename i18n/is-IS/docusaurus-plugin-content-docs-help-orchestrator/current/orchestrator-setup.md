@@ -24,7 +24,7 @@ eftir að setja upp er sýnt á Uppsetning Bifröst.
 | **Flokkunarkóði vinnsluraða** | Vinnsluraðaflokkur stjórnunarvinnsluraðafærslunnar. Skyldureitur. |
 | **Skrá virkni vinnsluraða** | Skráir í aðgerðaskrá hvað Bifröst stjórnandinn gerir við hverja færslu undir eftirliti; **Aðgerðaskrá** á færsluspjaldinu sýnir hana. |
 | **Notendaauðkenni** | Notandinn sem á stjórnunarvinnsluraðafærsluna. Hann verður að hafa heimild til að keyra vinnsluraðafærslur. Sé reiturinn auður er núverandi notandi notaður. Aðeins sýnt í staðbundinni uppsetningu. Gervigreindarfulltrúi getur ekki breytt þessum reit í gegnum Bifröst; breyttu honum hér. |
-| **Staða vinnsluraðara** | Hvort stjórnunarvinnsluraðafærslan sé í gangi. Veldu gildið til að opna þá vinnsluraðafærslu; sé hún ekki til býðst þér að tímasetja hana. |
+| **Staða vinnsluraðara** | Hvort stjórnunarvinnsluraðafærslan sé í gangi. Veldu gildið til að opna þá vinnsluraðafærslu; sé hún ekki til býðst þér að tímasetja hana. Keyrslutími færslunnar er í reitunum **Upphafstími** og **Lokatími**. |
 | **Hámarksfjöldi færslna í heildarkeyrslu** | Mesti fjöldi upprunafærslna sem ein töfluafritun í heildarkeyrslu (allt eða ekkert) má taka. Sjálfgefið gildi er 100.000. Afritun sem velur fleiri færslur er hafnað áður en nokkuð er skrifað. |
 | **Senda fjarmælingar** | Sendir fjarmælingar fyrir hverja keyrslu. |
 
@@ -45,7 +45,7 @@ stjórnandi hefur eftirlit með, ásamt hlut, áætlun, tilkynningu og stöðu. 
 
 | Aðgerð | Lýsing |
 | --- | --- |
-| **Endurræsa vinnsluröð** | Endurræsir stjórnunarvinnsluraðafærsluna. Notaðu hana þegar **Staða vinnsluraðara** sýnir að hún sé ekki í gangi. |
+| **Endurræsa vinnsluröð** | Endurræsir stjórnunarvinnsluraðafærsluna. Notaðu hana þegar **Staða vinnsluraðara** sýnir að hún sé ekki í gangi. Færslan heldur **Upphafstíma** og **Lokatíma** sínum. Ný færsla hefur hvorugt og keyrir allan sólarhringinn. |
 | **Skrá Telegram-vélmennislykil** | Opnar gluggann [Skrá leyndarmál](/help/foundation/set-secret-dialog/) þar sem þú slærð inn vélmennislykilinn. |
 | **Hreinsa Telegram-vélmennislykil** | Fjarlægir geymda vélmennislykilinn þegar þú hefur staðfest. |
 | **Uppsetningarleiðsögn** | Opnar [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/), sem leyfir HTTP-beiðnir fyrir öll Bifröst-forrit og fer yfir uppsetningu hvers forrits. |
