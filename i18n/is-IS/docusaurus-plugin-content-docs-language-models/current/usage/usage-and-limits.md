@@ -27,11 +27,11 @@ Með playbooks getur mállíkan látið vita þegar notkun þess í almanaksmán
 
 1. Kveiktu á **Skrá notkun mállíkana** í **Uppsetningu mállíkananotkunar**. Sjálfgefið er slökkt, og ekkert er tilkynnt á meðan.
 2. Veldu atburðinn **Mörkum notkunar náð** á atburðarlínu playbooks og notaðu afmörkun línunnar til að velja mállíkönin.
-3. Opnaðu uppsetningu atburðarins og veldu **Tegund marka**, **Kostnaður** eða **Tókar**, og **Mörk**. Til að breyta þeim þarf `BIFROST LLM Use ori`.
+3. Opnaðu uppsetningu atburðarins og veldu **Tegund marka**, **Kostnaður** eða **Tákn**, og **Mörk**. Til að breyta þeim þarf `BIFROST LLM Use ori`.
 
 Hvert líkan er talið fyrir sig og atburðurinn er tilkynntur einu sinni þegar samtala mánaðarins fer yfir mörkin. Bættu við einni línu fyrir hver mörk, til dæmis einni við 80 og annarri við 100. Nýr mánuður byrjar á núlli.
 
-Kostnaður er áætlun út frá verði á mállíkanaspjaldinu, í notkunargjaldmiðli líkansins. Líkan án verðs hefur engan kostnað og því næst kostnaðarmark aldrei fyrir það. Tókar eru inntaks- og úttakstókar samanlagt. Ef varðveisluregla eyðir notkun yfirstandandi mánaðar lækkar samtalan og hægt er að fara aftur yfir mörkin.
+Kostnaður er áætlun út frá verði á mállíkanaspjaldinu, í notkunargjaldmiðli líkansins. Líkan án verðs hefur engan kostnað og því næst kostnaðarmark aldrei fyrir það. Tákn eru inntaks- og úttakstákn samanlagt. Ef varðveisluregla eyðir notkun yfirstandandi mánaðar lækkar samtalan og hægt er að fara aftur yfir mörkin.
 
 ## Lesa notkunarskrána {#read-the-usage-log}
 
