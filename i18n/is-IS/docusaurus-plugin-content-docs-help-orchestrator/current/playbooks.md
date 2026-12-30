@@ -43,6 +43,7 @@ Veldu **Keðjuatburðir** á **Bifröst keðjur** til að opna **Keðjuatburðir
 
 ### Uppsetning línu {#set-up-a-line}
 
+- **Setja upp atburð** opnar leiðbeiningar sem búa línurnar til skref fyrir skref. Fyrir sent skjal spyrja þær líka um skjölin og forstillingu skjalasendingar og geta búið til nýja forstillingu. Sjá [Með leiðbeiningunum Setja upp atburð](/orchestrator/usage/playbook-events/#set-up-event).
 - Veldu atburðinn, keðjuna, töfluafmörkun ef við á, færibreytur, hvort keyrt sé í bakgrunni eða strax og töf í sekúndum.
 - Línan er yfirfarin þegar kveikt er á henni: forrit atburðarins er uppsett, keðjan er til og afmörkun og færibreytur eru gildar. Slökkt er á línu sem er breytt.
 - Afmörkunin er metin út frá gildunum á þeirri stundu sem atburðurinn verður. Ekki er hægt að nota reiknaða reiti.

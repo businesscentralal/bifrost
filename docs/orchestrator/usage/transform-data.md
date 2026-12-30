@@ -187,7 +187,8 @@ to **Check** and add a **Success** condition, `number` **Not Equals** `NONE`. Se
 
 - Without the **Default** line the run stops when the text holds no number. The **Default** line must
   read exactly the target of the **Regex Extract** line and write another target.
-- Only the first match is returned.
+- Only the first match is returned. **Regex Extract All** gives every match as a list; see
+  [Patterns](/help/orchestrator/playbook-card/#patterns).
 - The letters must be capitals: `ab123` is not found.
 - Other text can have the same form, for example `VW 201`. Look the number up in your data before you
   use it. If such text comes first, the registration number after it is not found.
@@ -274,6 +275,7 @@ row. The step log shows which step and entry failed.
 | **Filter Text** gets an empty list | Skip both the **Filter Text** step and the reading step when there are no lines: give each a **Start** condition, for example `10.lines` **Exists** |
 | **Calculate Date** or **Days Between** gets a date with a time, or a text that is not a date | Send the date as year, month and day |
 | A pattern takes more than one second | Simplify the pattern |
+| **Regex Extract All** finds more than 10,000 values | Use a pattern that matches less |
 
 A step that runs for each entry of a list stops at the first failed entry when **Stop On Item Error** is
 on. When it is off, the run continues and the failed entries are left out of the result, so a later sum
