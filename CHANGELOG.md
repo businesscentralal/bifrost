@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- ODBC, *Write data* guide and the help of ODBC Write Mappings, English and Icelandic: the write mappings and the write runs open from **ODBC Sources**; the help no longer says that the list of mappings opens from search. No new object IDs.
 - Orchestrator, *Reports by e-mail with a playbook: examples*, English and Icelandic: corrected after the two examples were built and run. A fixed step checks the model's answer before the draft is made; the step that runs a playbook for each customer reads only the current entry; the statement has a row for other adjustments; yesterday's sales is by item with an upper limit, counts only what was posted as a sales document, checks the recipient's address first and makes a plain draft on a day without sales; a scheduled run takes its values from **Initial Request JSON**; who a scheduled run runs as, and when its first run comes. No new object IDs.
 - Projects, English and Icelandic: the help of Projects Setup, Technician Setup and Time Sheet Usage Lines, the field service guide and scenarios 1 and 5 say that these pages open from the **Bifröst** page and are not found in search. No new object IDs.
 - Subscription Billing, user scenarios, English and Icelandic (Closes #795): scenario 10 tests the posting permission. Without `BIFROST SubPost ori` an unposted invoice is not posted, and the message is quoted as the app gives it; with the set it is posted. Cleanup step 1 follows this. No new object IDs.
