@@ -52,7 +52,7 @@ Foundation 28.0.26.0 or later. For the price, contact your Business Central part
 
 ## Set it up
 
-Open **Set up Bifrost Warehouse** on the **Bifröst** page, from **Setup** in the menu bar or from **Related**, or from **Assisted Setup**. See the [setup guide](./usage/warehouse-setup.md) and [wizard help](/help/warehouse/warehouse-setup-wizard/).
+On the **Bifröst** page, choose **Setup** in the menu bar, then **Warehouse Setup**; the same action is under **Related**. It opens the guide **Set up Bifrost Warehouse**, which you can also open from **Assisted Setup**. See the [setup guide](./usage/warehouse-setup.md) and [wizard help](/help/warehouse/warehouse-setup-wizard/).
 
 | Step | What | Who |
 |---|---|---|

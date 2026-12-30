@@ -17,6 +17,7 @@ This version is not yet available on Microsoft AppSource.
 ### Added
 
 - An integration can create a transfer order with all its lines from a staged file, with no fixed limit on the number of lines. Every record is checked before the order is created. See [Create many lines from a staged file](/inventory/usage/stock-counts-and-moves/#create-many-lines-from-a-staged-file).
+- An integration can also send the lines of a draft price list as a staged file, with no fixed limit on the number of lines. Every record is checked before anything is written. After a refusal nothing is written and the file is kept; after success the file is deleted.
 
 ### Changed
 
