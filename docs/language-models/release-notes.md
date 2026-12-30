@@ -10,6 +10,31 @@ description: "What changed in each version of Bifröst Language Models published
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Language Models published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.0.8 — DATE
+
+This version is not yet available on Microsoft AppSource.
+
+### Added
+
+- **A language model on a Bifröst group.** A Bifröst group can have a **Language Model Code**. A user gets the model of their own setup first, then that of their assigned group, then that of the default group. The User Setup Editor shows which model applies and where it comes from.
+- **Chat via Bifrost** is on the **Purchase Orders** and **Purchase Return Orders** lists.
+- **LLM Usage Log** shows **Provider Call Entry No.**, the entry of the call in the request log. For a failed call, that entry gives the reason.
+
+### Changed
+
+- **Usage recording is off after the update.** The new setting **Record LLM Usage** on **LLM Usage Setup** is off on a new installation, and the update turns recording off once. **After the update,** turn it on if you want the usage log and the daily usage to be filled. See [Usage and limits](/language-models/usage/usage-and-limits/).
+- **The usage pages are not found in search.** **LLM Usage Log** and **LLM Daily Usage** open from **Apps** on the **Bifröst** page, and **LLM Usage Setup** from **Setup**. An action is shown only to users who can use its page.
+- **Bifrost Language Models Setup** is under **Setup** in the menu bar of the **Bifröst** page.
+- Bifröst Language Models now needs Bifröst Foundation 28.0.26 or later.
+
+### Fixed
+
+- **Test Connection** for Azure OpenAI now sends one short message to the deployment. Before, it passed when only a key and a **Base URL** were filled in, also when they were wrong. When the test fails, the message gives the HTTP status and says what to check. See [Microsoft Foundry](/language-models/usage/microsoft-foundry/).
+- The language model card no longer marks **Chat Path** and **Models Path** as mandatory for Azure OpenAI. With both empty, chat uses the deployment in **Model**, as before.
+- When a provider refuses a request because the account has no credit, is rate limited or has no access, chat and prompts say so in plain words, name the provider and say what an administrator should do. The provider's own text is not shown.
+- A chat with an Anthropic model that thinks before it answers no longer fails in the second round of a tool call.
+- A user without the permission sets of Language Models could be refused when changing data in other tables through Bifröst. This is corrected; the endpoint fields of a language model stay closed as before.
+
 ## 28.0.7 — 9 December 2026
 
 ### Added
