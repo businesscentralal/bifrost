@@ -9,7 +9,7 @@ Bifröst Ísland Fjárstýring bætir flokki fyrir hvern banka og innheimtufyrir
 fyrir kerfisstjórann sem aðstoðar hann.
 
 Sjálfgefið notar hvert kall til banka notandanafn og lykilorð fyrirtækisins úr
-[Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/). Þegar bankinn hefur
+[Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/). Þegar bankinn hefur
 látið þig fá eigin innskráningu skráir þú hana hér og köllin þín nota hana í staðinn.
 
 Þú getur skráð sama notandanafn af þeirri uppsetningarsíðu. **Skrá mína bankaauðkenningu** biður um

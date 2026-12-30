@@ -12,7 +12,7 @@ lánardrottna og víddir, stofna óbókuð skjöl úr þeim, bóka skjölin og t
 
 ## Áður en þú byrjar
 
-- Bankinn eða kortaþjónustan er sett upp á [**Bifröst Ísland Fjárstýring - uppsetning**](/help/iceland-treasury/treasury-setup/).
+- Bankinn eða kortaþjónustan er sett upp á [**Uppsetningu Bifröst fjárstýringar**](/help/iceland-treasury/treasury-setup/).
   Kardio og Síminn Pay er lýst undir [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards).
 - Þú hefur heimildasamstæðuna `BIFROST TCard ori`. Til að bóka úr færslulistanum þarf einnig
   `BIFROST TCrdPost ori` og eigin bókunarheimildir í Business Central. Sjá

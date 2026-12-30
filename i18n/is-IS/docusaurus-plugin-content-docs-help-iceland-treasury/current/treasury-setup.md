@@ -1,9 +1,9 @@
 ---
 id: treasury-setup
-title: "Bifröst Ísland Fjárstýring - uppsetning"
+title: "Uppsetning Bifröst fjárstýringar"
 ---
 
-Í **Bifröst Ísland Fjárstýring - uppsetning** tengir kerfisstjóri Business Central við íslensku bankana
+Í **Uppsetningu Bifröst fjárstýringar** tengir kerfisstjóri Business Central við íslensku bankana
 og við innheimtufyrirtækin Gjaldskil og InKasso. Síðan sýnir eina línu fyrir hvern banka eða
 innheimtufyrirtæki, svo þú sérð í einu vetfangi hverjir eru virkir, hverjir hafa notandanafn og hvort
 auðkenning er tiltæk. Úr henni eru rakningarsíðurnar líka opnaðar.

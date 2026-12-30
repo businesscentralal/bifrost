@@ -13,7 +13,7 @@ fylgjast með kortakeyrslum og uppgjörum.
 ## Settu upp kortaþjónustuna
 
 1. Á síðunni [**Bifröst**](/help/foundation/bifrost/) velurðu **Uppsetning** og síðan **Uppsetning Verifone** eða
-   **Uppsetning Straumur**. **Bifröst Ísland Fjárstýring - uppsetning** opnast á línu þeirrar
+   **Uppsetning Straumur**. **Uppsetningu Bifröst fjárstýringar** opnast á línu þeirrar
    kortaþjónustu. Fylltu út reitina í hópnum **Verifone** eða **Straumur**. Uppsetningarsíðurnar tvær
    finnast ekki í leit.
    Í **Uppsetning Straumur** er ekki lengur vefkrókalykill eða HMAC-lykill til að færa inn.
@@ -27,7 +27,7 @@ fylgjast með kortakeyrslum og uppgjörum.
 **Með Verifone**
 
 1. Á síðunni **Bifröst** velurðu **Forrit** og síðan **Greiðslusíður Verifone**. Þú getur líka valið
-   **Greiðslusíður Verifone** á **Bifröst Ísland Fjárstýring - uppsetning**.
+   **Greiðslusíður Verifone** á **Uppsetningu Bifröst fjárstýringar**.
 2. Veldu viðskiptamanninn og veldu **Ný greiðslusíða**. Business Central býr til síðu hjá Verifone þar sem
    viðskiptamaðurinn slær inn kortið og sýnir vefslóð hennar. Sendu viðskiptamanninum vefslóðina.
 3. Þegar viðskiptamaðurinn hefur lokið við síðuna skaltu velja **Sækja kort**. Kortalykillinn er skráður á viðskiptamanninn.

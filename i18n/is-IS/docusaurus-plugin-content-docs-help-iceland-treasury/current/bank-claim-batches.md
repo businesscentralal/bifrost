@@ -12,7 +12,7 @@ InKasso, eru kröfur stofnaðar, þeim breytt og þær felldar niður í bunkum.
 tekur fyrst við bunkanum og tilkynnir svo niðurstöðu hverrar kröfu þegar niðurstaða bunkans er lesin.
 
 Opnaðu hana með aðgerðinni **Kröfubunkar í banka** í
-[Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/). Síðan er aðeins til
+[Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/). Síðan er aðeins til
 lestrar og Bifröst skrifar hana.
 
 ## Reitir {#fields}
