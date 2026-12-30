@@ -12,6 +12,8 @@ This page is for Business Central administrators and users who want to know what
 
 ## 28.0.26 — December 2026
 
+This version is not yet available on Microsoft AppSource.
+
 ### Added
 - **Language for Bifröst messages per user and group.** A Bifröst group and a user in the User Setup Editor can each have a **Language Code**. When a request does not name a language, Bifröst uses the user's code, then the assigned group's, then the default group's, then Bifrost Setup, the company's language and finally English (United States). A language named in the request always wins. The User Setup Editor shows the effective language and where it comes from.
 - **Dashboard groups.** A dashboard can belong to a dashboard group, and **My Bifrost Dashboards** shows your dashboards under a heading for each group. A group only organises; it gives and removes no access. See [Dashboard groups](/help/foundation/bifrost-dashboards/#dashboard-groups).

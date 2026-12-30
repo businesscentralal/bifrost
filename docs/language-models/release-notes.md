@@ -16,14 +16,15 @@ This version is not yet available on Microsoft AppSource.
 
 ### Added
 
-- **A language model on a Bifröst group.** A Bifröst group can have a **Bifrost Language Model Code**. A user gets the model of their own setup first, then that of their assigned group, then that of the default group. The User Setup Editor shows which model applies and where it comes from.
+- **A language model on a Bifröst group.** A Bifröst group can have a **Language Model Code**. A user gets the model of their own setup first, then that of their assigned group, then that of the default group. The User Setup Editor shows which model applies and where it comes from.
 - **Chat via Bifrost** is on the **Purchase Orders** and **Purchase Return Orders** lists.
+- **LLM Usage Log** shows **Error Reason** and **Provider Call Entry No.** for a call that failed at the provider.
 
 ### Changed
 
 - **Usage recording is off after the update.** The new setting **Record LLM Usage** on **LLM Usage Setup** is off on a new installation, and the update turns recording off once. **After the update,** turn it on if you want the usage log and the daily usage to be filled. See [Usage and limits](/language-models/usage/usage-and-limits/).
 - **The usage pages are not found in search.** **LLM Usage Log** and **LLM Daily Usage** open from **Apps** on the **Bifröst** page, and **LLM Usage Setup** from **Setup**. An action is shown only to users who can use its page.
-- **Language Models setup** is under **Setup** in the menu bar of the **Bifröst** page.
+- **Bifrost Language Models Setup** is under **Setup** in the menu bar of the **Bifröst** page.
 - Bifröst Language Models now needs Bifröst Foundation 28.0.26 or later.
 
 ### Fixed
@@ -33,7 +34,6 @@ This version is not yet available on Microsoft AppSource.
 - When a provider refuses a request because the account has no credit, is rate limited or has no access, chat and prompts say so in plain words, name the provider and say what an administrator should do. The provider's own text is not shown.
 - A chat with an Anthropic model that thinks before it answers no longer fails in the second round of a tool call.
 - A user without the permission sets of Language Models could be refused when changing data in other tables through Bifröst. This is corrected; the endpoint fields of a language model stay closed as before.
-- The Icelandic texts say "veitandi" for an AI provider everywhere.
 
 ## 28.0.7 — 9 December 2026
 
