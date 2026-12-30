@@ -15,7 +15,7 @@ Use this guide to prepare a technician's van, record a visit and pass follow-up 
 ## Set up the van
 
 1. Create a Business Central location for the van's stock and any bins it needs.
-2. Search for **Technician Setup**. Add the technician's **Resource No.** and **Van Location Code**.
+2. On the [**Bifröst** page](/help/foundation/bifrost/), choose **Setup** and then **Technician Setup**. Add the technician's **Resource No.** and **Van Location Code**.
 3. Select **Default Bin Code** if the van location uses bins. It must belong to that location.
 4. Make sure the van has the parts needed for the work. Replenishing its stock is normal inventory work, such as a transfer order.
 
