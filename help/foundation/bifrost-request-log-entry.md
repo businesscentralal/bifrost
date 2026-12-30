@@ -12,6 +12,9 @@ The full URL and the request and response bodies are shown only to the user who 
 | **Request** | The connector, operation, HTTP method, base and full service URL, and the request body. |
 | **Result** | The HTTP status, elapsed time, whether it succeeded, the error text and the response body. |
 
+When a call to a service got no response, the HTTP status is 0. If the app gave no error text, **Error Text** says that no
+response was received from the service and how many seconds passed. It does not say why.
+
 | Action | Description |
 | --- | --- |
 | **Download Request** | Downloads the request body as a file. |
