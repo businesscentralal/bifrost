@@ -1,7 +1,7 @@
 ---
 title: "Write data"
 sidebar_position: 4
-description: "Send Business Central records to an external SQL Server table through a mapping that an administrator has released: set up, preview, confirm, and settle an unknown outcome."
+description: "Send Business Central records to an external SQL Server table through a mapping that an administrator has released: set up, preview, confirm, and what to do when the outcome is unknown."
 ---
 
 *Coming in ODBC 28.0.1; not available in earlier versions.*
@@ -19,24 +19,9 @@ In the example prompts, **GUIDE-WRITE** is an invented write source and **GUIDE-
 
 ## Prepare the external database {#prepare-the-external-database}
 
-The database administrator does this once for each table.
+The table needs no extra columns, and Bifröst never changes its definition. The database administrator does this once for each table.
 
-1. Add two columns to the external table. You choose their names.
-
-   | Column | Data type | What it holds |
-   | --- | --- | --- |
-   | Run ID | uniqueidentifier | Which write the row came from. |
-   | Batch number | int | Which batch of that write the row came in. |
-
-   Bifröst fills in both columns. If an answer is lost, they are the only way to see whether the rows arrived. If you cannot change the table, create a staging table with these columns in your own database, write to that and move the rows with your own job.
-
-   :::tip[Example prompt]
-
-   “Write a request to our database administrator to add two columns to the table dbo.Customer: BifrostRunId of the type uniqueidentifier and BifrostBatchNo of the type int. Explain what they are for.”
-
-   :::
-
-2. Check that the table has a unique index on the columns that identify a row, for example the customer number. None of those columns may allow NULL.
+1. Check that the table has a unique index on the columns that identify a row, for example the customer number. None of those columns may allow NULL.
 
    :::tip[Example prompt]
 
@@ -44,7 +29,7 @@ The database administrator does this once for each table.
 
    :::
 
-3. Create a separate database login for writing, with SELECT, INSERT and UPDATE on the target tables only. Save the connection on the Local SQL Agent under its own alias, and let it point directly at the primary server. Keep the login that is used for reading read-only.
+2. Create a separate database login for writing, with SELECT, INSERT and UPDATE on the target tables only. Save the connection on the Local SQL Agent under its own alias, and let it point directly at the primary server. Keep the login that is used for reading read-only.
 
    :::tip[Example prompt]
 
@@ -52,7 +37,9 @@ The database administrator does this once for each table.
 
    :::
 
-The columns you send must belong to Business Central. If another program changes them, the next write replaces that change.
+Business Central must own every column you send. If another program changes them, the next write replaces that change.
+
+Use only one company, relay connection and database alias to write to each table. Business Central holds back a second write to the same table while the first may still be running, but it does not see writes that take another route.
 
 ## Set up the write source {#set-up-the-write-source}
 
@@ -62,7 +49,7 @@ A write source is separate from the source you read from. Assistants cannot read
 2. Choose the **Relay connection**, enter the **Database alias** and choose **Set agent encryption key**, as described in [Set up ODBC sources](setup.md). A write source needs an alias; a connection string stored in Business Central is refused.
 3. Turn off **Read only**. It is on for every new source, and nothing is written while it is on, even if **Writes enabled** is on. Keep it on for the sources you read from.
 4. Turn on **Writes enabled**. Only a user with `BIFROST ODBCAdm ori` can do this, in the Web Client. A change of alias, relay connection or transport turns it off again.
-5. Check **Outcome wait (min)**. This is how long Business Central waits after a lost answer before missing rows count as not written. The default is 15 minutes. Raise it if the agent accepts older requests than it does by default.
+5. Check **Outcome wait (min)**. This is how long no other rows are sent to the same external table after a lost answer. The default is 15 minutes, and the wait is never shorter than the timeout plus one minute. It is a precaution: with a shorter wait an old value can overwrite a newer one. Raise it if the agent accepts older requests than it does by default.
 6. Choose **Validate setup**, then ask the assistant to read the settings back.
 
    :::tip[Example prompt]
@@ -74,7 +61,7 @@ A write source is separate from the source you read from. Assistants cannot read
 ## Create and release the mapping {#create-and-release-the-mapping}
 
 1. Open **ODBC Write Mappings** and choose **New**. Choose the Business Central table, and choose **Set table filter** if only some of its records may be sent.
-2. Choose the write source and the external table, and then the **Run ID column** and the **Batch number column**.
+2. Choose the write source and the external table.
 3. Under **Fields**, add a line for each field and choose its external column. Mark the **Key**: it must be exactly the columns of one unique index. Mark **Filterable** on the fields a user may narrow the selection by.
 4. Set the **Row cap**, at most 1,000 rows in one run, and **Rows per batch**.
 5. Choose **Check mapping** and correct what it lists. The check reads the structure of the external table and writes nothing.
@@ -132,48 +119,41 @@ A write is not all or nothing: batches that are confirmed stay in the external t
 
 The connection can fail after the rows were sent but before the answer came back. The batch then has the status **Unknown**: the rows may be in the external table, or they may not.
 
-1. Do not start a new run. While the outcome is unknown, other writes to the same external table are refused.
+1. Look at the run. It stops at the first batch without a clear answer, and it never sends that batch again. Business Central does not read the external table to find out.
 
    :::tip[Example prompt]
 
-   “Show me the last write with the mapping GUIDE-CUST: its status, how many rows are confirmed and how many remain. Do not send anything.”
+   “Show me the last write with the mapping GUIDE-CUST: its status, how many rows are confirmed, how many have not been sent and how many are unknown. Do not send anything.”
 
    :::
-
-   The assistant shows what Business Central has stored. The question itself does not settle the outcome.
-
-2. Open **ODBC Write Runs**, open the run and choose **Check outcome**. This counts the rows in the external table and sends nothing. If all the rows are there, the batch becomes **Confirmed**.
 
    ![A write run with one batch of three rows whose outcome is unknown](/img/guides/en-us/odbc-write-run-unknown.png)
 
-3. If the outcome is still unknown, wait until the outcome wait has passed, 15 minutes by default. Until then the agent may still be working on the batch.
+2. Wait until the outcome wait has passed, 15 minutes by default. Until then the agent may still be working on the batch, and all writes to the same external table are refused. The refusal says when you can try again.
 
    :::tip[Example prompt]
 
-   “When was the batch with the unknown outcome sent, and when can I resume that write?”
+   “When can I write to that external table again?”
 
    :::
 
-4. Choose **Resume** on the run, or ask the assistant to resume it and confirm the number of rows that remain. The outcome is checked first, and only batches that did not arrive are sent. They carry the current values from Business Central.
+3. If the run has batches with the status **Pending**, choose **Resume** on the run in **ODBC Write Runs**, or ask the assistant to resume it. Only the rows that have not been sent are sent now.
 
    :::tip[Example prompt]
 
-   “Resume the write with the unknown outcome. 3 rows remain, and I confirm that number.”
+   “Resume that write. 200 rows have not been sent, and I confirm that number.”
 
    :::
 
-Two statuses need a person:
+4. Make a new preview with the same selection as in that write, and confirm it. Business Central does not show which records are in which batch, so send them all again. This is safe: rows are updated by their key, so no row is added twice. The rows carry the current values from Business Central.
 
-| Status of a batch | What to do |
-| --- | --- |
-| **Failed** | Three attempts did not succeed. Find the cause, for example a missing permission in the database, and make a new preview and run. |
-| **Conflict** | The number of rows in the external table is not the number that was sent. Another program has probably changed them. Compare the rows by hand. |
+   :::tip[Example prompt]
 
-:::tip[Example prompt]
+   “Make a new preview with the mapping GUIDE-CUST for customers 10000 to 30000, the same selection as in the write with the unknown outcome. Show me the number of rows, and do not send anything yet.”
 
-“Does any batch in my last write have the status Failed or Conflict? Tell me which one and what I should check.”
+   :::
 
-:::
+The new write does not change the status of the old batch. A late success answer to its original attempt can still change it to **Confirmed**. If the new write gets no answer either, find the cause first, for example a missing permission in the database or an agent that is not running.
 
 See [ODBC Write Run](/help/odbc/odbc-write-run/) for every status.
 
@@ -186,6 +166,7 @@ See [ODBC Write Run](/help/odbc/odbc-write-run/) for every status.
 | The preview is too old, or was made by another user | Make a new preview yourself and confirm it within 30 minutes. |
 | Too many rows | Narrow the selection, or ask the administrator about the **Row cap**. |
 | A field you may not read | Ask the administrator for read access, or use a mapping without that field. |
+| Another write may still be writing to the same table | Wait until the time in the refusal and try again. |
 | Bifröst setup mode is active | End setup mode and try again. |
 
 Next: [Read data from a source](read-data.md), or go back to [Set up ODBC sources](setup.md).

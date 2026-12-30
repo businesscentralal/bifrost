@@ -205,15 +205,19 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 **Svið:** Heimildaprófun
 
 ### Undirbúningur
-1. Búið til notanda **án** heimildasamstæðunnar `BIFROST SubBil ori`, aðeins með aðgang að Bifröst Foundation.
+1. Notið notanda sem getur notað Subscription Billing og hefur heimildir í Business Central til að bóka sölureikninga, en hefur **ekki** heimildasamstæðuna **Bókun áskriftarreikninga** (`BIFROST SubPost ori`).
+2. Hafið óbókaða sölureikninginn úr sviðsmynd 5 tiltækan. Ef hann er ekki til skal endurtaka sviðsmynd 5.
+3. Ljúkið bókunaruppsetningunni í töflunni undir [Forsendur](#uppsetning-fyrirtækis-sem-síðari-sviðsmyndir-byggja-á).
 
 ### Skref
-1. Tengið gervigreindaraðstoðarmanninn sem þann notanda og biðjið hann að búa til reikningstillögu fyrir reikningssniðmát sem er til.
-2. Úthlutið `BIFROST SubBil ori` og reynið aftur.
+1. Tengið gervigreindaraðstoðarmanninn sem þann notanda og biðjið hann: „Bókaðu óbókaða áskriftarreikninginn 1001 fyrir samning CC000010.“ (Notið reikningsnúmerið og samningsnúmerið úr sviðsmynd 5.)
+2. Opnið **Sölureikninga** í biðlaranum og finnið reikninginn.
+3. Úthlutið notandanum `BIFROST SubPost ori`. Breytið engu öðru.
+4. Biðjið aðstoðarmanninn aftur um það sama.
 
 ### Væntar niðurstöður
-- Án heimildasamstæðunnar mistekst beiðnin með skýrri heimildavillu og ekkert er skrifað.
-- Með henni tekst beiðnin — háð eigin heimildum notandans á töflum Subscription Billing, sem þessi viðbót víkkar ekki.
+- Án heimildasamstæðunnar er reikningurinn ekki bókaður og er áfram í **Sölureikningum**. Aðstoðarmaðurinn segir að bókun hafi verið hafnað: *„Bókun hafnað: vantar heimildasettið 'BIFROST SubPost ori'.“* Hann getur í staðinn sagt að aðgerðin sé ekki í boði fyrir þennan notanda. Hvort tveggja þýðir að heimildasamstæðuna vantar.
+- Með heimildasamstæðunni er reikningurinn bókaður og aðstoðarmaðurinn gefur upp númer bókaða reikningsins.
 
 ---
 
@@ -237,7 +241,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 
 Þegar öllum sviðsmyndum er lokið:
 
-1. Eyðið eða bókið óbókaða sölureikninginn sem varð til í sviðsmynd 5.
+1. Eyðið eða bókið óbókaða sölureikninga sem eftir eru úr sviðsmynd 5. Reikningurinn sem var notaður í sviðsmynd 10 er þegar bókaður.
 2. Hreinsið allar línur reikningstillögu sem standa eftir undir sniðmátinu úr sviðsmynd 4.
 3. Fjarlægið prófunarnotandann sem var búinn til í sviðsmynd 10.
 4. Fjarlægið viðbótina, ef það var ekki gert í sviðsmynd 11.
