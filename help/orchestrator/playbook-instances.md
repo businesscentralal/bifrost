@@ -40,7 +40,8 @@ Choose the number to open this list with exactly those runs. The part is hidden 
 read playbook runs.
 
 **Waiting Runs** on this page is a different count: it counts every run that waits for confirmation in the
-list as it is filtered now, also the runs you may not confirm.
+list as it is filtered now, also the runs you may not confirm. When you open the list from
+**Runs to Confirm**, it can therefore be higher than the number of runs you see.
 
 ## Confirmation
 

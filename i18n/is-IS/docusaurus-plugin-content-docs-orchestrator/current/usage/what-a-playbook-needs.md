@@ -45,7 +45,7 @@ tiltæk.
 
 Keðja keyrir sem notandinn sem keyrir hana; tímasett keðja sem notandinn sem vinnsluraðarfærsla hennar
 keyrir sem. Eftir [staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) notar afgangur
-keyrslunnar heimildir þess sem staðfesti. Veittu þeim notanda það sem skrefin þurfa og ekki meira. Í töflur sem kerfisstjórinn ver,
+keyrslunnar heimildir þess sem staðfesti. Veittu hvorum notanda það sem skrefin hans þurfa og ekki meira. Í töflur sem kerfisstjórinn ver,
 til dæmis uppsetningartöflur, er aðeins hægt að skrifa í samþykktri lotu í uppsetningarham. Sjá
 [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) og
 [Stjórnaðu því hvað fulltrúar lesa og breyta](/documentation/end-customers/data-access/).

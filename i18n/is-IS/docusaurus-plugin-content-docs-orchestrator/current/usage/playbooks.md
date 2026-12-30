@@ -119,7 +119,7 @@ flowchart LR
 
    :::
 
-Notandinn sem ræsti keyrsluna getur staðfest hana eða hafnað henni. Í Business Central getur annar notandi gert það sama með heimildasamstæðunni **Bifröst staðfesta tilbúnar keyrslur**. Heimildin til að hafna er aðskilin: notandi með **Bifröst hafna tilbúnum keyrslum** getur hafnað keyrslunni en ekki staðfest hana. Afgangur keyrslunnar notar heimildir þess sem staðfestir. Aðstoðarmaður getur aðeins sýnt raðir tilbúinnar skráar og gefið svarið fyrir keyrslu sem notandinn sem hann er skráður inn sem ræsti.
+Notandinn sem ræsti keyrsluna getur staðfest hana eða hafnað henni. Í Business Central getur annar notandi gert það sama með heimildasamstæðunni **Bifröst staðfesta tilbúnar keyrslur**. Heimildin til að hafna er aðskilin: notandi með **Bifröst hafna tilbúnum keyrslum** getur hafnað keyrslunni en ekki staðfest hana. Afgangur keyrslunnar notar heimildir þess sem staðfestir. Aðstoðarmaður getur aðeins sýnt raðir tilbúinnar skráar og gefið svarið ef notandinn, sem hann er skráður inn sem, ræsti keyrsluna.
 
 Síðan **Bifröst** sýnir hve margar keyrslur þú mátt staðfesta undir **Keyrslur til staðfestingar**. Veldu töluna til að opna þær. Sjá [Keyrslur til staðfestingar](/help/orchestrator/playbook-instances/#runs-to-confirm).
 

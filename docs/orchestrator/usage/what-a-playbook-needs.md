@@ -46,7 +46,7 @@ available.
 A playbook runs as the user who runs it; a scheduled playbook, as the user its job queue entry runs as.
 After a [confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation), the rest of the run uses
 the permissions of the user who confirmed.
-Give that user what the steps need, and no more. Tables that your administrator protects, such as setup
+Give each of these users what their steps need, and no more. Tables that your administrator protects, such as setup
 tables, can be written only in an approved Setup Mode session. See
 [Permission sets and gates](/documentation/end-customers/permissions/) and
 [Control what agents read and change](/documentation/end-customers/data-access/).

@@ -142,8 +142,8 @@ JSON. For any other file, the assistant gets the name, the type and the size.
 | Who | Confirm | Reject | Where |
 | --- | --- | --- | --- |
 | The user who started the run | Yes | Yes | In the execution log, or through an assistant that is signed in as that user |
-| Another user with the permission set **Bifrost Confirm Prepared Runs** | Yes | Yes | In the execution log only |
-| Another user with the permission set **Bifrost Reject Prepared Runs** | No | Yes | In the execution log only |
+| Another user with the permission set **Bifrost Confirm Prepared Runs** | Yes | Yes | In Business Central only: the execution log or the execution detail |
+| Another user with the permission set **Bifrost Reject Prepared Runs** | No | Yes | In Business Central only: the execution log or the execution detail |
 
 - A queued or scheduled run belongs to the user its job runs as.
 - The right to reject is separate from the right to confirm. A user who may only reject sees the title,
@@ -154,8 +154,9 @@ JSON. For any other file, the assistant gets the name, the type and the size.
   so you need the permissions for the steps after the wait yourself. A step you have no permission for fails.
 - An assistant that is signed in as another user is told that the run is unknown or is not waiting, also
   when that user may confirm the run in Business Central.
-- A run is answered once. If someone else has answered it in the meantime, you are told so; refresh the
-  page to see its status.
+- Each wait is answered once. If someone else has answered it in the meantime, you are told so; refresh
+  the page to see the status of the run. A run with more than one **Wait for Confirmation** step needs an
+  answer at each of them.
 - The answer is given by a person, or by an assistant on that person's behalf. A playbook step or a
   background job cannot answer.
 

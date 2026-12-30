@@ -42,7 +42,8 @@ Veldu töluna til að opna þennan lista með nákvæmlega þeim keyrslum. Hluti
 ekki lesa keðjukeyrslur.
 
 **Keyrslur sem bíða** á þessari síðu er önnur talning: þar er talin hver keyrsla sem bíður staðfestingar í
-listanum eins og hann er afmarkaður núna, líka keyrslur sem þú mátt ekki staðfesta.
+listanum eins og hann er afmarkaður núna, líka keyrslur sem þú mátt ekki staðfesta. Þegar þú opnar
+listann úr **Keyrslur til staðfestingar** getur talan því verið hærri en fjöldi keyrslna sem þú sérð.
 
 ## Staðfesting {#confirmation}
 

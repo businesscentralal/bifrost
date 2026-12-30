@@ -145,8 +145,8 @@ Fyrir aðrar skrár fær aðstoðarmaðurinn heitið, gerðina og stærðina.
 | Hver | Staðfesta | Hafna | Hvar |
 | --- | --- | --- | --- |
 | Notandinn sem ræsti keyrsluna | Já | Já | Í keyrsluskránni eða með aðstoðarmanni sem er skráður inn sem sá notandi |
-| Annar notandi með heimildasamstæðuna **Bifröst staðfesta tilbúnar keyrslur** | Já | Já | Aðeins í keyrsluskránni |
-| Annar notandi með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum** | Nei | Já | Aðeins í keyrsluskránni |
+| Annar notandi með heimildasamstæðuna **Bifröst staðfesta tilbúnar keyrslur** | Já | Já | Aðeins í Business Central: í keyrsluskránni eða upplýsingum um keðjukeyrslu |
+| Annar notandi með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum** | Nei | Já | Aðeins í Business Central: í keyrsluskránni eða upplýsingum um keðjukeyrslu |
 
 - Keyrsla úr biðröð eða tímasett keyrsla tilheyrir notandanum sem verkið keyrir sem.
 - Heimildin til að hafna er aðskilin frá heimildinni til að staðfesta. Notandi sem má aðeins hafna sér
@@ -158,8 +158,9 @@ Fyrir aðrar skrár fær aðstoðarmaðurinn heitið, gerðina og stærðina.
   ekki heimild fyrir mistekst.
 - Aðstoðarmaður sem er skráður inn sem annar notandi fær það svar að keyrslan sé óþekkt eða bíði ekki,
   líka þegar sá notandi má staðfesta keyrsluna í Business Central.
-- Keyrslu er svarað einu sinni. Ef einhver annar hefur svarað henni í millitíðinni færðu að vita það;
-  endurnýjaðu síðuna til að sjá stöðu hennar.
+- Hverri bið er svarað einu sinni. Ef einhver annar hefur svarað henni í millitíðinni færðu að vita það;
+  endurnýjaðu síðuna til að sjá stöðu keyrslunnar. Keyrsla með fleiri en eitt skref af gerðinni
+  **Bíða eftir staðfestingu** þarf svar við hverju þeirra.
 - Svarið gefur manneskja, eða aðstoðarmaður fyrir hennar hönd. Keðjuskref eða bakgrunnsverk getur
   ekki svarað.
 
