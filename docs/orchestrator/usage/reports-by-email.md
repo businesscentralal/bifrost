@@ -149,9 +149,11 @@ are missing.
 
 **When it runs.** Use a [recurring template](/help/orchestrator/recurring-template/) with
 **Next Run Date Formula** `CM+10D` and a **Starting Time**. The first run comes on the day you schedule
-the playbook: at once when the **Starting Time** has passed, otherwise at that time. The management
-job queue entry of Bifröst Orchestrator starts at 08:00 each day, so a playbook that is scheduled earlier
-in the day waits until then for its first run. After each run, the
+the playbook: at once when the **Starting Time** has passed, otherwise at that time. If the management
+job queue entry of Bifröst Orchestrator has a **Starting Time**, a playbook that is scheduled earlier in
+the day waits until then for its first run. A management job that was created before version 28.0.9 has
+08:00 unless someone changed it; see the help of
+[Schedule Playbook](/help/orchestrator/schedule-playbook/). After each run, the
 next one is on the 10th of the following month, also when the run itself is on the 10th. So schedule
 the playbook on the 10th, while the send step is still off. That first run makes drafts only. Read them
 and send them yourself, and then turn the send step on for the months that follow.

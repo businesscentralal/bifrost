@@ -80,6 +80,9 @@ Spyrðu aðstoðarmanninn hvaða atburðir eru uppsettir og hvernig hver þeirra
 
 ## Setja upp línu {#set-up-a-line}
 
+Leiðbeiningarnar **Setja upp atburð** á síðunni taka þessi skref fyrir þig; sjá
+[Með leiðbeiningunum Setja upp atburð](#set-up-event). Í höndunum:
+
 1. Á [síðunni **Bifröst**](/help/foundation/bifrost/) skaltu velja **Uppsetning** og síðan **Keðjuatburðir**. Síðan **Keðjuatburðir Bifrastar** finnst ekki í leitinni. Þú getur líka valið **Keðjuatburðir** í **Uppsetning Bifröst stjórnanda**, á **Bifröst keðjur** og á keðjuspjaldinu; sé hún opnuð af spjaldinu sýnir hún aðeins línur þeirrar keðju. Aðgerðin birtist notendum sem hafa heimild til að opna síðuna.
 2. Í nýrri línu skaltu skrá **Kóði** og **Lýsing** og velja **Atburður** og **Keðja**.
 3. Ef atburðurinn er með eigin stillingar skaltu velja **Uppsetning**:
@@ -114,6 +117,50 @@ gefi eina keyrslu en ekki eina fyrir hverja breytingu.
 Lína fyrir færsluatburð tekur gildi í nýjum lotum ef engin önnur virk lína vaktaði töfluna fyrir
 sams konar breytingu: innskráðir notendur þurfa að skrá sig inn aftur. Það virkar strax að
 slökkva á línu. Ekki er hægt að kveikja á línu fyrir færsluatburð á meðan uppsetningarhamur er virkur.
+
+### Með leiðbeiningunum Setja upp atburð {#set-up-event}
+
+**Setja upp atburð** á **Keðjuatburðir Bifrastar** opnar leiðbeiningar sem búa línurnar til skref fyrir
+skref. Allt sem þær búa til er líka hægt að búa til í höndunum, eins og lýst er hér að ofan. Þú þarft
+`BIFROST EventAdm ori`.
+
+1. **Hvað ræsir keðjuna?** Veldu atburðinn. **Þegar sölu- eða innkaupaskjal er sent** (atburðurinn
+   **Skjal sent**) er fyrst í listanum og hinir uppsettu atburðirnir koma á eftir.
+2. **Hvaða keðja keyrir?** Veldu keðjuna. Ef engin keðja er til enn segja leiðbeiningarnar það og vísa
+   með tengli á **Bifröst keðjur**.
+3. **Hvaða skjöl ræsa keðjuna?** Aðeins fyrir **Skjal sent**. Veldu eitt eða fleiri skjöl, eða
+   **Öll skjöl**. Hvert skjal fær sína línu en öll skjölin fá eina línu saman.
+4. **Hvaða forstilling skjalasendingar ræsir keðjuna?** Aðeins fyrir **Skjal sent**. Veldu forstillingu
+   skjalasendingar sem er þegar með **Bifröst keðja** í **Rafrænt skjal**, eða kveiktu á
+   **Búa til nýja forstillingu** og skráðu **Kóði** og **Lýsing**. Ný forstilling er með
+   **Bifröst keðja** sem rafrænt skjal og Nei fyrir prentara, tölvupóst og disk, og hún er aldrei gerð
+   að sjálfgefinni forstillingu. Forstillingu sem er þegar til er ekki breytt.
+5. **Hvenær keyrir keðjan?** Veldu **Í bakgrunni** eða **Strax** í **Keyrsla**. Aðeins þeir kostir sem
+   atburðurinn leyfir eru í boði.
+6. **Yfirferð.** Leiðbeiningarnar sýna línurnar sem þær búa til og línurnar sem eru þegar til og er ekki
+   breytt. Fyrir **Skjal sent** getur þú kveikt á **Kveikja núna**, sem er slökkt í upphafi.
+7. Veldu **Ljúka**. Leiðbeiningarnar búa til allt sem yfirferðin sýnir, eða ekkert. Ef eitthvað mistekst
+   sýna þær ástæðuna og þú getur farið til baka.
+
+Gott að vita:
+
+- **Aðeins línur sem vantar eru búnar til.** Lína sem er þegar til er nefnd og henni er ekki breytt. Ef
+  þú valdir **Öll skjöl** og línur fyrir einstök skjöl eru þegar til er ekki hægt að velja **Ljúka**,
+  því að keðjan myndi ræsast tvisvar fyrir þau skjöl. Farðu til baka og veldu í staðinn skjölin sem
+  eftir eru.
+- **Lína fyrir annan atburð en Skjal sent er búin til óvirk.** Ef atburðurinn er með stillingar opnast
+  þær eftir **Ljúka**. Kveiktu sjálf(ur) á línunni á **Keðjuatburðir Bifrastar** þegar hún er tilbúin.
+- **Lína fyrir Skjal sent sem slökkt er á stöðvar sendingu.** Án **Kveikja núna** er sendingu með
+  forstillingunni hafnað þar til þú kveikir á línunni, nema kveikt sé á annarri línu fyrir þá
+  forstillingu.
+- **Eftir línu fyrir Skjal sent velur þú forstillinguna þar sem hún er notuð:** á viðskiptamanninum eða
+  lánardrottninum, eða í glugganum þegar þú sendir skjal. Leiðbeiningarnar breyta engum viðskiptamanni
+  og engum lánardrottni.
+- **Kóði línu** er kóði keðjunnar og fyrsta lausa númerið, til dæmis `GUIDE-NOTIFY-001`. Þú getur
+  breytt kóðanum og lýsingunni á síðunni.
+- **Forstillingar skjalasendinga þurfa sína eigin heimild.** `BIFROST EventAdm ori` veitir engin
+  réttindi að þeim. Notandi sem getur aðeins lesið þær getur valið forstillingu sem er til, og notandi
+  sem getur ekki lesið þær getur aðeins sett upp aðra atburði.
 
 ### Með aðstoðarmanni {#with-an-assistant}
 

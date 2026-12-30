@@ -156,9 +156,10 @@ stöðvaðist á miðri leið skaltu fyrst skoða keyrsluskrána og **Úthólf t
 
 **Hvenær hún keyrir.** Notaðu [endurtekningarsniðmát](/help/orchestrator/recurring-template/) með
 **Formúla næsta keyrsludags** `CM+10D` og **Upphafstími**. Fyrsta keyrslan kemur daginn sem þú
-tímasetur keðjuna: strax ef **Upphafstími** er liðinn, annars á þeim tíma. Stjórnunarvinnsla Bifröst
-Orchestrator hefst kl. 08:00 hvern dag, svo að keðja sem er tímasett fyrr um daginn bíður fram að því
-eftir fyrstu keyrslunni. Eftir hverja keyrslu er sú
+tímasetur keðjuna: strax ef **Upphafstími** er liðinn, annars á þeim tíma. Ef stjórnunarvinnsla Bifröst
+Orchestrator er með **Upphafstími** bíður keðja sem er tímasett fyrr um daginn fram að því eftir fyrstu
+keyrslunni. Stjórnunarvinnsla sem var búin til fyrir útgáfu 28.0.9 er með 08:00 nema einhver hafi breytt
+því; sjá hjálpina fyrir [Tímasetja keðju](/help/orchestrator/schedule-playbook/). Eftir hverja keyrslu er sú
 næsta 10. dag næsta mánaðar, einnig þegar keyrslan sjálf er þann 10. Tímasettu því keðjuna þann 10., á
 meðan enn er slökkt á sendingarskrefinu. Sú fyrsta keyrsla býr aðeins til drög. Lestu þau og sendu þau,
 og kveiktu svo á sendingarskrefinu fyrir mánuðina sem á eftir koma.
