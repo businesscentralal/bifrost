@@ -80,7 +80,8 @@ The event covers six documents. This is what the apps can do with each of them:
 
 ## Build the playbook {#build-the-playbook}
 
-Build one playbook for each kind of document.
+Build one playbook for each kind of document. An Origo consultant can add a playbook for this to your
+environment, or you can build your own from the steps below.
 
 **What the playbook gets from the event:** the kind of document, the document number, the code of the
 sending profile, and the customer number or, for a purchase order, the vendor number. It also gets who

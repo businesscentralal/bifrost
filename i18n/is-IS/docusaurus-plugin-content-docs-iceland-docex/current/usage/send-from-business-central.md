@@ -82,7 +82,8 @@ Atburðurinn nær yfir sex skjöl. Þetta geta forritin gert við hvert þeirra:
 
 ## Búa til keðjuna {#build-the-playbook}
 
-Búðu til eina keðju fyrir hverja gerð skjals.
+Búðu til eina keðju fyrir hverja gerð skjals. Ráðgjafi Origo getur sett keðju fyrir þetta upp í
+umhverfinu þínu, eða þú getur smíðað þína eigin út frá skrefunum hér á eftir.
 
 **Það sem keðjan fær frá atburðinum:** gerð skjalsins, númer þess, kóða forstillingarinnar og númer
 viðskiptamanns eða, fyrir innkaupapöntun, númer lánardrottins. Hún fær líka hver sendi skjalið og
