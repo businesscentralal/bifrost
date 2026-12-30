@@ -39,10 +39,13 @@ available.
 |---|---|
 | The person who builds, runs and schedules playbooks | `BIFROST PlaybAdm ori` |
 | The person who only reads playbooks and their execution log | `BIFROST PlaybVw ori` |
+| The person who may confirm or reject a run that another user started and that waits for confirmation | `BIFROST PlaybCnf ori`, and the permissions for the steps after the wait |
 | The person who may reject a run that another user started and that waits for confirmation | `BIFROST PlaybRej ori` |
 | The user the playbook runs as | The Bifröst permission sets and gates for every operation in the playbook, for example the gate for posting to the general ledger |
 
 A playbook runs as the user who runs it; a scheduled playbook, as the user its job queue entry runs as.
+After a [confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation), the rest of the run uses
+the permissions of the user who confirmed.
 Give that user what the steps need, and no more. Tables that your administrator protects, such as setup
 tables, can be written only in an approved Setup Mode session. See
 [Permission sets and gates](/documentation/end-customers/permissions/) and

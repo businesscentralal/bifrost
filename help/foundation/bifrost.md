@@ -34,6 +34,8 @@ The [License fact box](/help/foundation/license-fact-box/) is shown to license a
 | **Monthly Quota Limit** | Open Bifrost Setup to view or change the company quota. Zero means no limit. |
 | **Quota Remaining** | Open License Usage. The cue shows the remaining monthly User-pool quota last reported by the licensing service, and is blank when no figure is known. |
 
+With Bifröst Orchestrator installed, the page also has the **Playbook Runs** part. It shows **Runs to Confirm**, the playbook runs that wait for your confirmation. See [Runs to Confirm](/help/orchestrator/playbook-instances/#runs-to-confirm).
+
 The company quota and the User-pool balance are different limits. See [How the monthly quotas are counted](/licensing/license-types/#how-monthly-quotas-are-counted) before changing a quota.
 
 ## Actions {#monitoring-and-related}

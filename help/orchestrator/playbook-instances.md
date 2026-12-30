@@ -21,11 +21,26 @@ A run with the status _Waiting_ is between attempts of a step that is
 
 A run with the status _Waiting for Confirmation_ has stopped at a
 [Wait for Confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) step and goes on only
-when the user who started it confirms it. Choose the view **Waiting for Confirmation** to list these
-runs. Select a run, read the **Confirmation** group, and choose **Confirm** or **Reject**. Only the
-user who started the run can confirm it. That user, or a user with the permission set
-**Bifrost Reject Prepared Runs**, can reject it. A rejected run has the status _Rejected_, and a run
-that nobody answered in time has the status _Cancelled_.
+when it is confirmed. Choose the view **Waiting for Confirmation** to list these runs. Select a run, read
+the **Confirmation** group, and choose **Confirm** or **Reject**. The user who started the run, or a user
+with the permission set **Bifrost Confirm Prepared Runs**, can confirm or reject it. A user with the
+permission set **Bifrost Reject Prepared Runs** can only reject it. The rest of the run uses the permissions
+of the user who confirms; see
+[Confirm or reject](/help/orchestrator/playbook-steps/#confirm-or-reject). A rejected run has the status
+_Rejected_, and a run that nobody answered in time has the status _Cancelled_.
+
+## Runs to Confirm on the Bifröst page {#runs-to-confirm}
+
+The **Playbook Runs** part of the [Bifröst](/help/foundation/bifrost/) page shows **Runs to Confirm**: the
+number of runs that wait for confirmation, have not expired, and that you may confirm. These are the runs
+you started yourself and, with the permission set **Bifrost Confirm Prepared Runs**, also the runs that
+other users started. Runs that you may only reject are not counted.
+
+Choose the number to open this list with exactly those runs. The part is hidden for a user who may not
+read playbook runs.
+
+**Waiting Runs** on this page is a different count: it counts every run that waits for confirmation in the
+list as it is filtered now, also the runs you may not confirm.
 
 ## Confirmation
 
@@ -38,7 +53,7 @@ that run does not wait for confirmation.
 | **Title** | The title the playbook prepared. |
 | **Text** | The explanation the playbook prepared. |
 | **Expires At** | When the time to answer ends. |
-| **Workspace** | The values the playbook has collected, with secrets masked. Shown only to the user who started the run. |
+| **Workspace** | The values the playbook has collected, with secrets masked. Shown to the user who started the run and to users who may confirm it. |
 | **Prepared Files** | The files kept with the run: **File Name**, **Content Type**, **Size** in bytes and **Rows**. The content of a file is not shown. |
 
 ## Fields
