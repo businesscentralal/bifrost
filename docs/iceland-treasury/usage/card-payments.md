@@ -14,14 +14,12 @@ and follow card charges and settlements.
 
 1. On the [**Bifröst** page](/help/foundation/bifrost/), choose **Setup** and then **Verifone Setup** or
    **Straumur Setup**. **Bifrost Iceland Treasury Setup** opens on the line of that provider. Fill in the
-   fields in the **Verifone** or **Straumur** group. The two actions are not found in search.
+   fields in the **Verifone** or **Straumur** group. The two setup pages are not found in search.
    **Straumur Setup** no longer has a webhook key or HMAC key to enter.
 2. Make sure outgoing HTTP requests are allowed for Bifröst apps in the
    [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/).
 3. Give each user who works with cards the permission set `BIFROST TToken ori` (cards) or
    `BIFROST TCharge ori` (charges).
-
-![Verifone Setup](/img/guides/en-us/iceland-treasury-card-payments-verifone.png)
 
 ## Collect a card from a customer
 

@@ -14,15 +14,13 @@ fylgjast með kortakeyrslum og uppgjörum.
 
 1. Á síðunni [**Bifröst**](/help/foundation/bifrost/) velurðu **Uppsetning** og síðan **Uppsetning Verifone** eða
    **Uppsetning Straumur**. **Bifröst Ísland Fjárstýring - uppsetning** opnast á línu þeirrar
-   kortaþjónustu. Fylltu út reitina í hópnum **Verifone** eða **Straumur**. Aðgerðirnar tvær finnast
-   ekki í leit.
+   kortaþjónustu. Fylltu út reitina í hópnum **Verifone** eða **Straumur**. Uppsetningarsíðurnar tvær
+   finnast ekki í leit.
    Í **Uppsetning Straumur** er ekki lengur vefkrókalykill eða HMAC-lykill til að færa inn.
 2. Gakktu úr skugga um að útsendar HTTP-beiðnir séu leyfðar fyrir Bifröst-öpp í
    [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/).
 3. Gefðu hverjum notanda sem vinnur með kort heimildasamstæðuna `BIFROST TToken ori` (kort) eða
    `BIFROST TCharge ori` (keyrslur).
-
-![Uppsetning Verifone](/img/guides/is-is/iceland-treasury-card-payments-verifone.png)
 
 ## Sæktu kort hjá viðskiptamanni
 
