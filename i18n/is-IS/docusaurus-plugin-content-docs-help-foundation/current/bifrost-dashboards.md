@@ -52,7 +52,7 @@ Mín Bifröst mælaborð sýnir mælaborðin þín undir einni fyrirsögn fyrir 
 
 ## Mín Bifröst mælaborð {#my-dashboards}
 
-**Mín Bifröst mælaborð** er þinn eigin listi yfir mælaborðin sem þú notar. Hver notandi á sinn eigin lista og nýr listi er tómur. Leitaðu að **Mín Bifröst mælaborð** eða veldu aðgerðina við hliðina á **Mælaborð** á [síðunni **Bifröst**](/help/foundation/bifrost/). Þessi hjálparsíða opnast einnig þaðan.
+**Mín Bifröst mælaborð** er þinn eigin listi yfir mælaborðin sem þú notar. Hver notandi á sinn eigin lista og nýr listi er tómur. Leitaðu að **Mín Bifröst mælaborð** til að opna listann. Þessi hjálparsíða opnast einnig af síðunni **Mín Bifröst mælaborð**.
 
 | Aðgerð | Lýsing |
 | --- | --- |
