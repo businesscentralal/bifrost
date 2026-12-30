@@ -35,11 +35,11 @@ the steps below.
 
 | Kind of document | Advania | Unimaze | Centara | What Business Central creates |
 |---|---|---|---|---|
-| Invoice and credit memo from a vendor | Yes | Yes | Yes in the app; not confirmed against the network | An incoming document with the e-invoice and its PDF files, and from it a purchase invoice or credit memo, or general journal lines when the vendor is set up for them |
-| The customer's answer to an invoice or credit memo you sent | No. Advania does not carry such answers | Not confirmed in tests. Nothing is stored in Business Central | Yes in the app; not confirmed against the network | Through Centara: the latest answer is stored on the posted sales invoice or credit memo. No document is created |
-| Order from a customer | Not confirmed in tests | Not confirmed in tests | Not confirmed in tests | No sales order. See [Other kinds of documents](#other-kinds-of-documents) |
-| Order response from a vendor | Not confirmed in tests | Not confirmed in tests | Not confirmed in tests | Nothing. The purchase order is not changed |
-| Despatch advice from a vendor | Not confirmed in tests | Not confirmed in tests | Not confirmed in tests | No receipt, and the purchase order is not changed |
+| Invoice and credit memo from a vendor | Yes | Yes | Yes | An incoming document with the e-invoice and its PDF files, and from it a purchase invoice or credit memo, or general journal lines when the vendor is set up for them |
+| The customer's answer to an invoice or credit memo you sent | No. Advania does not carry such answers | The app can fetch it, not confirmed in tests. The answer itself is not stored in Business Central | The app can fetch it, not confirmed in tests | Through Centara: the latest answer is stored on the posted sales invoice or credit memo. No document is created |
+| Order from a customer | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | No sales order. See [Other kinds of documents](#other-kinds-of-documents) |
+| Order response from a vendor | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | Nothing. The purchase order is not changed |
+| Despatch advice from a vendor | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | No receipt, and the purchase order is not changed |
 
 Each network has its own inbox. The same document is brought in only once: an incoming document
 remembers which document of the network it came from, and a second attempt finds it instead of creating
@@ -55,7 +55,9 @@ Business Central does not process a new incoming document by itself, unless a wo
 it. The playbook does it, so no workflow has to be set up.
 
 **What starts it.** A schedule, for example every working day in the morning. See
-[Schedule the checked routine](/orchestrator/usage/playbooks/#schedule-the-checked-routine).
+[Schedule the checked routine](/orchestrator/usage/playbooks/#schedule-the-checked-routine). The
+networks do not start a playbook when a document arrives. For webhooks in general, see
+[A webhook starts a playbook](/orchestrator/usage/playbook-events/#a-webhook-starts-a-playbook).
 
 ```mermaid
 flowchart TD
@@ -80,8 +82,8 @@ flowchart TD
    purchase invoice or credit memo, or general journal lines. An error on one document does not stop the
    others.
 4. **Tell the network** about each document that now has its purchase document or journal lines. This
-   includes a document from an earlier run where only this step was missing. The document then leaves
-   the list of step 1.
+   includes a document from an earlier run where only this step was missing, also when that document
+   has been posted since. The document then leaves the list of step 1.
 5. **Start a separate run** of a second playbook for each document that ended with an error in step 3.
    That run previews the document: it tries what Business Central would create, creates nothing and
    names the problems that stop it. It asks a person when it must. The runs are independent of each
@@ -90,8 +92,12 @@ flowchart TD
 
 The steps are the same for Advania, Unimaze and Centara. Use one playbook for each network.
 
-A document that is already in Business Central without a purchase document is left alone: its own run
-or a person has it.
+A document that is already in Business Central without a purchase document is left alone, so that it
+is not handled twice. Look regularly for incoming documents without a purchase document: a run may have
+stopped halfway, or a question to a person may have expired. A run that asks a person waits in the
+[Playbook Execution Log](/help/orchestrator/playbook-instances/), for 24 hours unless you set another
+time; see [Wait for confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation). Someone
+other than the user the playbook runs as needs the permission set `BIFROST PlaybCnf ori` to answer.
 
 **What it changes.** Incoming documents, unposted purchase invoices and credit memos or unposted journal
 lines, and the status of the document at the network. Nothing is posted.
@@ -177,12 +183,13 @@ that follows the status of sent documents; see
 - The answer is stored on the posted sales invoice or credit memo it answers, with one line in the
   activity log of the document for each new answer.
 - A rejection sets **Document Exchange Status** to **Delivery Failed**. The status stays so until a
-  newer answer that is not a rejection arrives; then it follows the delivery status again.
+  newer answer with a recognized code that is not a rejection arrives; then it follows the delivery
+  status again.
 - "Paid" posts no payment.
 
 **Orders, order responses and despatch advices.** The apps have no step that turns one of these, taken
-from a network, into a sales order, a change to a purchase order or a receipt, and receiving them has
-not been confirmed in tests on any network.
+from a network, into a sales order, a change to a purchase order or a receipt. The app can fetch them,
+but that has not been confirmed in tests on any network.
 
 An order file or a despatch advice file that you already have can be read with a Data Exchange
 definition and a mapping that you build yourself, as described in

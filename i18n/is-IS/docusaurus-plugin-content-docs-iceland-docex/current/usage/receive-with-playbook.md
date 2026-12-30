@@ -35,25 +35,27 @@ frá skrefunum hér á eftir.
 
 | Gerð skjals | Advania | Unimaze | Centara | Það sem Business Central stofnar |
 |---|---|---|---|---|
-| Reikningur og kreditreikningur frá lánardrottni | Já | Já | Já í forritinu; ekki staðfest gagnvart netinu | Skjal á innleið með rafræna reikningnum og PDF-skrám hans, og úr því innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar lánardrottinn er settur upp fyrir þær |
-| Svar viðskiptamanns við reikningi eða kreditreikningi sem þú sendir | Nei. Advania flytur ekki slík svör | Ekki staðfest í prófunum. Ekkert er geymt í Business Central | Já í forritinu; ekki staðfest gagnvart netinu | Í gegnum Centara: nýjasta svarið er geymt á bókaða sölureikningnum eða kreditreikningnum. Ekkert skjal er stofnað |
-| Pöntun frá viðskiptamanni | Ekki staðfest í prófunum | Ekki staðfest í prófunum | Ekki staðfest í prófunum | Engin sölupöntun. Sjá [Aðrar gerðir skjala](#other-kinds-of-documents) |
-| Pöntunarsvar frá lánardrottni | Ekki staðfest í prófunum | Ekki staðfest í prófunum | Ekki staðfest í prófunum | Ekkert. Innkaupapöntuninni er ekki breytt |
-| Afhendingarseðill frá lánardrottni | Ekki staðfest í prófunum | Ekki staðfest í prófunum | Ekki staðfest í prófunum | Engin móttaka, og innkaupapöntuninni er ekki breytt |
+| Reikningur og kreditreikningur frá lánardrottni | Já | Já | Já | Skjal á innleið með rafræna reikningnum og PDF-skrám hans, og úr því innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar lánardrottinn er settur upp fyrir þær |
+| Svar viðskiptamanns við reikningi eða kreditreikningi sem þú sendir | Nei. Advania flytur ekki slík svör | Forritið getur sótt það, ekki staðfest í prófunum. Svarið sjálft er ekki geymt í Business Central | Forritið getur sótt það, ekki staðfest í prófunum | Í gegnum Centara: nýjasta svarið er geymt á bókaða sölureikningnum eða kreditreikningnum. Ekkert skjal er stofnað |
+| Pöntun frá viðskiptamanni | Forritið getur sótt það, ekki staðfest í prófunum | Forritið getur sótt það, ekki staðfest í prófunum | Forritið getur sótt það, ekki staðfest í prófunum | Engin sölupöntun. Sjá [Aðrar gerðir skjala](#other-kinds-of-documents) |
+| Pöntunarsvar frá lánardrottni | Forritið getur sótt það, ekki staðfest í prófunum | Forritið getur sótt það, ekki staðfest í prófunum | Forritið getur sótt það, ekki staðfest í prófunum | Ekkert. Innkaupapöntuninni er ekki breytt |
+| Afhendingarseðill frá lánardrottni | Forritið getur sótt það, ekki staðfest í prófunum | Forritið getur sótt það, ekki staðfest í prófunum | Forritið getur sótt það, ekki staðfest í prófunum | Engin móttaka, og innkaupapöntuninni er ekki breytt |
 
 Hvert net er með sitt innhólf. Sama skjal er aðeins sótt einu sinni: skjal á innleið man frá hvaða
 skjali netsins það kom, og önnur tilraun finnur það í stað þess að stofna annað.
 
 ## 1. Reikningar og kreditreikningar að óbókuðu innkaupaskjali {#invoices-to-a-purchase-document}
 
-Ein keðja sækir öll ný skjöl og stofnar innkaupaskjal úr hverju þeirra í einu lagi. Aðeins skjal sem
+Ein keðja sækir öll ný skjöl og stofnar strax innkaupaskjal úr hverju þeirra. Aðeins skjal sem
 endar með villu fær sína eigin keyrslu, svo að eitt skjal sem bíður eftir manneskju tefji ekki hin.
 
 Business Central vinnur ekki úr nýju skjali á innleið af sjálfu sér nema verkflæði sé sett upp fyrir
 það. Keðjan gerir það, svo ekki þarf að setja upp neitt verkflæði.
 
 **Það sem ræsir dæmið.** Tímaáætlun, til dæmis hvern virkan dag að morgni. Sjá
-[Tímasetja yfirfarna keðju](/orchestrator/usage/playbooks/#schedule-the-checked-routine).
+[Tímasetja yfirfarna keðju](/orchestrator/usage/playbooks/#schedule-the-checked-routine). Netin ræsa
+ekki keðju þegar skjal berst. Um vefkróka almennt, sjá
+[Vefkrókur ræsir keðju](/orchestrator/usage/playbook-events/#a-webhook-starts-a-playbook).
 
 ```mermaid
 flowchart TD
@@ -77,9 +79,9 @@ flowchart TD
    upphæðina sem birgirinn biður um að fá greidda. **Bókunaraðferð skjala á innleið** hjá
    lánardrottninum ræður því hvort úr verður innkaupareikningur eða kreditreikningur, eða
    færslubókarlínur. Villa í einu skjali stöðvar ekki hin.
-4. **Láttu netið vita** af hverju skjali sem er nú með innkaupaskjal eða færslubókarlínur. Þar með
-   talið er skjal úr fyrri keyrslu þar sem aðeins þetta skref vantaði. Skjalið fer þá af listanum í
-   skrefi 1.
+4. **Láttu netið vita** af hverju skjali sem er nú með innkaupaskjal eða færslubókarlínur. Það á
+   líka við um skjal úr fyrri keyrslu þar sem aðeins þetta skref vantaði, einnig þegar það skjal hefur
+   verið bókað síðan. Skjalið fer þá af listanum í skrefi 1.
 5. **Ræstu sérstaka keyrslu** af annarri keðju fyrir hvert skjal sem endaði með villu í skrefi 3. Sú
    keyrsla forskoðar skjalið: hún prófar hvað Business Central myndi stofna, stofnar ekkert og nefnir
    vandamálin sem stöðva það. Hún spyr manneskju þegar þess þarf. Keyrslurnar eru óháðar hver annarri.
@@ -87,8 +89,12 @@ flowchart TD
 
 Skrefin eru þau sömu fyrir Advania, Unimaze og Centara. Notaðu eina keðju fyrir hvert net.
 
-Skjal sem er þegar í Business Central án innkaupaskjals er látið í friði: þess eigin keyrsla eða
-manneskja er með það.
+Skjal sem er þegar í Business Central án innkaupaskjals er látið í friði, svo það sé ekki afgreitt
+tvisvar. Leitaðu reglulega að skjölum á innleið án innkaupaskjals: keyrsla getur hafa stöðvast í miðju
+kafi eða spurning til manneskju runnið út. Keyrsla sem spyr manneskju bíður í
+[Keyrsluskrá keðju](/help/orchestrator/playbook-instances/), í 24 klukkustundir nema þú stillir annan
+tíma; sjá [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation). Annar en
+notandinn sem keðjan keyrir sem þarf heimildasamstæðuna `BIFROST PlaybCnf ori` til að svara.
 
 **Það sem dæmið breytir.** Skjöl á innleið, óbókaðir innkaupareikningar og kreditreikningar eða
 óbókaðar færslubókarlínur, og staða skjalsins hjá netinu. Ekkert er bókað.
@@ -118,7 +124,7 @@ Biddu aðstoðarmanninn að yfirfara röð skrefanna áður en þú tímasetur k
 
 :::tip[Dæmi um fyrirmæli]
 
-„Yfirfarðu keðjuna GUIDE-RECV-INV: fær netið fyrst að vita af skjali eftir að innkaupaskjal þess hefur verið stofnað, og hvað verður um skjal sem endar með villu? Teldu skrefin upp í röð.“
+„Yfirfarðu keðjuna GUIDE-RECV-INV: fær netið ekki að vita af skjali fyrr en innkaupaskjal þess hefur verið stofnað, og hvað verður um skjal sem endar með villu? Teldu skrefin upp í röð.“
 
 :::
 
@@ -174,12 +180,12 @@ tímaáætlunin sem fylgist með stöðu sendra skjala; sjá
 - Svarið er geymt á bókaða sölureikningnum eða kreditreikningnum sem það svarar, með einni línu í
   aðgerðaskrá skjalsins fyrir hvert nýtt svar.
 - Höfnun setur **Staða skjalaskipta** á **Afhending mistókst**. Staðan helst þannig þar til nýrra svar
-  sem er ekki höfnun berst; þá fylgir hún afhendingarstöðunni aftur.
+  með þekktum kóða, annað en höfnun, berst; þá fylgir hún afhendingarstöðunni aftur.
 - „Greitt“ bókar enga greiðslu.
 
 **Pantanir, pöntunarsvör og afhendingarseðlar.** Forritin eru ekki með skref sem gerir sölupöntun,
-breytingu á innkaupapöntun eða móttöku úr slíku skjali sem er sótt frá neti, og móttaka þeirra hefur
-ekki verið staðfest í prófunum á neinu neti.
+breytingu á innkaupapöntun eða móttöku úr slíku skjali sem er sótt frá neti. Forritið getur sótt þau,
+en það hefur ekki verið staðfest í prófunum á neinu neti.
 
 Pöntunarskrá eða afhendingarseðil sem þú ert þegar með er hægt að lesa með gagnaskiptaskilgreiningu og
 vörpun sem þú smíðar, eins og lýst er í
