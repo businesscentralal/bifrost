@@ -90,6 +90,7 @@ Hjálp hverrar síðu segir nánar frá:
 | `BIFROST OrchMgt ori` | Þau sem fylgjast með, keyra og endurræsa verk undir eftirliti, án þess að breyta uppsetningunni |
 | `BIFROST PlaybAdm ori` | Þau sem smíða, keyra og tímasetja keðjur |
 | `BIFROST PlaybVw ori` | Þau sem aðeins skoða keðjur og keyrsluskrá þeirra |
+| `BIFROST PlaybCnf ori` | Þau sem mega staðfesta keðjukeyrslu, eða hafna henni, sem annar notandi ræsti og sem bíður staðfestingar. Afgangur keyrslunnar notar þeirra eigin heimildir. Hún inniheldur `BIFROST PlaybVw ori` og engin önnur heimildasamstæða inniheldur hana |
 | `BIFROST PlaybRej ori` | Þau sem mega hafna keðjukeyrslu sem annar notandi ræsti og sem bíður staðfestingar. Hún inniheldur `BIFROST PlaybVw ori` og engin önnur heimildasamstæða inniheldur hana |
 | `BIFROST EmailSnd ori` | Notendur sem láta aðstoðarmann eða keðju senda drög að tölvupósti sem annar notandi stofnaði. Engin önnur heimildasamstæða inniheldur hana. Sjá [Hver má láta Bifröst senda drög](./usage/reports-by-email.md#who-may-send-a-draft) |
 | `BIFROST EventAdm ori` | Þau sem setja upp atburðina sem ræsa keðjur. Engin önnur heimildasamstæða inniheldur hana |

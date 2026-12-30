@@ -89,6 +89,7 @@ The help of each page has the details:
 | `BIFROST OrchMgt ori` | The people who monitor, run and restart supervised jobs, without changing the setup |
 | `BIFROST PlaybAdm ori` | The people who build, run and schedule playbooks |
 | `BIFROST PlaybVw ori` | The people who only view playbooks and their execution log |
+| `BIFROST PlaybCnf ori` | The people who may confirm or reject a playbook run that another user started and that waits for confirmation. The rest of the run uses their own permissions. It includes `BIFROST PlaybVw ori`, and no other set includes it |
 | `BIFROST PlaybRej ori` | The people who may reject a playbook run that another user started and that waits for confirmation. It includes `BIFROST PlaybVw ori`, and no other set includes it |
 | `BIFROST EmailSnd ori` | The users who have an assistant or a playbook send an e-mail draft that another user created. No other set includes it. See [Who may have Bifröst send a draft](./usage/reports-by-email.md#who-may-send-a-draft) |
 | `BIFROST EventAdm ori` | The people who set up the events that start playbooks. No other set includes it |

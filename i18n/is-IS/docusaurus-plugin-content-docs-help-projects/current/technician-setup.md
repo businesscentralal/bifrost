@@ -8,7 +8,8 @@ sidebar_position: 3
 kerfisstjórann sem setur upp vettvangsþjónustu. Þegar bíll er skráður getur aðstoðarmaður tæknimannsins
 séð hvað er í bílnum og skráð vörurnar sem voru notaðar í heimsókn, teknar af birgðum bílsins.
 
-Leitaðu að **Uppsetning tæknimanna** í Business Central til að opna síðuna. Bættu við einni línu fyrir
+Opnaðu síðuna á [síðunni **Bifröst**](/help/foundation/bifrost/), með hnappnum **Uppsetning** í valmyndastikunni eða úr
+**Tengt**. Hún finnst ekki í leit. Aðgerðin birtist notendum sem hafa réttindi á síðuna. Bættu við einni línu fyrir
 hvern tæknimann.
 
 ![Uppsetning tæknimanna](/img/projects/is-is/technician-setup.png)

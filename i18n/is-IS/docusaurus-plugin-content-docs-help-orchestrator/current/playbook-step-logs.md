@@ -15,12 +15,12 @@ Veldu línu til að sjá beiðni hennar og svar í upplýsingareitnum [Valið sk
 | --- | --- |
 | **Skrefnúmer** | Skrefið sem keyrði. |
 | **Ítrunarnúmer** | Númer hlutarins þegar skrefið ítrar yfir fylki; `0` fyrir eitt kall. |
-| **Gerð skrefs** | Gerð skrefsins: **Skilaboð** kallaði á aðgerð, **Umbreyting** undirbjó gögn staðbundið og **Stöðva með villu** lauk keyrslunni sem misheppnaðri. Skref af gerðinni **Bíða eftir staðfestingu** sem stöðvar keyrsluna fær enga línu: svarið við því er í [Upplýsingum um keðjukeyrslu](/help/orchestrator/playbook-instance-card/#confirmation-answer). |
+| **Gerð skrefs** | Gerð skrefsins: **Skilaboð** kallaði á aðgerð, **Umbreyting** undirbjó gögn staðbundið og **Stöðva með villu** lauk keyrslunni sem misheppnaðri. Skref af gerðinni **Bíða eftir staðfestingu** fær línu þegar keyrslan er staðfest en enga línu þegar henni er hafnað eða hún rennur út. Svarið er einnig í [Upplýsingum um keðjukeyrslu](/help/orchestrator/playbook-instance-card/#confirmation-answer). |
 | **Skilaboðagerð** | Aðgerðin sem skref af gerðinni **Skilaboð** keyrði. Autt fyrir skref af öðrum gerðum. |
 | **Staða** | Niðurstaða skrefsins: _Lokið_ (grænt), _Mistókst_ (rautt) eða _Hætt við_ þegar hlut var sleppt af því að fyrra skref mistókst fyrir hann eða hámarki ítrana var náð. |
 | **Tímalengd** | Hversu lengi skrefið tók. |
 | **Villuboð** | Villuboðin, þegar skrefið mistókst. |
-| **Staðfesting** | Fyrir skref sem er stillt til að staðfesta út frá forskoðun sinni: fjöldinn í forskoðuninni og fjöldinn sem var notaður til að staðfesta, eða hvers vegna staðfestingu var hafnað. |
+| **Staðfesting** | Fyrir skref sem er stillt til að staðfesta út frá forskoðun sinni: fjöldinn í forskoðuninni og fjöldinn sem var notaður til að staðfesta, eða hvers vegna staðfestingu var hafnað. Fyrir skref af gerðinni **Bíða eftir staðfestingu**: hver staðfesti keyrsluna, hvenær og hver ræsti hana. |
 
 ## Aðgerðir {#actions}
 
@@ -33,4 +33,4 @@ Veldu línu til að sjá beiðni hennar og svar í upplýsingareitnum [Valið sk
 ## Algeng verk {#common-tasks}
 
 - **Finna orsök villu:** leitaðu að fyrstu rauðu línunni, lestu **Villuboð** og berðu síðan beiðnina í upplýsingareitnum **Valið skref** saman við það sem aðgerðin eða umbreytingin býst við.
-- **Yfirfara staðfestingu:** lestu **Staðfesting** ásamt **Staða** og **Villuboð**. Athugasemdin skráir fjöldann sem var notaður til að staðfesta; staðan sýnir hvort skrefinu lauk með árangri.
+- **Yfirfara staðfestingu:** lestu **Staðfesting** ásamt **Staða** og **Villuboð**. Í skrefi sem staðfestir út frá forskoðun sinni skráir athugasemdin fjöldann sem var notaður til að staðfesta; staðan sýnir hvort skrefinu lauk með árangri.

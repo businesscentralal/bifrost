@@ -41,7 +41,9 @@ stoðþjónustu- eða CSP-notanda. `BIFROST CSP ori` og `BIFROST CSPFull ori` in
 þarf einnig Business Central-leyfi sem veitir aðgang að síðunni **CSP heimildaupptaka**.
 
 1. Stoðþjónustu- eða CSP-notandinn biður aðstoðarmanninn að undirbúa upptöku fyrir notandann, með stuttri lýsingu
-   á verkefninu. Upptakan er stofnuð með stöðuna **Óskað**.
+   á verkefninu. Upptakan er stofnuð með stöðuna **Óskað**. Ef notandinn getur ekki tekið upp í því
+   fyrirtæki segir aðstoðarmaðurinn frá því og hvað þarf að gera: bæta heimildasamstæðunni við eða athuga
+   leyfið.
 
    :::tip[Dæmi um fyrirmæli]
 

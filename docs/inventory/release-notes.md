@@ -10,6 +10,14 @@ description: "What changed in each version of Bifröst Inventory published on Mi
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Inventory published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.3.5 — DATE
+
+This version is not yet available on Microsoft AppSource.
+
+### Changed
+
+- Posting or previewing an assembly order with a quantity to assemble of 0 or below is now refused. To use the quantity saved on the order, leave the quantity out of the request.
+
 ## 28.3.4 — 1 December 2026
 
 ### Changed
