@@ -14,6 +14,10 @@ This page is for the people who decide on the app and run it. It lists the versi
 
 This version is not yet available on Microsoft AppSource.
 
+### Added
+
+- An integration can create a transfer order with all its lines from a staged file, with no fixed limit on the number of lines. Every record is checked before the order is created. See [Create many lines from a staged file](/inventory/usage/stock-counts-and-moves/#create-many-lines-from-a-staged-file).
+
 ### Changed
 
 - Posting or previewing an assembly order with a quantity to assemble of 0 or below is now refused. To use the quantity saved on the order, leave the quantity out of the request.
