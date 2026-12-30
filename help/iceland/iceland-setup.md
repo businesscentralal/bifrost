@@ -97,7 +97,7 @@ them with **Set New Version Credentials** on the same page. See [Skilagrein Coll
 | **Iceland Setup Wizard** | Opens the **Bifrost Iceland Connector Setup** wizard at its first step: the connector clients and payroll. |
 | **Set up payroll** | Opens the **Bifrost Iceland Connector Setup** wizard at its Payroll step; see [Payroll](#payroll). |
 | **Skilagrein Collectors** | Opens the list of collectors. |
-| **National Registry Entries** | Shown when the Umsjá client is enabled. Opens the local copy of the national registry; see [National Registry Entries](/help/iceland/iceland-umsja-registry/). |
+| **National Registry Entries** | Shown when your permissions let you open the list. Opens the local copy of the national registry; see [National Registry Entries](/help/iceland/iceland-umsja-registry/). |
 
 ## Secure connection status
 

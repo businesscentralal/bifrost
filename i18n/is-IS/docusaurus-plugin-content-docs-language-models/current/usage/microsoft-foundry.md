@@ -111,11 +111,11 @@ Tvær slóðir sem virðast réttar en eru það ekki:
    auðlindinni þinni, sjálfgefið í 30 daga.
 6. Veldu **Setja inn sameiginlegan API-lykil** og sláðu inn lykil auðlindarinnar. Lykillinn er geymdur í
    leyndarmálageymslu Bifröst og er aldrei sýndur.
-7. Veldu **Prófa tengingu**, og síðan **Prófa** með prófunarspurningu sem inniheldur engin viðkvæm gögn.
-   Fyrir Azure OpenAI athugar **Prófa tengingu** hvort slóð og lykill hafi verið skráð. **Prófa** opnar
-   spjall með þessu líkani og sendir spurninguna þína til uppsetningarinnar, svo svar sýnir að slóðin,
-   heiti uppsetningarinnar og lykillinn eru rétt. Ef þú átt persónulegan lykil fyrir líkanið er það
-   lykillinn sem er prófaður.
+7. Veldu **Prófa tengingu**. Aðgerðin sendir ein stutt skilaboð til uppsetningarinnar, svo próf sem tekst
+   sýnir að slóðin, heiti uppsetningarinnar og lykillinn eru rétt. Ef prófið mistekst birtist staðan frá
+   Azure og hvað þarf að athuga. Ef þú átt persónulegan lykil fyrir líkanið er það lykillinn sem er
+   prófaður. Prófið notar fáein tákn sem notkunarskráin sýnir ekki.
+   Veldu síðan **Prófa** til að spjalla við líkanið, með prófunarspurningu sem inniheldur engin viðkvæm gögn.
 8. Úthlutaðu líkaninu til notendanna sem spjalla, og nefndu það í keðjuskrefunum sem eiga að nota það.
 
 :::tip[Dæmi um fyrirmæli]

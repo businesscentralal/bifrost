@@ -7,8 +7,8 @@ sidebar_position: 1
 **Uppsetning birgða** kveikir og slekkur á sviðum Bifröst birgða fyrir þetta fyrirtæki. Síðan er fyrir
 kerfisstjórann sem ákveður hvaða birgðaverk aðstoðarmenn og samþættingar mega vinna hér.
 
-Leitaðu að **Uppsetning birgða** í Business Central, eða opnaðu hana á [síðunni **Bifröst**](/help/foundation/bifrost/),
-með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**. Ein uppsetningarfærsla er til fyrir hvert
+Opnaðu hana á [síðunni **Bifröst**](/help/foundation/bifrost/), með hnappnum **Uppsetning** í valmyndastikunni eða
+úr **Tengt**. Síðan finnst ekki í leitinni. Ein uppsetningarfærsla er til fyrir hvert
 fyrirtæki; hún er stofnuð þegar forritið er sett upp, þegar nýtt fyrirtæki er stofnað, eða í fyrsta sinn
 sem síðan er opnuð.
 

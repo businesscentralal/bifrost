@@ -5,7 +5,7 @@ sidebar_position: 1
 
 This guide is for administrators connecting an approved external database. When finished, you will have a source that an assistant can read within the access and limits you chose.
 
-Use **Search** (Alt+Q) to open the pages named below. You can also open **Bifrost ODBC Setup** from the **Bifröst** page to reach **ODBC Sources**.
+The ODBC pages are not found in search. Open them on the [**Bifröst** page](/help/foundation/bifrost/), from **Setup** in the menu bar or from **Related**: **Bifrost ODBC Setup** opens **ODBC Sources**, and **ODBC Relay Connections** and **ODBC Blob Containers** open the other two lists. You see an action only when you may open its page.
 
 ## Example prompts {#example-prompts}
 
@@ -64,7 +64,7 @@ Compare the returned hash with the published value in `LocalSQLAgent.zip.sha256`
 
 Ask your Azure administrator to provision a hybrid connection, with separate Send access for Business Central and Listen access for the local agent. The agent needs outbound encrypted access to Azure Relay. The administrator supplies the non-secret connection details and provides credentials through your approved secure channel.
 
-1. Search for **ODBC Relay Connections** and choose **New**.
+1. On the **Bifröst** page, choose **Setup** and then **ODBC Relay Connections**. Choose **New**.
 2. Enter a **Code** and **Description** that identify the connection.
 3. Fill in **Azure Relay namespace**, **Hybrid connection name** and **SAS key name** from the administrator's connection details.
 4. Choose **Set SAS key**, enter the key in the masked dialog and confirm. Do not enter it in a description or another visible field.
@@ -82,7 +82,7 @@ See [ODBC Relay Connections](/help/odbc/odbc-relay-connections/) and the [relay 
 
 A private Azure Blob container can carry larger transport payloads. The Azure administrator must create it first and arrange read, upload and cleanup access. Keep this temporary storage separate from business documents and plan credential renewal.
 
-1. Search for **ODBC Blob Containers** and choose **New**.
+1. On the **Bifröst** page, choose **Setup** and then **ODBC Blob Containers**. Choose **New**.
 2. Enter **Code**, **Description**, **Storage account** and **Container**. Enter resource names, rather than a full connection string.
 3. Select **Authentication type** to match the supplied credential.
 4. Choose **Set secret**, enter the credential in the masked dialog and confirm.
@@ -109,7 +109,7 @@ A source can use a connection string stored in Business Central or a saved conne
 
 ## Add the source and enter secrets {#add-the-source-and-enter-secrets}
 
-1. Search for **ODBC Sources** and choose **New**.
+1. On the **Bifröst** page, choose **Setup** and then **Bifrost ODBC Setup** to open **ODBC Sources**. Choose **New**.
 2. Enter **Code** and **Description**. Set **Blocked** while completing the setup, choose **Transport**, then select **Relay connection** and, if used, **Blob container**.
 3. Keep **Read only** enabled. Set **Row cap**, **Timeout (s)** and **Inline result limit (KB)** for the intended reads, using the [Sources](#sources) explanation above.
 4. For a connection string, leave **Database alias** empty and choose **Set connection string**. Enter the administrator-supplied connection string or DSN in the masked dialog and confirm. **Has connection string** shows that a value is stored; it does not prove the connection works.

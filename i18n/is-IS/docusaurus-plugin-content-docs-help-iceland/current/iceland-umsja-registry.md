@@ -8,8 +8,8 @@ sidebar_position: 3
 Ísland heldur í Business Central. Síðan er fyrir kerfisstjóra eða bókara sem þarf að sjá hvað hefur
 verið hlaðið frá Umsjá, eða að tæma afritið áður en það er hlaðið aftur.
 
-Opnaðu hana með **Einingar þjóðskrár** á [Uppsetning Bifröst Ísland](/help/iceland/iceland-setup/), eða
-leitaðu að henni. Afritið er **sameiginlegt öllum fyrirtækjum í umhverfinu**, svo hvert fyrirtæki sér
+Opnaðu hana með **Einingar þjóðskrár** á [Uppsetning Bifröst Ísland](/help/iceland/iceland-setup/).
+Listinn finnst ekki í leitinni. Afritið er **sameiginlegt öllum fyrirtækjum í umhverfinu**, svo hvert fyrirtæki sér
 sömu færslur. Listinn fyllist þegar þjóðskrá er hlaðið frá Umsjá, sem krefst Umsjár-leyfisins og
 innskráningarupplýsinganna af [Uppsetning Bifröst Ísland](/help/iceland/iceland-setup/) og
 heimildasamstæðunnar `BIFROST NatReg ori`.

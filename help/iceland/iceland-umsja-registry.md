@@ -8,8 +8,8 @@ sidebar_position: 3
 Bifrost Iceland keeps in Business Central. It is for the administrator or accountant who needs to see what
 has been loaded from Umsjá, or to clear it before a new load.
 
-Open it with **National Registry Entries** on [Bifrost Iceland Setup](/help/iceland/iceland-setup/), or
-search for it. The copy is **shared by every company in the environment**, so each company sees the same
+Open it with **National Registry Entries** on [Bifrost Iceland Setup](/help/iceland/iceland-setup/). The
+list is not found in search. The copy is **shared by every company in the environment**, so each company sees the same
 entries. The list is filled by loading the registry from Umsjá, which needs the Umsjá license and
 credentials from [Bifrost Iceland Setup](/help/iceland/iceland-setup/) and the permission set
 `BIFROST NatReg ori`.

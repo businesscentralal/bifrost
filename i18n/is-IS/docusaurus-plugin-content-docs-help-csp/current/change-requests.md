@@ -2,7 +2,7 @@
 title: "CSP breytingarbeiðnir"
 ---
 
-Á síðunni **CSP breytingarbeiðnir** finnurðu undirbúnar breytingar og sérð hvaða beiðnir bíða ákvörðunar.
+Á síðunni **CSP breytingarbeiðnir** finnurðu undirbúnar breytingar og sérð hvaða beiðnir bíða ákvörðunar. Leitaðu að síðunni eða opnaðu hana með **CSP** í valmyndastikunni á [síðunni **Bifröst**](/help/foundation/bifrost/).
 
 **Birtingarnafn beiðanda** og **Birtingarnafn staðfestanda** sýna fullt nafn notandans við hlið notandanafnsins. Nöfnin eru lesin af notandafærslunni þegar síðan er opnuð og eru ekki vistuð með beiðninni. Reitirnir eru tómir þegar ekkert nafn eða engin notandafærsla er til eða þú hefur ekki aðgang að notendum. Fullt nafn er persónuupplýsingar.
 
