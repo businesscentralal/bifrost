@@ -18,14 +18,14 @@ For the same work with an assistant, one document at a time, see
 [Incoming documents from start to finish](../incoming-documents.md). For sending, see
 [Send e-invoices with a playbook](./send-with-playbook.md).
 
-An Origo consultant can add a playbook for this to your environment, or you can build your own from the
-steps below.
+An Origo consultant can set up a playbook for this in your environment, or you can build your own from
+the steps below.
 
 ## What you need {#what-you-need}
 
 | You need | Why |
 |---|---|
-| Bifröst Foundation, Bifröst Orchestrator and Bifröst Iceland DocEx | DocEx talks to the network and brings the document in. Foundation previews and creates the purchase document. Orchestrator runs and schedules the playbook |
+| Bifröst Foundation, Bifröst Orchestrator and Bifröst Iceland DocEx | DocEx talks to the network and brings the document in. Foundation creates the purchase document and can preview it. Orchestrator runs and schedules the playbook |
 | A network that is set up and tested: Advania, Unimaze or Centara | See [Before you start](./send-invoices.md#before-you-start). Start in the test environment of the network |
 | The setup for incoming documents | The kennitala of each vendor, the code map, the vendor's G/L account map and **Incoming Doc. Posting Mode**. See [Before you start](../incoming-documents.md#before-you-start) |
 | Permission to receive documents through DocEx, to create purchase documents and to run playbooks | A scheduled playbook runs as the user of its job queue entry. See [What a playbook needs to work](/orchestrator/usage/what-a-playbook-needs/#permissions) |
@@ -36,7 +36,7 @@ steps below.
 | Kind of document | Advania | Unimaze | Centara | What Business Central creates |
 |---|---|---|---|---|
 | Invoice and credit memo from a vendor | Yes | Yes | Yes in the app; not confirmed against the network | An incoming document with the e-invoice and its PDF files, and from it a purchase invoice or credit memo, or general journal lines when the vendor is set up for them |
-| The customer's answer to an invoice or credit memo you sent | No. Advania does not carry such answers | Not confirmed in tests. Nothing is stored in Business Central | Yes in the app; not confirmed against the network | Through Centara: the answer is stored on the posted sales invoice or credit memo. No document is created |
+| The customer's answer to an invoice or credit memo you sent | No. Advania does not carry such answers | Not confirmed in tests. Nothing is stored in Business Central | Yes in the app; not confirmed against the network | Through Centara: the latest answer is stored on the posted sales invoice or credit memo. No document is created |
 | Order from a customer | Not confirmed in tests | Not confirmed in tests | Not confirmed in tests | No sales order. See [Other kinds of documents](#other-kinds-of-documents) |
 | Order response from a vendor | Not confirmed in tests | Not confirmed in tests | Not confirmed in tests | Nothing. The purchase order is not changed |
 | Despatch advice from a vendor | Not confirmed in tests | Not confirmed in tests | Not confirmed in tests | No receipt, and the purchase order is not changed |
@@ -47,88 +47,80 @@ another.
 
 ## 1. Invoices and credit memos to an unposted purchase document {#invoices-to-a-purchase-document}
 
+One playbook brings every new document in and creates its purchase document at once. Only a document
+that ends with an error gets a run of its own, so one document that waits for a person does not hold
+the others.
+
+Business Central does not process a new incoming document by itself, unless a workflow is set up for
+it. The playbook does it, so no workflow has to be set up.
+
 **What starts it.** A schedule, for example every working day in the morning. See
 [Schedule the checked routine](/orchestrator/usage/playbooks/#schedule-the-checked-routine).
 
 ```mermaid
 flowchart TD
-  F["Fetch the list of documents that wait at the network"] --> E{"For each document: already in Business Central?"}
-  E -- "no" --> I["Create the incoming document with the e-invoice"]
-  E -- "yes" --> X["Use the incoming document that exists"]
-  I --> V["Preview: what would the document become, and what stops it?"]
-  X --> V
-  V -- "no problems" --> P["Create the unposted purchase document"]
-  V -- "problems" --> W["The document stays in the list for a person"]
-  P --> T["Tell the network that the document was received"]
+  S["Schedule"] --> L["List the invoices and credit memos that wait at the network"]
+  L --> I["Bring each new one in as an incoming document"]
+  I --> P["Create the unposted purchase document from each"]
+  P -- "created" --> T["Tell the network that the document was received"]
+  P -- "error" --> H["Start a separate run for that document"]
+  H --> V["That run previews the document and asks a person when needed"]
 ```
 
 **The steps.**
 
-1. **Fetch the list** of documents that wait at the network. This step only reads.
-2. **Bring each document in.** One step reads the document from the network and creates the incoming
-   document, with the e-invoice as its main file. It does not tell the network anything. A document that
-   is already in Business Central is not created again; the step returns the incoming document that
-   exists.
-3. **Preview.** One step tries what Business Central would create from the incoming document and
-   creates nothing. It answers whether the document can be created, the header and the lines it would
-   get, and every problem that stops it: a vendor that is not found by the kennitala in the e-invoice, a
-   code that cannot be translated, a total that does not match the amount the supplier asks to be paid.
-   The preview follows the vendor's **Incoming Doc. Posting Mode**, so it shows a purchase invoice or
-   credit memo, or general journal lines.
-4. **Create the purchase document** when the preview has no problems. When it has problems, the playbook
-   creates nothing for that document and goes on to the next one.
-5. **Tell the network** that the document was received. Put this step last, and only on the path where
-   step 4 succeeded. The document then leaves the list of step 1.
+1. **List the documents** that wait at the network, invoices and credit memos only. This step only
+   reads.
+2. **Bring in each document that is not in Business Central yet.** One step reads the document from
+   the network and creates the incoming document, with the e-invoice as its main file. It does not tell
+   the network anything. A document that is already in Business Central is not created again.
+3. **Create the purchase document** from each new incoming document. The vendor is found by the
+   kennitala in the e-invoice, codes are translated and the total is compared with the amount the
+   supplier asks to be paid. The vendor's **Incoming Doc. Posting Mode** decides whether this creates a
+   purchase invoice or credit memo, or general journal lines. An error on one document does not stop the
+   others.
+4. **Tell the network** about each document that now has its purchase document or journal lines. This
+   includes a document from an earlier run where only this step was missing. The document then leaves
+   the list of step 1.
+5. **Start a separate run** of a second playbook for each document that ended with an error in step 3.
+   That run previews the document: it tries what Business Central would create, creates nothing and
+   names the problems that stop it. It asks a person when it must. The runs are independent of each
+   other.
+6. **End with a short list:** created, already there, and started for handling.
 
-**The same steps work for all three networks.** With Advania and Unimaze this is the only way. With
-Centara there is also a shorter way: one step receives the whole inbox and, for every document, creates
-the incoming document, creates the purchase document when the vendor's **Incoming Doc. Posting Mode** is
-**Purchase Document**, and only then tells Centara. That step has no preview: it creates the purchase
-document directly, and a document that fails stays in the Centara inbox. For a vendor on **G/L Journal**
-it creates the incoming document and tells Centara; the journal lines are created by a step of their
-own. Use the steps above with Centara when you want the preview first.
+The steps are the same for Advania, Unimaze and Centara. Use one playbook for each network.
 
-**When the network is told** is the main difference between the networks:
-
-| | Advania and Unimaze | Centara, with the steps above | Centara, with the step that receives the inbox |
-|---|---|---|---|
-| Who tells the network | A step of its own that you place in the playbook | A step of its own that you place in the playbook | The step itself |
-| When | Where you place the step. Place it after the purchase document | Where you place the step. Place it after the purchase document | After the record exists in Business Central |
-| A document with problems | It stays in the list at the network for as long as the network has not been told. The next run finds its incoming document and previews it again | The same | It stays in the Centara inbox and is listed as failed on every run, until the cause is corrected or a person decides to mark it as received |
-| Telling the network failed | Run the step again | Run the step again; it is safe to repeat | The next run creates nothing and tells Centara |
+A document that is already in Business Central without a purchase document is left alone: its own run
+or a person has it.
 
 **What it changes.** Incoming documents, unposted purchase invoices and credit memos or unposted journal
 lines, and the status of the document at the network. Nothing is posted.
 
 **What is left for a person.** To review and post the purchase documents, and to correct the documents
-with problems. A document with problems stays as an incoming document until a person has corrected it:
-the preview names each problem, and the playbook does not correct anything by itself. The next run
-previews it again.
+that ended with an error. Such a document stays as an incoming document until a person has corrected
+it. After the correction, create the purchase document from the incoming document; the next run then
+tells the network.
 
 **What can go wrong.**
 
 - **No vendor has the kennitala of the e-invoice.** Create the vendor or correct its kennitala.
 - **The total does not match the amount to pay, or a line lands on an account with another VAT.**
   Correct the vendor's G/L account map.
-- **The incoming document has no data exchange type.** The file was not recognised as an e-invoice, so
-  there is nothing to preview. Check that **Update BII Data Exchange Definitions** has been run in the
-  setup, and look at the file.
+- **The incoming document has no data exchange type.** The file was not recognized as an e-invoice.
+  Check that **Update BII Data Exchange Definitions** has been run in the setup, and look at the file.
 - **The incoming document must be approved or released first.** When Business Central is set up to
-  require that for incoming documents, the preview says so, and nothing is created until it is done.
-- **The incoming document already has its purchase document.** This happens when an earlier run created
-  it and telling the network failed. There is nothing to preview; let the playbook go straight to telling
-  the network.
-- **The network was told too early.** A document that was marked as received before its purchase
-  document existed no longer comes up in the list. The incoming document is still in Business Central,
-  so finish it from there.
-- **The network does not answer.** Nothing is created for that document in that run. The next run takes
-  it again.
+  require that for incoming documents, nothing is created until it is done.
+- **The network does not answer when a document is fetched.** Nothing is created for that document. The
+  next run takes it again.
+- **The network does not answer when it is told.** The purchase document exists. The next run tells the
+  network.
+- **The separate runs do not start.** They run from the job queue. Check that it is running.
 
 Ask your assistant to check the order of the steps before you schedule the playbook.
 
 :::tip[Example prompt]
 
-“Check the playbook GUIDE-RECV-INV: does it preview each incoming document before it creates the purchase document, and is the network told only after the purchase document has been created? List the steps in order.”
+“Check the playbook GUIDE-RECV-INV: is the network told about a document only after its purchase document has been created, and what happens to a document that ends with an error? List the steps in order.”
 
 :::
 
@@ -177,28 +169,25 @@ document in Business Central after it.
 
 ## 3. Other kinds of documents {#other-kinds-of-documents}
 
-**The customer's answer to an invoice you sent.** Through Centara the step that receives the inbox also
-takes these answers, and the step that reads the delivery status reads the latest answer. What starts
-it is the same schedule as in example 1, or the schedule that follows the status of sent documents; see
+**The customer's answer to an invoice you sent.** Through Centara the step that reads the delivery
+status of sent documents also reads the latest answer to each of them. What starts it is the schedule
+that follows the status of sent documents; see
 [Send e-invoices with a playbook](./send-with-playbook.md#the-steps).
 
 - The answer is stored on the posted sales invoice or credit memo it answers, with one line in the
   activity log of the document for each new answer.
-- A rejection sets **Document Exchange Status** to **Delivery Failed**. The other answers leave the
-  status as it is.
+- A rejection sets **Document Exchange Status** to **Delivery Failed**. The status stays so until a
+  newer answer that is not a rejection arrives; then it follows the delivery status again.
 - "Paid" posts no payment.
-- An answer that cannot be matched to a document you sent stays in the inbox and is listed as failed. A
-  person looks at it and decides whether to mark it as received.
 
 **Orders, order responses and despatch advices.** The apps have no step that turns one of these, taken
 from a network, into a sales order, a change to a purchase order or a receipt, and receiving them has
-not been confirmed in tests on any network. Through Centara, an order response in the inbox is reported
-in the result of the run and marked as received; Business Central has no document to show it on.
+not been confirmed in tests on any network.
 
-A file of one of these kinds that you already have can be read with a Data Exchange definition and a
-mapping that you build yourself, as described in
+An order file or a despatch advice file that you already have can be read with a Data Exchange
+definition and a mapping that you build yourself, as described in
 [Import documents (XML, PDF and PNG) with a playbook](/orchestrator/usage/import-documents/). The table
-there says what has been confirmed in tests.
+there says what has been confirmed in tests. An order response cannot be read that way yet.
 
 **What is left for a person.** Everything that follows from the document: the sales order, the change to
 the purchase order or the receipt.
