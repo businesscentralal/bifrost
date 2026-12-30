@@ -26,7 +26,7 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Eigind valkosts** | Eigindin sem á að sýna þegar hver valkostur er hlutur. |
 | **Leyfa annað gildi** | Lesandinn má skrifa gildi sem er ekki meðal valkostanna. |
 | **Svar nauðsynlegt** | Ekki er hægt að staðfesta keyrsluna án gildis. |
-| **Mynstur svars** | Regluleg segð sem allt gildið verður að passa við. |
+| **Mynstur svars** | Regluleg segð sem innslegið gildi verður að passa við að fullu. Gildi úr listanum er ekki athugað. |
 | **Gerð skrefs** | **Skilaboð** kallar á Bifröst-aðgerð. **Umbreyting** undirbýr gögn staðbundið með hlutanum **Reitaumbreytingar** á spjaldinu. **Stöðva með villu** lýkur keyrslunni strax sem misheppnaðri, með textanum í **Villutexti**; ekkert síðara skref keyrir og skref sem þegar hafa keyrt eru ekki afturkölluð. **Bíða eftir staðfestingu** stöðvar keyrsluna þar til sá sem ræsti hana hefur staðfest það sem keðjan undirbjó; sjá [Bíða eftir staðfestingu](#wait-for-confirmation). Ef **Umbreyting**, **Stöðva með villu** eða **Bíða eftir staðfestingu** er valin hreinsast **Skilaboðagerð**. |
 | **Villutexti** | Í skrefinu **Stöðva með villu**: villan sem keyrslunni lýkur með. Textinn getur vísað í beiðnina og í svör fyrri skrefa á sama hátt og sniðmát beiðni. Skrefið kallar ekki á aðgerð. Láttu **Næsta skref (misbrestur)** í skrefi af tegundinni **Athugun** vísa á það, eða settu á það skilyrði af tegundinni **Upphaf**, svo að það keyri aðeins þegar keyrslan á að stöðvast. |
 | **Skilaboðagerð** | Aðgerðin sem skref af gerðinni **Skilaboð** keyrir. Aðgerðirnar sem eru uppsettar í Business Central eru taldar upp á síðunni **Bifröst-skilaboðagerðir**. |

@@ -26,7 +26,7 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Choice Property** | The property to show when each choice is an object. |
 | **Allow Another Value** | Lets the reader type a value that is not one of the choices. |
 | **Answer Required** | The run cannot be confirmed without a value. |
-| **Answer Pattern** | A regular expression that the whole value must match. |
+| **Answer Pattern** | A regular expression that a typed value must match in full. A value from the list is not checked. |
 | **Step Kind** | **Message** calls a Bifröst operation. **Transform** prepares data locally using the **Transform Fields** part on the card. **Stop with error** ends the run at once as failed, with the text in **Error Text**; no later step runs, and steps that already ran are not undone. **Wait for Confirmation** stops the run until the person who started it has confirmed what the playbook prepared; see [Wait for confirmation](#wait-for-confirmation). Choosing **Transform**, **Stop with error** or **Wait for Confirmation** clears **Message Type**. |
 | **Error Text** | On a **Stop with error** step: the error the run ends with. The text can refer to the request and to the answers of earlier steps in the same way as a request template. The step calls no operation. Reach it through **Next Step No. (Failure)** of a **Check** step, or give it a **Start** condition, so that it runs only when the run should stop. |
 | **Message Type** | The operation a **Message** step runs. The operations installed in Business Central are listed on the **Bifrost Message Types** page. |
