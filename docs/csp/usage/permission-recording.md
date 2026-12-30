@@ -40,7 +40,8 @@ or CSP user. `BIFROST CSP ori` and `BIFROST CSPFull ori` include it. The user al
 Central license that lets them open the **CSP Permission Recording** page.
 
 1. The support or CSP user asks the assistant to prepare a recording for the user, with a short
-   description of the task. The recording is created with status **Requested**.
+   description of the task. The recording is created with status **Requested**. If the user cannot record
+   in that company, the assistant says so and what to do: add the permission set or check the license.
 
    :::tip[Example prompt]
 
