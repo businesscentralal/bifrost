@@ -8,8 +8,9 @@ sidebar_position: 1
 sem setur forritið upp: hún sýnir hvað Vöruhús bætir við Bifröst, segir frá því að HTTP út á við sé óþarft
 og útskýrir hvaða heimildasamstæður notendur þurfa.
 
-Opnaðu **Uppsetning með hjálp** og veldu **Setja upp Bifröst vöruhús** undir **Viðbætur**. Þú getur
-keyrt leiðsögnina aftur hvenær sem er.
+Opnaðu **Uppsetning með hjálp** og veldu **Setja upp Bifröst vöruhús** undir **Viðbætur**. Einnig má opna leiðsögnina
+af síðunni **Bifröst**: veldu **Uppsetning** í valmyndastikunni og síðan **Uppsetning vöruhúss**. Þú getur
+keyrt hana aftur hvenær sem er.
 
 ## Skref {#steps}
 
