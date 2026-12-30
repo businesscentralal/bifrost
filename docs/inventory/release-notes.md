@@ -17,6 +17,7 @@ This version is not yet available on Microsoft AppSource.
 ### Changed
 
 - Posting or previewing an assembly order with a quantity to assemble of 0 or below is now refused. To use the quantity saved on the order, leave the quantity out of the request.
+- **Inventory Setup** is not found in search. Open it from **Setup** on the **Bifröst** page, or from Bifrost Setup. The action is shown only to users who can use the page.
 
 ## 28.3.4 — 1 December 2026
 
