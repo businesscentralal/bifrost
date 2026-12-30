@@ -23,7 +23,7 @@ Set up a [language model](/language-models/usage/model-setup/). To read usage, a
 
 ## Read the usage log
 
-1. Open a language model card and choose **Usage log** to see its calls, or search for **LLM Usage Log** to review the company history.
+1. Open a language model card and choose **Usage log** to see its calls. To review the company history, open the [**Bifröst** page](/help/foundation/bifrost/) and choose **Apps** and then **LLM Usage Log**. The usage pages are not found in search, and each action is shown only to users who can use its page.
 2. Filter by date, language model, user or invocation source. Check **Success** and the error information before interpreting token counts.
 
    :::tip[Example prompt]
@@ -58,7 +58,7 @@ Usage records hold call metadata, not prompts, answers, file contents or API key
 
 Compression replaces older detailed calls with daily totals. Decide how much detail your company needs before running it.
 
-1. On **LLM Usage Log**, choose **Compression setup**, or search for **LLM Usage Setup**.
+1. On **LLM Usage Log**, choose **Compression setup**, or choose **Setup** and then **LLM Usage Setup** on the **Bifröst** page.
 2. Set **Compress After Days**. The default is 30 days and the minimum is one day.
 
    :::tip[Example prompt]

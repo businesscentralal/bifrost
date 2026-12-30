@@ -54,7 +54,7 @@ Skjámyndirnar sýna aðgerðir sem eru tiltækar í einni uppsetningu. Færslur
 | **Uppsetning** | [Uppsetning Bifröst](/help/foundation/bifrost-setup/). **Uppruni seta** opnar [uppruna seta allra notenda](/help/foundation/session-source-approval/#session-sources); aðeins samþykktarstjóri sér aðgerðina og listinn finnst ekki í leitinni. Uppsett Bifröst-forrit sem hefur uppsetningarsíðu bætir uppsetningaraðgerð sinni við þennan flokk og við **Tengt > Uppsetning** og getur bætt þar við öðrum síðum forritsins. |
 | **Verkfæri** | **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst** og **Samþætting Bifröst**. Uppsett Bifröst-forrit getur bætt eigin síðum við hér, til dæmis síðunni **Notkunarlínur tímaskýrslna** úr Bifröst verkefnum. |
 | **Leyfi** | **Tengingastaða** og **Leyfisnotkun**, fyrir leyfisstjóra í Business Central í skýinu. Síður fyrir umsjón samstarfsaðila og viðskiptavina, aðeins í fyrirtæki sem er skráð til að nota þær. |
-| **Forrit** | **Finna forrit** opnar listann [Bifröst-forrit](/help/foundation/bifrost-apps/). |
+| **Forrit** | **Finna forrit** opnar listann [Bifröst-forrit](/help/foundation/bifrost-apps/). Uppsett Bifröst-forrit getur bætt eigin síðum við hér, til dæmis síðunum **Notkunarskrá mállíkana** og **Dagleg mállíkananotkun** úr Bifröst mállíkönum. |
 | **Tengingar** | Tenglar sem hjálpa þér að finna Bifröst í verslun aðstoðarmannsins. |
 
 Uppsett Bifröst-forrit getur líka bætt eigin flokki við valmyndastikuna. Bifröst CSP bætir til dæmis við flokknum **CSP** með listunum sínum.

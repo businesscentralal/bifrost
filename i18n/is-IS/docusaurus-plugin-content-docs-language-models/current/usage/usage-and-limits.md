@@ -23,7 +23,7 @@ Settu upp [mállíkan](/language-models/usage/model-setup/). Úthlutaðu `BIFROS
 
 ## Lesa notkunarskrána {#read-the-usage-log}
 
-1. Opnaðu mállíkanaspjald og veldu **Notkunarskrá** til að sjá köll þess, eða leitaðu að **Notkunarskrá mállíkana** til að skoða sögu fyrirtækisins.
+1. Opnaðu mállíkanaspjald og veldu **Notkunarskrá** til að sjá köll þess. Til að skoða sögu fyrirtækisins skaltu opna [síðuna **Bifröst**](/help/foundation/bifrost/) og velja **Forrit** og síðan **Notkunarskrá mállíkana**. Notkunarsíðurnar finnast ekki í leitinni og hver aðgerð sést aðeins þeim notendum sem geta notað síðuna hennar.
 2. Síaðu eftir dagsetningu, mállíkani, notanda eða uppruna kalls. Athugaðu hvort kallið tókst og skoðaðu villuupplýsingar áður en þú túlkar fjölda token.
 
    :::tip[Dæmi um fyrirmæli]
@@ -58,7 +58,7 @@ Notkunarfærslur geyma upplýsingar um köll en ekki kvaðningar, svör, skráai
 
 Þjöppun kemur í stað eldri nákvæmra kallfærslna með dagsamtölum. Ákveddu hversu nákvæma sögu fyrirtækið þarf áður en þú keyrir hana.
 
-1. Veldu **Uppsetning þjöppunar** á **Notkunarskrá mállíkana** eða leitaðu að **Uppsetning mállíkananotkunar**.
+1. Veldu **Uppsetning þjöppunar** á **Notkunarskrá mállíkana**, eða veldu **Uppsetning** og síðan **Uppsetning mállíkananotkunar** á síðunni **Bifröst**.
 2. Stilltu **Þjappa eftir daga**. Sjálfgefið gildi er 30 dagar og lágmarkið er einn dagur.
 
    :::tip[Dæmi um fyrirmæli]
