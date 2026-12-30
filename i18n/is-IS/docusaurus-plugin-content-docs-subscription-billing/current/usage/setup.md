@@ -22,7 +22,7 @@ Settu upp **Subscription Billing** frá Microsoft og **Bifröst Foundation**, s�
 3. Veldu **Áfram** og farðu yfir aðgang. Notendur þurfa heimildir Foundation og heimildasamstæðuna `BIFROST SubBil ori`. Hún veitir aðgang að aðgerðunum innan núverandi aðgangs notandans að viðskiptagögnum.
 
    Notandi sem hefur þegar keyrsluheimild á allar kóðaeiningar (`BIFROST API ori`, eða D365-heimildasamstæðu á borð við `D365 BUS FULL ACCESS`) getur keyrt aðgerðirnar án hennar, á gögnum sem sá notandi má breyta í Business Central. Til að stöðva slíkan notanda skaltu bæta aðgerðunum við **Óvirkar skilaboðategundir** í [Bifröst-hópi](/help/foundation/bifrost-groups/#disable-or-restore-an-operation) notandans; hópur notandans erfir ekki lista sjálfgefna hópsins.
-4. Úthlutaðu `BIFROST SubPost ori` sérstaklega til þeirra sem mega bóka reikningsskjöl. Til að bóka reikningsskjöl þarf hana áfram, líka hjá notanda með keyrsluheimild á allar kóðaeiningar. **Opna notendur** og **Opna heimildasamstæður** opna stöðluðu aðgangssíðurnar; leiðsögnin úthlutar engum heimildum.
+4. Úthlutaðu `BIFROST SubPost ori` sérstaklega til þeirra sem mega bóka. Hana þarf til að bóka reikningsskjöl, stofna reikningsskjöl með bókun og losa frestanir, líka hjá notanda með keyrsluheimild á allar kóðaeiningar. **Opna notendur** og **Opna heimildasamstæður** opna stöðluðu aðgangssíðurnar; leiðsögnin úthlutar engum heimildum.
 5. Veldu **Áfram**, farðu yfir samantektina og veldu **Ljúka**. Þá er leiðsögnin merkt sem lokið. Hægt er að keyra hana aftur. Ef henni er lokað fyrr helst fyrri lokastaða óbreytt.
 
 ![Leiðsögn um uppsetningu áskriftareikningagerðar](/img/guides/is-is/subscription-billing-setup-wizard.png)
