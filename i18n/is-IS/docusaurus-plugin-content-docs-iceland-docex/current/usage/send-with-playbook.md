@@ -58,7 +58,8 @@ flowchart TD
 
 3. **Sendu.** Eitt skref sendir eitt skjal um eitt net. Notaðu eina keðju fyrir hvert net, eða eina
    grein fyrir hvert net innan keðju. Þegar eitt skjal af mörgum bregst eru hin samt send, og næsta
-   keyrsla tekur aðeins þau sem eru enn ósend.
+   keyrsla tekur aðeins þau sem eru enn ósend. Skjal sem netið svaraði ekki fyrir er eitt þeirra; sjá
+   [Það sem getur farið úrskeiðis](#what-can-go-wrong).
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -108,7 +109,10 @@ Notaðu seinni leiðina þegar þú þarft skrána sjálfa, til dæmis til að g
 - **Netið hafnar skjalinu.** Skrefið bregst með skilaboðum netsins og bókaða skjalið er áfram **Ekki
   sent**. Leiðréttu gögnin og keyrðu aftur.
 - **Ekkert svar frá netinu.** Athugaðu hvort útsendar HTTP-beiðnir séu leyfðar fyrir forritið. Í nýrri
-  uppsetningu er slökkt á þeim. Sjá [Áður en þú byrjar](./send-invoices.md#before-you-start).
+  uppsetningu er slökkt á þeim. Sjá [Áður en þú byrjar](./send-invoices.md#before-you-start). Netið
+  gæti hafa tekið við skjalinu þótt bókaða skjalið sé ekki merkt sem sent, og næsta keyrsla myndi þá
+  senda það aftur. Spyrðu netið fyrst og hafðu skjalið utan afmörkunarinnar þar til svarið liggur
+  fyrir.
 - **Tímasetningin keyrir ekki.** Athugaðu vinnsluröðina. Sjá
   [Hafa eftirlit með vinnsluröðum](/orchestrator/usage/job-queue-supervision/).
 
