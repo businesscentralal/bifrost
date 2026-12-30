@@ -77,7 +77,7 @@ Mín Bifröst mælaborð sýnir mælaborðin þín undir einni fyrirsögn fyrir 
 | **Afrita graf** | Afritar valið graf eða fyrsta grafið ef ekkert er valið. Sjá [PDF og klemmuspjald](#pdf-and-clipboard) um takmarkanir og afritun töflu í stað myndar. |
 | **Útgáfuferill** | Opnar [Útgáfur mælaborðs](/help/foundation/bifrost-dashboard-versions/). |
 
-Þegar þú opnar eldri útgáfu úr **Útgáfuferill** sýnir upplýsingareiturinn **Nánar** lýsingu, útgáfunúmer og upphleðslutíma þeirrar útgáfu og notandann sem hlóð henni upp. Tími og staða síðustu uppfærslu sjást ekki, því þau eiga við núverandi útgáfu. Mælaborðaflokkurinn er sá sem mælaborðið er í núna.
+Þegar þú opnar eldri útgáfu úr **Útgáfuferli** sýnir upplýsingareiturinn **Nánar** lýsingu, útgáfunúmer og upphleðslutíma þeirrar útgáfu og notandann sem hlóð henni upp. Tími og staða síðustu uppfærslu sjást ekki, því þau eiga við núverandi útgáfu. Mælaborðaflokkurinn er sá sem mælaborðið er í núna.
 
 Til að skoða mælaborð þarf aðeins heimildasamstæðuna `BIFROST Read ori`. Mælaborð sýnir þau gögn sem þú mátt sjá.
 
