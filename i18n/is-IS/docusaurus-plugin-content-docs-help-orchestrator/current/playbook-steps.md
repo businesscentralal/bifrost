@@ -252,6 +252,15 @@ skrefsins, ekki um samtölu allra hluta.
 - **Öruggt að tímasetja:** úrskurðarkeðja skrifar ekkert og er því óhætt að tímasetja hana þegar þú hefur prófað hana. Keðja sem bregst við úrskurðinum bætir við eigin skrifskrefi, sem þú stýrir sérstaklega.
 - **Fyrir aðstoðarmann:** aðstoðarmaður sem er tengdur Bifröst les uppsettar aðgerðir og dæmi þeirra í beinni með `list_domains`, `describe_domains` og `describe_message_type`.
 
+## Keyra aðra keðju úr skrefi {#run-another-playbook}
+
+Skref af gerðinni **Skilaboð** getur keyrt aðra keðju og beðið þar til henni lýkur. Aðstoðarmaðurinn þinn getur sett slíkt skref upp.
+
+- **Hver keðja er með sín eigin gildi:** keðjan sem er keyrð sér ekki gildi keðjunnar sem kallar á hana, aðeins beiðnina sem skrefið sendir. Keðjan sem kallar heldur gildunum sem hún hefur geymt, hver sem útkoman er.
+- **Lesa niðurstöðuna:** síðari skref lesa niðurstöðuna úr svari skrefsins. Tilgreindu hvað á að geyma í **Niðurstöðuskráningarslóðir**, til dæmis `playbookStatus>called`.
+- **Þegar keðjan sem er keyrð mistekst:** keyrslu keðjunnar sem kallar lýkur þá líka með stöðuna _Mistókst_, jafnvel þótt skrefið sjálft sé með stöðuna _Lokið_ eða sé **Athugun** sem svaraði já. **Villuboð** á línu skrefsins í [Atburðaskrá keðjuskrefa](/help/orchestrator/playbook-step-logs/) gefa ástæðuna. Ef keðjunni sem er keyrð lauk með skrefinu **Stöðva með villu** mistekst skrefið með sama texta og fylgir leið sinni fyrir misbrest.
+- **Þegar slík villa á ekki að telja:** kveiktu á **Undanskilja frá stöðu keyrslu** á skrefinu.
+
 ## Vista samhæf skref saman {#commit-after-step}
 
 **Bóka eftir skref** er sjálfgefið virkt: hvert skref vistar breytingar sínar áður en næsta skref keyrir. Slökktu aðeins þegar samfelld samhæf skref af gerðinni **Skilaboð** þurfa að takast saman fyrir hvern hlut. Síðasta skref hópsins hefur stillinguna virka. Ef skref eða árangursskilyrði þess bregst eru breytingar hópsins fyrir þann hlut afturkallaðar; fyrri skref eru skráð sem afturkölluð og síðari skref sem ókeyrð. Aðrir hlutir fylgja stilltri villumeðhöndlun.

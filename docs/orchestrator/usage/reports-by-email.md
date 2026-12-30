@@ -108,10 +108,11 @@ flowchart LR
    address, is not on the list and gets no e-mail.
 3. **One customer at a time.** The main playbook runs a smaller playbook for each customer on the list.
    Put everything a round needs in the list entry itself: the customer number, the two dates, the
-   subject. The step that starts the smaller playbook reads only the current entry (`@_current`). A
-   playbook that is run from a step replaces what the calling playbook has kept from its earlier steps,
-   so from the second round on a reference to an earlier step gives the value of the customer before,
-   or nothing.
+   subject. The step that starts the smaller playbook reads only the current entry (`@_current`). The
+   smaller playbook has its own values, and from version 28.0.9 the main playbook keeps what it has
+   stored from its earlier steps. In earlier versions the smaller playbook replaced those values, so
+   from the second round on a reference to an earlier step gave the value of the customer before, or
+   nothing.
 4. **The figures.** The smaller playbook reads the customer's balance at the start of the period, the
    customer ledger entries of the period and the balance at the end. Decide whether the statement shows
    amounts in your local currency or in the currency of each entry, and read those fields. A balance
@@ -135,10 +136,11 @@ their answer. A step whose success condition does not hold takes its failure pat
 **Verify** warns about an **Action** step without a success condition. If the model does not answer, its answer does not pass the
 check, or the draft is refused, that customer gets no e-mail; a draft without a recipient is refused. The other customers go on. The
 execution log of the smaller playbook shows which customers failed and why. A failed round does not by
-itself fail the step that started it: give that step a success condition on the status of the round if
-the main run should show the failure, and set **Stop On Item Error** if the run should stop there.
-With that condition and without **Stop On Item Error**, the other customers still get their drafts and
-the main run ends as **Failed**.
+itself fail the step that started it, and the other customers still get their drafts. From version
+28.0.9 the main run ends as **Failed** all the same, and its error names the step and the reason. Give
+the step a success condition on the status of the round if the step itself should show the failure, and
+set **Stop On Item Error** as well if the run should stop there. In earlier versions the main run needs
+that condition to end as **Failed**.
 
 **After sending.** Look in **Email Outbox**. An e-mail that could not be sent is still there.
 

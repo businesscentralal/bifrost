@@ -244,6 +244,15 @@ When a rule cannot be written as a filter ("is this customer set up correctly?")
 - **Safe to schedule:** a verdict playbook writes nothing, so it is safe to schedule once you have tried it. A playbook that acts on the verdict adds its own write step, which you control separately.
 - **For an assistant:** an assistant connected to Bifröst reads the installed operations and their worked examples live, with `list_domains`, `describe_domains` and `describe_message_type`.
 
+## Run another playbook from a step {#run-another-playbook}
+
+A **Message** step can run another playbook and wait until it ends. Your assistant can set up such a step.
+
+- **Each playbook has its own values:** the called playbook does not see the values of the calling playbook, only the request that the step sends. The calling playbook keeps the values it has stored, whatever the outcome.
+- **Read the result:** later steps read the result from the answer of the step. Name what to keep in **Result Log Paths**, for example `playbookStatus>called`.
+- **When the called playbook fails:** the run of the calling playbook also ends as _Failed_, even when the step itself is _Completed_ or is a **Check** step that answered yes. **Error Text** on the line of the step in the [Playbook Step Log](/help/orchestrator/playbook-step-logs/) gives the reason. If the called playbook ended with a **Stop with error** step, the step fails with the same text and follows its failure path.
+- **When such a failure should not count:** turn on **Exclude From Run Status** on the step.
+
 ## Save compatible steps together {#commit-after-step}
 
 **Commit After Step** is on by default: each step saves its changes before the next step runs. Turn it off only when consecutive compatible **Message** steps must succeed together for each item. The last step in the group keeps it on. If a member fails or its success conditions fail, that item's group is rolled back; earlier members are logged as rolled back and later members as not run. Other items follow the configured error handling.

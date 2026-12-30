@@ -19,7 +19,7 @@ Veldu línu til að sjá beiðni hennar og svar í upplýsingareitnum [Valið sk
 | **Skilaboðagerð** | Aðgerðin sem skref af gerðinni **Skilaboð** keyrði. Autt fyrir skref af öðrum gerðum. |
 | **Staða** | Niðurstaða skrefsins: _Lokið_ (grænt), _Mistókst_ (rautt) eða _Hætt við_ þegar hlut var sleppt af því að fyrra skref mistókst fyrir hann eða hámarki ítrana var náð. |
 | **Tímalengd** | Hversu lengi skrefið tók. |
-| **Villuboð** | Villuboðin, þegar skrefið mistókst. |
+| **Villuboð** | Villuboðin, þegar skrefið mistókst. Einnig villa annarrar keðju sem skrefið keyrði, þegar sú keðja mistókst en skrefið sjálft ekki. |
 | **Staðfesting** | Fyrir skref sem er stillt til að staðfesta út frá forskoðun sinni: fjöldinn í forskoðuninni og fjöldinn sem var notaður til að staðfesta, eða hvers vegna staðfestingu var hafnað. Fyrir skref af gerðinni **Bíða eftir staðfestingu**: hver staðfesti keyrsluna, hvenær og hver ræsti hana. |
 
 ## Aðgerðir {#actions}
@@ -32,5 +32,5 @@ Veldu línu til að sjá beiðni hennar og svar í upplýsingareitnum [Valið sk
 
 ## Algeng verk {#common-tasks}
 
-- **Finna orsök villu:** leitaðu að fyrstu rauðu línunni, lestu **Villuboð** og berðu síðan beiðnina í upplýsingareitnum **Valið skref** saman við það sem aðgerðin eða umbreytingin býst við.
+- **Finna orsök villu:** leitaðu að fyrstu rauðu línunni, lestu **Villuboð** og berðu síðan beiðnina í upplýsingareitnum **Valið skref** saman við það sem aðgerðin eða umbreytingin býst við. Ef engin lína er rauð skaltu leita að línu með **Villuboð**: skrefið [keyrði aðra keðju](/help/orchestrator/playbook-steps/#run-another-playbook) sem mistókst.
 - **Yfirfara staðfestingu:** lestu **Staðfesting** ásamt **Staða** og **Villuboð**. Í skrefi sem staðfestir út frá forskoðun sinni skráir athugasemdin fjöldann sem var notaður til að staðfesta; staðan sýnir hvort skrefinu lauk með árangri.
