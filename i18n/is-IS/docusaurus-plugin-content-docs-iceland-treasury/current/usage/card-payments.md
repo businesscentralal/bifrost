@@ -13,7 +13,7 @@ fylgjast með kortakeyrslum og uppgjörum.
 ## Settu upp kortaþjónustuna
 
 1. Á síðunni [**Bifröst**](/help/foundation/bifrost/) velurðu **Uppsetning** og síðan **Uppsetning Verifone** eða
-   **Uppsetning Straumur**. **Uppsetningu Bifröst fjárstýringar** opnast á línu þeirrar
+   **Uppsetning Straumur**. **Uppsetning Bifröst fjárstýringar** opnast á línu þeirrar
    kortaþjónustu. Fylltu út reitina í hópnum **Verifone** eða **Straumur**. Uppsetningarsíðurnar tvær
    finnast ekki í leit.
    Í **Uppsetning Straumur** er ekki lengur vefkrókalykill eða HMAC-lykill til að færa inn.
@@ -26,7 +26,7 @@ fylgjast með kortakeyrslum og uppgjörum.
 
 **Með Verifone**
 
-1. Á síðunni **Bifröst** velurðu **Forrit** og síðan **Greiðslusíður Verifone**. Þú getur líka valið
+1. Á síðunni **Bifröst** velurðu **Kort** og síðan **Greiðslusíður Verifone**. Þú getur líka valið
    **Greiðslusíður Verifone** á **Uppsetningu Bifröst fjárstýringar**.
 2. Veldu viðskiptamanninn og veldu **Ný greiðslusíða**. Business Central býr til síðu hjá Verifone þar sem
    viðskiptamaðurinn slær inn kortið og sýnir vefslóð hennar. Sendu viðskiptamanninum vefslóðina.
@@ -34,7 +34,7 @@ fylgjast með kortakeyrslum og uppgjörum.
 
 **Með Straumur**
 
-1. Á síðunni **Bifröst** velurðu **Forrit** og síðan **Kortatenglar Straumur**, og velur
+1. Á síðunni **Bifröst** velurðu **Kort** og síðan **Kortatenglar Straumur**, og velur
    **Nýr kortatengill**. Sendu viðskiptamanninum tengilinn; hann skráir kortið á síðu Straumur.
 2. Þegar viðskiptamaðurinn hefur vistað kortið skaltu velja tengilinn og **Athuga kort**. Þá er Straumur spurður hvort kortið hafi verið vistað og kortið vistað á viðskiptamanninn ef svo er. Ekkert er athugað sjálfkrafa.
 
@@ -121,7 +121,7 @@ Endurgreiðsla og úrlausn óvissrar skuldfærslu eru gerðar í tveimur skrefum
 (af þér eða aðstoðarmanninum þínum); ekkert er sent til kortaþjónustunnar. Síðan **staðfestir** notandi með
 heimildasamstæðuna `BIFROST TCharge ori` aðgerðina einu sinni á **Endurgreiðslur korta**. Aðeins staðfestingin hefur samband við þjónustuaðilann.
 
-1. Á síðunni **Bifröst** velurðu **Forrit** og síðan **Endurgreiðslur korta**. Hver lína er endurgreiðsla eða úrlausn með upphæð, gjaldmiðli, stöðu og
+1. Á síðunni **Bifröst** velurðu **Kort** og síðan **Endurgreiðslur korta**. Hver lína er endurgreiðsla eða úrlausn með upphæð, gjaldmiðli, stöðu og
    þeim sem undirbjó hana.
 2. Veldu undirbúna línu og veldu **Staðfesta og senda**. Lestu spurninguna vandlega: peningar hreyfast hjá
    kortaþjónustunni og Business Central getur ekki afturkallað það. Veldu **Hætta við undirbúning** ef aðgerðin
