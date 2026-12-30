@@ -63,7 +63,7 @@ Choose the event by the moment you mean:
   refused. To send the document as UBL this way, see
   [Send UBL documents with Send in Business Central](/iceland-docex/usage/send-from-business-central/).
 
-  For a posted sales shipment, the customer the playbook gets in `customerNo` depends on how it is sent:
+  For a posted sales shipment, which customer the playbook gets depends on how it is sent:
 
   | How it is sent | Customer in the event |
   |---|---|

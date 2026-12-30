@@ -64,7 +64,7 @@ Veldu atburðinn eftir því hvaða stund þú átt við:
   þennan hátt, sjá
   [Senda UBL-skjöl með Senda í Business Central](/iceland-docex/usage/send-from-business-central/).
 
-  Fyrir bókaða söluafhendingu fer það eftir því hvernig hún er send hvaða viðskiptamann keðjan fær í `customerNo`:
+  Fyrir bókaða söluafhendingu fer það eftir því hvernig hún er send hvaða viðskiptamann keðjan fær:
 
   | Hvernig hún er send | Viðskiptamaður í atburðinum |
   |---|---|
