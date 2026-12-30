@@ -1,7 +1,7 @@
 # Changelog
 
 ## [Unreleased]
-- Bifrost Iceland Treasury, Icelandic: the setup page is called **Uppsetning Bifröst fjárstýringar** in the guides and the page help, as in the app, and the card pages are opened from the menu **Cards** (**Kort**) on the Bifröst page, English and Icelandic (Refs OrigoSoftwareSolutions/bc-origo-bifrost-iceland-treasury#667). No new object IDs.
+- Bifrost Iceland Treasury, Icelandic: the setup page is called **Uppsetning Bifröst fjárstýringar** in the guides and the page help, as in the app, and the card pages are opened from the menu **Cards** (**Kort**) on the Bifröst page, English and Icelandic. No new object IDs.
 
 - Foundation help of the Bifröst page and Bifrost Dashboards, English and Icelandic, and the Foundation 28.0.26 release notes (Closes #850): **My Bifrost Dashboards** is found in search and is not an action on the **Bifröst** page. No new object IDs.
 - Release notes, English: Iceland Treasury 28.0.5 has a shorter line on masking in the Bifrost Request Log. No new object IDs.
