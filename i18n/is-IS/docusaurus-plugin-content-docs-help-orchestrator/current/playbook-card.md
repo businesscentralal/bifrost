@@ -228,6 +228,7 @@ upplýsingareitinn.
 | **Tímasetja** | Opnar [Tímasetja keðju](/help/orchestrator/schedule-playbook/), sem stofnar vinnsluraðarfærslu sem keyrir keðjuna eftir endurtekinni tímaáætlun. Aðeins í boði meðan keðjan er ekki tímasett. |
 | **Vinnsluraðarstjórafærsla** | Opnar [vinnsluraðarfærslu](/help/orchestrator/scheduled-entry-card/) keðjunnar, þar sem þú breytir áætluninni, lokar henni eða keyrir einu sinni. Aðeins í boði þegar keðjan er tímasett. |
 | **Keyrsluskrá** | Opnar [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/) síaða á þessa keðju. |
+| **Keðjuatburðir** | Opnar [Keðjuatburðir Bifrastar](/help/orchestrator/playbooks/#playbook-events) með línum þessarar keðju eingöngu. Ný lína fær þessa keðju. |
 
 ## Ábendingar {#tips}
 
