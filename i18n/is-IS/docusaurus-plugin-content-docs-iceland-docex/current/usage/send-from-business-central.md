@@ -86,7 +86,9 @@ Búðu til eina keðju fyrir hverja gerð skjals. Ráðgjafi Origo getur sett ke
 umhverfinu þínu, eða þú getur smíðað þína eigin út frá skrefunum hér á eftir.
 
 **Það sem keðjan fær frá atburðinum:** gerð skjalsins, númer þess, kóða forstillingarinnar og númer
-viðskiptamanns eða, fyrir innkaupapöntun, númer lánardrottins. Hún fær líka hver sendi skjalið og
+viðskiptamanns eða, fyrir innkaupapöntun, númer lánardrottins. Númer viðskiptamanns er það sem
+Business Central sendir skjalið til: viðskiptamaðurinn sem reikningsfært er á þegar reikningur er
+sendur, viðskiptamaðurinn sem selt er til þegar afhending er send. Hún fær líka hver sendi skjalið og
 hvenær. Skrefin nota þessi gildi eins og hvert annað inntak, svo að sendingarskrefið sendir nákvæmlega
 það skjal sem notandinn sendi.
 
