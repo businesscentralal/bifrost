@@ -65,7 +65,7 @@ Changing the group does not create a new version of the dashboard and does not c
 
 ## The dashboard viewer
 
-**Open Dashboard** shows the dashboard with a **Details** group that repeats the description, the time of the last refresh and its status. Use the Business Central menu bar for **Refresh**, **Save as PDF** and **Full Screen**. Refresh and Save as PDF are also available in Full Screen. The viewer toolbar contains **Live** and **Copy chart**.
+**Open Dashboard** shows the dashboard on the whole page body. The **Details** FactBox on the side, above the chat, shows the description, the dashboard group, the version, the time and status of the last refresh, and when and by whom the dashboard was uploaded. When a refresh ends, the FactBox shows the new time and status. After a refresh that failed or was cancelled, it still shows the last successful refresh. Use the Business Central menu bar for **Refresh**, **Save as PDF** and **Full Screen**. Refresh and Save as PDF are also available in Full Screen. The viewer toolbar contains **Live** and **Copy chart**.
 
 | Action | Description |
 | --- | --- |
@@ -76,6 +76,8 @@ Changing the group does not create a new version of the dashboard and does not c
 | **Live** | Refreshes the data at an interval. The interval is never shorter than the minimum refresh time of the dashboard, and never below 30 seconds. |
 | **Copy chart** | Copies the selected chart, or the first chart when none is selected. See [PDF and clipboard](#pdf-and-clipboard) for clipboard limits and table fallback. |
 | **Version History** | Opens [Dashboard Versions](/help/foundation/bifrost-dashboard-versions/). |
+
+When you open an old version from **Version History**, the **Details** FactBox shows the description, the version and the upload time and user of that version. The time and status of the last refresh are not shown, because they belong to the current version. The dashboard group is the one the dashboard has now.
 
 Viewing a dashboard needs only the `BIFROST Read ori` permission set. A dashboard shows the data you are allowed to see.
 

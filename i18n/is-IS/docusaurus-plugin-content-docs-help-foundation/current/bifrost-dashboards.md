@@ -65,7 +65,7 @@ Mín Bifröst mælaborð sýnir mælaborðin þín undir einni fyrirsögn fyrir 
 
 ## Skoðari mælaborðs {#the-dashboard-viewer}
 
-**Opna mælaborð** sýnir mælaborðið með hópnum **Nánar** sem endurtekur lýsinguna, tíma síðustu uppfærslu og stöðu hennar. Notaðu valmyndastiku Business Central fyrir **Uppfæra**, **Vista sem PDF** og **Allur skjárinn**. Uppfæra og Vista sem PDF eru líka tiltækar í Allur skjárinn. Á tækjastiku skoðarans eru **Í beinni** og **Afrita graf**.
+**Opna mælaborð** sýnir mælaborðið á öllu meginsvæði síðunnar. Upplýsingareiturinn **Nánar** til hliðar, fyrir ofan spjallið, sýnir lýsinguna, mælaborðaflokkinn, útgáfuna, tíma og stöðu síðustu uppfærslu og hvenær og af hverjum mælaborðinu var hlaðið upp. Þegar uppfærslu lýkur sýnir upplýsingareiturinn nýja tímann og stöðuna. Ef uppfærsla mistekst eða hætt er við hana sýnir hann áfram síðustu uppfærslu sem tókst. Notaðu valmyndastiku Business Central fyrir **Uppfæra**, **Vista sem PDF** og **Allur skjárinn**. Uppfæra og Vista sem PDF eru líka tiltækar í Allur skjárinn. Á tækjastiku skoðarans eru **Í beinni** og **Afrita graf**.
 
 | Aðgerð | Lýsing |
 | --- | --- |
@@ -76,6 +76,8 @@ Mín Bifröst mælaborð sýnir mælaborðin þín undir einni fyrirsögn fyrir 
 | **Í beinni** | Uppfærir gögnin með reglulegu millibili. Bilið er aldrei styttra en lágmarkstími mælaborðsins og aldrei undir 30 sekúndum. |
 | **Afrita graf** | Afritar valið graf eða fyrsta grafið ef ekkert er valið. Sjá [PDF og klemmuspjald](#pdf-and-clipboard) um takmarkanir og afritun töflu í stað myndar. |
 | **Útgáfuferill** | Opnar [Útgáfur mælaborðs](/help/foundation/bifrost-dashboard-versions/). |
+
+Þegar þú opnar eldri útgáfu úr **Útgáfuferill** sýnir upplýsingareiturinn **Nánar** lýsingu, útgáfunúmer og upphleðslutíma þeirrar útgáfu og notandann sem hlóð henni upp. Tími og staða síðustu uppfærslu sjást ekki, því þau eiga við núverandi útgáfu. Mælaborðaflokkurinn er sá sem mælaborðið er í núna.
 
 Til að skoða mælaborð þarf aðeins heimildasamstæðuna `BIFROST Read ori`. Mælaborð sýnir þau gögn sem þú mátt sjá.
 
