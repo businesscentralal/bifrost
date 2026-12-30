@@ -18,6 +18,8 @@ Veldu einn þessara atburða í reitnum **Atburður** á síðunni **Keðjuatbur
 | **Stöðu eftirfylgnibeiðni breytt** | Stöðu fyrir breytingu, stöðu eftir breytingu, verkefni, verkhluta og verkhlutann sem beiðninni var umbreytt í | **Staða** = **Umbreytt** |
 | **Stöðu notkunarlínu tímaskýrslu breytt** | Stöðu fyrir breytingu, stöðu eftir breytingu, verkefni og verkhluta | **Staða** = **Samþykkt** |
 
+Enginn atburður er sendur ef eftirfylgnibeiðni eða notkunarlína heldur sömu stöðu.
+
 ### Vettvangsheimsókn lokið {#field-visit-completed}
 
 Atburðurinn kemur einu sinni, þegar heimsókninni er lokið. Það gefur engan atburð að hefja heimsókn, stöðva hana, undirrita hana eða aflæsa henni.

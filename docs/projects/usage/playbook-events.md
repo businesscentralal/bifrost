@@ -18,6 +18,8 @@ Choose one of these in the **Event** field on **Bifrost Playbook Events**. The t
 | **Follow-up Request Status Changed** | Status before, status after, project, task, and the task the request was converted to | **Status** = **Converted** |
 | **Time Sheet Usage Status Changed** | Status before, status after, project and task | **Status** = **Approved** |
 
+No event is reported when a follow-up request or usage line keeps the same status.
+
 ### Field Visit Completed {#field-visit-completed}
 
 The event comes once, when the visit is completed. Starting, stopping, signing or unlocking a visit gives no event.
