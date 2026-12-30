@@ -34,6 +34,8 @@ Síðan **Bifröst** gefur daglegt yfirlit yfir Bifröst í núverandi fyrirtæk
 | **Hámark mánaðarkvóta** | Opna Uppsetningu Bifröst til að skoða eða breyta fyrirtækiskvótanum. Núll merkir engin takmörk. |
 | **Kvóti eftir** | Opna Leyfisnotkun. Vísirinn sýnir eftirstandandi mánaðarkvóta notendapotts sem leyfisþjónustan skilaði síðast og er auður þegar engin tala er þekkt. |
 
+Þegar Bifröst stjórnandi er uppsettur er hlutinn **Keðjukeyrslur** einnig á síðunni. Hann sýnir **Keyrslur til staðfestingar**, keðjukeyrslurnar sem bíða þinnar staðfestingar. Sjá [Keyrslur til staðfestingar](/help/orchestrator/playbook-instances/#runs-to-confirm).
+
 Fyrirtækiskvótinn og staða notendapottsins eru ólík takmörk. Sjá [Hvernig mánaðarkvótar eru taldir](/licensing/license-types/#how-monthly-quotas-are-counted) áður en þú breytir kvóta.
 
 ## Aðgerðir {#monitoring-and-related}

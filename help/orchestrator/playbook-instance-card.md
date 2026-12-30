@@ -42,7 +42,8 @@ as long as the run is kept.
 
 | Field | Description |
 | --- | --- |
-| **Answered By** | The ID of the user who confirmed or rejected the run. |
+| **Started By** | The user who started the run. |
+| **Answered By** | The user who confirmed or rejected the run. |
 | **Answered At** | When the answer was given. |
 | **Answer Reason** | The reason recorded with the answer. An assistant can record one; **Confirm** and **Reject** on the page record none. |
 | **Answer Source** | Whether the answer came from the execution log or through an assistant. |
@@ -56,12 +57,14 @@ The **Confirmation** group appears while the run has the status _Waiting for Con
 | **Title** | The title the playbook prepared. |
 | **Text** | The explanation the playbook prepared. |
 | **Expires At** | When the time to answer ends. |
-| **Workspace** | The values the playbook has collected, with secrets masked. Shown only to the user who started the run. |
+| **Workspace** | The values the playbook has collected, with secrets masked. Shown to the user who started the run and to users who may confirm it. |
 | **Prepared Files** | The files kept with the run: **File Name**, **Content Type**, **Size** in bytes and **Rows**. The content of a file is not shown. |
 
-Choose **Confirm** to let the run go on, or **Reject** to end it without running a later step. Only the
-user who started the run can confirm it. That user, or a user with the permission set
-**Bifrost Reject Prepared Runs**, can reject it.
+Choose **Confirm** to let the run go on, or **Reject** to end it without running a later step. The user who
+started the run, or a user with the permission set **Bifrost Confirm Prepared Runs**, can confirm or reject
+it. A user with the permission set **Bifrost Reject Prepared Runs** can only reject it. The rest of the run
+uses the permissions of the user who confirms; see
+[Confirm or reject](/help/orchestrator/playbook-steps/#confirm-or-reject).
 
 ## Counters
 

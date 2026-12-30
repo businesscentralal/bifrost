@@ -92,7 +92,7 @@ See [execution log](/help/orchestrator/playbook-instances/), [instance card](/he
 
 ### Let a person confirm before the playbook goes on {#confirm-before-it-goes-on}
 
-A playbook can stop after it has prepared its work and go on only when the person who started it confirms. Add a step with **Step Kind** set to **Wait for Confirmation** before the steps that send, post or delete. See [Wait for confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) for the settings of the step and what **Verify** checks.
+A playbook can stop after it has prepared its work and go on only when a person confirms: the user who started the run, or another user who has been given that right. Add a step with **Step Kind** set to **Wait for Confirmation** before the steps that send, post or delete. See [Wait for confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) for the settings of the step and what **Verify** checks.
 
 ```mermaid
 flowchart LR
@@ -119,7 +119,11 @@ flowchart LR
 
    :::
 
-Only the user who started the run can confirm it. That user can also reject it, and so can a user with the permission set **Bifrost Reject Prepared Runs**, with **Reject** in the execution log. A run that nobody answers before its time is up is closed with the status _Cancelled_, and no later step runs. The steps before the wait have run and are saved in all three cases. The files kept with the run are deleted when it is rejected or cancelled.
+The user who started the run can confirm or reject it. In Business Central another user can do the same with the permission set **Bifrost Confirm Prepared Runs**. The right to reject is separate: a user with **Bifrost Reject Prepared Runs** can reject the run and not confirm it. The rest of the run uses the permissions of the user who confirms. An assistant can show the rows of a prepared file, and give the answer, only for a run that the user it is signed in as started.
+
+The **Bifröst** page shows how many runs you may confirm, under **Runs to Confirm**. Choose the number to open them. See [Runs to Confirm](/help/orchestrator/playbook-instances/#runs-to-confirm).
+
+A run that nobody answers before its time is up is closed with the status _Cancelled_, and no later step runs. The steps before the wait have run and are saved, whether the run is confirmed, rejected or cancelled. The files kept with the run are deleted when it is rejected or cancelled.
 
 ![Playbook execution detail with status and counters](/img/guides/en-us/orchestrator-playbooks-instance.png)
 
