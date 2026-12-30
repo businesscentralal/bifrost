@@ -56,8 +56,8 @@ Posting changes inventory and the source order. Review the posted documents befo
 
 Your assistant can get one warehouse pick, put-away, movement, inventory pick, inventory put-away, inventory movement, warehouse receipt, warehouse shipment, posted receipt or posted shipment as a PDF. It uses the first report of the warehouse report selection in Business Central, in the language of your call. The print count (**No. Printed**) stays as it was, and with the standard Business Central reports nothing is saved. A custom report or report extension that writes data of its own may still save it, so check such reports before you rely on this.
 
-- You need the Bifröst read set (`BIFROST Whse - Read ori`) and read access to the document.
-- A pick, put-away or movement (also the inventory ones) also needs write access (insert, modify and delete) on Warehouse Activity Header from your own Business Central warehouse role, because Business Central's reports count prints. Without it the request is refused and nothing is rendered. The Bifröst permission sets never grant that access.
+- You need the Bifröst read set (`BIFROST Read ori`). Your own Business Central role must also let you read the document and the warehouse report selection, read what the report reads and run the selected report. The Bifröst permission sets do not grant those rights.
+- The standard PDFs of picks, put-aways and movements (also the inventory ones) need no write access. A report of your own that writes data may need it.
 - Registered activities are not printed.
 
 Return to [Receive and put away](./receive-and-put-away.md), [Warehouse setup](./warehouse-setup.md) or the [Warehouse overview](/warehouse/).
