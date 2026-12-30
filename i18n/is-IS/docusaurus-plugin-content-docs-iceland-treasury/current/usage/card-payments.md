@@ -13,7 +13,9 @@ fylgjast með kortakeyrslum og uppgjörum.
 ## Settu upp kortaþjónustuna
 
 1. Á síðunni [**Bifröst**](/help/foundation/bifrost/) velurðu **Uppsetning** og síðan **Uppsetning Verifone** eða
-   **Uppsetning Straumur**, og fyllir út reitina undir **Almennt**. Síðurnar tvær finnast ekki í leit.
+   **Uppsetning Straumur**. **Bifröst Ísland Fjárstýring - uppsetning** opnast á línu þeirrar
+   kortaþjónustu. Fylltu út reitina í hópnum **Verifone** eða **Straumur**. Aðgerðirnar tvær finnast
+   ekki í leit.
    Í **Uppsetning Straumur** er ekki lengur vefkrókalykill eða HMAC-lykill til að færa inn.
 2. Gakktu úr skugga um að útsendar HTTP-beiðnir séu leyfðar fyrir Bifröst-öpp í
    [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/).
@@ -27,14 +29,15 @@ fylgjast með kortakeyrslum og uppgjörum.
 **Með Verifone**
 
 1. Á síðunni **Bifröst** velurðu **Forrit** og síðan **Greiðslusíður Verifone**. Þú getur líka valið
-   **Greiðslusíður** á **Uppsetning Verifone**.
+   **Greiðslusíður Verifone** á **Bifröst Ísland Fjárstýring - uppsetning**.
 2. Veldu viðskiptamanninn og veldu **Ný greiðslusíða**. Business Central býr til síðu hjá Verifone þar sem
    viðskiptamaðurinn slær inn kortið og sýnir vefslóð hennar. Sendu viðskiptamanninum vefslóðina.
 3. Þegar viðskiptamaðurinn hefur lokið við síðuna skaltu velja **Sækja kort**. Kortalykillinn er skráður á viðskiptamanninn.
 
 **Með Straumur**
 
-1. Á síðunni **Bifröst** velurðu **Forrit** og síðan **Kortatenglar Straumur**, og velur **Nýr kortatengill**. Sendu viðskiptamanninum tengilinn; hann skráir kortið á síðu Straumur.
+1. Á síðunni **Bifröst** velurðu **Forrit** og síðan **Kortatenglar Straumur**, og velur
+   **Nýr kortatengill**. Sendu viðskiptamanninum tengilinn; hann skráir kortið á síðu Straumur.
 2. Þegar viðskiptamaðurinn hefur vistað kortið skaltu velja tengilinn og **Athuga kort**. Þá er Straumur spurður hvort kortið hafi verið vistað og kortið vistað á viðskiptamanninn ef svo er. Ekkert er athugað sjálfkrafa.
 
 Hjálpartextinn fyrir **Athuga kort** er: „Spyr Straumur hvort viðskiptamaðurinn hafi vistað kortið á tenglinum og vistar kortið ef svo er. Ekkert er athugað sjálfkrafa.“

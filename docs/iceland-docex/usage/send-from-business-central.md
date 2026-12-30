@@ -85,8 +85,10 @@ your environment, or you can build your own from the steps below.
 
 **What the playbook gets from the event:** the kind of document, the document number, the code of the
 sending profile, and the customer number or, for a purchase order, the vendor number. The customer
-number is the one Business Central sends the document to: the bill-to customer for an invoice, the
-sell-to customer for a shipment. It also gets who sent the document and when. The steps use these values like any other input, so the send step sends
+number is the one Business Central sends the document to. For an invoice or a credit memo it is the
+bill-to customer. For a shipment it is the sell-to customer with **Post and Send** on the order, and
+the bill-to customer with **Send** on the posted shipment. When it matters, let the playbook read the
+customer from the shipment itself. The playbook also gets who sent the document and when. The steps use these values like any other input, so the send step sends
 exactly the document the user sent.
 
 **The steps for an invoice or a credit memo:**
