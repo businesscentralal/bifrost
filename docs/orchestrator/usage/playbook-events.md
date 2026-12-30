@@ -80,8 +80,9 @@ Ask your assistant which events are installed and how each of them can run.
 
 ## Set up a line {#set-up-a-line}
 
-The guide **Set Up Event** on the page does these steps for you; see
-[With the guide Set Up Event](#set-up-event). By hand:
+The guide **Set Up Event** on the page makes the line for you; see
+[With the guide Set Up Event](#set-up-event). It sets no table filter and no parameters, and it has no
+preview: you do those on the page afterwards. By hand:
 
 1. On the [**Bifröst** page](/help/foundation/bifrost/), choose **Setup** and then **Playbook Events**. The page **Bifrost Playbook Events** is not found in search. You can also choose **Playbook Events** on **Bifrost Orchestrator Setup**, on **Bifrost Playbooks** and on the playbook card; from the card, the page shows only the lines of that playbook. The action is shown to users with permission to open the page.
 2. On a new line, enter a **Code** and a **Description**, and choose the **Event** and the **Playbook**.
@@ -143,10 +144,15 @@ Everything it makes can also be made by hand, as described above. You need `BIFR
 
 What to know:
 
-- **Only missing lines are made.** A line that already exists is named and is not changed. If you chose
-  **All Documents** and there are already lines for single documents, **Finish** is not available,
-  because the playbook would start twice for those documents. Go back and choose the remaining
-  documents instead.
+- **For Document Sent, only missing lines are made.** A line that already exists is named and is not
+  changed. When every line you chose already exists, **Finish** is not available. It is not available
+  either if you chose **All Documents** and there are already lines for single documents, because the
+  playbook would start twice for those documents. Go back and choose the remaining documents instead.
+- **For other events, the existing lines are named.** An event without settings gets no second line for
+  the same playbook when it already has one without a table filter. A record event or a webhook can
+  have several lines, so the guide always makes a new one.
+- **The guide sets no table filter and no parameters.** Add them on the page afterwards. A line that
+  you change is turned off, so leave **Turn On Now** off when the line still needs a filter.
 - **A line for another event than Document Sent is made turned off.** If the event has settings, they
   open after **Finish**. Turn the line on yourself on **Bifrost Playbook Events** when it is ready.
 - **A Document Sent line that is turned off stops sending.** Without **Turn On Now**, sending with the

@@ -80,8 +80,9 @@ Spyrðu aðstoðarmanninn hvaða atburðir eru uppsettir og hvernig hver þeirra
 
 ## Setja upp línu {#set-up-a-line}
 
-Leiðbeiningarnar **Setja upp atburð** á síðunni taka þessi skref fyrir þig; sjá
-[Með leiðbeiningunum Setja upp atburð](#set-up-event). Í höndunum:
+Leiðbeiningarnar **Setja upp atburð** á síðunni búa línuna til fyrir þig; sjá
+[Með leiðbeiningunum Setja upp atburð](#set-up-event). Þær setja enga töflusíu og engar færibreytur og
+hafa enga forskoðun: það gerir þú á síðunni á eftir. Í höndunum:
 
 1. Á [síðunni **Bifröst**](/help/foundation/bifrost/) skaltu velja **Uppsetning** og síðan **Keðjuatburðir**. Síðan **Keðjuatburðir Bifrastar** finnst ekki í leitinni. Þú getur líka valið **Keðjuatburðir** í **Uppsetning Bifröst stjórnanda**, á **Bifröst keðjur** og á keðjuspjaldinu; sé hún opnuð af spjaldinu sýnir hún aðeins línur þeirrar keðju. Aðgerðin birtist notendum sem hafa heimild til að opna síðuna.
 2. Í nýrri línu skaltu skrá **Kóði** og **Lýsing** og velja **Atburður** og **Keðja**.
@@ -144,10 +145,15 @@ skref. Allt sem þær búa til er líka hægt að búa til í höndunum, eins og
 
 Gott að vita:
 
-- **Aðeins línur sem vantar eru búnar til.** Lína sem er þegar til er nefnd og henni er ekki breytt. Ef
-  þú valdir **Öll skjöl** og línur fyrir einstök skjöl eru þegar til er ekki hægt að velja **Ljúka**,
-  því að keðjan myndi ræsast tvisvar fyrir þau skjöl. Farðu til baka og veldu í staðinn skjölin sem
-  eftir eru.
+- **Fyrir Skjal sent eru aðeins línur sem vantar búnar til.** Lína sem er þegar til er nefnd og henni er
+  ekki breytt. Þegar allar línurnar sem þú valdir eru þegar til er ekki hægt að velja **Ljúka**. Það er
+  heldur ekki hægt ef þú valdir **Öll skjöl** og línur fyrir einstök skjöl eru þegar til, því að keðjan
+  myndi ræsast tvisvar fyrir þau skjöl. Farðu til baka og veldu í staðinn skjölin sem eftir eru.
+- **Fyrir aðra atburði eru línurnar sem eru til nefndar.** Atburður án stillinga fær ekki aðra línu
+  fyrir sömu keðju þegar hann er þegar með línu án töflusíu. Færsluatburður eða vefkrókur getur haft
+  margar línur og því búa leiðbeiningarnar alltaf til nýja.
+- **Leiðbeiningarnar setja enga töflusíu og engar færibreytur.** Bættu þeim við á síðunni á eftir.
+  Slökkt er á línu sem þú breytir, svo hafðu slökkt á **Kveikja núna** þegar línan þarf enn síu.
 - **Lína fyrir annan atburð en Skjal sent er búin til óvirk.** Ef atburðurinn er með stillingar opnast
   þær eftir **Ljúka**. Kveiktu sjálf(ur) á línunni á **Keðjuatburðir Bifrastar** þegar hún er tilbúin.
 - **Lína fyrir Skjal sent sem slökkt er á stöðvar sendingu.** Án **Kveikja núna** er sendingu með
