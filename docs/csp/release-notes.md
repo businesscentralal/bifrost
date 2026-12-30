@@ -25,7 +25,7 @@ This version is not yet available on Microsoft AppSource.
 - **CSP Elevated Access and CSP Role Templates are not found in search.** They open from the new group **CSP** on the **Bifröst** page, together with **CSP Change Requests**, which stays in search. An action is shown only to users who can use its page.
 - **A running permission recording can be found again.** **CSP Permission Recording** is found in search and opens on your running recording, so you can come back and stop it. **Discard** also works while a recording is running, for the recorded user and for a CSP user, after a confirmation.
 - The result of a change request is shown in the reader's language.
-- A read by an assistant or an integration that sends a value the operation does not know is now refused. Before, the value was ignored.
+- Every read now refuses a request with a parameter it does not have. Before, most reads ignored it. Remove such parameters from your integrations.
 - Bifröst CSP now needs Bifröst Foundation 28.0.26 or later.
 
 ### Fixed

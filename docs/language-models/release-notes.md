@@ -18,7 +18,7 @@ This version is not yet available on Microsoft AppSource.
 
 - **A language model on a Bifröst group.** A Bifröst group can have a **Language Model Code**. A user gets the model of their own setup first, then that of their assigned group, then that of the default group. The User Setup Editor shows which model applies and where it comes from.
 - **Chat via Bifrost** is on the **Purchase Orders** and **Purchase Return Orders** lists.
-- **LLM Usage Log** shows **Error Reason** and **Provider Call Entry No.** for a call that failed at the provider.
+- **LLM Usage Log** shows **Provider Call Entry No.**, the entry of the call in the request log. For a failed call, that entry gives the reason.
 
 ### Changed
 
