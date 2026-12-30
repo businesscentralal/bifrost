@@ -41,6 +41,7 @@ available.
 | The person who only reads playbooks and their execution log | `BIFROST PlaybVw ori` |
 | The person who may confirm or reject a run that another user started and that waits for confirmation | `BIFROST PlaybCnf ori`, and the permissions for the steps after the wait |
 | The person who may reject a run that another user started and that waits for confirmation | `BIFROST PlaybRej ori` |
+| The user the playbook runs as, when it sends an e-mail draft that another user created | `BIFROST EmailSnd ori`; see [Who may have Bifröst send a draft](./reports-by-email.md#who-may-send-a-draft) |
 | The user the playbook runs as | The Bifröst permission sets and gates for every operation in the playbook, for example the gate for posting to the general ledger |
 
 A playbook runs as the user who runs it; a scheduled playbook, as the user its job queue entry runs as.

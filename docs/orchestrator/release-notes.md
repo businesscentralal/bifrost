@@ -38,6 +38,7 @@ This version is not yet available on Microsoft AppSource.
 - Assistants can see whether Orchestrator setup is ready and which setup step is still needed. Scheduling guidance directs an administrator to the entry card to pause, resume or retire scheduled playbooks.
 - On **Bifröst**, **Bifrost Orchestrator Setup** is under **Setup** in the menu bar, and **Bifrost Playbooks** is next to **Dashboards**. **Playbook Execution Log** sits with **Request Log**, and **Table Data** and **Copy Tables Mapping** are in **Tools**. **Table Data Worksheet** is hidden and opens from **Bifrost Playbooks > Related > Tools**.
 - The Steps part of the playbook card shows **Result Log Paths** next to **Summary Paths**, so you can see and set which values a step keeps for later steps.
+- **Who may have Bifröst send an e-mail draft.** An assistant or a playbook now sends a draft only for the user who created it, for a user who is assigned the new permission set `BIFROST EmailSnd ori`, and for `SUPER`. For everyone else, sending is refused and the draft stays unchanged. **After the update,** find the setups and playbooks where one user drafts and another sends, and assign the set to the user who sends. See [Who may have Bifröst send a draft](/orchestrator/usage/reports-by-email/#who-may-send-a-draft).
 - Bifröst Orchestrator now needs Bifröst Foundation 28.0.26 or later.
 
 ### Fixed

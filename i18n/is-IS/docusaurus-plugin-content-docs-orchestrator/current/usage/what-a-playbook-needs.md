@@ -41,6 +41,7 @@ tiltæk.
 | Sá sem aðeins les keðjur og keyrsluskrá þeirra | `BIFROST PlaybVw ori` |
 | Sá sem má staðfesta keyrslu, eða hafna henni, sem annar notandi ræsti og sem bíður staðfestingar | `BIFROST PlaybCnf ori` og heimildir fyrir skrefunum á eftir biðinni |
 | Sá sem má hafna keyrslu sem annar notandi ræsti og sem bíður staðfestingar | `BIFROST PlaybRej ori` |
+| Notandinn sem keðjan keyrir sem, þegar hún sendir drög að tölvupósti sem annar notandi stofnaði | `BIFROST EmailSnd ori`; sjá [Hver má láta Bifröst senda drög](./reports-by-email.md#who-may-send-a-draft) |
 | Notandinn sem keðjan keyrir sem | Heimildasamstæður og hlið Bifröst fyrir hverja aðgerð í keðjunni, til dæmis hliðið fyrir bókun í fjárhag |
 
 Keðja keyrir sem notandinn sem keyrir hana; tímasett keðja sem notandinn sem vinnsluraðarfærsla hennar
