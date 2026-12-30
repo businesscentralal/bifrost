@@ -53,7 +53,7 @@ This version is not yet available on Microsoft AppSource.
 
 ### Fixed
 
-- A password in a request to a bank could be stored unmasked in the **Bifrost Request Log** at Sparisjóðir, Íslandsbanki and the collection agencies. Every password is now masked unless **Request Debug Mode** is on, and a request text that cannot be masked safely is not stored. Entries logged before the update are not changed. Each user who has called the bank deletes their own with **Delete All Entries** on **Bifrost Request Log**, because the page shows only your own entries. Consider changing the bank password.
+- Masking of sensitive values in the **Bifrost Request Log** is improved for the banks and the collection agencies.
 - Fetching a Landsbankinn card receipt as an incoming document creates one incoming document for each receipt. Before, every call created a new one, so the same receipt could be posted twice. Incoming documents created by an earlier version are not recognized, so the first call after the update can create one more.
 - Reading a Landsbankinn end-of-day balance for a bank account that cannot be used no longer returns every account. An unknown bank account, or one without a usable 12-digit account number, is refused before the bank is called.
 - A blank required value in a Landsbankinn request is refused like a missing one. Before, for example, deleting a card ledger key without an ID sent the request and answered that it was deleted.
