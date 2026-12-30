@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Manufacturing guide and overview, English and Icelandic: how to print the job card, material requisition, shortage list and picking list of a production order as a PDF, and which layout the PDF uses when the chosen layout is an Excel layout. No new object IDs.
 - Warehouse, English and Icelandic: the action on the **Bifröst** page that opens the guide **Set up Bifrost Warehouse** is named **Warehouse Setup**; the overview, the setup guide and the help of the guide say so. Release notes, English: Inventory 28.3.5 has the line on price list lines from a staged file. No new object IDs.
 - Warehouse, *Pick and ship*, English and Icelandic (Closes #859): **Print a warehouse document as PDF** names the Bifröst read set `BIFROST Read ori` and the rights needed from your own Business Central role; the standard PDFs of picks, put-aways and movements, also the inventory ones, need no write access. Compared with the merged Warehouse app code. No new object IDs.
 - Foundation help of the Bifröst page and Bifrost Dashboards, English and Icelandic, and the Foundation 28.0.26 release notes (Closes #850): **My Bifrost Dashboards** is found in search and is not an action on the **Bifröst** page. No new object IDs.
