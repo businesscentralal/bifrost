@@ -43,6 +43,7 @@ Choose **Playbook Events** on **Bifrost Playbooks** to open **Bifrost Playbook E
 
 ### Set up a line
 
+- **Set Up Event** opens a guide that makes the lines step by step. For a sent document it also asks for the documents and the document sending profile, and it can make a new profile. See [With the guide Set Up Event](/orchestrator/usage/playbook-events/#set-up-event).
 - Choose the event, the playbook, an optional table filter, parameters, whether the run happens in the background or at once, and a delay in seconds.
 - The line is checked when you turn it on: the app of the event is installed, the playbook exists, and the filter and parameters are valid. A changed line is turned off.
 - The filter is checked with the values at the moment of the event. You cannot use calculated fields.

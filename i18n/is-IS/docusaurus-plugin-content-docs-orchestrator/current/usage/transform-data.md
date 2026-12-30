@@ -188,7 +188,8 @@ Inntak: `text` er `Tjón á bifreið AB-123 við Hafnargötu`.
 - Án línunnar með **Sjálfgefið gildi** stöðvast keyrslan þegar ekkert númer er í textanum. Sú lína
   verður að lesa nákvæmlega markslóð línunnar með **Sækja með reglulegri segð** og skrifa í aðra
   markslóð.
-- Aðeins fyrsta samsvörunin kemur til baka.
+- Aðeins fyrsta samsvörunin kemur til baka. **Sækja allt með reglulegri segð** skilar öllum
+  samsvörunum sem lista; sjá [Mynstur](/help/orchestrator/playbook-card/#patterns).
 - Bókstafirnir þurfa að vera hástafir: `ab123` finnst ekki.
 - Annar texti getur haft sama form, til dæmis `VW 201`. Flettu númerinu upp í gögnunum þínum áður en þú
   notar það. Ef slíkur texti kemur á undan finnst bílnúmerið á eftir honum ekki.
@@ -274,6 +275,7 @@ röðina. Atburðaskrá skrefa sýnir hvaða skref og færsla mistókst.
 | **Afmörkunartexti** fær tóman lista | Slepptu bæði skrefinu með **Afmörkunartexti** og lestrarskrefinu þegar engar línur eru: settu skilyrði af gerðinni **Upphaf** á hvort um sig, til dæmis `10.lines` **Er til** |
 | **Reikna dagsetningu** eða **Dagar á milli** fær dagsetningu með tíma, eða texta sem er ekki dagsetning | Sendu dagsetninguna sem ár, mánuð og dag |
 | Mynstur tekur lengri tíma en eina sekúndu | Einfaldaðu mynstrið |
+| **Sækja allt með reglulegri segð** finnur fleiri en 10.000 gildi | Notaðu mynstur sem passar við minna |
 
 Skref sem keyrir fyrir hverja færslu í lista stöðvast við fyrstu færsluna sem mistekst þegar kveikt er á
 **Stöðva við villu hlutar**. Þegar slökkt er á því heldur keyrslan áfram og færslurnar sem mistókust

@@ -80,6 +80,10 @@ Ask your assistant which events are installed and how each of them can run.
 
 ## Set up a line {#set-up-a-line}
 
+The guide **Set Up Event** on the page makes the line for you; see
+[With the guide Set Up Event](#set-up-event). It sets no table filter and no parameters, and it has no
+preview: you do those on the page afterwards. By hand:
+
 1. On the [**Bifröst** page](/help/foundation/bifrost/), choose **Setup** and then **Playbook Events**. The page **Bifrost Playbook Events** is not found in search. You can also choose **Playbook Events** on **Bifrost Orchestrator Setup**, on **Bifrost Playbooks** and on the playbook card; from the card, the page shows only the lines of that playbook. The action is shown to users with permission to open the page.
 2. On a new line, enter a **Code** and a **Description**, and choose the **Event** and the **Playbook**.
 3. If the event has settings of its own, choose **Setup**:
@@ -114,6 +118,52 @@ give one run and not one for each change.
 A line for a record event takes effect in new sessions when no other enabled line already watched
 that table for the same kind of change: users who are signed in must sign in again. Turning a line off
 works at once. A line for a record event cannot be turned on while Setup Mode is active.
+
+### With the guide Set Up Event {#set-up-event}
+
+**Set Up Event** on **Bifrost Playbook Events** opens a guide that makes the lines step by step.
+Everything it makes can also be made by hand, as described above. You need `BIFROST EventAdm ori`.
+
+1. **What starts the playbook?** Choose the event. **When a sales or purchase document is sent** (the
+   event **Document Sent**) is first in the list, and the other installed events follow.
+2. **Which playbook runs?** Choose the playbook. When there is none yet, the guide says so and has a
+   link to **Bifrost Playbooks**.
+3. **Which documents start the playbook?** For **Document Sent** only. Choose one or more documents, or
+   **All Documents**. Each document gets its own line, and all documents get one line together.
+4. **Which sending profile starts the playbook?** For **Document Sent** only. Choose a document sending
+   profile that already has **Bifröst Playbook** in **Electronic Document**, or turn on
+   **Make a New Profile** and enter a **Code** and a **Description**. A new profile has
+   **Bifröst Playbook** as its electronic document and No for printer, e-mail and disk, and it is never
+   made the default profile. A profile that already exists is not changed.
+5. **When does the playbook run?** Choose **Async** or **Sync** in **Run**. Only the choices that the
+   event allows are offered.
+6. **Review.** The guide shows the lines it will make, and the lines that already exist and are not
+   changed. For **Document Sent** you can turn on **Turn On Now**, which is off at the start.
+7. Choose **Finish**. The guide makes everything that the review shows, or nothing. If something fails,
+   it shows the reason and you can go back.
+
+What to know:
+
+- **For Document Sent, only missing lines are made.** A line that already exists is named and is not
+  changed. When every line you chose already exists, **Finish** is not available. It is not available
+  either if you chose **All Documents** and there are already lines for single documents, because the
+  playbook would start twice for those documents. Go back and choose the remaining documents instead.
+- **For other events, the existing lines are named.** An event without settings gets no second line for
+  the same playbook when it already has one without a table filter. A record event or a webhook can
+  have several lines, so the guide always makes a new one.
+- **The guide sets no table filter and no parameters.** Add them on the page afterwards. A line that
+  you change is turned off, so leave **Turn On Now** off when the line still needs a filter.
+- **A line for another event than Document Sent is made turned off.** If the event has settings, they
+  open after **Finish**. Turn the line on yourself on **Bifrost Playbook Events** when it is ready.
+- **A Document Sent line that is turned off stops sending.** Without **Turn On Now**, sending with the
+  profile is refused until you turn the line on, unless another line for that profile is already on.
+- **After a Document Sent line, choose the profile where it is used:** on the customer or vendor, or in
+  the dialog when you send a document. The guide changes no customer and no vendor.
+- **The code of a line** is the playbook code and the first free number, for example
+  `GUIDE-NOTIFY-001`. You can change the code and the description on the page.
+- **Document sending profiles need their own permission.** `BIFROST EventAdm ori` gives no right to
+  them. A user who can only read them can choose an existing profile, and a user who cannot read them
+  can only set up other events.
 
 ### With an assistant {#with-an-assistant}
 

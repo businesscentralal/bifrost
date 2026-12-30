@@ -50,8 +50,8 @@ Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
 | **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. Þarf ekki fyrir **Fasti**. |
 | **Aðgerð** | Hvað er gert við gildið. Sjá [Aðgerðir í vörpunum](#operations). |
 | **Viðfang 1** | Fer eftir aðgerðinni: textinn, seinna gildið, nákvæmnin, eigindið sem á að leggja saman, varagildið, seinni listinn, sniðið, dagsetningarreglan, seinni dagsetningin, upphafsstaðan, mynstrið, listinn sem leitað er í, eigindið sem er lesið, slóðirnar sem eru alltaf listar eða heiti ystu einingarinnar. |
-| **Viðfang 2** | Fer eftir aðgerðinni: nýi textinn, stefna námundunar, nákvæmni í **Deila**, þriðji listinn, menningarheitið, lengdin, hópur í mynstri, eigindið sem borið er saman eða `RemovePrefixes`. |
-| **Viðfang 3** | Notað í tveimur aðgerðum: stefna námundunar í **Deila** og eigindið sem **Fletta upp** skilar. |
+| **Viðfang 2** | Fer eftir aðgerðinni: nýi textinn, stefna námundunar, nákvæmni í **Deila**, þriðji listinn, menningarheitið, lengdin, hópur eða hópar í mynstri, eigindið sem borið er saman eða `RemovePrefixes`. |
+| **Viðfang 3** | Notað í þremur aðgerðum: stefna námundunar í **Deila**, eigindið sem **Fletta upp** skilar og `KeepDuplicates` í **Sækja allt með reglulegri segð**. |
 
 Til að nota niðurstöðu fyrri vörpunar í sama skrefi skaltu lesa `@_row.` og síðan markslóð hennar.
 
@@ -83,6 +83,7 @@ og notaðu síðan niðurstöðuna í síðara skrefi eins og svar aðgerðar.
 | **Hlutstrengur** | Klippir hluta úr textanum. Upphaf aftan við endann gefur auðan texta. | Upphafsstaðan, talin frá 1. | Lengdin. Autt merkir það sem eftir er af textanum. |
 | **Skipta út með reglulegri segð** | Skiptir út öllu sem passar við mynstur. Ef ekkert passar er textinn óbreyttur. | Mynstrið. | Nýi textinn, sem getur notað `$1` eða `${name}`. Autt fjarlægir það sem passar. |
 | **Sækja með reglulegri segð** | Skilar því fyrsta sem passar við mynstur, eða einum hópi þess. Ef ekkert passar stöðvast röðin, sjá hér að neðan. | Mynstrið. | Númer eða heiti hóps. Autt merkir alla samsvörunina. |
+| **Sækja allt með reglulegri segð** | Skilar öllu sem passar við mynstur sem lista, í röð textans og hverju gildi einu sinni. Hvert stak er hlutur með eigindið `value`. `KeepDuplicates` í **Viðfang 3** heldur endurteknum gildum. Ef ekkert passar er listinn tómur. | Mynstrið. | Númer eða heiti hópa, aðskilin með kommum. Textar þeirra eru skeyttir saman í eitt gildi. Autt merkir alla samsvörunina. |
 | **Samsvarar reglulegri segð** | Segir hvort mynstur passar við textann, sem satt eða ósatt. | Mynstrið. | |
 | **Fletta upp** | Finnur gildið í lista úr fyrra skrefi og skilar einu eigindi færslunnar sem passar. **Viðfang 3** tilgreinir eigindið sem er skilað. Sjá [Sækja gildi úr annarri töflu](#look-up-values-from-another-table). | Listinn sem leitað er í, til dæmis `@30.units`. | Eigindið sem borið er saman. |
 | **Afmörkunartexti** | Breytir einu eigindi allra færslna í lista í Business Central-afmörkun sem velur færslurnar með þeim gildum. | Eigindið sem er lesið úr hverri færslu. | |
@@ -159,10 +160,12 @@ að utanaðkomandi texti ráði aldrei hverju er leitað að. Skrifaðu `[@]` fy
 | --- | --- | --- | --- | --- |
 | Snúa við dagsetningunni `05/20/26` inni í texta | **Skipta út með reglulegri segð** | `\b(\d{2})/(\d{2})/(\d{2})\b` | `$2.$1.$3` | `20.05.26` |
 | Sækja reikningsnúmerið úr `Greiðsla á reikningi SR-10234` | **Sækja með reglulegri segð** | `SR-\d{5}` | | `SR-10234` |
+| Sækja öll reikningsnúmer úr `Greiðsla á reikningum SR-10234 og SR-10240` | **Sækja allt með reglulegri segð** | `SR-\d{5}` | | Listi með `SR-10234` og `SR-10240` |
 | Lítur þetta út eins og reikningsnúmer? | **Samsvarar reglulegri segð** | `^SR-\d{5}$` | | satt eða ósatt |
 
 - Til að leyfa texta þar sem ekkert passar skaltu bæta við síðari vörpun með **Sjálfgefið gildi** sem les markslóð
   vörpunarinnar **Sækja með reglulegri segð**, til dæmis `@_row.found`, og skrifar í aðra markslóð.
+- **Sækja allt með reglulegri segð** skilar mest 10.000 gildum; texti sem gefur fleiri stöðvar röðina. Tóm samsvörun gefur ekkert gildi.
 - Til að velja leið skaltu stilla skrefið á **Athugun** og bæta við árangursskilyrði, til dæmis `valid`
   **Jafnt** `true`.
 - Mynstur sem tekur lengri tíma en eina sekúndu er stöðvað og röðin mistekst. Forðastu endurtekningu inni í endurtekningu,
