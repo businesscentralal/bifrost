@@ -37,7 +37,8 @@ See [How access works](../index.md#how-access-works) for the permission sets.
 
    :::
 
-2. Or search for **CSP Change Requests**. Choose **Waiting for a Decision** to see the requests that still
+2. Or open **CSP Change Requests**: search for it, or choose **CSP** in the menu bar of the **Bifröst**
+   page. Choose **Waiting for a Decision** to see the requests that still
    need an answer, **My Requests** to see the ones you prepared, or **All Requests**.
 3. Select a request. The **Preview** part shows the lines of the change: what is changed and the value
    before and after.
@@ -45,6 +46,8 @@ See [How access works](../index.md#how-access-works) for the permission sets.
 The header shows the **Type** of change, the **Target**, the **Status**, who asked and when
 (**Requested By**, **Requested At**) and when the request ends (**Expires At**). A **Warning** group
 appears when the change needs extra care, for example when it adds `SUPER` or `SECURITY`.
+
+**Requested By Display Name** and **Confirmed By Display Name** show the full name of the user beside the user name. They are read from the user record when the page opens and are not stored with the request. They are empty when there is no name, no user record or you have no access to users. A full name is personal data.
 
 ![Prepared demo requests in CSP Change Requests](/img/guides/en-us/csp-review-change-requests-list.png)
 

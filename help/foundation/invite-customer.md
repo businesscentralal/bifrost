@@ -13,5 +13,5 @@ invites a tenant to become a Customer of your Partner.
 | **Demo environment** | Specifies that this Customer is a demo environment. Its usage is then reported as **Demo**, separately from regular customer usage. Inviting it again without this option removes the mark. |
 
 Choose **OK** and confirm. The customer sees the invitation after it chooses **Sync** on its
-Bifröst Setup page. When the
+Bifrost Setup page. When the
 customer accepts it, the customer moves to the [Subscription license](/licensing/license-types/#subscription).

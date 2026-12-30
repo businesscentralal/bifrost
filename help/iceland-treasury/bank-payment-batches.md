@@ -45,7 +45,7 @@ payment. The newest batch is at the top.
 | **Amount Paid**, **Paid Currency Code**, **Value Date**, **Exchange Rate**, **Amount Paid (LCY)**, **Charges (LCY)** | What the bank reports as paid, for foreign payments in particular. |
 | **Paid Source** | How Bifröst knows the payment is paid: the **Statement** of the out account, the bank's result, or a receipt. |
 | **Paid At** | When the payment was confirmed paid. |
-| **Source Type**, **Source No.**, **Source Document No.**, **Source Entry No.**, **Source Journal Template**, **Source Journal Batch**, **Source Journal Line No.** | What the payment pays, when the registration named it: a purchase invoice, a vendor or customer ledger entry, a vendor, a payment journal line, a G/L account or a bank account. |
+| **Source Type**, **Source No.**, **Source Document No.**, **Source Entry No.**, **Source Journal Template**, **Source Journal Batch**, **Source Journal Line No.** | What the payment pays, when the registration named it: a purchase invoice, a vendor or employee ledger entry, a payment journal line, a vendor, a customer, an employee, a G/L account or a bank account. |
 | **Document No.**, **Posting Date**, **Posted**, **Posted At**, **Journal Template Name**, **Journal Batch Name**, **Journal Line No.** | For posting in Business Central. Bifröst does not post, so these are blank. |
 
 ## Payment Charges

@@ -38,6 +38,31 @@ Yfirfarðu niðurstöðuna á síðunni **Skjöl á innleið**. Opnaðu skjalið
 
 ![Skjöl á innleið með nýja skjalinu og yfirliti yfir aðalviðhengi og stuðningsviðhengi.](/img/guides/is-is/incoming-documents-list.png)
 
+## Skoða niðurstöðuna áður en nokkuð er stofnað {#check-the-result-before-you-create-anything}
+
+Biddu aðstoðarmanninn að forskoða móttekið skjal áður en það er unnið. Forskoðunin les aðalviðhengið og keyrir sömu vörpun og vinnslan, sýnir hvað yrði stofnað og afturkallar síðan allt. Hvorki skjal né færslulína verður til og móttekna skjalið og skilaboð þess breytast ekki.
+
+:::tip[Dæmi um fyrirmæli]
+„Forskoðaðu þetta móttekna skjal. Hvað yrði stofnað og þarf ég að laga eitthvað fyrst?“
+:::
+
+Svarið sýnir:
+
+- hvort hægt sé að vinna skjalið;
+- hausinn og línurnar, til dæmis lánardrottin, dagsetningar, samtölur, reikninga eða vörur og víddir;
+- öll vandamál, til dæmis lánardrottin eða vöru sem fannst ekki eða samtölu sem er önnur en í skránni. Þetta eru sömu skilaboð og vinnslan gæfi. Samþykki sem vantar, eða takmörkun á skjalinu, kemur fremst.
+
+Leiðréttu uppsetninguna eða skjalið og biddu aftur um forskoðun þar til hún sýnir að hægt sé að vinna skjalið. Viðvörun stöðvar ekki vinnsluna, en lestu hana fyrst. Þegar lánardrottinn eða vara finnst ekki sýnir aðstoðarmaðurinn samt önnur gildi sem lesin voru úr skránni, en engar víddir.
+
+Hafðu þessi takmörk í huga:
+
+- Þú þarft sömu heimildir og til að vinna skjalið.
+- Ekki er hægt að forskoða vörpun sem vistar gögn sjálf.
+- Forskoðunin getur ekki tekið tvennt til baka: skjalanúmer getur farið forgörðum ef númeraröðin leyfir göt og sérsniðin vörpun getur hafa kallað á ytri þjónustu.
+- Ekki er hægt að keyra forskoðunina í keðjuskrefi sem tilheyrir hópi skrefa sem vistast saman; sjá [Vista samhæf skref saman](/help/orchestrator/playbook-steps/#commit-after-step).
+- Skjali án gagnaskiptagerðar, eða skjali sem er bókað eða þegar tengt við annað skjal, er hafnað og þá fæst enginn listi yfir vandamál.
+- Þegar skráin gefur af sér nokkur skjöl er aðeins það fyrsta sýnt, ásamt viðvörun sem gefur fjöldann.
+
 ## Breyta skjalinu í innkaupaskjal {#turn-the-document-into-a-purchase-document}
 
 Áður en þú biður aðstoðarmanninn að vinna skjalið skaltu athuga uppsetninguna sem hann byggir á:

@@ -13,7 +13,7 @@ Allir reitir í eftirfarandi tillögu eru **CONFIRMED**.
 
 | Gildi | Hver á það | Hver hjá viðskiptavininum | Hvað á að biðja um | Síða útgefanda / skráð heimild |
 | --- | --- | --- | --- | --- |
-| **CONFIRMED:** Slóð MCP-þjóns Bifröst | **CONFIRMED:** Bifröst-þjónustan sem tengir aðstoðarmann viðskiptavinarins | **CONFIRMED:** Kerfisstjóri Business Central | **CONFIRMED:** Slóð þjónsins sem birtist í skrefi 5 í uppsetningarleiðsögninni. Spyrðu ráðgjafann þinn ef hana vantar eða hún virðist röng. | **CONFIRMED:** [Tengingarleiðbeiningar Bifröst](https://docs.bifrost.origo.is/is-is/setup/consent/#what-you-get-from-the-setup-wizard) |
+| **CONFIRMED:** Slóð MCP-þjóns Bifröst | **CONFIRMED:** Bifröst-þjónustan sem tengir aðstoðarmann viðskiptavinarins | **CONFIRMED:** Kerfisstjóri Business Central | **CONFIRMED:** Slóð þjónsins sem birtist í skrefi 5 í uppsetningarleiðsögninni. Spyrðu ráðgjafann þinn ef hana vantar eða hún virðist röng. | **CONFIRMED:** [Tengingarleiðbeiningar Bifröst](https://docs.bifrost.origo.is/is-is/setup/#consent) |
 | **CONFIRMED:** Samþykki stofnunar fyrir Origo Bifrost | **CONFIRMED:** Microsoft Entra-stofnun viðskiptavinarins | **CONFIRMED:** Global Administrator eða Application Administrator | **CONFIRMED:** Fara yfir og samþykkja heimildir með Opna heimildasíðu í skrefi 5 í uppsetningarleiðsögninni. Biddu um að samþykkið sé veitt, ekki um auðkenni stjórnandans. | **CONFIRMED:** [Microsoft: grant tenant-wide admin consent](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent) |
 | **CONFIRMED:** Biðja um Tengingu (Heiti umhverfis, Kenni fyrirtækis og Entra leigjandakenni) | **CONFIRMED:** Valið Business Central-umhverfi og fyrirtæki viðskiptavinarins | **CONFIRMED:** Kerfisstjóri Business Central | **CONFIRMED:** Textann Biðja um Tengingu úr hlutanum Umhverfi á Uppsetningu Bifröst fyrir hvert fyrirtæki sem notandinn á að vinna í. Afritaðu tilbúna textann í stað þess að búa til kennin. | **CONFIRMED:** Búið til í Business Central; [hjálp fyrir Uppsetningu Bifröst](https://docs.bifrost.origo.is/is-is/help/foundation/bifrost-setup/) |
 
@@ -45,7 +45,7 @@ Heimildir: [hlutverk við uppsetningu](../../../i18n/is-IS/docusaurus-plugin-con
 | `tryFirst_is` | CONFIRMED | Hver er ég í Business Central? |
 | `examples_is.everyday` | CONFIRMED | Hvaða viðskiptamenn eiga hæstu gjaldfallnu stöðuna? |
 | `examples_is.advanced` | CONFIRMED | Hvaða sölupantanir eru komnar fram yfir afhendingardag? Flokkaðu þær eftir viðskiptamanni, með útistandandi upphæð. |
-| `scenario_is` | CONFIRMED | Spurðu aðstoðarmanninn um gögn í Business Central og undirbúðu vinnu innan þinna eigin heimilda. |
+| `scenario_is` | CONFIRMED | Spurðu aðstoðarmanninn um gögn í Business Central og undirbúðu vinnu innan þeirra marka sem kerfisstjórinn setur. |
 
 Heimildir: [fyrsta spurning](../../../i18n/is-IS/docusaurus-plugin-content-docs-setup/current/users/first-question.md), [birt dæmi](../../../i18n/is-IS/docusaurus-plugin-content-docs-try-it-out/current/index.md#what-to-ask-first) og [yfirlit Foundation](../../../i18n/is-IS/docusaurus-plugin-content-docs-foundation/current/index.md). Hámark: 120 stafir fyrir `tryFirst_is` og hvort dæmi, 160 fyrir `scenario_is`.
 

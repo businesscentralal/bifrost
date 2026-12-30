@@ -16,13 +16,20 @@ Central. Opnaðu síðuna frá [Uppsetningu Bifröst viðhengja](/help/attachmen
 | **Virk** | Hvort hægt sé að nota tenginguna. |
 
 Opnaðu línu til að viðhalda henni á [tengingarspjaldinu](/help/attachments/storage-card/). Skráðu
-skráareikning með **Leiðsagnarforriti geymsluuppsetningar** á uppsetningarsíðu viðhengja áður en hann er valinn.
+skráareikning með **Uppsetningarleiðsögn geymslu** á uppsetningarsíðu viðhengja áður en hann er valinn.
 
-## Uppsetningarleiðsögn viðhengja
+## Eyða tengingu eða breyta kóða hennar {#delete-a-connection-or-change-its-code}
+
+Ekki er hægt að eyða tengingu sem viðhengi geyma innihald sitt í og ekki er hægt að breyta reitnum
+**Kóði** á henni. Í skilaboðunum kemur fram hve mörg viðhengi nota tenginguna. Biddu aðstoðarmanninn fyrst að endurheimta
+þau viðhengi, en þá færist innihald þeirra aftur í Business Central, eða eyddu þeim. Ef tengingin er óvirk
+skaltu virkja hana áður en viðhengin eru endurheimt.
+
+## Uppsetningarleiðsögn viðhengja {#attachments-setup-wizard}
 
 Uppsetningarleiðsögn viðhengja opnar einnig þessa hjálp. Hún kannar hvort HTTP-beiðnir séu virkar
 fyrir viðbótina. Ef þær eru óvirkar, veldu **Virkja HTTP-biðlarabeiðnir** ef heimildir leyfa, eða biddu
-stjórnanda að virkja þær í **Stillingum viðbótar**. Veldu **Staðfesta** eftir breytingu, haltu áfram og ljúktu.
+kerfisstjóra að virkja þær í **Stillingum viðbótar**. Veldu **Staðfesta** eftir breytingu, haltu áfram og ljúktu.
 
 Leiðsögnin stofnar hvorki skráareikning né geymslutengingu. Farðu aftur í uppsetningu viðhengja til að
 stilla hvort tveggja og prófa tenginguna.

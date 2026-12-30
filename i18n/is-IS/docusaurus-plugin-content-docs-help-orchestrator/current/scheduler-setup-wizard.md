@@ -9,7 +9,7 @@ Aðstoðaða uppsetningin **Uppsetning Bifröst stjórnanda** gerir Bifröst stj
 eftirlit með verkum. Hún er í fjórum skrefum: stutt kynning, að leyfa HTTP-beiðnir fyrir forritið, að ræsa
 stjórnunarvinnsluraðafærsluna sem Bifröst stjórnandi byggir á, og staðfesting.
 
-Ræstu hana af listanum **Aðstoðuð uppsetning**. Þegar henni hefur verið lokið opnast hún á síðasta
+Ræstu hana af listanum **Uppsetning með hjálp**. Þegar henni hefur verið lokið opnast hún á síðasta
 skrefinu. Ef [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/) hefur þegar leyft
 HTTP-beiðnir fyrir Bifröst-forritin sýnir skref 2 þær sem virkar.
 

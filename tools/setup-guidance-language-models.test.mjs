@@ -69,9 +69,21 @@ test('confirmed language-models packet is complete in both locales and published
     assert.ok(page.includes(packet.match(/```text\n[\s\S]*?\n```/)[0]), 'copyable kick-off must match confirmation');
     const prompts = packet.match(/^[123]\. .*$/gm);
     assert.equal(prompts.length, 3);
-    assert.ok(page.trimEnd().endsWith(prompts.join('\n')), 'three confirmed prompts must end the page');
-    const shared = packet.split('\n\n').find(paragraph => paragraph.startsWith(lang === 'en' ? 'For providers other than Copilot' : 'Fyrir aðrar veitur en Copilot'));
-    assert.ok(page.includes(shared.split(' [Source]')[0]), 'shared key and endpoint instructions must be preserved');
+    // The Icelandic page writes the prompts in Icelandic quotation marks („ “), the packet in English ones.
+    // Apart from the marks, the page must still end with the three confirmed prompts, in order.
+    const plain = (text) => text.replace(/[„“”]/g, '"');
+    assert.ok(plain(page.trimEnd()).endsWith(plain(prompts.join('\n'))), 'three confirmed prompts must end the page');
+    // The Icelandic page names the two key actions by their captions in Business Central (Setja inn …),
+    // where the packet says Skrá …. Apart from those two captions the paragraph is published word for word.
+    const captions = lang === 'is'
+      ? [['Skrá sameiginlegan API-lykil', 'Setja inn sameiginlegan API-lykil'], ['Skrá persónulegan API-lykil', 'Setja inn persónulegan API-lykil']]
+      : [];
+    let shared = packet.split('\n\n').find(paragraph => paragraph.startsWith(lang === 'en' ? 'For providers other than Copilot' : 'Fyrir aðrar veitur en Copilot')).split(' [Source]')[0];
+    for (const [from, to] of captions) {
+      assert.ok(shared.includes(from), locale + ': packet no longer says ' + from);
+      shared = shared.replace(from, to);
+    }
+    assert.ok(page.includes(shared), 'shared key and endpoint instructions must be preserved');
   }
 });
 

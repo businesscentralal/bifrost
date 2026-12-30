@@ -97,6 +97,8 @@ For each successfully delivered notification, Business Central records a sent no
 
 Preparing the draft saves it in the outbox; it does not send it. The email scenario determines which configured account the draft uses. If there is no suitable account, ask the administrator to correct the email setup.
 
+With Bifröst Orchestrator, an assistant or a playbook can also send a draft. For whom it does so, see [Who may have Bifröst send a draft](/orchestrator/usage/reports-by-email/#who-may-send-a-draft).
+
 If preparation appears to fail or times out, check the outbox before asking for the same draft again. Repeating a request can create another draft.
 
 ## Related guidance

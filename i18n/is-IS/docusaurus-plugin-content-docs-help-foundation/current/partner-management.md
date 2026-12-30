@@ -4,8 +4,8 @@ title: "Umsjón samstarfsaðila Bifröst"
 ---
 
 Á síðunni **Umsjón samstarfsaðila Bifröst** býður söluaðili samstarfsaðilum og heldur utan um þá. Hún
-opnast með **Umsjón samstarfsaðila** á síðunni [Uppsetning Bifröst](/help/foundation/bifrost-setup/) og
-krefst hlutverks söluaðila og leyfisstjórnunarheimildar.
+opnast með **Umsjón samstarfsaðila** á síðunni [Uppsetning Bifröst](/help/foundation/bifrost-setup/) eða
+á síðunni [Bifröst](/help/foundation/bifrost/) og krefst hlutverks söluaðila og leyfisstjórnunarheimildar.
 
 ## Dálkar
 

@@ -5,10 +5,10 @@ sidebar_position: 1
 ---
 
 **Uppsetning birgða** kveikir og slekkur á sviðum Bifröst birgða fyrir þetta fyrirtæki. Síðan er fyrir
-kerfisstjórann sem ákveður hvaða birgðaverk aðstoð og samþættingar mega vinna hér.
+kerfisstjórann sem ákveður hvaða birgðaverk aðstoðarmenn og samþættingar mega vinna hér.
 
-Leitaðu að **Uppsetning birgða** í Business Central, eða opnaðu síðuna úr lista uppsettra forrita á
-[Uppsetning Bifröst](/help/foundation/bifrost-setup/). Ein uppsetningarfærsla er til fyrir hvert
+Opnaðu hana á [síðunni **Bifröst**](/help/foundation/bifrost/), með hnappnum **Uppsetning** í valmyndastikunni eða
+úr **Tengt**. Síðan finnst ekki í leitinni. Ein uppsetningarfærsla er til fyrir hvert
 fyrirtæki; hún er stofnuð þegar forritið er sett upp, þegar nýtt fyrirtæki er stofnað, eða í fyrsta sinn
 sem síðan er opnuð.
 
@@ -16,18 +16,18 @@ sem síðan er opnuð.
 
 Hver reitur kveikir eða slekkur á einu sviði. **Slökkt er á öllum sviðum sjálfgefið**, og fyrirtæki án
 uppsetningarfærslu telst vera með slökkt á öllum sviðum. Þegar slökkt er á sviði eru aðgerðir þess ekki
-listaðar fyrir aðstoð í þessu fyrirtæki. Rofinn breytir aðeins þeim lista: aðgerð sem er kölluð er aldrei
+listaðar fyrir aðstoðarmann í þessu fyrirtæki. Rofinn breytir aðeins þeim lista: aðgerð sem er kölluð er aldrei
 hafnað vegna þess að slökkt er á sviðinu, og heimildir þess sem kallar í Business Central gilda áfram.
-Til að aðstoð sjái aðgerðir sviðs skaltu kveikja á því hér, eða nota
+Til að aðstoðarmaður sjái aðgerðir sviðs skaltu kveikja á því hér, eða nota
 [Tillögu að uppsetningu](#suggest-setup).
 
 Reitirnir birtast í þessari röð:
 
 | Reitur | Kveikir eða slekkur á |
 | --- | --- |
-| **Eiginleikar** | Lestri vörueiginda, eigindagildum á vörum og skilgreiningu nýrra eiginda. |
-| **Flutningspantanir** | Stofnun, losun, enduropnun, forskoðun og bókun flutningspantana og tölfræði þeirra. |
-| **Samsetning** | Stofnun, endurnýjun, losun, enduropnun, forskoðun og bókun samsetningarpantana, tölfræði þeirra og afturköllun bókaðra samsetninga. |
+| **Eigindir** | Lestri vörueiginda, eigindagildum á vörum og skilgreiningu nýrra eiginda. |
+| **Flutningspantanir** | Stofnun, útgáfu, enduropnun, forskoðun og bókun flutningspantana og tölfræði þeirra. |
+| **Samsetning** | Stofnun, endurnýjun, útgáfu, enduropnun, forskoðun og bókun samsetningarpantana, tölfræði þeirra og afturköllun bókaðra samsetninga. |
 | **Frátektir** | Lestri, stofnun og afturköllun frátekta, sjálfvirkri frátekt sölulínu og lestri pöntunarrakningarkeðju línu. |
 | **Vörurakning** | Lestri lotu-, rað- og pakkarakningar á línu eða vöru, og eftirstandandi magni á hverja lotu, raðnúmer eða pakka. |
 | **Birgðatalning** | Útreikningi, skráningu, forskoðun og bókun birgðatalningarbóka. |
@@ -76,7 +76,7 @@ eða kostnaðarauka. Til að slökkva á sviði skaltu taka hakið úr reitnum �
 | **Vörurakning** | Að minnsta kosti ein vara notar rakningarkóða. |
 | **Kostnaðarauki** | Að minnsta kosti einn kostnaðarauki er uppsettur. |
 | **Birgðatímabil** | Að minnsta kosti eitt birgðatímabil er uppsett. |
-| **Eiginleikar**, **Frátektir**, **Birgðatalning**, **Kostnaður**, **Endurflokkun**, **Vörujöfnun**, **Vöruverð**, **Vörutilvísun**, **Framboð**, **Vöruskipti**, **Vöruflokkur**, **Innkaupaskil**, **Vörulistavörur** og **Áætlun** | Fyrirtækið á að minnsta kosti eina vöru. |
+| **Eigindir**, **Frátektir**, **Birgðatalning**, **Kostnaður**, **Endurflokkun**, **Vörujöfnun**, **Vöruverð**, **Vörutilvísun**, **Framboð**, **Vöruskipti**, **Vöruflokkur**, **Innkaupaskil**, **Vörulistavörur** og **Áætlun** | Fyrirtækið á að minnsta kosti eina vöru. |
 
 Þegar sviði er haldið óvirku segir ástæðan hvað vantar, til dæmis að engin flutningsstaðsetning sé
 uppsett eða að fyrirtækið eigi engar vörur.
@@ -86,8 +86,8 @@ uppsett eða að fyrirtækið eigi engar vörur.
 - Að kveikja á sviði veitir enga heimild. Þau sem kalla þurfa áfram eigin heimildir í Business Central
   og `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst.
 - Bókun flutnings- og samsetningarpantana, bókun eða forskoðun endurflokkunar- og endurmatsbóka,
-  kostnaðarleiðrétting og bókun birgðakostnaðar í fjárhag þurfa auk þess heimildasafnið
-  **Bókunarhlið birgða** (`BIFROST InvPost ori`). Það safn leyfir notanda líka að opna þessa síðu og
+  kostnaðarleiðrétting og bókun birgðakostnaðar í fjárhag þurfa auk þess heimildasamstæðuna
+  **Bókunarhlið birgða** (`BIFROST InvPost ori`). Sú heimildasamstæða leyfir notanda líka að opna þessa síðu og
   breyta henni.
-- Aðstoð getur ekki breytt stillingum þessarar síðu í gegnum almennar gagnaaðgerðir Bifröst; breyttu
+- Aðstoðarmaður getur ekki breytt stillingum þessarar síðu í gegnum almennar gagnaaðgerðir Bifröst; breyttu
   þeim hér.

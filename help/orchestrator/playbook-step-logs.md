@@ -15,12 +15,12 @@ Select a line to see its request and response in the [Selected Step](/help/orche
 | --- | --- |
 | **Step No.** | The step that ran. |
 | **Iteration No.** | The item number when the step iterates over an array; `0` for a single call. |
-| **Step Kind** | Whether the step called an operation (**Message**) or transformed data locally (**Transform**). |
-| **Message Type** | The operation a **Message** step ran. Blank for a **Transform** step. |
+| **Step Kind** | The kind of the step: **Message** called an operation, **Transform** prepared data locally, and **Stop with error** ended the run as failed. A **Wait for Confirmation** step gets a line when the run is confirmed, and no line when the run is rejected or expires. The answer is also on [Playbook Execution Detail](/help/orchestrator/playbook-instance-card/#confirmation-answer). |
+| **Message Type** | The operation a **Message** step ran. Blank for the other kinds of step. |
 | **Status** | The outcome of the step: _Completed_ (green), _Failed_ (red), or _Cancelled_ when an item was skipped because an earlier step failed for it or the iteration limit was reached. |
 | **Duration** | How long the step took. |
 | **Error Text** | The error message, when the step failed. |
-| **Confirmation** | For a step configured to confirm from its preview: the preview count and the count used to confirm, or why confirmation was refused. |
+| **Confirmation** | For a step configured to confirm from its preview: the preview count and the count used to confirm, or why confirmation was refused. For a **Wait for Confirmation** step: who confirmed the run, when, and who started it. |
 
 ## Actions
 
@@ -33,4 +33,4 @@ Select a line to see its request and response in the [Selected Step](/help/orche
 ## Common tasks
 
 - **Find the cause of a failure:** look for the first red line, read **Error Text**, then compare the request in the **Selected Step** FactBox with what the operation or transform expects.
-- **Review a confirmation:** read **Confirmation** alongside **Status** and **Error Text**. The note records the count used to confirm; the status shows whether the step completed successfully.
+- **Review a confirmation:** read **Confirmation** alongside **Status** and **Error Text**. For a step that confirms from its preview, the note records the count used to confirm; the status shows whether the step completed successfully.

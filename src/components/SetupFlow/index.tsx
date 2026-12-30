@@ -29,7 +29,7 @@ function getSteps(): Step[] {
     {
       n: 1,
       title: translate({id: 'setupFlow.step1.title', message: 'Get the app'}),
-      to: '/setup/get-the-app/',
+      to: '/setup/#get-the-app',
       what: translate({id: 'setupFlow.step1.what', message: 'Install Bifröst Foundation and the Bifröst apps you want.'}),
       where: ['bc'],
       who: translate({id: 'setupFlow.step1.who', message: 'A Business Central user with D365 EXTENSION MGT or SUPER'}),
@@ -37,7 +37,7 @@ function getSteps(): Step[] {
     {
       n: 2,
       title: translate({id: 'setupFlow.step2.title', message: 'Set up Business Central'}),
-      to: '/setup/business-central/',
+      to: '/setup/#business-central',
       what: translate({
         id: 'setupFlow.step2.what',
         message: 'Run the setup wizard once per company, and give people and apps permission.',
@@ -52,7 +52,7 @@ function getSteps(): Step[] {
     {
       n: 3,
       title: translate({id: 'setupFlow.step3.title', message: 'Consent once'}),
-      to: '/setup/consent/',
+      to: '/setup/#consent',
       what: translate({
         id: 'setupFlow.step3.what',
         message: 'Give the Bifröst MCP server consent once, so assistants can sign your users in.',
@@ -66,7 +66,7 @@ function getSteps(): Step[] {
     {
       n: 4,
       title: translate({id: 'setupFlow.step4.title', message: 'Set up your data'}),
-      to: '/setup/data-setup/',
+      to: '/setup/#data-setup',
       what: translate({
         id: 'setupFlow.step4.what',
         message: 'Choose which fields agents should not get, and how long logs are kept.',
@@ -80,7 +80,7 @@ function getSteps(): Step[] {
     {
       n: 5,
       title: translate({id: 'setupFlow.step5.title', message: 'Check it and invite your users'}),
-      to: '/setup/first-call/',
+      to: '/setup/#first-call',
       what: translate({
         id: 'setupFlow.step5.what',
         message: 'Connect yourself first and ask one question, then send your users their part of the setup.',

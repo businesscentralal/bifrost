@@ -9,8 +9,9 @@ The **Bifrost notes** page is your notification inbox. It shows all notification
 
 | Field | Description |
 | --- | --- |
-| **Subject** | The notification title. |
+| **Recipient User ID** | Who receives the notification. |
 | **Sender User ID** | Who sent the notification. |
+| **Subject** | The notification title. |
 | **Notification Type** | The category (e.g., New Record, Approval, Overdue). |
 | **Is Read** | Whether you have read this notification. |
 | **Created At** | When the notification was created. |
@@ -21,7 +22,7 @@ The **Bifrost notes** page is your notification inbox. It shows all notification
 | --- | --- |
 | **Mark as Read** | Marks selected notifications as read. |
 | **Mark as Unread** | Marks selected notifications as unread. |
-| **Navigate** | Opens the related business record linked to the notification. |
+| **Show Related Record** | Opens the related business record linked to the notification. |
 
 ## See Also
 

@@ -37,8 +37,6 @@ Stjórnunarvinnsluröðin fylgist með þeim færslum sem þú bætir við. Aðr
 
 ![Spjald vinnsluraðafærslu með aðgerðinni til að bæta við Bifröst stjórnandann](/img/guides/is-is/orchestrator-job-queue-supervision-entry-card.png)
 
-![Spjald vinnsluraðarafærslu með áætlun, endurprófunarreglu og tilkynningum](/img/guides/is-is/orchestrator-job-queue-supervision-scheduled-entry.png)
-
 ## Endurnýta keyrsluáætlun
 
 1. Á uppsetningarsíðu stjórnandans skaltu velja **Endurtekningarsniðmát** og stofna sniðmát með kóða og lýsingu sem segir til hvers það er.
@@ -69,9 +67,9 @@ Sniðmátið geymir endurnýtanlega áætlun, ekki afrit af verkinu. Sjá reitin
 
 2. Veldu **Gerð tilkynningar** og, þegar þess er krafist, **Viðtakandi tilkynningar**. Yfirfarðu viðtakandann: þangað fara upplýsingar um verkið.
 3. Opnaðu **Aðgerðaskrá** til að skoða aðgerðir stjórnandans, ef virkniskráning er virk. Opnaðu **Vinnsluraðarafærsla** til að skoða stöðu verksins og villuupplýsingar þess.
-4. Leystu orsök villunnar áður en þú reynir aftur. **Endurtímasetja** fjarlægir núverandi vinnsluraðafærslu svo stjórnandinn stofni hana aftur í næstu yfirferð. **Áætla núna** endurstofnar hana til keyrslu strax. Hvorug aðgerðin er tiltæk meðan færslan er lokuð.
+4. Leystu orsök villunnar áður en þú reynir aftur. **Endurtímasetja** fjarlægir núverandi vinnsluraðafærslu svo stjórnandinn stofni hana aftur í næstu yfirferð þegar **Fyrsti tími til keyrslu** er kominn. **Áætla núna** fjarlægir núverandi vinnsluraðafærslu og tímasetur nýja strax ef **Fyrsti tími til keyrslu** er kominn; annars bíður stjórnunarvinnslan þar til sá tími kemur. Hvorug aðgerðin er tiltæk meðan færslan er lokuð.
 5. Veldu **Keyra einu sinni (forgrunni)** aðeins þegar þú ætlar að keyra verkið strax. Aðgerðin keyrir afrit einu sinni og getur breytt viðskiptagögnum.
 
-**Endurræsa vinnsluröð** á uppsetningarsíðunni endurræsir stjórnunarvinnsluröðina; hún endurtímasetur ekki eitt tiltekið verk. Tölvupóstur og Telegram þurfa sérstaka uppsetningu. Haltu áfram í [tilkynningar og auðkenni](./notifications-and-credentials.md).
+**Endurræsa vinnsluröð** á uppsetningarsíðunni endurræsir stjórnunarvinnsluröðina; hún endurtímasetur ekki eitt tiltekið verk. Tölvupóstur og Telegram þurfa sérstaka uppsetningu. Haltu áfram í [skýrsluforstillingar og tilkynningar](./notifications-and-credentials.md).
 
 Næst: [búa til og keyra keðjur](./playbooks.md) og nota sama eftirlit til að skoða tímasettar keyrslur þeirra.

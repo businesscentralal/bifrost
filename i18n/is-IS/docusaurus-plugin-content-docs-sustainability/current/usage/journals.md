@@ -7,7 +7,7 @@ description: "Undirbúðu sjálfbærnifærslubókarlínur, athugaðu og forskoð
 
 # Sjálfbærnifærslubækur
 
-Hér lærir þú að undirbúa losun til bókunar, yfirfara væntanlegar færslur og staðfesta niðurstöðuna í Business Central. Aðstoðarmaðurinn vinnur með stöðluðu sjálfbærnifærslubókina. Þú yfirferður sömu keyrslu á síðunni **Færslubók fyrir sjálfbærni**. Ljúktu fyrst við [uppsetningu og úthlutun heimilda](../index.md#before-you-start) og undirbúðu [reikninga og flokka](./emissions-and-goals.md#maintain-categories-and-accounts).
+Hér lærir þú að undirbúa losun til bókunar, yfirfara væntanlegar færslur og staðfesta niðurstöðuna í Business Central. Aðstoðarmaðurinn vinnur með stöðluðu sjálfbærnifærslubókina. Þú ferð yfir sömu keyrslu á síðunni **Færslubók fyrir sjálfbærni**. Ljúktu fyrst við [uppsetningu og úthlutun heimilda](../index.md#before-you-start) og undirbúðu [reikninga og flokka](./emissions-and-goals.md#maintain-categories-and-accounts).
 
 ## Undirbúðu keyrsluna {#prepare-the-batch}
 
@@ -30,6 +30,12 @@ Hér lærir þú að undirbúa losun til bókunar, yfirfara væntanlegar færslu
 ![Óbókuð dæmilína í færslubók fyrir sjálfbærni](/img/guides/is-is/sustainability-journals-journal.png)
 
 Ef sömu línum er bætt við aftur verða til fleiri línur. Ef svar berst ekki skaltu skoða keyrsluna áður en þú biður um að bæta línunum við aftur.
+
+### Bæta við mörgum línum úr vistaðri skrá {#add-many-lines-from-a-staged-file}
+
+Þegar línurnar eru margar getur samþættingin sent vistaða JSON-skrá í stað línanna sjálfra. Hver færsla tilgreinir reitina sem hún setur á línuna, þar á meðal reiti eins og tegund skjals og viðbótarreiti. Bókunardagur og reikningur eru nauðsynlegir. Eins og í stökum línum inniheldur færsla annaðhvort gildi fyrir losun, vatn eða úrgang eða inntak fyrir formúlu, aldrei hvort tveggja. Víddir í færslu koma í stað sjálfgefinna vídda reikningsins.
+
+Allar færslur eru athugaðar áður en nokkru er bætt við. Ef einni færslu er hafnað er engu bætt við, svarið nefnir færsluna og reitinn og skráin er geymd. Eftir kall sem tekst er skránni eytt, svo hún getur ekki bætt sömu línunum við tvisvar. Einnig má skila línunum sem bætt var við sem vistaðri skrá.
 
 ## Athugaðu og leiðréttu {#check-and-correct}
 
@@ -60,7 +66,7 @@ Forskoðunin notar bókunarvinnslu Business Central án þess að vista færslur
 
 ## Staðfestu bókun og yfirfarðu færslur {#confirm-posting-and-review-the-ledger}
 
-1. Gættu þess að þú hafir sérstaka heimild til að bóka sjálfbærnifærslur. Fullt viðhaldsheimildasett forritsins veitir eitt og sér ekki bókunarheimild.
+1. Gættu þess að þú hafir sérstaka heimild til að bóka sjálfbærnifærslur. Full viðhaldsheimildasamstæða forritsins veitir ein og sér ekki bókunarheimild.
 2. Biddu aðstoðarmanninn um að bóka keyrsluna sem þú yfirfórst og staðfestu línufjöldann úr forskoðuninni.
 
    :::tip[Dæmi um fyrirmæli]

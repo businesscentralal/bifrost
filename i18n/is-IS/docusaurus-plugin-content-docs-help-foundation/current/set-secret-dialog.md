@@ -4,8 +4,8 @@ title: "Skrá leyndarmál"
 ---
 
 Í glugganum **Skrá leyndarmál** skráir þú gildi leyndarmáls fyrir Bifröst-forrit. Hann opnast úr
-[Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/), úr
-[auðkennaskrefi](/help/foundation/wizard-credentials/) leiðsagnarinnar eða af uppsetningarsíðu forrits.
+[Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/) eða af uppsetningarsíðu
+forrits.
 
 | Reitur | Lýsing |
 | --- | --- |
