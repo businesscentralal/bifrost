@@ -98,8 +98,8 @@ hvenær. Skrefin nota þessi gildi eins og hvert annað inntak, svo að sendinga
 3. **Stöðvaðu með villu sem notandinn getur lesið.** Láttu **Næsta skref (misbrestur)** í
    sendingarskrefinu vísa á skrefið **Stöðva með villu**. Skrifaðu **Villutexti** þess fyrir notandann:
    hvaða skjal þetta er, að það sé bókað, að keðjan hafi ekki getað staðfest að það hafi verið sent, og
-   að lesa þurfi **Staða skjalaskipta** áður en nokkur sendir það aftur. Textinn getur nefnt númer
-   skjalsins úr atburðinum og ástæðuna úr svari sendingarskrefsins.
+   að spyrja þurfi netið áður en nokkur sendir það aftur þegar netið svaraði ekki. Textinn getur nefnt
+   númer skjalsins úr atburðinum og ástæðuna úr svari sendingarskrefsins.
 
 **Fyrir innkaupapöntun** býr eitt skref pöntunina til út frá númeri innkaupapöntunarinnar. Það þarf
 **Kennitala fyrirtækis** og lands- og svæðiskóðann í **Fyrirtækjaupplýsingum**, kennitölu
@@ -186,8 +186,8 @@ er sendingunni hafnað.
 
 - **Skjalið er áfram bókað.** Business Central bókar skjalið áður en atburðurinn kemur, svo að villa
   frá keðjunni afturkallar ekki bókunina, og það sem aðrir valkostir forstillingarinnar voru búnir að
-  senda er áfram sent. Þegar sendingarskrefið tókst ekki er skjalið ekki merkt sem sent og hægt er að
-  senda það aftur.
+  senda er áfram sent. Þegar sendingarskrefið tókst ekki er skjalið ekki merkt sem sent. Hægt er að
+  senda það aftur þegar netið hafnaði því. Þegar netið svaraði ekki skaltu spyrja netið fyrst.
 - **Mörg skjöl í einni sendingu.** Hvert skjal gefur einn atburð. Þegar lína sem keyrir strax stöðvar
   sendinguna er engin keðja ræst fyrir skjölin sem eftir eru í þeirri sendingu.
 - **Notaðu Strax þegar notandinn þarf að vita undir eins** að skjal fór ekki út, og hafðu keðjuna
@@ -223,8 +223,8 @@ Meira um kostina tvo er í
   **Atburðaskrá vinnsluraðar** opna bakgrunnskeyrslur línunnar.
 - **Í [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/):** hver keyrsla með skrefum sínum,
   líka eftir villu.
-- **Á bókaða sölureikningnum eða kreditreikningnum:** **Staða skjalaskipta**. Á bókuðum sölureikningi
-  birtist reiturinn eftir að reikningurinn hefur verið sendur. Hvar hann er og hvað gildin merkja er
+- **Á bókaða sölureikningnum eða kreditreikningnum:** **Staða skjalaskipta**. Á báðum
+  birtist reiturinn eftir að skjalið hefur verið sent. Hvar hann er og hvað gildin merkja er
   skýrt í [Fylgjast með stöðunni](./send-invoices.md#follow-the-status).
 
 Spyrðu aðstoðarmanninn hvernig keyrslur línunnar gengu.
@@ -241,8 +241,8 @@ Til að senda aftur:
   Atburðurinn ræsir keðjuna aftur.
 - **Bakgrunnskeyrsla sem mistókst:** þú getur líka endurræst vinnsluraðarfærslu hennar. Þá keyrir öll
   keðjan aftur frá fyrsta skrefi, sem notandinn sem endurræsir hana.
-- **Þegar netið svaraði ekki:** lestu stöðu skjalsins, eða spyrðu netið, áður en þú sendir aftur, svo
-  að sami reikningur fari ekki út tvisvar.
+- **Þegar netið svaraði ekki:** spyrðu netið hvort það tók við skjalinu og sendu aðeins aftur ef svo
+  er ekki. Bókaða skjalið er þá ekki merkt sem sent, jafnvel þótt netið hafi tekið við því.
 
 ## Það sem getur farið úrskeiðis {#what-can-go-wrong}
 

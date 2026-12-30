@@ -95,9 +95,9 @@ exactly the document the user sent.
    through one network. See [Two ways to send](./send-with-playbook.md#two-ways-to-send).
 3. **Stop with an error the user can read.** Set **Next Step No. (Failure)** of the send step to a
    **Stop with error** step. Write its **Error Text** for the user: which document, that it is posted,
-   that the playbook could not confirm that it was sent, and that **Document Exchange Status** must be
-   read before anyone sends it again. The text can name the document number from the event and the
-   reason from the answer of the send step.
+   that the playbook could not confirm that it was sent, and that the network must be asked before
+   anyone sends it again when the network did not answer. The text can name the document number from
+   the event and the reason from the answer of the send step.
 
 **For a purchase order,** one step creates the order from the number of the purchase order. It needs
 the **Registration No.** and the **Country/Region Code** on **Company Information**, the registration
@@ -182,8 +182,8 @@ refused.
 
 - **The document stays posted.** Business Central posts the document before the event comes, so an
   error from the playbook does not undo the posting, and what the other choices of the profile already
-  sent stays sent. When the send step did not succeed, the document is not marked as sent and can be
-  sent again.
+  sent stays sent. When the send step did not succeed, the document is not marked as sent. It can be
+  sent again when the network refused it. When the network did not answer, ask the network first.
 - **Several documents in one send.** Each document gives one event. When a line that runs at once stops,
   no playbook is started for the remaining documents of that send.
 - **Use Sync when the user must know at once** that a document did not go out, and keep the playbook
@@ -218,8 +218,8 @@ More about the two choices is in
   background runs of the line.
 - **In the [Playbook Execution Log](/help/orchestrator/playbook-instances/):** each run with its steps,
   also after an error.
-- **On the posted sales invoice or credit memo:** **Document Exchange Status**. On a posted sales
-  invoice the field appears after the invoice has been sent. Where to find it and what the values mean
+- **On the posted sales invoice or credit memo:** **Document Exchange Status**. On both,
+  the field appears after the document has been sent. Where to find it and what the values mean
   is explained in [Follow the status](./send-invoices.md#follow-the-status).
 
 Ask your assistant how the runs of the line went.
@@ -236,8 +236,9 @@ To send again:
   The event starts the playbook again.
 - **A background run that failed:** you can also restart its job queue entry. The whole playbook then
   runs again from its first step, as the user who restarts it.
-- **When the network did not answer:** read the status of the document, or ask the network, before you
-  send again, so that the same invoice does not go out twice.
+- **When the network did not answer:** ask the network whether it received the document, and send
+  again only if it did not. The posted document is not marked as sent in this case, even if the network
+  received it.
 
 ## What can go wrong {#what-can-go-wrong}
 
