@@ -14,7 +14,7 @@ Settu upp [mállíkan](/language-models/usage/model-setup/). Úthlutaðu `BIFROS
 
 ## Velja rétt mörk {#choose-the-right-limit}
 
-**Uppsetning mállíkananotkunar** stýrir þjöppun skráðrar notkunar. Þar er ekki stillt kostnaðarhámark eða kvóti á token.
+**Uppsetning mállíkananotkunar** stýrir því hvort köll eru skráð og hvernig skráð notkun er þjöppuð. Sjálfgefið er slökkt á skráningu: kveiktu á **Skrá notkun mállíkana** til að skrá ný köll. Þar er ekki stillt kostnaðarhámark eða kvóti á token.
 
 - Á mállíkanaspjaldinu takmarkar **Hámarksfjöldi tákna** lengd svars og **Samhengistákn** ráða hversu mikið af samtalinu má senda líkaninu. Skoðaðu reiti hvers veitanda í [hjálp spjaldsins](/help/language-models/bifrost-lang-model-card/).
 - Fyrir verkferli sem biður mállíkan að fletta upp gögnum eru hámörk og sjálfgefin gildi fyrir verkfæraköll, umferðir, stærð niðurstaðna og keyrslutíma í **Uppsetningu Bifröst mállíkana**. Umferð er beiðni til líkanaveitandans. Sjálfgefin gildi gilda þegar verkferlið velur ekki mörk og mega ekki fara yfir hámörk fyrirtækisins. Sjá [hjálp uppsetningarinnar](/help/language-models/language-models-setup/).
@@ -23,7 +23,7 @@ Settu upp [mállíkan](/language-models/usage/model-setup/). Úthlutaðu `BIFROS
 
 ## Lesa notkunarskrána {#read-the-usage-log}
 
-1. Opnaðu mállíkanaspjald og veldu **Notkunarskrá** til að sjá köll þess, eða leitaðu að **Notkunarskrá mállíkana** til að skoða sögu fyrirtækisins.
+1. Opnaðu mállíkanaspjald og veldu **Notkunarskrá** til að sjá köll þess. Til að skoða sögu fyrirtækisins skaltu opna [síðuna **Bifröst**](/help/foundation/bifrost/) og velja **Forrit** og síðan **Notkunarskrá mállíkana**. Notkunarsíðurnar finnast ekki í leitinni og á síðunni **Bifröst** birtist hver þessara aðgerða aðeins þeim notendum sem geta notað síðuna sem hún opnar.
 2. Síaðu eftir dagsetningu, mállíkani, notanda eða uppruna kalls. Athugaðu hvort kallið tókst og skoðaðu villuupplýsingar áður en þú túlkar fjölda token.
 
    :::tip[Dæmi um fyrirmæli]
@@ -58,7 +58,7 @@ Notkunarfærslur geyma upplýsingar um köll en ekki kvaðningar, svör, skráai
 
 Þjöppun kemur í stað eldri nákvæmra kallfærslna með dagsamtölum. Ákveddu hversu nákvæma sögu fyrirtækið þarf áður en þú keyrir hana.
 
-1. Veldu **Uppsetning þjöppunar** á **Notkunarskrá mállíkana** eða leitaðu að **Uppsetning mállíkananotkunar**.
+1. Veldu **Uppsetning þjöppunar** á **Notkunarskrá mállíkana**, eða veldu **Uppsetning** og síðan **Uppsetning mállíkananotkunar** á síðunni **Bifröst**.
 2. Stilltu **Þjappa eftir daga**. Sjálfgefið gildi er 30 dagar og lágmarkið er einn dagur.
 
    :::tip[Dæmi um fyrirmæli]
