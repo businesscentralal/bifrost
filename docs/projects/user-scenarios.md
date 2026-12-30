@@ -49,7 +49,7 @@ permission sets listed at the end of this page.
 
 ### Steps
 1. Open "Bifrost Setup" from the search bar, choose "Apps" and then "Find Apps", and find "Bifrost Projects" in the list
-2. Search for "Projects Setup" and open the page that belongs to Bifrost Projects (it has the "General", "Domains" and "Field service" groups)
+2. Search for "Bifrost", open the page, and choose "Setup" and then "Projects Setup" (the page has the "General", "Domains" and "Field service" groups)
 3. Verify that "Enabled" is selected
 4. Verify that none of the six switches under "Domains" is selected: "Project operations", "Time sheets", "Time sheet usage", "Field service and van", "Follow-up requests" and "Reports and statistics"
 5. Select all six switches under "Domains"
@@ -156,7 +156,7 @@ permission sets listed at the end of this page.
 2. Ask the assistant: "Stop the visit now."
 3. Ask the assistant: "Complete the visit on project TEST-PROJ task 1000, I drove 42 km, the pump was replaced."
 4. Open the employee's time sheet
-5. Open "Time Sheet Usage Lines"
+5. Open "Time Sheet Usage Lines" under "Tools" on the "Bifrost" page
 
 ### Expected Results
 - Step 1: The assistant confirms that a visit is running, started one hour ago

@@ -8,9 +8,9 @@ sidebar_position: 1
 work with projects in this company, and how field visits record time, travel and mileage. It is for the
 administrator who sets the app up.
 
-Open it on the [**Bifröst** page](/help/foundation/bifrost/), from **Setup** in the menu bar or from **Related**, or search for
-**Projects Setup** in Business Central. Business Central has a standard page with the same name for its own
-project settings; this one has the **General**, **Domains** and **Field service** groups described below. There is one
+Open it on the [**Bifröst** page](/help/foundation/bifrost/), from **Setup** in the menu bar or from **Related**.
+It is not found in search: the **Projects Setup** that Business Central's search finds is the standard page for its own
+project settings. This one has the **General**, **Domains** and **Field service** groups described below. There is one
 setup record per company. It is created when the app is installed, or the first time the page opens.
 
 ![Projects Setup](/img/projects/en-us/projects.png)
