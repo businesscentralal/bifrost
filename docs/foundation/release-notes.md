@@ -21,7 +21,7 @@ This version is not yet available on Microsoft AppSource.
 
 ### Changed
 - **Required vendor invoice and credit memo numbers.** When the purchase setup requires a vendor invoice number, posting a purchase invoice, credit memo, or an order or return order that invoices is refused with a clear message naming the missing **Vendor Invoice No.** or **Vendor Cr. Memo No.** until that field is filled in.
-- **Error text in the request log.** When a call to a service got no response and the app gave no error text, the entry in the **Bifrost Request Log** now says that no response was received from the service and how many seconds passed. Before, the error text was empty.
+- **Error text in the request log.** When a failed call has HTTP status 0, the calling app supplied a service URL and it gave no error text, the entry in the **Bifrost Request Log** now says that no response was received from the service and how many seconds passed. Before, the error text was empty.
 
 ## 28.0.24 — 13 December 2026
 
