@@ -52,7 +52,7 @@ Changing the group does not create a new version of the dashboard and does not c
 
 ## My Bifrost Dashboards {#my-dashboards}
 
-**My Bifrost Dashboards** is your own list of the dashboards you use. Each user has their own list, and a new list is empty. Search for **My Bifrost Dashboards**, or choose it next to **Dashboards** on the [**Bifröst** page](/help/foundation/bifrost/). This help page opens from it as well.
+**My Bifrost Dashboards** is your own list of the dashboards you use. Each user has their own list, and a new list is empty. To open it, search for **My Bifrost Dashboards**. This help page also opens from the page **My Bifrost Dashboards**.
 
 | Action | Description |
 | --- | --- |
