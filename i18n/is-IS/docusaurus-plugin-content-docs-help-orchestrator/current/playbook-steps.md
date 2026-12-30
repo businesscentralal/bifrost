@@ -20,7 +20,7 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Texti staðfestingar** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: skýringin sem birtist undir titlinum. |
 | **Skrár til staðfestingar** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: skrárnar sem eru geymdar með keyrslunni meðan hún bíður, sem slóðir í vinnusvæðinu, aðskildar með kommum. |
 | **Rennur út eftir (klst.)** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: hve lengi keyrslan bíður eftir svari, frá 1 upp í 720 klukkustundir (30 daga). Sjálfgefið er 24. |
-| **Gerð skrefs** | **Skilaboð** kallar á Bifröst-aðgerð. **Umbreyting** undirbýr gögn staðbundið með hlutanum **Reitaumbreytingar** á spjaldinu. **Stöðva með villu** lýkur keyrslunni strax sem misheppnaðri, með textanum í **Villutexti**; ekkert síðara skref keyrir og skref sem þegar hafa keyrt eru ekki afturkölluð. **Bíða eftir staðfestingu** stöðvar keyrsluna þar til sá sem ræsti hana hefur staðfest það sem keðjan undirbjó; sjá [Bíða eftir staðfestingu](#wait-for-confirmation). Ef **Umbreyting**, **Stöðva með villu** eða **Bíða eftir staðfestingu** er valin hreinsast **Skilaboðagerð**. |
+| **Gerð skrefs** | **Skilaboð** kallar á Bifröst-aðgerð. **Umbreyting** undirbýr gögn staðbundið með hlutanum **Reitaumbreytingar** á spjaldinu. **Stöðva með villu** lýkur keyrslunni strax sem misheppnaðri, með textanum í **Villutexti**; ekkert síðara skref keyrir og skref sem þegar hafa keyrt eru ekki afturkölluð. **Bíða eftir staðfestingu** stöðvar keyrsluna þar til manneskja hefur staðfest það sem keðjan undirbjó; sjá [Bíða eftir staðfestingu](#wait-for-confirmation). Ef **Umbreyting**, **Stöðva með villu** eða **Bíða eftir staðfestingu** er valin hreinsast **Skilaboðagerð**. |
 | **Villutexti** | Í skrefinu **Stöðva með villu**: villan sem keyrslunni lýkur með. Textinn getur vísað í beiðnina og í svör fyrri skrefa á sama hátt og sniðmát beiðni. Skrefið kallar ekki á aðgerð. Láttu **Næsta skref (misbrestur)** í skrefi af tegundinni **Athugun** vísa á það, eða settu á það skilyrði af tegundinni **Upphaf**, svo að það keyri aðeins þegar keyrslan á að stöðvast. |
 | **Skilaboðagerð** | Aðgerðin sem skref af gerðinni **Skilaboð** keyrir. Aðgerðirnar sem eru uppsettar í Business Central eru taldar upp á síðunni **Bifröst-skilaboðagerðir**. |
 | **Slóð fylkis til ítrunar** | JSON-slóð að fylki í svari fyrra skrefs. Skrefið keyrir þá einu sinni fyrir hvern hlut. Skildu eftir autt fyrir eitt kall. |
@@ -77,8 +77,9 @@ Til að stöðva keyrslu með stöðuna _Bíður_ skaltu nota **Stöðva keyrslu
 
 ## Bíða eftir staðfestingu {#wait-for-confirmation}
 
-Keðja getur undirbúið verk sitt, stöðvast og haldið fyrst áfram þegar sá sem ræsti hana hefur lesið það
-sem hún undirbjó og staðfest það. Settu slíkt skref á undan skrefunum sem senda, bóka eða eyða.
+Keðja getur undirbúið verk sitt, stöðvast og haldið fyrst áfram þegar manneskja hefur lesið það sem hún
+undirbjó og staðfest það: notandinn sem ræsti keyrsluna eða annar notandi sem hefur fengið heimild til
+þess. Settu slíkt skref á undan skrefunum sem senda, bóka eða eyða.
 
 1. Hafðu skrefin sem lesa og undirbúa fremst.
 2. Bættu við línu með **Gerð skrefs** stillta á **Bíða eftir staðfestingu**. Skrefið kallar ekki á
@@ -124,12 +125,13 @@ ræstu nýja keyrslu.
 
 Opnaðu [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/) og veldu yfirlitið
 **Bíður staðfestingar**. Flokkurinn **Staðfesting** sýnir titilinn, textann og **Rennur út** fyrir valda
-keyrslu. Notandinn sem ræsti keyrsluna sér einnig **Vinnusvæði**: gildin sem keðjan hefur safnað, með
-leyndarmál hulin. **Tilbúnar skrár** sýnir hverja geymda skrá með heiti, efnisgerð, stærð og fjölda
+keyrslu. Notandinn sem ræsti keyrsluna, og notandi sem má staðfesta hana, sjá einnig **Vinnusvæði**:
+gildin sem keðjan hefur safnað, með leyndarmál hulin. **Tilbúnar skrár** sýnir hverja geymda skrá með heiti, efnisgerð, stærð og fjölda
 raða.
 
-Innihald skrár er ekki sýnt á síðu. Notandinn sem ræsti keyrsluna getur beðið aðstoðarmann að lesa
-raðirnar, eina síðu af röðum í einu. Raðir er hægt að lesa úr skrá sem geymir lista af röðum sem JSON.
+Innihald skrár er ekki sýnt á síðu. Aðeins notandinn sem ræsti keyrsluna getur beðið aðstoðarmann að
+lesa raðirnar, eina síðu af röðum í einu. Annar notandi sem staðfestir sér heitið, stærðina og fjölda
+raða. Skrifaðu því það sem sá notandi þarf að vita í **Texti staðfestingar**. Raðir er hægt að lesa úr skrá sem geymir lista af röðum sem JSON.
 Fyrir aðrar skrár fær aðstoðarmaðurinn heitið, gerðina og stærðina.
 
 :::tip[Dæmi um fyrirmæli]
@@ -140,13 +142,25 @@ Fyrir aðrar skrár fær aðstoðarmaðurinn heitið, gerðina og stærðina.
 
 ### Staðfesta eða hafna {#confirm-or-reject}
 
-- **Staðfesta:** aðeins notandinn sem ræsti keyrsluna getur staðfest hana, með **Staðfesta** í
-  keyrsluskránni eða með aðstoðarmanni sem er skráður inn sem sá notandi. Keyrsla úr biðröð eða
-  tímasett keyrsla tilheyrir notandanum sem verkið keyrir sem.
-- **Hafna:** notandinn sem ræsti keyrsluna getur hafnað henni á sömu tvo vegu. Notandi með
-  heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum** getur einnig hafnað henni með **Hafna** í
-  keyrsluskránni. Sá notandi sér titilinn, textann og skráalistann en ekki vinnusvæðið.
-- Aðstoðarmaður sem er skráður inn sem annar notandi fær það svar að keyrslan sé óþekkt eða bíði ekki.
+| Hver | Staðfesta | Hafna | Hvar |
+| --- | --- | --- | --- |
+| Notandinn sem ræsti keyrsluna | Já | Já | Í keyrsluskránni eða með aðstoðarmanni sem er skráður inn sem sá notandi |
+| Annar notandi með heimildasamstæðuna **Bifröst staðfesta tilbúnar keyrslur** | Já | Já | Aðeins í Business Central: í keyrsluskránni eða upplýsingum um keðjukeyrslu |
+| Annar notandi með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum** | Nei | Já | Aðeins í Business Central: í keyrsluskránni eða upplýsingum um keðjukeyrslu |
+
+- Keyrsla úr biðröð eða tímasett keyrsla tilheyrir notandanum sem verkið keyrir sem.
+- Heimildin til að hafna er aðskilin frá heimildinni til að staðfesta. Notandi sem má aðeins hafna sér
+  titilinn, textann og skráalistann en ekki vinnusvæðið.
+- **Afgangur keyrslunnar notar heimildir þess sem staðfestir.** Þegar þú staðfestir keyrslu sem annar
+  notandi ræsti segir Business Central þér hver ræsti hana og biður þig að staðfesta að afgangur keyrslunnar
+  noti þínar heimildir. **Bifröst staðfesta tilbúnar keyrslur** veitir engar heimildir að gögnunum sem
+  skrefin nota, og því þarft þú að hafa eigin heimildir fyrir skrefunum á eftir biðinni. Skref sem þú hefur
+  ekki heimild fyrir mistekst.
+- Aðstoðarmaður sem er skráður inn sem annar notandi fær það svar að keyrslan sé óþekkt eða bíði ekki,
+  líka þegar sá notandi má staðfesta keyrsluna í Business Central.
+- Hverri bið er svarað einu sinni. Ef einhver annar hefur svarað henni í millitíðinni færðu að vita það;
+  endurnýjaðu síðuna til að sjá stöðu keyrslunnar. Keyrsla með fleiri en eitt skref af gerðinni
+  **Bíða eftir staðfestingu** þarf svar við hverju þeirra.
 - Svarið gefur manneskja, eða aðstoðarmaður fyrir hennar hönd. Keðjuskref eða bakgrunnsverk getur
   ekki svarað.
 
@@ -182,7 +196,8 @@ Ef setunni sem heldur staðfestri keyrslu áfram lýkur áður en keyrslunni lý
 er ekki ræst aftur af sjálfu sér. Lestu atburðaskrá skrefa og athugaðu færslurnar áður en þú ræsir nýja
 keyrslu.
 
-Svarið er geymt með keyrslunni: hver svaraði, hvenær, ástæðan og hvaðan svarið kom. Sjá
+Svarið er geymt með keyrslunni: hver svaraði, hvenær, ástæðan og hvaðan svarið kom. Í atburðaskrá skrefa
+kemur einnig fram hver staðfesti keyrsluna, hvenær og hver ræsti hana. Sjá
 **Svar við staðfestingu** á [Upplýsingar um keðjukeyrslu](/help/orchestrator/playbook-instance-card/).
 Það er geymt jafn lengi og keyrslan. Varðveisluregla fyrir keyrsluskrána sleppir keyrslum sem bíða
 staðfestingar og eyðir keyrslu sem hefur verið svarað eins og hverri annarri keyrslu.
