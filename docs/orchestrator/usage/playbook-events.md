@@ -60,7 +60,8 @@ Choose the event by the moment you mean:
   **Electronic Document** is set to **Bifröst Playbook**. The choices are sales quote, order
   confirmation, posted sales invoice, posted sales credit memo, posted sales shipment and purchase
   order. Such a profile needs a line that is turned on: without one, sending with the profile is
-  refused.
+  refused. To send the document as UBL this way, see
+  [Send UBL documents with Send in Business Central](/iceland-docex/usage/send-from-business-central/).
 - **Records.** A record of a table you choose is inserted, modified, deleted or renamed, whether a
   person, an import or a job did it. Tables of Bifröst itself, users and permissions, and other system
   tables cannot be chosen.
@@ -364,4 +365,5 @@ Assign them next to the sets people already have; see
 
 - [Bifrost Playbooks: Playbook events](/help/orchestrator/playbooks/#playbook-events) for the details of each field.
 - [What a playbook needs to work](./what-a-playbook-needs.md) before you build the playbook.
+- [Send UBL documents with Send in Business Central](/iceland-docex/usage/send-from-business-central/) for the event **Document Sent** from start to finish.
 - [Playbooks in daily use](./playbooks-in-daily-use.md) for more examples.

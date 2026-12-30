@@ -219,6 +219,8 @@ A missing profile, a profile that saves to disk, or an email profile that prompt
 
 Do not resend merely because the assistant's response was lost: a second successful request sends the document again.
 
+A profile whose **Electronic Document** is **Bifröst Playbook** starts a playbook for each document that is sent with it. See [Send UBL documents with Send in Business Central](/iceland-docex/usage/send-from-business-central/).
+
 
 ![The customer card with Document Sending Profile set to Docs Test Email Profile.](/img/guides/en-us/sales-documents-customer-profile.png)
 

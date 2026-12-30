@@ -10,7 +10,9 @@ description: "Sendu einn bókaðan reikning eða kreditreikning, eða allt sem e
 Þessar leiðbeiningar sýna hvernig keðja sendir bókaða sölureikninga og kreditreikninga sem rafræna
 reikninga og fylgist með stöðu þeirra, og hvað hvert skref þarf. Þetta er yfirlit yfir verkflæðið. Um
 það að senda einn reikning með því að biðja aðstoðarmanninn þinn, og um merkingu stöðugildanna, sjá
-[Senda rafræna reikninga](./send-invoices.md).
+[Senda rafræna reikninga](./send-invoices.md). Um það að ræsa keðjuna þegar notandi velur **Senda** eða
+**Bóka og senda** í Business Central, sjá
+[Senda UBL-skjöl með Senda í Business Central](./send-from-business-central.md).
 
 ## Það sem þú þarft
 
@@ -37,7 +39,7 @@ flowchart TD
   E -. "afhending mistókst" .-> P
 ```
 
-## Skrefin
+## Skrefin {#the-steps}
 
 1. **Finndu skjölin.** Til að senda eitt skjal fær keyrslan númer þess. Til að senda allt sem er ósent
    les fyrsta skrefið bókuðu reikningana þar sem **Auðkenni skjalaskipta** er autt, eftir afmörkun sem þú
@@ -100,7 +102,7 @@ Notaðu seinni leiðina þegar þú þarft skrána sjálfa, til dæmis til að g
 - **Prufusendingar.** Notaðu prófunarumhverfi netsins fyrst. Sum prófunarumhverfi leyfa aðeins fáar
   sendingar.
 
-## Það sem getur farið úrskeiðis
+## Það sem getur farið úrskeiðis {#what-can-go-wrong}
 
 - **Þegar sent.** Skrefið bregst áður en kallað er á netið. Lestu stöðuna í stað þess að senda aftur.
 - **Netið hafnar skjalinu.** Skrefið bregst með skilaboðum netsins og bókaða skjalið er áfram **Ekki
@@ -113,5 +115,6 @@ Notaðu seinni leiðina þegar þú þarft skrána sjálfa, til dæmis til að g
 ## Næstu skref
 
 - [Senda rafræna reikninga](./send-invoices.md): einn reikningur í einu, og stöðugildin
+- [Senda UBL-skjöl með Senda í Business Central](./send-from-business-central.md): forstillingin, atburðurinn og keðjan
 - [Búa til og keyra keðjur](/orchestrator/usage/playbooks/)
 - [Það sem keðja þarf til að virka](/orchestrator/usage/what-a-playbook-needs/)
