@@ -5,7 +5,7 @@ sidebar_label: "Bifrost Playbooks"
 sidebar_position: 9
 ---
 
-Open **Bifröst > Setup > Bifrost Orchestrator Setup** to configure Orchestrator (the **Setup** button on the menu bar, or **Related > Setup > Other**). The action follows **Bifrost Setup**, and **Bifrost Playbooks** follows it. **Playbook Execution Log** sits with **Request Log**: it is on the **Bifrost Messages** button on the menu bar. **Table Data** and **Copy Tables Mapping** are in the **Tools** group of **Bifröst**, next to Company Memory, User Memory, Translations and Integration; use the **Tools** button on the menu bar. **Table Data Worksheet** is hidden on the Bifröst page, because **Table Data** replaces it. If you need the worksheet, open **Bifrost Playbooks**, then **Related > Tools > Table Data Worksheet**. **Bifrost Setup > Apps** retains the setup entry.
+Open **Bifröst > Setup > Bifrost Orchestrator Setup** to configure Orchestrator (the **Setup** button on the menu bar, or **Related > Setup > Other**). The action follows **Bifrost Setup**, and **Playbook Events** follows it. **Bifrost Playbooks** is on the menu bar, next to **Dashboards**. **Playbook Execution Log** sits with **Request Log**: it is on the **Bifrost Messages** button on the menu bar. **Table Data** and **Copy Tables Mapping** are in the **Tools** group of **Bifröst**, next to Company Memory, User Memory, Translations and Integration; use the **Tools** button on the menu bar. **Table Data Worksheet** is hidden on the Bifröst page, because **Table Data** replaces it. If you need the worksheet, open **Bifrost Playbooks**, then **Related > Tools > Table Data Worksheet**. **Bifrost Setup > Apps** retains the setup entry.
 
 A **playbook** is a routine that Bifrost Orchestrator runs step by step. Each step either calls a Bifröst
 operation in Business Central or transforms data locally. The result of a step can fill in the input
@@ -37,7 +37,7 @@ Copy Plan is retired. Its navigation and playbook generator are removed; existin
 
 ## Playbook events
 
-A line on the page **Bifrost Playbook Events** starts a playbook when an event happens: a document is posted, released or sent, an approval is requested, a record changes or a webhook arrives. The guide [Start a playbook when something happens](/orchestrator/usage/playbook-events/) lists the events and has worked examples.
+Choose **Playbook Events** on this list to open **Bifrost Playbook Events**; the page is not found in search. A line on it starts a playbook when an event happens: a document is posted, released or sent, an approval is requested, a record changes or a webhook arrives. The guide [Start a playbook when something happens](/orchestrator/usage/playbook-events/) lists the events and has worked examples.
 
 ### Set up a line
 

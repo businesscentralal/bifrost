@@ -8,7 +8,7 @@ Hér lærirðu að setja endurtekið verk í Business Central upp sem keðju og 
 
 ## Stofna keðju eða endurnýta útflutta keðju
 
-1. Leitaðu að **Bifröst keðjur**. Þú getur einnig opnað listann frá **Uppsetning Bifröst stjórnanda**.
+1. Leitaðu að **Bifröst keðjur**, eða veldu **Bifröst keðjur** við hliðina á **Mælaborð** á [síðunni **Bifröst**](/help/foundation/bifrost/). Þú getur einnig opnað listann frá **Uppsetning Bifröst stjórnanda**.
 2. Veldu **Nýtt**, skráðu kóða og lýstu tilgangi keðjunnar. Byrjaðu á litlu verki sem þú getur yfirfarið.
 3. Til að endurnýta yfirfarna keðju skaltu í staðinn velja **Flytja inn keðju** á listanum og velja útfluttu skrána. Yfirfarðu skrefin áður en þú keyrir þau; innflutningur getur uppfært keðju sem er þegar til.
 4. Veldu **Flytja út keðju** til að vista skilgreiningu sem hægt er að yfirfara eða nota í annarri uppsetningu.

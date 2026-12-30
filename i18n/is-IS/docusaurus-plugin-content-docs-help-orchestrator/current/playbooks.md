@@ -5,7 +5,7 @@ sidebar_label: "Bifröst keðjur"
 sidebar_position: 9
 ---
 
-Opnaðu **Bifröst > Uppsetning > Uppsetning Bifröst stjórnanda** til að stilla stjórnandann (hnappurinn **Uppsetning** í valmyndastikunni, eða **Tengt > Uppsetning > Annað**). Aðgerðin er á eftir **Uppsetning Bifröst** og **Bifröst keðjur** koma þar á eftir. **Keyrsluskrá keðju** er hjá **Annál beiðna**: hún er á hnappnum **Bifröst skilaboð** í valmyndastikunni. **Töflugögn** og **Töfluafritun - vörpun** eru í hópnum **Verkfæri** á síðunni **Bifröst**, með minni fyrirtækis, minni notanda, þýðingum og samþættingu; notaðu hnappinn **Verkfæri** í valmyndastikunni. **Vinnublað töflugagna** er falið á síðunni Bifröst því **Töflugögn** koma í þess stað. Ef þú þarft vinnublaðið skaltu opna **Bifröst keðjur** og síðan **Tengt > Verkfæri > Vinnublað töflugagna**. **Uppsetning Bifröst > Forrit** heldur uppsetningaraðgerðinni.
+Opnaðu **Bifröst > Uppsetning > Uppsetning Bifröst stjórnanda** til að stilla stjórnandann (hnappurinn **Uppsetning** í valmyndastikunni, eða **Tengt > Uppsetning > Annað**). Aðgerðin er á eftir **Uppsetning Bifröst** og **Keðjuatburðir** koma þar á eftir. **Bifröst keðjur** eru í valmyndastikunni, við hliðina á **Mælaborð**. **Keyrsluskrá keðju** er hjá **Annál beiðna**: hún er á hnappnum **Bifröst skilaboð** í valmyndastikunni. **Töflugögn** og **Töfluafritun - vörpun** eru í hópnum **Verkfæri** á síðunni **Bifröst**, með minni fyrirtækis, minni notanda, þýðingum og samþættingu; notaðu hnappinn **Verkfæri** í valmyndastikunni. **Vinnublað töflugagna** er falið á síðunni Bifröst því **Töflugögn** koma í þess stað. Ef þú þarft vinnublaðið skaltu opna **Bifröst keðjur** og síðan **Tengt > Verkfæri > Vinnublað töflugagna**. **Uppsetning Bifröst > Forrit** heldur uppsetningaraðgerðinni.
 
 **Keðja** er fast ferli sem Bifröst stjórnandi keyrir skref fyrir skref. Hvert skref kallar annaðhvort á
 Bifröst-aðgerð í Business Central eða umbreytir gögnum á staðnum. Niðurstaða skrefs getur fyllt út inntak síðara skrefs,
@@ -37,7 +37,7 @@ Afritunaráætlun hefur verið aflögð. Leiðsögn í hana og myndun keðju haf
 
 ## Keðjuatburðir {#playbook-events}
 
-Lína á síðunni **Keðjuatburðir Bifrastar** ræsir keðju þegar atburður verður: skjal er bókað, gefið út eða sent, samþykktar er óskað, færsla breytist eða vefkrókur berst. Leiðbeiningarnar [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/) telja atburðina upp og sýna dæmi.
+Veldu **Keðjuatburðir** á þessum lista til að opna **Keðjuatburðir Bifrastar**; síðan finnst ekki í leitinni. Lína á henni ræsir keðju þegar atburður verður: skjal er bókað, gefið út eða sent, samþykktar er óskað, færsla breytist eða vefkrókur berst. Leiðbeiningarnar [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/) telja atburðina upp og sýna dæmi.
 
 ### Uppsetning línu {#set-up-a-line}
 
