@@ -8,7 +8,7 @@ Use this guide to turn a repeatable Business Central task into a playbook and re
 
 ## Create a playbook or reuse an exported one
 
-1. Search for **Bifrost Playbooks**. You can also open it from **Bifrost Orchestrator Setup**.
+1. Search for **Bifrost Playbooks**, or choose **Bifrost Playbooks** next to **Dashboards** on the [**Bifröst** page](/help/foundation/bifrost/). You can also open it from **Bifrost Orchestrator Setup**.
 2. Choose **New**, enter a code and describe the routine's purpose. Start with a small task whose result you can check.
 3. To reuse an approved playbook instead, choose **Import Playbook** on the list and select its exported file. Review the imported steps before running them; an import can update an existing playbook.
 4. Use **Export Playbook** to save a reusable definition for another review or installation.
