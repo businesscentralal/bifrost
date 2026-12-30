@@ -29,6 +29,9 @@ Aðeins notandinn sem ræsti keyrsluna getur staðfest hana. Sá notandi, eða n
 heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum**, getur hafnað henni. Keyrsla sem var hafnað
 hefur stöðuna _Hafnað_ og keyrsla sem enginn svaraði í tæka tíð hefur stöðuna _Hætt við_.
 
+Þegar skrefið [spyr um gildi](/help/orchestrator/playbook-steps/#ask-for-a-value) opnar **Staðfesta** glugga
+þar sem þú velur gildið eða skrifar það. Ef hætt er við bíður keyrslan áfram.
+
 ## Staðfesting {#confirmation}
 
 Flokkurinn sýnir staðfestingu valinnar keyrslu. Að frátöldum reitnum **Keyrslur sem bíða** er hann auður

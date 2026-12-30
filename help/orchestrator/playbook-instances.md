@@ -27,6 +27,9 @@ user who started the run can confirm it. That user, or a user with the permissio
 **Bifrost Reject Prepared Runs**, can reject it. A rejected run has the status _Rejected_, and a run
 that nobody answered in time has the status _Cancelled_.
 
+When the step [asks for a value](/help/orchestrator/playbook-steps/#ask-for-a-value), **Confirm** opens a
+dialog where you choose or type it. Cancel leaves the run waiting.
+
 ## Confirmation
 
 The group shows the confirmation of the selected run. Apart from **Waiting Runs**, it is empty when
