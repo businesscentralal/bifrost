@@ -205,15 +205,19 @@ Without the Data Exchange Definition the import still completes as a request and
 **Area:** Permission Verification
 
 ### Setup
-1. Create a user **without** the `BIFROST SubBil ori` permission set, holding Bifröst Foundation access only.
+1. Use a user who can use Subscription Billing and has the Business Central permissions to post sales invoices, but does **not** have the permission set **Sub. Billing Posting** (`BIFROST SubPost ori`).
+2. Have the unposted sales invoice from Scenario 5 ready. If there is none, repeat Scenario 5.
+3. Complete the posting setup in the table under [Prerequisites](#company-setup-the-later-scenarios-depend-on).
 
 ### Steps
-1. Connect the AI assistant as that user and ask it to create a billing proposal for an existing billing template.
-2. Assign `BIFROST SubBil ori` and retry.
+1. Connect the AI assistant as that user and ask it: "Post the unposted subscription billing invoice 1001 for contract CC000010." (Use the invoice number and contract number from Scenario 5.)
+2. Open **Sales Invoices** in the client and find the invoice.
+3. Assign `BIFROST SubPost ori` to the user. Change nothing else.
+4. Ask the assistant the same again.
 
 ### Expected Results
-- Without the permission set, the request fails with a clear permission error and nothing is written.
-- With it, the request succeeds — subject to the user's own permissions on the Subscription Billing tables, which this extension does not widen.
+- Without the permission set, the invoice is not posted and is still in **Sales Invoices**. The assistant reports that posting was denied: *"Posting denied: missing 'BIFROST SubPost ori' permission set."* It can instead say that the operation is not available to this user. Both mean that the permission set is missing.
+- With the permission set, the invoice is posted and the assistant reports the number of the posted invoice.
 
 ---
 
@@ -237,7 +241,7 @@ Without the Data Exchange Definition the import still completes as a request and
 
 After all scenarios are complete:
 
-1. Delete or post the unposted sales invoice created in Scenario 5.
+1. Delete or post any unposted sales invoice left from Scenario 5. The invoice used in Scenario 10 is already posted.
 2. Clear any billing proposal lines left standing under the template used in Scenario 4.
 3. Remove the test user created in Scenario 10.
 4. Uninstall the extension, if that was not already done in Scenario 11.
