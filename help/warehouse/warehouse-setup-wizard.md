@@ -8,7 +8,8 @@ sidebar_position: 1
 sets the app up: it shows what Warehouse adds to Bifröst, states that no outgoing HTTP is needed, and
 explains which permission sets users need.
 
-Open **Assisted Setup**, and choose **Set up Bifrost Warehouse** under **Extensions**. You can run the
+Open **Assisted Setup**, and choose **Set up Bifrost Warehouse** under **Extensions**. You can also open it
+from the **Bifröst** page: choose **Setup** in the menu bar, then **Warehouse Setup**. You can run the
 guide again at any time.
 
 ## Steps
