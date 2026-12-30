@@ -80,7 +80,7 @@ Spyrðu aðstoðarmanninn hvaða atburðir eru uppsettir og hvernig hver þeirra
 
 ## Setja upp línu {#set-up-a-line}
 
-1. Á [síðunni **Bifröst**](/help/foundation/bifrost/) skaltu velja **Uppsetning** og síðan **Keðjuatburðir**. Síðan **Keðjuatburðir Bifrastar** finnst ekki í leitinni. Þú getur líka valið **Keðjuatburðir** í **Uppsetning Bifröst stjórnanda**, á **Bifröst keðjur** og á keðjuspjaldinu; af spjaldinu sýnir síðan aðeins línur þeirrar keðju. Aðgerðin birtist notendum sem hafa rétt á síðunni.
+1. Á [síðunni **Bifröst**](/help/foundation/bifrost/) skaltu velja **Uppsetning** og síðan **Keðjuatburðir**. Síðan **Keðjuatburðir Bifrastar** finnst ekki í leitinni. Þú getur líka valið **Keðjuatburðir** í **Uppsetning Bifröst stjórnanda**, á **Bifröst keðjur** og á keðjuspjaldinu; sé hún opnuð af spjaldinu sýnir hún aðeins línur þeirrar keðju. Aðgerðin birtist notendum sem hafa heimild til að opna síðuna.
 2. Í nýrri línu skaltu skrá **Kóði** og **Lýsing** og velja **Atburður** og **Keðja**.
 3. Ef atburðurinn er með eigin stillingar skaltu velja **Uppsetning**:
 

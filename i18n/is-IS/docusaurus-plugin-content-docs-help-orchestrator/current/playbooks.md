@@ -12,8 +12,9 @@ Bifröst-aðgerð í Business Central eða umbreytir gögnum á staðnum. Niður
 og skref getur verið endurtekið fyrir hvert stak í fylki eða ráðið hvaða skref keyrir næst. Keðja getur keyrt þegar þú velur **Keyra
 núna**, eftir tímaáætlun, þegar aðstoðarmaður eða annað kerfi biður um það, eða þegar [atburður](#playbook-events) verður.
 
-**Bifröst keðjur** sýnir keðjur fyrirtækisins ásamt niðurstöðu síðustu keyrslu þeirra. Listinn er opnaður
-af [Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/). Veldu **Nýtt**, eða opnaðu
+**Bifröst keðjur** sýnir keðjur fyrirtækisins ásamt niðurstöðu síðustu keyrslu þeirra. Listinn finnst í leitinni
+og er opnaður af [síðunni **Bifröst**](/help/foundation/bifrost/) og af
+[Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/). Veldu **Nýtt**, eða opnaðu
 línu, til að vinna á spjaldinu [Bifröst keðja](/help/orchestrator/playbook-card/).
 
 Til að undirbúa gögn í skrefi af gerðinni **Umbreyting** bætir þú við vörpunum í [Reitaumbreytingum](/help/orchestrator/playbook-card/#transform-fields). Dæmi eru í leiðbeiningunum [Umbreyta gögnum í keðju](/orchestrator/usage/transform-data/).
@@ -32,12 +33,13 @@ Til að undirbúa gögn í skrefi af gerðinni **Umbreyting** bætir þú við v
 | Aðgerð | Lýsing |
 | --- | --- |
 | **Keyrsluskrá** | Opnar [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/) síaða á valda keðju. |
+| **Keðjuatburðir** | Opnar [Keðjuatburðir Bifrastar](/help/orchestrator/playbooks/#playbook-events), atburðina sem ræsa keðju. Birtist notendum sem hafa heimild til að opna síðuna. |
 
 Afritunaráætlun hefur verið aflögð. Leiðsögn í hana og myndun keðju hafa verið fjarlægðar; eldri gögn haldast og gömlu aðgerðirnar gera ekkert. Notaðu [töfluvörpun fyrir yfirtöku eldri gagna](/orchestrator/usage/table-data/#take-over-legacy-data).
 
 ## Keðjuatburðir {#playbook-events}
 
-Veldu **Keðjuatburðir** á þessum lista til að opna **Keðjuatburðir Bifrastar**; síðan finnst ekki í leitinni. Lína á henni ræsir keðju þegar atburður verður: skjal er bókað, gefið út eða sent, samþykktar er óskað, færsla breytist eða vefkrókur berst. Leiðbeiningarnar [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/) telja atburðina upp og sýna dæmi.
+Veldu **Keðjuatburðir** á **Bifröst keðjur** til að opna **Keðjuatburðir Bifrastar**; síðan finnst ekki í leitinni. Lína á henni ræsir keðju þegar atburður verður: skjal er bókað, gefið út eða sent, samþykktar er óskað, færsla breytist eða vefkrókur berst. Leiðbeiningarnar [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/) telja atburðina upp og sýna dæmi.
 
 ### Uppsetning línu {#set-up-a-line}
 

@@ -30,14 +30,13 @@ This version is not yet available on Microsoft AppSource.
 
 ### Changed
 
-- **Bifrost Playbooks** is on the menu bar of the **Bifröst** page, next to **Dashboards**.
 - **Client credentials for scheduled jobs are removed.** The upgrade deletes the stored client IDs and client secrets. Scheduling, restarting and rescheduling now run inside Business Central in the caller’s session. Background jobs keep the configured job queue user, or use the user who enqueued them if no user is configured. The management job recreates a missing job queue entry only once its earliest start date and time is reached.
 - **Copy Plan is retired.** Its navigation and playbook generator are gone. Existing data stays, and its retained actions do nothing. Use [Copy Table Mapping](/orchestrator/usage/table-data/#take-over-legacy-data) instead.
 - The five Orchestrator API pages are deprecated and will be removed in a later version.
 - **Commit After Step** controls when playbook changes are saved. It is on by default. Turning it off groups compatible operation steps so changes for an item are saved together or rolled back together. Operations that post or save independently cannot join such a group.
 - **Copy Fields Mapping** now uses the same field rules as assistant-authored mappings, including constant values, validation choices and value translations. Existing definitions are converted on upgrade.
 - Assistants can see whether Orchestrator setup is ready and which setup step is still needed. Scheduling guidance directs an administrator to the entry card to pause, resume or retire scheduled playbooks.
-- On **Bifröst**, **Bifrost Orchestrator Setup** and **Bifrost Playbooks** are under **Setup** in the menu bar. **Playbook Execution Log** sits with **Request Log**, and **Table Data** and **Copy Tables Mapping** are in **Tools**. **Table Data Worksheet** is hidden and opens from **Bifrost Playbooks > Related > Tools**.
+- On **Bifröst**, **Bifrost Orchestrator Setup** is under **Setup** in the menu bar, and **Bifrost Playbooks** is next to **Dashboards**. **Playbook Execution Log** sits with **Request Log**, and **Table Data** and **Copy Tables Mapping** are in **Tools**. **Table Data Worksheet** is hidden and opens from **Bifrost Playbooks > Related > Tools**.
 - The Steps part of the playbook card shows **Result Log Paths** next to **Summary Paths**, so you can see and set which values a step keeps for later steps.
 - Bifröst Orchestrator now needs Bifröst Foundation 28.0.26 or later.
 

@@ -225,6 +225,7 @@ for the FactBox.
 | **Schedule** | Opens [Schedule Playbook](/help/orchestrator/schedule-playbook/), which creates an orchestrator entry that runs the playbook on a recurring schedule. Available only while the playbook is not scheduled. |
 | **Orchestrator Entry** | Opens the playbook's [orchestrator entry](/help/orchestrator/scheduled-entry-card/), where you change the schedule, block it or run it once. Available only when the playbook is scheduled. |
 | **Execution Log** | Opens the [Playbook Execution Log](/help/orchestrator/playbook-instances/) filtered to this playbook. |
+| **Playbook Events** | Opens [Bifrost Playbook Events](/help/orchestrator/playbooks/#playbook-events) with only the lines of this playbook. A new line gets this playbook. |
 
 ## Tips
 

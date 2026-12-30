@@ -13,7 +13,8 @@ of a later step, and a step can repeat for every element of an array or decide w
 choose **Run Now**, on a schedule, when an assistant or another system asks for it, or when an [event](#playbook-events) happens.
 
 **Bifrost Playbooks** lists the playbooks of the company with the outcome of their most recent run. It
-is opened from [Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/). Choose **New**, or
+is found in search, and opens from the [**Bifröst** page](/help/foundation/bifrost/) and from
+[Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/). Choose **New**, or
 open a line, to work on the [Bifrost Playbook](/help/orchestrator/playbook-card/) card.
 
 To prepare data in a **Transform** step, add mappings in [Transform Fields](/help/orchestrator/playbook-card/#transform-fields). The guide [Transform data in a playbook](/orchestrator/usage/transform-data/) has worked examples.
@@ -32,12 +33,13 @@ To prepare data in a **Transform** step, add mappings in [Transform Fields](/hel
 | Action | Description |
 | --- | --- |
 | **Execution Log** | Opens the [Playbook Execution Log](/help/orchestrator/playbook-instances/) filtered to the selected playbook. |
+| **Playbook Events** | Opens [Bifrost Playbook Events](/help/orchestrator/playbooks/#playbook-events), the events that start a playbook. Shown to users with permission to open the page. |
 
 Copy Plan is retired. Its navigation and playbook generator are removed; existing data stays and its old actions do nothing. Use [Copy Table Mapping for legacy take-over](/orchestrator/usage/table-data/#take-over-legacy-data).
 
 ## Playbook events
 
-Choose **Playbook Events** on this list to open **Bifrost Playbook Events**; the page is not found in search. A line on it starts a playbook when an event happens: a document is posted, released or sent, an approval is requested, a record changes or a webhook arrives. The guide [Start a playbook when something happens](/orchestrator/usage/playbook-events/) lists the events and has worked examples.
+Choose **Playbook Events** on **Bifrost Playbooks** to open **Bifrost Playbook Events**; the page is not found in search. A line on it starts a playbook when an event happens: a document is posted, released or sent, an approval is requested, a record changes or a webhook arrives. The guide [Start a playbook when something happens](/orchestrator/usage/playbook-events/) lists the events and has worked examples.
 
 ### Set up a line
 
