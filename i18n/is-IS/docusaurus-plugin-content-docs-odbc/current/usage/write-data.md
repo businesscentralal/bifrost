@@ -19,24 +19,9 @@ Hvorug heimildasamstæðan er hluti af öðrum hlutverkum í ODBC eða Foundatio
 
 ## Undirbúa ytri gagnagrunninn {#prepare-the-external-database}
 
-Umsjónarmaður gagnagrunnsins gerir þetta einu sinni fyrir hverja töflu.
+Taflan þarf enga aukadálka og Bifröst breytir aldrei skilgreiningu hennar. Umsjónarmaður gagnagrunnsins gerir þetta einu sinni fyrir hverja töflu.
 
-1. Bættu tveimur dálkum við ytri töfluna. Þú velur heiti þeirra.
-
-   | Dálkur | Gagnagerð | Hvað hann geymir |
-   | --- | --- | --- |
-   | Keyrslukenni | uniqueidentifier | Úr hvaða skrifum línan kom. |
-   | Bunkanúmer | int | Í hvaða bunka línan kom. |
-
-   Bifröst fyllir út báða dálkana. Ef svar tapast eru þeir eina leiðin til að sjá hvort línurnar bárust. Ef þú getur ekki breytt töflunni skaltu búa til millitöflu með þessum dálkum í þínum eigin gagnagrunni, skrifa í hana og flytja línurnar með þinni eigin vinnslu.
-
-   :::tip[Dæmi um fyrirmæli]
-
-   „Skrifaðu beiðni til umsjónarmanns gagnagrunnsins um að bæta tveimur dálkum við töfluna dbo.Customer: BifrostRunId af gerðinni uniqueidentifier og BifrostBatchNo af gerðinni int. Útskýrðu til hvers þeir eru.“
-
-   :::
-
-2. Athugaðu að taflan sé með einkvæman vísi á þeim dálkum sem auðkenna línu, til dæmis númeri viðskiptamanns. Enginn þeirra dálka má leyfa NULL.
+1. Athugaðu að taflan sé með einkvæman vísi á þeim dálkum sem auðkenna línu, til dæmis númeri viðskiptamanns. Enginn þeirra dálka má leyfa NULL.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -44,7 +29,7 @@ Umsjónarmaður gagnagrunnsins gerir þetta einu sinni fyrir hverja töflu.
 
    :::
 
-3. Stofnaðu sérstakan gagnagrunnsnotanda fyrir skrif, með SELECT, INSERT og UPDATE á marktöflunum eingöngu. Vistaðu tenginguna á Local SQL Agent undir eigin alias og láttu hana vísa beint á aðalþjóninn. Gagnagrunnsnotandinn sem er notaður við lestur á áfram að hafa eingöngu lesaðgang.
+2. Stofnaðu sérstakan gagnagrunnsnotanda fyrir skrif, með SELECT, INSERT og UPDATE á marktöflunum eingöngu. Vistaðu tenginguna á Local SQL Agent undir eigin alias og láttu hana vísa beint á aðalþjóninn. Gagnagrunnsnotandinn sem er notaður við lestur á áfram að hafa eingöngu lesaðgang.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -52,7 +37,9 @@ Umsjónarmaður gagnagrunnsins gerir þetta einu sinni fyrir hverja töflu.
 
    :::
 
-Dálkarnir sem þú sendir verða að tilheyra Business Central. Ef annað forrit breytir þeim skrifa næstu skrif yfir þá breytingu.
+Business Central verður að eiga alla dálka sem þú sendir. Ef annað forrit breytir þeim skrifa næstu skrif yfir þá breytingu.
+
+Notaðu aðeins eitt fyrirtæki, eina relay-tengingu og eitt gagnagrunnsalias til að skrifa í hverja töflu. Business Central heldur aftur af öðrum skrifum í sömu töflu meðan þau fyrri gætu enn verið í gangi en sér ekki skrif sem fara aðra leið.
 
 ## Setja upp skrifuppsprettuna {#set-up-the-write-source}
 
@@ -62,7 +49,7 @@ Skrifuppspretta er aðskilin frá uppsprettunni sem þú lest úr. Aðstoðarmen
 2. Veldu **Relay-tengingu**, fylltu út **Gagnagrunnsalias** og veldu **Setja dulkóðunarlykil miðlara**, eins og lýst er í [Setja upp ODBC-uppsprettur](setup.md). Skrifuppspretta þarf alias; tengistreng sem er geymdur í Business Central er hafnað.
 3. Taktu hakið af **Eingöngu lestur**. Það er á í öllum nýjum uppsprettum og ekkert er skrifað meðan það er á, jafnvel þótt **Skrif virk** sé á. Hafðu það áfram á í uppsprettunum sem þú lest úr.
 4. Kveiktu á **Skrif virk**. Aðeins notandi með `BIFROST ODBCAdm ori` getur gert það, í vefbiðlaranum. Breyting á alias, relay-tengingu eða flutningsleið slekkur á því aftur.
-5. Yfirfarðu **Bið eftir útkomu (mín.)**. Þegar svar tapast bíður Business Central í þennan tíma áður en línur sem finnast ekki teljast óskrifaðar. Sjálfgefið gildi er 15 mínútur. Hækkaðu það ef miðlarinn tekur við eldri beiðnum en hann gerir sjálfgefið.
+5. Yfirfarðu **Bið eftir útkomu (mín.)**. Þegar svar tapast eru engar aðrar línur sendar í sömu ytri töflu í þennan tíma. Sjálfgefið gildi er 15 mínútur og biðin er aldrei styttri en tímamörkin að viðbættri einni mínútu. Þetta er varúðarráðstöfun: með styttri bið getur eldra gildi skrifast yfir nýrra. Hækkaðu gildið ef miðlarinn tekur við eldri beiðnum en hann gerir sjálfgefið.
 6. Veldu **Sannreyna uppsetningu** og biddu síðan aðstoðarmanninn um að lesa stillingarnar til baka.
 
    :::tip[Dæmi um fyrirmæli]
@@ -74,7 +61,7 @@ Skrifuppspretta er aðskilin frá uppsprettunni sem þú lest úr. Aðstoðarmen
 ## Búa til vörpunina og gefa hana út {#create-and-release-the-mapping}
 
 1. Opnaðu **ODBC-skrifvarpanir** og veldu **Nýtt**. Veldu Business Central-töfluna og veldu **Stilla töfluafmörkun** ef aðeins má senda sumar færslur hennar.
-2. Veldu skrifuppsprettuna og ytri töfluna og síðan **Dálk keyrslukennis** og **Dálk bunkanúmers**.
+2. Veldu skrifuppsprettuna og ytri töfluna.
 3. Undir **Reitir** skaltu bæta við línu fyrir hvern reit og velja ytri dálk hans. Merktu **Lykil**: hann verður að vera nákvæmlega dálkar eins einkvæms vísis. Merktu **Má afmarka** við þá reiti sem notandi má þrengja valið með.
 4. Stilltu **Hámark lína**, mest 1.000 línur í einni keyrslu, og **Línur í bunka**.
 5. Veldu **Athuga vörpun** og lagaðu það sem hún telur upp. Athugunin les uppbyggingu ytri töflunnar og skrifar ekkert.
@@ -132,48 +119,41 @@ Skrif eru ekki allt eða ekkert: staðfestir bunkar standa í ytri töflunni þ�
 
 Tengingin getur rofnað eftir að línurnar voru sendar en áður en svarið barst. Bunkinn fær þá stöðuna **Óþekkt**: línurnar geta verið í ytri töflunni en þurfa ekki að vera það.
 
-1. Ekki hefja nýja keyrslu. Meðan útkoman er óþekkt er öðrum skrifum í sömu ytri töflu hafnað.
+1. Skoðaðu keyrsluna. Hún stöðvast við fyrsta bunkann sem fær ekki skýrt svar og sendir hann aldrei aftur. Business Central les ekki ytri töfluna til að komast að útkomunni.
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Sýndu mér síðustu skrif með vörpuninni GUIDE-CUST: stöðuna, hve margar línur eru staðfestar og hve margar eru eftir. Ekki senda neitt.“
+   „Sýndu mér síðustu skrif með vörpuninni GUIDE-CUST: stöðuna, hve margar línur eru staðfestar, hve margar eru ósendar og hve margar eru óþekktar. Ekki senda neitt.“
 
    :::
-
-   Aðstoðarmaðurinn sýnir það sem Business Central hefur skráð. Spurningin ein og sér sker ekki úr um útkomuna.
-
-2. Opnaðu **ODBC-skrifkeyrslur**, opnaðu keyrsluna og veldu **Athuga útkomu**. Þá eru línurnar í ytri töflunni taldar og ekkert er sent. Ef allar línurnar eru þar fær bunkinn stöðuna **Staðfest**.
 
    ![Skrifkeyrsla með einum bunka með þremur línum þar sem útkoman er óþekkt](/img/guides/is-is/odbc-write-run-unknown.png)
 
-3. Ef útkoman er enn óþekkt skaltu bíða þar til biðin eftir útkomu er liðin, sjálfgefið 15 mínútur. Fram að því getur miðlarinn enn verið að vinna að bunkanum.
+2. Bíddu þar til biðin eftir útkomu er liðin, sjálfgefið 15 mínútur. Fram að því getur miðlarinn enn verið að vinna að bunkanum og öllum skrifum í sömu ytri töflu er hafnað. Höfnunin segir hvenær þú getur reynt aftur.
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Hvenær var bunkinn með óþekktu útkomuna sendur og hvenær get ég haldið þeim skrifum áfram?“
+   „Hvenær get ég skrifað aftur í þessa ytri töflu?“
 
    :::
 
-4. Veldu **Halda áfram** á keyrslunni, eða biddu aðstoðarmanninn um að halda henni áfram og staðfestu hve margar línur eru eftir. Útkoman er athuguð fyrst og aðeins bunkar sem bárust ekki eru sendir. Þeir bera núverandi gildi úr Business Central.
+3. Ef bunkar í keyrslunni eru með stöðuna **Í bið** skaltu velja **Halda áfram** á keyrslunni í **ODBC-skrifkeyrslum** eða biðja aðstoðarmanninn um að halda henni áfram. Þá eru aðeins ósendar línur sendar.
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Haltu áfram með skrifin þar sem útkoman er óþekkt. 3 línur eru eftir og ég staðfesti þann fjölda.“
+   „Haltu áfram með þessi skrif. 200 línur eru ósendar og ég staðfesti þann fjölda.“
 
    :::
 
-Tvær stöður þarfnast þess að einhver skoði málið:
+4. Gerðu nýja forskoðun með sama vali og í þeim skrifum og staðfestu hana. Business Central sýnir ekki hvaða færslur eru í hvaða bunka og því skaltu senda þær allar aftur. Það er óhætt: línur eru uppfærðar eftir lykli og því bætist engin lína við tvisvar. Línurnar bera núverandi gildi úr Business Central.
 
-| Staða bunka | Hvað á að gera |
-| --- | --- |
-| **Mistókst** | Þrjár tilraunir báru ekki árangur. Finndu orsökina, til dæmis heimild sem vantar í gagnagrunninum, og gerðu nýja forskoðun og keyrslu. |
-| **Árekstur** | Fjöldi lína í ytri töflunni er ekki sá fjöldi sem var sendur. Annað forrit hefur líklega breytt þeim. Berðu línurnar saman handvirkt. |
+   :::tip[Dæmi um fyrirmæli]
 
-:::tip[Dæmi um fyrirmæli]
+   „Gerðu nýja forskoðun með vörpuninni GUIDE-CUST fyrir viðskiptamenn 10000 til 30000, sama val og í skrifunum þar sem útkoman er óþekkt. Sýndu mér línufjöldann og sendu ekkert enn.“
 
-„Er einhver bunki í síðustu skrifum mínum með stöðuna Mistókst eða Árekstur? Segðu mér hver þeirra og hvað ég ætti að athuga.“
+   :::
 
-:::
+Nýju skrifin breyta ekki stöðu gamla bunkans. Berist seint svar um að upphaflegu skrifin hafi tekist getur staða hans þó enn breyst í **Staðfest**. Ef nýju skrifin fá ekki heldur svar skaltu fyrst finna orsökina, til dæmis heimild sem vantar í gagnagrunninum eða miðlara sem er ekki í gangi.
 
 Öllum stöðum er lýst í [ODBC-skrifkeyrslu](/help/odbc/odbc-write-run/).
 
@@ -186,6 +166,7 @@ Tvær stöður þarfnast þess að einhver skoði málið:
 | Forskoðunin er of gömul eða annar notandi gerði hana | Gerðu þína eigin forskoðun og staðfestu hana innan 30 mínútna. |
 | Of margar línur | Þrengdu valið eða ræddu **Hámark lína** við kerfisstjórann. |
 | Reitur sem þú mátt ekki lesa | Biddu kerfisstjórann um lesaðgang eða notaðu vörpun án reitsins. |
+| Önnur skrif gætu enn verið í gangi í sömu töflu | Bíddu fram að tímanum í höfnuninni og reyndu aftur. |
 | Uppsetningarhamur Bifröst er virkur | Ljúktu uppsetningarham og reyndu aftur. |
 
 Næst: [Lesa gögn úr uppsprettu](read-data.md), eða aftur í [Setja upp ODBC-uppsprettur](setup.md).
