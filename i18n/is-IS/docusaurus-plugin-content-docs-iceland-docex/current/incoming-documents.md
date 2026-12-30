@@ -142,6 +142,9 @@ móttekið. Aðstoðarmaðurinn sýnir þér villuna og getur geymt afrit af skj
 
 PDF-skjal, skönnun eða ljósmynd á ekkert net að svara.
 
+Um það að láta keðju sækja skjölin og svara birgjanum eftir tímaáætlun, sjá
+[Taka á móti rafrænum skjölum með keðju](./usage/receive-with-playbook.md).
+
 ## UBL-myndun {#ubl-rendering}
 
 UBL-myndun skrifar viðskiptaskjal sem UBL XML úr gögnum sem þú eða aðstoðarmaðurinn þinn leggið til.

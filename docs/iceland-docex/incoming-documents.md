@@ -138,6 +138,9 @@ assistant shows you the error and can keep a copy of the document first.
 
 A PDF, a scan or a photo has no network to answer.
 
+To let a playbook fetch the documents and answer the supplier on a schedule, see
+[Receive e-documents with a playbook](./usage/receive-with-playbook.md).
+
 ## UBL rendering
 
 UBL rendering writes a business document as UBL XML from data you or your assistant provide.

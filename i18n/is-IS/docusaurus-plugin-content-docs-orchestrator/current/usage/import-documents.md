@@ -87,6 +87,7 @@ varpanir með þínum eigin skjölum áður en þú treystir á þær.
 ## Næstu skref
 
 - [Flytja inn skrá með keðju](./file-import.md)
+- [Taka á móti rafrænum skjölum með keðju](/iceland-docex/usage/receive-with-playbook/), þegar skjölin koma frá neti fyrir rafræna reikninga
 - [Afstemma yfirlit lánardrottins](./reconcile-vendor-statement.md)
 - [Keðjur í daglegri notkun: dæmi](./playbooks-in-daily-use.md), með dæmi sem heldur áfram frá óbókuðum reikningi til bókunar
 - [Mállíkön í keðjum og spjalli](/language-models/usage/models-in-playbooks/)

@@ -80,7 +80,8 @@ The event covers six documents. This is what the apps can do with each of them:
 
 ## Build the playbook {#build-the-playbook}
 
-Build one playbook for each kind of document.
+Build one playbook for each kind of document. An Origo consultant can add a playbook for this to your
+environment, or you can build your own from the steps below.
 
 **What the playbook gets from the event:** the kind of document, the document number, the code of the
 sending profile, and the customer number or, for a purchase order, the vendor number. It also gets who
@@ -263,4 +264,5 @@ More causes on the side of the network are in
 - [Start a playbook when something happens](/orchestrator/usage/playbook-events/): every event, and the fields of a line
 - [Send e-invoices with a playbook](./send-with-playbook.md): the send step, the delivery status and the networks
 - [Send e-invoices](./send-invoices.md): the network setup and the status values
+- [Receive e-documents with a playbook](./receive-with-playbook.md): the other direction
 - [What a playbook needs to work](/orchestrator/usage/what-a-playbook-needs/)

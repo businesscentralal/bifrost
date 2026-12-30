@@ -116,5 +116,6 @@ All three networks support the first way for invoices and credit memos.
 
 - [Send e-invoices](./send-invoices.md): one invoice at a time, and the status values
 - [Send UBL documents with Send in Business Central](./send-from-business-central.md): the sending profile, the event and the playbook
+- [Receive e-documents with a playbook](./receive-with-playbook.md): invoices from the network, and answers to the supplier
 - [Build and run playbooks](/orchestrator/usage/playbooks/)
 - [What a playbook needs to work](/orchestrator/usage/what-a-playbook-needs/)

@@ -126,7 +126,8 @@ fyrir þig. Um Advania og Unimaze getur þú líka beðið um sögu skjals hjá 
 - **Viðskiptamaðurinn getur ekki tekið við þessu skjali.** Athugun viðtakanda segir það. Sendu ekki
   fyrr en viðskiptamaðurinn er skráður fyrir rafræna reikninga, eða sendu á annan hátt.
 - **Netið svaraði ekki.** Kallið er skráð á síðunni **Annáll beiðna Bifröst**, með innskráningarupplýsingarnar
-  huldar. Lestu stöðu skjalsins áður en þú reynir aftur, svo sami reikningur fari ekki út tvisvar.
+  huldar. Spyrðu netið hvort það tók við skjalinu áður en þú reynir aftur, svo sami reikningur fari ekki
+  út tvisvar. Bókaða skjalið er þá ekki merkt sem sent, jafnvel þótt netið hafi tekið við því.
 
 ## Næstu skref {#where-to-go-next}
 

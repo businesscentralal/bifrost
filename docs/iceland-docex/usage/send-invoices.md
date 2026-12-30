@@ -121,8 +121,9 @@ Through Advania and Unimaze you can also ask for the history of a document on th
 - **The customer cannot receive that document.** The recipient check says so. Do not send until the
   customer is registered for e-invoices, or send another way.
 - **The network did not answer.** The call is on the **Bifrost Request Log**, with the credentials
-  masked. Read the status of the document before you try again, so the same invoice does not go out
-  twice.
+  masked. Ask the network whether it received the document before you try again, so the same invoice
+  does not go out twice. The posted document is not marked as sent in this case, even if the network
+  received it.
 
 ## Where to go next {#where-to-go-next}
 

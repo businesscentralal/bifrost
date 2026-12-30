@@ -82,7 +82,8 @@ Atburðurinn nær yfir sex skjöl. Þetta geta forritin gert við hvert þeirra:
 
 ## Búa til keðjuna {#build-the-playbook}
 
-Búðu til eina keðju fyrir hverja gerð skjals.
+Búðu til eina keðju fyrir hverja gerð skjals. Ráðgjafi Origo getur sett keðju fyrir þetta upp í
+umhverfinu þínu, eða þú getur smíðað þína eigin út frá skrefunum hér á eftir.
 
 **Það sem keðjan fær frá atburðinum:** gerð skjalsins, númer þess, kóða forstillingarinnar og númer
 viðskiptamanns eða, fyrir innkaupapöntun, númer lánardrottins. Hún fær líka hver sendi skjalið og
@@ -267,4 +268,5 @@ Fleiri orsakir sem tengjast netinu eru í
 - [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/): allir atburðirnir og reitir línu
 - [Senda rafræna reikninga með keðju](./send-with-playbook.md): sendingarskrefið, afhendingarstaðan og netin
 - [Senda rafræna reikninga](./send-invoices.md): uppsetning netsins og stöðugildin
+- [Taka á móti rafrænum skjölum með keðju](./receive-with-playbook.md): hin áttin
 - [Það sem keðja þarf til að virka](/orchestrator/usage/what-a-playbook-needs/)
