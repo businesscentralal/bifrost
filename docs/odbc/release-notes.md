@@ -10,6 +10,28 @@ description: "What changed in each version of Bifröst ODBC published on Microso
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst ODBC published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.0.1 — DATE
+
+This version is not yet available on Microsoft AppSource.
+
+### Added
+
+- **Write to a table in an external SQL Server database.** A source has a **Purpose**, Read or Write, and a write source has **Writes enabled**, which is off at the start. A write mapping maps one Business Central table to one external table, is checked against that table and must be released before it can be used. A run sends the rows in batches and records what happened to each batch. The new pages **ODBC Write Mappings** and **ODBC Write Runs** open from **ODBC Sources** and are not found in search. See [Write data](/odbc/usage/write-data/).
+- **Two permission sets for writing.** Only a user with `BIFROST ODBCAdm ori` can turn writes on for a source and release a write mapping, and does so in Business Central. A user who previews and carries out a write needs `BIFROST ODBCWrt ori`. No other set includes either of them, so an administrator assigns them.
+- **Assistants can preview and carry out a write.** An assistant lists the released mappings, shows what a mapping would send without sending anything, and carries out a write that was previewed, when the number of rows is confirmed.
+- **Retention of write runs.** **ODBC Write Run** can be chosen on **Retention Policies**. A run that still has rows to send, or a batch that may still be writing, is not deleted. A run with an unknown outcome can be deleted when its wait is over.
+- **Large results page by page.** A large query result can be read page by page into one CSV file, ready for import.
+
+### Changed
+
+- **The ODBC pages are not found in search.** **ODBC Sources**, **ODBC Relay Connections** and **ODBC Blob Containers** open from **Setup** on the **Bifröst** page: **Bifrost ODBC Setup** opens **ODBC Sources**, and **ODBC Relay Connections** and **ODBC Blob Containers** are next to it. An action is shown only to users who can use its page.
+- Bifröst ODBC now needs Bifröst Foundation 28.0.26 or later.
+
+### Fixed
+
+- A source whose connection string names an ODBC driver or a DSN now works. Before, reading from such a source failed.
+- A user who may not read the ODBC sources gets a clear refusal that names the permission set `BIFROST ODBCRead ori`.
+
 ## 28.0.0 — 23 December 2026
 
 This is the first release of Bifröst ODBC.
