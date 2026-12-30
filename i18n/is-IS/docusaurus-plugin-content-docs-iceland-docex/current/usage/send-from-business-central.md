@@ -9,7 +9,7 @@ description: "Notandi velur Senda eða Bóka og senda í Business Central og skj
 
 Þessar leiðbeiningar eru fyrir kerfisstjórann sem vill að sölu- eða innkaupaskjal fari út sem UBL-skjal
 þegar notandi velur **Senda** eða **Bóka og senda** í Business Central. Að þeim loknum getur þú sett upp
-forstillingu skjalasendingar, atburðarlínuna og keðjuna, valið hvort notandinn bíður eftir niðurstöðunni,
+forstillingu skjalasendingar, atburðarlínuna og keðjuna, valið hvort notandinn bíði eftir niðurstöðunni,
 prófað uppsetninguna á öruggan hátt og hjálpað notanda þegar skjal fór ekki út.
 
 Þrennt vinnur saman:
@@ -31,7 +31,7 @@ flowchart TD
   L -- "já" --> B["Með Bóka og senda er skjalið bókað. Business Central sendir síðan eftir öðrum leiðum forstillingarinnar"]
   B --> E["Skjal sent ræsir keðjuna með númeri skjalsins"]
   E --> S["Keðjan býr UBL-skjalið til og sendir það"]
-  S -- "tekið við" --> R["Reikningur eða kreditreikningur sýnir auðkennið og stöðuna"]
+  S -- "tekið við" --> R["Reikningur eða kreditreikningur sýnir stöðuna"]
   S -- "hafnað eða mistókst" --> H["Skjalið er áfram bókað. Manneskja leiðréttir og sendir aftur"]
 ```
 
@@ -60,10 +60,10 @@ Atburðurinn nær yfir sex skjöl. Þetta geta forritin gert við hvert þeirra:
 |---|---|---|---|
 | Bókaður sölureikningur | **Bóka og senda** á reikningnum eða pöntuninni, eða **Senda** á bókaða reikningnum | Reikningur á Peppol BIS 3.0 sniði. Eitt skref býr hann til út frá númeri bókaða reikningsins og sendir hann | Advania, Unimaze eða Centara |
 | Bókaður sölukreditreikningur | **Bóka og senda** á kreditreikningnum, eða **Senda** á bókaða kreditreikningnum | Kreditreikningur á Peppol BIS 3.0 sniði, á sama hátt | Advania, Unimaze eða Centara |
-| Innkaupapöntun | **Senda** á innkaupapöntuninni | Pöntun. Eitt skref býr skrána til út frá númeri innkaupapöntunarinnar | Skráin er búin til. Það er ekki staðfest í prófunum að afhenda hana neti, og Advania tekur ekki við pöntunum |
-| Bókuð söluafhending | **Senda** á bókuðu afhendingunni, eða **Bóka og senda** á pöntun sem afhendir | Afhendingarseðill. Skref lesa afhendinguna og línur hennar og eitt skref býr skrána til úr þeim gögnum | Skráin er búin til. Það er ekki staðfest í prófunum að afhenda hana neti |
-| Sölutilboð | | Ekkert. DocEx er ekki með skref sem býr til UBL-skjal úr sölutilboði | |
-| Pöntunarstaðfesting | | Ekkert. DocEx er ekki með skref sem býr til UBL-skjal úr sölupöntun | |
+| Innkaupapöntun | **Senda** á innkaupapöntuninni | Pöntun. Eitt skref býr skrána til út frá númeri innkaupapöntunarinnar | Skráin er búin til. Afhending hennar til nets hefur ekki verið staðfest í prófunum, og Advania tekur ekki við pöntunum |
+| Bókuð söluafhending | **Senda** á bókuðu afhendingunni, eða **Bóka og senda** á pöntun sem afhendir | Afhendingarseðill. Skref lesa afhendinguna og línur hennar og eitt skref býr skrána til úr þeim gögnum | Skráin er búin til. Afhending hennar til nets hefur ekki verið staðfest í prófunum |
+| Sölutilboð | Aðstoðarmaður eða keðja sendir tilboðið með forstillingunni | Ekkert. DocEx er ekki með skref sem býr til UBL-skjal úr sölutilboði | |
+| Pöntunarstaðfesting | Aðstoðarmaður eða keðja sendir pöntunarstaðfestinguna með forstillingunni | Ekkert. DocEx er ekki með skref sem býr til UBL-skjal úr sölupöntun | |
 
 - **Reikningar og kreditreikningar fara alla leið.** Það sem eftir er af þessum leiðbeiningum notar þá
   sem dæmi.
@@ -71,10 +71,14 @@ Atburðurinn nær yfir sex skjöl. Þetta geta forritin gert við hvert þeirra:
   til dæmis sem viðhengi við innkaupapöntunina. Semdu við netið þitt áður en þú býrð til síðasta
   skrefið og prófaðu það í prófunarumhverfi netsins. Því sem skráin þarf að innihalda er lýst í
   [UBL-myndun](/iceland-docex/incoming-documents/#ubl-rendering).
-- **Tilboð og pöntunarstaðfestingar** geta samt ræst keðju sem gerir eitthvað annað, til dæmis keðju
-  sem lætur sölumann vita að tilboðið sé farið út.
+- **Tilboð og pöntunarstaðfestingar** gefa atburðinn aðeins þegar Bifröst sendir þau með
+  forstillingunni, til dæmis þegar þú biður aðstoðarmanninn að senda tilboð. Tölvupóstsaðgerðir
+  Business Central á tilboðinu og pöntuninni nota ekki forstillinguna og ræsa því enga keðju. Lína
+  fyrir þessi skjöl getur ræst keðju sem gerir eitthvað annað, til dæmis keðju sem lætur sölumann vita
+  að tilboðið sé farið út.
 - Þegar **Bóka og senda** á pöntun bæði afhendir og reikningsfærir sendir Business Central reikninginn
-  og spyr síðan hvort senda eigi afhendinguna líka. Hvort um sig er einn atburður.
+  og spyr síðan hvort senda eigi afhendinguna líka. Hvort um sig er einn atburður. Ef þú svarar játandi
+  og engin lína nær yfir afhendingar segir tilkynning að engin keðja hafi verið ræst fyrir afhendinguna.
 
 ## Búa til keðjuna {#build-the-playbook}
 
@@ -93,8 +97,9 @@ hvenær. Skrefin nota þessi gildi eins og hvert annað inntak, svo að sendinga
    eitt net. Sjá [Tvær leiðir til að senda](./send-with-playbook.md#two-ways-to-send).
 3. **Stöðvaðu með villu sem notandinn getur lesið.** Láttu **Næsta skref (misbrestur)** í
    sendingarskrefinu vísa á skrefið **Stöðva með villu**. Skrifaðu **Villutexti** þess fyrir notandann:
-   hvaða skjal þetta er, að það sé bókað en hafi ekki verið sent, og hvern á að spyrja. Textinn getur
-   nefnt númer skjalsins úr atburðinum.
+   hvaða skjal þetta er, að það sé bókað, að keðjan hafi ekki getað staðfest að það hafi verið sent, og
+   að lesa þurfi **Staða skjalaskipta** áður en nokkur sendir það aftur. Textinn getur nefnt númer
+   skjalsins úr atburðinum og ástæðuna úr svari sendingarskrefsins.
 
 **Fyrir innkaupapöntun** býr eitt skref pöntunina til út frá númeri innkaupapöntunarinnar. Það þarf
 **Kennitala fyrirtækis** og lands- og svæðiskóðann í **Fyrirtækjaupplýsingum**, kennitölu
@@ -143,8 +148,9 @@ Hverju skrefi leiðbeininganna er lýst í
    [Setja upp forstillingar skjalasendingar](https://learn.microsoft.com/is-is/dynamics365/business-central/sales-how-setup-document-send-profiles)
    hjá Microsoft.
 2. Á **Keðjuatburðir Bifrastar** skaltu skrá nýja línu með atburðinum **Skjal sent** og keðjunni þinni.
-3. Veldu **Uppsetning** og veldu **Forstilling skjalasendingar**. Veldu **Skjal** þegar línan er fyrir
-   eina gerð skjala, eða hafðu reitinn auðan fyrir öll skjöl í listanum.
+3. Veldu **Uppsetning** og veldu **Forstilling skjalasendingar** og **Skjal**. Lína með autt **Skjal**
+   ræsir keðjuna fyrir öll skjöl í listanum, líka fyrir afhendingu eða tilboð, svo hafðu reitinn aðeins
+   auðan þegar keðjan ræður við þau öll.
 4. Veldu **Í bakgrunni** eða **Strax** í **Keyrsla**, skoðaðu **Forskoða** og hakaðu við **Virk**.
 
 Reitum línunnar er lýst í [Setja upp línu](/orchestrator/usage/playbook-events/#set-up-a-line).
@@ -154,15 +160,17 @@ Reitum línunnar er lýst í [Setja upp línu](/orchestrator/usage/playbook-even
 Hvorki leiðbeiningarnar né línan breyta viðskiptamanni eða lánardrottni. Veldu forstillinguna
 sjálf(ur):
 
-- **Á viðskiptamanninum:** **Forstilling skjalasendingar** á viðskiptamannaspjaldinu. Söluskjöl til
-  þess viðskiptamanns nota hana þá.
+- **Á viðskiptamanninum:** **Forstilling skjalasendingar** á viðskiptamannaspjaldinu. Söluskjöl sem
+  eru reikningsfærð á þann viðskiptamann nota hana þá.
 - **Á lánardrottninum:** **Forstilling skjalasendingar** á spjaldi lánardrottins. Innkaupapantanir til
   þess lánardrottins nota hana þá.
-- **Fyrir eitt skjal:** veldu forstillinguna í glugganum sem opnast þegar þú sendir. Veldu hana
-  óbreytta: forstillingu er hafnað ef þú breytir valkostum hennar í glugganum.
+- **Sem sjálfgefna forstillingu:** sjálfgefna forstillingin er notuð fyrir alla viðskiptamenn og
+  lánardrottna sem eru ekki með eigin forstillingu. Gerðu forstillinguna ekki sjálfgefna fyrr en línan
+  hefur verið prófuð.
 
-Gerðu forstillinguna ekki að sjálfgefinni forstillingu fyrr en línan hefur verið prófuð. Sjálfgefna
-forstillingin er notuð fyrir alla viðskiptamenn og lánardrottna sem eru ekki með eigin forstillingu.
+Glugginn sem opnast þegar notandi sendir sýnir valkosti þeirrar forstillingar. Í honum er enginn reitur
+fyrir aðra forstillingu. Notandinn lætur valkostina óbreytta: þegar einum þeirra er breytt í glugganum
+er sendingunni hafnað.
 
 ## Í bakgrunni eða strax {#async-or-sync}
 
@@ -178,9 +186,10 @@ forstillingin er notuð fyrir alla viðskiptamenn og lánardrottna sem eru ekki 
 
 - **Skjalið er áfram bókað.** Business Central bókar skjalið áður en atburðurinn kemur, svo að villa
   frá keðjunni afturkallar ekki bókunina, og það sem aðrir valkostir forstillingarinnar voru búnir að
-  senda er áfram sent. Skjalið er ekki merkt sent og hægt er að senda það aftur.
+  senda er áfram sent. Þegar sendingarskrefið tókst ekki er skjalið ekki merkt sem sent og hægt er að
+  senda það aftur.
 - **Mörg skjöl í einni sendingu.** Hvert skjal gefur einn atburð. Þegar lína sem keyrir strax stöðvar
-  er engin keðja ræst fyrir skjölin sem eftir eru í þeirri sendingu.
+  sendinguna er engin keðja ræst fyrir skjölin sem eftir eru í þeirri sendingu.
 - **Notaðu Strax þegar notandinn þarf að vita undir eins** að skjal fór ekki út, og hafðu keðjuna
   stutta: notandinn bíður á meðan netið svarar. Notaðu **Í bakgrunni** þegar notendur eiga ekki að
   bíða, og ákveddu hver fylgist með keyrslunum.
@@ -214,8 +223,9 @@ Meira um kostina tvo er í
   **Atburðaskrá vinnsluraðar** opna bakgrunnskeyrslur línunnar.
 - **Í [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/):** hver keyrsla með skrefum sínum,
   líka eftir villu.
-- **Á bókaða sölureikningnum eða kreditreikningnum:** **Auðkenni skjalaskipta** og **Staða
-  skjalaskipta**. Stöðugildin eru skýrð í [Fylgjast með stöðunni](./send-invoices.md#follow-the-status).
+- **Á bókaða sölureikningnum eða kreditreikningnum:** **Staða skjalaskipta**. Á bókuðum sölureikningi
+  birtist reiturinn eftir að reikningurinn hefur verið sendur. Hvar hann er og hvað gildin merkja er
+  skýrt í [Fylgjast með stöðunni](./send-invoices.md#follow-the-status).
 
 Spyrðu aðstoðarmanninn hvernig keyrslur línunnar gengu.
 
@@ -236,14 +246,14 @@ Til að senda aftur:
 
 ## Það sem getur farið úrskeiðis {#what-can-go-wrong}
 
-| Það sem notandinn sér | Hvers vegna | Hvað á að gera |
+| Það sem gerist | Hvers vegna | Hvað á að gera |
 |---|---|---|
-| Villu um að forstillingin sé ekki með neina virka atburðalínu og að ekkert hafi verið sent | Ekki er kveikt á neinni línu fyrir forstillinguna í þessu fyrirtæki. Slökkt er á línu þegar henni er breytt, með **Slökkva á öllum atburðum** og í afriti af fyrirtæki eða umhverfi. Með **Bóka og senda** er ekkert bókað | Kveiktu á línunni á **Keðjuatburðir Bifrastar** eða veldu aðra forstillingu |
-| Sömu villu eftir að forstillingunni var breytt í glugganum | Breytta forstillingin er ekki lengur forstilling línunnar | Sendu aftur og veldu forstillinguna óbreytta |
-| Tilkynningu um að engin keðja hafi verið ræst fyrir skjalið | Engin lína nær yfir þá gerð skjals, töflusía línunnar á ekki við það, eða notandinn hefur ekki réttindi til að ræsa bakgrunnskeyrslu | Bættu við línu fyrir skjalið, leiðréttu síuna eða úthlutaðu `BIFROST EventUse ori` |
-| Villu um að ekki hafi tekist að framkvæma athugunina, með línunni og ástæðu | Línan keyrir strax og keðjan gat ekki gefið svar: skref mistókst, notandinn má ekki keyra keðjur eða heimild fyrir skrefi vantar | Lestu ástæðuna og keyrsluna í Keyrsluskrá keðju |
-| Textann í skrefinu þínu **Stöðva með villu** | Keðjan stöðvaði af ásettu ráði | Farðu eftir textanum |
-| Ekkert, og skjalið er enn **Ekki sent** | Línan keyrir í bakgrunni og keyrslan mistókst | Lestu **Síðasta niðurstaða** í línunni og vinnsluraðarfærsluna |
+| Villa um að forstillingin sé ekki með neina virka atburðalínu og að ekkert hafi verið sent | Ekki er kveikt á neinni línu fyrir forstillinguna í þessu fyrirtæki. Slökkt er á línu þegar henni er breytt, með **Slökkva á öllum atburðum** og í afriti af fyrirtæki eða umhverfi. Með **Bóka og senda** er ekkert bókað | Kveiktu á línunni á **Keðjuatburðir Bifrastar** eða settu aðra forstillingu á viðskiptamanninn eða lánardrottininn |
+| Sama villa, og notandinn breytti valkosti í glugganum | Breyttu valkostirnir eru ekki lengur forstilling línunnar | Sendu aftur og láttu valkostina í glugganum óbreytta |
+| Tilkynning um að engin keðja hafi verið ræst fyrir skjalið | Engin lína nær yfir þá gerð skjals, töflusía línunnar á ekki við það, eða notandinn hefur ekki réttindi til að ræsa bakgrunnskeyrslu | Bættu við línu fyrir skjalið, leiðréttu síuna eða úthlutaðu `BIFROST EventUse ori` |
+| Villa um að ekki hafi tekist að framkvæma athugunina, með línunni og ástæðu | Línan keyrir strax og keðjan gat ekki gefið svar: skref mistókst, notandinn má ekki keyra keðjur eða heimild fyrir skrefi vantar | Lestu ástæðuna og keyrsluna í Keyrsluskrá keðju |
+| Textinn í skrefinu þínu **Stöðva með villu** | Keðjan stöðvaðist af ásettu ráði | Farðu eftir textanum |
+| Notandinn sér ekkert og bókaði reikningurinn sýnir enga **Staða skjalaskipta** | Línan keyrir í bakgrunni og keyrslan mistókst | Lestu **Síðasta niðurstaða** í línunni og vinnsluraðarfærsluna |
 | Sendingarskrefið mistekst vegna þess að skjalið var sent áður | Bókaður reikningur eða kreditreikningur er sendur einu sinni | Lestu stöðuna í stað þess að senda aftur |
 | Sendingarskrefið mistekst með skilaboðum netsins | Netið hafnaði skjalinu | Leiðréttu gögnin og sendu aftur |
 

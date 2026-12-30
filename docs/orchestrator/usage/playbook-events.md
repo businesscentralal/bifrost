@@ -158,8 +158,9 @@ What to know:
   open after **Finish**. Turn the line on yourself on **Bifrost Playbook Events** when it is ready.
 - **A Document Sent line that is turned off stops sending.** Without **Turn On Now**, sending with the
   profile is refused until you turn the line on, unless another line for that profile is already on.
-- **After a Document Sent line, choose the profile where it is used:** on the customer or vendor, or in
-  the dialog when you send a document. The guide changes no customer and no vendor.
+- **After a Document Sent line, put the profile where it is used:** on the customer or vendor. The
+  dialog that opens when you send a document shows the choices of that profile and has no field for
+  another profile; leave the choices unchanged. The guide changes no customer and no vendor.
 - **The code of a line** is the playbook code and the first free number, for example
   `GUIDE-NOTIFY-001`. You can change the code and the description on the page.
 - **Document sending profiles need their own permission.** `BIFROST EventAdm ori` gives no right to
@@ -217,7 +218,7 @@ answer decides what happens:
 
 | Result | What the user sees |
 |---|---|
-| The run is completed | Nothing. The user goes on |
+| The run is completed | Nothing. The user goes on. For **Document Sent**, a notification says that the playbook has run |
 | The run ends in a **Stop with error** step | An error with exactly the text you wrote in that step |
 | The playbook cannot give an answer, and **If the Check Cannot Run** is **Stop** | An error that names the line and the reason |
 | The playbook cannot give an answer, and it is **Continue** | A notification, and the user goes on |

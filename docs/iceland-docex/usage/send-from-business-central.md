@@ -30,7 +30,7 @@ flowchart TD
   L -- "yes" --> B["With Post and Send the document is posted. Business Central then sends the other channels of the profile"]
   B --> E["Document Sent starts the playbook with the document number"]
   E --> S["The playbook creates the UBL document and sends it"]
-  S -- "accepted" --> R["An invoice or credit memo shows the identifier and the status"]
+  S -- "accepted" --> R["An invoice or credit memo shows the status"]
   S -- "refused or failed" --> H["The document stays posted. A person corrects it and sends again"]
 ```
 
@@ -61,18 +61,22 @@ The event covers six documents. This is what the apps can do with each of them:
 | Posted sales credit memo | **Post and Send** on the credit memo, or **Send** on the posted credit memo | Credit note in Peppol BIS 3.0, in the same way | Advania, Unimaze or Centara |
 | Purchase order | **Send** on the purchase order | Order. One step creates the file from the number of the purchase order | The file is created. Handing it to a network is not confirmed in tests, and Advania does not accept orders |
 | Posted sales shipment | **Send** on the posted shipment, or **Post and Send** on an order that ships | Despatch advice. Steps read the shipment and its lines, and one step creates the file from that data | The file is created. Handing it to a network is not confirmed in tests |
-| Sales quote | | None. DocEx has no step that creates a UBL document from a sales quote | |
-| Order confirmation | | None. DocEx has no step that creates a UBL document from a sales order | |
+| Sales quote | An assistant or a playbook sends the quote with the profile | None. DocEx has no step that creates a UBL document from a sales quote | |
+| Order confirmation | An assistant or a playbook sends the order confirmation with the profile | None. DocEx has no step that creates a UBL document from a sales order | |
 
 - **Invoices and credit memos are the whole way.** The rest of this guide uses them as the example.
 - **Purchase orders and shipments stop at the file.** The playbook can create the UBL file and keep it,
   for example as an attachment on the purchase order. Agree with your network before you build the last
   step, and try it on the network's test environment. What the file must contain is described in
   [UBL rendering](/iceland-docex/incoming-documents/#ubl-rendering).
-- **Quotes and order confirmations** can still start a playbook that does something else, for example
-  one that tells a salesperson that the quote went out.
+- **Quotes and order confirmations** give the event only when Bifröst sends them with the profile, for
+  example when you ask your assistant to send a quote. The e-mail actions of Business Central on the
+  quote and on the order do not use the profile, so they start no playbook. A line for these documents
+  can start a playbook that does something else, for example one that tells a salesperson that the
+  quote went out.
 - When **Post and Send** on an order both ships and invoices, Business Central sends the invoice and
-  then asks whether to send the shipment too. Each of them is one event.
+  then asks whether to send the shipment too. Each of them is one event. If you answer yes and no line
+  covers shipments, a notification says that no playbook was started for the shipment.
 
 ## Build the playbook {#build-the-playbook}
 
@@ -90,8 +94,10 @@ exactly the document the user sent.
 2. **Send.** One step takes the number of the posted document, creates the e-invoice and sends it
    through one network. See [Two ways to send](./send-with-playbook.md#two-ways-to-send).
 3. **Stop with an error the user can read.** Set **Next Step No. (Failure)** of the send step to a
-   **Stop with error** step. Write its **Error Text** for the user: which document, that it is posted
-   and was not sent, and whom to ask. The text can name the document number from the event.
+   **Stop with error** step. Write its **Error Text** for the user: which document, that it is posted,
+   that the playbook could not confirm that it was sent, and that **Document Exchange Status** must be
+   read before anyone sends it again. The text can name the document number from the event and the
+   reason from the answer of the send step.
 
 **For a purchase order,** one step creates the order from the number of the purchase order. It needs
 the **Registration No.** and the **Country/Region Code** on **Company Information**, the registration
@@ -139,8 +145,9 @@ Each step of the guide is described in
    [Set up document sending profiles](https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-setup-document-send-profiles)
    at Microsoft.
 2. On **Bifrost Playbook Events**, enter a new line with the event **Document Sent** and your playbook.
-3. Choose **Setup** and choose the **Sending Profile**. Choose the **Document** when the line is for
-   one kind of document, or leave it empty for every document in the list.
+3. Choose **Setup** and choose the **Sending Profile** and the **Document**. A line with an empty
+   **Document** starts the playbook for every document in the list, also for a shipment or a quote, so
+   leave it empty only when the playbook handles them all.
 4. Choose **Async** or **Sync** in **Run**, look at **Preview**, and turn on **Enabled**.
 
 The fields of the line are described in
@@ -150,15 +157,16 @@ The fields of the line are described in
 
 Neither the guide nor the line changes a customer or a vendor. Choose the profile yourself:
 
-- **On the customer:** **Document Sending Profile** on the customer card. Sales documents to that
-  customer then use it.
+- **On the customer:** **Document Sending Profile** on the customer card. Sales documents that are
+  billed to that customer then use it.
 - **On the vendor:** **Document Sending Profile** on the vendor card. Purchase orders to that vendor
   then use it.
-- **For one document:** choose the profile in the dialog that opens when you send. Choose it unchanged:
-  a profile whose choices you change in the dialog is refused.
+- **As the default profile:** the default profile is used for every customer and vendor without a
+  profile of their own. Do not make the profile the default until the line is tested.
 
-Do not make the profile the default profile until the line is tested. The default profile is used for
-every customer and vendor without a profile of their own.
+The dialog that opens when a user sends shows the choices of that profile. It has no field for another
+profile. The user leaves the choices unchanged: when one of them is changed in the dialog, the send is
+refused.
 
 ## Async or Sync {#async-or-sync}
 
@@ -174,7 +182,8 @@ every customer and vendor without a profile of their own.
 
 - **The document stays posted.** Business Central posts the document before the event comes, so an
   error from the playbook does not undo the posting, and what the other choices of the profile already
-  sent stays sent. The document is not marked as sent, and it can be sent again.
+  sent stays sent. When the send step did not succeed, the document is not marked as sent and can be
+  sent again.
 - **Several documents in one send.** Each document gives one event. When a line that runs at once stops,
   no playbook is started for the remaining documents of that send.
 - **Use Sync when the user must know at once** that a document did not go out, and keep the playbook
@@ -209,9 +218,9 @@ More about the two choices is in
   background runs of the line.
 - **In the [Playbook Execution Log](/help/orchestrator/playbook-instances/):** each run with its steps,
   also after an error.
-- **On the posted sales invoice or credit memo:** **Document Exchange Identifier** and **Document
-  Exchange Status**. The status values are explained in
-  [Follow the status](./send-invoices.md#follow-the-status).
+- **On the posted sales invoice or credit memo:** **Document Exchange Status**. On a posted sales
+  invoice the field appears after the invoice has been sent. Where to find it and what the values mean
+  is explained in [Follow the status](./send-invoices.md#follow-the-status).
 
 Ask your assistant how the runs of the line went.
 
@@ -232,14 +241,14 @@ To send again:
 
 ## What can go wrong {#what-can-go-wrong}
 
-| What the user sees | Why | What to do |
+| What happens | Why | What to do |
 |---|---|---|
-| An error that the sending profile has no enabled playbook event line, and that nothing was sent | No line for the profile is turned on in this company. A line is turned off when it is changed, by **Turn All Events Off**, and in a copy of a company or an environment. With **Post and Send**, nothing is posted | Turn the line on, on **Bifrost Playbook Events**, or choose another profile |
-| The same error after the profile was changed in the dialog | The changed profile is no longer the profile of the line | Send again and choose the profile unchanged |
+| An error that the sending profile has no enabled playbook event line, and that nothing was sent | No line for the profile is turned on in this company. A line is turned off when it is changed, by **Turn All Events Off**, and in a copy of a company or an environment. With **Post and Send**, nothing is posted | Turn the line on, on **Bifrost Playbook Events**, or put another profile on the customer or vendor |
+| The same error, and the user changed a choice in the dialog | The changed choices are no longer the profile of the line | Send again and leave the choices in the dialog unchanged |
 | A notification that no playbook was started for the document | No line covers that kind of document, the table filter of the line does not match it, or the user has no right to start a background run | Add a line for the document, correct the filter, or assign `BIFROST EventUse ori` |
 | An error that the check could not be done, with the line and a reason | The line runs at once and the playbook could not give an answer: a step failed, the user may not run playbooks, or a permission for a step is missing | Read the reason and the run in the Playbook Execution Log |
 | The text of your **Stop with error** step | The playbook stopped on purpose | Follow the text |
-| Nothing, and the document is still **Not Sent** | The line runs in the background and the run failed | Read **Last Result** on the line and the job queue entry |
+| The user sees nothing, and the posted invoice shows no **Document Exchange Status** | The line runs in the background and the run failed | Read **Last Result** on the line and the job queue entry |
 | The send step fails because the document was sent before | A posted invoice or credit memo is sent once | Read the status instead of sending again |
 | The send step fails with the network's message | The network refused the document | Correct the data and send again |
 
