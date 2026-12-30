@@ -219,6 +219,8 @@ Ef forstillingu vantar, hún vistar á disk eða biður um tölvupóststillingar
 
 Ekki senda aftur eingöngu vegna þess að svar aðstoðarmannsins barst ekki: önnur árangursrík beiðni sendir skjalið aftur.
 
+Forstilling þar sem **Bifröst keðja** er valin í **Rafrænt skjal** ræsir keðju fyrir hvert skjal sem er sent með henni. Sjá [Senda UBL-skjöl með Senda í Business Central](/iceland-docex/usage/send-from-business-central/).
+
 
 ![Viðskiptamannaspjald með forstillingu skjalasendingar fyrir Docs Test Email Profile.](/img/guides/is-is/sales-documents-customer-profile.png)
 

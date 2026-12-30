@@ -60,7 +60,9 @@ Veldu atburðinn eftir því hvaða stund þú átt við:
 - **Sent skjal.** Skjal sem fer í gegnum forstillingu skjalasendingar þar sem **Bifröst keðja** er
   valin sem rafrænt skjal. Valkostirnir eru sölutilboð, pöntunarstaðfesting, bókaður sölureikningur,
   bókaður sölukreditreikningur, bókuð söluafhending og innkaupapöntun. Slík forstilling þarf línu sem
-  kveikt er á: án hennar er sendingu með forstillingunni hafnað.
+  kveikt er á: án hennar er sendingu með forstillingunni hafnað. Um það að senda skjalið sem UBL á
+  þennan hátt, sjá
+  [Senda UBL-skjöl með Senda í Business Central](/iceland-docex/usage/send-from-business-central/).
 - **Færslur.** Færsla í töflu sem þú velur er stofnuð, henni breytt, eytt eða hún endurnefnd, hvort
   sem notandi, innlestur eða verk gerði það. Ekki er hægt að velja töflur Bifrastar sjálfrar, töflur
   notenda og heimilda eða aðrar kerfistöflur.
@@ -159,9 +161,10 @@ Gott að vita:
 - **Lína fyrir Skjal sent sem slökkt er á stöðvar sendingu.** Án **Kveikja núna** er sendingu með
   forstillingunni hafnað þar til þú kveikir á línunni, nema kveikt sé á annarri línu fyrir þá
   forstillingu.
-- **Eftir línu fyrir Skjal sent velur þú forstillinguna þar sem hún er notuð:** á viðskiptamanninum eða
-  lánardrottninum, eða í glugganum þegar þú sendir skjal. Leiðbeiningarnar breyta engum viðskiptamanni
-  og engum lánardrottni.
+- **Eftir línu fyrir Skjal sent setur þú forstillinguna þar sem hún er notuð:** á viðskiptamanninn eða
+  lánardrottininn. Glugginn sem opnast þegar þú sendir skjal sýnir valkosti þeirrar forstillingar og í
+  honum er enginn reitur fyrir aðra forstillingu; láttu valkostina óbreytta. Leiðbeiningarnar breyta
+  engum viðskiptamanni og engum lánardrottni.
 - **Kóði línu** er kóði keðjunnar og fyrsta lausa númerið, til dæmis `GUIDE-NOTIFY-001`. Þú getur
   breytt kóðanum og lýsingunni á síðunni.
 - **Forstillingar skjalasendinga þurfa sína eigin heimild.** `BIFROST EventAdm ori` veitir engin
@@ -220,7 +223,7 @@ hvað gerist:
 
 | Niðurstaða | Það sem notandinn sér |
 |---|---|
-| Keyrslunni er lokið | Ekkert. Notandinn heldur áfram |
+| Keyrslunni er lokið | Ekkert. Notandinn heldur áfram. Fyrir **Skjal sent** segir tilkynning að keðjan hafi keyrt |
 | Keyrslan endar á skrefinu **Stöðva með villu** | Villu með nákvæmlega þeim texta sem þú skrifaðir í skrefið |
 | Keðjan getur ekki gefið svar og **Ef athugun er ekki möguleg** er **Stöðva** | Villu sem nefnir línuna og ástæðuna |
 | Keðjan getur ekki gefið svar og valið er **Halda áfram** | Tilkynningu, og notandinn heldur áfram |
@@ -364,4 +367,5 @@ keyra keðjur eða að því sem keðja gerir. Úthlutaðu þeim með þeim sams
 
 - [Bifröst keðjur: Keðjuatburðir](/help/orchestrator/playbooks/#playbook-events) fyrir nánari lýsingu á hverjum reit.
 - [Það sem keðja þarf til að virka](./what-a-playbook-needs.md) áður en þú smíðar keðjuna.
+- [Senda UBL-skjöl með Senda í Business Central](/iceland-docex/usage/send-from-business-central/) um atburðinn **Skjal sent** frá upphafi til enda.
 - [Keðjur í daglegri notkun](./playbooks-in-daily-use.md) með fleiri dæmum.

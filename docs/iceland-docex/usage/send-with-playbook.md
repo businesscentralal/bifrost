@@ -9,7 +9,9 @@ description: "Send one posted invoice or credit memo, or everything that is not 
 
 This guide shows how a playbook sends posted sales invoices and credit memos as e-invoices and follows
 their status, and what each step needs. It is an overview of the workflow. To send one invoice by asking
-your assistant, and for what the status values mean, see [Send e-invoices](./send-invoices.md).
+your assistant, and for what the status values mean, see [Send e-invoices](./send-invoices.md). To start
+the playbook when a user chooses **Send** or **Post and Send** in Business Central, see
+[Send UBL documents with Send in Business Central](./send-from-business-central.md).
 
 ## What you need
 
@@ -36,7 +38,7 @@ flowchart TD
   E -. "delivery failed" .-> P
 ```
 
-## The steps
+## The steps {#the-steps}
 
 1. **Find the documents.** To send one document, the run gets its number. To send everything that is not
    sent yet, the first step reads the posted invoices whose **Document Exchange Identifier** is blank,
@@ -100,7 +102,7 @@ All three networks support the first way for invoices and credit memos.
 - **Test sends.** Use the network's test environment first. Some test environments allow only a few
   sends.
 
-## What can go wrong
+## What can go wrong {#what-can-go-wrong}
 
 - **Already sent.** The step fails before the network is called. Read the status instead of sending again.
 - **The network refuses the document.** The step fails with the network's message, and the posted
@@ -113,5 +115,6 @@ All three networks support the first way for invoices and credit memos.
 ## Next steps
 
 - [Send e-invoices](./send-invoices.md): one invoice at a time, and the status values
+- [Send UBL documents with Send in Business Central](./send-from-business-central.md): the sending profile, the event and the playbook
 - [Build and run playbooks](/orchestrator/usage/playbooks/)
 - [What a playbook needs to work](/orchestrator/usage/what-a-playbook-needs/)
