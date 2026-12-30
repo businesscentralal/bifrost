@@ -8,7 +8,7 @@ Hér lærirðu að setja endurtekið verk í Business Central upp sem keðju og 
 
 ## Stofna keðju eða endurnýta útflutta keðju
 
-1. Leitaðu að **Bifröst keðjur**. Þú getur einnig opnað listann frá **Uppsetning Bifröst stjórnanda**.
+1. Leitaðu að **Bifröst keðjur**, eða veldu **Bifröst keðjur** við hliðina á **Mælaborð** á [síðunni **Bifröst**](/help/foundation/bifrost/). Þú getur einnig opnað listann frá **Uppsetning Bifröst stjórnanda**.
 2. Veldu **Nýtt**, skráðu kóða og lýstu tilgangi keðjunnar. Byrjaðu á litlu verki sem þú getur yfirfarið.
 3. Til að endurnýta yfirfarna keðju skaltu í staðinn velja **Flytja inn keðju** á listanum og velja útfluttu skrána. Yfirfarðu skrefin áður en þú keyrir þau; innflutningur getur uppfært keðju sem er þegar til.
 4. Veldu **Flytja út keðju** til að vista skilgreiningu sem hægt er að yfirfara eða nota í annarri uppsetningu.
@@ -92,7 +92,7 @@ Sjá [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/), [keyrsluspja
 
 ### Láta manneskju staðfesta áður en keðjan heldur áfram {#confirm-before-it-goes-on}
 
-Keðja getur stöðvast eftir að hún hefur undirbúið verk sitt og haldið fyrst áfram þegar sá sem ræsti hana staðfestir. Bættu við skrefi með **Gerð skrefs** stillta á **Bíða eftir staðfestingu** á undan skrefunum sem senda, bóka eða eyða. Sjá [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) um stillingar skrefsins og hvað **Sannreyna** athugar.
+Keðja getur stöðvast eftir að hún hefur undirbúið verk sitt og haldið fyrst áfram þegar manneskja staðfestir: notandinn sem ræsti keyrsluna eða annar notandi sem hefur fengið heimild til þess. Bættu við skrefi með **Gerð skrefs** stillta á **Bíða eftir staðfestingu** á undan skrefunum sem senda, bóka eða eyða. Sjá [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) um stillingar skrefsins og hvað **Sannreyna** athugar.
 
 ```mermaid
 flowchart LR
@@ -119,7 +119,11 @@ flowchart LR
 
    :::
 
-Aðeins notandinn sem ræsti keyrsluna getur staðfest hana. Sá notandi getur líka hafnað henni, og það getur einnig notandi með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum**, með **Hafna** í keyrsluskránni. Keyrslu sem enginn svarar áður en tíminn er liðinn er lokað með stöðuna _Hætt við_ og ekkert síðara skref keyrir. Í öllum þremur tilvikum hafa skrefin á undan biðinni keyrt og eru vistuð. Skránum sem geymdar eru með keyrslunni er eytt þegar henni er hafnað eða hætt er við hana.
+Notandinn sem ræsti keyrsluna getur staðfest hana eða hafnað henni. Í Business Central getur annar notandi gert það sama með heimildasamstæðunni **Bifröst staðfesta tilbúnar keyrslur**. Heimildin til að hafna er aðskilin: notandi með **Bifröst hafna tilbúnum keyrslum** getur hafnað keyrslunni en ekki staðfest hana. Afgangur keyrslunnar notar heimildir þess sem staðfestir. Aðstoðarmaður getur aðeins sýnt raðir tilbúinnar skráar og gefið svarið ef notandinn, sem hann er skráður inn sem, ræsti keyrsluna.
+
+Síðan **Bifröst** sýnir hve margar keyrslur þú mátt staðfesta undir **Keyrslur til staðfestingar**. Veldu töluna til að opna þær. Sjá [Keyrslur til staðfestingar](/help/orchestrator/playbook-instances/#runs-to-confirm).
+
+Keyrslu sem enginn svarar áður en tíminn er liðinn er lokað með stöðuna _Hætt við_ og ekkert síðara skref keyrir. Skrefin á undan biðinni hafa keyrt og eru vistuð, hvort sem keyrslan er staðfest, henni er hafnað eða hætt er við hana. Skránum sem geymdar eru með keyrslunni er eytt þegar henni er hafnað eða hætt er við hana.
 
 ![Keyrsluupplýsingar keðju með stöðu og talningum](/img/guides/is-is/orchestrator-playbooks-instance.png)
 

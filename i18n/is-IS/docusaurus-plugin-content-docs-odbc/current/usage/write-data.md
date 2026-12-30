@@ -60,7 +60,7 @@ Skrifuppspretta er aðskilin frá uppsprettunni sem þú lest úr. Aðstoðarmen
 
 ## Búa til vörpunina og gefa hana út {#create-and-release-the-mapping}
 
-1. Opnaðu **ODBC-skrifvarpanir** og veldu **Nýtt**. Veldu Business Central-töfluna og veldu **Stilla töfluafmörkun** ef aðeins má senda sumar færslur hennar.
+1. Veldu **Skrifvarpanir** á **ODBC-uppsprettum** til að opna [ODBC-skrifvarpanir](/help/odbc/odbc-write-mappings/), og veldu **Nýtt**. Veldu Business Central-töfluna og veldu **Stilla töfluafmörkun** ef aðeins má senda sumar færslur hennar.
 2. Veldu skrifuppsprettuna og ytri töfluna.
 3. Undir **Reitir** skaltu bæta við línu fyrir hvern reit og velja ytri dálk hans. Merktu **Lykil**: hann verður að vera nákvæmlega dálkar eins einkvæms vísis. Merktu **Má afmarka** við þá reiti sem notandi má þrengja valið með.
 4. Stilltu **Hámark lína**, mest 1.000 línur í einni keyrslu, og **Línur í bunka**.
@@ -137,7 +137,7 @@ Tengingin getur rofnað eftir að línurnar voru sendar en áður en svarið bar
 
    :::
 
-3. Ef bunkar í keyrslunni eru með stöðuna **Í bið** skaltu velja **Halda áfram** á keyrslunni í **ODBC-skrifkeyrslum** eða biðja aðstoðarmanninn um að halda henni áfram. Þá eru aðeins ósendar línur sendar.
+3. Ef bunkar í keyrslunni eru með stöðuna **Í bið** skaltu velja **Skrifkeyrslur** á **ODBC-uppsprettum**, opna keyrsluna og velja **Halda áfram**, eða biðja aðstoðarmanninn um að halda henni áfram. Þá eru aðeins ósendar línur sendar.
 
    :::tip[Dæmi um fyrirmæli]
 

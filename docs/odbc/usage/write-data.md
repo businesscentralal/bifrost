@@ -60,7 +60,7 @@ A write source is separate from the source you read from. Assistants cannot read
 
 ## Create and release the mapping {#create-and-release-the-mapping}
 
-1. Open **ODBC Write Mappings** and choose **New**. Choose the Business Central table, and choose **Set table filter** if only some of its records may be sent.
+1. Choose **Write mappings** on **ODBC Sources** to open [ODBC Write Mappings](/help/odbc/odbc-write-mappings/), and choose **New**. Choose the Business Central table, and choose **Set table filter** if only some of its records may be sent.
 2. Choose the write source and the external table.
 3. Under **Fields**, add a line for each field and choose its external column. Mark the **Key**: it must be exactly the columns of one unique index. Mark **Filterable** on the fields a user may narrow the selection by.
 4. Set the **Row cap**, at most 1,000 rows in one run, and **Rows per batch**.
@@ -137,7 +137,7 @@ The connection can fail after the rows were sent but before the answer came back
 
    :::
 
-3. If the run has batches with the status **Pending**, choose **Resume** on the run in **ODBC Write Runs**, or ask the assistant to resume it. Only the rows that have not been sent are sent now.
+3. If the run has batches with the status **Pending**, choose **Write runs** on **ODBC Sources**, open the run and choose **Resume**, or ask the assistant to resume it. Only the rows that have not been sent are sent now.
 
    :::tip[Example prompt]
 

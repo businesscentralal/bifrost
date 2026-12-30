@@ -89,6 +89,7 @@ The help of each page has the details:
 | `BIFROST OrchMgt ori` | The people who monitor, run and restart supervised jobs, without changing the setup |
 | `BIFROST PlaybAdm ori` | The people who build, run and schedule playbooks |
 | `BIFROST PlaybVw ori` | The people who only view playbooks and their execution log |
+| `BIFROST PlaybCnf ori` | The people who may confirm or reject a playbook run that another user started and that waits for confirmation. The rest of the run uses their own permissions. It includes `BIFROST PlaybVw ori`, and no other set includes it |
 | `BIFROST PlaybRej ori` | The people who may reject a playbook run that another user started and that waits for confirmation. It includes `BIFROST PlaybVw ori`, and no other set includes it |
 | `BIFROST EventAdm ori` | The people who set up the events that start playbooks. No other set includes it |
 | `BIFROST EventUse ori` | The users whose work should start playbooks in the background. It gives the rights to put a job in the job queue. Optional: without it the user is not stopped, and no background run starts. No other set includes it |
