@@ -35,6 +35,8 @@ gerir alltaf.
 - **Séð hvað vantar.** Athugaðu framboð íhluta og kostnaðar- og magntölfræði framleiðslupöntunar áður en þú gefur hana út.
 - **Fært pöntun milli staða.** Breyttu stöðu, athugaðu hvort hægt er að ljúka pöntun, ljúktu henni eða
   opnaðu lokið pöntun aftur einu sinni.
+- **Prentað skjöl fyrir verkgólfið.** Fáðu verkspjald, efniskaupatillögu, vöntunarlista eða tínslulista
+  pöntunar sem PDF.
 - **Bókað afköst og notkun.** Skoðaðu framleiðslubókina sem pöntun myndi skila, forskoðaðu bókunina án þess að
   halda neinu eftir og bókaðu hana.
 - **Leiðrétt bókun.** Bakfærðu bókaða afkasta- eða notkunarfærslu í heild.

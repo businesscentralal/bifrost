@@ -84,6 +84,29 @@ released order a number from its own number series, so the number you saw on the
 
 ![Released Production Order with its order line](/img/guides/en-us/manufacturing-production-orders-released.png)
 
+## Print the shop-floor documents
+
+Ask for a document of the order and you get it as a PDF:
+
+| Document | What it is for |
+|---|---|
+| Job card | The operations of the order, with the time and components each one needs. |
+| Material requisition | The components to bring from the warehouse, with remaining quantities. |
+| Shortage list | The components that are not in stock in the quantity the order needs. |
+| Picking list | The components to pick for the order, by item. |
+
+:::tip[Example prompt]
+“Print the job card and the picking list for that released order.”
+:::
+
+The job card, the material requisition and the shortage list use the report your company has chosen on the
+page **Report Selection - Production**, with its layout. The picking list always uses the standard report.
+You can ask for another language with a code from the page **Languages**.
+
+Printing changes nothing in Business Central. When there is nothing to print, for example a shortage list for
+an order that is not short of anything, you get a message that says so instead of an empty page. You need a
+Business Central role that lets you read production orders and run the report.
+
 ## Finish the order
 
 Finishing posts the consumption that is flushed backward, adjusts work in process and moves the order
