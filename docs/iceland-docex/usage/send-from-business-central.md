@@ -80,7 +80,8 @@ The event covers six documents. This is what the apps can do with each of them:
 
 ## Build the playbook {#build-the-playbook}
 
-Build one playbook for each kind of document.
+Build one playbook for each kind of document. An Origo consultant can set up a playbook for this in
+your environment, or you can build your own from the steps below.
 
 **What the playbook gets from the event:** the kind of document, the document number, the code of the
 sending profile, and the customer number or, for a purchase order, the vendor number. It also gets who
@@ -235,7 +236,8 @@ To send again:
 - **A document that was not sent:** correct the cause and choose **Send** on the posted document again.
   The event starts the playbook again.
 - **A background run that failed:** you can also restart its job queue entry. The whole playbook then
-  runs again from its first step, as the user who restarts it.
+  runs again from its first step, as the user who restarts it. Do not restart it when the network did
+  not answer; see the next point.
 - **When the network did not answer:** ask the network whether it received the document, and send
   again only if it did not. The posted document is not marked as sent in this case, even if the network
   received it.

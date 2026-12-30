@@ -82,7 +82,8 @@ Atburðurinn nær yfir sex skjöl. Þetta geta forritin gert við hvert þeirra:
 
 ## Búa til keðjuna {#build-the-playbook}
 
-Búðu til eina keðju fyrir hverja gerð skjals.
+Búðu til eina keðju fyrir hverja gerð skjals. Ráðgjafi Origo getur sett keðju fyrir þetta upp í
+umhverfinu þínu, eða þú getur smíðað þína eigin út frá skrefunum hér á eftir.
 
 **Það sem keðjan fær frá atburðinum:** gerð skjalsins, númer þess, kóða forstillingarinnar og númer
 viðskiptamanns eða, fyrir innkaupapöntun, númer lánardrottins. Hún fær líka hver sendi skjalið og
@@ -240,8 +241,9 @@ Til að senda aftur:
 - **Skjal sem var ekki sent:** leiðréttu orsökina og veldu **Senda** á bókaða skjalinu aftur.
   Atburðurinn ræsir keðjuna aftur.
 - **Bakgrunnskeyrsla sem mistókst:** þú getur líka endurræst vinnsluraðarfærslu hennar. Þá keyrir öll
-  keðjan aftur frá fyrsta skrefi, sem notandinn sem endurræsir hana.
-- **Þegar netið svaraði ekki:** spyrðu netið hvort það tók við skjalinu og sendu aðeins aftur ef svo
+  keðjan aftur frá fyrsta skrefi, sem notandinn sem endurræsir hana. Endurræstu hana ekki þegar netið
+  svaraði ekki; sjá næsta atriði.
+- **Þegar netið svaraði ekki:** spyrðu netið hvort það hafi tekið við skjalinu og sendu aðeins aftur ef svo
   er ekki. Bókaða skjalið er þá ekki merkt sem sent, jafnvel þótt netið hafi tekið við því.
 
 ## Það sem getur farið úrskeiðis {#what-can-go-wrong}
