@@ -41,8 +41,11 @@ til stjórnunarverkið keyrir. Aðrar keyrslur hefjast á sínum tíma.
 Til að breyta tímunum opnar þú **Staða vinnsluraðara** á
 [Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/) og síðan vinnsluraðafærsluna.
 Veldu **Setja í bið**, hreinsaðu eða breyttu **Upphafstíma** og **Lokatíma** og veldu
-**Breyta Staða í Tilbúið**. Stjórnunarverk sem var stofnað fyrir útgáfu 28.0.9 byrjar kl. 08:00 þar til
-þú hreinsar **Upphafstíma** þess.
+**Breyta Staða í Tilbúið**.
+
+Stjórnunarverk sem var stofnað fyrir útgáfu 28.0.9 heldur þeim tímum sem það hefur núna. Ef það er enn
+með gamla sjálfgefna **Upphafstímann**, kl. 08:00, heldur það honum þar til þú breytir honum eða
+hreinsar hann.
 
 ## Ábendingar {#tips}
 

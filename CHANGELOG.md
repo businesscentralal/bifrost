@@ -1,7 +1,7 @@
 # Changelog
 
 ## [Unreleased]
-- Orchestrator, help of Schedule Playbook and Bifrost Orchestrator Setup, English and Icelandic (Orchestrator 28.0.9): when the first run of a schedule can wait for the management job, how to change the hours of that job, and that a restart keeps them. No new object IDs.
+- Orchestrator, help of Schedule Playbook and Bifrost Orchestrator Setup, English and Icelandic (Orchestrator 28.0.9): when the first run of a schedule can wait for the management job, how to change the hours of that job, and that a restart and an upgrade keep them. No new object IDs.
 - Subscription Billing, overview, setup guide, billing guide and setup help, English and Icelandic: the posting permission set `BIFROST SubPost ori` is needed to post billing documents, to create billing documents with posting on, and to release deferrals. No new object IDs.
 - Orchestrator guides and help and the Foundation help of the Bifröst page, English and Icelandic, and the Orchestrator 28.0.9 release notes: **Bifrost Playbook Events** is not found in search and opens with **Playbook Events** on the **Bifröst** page, on **Bifrost Orchestrator Setup**, on **Bifrost Playbooks** and on the playbook card; **Bifrost Playbooks** is on the menu bar of the Bifröst page, next to **Dashboards**. No new object IDs.
 - Language Models, *Usage and limits* guide, and the Foundation help of the Bifröst page, English and Icelandic: **LLM Usage Log** and **LLM Daily Usage** open from **Apps** on the **Bifröst** page and **LLM Usage Setup** from **Setup**; the usage pages are not found in search. The guide says that usage recording is off until **Record LLM Usage** is turned on. No new object IDs.

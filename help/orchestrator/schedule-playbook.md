@@ -41,8 +41,10 @@ until the management job runs. Other runs start at their own time.
 To change the hours, open **Job Queue Orchestrator Status** on
 [Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/) and then the job queue entry.
 Choose **Set On Hold**, clear or change **Starting Time** and **Ending Time**, and choose
-**Set Status to Ready**. A management job that was created before version 28.0.9 starts at 08:00 until
-you clear its **Starting Time**.
+**Set Status to Ready**.
+
+A management job that was created before version 28.0.9 keeps the hours it has now. If it still has the
+old default **Starting Time**, 08:00, it keeps that time until you change or clear it.
 
 ## Tips
 
