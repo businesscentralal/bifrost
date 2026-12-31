@@ -47,6 +47,9 @@ Reiturinn **Atburður** sýnir atburði þeirra forrita sem eru uppsett. Bifrös
 | Vefkrókur | **Vefkrókur móttekinn** | Í bakgrunni eða strax |
 | Athuganir fyrir útgáfu og bókun | **Söluskjal: fyrir útgáfu**, **Söluskjal: fyrir bókun**, **Innkaupaskjal: fyrir útgáfu**, **Innkaupaskjal: fyrir bókun** | Alltaf strax |
 
+Bifröst Ísland bætir við fimm atburðum fyrir skil sem skipta um stöðu. Sjá
+[Ræsa keðju þegar staða skila breytist](/iceland/usage/playbook-events/).
+
 Bifröst verkefni bæta við atburðum fyrir vettvangsheimsóknir, eftirfylgnibeiðnir og notkun á
 tímaskýrslum; sjá [Ræsa keðju út frá verkefnavinnu](/projects/usage/playbook-events/).
 
