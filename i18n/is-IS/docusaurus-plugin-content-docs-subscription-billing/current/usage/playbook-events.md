@@ -6,7 +6,7 @@ description: "Tveir atburðir í Bifröst Subscription Billing geta ræst keðju
 
 Þessar leiðbeiningar eiga við þegar keðja á að ræsast sjálf af því að reikningskeyrsla stofnaði skjöl: til að yfirfara hvern nýjan samningsreikning eða láta vita að mánaðarlegu keyrslunni sé lokið. Þær eru fyrir kerfisstjórann sem setur atburðina upp og þann sem smíðar keðjuna.
 
-Þú þarft Bifröst Subscription Billing 28.0.5 eða nýrri útgáfu, Bifröst stjórnanda og keðju sem virkar þegar þú keyrir hana handvirkt. Í [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/#set-up-a-line) er lýst hvernig þú setur upp línu fyrir atburð, forskoðar hana og kveikir á henni. Hér er aðeins lýst því sem á sérstaklega við um atburðina úr Subscription Billing.
+Þú þarft Bifröst Subscription Billing, Bifröst stjórnanda og keðju sem virkar þegar þú keyrir hana handvirkt. Í [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/#set-up-a-line) er lýst hvernig þú setur upp línu fyrir atburð, forskoðar hana og kveikir á henni. Hér er aðeins lýst því sem á sérstaklega við um atburðina úr Subscription Billing.
 
 ## Atburðirnir tveir {#the-two-events}
 
@@ -47,8 +47,8 @@ Veldu **Samningsreikningur stofnaður** þegar keðjan vinnur með eitt skjal e�
 - **Stofnað er ekki sama og bókað.** **Reikningagerð samninga lokið** segir að skjöl hafi verið stofnuð. Ef keyrslan bókar líka getur skjal verið óbókað, í bókun eða bókað þegar keðjan ræsist. Leitaðu fyrst að óbókaða skjalinu og síðan að bókaða skjalinu sem er með það númer í **Úthlutað númer**.
 - **Tegund skjalsins berst á ensku.** Keðjan fær Invoice fyrir reikning og Credit Memo fyrir kreditreikning, líka þegar Business Central er á íslensku. Berðu saman við enska heitið í skrefunum.
 - **Forskoða sýnir nákvæm heiti gildanna.** Til þess þarf óbókaðan samningsreikning eða kreditreikning í fyrirtækinu, fyrir báða atburðina.
-- **Ekkert annað er sent.** Nöfn, upphæðir og línur fylgja ekki atburðinum. Keðja sem þarf slíkar upplýsingar les skjalið.
-- **Keðjan keyrir sem notandinn sem keyrði reikningagerðina.** Í sjálfvirkri reikningagerð er það notandi verksins. Sá notandi þarf heimildirnar í [Hver getur sett þetta upp](/orchestrator/usage/playbook-events/#who-can-set-it-up), réttindi til að keyra keðjur og réttindi að því sem keðjan gerir.
+- **Aðeins þessi gildi koma úr reikningskeyrslunni.** Auk þeirra fær keðjan það sem fylgir öllum atburðum: hvaða atburður þetta var, hvenær hann varð og hver olli honum, og með **Samningsreikningur stofnaður** einnig hvaða skjal hann varðar. Ef kveikt er á **Senda aðeins færibreyturnar** á línunni fær hún aðeins færibreytur línunnar. Nöfn, upphæðir og línur fylgja ekki atburðinum. Keðja sem þarf slíkar upplýsingar les skjalið.
+- **Keðjan keyrir sem notandinn sem keyrði reikningagerðina.** Í sjálfvirkri reikningagerð er það notandi verksins. Sá notandi þarf `BIFROST EventUse ori` (sjá [Hver getur sett þetta upp](/orchestrator/usage/playbook-events/#who-can-set-it-up)), réttindi til að keyra keðjur og réttindi að því sem keðjan gerir.
 
 :::tip[Dæmi um fyrirmæli]
 „Stofnaðu keðjuatburðarlínuna GUIDE-SUBINV sem ræsir keðjuna GUIDE-NOTIFY þegar samningsreikningur er stofnaður fyrir viðskiptamann GUIDE-C475, og sýndu hvað hún myndi senda.“
@@ -56,7 +56,7 @@ Veldu **Samningsreikningur stofnaður** þegar keðjan vinnur með eitt skjal e�
 
 ## Ef keðjan getur ekki ræst eða mistekst {#if-the-playbook-cannot-start-or-fails}
 
-Báðir atburðirnir keyra keðjuna alltaf í bakgrunni. Ef keðjan getur ekki ræst eða mistekst á leiðinni er reikningskeyrslan ekki stöðvuð: skjölin eru stofnuð, og bókuð ef keyrslan bókar líka, eins og venjulega. Kerfisstjóri sér misheppnaða keyrslu í vinnsluröðinni; sjá [Í bakgrunni eða strax](/orchestrator/usage/playbook-events/#in-the-background-or-at-once).
+Báðir atburðirnir keyra keðjuna alltaf í bakgrunni. Ef keðjan getur ekki ræst eða mistekst á leiðinni er reikningskeyrslan ekki stöðvuð: skjölin eru stofnuð, og bókuð ef keyrslan bókar líka, eins og venjulega. Keyrsla sem mistekst er áfram í vinnsluröðinni með stöðuna Villa, líka þegar notandann vantar réttindi til að keyra keðjur; sjá [Í bakgrunni eða strax](/orchestrator/usage/playbook-events/#in-the-background-or-at-once). Ef ekki var hægt að setja keyrsluna í vinnsluröðina, til dæmis af því að notandann vantar `BIFROST EventUse ori`, er engin færsla þar.
 
 Á þessu er ein undantekning: forritið sem tekur við atburðinum gefur villu sem það meðhöndlar ekki sjálft. Þá fer það eftir keyrslunni og útgáfu Business Central hvað gerist:
 

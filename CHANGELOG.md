@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Iceland and Subscription Billing guides on events that start a playbook, English and Icelandic: the permission set the user who causes an event needs (`BIFROST EventUse ori`), what every event sends besides the values of the record, runs that could not be put in the job queue, and what happens when the app that receives the event raises an error. Iceland: a VAT validation is not an example of an unchanged status, and the reason is also empty for a reversed contribution return. Subscription Billing: no app version in the guide. No new object IDs.
 - Orchestrator, English and Icelandic: the help of Playbook Steps has a section on letting the reader change prepared lines before a run is confirmed, with the fields **Editable List**, **Line Key** and **Editable Properties**; the help of Playbook Execution Detail names **Prepared Lines**, and the 28.0.9 release notes have the line. No new object IDs.
 - Language Models guide *Usage and limits*, English and Icelandic: a **Budget Reached** line that is turned on without a limit type or a limit does not run, and **Settings** on the line and the setup page say what is missing. No new object IDs.
 - Bifrost Warehouse overview, English and Icelandic: the Bifrost permission sets give no rights to the warehouse tables; those come from a Business Central permission set.

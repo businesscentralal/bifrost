@@ -35,8 +35,8 @@ sem er bakfærð.
 
 | Atburður | Verður þegar |
 |---|---|
-| **Staða virðisaukaskattsskýrslu breytt** | skýrslan er staðfest eða henni skilað, hún er bakfærð af því að hún var leiðrétt eða sótt aftur, eða hún opnast aftur af því að fjárhæðum var breytt eða skilunum eytt |
-| **Staða staðgreiðsluskila breytt** | skilagreinin er staðfest, henni skilað eða hún opnuð aftur |
+| **Staða virðisaukaskattsskýrslu breytt** | skýrslan er villuprófuð (staðan verður **Staðfest**) eða henni skilað, hún er bakfærð af því að hún var leiðrétt eða sótt aftur, eða hún opnast aftur af því að fjárhæðum var breytt eða sendingu hennar var eytt úr prófunarumhverfi Skattsins |
+| **Staða staðgreiðsluskila breytt** | skilagreinin er villuprófuð án villna (staðan verður **Staðfest**), henni skilað eða hún opnuð aftur |
 | **Staða fjármagnstekjuskattskila breytt** | fjármagnstekjuskatti er skilað eða skilin opnuð aftur |
 | **Staða iðgjaldaskila breytt** | innheimtuaðilinn samþykkir skilagreinina eða hafnar henni, ekkert nothæft svar berst, skilagreinin er bakfærð, hún er merkt sem skilað með öðrum hætti eða hún er opnuð aftur |
 | **Staða gagnaskila breytt** | gagnaskilin eru staðfest villulaus eða send, eða þau verða aftur að drögum af því að þeim var breytt |
@@ -44,10 +44,20 @@ sem er bakfærð.
 Þetta gefur engan atburð:
 
 - Ný skil eru stofnuð eða eldri skil flutt inn.
-- Aðgerð skilur stöðuna eftir óbreytta, til dæmis villuprófun sem finnur villur.
+- Aðgerð skilur stöðuna eftir óbreytta, til dæmis þegar villuprófun staðgreiðsluskilagreinar eða gagnaskila
+  finnur villur.
 - Drögum að gagnaskilum er eytt.
 
-Keðjan keyrir alltaf í bakgrunni (**Í bakgrunni**). Hún getur hvorki stöðvað skilin né tafið þau.
+Keðjan keyrir alltaf í bakgrunni (**Í bakgrunni**), sem notandinn sem breytti stöðunni með aðgerð sinni. Sá
+notandi þarf `BIFROST EventUse ori` (sjá [Hver getur sett þetta upp](/orchestrator/usage/playbook-events/#who-can-set-it-up)),
+réttindi til að keyra keðjur og réttindi að því sem keðjan gerir. Ef keðjan getur ekki ræst eða mistekst á
+leiðinni eru skilin hvorki stöðvuð né tafin; sjá
+[Í bakgrunni eða strax](/orchestrator/usage/playbook-events/#in-the-background-or-at-once).
+
+Á þessu er ein undantekning. Ef forritið sem tekur við atburðinum gefur villu sem það meðhöndlar ekki sjálft
+fær notandinn villu og nýja staðan er ekki vistuð, líka þegar skilin hafa þegar verið send. Kannaðu hjá
+Skattinum eða innheimtuaðilanum hvort skilin bárust áður en þú sendir þau aftur. Leiðréttu orsökina, eða
+slökktu á línunni fyrir atburðinn á **Keðjuatburðir Bifrastar**.
 
 ### Iðgjaldaskilagreinar án svars {#returns-without-an-answer}
 
@@ -55,7 +65,7 @@ Iðgjaldaskilagrein gefur einn atburð, eftir að innheimtuaðilinn hefur svara�
 nýja staðan **Óþekkt**. Ef lotan stöðvast á meðan verið er að senda skilagreinina verður staðan líka áfram
 **Óþekkt**, en þá kemur enginn atburður. Treystu því ekki á keðju eina til að finna þessar skilagreinar.
 
-Þegar þú skráir síðar svar innheimtuaðilans um bakfærslu verður atburður ef staðan breytist þá. Það gefur engan
+Þegar þú skráir síðar svar innheimtuaðilans um bakfærslu verður atburður með nýju stöðunni. Það gefur engan
 atburð að opna óþekkta sendingu aftur sem nýtt uppkast. Hvað á að gera við slíka skilagrein er í
 [Þegar niðurstaðan er óþekkt](/iceland/usage/skilagrein/#when-the-outcome-is-unknown).
 
@@ -71,12 +81,16 @@ atburð að opna óþekkta sendingu aftur sem nýtt uppkast. Hvað á að gera v
 | Tegund gagnaskila | Gagnaskil | Til dæmis launamiði eða verktakamiði |
 | Tekjuár | Gagnaskil | Árið sem gagnaskilin eru fyrir |
 
-Ástæðan segir hvort skilin voru opnuð aftur, fjárhæðum þeirra breytt, þau leiðrétt, þau sótt aftur, þeim eytt,
-þeim hafnað, aðgangi synjað eða ekkert svar barst. Þegar skil eru staðfest, send eða samþykkt á venjulegan hátt
-er ástæðan tóm.
+Auk þessara gilda fær keðjan það sem fylgir öllum atburðum: hvaða atburður þetta var, hvenær hann varð, hver
+olli honum og hvaða skil hann varðar. Ef kveikt er á **Senda aðeins færibreyturnar** á línunni fær hún aðeins
+færibreytur línunnar.
+
+Ástæðan segir hvort skilin voru opnuð aftur, fjárhæðum þeirra breytt, þau leiðrétt, þau sótt aftur, sendingu þeirra
+eytt, þeim hafnað, aðgangi synjað eða ekkert svar barst. Þegar skil eru staðfest, send eða samþykkt á venjulegan hátt
+er ástæðan tóm. Hún er líka tóm þegar iðgjaldaskilagrein er bakfærð eða merkt sem skilað með öðrum hætti.
 
 **Sjáðu nákvæm heiti með Forskoða.** Veldu **Forskoða** á línunni til að sjá gildin og nákvæm heiti þeirra,
-þegar fyrirtækið á skil sem henta sem dæmi. Fram að því er svarið „Atburðurinn hefur ekkert dæmi að sýna enn.“
+þegar fyrirtækið á skil sem henta sem dæmi og þú mátt lesa. Fram að því er svarið „Atburðurinn hefur ekkert dæmi að sýna enn.“
 Forskoðunin sleppir kvittunarnúmerinu þegar dæmið hefur ekkert, og ástæðan er þar alltaf tóm.
 
 **Gildin eru ekki þýdd.** Stöðurnar og tegund gagnaskila berast keðjunni sem föst heiti, þau sömu á öllum
