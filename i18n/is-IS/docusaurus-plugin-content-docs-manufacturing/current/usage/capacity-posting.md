@@ -36,7 +36,7 @@ Gefðu aðstoðarmanninum upp tímann sem á að skrá og biddu um að sjá lín
 stöðina, framleiðslupöntunina, aðgerðina, dagsetninguna, tímana og úrkastið á hverri línu.
 
 :::tip[Dæmi um fyrirmæli]
-„Undirbúðu 0,25 klst. í uppsetningartíma og 0,5 klst. í keyrslutíma á aðgerð 10 í útgefnu framleiðslupöntuninni GUIDE-886-PROD, á vélastöðinni GUIDE-886-M, með dagsetningunni 31. desember 2026. Sýndu mér línurnar og fjöldann. Ekki bóka.“
+„Undirbúðu 0,25 klst. í uppsetningartíma og 0,5 klst. í keyrslutíma á aðgerð 10 í útgefinni framleiðslupöntun GUIDE-886-PROD, á vélastöðinni GUIDE-886-M, með dagsetningunni 31. desember 2026. Sýndu mér línurnar og fjöldann. Ekki bóka.“
 :::
 
 Svarið er fjöldi línanna sem yrðu bókaðar. Ekkert er bókað enn.
