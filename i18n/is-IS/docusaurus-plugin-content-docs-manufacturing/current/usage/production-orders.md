@@ -21,7 +21,7 @@ vinnsluleið, hvort tveggja **Vottað**, og vinnustöð með vinnudagatali. Heim
 [yfirlitinu](/manufacturing/). Að breyta stöðu pöntunar og ljúka henni krefst bókunarheimildasamstæðunnar
 ofan á aðalheimildasamstæðuna.
 
-## Stofna pöntun út frá sölupöntun
+## Stofna pöntun út frá sölupöntun {#create-an-order-from-a-sales-order}
 
 1. Gefðu út sölupöntunina. Aðeins útgefin sölupöntun getur stofnað framleiðslupantanir.
 2. Biddu um framleiðslupantanir fyrir sölupöntunina. Þú velur aðra af tveimur leiðum:
@@ -48,7 +48,7 @@ pöntunina og hún birtist á **Firm Planned Prod. Order**.
 „Stofnaðu fastákveðna framleiðslupöntun fyrir fimm stykki af vörunni sem heitir GUIDE-474-FRAME, með skiladegi 31. mars 2027.“
 :::
 
-## Endurnýja pöntunina og athuga framboð
+## Endurnýja pöntunina og athuga framboð {#refresh-the-order-and-check-availability}
 
 **Endurnýjun** reiknar pöntunarlínur, íhluti úr framleiðsluefnislistanum og aðgerðir úr vinnsluleiðinni.
 Endurnýjun er hafnað þegar framleiðsluefnislistinn eða vinnsluleiðin er ekki **Vottuð**, og skilaboðin segja
@@ -73,7 +73,7 @@ Athugaðu tvennt áður en þú gefur pöntunina út:
 - **Framboð íhluta** sýnir hvað vantar, að teknu tilliti til úttekta, svo þú sérð skort áður en framleiðsla hefst.
 - **Tölfræði** sýnir áætlaðan kostnað og magn pöntunarinnar.
 
-## Gefa pöntunina út
+## Gefa pöntunina út {#release-the-order}
 
 Þegar pöntunin fer í **Útgefin** er hún tiltæk á verkstæðinu og þú getur bókað notkun og afköst. Staðlað
 stöðubreyting Business Central keyrir, með afhendingaraðferðum íhluta og vinnustöðva eins og venjulega.
@@ -86,7 +86,7 @@ pöntuninni númer úr eigin númeraröð, svo númerið sem þú sást á fast�
 
 ![Útgefin framleiðslupöntun með pöntunarlínu](/img/guides/is-is/manufacturing-production-orders-released.png)
 
-## Prenta skjöl fyrir verkgólfið
+## Prenta skjöl fyrir verkgólfið {#print-the-shop-floor-documents}
 
 Biddu um skjal fyrir pöntunina og þú færð það sem PDF:
 
@@ -113,7 +113,7 @@ ekkert vantar í, færðu skilaboð um það í stað auðrar síðu. Þú þarf
 `BIFROST Read ori`, `BIFROST Mfg ori` eða `BIFROST Full ori` og hlutverk í Business Central sem leyfir þér að
 lesa framleiðslupantanir og skýrsluval og keyra skýrsluna.
 
-## Ljúka pöntuninni
+## Ljúka pöntuninni {#finish-the-order}
 
 Þegar pöntun er lokið er bókuð afturvirk notkun, vinna í vinnslu er leiðrétt og pöntunin fer í **Lokið**.
 Ekki er hægt að afturkalla það, nema með einni enduropnun sem lýst er hér að neðan.
@@ -133,7 +133,7 @@ Aðeins **útgefinni** pöntun er hægt að ljúka. Ef pöntunin breytist á me�
 
 ![Lokuð framleiðslupöntun](/img/guides/is-is/manufacturing-production-orders-finished.png)
 
-## Opna lokna pöntun aftur
+## Opna lokna pöntun aftur {#reopen-a-finished-order}
 
 Lokna pöntun má opna aftur **einu sinni**. Hún fer aftur í **Útgefin** svo þú getir bókað afköst eða notkun
 sem vantaði, og engar færslur eru bókaðar við enduropnunina sjálfa. Enduropnun er hafnað þegar:
@@ -146,6 +146,6 @@ sem vantaði, og engar færslur eru bókaðar við enduropnunina sjálfa. Enduro
 Þegar þú hefur bókað það sem vantaði skaltu ljúka pöntuninni aftur. Haltu áfram með
 [Bóka notkun og afköst](./production-journal.md).
 
-## Stöðu- og lokareitir
+## Stöðu- og lokareitir {#status-and-completion-fields}
 
 Stöðu-, loka- og enduropnunaraðgerðir framleiðslupöntunar viðhalda **Staða**, **Lokið dags.** og **Enduropnað**. Ekki er hægt að stilla þessa reiti með venjulegri breytingu í gegnum aðstoðarmann. Ljúktu viðeigandi framleiðsluferli og yfirfarðu stöðuna og færslurnar sem verða til; breyting á stöðureit kemur ekki í stað þess að ljúka pöntun eða enduropna hana.
