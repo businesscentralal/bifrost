@@ -60,6 +60,9 @@ The **Confirmation** group appears while the run has the status _Waiting for Con
 | **Workspace** | The values the playbook has collected, with secrets masked. Shown to the user who started the run and to users who may confirm it. |
 | **Prepared Files** | The files kept with the run: **File Name**, **Content Type**, **Size** in bytes and **Rows**. The content of a file is not shown. |
 
+When the step has an editable list, **Prepared Lines** opens the lines so you can change them before you
+confirm. See [Let the reader change lines](/help/orchestrator/playbook-steps/#change-lines).
+
 Choose **Confirm** to let the run go on, or **Reject** to end it without running a later step. The user who
 started the run, or a user with the permission set **Bifrost Confirm Prepared Runs**, can confirm or reject
 it. A user with the permission set **Bifrost Reject Prepared Runs** can only reject it. The rest of the run

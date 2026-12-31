@@ -19,6 +19,9 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Titill staðfestingar** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: titillinn sem lesandinn sér áður en hann svarar. Sjá [Bíða eftir staðfestingu](#wait-for-confirmation). |
 | **Texti staðfestingar** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: skýringin sem birtist undir titlinum. |
 | **Skrár til staðfestingar** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: skrárnar sem eru geymdar með keyrslunni meðan hún bíður, sem slóðir í vinnusvæðinu, aðskildar með kommum. |
+| **Breytanlegur listi** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: slóðin að lista úr fyrra skrefi sem lesandinn má breyta meðan keyrslan bíður. Dálkurinn er falinn þar til þú bætir honum við með **Sérsníða**. Sjá [Leyfa lesandanum að breyta línum](#change-lines). |
+| **Lykill línu** | Eigindin sem auðkennir línu í **Breytanlegur listi**. Dálkurinn er falinn þar til þú bætir honum við. |
+| **Breytanlegar eigindir** | Eigindirnar sem má breyta í **Breytanlegur listi**, aðskildar með kommum. Dálkurinn er falinn þar til þú bætir honum við. |
 | **Rennur út eftir (klst.)** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: hve lengi keyrslan bíður eftir svari, frá 1 upp í 720 klukkustundir (30 daga). Sjálfgefið er 24. |
 | **Gerð skrefs** | **Skilaboð** kallar á Bifröst-aðgerð. **Umbreyting** undirbýr gögn staðbundið með hlutanum **Reitaumbreytingar** á spjaldinu. **Stöðva með villu** lýkur keyrslunni strax sem misheppnaðri, með textanum í **Villutexti**; ekkert síðara skref keyrir og skref sem þegar hafa keyrt eru ekki afturkölluð. **Bíða eftir staðfestingu** stöðvar keyrsluna þar til manneskja hefur staðfest það sem keðjan undirbjó; sjá [Bíða eftir staðfestingu](#wait-for-confirmation). Ef **Umbreyting**, **Stöðva með villu** eða **Bíða eftir staðfestingu** er valin hreinsast **Skilaboðagerð**. |
 | **Villutexti** | Í skrefinu **Stöðva með villu**: villan sem keyrslunni lýkur með. Textinn getur vísað í beiðnina og í svör fyrri skrefa á sama hátt og sniðmát beiðni. Skrefið kallar ekki á aðgerð. Láttu **Næsta skref (misbrestur)** í skrefi af tegundinni **Athugun** vísa á það, eða settu á það skilyrði af tegundinni **Upphaf**, svo að það keyri aðeins þegar keyrslan á að stöðvast. |
@@ -201,6 +204,40 @@ kemur einnig fram hver staðfesti keyrsluna, hvenær og hver ræsti hana. Sjá
 **Svar við staðfestingu** á [Upplýsingar um keðjukeyrslu](/help/orchestrator/playbook-instance-card/).
 Það er geymt jafn lengi og keyrslan. Varðveisluregla fyrir keyrsluskrána sleppir keyrslum sem bíða
 staðfestingar og eyðir keyrslu sem hefur verið svarað eins og hverri annarri keyrslu.
+
+### Leyfa lesandanum að breyta línum {#change-lines}
+
+Staðfestingarskref getur sýnt lista sem fyrra skref undirbjó og leyft lesandanum að leiðrétta hann áður en
+keyrslan heldur áfram, til dæmis fjárhagslykilinn á hverri línu innkaupareiknings.
+
+1. Skrifaðu í **Breytanlegur listi** slóðina að listanum í vinnusvæði keðjunnar, til dæmis `@50.result`.
+   Listinn getur mest verið 1.000 línur.
+2. Skrifaðu í **Lykill línu** heiti eigindarinnar sem auðkennir línu, til dæmis þeirrar sem geymir
+   línunúmerið. Hver lína þarf sitt eigið gildi.
+3. Tilgreindu í **Breytanlegar eigindir** þær eigindir sem má breyta, aðskildar með kommum, til dæmis þær
+   sem geyma reikningsnúmerið, víddargildið og lýsinguna. Engu öðru er hægt að breyta og ekki er hægt að bæta við línum
+   eða eyða þeim.
+4. Láttu síðari skref lesa staðfestu línurnar úr staðfestingarskrefinu: `@60.data` þegar skrefið er númer
+   60. Skrefið sem undirbjó listann heldur upphaflegu línunum.
+5. Veldu **Sannreyna** á spjaldinu.
+
+Skref á eftir staðfestingunni ætti alltaf að athuga að fjárhagslyklarnir og víddargildin séu til, því breyta
+má línu í hvaða gildi sem er af réttri tegund. Ef í lagi er að skjal verði til fyrir staðfestinguna er betra
+að búa til drög að skjali sem notandinn leiðréttir í Business Central.
+
+Veldu keyrsluna í **Keyrsluskrá keðju** meðan hún bíður, eða opnaðu spjald hennar, og veldu **Tilbúnar línur**.
+Breytt gildi er feitletrað og í lit. Veldu hnappinn í reitnum til að sjá upphaflega gildið. Ef eigindirnar
+eru fleiri en tíu sýna **Næstu dálkar** og **Fyrri dálkar** hinar. Veldu **Í lagi** til að vista
+breytingarnar og staðfestu síðan keyrsluna.
+
+Notandinn sem ræsti keyrsluna getur breytt línunum, líka með aðstoðarmanni. Á síðunni getur notandi með
+heimildasamstæðuna **Bifröst staðfesta tilbúnar keyrslur** einnig breytt þeim. Hver breyting gefur listanum
+nýja útgáfu. Ef annar hefur breytt línunum eftir að þú last þær er breytingu þinni eða staðfestingu hafnað
+og keyrslan bíður enn: lestu línurnar fyrst aftur.
+
+Atburðaskrá skrefa geymir upphaflegu línurnar og hverja breytingu: gamla gildið, nýja gildið, notandann og
+tímann. Ekki er hægt að nota í listanum eigind með heiti sem líkist lykilorði eða lykli því gildi hennar er
+hulið. **Sannreyna** segir frá því.
 
 ### Dæmi: yfirfara skrá og telja síðan raðir hennar {#example-review-a-file}
 
