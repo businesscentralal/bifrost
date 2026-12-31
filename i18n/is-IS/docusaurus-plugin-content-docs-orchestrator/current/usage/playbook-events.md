@@ -346,6 +346,9 @@ hausar geymast með keyrslunni, svo sendandinn má ekki setja lykil þar.
 Ef línan keyrir strax og stöðvar fær sendandinn villu og gæti sent aftur. Notaðu **Í bakgrunni**, eða
 **Halda áfram**, þegar misheppnuð keyrsla má ekki berast sendandanum.
 
+Hitt kerfið getur líka verið annað Business Central sem sendir viðskiptaatburði. Það er ekki hægt að nota enn;
+[Viðskiptaatburðir](./business-events.md#from-one-business-central-to-another) skýrir hvers vegna og hvernig það mun virka.
+
 Biddu aðstoðarmanninn að sýna hvað lína myndi senda fyrir vefkrók.
 
 :::tip[Dæmi um fyrirmæli]
@@ -389,4 +392,5 @@ keyra keðjur eða að því sem keðja gerir. Úthlutaðu þeim með þeim sams
 - [Bifröst keðjur: Keðjuatburðir](/help/orchestrator/playbooks/#playbook-events) fyrir nánari lýsingu á hverjum reit.
 - [Það sem keðja þarf til að virka](./what-a-playbook-needs.md) áður en þú smíðar keðjuna.
 - [Senda UBL-skjöl með Senda í Business Central](/iceland-docex/usage/send-from-business-central/) um atburðinn **Skjal sent** frá upphafi til enda.
+- [Viðskiptaatburðir](./business-events.md) til að láta Business Central segja öðrum kerfum þegar eitthvað gerist.
 - [Keðjur í daglegri notkun](./playbooks-in-daily-use.md) með fleiri dæmum.

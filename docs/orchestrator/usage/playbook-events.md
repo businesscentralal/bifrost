@@ -344,6 +344,9 @@ headers are kept with the run, so the sender must not put a key in them.
 If the line runs at once and stops, the sender gets an error and may deliver again. Use **Async**, or
 **Continue**, when a failed run must not reach the sender.
 
+The other system can also be another Business Central that sends business events. That cannot be used yet;
+[Business events](./business-events.md#from-one-business-central-to-another) explains why and how it will work.
+
 Ask your assistant to show what a line would send for a webhook.
 
 :::tip[Example prompt]
@@ -388,4 +391,5 @@ Assign them next to the sets people already have; see
 - [Bifrost Playbooks: Playbook events](/help/orchestrator/playbooks/#playbook-events) for the details of each field.
 - [What a playbook needs to work](./what-a-playbook-needs.md) before you build the playbook.
 - [Send UBL documents with Send in Business Central](/iceland-docex/usage/send-from-business-central/) for the event **Document Sent** from start to finish.
+- [Business events](./business-events.md) to let Business Central tell other systems when something happens.
 - [Playbooks in daily use](./playbooks-in-daily-use.md) for more examples.
