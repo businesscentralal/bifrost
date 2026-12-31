@@ -32,5 +32,5 @@ Select a line to see its request and response in the [Selected Step](/help/orche
 
 ## Common tasks
 
-- **Find the cause of a failure:** look for the first red line, read **Error Text**, then compare the request in the **Selected Step** FactBox with what the operation or transform expects.
+- **Find the cause of a failure:** look for the first red line, read **Error Text**, then compare the request in the **Selected Step** FactBox with what the operation or transform expects. When the operation answered with a list of problems, **Error Text** gives the first one and the number of others; the whole list is in **Response Received**.
 - **Review a confirmation:** read **Confirmation** alongside **Status** and **Error Text**. For a step that confirms from its preview, the note records the count used to confirm; the status shows whether the step completed successfully.

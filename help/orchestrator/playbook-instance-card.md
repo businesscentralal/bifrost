@@ -82,6 +82,12 @@ uses the permissions of the user who confirms; see
 The **Error** group appears only when the run ended with an error. **Error Text** holds the error
 message.
 
+When a step is refused with a list of problems, the message ends with the first problem and the number
+of others, for example _Step 150 failed: InvalidLine: 2 problem(s) in the staged records. Nothing was
+created. Vendor "V-9300" is blocked. (1 more)_. To see the whole list, select the failed line in
+**Step Log** and read **Response Received** in the **Selected Step** FactBox. The message is saved in
+the language of the run and is not translated for a reader who uses another language.
+
 ## Step Log
 
 The **Step Log** part lists every step the run executed, with one line for each item when a step
