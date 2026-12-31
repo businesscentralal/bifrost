@@ -35,7 +35,7 @@ reverses.
 
 | Event | Reported when the return |
 |---|---|
-| **VAT Return Status Changed** | is validated or submitted, is reversed because it was corrected or fetched again, or is opened again because its amounts changed or its submission was deleted |
+| **VAT Return Status Changed** | is validated or submitted, is reversed because it was corrected or fetched again, or is opened again because its amounts changed or its submission was deleted from Skatturinn's test environment |
 | **PAYE Return Status Changed** | is validated, submitted or reopened |
 | **Capital Tax Return Status Changed** | is submitted or reopened |
 | **Collector Return Status Changed** | is accepted or rejected by the collector, gets no usable answer, is reversed, is marked as reported in another way, or is reopened |
@@ -44,10 +44,23 @@ reverses.
 These give no event:
 
 - A new return is created, or earlier returns are imported.
-- An operation leaves the status as it was, for example a validation that finds errors.
+- An operation leaves the status as it was, for example when the validation of a withholding return finds errors,
+  or when an annual return is validated through the assistant.
 - A draft of an annual return is deleted.
 
-The playbook always runs in the background (**Async**). It cannot stop or delay the return.
+The playbook always runs in the background (**Async**), as the user whose action changed the status. That user
+needs `BIFROST EventUse ori` (see [Who can set it up](/orchestrator/usage/playbook-events/#who-can-set-it-up)),
+the right to run playbooks and the rights for what the playbook does. If the playbook cannot start, or fails
+on the way, the return is not stopped or delayed; see
+[In the background or at once](/orchestrator/usage/playbook-events/#in-the-background-or-at-once).
+
+There is one exception. If the app that receives the event raises an error that it does not handle itself,
+the user gets an error and the new status is not saved, also when the return has already been sent. Check with
+Skatturinn whether the return arrived before you send it again. A contribution return that was being sent or
+reversed stays **Unknown**: ask the collector, and then follow
+[When the outcome is unknown](/iceland/usage/skilagrein/#when-the-outcome-is-unknown) or, for a reversal,
+[Record the answer after an unknown reversal](/iceland/usage/skilagrein/#record-the-answer-after-an-unknown-reversal).
+Correct the cause, or turn off the line for the event on **Bifrost Playbook Events**.
 
 ### Contribution returns without an answer {#returns-without-an-answer}
 
@@ -55,8 +68,8 @@ A contribution return gives one event, after the collector has answered. If no u
 status is **Unknown**. If the session stops while the return is being sent, the status also stays
 **Unknown**, but then there is no event. Do not rely on a playbook alone to find these returns.
 
-When you later record the collector's answer about a reversal, an event is reported if the status then
-changes. Opening an unknown submission again as a new draft gives none. What to do with such a return is in
+When you later record the collector's answer about a reversal, an event is reported with the new status.
+Opening an unknown submission again as a new draft gives none. What to do with such a return is in
 [When the outcome is unknown](/iceland/usage/skilagrein/#when-the-outcome-is-unknown).
 
 ## The values a playbook can use {#the-values}
@@ -71,12 +84,17 @@ changes. Opening an unknown submission again as a new draft gives none. What to 
 | Kind of annual statement | Annual statement | For example wage statement or contractor statement |
 | Tax year | Annual statement | The year the statement is for |
 
+Besides these values, the playbook gets what every event sends: which event it was, when it happened, who
+caused it and which return it was about. If **Send Only the Parameters** is on for the line, it gets only the
+parameters of the line.
+
 The reason tells whether the return was reopened, its amounts changed, it was corrected, it was fetched
 again, its submission was deleted, it was rejected, access was refused or no answer came. When a return is
-validated, submitted or accepted in the normal way, the reason is empty.
+validated, submitted or accepted in the normal way, the reason is empty. It is also empty when a contribution
+return is reversed or marked as reported in another way.
 
 **See the exact names with Preview.** Choose **Preview** on the line to see the values and their exact
-names, once the company has a suitable return. Until then the answer is “The event has no example to show
+names, once the company has a suitable return that you may read. Until then the answer is “The event has no example to show
 yet.” The preview leaves out the receipt number when the example has none, and the reason is always empty
 there.
 
