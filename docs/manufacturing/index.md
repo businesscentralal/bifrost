@@ -40,6 +40,8 @@ It runs Business Central's own manufacturing logic. The results appear in the st
   an order as a PDF.
 - **Post output and consumption.** Look at the production journal an order would produce, preview
   the posting without keeping anything, and post it.
+- **Plan and record capacity.** Calculate the calendar of work centers and machine centers, see their load by
+  day, week or month, and post setup time, run time, stop time and scrap on released orders.
 - **Correct a posting.** Reverse a posted output or consumption entry as a whole.
 
 Schedule the routine steps from your own automation and deal only with the exceptions.
@@ -74,6 +76,9 @@ The app has no pages of its own: its results appear in the standard manufacturin
 
 - [Production orders from start to finish](./usage/production-orders.md)
 - [Post consumption and output](./usage/production-journal.md)
+- [Calculate the capacity calendar](./usage/capacity-calendar.md)
+- [See the load of a work center or a machine center](./usage/capacity-load.md)
+- [Post capacity time](./usage/capacity-posting.md)
 
 ## Good to know
 
