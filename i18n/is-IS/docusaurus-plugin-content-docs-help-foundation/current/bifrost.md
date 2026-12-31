@@ -34,6 +34,8 @@ Síðan **Bifröst** gefur daglegt yfirlit yfir Bifröst í núverandi fyrirtæk
 | **Hámark mánaðarkvóta** | Opna Uppsetningu Bifröst til að skoða eða breyta fyrirtækiskvótanum. Núll merkir engin takmörk. |
 | **Kvóti eftir** | Opna Leyfisnotkun. Vísirinn sýnir eftirstandandi mánaðarkvóta notendapotts sem leyfisþjónustan skilaði síðast og er auður þegar engin tala er þekkt. |
 
+Þegar Bifröst stjórnandi er uppsettur er hlutinn **Keðjukeyrslur** einnig á síðunni. Hann sýnir **Keyrslur til staðfestingar**, keðjukeyrslurnar sem bíða þinnar staðfestingar. Sjá [Keyrslur til staðfestingar](/help/orchestrator/playbook-instances/#runs-to-confirm).
+
 Fyrirtækiskvótinn og staða notendapottsins eru ólík takmörk. Sjá [Hvernig mánaðarkvótar eru taldir](/licensing/license-types/#how-monthly-quotas-are-counted) áður en þú breytir kvóta.
 
 ## Aðgerðir {#monitoring-and-related}
@@ -48,15 +50,18 @@ Skjámyndirnar sýna aðgerðir sem eru tiltækar í einni uppsetningu. Færslur
 
 | Færsla | Hvað hún opnar |
 | --- | --- |
-| **Mælaborð** | [Mælaborð Bifröst](/help/foundation/bifrost-dashboards/). |
+| **Mælaborð** | [Mælaborð Bifröst](/help/foundation/bifrost-dashboards/), listi yfir öll mælaborð. |
+| **Bifröst keðjur** | Þegar Bifröst stjórnandi er uppsettur: [listi yfir keðjur](/help/orchestrator/playbooks/). |
 | **Bifröst skilaboð** | Skiptur hnappur. Veldu hnappinn sjálfan til að skoða biðröðina í [Bifröst skilaboðum](/help/foundation/bifrost-messages/). Veldu örina fyrir **Annál beiðna** til að rannsaka útleiðarbeiðnir, **Skilaboðagerðir** til að sjá [hvaða aðgerðir eru virkar fyrir þig](/help/foundation/bifrost-message-types/) og **Eyðingarannál**. |
-| **Uppsetning** | [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Uppsett Bifröst-forrit sem hefur uppsetningarsíðu bætir uppsetningaraðgerð sinni við þennan flokk og við **Tengt > Uppsetning**. |
-| **Verkfæri** | **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst** og **Samþætting Bifröst**. |
+| **Uppsetning** | [Uppsetning Bifröst](/help/foundation/bifrost-setup/). **Uppruni seta** opnar [uppruna seta allra notenda](/help/foundation/session-source-approval/#session-sources); aðeins samþykktarstjóri sér aðgerðina og listinn finnst ekki í leitinni. Uppsett Bifröst-forrit sem hefur uppsetningarsíðu bætir uppsetningaraðgerð sinni við þennan flokk og við **Tengt > Uppsetning** og getur bætt þar við öðrum síðum forritsins. |
+| **Verkfæri** | **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst** og **Samþætting Bifröst**. Uppsett Bifröst-forrit getur bætt eigin síðum við hér, til dæmis síðunni **Notkunarlínur tímaskýrslna** úr Bifröst verkefnum. |
 | **Leyfi** | **Tengingastaða** og **Leyfisnotkun**, fyrir leyfisstjóra í Business Central í skýinu. Síður fyrir umsjón samstarfsaðila og viðskiptavina, aðeins í fyrirtæki sem er skráð til að nota þær. |
-| **Forrit** | **Finna forrit** opnar listann [Bifröst-forrit](/help/foundation/bifrost-apps/). |
+| **Forrit** | **Finna forrit** opnar listann [Bifröst-forrit](/help/foundation/bifrost-apps/). Uppsett Bifröst-forrit getur bætt eigin síðum við hér, til dæmis síðunum **Notkunarskrá mállíkana** og **Dagleg mállíkananotkun** úr Bifröst mállíkönum. |
 | **Tengingar** | Tenglar sem hjálpa þér að finna Bifröst í verslun aðstoðarmannsins. |
 
-**Tengt** veitir einnig aðgang að þessum síðum: Uppsetning Bifröst og uppsetningarsíður uppsettra forrita eru í flokknum **Uppsetning**, og minni, þýðingar og samþætting í flokknum **Verkfæri**. Þú sérð aðeins færslurnar sem eiga við uppsetninguna þína og heimildir. **Tengingastaða** og **Leyfisnotkun** birtast leyfisstjórum í Business Central í skýinu, en ekki í uppsetningu á staðnum eða í DEV-viðbót í sandkassa í skýinu. Síður fyrir umsjón samstarfsaðila og viðskiptavina birtast aðeins í fyrirtæki sem er skráð til að nota þær, og til að opna þær þarf leyfisstjórnunarheimild. **Tengingar** birtast í raunumhverfi í Business Central í skýinu. Undir **Tengt** eru sömu tenglar í flokknum **Forritaverslanir fyrir gervigreindarvirkja**.
+Uppsett Bifröst-forrit getur líka bætt eigin flokki við valmyndastikuna. Bifröst CSP bætir til dæmis við flokknum **CSP** með listunum sínum.
+
+**Tengt** veitir einnig aðgang að þessum síðum: Uppsetning Bifröst og uppsetningarsíður uppsettra forrita eru í flokknum **Uppsetning**, minni, þýðingar og samþætting í flokknum **Verkfæri**, og síður sem uppsett forrit bæta við undir **Forrit** í flokknum **Forrit**. Þú sérð aðeins færslurnar sem eiga við uppsetninguna þína og heimildir. **Tengingastaða** og **Leyfisnotkun** birtast leyfisstjórum í Business Central í skýinu, en ekki í uppsetningu á staðnum eða í DEV-viðbót í sandkassa í skýinu. Síður fyrir umsjón samstarfsaðila og viðskiptavina birtast aðeins í fyrirtæki sem er skráð til að nota þær, og til að opna þær þarf leyfisstjórnunarheimild. **Tengingar** birtast í raunumhverfi í Business Central í skýinu. Undir **Tengt** eru sömu tenglar í flokknum **Forritaverslanir fyrir gervigreindarvirkja**.
 
 Upplýsingaspjöldin [Virk bakgrunnsverkefni](/help/foundation/active-tasks-fact-box/) og [Bakgrunnslotur](/help/foundation/bg-sessions-fact-box/) hjálpa þér að fylgjast með vinnslu.
 

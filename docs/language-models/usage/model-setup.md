@@ -56,7 +56,7 @@ Choose a provider and a model that your organisation approves for its data. Copi
 
 4. Review the instructions under **Skill**. They shape how the assistant answers. **Import Defaults** loads the provider's default instructions; review existing content before replacing it.
 5. For a provider that needs a key, use **Set Shared API Key** for the company, or **Set Personal API Key** for your own access. A personal key takes precedence over the shared key. The stored-key indicators show whether a key exists without displaying it.
-6. Choose **Test Connection** to check the provider, then **Try It** when you are ready to send a test question. These actions contact the configured provider, so use an approved test question without sensitive data.
+6. Choose **Test Connection** to check the provider, then **Try It** when you are ready to send a test question. **Test Connection** contacts the provider; for Azure OpenAI it sends one short message to the deployment, which uses a few tokens, and for Copilot it checks only that the capability is turned on. **Try It** sends your question to the configured provider, so use an approved test question without sensitive data.
 7. Assign the model to each intended user through the wizard or **Language Model Code** on their [Bifröst user setup](/help/foundation/bifrost-user-setup-editor/).
 
    :::tip[Example prompt]

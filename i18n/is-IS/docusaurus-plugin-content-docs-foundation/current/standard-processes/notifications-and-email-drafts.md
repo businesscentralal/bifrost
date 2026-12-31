@@ -97,6 +97,8 @@ Athugaðu fyrst tilkynningaaðferð, tegund og tímaáætlun fyrir viðtakandann
 
 Undirbúningurinn vistar drög í úthólfinu en sendir þau ekki. Sviðsmynd tölvupósts ræður hvaða uppsetti reikningur er notaður. Ef enginn viðeigandi reikningur er til skaltu biðja kerfisstjóra um að laga tölvupóstsuppsetninguna.
 
+Með Bifröst Orchestrator getur aðstoðarmaður eða keðja líka sent drög. Í [Hver má láta Bifröst senda drög](/orchestrator/usage/reports-by-email/#who-may-send-a-draft) sérðu fyrir hvaða notendur Bifröst sendir drög.
+
 Ef undirbúningur virðist mistakast eða beiðni rennur út á tíma skaltu athuga úthólfið áður en þú biður aftur um sömu drög. Endurtekin beiðni getur stofnað önnur drög.
 
 ## Tengdar leiðbeiningar {#related-guidance}

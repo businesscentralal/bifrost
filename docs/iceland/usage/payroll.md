@@ -52,8 +52,8 @@ from it. [What to keep on the employee](/iceland/usage/payroll-details/#keep-rec
 
 ![The Payroll step of the Bifröst Iceland setup wizard](/img/guides/en-us/iceland-payroll-wizard-payroll.png)
 
-1. Search for **Bifrost Iceland Connector Setup** and choose **Next** until you reach the **Payroll**
-   step. See [Set up Bifröst Iceland](/iceland/usage/iceland-setup/) for the earlier steps.
+1. On **Bifrost Iceland Setup**, choose **Iceland Setup Wizard**. In **Bifrost Iceland Connector Setup**,
+   choose **Next** until you reach the **Payroll** step. See [Set up Bifröst Iceland](/iceland/usage/iceland-setup/) for the earlier steps.
 2. Turn on **Enable payroll?**. The step lists the proposed codes with their description, value format
    and an example. Clear **Include** for a code you do not want, and change a proposed description if
    needed. **Already exists** marks a code the company already has; existing codes and their descriptions

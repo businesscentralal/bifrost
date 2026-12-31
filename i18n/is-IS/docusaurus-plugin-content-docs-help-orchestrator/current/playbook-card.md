@@ -40,7 +40,7 @@ Sjá [Skilyrði skrefa](/help/orchestrator/playbook-conditions/) um alla dálka.
 
 ## Reitaumbreytingar {#transform-fields}
 
-**Reitaumbreytingar** sýna varpanir skrefsins sem er valið í **Skref**. Notaðu þær með skrefi af tegundinni
+**Reitaumbreytingar** sýna varpanir skrefsins sem er valið í **Skref**. Notaðu þær með skrefi af gerðinni
 **Umbreyting** til að undirbúa gögn fyrir síðara skref. Hver vörpun setur gildi á markslóð í nýjum JSON-hlut.
 Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
 
@@ -50,8 +50,8 @@ Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
 | **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. Þarf ekki fyrir **Fasti**. |
 | **Aðgerð** | Hvað er gert við gildið. Sjá [Aðgerðir í vörpunum](#operations). |
 | **Viðfang 1** | Fer eftir aðgerðinni: textinn, seinna gildið, nákvæmnin, eigindið sem á að leggja saman, varagildið, seinni listinn, sniðið, dagsetningarreglan, seinni dagsetningin, upphafsstaðan, mynstrið, listinn sem leitað er í, eigindið sem er lesið, slóðirnar sem eru alltaf listar eða heiti ystu einingarinnar. |
-| **Viðfang 2** | Fer eftir aðgerðinni: nýi textinn, stefna námundunar, nákvæmni í **Deila**, þriðji listinn, menningarheitið, lengdin, hópur í mynstri, eigindið sem borið er saman eða `RemovePrefixes`. |
-| **Viðfang 3** | Notað í tveimur aðgerðum: stefna námundunar í **Deila** og eigindið sem **Fletta upp** skilar. |
+| **Viðfang 2** | Fer eftir aðgerðinni: nýi textinn, stefna námundunar, nákvæmni í **Deila**, þriðji listinn, menningarheitið, lengdin, hópur eða hópar í mynstri, eigindið sem borið er saman eða `RemovePrefixes`. |
+| **Viðfang 3** | Notað í þremur aðgerðum: stefna námundunar í **Deila**, eigindið sem **Fletta upp** skilar og `KeepDuplicates` í **Sækja allt með reglulegri segð**. |
 
 Til að nota niðurstöðu fyrri vörpunar í sama skrefi skaltu lesa `@_row.` og síðan markslóð hennar.
 
@@ -83,6 +83,7 @@ og notaðu síðan niðurstöðuna í síðara skrefi eins og svar aðgerðar.
 | **Hlutstrengur** | Klippir hluta úr textanum. Upphaf aftan við endann gefur auðan texta. | Upphafsstaðan, talin frá 1. | Lengdin. Autt merkir það sem eftir er af textanum. |
 | **Skipta út með reglulegri segð** | Skiptir út öllu sem passar við mynstur. Ef ekkert passar er textinn óbreyttur. | Mynstrið. | Nýi textinn, sem getur notað `$1` eða `${name}`. Autt fjarlægir það sem passar. |
 | **Sækja með reglulegri segð** | Skilar því fyrsta sem passar við mynstur, eða einum hópi þess. Ef ekkert passar stöðvast röðin, sjá hér að neðan. | Mynstrið. | Númer eða heiti hóps. Autt merkir alla samsvörunina. |
+| **Sækja allt með reglulegri segð** | Skilar öllu sem passar við mynstur sem lista, í röð textans og hverju gildi einu sinni. Hvert stak er hlutur með eigindið `value`. `KeepDuplicates` í **Viðfang 3** heldur endurteknum gildum. Ef ekkert passar er listinn tómur. | Mynstrið. | Númer eða heiti hópa, aðskilin með kommum. Textar þeirra eru skeyttir saman í eitt gildi. Autt merkir alla samsvörunina. |
 | **Samsvarar reglulegri segð** | Segir hvort mynstur passar við textann, sem satt eða ósatt. | Mynstrið. | |
 | **Fletta upp** | Finnur gildið í lista úr fyrra skrefi og skilar einu eigindi færslunnar sem passar. **Viðfang 3** tilgreinir eigindið sem er skilað. Sjá [Sækja gildi úr annarri töflu](#look-up-values-from-another-table). | Listinn sem leitað er í, til dæmis `@30.units`. | Eigindið sem borið er saman. |
 | **Afmörkunartexti** | Breytir einu eigindi allra færslna í lista í Business Central-afmörkun sem velur færslurnar með þeim gildum. | Eigindið sem er lesið úr hverri færslu. | |
@@ -113,16 +114,17 @@ Sniðinn texti er eins hjá öllum notendum, óháð tungumáli þeirra og svæ�
 **Sannreyna** finnur snið og menningarheiti sem ekki er hægt að nota.
 
 Í hjálpinni sem fylgir uppsettu forriti er heilt dæmi á ensku sem hægt er að flytja inn og keyra. Biddu
-aðstoðarmanninn þinn að fletta því upp.
+aðstoðarmanninn þinn að fletta því upp. Í leiðbeiningunum [Umbreyta gögnum í keðju](/orchestrator/usage/transform-data/) eru
+unnin dæmi.
 
 #### Sækja gildi úr annarri töflu {#look-up-values-from-another-table}
 
 Notaðu **Afmörkunartexti** og **Fletta upp** saman til að lesa aðra töflu einu sinni í stað þess að lesa
 hana fyrir hverja línu:
 
-1. Skref af tegundinni **Umbreyting** með **Afmörkunartexti** safnar kóðum línanna í eina afmörkun.
-2. Skref af tegundinni **Skilaboð** les færslurnar með þeirri afmörkun.
-3. Skref af tegundinni **Umbreyting** sem er endurtekið fyrir hverja línu notar **Fletta upp** til að sækja gildið í þær færslur.
+1. Skref af gerðinni **Umbreyting** með **Afmörkunartexti** safnar kóðum línanna í eina afmörkun.
+2. Skref af gerðinni **Skilaboð** les færslurnar með þeirri afmörkun.
+3. Skref af gerðinni **Umbreyting** sem er endurtekið fyrir hverja línu notar **Fletta upp** til að sækja gildið í þær færslur.
 
 **Fletta upp** ber saman nákvæman texta, einnig há- og lágstafi. Gildi sem er ekki í listanum stöðvar röðina og
 skilaboðin nefna skrefið, röðina og gildið. Ef gildi má vanta skaltu bæta við síðari vörpun með
@@ -158,15 +160,31 @@ að utanaðkomandi texti ráði aldrei hverju er leitað að. Skrifaðu `[@]` fy
 | --- | --- | --- | --- | --- |
 | Snúa við dagsetningunni `05/20/26` inni í texta | **Skipta út með reglulegri segð** | `\b(\d{2})/(\d{2})/(\d{2})\b` | `$2.$1.$3` | `20.05.26` |
 | Sækja reikningsnúmerið úr `Greiðsla á reikningi SR-10234` | **Sækja með reglulegri segð** | `SR-\d{5}` | | `SR-10234` |
+| Sækja öll reikningsnúmer úr `Greiðsla á reikningum SR-10234 og SR-10240` | **Sækja allt með reglulegri segð** | `SR-\d{5}` | | Listi með `SR-10234` og `SR-10240` |
 | Lítur þetta út eins og reikningsnúmer? | **Samsvarar reglulegri segð** | `^SR-\d{5}$` | | satt eða ósatt |
 
 - Til að leyfa texta þar sem ekkert passar skaltu bæta við síðari vörpun með **Sjálfgefið gildi** sem les markslóð
   vörpunarinnar **Sækja með reglulegri segð**, til dæmis `@_row.found`, og skrifar í aðra markslóð.
+- **Sækja allt með reglulegri segð** skilar mest 10.000 gildum; texti sem gefur fleiri stöðvar röðina. Tóm samsvörun gefur ekkert gildi.
 - Til að velja leið skaltu stilla skrefið á **Athugun** og bæta við árangursskilyrði, til dæmis `valid`
   **Jafnt** `true`.
 - Mynstur sem tekur lengri tíma en eina sekúndu er stöðvað og röðin mistekst. Forðastu endurtekningu inni í endurtekningu,
   til dæmis `(a+)+$`.
 - Villuboð nefna skrefið og markslóðina en aldrei textann sem leitað var í.
+
+**Dæmi: íslenskt bílnúmer í frjálsum texta.** Venjulegt bílnúmer er tveir bókstafir og þrír tölustafir (AB123) eða þrír
+bókstafir og tveir tölustafir (ABC12). Textinn er í `text` í inntaki skrefsins.
+
+| Markslóð | Upprunaslóð | Aðgerð | Viðfang 1 | Viðfang 2 |
+| --- | --- | --- | --- | --- |
+| `found` | `text` | **Sækja með reglulegri segð** | `\b[A-Z]{2}[ -]?[A-Z0-9][ -]?[0-9]{2}\b` | |
+| `plate` | `@_row.found` | **Sjálfgefið gildi** | `NONE` | |
+| `number` | `@_row.plate` | **Skipta út með reglulegri segð** | `[ -]` | |
+
+Bæði `AB-123` og `AB 123` gefa `AB123` í `number`, og texti án bílnúmers gefur `NONE`. Aðeins fyrsta samsvörunin kemur til
+baka, bókstafirnir þurfa að vera hástafir, og annar texti getur haft sama form, til dæmis `VW 201`: flettu númerinu upp
+áður en þú notar það. Ef slíkur texti kemur á undan finnst bílnúmerið á eftir honum ekki. Einkamerki er frjáls texti og finnst ekki með mynstri. Sjá
+[Umbreyta gögnum í keðju](/orchestrator/usage/transform-data/#registration-number).
 
 ## Tímaáætlun {#schedule}
 
@@ -182,8 +200,8 @@ að utanaðkomandi texti ráði aldrei hverju er leitað að. Skrifaðu `[@]` fy
 
 ## Sniðmát beiðna {#request-templates}
 
-Skref af tegundinni **Skilaboð** byggir beiðni sína á sniðmátinu sem er sýnt í upplýsingareitnum
-**Sniðmát beiðni**. Í skrefi af tegundinni **Umbreyting** leggur sama sniðmát til inntakið fyrir reitavarpanir þess.
+Skref af gerðinni **Skilaboð** byggir beiðni sína á sniðmátinu sem er sýnt í upplýsingareitnum
+**Sniðmát beiðni**. Í skrefi af gerðinni **Umbreyting** leggur sama sniðmát til inntakið fyrir reitavarpanir þess.
 Sniðmát getur notað gildi sem keyrslan hefur safnað með **@-slóð**:
 
 - Tilvísun í fyrra skref getur endurnýtt gildi úr svari þess, til dæmis númer viðskiptamanns.
@@ -213,6 +231,7 @@ upplýsingareitinn.
 | **Tímasetja** | Opnar [Tímasetja keðju](/help/orchestrator/schedule-playbook/), sem stofnar vinnsluraðarfærslu sem keyrir keðjuna eftir endurtekinni tímaáætlun. Aðeins í boði meðan keðjan er ekki tímasett. |
 | **Vinnsluraðarstjórafærsla** | Opnar [vinnsluraðarfærslu](/help/orchestrator/scheduled-entry-card/) keðjunnar, þar sem þú breytir áætluninni, lokar henni eða keyrir einu sinni. Aðeins í boði þegar keðjan er tímasett. |
 | **Keyrsluskrá** | Opnar [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/) síaða á þessa keðju. |
+| **Keðjuatburðir** | Opnar [Keðjuatburðir Bifrastar](/help/orchestrator/playbooks/#playbook-events) með línum þessarar keðju eingöngu. Ný lína fær þessa keðju. |
 
 ## Ábendingar {#tips}
 

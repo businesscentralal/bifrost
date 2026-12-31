@@ -90,6 +90,15 @@ bankans þar til hún er greidd, og hvar þú sérð hvert skref í Business Cen
     skaltu líta í netbankann áður en þú sendir beiðnina aftur.
   - Þegar bankinn hefur greitt færslu og bókun þeirrar greiðslu var bakfærð eftir það er nýrri greiðslu
     hafnað og manneskja ákveður hvað er útistandandi.
+- **Þegar svar bankans glatast.** Greiðsla sem tilgreinir lánardrottna- eða starfsmannafærslu, bókaðan
+  innkaupareikning eða línu í greiðslubók er skráð áður en kallað er á bankann. Ef bankinn gefur þá ekkert
+  skýrt svar er bunkinn áfram í Business Central með stöðuna **Óþekkt** og nýrri greiðslu sömu færslu er
+  hafnað, því bankinn gæti þegar verið með þá fyrri. Leitaðu að bunkanum í netbankanum. Ef bankinn er með
+  hann skaltu láta hann vera. Ef bankinn er ekki með hann skaltu losa bunkann; þá er hægt að senda
+  greiðsluna aftur. Ef bankinn tók við bunkanum en sagði ekki hvað varð um eina af greiðslunum skaltu
+  leita að greiðslunni í netbankanum. Losaðu aðeins þá greiðslu og aðeins ef bankinn er ekki með hana.
+  Losaðu þá aldrei allan bunkann. Ef um aðra greiðslu er að ræða skaltu líta í netbankann áður en þú
+  sendir hana aftur.
 - **Erlendar greiðslur þurfa flokkunarlykil Seðlabankans** fyrir hverja greiðslu, sem segir Seðlabanka
   Íslands til hvers greiðslan er. Landsbankinn tekur þriggja stafa bókstafalykla, til dæmis `VAR` fyrir
   vörur, `THJ` fyrir þjónustu, `INN` fyrir millifærslu á reikning í eigin nafni og `LAU` fyrir laun.

@@ -56,7 +56,7 @@ Veldu veitanda og líkan sem fyrirtækið hefur samþykkt fyrir gögn sín. Copi
 
 4. Farðu yfir leiðbeiningarnar í **Hæfni**. Þær móta svör aðstoðarmannsins. **Flytja inn sjálfgildi** sækir sjálfgefnar leiðbeiningar veitandans. Skoðaðu fyrirliggjandi efni áður en þú skiptir því út.
 5. Ef veitandinn þarf lykil velurðu **Setja inn sameiginlegan API-lykil** fyrir fyrirtækið eða **Setja inn persónulegan API-lykil** fyrir eigin aðgang. Persónulegur lykill hefur forgang yfir sameiginlegan lykil. Vísarnir um geymda lykla sýna hvort lykill sé til án þess að birta hann.
-6. Veldu **Prófa tengingu** til að athuga veitandann og síðan **Prófa** þegar þú ert tilbúin(n) að senda prófspurningu. Þessar aðgerðir hafa samband við valinn veitanda. Notaðu því samþykkta prófspurningu án viðkvæmra gagna.
+6. Veldu **Prófa tengingu** til að athuga veitandann og síðan **Prófa** þegar þú ert tilbúin(n) að senda prófspurningu. **Prófa tengingu** hefur samband við veitandann; fyrir Azure OpenAI sendir aðgerðin ein stutt skilaboð til uppsetningarinnar, sem notar fáein tákn, og fyrir Copilot er aðeins athugað hvort getan sé virk. **Prófa** sendir spurninguna þína til valins veitanda. Notaðu því samþykkta prófspurningu án viðkvæmra gagna.
 7. Úthlutaðu mállíkaninu til þeirra sem eiga að nota það, í leiðsögninni eða í **Kóða mállíkans** í [Bifröst notandauppsetningu](/help/foundation/bifrost-user-setup-editor/).
 
    :::tip[Dæmi um fyrirmæli]

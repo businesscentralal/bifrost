@@ -15,7 +15,7 @@ sidebar_position: 3
 ## Setja upp bílinn
 
 1. Stofnaðu staðsetningu í Business Central fyrir birgðir bílsins og hólf ef þeirra er þörf.
-2. Leitaðu að **Uppsetningu tæknimanna**. Bættu við forðanúmeri tæknimannsins og **Staðsetningarkóða bíls**.
+2. Veldu **Uppsetning** og síðan **Uppsetning tæknimanna** á [síðunni **Bifröst**](/help/foundation/bifrost/). Bættu við forðanúmeri tæknimannsins og **Staðsetningarkóða bíls**.
 3. Veldu **Sjálfgefinn hólfkóða** ef hólf eru notuð á staðsetningu bílsins. Hólfið þarf að tilheyra þeirri staðsetningu.
 4. Gakktu úr skugga um að nauðsynlegar vörur séu í bílnum. Áfylling birgða fer fram með venjulegum birgðaaðgerðum, til dæmis millifærslupöntun.
 
@@ -100,4 +100,4 @@ Tæknimenn geta beðið um vinnu en ekki tekið ákvörðun um hana. Númer nýs
 
 ## Næstu skref
 
-Notaðu [Verkefni, verkhluta og áætlunarlínur](projects-and-planning.md) til að áætla og reikningsfæra eftirfylgnina. Sjá [yfirlit verkefna](../index.md) um önnur verkferli forritsins.
+Notaðu [Verkefni, verkhluta og áætlunarlínur](projects-and-planning.md) til að áætla og reikningsfæra eftirfylgnina. Ef keðja á að ræsast þegar heimsókn er lokið eða eftirfylgnibeiðni fær nýja stöðu, sjá [Ræsa keðju út frá verkefnavinnu](playbook-events.md). Sjá [yfirlit verkefna](../index.md) um önnur verkferli forritsins.

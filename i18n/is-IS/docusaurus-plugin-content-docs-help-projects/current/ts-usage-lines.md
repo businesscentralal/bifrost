@@ -12,7 +12,8 @@ og henni er ekki hægt að breyta.
 Notkunarlínur eru skráðar, sendar inn, samþykktar, hafnað, fluttar í færslubækur og bakfærðar í gegnum
 aðstoðarmann eða samþættingu, með eigin prófunum Business Central. Síðan sýnir niðurstöðuna.
 
-Leitaðu að **Notkunarlínur tímaskýrslna** í Business Central til að opna síðuna.
+Opnaðu síðuna á [síðunni **Bifröst**](/help/foundation/bifrost/), með hnappnum **Verkfæri** í valmyndastikunni eða úr
+**Tengt**. Hún finnst ekki í leit. Aðgerðin birtist notendum sem hafa réttindi á síðuna.
 
 ![Notkunarlínur tímaskýrslna](/img/projects/is-is/ts-usage-lines.png)
 

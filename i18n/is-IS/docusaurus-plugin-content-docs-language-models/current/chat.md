@@ -77,9 +77,9 @@ ofan.
 
 | Skref | Hvað | Hver |
 |---|---|---|
-| 1 | Settu upp mállíkan: kóða, veitu og hæfni, leiðbeiningarnar sem eru sendar með hverju spjalli. Sjá [Uppsetning Bifröst mállíkana](/help/language-models/language-models-setup/) og [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/). | Kerfisstjóri |
+| 1 | Settu upp mállíkan: kóða, veitanda og hæfni, leiðbeiningarnar sem eru sendar með hverju spjalli. Sjá [Uppsetning Bifröst mállíkana](/help/language-models/language-models-setup/) og [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/). | Kerfisstjóri |
 | 2 | Gefðu líkaninu leið til að svara. Fyrir OpenAI, Azure OpenAI, Anthropic, Google Gemini, xAI eða eigið líkan: API-lykil, annaðhvort sameiginlegan lykil fyrir fyrirtækið eða persónulegan lykil fyrir hvern notanda, skráðan á spjaldi líkansins. Fyrir Copilot: engan lykil, sjá hér fyrir neðan. | Kerfisstjóri, eða hver notandi fyrir persónulegan lykil |
-| 3 | Úthlutaðu heimildasamstæðunum: `BIFROST Chat ori` og `BIFROST LLM Rd ori` öllum sem spjalla, og líka `BIFROST LLM Chat ori` þegar veita líkansins er ekki Copilot. | Kerfisstjóri |
+| 3 | Úthlutaðu heimildasamstæðunum: `BIFROST Chat ori` og `BIFROST LLM Rd ori` öllum sem spjalla, og líka `BIFROST LLM Chat ori` þegar veitandi líkansins er ekki Copilot. | Kerfisstjóri |
 | 4 | Veldu líkanið í **Kóði mállíkans** á Bifröst hópnum (einu sinni fyrir alla í honum) eða í notandauppsetningu Bifröst hjá hverjum og einum. | Kerfisstjóri, eða notandinn |
 
 Hæfnin á mállíkansspjaldinu gildir aðeins fyrir Bifröst-spjall inni í Business Central. Hún er aldrei
@@ -168,11 +168,11 @@ reikningum.“*
 | Það sem þú sérð | Hvað þú gerir |
 |---|---|
 | Spjallið birtist ekki á síðu | Eitt skrefanna í [Áður en þú byrjar](#before-you-start) vantar: heimildasamstæðu, **Kóða mállíkans** í notandauppsetningu þinni eða lykil fyrir líkanið. Opnaðu notandauppsetningu Bifröst: þar birtist spjallið alltaf. Það segist vera óvirkt þegar ekkert líkan er valið og biður um lykil þegar líkanið hefur engan. |
-| *Spjalla með Bifröst er óvirkt. Úthlutaðu mállíkani með veitanda í Bifröst notandauppsetningu eða á Bifröst hópnum þínum til að virkja spjall.* | Veldu **Kóða mállíkans** í notandauppsetningu Bifröst eða á Bifröst hópnum þínum (eða sjálfgefna hópnum), lokaðu síðunni og opnaðu hana aftur. Fyrir Bifröst mállíkön 28.0.8 nefna skilaboðin aðeins notandauppsetninguna og aðeins hún gildir. Ef kóði er þegar valinn skaltu spyrja kerfisstjórann hvort líkanið hafi veitu. |
+| *Spjall með Bifröst er óvirkt. Úthlutaðu mállíkani með veitanda í Uppsetningu notanda Bifröst eða á Bifröst hópnum þínum til að virkja spjall.* | Veldu **Kóða mállíkans** í notandauppsetningu Bifröst eða á Bifröst hópnum þínum (eða sjálfgefna hópnum), lokaðu síðunni og opnaðu hana aftur. Í útgáfum á undan Bifröst mállíkönum 28.0.8 nefna skilaboðin aðeins notandauppsetninguna og aðeins hún gildir. Ef kóði er þegar valinn skaltu spyrja kerfisstjórann hvort líkanið hafi veitanda. |
 | *Copilot er ekki virkjað fyrir Bifröst spjall. Biddu kerfisstjóra um að virkja það á síðunni Copilot og eiginleikar fulltrúa.* | Kerfisstjóri kveikir á **Bifröst Copilot** á síðunni **Copilot og eiginleikar fulltrúa**. Copilot er aðeins í boði í Business Central á netinu. |
-| *LLM API skilaði stöðu 401* eða *403* | Veitan hafnaði API-lyklinum. Kerfisstjórinn skráir sameiginlega lykilinn aftur, eða þú skráir persónulega lykilinn þinn aftur, á spjaldi mállíkansins og velur svo **Prófa tengingu**. |
-| *LLM API skilaði stöðu 429* | Hámark eða kvóti veitunnar fyrir lykilinn er uppurinn. Bíddu og reyndu aftur, eða hækkaðu hámarkið hjá veitunni. |
-| *Náði ekki sambandi við LLM API* | Business Central náði ekki sambandi við veituna. Athugaðu **Grunnslóð** líkansins, og að veitan sé virk. |
+| *LLM API skilaði stöðu 401* eða *403* | Veitandinn hafnaði API-lyklinum. Kerfisstjórinn skráir sameiginlega lykilinn aftur, eða þú skráir persónulega lykilinn þinn aftur, á spjaldi mállíkansins og velur svo **Prófa tengingu**. |
+| *LLM API skilaði stöðu 429* | Hámark eða kvóti veitandans fyrir lykilinn er uppurinn. Bíddu og reyndu aftur, eða hækkaðu hámarkið hjá veitandanum. |
+| *Náði ekki sambandi við LLM API* | Business Central náði ekki sambandi við veitandann. Athugaðu **Grunnslóð** líkansins, og að veitandinn sé virkur. |
 | *HttpClient köll eru lokuð í þessu umhverfi* | Forritið má ekki kalla út á netið. Kerfisstjóri keyrir uppsetningarleiðsögnina á **Uppsetning Bifröst**, sem leyfir það. |
 | Svörin passa ekki við vinnuna þína | Athugaðu hæfnina á spjaldi mállíkansins og kerfisleiðbeiningarnar í notandauppsetningu Bifröst hjá þér. Spurðu aðstoðarmanninn hvað hann las til að svara. |
 
@@ -181,7 +181,7 @@ reikningum.“*
 ## Næstu skref {#next-steps}
 
 - [Spjalla með Bifröst](/help/language-models/bifrost-chat/): hjálp spjallsins sjálfs
-- [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/): veita, líkan, lykill, samhengistákn og hæfni
+- [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/): veitandi, líkan, lykill, samhengistákn og hæfni
 - [Notkun og reikningsfærsla](/licensing/usage-and-billing/): hvernig köll spjallsins eru talin
 
 Kerfisstjórar finna skref fyrir skref leiðbeiningar í [Setja upp mállíkön](/language-models/usage/model-setup/) og [Notkun, mörk og skrár](/language-models/usage/usage-and-limits/).

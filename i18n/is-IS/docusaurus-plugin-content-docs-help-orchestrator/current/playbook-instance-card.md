@@ -36,13 +36,14 @@ og engin fleiri skref keyra.
 
 ## Svar við staðfestingu {#confirmation-answer}
 
-Flokkurinn sýnir svarið við skrefi af tegundinni
+Flokkurinn sýnir svarið við skrefi af gerðinni
 [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation). Það er geymt jafn
 lengi og keyrslan.
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Svarað af** | Auðkenni notandans sem staðfesti keyrsluna eða hafnaði henni. |
+| **Ræst af** | Notandinn sem ræsti keyrsluna. |
+| **Svarað af** | Notandinn sem staðfesti keyrsluna eða hafnaði henni. |
 | **Svarað** | Hvenær svarið var gefið. |
 | **Ástæða svars** | Ástæðan sem var skráð með svarinu. Aðstoðarmaður getur skráð ástæðu; **Staðfesta** og **Hafna** á síðunni skrá enga. |
 | **Uppruni svars** | Hvort svarið kom úr keyrsluskránni eða með aðstoðarmanni. |
@@ -56,12 +57,18 @@ Flokkurinn **Staðfesting** birtist meðan keyrslan hefur stöðuna _Bíður sta
 | **Titill** | Titillinn sem keðjan undirbjó. |
 | **Texti** | Skýringin sem keðjan undirbjó. |
 | **Rennur út** | Hvenær svarfrestinum lýkur. |
-| **Vinnusvæði** | Gildin sem keðjan hefur safnað, með leyndarmál hulin. Aðeins sýnt notandanum sem ræsti keyrsluna. |
+| **Vinnusvæði** | Gildin sem keðjan hefur safnað, með leyndarmál hulin. Sýnt notandanum sem ræsti keyrsluna og notendum sem mega staðfesta hana. |
 | **Tilbúnar skrár** | Skrárnar sem eru geymdar með keyrslunni: **Skráarheiti**, **Efnisgerð**, **Stærð** í bætum og **Raðir**. Innihald skrár er ekki sýnt. |
 
+Þegar skrefið er með breytanlegan lista opnar **Tilbúnar línur** línurnar svo þú getir breytt þeim áður en
+þú staðfestir. Sjá [Leyfa lesandanum að breyta línum](/help/orchestrator/playbook-steps/#change-lines).
+
 Veldu **Staðfesta** til að láta keyrsluna halda áfram, eða **Hafna** til að ljúka henni án þess að
-síðara skref keyri. Aðeins notandinn sem ræsti keyrsluna getur staðfest hana. Sá notandi, eða notandi
-með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum**, getur hafnað henni.
+síðara skref keyri. Notandinn sem ræsti keyrsluna, eða notandi með heimildasamstæðuna
+**Bifröst staðfesta tilbúnar keyrslur**, getur staðfest hana eða hafnað henni. Notandi með
+heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum** getur aðeins hafnað henni. Afgangur keyrslunnar
+notar heimildir þess sem staðfestir; sjá
+[Staðfesta eða hafna](/help/orchestrator/playbook-steps/#confirm-or-reject).
 
 ## Teljarar {#counters}
 

@@ -8,7 +8,7 @@ Use this guide to turn a repeatable Business Central task into a playbook and re
 
 ## Create a playbook or reuse an exported one
 
-1. Search for **Bifrost Playbooks**. You can also open it from **Bifrost Orchestrator Setup**.
+1. Search for **Bifrost Playbooks**, or choose **Bifrost Playbooks** next to **Dashboards** on the [**Bifröst** page](/help/foundation/bifrost/). You can also open it from **Bifrost Orchestrator Setup**.
 2. Choose **New**, enter a code and describe the routine's purpose. Start with a small task whose result you can check.
 3. To reuse an approved playbook instead, choose **Import Playbook** on the list and select its exported file. Review the imported steps before running them; an import can update an existing playbook.
 4. Use **Export Playbook** to save a reusable definition for another review or installation.
@@ -24,9 +24,17 @@ There is no separate template gallery on the card. An imported playbook supplies
 3. Select the step and open its input from **Request Template**. Review or edit it in the template editor. The selected step determines which template and conditions you see.
 4. Set the next step for success and failure. A next-step number of zero ends that path. Check both paths before you run the playbook.
 5. If a step repeats over earlier results, check which earlier step provides the collection and whether an item error should stop the run.
-6. Disable unfinished steps rather than letting them run. Review the effect on the remaining path.
+6. If a later step reads a value from this step's answer, the step must keep that value: fill in **Result Log Paths** on the step, or ask your assistant to make the step keep it; see [Use the result in a later step](./transform-data.md#use-the-result).
 
-An **Action** step treats a false success condition as a failure. For a **Check** step it is an answer to branch on. A transform prepares data for later steps rather than writing Business Central records. Use the [steps help](/help/orchestrator/playbook-steps/), [template editor help](/help/orchestrator/playbook-template-editor/) and [request template help](/help/orchestrator/playbook-step-template-fact-box/) for the detailed controls.
+   :::tip[Example prompt]
+
+   “In the playbook GUIDE-CLAIM, make step 10 keep the customer number for the later steps, then verify the playbook and tell me what it reports.”
+
+   :::
+
+7. Disable unfinished steps rather than letting them run. Review the effect on the remaining path.
+
+An **Action** step treats a false success condition as a failure. For a **Check** step it is an answer to branch on. A transform prepares data for later steps rather than writing Business Central records; see [Transform data in a playbook](./transform-data.md). Use the [steps help](/help/orchestrator/playbook-steps/), [template editor help](/help/orchestrator/playbook-template-editor/) and [request template help](/help/orchestrator/playbook-step-template-fact-box/) for the detailed controls.
 
 Each run also knows about the playbook's previous run and its last successful run: whether they succeeded and when they started and ended. A step can use this to work only on what changed since the last successful run. Use the start of that run as the cut-off, so records changed while it was working are not missed, and make the step safe to see a record twice. The first run has no previous run to compare with, so give the playbook a path that loads everything on that run.
 
@@ -84,7 +92,15 @@ See [execution log](/help/orchestrator/playbook-instances/), [instance card](/he
 
 ### Let a person confirm before the playbook goes on {#confirm-before-it-goes-on}
 
-A playbook can stop after it has prepared its work and go on only when the person who started it confirms. Add a step with **Step Kind** set to **Wait for Confirmation** before the steps that send, post or delete. See [Wait for confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) for the settings of the step and what **Verify** checks.
+A playbook can stop after it has prepared its work and go on only when a person confirms: the user who started the run, or another user who has been given that right. Add a step with **Step Kind** set to **Wait for Confirmation** before the steps that send, post or delete. See [Wait for confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) for the settings of the step and what **Verify** checks.
+
+```mermaid
+flowchart LR
+  P["Steps read and prepare"] --> W["Waiting for Confirmation"]
+  W -- "Confirm" --> G["The run goes on with the next step"]
+  W -- "Reject" --> R["Rejected: no later step runs"]
+  W -. "no answer before the time is up" .-> X["Cancelled: no later step runs"]
+```
 
 1. Start the playbook. The run stops at the step with the status _Waiting for Confirmation_.
 2. Open **Execution Log**, choose the view **Waiting for Confirmation** and read the title, the text and the list of prepared files of the run. Ask your assistant to show you the rows of a prepared file.
@@ -103,7 +119,11 @@ A playbook can stop after it has prepared its work and go on only when the perso
 
    :::
 
-Only the user who started the run can confirm it. A run that nobody answers before its time is up is closed, and no later step runs.
+The user who started the run can confirm or reject it. In Business Central another user can do the same with the permission set **Bifrost Confirm Prepared Runs**. The right to reject is separate: a user with **Bifrost Reject Prepared Runs** can reject the run and not confirm it. The rest of the run uses the permissions of the user who confirms. An assistant can show the rows of a prepared file, and give the answer, only for a run that the user it is signed in as started.
+
+The **Bifröst** page shows how many runs you may confirm, under **Runs to Confirm**. Choose the number to open them. See [Runs to Confirm](/help/orchestrator/playbook-instances/#runs-to-confirm).
+
+A run that nobody answers before its time is up is closed with the status _Cancelled_, and no later step runs. The steps before the wait have run and are saved, whether the run is confirmed, rejected or cancelled. The files kept with the run are deleted when it is rejected or cancelled.
 
 ![Playbook execution detail with status and counters](/img/guides/en-us/orchestrator-playbooks-instance.png)
 
@@ -122,6 +142,10 @@ Only the user who started the run can confirm it. A run that nobody answers befo
 
 3. The card now shows **Scheduled**. Choose **Orchestrator Entry** to inspect or change the schedule; the Schedule action is disabled while a schedule already exists.
 4. Follow [job queue supervision](./job-queue-supervision.md) to review retries, notifications and the underlying job queue entry.
+
+For a report that a scheduled playbook builds and e-mails, see [Reports by e-mail with a playbook](./reports-by-email.md).
+
+A playbook can also start when something happens in Business Central, for example when a document is posted or a record changes. See [Start a playbook when something happens](./playbook-events.md).
 
 A scheduled run uses the permissions of its job queue user. If the routine needs report options or notifications, prepare [report presets and notification setup](./notifications-and-credentials.md) for that user before scheduling it.
 

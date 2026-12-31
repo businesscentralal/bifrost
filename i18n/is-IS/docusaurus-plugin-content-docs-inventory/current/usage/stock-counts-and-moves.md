@@ -66,6 +66,17 @@ Athugaðu birgðageymslur og vöruhúsakröfur áður en þú notar hana til að
 
 ![Bókuð flutningsmóttaka](/img/guides/is-is/inventory-stock-counts-and-moves-posted-transfer.png)
 
+### Stofna margar línur úr vistaðri skrá {#create-many-lines-from-a-staged-file}
+
+Þegar línurnar eru margar getur samþættingin sent vistaða JSON-skrá í stað línanna sjálfra. Eitt kall stofnar þá flutningspöntunina og allar línur hennar. Hver færsla tilgreinir reitina sem hún setur á línuna, þar á meðal viðbótarreiti og víddir. Allar færslur eru athugaðar áður en pöntunin er stofnuð. Ef einni færslu er hafnað er ekkert stofnað, ekkert skjalsnúmer notað og skráin geymd. Eftir kall sem tekst er skránni eytt, svo hún getur ekki stofnað sömu pöntun tvisvar. Stofnuðu línunum má einnig skila sem vistaðri skrá.
+
+- Tilgreindu vöru og magn í hverri færslu.
+- Birgðageymslurnar og val um beinan flutning koma úr pöntuninni, ekki úr skránni.
+- Magn sem aðeins bókun eða útreikningur fyllir út, til dæmis sent og móttekið magn, er ekki hægt að setja úr skránni.
+- Ef Business Central stöðvar stofnunina eftir athuganirnar verða pöntunin og línur hennar ekki til. Númeraröð sem leyfir eyður getur þá hafa notað eitt númer.
+
+Fjöldi færslna er ekki takmarkaður með föstu hámarki, en lengri tíma tekur að stofna stórar pantanir.
+
 ## Yfirfarðu frátektir og framboð
 
 1. Opnaðu sölu-, innkaupa-, flutnings- eða samsetningarlínuna sem þú vilt kanna og veldu aðgerðina

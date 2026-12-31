@@ -35,6 +35,7 @@ Follow the payroll month in this order. The role describes the person's work; an
 | Close the payroll year | [Check the year and export Launaframtal](/iceland/usage/payroll-year-end/) | Payroll officer and bookkeeper |
 | Send annual returns | [Build annual wage statements](/iceland/usage/payroll-year-end/#build-annual-wage-statements), then [annual returns](/iceland/usage/gagnaskil/) | Payroll officer or bookkeeper with filing access |
 | Look up a person or company | [Tax claims and the national registry](/iceland/usage/tax-claims-and-registry/) | Bookkeeper with access to the relevant service |
+| Start a playbook when the status of a return changes | [The events for returns](/iceland/usage/playbook-events/): when each one is reported, its values and an example filter | Administrator who sets up playbooks |
 
 ## What you can do
 
@@ -90,7 +91,7 @@ exchange rates from Seðlabanki Íslands, the island.is lookups and the referenc
 
 | Step | What | Who |
 |---|---|---|
-| 1 | Install Bifröst Foundation and complete its setup, then install **Bifrost Iceland**. Installing does not open the setup guide; start it from **Assisted Setup** or from **Bifrost Setup**. | Business Central administrator |
+| 1 | Install Bifröst Foundation and complete its setup, then install **Bifrost Iceland**. Installing does not open the setup guide; start it from **Assisted Setup** or with **Iceland Setup Wizard** on **Bifrost Iceland Setup**. | Business Central administrator |
 | 2 | In the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), allow outgoing HTTP requests for the app. Then enter the credentials you have on **Setup › Secrets** in Bifrost Setup; the wizard does not ask for them. Nothing reaches an outside service until HTTP requests are allowed. | Business Central administrator |
 | 3 | Open **Bifrost Iceland Setup** (from **Bifrost Setup**), choose Skatturinn **Test** or **Live**, enter the Umsjá license number and, for SMS, choose the provider (Síminn by default, or Nova) and enter its sign-in details and sender. | Business Central administrator |
 | 4 | Make sure **Registration No.** on **Company Information** holds the company's kennitala. Skatturinn reads it from there. | Accountant or administrator |

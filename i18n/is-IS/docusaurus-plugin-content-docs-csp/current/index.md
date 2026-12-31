@@ -32,6 +32,8 @@ Notandi er stoðþjónustu- eða CSP-notandi þegar hann hefur eitt af þessu:
 
 `BIFROST CSPRead ori` opnar listann **CSP breytingarbeiðnir** til lestrar. Ein og sér gerir hún notanda ekki að stoðþjónustu- eða CSP-notanda.
 
+`BIFROST CSPRec ori` er fyrir notanda sem tekur upp hvaða heimildir eigið verkefni þarf. Ein og sér gerir hún notanda ekki heldur að stoðþjónustu- eða CSP-notanda. Sjá [Taktu upp hvaða heimildir verkefni þarf](./usage/permission-recording.md#record-what-permissions-a-task-needs).
+
 `BIFROST Read ori` og `BIFROST Full ori` í Foundation innihalda ekki þessar heimildasamstæður. Kerfisstjóri úthlutar þeim beint, til þeirra sem þurfa þær.
 
 ### Hvað lestur getur gert {#what-a-read-can-do}
@@ -103,7 +105,7 @@ Hver atburður er skráður í **CSP breytingarskrá**: stofnuð, sannreynd, fra
 
 1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoðarmann þinn eða samþættingu.
 2. Settu upp Bifröst CSP á Business Central 28.0 eða nýrra með Bifröst Foundation 28.0.26.0 eða nýrra.
-3. Úthlutaðu `BIFROST CSP ori` eða `BIFROST CSPFull ori` til stoðþjónustu- og CSP-notenda sem undirbúa og framkvæma breytingar, og `BIFROST CSPRead ori` til þeirra sem fylgjast aðeins með beiðnunum. Notendur með `SUPER` fyrir öll fyrirtæki þurfa ekkert viðbótarsett.
+3. Úthlutaðu `BIFROST CSP ori` eða `BIFROST CSPFull ori` til stoðþjónustu- og CSP-notenda sem undirbúa og framkvæma breytingar, og `BIFROST CSPRead ori` til þeirra sem fylgjast aðeins með beiðnunum. Notendur með `SUPER` fyrir öll fyrirtæki þurfa ekkert viðbótarsett. Úthlutaðu `BIFROST CSPRec ori` til notanda sem á að taka upp verkefni.
 4. Ákveðið hver framkvæmir breytingar hjá viðskiptavininum og gangið úr skugga um að hann hafi heimild Business Central sjálfs til að stýra notendum og heimildum.
 5. Prófaðu breytingu á prófunarnotanda fyrst og skoðaðu niðurstöðuna og línurnar í breytingarskránni í Business Central.
 

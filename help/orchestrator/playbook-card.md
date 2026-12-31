@@ -50,8 +50,8 @@ in a new JSON object. It changes the playbook's data, without changing Business 
 | **Source Path** | Where to read the value in the step's input, or an **@ path** to a value the run has already collected. Not needed for **Constant**. |
 | **Operation** | What is done with the value. See [Operations](#operations). |
 | **Argument 1** | Depends on the operation: the text, the second value, the precision, the property to add up, the fallback, the second list, the format, the date formula, the second date, the start position, the pattern, the list to search, the property to read, the paths that are always lists or the name of the outer element. |
-| **Argument 2** | Depends on the operation: the replacement text, the rounding direction, the precision of **Divide**, a third list, the culture, the length, the group of a pattern, the property to match or `RemovePrefixes`. |
-| **Argument 3** | Used by two operations: the rounding direction of **Divide**, and the property that **Lookup** returns. |
+| **Argument 2** | Depends on the operation: the replacement text, the rounding direction, the precision of **Divide**, a third list, the culture, the length, the group or groups of a pattern, the property to match or `RemovePrefixes`. |
+| **Argument 3** | Used by three operations: the rounding direction of **Divide**, the property that **Lookup** returns, and `KeepDuplicates` for **Regex Extract All**. |
 
 To use the result of an earlier mapping in the same step, read `@_row.` followed by its target path.
 
@@ -83,6 +83,7 @@ then use the result in a later step as you would an operation's answer.
 | **Substring** | Cuts out a part of the text. A start after the end gives an empty text. | The start position, from 1. | The length. Empty means the rest of the text. |
 | **Regex Replace** | Replaces every match of a pattern. Without a match the text is unchanged. | The pattern. | The replacement, which can use `$1` or `${name}`. Empty removes the match. |
 | **Regex Extract** | Gives the first match of a pattern, or one group of it. Without a match the row stops, see below. | The pattern. | The number or name of a group. Empty means the whole match. |
+| **Regex Extract All** | Gives every match of a pattern as a list, in the order of the text and each value once. Each entry is an object with the property `value`. `KeepDuplicates` in **Argument 3** keeps repeated values. Without a match the list is empty. | The pattern. | The numbers or names of groups, separated by commas. Their texts are joined into one value. Empty means the whole match. |
 | **Regex Is Match** | Tells whether a pattern matches, as true or false. | The pattern. | |
 | **Lookup** | Finds the value in a list from an earlier step and gives one property of the matching entry. **Argument 3** names the property to return. See [Look up values from another table](#look-up-values-from-another-table). | The list to search, for example `@30.units`. | The property to match. |
 | **Filter Text** | Turns one property of every entry in a list into a Business Central filter that selects the records with those values. | The property to read from each entry. | |
@@ -113,7 +114,8 @@ A formatted text is the same for every user, whatever their language and region.
 in UTC. **Verify** finds a format or culture that cannot be used.
 
 The help that is installed with the app has a complete example that you can import and run. Ask your
-assistant to look it up.
+assistant to look it up. The guide [Transform data in a playbook](/orchestrator/usage/transform-data/) has worked
+examples.
 
 #### Look up values from another table {#look-up-values-from-another-table}
 
@@ -157,13 +159,29 @@ never decides what is matched. Write `[@]` for a pattern that starts with the ch
 | --- | --- | --- | --- | --- |
 | Turn the date `05/20/26` inside a text around | **Regex Replace** | `\b(\d{2})/(\d{2})/(\d{2})\b` | `$2.$1.$3` | `20.05.26` |
 | Get the invoice number from `Payment of invoice SR-10234` | **Regex Extract** | `SR-\d{5}` | | `SR-10234` |
+| Get every invoice number from `Payment of invoices SR-10234 and SR-10240` | **Regex Extract All** | `SR-\d{5}` | | A list with `SR-10234` and `SR-10240` |
 | Does this look like an invoice number? | **Regex Is Match** | `^SR-\d{5}$` | | true or false |
 
 - To allow a text without a match, add a later **Default** that reads the target of the **Regex Extract**, for example
   `@_row.found`, and writes another target.
+- **Regex Extract All** gives at most 10,000 values; a text that gives more stops the row. An empty match gives no value.
 - To choose a path, set the step to **Check** and add a Success condition such as `valid` **Equals** `true`.
 - A pattern that takes more than one second is stopped, and the row fails. Avoid repeats inside repeats, such as `(a+)+$`.
 - Error messages name the step and the target, but never the text that was searched.
+
+**Example: an Icelandic vehicle registration number in a free text.** An ordinary registration number is two letters and
+three digits (AB123) or three letters and two digits (ABC12). The text is in `text` of the step's input.
+
+| Target Path | Source Path | Operation | Argument 1 | Argument 2 |
+| --- | --- | --- | --- | --- |
+| `found` | `text` | **Regex Extract** | `\b[A-Z]{2}[ -]?[A-Z0-9][ -]?[0-9]{2}\b` | |
+| `plate` | `@_row.found` | **Default** | `NONE` | |
+| `number` | `@_row.plate` | **Regex Replace** | `[ -]` | |
+
+`AB-123` and `AB 123` both give `AB123` in `number`, and a text without a registration number gives `NONE`. Only the first
+match is returned, the letters must be capitals, and other text can have the same form, for example `VW 201`: look the
+number up before you use it. If such text comes first, the registration number after it is not found. A private plate is free text and cannot be found with a pattern. See
+[Transform data in a playbook](/orchestrator/usage/transform-data/#registration-number).
 
 ## Schedule
 
@@ -210,6 +228,7 @@ for the FactBox.
 | **Schedule** | Opens [Schedule Playbook](/help/orchestrator/schedule-playbook/), which creates an orchestrator entry that runs the playbook on a recurring schedule. Available only while the playbook is not scheduled. |
 | **Orchestrator Entry** | Opens the playbook's [orchestrator entry](/help/orchestrator/scheduled-entry-card/), where you change the schedule, block it or run it once. Available only when the playbook is scheduled. |
 | **Execution Log** | Opens the [Playbook Execution Log](/help/orchestrator/playbook-instances/) filtered to this playbook. |
+| **Playbook Events** | Opens [Bifrost Playbook Events](/help/orchestrator/playbooks/#playbook-events) with only the lines of this playbook. A new line gets this playbook. |
 
 ## Tips
 

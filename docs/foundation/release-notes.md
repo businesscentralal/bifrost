@@ -10,13 +10,18 @@ description: "What changed in each version of Bifröst Foundation published on M
 
 This page is for Business Central administrators and users who want to know what changed in Bifröst Foundation. It lists the versions published on Microsoft AppSource, newest first. To see which version you have installed, open **Extension Management** in Business Central and look for **Bifrost Foundation**.
 
-## 28.0.26 — December 2026
+## 28.0.26 — DATE
+
+This version is not yet available on Microsoft AppSource.
 
 ### Added
 - **Language for Bifröst messages per user and group.** A Bifröst group and a user in the User Setup Editor can each have a **Language Code**. When a request does not name a language, Bifröst uses the user's code, then the assigned group's, then the default group's, then Bifrost Setup, the company's language and finally English (United States). A language named in the request always wins. The User Setup Editor shows the effective language and where it comes from.
+- **Dashboard groups.** A dashboard can belong to a dashboard group, and **My Bifrost Dashboards** shows your dashboards under a heading for each group. A group only organises; it gives and removes no access. See [Dashboard groups](/help/foundation/bifrost-dashboards/#dashboard-groups).
+- **Session Sources.** A list of the session sources of all users, where an approval administrator approves a source for another user and revokes a single source. It opens from **Setup** on the **Bifröst** page and from Bifrost Setup, and is not found in search. See [Session Sources](/help/foundation/session-source-approval/#session-sources).
 
 ### Changed
 - **Required vendor invoice and credit memo numbers.** When the purchase setup requires a vendor invoice number, posting a purchase invoice, credit memo, or an order or return order that invoices is refused with a clear message naming the missing **Vendor Invoice No.** or **Vendor Cr. Memo No.** until that field is filled in.
+- **Error text in the request log.** When a failed call has HTTP status 0, the calling app supplied a service URL and it gave no error text, the entry in the **Bifrost Request Log** now says that no response was received from the service and how many seconds passed. Before, the error text was empty.
 
 ## 28.0.24 — 13 December 2026
 

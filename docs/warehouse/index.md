@@ -52,12 +52,12 @@ Foundation 28.0.26.0 or later. For the price, contact your Business Central part
 
 ## Set it up
 
-Open **Set up Bifrost Warehouse** on the **Bifröst** page, from **Setup** in the menu bar or from **Related**, or from **Assisted Setup**. See the [setup guide](./usage/warehouse-setup.md) and [wizard help](/help/warehouse/warehouse-setup-wizard/).
+On the **Bifröst** page, choose **Setup** in the menu bar, then **Warehouse Setup**; the same action is under **Related**. It opens the guide **Set up Bifrost Warehouse**, which you can also open from **Assisted Setup**. See the [setup guide](./usage/warehouse-setup.md) and [wizard help](/help/warehouse/warehouse-setup-wizard/).
 
 | Step | What | Who |
 |---|---|---|
 | 1 | Install Bifröst Foundation and complete its setup, then install **Bifrost Warehouse**. | Business Central administrator |
-| 2 | Make sure the people and services that call it have Bifröst's `BIFROST Read ori` or `BIFROST Full ori`; Bifrost Warehouse adds its permissions to those sets. Reading needs `BIFROST Read ori`; creating receipts, shipments, picks and put-aways needs `BIFROST Full ori`. | Business Central administrator |
+| 2 | Make sure the people and services that call it have Bifröst's `BIFROST Read ori` or `BIFROST Full ori`; Bifrost Warehouse adds its permissions to those sets. Reading needs `BIFROST Read ori`; creating receipts, shipments, picks and put-aways needs `BIFROST Full ori`. These two sets give no rights to Business Central's own tables: the user also needs a permission set with read or write rights to the warehouse tables. A refusal names the missing tables and rights. | Business Central administrator |
 | 3 | Assign **Warehouse Posting Gate** (`BIFROST WhsePost ori`) only to those who may post receipts and shipments and register picks and put-aways. | Business Central administrator |
 | 4 | Assign **Whse Invoice Gate** (`BIFROST WhseInv ori`) as well to those who may invoice the sales order when they post a shipment. | Business Central administrator |
 | 5 | Check the Business Central setup the work needs: locations that require receipts, shipments, picks and put-aways, bins, warehouse employees, and posting setup for the source documents. | Business Central administrator or partner |

@@ -101,4 +101,4 @@ Notkun tímaskýrslna hefur einnig eigið ferli: sending, samþykki, höfnun, fl
 
 ## Næstu skref
 
-Sjá [Verkefni, verkhluta og áætlunarlínur](projects-and-planning.md) um reikningsfærslu eða [Vettvangsheimsóknir og eftirfylgni](field-service.md) um tíma sem skráður er í heimsókn. [Hjálp fyrir notkunarlínur](/help/projects/ts-usage-lines/) útskýrir stöður og reiti.
+Sjá [Verkefni, verkhluta og áætlunarlínur](projects-and-planning.md) um reikningsfærslu eða [Vettvangsheimsóknir og eftirfylgni](field-service.md) um tíma sem skráður er í heimsókn. [Hjálp fyrir notkunarlínur](/help/projects/ts-usage-lines/) útskýrir stöður og reiti. Ef keðja á að ræsast þegar notkun fær nýja stöðu, sjá [Ræsa keðju út frá verkefnavinnu](playbook-events.md).

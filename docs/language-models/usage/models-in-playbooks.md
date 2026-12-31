@@ -101,3 +101,4 @@ other step. See [Usage, limits and logs](./usage-and-limits.md).
 - [Import documents (XML, PDF and PNG) with a playbook](/orchestrator/usage/import-documents/)
 - [What a playbook needs to work](/orchestrator/usage/what-a-playbook-needs/)
 - [Playbooks in daily use: examples](/orchestrator/usage/playbooks-in-daily-use/)
+- [Reports by e-mail with a playbook: examples](/orchestrator/usage/reports-by-email/)

@@ -83,24 +83,22 @@ Gjaldskil og InKasso gefa aðeins út notandanafn og lykilorð.
 |---|---|---|
 | 1 | Gerðu samning við hvern banka um vefþjónustur hans og fáðu notandanafnið, lykilorðið, biðlaraskírteinið og lykilorð skírteinisins sem hann gefur út. Landsbankinn gefur einnig út API-lykil. Gjaldskil og InKasso gefa aðeins út notandanafn og lykilorð. | Fjármálasvið, með bankanum eða innheimtufyrirtækinu |
 | 2 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, settu svo upp **Bifrost Iceland Treasury**. Leyfðu HTTP-beiðnir út fyrir Bifröst-forrit í [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Ekkert berst til banka fyrr en þær eru leyfðar. | Kerfisstjóri Business Central |
-| 3 | Keyrðu **Bifröst Ísland Fjárstýring - Bankauppsetning** af síðunni **Uppsetning með hjálp**, eða opnaðu **Bifröst Ísland Fjárstýring - uppsetning** af síðunni **Uppsetning Bifröst**. Skráðu notandanafn og leyndarmál hvers banka sem þú notar og slökktu á bönkunum sem þú notar ekki. | Kerfisstjóri Business Central með `BIFROST TAdmin ori` |
+| 3 | Keyrðu **Bifröst Ísland Fjárstýring - Bankauppsetning** af síðunni **Uppsetning með hjálp**, eða opnaðu **Uppsetningu Bifröst fjárstýringar** af síðunni **Uppsetning Bifröst**. Skráðu notandanafn og leyndarmál hvers banka sem þú notar og slökktu á bönkunum sem þú notar ekki. | Kerfisstjóri Business Central með `BIFROST TAdmin ori` |
 | 4 | Fyrir bankaafstemmingu: settu innflutningssnið bankans í **Innflutningssnið bankayfirlits** á hverjum bankareikningi í Business Central, og reikningsnúmerið í bankanum í **Númer bankareiknings**. | Bókari eða kerfisstjóri |
 | 5 | Fyrir kröfur: skráðu kröfuauðkenni bankans á greiðslumáta (síðan **Greiðsluhættir**) fyrir hvern innheimtusamning. | Bókari eða kerfisstjóri |
-| 6 | Úthlutaðu hverjum notanda eða þjónustu heimildasamstæðunum fyrir það sem hann má gera í bankanum (sjá [Heimildir](#permissions)). Notendur sem hafa eigin innskráningu í banka skrá hana á síðunni **Uppsetning notanda Bifröst**, eða með **Skrá mína bankaauðkenningu** á **Bifröst Ísland Fjárstýring - uppsetning**. | Kerfisstjóri Business Central, síðan hver notandi |
+| 6 | Úthlutaðu hverjum notanda eða þjónustu heimildasamstæðunum fyrir það sem hann má gera í bankanum (sjá [Heimildir](#permissions)). Notendur sem hafa eigin innskráningu í banka skrá hana á síðunni **Uppsetning notanda Bifröst**, eða með **Skrá mína bankaauðkenningu** á **Uppsetningu Bifröst fjárstýringar**. | Kerfisstjóri Business Central, síðan hver notandi |
 
 Fyrirtækjakort nota sömu síðu: [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards) nefnir **Skrá API-lykil**, **Umhverfi** og **Prófa tengingu við Kardio** fyrir Kardio, og **Gáttarslóð**, **Auðkenningarslóð**, **Lykill útgefanda**, **Skrá auðkenni biðlara**, **Skrá leyndarmál biðlara** og **Prófa tengingu** fyrir Síminn Pay.
 
-Á **Bifröst Ísland Fjárstýring - uppsetning** heldur upplýsingareiturinn **Upplýsingar** stöðulínu öruggrar
+Á **Uppsetningu Bifröst fjárstýringar** heldur upplýsingareiturinn **Upplýsingar** stöðulínu öruggrar
 tengingar og sýnir **Notandanafn**, **Mín auðkenning** og **Auðkenning** fyrir valinn banka. Notandanafnið
 er þitt eigið eða sjálfgefið fyrirtækisins, og lykilorð er ekki sýnt. **Skrá mína bankaauðkenningu** biður
 um notandanafnið þitt og auðkenninguna þína saman. Autt notandanafn heldur sjálfgefna nafni fyrirtækisins.
-**Hreinsa mína bankaauðkenningu** getur einnig hreinsað það notandanafn. **SOAP-undirritari**: Aðeins
-er hægt að breyta honum fyrir Íslandsbanka, Kviku banka og sparisjóðina; á öðrum línum er hann aðeins
-til lestrar. Hafðu hann auðan nema bankinn biðji þig um að nota WSE2 eða WSE3. Kerfisstjórar geta notað
+**Hreinsa mína bankaauðkenningu** getur einnig hreinsað það notandanafn. Kerfisstjórar geta notað
 **Afrita skírteini í...** til að afrita skírteini fyrirtækisins og lykilorð þess yfir á annan banka, með staðfestingu áður en skírteini sem er þegar til er skipt út. Sjá
 [hjálp uppsetningarinnar](/help/iceland-treasury/treasury-setup/) um merkingu stöðunnar og skrefin.
 
-Hjálp hverrar síðu hefur nánari upplýsingar: [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/),
+Hjálp hverrar síðu hefur nánari upplýsingar: [Uppsetning Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/),
 [uppsetningarleiðsögnin](/help/iceland-treasury/treasury-setup-wizard/),
 [Leyndarmál banka](/help/iceland-treasury/treasury-secrets/),
 [Bankaaðgangur notanda](/help/iceland-treasury/bank-user-setup/) og
@@ -136,8 +134,7 @@ samstæðu.
 | `BIFROST TAdmin ori` | Breytingar á uppsetningu banka og leyndarmálum fyrirtækisins | Nei | Nei |
 
 Greiðslur krefjast alltaf `BIFROST TPay ori` eða `BIFROST TFrgPay ori`, veitt af ásetningi, líka fyrir
-notanda sem hefur `BIFROST Full ori`. Aðeins handhafi `BIFROST TAdmin ori` getur breytt **Bifröst Ísland
-Fjárstýring - uppsetning**; fyrir aðra opnast hún aðeins til lestrar. Notendur skrá eigið lykilorð og
+notanda sem hefur `BIFROST Full ori`. Aðeins handhafi `BIFROST TAdmin ori` getur breytt **Uppsetningu Bifröst fjárstýringar**; fyrir aðra opnast hún aðeins til lestrar. Notendur skrá eigið lykilorð og
 API-lykil í banka án þeirrar samstæðu.
 
 ## Gott að vita {#good-to-know}

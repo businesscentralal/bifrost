@@ -89,6 +89,15 @@ bank until it is paid, and where you see each step in Business Central.
     out, look in the online bank before you send the request again.
   - When the bank has paid an entry and the posting of that payment was reversed afterwards, a new
     payment is refused, and a person decides what is owed.
+- **When the bank's answer is lost.** A payment that names a vendor or employee ledger entry, a posted
+  purchase invoice or a payment journal line is recorded before the bank is called. If the bank then
+  gives no clear answer, the batch stays in Business Central with the status **Unknown** and a new payment
+  of the same entry is refused, because the bank may already have the first one. Look for the batch in the
+  online bank. If the bank has it, leave it. If the bank does not have it, release the batch; then the
+  payment can be sent again. If the bank took the batch but did not say what it did with one of the
+  payments, look for that payment in the online bank and release only that payment, and only if the bank
+  does not have it. Never release the whole batch then. For any other payment, look in the online bank
+  before you send it again.
 - **Foreign payments need a Central Bank category key** (*flokkunarlykill*) for each payment, which
   tells the Central Bank of Iceland what the payment is for. Landsbankinn takes the three-letter keys,
   for example `VAR` for goods, `THJ` for services, `INN` for a transfer to an account in your own name

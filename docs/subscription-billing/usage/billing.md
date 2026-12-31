@@ -41,7 +41,7 @@ For a single contract, identify its number, billing date and period explicitly w
 “Create an invoice for this contract and billing period, then show it to me without posting it.”
 :::
 
-For a proposal, create billing documents from its pending lines. Keep posting off while reviewing. Documents are normally grouped by contract. A run that fails part way can leave earlier documents in place: check the returned document numbers and the invoices before retrying.
+For a proposal, create billing documents from its pending lines. Keep posting off while reviewing; creating them with posting on requires the separate posting permission described in [setup](setup.md). Documents are normally grouped by contract. A run that fails part way can leave earlier documents in place: check the returned document numbers and the invoices before retrying.
 
 :::tip[Example prompt]
 “Create the invoices for the billing proposal I reviewed. Keep posting off and show the document numbers.”
@@ -62,4 +62,4 @@ Open each created sales invoice and confirm the customer, dates, currency, lines
 
 Before posting, an incorrect proposal or its unposted documents can be removed using the billing actions. After posting, use Business Central’s standard cancellation or correction process. Do not try to undo a posted invoice by deleting a proposal.
 
-For charges based on consumption, continue with [Usage-based billing](usage-based-billing.md). See the [overview](../index.md) for other contract operations and [validation scenarios](../user-scenarios.md) for the existing test walkthrough.
+For charges based on consumption, continue with [Usage-based billing](usage-based-billing.md). To start a playbook when a run has created its documents, see [Start a playbook from a billing run](playbook-events.md). See the [overview](../index.md) for other contract operations and [validation scenarios](../user-scenarios.md) for the existing test walkthrough.

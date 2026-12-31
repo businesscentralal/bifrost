@@ -110,6 +110,22 @@ An upload in parts that was refused stays open with its parts, so the same uploa
 
 :::
 
+### Process one line definition at a time {#process-one-line-definition-at-a-time}
+
+A line definition is a part of the file with its own mappings, for example a header and lines.
+
+A line definition that is already processed is refused, so its records are not created twice. After one line definition is processed, process the others one at a time. The refusal says which are left.
+
+:::tip[Example prompt]
+
+“The header of the guide-order.csv entry is already processed. Which line definitions are left? Process them one at a time.”
+
+:::
+
+When every line definition with mappings is processed, the entry is finished. To run it again, import the file again. A new import has no record of the earlier run, so check or correct the records from the first run before you import and process the file again.
+
+Every mapped line definition needs a code before you can process them one at a time; processing all of them together on a new entry works even if one has no code.
+
 ## File size and memory
 
 Keep these limits apart; they are not one limit:

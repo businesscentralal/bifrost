@@ -8,7 +8,8 @@ sidebar_position: 3
 sets up field service. With a van set up, a technician's assistant can see what is in the van and record
 the parts used on a visit, taken from the van's stock.
 
-Search for **Technician Setup** in Business Central to open it. Add one line per technician.
+Open it on the [**Bifröst** page](/help/foundation/bifrost/), from **Setup** in the menu bar or from **Related**. It is not
+found in search. The action is shown to users with the right to the page. Add one line per technician.
 
 ![Technician Setup](/img/projects/en-us/technician-setup.png)
 

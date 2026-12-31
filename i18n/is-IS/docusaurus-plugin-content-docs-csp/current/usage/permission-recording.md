@@ -35,8 +35,15 @@ ekki er ljóst hvaða hluti verkefnið snertir skaltu taka verkefnið upp.
 Upptaka notar heimildaupptöku Business Central sjálfs. Aðeins notandinn sem vinnur verkefnið tekur það upp,
 í eigin lotu og fyrirtæki.
 
+Notandinn sem tekur upp þarf heimildasamstæðuna `BIFROST CSPRec ori` (**Bifröst CSP upptaka**).
+Kerfisstjóri úthlutar henni áður en notandinn opnar upptökuna. Samstæðan gerir notandann ekki að
+stoðþjónustu- eða CSP-notanda. `BIFROST CSP ori` og `BIFROST CSPFull ori` innihalda hana. Notandinn
+þarf einnig Business Central-leyfi sem veitir aðgang að síðunni **CSP heimildaupptaka**.
+
 1. Stoðþjónustu- eða CSP-notandinn biður aðstoðarmanninn að undirbúa upptöku fyrir notandann, með stuttri lýsingu
-   á verkefninu. Upptakan er stofnuð með stöðuna **Óskað**.
+   á verkefninu. Upptakan er stofnuð með stöðuna **Óskað**. Ef notandinn getur ekki tekið upp í því
+   fyrirtæki segir aðstoðarmaðurinn frá því og hvað þarf að gera: bæta heimildasamstæðunni við eða athuga
+   leyfið.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -52,14 +59,19 @@ Upptaka notar heimildaupptöku Business Central sjálfs. Aðeins notandinn sem v
    eyðingar- og keyrsluheimildinni sem verkefnið þurfti (Engin, Bein eða Óbein). **Skráðir hlutir** sýnir
    hve margir þeir eru.
 
+   Stoðþjónustu- eða CSP-notandinn getur spurt aðstoðarmanninn um niðurstöðuna.
+
    :::tip[Dæmi um fyrirmæli]
 
-   „Hvað fann upptakan mín og vantar einhverjar heimildir?“
+   „Hvað fann upptaka GUIDE-USER-A og vantar einhverjar heimildir?“
 
    :::
 
-5. Veldu **Undirbúa tillögu**. Business Central ber upptökuna saman við núverandi heimildir notandans og
-   undirbýr eina breytingarbeiðni: nýja heimildasamstæðu með því sem vantar og úthlutun hennar til notandans.
+5. Stoðþjónustu- eða CSP-notandinn opnar sama tengil og velur **Undirbúa tillögu**. Business Central ber upptökuna saman við núverandi heimildir notandans og
+   undirbýr eina breytingarbeiðni. Fyrst er leitað að heimildasamstæðum sem fylgja uppsettum forritum,
+   í mesta lagi tveimur, sem veita sem mest af því sem vantar, og lagt til að þeim verði úthlutað til notandans. Það sem þær
+   ná ekki yfir fer í nýja heimildasamstæðu sem er einnig úthlutað til notandans. Heimildasamstæður sem
+   veita víðtækan aðgang, til dæmis `SUPER` og `SECURITY`, eru ekki lagðar til.
    Staðfestingarsíðan opnast og breytingarbeiðnin er tengd upptökunni. Ef ekkert vantar er engin beiðni
    stofnuð.
 6. Kerfisstjóri fer yfir beiðnina og framkvæmir hana eins og lýst er í
