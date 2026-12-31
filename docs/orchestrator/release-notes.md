@@ -49,6 +49,7 @@ This version is not yet available on Microsoft AppSource.
 
 ### Fixed
 
+- **A playbook that runs another playbook keeps its own values.** Later steps, conditions and rounds could read the values of the called playbook, or nothing. When the called playbook fails, the calling run now ends as **Failed** with the reason, unless the step has **Exclude From Run Status**. A step that read the called playbook's values directly must now read them from the answer of the step. See [Run another playbook from a step](/help/orchestrator/playbook-steps/#run-another-playbook).
 - Empty new **Recurring Template** and **Scheduled Entry** cards close silently. Saved definitions without a schedule ask whether to close anyway, instead of trapping the user in an error. A saved scheduled entry still needs an object to run.
 - Playbook conditions and field transforms need a saved step. Imports save parents before children and roll back if a row fails; renumbering a step updates its references while preserving history. Upgrade cleans up old orphaned rows. When adding a step with old saved rows, a notification offers to attach or delete them.
 - An unambiguous report layout can be exported by name without first selecting its owning app. Duplicate names still need a more precise selection.

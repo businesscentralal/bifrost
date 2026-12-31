@@ -19,7 +19,7 @@ Select a line to see its request and response in the [Selected Step](/help/orche
 | **Message Type** | The operation a **Message** step ran. Blank for the other kinds of step. |
 | **Status** | The outcome of the step: _Completed_ (green), _Failed_ (red), or _Cancelled_ when an item was skipped because an earlier step failed for it or the iteration limit was reached. |
 | **Duration** | How long the step took. |
-| **Error Text** | The error message, when the step failed. |
+| **Error Text** | The error message, when the step failed. Also the error of another playbook that the step ran, when that playbook failed and the step itself did not. |
 | **Confirmation** | For a step configured to confirm from its preview: the preview count and the count used to confirm, or why confirmation was refused. For a **Wait for Confirmation** step: who confirmed the run, when, and who started it. |
 
 ## Actions
@@ -32,5 +32,5 @@ Select a line to see its request and response in the [Selected Step](/help/orche
 
 ## Common tasks
 
-- **Find the cause of a failure:** look for the first red line, read **Error Text**, then compare the request in the **Selected Step** FactBox with what the operation or transform expects. When the operation answered with a list of problems, **Error Text** gives the first one and the number of others; the whole list is in **Response Received**.
+- **Find the cause of a failure:** look for the first red line, read **Error Text**, then compare the request in the **Selected Step** FactBox with what the operation or transform expects. When the operation answered with a list of problems, **Error Text** gives the first one and the number of others; the whole list is in **Response Received**. If no line is red, look for a line with **Error Text**: the step [ran another playbook](/help/orchestrator/playbook-steps/#run-another-playbook) that failed.
 - **Review a confirmation:** read **Confirmation** alongside **Status** and **Error Text**. For a step that confirms from its preview, the note records the count used to confirm; the status shows whether the step completed successfully.
