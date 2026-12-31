@@ -70,8 +70,8 @@ Bifröst stjórnanda.
   vikunnar, bætir við línum og stundum, les hana til baka ásamt athugasemdum við höfnun og sendir hana
   inn. Aðeins eigandi tímaskýrslu sendir línur hennar inn.
 - **Samþykkjendur ákveða.** Samþykkjandinn sem er skráður á tímaskýrsluna sér línurnar sem bíða hans og
-  samþykkir þær eða hafnar þeim, línu fyrir línu eða alla skýrsluna, með ástæðu þegar hann hafnar. Enginn
-  samþykkir eigin tímaskýrslu.
+  samþykkir þær eða hafnar þeim, línu fyrir línu eða alla skýrsluna, með ástæðu þegar hann hafnar. Hver það
+  er ræðst af samþykkjandanum sem er settur á forðann í Business Central.
 - **Kerfisstjórar stýra tímabilinu.** Stofnaðu tímaskýrslur fyrir valda forða og tímabil, fylltu þær út
   frá verkefnaáætlun eða síðustu tímaskýrslu, skráðu fjarvistir, opnaðu línur aftur, bókaðu samþykktar
   línur í gegnum verkbók og settu bókaðar tímaskýrslur í safn.

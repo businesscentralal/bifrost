@@ -12,8 +12,8 @@ og henni er ekki hægt að breyta.
 Notkunarlínur eru skráðar, sendar inn, samþykktar, hafnað, fluttar í færslubækur og bakfærðar í gegnum
 aðstoðarmann eða samþættingu, með eigin prófunum Business Central. Síðan sýnir niðurstöðuna.
 
-Opnaðu síðuna á [síðunni **Bifröst**](/help/foundation/bifrost/), með hnappnum **Verkfæri** í valmyndastikunni eða úr
-**Tengt**. Hún finnst ekki í leit. Aðgerðin birtist notendum sem hafa réttindi á síðuna.
+Opnaðu síðuna úr tímaskýrslu, úr lista stjórnanda yfir tímaskýrslur eða úr tímaskýrslu í safni með aðgerðinni **Notkunarlínur**.
+Hún sýnir notkunarlínur þeirrar tímaskýrslu. Hún finnst ekki í leit. Aðgerðin birtist notendum sem hafa réttindi á síðuna.
 
 ![Notkunarlínur tímaskýrslna](/img/projects/is-is/ts-usage-lines.png)
 
@@ -58,8 +58,7 @@ Síðan hefur engar eigin aðgerðir.
 ## Gott að vita {#good-to-know}
 
 - **Eigendur senda inn, samþykkjendur ákveða.** Aðeins eigandi tímaskýrslunnar getur sent notkunarlínur
-  hennar inn, og aðeins samþykkjandinn sem er skráður á tímaskýrsluna getur samþykkt þær eða hafnað þeim,
-  aldrei eigandinn.
+  hennar inn, og aðeins samþykkjandinn sem er skráður á tímaskýrsluna getur samþykkt þær eða hafnað þeim.
 - **Bókað er í færslubókinni.** Flutningur stofnar aðeins færslubókarlínur. Bókaðu þær úr færslubókinni í
   Business Central eins og hverja aðra færslubókarlínu; staðsetning, hólf og lotu- eða raðnúmer fylgja
   línunni.
