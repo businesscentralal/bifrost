@@ -67,16 +67,15 @@ færsluskránni, svo yfirfarðu línurnar fyrst.
 
 ## Leiðrétta ranga bókun {#correct-a-wrong-posting}
 
-Á meðan pöntunin er **útgefin** er hægt að bakfæra ranga afkastafærslu í heild á öllum aðgerðum nema þeirri
-síðustu. Biddu aðstoðarmanninn um það og staðfestu fjöldann eins og við bókun.
+Á meðan pöntunin er **útgefin** er hægt að bakfæra ranga afkastafærslu í heild, nema hún sé á síðustu aðgerðinni
+og hafi verið bókuð um leið og afköst. Biddu aðstoðarmanninn um það og staðfestu fjöldann eins og við bókun.
 
 :::tip[Dæmi um fyrirmæli]
-„Bakfærðu afkastafærsluna sem þú varst að bóka á aðgerð 10 í framleiðslupöntun GUIDE-886-PROD. Aðgerð 10 er ekki sú síðasta. Sýndu mér fjöldann fyrst.“
+„Bakfærðu afkastafærsluna sem þú varst að bóka á aðgerð 10 í framleiðslupöntun GUIDE-886-PROD. Sýndu mér fjöldann fyrst.“
 :::
 
-Færslu á síðustu aðgerðinni er ekki hægt að bakfæra svona. Tími sem var bókaður um leið og afköst er bakfærður
-með birgðafærslunni fyrir afköstin; sjá [Bakfæra bókun](./production-journal.md#reverse-a-posting). Tími sem
-var bókaður einn og sér á sér enga slíka færslu, svo þú þarft sjálf(ur) að bóka leiðréttinguna í Business Central.
+Tími á síðustu aðgerðinni sem var bókaður um leið og afköst er bakfærður með birgðafærslunni fyrir afköstin; sjá
+[Bakfæra bókun](./production-journal.md#reverse-a-posting).
 
 ## Ef eitthvað er að {#if-something-is-wrong}
 
