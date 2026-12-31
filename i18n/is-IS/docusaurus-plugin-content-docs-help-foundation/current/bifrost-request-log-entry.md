@@ -12,6 +12,9 @@ Full vefslóð og meginmál beiðni og svars eru aðeins sýnd notandanum sem se
 | **Beiðni** | Tengillinn, aðgerðin, HTTP-aðferðin, grunnslóð og full slóð þjónustunnar og meginmál beiðninnar. |
 | **Niðurstaða** | HTTP-staðan, tíminn sem beiðnin tók, hvort hún tókst, villutextinn og meginmál svarsins. |
 
+Ef beiðni mistókst, HTTP-staðan er 0 og forritið gaf upp vefslóð þjónustunnar en engan villutexta, kemur fram í reitnum
+**Villuskilaboð** að ekkert svar hafi borist frá þjónustunni og hve margar sekúndur liðu. Þar kemur ekki fram hver ástæðan er.
+
 | Aðgerð | Lýsing |
 | --- | --- |
 | **Hlaða niður beiðni** | Hleður niður meginmáli beiðninnar sem skrá. |
