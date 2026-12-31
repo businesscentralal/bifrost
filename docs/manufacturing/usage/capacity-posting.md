@@ -66,13 +66,16 @@ stays in the ledger, so review the lines first.
 
 ## Correct a wrong posting
 
-While the order is **Released**, a wrong capacity entry is reversed as a whole. Ask your assistant, and confirm
-the count as you do for a posting. An entry on the last operation of the order is corrected through the output
-entry of that operation; see [Reverse a posting](./production-journal.md#reverse-a-posting).
+While the order is **Released**, a wrong capacity entry on any operation except the last one can be reversed as
+a whole. Ask your assistant, and confirm the count as you do for a posting.
 
 :::tip[Example prompt]
-“Reverse the capacity ledger entry you just posted on operation 10 of production order GUIDE-886-PROD. Show me the count first.”
+“Reverse the capacity ledger entry you just posted on operation 10 of production order GUIDE-886-PROD. Operation 10 is not the last one. Show me the count first.”
 :::
+
+An entry on the last operation cannot be reversed this way. Time that was posted together with output is
+reversed with the output entry; see [Reverse a posting](./production-journal.md#reverse-a-posting). Time that
+was posted on its own has no output entry, so post the correction in Business Central yourself.
 
 ## If something is wrong
 

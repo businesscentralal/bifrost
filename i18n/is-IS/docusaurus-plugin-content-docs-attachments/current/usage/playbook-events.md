@@ -42,10 +42,10 @@ Atburðurinn kemur þegar skrá hefur verið flutt inn í gagnaskiptafærslu í 
 |---|---|
 | Imported | Skráin er komin í færsluna. Ekki var beðið um vinnslu. |
 | Processed | Vinnslunni er lokið og engin línuskilgreining með vörpunum er eftir. |
-| PartlyProcessed | Unnið hefur verið úr einni línuskilgreiningu og aðrar eru eftir. |
+| PartlyProcessed | Unnið hefur verið úr að minnsta kosti einni línuskilgreiningu og aðrar eru eftir. |
 | Failed | Vinnslan mistókst, eða gat ekki hafist þegar beðið var um hana með innflutningnum. Færslan er áfram til. |
 
-Færsla sem er fyrst flutt inn og unnin síðar gefur atburð í hvert sinn: Imported og síðan Processed, PartlyProcessed eða Failed. Ef vinnslan hefst síðar en mistekst fær sá sem bað um hana líka villuna og hægt er að vinna úr færslunni aftur.
+Færsla sem er fyrst flutt inn og unnin síðar gefur atburð í hvert sinn: Imported og síðan Processed, PartlyProcessed eða Failed. Ef vinnslan hefst síðar en mistekst fær sá sem bað um hana einnig villuna og hægt er að vinna úr færslunni aftur.
 
 Þetta gefur engan atburð:
 
@@ -147,7 +147,7 @@ Notaðu sandkassa, tengingu sem er ætluð til prófana og keðju sem les aðein
 
 Báðir atburðirnir keyra keðjuna alltaf í bakgrunni. Ef keðjan ræsist ekki eða mistekst á leiðinni er skráin samt vistuð og innflutningurinn stendur. Keyrsla sem mistekst er áfram í vinnsluröðinni með stöðuna Villa; sjá [Í bakgrunni eða strax](/orchestrator/usage/playbook-events/#in-the-background-or-at-once). Ef ekki var hægt að setja keyrsluna í vinnsluröðina, til dæmis af því að notandann vantar `BIFROST EventUse ori`, er engin færsla þar.
 
-Á þessu er ein undantekning. Þegar skráin er vistuð eða innflutningurinn gerður í hópi skrefa sem verða öll að takast eða mistakast saman stöðvar villa, sem forritið sem tekur við atburðinum meðhöndlar ekki sjálft, hópinn og breytingar hans í Business Central eru afturkallaðar. Skrá sem þegar var skrifuð verður eftir í geymslureikningnum. Leiðréttu orsökina, eða slökktu á línunni fyrir atburðinn á **Keðjuatburðir Bifrastar**, og reyndu aftur.
+Á þessu er ein undantekning: villa sem forritið sem tekur við atburðinum meðhöndlar ekki sjálft. Ef breytingar í Business Central eru enn óvistaðar þegar atburðurinn kemur stöðvar villan verkið og þær breytingar eru afturkallaðar. Þetta á við um innflutning, vinnslu færslu, upphleðslu í hlutum, flutning á innihaldi viðhengis í geymslu, útflutning gagnaskipta og allt sem er gert í hópi skrefa sem verða öll að takast eða mistakast saman. Skrá sem þegar var skrifuð verður eftir í geymslureikningnum. Leiðréttu orsökina, eða slökktu á línunni fyrir atburðinn á **Keðjuatburðir Bifrastar**, og reyndu aftur.
 
 Ef verkferli skrifar skrá og aðrar breytingar þess eru síðan afturkallaðar ræsist engin keðja, en skráin verður eftir í geymslureikningnum.
 

@@ -42,7 +42,7 @@ The event comes when a file has been imported through Bifröst into a data excha
 |---|---|
 | Imported | The file is in the entry. Processing was not asked for. |
 | Processed | The processing is finished, and no line definition with mappings remains. |
-| PartlyProcessed | One line definition is processed, and others remain. |
+| PartlyProcessed | At least one line definition is processed, and others remain. |
 | Failed | The processing failed, or could not start when it was asked for with the import. The entry remains. |
 
 An entry that is imported first and processed later gives an event each time: Imported, and then Processed, PartlyProcessed or Failed. If the later processing starts and then fails, the person or routine that asked for it also gets the error, and the entry can be processed again.
@@ -147,7 +147,7 @@ Use a sandbox, a connection meant for testing and a playbook that only reads.
 
 Both events always run the playbook in the background. If the playbook cannot start, or fails on the way, the file is still saved and the import stands. A run that fails stays in the job queue with the status Error; see [In the background or at once](/orchestrator/usage/playbook-events/#in-the-background-or-at-once). If the run could not be put in the job queue, for example because the user lacks `BIFROST EventUse ori`, there is no entry.
 
-There is one exception. When the file is saved or the import is made inside a group of steps that must succeed or fail together, an error that the app receiving the event does not handle itself stops the group, and its changes in Business Central are undone. A file that was already written stays in the storage account. Correct the cause, or turn off the line for the event on **Bifrost Playbook Events**, and try again.
+There is one exception: an error that the app receiving the event does not handle itself. If the work has changes in Business Central that are not saved yet when the event comes, the error stops the work and those changes are undone. This applies to an import, to processing an entry, to an upload in parts, to moving the content of an attachment to storage, to a data exchange export, and to everything inside a group of steps that must succeed or fail together. A file that was already written stays in the storage account. Correct the cause, or turn off the line for the event on **Bifrost Playbook Events**, and try again.
 
 If a routine writes a file and its other changes are then undone, no playbook starts, but the file stays in the storage account.
 
