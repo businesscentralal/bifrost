@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Release notes, English: a new section for Warehouse 28.3.6, marked as not yet available on Microsoft AppSource. Compared with the published version 28.3.5. No new object IDs.
 - Foundation help of the Bifrost Request Log Entry, English and Icelandic, and the Foundation 28.0.26 release notes: **Error Text** says that no response was received from the service, and how many seconds passed, when a failed call has HTTP status 0, the calling app supplied a service URL and it gave no error text. No new object IDs.
 - Projects, English and Icelandic (Closes #861): a new guide, *Start a playbook from project work*, on the events **Field Visit Completed**, **Follow-up Request Status Changed** and **Time Sheet Usage Status Changed**: when each one comes, what the playbook gets, an example filter, and what the user sees when a playbook cannot start or fails. Links from the Projects overview, the field visit and time sheet guides and the Orchestrator guide on playbook events; English release notes for Projects 28.1.4, marked as not yet available on Microsoft AppSource. No new object IDs.
 - Manufacturing guide and overview, English and Icelandic: how to print the job card, material requisition, shortage list and picking list of a production order as a PDF, and which layout the PDF uses when the chosen layout is an Excel layout. No new object IDs.
