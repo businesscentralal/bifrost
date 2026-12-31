@@ -19,6 +19,9 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Confirmation Title** | On a **Wait for Confirmation** step: the title the reader sees before answering. See [Wait for confirmation](#wait-for-confirmation). |
 | **Confirmation Text** | On a **Wait for Confirmation** step: the explanation shown under the title. |
 | **Confirmation Files** | On a **Wait for Confirmation** step: the files that are kept with the run while it waits, as workspace paths separated by commas. |
+| **Editable List** | On a **Wait for Confirmation** step: the path to a list from an earlier step that the reader may change while the run waits. The column is hidden until you add it with **Personalize**. See [Let the reader change lines](#change-lines). |
+| **Line Key** | The property that identifies a line in **Editable List**. The column is hidden until you add it. |
+| **Editable Properties** | The properties that may be changed in **Editable List**, separated by commas. The column is hidden until you add it. |
 | **Expires after (hours)** | On a **Wait for Confirmation** step: how long the run waits for an answer, from 1 to 720 hours (30 days). The default is 24. |
 | **Step Kind** | **Message** calls a Bifröst operation. **Transform** prepares data locally using the **Transform Fields** part on the card. **Stop with error** ends the run at once as failed, with the text in **Error Text**; no later step runs, and steps that already ran are not undone. **Wait for Confirmation** stops the run until a person has confirmed what the playbook prepared; see [Wait for confirmation](#wait-for-confirmation). Choosing **Transform**, **Stop with error** or **Wait for Confirmation** clears **Message Type**. |
 | **Error Text** | On a **Stop with error** step: the error the run ends with. The text can refer to the request and to the answers of earlier steps in the same way as a request template. The step calls no operation. Reach it through **Next Step No. (Failure)** of a **Check** step, or give it a **Start** condition, so that it runs only when the run should stop. |
@@ -196,6 +199,36 @@ log also says who confirmed the run, when, and who started it. See
 **Confirmation Answer** on [Playbook Execution Detail](/help/orchestrator/playbook-instance-card/). It
 is kept for as long as the run is kept. A retention policy for the execution log leaves out the runs
 that wait for confirmation, and deletes a run that was answered like any other run.
+
+### Let the reader change lines {#change-lines}
+
+A confirmation step can show a list that an earlier step prepared and let the reader correct it before
+the run goes on, for example the G/L account on each line of a purchase invoice.
+
+1. In **Editable List**, write the path to the list in the playbook's workspace, for example
+   `@50.result`. The list holds at most 1,000 lines.
+2. In **Line Key**, write the name of the property that identifies a line, for example `lineNo`. Every
+   line needs its own value.
+3. In **Editable Properties**, name the properties that may change, separated by commas, for example
+   `accountNo,dimensionCode,description`. Nothing else can be changed, and lines cannot be added or
+   removed.
+4. Let the later steps read the confirmed lines from the confirmation step: `@60.data` when the step has
+   number 60. The step that prepared the list keeps the original lines.
+5. Choose **Verify** on the card.
+
+While the run waits, select it in the **Playbook Execution Log** or open its card, and choose **Prepared
+Lines**. A changed value is shown in bold and in colour. Choose the button in the field to see the original
+value. With more than ten properties, **Next Columns** and **Previous Columns** show the others. Choose
+**OK** to save the changes, and then confirm the run.
+
+The user who started the run can change the lines, also through an assistant. On the page, a user with the
+permission set **Bifrost Confirm Prepared Runs** can change them too. Each change gives the list a new
+version. If someone else has changed the lines since you read them, your change or confirmation is
+refused and the run still waits: read the lines again first.
+
+The step log keeps the original lines and every change: the old value, the new value, the user and the time.
+A property whose name looks like a password or a key cannot be used in the list, because its value is
+masked. **Verify** reports this.
 
 ### Example: review a file, then count its rows {#example-review-a-file}
 
