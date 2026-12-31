@@ -44,8 +44,8 @@ sem er bakfærð.
 Þetta gefur engan atburð:
 
 - Ný skil eru stofnuð eða eldri skil flutt inn.
-- Aðgerð skilur stöðuna eftir óbreytta, til dæmis þegar villuprófun staðgreiðsluskilagreinar eða gagnaskila
-  finnur villur.
+- Aðgerð skilur stöðuna eftir óbreytta, til dæmis þegar villuprófun staðgreiðsluskilagreinar finnur villur
+  eða þegar gagnaskil eru villuprófuð í gegnum aðstoðarmanninn.
 - Drögum að gagnaskilum er eytt.
 
 Keðjan keyrir alltaf í bakgrunni (**Í bakgrunni**), sem notandinn sem breytti stöðunni með aðgerð sinni. Sá
@@ -56,8 +56,11 @@ leiðinni eru skilin hvorki stöðvuð né tafin; sjá
 
 Á þessu er ein undantekning. Ef forritið sem tekur við atburðinum gefur villu sem það meðhöndlar ekki sjálft
 fær notandinn villu og nýja staðan er ekki vistuð, líka þegar skilin hafa þegar verið send. Kannaðu hjá
-Skattinum eða innheimtuaðilanum hvort skilin bárust áður en þú sendir þau aftur. Leiðréttu orsökina, eða
-slökktu á línunni fyrir atburðinn á **Keðjuatburðir Bifrastar**.
+Skattinum hvort skilin bárust áður en þú sendir þau aftur. Iðgjaldaskilagrein sem verið var að senda eða
+bakfæra er áfram **Óþekkt**: spyrðu innheimtuaðilann og fylgdu síðan
+[Þegar niðurstaðan er óþekkt](/iceland/usage/skilagrein/#when-the-outcome-is-unknown) eða, ef um bakfærslu er að ræða,
+[Skrá svarið eftir óþekkta bakfærslu](/iceland/usage/skilagrein/#record-the-answer-after-an-unknown-reversal).
+Leiðréttu orsökina, eða slökktu á línunni fyrir atburðinn á **Keðjuatburðir Bifrastar**.
 
 ### Iðgjaldaskilagreinar án svars {#returns-without-an-answer}
 

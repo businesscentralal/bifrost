@@ -44,8 +44,8 @@ reverses.
 These give no event:
 
 - A new return is created, or earlier returns are imported.
-- An operation leaves the status as it was, for example when the validation of a withholding return or an annual
-  return finds errors.
+- An operation leaves the status as it was, for example when the validation of a withholding return finds errors,
+  or when an annual return is validated through the assistant.
 - A draft of an annual return is deleted.
 
 The playbook always runs in the background (**Async**), as the user whose action changed the status. That user
@@ -56,8 +56,11 @@ on the way, the return is not stopped or delayed; see
 
 There is one exception. If the app that receives the event raises an error that it does not handle itself,
 the user gets an error and the new status is not saved, also when the return has already been sent. Check with
-Skatturinn or the collector whether the return arrived before you send it again. Correct the cause, or turn
-off the line for the event on **Bifrost Playbook Events**.
+Skatturinn whether the return arrived before you send it again. A contribution return that was being sent or
+reversed stays **Unknown**: ask the collector, and then follow
+[When the outcome is unknown](/iceland/usage/skilagrein/#when-the-outcome-is-unknown) or, for a reversal,
+[Record the answer after an unknown reversal](/iceland/usage/skilagrein/#record-the-answer-after-an-unknown-reversal).
+Correct the cause, or turn off the line for the event on **Bifrost Playbook Events**.
 
 ### Contribution returns without an answer {#returns-without-an-answer}
 

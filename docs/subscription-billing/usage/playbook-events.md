@@ -46,7 +46,7 @@ Choose **Contract Invoice Created** when the playbook works with one document or
 
 - **Created does not mean posted.** **Contract Billing Finished** says that documents were created. If the run also posts, a document can be unposted, in posting or posted when the playbook starts. Look for the unposted document first, and then for the posted document with that number in **Pre-Assigned No.**
 - **The document type arrives in English.** The playbook gets Invoice or Credit Memo, also when Business Central is in another language. Compare with the English name in the steps.
-- **Preview shows the exact names of the values.** It needs an unposted contract invoice or credit memo in the company, for both events.
+- **Preview shows the exact names of the values.** It needs an unposted contract invoice or credit memo in the company that you may read, for both events.
 - **Only these values come from the billing run.** Besides them, the playbook gets what every event sends: which event it was, when it happened and who caused it, and with **Contract Invoice Created** also which document it was about. If **Send Only the Parameters** is on for the line, it gets only the parameters of the line. Names, amounts and lines do not come with the event. A playbook that needs them reads the document.
 - **The playbook runs as the user who ran the billing.** For automatic billing, that is the user of the job. That user needs `BIFROST EventUse ori` (see [Who can set it up](/orchestrator/usage/playbook-events/#who-can-set-it-up)), the right to run playbooks and the rights for what the playbook does.
 
