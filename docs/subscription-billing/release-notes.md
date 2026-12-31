@@ -14,6 +14,10 @@ This page is for the people who decide on the app and run it. It lists the versi
 
 This version is not yet available on Microsoft AppSource.
 
+### Added
+
+- **Events that can start a playbook.** With Bifröst Orchestrator, a playbook can start when a billing run creates a contract invoice or credit memo, and when a billing run of customer contracts has created its documents. See [Start a playbook from a billing run](/subscription-billing/usage/playbook-events/).
+
 ### Changed
 
 - **Check after the update: two more operations need the posting permission set.** Creating billing documents that are posted in the same step, and releasing deferrals, now need **Sub. Billing Posting** (`BIFROST SubPost ori`), as posting billing documents already did. Without it the request is refused and nothing is created, released or posted. Creating billing documents without posting them works as before. Assign the set to the users who post through an assistant or an integration.

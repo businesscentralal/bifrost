@@ -50,6 +50,9 @@ Reiturinn **Atburður** sýnir atburði þeirra forrita sem eru uppsett. Bifrös
 Bifröst verkefni bæta við atburðum fyrir vettvangsheimsóknir, eftirfylgnibeiðnir og notkun á
 tímaskýrslum; sjá [Ræsa keðju út frá verkefnavinnu](/projects/usage/playbook-events/).
 
+Bifröst Subscription Billing bætir við atburðum fyrir skjölin sem reikningskeyrsla stofnar; sjá
+[Ræsa keðju út frá reikningskeyrslu](/subscription-billing/usage/playbook-events/).
+
 Veldu atburðinn eftir því hvaða stund þú átt við:
 
 - **Bókuð skjöl.** Einn atburður fyrir hvert bókað skjal, svo að bókun sem afhendir og reikningsfærir

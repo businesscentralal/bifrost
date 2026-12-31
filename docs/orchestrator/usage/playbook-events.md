@@ -50,6 +50,9 @@ The **Event** field lists the events of the apps that are installed. Bifrost Orc
 Bifröst Projects adds events for field visits, follow-up requests and time sheet usage; see
 [Start a playbook from project work](/projects/usage/playbook-events/).
 
+Bifröst Subscription Billing adds events for the documents that a billing run creates; see
+[Start a playbook from a billing run](/subscription-billing/usage/playbook-events/).
+
 Choose the event by the moment you mean:
 
 - **Documents posted.** One event for each posted document, so a posting that ships and invoices gives
