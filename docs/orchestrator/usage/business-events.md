@@ -170,8 +170,10 @@ This applies to every receiver:
   work twice.
 - **Several events can come together.** Business Central always sends a list, also when it holds one event.
 - **Business Central tries again** when the receiver does not answer, or answers with an error. It sends the
-  same events again after about half a minute. When it gives up is not known, so do not count on it
-  after a long stop: compare the data when the receiver is running again.
+  same event again about every half a minute, for about 5 minutes after the event happened.
+- **An event can be lost.** If the receiver does not answer with success in that time, the event does not come
+  again. The subscription still looks active, and nothing in it shows that an event was lost. Do not let an
+  event be the only way to find work: let a scheduled playbook look for what was missed.
 - **The ID belongs to the sending company.** The same customer has another ID in another company. A playbook
   in the receiving company must first find the number of the customer in the sending company.
 - **Do not make a loop.** Two companies must not send each other events that start each other, for example

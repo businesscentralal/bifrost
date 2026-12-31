@@ -173,9 +173,11 @@ hennar og hvernig keðjan keyrir.
   þess að vinna verkið tvisvar.
 - **Nokkrir atburðir geta komið saman.** Business Central sendir alltaf lista, líka þegar aðeins einn atburður
   er í honum.
-- **Business Central reynir aftur** þegar viðtakandinn svarar ekki eða svarar með villu. Sömu atburðir eru
-  sendir aftur eftir um það bil hálfa mínútu. Ekki er vitað hvenær Business Central hættir að reyna, svo þú skalt
-  ekki treysta á það eftir langt stopp: berðu gögnin saman þegar viðtakandinn er kominn í gang aftur.
+- **Business Central reynir aftur** þegar viðtakandinn svarar ekki eða svarar með villu. Sami atburður er
+  sendur aftur á um það bil hálfrar mínútu fresti, í um 5 mínútur eftir að hann varð.
+- **Atburður getur tapast.** Ef viðtakandinn staðfestir ekki móttöku á þeim tíma kemur atburðurinn ekki aftur.
+  Áskriftin lítur samt út fyrir að vera virk og ekkert í henni sýnir að atburður hafi tapast. Láttu atburð ekki
+  vera einu leiðina til að finna verkefni: láttu keðju á tímaáætlun leita að því sem fór fram hjá.
 - **Auðkennið tilheyrir fyrirtækinu sem sendir.** Sami viðskiptamaður er með annað auðkenni í öðru fyrirtæki.
   Keðja í fyrirtækinu sem tekur við þarf fyrst að finna númer viðskiptamannsins í fyrirtækinu sem sendir.
 - **Ekki búa til hringrás.** Tvö fyrirtæki mega ekki senda hvort öðru atburði sem ræsa hver annan, til dæmis
