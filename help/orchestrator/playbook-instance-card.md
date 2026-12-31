@@ -61,7 +61,8 @@ The **Confirmation** group appears while the run has the status _Waiting for Con
 | **Prepared Files** | The files kept with the run: **File Name**, **Content Type**, **Size** in bytes and **Rows**. The content of a file is not shown. |
 
 When the step has an editable list, **Prepared Lines** opens the lines so you can change them before you
-confirm. See [Let the reader change lines](/help/orchestrator/playbook-steps/#change-lines).
+confirm. **Confirm** also opens the lines first, and the run is confirmed when you choose **OK**. See
+[Let the reader change lines](/help/orchestrator/playbook-steps/#change-lines).
 
 Choose **Confirm** to let the run go on, or **Reject** to end it without running a later step. The user who
 started the run, or a user with the permission set **Bifrost Confirm Prepared Runs**, can confirm or reject
