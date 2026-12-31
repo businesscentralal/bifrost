@@ -7,7 +7,7 @@ Status: **UNCONFIRMED**. Treasury-only draft for [issue #242](https://github.com
 
 ## What needs confirmation
 
-Confirm or correct both languages: the six What you need rows, the kick-off message, the three Try this prompts and the four catalogue values. Every proposed table cell and prompt is UNCONFIRMED. The prompts restate published read-only capabilities; they have not been executed or approved. The published sources name no issuer web page, contact or lead time; missing issuer links say ask your consultant. No customer values or sample credentials are included.
+Confirm or correct both languages: the eight What you need rows, the kick-off message, the three Try this prompts and the four catalogue values. Every proposed table cell and prompt is UNCONFIRMED. The prompts restate published read-only capabilities; they have not been executed or approved. The published sources name no issuer web page, contact or lead time; missing issuer links say ask your consultant. No customer values or sample credentials are included.
 
 ## Where confirmed text will go
 
@@ -28,7 +28,7 @@ Source baseline: main `3e90d72e0eb0c8197931fe3dfedd07735280d2d3`.
 
 | AC | This packet | Remaining |
 | --- | --- | --- |
-| AC01 | Six standard five-column rows, UNCONFIRMED | Confirmation and catalogue-backed publication for Treasury; other areas remain open |
+| AC01 | Eight standard five-column rows, UNCONFIRMED | Confirmation and catalogue-backed publication for Treasury; other areas remain open |
 | AC02 / AC03 | Three prompts and copyable kick-off, UNCONFIRMED | Confirmation and publication |
 | AC04 | Existing schema and 120/120/120/160 limits reused | Add proposed values only after confirmation |
 | AC05 | EN and is-IS, setup captions preserved | Wording confirmation |

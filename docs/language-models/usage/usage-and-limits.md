@@ -26,8 +26,10 @@ Set up a [language model](/language-models/usage/model-setup/). To read usage, a
 With playbooks, a language model can tell you when its use in a calendar month reaches a limit you choose, for example so that the person responsible is notified. It is a notice, not a block: calls to the model continue.
 
 1. Turn on **Record LLM Usage** on **LLM Usage Setup**. It is off by default, and nothing is reported while it is off.
-2. On the playbook event line, choose the event **Budget Reached** and use the line's filter to pick the language models.
+2. On a line on **Bifrost Playbook Events**, choose the event **Budget Reached** and use **Table Filter** to pick the language models.
 3. Open the event's setup and choose the **Limit Type**, **Cost** or **Tokens**, and the **Limit**. Changing it needs `BIFROST LLM Use ori`.
+
+This notice needs Bifröst Orchestrator. The playbook runs in the background as the user whose call passed the limit. See [Start a playbook when something happens](/orchestrator/usage/playbook-events/) for how to set up the line and for the permissions that user needs.
 
 Each model is counted by itself, and the event is reported once when the month's total passes the limit. Add one line per limit, for example one at 80 and one at 100. A new month starts from zero.
 
