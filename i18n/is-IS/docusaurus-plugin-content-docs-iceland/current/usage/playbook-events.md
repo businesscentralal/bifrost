@@ -35,7 +35,7 @@ sem er bakfærð.
 
 | Atburður | Verður þegar |
 |---|---|
-| **Staða virðisaukaskattsskýrslu breytt** | skýrslan er villuprófuð (staðan verður **Staðfest**) eða henni skilað, hún er bakfærð af því að hún var leiðrétt eða sótt aftur, eða hún opnast aftur af því að fjárhæðum var breytt eða sendingu hennar var eytt úr prófunarumhverfi Skattsins |
+| **Staða virðisaukaskattsskýrslu breytt** | skýrslan er villuprófuð án villna (staðan verður **Staðfest**) eða henni skilað, hún er bakfærð af því að hún var leiðrétt eða sótt aftur, eða hún opnast aftur af því að fjárhæðum var breytt, sendingu hennar var eytt úr prófunarumhverfi Skattsins eða Skatturinn hafnaði henni þegar hún var villuprófuð aftur |
 | **Staða staðgreiðsluskila breytt** | skilagreinin er villuprófuð án villna (staðan verður **Staðfest**), henni skilað eða hún opnuð aftur |
 | **Staða fjármagnstekjuskattskila breytt** | fjármagnstekjuskatti er skilað eða skilin opnuð aftur |
 | **Staða iðgjaldaskila breytt** | innheimtuaðilinn samþykkir skilagreinina eða hafnar henni, ekkert nothæft svar berst, skilagreinin er bakfærð, hún er merkt sem skilað með öðrum hætti eða hún er opnuð aftur |
@@ -44,7 +44,8 @@ sem er bakfærð.
 Þetta gefur engan atburð:
 
 - Ný skil eru stofnuð eða eldri skil flutt inn.
-- Aðgerð skilur stöðuna eftir óbreytta, til dæmis þegar villuprófun staðgreiðsluskilagreinar finnur villur
+- Aðgerð skilur stöðuna eftir óbreytta, til dæmis þegar villuprófun virðisaukaskattsskýrslu eða
+  staðgreiðsluskilagreinar finnur villur
   eða þegar gagnaskil eru villuprófuð í gegnum aðstoðarmanninn.
 - Drögum að gagnaskilum er eytt.
 
@@ -93,7 +94,8 @@ eytt, þeim hafnað, aðgangi synjað eða ekkert svar barst. Þegar skil eru st
 er ástæðan tóm. Hún er líka tóm þegar iðgjaldaskilagrein er bakfærð eða merkt sem skilað með öðrum hætti.
 
 **Sjáðu nákvæm heiti með Forskoða.** Veldu **Forskoða** á línunni til að sjá gildin og nákvæm heiti þeirra,
-þegar fyrirtækið á skil sem henta sem dæmi og þú mátt lesa. Fram að því er svarið „Atburðurinn hefur ekkert dæmi að sýna enn.“
+þegar fyrirtækið á skil sem henta sem dæmi. Fram að því er svarið „Atburðurinn hefur ekkert dæmi að sýna enn.“
+Ef þú mátt ekki lesa þá tegund skila segir villan frá því og nefnir töfluna sem þig vantar lesheimild á.
 Forskoðunin sleppir kvittunarnúmerinu þegar dæmið hefur ekkert, og ástæðan er þar alltaf tóm.
 
 **Gildin eru ekki þýdd.** Stöðurnar og tegund gagnaskila berast keðjunni sem föst heiti, þau sömu á öllum
