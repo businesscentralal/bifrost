@@ -29,6 +29,8 @@ With playbooks, a language model can tell you when its use in a calendar month r
 2. On a line on **Bifrost Playbook Events**, choose the event **Budget Reached** and use **Table Filter** to pick the language models.
 3. Open the event's setup and choose the **Limit Type**, **Cost** or **Tokens**, and the **Limit**. Changing it needs `BIFROST LLM Use ori`.
 
+If you turn the line on before both are filled in, it does not run. **Settings** on the line and the setup page then say what is missing: the limit type, the limit, or both.
+
 This notice needs Bifröst Orchestrator. The playbook runs in the background as the user whose call passed the limit. See [Start a playbook when something happens](/orchestrator/usage/playbook-events/) for how to set up the line and for the permissions that user needs.
 
 Each model is counted by itself, and the event is reported once when the month's total passes the limit. Add one line per limit, for example one at 80 and one at 100. A new month starts from zero.
