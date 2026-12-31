@@ -35,6 +35,7 @@ Fylgdu launamánuðinum í þessari röð. Hlutverkið lýsir starfi viðkomandi
 | Ganga frá launaárinu | [Athuga árið og flytja út Launaframtal](/iceland/usage/payroll-year-end/) | Launafulltrúi og bókari |
 | Senda árleg skil | [Byggja launamiða](/iceland/usage/payroll-year-end/#build-annual-wage-statements), síðan [gagnaskil](/iceland/usage/gagnaskil/) | Launafulltrúi eða bókari með skilaheimild |
 | Fletta upp einstaklingi eða fyrirtæki | [Kröfur og þjóðskrá](/iceland/usage/tax-claims-and-registry/) | Bókari með aðgang að viðkomandi þjónustu |
+| Ræsa keðju þegar staða skila breytist | [Atburðir fyrir skil](/iceland/usage/playbook-events/): hvenær hver þeirra verður, gildin sem fylgja og dæmi um síu | Kerfisstjóri sem setur upp keðjur |
 
 ## Hvað þú getur gert {#what-you-can-do}
 

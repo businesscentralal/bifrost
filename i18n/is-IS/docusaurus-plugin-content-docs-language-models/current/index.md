@@ -73,7 +73,7 @@ finna svarið í gögnunum þínum.
 - **Dæmi.** *„Er þessi viðskiptamaður rétt uppsettur fyrir bókun sölureikninga?“* Svarið er úrskurður og,
   ef hann er nei, þeir uppsetningarreitir sem eru rangir.
 - **Hvaða réttindi.** Það keyrir sem notandinn sem sjálfvirka ferlið keyrir sem, innan heimilda hans og
-  verndar Bifröst. Tímasett keyrsla notar notanda verkraðarinnar, sem þarf lesaðgang að öllu sem
+  verndar Bifröst. Tímasett keyrsla notar notanda vinnsluraðarinnar, sem þarf lesaðgang að öllu sem
   spurningin snertir.
 - **Aðeins lestur.** Það breytir aldrei gögnum. Það getur ekki ræst annað líkanskall eða keðju.
 - **Takmörk.** Það stöðvast eftir takmarkaðan fjölda uppflettinga og umferða og svarar þá með því sem það

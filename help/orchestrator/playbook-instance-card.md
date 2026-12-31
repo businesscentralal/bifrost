@@ -60,6 +60,9 @@ The **Confirmation** group appears while the run has the status _Waiting for Con
 | **Workspace** | The values the playbook has collected, with secrets masked. Shown to the user who started the run and to users who may confirm it. |
 | **Prepared Files** | The files kept with the run: **File Name**, **Content Type**, **Size** in bytes and **Rows**. The content of a file is not shown. |
 
+When the step has an editable list, **Prepared Lines** opens the lines so you can change them before you
+confirm. See [Let the reader change lines](/help/orchestrator/playbook-steps/#change-lines).
+
 Choose **Confirm** to let the run go on, or **Reject** to end it without running a later step. The user who
 started the run, or a user with the permission set **Bifrost Confirm Prepared Runs**, can confirm or reject
 it. A user with the permission set **Bifrost Reject Prepared Runs** can only reject it. The rest of the run
@@ -78,6 +81,12 @@ uses the permissions of the user who confirms; see
 
 The **Error** group appears only when the run ended with an error. **Error Text** holds the error
 message.
+
+When a step is refused with a list of problems, the message ends with the first problem and the number
+of others, for example _Step 150 failed: InvalidLine: 2 problem(s) in the staged records. Nothing was
+created. Vendor "V-9300" is blocked. (1 more)_. To see the whole list, select the failed line in
+**Step Log** and read **Response Received** in the **Selected Step** FactBox. The message is saved in
+the language of the run and is not translated for a reader who uses another language.
 
 ## Step Log
 

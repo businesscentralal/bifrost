@@ -22,7 +22,7 @@ provider.
 
 ## Map the transactions
 
-On the [**Bifröst** page](/help/foundation/bifrost/), choose **Setup** and then **Expense Card Mappings**. The page is not found in search. Each row maps a value from the card provider to Business Central. Leave
+On the [**Bifröst** page](/help/foundation/bifrost/), choose **Cards** and then **Expense Card Mappings**. The page is not found in search. Each row maps a value from the card provider to Business Central. Leave
 **Source** blank for a default mapping used by every provider. **Merchant** and **Source Setup** rows always
 need a **Source**.
 

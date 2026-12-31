@@ -32,5 +32,5 @@ Veldu línu til að sjá beiðni hennar og svar í upplýsingareitnum [Valið sk
 
 ## Algeng verk {#common-tasks}
 
-- **Finna orsök villu:** leitaðu að fyrstu rauðu línunni, lestu **Villuboð** og berðu síðan beiðnina í upplýsingareitnum **Valið skref** saman við það sem aðgerðin eða umbreytingin býst við. Ef engin lína er rauð skaltu leita að línu með **Villuboð**: skrefið [keyrði aðra keðju](/help/orchestrator/playbook-steps/#run-another-playbook) sem mistókst.
+- **Finna orsök villu:** leitaðu að fyrstu rauðu línunni, lestu **Villuboð** og berðu síðan beiðnina í upplýsingareitnum **Valið skref** saman við það sem aðgerðin eða umbreytingin býst við. Þegar aðgerðin svaraði með lista yfir vandamál sýna **Villuboð** fyrsta vandamálið og fjölda hinna; allur listinn er í **Svar móttekið**. Ef engin lína er rauð skaltu leita að línu með **Villuboð**: skrefið [keyrði aðra keðju](/help/orchestrator/playbook-steps/#run-another-playbook) sem mistókst.
 - **Yfirfara staðfestingu:** lestu **Staðfesting** ásamt **Staða** og **Villuboð**. Í skrefi sem staðfestir út frá forskoðun sinni skráir athugasemdin fjöldann sem var notaður til að staðfesta; staðan sýnir hvort skrefinu lauk með árangri.

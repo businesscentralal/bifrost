@@ -8,7 +8,7 @@ er fyrir kerfisstjórann sem skráir bankaleyndarmál fyrirtækisins og fyrir no
 Hún útskýrir líka hvaða leyndarmál hver banki notar og hvar þau eru geymd.
 
 Glugginn opnast úr **Skrá lykilorð fyrirtækis** og **Skrá API-lykil** í
-[Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/) og í
+[Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/) og í
 [uppsetningarleiðsögninni](/help/iceland-treasury/treasury-setup-wizard/), og úr aðgerðunum sem skrá þitt
 eigið lykilorð eða API-lykil á síðunni **Uppsetning notanda Bifröst**.
 
@@ -58,9 +58,9 @@ sent með annarri. Ef notandi hefur skráð eigið notandanafn en ekkert lykilor
 **Breyta leyndarmáli.** Skráðu það aftur; nýja gildið kemur í stað þess gamla.
 
 **Fjarlægja leyndarmál fyrirtækisins fyrir banka.** Veldu **Hreinsa leyndarmál fyrirtækis** í
-[Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/). Bankinn er áfram virkur;
+[Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/). Bankinn er áfram virkur;
 köll til hans stöðvast þar til ný leyndarmál eru skráð.
 
-**Athuga hvað er vistað.** Reiturinn **Leyndarmál** í Bifröst Ísland Fjárstýring - uppsetning sýnir **Fullskráð**
+**Athuga hvað er vistað.** Reiturinn **Leyndarmál** í Uppsetningu Bifröst fjárstýringar sýnir **Fullskráð**
 eða **Vantar** fyrir hvern banka. Aðeins handhafi `BIFROST TAdmin ori` getur skráð eða hreinsað leyndarmál
 fyrirtækisins; hver notandi skráir og hreinsar sín eigin á síðunni **Uppsetning notanda Bifröst**.

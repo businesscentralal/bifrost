@@ -21,6 +21,22 @@ Set up a [language model](/language-models/usage/model-setup/). To read usage, a
 - The provider may apply its own account quota or rate limit. Review those settings with the person who administers the provider account.
 - Operations the assistant performs in Business Central also count towards Bifröst usage. See [Usage and billing](/licensing/usage-and-billing/) for message quotas.
 
+## Get notified when a monthly limit is passed
+
+With playbooks, a language model can tell you when its use in a calendar month reaches a limit you choose, for example so that the person responsible is notified. It is a notice, not a block: calls to the model continue.
+
+1. Turn on **Record LLM Usage** on **LLM Usage Setup**. It is off by default, and nothing is reported while it is off.
+2. On a line on **Bifrost Playbook Events**, choose the event **Budget Reached** and use **Table Filter** to pick the language models.
+3. Open the event's setup and choose the **Limit Type**, **Cost** or **Tokens**, and the **Limit**. Changing it needs `BIFROST LLM Use ori`.
+
+If you turn the line on before both are filled in, it does not run. **Settings** on the line and the setup page then say what is missing: the limit type, the limit, or both.
+
+This notice needs Bifröst Orchestrator. The playbook runs in the background as the user whose call passed the limit. See [Start a playbook when something happens](/orchestrator/usage/playbook-events/) for how to set up the line and for the permissions that user needs.
+
+Each model is counted by itself, and the event is reported once when the month's total passes the limit. Add one line per limit, for example one at 80 and one at 100. A new month starts from zero.
+
+Cost is an estimate from the prices on the language model card, in the model's usage currency. A model without prices has no cost, so a cost limit never fires for it. Tokens are input and output tokens together. If a retention policy deletes usage of the current month, the total falls and a limit can be passed again.
+
 ## Read the usage log
 
 1. Open a language model card and choose **Usage log** to see its calls. To review the company history, open the [**Bifröst** page](/help/foundation/bifrost/) and choose **Apps** and then **LLM Usage Log**. The usage pages are not found in search, and the **Bifröst** page shows each of these actions only to users who can use its page.

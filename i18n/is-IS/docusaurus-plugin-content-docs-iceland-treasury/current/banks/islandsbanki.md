@@ -40,7 +40,7 @@ greiddar.
 
 1. **Samning við Íslandsbanka** um vefþjónusturnar sem þú notar, með notandanafni, lykilorði og
    biðlaraskírteini (`.pfx`-skjali með eigin lykilorði).
-2. **Línu Íslandsbanka í [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)**:
+2. **Línu Íslandsbanka í [Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/)**:
    hafðu hana virka, skráðu notandanafn fyrirtækisins og notaðu svo **Skrá lykilorð fyrirtækis** og
    **Skrá skírteini**. **Leyndarmál** sýnir **Fullskráð** þegar hvort tveggja er vistað.
 3. **Eigin innskráningu, ef notendur þínir hafa sína eigin í bankanum.** Hver notandi skráir eigið
@@ -64,7 +64,7 @@ greiddar.
   [Innfærsla yfirlits — samantekt](/help/iceland-treasury/statement-import-summary/). Hún sýnir innfærðar
   línur og stöður, og varar við ef opnunarstaðan stemmir ekki við síðasta yfirlit.
 - Bunkar innlendra og erlendra greiðslna, kröfur, kröfubunkar og greiðslur krafna birtast á rakningarsíðunum sem
-  opnaðar eru úr **Bifröst Ísland Fjárstýring - uppsetning**; sjá
+  opnaðar eru úr **Uppsetningu Bifröst fjárstýringar**; sjá
   [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
 
   :::tip[Dæmi um fyrirmæli]
@@ -86,7 +86,7 @@ greiddar.
 
 :::
 
-1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Íslandsbanki sé virk og að **Leyndarmál** sýni **Fullskráð**.
+1. Opnaðu **Uppsetningu Bifröst fjárstýringar** og athugaðu að línan fyrir Íslandsbanki sé virk og að **Leyndarmál** sýni **Fullskráð**.
 2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Íslandsbanka og að **Innflutningssnið bankayfirlits** sé `ISB-FEED-IN`.
 3. Opnaðu **Afstemming bankareikninga**, veldu bankareikninginn og veldu **Flytja inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
 
@@ -122,6 +122,6 @@ greiddar.
 
 ## Næstu skref {#next-steps}
 
-- [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)
+- [Uppsetning Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/)
 - [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/)
 - [Yfirlit yfir Bifröst Ísland Fjárstýringu](/iceland-treasury/)

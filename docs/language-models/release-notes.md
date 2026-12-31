@@ -17,6 +17,7 @@ This version is not yet available on Microsoft AppSource.
 ### Added
 
 - **A language model on a Bifröst group.** A Bifröst group can have a **Language Model Code**. A user gets the model of their own setup first, then that of their assigned group, then that of the default group. The User Setup Editor shows which model applies and where it comes from.
+- **Start a playbook when a monthly limit is passed.** The event **Budget Reached** can be chosen on a line on **Bifrost Playbook Events** in Bifröst Orchestrator. It is reported once when the use of a language model in a calendar month passes the limit you choose, in cost or in tokens. It is a notice, not a block: calls to the model continue. Usage recording must be on, and a line that is turned on without a limit type or a limit does not run; **Settings** on the line says what is missing. See [Get notified when a monthly limit is passed](/language-models/usage/usage-and-limits/#get-notified-when-a-monthly-limit-is-passed).
 - **Chat via Bifrost** is on the **Purchase Orders** and **Purchase Return Orders** lists.
 - **LLM Usage Log** shows **Provider Call Entry No.**, the entry of the call in the request log. For a failed call, that entry gives the reason.
 

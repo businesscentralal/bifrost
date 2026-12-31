@@ -25,7 +25,7 @@ and follow card charges and settlements.
 
 **With Verifone**
 
-1. On the **Bifröst** page, choose **Apps** and then **Verifone Checkouts**. You can also choose
+1. On the **Bifröst** page, choose **Cards** and then **Verifone Checkouts**. You can also choose
    **Verifone Checkouts** on **Bifrost Iceland Treasury Setup**.
 2. Select the customer and choose **New checkout**. Business Central creates a page at Verifone where the
    customer types the card, and shows its address. Send the address to the customer.
@@ -33,7 +33,7 @@ and follow card charges and settlements.
 
 **With Straumur**
 
-1. On the **Bifröst** page, choose **Apps** and then **Straumur Card Links**, and choose
+1. On the **Bifröst** page, choose **Cards** and then **Straumur Card Links**, and choose
    **New card link**. Send the link to the customer, who enters the card on Straumur's page.
 2. After the customer has saved the card, select the link and choose **Check card**. This asks Straumur whether the card has been saved and saves it on the customer when it has. Nothing is checked automatically.
 
@@ -119,7 +119,7 @@ A refund and the resolution of an uncertain charge are done in two steps. First 
 (by you or by your assistant); nothing is sent to the card provider. Then a user with the permission set
 `BIFROST TCharge ori` **confirms** it once on **Card Refunds**. Only the confirmation contacts the provider.
 
-1. On the **Bifröst** page, choose **Apps** and then **Card Refunds**. Each row is a refund or a resolution with its amount, currency, status and who
+1. On the **Bifröst** page, choose **Cards** and then **Card Refunds**. Each row is a refund or a resolution with its amount, currency, status and who
    prepared it.
 2. Select a prepared row and choose **Confirm and send**. Read the question carefully: money moves at the
    card provider and Business Central cannot undo it. Choose **Cancel preparation** instead if the operation

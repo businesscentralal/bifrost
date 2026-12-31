@@ -86,6 +86,33 @@ pöntuninni númer úr eigin númeraröð, svo númerið sem þú sást á fast�
 
 ![Útgefin framleiðslupöntun með pöntunarlínu](/img/guides/is-is/manufacturing-production-orders-released.png)
 
+## Prenta skjöl fyrir verkgólfið
+
+Biddu um skjal fyrir pöntunina og þú færð það sem PDF:
+
+| Skjal | Til hvers það er |
+|---|---|
+| Verkspjald | Aðgerðir pöntunarinnar, með tíma og íhlutum sem hver þeirra þarf. |
+| Efniskaupatillaga | Íhlutir sem þarf að sækja á lager, með eftirstöðvum magns. |
+| Vöntunarlisti | Íhlutir sem ekki eru til á lager í því magni sem pöntunin þarf. |
+| Tínslulisti | Íhlutir sem á að tína fyrir pöntunina, eftir vörum. |
+
+:::tip[Dæmi um fyrirmæli]
+„Prentaðu verkspjaldið og tínslulistann fyrir útgefnu pöntunina.“
+:::
+
+Verkspjaldið, efniskaupatillagan og vöntunarlistinn nota skýrsluna sem fyrirtækið hefur valið á síðunni
+**Skýrsluval – Framleiðsla**, með útliti hennar. Tínslulistinn notar alltaf stöðluðu skýrsluna.
+Ef útlitið er Excel-útlit notar PDF-skjalið Word-útlit skýrslunnar í staðinn, eða RDLC-útlit ef skýrslan á
+ekkert Word-útlit. Þetta gildir aðeins um þetta PDF-skjal. Útlitið sem fyrirtækið hefur valið breytist ekki.
+
+Þú getur beðið um annað tungumál með kóða af síðunni **Tungumál**.
+
+Prentun breytir engu í Business Central. Ef ekkert er til að prenta, til dæmis vöntunarlisti fyrir pöntun sem
+ekkert vantar í, færðu skilaboð um það í stað auðrar síðu. Þú þarft eina af heimildasamstæðunum
+`BIFROST Read ori`, `BIFROST Mfg ori` eða `BIFROST Full ori` og hlutverk í Business Central sem leyfir þér að
+lesa framleiðslupantanir og skýrsluval og keyra skýrsluna.
+
 ## Ljúka pöntuninni
 
 Þegar pöntun er lokið er bókuð afturvirk notkun, vinna í vinnslu er leiðrétt og pöntunin fer í **Lokið**.

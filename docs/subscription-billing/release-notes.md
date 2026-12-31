@@ -14,11 +14,15 @@ This page is for the people who decide on the app and run it. It lists the versi
 
 This version is not yet available on Microsoft AppSource.
 
+### Added
+
+- **Events that can start a playbook.** With Bifröst Orchestrator, a playbook can start when a billing run creates a contract invoice or credit memo, and when a billing run of customer contracts has created its documents. See [Start a playbook from a billing run](/subscription-billing/usage/playbook-events/).
+
 ### Changed
 
 - **Check after the update: two more operations need the posting permission set.** Creating billing documents that are posted in the same step, and releasing deferrals, now need **Sub. Billing Posting** (`BIFROST SubPost ori`), as posting billing documents already did. Without it the request is refused and nothing is created, released or posted. Creating billing documents without posting them works as before. Assign the set to the users who post through an assistant or an integration.
 - **Set up Subscription Billing** is under **Setup** on the **Bifröst** page.
-- The setup wizard no longer has a step for outgoing HTTP requests, because the app sends none. Bifröst Foundation's setup wizard shows the app as **Not needed** there.
+- The setup wizard no longer has a step for outgoing HTTP requests, because the app sends none. Bifröst Foundation's setup wizard shows **Not needed** for the app, or **Enabled** when outgoing HTTP requests are already turned on for it.
 - **Currency on a contract in setup mode.** While Bifröst Foundation's setup mode is active, the **Currency Code** of a customer or vendor subscription contract can be set through Bifröst. Set the currency before you add the lines. On a contract that has lines, the code can only be cleared, and the lines then go back to amounts in the local currency. A change of the bill-to customer or the pay-to vendor that would set a currency on such a contract is refused in setup mode too, on a vendor contract even when the currency is the same. Outside setup mode the field is closed as before.
 - More requests that cannot succeed are refused before anything is changed, with the value that caused the refusal and what to do next, in English and Icelandic. Examples: an exchange rate update without a rate for the date, a renewal quote when a renewal quote or order already exists, a price update proposal without a date, a merge of a closed contract line, and a billing document number that does not exist or is already posted.
 - **Read-only users.** The setup help now says what the read-only permission set does not stop: a user who also has a permission set that grants every codeunit, such as `D365 BUS FULL ACCESS`, can still change subscription data that the user may change in Business Central. Posting still needs the posting set. To stop such a user, an administrator uses **Disabled Message Types** on the user's Bifröst group. Nothing changed in the permission sets.

@@ -13,7 +13,7 @@ staðlaða innfærslu í Business Central.
 
 ## Áður en þú byrjar
 
-- Bankinn er settur upp á [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/) (sjá [Uppsetning](/iceland-treasury/#set-it-up)).
+- Bankinn er settur upp á [Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/) (sjá [Uppsetning](/iceland-treasury/#set-it-up)).
 - Bankareikningurinn í Business Central hefur **Innflutningssnið bankayfirlits** bankans og reikningsnúmerið í bankanum í **Númer bankareiknings**.
 - Þú hefur heimildasamstæðuna `BIFROST TStmt ori` eða `BIFROST Full ori`.
 
@@ -71,7 +71,7 @@ Central.
 
 1. Settu Kardio upp sem kortaþjónustu. Reitirnir eru undir [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards).
 2. Stofnaðu bankareikning fyrir kortið og veldu `KARDIO-CARD-IN` í **Innflutningssnið bankayfirlits**. Ef sniðið
-   vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Kardio á síðunni **Bifröst Ísland Fjárstýring - uppsetning**.
+   vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Kardio á síðunni **Uppsetning Bifröst fjárstýringar**.
 3. Settu kortakóðann frá Kardio í reitinn **Númer bankareiknings**. Há- og lágstafir skipta ekki máli. Reiturinn
    tekur 30 stafi: ef kóðinn er lengri skaltu setja inn fyrstu 30 stafina. Innflutningurinn stöðvast ef þeir eiga við
    fleiri en eitt kort með færslur á tímabilinu.
@@ -120,7 +120,7 @@ Business Central.
 
 1. Settu Síminn Pay upp sem kortaþjónustu. Reitirnir eru undir [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards).
 2. Stofnaðu bankareikning fyrir kortið og veldu `SIMINN-CARD-IN` í **Innflutningssnið bankayfirlits**. Ef sniðið
-   vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Síminn Pay á síðunni **Bifröst Ísland Fjárstýring - uppsetning**.
+   vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Síminn Pay á síðunni **Uppsetning Bifröst fjárstýringar**.
 3. Settu kortakóðann frá Síminn Pay í reitinn **Númer bankareiknings**. Há- og lágstafir skipta ekki máli. Reiturinn
    tekur 30 stafi: ef kóðinn er lengri skaltu setja inn fyrstu 30 stafina. Innflutningurinn stöðvast ef þeir eiga við
    fleiri en eitt kort með færslur á tímabilinu.

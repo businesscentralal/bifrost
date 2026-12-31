@@ -62,4 +62,4 @@ Opnaðu hvern sölureikning og staðfestu viðskiptamann, dagsetningar, gjaldmi�
 
 Áður en bókað er má fjarlægja ranga tillögu eða óbókuð skjöl hennar með aðgerðum reikningagerðar. Eftir bókun þarf að nota staðlaða niðurfellingu eða leiðréttingu Business Central. Ekki reyna að afturkalla bókaðan reikning með því að eyða tillögu.
 
-Fyrir gjöld eftir notkun skaltu halda áfram í [Reikningagerð eftir notkun](usage-based-billing.md). Sjá [yfirlitið](../index.md) fyrir aðrar samningsaðgerðir og [prófunarsviðsmyndir](../user-scenarios.md) fyrir fyrirliggjandi prófunarleiðbeiningar.
+Fyrir gjöld eftir notkun skaltu halda áfram í [Reikningagerð eftir notkun](usage-based-billing.md). Ef keðja á að ræsast þegar keyrsla hefur stofnað skjölin sín, sjá [Ræsa keðju út frá reikningskeyrslu](playbook-events.md). Sjá [yfirlitið](../index.md) fyrir aðrar samningsaðgerðir og [prófunarsviðsmyndir](../user-scenarios.md) fyrir fyrirliggjandi prófunarleiðbeiningar.
