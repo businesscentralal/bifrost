@@ -13,7 +13,8 @@ Usage lines are recorded, submitted, approved, rejected, moved to journals and r
 or an integration, with Business Central's own checks. This page shows the result.
 
 Open it from a time sheet, a manager's list of time sheets or an archived time sheet with the action **Usage Lines**. It shows
-the usage lines of that time sheet. It is not found in search. The action is shown to users with the right to the page.
+the usage lines of that time sheet. Posted lines stay in the list as history, also after the time sheet is
+archived. It is not found in search. The action is shown to users with the right to the page.
 
 ![Time Sheet Usage Lines](/img/projects/en-us/ts-usage-lines.png)
 
