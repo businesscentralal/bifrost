@@ -227,8 +227,11 @@ að búa til drög að skjali sem notandinn leiðréttir í Business Central.
 
 Veldu keyrsluna í **Keyrsluskrá keðju** meðan hún bíður, eða opnaðu spjald hennar, og veldu **Tilbúnar línur**.
 Breytt gildi er feitletrað og í lit. Veldu hnappinn í reitnum til að sjá upphaflega gildið. Ef eigindirnar
-eru fleiri en tíu sýna **Næstu dálkar** og **Fyrri dálkar** hinar. Veldu **Í lagi** til að vista
-breytingarnar og staðfestu síðan keyrsluna.
+eru fleiri en tíu sýna **Næstu dálkar** og **Fyrri dálkar** hinar. Síðan sýnir lykil línu og eigindirnar sem
+má breyta: skrifaðu annað sem lesandinn þarf að vita, til dæmis heildarupphæð, í **Texti staðfestingar**.
+
+Veldu **Í lagi** til að vista breytingarnar; keyrslan bíður áfram. **Staðfesta** opnar sömu línur aftur: veldu
+**Í lagi** til að vista síðustu breytingar og staðfesta keyrsluna, eða **Hætta við** til að láta hana bíða áfram.
 
 Notandinn sem ræsti keyrsluna getur breytt línunum, líka með aðstoðarmanni. Á síðunni getur notandi með
 heimildasamstæðuna **Bifröst staðfesta tilbúnar keyrslur** einnig breytt þeim. Hver breyting gefur listanum
@@ -236,8 +239,8 @@ nýja útgáfu. Ef annar hefur breytt línunum eftir að þú last þær er brey
 og keyrslan bíður enn: lestu línurnar fyrst aftur.
 
 Atburðaskrá skrefa geymir upphaflegu línurnar og hverja breytingu: gamla gildið, nýja gildið, notandann og
-tímann. Ekki er hægt að nota í listanum eigind með heiti sem líkist lykilorði eða lykli því gildi hennar er
-hulið. **Sannreyna** segir frá því.
+tímann. Í **Lykill línu** og **Breytanlegar eigindir** er ekki hægt að tilgreina eigind með heiti sem inniheldur
+orð á borð við password, secret, credential eða apikey, því gildi hennar er hulið. **Sannreyna** segir frá því.
 
 ### Dæmi: yfirfara skrá og telja síðan raðir hennar {#example-review-a-file}
 
@@ -295,7 +298,7 @@ Skref af gerðinni **Skilaboð** getur keyrt aðra keðju og beðið þar til he
 
 - **Hver keðja er með sín eigin gildi:** keðjan sem er keyrð sér ekki gildi keðjunnar sem kallar á hana, aðeins beiðnina sem skrefið sendir. Keðjan sem kallar heldur gildunum sem hún hefur geymt, hver sem útkoman er.
 - **Lesa niðurstöðuna:** síðari skref lesa niðurstöðuna úr svari skrefsins. Tilgreindu hvað á að geyma í **Niðurstöðuskráningarslóðir**.
-- **Þegar keðjan sem er keyrð mistekst:** keyrslu keðjunnar sem kallar lýkur þá líka með stöðuna _Mistókst_, jafnvel þótt skrefið sjálft sé með stöðuna _Lokið_ eða sé **Athugun** sem svaraði já. **Villuboð** á línu skrefsins í [Atburðaskrá keðjuskrefa](/help/orchestrator/playbook-step-logs/) gefa ástæðuna. Ef skrefið mistekst vegna eigin árangursskilyrðis nefna **Villuboð** skilyrðið og ástæðan er í keyrslu keðjunnar sem var keyrð. Ef keðjunni sem er keyrð lauk með skrefinu **Stöðva með villu** mistekst skrefið með sama texta og fylgir leið sinni fyrir misbrest. Skref sem endurtekur sig fyrir hvern hlut heldur áfram með hina hlutina. **Stöðva við villu hlutar** stöðvar það aðeins við hlut þar sem skrefið sjálft mistekst: vegna eigin árangursskilyrðis eða vegna þess að keðjunni sem var keyrð lauk með skrefinu **Stöðva með villu**.
+- **Þegar keðjan sem er keyrð mistekst:** keyrslu keðjunnar sem kallar lýkur þá líka með stöðuna _Mistókst_, jafnvel þótt skrefið sjálft sé með stöðuna _Lokið_ eða sé **Athugun** sem svaraði já. **Villuboð** á línu skrefsins í [Atburðaskrá keðjuskrefa](/help/orchestrator/playbook-step-logs/) gefa ástæðuna. Ef skrefið mistekst vegna eigin árangursskilyrðis nefna **Villuboð** fyrst skilyrðið og síðan villu keðjunnar sem var keyrð. Ef keðjunni sem er keyrð lauk með skrefinu **Stöðva með villu** mistekst skrefið með sama texta og fylgir leið sinni fyrir misbrest. Skref sem endurtekur sig fyrir hvern hlut heldur áfram með hina hlutina. **Stöðva við villu hlutar** stöðvar það aðeins við hlut þar sem skrefið sjálft mistekst: vegna eigin árangursskilyrðis eða vegna þess að keðjunni sem var keyrð lauk með skrefinu **Stöðva með villu**.
 - **Þegar slík villa á ekki að telja:** kveiktu á **Undanskilja frá stöðu keyrslu** á skrefinu.
 
 ## Vista samhæf skref saman {#commit-after-step}

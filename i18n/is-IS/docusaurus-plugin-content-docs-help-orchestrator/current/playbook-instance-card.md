@@ -61,7 +61,8 @@ Flokkurinn **Staðfesting** birtist meðan keyrslan hefur stöðuna _Bíður sta
 | **Tilbúnar skrár** | Skrárnar sem eru geymdar með keyrslunni: **Skráarheiti**, **Efnisgerð**, **Stærð** í bætum og **Raðir**. Innihald skrár er ekki sýnt. |
 
 Þegar skrefið er með breytanlegan lista opnar **Tilbúnar línur** línurnar svo þú getir breytt þeim áður en
-þú staðfestir. Sjá [Leyfa lesandanum að breyta línum](/help/orchestrator/playbook-steps/#change-lines).
+þú staðfestir. **Staðfesta** opnar línurnar líka fyrst og keyrslan er staðfest þegar þú velur **Í lagi**. Sjá
+[Leyfa lesandanum að breyta línum](/help/orchestrator/playbook-steps/#change-lines).
 
 Veldu **Staðfesta** til að láta keyrsluna halda áfram, eða **Hafna** til að ljúka henni án þess að
 síðara skref keyri. Notandinn sem ræsti keyrsluna, eða notandi með heimildasamstæðuna

@@ -222,8 +222,12 @@ confirmation, a draft document that the user corrects in Business Central is the
 
 While the run waits, select it in the **Playbook Execution Log** or open its card, and choose **Prepared
 Lines**. A changed value is shown in bold and in colour. Choose the button in the field to see the original
-value. With more than ten properties, **Next Columns** and **Previous Columns** show the others. Choose
-**OK** to save the changes, and then confirm the run.
+value. With more than ten properties, **Next Columns** and **Previous Columns** show the others. The page
+shows the line key and the properties that may change: put anything else the reader needs, such as a total
+amount, in **Confirmation Text**.
+
+Choose **OK** to save the changes; the run keeps waiting. **Confirm** opens the same lines once more: choose
+**OK** to save any last changes and confirm the run, or **Cancel** to leave it waiting.
 
 The user who started the run can change the lines, also through an assistant. On the page, a user with the
 permission set **Bifrost Confirm Prepared Runs** can change them too. Each change gives the list a new
@@ -231,15 +235,15 @@ version. If someone else has changed the lines since you read them, your change 
 refused and the run still waits: read the lines again first.
 
 The step log keeps the original lines and every change: the old value, the new value, the user and the time.
-A property whose name looks like a password or a key cannot be used in the list, because its value is
-masked. **Verify** reports this.
+**Line Key** and **Editable Properties** cannot name a property whose name contains a word such as password,
+secret, credential or apikey, because its value is masked. **Verify** reports this.
 
 ### Example: review a file, then count its rows {#example-review-a-file}
 
 A playbook to try the step with, in a demo company:
 
 1. The first step reads three customers.
-2. The second stores the rows as a staged file.
+2. The second stores the rows as a file in temporary storage.
 3. A **Wait for Confirmation** step names that file in **Confirmation Files** and expires after 24 hours.
 4. After the confirmation, the next step reads the file again, and two **Transform** steps turn it into
    rows and count them. The count is 3.
@@ -287,7 +291,7 @@ A **Message** step can run another playbook and wait until it ends. Your assista
 
 - **Each playbook has its own values:** the called playbook does not see the values of the calling playbook, only the request that the step sends. The calling playbook keeps the values it has stored, whatever the outcome.
 - **Read the result:** later steps read the result from the answer of the step. Name what to keep in **Result Log Paths**.
-- **When the called playbook fails:** the run of the calling playbook also ends as _Failed_, even when the step itself is _Completed_ or is a **Check** step that answered yes. **Error Text** on the line of the step in the [Playbook Step Log](/help/orchestrator/playbook-step-logs/) gives the reason. If the step fails because of its own success condition, **Error Text** names the condition, and the reason is in the run of the called playbook. If the called playbook ended with a **Stop with error** step, the step fails with the same text and follows its failure path. A step that repeats for each item goes on with the other items. **Stop On Item Error** stops it only at an item where the step itself fails: because of its own success condition, or because the called playbook ended with a **Stop with error** step.
+- **When the called playbook fails:** the run of the calling playbook also ends as _Failed_, even when the step itself is _Completed_ or is a **Check** step that answered yes. **Error Text** on the line of the step in the [Playbook Step Log](/help/orchestrator/playbook-step-logs/) gives the reason. If the step fails because of its own success condition, **Error Text** names the condition first and then gives the error of the called playbook. If the called playbook ended with a **Stop with error** step, the step fails with the same text and follows its failure path. A step that repeats for each item goes on with the other items. **Stop On Item Error** stops it only at an item where the step itself fails: because of its own success condition, or because the called playbook ended with a **Stop with error** step.
 - **When such a failure should not count:** turn on **Exclude From Run Status** on the step.
 
 ## Save compatible steps together {#commit-after-step}
