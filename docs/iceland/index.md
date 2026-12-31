@@ -35,6 +35,7 @@ Follow the payroll month in this order. The role describes the person's work; an
 | Close the payroll year | [Check the year and export Launaframtal](/iceland/usage/payroll-year-end/) | Payroll officer and bookkeeper |
 | Send annual returns | [Build annual wage statements](/iceland/usage/payroll-year-end/#build-annual-wage-statements), then [annual returns](/iceland/usage/gagnaskil/) | Payroll officer or bookkeeper with filing access |
 | Look up a person or company | [Tax claims and the national registry](/iceland/usage/tax-claims-and-registry/) | Bookkeeper with access to the relevant service |
+| Start a playbook when the status of a return changes | [The events for returns](/iceland/usage/playbook-events/): when each one is reported, its values and an example filter | Administrator who sets up playbooks |
 
 ## What you can do
 

@@ -1,0 +1,90 @@
+---
+title: "Ræsa keðju þegar staða skila breytist"
+sidebar_position: 14
+description: "Láttu keðju ræsast þegar virðisaukaskattsskýrsla, staðgreiðsluskilagrein, skil á fjármagnstekjuskatti, iðgjaldaskilagrein eða gagnaskil fá nýja stöðu: hvenær hver atburður verður, hvaða gildi fylgja honum og dæmi um síu."
+---
+
+Þessar leiðbeiningar eru fyrir kerfisstjórann sem vill að keðja ræsist sjálf þegar staða skila breytist,
+til dæmis þegar virðisaukaskattsskýrslu hefur verið skilað eða innheimtuaðili hefur hafnað
+iðgjaldaskilagrein. Að þeim loknum veistu hvaða atburð á að velja, hvenær hann verður, hvað keðjan fær með
+honum og hvernig þú síar hann.
+
+Þú þarft Bifröst stjórnanda auk Bifröst Ísland. Hvernig línan sjálf er búin til, skref fyrir skref, er í
+[Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/#set-up-a-line).
+
+## Atburðirnir fimm {#the-events}
+
+Veldu atburðinn í **Atburður** á línunni. Dæmið um síu fer í **Töflusía**.
+
+| Atburður | Skilin | Dæmi um síu | Keðjan ræsist þá þegar |
+|---|---|---|---|
+| **Staða virðisaukaskattsskýrslu breytt** | Virðisaukaskattsskýrsla til Skattsins | **Staða** er **Skilað** | virðisaukaskattsskýrslu hefur verið skilað |
+| **Staða staðgreiðsluskila breytt** | Staðgreiðsluskilagrein mánaðarins til Skattsins | **Staða** er **Skilað** | staðgreiðsluskilagrein hefur verið skilað |
+| **Staða fjármagnstekjuskattskila breytt** | Skil á fjármagnstekjuskatti til Skattsins | **Staða** er **Skilað** | fjármagnstekjuskatti hefur verið skilað |
+| **Staða iðgjaldaskila breytt** | Iðgjaldaskilagrein til lífeyrissjóðs, stéttarfélags eða annars innheimtuaðila | **Staða** er **Villa** | innheimtuaðili hefur hafnað skilagrein eða synjað um aðgang |
+| **Staða gagnaskila breytt** | [Gagnaskil](/iceland/usage/gagnaskil/) til Skattsins, til dæmis launamiðar | **Staða** er **Sent** | gagnaskil hafa verið send |
+
+Án síu ræsist keðjan við hverja stöðubreytingu á þeirri tegund skila.
+
+## Hvenær atburður verður {#when-an-event-is-reported}
+
+Atburður verður þegar staða skila sem eru þegar til hefur breyst og breytingin hefur verið vistuð. Hver skil
+sem skipta um stöðu gefa einn atburð, með endanlegri stöðu. Ein aðgerð getur breytt stöðunni á fleiri en einni skýrslu:
+þegar virðisaukaskattstímabil er sótt aftur til Skattsins kemur til dæmis einn atburður fyrir hverja skýrslu
+sem er bakfærð.
+
+| Atburður | Verður þegar |
+|---|---|
+| **Staða virðisaukaskattsskýrslu breytt** | skýrslan er staðfest eða henni skilað, hún er bakfærð af því að hún var leiðrétt eða sótt aftur, eða hún opnast aftur af því að fjárhæðum var breytt eða skilunum eytt |
+| **Staða staðgreiðsluskila breytt** | skilagreinin er staðfest, henni skilað eða hún opnuð aftur |
+| **Staða fjármagnstekjuskattskila breytt** | fjármagnstekjuskatti er skilað eða skilin opnuð aftur |
+| **Staða iðgjaldaskila breytt** | innheimtuaðilinn samþykkir skilagreinina eða hafnar henni, ekkert nothæft svar berst, skilagreinin er bakfærð, hún er merkt sem skilað með öðrum hætti eða hún er opnuð aftur |
+| **Staða gagnaskila breytt** | gagnaskilin eru staðfest villulaus eða send, eða þau verða aftur að drögum af því að þeim var breytt |
+
+Þetta gefur engan atburð:
+
+- Ný skil eru stofnuð eða eldri skil flutt inn.
+- Aðgerð skilur stöðuna eftir óbreytta, til dæmis villuprófun sem finnur villur.
+- Drögum að gagnaskilum er eytt.
+
+Keðjan keyrir alltaf í bakgrunni (**Í bakgrunni**). Hún getur hvorki stöðvað skilin né tafið þau.
+
+### Iðgjaldaskilagreinar án svars {#returns-without-an-answer}
+
+Iðgjaldaskilagrein gefur einn atburð, eftir að innheimtuaðilinn hefur svarað. Ef ekkert nothæft svar barst er
+nýja staðan **Óþekkt**. Ef lotan stöðvast á meðan verið er að senda skilagreinina verður staðan líka áfram
+**Óþekkt**, en þá kemur enginn atburður. Treystu því ekki á keðju eina til að finna þessar skilagreinar.
+
+Þegar þú skráir síðar svar innheimtuaðilans um bakfærslu verður atburður ef staðan breytist þá. Það gefur engan
+atburð að opna óþekkta sendingu aftur sem nýtt uppkast. Hvað á að gera við slíka skilagrein er í
+[Þegar niðurstaðan er óþekkt](/iceland/usage/skilagrein/#when-the-outcome-is-unknown).
+
+## Gildin sem keðja getur notað {#the-values}
+
+| Gildi | Hvaða atburðir | Hvað það segir |
+|---|---|---|
+| Staða fyrir | Allir fimm | Staðan sem skilin höfðu |
+| Staða eftir | Allir fimm | Staðan sem skilin hafa núna |
+| Ástæða | Allir fimm | Hvers vegna staðan breyttist. Oft tóm |
+| Tegund skila | Virðisaukaskattur, staðgreiðsla og fjármagnstekjuskattur | Hvaða skattskil þetta eru |
+| Kvittunarnúmer | Staðgreiðsla og fjármagnstekjuskattur | Kvittunarnúmer skilanna, aðeins þegar það er til |
+| Tegund gagnaskila | Gagnaskil | Til dæmis launamiði eða verktakamiði |
+| Tekjuár | Gagnaskil | Árið sem gagnaskilin eru fyrir |
+
+Ástæðan segir hvort skilin voru opnuð aftur, fjárhæðum þeirra breytt, þau leiðrétt, þau sótt aftur, þeim eytt,
+þeim hafnað, aðgangi synjað eða ekkert svar barst. Þegar skil eru staðfest, send eða samþykkt á venjulegan hátt
+er ástæðan tóm.
+
+**Sjáðu nákvæm heiti með Forskoða.** Veldu **Forskoða** á línunni til að sjá gildin og nákvæm heiti þeirra,
+þegar fyrirtækið á skil sem henta sem dæmi. Fram að því er svarið „Atburðurinn hefur ekkert dæmi að sýna enn.“
+Forskoðunin sleppir kvittunarnúmerinu þegar dæmið hefur ekkert, og ástæðan er þar alltaf tóm.
+
+**Gildin eru ekki þýdd.** Stöðurnar og tegund gagnaskila berast keðjunni sem föst heiti, þau sömu á öllum
+tungumálum. Stöðurnar eru á ensku, líka þegar Business Central er á íslensku. Skref sem ber stöðuna saman við
+„Skilað“ finnur því aldrei samsvörun; notaðu heitið sem **Forskoða** sýnir. Sían á línunni er annars eðlis: þar
+velur þú stöðuna eins og þú sérð hana í Business Central.
+
+## Næst {#next}
+
+- [Setja upp línuna, forskoða hana og kveikja á henni](/orchestrator/usage/playbook-events/#set-up-a-line)
+- [Búa til og keyra keðjur](/orchestrator/usage/playbooks/)

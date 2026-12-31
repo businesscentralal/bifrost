@@ -47,6 +47,9 @@ The **Event** field lists the events of the apps that are installed. Bifrost Orc
 | Webhook | **Webhook Received** | In the background or at once |
 | Checks before release and posting | **Sales Document: Before Release**, **Sales Document: Before Posting**, **Purchase Document: Before Release**, **Purchase Document: Before Posting** | At once, always |
 
+Bifröst Iceland adds five events for returns that change status. See
+[Start a playbook when the status of a return changes](/iceland/usage/playbook-events/).
+
 Bifröst Projects adds events for field visits, follow-up requests and time sheet usage; see
 [Start a playbook from project work](/projects/usage/playbook-events/).
 

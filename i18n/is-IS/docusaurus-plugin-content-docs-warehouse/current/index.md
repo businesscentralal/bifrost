@@ -60,7 +60,7 @@ Veldu **Uppsetning** í valmyndastikunni á síðunni **Bifröst** og síðan **
 | Skref | Hvað | Hver |
 |---|---|---|
 | 1 | Settu upp Bifröst Foundation og ljúktu uppsetningu þess, og settu síðan upp **Bifrost Warehouse**. | Kerfisstjóri Business Central |
-| 2 | Gakktu úr skugga um að fólk og þjónustur sem kalla á forritið hafi `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst; Bifröst vöruhús bætir heimildum sínum við þær heimildasamstæður. Lestur þarf `BIFROST Read ori`; til að stofna móttökur, afhendingar, tínslur og fráganga þarf `BIFROST Full ori`. | Kerfisstjóri Business Central |
+| 2 | Gakktu úr skugga um að fólk og þjónustur sem kalla á forritið hafi `BIFROST Read ori` eða `BIFROST Full ori` úr Bifröst; Bifröst vöruhús bætir heimildum sínum við þær heimildasamstæður. Lestur þarf `BIFROST Read ori`; til að stofna móttökur, afhendingar, tínslur og fráganga þarf `BIFROST Full ori`. Þessar tvær samstæður veita engar heimildir að töflum Business Central sjálfs: notandinn þarf einnig heimildasamstæðu með les- eða skrifheimild að vöruhúsatöflunum. Höfnun nefnir töflurnar og heimildirnar sem vantar. | Kerfisstjóri Business Central |
 | 3 | Úthlutaðu **Bókunarhlið vörugeymslu** (`BIFROST WhsePost ori`) aðeins þeim sem mega bóka móttökur og afhendingar og skrá tínslur og fráganga. | Kerfisstjóri Business Central |
 | 4 | Úthlutaðu líka **Reikningshlið vörugeymslu** (`BIFROST WhseInv ori`) þeim sem mega reikningsfæra sölupöntunina þegar afhending er bókuð. | Kerfisstjóri Business Central |
 | 5 | Athugaðu uppsetninguna í Business Central sem verkin þurfa: birgðageymslur sem krefjast móttöku, afhendingar, tínslu og frágangs, hólf, starfsmenn vöruhúss og bókunaruppsetningu upprunaskjalanna. | Kerfisstjóri Business Central eða samstarfsaðili |
