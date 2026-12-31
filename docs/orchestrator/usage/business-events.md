@@ -184,4 +184,4 @@ Microsoft describes the events in
 
 - [Start a playbook when something happens](./playbook-events.md) for the event line in the receiving company.
 - [What a playbook needs to work](./what-a-playbook-needs.md) before you build the playbook.
-- [For developers](/documentation/developers/#get-told-when-it-is-done) for the two events about Bifröst messages.
+- [For developers](/documentation/end-customers/developers/#get-told-when-it-is-done) for the two events about Bifröst messages.

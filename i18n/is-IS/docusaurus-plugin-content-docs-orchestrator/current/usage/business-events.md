@@ -189,4 +189,4 @@ Microsoft lýsir atburðunum í
 
 - [Ræsa keðju þegar eitthvað gerist](./playbook-events.md) um atburðarlínuna í fyrirtækinu sem tekur við.
 - [Það sem keðja þarf til að virka](./what-a-playbook-needs.md) áður en þú smíðar keðjuna.
-- [Fyrir forritara](/documentation/developers/#get-told-when-it-is-done) um atburðina tvo um skilaboð Bifrastar.
+- [Fyrir forritara](/documentation/end-customers/developers/#get-told-when-it-is-done) um atburðina tvo um skilaboð Bifrastar.
