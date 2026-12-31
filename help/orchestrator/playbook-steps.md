@@ -207,11 +207,11 @@ the run goes on, for example the G/L account on each line of a purchase invoice.
 
 1. In **Editable List**, write the path to the list in the playbook's workspace, for example
    `@50.result`. The list holds at most 1,000 lines.
-2. In **Line Key**, write the name of the property that identifies a line, for example `lineNo`. Every
-   line needs its own value.
-3. In **Editable Properties**, name the properties that may change, separated by commas, for example
-   `accountNo,dimensionCode,description`. Nothing else can be changed, and lines cannot be added or
-   removed.
+2. In **Line Key**, write the name of the property that identifies a line, such as the one that holds
+   the line number. Every line needs its own value.
+3. In **Editable Properties**, name the properties that may change, separated by commas, such as the
+   ones that hold the account number, the dimension value and the description. Nothing else can be
+   changed, and lines cannot be added or removed.
 4. Let the later steps read the confirmed lines from the confirmation step: `@60.data` when the step has
    number 60. The step that prepared the list keeps the original lines.
 5. Choose **Verify** on the card.

@@ -212,10 +212,10 @@ keyrslan heldur áfram, til dæmis fjárhagslykilinn á hverri línu innkauparei
 
 1. Skrifaðu í **Breytanlegur listi** slóðina að listanum í vinnusvæði keðjunnar, til dæmis `@50.result`.
    Listinn getur mest verið 1.000 línur.
-2. Skrifaðu í **Lykill línu** heiti eigindarinnar sem auðkennir línu, til dæmis `lineNo`. Hver lína þarf
-   sitt eigið gildi.
-3. Tilgreindu í **Breytanlegar eigindir** þær eigindir sem má breyta, aðskildar með kommum, til dæmis
-   `accountNo,dimensionCode,description`. Engu öðru er hægt að breyta og ekki er hægt að bæta við línum
+2. Skrifaðu í **Lykill línu** heiti eigindarinnar sem auðkennir línu, til dæmis þeirrar sem geymir
+   línunúmerið. Hver lína þarf sitt eigið gildi.
+3. Tilgreindu í **Breytanlegar eigindir** þær eigindir sem má breyta, aðskildar með kommum, til dæmis þær
+   sem geyma reikningsnúmerið, víddargildið og lýsinguna. Engu öðru er hægt að breyta og ekki er hægt að bæta við línum
    eða eyða þeim.
 4. Láttu síðari skref lesa staðfestu línurnar úr staðfestingarskrefinu: `@60.data` þegar skrefið er númer
    60. Skrefið sem undirbjó listann heldur upphaflegu línunum.
