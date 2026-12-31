@@ -34,6 +34,17 @@ A document can start with only a header, but it needs lines before release or po
 
 ![An open purchase order for Docs Test Vendor with a Docs Test Item line and quantity two.](/img/guides/en-us/purchase-documents-created-order.png)
 
+### Create many lines from a staged file
+
+For large volumes, the integration can send a staged JSON file instead of the lines themselves. One call then creates the document and all its lines. Each record names the line fields it sets, including extension fields and dimensions. Every record is checked before the document is created. If one record is refused, nothing is created, no document number is used and the file is kept. After a successful call the file is deleted, so it cannot create the same document twice. The created lines can also be returned as a staged file.
+
+- State the line type in every record. A record without a type is read as a comment line and needs a description. If it also has a number or a quantity, the whole document is refused.
+- Quantities and amounts that only posting or a calculation fills in, such as received and invoiced quantities, cannot be set from the file.
+- If Business Central stops the creation after the checks, the document and its lines are not created and the file is kept. A number series that allows gaps can then have used one number.
+- If the call is cut off, the document may still have been created. Check whether it exists before you send the lines again.
+
+There is no fixed limit on the number of records, but large documents take longer to create.
+
 ## Release, reopen, copy and make order
 
 **Release** makes a prepared document **Released**. Before changing commercial details that require an open document, choose **Reopen**, which returns it to **Open**. The limited edits described in the linked reference do not require reopening. An open approval request prevents these actions; complete or withdraw the approval request through your company's approval process first. Release does not replace a required approval.
@@ -77,7 +88,7 @@ Neither conversion posts the order. A quote or blanket order must become an orde
    “Show me a posting preview for purchase invoice GUIDE-472-PI and summarise the entries. Do not post.”
    :::
 
-2. Resolve missing setup, blocked vendors or items, dimension errors and date restrictions. A successful preview does not mean that workflow approval has been granted.
+2. Resolve missing setup, blocked vendors or items, dimension errors and date restrictions. When the purchase setup requires a vendor invoice number, posting a purchase invoice, credit memo, or an order or return order that invoices is refused with a clear message naming the missing **Vendor Invoice No.** or **Vendor Cr. Memo No.** until that field is filled in. A successful preview does not mean that workflow approval has been granted.
 3. Complete any required approval and release the document. Review the intended receipt, invoice or return quantities.
 4. Confirm the document and the intended posting before asking the assistant to post. For an order, decide whether to receive, invoice, or do both. For a return order, decide whether to ship the return, credit it, or do both. If neither part is specified, the result follows the document's posting settings; do not rely on an assumed default.
 

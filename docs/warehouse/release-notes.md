@@ -10,6 +10,42 @@ description: "What changed in each version of Bifröst Warehouse published on Mi
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Warehouse published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.3.6 — DATE
+
+This version is not yet available on Microsoft AppSource.
+
+### Added
+
+- **Print a warehouse document as PDF.** Your assistant can get one warehouse pick, put-away, movement, inventory pick, inventory put-away, inventory movement, warehouse receipt, warehouse shipment, posted receipt or posted shipment as a PDF. It uses the first report of the warehouse report selection in Business Central. The print count stays as it was, and with the standard Business Central reports nothing is saved. The PDF comes with the answer, or is kept in Bifröst's temporary storage for uploaded files so that a later step, such as an e-mail draft, can use it. See [Print a warehouse document as PDF](/warehouse/usage/pick-and-ship/#print-a-warehouse-document-as-pdf).
+- **Read locations with their warehouse setup.** For each location the answer shows whether it uses receipts, shipments, put-aways, picks, bins and directed put-away and pick, its bin policies and its special bins, and which steps apply there for goods coming in and going out. It also lists the warehouse employees of the location when you may read them. You can ask for one location, or filter by directed put-away and pick and by mandatory bins.
+- **Journal lines and bins from a staged file.** An integration can send the lines of a warehouse journal, or the bins of a location, as a staged file, with no fixed limit on the number of records. Every record is checked before anything is written, and all records are created or none. After a refusal the file is kept, so the request can be sent again; after success the file is deleted. A record in the file can also set other fields, such as the reason code of a journal line or the maximum weight of a bin, and fields from other extensions. The created lines or bins can also be returned as a staged file.
+- **Bins in setup mode.** While Bifröst Foundation's setup mode is active, bins and the **Default** field of bin content can be written through Bifröst's general record update, for example to bring in the bins of a warehouse in a take-over. Warehouse documents, journals, worksheet lines and quantities stay closed. At a location with directed put-away and pick, existing bins and bin content can be changed this way, but new bins are created with the operation for creating bins, and new bin content cannot be added this way.
+- Your AI assistant can check whether Warehouse is ready for you: the company needs at least one location that uses bins, receipts, shipments, picks or put-aways. The check only reads the setup.
+
+### Changed
+
+- **Check after the update: posting previews are reads.** Previewing the posting of a warehouse receipt or a warehouse shipment now counts as a read. The preview still keeps nothing. An integration that asked for the preview as a change must now ask for it as a read. An assistant finds the new way by itself.
+- The action on the **Bifröst** page that opens the setup guide is named **Warehouse Setup** and is now also under **Setup**; it is still under **Related**. The guide keeps its title, **Set up Bifrost Warehouse**. English and Icelandic.
+- The setup guide no longer asks you to turn on outgoing HTTP requests, because the app sends none; the step now says so. Bifröst Foundation's setup wizard shows **Not needed** for the app, or **Enabled** when outgoing HTTP requests are already turned on for it. The documentation link in the Warehouse setup guide opens the Icelandic pages in an Icelandic session.
+- **Missing rights are named.** When a user lacks a right to read warehouse activities or bin content, to create a pick, put-away, receipt or shipment, or to preview the posting of a receipt or shipment, the answer says that permission is missing and names the Bifröst permission set of the operation, `BIFROST Read ori` or `BIFROST Full ori`. Before, the answer was in most cases Business Central's own error. The user's own Business Central role must also allow reading or changing the warehouse documents; the Bifröst sets do not grant that. Previewing a posting needs write access to the document, because the preview runs the posting and rolls it back.
+- Creating a pick or a put-away now depends on the user's write access to warehouse activities, no longer to the warehouse shipment or the posted receipt.
+- Creating a warehouse receipt or a warehouse shipment says for each source document whether a warehouse document with its lines already existed, in which case no new one is created. A source document without a type or a number, or with a type that is not supported, is refused before the first receipt or shipment is created, and refusals name the value and what to do next. Whether a source document exists, is released, matches the location you named and has lines left is checked one document at a time, so when a later one is refused, the receipts or shipments already created stay.
+- When you name a location while creating a receipt for a purchase order or a sales return order, or a shipment for a sales order, it is compared with the lines that wait for the warehouse, not with the location on the order header. If you name a location and the lines of an order wait at more than one location, that order is refused and nothing is created for it. A purchase order, sales return order or sales order is no longer refused because the location on its header does not use warehouse receipts or shipments; the lines decide. Transfer orders and service orders are still checked by the location on the order.
+- **Check after the update: wrong filter values are refused.** Reading warehouse activities or bin content with a filter value of the wrong type, or one that is too long, is now refused. Before, the value was ignored, shortened or read as text.
+- A pick, movement or put-away with nothing to handle is answered with the reason and what to do next, in English and Icelandic, instead of Business Central's own error. The answers for a movement from a bin that does not exist, and for a movement when the company has no movement worksheet template, now give the right next step. A missing bin is no longer also reported as a stock shortage.
+- When you get the source documents for a receipt or a shipment and the date filter leaves out a released document that you named, the answer says so. Before, it said that the document had no released request.
+- Creating an inventory put-away lists the source lines that were left out of it, with item and quantity. When the reason is a missing default bin, the answer says so and how to set one.
+- The descriptions that an assistant reads were corrected: each irreversible operation has an example with the confirmation count, the paged reads state their default and largest page size, and every way of sorting activity lines is listed.
+- Bifröst Warehouse now needs Bifröst Foundation 28.0.26 or later.
+
+### Fixed
+
+- Registering a warehouse journal or a warehouse physical inventory asks for the confirmation count on every request, when your company requires confirmation of irreversible operations. Before, some requests were registered without it.
+- Calculating a warehouse physical inventory and creating warehouse journal lines no longer write lines with a document number that Business Central cannot register. When the journal batch has a number series, the lines get its next number, another document number is refused, and so is a batch that already holds lines with another number. A batch without a number series works as before.
+- When creating an inventory pick, inventory put-away or inventory movement fails, no document is left behind. Before, a header or lines could remain.
+- Writing to other tables through Bifröst, and listing tables and fields, no longer fails with a permission error for a user who has neither `BIFROST Read ori` nor `BIFROST Full ori`.
+- Refusals and descriptions name permission sets that an administrator can find and assign, `BIFROST Read ori` and `BIFROST Full ori`. Before, some named sets that are not in the list of permission sets.
+
 ## 28.3.5 — 1 December 2026
 
 This version also includes the changes of 28.3.4, which was not published on Microsoft AppSource.
@@ -57,7 +93,7 @@ This version was not published on Microsoft AppSource. Its changes are part of 2
 ### Fixed
 
 - Irreversible operations no longer refuse a request because it includes the confirmation count.
-- An administrator with a restricted license can open Bifröst Setup while Warehouse is installed.
+- An administrator with a restricted license can open Bifrost Setup while Warehouse is installed.
 
 ## 28.3.2 — 29 October 2026
 

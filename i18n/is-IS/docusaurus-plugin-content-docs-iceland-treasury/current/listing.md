@@ -71,7 +71,7 @@ https://docs.bifrost.origo.is/is-is/licensing/eula/
 
 ## Full description text {#full-description-text}
 
-**Bifrost Iceland Treasury** styður fjárstýringu íslenskra fyrirtækja í Business Central, fyrir aðstoðina
+**Bifrost Iceland Treasury** styður fjárstýringu íslenskra fyrirtækja í Business Central, fyrir aðstoðarmanninn
 þína, samþættingar og tímasettar keyrslur. Forritið tengir Business Central við vefþjónustur íslenskra
 banka, innheimtufyrirtækja og greiðsluþjónustuveitenda og virkar eins fyrir þá alla.
 
@@ -98,8 +98,8 @@ banka, innheimtufyrirtækja og greiðsluþjónustuveitenda og virkar eins fyrir 
 ### Hvernig það virkar {#how-it-works}
 
 Bifrost Iceland Treasury bætir aðgerðum við Bifrost Foundation. Hver þeirra er heilt verk hjá
-þjónustuveitandanum sem útskýrir sig sjálft fyrir aðstoðinni: til hvers það er, hvað það þarf og hverju
-það breytir. Aðstoðin þín (Copilot, ChatGPT, Claude eða önnur) kallar á þær í gegnum Bifrost MCP-þjóninn;
+þjónustuveitandanum sem útskýrir sig sjálft fyrir aðstoðarmanninum: til hvers það er, hvað það þarf og hverju
+það breytir. Aðstoðarmaðurinn þinn (Copilot, ChatGPT, Claude eða annar) kallar á þær í gegnum Bifrost MCP-þjóninn;
 samþættingar og tímasettar keyrslur kalla á þær í gegnum Bifrost API eða biðröð Bifröst. Hvert kall keyrir
 með eigin heimildum notandans í Business Central og er skráð í fyrirtækinu.
 

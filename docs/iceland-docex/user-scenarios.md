@@ -14,14 +14,19 @@ connected to Bifröst. See "Test Credentials" and "AI assistant" below.
 
 ## Test Credentials
 
-This extension exchanges documents through the Advania and Unimaze networks.
+This extension exchanges documents through the Advania, Unimaze and Centara networks.
 
 **Provide:** Test credentials for the Unimaze test environment for two test parties, a sender and a
 receiver, each with the kennitala the party is registered with. Origo supplies them with the submission.
-The credentials are entered with **Set Username** and **Set Password or API Key** on the **Document
-Exchange Setup** page and kept in the Bifröst secret store; the page shows only whether they are stored.
+The credentials are entered in the **Username** and **Password or API Key** fields on the **Document
+Exchange Setup** page and kept in the Bifröst secret store; a stored password shows only as eight dots.
 The network finds the company by the **Registration No.** on **Company Information**, so the scenarios
 switch it between the two test parties.
+
+For Scenario 10, **provide** also a test client ID and client secret for the Centara test environment,
+for a test company registered there with its kennitala, the kennitala of a Peppol participant that can
+receive invoices, and at least one test invoice waiting in the test company's Centara inbox. Origo
+supplies them with the submission. They are entered in the **Client ID** and **Client Secret** fields.
 
 The Peppol code lists need no credentials.
 
@@ -30,7 +35,7 @@ The Peppol code lists need no credentials.
 ## AI assistant
 
 Most scenarios are run through an AI assistant (for example Copilot, ChatGPT or Claude) connected to the
-sandbox through the Bifröst MCP server, as described in [Connect your assistant](/setup/connect-your-ai/).
+sandbox through the Bifröst MCP server, as described in [Connect your assistant](/setup/#connect-your-ai).
 Every request the assistant makes is logged on the **Bifrost Messages** page in Business Central, where
 the tester can check its status and result. Every call to a network is also logged on the **Bifrost
 Request Log**, with the credentials masked.
@@ -53,7 +58,7 @@ Request Log**, with the credentials masked.
 
 ### Expected Results
 - The extension installs without errors
-- "Document Exchange Setup" opens with an "Advania" and a "Unimaze" group, each with an environment and a "Credentials" status of "Not set"
+- "Document Exchange Setup" opens with a group for each network, each with an environment and empty credential fields
 
 ---
 
@@ -66,12 +71,12 @@ Request Log**, with the credentials masked.
 
 ### Steps
 1. On "Document Exchange Setup", set "Unimaze Environment" to "Test"
-2. Choose "Set Username" and "Set Password or API Key" and enter the sending party's test credentials
+2. Enter the sending party's test credentials in "Username" and "Password or API Key"
 3. Choose "Test Unimaze Connection"
 4. Choose "Clear Credentials", confirm, and choose "Test Unimaze Connection" again
 
 ### Expected Results
-- After step 2 the "Credentials" status shows "Stored"; the values are never shown
+- After step 2 "Password or API Key" shows eight dots; the stored value is never shown
 - Step 3 shows the test party's name on the network and how many messages are in its inbox and unread
 - Step 4 says that no credentials are stored and what to do, without an error dialog
 - Enter the credentials again before the next scenario
@@ -122,7 +127,7 @@ Request Log**, with the credentials masked.
 - Step 1 confirms that the invoice was sent and accepted by the network
 - Step 2 shows "Sent to Document Exchange Service"
 - Step 3 updates the posted invoice to "Delivered to Recipient"
-- Step 4 is refused: the answer says the invoice has already been sent and how to send it again on purpose; nothing is sent
+- Step 4 is refused: the answer says the invoice has already been sent and what to do next; nothing is sent
 
 ---
 
@@ -169,7 +174,7 @@ Request Log**, with the credentials masked.
 **Area:** Error Handling
 
 ### Steps
-1. On "Document Exchange Setup", enter a wrong password with "Set Password or API Key"
+1. On "Document Exchange Setup", enter a wrong password in "Password or API Key"
 2. Choose "Test Unimaze Connection"
 3. Ask the assistant: "Which invoices are waiting for me in Unimaze?"
 
@@ -197,7 +202,39 @@ Request Log**, with the credentials masked.
 
 ---
 
-## Scenario 10: Uninstall
+## Scenario 10: Send and receive through Centara
+
+**Area:** Sales and Purchase
+
+### Setup
+1. On "Company Information", set "Registration No." to the kennitala of the Centara test company
+2. On "Document Exchange Setup", set "Centara Environment" to "Test" and enter the Centara test values in "Client ID" and "Client Secret"
+3. A customer with the kennitala of the receiving Peppol participant, and a posted sales invoice for that customer
+4. At least one test invoice from a supplier waiting in the Centara inbox of the test company, and a vendor with the supplier's kennitala
+5. The receiving setup of Scenario 6: "Update BII Data Exchange Definitions", the "BIS30 Code Map" entry and an account for the invoice's lines
+
+### Steps
+1. Choose "Test Centara Connection"
+2. Ask the assistant: "Can the company with kennitala [kennitala] receive e-invoices? Look it up through Centara."
+3. Ask the assistant: "Send posted sales invoice [invoice no.] to the customer as an e-invoice through Centara."
+4. Open the posted sales invoice and look at "Document Exchange Status"
+5. Ask the assistant: "Update the delivery status of the invoices I sent through Centara."
+6. Ask the assistant to send the same invoice again through Centara
+7. Ask the assistant: "Which invoices are waiting for us in Centara? Bring them into Business Central as incoming documents."
+8. Open "Incoming Documents", then repeat step 7
+
+### Expected Results
+- Step 1 says that the connection to Centara succeeded
+- Step 2 says whether the participant is registered on Peppol and which kinds of document it can receive
+- Step 3 confirms that Centara accepted the invoice; step 4 shows "Sent to Document Exchange Service"
+- Step 5 reads the status from Centara and updates the posted invoice when it has been delivered or has failed
+- Step 6 is refused: the invoice has already been sent; nothing is sent
+- Step 7 lists the waiting invoices and creates one incoming document for each, with the e-invoice attached and the supplier's kennitala filled in, and the purchase invoice for it
+- Step 8 shows the new incoming documents; repeating step 7 creates nothing new
+
+---
+
+## Scenario 11: Uninstall
 
 **Area:** Installation
 

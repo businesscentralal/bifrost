@@ -12,7 +12,7 @@ InKasso, eru kröfur stofnaðar, þeim breytt og þær felldar niður í bunkum.
 tekur fyrst við bunkanum og tilkynnir svo niðurstöðu hverrar kröfu þegar niðurstaða bunkans er lesin.
 
 Opnaðu hana með aðgerðinni **Kröfubunkar í banka** í
-[Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/). Síðan er aðeins til
+[Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/). Síðan er aðeins til
 lestrar og Bifröst skrifar hana.
 
 ## Reitir {#fields}
@@ -22,7 +22,7 @@ lestrar og Bifröst skrifar hana.
 | **Banki** | Bankinn eða innheimtufyrirtækið sem bunkinn var sendur til. |
 | **Aðgerð** | **Stofna**, **Breyta** eða **Fella niður**. |
 | **Aðgerðarauðkenni** | Auðkenni bunkans í bankanum, notað til að lesa niðurstöðu hans. |
-| **Staða pakka** | **Í vinnslu**, **Lokið**, **Lokið með villum**, **Ekki staðfest**, **Hætt við** eða **Í bið**. |
+| **Staða bunka** | **Í vinnslu**, **Lokið**, **Lokið með villum**, **Ekki staðfest**, **Hætt við** eða **Í bið**. |
 | **Fjöldi krafna** | Hversu margar kröfur eru í bunkanum. |
 | **Sent**, **Lokið** | Hvenær bunkinn var sendur, og hvenær bankinn lauk honum. |
 | **Síðast kannað**, **Fjöldi kannana** | Hvenær og hversu oft Bifröst las niðurstöðu bunkans. |

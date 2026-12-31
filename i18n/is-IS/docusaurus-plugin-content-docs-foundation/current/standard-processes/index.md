@@ -14,7 +14,7 @@ Foundation notar viðskiptareglur Business Central við framkvæmd verkanna. Ni�
 | Ferli | Það sem þú getur gert með Foundation | Það sem þú yfirferð í Business Central |
 |---|---|---|
 | [Bankaafstemming](./bank-reconciliation.md) | Undirbúa afstemmingu, tengja færslur og bóka afstemminguna. | Línur bankaafstemmingar, mismun og bókað bankareikningsyfirlit. |
-| [Samþykktir skjala](document-approvals.md) | Óska eftir samþykki, samþykkja, hafna, úthluta öðrum samþykkt eða afturkalla samþykktarbeiðni. | Stöðu skjalsins og samþykktarfærslur. |
+| [Samþykktir skjala](document-approvals.md) | Óska eftir samþykki, samþykkja, hafna, framselja samþykkt eða afturkalla samþykktarbeiðni. | Stöðu skjalsins og samþykktarfærslur. |
 | [Tilkynningar og drög að tölvupósti](./notifications-and-email-drafts.md) | Taka við tilkynningum og útbúa drög að tölvupósti. | Tilkynningar og drög að tölvupósti áður en hann er sendur. |
 | Greiðslur viðskiptamanna og lánardrottna | Jafna færslur, afturkalla jöfnun og undirbúa greiðslutillögur til lánardrottna. | Viðskiptamanna- eða lánardrottnafærslur og greiðslubók. |
 | [Söluskjöl](./sales-documents.md) | Undirbúa, gefa út og bóka söluskjöl og vinna með bókuð skjöl. | Línur og stöðu skjals, ásamt bókuðu skjali og færslum sem verða til. |
@@ -48,6 +48,6 @@ Greiðslutillaga sendir ekki greiðslu í banka. Til þess bær einstaklingur yf
 
 Taflan hér að ofan sýnir öll ferlin. Leiðbeiningar eru tengdar héðan þegar þær eru til. Þar til þá gilda yfirferðarskrefin á þessari síðu.
 
-Ef aðstoðarmaðurinn hafnar uppsetningarbreytingu og bendir á uppsetningarham getur stjórnandi Bifröst kveikt tímabundið á [uppsetningarhami](../setup-mode.md).
+Ef aðstoðarmaðurinn hafnar uppsetningarbreytingu og bendir á uppsetningarham getur kerfisstjóri Bifröst kveikt tímabundið á [uppsetningarhami](../setup-mode.md).
 
 Um aðgang og uppsetningu er fjallað í [Heimildum](/documentation/end-customers/permissions/) og [Uppsetningu](/setup/). Í [Hvernig það virkar](/documentation/how-it-works/) er lýst hvernig aðstoðarmaður finnur þær aðgerðir sem eru í boði í umhverfinu þínu.

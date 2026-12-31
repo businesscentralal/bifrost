@@ -36,6 +36,8 @@ It runs Business Central's own manufacturing logic. The results appear in the st
   production order before you release it.
 - **Move an order through its statuses.** Change the status, check whether an order can be finished,
   finish it, or reopen a finished order once.
+- **Print shop-floor documents.** Get the job card, material requisition, shortage list or picking list of
+  an order as a PDF.
 - **Post output and consumption.** Look at the production journal an order would produce, preview
   the posting without keeping anything, and post it.
 - **Correct a posting.** Reverse a posted output or consumption entry as a whole.
@@ -84,6 +86,11 @@ The app has no pages of its own: its results appear in the standard manufacturin
   would affect and does nothing until the count is confirmed.
 - **Reopening is allowed once.** A finished order can be reopened once, and only when no output or
   valuation date blocks it.
+- **Setup Mode opens the status of production BOMs and routings.** While
+  [Setup Mode](/foundation/setup-mode/) is on, an approved assistant can write the **Status** of a production BOM, a
+  routing and their versions together with the rest of the record. Business Central still runs its certification
+  checks. A version can be closed this way; the production BOM or routing itself can only be closed on its page in
+  Business Central. The status of a production order stays closed.
 - **If a step fails,** the work is rolled back and a clear error comes back, in English or
   Icelandic. Everything runs inside Business Central; no external service or credential is involved.
 

@@ -41,7 +41,7 @@ For a single contract, identify its number, billing date and period explicitly w
 “Create an invoice for this contract and billing period, then show it to me without posting it.”
 :::
 
-For a proposal, create billing documents from its pending lines. Keep posting off while reviewing. Documents are normally grouped by contract. A run that fails part way can leave earlier documents in place: check the returned document numbers and the invoices before retrying.
+For a proposal, create billing documents from its pending lines. Keep posting off while reviewing; creating them with posting on requires the separate posting permission described in [setup](setup.md). Documents are normally grouped by contract. A run that fails part way can leave earlier documents in place: check the returned document numbers and the invoices before retrying.
 
 :::tip[Example prompt]
 “Create the invoices for the billing proposal I reviewed. Keep posting off and show the document numbers.”

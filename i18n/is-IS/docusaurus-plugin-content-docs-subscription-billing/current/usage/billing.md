@@ -35,13 +35,13 @@ Ef aðstoðarmaðurinn býður forskoðun skaltu nota hana til að fara yfir væ
 
 ## Gera reikning fyrir einn samning eða heila keyrslu {#bill-one-contract-or-create-the-runs-invoices}
 
-Fyrir einn samning skaltu tilgreina samningsnúmer, reikningsdagsetningu og tímabil þegar þú biður aðstoðarmaðurinna að gera reikning. Biddu um að hann sé stofnaður án bókunar og farðu síðan yfir niðurstöðuna á samningnum og í **Sölureikningum**.
+Fyrir einn samning skaltu tilgreina samningsnúmer, reikningsdagsetningu og tímabil þegar þú biður aðstoðarmanninn að gera reikning. Biddu um að hann sé stofnaður án bókunar og farðu síðan yfir niðurstöðuna á samningnum og í **Sölureikningum**.
 
 :::tip[Dæmi um fyrirmæli]
 „Stofnaðu reikning fyrir þennan samning og reikningstímabil og sýndu mér hann án bókunar.“
 :::
 
-Fyrir reikningstillögu eru skjöl stofnuð úr óreikningsfærðum línum hennar. Láttu bókun bíða þar til yfirferð er lokið. Skjöl eru að jafnaði flokkuð eftir samningi. Ef keyrsla mistekst geta fyrri skjöl hennar verið til áfram. Athugaðu skjalanúmerin í svarinu og reikningana áður en þú reynir aftur.
+Fyrir reikningstillögu eru skjöl stofnuð úr óreikningsfærðum línum hennar. Láttu bókun bíða þar til yfirferð er lokið; til að stofna skjölin með bókun þarf sérstöku bókunarheimildina sem lýst er í [uppsetningu](setup.md). Skjöl eru að jafnaði flokkuð eftir samningi. Ef keyrsla mistekst geta fyrri skjöl hennar verið til áfram. Athugaðu skjalanúmerin í svarinu og reikningana áður en þú reynir aftur.
 
 :::tip[Dæmi um fyrirmæli]
 „Stofnaðu reikningana fyrir reikningstillöguna sem ég yfirfór. Ekki bóka þá og sýndu skjalanúmerin.“
@@ -52,7 +52,7 @@ Opnaðu hvern sölureikning og staðfestu viðskiptamann, dagsetningar, gjaldmi�
 ## Bóka að yfirferð lokinni {#post-after-review}
 
 1. Leiðréttu villur á reikningnum og ljúktu venjulegu samþykktarferli.
-2. Fáðu notanda með heimild til að bóka hann eða biddu aðstoðarmaðurinna sérstaklega að bóka yfirfarin reikningsskjöl. Bókun í gegnum Bifröst þarf sérstaka bókunarheimild, eins og lýst er í [uppsetningu](setup.md).
+2. Fáðu notanda með heimild til að bóka hann eða biddu aðstoðarmanninn sérstaklega að bóka yfirfarin reikningsskjöl. Bókun í gegnum Bifröst þarf sérstaka bókunarheimild, eins og lýst er í [uppsetningu](setup.md).
 
    :::tip[Dæmi um fyrirmæli]
    „Bókaðu áskriftarreikningana sem ég valdi og yfirfór og sýndu síðan númer bókuðu reikninganna.“

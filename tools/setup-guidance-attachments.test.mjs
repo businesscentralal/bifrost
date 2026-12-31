@@ -11,7 +11,16 @@ test('confirmed Attachments guidance preserves both packet languages and catalog
     ['en-US', 'en', '', 'help/attachments/attachments-setup.md'],
     ['is-IS', 'is', '_is', 'i18n/is-IS/docusaurus-plugin-content-docs-help-attachments/current/attachments-setup.md'],
   ]) {
-    const packet = read(`drafts/setup-guidance/attachments/${locale}.md`);
+    // The Icelandic page and catalogue name the action Storage Setup Wizard by its caption in Business Central
+    // (Uppsetningarleiðsögn geymslu); the confirmed packet has the caption the action had when it was confirmed.
+    // The new caption is feminine, so "er notað" before it becomes "er notuð".
+    // Apart from that the packet is published word for word.
+    const confirmed = read(`drafts/setup-guidance/attachments/${locale}.md`);
+    const packet = lang === 'is'
+      ? confirmed
+        .replaceAll('er notað Leiðsagnarforrit geymsluuppsetningar', 'er notuð Uppsetningarleiðsögn geymslu')
+        .replaceAll('Leiðsagnarforrit geymsluuppsetningar', 'Uppsetningarleiðsögn geymslu')
+      : confirmed;
     const help = read(page);
     assert.ok(packet.includes('CONFIRMED'));
     assert.ok(!packet.includes('UNCONFIRMED'));
@@ -20,7 +29,10 @@ test('confirmed Attachments guidance preserves both packet languages and catalog
     assert.ok(help.includes(packet.match(/```text\n([\s\S]*?)\n```/)[1]));
     const prompts = packet.split('\n').filter(line => /^[123]\. /.test(line));
     assert.equal(prompts.length, 3);
-    assert.ok(help.trimEnd().endsWith(prompts.join('\n')));
+    // The Icelandic page writes the prompts in Icelandic quotation marks („ “), the packet in English ones.
+    // Apart from the marks, the page must still end with the three confirmed prompts, in order.
+    const plain = (text) => text.replace(/[„“”]/g, '"');
+    assert.ok(plain(help.trimEnd()).endsWith(plain(prompts.join('\n'))), 'three confirmed prompts must end the page');
     const values = catalogueValues(packet);
     assert.equal(app['tryFirst' + suffix], values.tryFirst);
     assert.deepEqual(app['examples' + suffix], {everyday: values['examples.everyday'], advanced: values['examples.advanced']});

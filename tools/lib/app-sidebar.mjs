@@ -29,7 +29,7 @@ export function referenceLabel(locale) {
 }
 
 export function releaseNotesLabel(locale) {
-  return locale === 'is-IS' ? 'Útgáfuglósur' : undefined;
+  return locale === 'is-IS' ? 'Útgáfuskýringar' : undefined;
 }
 
 export function orderAppSidebar(items, locale, routeBasePath) {

@@ -10,5 +10,5 @@ sidebar_position: 4
 Veldu reikninginn og staðfestu. Heiti hans birtist þá á tengingarspjaldinu. Ef hætt er við helst valið óbreytt.
 
 Ef enginn reikningur birtist, athugaðu hvort réttur tengill sé valinn og skráðu samsvarandi reikning
-með **Leiðsagnarforriti geymsluuppsetningar** á [Uppsetningu Bifröst viðhengja](/help/attachments/attachments-setup/).
+með **Uppsetningarleiðsögn geymslu** á [Uppsetningu Bifröst viðhengja](/help/attachments/attachments-setup/).
 Aðgangsupplýsingar reikningsins eru stilltar í skráareikningsuppsetningu Business Central, ekki á tengingarspjaldinu.

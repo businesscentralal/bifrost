@@ -11,11 +11,11 @@ Upplýsingareiturinn **Virk bakgrunnsverkefni** birtist á síðunni [Bifröst](
 | --- | --- |
 | **Tegund** | Skilaboðategund skilaboðsins sem verið er að vinna í bakgrunni. |
 | **Dagsetning og tími** | Hvenær skilaboðin voru sett í biðröð til vinnslu. |
-| **Verkauðkenni** | Einstakt auðkenni bakgrunnsverkefnisins sem vinnur úr skilaboðunum. |
+| **Kenni bakgrunnsverkefnis** | Einstakt auðkenni bakgrunnsverkefnisins sem vinnur úr skilaboðunum. |
 
 ## Aðgerðir {#actions}
 
 | Aðgerð | Lýsing |
 | --- | --- |
-| **Hætta við verk** | Hættir við bakgrunnsverkefnið fyrir valin skilaboð. Staðfesting er nauðsynleg áður en verkinu er hætt við. |
+| **Hætta við bakgrunnsverkefni** | Hættir við bakgrunnsverkefnið fyrir valin skilaboð. Staðfesting er nauðsynleg áður en verkinu er hætt við. |
 | **Hætta við allt** | Hættir við öll virk bakgrunnsverkefni sem eru sýnd í listanum. |

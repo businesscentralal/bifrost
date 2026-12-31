@@ -8,7 +8,7 @@ description: "Finndu bókaðar færslur eftir víddum, forskoðaðu og framkvæm
 
 # Notkunardæmi vídda
 
-Þessi dæmi hjálpa bókara eða fjármálastjóra að leiðrétta víddir á bókuðum færslum og skjölum með aðstoð eða samþættingu og yfirfara niðurstöðuna í Business Central. Ljúktu fyrst við [forsendurnar](./index.md#before-you-start). Dæmin nota sýnigögn; aðstoðin les tiltækar aðgerðir úr uppsettu umhverfi þínu.
+Þessi dæmi hjálpa bókara eða fjármálastjóra að leiðrétta víddir á bókuðum færslum og skjölum með aðstoðarmanni eða samþættingu og yfirfara niðurstöðuna í Business Central. Ljúktu fyrst við [forsendurnar](./index.md#before-you-start). Dæmin nota sýnigögn; aðstoðarmaðurinn les tiltækar aðgerðir úr uppsettu umhverfi þínu.
 
 ## Finndu færslur þar sem vídd vantar {#find-entries-with-a-missing-dimension}
 
