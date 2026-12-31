@@ -160,7 +160,7 @@ always text. To use it as data, add a **Parse XML** mapping that reads `@_row.` 
 | The stylesheet is | Argument 1 |
 | --- | --- |
 | On the row itself. Use the actions below. | Empty. |
-| A staged file. An earlier step keeps its staging ID. | The **@ path** to the staging ID. |
+| A file in temporary storage. An earlier step keeps its identifier. | The **@ path** to the identifier. |
 | A value from an earlier step, for example a field in a table or a note in company memory. | The **@ path** to the value. |
 
 | Action on **Transform Fields** | What it does |
@@ -169,14 +169,16 @@ always text. To use it as data, add a **Parse XML** mapping that reads `@_row.` 
 | **Import Stylesheet** | Reads the stylesheet from a file in UTF-8. A stylesheet that is already on the row is replaced. |
 | **Export Stylesheet** | Saves the stylesheet of the row as a file. |
 
-- A row that has a stylesheet and also a path in **Argument 1** is refused. Remove one of them.
-- The XML, and a stylesheet from an earlier step, can be a staging ID, XML text or base64. The bytes must be UTF-8.
-- A staged file is read and not removed, so a repeating step can use it for every row. Only the user who staged a file
-  can read it, and the retention policy deletes it later.
+- Use either a stylesheet on the row or a path in **Argument 1**, not both. **Verify** reports a row that has both.
+  Remove one of them.
+- The XML, and a stylesheet from an earlier step, can be the identifier of a file in temporary storage, XML text or base64. The bytes must be UTF-8.
+- **Transform XML** reads a file in temporary storage and does not remove it, so a repeating step can use it for every
+  row. Only the user who
+  put the file there can read it, and the retention policy deletes it later.
 - The earlier step must keep the value: name it in **Result Log Paths** of that step.
 - There are no parameters. Put values from the run in the XML first, with **Write XML**.
-- White space in both documents is kept, also between the elements of indented XML. Line breaks in text output are
-  CR LF. Use **Replace Text** or **Regex Replace** afterwards if the receiver needs LF only.
+- White space in the XML is kept, also between the elements of indented XML. In the stylesheet, spaces and line breaks
+  that stand alone between elements are not written; put them in `xsl:text`. Line breaks in text output are CR LF. Use **Replace Text** or **Regex Replace** afterwards if the receiver needs LF only.
 - **Verify** checks a stylesheet on the row. For a stylesheet from an earlier step it checks only the path; the
   stylesheet itself is checked in each run.
 
@@ -185,11 +187,11 @@ always text. To use it as data, add a **Parse XML** mapping that reads `@_row.` 
 - **Endless stylesheets.** A stylesheet that starts itself without end would stop the Business Central service for
   everyone. A template may therefore start itself again, directly or through others, only on the way down: with
   `xsl:apply-templates` or `xsl:for-each` that select children or attributes, for example `Line`, `*`, `@*|node()` or
-  `a/b[@x=1]`. A circle with `.`, `..`, `/`, `//`, another axis, a function or a variable in the selection is refused.
+  `a/b[@x=1]`. A circle with `.`, `..`, `/`, `//`, another axis, a function or a variable in the selection, outside square brackets, is refused.
   So is a circle through a global variable, and a circle of `xsl:call-template` only. The message names the template. The
   check does not look at which elements a match fits, so it can refuse a stylesheet that would end.
 - **Elements and functions.** `xsl:include`, `xsl:import`, `xsl:apply-imports`, `xsl:strip-space`, `xsl:message` that
-  stops the run, extension elements, everything from `msxsl`, `document()`, a version other than 1.0, an output
+  stops the run, extension elements, everything from `msxsl`, `document()`, every function with a prefix, a version other than 1.0, an output
   encoding other than UTF-8, and a document type definition (DTD).
 - **Anything over these limits:**
 
@@ -198,18 +200,18 @@ always text. To use it as data, add a **Parse XML** mapping that reads `@_row.` 
 | The stylesheet | 250,000 characters |
 | The XML | 1,000,000 characters and 60 nested levels |
 | The result | 10,000,000 characters |
-| One expression | 250 characters, with `//` at most 8 times |
+| One attribute with an expression | 250 characters, with `//` at most 8 times |
 | `xsl:when` in one `xsl:choose` | 100 |
 | Templates; every part of a match with a vertical bar between counts | 200 |
 | Global variables, parameters and attribute sets together | 200 |
 | Nested levels of elements in the stylesheet | 50 |
-| Variables and parameters in one template | 50 |
+| Variables, parameters and passed parameters (`xsl:with-param`) in one template | 50 |
 | A chain of templates for the same element | 9 |
 | Calls from one template for the same element | 10,000 |
 
-The limit on the result refuses a result that is already made; it cannot stop the stylesheet while it runs. Large
-templates that repeat for each level of deep XML are refused too: the size of the templates and the levels of the XML
-count together. **Verify** does not know the XML, so only the run can find that.
+The limit on the result refuses a result that is already made; it cannot stop the stylesheet while it runs. Templates
+that are too large together are refused too. A template that repeats for each level of the XML counts once for each
+level. **Verify** does not know the XML, so a stylesheet can pass **Verify** and still be refused in a run with deep XML.
 
 :::warning
 
