@@ -75,7 +75,7 @@ Vörur, kílómetrar og önnur forðanotkun eru skráð sérstaklega frá vinnus
 
 1. Sem eigandi yfirferðu notkunina og sendir hana inn.
 2. Sem skráður samþykkjandi yfirferðu hana og samþykkir eða hafnar. Aðeins samþykkjandinn sem er skráður á tímaskýrsluna getur ákveðið það.
-3. Opnaðu [Notkunarlínur tímaskýrslna](/help/projects/ts-usage-lines/) til að sjá niðurstöðuna. Listinn er skrifvarinn; skráning og samþykkt fara fram í gegnum aðstoðarmann eða samþættingu.
+3. Til að sjá niðurstöðuna velurðu **Notkunarlínur** á tímaskýrslunni, á völdu tímaskýrslunni í lista stjórnandans eða á tímaskýrslunni í safni. Listinn [Notkunarlínur tímaskýrslna](/help/projects/ts-usage-lines/) opnast með línum þeirrar tímaskýrslu. Bókaðar línur eru þar áfram sem saga. Listinn er skrifvarinn; skráning og samþykkt fara fram í gegnum aðstoðarmann eða samþættingu.
 
 ![Notkunarlína sem skráð er á gervitæknimanninn](/img/guides/is-is/projects-time-sheets-usage-lines.png)
 

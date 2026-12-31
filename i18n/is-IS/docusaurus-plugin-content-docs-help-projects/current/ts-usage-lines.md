@@ -13,7 +13,8 @@ Notkunarlínur eru skráðar, sendar inn, samþykktar, hafnað, fluttar í færs
 aðstoðarmann eða samþættingu, með eigin prófunum Business Central. Síðan sýnir niðurstöðuna.
 
 Opnaðu síðuna úr tímaskýrslu, úr lista stjórnanda yfir tímaskýrslur eða úr tímaskýrslu í safni með aðgerðinni **Notkunarlínur**.
-Hún sýnir notkunarlínur þeirrar tímaskýrslu. Hún finnst ekki í leit. Aðgerðin birtist notendum sem hafa réttindi á síðuna.
+Hún sýnir notkunarlínur þeirrar tímaskýrslu. Bókaðar línur eru áfram í listanum sem saga, einnig eftir að
+tímaskýrslan er sett í safn. Hún finnst ekki í leit. Aðgerðin birtist notendum sem hafa réttindi á síðuna.
 
 ![Notkunarlínur tímaskýrslna](/img/projects/is-is/ts-usage-lines.png)
 

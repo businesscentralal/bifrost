@@ -75,7 +75,7 @@ Parts, kilometres and other resource usage are separate from the hours. Ask the 
 
 1. As the owner, check the usage and submit it.
 2. As the named approver, check and approve or reject it. Only the approver named on the time sheet can decide.
-3. Open [Time Sheet Usage Lines](/help/projects/ts-usage-lines/) to check the result. It is a read-only list; recording and approval happen through the assistant or integration.
+3. To check the result, choose **Usage Lines** on the time sheet, on the selected time sheet in the manager's list or on the archived time sheet. The list [Time Sheet Usage Lines](/help/projects/ts-usage-lines/) opens with the lines of that time sheet. Posted lines stay there as history. The list is read-only; recording and approval happen through the assistant or integration.
 
 ![Usage line recorded for the synthetic technician](/img/guides/en-us/projects-time-sheets-usage-lines.png)
 
