@@ -8,7 +8,7 @@ sidebar_position: 2
 ## Undirbúa forða og tímabil
 
 1. Fáðu kerfisstjóra til að setja upp forða starfsmannsins með notkun tímaskýrslna, eiganda tímaskýrslu og samþykkjanda. Notaðu mælieininguna sem á að skrá vinnustundir í.
-2. Athugaðu að hver notandi hafi réttindi fyrir sinn þátt: skráningu, samþykkt eða bókun. Eigandi og samþykkjandi þurfa að vera sitt hvor aðilinn þegar samþykkt fer fram í gegnum aðstoðarmann.
+2. Athugaðu að hver notandi hafi réttindi fyrir sinn þátt: skráningu, samþykkt eða bókun. Samþykkjandinn á forðanum ræður því hver samþykkir tíma hvers. Veldu samþykkjanda sem er ekki eigandinn ef enginn á að samþykkja eigin tíma.
 3. Athugaðu rofann **Tímaskýrslur** í [Uppsetningu verkefna](/help/projects/projects/). Virkjaðu einnig **Notkun á tímaskýrslum** ef skrá á vörur eða aðra forðanotkun.
 
 ## Lestur tímaskýrslna
@@ -58,7 +58,7 @@ Ef almennur gagnalesari hefur réttmæta þörf getur kerfisstjóri opnað [Reit
 3. Hafnaðu línu sem þarf að leiðrétta og gefðu eigandanum skýra ástæðu. Eigandinn les athugasemdirnar, leiðréttir vinnuna og sendir inn aftur.
 
    :::tip[Dæmi um fyrirmæli]
-   „Eigandi og samþykkjandi tímaskýrslunnar eru sami aðilinn. Hvaða línur bíða samþykktar og hvers vegna á aðstoðarmaðurinn ekki að samþykkja þær?“
+   „Hver er skráður samþykkjandi á þessari tímaskýrslu og hvaða línur hennar bíða samþykktar?“
    :::
 
 4. Athugaðu stöðuna áður en lengra er haldið. Innsending er ekki samþykkt og samþykkt bókar ekki vinnuna.
@@ -74,7 +74,7 @@ Vörur, kílómetrar og önnur forðanotkun eru skráð sérstaklega frá vinnus
 :::
 
 1. Sem eigandi yfirferðu notkunina og sendir hana inn.
-2. Sem skráður samþykkjandi yfirferðu hana og samþykkir eða hafnar. Eigandinn getur ekki samþykkt eigin notkun.
+2. Sem skráður samþykkjandi yfirferðu hana og samþykkir eða hafnar. Aðeins samþykkjandinn sem er skráður á tímaskýrsluna getur ákveðið það.
 3. Opnaðu [Notkunarlínur tímaskýrslna](/help/projects/ts-usage-lines/) til að sjá niðurstöðuna. Listinn er skrifvarinn; skráning og samþykkt fara fram í gegnum aðstoðarmann eða samþættingu.
 
 ![Notkunarlína sem skráð er á gervitæknimanninn](/img/guides/is-is/projects-time-sheets-usage-lines.png)

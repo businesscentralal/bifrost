@@ -32,7 +32,7 @@ pages.
 
 ## Test users
 
-Scenario 4 needs two Business Central users, because nobody can approve their own time sheet: an
+Scenario 4 needs two Business Central users, because only the approver named on a time sheet can approve it: an
 **employee** who owns the time sheet, and an **approver**. The other scenarios run as one user. Assign the
 permission sets listed at the end of this page.
 

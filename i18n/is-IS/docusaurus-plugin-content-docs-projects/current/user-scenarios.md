@@ -32,7 +32,7 @@ Niðurstöðurnar eru staðfestar á stöðluðum síðum Business Central.
 
 ## Prófunarnotendur {#test-users}
 
-Sviðsmynd 4 þarf tvo notendur í Business Central, því enginn getur samþykkt eigin tímaskýrslu:
+Sviðsmynd 4 þarf tvo notendur í Business Central, því aðeins samþykkjandinn sem er skráður á tímaskýrslu getur samþykkt hana:
 **starfsmann** sem á tímaskýrsluna og **samþykkjanda**. Hinar sviðsmyndirnar eru keyrðar sem einn
 notandi. Úthlutaðu heimildasamstæðunum sem eru taldar upp neðst á síðunni.
 
