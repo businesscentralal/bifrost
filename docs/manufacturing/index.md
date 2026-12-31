@@ -54,7 +54,7 @@ Schedule the routine steps from your own automation and deal only with the excep
 
 | Domain | Capabilities |
 |---|---|
-| **Manufacturing** | Production orders and their statuses, production BOMs and routings with their versions, where-used, component availability and statistics, the production journal, and corrections of posted output and consumption |
+| **Manufacturing** | Production orders and their statuses, production BOMs and routings with their versions, where-used, component availability and statistics, the production journal, the calendars and load of work centers and machine centers, capacity time, and corrections of posted output and consumption |
 
 ## Get it
 
@@ -75,6 +75,7 @@ The app has no pages of its own: its results appear in the standard manufacturin
 ## Usage guide
 
 - [Production orders from start to finish](./usage/production-orders.md)
+- [Carry out production suggestions from the planning worksheet](./usage/planning-worksheet.md)
 - [Post consumption and output](./usage/production-journal.md)
 - [Calculate the capacity calendar](./usage/capacity-calendar.md)
 - [See the load of a work center or a machine center](./usage/capacity-load.md)
@@ -85,7 +86,7 @@ The app has no pages of its own: its results appear in the standard manufacturin
 - **It acts as you.** The permission sets let a user run this app's operations only. They do not
   widen access to manufacturing data; the user's own permissions still apply.
 - **Posting is a separate permission.** Changing the status of an order, finishing it, posting the
-  production journal and reversing a posting need `BIFROST MfgPost ori` on top of the main permission
+  production journal or capacity time, and reversing a posting need `BIFROST MfgPost ori` on top of the main permission
   set, so planning and posting can be given to different people.
 - **Anything that posts asks for a count first.** The operation tells you how many records it
   would affect and does nothing until the count is confirmed.

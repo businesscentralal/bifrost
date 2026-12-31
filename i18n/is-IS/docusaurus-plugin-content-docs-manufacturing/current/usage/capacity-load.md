@@ -31,7 +31,7 @@ Fyrir hvert tímabil gefur svarið:
 | Tala | Hvað hún segir |
 |---|---|
 | **Afkastageta** | Tíminn sem stöðin hefur samkvæmt dagatali sínu |
-| **Áætlaður tími** | Tíminn sem framleiðslupantanir þurfa á stöðinni. Hjá vinnustöð teljast aðgerðir á vélastöðvum hennar með |
+| **Áætlaður tími** | Tíminn sem framleiðslupantanir þurfa á stöðinni, í hvaða stöðu sem þær eru, líka áætlaðar og hermdar pantanir. Hjá vinnustöð teljast aðgerðir á vélastöðvum hennar með |
 | **Laus tími** | Afkastageta að frádregnum áætluðum tíma. Talan er neikvæð þegar meira er áætlað en stöðin ræður við |
 | **Álag** | Áætlaður tími sem hlutfall af afkastagetu. Það getur farið yfir 100% |
 

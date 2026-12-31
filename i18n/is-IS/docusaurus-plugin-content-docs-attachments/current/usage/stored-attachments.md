@@ -62,7 +62,7 @@ Aðstoðarmaðurinn getur listað það sem er viðhengt einni færslu, til dæm
    :::
 
 2. Lestu listann. Fyrir hvert viðhengi sýnir hann skráarheiti, tegund, stærð, hvenær það var tekið og af hverjum, myndatexta og hvort innihaldið er geymt í geymslu.
-3. Biddu um eina tegund ef listinn er langur: mynd, undirskrift, skjal eða raddskilaboð.
+3. Biddu um eina tegund ef listinn er langur: ljósmynd, undirskrift, skjal eða raddskilaboð.
 
    :::tip[Dæmi um fyrirmæli]
 

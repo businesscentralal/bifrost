@@ -53,7 +53,7 @@ Tímasettu föstu skrefin úr eigin sjálfvirkni og sinntu aðeins undantekningu
 
 | Svið | Geta |
 |---|---|
-| **Framleiðsla** | Framleiðslupantanir og stöður þeirra, framleiðsluefnislistar og vinnsluleiðir með útgáfum, hvar vara er notuð, framboð íhluta og tölfræði, framleiðslubókin og leiðréttingar á bókuðum afköstum og notkun |
+| **Framleiðsla** | Framleiðslupantanir og stöður þeirra, framleiðsluefnislistar og vinnsluleiðir með útgáfum, hvar vara er notuð, framboð íhluta og tölfræði, framleiðslubókin, dagatöl og álag vinnustöðva og vélastöðva, afkastatími og leiðréttingar á bókuðum afköstum og notkun |
 
 ## Fáðu það
 
@@ -65,7 +65,7 @@ Business Central samstarfsaðilann þinn varðandi verð.
 
 | Skref | Hvað | Hver |
 |---|---|---|
-| 1 | Settu upp framleiðslu í Business Central eins og þú gerir í dag: vörur með framleiðsluefnislista eða vinnsluleið, vinnu- og vélamiðstöðvar og númeraröð framleiðslupantana. | Kerfisstjóri Business Central |
+| 1 | Settu upp framleiðslu í Business Central eins og þú gerir í dag: vörur með framleiðsluefnislista eða vinnsluleið, vinnustöðvar og vélastöðvar og númeraröð framleiðslupantana. | Kerfisstjóri Business Central |
 | 2 | Settu upp **Bifrost Manufacturing** ásamt Bifröst Foundation. | Kerfisstjóri Business Central |
 | 3 | Gefðu hverjum notanda eða þjónustu sem kallar á það heimildasamstæðuna **Bifröst - framleiðsla** (`BIFROST Mfg ori`), ásamt Foundation-heimildum þeirra. Bættu **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`) aðeins við hjá þeim sem mega breyta stöðu pantana, ljúka þeim eða bóka í færslubækur. | Kerfisstjóri Business Central |
 
@@ -74,6 +74,7 @@ Forritið hefur engar eigin síður: niðurstöðurnar birtast á stöðluðum f
 ## Notkunarleiðbeiningar
 
 - [Framleiðslupantanir frá upphafi til enda](./usage/production-orders.md)
+- [Framkvæma framleiðslutillögur úr áætlunarvinnublaðinu](./usage/planning-worksheet.md)
 - [Bóka notkun og afköst](./usage/production-journal.md)
 - [Reikna afkastadagatalið](./usage/capacity-calendar.md)
 - [Skoða álag á vinnustöð eða vélastöð](./usage/capacity-load.md)
@@ -83,7 +84,7 @@ Forritið hefur engar eigin síður: niðurstöðurnar birtast á stöðluðum f
 
 - **Það vinnur sem þú.** Heimildasamstæðurnar leyfa notanda aðeins að keyra aðgerðir þessa forrits. Þær auka ekki
   aðgang að framleiðslugögnum; eigin heimildir notandans gilda áfram.
-- **Bókun er sérstök heimild.** Að breyta stöðu pöntunar, ljúka henni, bóka framleiðslubókina og bakfæra bókun
+- **Bókun er sérstök heimild.** Að breyta stöðu pöntunar, ljúka henni, bóka framleiðslubókina eða afkastatíma og bakfæra bókun
   krefst `BIFROST MfgPost ori` ofan á aðalheimildasamstæðuna, svo hægt er að veita skipulagningu og bókun ólíku fólki.
 - **Allt sem bókar biður fyrst um fjölda.** Aðgerðin segir hversu margar færslur hún myndi hafa áhrif á og gerir
   ekkert fyrr en fjöldinn er staðfestur.

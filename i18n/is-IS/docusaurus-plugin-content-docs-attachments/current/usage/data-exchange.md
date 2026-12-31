@@ -196,7 +196,7 @@ Gott að vita:
 - **Tölur og dagsetningar.** Í JSON gefur dálkur með **Tegund gagna** **Tugabrot** eða **Boole** tölu eða satt/ósatt sem fer ekki eftir tungumáli. Í CSV er tala eða dagsetning án gildis í **Gagnasnið** skrifuð eins og Business Central sýnir notandanum hana, til dæmis 1.500,5. Settu gildi í **Gagnasnið** þegar hitt kerfið þarf fast snið.
 - **Haus skrárinnar.** Þegar skrá er með haus úr annarri töflu skaltu segja aðstoðarmanninum hvaða færsla það er. Útflutningnum er hafnað ef margar færslur passa við haus sem rúmar aðeins eina.
 - **Línur sem tilheyra haus í XML.** Línuskilgreining línanna er með línuskilgreiningu haussins í **Yfirkóði** og reitavörpun lykilsins vísar á töflu og reit haussins. Síður Business Central sýna ekki þessa markreiti og því eru þeir settir með því að [flytja skilgreininguna inn](#export-or-import-a-definition).
-- **Heimildir.** Þú þarft **Bifröst gagnaskipti**, réttindi til að lesa allar töflur í skilgreiningunni og **Bifröst geymsla** þegar skráin fer í geymslutengingu.
+- **Heimildir.** Þú þarft **Bifröst gagnaskipti**, réttindi í Business Central til að stofna gagnaskiptafærslur, réttindi til að lesa allar töflur í skilgreiningunni og **Bifröst geymsla** þegar skráin fer í geymslutengingu.
 
 ## Útflutningur og greiðslubækur {#exports-and-payment-journals}
 
