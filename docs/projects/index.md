@@ -33,6 +33,8 @@ This page is for the people who decide on the app and set it up. Bifröst Projec
 Start with [Projects, tasks and planning lines](usage/projects-and-planning.md), then follow
 [Time sheets](usage/time-sheets.md) or [Field visits and follow-ups](usage/field-service.md).
 These guides describe the work in order; the linked help pages explain individual fields.
+[Start a playbook from project work](usage/playbook-events.md) describes the events that can start a
+playbook in Bifröst Orchestrator.
 
 ## What you can do
 

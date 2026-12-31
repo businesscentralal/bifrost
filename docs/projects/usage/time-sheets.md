@@ -101,4 +101,4 @@ Time sheet usage also has its own process: submission, approval, rejection, tran
 
 ## Next steps
 
-See [Projects, tasks and planning lines](projects-and-planning.md) for invoicing, or [Field visits and follow-ups](field-service.md) for time recorded during a visit. The [usage-line help](/help/projects/ts-usage-lines/) explains each status and field.
+See [Projects, tasks and planning lines](projects-and-planning.md) for invoicing, or [Field visits and follow-ups](field-service.md) for time recorded during a visit. The [usage-line help](/help/projects/ts-usage-lines/) explains each status and field. To start a playbook when usage gets a new status, see [Start a playbook from project work](playbook-events.md).

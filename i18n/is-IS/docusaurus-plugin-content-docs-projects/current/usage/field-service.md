@@ -100,4 +100,4 @@ Tæknimenn geta beðið um vinnu en ekki tekið ákvörðun um hana. Númer nýs
 
 ## Næstu skref
 
-Notaðu [Verkefni, verkhluta og áætlunarlínur](projects-and-planning.md) til að áætla og reikningsfæra eftirfylgnina. Sjá [yfirlit verkefna](../index.md) um önnur verkferli forritsins.
+Notaðu [Verkefni, verkhluta og áætlunarlínur](projects-and-planning.md) til að áætla og reikningsfæra eftirfylgnina. Ef keðja á að ræsast þegar heimsókn er lokið eða eftirfylgnibeiðni fær nýja stöðu, sjá [Ræsa keðju út frá verkefnavinnu](playbook-events.md). Sjá [yfirlit verkefna](../index.md) um önnur verkferli forritsins.
