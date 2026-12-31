@@ -33,6 +33,8 @@ viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 Byrjaðu á [Verkefni, verkhlutar og áætlunarlínur](usage/projects-and-planning.md) og haltu svo áfram í
 [Tímaskýrslur](usage/time-sheets.md) eða [Vettvangsheimsóknir og eftirfylgni](usage/field-service.md).
 Leiðbeiningarnar fylgja röð vinnunnar; tengdar hjálparsíður útskýra einstaka reiti.
+[Ræsa keðju út frá verkefnavinnu](usage/playbook-events.md) lýsir atburðunum sem geta ræst keðju í
+Bifröst stjórnanda.
 
 ## Hvað þú getur gert {#what-you-can-do}
 
