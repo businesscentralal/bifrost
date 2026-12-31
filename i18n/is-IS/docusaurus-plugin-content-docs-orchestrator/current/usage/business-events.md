@@ -137,7 +137,7 @@ ræsir keðju. **Þetta er ekki hægt að nota enn:** opinbera slóðin til að 
 Business Central er ekki tilbúin enn.
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Fyrirtækið sem sendir: lokað er á viðskiptamann"] --> B["Áskrift"]
   B --> C["Slóð sem tekur við atburðum (ekki tilbúin enn)"]
   C --> D["Fyrirtækið sem tekur við: atburðurinn Vefkrókur móttekinn"]

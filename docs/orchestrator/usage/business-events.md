@@ -135,7 +135,7 @@ line starts a playbook. **This cannot be used yet:** the public address for rece
 Business Central is not ready yet.
 
 ```mermaid
-flowchart LR
+flowchart TD
   A["Sending company: a customer is blocked"] --> B["Subscription"]
   B --> C["Address that receives events (not ready yet)"]
   C --> D["Receiving company: the event Webhook Received"]
