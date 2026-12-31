@@ -23,11 +23,13 @@ Settu upp [mállíkan](/language-models/usage/model-setup/). Úthlutaðu `BIFROS
 
 ## Fá tilkynningu þegar farið er yfir mánaðarleg mörk {#get-notified-when-a-monthly-limit-is-passed}
 
-Með playbooks getur mállíkan látið vita þegar notkun þess í almanaksmánuði nær mörkum sem þú velur, til dæmis svo að ábyrgðaraðili fái tilkynningu. Þetta er tilkynning en ekki lokun: köll í líkanið halda áfram.
+Með keðjum getur mállíkan látið vita þegar notkun þess í almanaksmánuði nær mörkum sem þú velur, til dæmis svo að ábyrgðaraðili fái tilkynningu. Þetta er tilkynning en ekki lokun: köll í líkanið halda áfram.
 
 1. Kveiktu á **Skrá notkun mállíkana** í **Uppsetningu mállíkananotkunar**. Sjálfgefið er slökkt, og ekkert er tilkynnt á meðan.
-2. Veldu atburðinn **Mörkum notkunar náð** á atburðarlínu playbooks og notaðu afmörkun línunnar til að velja mállíkönin.
+2. Veldu atburðinn **Mörkum notkunar náð** á línu á síðunni **Keðjuatburðir Bifrastar** og notaðu **Töflusía** til að velja mállíkönin.
 3. Opnaðu uppsetningu atburðarins og veldu **Tegund marka**, **Kostnaður** eða **Tákn**, og **Mörk**. Til að breyta þeim þarf `BIFROST LLM Use ori`.
+
+Til þess þarf Bifröst stjórnanda. Keðjan keyrir sem notandinn sem átti kallið sem fór yfir mörkin. Í [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/) er lýst hvernig línan er sett upp og hvaða heimildir sá notandi þarf.
 
 Hvert líkan er talið fyrir sig og atburðurinn er tilkynntur einu sinni þegar samtala mánaðarins fer yfir mörkin. Bættu við einni línu fyrir hver mörk, til dæmis einni við 80 og annarri við 100. Nýr mánuður byrjar á núlli.
 

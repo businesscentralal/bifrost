@@ -119,8 +119,8 @@ hafa enga forskoðun: það gerir þú á síðunni á eftir. Í höndunum:
    **Í bakgrunni**. Fyrir línu sem keyrir strax skaltu stilla **Ef athugun er ekki möguleg**. Hvoru
    tveggja er lýst í [Í bakgrunni eða strax](#in-the-background-or-at-once).
 7. Veldu **Forskoða**. Þá sérðu hvað línan myndi senda keðjunni fyrir raunverulegt dæmi. Ekkert er
-   keyrt. Þegar bókuð afhending er send og selt er til annars viðskiptamanns en reikningsfært er á sýnir
-   hún viðskiptamanninn sem reikningsfært er á, og athugasemd undir beiðninni nefnir báða.
+   keyrt. Ef dæmið er bókuð afhending þar sem selt er til annars viðskiptamanns en reikningsfært er á
+   sýnir hún viðskiptamanninn sem reikningsfært er á, og athugasemd undir beiðninni nefnir báða.
 8. Hakaðu við **Virk**. Línan er prófuð á þeirri stundu: forrit atburðarins er uppsett, keðjan er til
    og sían, stillingarnar og færibreyturnar eru gildar. Þegar þú breytir línu síðar er slökkt á henni
    og þú kveikir á henni aftur.
