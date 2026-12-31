@@ -15,7 +15,7 @@ Choose one of these in the **Event** field on **Bifrost Playbook Events**. The t
 | Event | What the playbook gets | Example filter |
 |---|---|---|
 | **File Arrived** | The code of the storage connection, the path and name of the file, its content type, and its size when it is known | **Code** = GUIDE-TEST |
-| **Data Exchange Import Finished** | The entry number, the data exchange definition, the number of lines, the result, and the reason when the import failed | **Data Exch. Def Code** = GUIDE-RATES |
+| **Data Exchange Import Finished** | The entry number, the data exchange definition, the number of lines, the result, and the reason when the processing failed | **Data Exch. Def Code** = GUIDE-RATES |
 
 Neither event holds the content of the file.
 
@@ -41,23 +41,26 @@ The event comes when a file has been imported through Bifröst into a data excha
 | Result | What it means |
 |---|---|
 | Imported | The file is in the entry. Processing was not asked for. |
-| Processed | The processing that was asked for is finished. If only one line definition was processed, others can remain. |
-| Failed | The processing that was asked for with the import failed or could not start. The entry remains. |
+| Processed | The processing is finished, and no line definition with mappings remains. |
+| PartlyProcessed | One line definition is processed, and others remain. |
+| Failed | The processing failed, or could not start when it was asked for with the import. The entry remains. |
 
-An entry that is imported first and processed later gives two events: Imported, and then Processed. If the later processing fails, the person or routine that asked for it gets the error, and there is no event.
+An entry that is imported first and processed later gives an event each time: Imported, and then Processed, PartlyProcessed or Failed. If the later processing starts and then fails, the person or routine that asked for it also gets the error, and the entry can be processed again.
 
 These give no event:
 
 - a file that cannot be read into an entry
+- a request to process an entry that is refused before the processing starts
+- processing that fails inside a group of steps that must succeed or fail together
 - an import that Business Central makes itself, also from an incoming document
 
 ## Who needs which permission set {#permission-sets}
 
 | Who | Permission set |
 |---|---|
-| The person who sets up the line | `BIFROST EventAdm ori` |
+| The person who sets up the line | `BIFROST EventAdm ori`. To preview the line, also **Bifrost Storage** for **File Arrived** or **Bifrost Data Exchange** for **Data Exchange Import Finished** |
 | The person who changes the folder and the file name filter of a **File Arrived** line | Also **Bifrost Storage** (`BIFROST Attach ori`) |
-| The user whose work causes the event | `BIFROST EventUse ori`, the right to run playbooks and the rights for what the playbook does. For the work itself: **Bifrost Storage** for files, **Bifrost Data Exchange** (`BIFROST DataExch ori`) for imports |
+| The user whose work causes the event | `BIFROST EventUse ori`, the right to run playbooks and the rights for what the playbook does. For the work itself: **Bifrost Storage** for files. For imports, **Bifrost Data Exchange** (`BIFROST DataExch ori`), the Business Central right to create data exchange entries and, when the entry is processed, the right to change the tables it writes to |
 
 The playbook runs as the user who caused the event. When a scheduled routine writes the file, that is the user the routine runs as. See [Who can set it up](/orchestrator/usage/playbook-events/#who-can-set-it-up).
 
@@ -95,7 +98,7 @@ If the playbook writes a file to a folder that a line watches, that file is also
    :::
 
 2. In **Table Filter**, set **Data Exch. Def Code** to the definition. This event has no settings of its own.
-3. Let the first step of the playbook check the result, because the event also comes for an import that failed.
+3. Let the first step of the playbook check the result, because the event also comes when the processing failed or when line definitions remain.
 4. Choose **Preview**, and turn on **Enabled** when it shows what you expect.
 
 ## Test the line {#test-the-line}
@@ -107,7 +110,7 @@ Use a sandbox, a connection meant for testing and a playbook that only reads.
    | Event | Example the preview uses |
    |---|---|
    | **File Arrived** | The newest attachment whose content you moved to storage. If there is none, a file you uploaded in parts into a data exchange entry and kept in storage. A file that was only saved cannot be used as an example. |
-   | **Data Exchange Import Finished** | Your newest import that still has its entry. The preview shows Imported or Processed, never Failed. |
+   | **Data Exchange Import Finished** | Your newest import that still has its entry. The preview shows Imported, PartlyProcessed or Processed, never Failed. |
 
    :::tip[Example prompt]
    “Show what the event line GUIDE-FILE would send to its playbook. If there is no example, tell me what is missing.”
@@ -134,8 +137,8 @@ Use a sandbox, a connection meant for testing and a playbook that only reads.
 
 ## Before you build the playbook {#before-you-build-the-playbook}
 
-- **The result arrives in English.** The playbook gets Imported, Processed or Failed, also when Business Central is in another language. The reason is a text for people to read, in the language of the user, so let the playbook check the result and not the reason.
-- **The reason holds no values from the file.** For a failed import, the playbook gets which entry failed and the error code, or why the processing could not start. Open the entry to see more.
+- **The result arrives in English.** The playbook gets Imported, Processed, PartlyProcessed or Failed, also when Business Central is in another language. The reason is a text for people to read, in the language of the user, so let the playbook check the result and not the reason.
+- **The reason holds no values from the file.** When the processing failed, the playbook gets which entry failed and the error code, or why the processing could not start. Open the entry to see more.
 - **Only these values come with the event.** Besides them, the playbook gets what every event sends: which event it was, when it happened, who caused it and which record it was about. If **Send Only the Parameters** is on for the line, it gets only the parameters of the line. A playbook that needs the content reads the file or the entry.
 - **The file can be gone.** It can have been moved, replaced or deleted before the playbook runs, so let the playbook check that it exists.
 - **Many files give many runs.** Each file gives its own event, and Orchestrator turns off a line that starts too often; see [Turn everything off](/orchestrator/usage/playbook-events/#turn-everything-off).
@@ -143,6 +146,8 @@ Use a sandbox, a connection meant for testing and a playbook that only reads.
 ## If the playbook cannot start or fails {#if-the-playbook-cannot-start-or-fails}
 
 Both events always run the playbook in the background. If the playbook cannot start, or fails on the way, the file is still saved and the import stands. A run that fails stays in the job queue with the status Error; see [In the background or at once](/orchestrator/usage/playbook-events/#in-the-background-or-at-once). If the run could not be put in the job queue, for example because the user lacks `BIFROST EventUse ori`, there is no entry.
+
+There is one exception. When the file is saved or the import is made inside a group of steps that must succeed or fail together, an error that the app receiving the event does not handle itself stops the group, and its changes in Business Central are undone. A file that was already written stays in the storage account. Correct the cause, or turn off the line for the event on **Bifrost Playbook Events**, and try again.
 
 If a routine writes a file and its other changes are then undone, no playbook starts, but the file stays in the storage account.
 

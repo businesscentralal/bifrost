@@ -26,8 +26,9 @@ nefnir. Línu án framleiðslupöntunar er hafnað, líka þegar á henni er að
 ## Hvað þarf að vera virkt {#what-must-be-switched-on}
 
 Bókun er sérstök heimild. Kerfisstjóri úthlutar **Bifröst - framleiðslubókun** (`BIFROST MfgPost ori`) ofan á
-**Bifröst - framleiðsla** (`BIFROST Mfg ori`). Þú þarft báðar frá fyrstu beiðni: án bókunarheimildarinnar færðu
-ekki heldur fjöldann og svarið nefnir heimildasamstæðuna sem vantar. Þínar eigin heimildir í Business Central
+**Bifröst - framleiðsla** (`BIFROST Mfg ori`), eða ofan á `BIFROST Full ori` sem inniheldur hana. Þú þarft
+bókunarheimildasamstæðuna frá fyrstu beiðni: án hennar færðu ekki heldur fjöldann og svarið nefnir
+heimildasamstæðuna sem vantar. Þínar eigin heimildir í Business Central
 gilda áfram.
 
 ## Yfirfara línurnar og fá fjöldann {#review-the-lines-and-get-the-count}
@@ -61,14 +62,24 @@ fjöldi línanna. Þetta gildir líka þótt fyrirtækið hafi slökkt á staðf
 „Línan er rétt. Ég staðfesti 1 línu. Bókaðu hana.“
 :::
 
-Svarið segir hve margar línur voru bókaðar og hve margar afkastafærslur urðu til. Ekki er hægt að afturkalla
-bókunina, svo yfirfarðu línurnar fyrst.
+Svarið segir hve margar línur voru bókaðar og hve margar afkastafærslur urðu til. Bókuð færsla stendur áfram í
+færsluskránni, svo yfirfarðu línurnar fyrst.
+
+## Leiðrétta ranga bókun {#correct-a-wrong-posting}
+
+Á meðan pöntunin er **útgefin** er röng afkastafærsla bakfærð í heild. Biddu aðstoðarmanninn um það og staðfestu
+fjöldann eins og við bókun. Færsla á síðustu aðgerð pöntunarinnar er leiðrétt í gegnum afkastafærslu vörunnar
+fyrir þá aðgerð; sjá [Bakfæra bókun](./production-journal.md#reverse-a-posting).
+
+:::tip[Dæmi um fyrirmæli]
+„Bakfærðu afkastafærsluna sem þú varst að bóka á aðgerð 10 í framleiðslupöntun GUIDE-886-PROD. Sýndu mér fjöldann fyrst.“
+:::
 
 ## Ef eitthvað er að {#if-something-is-wrong}
 
 - **Allt eða ekkert.** Ef ein lína mistekst er ekkert bókað. Leiðréttu það sem skilaboðin nefna og biddu aftur.
 - **Línur eru taldar frá núlli í skilaboðunum.** *Lína 0* er fyrsta línan og *Lína 1* er önnur línan.
-- **Sami tími tvisvar.** Línu sem er eins og bókuð færsla er hafnað, svo beiðni sem er send tvisvar bókar tímann
+- **Sami tími tvisvar.** Línu sem er eins og bókuð færsla sem ekki hefur verið bakfærð er hafnað, svo beiðni sem er send tvisvar bókar tímann
   ekki tvisvar. Skilaboðin gefa upp númer bókuðu færslunnar. Skoðaðu þá færslu fyrst. Ef tíminn var í raun
   unninn aftur skaltu biðja sérstaklega um viðbótarbókunina.
 

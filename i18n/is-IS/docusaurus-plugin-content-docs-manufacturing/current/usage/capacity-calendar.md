@@ -3,7 +3,7 @@ id: capacity-calendar
 title: "Reikna afkastadagatalið"
 sidebar_label: "Afkastadagatal"
 sidebar_position: 4
-description: "Búðu til dagatal vinnustöðva og vélastöðva fyrir tímabil eftir vinnudagatalinu, með fjarvistum færðum á aftur."
+description: "Búðu til dagatal vinnustöðva og vélastöðva fyrir tímabil eftir vinnudagatalinu, þar sem skráðar fjarvistir eru færðar inn aftur."
 ---
 
 # Reikna afkastadagatalið
@@ -12,7 +12,7 @@ Dagatal vinnustöðvar eða vélastöðvar segir til um hve mikla afkastagetu st
 dagatalsfærslna er afkastagetan núll og áætlunin hefur ekkert til að raða verkum á. Þessi leiðbeining er fyrir
 þann sem heldur dagatölunum við, til dæmis fyrir áramót eða þegar vinnutími breytist. Aðstoðarmaðurinn keyrir
 sama útreikning og **Calculate Work Center Calendar** og **Calculate Machine Center Calendar** í Business
-Central. Heiti framleiðslusíðnanna eru hér á ensku, eins og í hinum leiðbeiningunum.
+Central.
 
 ## Það sem þú þarft {#what-you-need}
 

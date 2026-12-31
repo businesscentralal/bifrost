@@ -26,9 +26,9 @@ name. A line without a production order is refused, also when it holds only stop
 ## What must be switched on
 
 Posting is a separate permission. An administrator assigns **Bifrost Manufacturing Posting**
-(`BIFROST MfgPost ori`) on top of **Bifrost Manufacturing** (`BIFROST Mfg ori`). You need both from the first
-request: without the posting set you do not get the count either, and the answer names the permission set that is
-missing. Your own Business Central permissions still apply.
+(`BIFROST MfgPost ori`) on top of **Bifrost Manufacturing** (`BIFROST Mfg ori`), or on top of `BIFROST Full ori`,
+which includes it. You need the posting set from the first request: without it you do not get the count either,
+and the answer names the permission set that is missing. Your own Business Central permissions still apply.
 
 ## Review the lines and get the count
 
@@ -61,14 +61,24 @@ number of lines. This holds even when your company has turned off confirmation f
 “The line is right. I confirm 1 line. Post it.”
 :::
 
-The answer says how many lines were posted and how many capacity ledger entries were created. The posting
-cannot be undone, so review the lines first.
+The answer says how many lines were posted and how many capacity ledger entries were created. A posted entry
+stays in the ledger, so review the lines first.
+
+## Correct a wrong posting
+
+While the order is **Released**, a wrong capacity entry is reversed as a whole. Ask your assistant, and confirm
+the count as you do for a posting. An entry on the last operation of the order is corrected through the output
+entry of that operation; see [Reverse a posting](./production-journal.md#reverse-a-posting).
+
+:::tip[Example prompt]
+“Reverse the capacity ledger entry you just posted on operation 10 of production order GUIDE-886-PROD. Show me the count first.”
+:::
 
 ## If something is wrong
 
 - **All or nothing.** If one line fails, nothing is posted. Correct what the message names and ask again.
 - **Lines are counted from zero in the messages.** *Line 0* is the first line and *Line 1* is the second.
-- **The same time twice.** A line that equals a posted entry is refused, so a request sent twice does not post
+- **The same time twice.** A line that equals a posted entry that is not reversed is refused, so a request sent twice does not post
   the time twice. The message gives the number of the posted entry. Look at that entry first. If the time really
   was worked again, ask for the extra posting on purpose.
 

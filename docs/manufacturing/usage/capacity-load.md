@@ -32,7 +32,7 @@ For each period the answer gives:
 | Figure | What it says |
 |---|---|
 | **Capacity** | The time the center has, from its calendar |
-| **Scheduled time** | The time production orders need at the center. For a work center this includes the operations on its machine centers |
+| **Scheduled time** | The time production orders need at the center, whatever their status, also planned and simulated orders. For a work center this includes the operations on its machine centers |
 | **Available time** | Capacity less scheduled time. It is negative when more is scheduled than the center can do |
 | **Load** | Scheduled time as a percentage of capacity. It can be above 100 |
 
