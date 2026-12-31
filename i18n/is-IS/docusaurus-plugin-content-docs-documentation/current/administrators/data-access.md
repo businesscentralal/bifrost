@@ -193,7 +193,7 @@ töflu fyrir notandann.
 - Breytingaskráin: **Uppsetning breytingaskrár**, uppsetning hennar fyrir töflur og reiti, og **Breytingaskrárfærsla**.
 - Notendur og heimildir: **Notandi**, **Notandaeiginleiki**, **Sérstillingar notanda**, aðgangsstýring, töflur
   heimildasamstæðna, áskriftir, öryggishópar, aðgangur umboðsmanna og **Staða leiguleyfis**.
-- Leyndarmál og tengingar: **Einangruð geymsla**, **Skyndiminni tákns**, **Uppsetning á OAuth 2.0**,
+- Leyndarmál og tengingar: **Einangruð geymsla**, **Token Cache**, **Uppsetning á OAuth 2.0**,
   **Þjónustutenging**, **Skjalaþjónusta** (og sviðsmyndir hennar) og **Stakt vottorð**.
 - Vefkrókar: áskriftir og tilkynningar vefkróka og API-vefkróka, áskriftir ytri atburða og áskriftir vefkróka verkflæðis.
 - Tölvupóstur: **Tölvupóstreikningur**, **Úthólf tölvupósts**, **Sendur tölvupóstur**, **Innhólf**, og skilaboðin,

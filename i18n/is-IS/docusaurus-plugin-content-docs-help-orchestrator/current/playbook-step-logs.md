@@ -15,7 +15,7 @@ Veldu línu til að sjá beiðni hennar og svar í upplýsingareitnum [Valið sk
 | --- | --- |
 | **Skrefnúmer** | Skrefið sem keyrði. |
 | **Ítrunarnúmer** | Númer hlutarins þegar skrefið ítrar yfir fylki; `0` fyrir eitt kall. |
-| **Gerð skrefs** | Gerð skrefsins: **Skilaboð** kallaði á aðgerð, **Umbreyting** undirbjó gögn staðbundið og **Stöðva með villu** lauk keyrslunni sem misheppnaðri. Skref af gerðinni **Bíða eftir staðfestingu** fær línu þegar keyrslan er staðfest en enga línu þegar henni er hafnað eða hún rennur út. Svarið er einnig í [Upplýsingum um keðjukeyrslu](/help/orchestrator/playbook-instance-card/#confirmation-answer). |
+| **Gerð skrefs** | Gerð skrefsins: **Skilaboð** kallaði á aðgerð, **Umbreyting** undirbjó gögn staðbundið og **Stöðva með villu** lauk keyrslunni sem misheppnaðri. Skref af gerðinni **Bíða eftir staðfestingu** fær línu þegar keyrslan er staðfest en enga línu þegar henni er hafnað eða hún rennur út. Skref þar sem **Breytanlegur listi** er útfylltur fær línuna um leið og keyrslan stöðvast, með stöðuna _Bíður staðfestingar_, og heldur henni líka þegar keyrslunni er hafnað eða hún rennur út: **Beiðni send** geymir upphaflegu línurnar og **Svar móttekið** hverja breytingu. Svarið er einnig í [Upplýsingum um keðjukeyrslu](/help/orchestrator/playbook-instance-card/#confirmation-answer). |
 | **Skilaboðagerð** | Aðgerðin sem skref af gerðinni **Skilaboð** keyrði. Autt fyrir skref af öðrum gerðum. |
 | **Staða** | Niðurstaða skrefsins: _Lokið_ (grænt), _Mistókst_ (rautt) eða _Hætt við_ þegar hlut var sleppt af því að fyrra skref mistókst fyrir hann eða hámarki ítrana var náð. |
 | **Tímalengd** | Hversu lengi skrefið tók. |
