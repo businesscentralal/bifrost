@@ -25,7 +25,7 @@ Bifröst skráir ekki greiðslur, les ekki yfirlit og sækir ekki gengi hjá InK
 ## Hvað þú setur upp {#what-you-set-up}
 
 1. **Samning við InKasso** um vefþjónustu þess, með notandanafni og lykilorði. Ekkert skírteini þarf.
-2. **Línuna InKasso í [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)**:
+2. **Línuna InKasso í [Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/)**:
    hafðu hana virka, skráðu notandanafn fyrirtækisins og notaðu svo **Skrá lykilorð fyrirtækis**.
    **Leyndarmál** sýnir **Fullskráð** þegar lykilorðið er vistað. **Skrá skírteini** er ekki í boði fyrir
    InKasso.
@@ -45,7 +45,7 @@ Bifröst skráir ekki greiðslur, les ekki yfirlit og sækir ekki gengi hjá InK
 ## Hvað þú sérð í Business Central {#what-you-see-in-business-central}
 
 - Kröfur, kröfubunkar og greiðslur krafna birtast á rakningarsíðunum sem opnaðar eru úr
-  **Bifröst Ísland Fjárstýring - uppsetning**, með **InKasso** sem banka, alveg eins og kröfur í banka;
+  **Uppsetningu Bifröst fjárstýringar**, með **InKasso** sem banka, alveg eins og kröfur í banka;
   sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
 
   :::tip[Dæmi um fyrirmæli]
@@ -59,7 +59,7 @@ Bifröst skráir ekki greiðslur, les ekki yfirlit og sækir ekki gengi hjá InK
 
 ## Skref fyrir skref: settu upp og fylgstu með kröfum
 
-1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan InKasso sé virk og að **Leyndarmál** sýni **Fullskráð**.
+1. Opnaðu **Uppsetningu Bifröst fjárstýringar** og athugaðu að línan InKasso sé virk og að **Leyndarmál** sýni **Fullskráð**.
 2. Opnaðu **Greiðsluhætti**. Fyrir hvern innheimtusamning við InKasso skaltu skrá kröfuauðkennið og síðasta kröfunúmer sem var notað. Kröfureikningurinn byrjar á bankanúmerinu `09`.
 3. Þessi leiðbeining fjallar um að fylgjast með kröfum, ekki um að stofna þær: kröfurnar sem þú hefur stofnað samkvæmt þessum samningi eru raktar frá skrefi 4. Sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
 4. Opnaðu **Kröfubunka í banka** til að sjá hvort InKasso samþykkti bunkann og niðurstöðu hverrar kröfu.
@@ -100,6 +100,6 @@ Bifröst skráir ekki greiðslur, les ekki yfirlit og sækir ekki gengi hjá InK
 
 ## Næstu skref {#next-steps}
 
-- [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)
+- [Uppsetning Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/)
 - [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/)
 - [Gjaldskil](/iceland-treasury/agencies/gjaldskil/), hitt innheimtufyrirtækið
