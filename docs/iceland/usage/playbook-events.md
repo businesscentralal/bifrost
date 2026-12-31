@@ -35,7 +35,7 @@ reverses.
 
 | Event | Reported when the return |
 |---|---|
-| **VAT Return Status Changed** | is validated or submitted, is reversed because it was corrected or fetched again, or is opened again because its amounts changed or its submission was deleted from Skatturinn's test environment |
+| **VAT Return Status Changed** | is validated without errors or submitted, is reversed because it was corrected or fetched again, or is opened again because its amounts changed, its submission was deleted from Skatturinn's test environment, or Skatturinn refused it when it was validated again |
 | **PAYE Return Status Changed** | is validated, submitted or reopened |
 | **Capital Tax Return Status Changed** | is submitted or reopened |
 | **Collector Return Status Changed** | is accepted or rejected by the collector, gets no usable answer, is reversed, is marked as reported in another way, or is reopened |
@@ -44,7 +44,7 @@ reverses.
 These give no event:
 
 - A new return is created, or earlier returns are imported.
-- An operation leaves the status as it was, for example when the validation of a withholding return finds errors,
+- An operation leaves the status as it was, for example when the validation of a VAT return or a withholding return finds errors,
   or when an annual return is validated through the assistant.
 - A draft of an annual return is deleted.
 
@@ -94,8 +94,9 @@ validated, submitted or accepted in the normal way, the reason is empty. It is a
 return is reversed or marked as reported in another way.
 
 **See the exact names with Preview.** Choose **Preview** on the line to see the values and their exact
-names, once the company has a suitable return that you may read. Until then the answer is “The event has no example to show
-yet.” The preview leaves out the receipt number when the example has none, and the reason is always empty
+names, once the company has a suitable return. Until then the answer is “The event has no example to show
+yet.” If you may not read that kind of return, the message says so and names the table you need read permission
+for. The preview leaves out the receipt number when the example has none, and the reason is always empty
 there.
 
 **The values are not translated.** The statuses and the kind of annual statement reach the playbook as fixed
