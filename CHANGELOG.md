@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Projects, English and Icelandic (Closes #861): a new guide, *Start a playbook from project work*, on the events **Field Visit Completed**, **Follow-up Request Status Changed** and **Time Sheet Usage Status Changed**: when each one comes, what the playbook gets, an example filter, and what the user sees when a playbook cannot start or fails. Links from the Projects overview, the field visit and time sheet guides and the Orchestrator guide on playbook events; English release notes for Projects 28.1.4, marked as not yet available on Microsoft AppSource. No new object IDs.
 - Bifrost Iceland Treasury, Icelandic: the setup page is called **Uppsetning Bifröst fjárstýringar** in the guides and the page help, as in the app, and the card pages are opened from the menu **Cards** (**Kort**) on the Bifröst page, English and Icelandic. No new object IDs.
 - Manufacturing guide and overview, English and Icelandic: how to print the job card, material requisition, shortage list and picking list of a production order as a PDF, and which layout the PDF uses when the chosen layout is an Excel layout. No new object IDs.
 - Warehouse, English and Icelandic: the action on the **Bifröst** page that opens the guide **Set up Bifrost Warehouse** is named **Warehouse Setup**; the overview, the setup guide and the help of the guide say so. Release notes, English: Inventory 28.3.5 has the line on price list lines from a staged file. No new object IDs.
