@@ -33,6 +33,7 @@ This version is not yet available on Microsoft AppSource.
 ### Fixed
 
 - The Icelandic refusals and confirmations for reversing output and consumption name item entries and capacity entries correctly.
+- Time posted without output on the last operation of a released production order can now be reversed. Before, it was refused. See [Correct a wrong posting](/manufacturing/usage/capacity-posting/#correct-a-wrong-posting).
 
 ## 28.0.1 — 10 December 2026
 

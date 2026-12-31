@@ -14,7 +14,7 @@ aðstoðarmann eða samþættingu, með eigin prófunum Business Central. Síða
 
 Opnaðu síðuna úr tímaskýrslu, úr lista stjórnanda yfir tímaskýrslur eða úr tímaskýrslu í safni með aðgerðinni **Notkunarlínur**.
 Hún sýnir notkunarlínur þeirrar tímaskýrslu. Bókaðar línur eru áfram í listanum sem saga, einnig eftir að
-tímaskýrslan er sett í safn. Hún finnst ekki í leit. Aðgerðin birtist notendum sem hafa réttindi á síðuna.
+tímaskýrslan er sett í safn. Síðan finnst ekki í leit. Aðgerðin birtist notendum sem hafa réttindi á síðuna.
 
 ![Notkunarlínur tímaskýrslna](/img/projects/is-is/ts-usage-lines.png)
 
