@@ -39,6 +39,8 @@ gerir alltaf.
   pöntunar sem PDF.
 - **Bókað afköst og notkun.** Skoðaðu framleiðslubókina sem pöntun myndi skila, forskoðaðu bókunina án þess að
   halda neinu eftir og bókaðu hana.
+- **Skipulagt afkastagetu og skráð afkastatíma.** Reiknaðu dagatal vinnustöðva og vélastöðva, skoðaðu álag þeirra eftir dögum,
+  vikum eða mánuðum og bókaðu uppsetningartíma, keyrslutíma, stöðvunartíma og úrkast á útgefnar pantanir.
 - **Leiðrétt bókun.** Bakfærðu bókaða afkasta- eða notkunarfærslu í heild.
 
 Tímasettu föstu skrefin úr eigin sjálfvirkni og sinntu aðeins undantekningunum.
@@ -73,6 +75,9 @@ Forritið hefur engar eigin síður: niðurstöðurnar birtast á stöðluðum f
 
 - [Framleiðslupantanir frá upphafi til enda](./usage/production-orders.md)
 - [Bóka notkun og afköst](./usage/production-journal.md)
+- [Reikna afkastadagatalið](./usage/capacity-calendar.md)
+- [Skoða álag á vinnustöð eða vélastöð](./usage/capacity-load.md)
+- [Bóka afkastatíma](./usage/capacity-posting.md)
 
 ## Gott að vita
 
