@@ -111,7 +111,7 @@ Business Central afritar viðhengi þegar þú bókar innkaupa- eða söluskjal,
 
 - Þegar viðhengi er eytt, eða innihald þess flutt aftur í Business Central, hefur það aðeins áhrif á það viðhengi. Skráin er áfram í geymslunni á meðan annað viðhengi notar hana.
 - Þegar síðasta viðhengið er fjarlægt er skránni aðeins eytt ef Bifröst stofnaði hana. Skrá sem var þegar í geymslunni áður en hún var hengd við er varðveitt.
-- Notendur geta bókað og eytt skjölum með viðhengjum í geymslu án nokkurra geymsluheimilda í Bifröst. Ef slíkur notandi eyðir síðasta viðhenginu sem notar skrá er skráin áfram í geymslunni.
+- Notendur geta bókað skjöl með viðhengjum í geymslu og eytt þeim án nokkurra geymsluheimilda í Bifröst. Ef slíkur notandi eyðir síðasta viðhenginu sem notar skrá er skráin áfram í geymslunni.
 
 :::tip[Dæmi um fyrirmæli]
 
