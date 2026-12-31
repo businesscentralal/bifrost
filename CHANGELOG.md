@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Orchestrator, English and Icelandic (Closes #901): new guide *Business events* on how to see, make, change and delete business event subscriptions with the assistant, the shared secret, and how an event from one Business Central can start a playbook in another (not available yet). The guide on playbook events and the page for developers link to it. No new object IDs.
 - Projects, English and Icelandic (Closes #851): the guide *Time sheets* says that the list of usage lines is opened with the action **Usage Lines** on a time sheet, on the selected time sheet in the manager's list or on an archived time sheet; the guide and the help of Time Sheet Usage Lines say that posted lines stay in the list as history. No new object IDs.
 - Manufacturing guide on production orders, Icelandic: the headings carry the same anchors as the English page, so the link from the release notes to *Print the shop-floor documents* works in Icelandic. No new object IDs.
 - Iceland guide on events that start a playbook, English and Icelandic: a withholding return that is validated and submitted in one request gives two events, and so does a validated VAT return that is validated again with changed amounts. Manufacturing guide on the planning worksheet, English and Icelandic: suggestions that are not accepted or are not for production are listed only when you pick them. Release notes, English: the unreleased section of Iceland says that a VAT return refused in validation stays open. No new object IDs.
