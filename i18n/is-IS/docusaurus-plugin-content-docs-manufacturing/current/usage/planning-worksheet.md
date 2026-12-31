@@ -27,7 +27,7 @@ Eftir áætlanakeyrslu geymir síðan **Áætlunarvinnublað** tillögur um hva�
 
 - Tillögum með aðgerðarboðinu **Hætta við** er sleppt. Bifröst framleiðsla eyðir aldrei framleiðslupöntun eða pöntunarlínu á þennan hátt. Meðhöndlaðu þessar pantanir sjálf(ur) í Business Central.
 - **Útgefnum** (Released) pöntunum er ekki breytt. Ef samþykkt tillaga vísar á útgefna pöntun er allri beiðninni hafnað áður en nokkuð er staðfest og engu er breytt. Meðhöndlaðu útgefnar pantanir í Business Central.
-- Tillögur sem eru ekki samþykktar og tillögur um innkaup, millifærslur eða samsetningu eru látnar óhreyfðar. Án vals eru þær ekki birtar. Ef þú velur slíka línu er henni sleppt og hún birt með ástæðu. Framkvæmdu tillögur um innkaup, millifærslur og samsetningu úr birgðaáætlunarvinnublaðinu.
+- Tillögur sem eru ekki samþykktar og tillögur um innkaup, millifærslur eða samsetningu eru látnar óhreyfðar. Án vals eru þær ekki birtar. Ef þú velur slíka línu ásamt línum sem hægt er að framkvæma er henni sleppt og hún birt með ástæðu. Framkvæmdu tillögur um innkaup, millifærslur og samsetningu úr birgðaáætlunarvinnublaðinu.
 
 ## Framkvæma tillögurnar {#carry-out-the-suggestions}
 

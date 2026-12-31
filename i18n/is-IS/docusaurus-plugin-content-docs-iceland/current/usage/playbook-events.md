@@ -31,8 +31,12 @@ Veldu atburðinn í **Atburður** á línunni. Dæmið um síu fer í **Töflus�
 Atburður verður þegar staða skila sem eru þegar til hefur breyst og breytingin hefur verið vistuð. Hver skil
 sem skipta um stöðu gefa einn atburð, með endanlegri stöðu. Ein aðgerð getur breytt stöðunni á fleiri en einni skýrslu:
 þegar virðisaukaskattstímabil er sótt aftur til Skattsins kemur til dæmis einn atburður fyrir hverja skýrslu
-sem er bakfærð. Staðgreiðsluskilagrein sem er villuprófuð og skilað í sömu beiðni er undantekning: hún gefur tvo
-atburði, fyrst með stöðunni **Staðfest** og síðan **Skilað**.
+sem er bakfærð.
+
+Tvær beiðnir eru undantekning og gefa tvo atburði fyrir sömu skil. Staðgreiðsluskilagrein sem er villuprófuð og
+skilað í sömu beiðni gefur fyrst atburð með stöðunni **Staðfest** og síðan annan með **Skilað**. Staðfest
+virðisaukaskattsskýrsla sem er villuprófuð aftur með breyttum fjárhæðum gefur fyrst atburð með stöðunni **Opið** og
+síðan, ef engar villur finnast, annan með **Staðfest**.
 
 | Atburður | Verður þegar |
 |---|---|
