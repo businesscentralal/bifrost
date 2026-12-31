@@ -15,7 +15,7 @@ Veldu annan þessara atburða í reitnum **Atburður** á síðunni **Keðjuatbu
 | Atburður | Það sem keðjan fær | Dæmi um síu |
 |---|---|---|
 | **Skrá barst** | Kóða geymslutengingarinnar, slóð og heiti skrárinnar, efnisgerð hennar og stærð þegar hún er þekkt | **Kóði** = GUIDE-TEST |
-| **Innflutningi gagnaskipta lokið** | Færslunúmer, skilgreiningu gagnaskipta, fjölda lína, niðurstöðu og ástæðu ef innflutningurinn mistókst | **Skilgreiningarkóði gagnaskipta** = GUIDE-RATES |
+| **Innflutningi gagnaskipta lokið** | Færslunúmer, skilgreiningu gagnaskipta, fjölda lína, niðurstöðu og ástæðu ef vinnslan mistókst | **Skilgreiningarkóði gagnaskipta** = GUIDE-RATES |
 
 Innihald skrárinnar fylgir hvorugum atburðinum.
 
@@ -41,23 +41,26 @@ Atburðurinn kemur þegar skrá hefur verið flutt inn í gagnaskiptafærslu í 
 | Niðurstaða | Merking |
 |---|---|
 | Imported | Skráin er komin í færsluna. Ekki var beðið um vinnslu. |
-| Processed | Vinnslunni sem beðið var um er lokið. Ef aðeins var unnið úr einni línuskilgreiningu geta aðrar verið eftir. |
-| Failed | Vinnslan sem beðið var um með innflutningnum mistókst eða gat ekki hafist. Færslan er áfram til. |
+| Processed | Vinnslunni er lokið og engin línuskilgreining með vörpunum er eftir. |
+| PartlyProcessed | Unnið hefur verið úr að minnsta kosti einni línuskilgreiningu og aðrar eru eftir. |
+| Failed | Vinnslan mistókst, eða gat ekki hafist þegar beðið var um hana með innflutningnum. Færslan er áfram til. |
 
-Færsla sem er fyrst flutt inn og unnin síðar gefur tvo atburði: Imported og síðan Processed. Ef vinnslan síðar mistekst fær sá sem bað um hana villuna og enginn atburður kemur.
+Færsla sem er fyrst flutt inn og unnin síðar gefur atburð í hvert sinn: Imported og síðan Processed, PartlyProcessed eða Failed. Ef vinnslan hefst síðar en mistekst fær sá sem bað um hana einnig villuna og hægt er að vinna úr færslunni aftur.
 
 Þetta gefur engan atburð:
 
 - skrá sem ekki er hægt að lesa inn í færslu
+- beiðni um að vinna úr færslu sem er hafnað áður en vinnslan hefst
+- vinnsla sem mistekst í hópi skrefa sem verða öll að takast eða mistakast saman
 - innflutningur sem Business Central gerir sjálft, einnig úr innkomnu skjali
 
 ## Hver þarf hvaða heimildasamstæðu {#permission-sets}
 
 | Hver | Heimildasamstæða |
 |---|---|
-| Sá sem setur línuna upp | `BIFROST EventAdm ori` |
+| Sá sem setur línuna upp | `BIFROST EventAdm ori`. Til að forskoða línuna einnig **Bifröst geymsla** fyrir **Skrá barst** eða **Bifröst gagnaskipti** fyrir **Innflutningi gagnaskipta lokið** |
 | Sá sem breytir möppu og afmörkun skráarheitis á línu með **Skrá barst** | Einnig **Bifröst geymsla** (`BIFROST Attach ori`) |
-| Notandinn sem veldur atburðinum | `BIFROST EventUse ori`, réttindi til að keyra keðjur og réttindi að því sem keðjan gerir. Fyrir vinnuna sjálfa: **Bifröst geymsla** fyrir skrár, **Bifröst gagnaskipti** (`BIFROST DataExch ori`) fyrir innflutning |
+| Notandinn sem veldur atburðinum | `BIFROST EventUse ori`, réttindi til að keyra keðjur og réttindi að því sem keðjan gerir. Fyrir vinnuna sjálfa: **Bifröst geymsla** fyrir skrár. Fyrir innflutning **Bifröst gagnaskipti** (`BIFROST DataExch ori`), réttindi í Business Central til að stofna gagnaskiptafærslur og, þegar unnið er úr færslunni, réttindi til að breyta töflunum sem hún skrifar í |
 
 Keðjan keyrir sem notandinn sem olli atburðinum. Þegar tímasett verkferli skrifar skrána er það notandinn sem verkferlið keyrir sem. Sjá [Hver getur sett þetta upp](/orchestrator/usage/playbook-events/#who-can-set-it-up).
 
@@ -95,7 +98,7 @@ Ef keðjan skrifar skrá í möppu sem lína vaktar er það líka skrá sem bar
    :::
 
 2. Í **Töflusía** skaltu setja skilgreininguna í **Skilgreiningarkóði gagnaskipta**. Þessi atburður hefur engar eigin stillingar.
-3. Láttu fyrsta skref keðjunnar athuga niðurstöðuna, því að atburðurinn kemur líka fyrir innflutning sem mistókst.
+3. Láttu fyrsta skref keðjunnar athuga niðurstöðuna, því að atburðurinn kemur líka þegar vinnslan mistókst eða þegar línuskilgreiningar eru eftir.
 4. Veldu **Forskoða** og hakaðu við **Virk** þegar forskoðunin sýnir það sem þú býst við.
 
 ## Prófa línuna {#test-the-line}
@@ -107,7 +110,7 @@ Notaðu sandkassa, tengingu sem er ætluð til prófana og keðju sem les aðein
    | Atburður | Dæmið sem forskoðunin notar |
    |---|---|
    | **Skrá barst** | Nýjasta viðhengið sem þú fluttir innihaldið úr í geymslu. Ef ekkert er til, skrá sem þú hlóðst upp í hlutum í gagnaskiptafærslu og geymdir í geymslunni. Skrá sem var aðeins vistuð nýtist ekki sem dæmi. |
-   | **Innflutningi gagnaskipta lokið** | Nýjasti innflutningurinn þinn sem á enn færslu. Forskoðunin sýnir Imported eða Processed, aldrei Failed. |
+   | **Innflutningi gagnaskipta lokið** | Nýjasti innflutningurinn þinn sem á enn færslu. Forskoðunin sýnir Imported, PartlyProcessed eða Processed, aldrei Failed. |
 
    :::tip[Dæmi um fyrirmæli]
    „Sýndu hvað atburðarlínan GUIDE-FILE myndi senda keðjunni sinni. Ef ekkert dæmi er til skaltu segja mér hvað vantar.“
@@ -134,8 +137,8 @@ Notaðu sandkassa, tengingu sem er ætluð til prófana og keðju sem les aðein
 
 ## Áður en þú smíðar keðjuna {#before-you-build-the-playbook}
 
-- **Niðurstaðan berst á ensku.** Keðjan fær Imported, Processed eða Failed, líka þegar Business Central er á íslensku. Ástæðan er texti fyrir fólk, á tungumáli notandans, svo láttu keðjuna athuga niðurstöðuna en ekki ástæðuna.
-- **Ástæðan inniheldur engin gildi úr skránni.** Þegar innflutningur mistekst fær keðjan að vita hvaða færsla mistókst og villukóðann, eða hvers vegna vinnslan gat ekki hafist. Opnaðu færsluna til að sjá meira.
+- **Niðurstaðan berst á ensku.** Keðjan fær Imported, Processed, PartlyProcessed eða Failed, líka þegar Business Central er á íslensku. Ástæðan er texti fyrir fólk, á tungumáli notandans, svo láttu keðjuna athuga niðurstöðuna en ekki ástæðuna.
+- **Ástæðan inniheldur engin gildi úr skránni.** Þegar vinnslan mistekst fær keðjan að vita hvaða færsla mistókst og villukóðann, eða hvers vegna vinnslan gat ekki hafist. Opnaðu færsluna til að sjá meira.
 - **Aðeins þessi gildi fylgja atburðinum.** Auk þeirra fær keðjan það sem fylgir öllum atburðum: hvaða atburður þetta var, hvenær hann varð, hver olli honum og hvaða færslu hann varðar. Ef kveikt er á **Senda aðeins færibreyturnar** á línunni fær hún aðeins færibreytur línunnar. Keðja sem þarf innihaldið les skrána eða færsluna.
 - **Skráin getur verið farin.** Hún getur hafa verið færð, henni skipt út eða eytt áður en keðjan keyrir, svo láttu keðjuna athuga hvort hún er til.
 - **Margar skrár gefa margar keyrslur.** Hver skrá gefur sinn eigin atburð og Bifröst stjórnandi slekkur á línu sem ræsist of oft; sjá [Slökkva á öllu](/orchestrator/usage/playbook-events/#turn-everything-off).
@@ -143,6 +146,8 @@ Notaðu sandkassa, tengingu sem er ætluð til prófana og keðju sem les aðein
 ## Ef keðjan ræsist ekki eða mistekst {#if-the-playbook-cannot-start-or-fails}
 
 Báðir atburðirnir keyra keðjuna alltaf í bakgrunni. Ef keðjan ræsist ekki eða mistekst á leiðinni er skráin samt vistuð og innflutningurinn stendur. Keyrsla sem mistekst er áfram í vinnsluröðinni með stöðuna Villa; sjá [Í bakgrunni eða strax](/orchestrator/usage/playbook-events/#in-the-background-or-at-once). Ef ekki var hægt að setja keyrsluna í vinnsluröðina, til dæmis af því að notandann vantar `BIFROST EventUse ori`, er engin færsla þar.
+
+Á þessu er ein undantekning: villa sem forritið sem tekur við atburðinum meðhöndlar ekki sjálft. Ef breytingar í Business Central eru enn óvistaðar þegar atburðurinn kemur stöðvar villan verkið og þær breytingar eru afturkallaðar. Þetta á við um innflutning, vinnslu færslu, upphleðslu í hlutum, flutning á innihaldi viðhengis í geymslu, útflutning gagnaskipta og allt sem er gert í hópi skrefa sem verða öll að takast eða mistakast saman. Skrá sem þegar var skrifuð verður eftir í geymslureikningnum. Leiðréttu orsökina, eða slökktu á línunni fyrir atburðinn á **Keðjuatburðir Bifrastar**, og reyndu aftur.
 
 Ef verkferli skrifar skrá og aðrar breytingar þess eru síðan afturkallaðar ræsist engin keðja, en skráin verður eftir í geymslureikningnum.
 

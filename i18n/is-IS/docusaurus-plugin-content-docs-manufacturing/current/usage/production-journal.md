@@ -65,7 +65,7 @@ tengt framleiðslupöntuninni.
 
 ![Birgðafærslur pöntunarinnar eftir bókun: afköst 5, notkun -10](/img/guides/is-is/manufacturing-production-journal-ledger.png)
 
-## Bakfæra bókun
+## Bakfæra bókun {#reverse-a-posting}
 
 Röng bókun er leiðrétt í heild, aldrei línu fyrir línu:
 

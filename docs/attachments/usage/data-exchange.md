@@ -196,7 +196,7 @@ What to know:
 - **Numbers and dates.** In JSON, a column with the **Data Type** **Decimal** or **Boolean** gives a number or true/false that does not depend on the language. In CSV, a number or date without a **Data Format** is written the way Business Central shows it to the user, for example 1,500.5. Set a **Data Format** when the other system needs a fixed format.
 - **The header of the file.** When a file has a header from another table, tell the assistant which record it is. The export is refused if several records fit a header that can hold only one.
 - **Lines that belong to a header in XML.** The line definition of the lines has the line definition of the header as its **Parent Code**, and the field mapping of the key points to the table and field of the header. The Business Central pages do not show those target fields, so they are set by [importing the definition](#export-or-import-a-definition).
-- **Permissions.** You need **Bifrost Data Exchange**, the right to read every table in the definition, and **Bifrost Storage** when the file goes to a storage connection.
+- **Permissions.** You need **Bifrost Data Exchange**, the Business Central right to create data exchange entries, the right to read every table in the definition, and **Bifrost Storage** when the file goes to a storage connection.
 
 ## Exports and payment journals
 
