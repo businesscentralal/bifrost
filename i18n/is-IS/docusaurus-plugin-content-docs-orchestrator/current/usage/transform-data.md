@@ -1,7 +1,7 @@
 ---
 title: "Umbreyta gögnum í keðju"
 sidebar_position: 14
-description: "Undirbúðu gögn á milli skrefa í keðju með umbreytingarskrefi: reiknaðu, leggðu saman lista, flettu upp gildum, vinndu með dagsetningar og texta, lestu svar mállíkans, lestu og skrifaðu XML, sníddu tölur og dagsetningar og fylltu í gildi sem vantar. Með dæmum."
+description: "Undirbúðu gögn á milli skrefa í keðju með umbreytingarskrefi: reiknaðu, leggðu saman lista, flettu upp gildum, vinndu með dagsetningar og texta, lestu svar mállíkans, lestu, skrifaðu og umbreyttu XML, sníddu tölur og dagsetningar og fylltu í gildi sem vantar. Með dæmum."
 ---
 
 Þessar leiðbeiningar eru fyrir þann sem býr til keðju, eða biður aðstoðarmann að búa hana til, og þarf
@@ -231,6 +231,74 @@ Skref 30 gefur `<Reply><Row><item>0012</item><qty>2</qty></Row></Reply>` í `xml
 
 Sjá [Lesa og skrifa XML](/help/orchestrator/playbook-card/#read-and-write-xml) í hjálpinni.
 
+### XML í textaskrá eða annað snið {#xslt}
+
+**Umbreyta XML** umbreytir XML með XSLT 1.0 skjali. Notaðu aðgerðina þegar viðtakandinn þarf textaskrá, HTML eða
+XML með annarri uppsetningu. Niðurstaðan er alltaf texti.
+
+Í þessu dæmi verður pöntun að textaskrá með tveimur línum. Keyrslan var ræst með beiðni þar sem `xml` geymir
+pöntunina:
+
+```xml
+<Order><Line item="A-1" qty="2"/><Line item="B-2" qty="5"/></Order>
+```
+
+1. Bættu einni línu við í **Reitaumbreytingar**:
+
+   | Markslóð | Upprunaslóð | Aðgerð | Viðfang 1 |
+   |---|---|---|---|
+   | `file` | `@_initial.xml` | **Umbreyta XML** | |
+
+2. Veldu línuna og síðan **Breyta XSLT-skjali**. Límdu XSLT-skjalið inn og veldu **Í lagi**. Til að lesa það úr
+   skrá velur þú **Flytja inn XSLT-skjal** í staðinn. **Flytja út XSLT-skjal** vistar það sem skrá.
+
+   ```xml
+   <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+     <xsl:output method="text"/>
+     <xsl:template match="/Order">
+       <xsl:for-each select="Line"><xsl:value-of select="concat(@item,';',@qty,'&#13;&#10;')"/></xsl:for-each>
+     </xsl:template>
+   </xsl:stylesheet>
+   ```
+
+3. Veldu **Sannreyna** á spjaldinu. Þá er XSLT-skjalið líka athugað.
+
+![Reitaumbreytingar með einni línu fyrir Umbreyta XML og aðgerðunum fyrir XSLT-skjalið](/img/guides/is-is/orchestrator-transform-xml-fields.png)
+
+![Breyta XSLT-skjali með fyrstu línum XSLT-skjalsins úr dæminu](/img/guides/is-is/orchestrator-transform-xml-stylesheet.png)
+
+Niðurstaðan í `file` er tvær línur:
+
+```text
+A-1;2
+B-2;5
+```
+
+XSLT-skjalið getur komið af þremur stöðum:
+
+- **Af línunni sjálfri**, eins og í dæminu. Þá er **Viðfang 1** autt.
+- **Úr skrá í bið.** Fyrra skref setur skrána í bið og geymir auðkenni hennar, og **Viðfang 1** er **@-slóð** á
+  auðkennið. Aðeins notandinn sem setti skrána í bið getur lesið hana og henni er eytt síðar. Tímasett keðja ætti
+  því að setja skrána í bið í sömu keyrslu eða lesa XSLT-skjalið úr töflu.
+- **Úr gildi frá fyrra skrefi**, til dæmis reit í töflu eða minnisatriði í fyrirtækisminni. **Viðfang 1** er
+  **@-slóð** á gildið.
+
+Í hjálpinni sem fylgir uppsettu forriti eru aðgerðirnar sem sækja XSLT-skjal nefndar. Biddu aðstoðarmanninn þinn að
+fletta þeim upp.
+
+:::warning
+
+XSLT-skjal sem ræsir sjálft sig endalaust myndi stöðva Business Central-þjónustuna fyrir alla. Forritið hafnar því
+XSLT-skjali nema það sjái að keyrslan endi, og það hafnar líka hlutum af XSLT og of stórum skjölum. XSLT-skjal
+sem er samþykkt getur samt notað mikinn tíma og mikið minni, og enginn getur sannað að öllum skjölum sem stöðva
+þjónustuna sé hafnað. Notaðu aðeins XSLT-skjöl frá fólki sem þú treystir og prófaðu þau fyrst í
+sandkassa.
+
+:::
+
+Í hjálpinni er sagt frá því sem er hafnað og mörkunum:
+[Umbreyta XML með XSLT-skjali](/help/orchestrator/playbook-card/#convert-xml-with-a-stylesheet).
+
 ### Tölur og dagsetningar fyrir bréf eða tölvupóst {#format}
 
 | Upprunagildi | Aðgerð | Viðfang 1 | Viðfang 2 | Niðurstaða |
@@ -272,6 +340,7 @@ röðina. Atburðaskrá skrefa sýnir hvaða skref og færsla mistókst.
 | Deilt er með núlli | Athugaðu deilinn í fyrra skrefi af tegundinni **Athugun** |
 | **Sækja með reglulegri segð** eða **Fletta upp** finnur ekkert | Bættu við síðari línu með **Sjálfgefið gildi** sem les markslóð hennar |
 | Textinn sem **Þátta JSON** eða **Þátta XML** fær er ekki gildur | Skoðaðu í atburðaskrá skrefa hvað fyrra skrefið skilaði |
+| **Umbreyta XML** hafnar XSLT-skjalinu eða XML-textanum | Lestu ástæðuna í villuboðunum og leiðréttu XSLT-skjalið eða XML-textann. Sjá [Umbreyta XML með XSLT-skjali](/help/orchestrator/playbook-card/#convert-xml-with-a-stylesheet) |
 | **Afmörkunartexti** fær tóman lista | Slepptu bæði skrefinu með **Afmörkunartexti** og lestrarskrefinu þegar engar línur eru: settu skilyrði af gerðinni **Upphaf** á hvort um sig, til dæmis `10.lines` **Er til** |
 | **Reikna dagsetningu** eða **Dagar á milli** fær dagsetningu með tíma, eða texta sem er ekki dagsetning | Sendu dagsetninguna sem ár, mánuð og dag |
 | Mynstur tekur lengri tíma en eina sekúndu | Einfaldaðu mynstrið |
@@ -284,7 +353,7 @@ sem misheppnuð, og færslurnar sem mistókust eru í atburðaskrá skrefa.
 
 **Sannreyna** finnur þetta fyrir keyrslu: skref án lína, markslóð sem er auð eða skarast við aðra,
 uppruna sem er ekki í inntaki skrefs sem keyrir einu sinni, tilvísun í fyrri línu sem er ekki til, viðfang sem vantar eða
-er ógilt, snið eða menningarheiti sem ekki er hægt að nota, og síðara skref sem les gildi sem skrefið
+er ógilt, snið eða menningarheiti sem ekki er hægt að nota, XSLT-skjal sem vantar á línuna eða er hafnað, og síðara skref sem les gildi sem skrefið
 geymir ekki. Í skrefi sem endurtekur sig yfir lista getur Sannreyna yfirleitt ekki athugað heitin í
 færslunum. Sannreyna getur ekki vitað hvað gögnin munu innihalda og finnur því hvorki gildi sem vantar
 né texta án samsvörunar.
