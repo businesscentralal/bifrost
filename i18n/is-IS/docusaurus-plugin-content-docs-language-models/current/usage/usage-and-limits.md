@@ -29,6 +29,8 @@ Með keðjum getur mállíkan látið vita þegar notkun þess í almanaksmánu�
 2. Veldu atburðinn **Mörkum notkunar náð** á línu á síðunni **Keðjuatburðir Bifrastar** og notaðu **Töflusía** til að velja mállíkönin.
 3. Opnaðu uppsetningu atburðarins og veldu **Tegund marka**, **Kostnaður** eða **Tákn**, og **Mörk**. Til að breyta þeim þarf `BIFROST LLM Use ori`.
 
+Ef þú kveikir á línunni áður en hvort tveggja hefur verið fyllt út keyrir hún ekki. **Stillingar** á línunni og uppsetningarsíðan segja þá hvað vantar: tegund marka, mörkin eða hvort tveggja.
+
 Þessi tilkynning krefst forritsins Bifröst stjórnandi. Keðjan keyrir í bakgrunni sem sá notandi sem gerði kallið sem fór yfir mörkin. Í [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/) er lýst hvernig línan er sett upp og hvaða heimildir sá notandi þarf.
 
 Hvert líkan er talið fyrir sig og atburðurinn er tilkynntur einu sinni þegar samtala mánaðarins fer yfir mörkin. Bættu við einni línu fyrir hver mörk, til dæmis einni við 80 og annarri við 100. Nýr mánuður byrjar á núlli.
