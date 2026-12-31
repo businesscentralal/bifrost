@@ -8,7 +8,7 @@ Use this guide to take a week's work from a time sheet through approval and post
 ## Prepare the resource and period
 
 1. Have an administrator set up the employee's resource with **Use Time Sheet**, a time-sheet owner and an approver. Use the unit of measure intended for the hours being recorded.
-2. Check that the user has the permissions for their part of the process: recording, approval or posting. Who approves whose time is decided by the approver on the resource. Choose an approver who is not the owner if nobody should approve their own time.
+2. Check that the user has the permissions for their part of the process: recording, approval or posting. The approver set on the resource is the one who approves its time. Choose an approver who is not the owner if nobody should approve their own time.
 3. Check the **Time sheets** switch in [Projects Setup](/help/projects/projects/). Enable **Time sheet usage** too if people will record parts or other resource usage.
 
 ## Reading time sheets

@@ -8,7 +8,7 @@ sidebar_position: 2
 ## Undirbúa forða og tímabil
 
 1. Fáðu kerfisstjóra til að setja upp forða starfsmannsins með notkun tímaskýrslna, eiganda tímaskýrslu og samþykkjanda. Notaðu mælieininguna sem á að skrá vinnustundir í.
-2. Athugaðu að hver notandi hafi réttindi fyrir sinn þátt: skráningu, samþykkt eða bókun. Samþykkjandinn á forðanum ræður því hver samþykkir tíma hvers. Veldu samþykkjanda sem er ekki eigandinn ef enginn á að samþykkja eigin tíma.
+2. Athugaðu að hver notandi hafi réttindi fyrir sinn þátt: skráningu, samþykkt eða bókun. Sá sem er skráður samþykkjandi á forðann samþykkir tíma hans. Veldu samþykkjanda sem er ekki eigandinn ef enginn á að samþykkja eigin tíma.
 3. Athugaðu rofann **Tímaskýrslur** í [Uppsetningu verkefna](/help/projects/projects/). Virkjaðu einnig **Notkun á tímaskýrslum** ef skrá á vörur eða aðra forðanotkun.
 
 ## Lestur tímaskýrslna

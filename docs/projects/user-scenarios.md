@@ -32,7 +32,7 @@ pages.
 
 ## Test users
 
-Scenario 4 needs two Business Central users, because only the approver named on a time sheet can approve it: an
+Scenario 4 needs two Business Central users, because the scenario also checks that a user who is not the approver is refused: an
 **employee** who owns the time sheet, and an **approver**. The other scenarios run as one user. Assign the
 permission sets listed at the end of this page.
 
@@ -156,7 +156,7 @@ permission sets listed at the end of this page.
 2. Ask the assistant: "Stop the visit now."
 3. Ask the assistant: "Complete the visit on project TEST-PROJ task 1000, I drove 42 km, the pump was replaced."
 4. Open the employee's time sheet
-5. Open "Time Sheet Usage Lines" under "Tools" on the "Bifrost" page
+5. On the employee's time sheet, choose "Usage Lines"
 
 ### Expected Results
 - Step 1: The assistant confirms that a visit is running, started one hour ago

@@ -12,8 +12,8 @@ follow usage up, and it is read-only.
 Usage lines are recorded, submitted, approved, rejected, moved to journals and reversed from an assistant
 or an integration, with Business Central's own checks. This page shows the result.
 
-Open it on the [**Bifröst** page](/help/foundation/bifrost/), from **Tools** in the menu bar or from **Related**. It is not
-found in search. The action is shown to users with the right to the page.
+Open it from a time sheet, a manager's list of time sheets or an archived time sheet with the action **Usage Lines**. It shows
+the usage lines of that time sheet. It is not found in search. The action is shown to users with the right to the page.
 
 ![Time Sheet Usage Lines](/img/projects/en-us/ts-usage-lines.png)
 
@@ -58,7 +58,7 @@ The page has no actions of its own.
 ## Good to know
 
 - **Owners submit, approvers decide.** Only the owner of the time sheet can submit its usage lines, and
-  only the approver named on the time sheet can approve or reject them, never the owner.
+  only the approver named on the time sheet can approve or reject them.
 - **Posting happens in the journal.** A transfer creates journal lines only. Post them from the journal in
   Business Central, the same way as any other journal line; the location, bin and lot or serial number go
   with the line.
