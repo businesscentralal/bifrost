@@ -10,6 +10,30 @@ description: "What changed in each version of Bifröst Manufacturing published o
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Manufacturing published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.0.2 — DATE
+
+This version is not yet available on Microsoft AppSource.
+
+### Added
+
+- **Print the shop-floor documents.** Your AI assistant can get the job card, the material requisition, the shortage list or the picking list of a production order as a PDF. The first three use the report your company has chosen on the page **Report Selection - Production**, with its layout. When that layout is an Excel layout, the PDF uses the report's Word layout, or an RDLC layout, for that PDF only. Printing changes nothing in Business Central. See [Print the shop-floor documents](/manufacturing/usage/production-orders/#print-the-shop-floor-documents).
+- **Carry out production suggestions from the planning worksheet.** Accepted production suggestions become Planned or Firm Planned production orders, or change the orders that exist, by the standard Business Central routines. The operation asks for a count first and lists the suggestions it skips with the reason. See [Carry out production suggestions from the planning worksheet](/manufacturing/usage/planning-worksheet/).
+- **See the load of work centers and machine centers.** Your assistant can read the capacity and the scheduled time of a work center or a machine center by day, week or month, with the load in percent.
+- **Post capacity time.** Setup time, run time, stop time and scrap on the operations of released production orders can be posted. A line that is not linked to a released production order is refused. Posting needs `BIFROST MfgPost ori` and asks for a count first, and when one line fails nothing is posted. A line that equals a posted capacity entry that is not reversed is refused, so that a request sent twice does not post the same time twice; the extra posting can be asked for on purpose.
+- **Calculate the capacity calendar.** The calendar of one work center or machine center, or of every center that matches a filter, can be calculated for a date range from its shop calendar. The calendar entries in the range are built again, and registered absences are applied again.
+- **Setup Mode opens the status of production BOMs and routings.** While Bifröst Foundation's [Setup Mode](/foundation/setup-mode/) is on, an approved assistant can write the **Status** of a production BOM, a routing and their versions. Business Central still runs its certification checks. A version can be closed this way; the production BOM or routing itself can only be closed on its page in Business Central. The status of a production order stays closed.
+
+### Changed
+
+- **Missing rights are named.** Reading the production journal of an order, previewing its posting and checking whether an order can be finished now say that permission is missing, and what to do, when the user's Business Central role does not give the rights the operation needs. Before, the production journal answered with Business Central's own error.
+- **Finishing an order that is not released** says what to do next: a finished order is reported as already finished, and any other status says to release the order first. The Icelandic texts no longer contain English status names.
+- Bifröst Foundation's setup wizard no longer asks for outgoing HTTP requests for Bifröst Manufacturing, because the app sends none itself. It shows **Not needed** for the app, or **Enabled** when outgoing HTTP requests are already turned on for it.
+- Bifröst Manufacturing now needs Bifröst Foundation 28.0.26 or later.
+
+### Fixed
+
+- The Icelandic refusals and confirmations for reversing output and consumption name item entries and capacity entries correctly.
+
 ## 28.0.1 — 10 December 2026
 
 ### Added
