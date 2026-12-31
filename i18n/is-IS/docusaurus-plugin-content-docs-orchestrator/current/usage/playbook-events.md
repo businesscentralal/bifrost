@@ -47,6 +47,9 @@ Reiturinn **Atburður** sýnir atburði þeirra forrita sem eru uppsett. Bifrös
 | Vefkrókur | **Vefkrókur móttekinn** | Í bakgrunni eða strax |
 | Athuganir fyrir útgáfu og bókun | **Söluskjal: fyrir útgáfu**, **Söluskjal: fyrir bókun**, **Innkaupaskjal: fyrir útgáfu**, **Innkaupaskjal: fyrir bókun** | Alltaf strax |
 
+Bifröst verkefni bæta við atburðum fyrir vettvangsheimsóknir, eftirfylgnibeiðnir og notkun á
+tímaskýrslum; sjá [Ræsa keðju út frá verkefnavinnu](/projects/usage/playbook-events/).
+
 Veldu atburðinn eftir því hvaða stund þú átt við:
 
 - **Bókuð skjöl.** Einn atburður fyrir hvert bókað skjal, svo að bókun sem afhendir og reikningsfærir

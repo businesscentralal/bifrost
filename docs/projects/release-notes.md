@@ -10,6 +10,14 @@ description: "What changed in each version of Bifröst Projects published on Mic
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Projects published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.1.4 — DATE
+
+This version is not yet available on Microsoft AppSource.
+
+### Added
+
+- **Events that can start a playbook.** With Bifröst Orchestrator, a playbook can start when a field visit is completed, when a follow-up request gets a new status and when a time sheet usage line gets a new status. See [Start a playbook from project work](/projects/usage/playbook-events/).
+
 ## 28.1.3 — 14 December 2026
 
 ### Added
