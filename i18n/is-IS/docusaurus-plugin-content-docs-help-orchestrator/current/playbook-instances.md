@@ -24,7 +24,9 @@ síðan **Stöðva keyrslu sem bíður** til að stöðva hana.
 Keyrsla með stöðuna _Bíður staðfestingar_ hefur stöðvast á skrefi af gerðinni
 [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) og heldur fyrst
 áfram þegar hún er staðfest. Veldu yfirlitið **Bíður staðfestingar** til að sjá þessar keyrslur. Veldu
-keyrslu, lestu flokkinn **Staðfesting** og veldu **Staðfesta** eða **Hafna**. Notandinn sem ræsti
+keyrslu, lestu flokkinn **Staðfesting** og veldu **Staðfesta** eða **Hafna**. Þegar skrefið er með breytanlegan
+lista sýnir **Tilbúnar línur** línurnar og leyfir þér að breyta þeim gildum sem keðjan leyfir; sjá
+[Leyfa lesandanum að breyta línum](/help/orchestrator/playbook-steps/#change-lines). Notandinn sem ræsti
 keyrsluna, eða notandi með heimildasamstæðuna **Bifröst staðfesta tilbúnar keyrslur**, getur staðfest hana
 eða hafnað henni. Notandi með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum** getur aðeins hafnað
 henni. Afgangur keyrslunnar notar heimildir þess sem staðfestir; sjá

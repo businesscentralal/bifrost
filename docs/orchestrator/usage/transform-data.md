@@ -277,9 +277,10 @@ B-2;5
 The stylesheet can come from three places:
 
 - **The line itself**, as in the example. **Argument 1** is then empty.
-- **A staged file.** An earlier step stages the file and keeps its staging ID, and **Argument 1** is the
-  **@ path** to that ID. Only the user who staged a file can read it, and it is deleted later. A scheduled
-  playbook should therefore stage the file in the same run or read the stylesheet from a table.
+- **A file in temporary storage.** An earlier step puts the file there and keeps its identifier, and
+  **Argument 1** is the **@ path** to that identifier. Only the user who put the file there can read it, and it is
+  deleted later. A scheduled playbook should therefore put the file there in the same run or read the stylesheet
+  from a table.
 - **A value from an earlier step**, for example a field in a table or a note in company memory. **Argument 1** is
   the **@ path** to the value.
 

@@ -41,7 +41,7 @@ gerir alltaf.
   halda neinu eftir og bókaðu hana.
 - **Skipulagt afkastagetu og skráð afkastatíma.** Reiknaðu dagatal vinnustöðva og vélastöðva, skoðaðu álag þeirra eftir dögum,
   vikum eða mánuðum og bókaðu uppsetningartíma, keyrslutíma, stöðvunartíma og úrkast á útgefnar pantanir.
-- **Leiðrétt bókun.** Bakfærðu bókaða afkasta- eða notkunarfærslu í heild.
+- **Leiðrétt bókun.** Bakfærðu bókaða birgðafærslu fyrir afköst eða notkun í heild.
 
 Tímasettu föstu skrefin úr eigin sjálfvirkni og sinntu aðeins undantekningunum.
 

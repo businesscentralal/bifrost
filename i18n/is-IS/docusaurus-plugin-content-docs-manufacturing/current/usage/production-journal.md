@@ -41,7 +41,7 @@ engu eftir: að forskoðun lokinni eru höfuðbækurnar eins og áður. Notaðu 
 
 ## Bóka
 
-Bókun bókarinnar býr til notkunar- og afkastafærslur. Forskoðunin og bókunin stöðvast með villulista þegar
+Bókun bókarinnar býr til birgðafærslur fyrir notkun og afköst. Forskoðunin og bókunin stöðvast með villulista þegar
 uppsetning er ófullnægjandi, til dæmis *Gen. Prod. Posting Group must have a value* þegar vinnustöð aðgerðar hefur
 enga almenna framleiðslubókunarflokk, eða þegar íhlutur á enga birgðir. Lagfærðu uppsetninguna og keyrðu
 forskoðunina aftur. Tvær reglur gilda:
@@ -69,7 +69,7 @@ tengt framleiðslupöntuninni.
 
 Röng bókun er leiðrétt í heild, aldrei línu fyrir línu:
 
-1. Veldu bókuðu afkasta- eða notkunarfærsluna.
+1. Veldu bókuðu birgðafærsluna fyrir afköst eða notkun.
 2. Staðfestu nákvæman fjölda færslna sem verða bakfærðar.
 3. Bakfærslan er bókuð og vísar á upprunalegu færsluna, svo leiðréttingin er rekjanleg.
 

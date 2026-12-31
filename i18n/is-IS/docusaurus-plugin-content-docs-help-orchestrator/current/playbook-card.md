@@ -162,7 +162,7 @@ stöðum:
 | XSLT-skjalið er | Viðfang 1 |
 | --- | --- |
 | Á línunni sjálfri. Notaðu aðgerðirnar hér að neðan. | Autt. |
-| Skrá í bið. Fyrra skref geymir auðkenni hennar. | **@-slóð** á auðkennið. |
+| Skrá í tímabundinni geymslu. Fyrra skref geymir auðkenni hennar. | **@-slóð** á auðkennið. |
 | Gildi úr fyrra skrefi, til dæmis reitur í töflu eða minnisatriði í fyrirtækisminni. | **@-slóð** á gildið. |
 
 | Aðgerð í **Reitaumbreytingar** | Hvað hún gerir |
@@ -171,14 +171,16 @@ stöðum:
 | **Flytja inn XSLT-skjal** | Les XSLT-skjalið úr skrá í UTF-8. XSLT-skjali sem er þegar á línunni er skipt út. |
 | **Flytja út XSLT-skjal** | Vistar XSLT-skjal línunnar sem skrá. |
 
-- Línu sem hefur XSLT-skjal og líka slóð í **Viðfang 1** er hafnað. Fjarlægðu annað þeirra.
-- XML-textinn, og XSLT-skjal úr fyrra skrefi, getur verið auðkenni skrár í bið, XML-texti eða base64. Bætin verða að vera
+- Notaðu annaðhvort XSLT-skjal á línunni eða slóð í **Viðfang 1**, ekki hvort tveggja. **Sannreyna** tilkynnir línu sem
+  hefur hvort tveggja. Fjarlægðu annað þeirra.
+- XML-textinn, og XSLT-skjal úr fyrra skrefi, getur verið auðkenni skrár í tímabundinni geymslu, XML-texti eða base64. Bætin verða að vera
   UTF-8.
-- Skrá í bið er lesin en ekki fjarlægð, svo að skref sem endurtekur sig getur notað hana fyrir hverja röð. Aðeins
-  notandinn sem setti skrána í bið getur lesið hana, og varðveislustefnan eyðir henni síðar.
+- **Umbreyta XML** les skrá í tímabundinni geymslu en fjarlægir hana ekki, svo að skref sem endurtekur sig getur notað
+  hana fyrir hverja röð. Aðeins notandinn sem setti skrána þangað getur lesið hana, og varðveislustefnan eyðir henni síðar.
 - Fyrra skrefið verður að geyma gildið: tilgreindu það í **Niðurstöðuskráningarslóðir** á því skrefi.
 - Engar færibreytur eru í boði. Settu gildi úr keyrslunni fyrst í XML-textann með **Rita XML**.
-- Bil og línuskil í báðum skjölum haldast, einnig á milli eininga í inndregnu XML. Línuskil í textaúttaki eru CR LF. Notaðu
+- Bil og línuskil í XML-textanum haldast, einnig á milli eininga í inndregnu XML. Bil og línuskil sem standa ein á milli
+  eininga í XSLT-skjalinu eru ekki skrifuð; settu þau í `xsl:text`. Línuskil í textaúttaki eru CR LF. Notaðu
   **Skipta út texta** eða **Skipta út með reglulegri segð** á eftir ef viðtakandinn þarf aðeins LF.
 - **Sannreyna** athugar XSLT-skjal sem er á línunni. Þegar XSLT-skjalið kemur úr fyrra skrefi er aðeins slóðin athuguð;
   skjalið sjálft er athugað í hverri keyrslu.
@@ -188,11 +190,11 @@ stöðum:
 - **Endalausum XSLT-skjölum.** XSLT-skjal sem ræsir sjálft sig endalaust myndi stöðva Business Central-þjónustuna fyrir
   alla. Sniðmát má því eingöngu ræsa sjálft sig aftur, beint eða í gegnum önnur, á leiðinni niður: með
   `xsl:apply-templates` eða `xsl:for-each` sem velja undireiningar eða eigindi, til dæmis `Line`, `*`, `@*|node()` eða
-  `a/b[@x=1]`. Hring með `.`, `..`, `/`, `//`, öðrum ási, falli eða breytu í valinu er hafnað. Sama gildir um hring í
+  `a/b[@x=1]`. Hring með `.`, `..`, `/`, `//`, öðrum ási, falli eða breytu í valinu, utan hornklofa, er hafnað. Sama gildir um hring í
   gegnum altæka breytu og hring sem er aðeins úr `xsl:call-template`. Villuboðin nefna sniðmátið. Athugunin skoðar ekki
   hvaða einingar sniðmát passar við og getur því hafnað XSLT-skjali sem myndi enda.
 - **Einingum og föllum.** `xsl:include`, `xsl:import`, `xsl:apply-imports`, `xsl:strip-space`, `xsl:message` sem stöðvar
-  keyrsluna, viðbótareiningum, öllu úr `msxsl`, `document()`, annarri útgáfu en 1.0, annarri kóðun úttaks en UTF-8 og
+  keyrsluna, viðbótareiningum, öllu úr `msxsl`, `document()`, öllum föllum með forskeyti, annarri útgáfu en 1.0, annarri kóðun úttaks en UTF-8 og
   skjalgerðarlýsingu (DTD).
 - **Öllu sem fer yfir þessi mörk:**
 
@@ -201,18 +203,19 @@ stöðum:
 | XSLT-skjalið | 250.000 stafir |
 | XML-textinn | 1.000.000 stafir og 60 hreiðruð stig |
 | Niðurstaðan | 10.000.000 stafir |
-| Ein segð | 250 stafir, með `//` mest 8 sinnum |
+| Eitt eigindi með segð | 250 stafir, með `//` í mesta lagi 8 sinnum |
 | `xsl:when` í einu `xsl:choose` | 100 |
 | Sniðmát; hver hluti af match með lóðréttu striki á milli er talinn | 200 |
 | Altækar breytur, færibreytur og eigindasöfn samtals | 200 |
 | Hreiðruð stig eininga í XSLT-skjalinu | 50 |
-| Breytur og færibreytur í einu sniðmáti | 50 |
+| Breytur, færibreytur og sendar færibreytur (`xsl:with-param`) í einu sniðmáti | 50 |
 | Keðja sniðmáta fyrir sömu einingu | 9 |
 | Köll úr einu sniðmáti fyrir sömu einingu | 10.000 |
 
 Mörkin á niðurstöðunni hafna niðurstöðu sem er þegar orðin til; þau geta ekki stöðvað XSLT-skjalið á meðan það keyrir.
-Stórum sniðmátum sem endurtaka sig fyrir hvert stig í djúpu XML er líka hafnað: stærð sniðmátanna og stigin í XML-textanum
-telja saman. **Sannreyna** þekkir ekki XML-textann, svo að aðeins keyrslan getur fundið það.
+Sniðmátum sem eru samanlagt of stór er líka hafnað. Sniðmát sem endurtekur sig fyrir hvert stig í XML-textanum er talið einu
+sinni fyrir hvert stig. **Sannreyna** þekkir ekki XML-textann, svo að XSLT-skjali sem stenst **Sannreyna** getur samt verið
+hafnað í keyrslu með djúpu XML.
 
 :::warning
 

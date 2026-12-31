@@ -222,8 +222,12 @@ confirmation, a draft document that the user corrects in Business Central is the
 
 While the run waits, select it in the **Playbook Execution Log** or open its card, and choose **Prepared
 Lines**. A changed value is shown in bold and in colour. Choose the button in the field to see the original
-value. With more than ten properties, **Next Columns** and **Previous Columns** show the others. Choose
-**OK** to save the changes, and then confirm the run.
+value. With more than ten properties, **Next Columns** and **Previous Columns** show the others. The page
+shows the line key and the properties that may change: put anything else the reader needs, such as a total
+amount, in **Confirmation Text**.
+
+Choose **OK** to save the changes; the run keeps waiting. **Confirm** opens the same lines once more: choose
+**OK** to save any last changes and confirm the run, or **Cancel** to leave it waiting.
 
 The user who started the run can change the lines, also through an assistant. On the page, a user with the
 permission set **Bifrost Confirm Prepared Runs** can change them too. Each change gives the list a new
@@ -231,15 +235,15 @@ version. If someone else has changed the lines since you read them, your change 
 refused and the run still waits: read the lines again first.
 
 The step log keeps the original lines and every change: the old value, the new value, the user and the time.
-A property whose name looks like a password or a key cannot be used in the list, because its value is
-masked. **Verify** reports this.
+**Line Key** and **Editable Properties** cannot name a property whose name contains a word such as password,
+secret, credential or apikey, because its value is masked. **Verify** reports this.
 
 ### Example: review a file, then count its rows {#example-review-a-file}
 
 A playbook to try the step with, in a demo company:
 
 1. The first step reads three customers.
-2. The second stores the rows as a staged file.
+2. The second stores the rows as a file in temporary storage.
 3. A **Wait for Confirmation** step names that file in **Confirmation Files** and expires after 24 hours.
 4. After the confirmation, the next step reads the file again, and two **Transform** steps turn it into
    rows and count them. The count is 3.

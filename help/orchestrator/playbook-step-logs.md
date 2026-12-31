@@ -15,7 +15,7 @@ Select a line to see its request and response in the [Selected Step](/help/orche
 | --- | --- |
 | **Step No.** | The step that ran. |
 | **Iteration No.** | The item number when the step iterates over an array; `0` for a single call. |
-| **Step Kind** | The kind of the step: **Message** called an operation, **Transform** prepared data locally, and **Stop with error** ended the run as failed. A **Wait for Confirmation** step gets a line when the run is confirmed, and no line when the run is rejected or expires. The answer is also on [Playbook Execution Detail](/help/orchestrator/playbook-instance-card/#confirmation-answer). |
+| **Step Kind** | The kind of the step: **Message** called an operation, **Transform** prepared data locally, and **Stop with error** ended the run as failed. A **Wait for Confirmation** step gets a line when the run is confirmed, and no line when the run is rejected or expires. A step with an **Editable List** gets its line as soon as the run stops, with the status _Waiting for Confirmation_, and keeps it also when the run is rejected or expires: **Request Sent** holds the original lines and **Response Received** every change. The answer is also on [Playbook Execution Detail](/help/orchestrator/playbook-instance-card/#confirmation-answer). |
 | **Message Type** | The operation a **Message** step ran. Blank for the other kinds of step. |
 | **Status** | The outcome of the step: _Completed_ (green), _Failed_ (red), or _Cancelled_ when a step or an item was skipped or not finished; **Error Text** or **Outcome** says why. |
 | **Duration** | How long the step took. |
