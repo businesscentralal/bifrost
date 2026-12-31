@@ -1,7 +1,7 @@
 ---
 title: "Transform data in a playbook"
 sidebar_position: 14
-description: "Prepare data between the steps of a playbook with a Transform step: calculate, add up a list, look up values, work with dates and text, read the answer of a language model, read and write XML, format numbers and dates, and fill in missing values. With worked examples."
+description: "Prepare data between the steps of a playbook with a Transform step: calculate, add up a list, look up values, work with dates and text, read the answer of a language model, read, write and convert XML, format numbers and dates, and fill in missing values. With worked examples."
 ---
 
 This guide is for the person who builds a playbook, or asks an assistant to build it, and needs to
@@ -231,6 +231,74 @@ Step 30 gives `<Reply><Row><item>0012</item><qty>2</qty></Row></Reply>` in `xml`
 
 See [Read and write XML](/help/orchestrator/playbook-card/#read-and-write-xml) in the help.
 
+### XML to a text file or another format {#xslt}
+
+**Transform XML** converts XML with an XSLT 1.0 stylesheet. Use it when the receiver needs a text file, HTML or
+XML with another layout. The result is always text.
+
+In this example an order becomes a text file with two lines. The run was started with a request whose `xml`
+holds the order:
+
+```xml
+<Order><Line item="A-1" qty="2"/><Line item="B-2" qty="5"/></Order>
+```
+
+1. In **Transform Fields**, add one line:
+
+   | Target Path | Source Path | Operation | Argument 1 |
+   |---|---|---|---|
+   | `file` | `@_initial.xml` | **Transform XML** | |
+
+2. Select the line and choose **Edit Stylesheet**. Paste the stylesheet and choose **OK**. To read it from a
+   file, choose **Import Stylesheet** instead. **Export Stylesheet** saves it as a file.
+
+   ```xml
+   <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+     <xsl:output method="text"/>
+     <xsl:template match="/Order">
+       <xsl:for-each select="Line"><xsl:value-of select="concat(@item,';',@qty,'&#13;&#10;')"/></xsl:for-each>
+     </xsl:template>
+   </xsl:stylesheet>
+   ```
+
+3. Choose **Verify** on the card. It also checks the stylesheet.
+
+![Transform Fields with one Transform XML line and the stylesheet actions](/img/guides/en-us/orchestrator-transform-xml-fields.png)
+
+![Edit Stylesheet with the first lines of the example stylesheet](/img/guides/en-us/orchestrator-transform-xml-stylesheet.png)
+
+The result in `file` is two lines:
+
+```text
+A-1;2
+B-2;5
+```
+
+The stylesheet can come from three places:
+
+- **The line itself**, as in the example. **Argument 1** is then empty.
+- **A staged file.** An earlier step stages the file and keeps its staging ID, and **Argument 1** is the
+  **@ path** to that ID. Only the user who staged a file can read it, and it is deleted later. A scheduled
+  playbook should therefore stage the file in the same run or read the stylesheet from a table.
+- **A value from an earlier step**, for example a field in a table or a note in company memory. **Argument 1** is
+  the **@ path** to the value.
+
+The help that is installed with the app names the operations that fetch a stylesheet. Ask your assistant to
+look it up.
+
+:::warning
+
+A stylesheet that starts itself without end would stop the Business Central service for everyone. The app
+therefore refuses a stylesheet unless it can see that it ends, and it refuses parts of XSLT and stylesheets
+that are too large. A stylesheet that passes can still use much time and memory, and nobody can prove that every
+stylesheet that stops the service is refused. Use only stylesheets from people you trust, and test them in a
+sandbox first.
+
+:::
+
+What is refused and the limits are in the help:
+[Convert XML with a stylesheet](/help/orchestrator/playbook-card/#convert-xml-with-a-stylesheet).
+
 ### Numbers and dates for a letter or an e-mail {#format}
 
 | Source value | Operation | Argument 1 | Argument 2 | Result |
@@ -272,6 +340,7 @@ row. The step log shows which step and entry failed.
 | A divisor is zero | Check the divisor in an earlier **Check** step |
 | **Regex Extract** or **Lookup** finds nothing | Add a later **Default** line that reads its target |
 | The text given to **Parse JSON** or **Parse XML** is not valid | Check what the earlier step returned in the step log |
+| **Transform XML** refuses the stylesheet or the XML | Read the reason in the message and correct the stylesheet or the XML. See [Convert XML with a stylesheet](/help/orchestrator/playbook-card/#convert-xml-with-a-stylesheet) |
 | **Filter Text** gets an empty list | Skip both the **Filter Text** step and the reading step when there are no lines: give each a **Start** condition, for example `10.lines` **Exists** |
 | **Calculate Date** or **Days Between** gets a date with a time, or a text that is not a date | Send the date as year, month and day |
 | A pattern takes more than one second | Simplify the pattern |
@@ -284,7 +353,7 @@ step log.
 
 **Verify** finds these before a run: a step without lines, a target that is empty or overlaps another, a
 source that is not in the input of a step that runs once, a reference to an earlier line that does not exist, a missing
-or invalid argument, a format or culture that cannot be used, and a later step that reads a value the
+or invalid argument, a format or culture that cannot be used, a stylesheet on the line that is missing or refused, and a later step that reads a value the
 step does not keep. In a step that repeats over a list, Verify usually cannot check the names in the
 entries. Verify cannot know what the data will hold, so it does not find a missing value or a text
 without a match.
