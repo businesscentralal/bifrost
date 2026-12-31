@@ -55,6 +55,7 @@ This version is not yet available on Microsoft AppSource.
 - Telegram restart notifications display their symbols correctly.
 - A repeating step that sends the current item as it is (`@_current` on its own) no longer fails.
 - **Playbook steps that read in pages** now fail when the operation does not return the total number of records. Before, the run was shown as completed after the first page, although records could be missing. If a playbook starts to fail with this message, turn paging off on the step it names.
+- When an operation refuses a step with a list of problems, the error text of the step and the run also gives the first problem and says how many more there are. Before, it could give only a headline such as "2 problem(s) in the staged records".
 
 ## 28.0.7 — 1 December 2026
 
