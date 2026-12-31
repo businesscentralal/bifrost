@@ -277,9 +277,9 @@ B-2;5
 XSLT-skjalið getur komið af þremur stöðum:
 
 - **Af línunni sjálfri**, eins og í dæminu. Þá er **Viðfang 1** autt.
-- **Úr skrá í bið.** Fyrra skref setur skrána í bið og geymir auðkenni hennar, og **Viðfang 1** er **@-slóð** á
-  auðkennið. Aðeins notandinn sem setti skrána í bið getur lesið hana og henni er eytt síðar. Tímasett keðja ætti
-  því að setja skrána í bið í sömu keyrslu eða lesa XSLT-skjalið úr töflu.
+- **Úr skrá í tímabundinni geymslu.** Fyrra skref setur skrána þangað og geymir auðkenni hennar, og **Viðfang 1**
+  er **@-slóð** á auðkennið. Aðeins notandinn sem setti skrána þangað getur lesið hana og henni er eytt síðar.
+  Tímasett keðja ætti því að setja skrána þangað í sömu keyrslu eða lesa XSLT-skjalið úr töflu.
 - **Úr gildi frá fyrra skrefi**, til dæmis reit í töflu eða minnisatriði í fyrirtækisminni. **Viðfang 1** er
   **@-slóð** á gildið.
 
