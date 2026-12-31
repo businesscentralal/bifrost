@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Unreleased]
+- Release notes, English: a new section for Attachments 28.3.5, marked as not yet available on Microsoft AppSource and compared with the published version 28.3.4. The Iceland Treasury 28.0.5 line on the kennitala check names Arion banki as well as Landsbankinn. No new object IDs.
 - Orchestrator, English and Icelandic: the help of Playbook Steps has a section on letting the reader change prepared lines before a run is confirmed, with the fields **Editable List**, **Line Key** and **Editable Properties**; the help of Playbook Execution Detail names **Prepared Lines**, and the 28.0.9 release notes have the line. No new object IDs.
 - Language Models guide *Usage and limits*, English and Icelandic: a **Budget Reached** line that is turned on without a limit type or a limit does not run, and **Settings** on the line and the setup page say what is missing. No new object IDs.
 - Bifrost Warehouse overview, English and Icelandic: the Bifrost permission sets give no rights to the warehouse tables; those come from a Business Central permission set.

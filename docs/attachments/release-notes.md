@@ -10,6 +10,43 @@ description: "What changed in each version of Bifröst Attachments published on 
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Attachments published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.3.5 — DATE
+
+This version is not yet available on Microsoft AppSource.
+
+### Added
+
+- **Start a playbook when a file arrives or an import finishes.** Bifröst Attachments reports two events that a line on **Bifrost Playbook Events** in Bifröst Orchestrator can use. **File Arrived** comes when Bifröst has written a file to a storage connection: a saved file, a copy, a move, a finished upload, attachment content moved to storage, or an export. **Data Exchange Import Finished** comes when a Data Exchange import through Bifröst ends as imported, processed or failed. A **File Arrived** line can be limited to a **Folder**, with or without its subfolders, and to file names with a **File Name Filter** such as `*.csv|*.txt`. The playbook runs in the background. The event gives the path, name, type and size of the file, or the definition, the number of lines and the result of the import. It never holds the content of the file.
+- **List the attachments of a record.** Your AI assistant can list the attachments of a record, newest first: file name, kind, size, when it was captured and by whom, its caption, and whether its content is kept in storage. The list can be filtered by kind and read a page at a time. When an attachment is created, a kind, a capture time and a caption can be stored with it.
+- **Import a Data Exchange file from temporary storage.** A file waiting in Bifröst's temporary storage for uploaded files can be the source of a Data Exchange import. The temporary copy is removed when the import succeeds, also when processing then reports errors, and it is kept when the import fails, so the import can be tried again.
+- **Export to temporary storage.** A Data Exchange export can put its file in the calling user's temporary storage, for the next step to pick up, instead of a storage connection or the answer. If the export fails, no file is left there.
+- **JSON and CSV exports, and XML files with several headers.** Three writing codeunits can be chosen as **Reading/Writing Codeunit** on a Generic Export definition: 10035207 for a JSON file, where the **Path** of a column gives the property, the list and the nested objects; 10035208 for a text file with the encoding, column separator and line separator of the definition; and 10035209 for an XML file with several headers, each with only its own lines. A definition that the chosen codeunit cannot write is refused before anything is written, and the answer names every problem. Definitions that use another codeunit keep their file.
+- **Choose the header of an XML export.** An export with **Export Generic XML** can get a filter for each of the other line definitions in the file, so that the header is the record you selected.
+- **Find files by name.** Listing the files of a storage connection can be limited to file names that match a filter, upper and lower case treated as the same, and to a maximum number of entries. Each entry has a path that can be used in the next request, and the answer says when the list was cut short.
+
+### Changed
+
+- **Bifrost Attachments Setup** opens from **Setup** in the menu bar of the **Bifröst** page.
+- **Data exchange entries are your own.** Reading, processing and deleting a data exchange entry through Bifröst works only for an entry that the calling user created through Bifröst. Any other entry, also one that Business Central created itself, is reported as not found, and the list shows and counts only your own entries.
+- **Missing rights are named.** When the user lacks a right that a storage operation or a list of Data Exchange definitions, types or entries needs, the answer says that permission is missing and what to do, before anything is read or changed. Before, the answer was Business Central's own error. Check an integration that reads the error code.
+- **A storage connection that attachments use cannot be deleted**, and its code cannot be changed. The message gives the number of attachments that keep their content in the connection and says to restore or delete them first. Before, one confirmation deleted the connection.
+- **An XML export refuses instead of writing the wrong record.** With **Export Generic XML**, a header or footer line definition on another table that gives more than one record is refused, and so is a line definition on a table the user may not read. A header line definition on the source table takes the first record of the selection; before, it took the first record of the whole table.
+- **Bank statement files.** Importing with a Bank Statement Import definition is still refused. The answer now says to load the bank statement file on the bank account reconciliation in Business Central, or through a bank connection.
+- The Icelandic name of the action **Storage Setup Wizard** is **Uppsetningarleiðsögn geymslu**.
+- Bifröst Attachments now needs Bifröst Foundation 28.0.26 or later.
+
+### Fixed
+
+- Processing a data exchange entry no longer writes the same records twice when the definition has several line definitions with mappings. A line definition that is already processed is refused, and the answer names the ones that remain. A line definition that was processed before this update is not recorded, so it can run once more.
+- A Generic Export definition with **Export Generic XML** now returns its file. An error in a mapping or in the writing codeunit rolls the export back and is answered with a next step.
+- Attaching a file with an image file name whose content is not a readable image is refused with a message that names the file and what to do. Nothing is written, and an upload in parts stays open. Before, the answer was Business Central's own error.
+- An attachment request with a storage code, path or content of the wrong kind is refused. Before, such a value was ignored when the request also held usable content, and the attachment was stored in the database without a warning.
+- Importing a Data Exchange definition with a column that lacks a value Business Central requires is refused with the column and the value to set. Before, the answer was Business Central's own error.
+- An upload in parts whose declared or collected size is above 2 GiB is refused with a message, before the part is stored.
+- A user who has no permission set of Bifröst Attachments can again read and change other tables through Bifröst.
+- Asking which Bifröst apps are installed and ready works for a user with `BIFROST Read ori` or `BIFROST Full ori`. Bifröst Attachments reports whether a storage connection is set up and enabled; when the user may not read the storage setup, it says that an administrator must check it.
+- An attachment whose storage connection no longer exists does not stop saving, copying, moving or deleting files on other connections.
+
 ## 28.3.4 — 1 December 2026
 
 ### Added
