@@ -88,7 +88,7 @@ aðeins upprunar sem þú samþykkir á meðan glugginn er opinn fá uppsetninga
 - **Endapunktar og þjónustur:** uppsetningartöflur tenginga og þjónusta, svo sem uppsetning Doc. Exch. þjónustu, OCR-þjónustu,
   Dataverse-tenginga og vefþjónusta.
 - **Varðveisla og viðkvæmni:** uppsetning varðveislureglna, varðveislutímabil, gagnanæmi, Næmi reita og uppsetning reitavöktunar.
-- **Kerfi:** færslur verkraðaskrár, setur, atburðaáskriftir, tímasett verk og afkastasnið.
+- **Kerfi:** skrárfærslur vinnsluraðar, setur, atburðaáskriftir, tímasett verk og afkastasnið.
 - **Uppsetning Bifröst:** hópar, reitaaðgangur, undanþágur breytingaskrárverndar, uppsetning eyðinga, minni og mælaborð.
 - **Notendur, aðeins lestur:** samþykktur uppruni getur lesið lista notenda til að finna þá á meðan hann setur upp
   notandauppsetningu, samþykktir, sölumenn eða Bifröst-hópa. Aðeins þessir reitir eru sendir: öryggisauðkenni notanda,

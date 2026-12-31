@@ -109,8 +109,9 @@ ekkert Word-útlit. Þetta gildir aðeins um þetta PDF-skjal. Útlitið sem fyr
 Þú getur beðið um annað tungumál með kóða af síðunni **Tungumál**.
 
 Prentun breytir engu í Business Central. Ef ekkert er til að prenta, til dæmis vöntunarlisti fyrir pöntun sem
-ekkert vantar í, færðu skilaboð um það í stað auðrar síðu. Þú þarft hlutverk í Business Central sem leyfir þér
-að lesa framleiðslupantanir og keyra skýrsluna.
+ekkert vantar í, færðu skilaboð um það í stað auðrar síðu. Þú þarft `BIFROST Read ori` eða
+`BIFROST Full ori` úr Bifröst og hlutverk í Business Central sem leyfir þér að lesa framleiðslupantanir og
+skýrsluval og keyra skýrsluna.
 
 ## Ljúka pöntuninni
 
