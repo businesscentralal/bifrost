@@ -48,8 +48,8 @@ A usage line has no project field, so this event cannot be filtered by project. 
 - **Statuses arrive in English.** The playbook gets the statuses in English, for example Approved, also when Business Central is in another language. Compare with the English name in the steps. The filter on the line is separate and uses the **Status** field of the record.
 - **The filter sees the record as it was at the event.** The record can have changed again when the playbook runs, so use the status that came with the event.
 - **Preview shows the exact names of the values.** It needs a suitable record in the company: a completed visit, a follow-up request or a usage line.
-- **Only these values come from the record.** Besides them, the playbook gets what every event sends: which event it was, when it happened, who caused it and which record it was about. Names, quantities, notes and comments do not come with the event. A playbook that needs them reads the record.
-- **There is one event for each usage line.** Approving or posting many usage lines gives one event for each of them, and Orchestrator turns the event line off after about 1000 runs in an hour. Always set a filter for usage.
+- **Only these values come from the record.** Besides them, the playbook gets what every event sends: which event it was, when it happened, who caused it and which record it was about. If **Send Only the Parameters** is on for the line, it gets only the parameters of the line. Names, quantities, notes and comments do not come with the event. A playbook that needs them reads the record.
+- **Each usage line gives its own event, every time its status changes.** Approving or posting many usage lines gives one event for each of them, and Orchestrator turns the event line off after about 1000 runs in an hour. Always set a filter for usage.
 - **The playbook runs as the user who made the change:** the technician, the approver or the person who posts the journal. That user needs `BIFROST EventUse ori` (see [Who can set it up](/orchestrator/usage/playbook-events/#who-can-set-it-up)), the right to run playbooks and the rights for what the playbook does.
 
 :::tip[Example prompt]
@@ -58,7 +58,7 @@ A usage line has no project field, so this event cannot be filtered by project. 
 
 ## If the playbook cannot start or fails {#if-the-playbook-cannot-start-or-fails}
 
-The three events always run the playbook in the background. If the playbook cannot start, or fails on the way, the user is not stopped: the visit is completed, the request is decided and the usage is approved or posted as usual. A run that fails stays in the job queue with the status Error; see [In the background or at once](/orchestrator/usage/playbook-events/#in-the-background-or-at-once). A playbook that could not start, for example because the user lacks `BIFROST EventUse ori`, leaves no entry there.
+The three events always run the playbook in the background. If the playbook cannot start, or fails on the way, the user is not stopped: the visit is completed, the request is decided and the usage is approved or posted as usual. A run that fails stays in the job queue with the status Error, also when the user lacks the right to run playbooks; see [In the background or at once](/orchestrator/usage/playbook-events/#in-the-background-or-at-once). If the run could not be put in the job queue, for example because the user lacks `BIFROST EventUse ori`, there is no entry.
 
 There is one exception. If the app that receives the event raises an error that it does not handle itself, the user gets an error and the change is undone, or the posting of the journal stops. Correct the cause, or turn off the line for the event on **Bifrost Playbook Events**, and try again.
 

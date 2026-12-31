@@ -48,8 +48,8 @@ Notkunarlína er ekki með reit fyrir verkefni og því er ekki hægt að sía �
 - **Stöðurnar berast á ensku.** Keðjan fær stöðurnar á ensku, til dæmis Approved fyrir Samþykkt, líka þegar Business Central er á íslensku. Berðu saman við enska heitið í skrefunum. Sían á línunni er annað mál: hún notar reitinn **Staða** í færslunni.
 - **Sían sér færsluna eins og hún var þegar atburðurinn varð.** Færslan getur hafa breyst aftur þegar keðjan keyrir, svo notaðu stöðuna sem kom með atburðinum.
 - **Forskoða sýnir nákvæm heiti gildanna.** Til þess þarf hentuga færslu í fyrirtækinu: heimsókn sem er lokið, eftirfylgnibeiðni eða notkunarlínu.
-- **Aðeins þessi gildi koma úr færslunni.** Auk þeirra fær keðjan það sem fylgir öllum atburðum: hvaða atburður þetta var, hvenær hann varð, hver olli honum og hvaða færslu hann varðar. Nöfn, magn, minnispunktar og athugasemdir fylgja ekki atburðinum. Keðja sem þarf slíkar upplýsingar les færsluna.
-- **Hver notkunarlína gefur einn atburð.** Þegar margar notkunarlínur eru samþykktar eða bókaðar kemur einn atburður fyrir hverja þeirra, og Bifröst stjórnandi slekkur á atburðarlínunni eftir um 1000 keyrslur á klukkustund. Settu alltaf síu fyrir notkun.
+- **Aðeins þessi gildi koma úr færslunni.** Auk þeirra fær keðjan það sem fylgir öllum atburðum: hvaða atburður þetta var, hvenær hann varð, hver olli honum og hvaða færslu hann varðar. Ef kveikt er á **Senda aðeins færibreyturnar** á línunni fær hún aðeins færibreytur línunnar. Nöfn, magn, minnispunktar og athugasemdir fylgja ekki atburðinum. Keðja sem þarf slíkar upplýsingar les færsluna.
+- **Hver notkunarlína gefur sinn eigin atburð í hvert sinn sem staða hennar breytist.** Þegar margar notkunarlínur eru samþykktar eða bókaðar kemur einn atburður fyrir hverja þeirra, og Bifröst stjórnandi slekkur á atburðarlínunni eftir um 1000 keyrslur á klukkustund. Settu alltaf síu fyrir notkun.
 - **Keðjan keyrir sem notandinn sem gerði breytinguna:** tæknimaðurinn, samþykkjandinn eða sá sem bókar færslubókina. Sá notandi þarf `BIFROST EventUse ori` (sjá [Hver getur sett þetta upp](/orchestrator/usage/playbook-events/#who-can-set-it-up)), réttindi til að keyra keðjur og réttindi að því sem keðjan gerir.
 
 :::tip[Dæmi um fyrirmæli]
@@ -58,7 +58,7 @@ Notkunarlína er ekki með reit fyrir verkefni og því er ekki hægt að sía �
 
 ## Ef keðjan ræsist ekki eða mistekst {#if-the-playbook-cannot-start-or-fails}
 
-Atburðirnir þrír keyra keðjuna alltaf í bakgrunni. Ef keðjan ræsist ekki eða mistekst á leiðinni er notandinn ekki stöðvaður: heimsókninni er lokið, ákvörðun um beiðnina stendur og notkunin er samþykkt eða bókuð eins og venjulega. Keyrsla sem mistekst er áfram í vinnsluröðinni með stöðuna Villa; sjá [Í bakgrunni eða strax](/orchestrator/usage/playbook-events/#in-the-background-or-at-once). Ef keðjan ræstist ekki, til dæmis af því að notandann vantar `BIFROST EventUse ori`, er engin færsla þar.
+Atburðirnir þrír keyra keðjuna alltaf í bakgrunni. Ef keðjan ræsist ekki eða mistekst á leiðinni er notandinn ekki stöðvaður: heimsókninni er lokið, ákvörðun um beiðnina stendur og notkunin er samþykkt eða bókuð eins og venjulega. Keyrsla sem mistekst er áfram í vinnsluröðinni með stöðuna Villa, líka þegar notandann vantar réttindi til að keyra keðjur; sjá [Í bakgrunni eða strax](/orchestrator/usage/playbook-events/#in-the-background-or-at-once). Ef ekki var hægt að setja keyrsluna í vinnsluröðina, til dæmis af því að notandann vantar `BIFROST EventUse ori`, er engin færsla þar.
 
 Á þessu er ein undantekning. Ef forritið sem tekur við atburðinum gefur villu sem það meðhöndlar ekki sjálft fær notandinn villu og breytingin er afturkölluð, eða bókun færslubókarinnar stöðvast. Leiðréttu orsökina, eða slökktu á línunni fyrir atburðinn á **Keðjuatburðir Bifrastar**, og reyndu aftur.
 

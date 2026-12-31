@@ -29,7 +29,7 @@ Með keðjum getur mállíkan látið vita þegar notkun þess í almanaksmánu�
 2. Veldu atburðinn **Mörkum notkunar náð** á línu á síðunni **Keðjuatburðir Bifrastar** og notaðu **Töflusía** til að velja mállíkönin.
 3. Opnaðu uppsetningu atburðarins og veldu **Tegund marka**, **Kostnaður** eða **Tákn**, og **Mörk**. Til að breyta þeim þarf `BIFROST LLM Use ori`.
 
-Til þess þarf Bifröst stjórnanda. Keðjan keyrir sem notandinn sem átti kallið sem fór yfir mörkin. Í [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/) er lýst hvernig línan er sett upp og hvaða heimildir sá notandi þarf.
+Þessi tilkynning krefst Bifröst stjórnanda. Keðjan keyrir í bakgrunni sem sá notandi sem gerði kallið sem fór yfir mörkin. Í [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/) er lýst hvernig línan er sett upp og hvaða heimildir sá notandi þarf.
 
 Hvert líkan er talið fyrir sig og atburðurinn er tilkynntur einu sinni þegar samtala mánaðarins fer yfir mörkin. Bættu við einni línu fyrir hver mörk, til dæmis einni við 80 og annarri við 100. Nýr mánuður byrjar á núlli.
 
@@ -97,7 +97,7 @@ Notkunarfærslur geyma upplýsingar um köll en ekki kvaðningar, svör, skráai
 
 **Þjappa notkun nær yfir allt fyrirtækið þótt notkunarskráin sé síuð.** Aðgerðin fjarlægir þær nákvæmu færslur sem hún hefur lagt saman. Sía sem þú notar til að skoða eitt mállíkan takmarkar ekki þjöppunina.
 
-Biddu kerfisstjóra Business Central um að tímasetja þjöppun í verkröð ef hún á að keyra reglulega. Láttu hana keyra á undan varðveisluvinnslu svo dagsagan verði til áður en eldri nákvæmum köllum er eytt.
+Biddu kerfisstjóra Business Central um að tímasetja þjöppun í vinnsluröð ef hún á að keyra reglulega. Láttu hana keyra á undan varðveisluvinnslu svo dagsagan verði til áður en eldri nákvæmum köllum er eytt.
 
 ## Stilla varðveislureglur {#set-retention-policies}
 
