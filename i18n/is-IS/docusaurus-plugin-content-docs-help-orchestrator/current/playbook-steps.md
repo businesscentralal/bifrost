@@ -295,7 +295,7 @@ Skref af gerðinni **Skilaboð** getur keyrt aðra keðju og beðið þar til he
 
 - **Hver keðja er með sín eigin gildi:** keðjan sem er keyrð sér ekki gildi keðjunnar sem kallar á hana, aðeins beiðnina sem skrefið sendir. Keðjan sem kallar heldur gildunum sem hún hefur geymt, hver sem útkoman er.
 - **Lesa niðurstöðuna:** síðari skref lesa niðurstöðuna úr svari skrefsins. Tilgreindu hvað á að geyma í **Niðurstöðuskráningarslóðir**.
-- **Þegar keðjan sem er keyrð mistekst:** keyrslu keðjunnar sem kallar lýkur þá líka með stöðuna _Mistókst_, jafnvel þótt skrefið sjálft sé með stöðuna _Lokið_ eða sé **Athugun** sem svaraði já. **Villuboð** á línu skrefsins í [Atburðaskrá keðjuskrefa](/help/orchestrator/playbook-step-logs/) gefa ástæðuna. Ef keðjunni sem er keyrð lauk með skrefinu **Stöðva með villu** mistekst skrefið með sama texta og fylgir leið sinni fyrir misbrest.
+- **Þegar keðjan sem er keyrð mistekst:** keyrslu keðjunnar sem kallar lýkur þá líka með stöðuna _Mistókst_, jafnvel þótt skrefið sjálft sé með stöðuna _Lokið_ eða sé **Athugun** sem svaraði já. **Villuboð** á línu skrefsins í [Atburðaskrá keðjuskrefa](/help/orchestrator/playbook-step-logs/) gefa ástæðuna. Ef skrefið mistekst vegna eigin árangursskilyrðis nefna **Villuboð** skilyrðið og ástæðan er í keyrslu keðjunnar sem var keyrð. Ef keðjunni sem er keyrð lauk með skrefinu **Stöðva með villu** mistekst skrefið með sama texta og fylgir leið sinni fyrir misbrest. Skref sem endurtekur sig fyrir hvern hlut heldur áfram með hina hlutina nema kveikt sé á **Stöðva við villu hlutar**.
 - **Þegar slík villa á ekki að telja:** kveiktu á **Undanskilja frá stöðu keyrslu** á skrefinu.
 
 ## Vista samhæf skref saman {#commit-after-step}

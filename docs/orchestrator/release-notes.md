@@ -48,7 +48,7 @@ This version is not yet available on Microsoft AppSource.
 
 ### Fixed
 
-- **A playbook that runs another playbook keeps its own values.** Later steps, conditions and rounds could read the values of the called playbook, or nothing. When the called playbook fails, the calling run now ends as **Failed** with the reason, unless the step has **Exclude From Run Status**. A step that read the called playbook's values directly must now read them from the answer of the step. See [Run another playbook from a step](/help/orchestrator/playbook-steps/#run-another-playbook).
+- **A playbook that runs another playbook keeps its own values.** Later steps, conditions and rounds could read the values of the called playbook, or nothing. When the called playbook fails, the calling run now ends as **Failed** with the reason, unless the step has **Exclude From Run Status**. A step that read the called playbook's values directly must now read them from the answer of the step. A run in which an earlier step failed now also ends as **Failed** when a playbook it runs later succeeds. See [Run another playbook from a step](/help/orchestrator/playbook-steps/#run-another-playbook).
 - Empty new **Recurring Template** and **Scheduled Entry** cards close silently. Saved definitions without a schedule ask whether to close anyway, instead of trapping the user in an error. A saved scheduled entry still needs an object to run.
 - Playbook conditions and field transforms need a saved step. Imports save parents before children and roll back if a row fails; renumbering a step updates its references while preserving history. Upgrade cleans up old orphaned rows. When adding a step with old saved rows, a notification offers to attach or delete them.
 - An unambiguous report layout can be exported by name without first selecting its owning app. Duplicate names still need a more precise selection.
@@ -56,7 +56,7 @@ This version is not yet available on Microsoft AppSource.
 - Telegram restart notifications display their symbols correctly.
 - A repeating step that sends the current item as it is (`@_current` on its own) no longer fails.
 - **Playbook steps that read in pages** now fail when the operation does not return the total number of records. Before, the run was shown as completed after the first page, although records could be missing. If a playbook starts to fail with this message, turn paging off on the step it names.
-- When an operation refuses a step with a list of problems, the error text of the step and the run also gives the first problem and says how many more there are. Before, it could give only a headline such as "2 problem(s) in the staged records".
+- When an operation refuses a step with a list of problems, the error text of the step and the run also gives the first problem and, when there are more, says how many. Before, it could give only a headline such as "2 problem(s) in the staged records".
 
 ## 28.0.7 — 1 December 2026
 
