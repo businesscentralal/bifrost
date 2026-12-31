@@ -63,10 +63,11 @@ leiðinni eru skilin hvorki stöðvuð né tafin; sjá
 Á þessu er ein undantekning. Ef forrit sem tekur við atburðinum gefur villu sem það meðhöndlar ekki sjálft fer
 niðurstaðan eftir því hvað breytti stöðunni:
 
-- **Svar utan Business Central**: Skatturinn hefur tekið við skilunum, sendingunni var eytt úr prófunarumhverfi
-  Skattsins eða innheimtuaðili hefur svarað þegar iðgjaldaskilagrein var send eða bakfærð. Nýja staðan er
-  vistuð og villan fylgir svarinu sem þú færð. Ekki senda skilin aftur vegna þessarar villu. Atburðurinn kemur
-  ekki aftur. Kannaðu því hvort keðjan fór af stað og keyrðu hana handvirkt ef svo er ekki.
+- **Beiðni sem ekki er hægt að afturkalla**: Skatturinn hefur tekið við skilunum, sendingunni var eytt úr
+  prófunarumhverfi Skattsins, eða iðgjaldaskilagrein var send innheimtuaðila eða beðið var um bakfærslu hennar,
+  líka þegar ekkert nothæft svar barst (staðan er þá **Óþekkt**). Nýja staðan er vistuð og villan fylgir svarinu
+  sem þú færð. Ekki senda skilin aftur vegna þessarar villu. Atburðurinn kemur ekki aftur. Kannaðu því hvort
+  keðjan fór af stað og keyrðu hana handvirkt ef svo er ekki.
 - **Allar aðrar breytingar**, til dæmis þegar skil eru villuprófuð eða opnuð aftur. Þú færð villu og nýja staðan
   er ekki vistuð.
 

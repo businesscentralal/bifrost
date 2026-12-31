@@ -62,11 +62,11 @@ on the way, the return is not stopped or delayed; see
 There is one exception. If an app that receives the event raises an error that it does not handle itself, the
 result depends on what changed the status:
 
-- **An answer from outside Business Central**: Skatturinn has received the return, its submission was deleted
-  from Skatturinn's test environment, or a collector has answered when a contribution return was sent or
-  reversed. The new status is saved, and the answer you get includes the error. Do not send the return again
-  because of this error. The event is not reported again, so check whether the playbook started, and run it
-  yourself if it did not.
+- **A request that cannot be undone**: Skatturinn has received the return, its submission was deleted from
+  Skatturinn's test environment, or a contribution return was sent to a collector or its reversal was requested,
+  also when no usable answer came (the status is then **Unknown**). The new status is saved, and the answer you
+  get includes the error. Do not send the return again because of this error. The event is not reported again,
+  so check whether the playbook started, and run it yourself if it did not.
 - **Any other change**, for example when a return is validated or reopened. You get an error and the new
   status is not saved.
 
