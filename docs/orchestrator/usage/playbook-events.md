@@ -56,6 +56,9 @@ Bifröst Projects adds events for field visits, follow-up requests and time shee
 Bifröst Subscription Billing adds events for the documents that a billing run creates; see
 [Start a playbook from a billing run](/subscription-billing/usage/playbook-events/).
 
+Bifröst Attachments adds events for files that Bifröst writes to storage and for data exchange imports; see
+[Start a playbook from a file or an import](/attachments/usage/playbook-events/).
+
 Choose the event by the moment you mean:
 
 - **Documents posted.** One event for each posted document, so a posting that ships and invoices gives

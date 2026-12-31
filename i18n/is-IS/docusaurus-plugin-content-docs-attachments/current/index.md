@@ -19,7 +19,9 @@ Forritið byggir á [Bifröst Foundation](/foundation/) og fæst á [Microsoft A
 ## Uppsetning
 
 1. Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning Bifröst viðhengja** í hópnum **Forrit**.
-2. Veldu **Uppsetningarleiðsögn** til að leyfa uppsettum Bifröst forritum að senda HTTP-beiðnir.
+2. Ef sameiginlegri uppsetningu Bifröst er ekki lokið fyrir fyrirtækið skaltu velja
+   **Uppsetningarleiðsögn** og ljúka henni. Bifröst Attachments sendir engar HTTP-beiðnir sjálft og því
+   sýnir leiðsögnin **Ekki þörf** fyrir forritið, eða **Virkt** ef þegar er kveikt á þeim fyrir það.
 3. Notaðu **Uppsetningarleiðsögn geymslu** til að skrá skráareikning í Business Central eða
    **Uppsetning geymslu** til að skoða reikninga sem eru þegar uppsettir fyrir fyrirtækið.
 4. Opnaðu **Uppsetning Bifröst geymslu**, stofnaðu tengingu og veldu tengil og skráareikning.
@@ -55,5 +57,8 @@ Tiltækar aðgerðir er að finna í lifandi aðgerðaskrá uppsetts umhverfis. 
 
 - [Tengja skráageymslu](usage/storage-setup.md)
 - [Skjalaviðhengi í ytri geymslu](usage/stored-attachments.md)
+- [Lista viðhengi færslu](usage/stored-attachments.md#list-the-attachments-of-a-record)
 - [Vinna með skrár í aðstoðarmanni eða verkferli](usage/files-in-routines.md)
 - [Skilgreiningar og færslur gagnaskipta](usage/data-exchange.md)
+- [Flytja færslur út sem JSON, CSV eða XML](usage/data-exchange.md#export-records-as-json-csv-or-xml)
+- [Ræsa keðju út frá skrá eða innflutningi](usage/playbook-events.md)

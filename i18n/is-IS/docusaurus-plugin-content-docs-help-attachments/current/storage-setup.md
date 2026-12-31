@@ -31,5 +31,6 @@ Uppsetningarleiðsögn viðhengja opnar einnig þessa hjálp. Hún kannar hvort 
 fyrir viðbótina. Ef þær eru óvirkar, veldu **Virkja HTTP-biðlarabeiðnir** ef heimildir leyfa, eða biddu
 kerfisstjóra að virkja þær í **Stillingum viðbótar**. Veldu **Staðfesta** eftir breytingu, haltu áfram og ljúktu.
 
-Leiðsögnin stofnar hvorki skráareikning né geymslutengingu. Farðu aftur í uppsetningu viðhengja til að
+Bifröst Attachments sendir engar HTTP-beiðnir sjálft og því þarftu ekki þessa leiðsögn til að nota
+geymslutengingu. Hún stofnar hvorki skráareikning né geymslutengingu. Farðu aftur í uppsetningu viðhengja til að
 stilla hvort tveggja og prófa tenginguna.

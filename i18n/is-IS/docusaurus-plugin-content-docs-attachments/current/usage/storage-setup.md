@@ -14,12 +14,12 @@ Skráareikningur geymir stillingar fyrir veitandann. Geymslutenging í Bifröst 
 ## Opna uppsetningu viðhengja {#open-attachments-setup}
 
 1. Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning Bifröst viðhengja** í **Forrit**. Einnig má opna hana á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**.
-2. Ef uppsetningu er ólokið skaltu velja **Uppsetningarleiðsögn** og ljúka sameiginlegri uppsetningu Bifröst. Kerfisstjóri þarf að leyfa nauðsynlegar HTTP-beiðnir.
+2. Ef uppsetningu er ólokið skaltu velja **Uppsetningarleiðsögn** og ljúka sameiginlegri uppsetningu Bifröst. Bifröst Attachments sendir engar HTTP-beiðnir sjálft og því biður leiðsögnin ekki um þær fyrir þetta forrit.
 3. Farðu aftur í **Uppsetning Bifröst viðhengja**. Hlutinn **Geymslutengingar** sýnir tengingar sem þegar hafa verið settar upp.
 
 ![Uppsetning viðhengja með geymsluaðgerðum og tómum lista yfir tengingar](/img/guides/is-is/attachments-storage-setup-settings.png)
 
-Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu innganginn, veldu **Áfram**, virkjaðu HTTP-beiðnir eða fáðu kerfisstjóra til þess, veldu **Staðfesta** og ljúktu síðan leiðsögninni. Þetta skráir ekki skráareikning. Sjá [uppsetningu viðhengja](/help/attachments/attachments-setup/) og [hjálp við geymsluuppsetningu](/help/attachments/storage-setup/).
+Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu innganginn, veldu **Áfram**, virkjaðu HTTP-beiðnir eða fáðu kerfisstjóra til þess, veldu **Staðfesta** og ljúktu síðan leiðsögninni. Þetta skráir ekki skráareikning og þú þarft ekki leiðsögnina til að nota geymslutengingu. Sjá [uppsetningu viðhengja](/help/attachments/attachments-setup/) og [hjálp við geymsluuppsetningu](/help/attachments/storage-setup/).
 
 ![Uppsetningarleiðsögn viðhengja: velkomin](/img/guides/is-is/attachments-storage-setup-http-welcome.png)
 
