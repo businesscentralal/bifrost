@@ -105,6 +105,20 @@ Innkomið skjal getur notað aðalviðhengi úr geymslu við skilgreinda gagnask
 
 ![Innkomið skjal með aðalviðhengi úr geymslu](/img/guides/is-is/attachments-incoming-document.png)
 
+## Þegar skjal er bókað, því breytt í annað skjal eða færsla endurnefnd {#when-a-document-is-posted-converted-or-renamed}
+
+Business Central afritar viðhengi þegar þú bókar innkaupa- eða söluskjal, breytir tilboði eða standandi pöntun í pöntun eða endurnefnir viðskiptamann. Afrit af viðhengi í geymslu opnast eins og upprunalega viðhengið og bæði nota sömu skrána í geymslunni.
+
+- Þegar viðhengi er eytt, eða innihald þess flutt aftur í Business Central, hefur það aðeins áhrif á það viðhengi. Skráin er áfram í geymslunni á meðan annað viðhengi notar hana.
+- Þegar síðasta viðhengið er fjarlægt er skránni aðeins eytt ef Bifröst stofnaði hana. Skrá sem var þegar í geymslunni áður en hún var hengd við er varðveitt.
+- Notendur geta bókað og eytt skjölum með viðhengjum í geymslu án nokkurra geymsluheimilda í Bifröst. Ef slíkur notandi eyðir síðasta viðhenginu sem notar skrá er skráin áfram í geymslunni.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Sýndu viðhengi bókaða innkaupareikningsins sem við völdum og segðu mér hver þeirra eru geymd í geymslu.“
+
+:::
+
 ## Ef ekki er hægt að opna skrána {#if-the-file-cannot-be-opened}
 
 Athugaðu að tengingin sé virk og að reikningurinn og skráin séu enn tiltæk. Fáðu kerfisstjóra til að prófa tenginguna og athuga aðgangsheimildir. Ekki eyða viðhenginu eingöngu til að reyna aftur að opna það.

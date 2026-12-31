@@ -105,6 +105,20 @@ An incoming document can use a stored main attachment in its configured data exc
 
 ![Incoming document whose main attachment is the stored sample file](/img/guides/en-us/attachments-incoming-document.png)
 
+## When a document is posted, converted or renamed
+
+Business Central copies attachments when you post a purchase or sales document, make a quote or blanket order into an order, or rename a customer. A copy of a stored attachment opens like the original, and both use the same file in storage.
+
+- Deleting an attachment, or moving its content back into Business Central, affects only that attachment. The file stays in storage while another attachment uses it.
+- When the last attachment is removed, the file is deleted only if Bifröst created it. A file that was already in storage before it was attached is kept.
+- Users can post and delete documents with stored attachments without any Bifröst storage permission. If such a user deletes the last attachment that uses a file, the file stays in storage.
+
+:::tip[Example prompt]
+
+“List the attachments on the posted purchase invoice we just selected, and tell me which of them are kept in storage.”
+
+:::
+
 ## If the file cannot be opened
 
 Check that the connection is enabled and that the account and file are still available. Ask the administrator to test the connection and check access rights. Do not delete the attachment merely to retry opening it.
