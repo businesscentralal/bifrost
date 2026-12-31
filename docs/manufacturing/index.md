@@ -36,6 +36,8 @@ It runs Business Central's own manufacturing logic. The results appear in the st
   production order before you release it.
 - **Move an order through its statuses.** Change the status, check whether an order can be finished,
   finish it, or reopen a finished order once.
+- **Print shop-floor documents.** Get the job card, material requisition, shortage list or picking list of
+  an order as a PDF.
 - **Post output and consumption.** Look at the production journal an order would produce, preview
   the posting without keeping anything, and post it.
 - **Correct a posting.** Reverse a posted output or consumption entry as a whole.

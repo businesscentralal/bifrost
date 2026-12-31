@@ -66,6 +66,14 @@ Veldu atburðinn eftir því hvaða stund þú átt við:
   kveikt er á: án hennar er sendingu með forstillingunni hafnað. Um það að senda skjalið sem UBL á
   þennan hátt, sjá
   [Senda UBL-skjöl með Senda í Business Central](/iceland-docex/usage/send-from-business-central/).
+
+  Fyrir bókaða söluafhendingu fer það eftir því hvernig hún er send hvaða viðskiptamann keðjan fær:
+
+  | Hvernig hún er send | Viðskiptamaður í atburðinum |
+  |---|---|
+  | **Bóka og senda** á sölupöntuninni | Viðskiptamaðurinn sem selt er til |
+  | **Senda** á bókuðu afhendingunni | Viðskiptamaðurinn sem reikningsfært er á |
+
 - **Færslur.** Færsla í töflu sem þú velur er stofnuð, henni breytt, eytt eða hún endurnefnd, hvort
   sem notandi, innlestur eða verk gerði það. Ekki er hægt að velja töflur Bifrastar sjálfrar, töflur
   notenda og heimilda eða aðrar kerfistöflur.
@@ -111,7 +119,8 @@ hafa enga forskoðun: það gerir þú á síðunni á eftir. Í höndunum:
    **Í bakgrunni**. Fyrir línu sem keyrir strax skaltu stilla **Ef athugun er ekki möguleg**. Hvoru
    tveggja er lýst í [Í bakgrunni eða strax](#in-the-background-or-at-once).
 7. Veldu **Forskoða**. Þá sérðu hvað línan myndi senda keðjunni fyrir raunverulegt dæmi. Ekkert er
-   keyrt.
+   keyrt. Þegar bókuð afhending er send og selt er til annars viðskiptamanns en reikningsfært er á sýnir
+   hún viðskiptamanninn sem reikningsfært er á, og athugasemd undir beiðninni nefnir báða.
 8. Hakaðu við **Virk**. Línan er prófuð á þeirri stundu: forrit atburðarins er uppsett, keðjan er til
    og sían, stillingarnar og færibreyturnar eru gildar. Þegar þú breytir línu síðar er slökkt á henni
    og þú kveikir á henni aftur.
