@@ -118,8 +118,8 @@ preview: you do those on the page afterwards. By hand:
    Most events only allow **Async**. For a line that runs at once, set **If the Check Cannot Run**.
    Both are explained in [In the background or at once](#in-the-background-or-at-once).
 7. Choose **Preview**. It shows what the line would send to the playbook for a real example. Nothing
-   is run. For a sent posted shipment whose sell-to and bill-to customers differ, it shows the bill-to
-   customer, and a note under the request names both.
+   is run. For **Document Sent**, when the example is a posted shipment whose sell-to and bill-to
+   customers differ, it shows the bill-to customer, and a note under the request names both.
 8. Turn on **Enabled**. The line is checked at that moment: the event's app is installed, the playbook
    exists, and the filter, settings and parameters are valid. When you change a line later, it is
    turned off and you turn it on again.
