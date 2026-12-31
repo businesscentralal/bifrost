@@ -49,7 +49,7 @@ Notkunarlína er ekki með reit fyrir verkefni og því er ekki hægt að sía �
 - **Sían sér færsluna eins og hún var þegar atburðurinn varð.** Færslan getur hafa breyst aftur þegar keðjan keyrir, svo notaðu stöðuna sem kom með atburðinum.
 - **Forskoða sýnir nákvæm heiti gildanna.** Til þess þarf hentuga færslu í fyrirtækinu: heimsókn sem er lokið, eftirfylgnibeiðni eða notkunarlínu.
 - **Aðeins þessi gildi koma úr færslunni.** Auk þeirra fær keðjan það sem fylgir öllum atburðum: hvaða atburður þetta var, hvenær hann varð, hver olli honum og hvaða færslu hann varðar. Ef kveikt er á **Senda aðeins færibreyturnar** á línunni fær hún aðeins færibreytur línunnar. Nöfn, magn, minnispunktar og athugasemdir fylgja ekki atburðinum. Keðja sem þarf slíkar upplýsingar les færsluna.
-- **Hver notkunarlína gefur sinn eigin atburð í hvert sinn sem staða hennar breytist.** Þegar margar notkunarlínur eru samþykktar eða bókaðar kemur einn atburður fyrir hverja þeirra, og Bifröst stjórnandi slekkur á atburðarlínunni eftir um 1000 keyrslur á klukkustund. Settu alltaf síu fyrir notkun.
+- **Hver notkunarlína gefur sinn eigin atburð þegar hún er skráð og í hvert sinn sem staða hennar breytist.** Þegar margar notkunarlínur eru samþykktar eða bókaðar kemur einn atburður fyrir hverja þeirra, og Bifröst stjórnandi slekkur á atburðarlínunni eftir um 1000 keyrslur á klukkustund. Settu alltaf síu fyrir notkun.
 - **Keðjan keyrir sem notandinn sem gerði breytinguna:** tæknimaðurinn, samþykkjandinn eða sá sem bókar færslubókina. Sá notandi þarf `BIFROST EventUse ori` (sjá [Hver getur sett þetta upp](/orchestrator/usage/playbook-events/#who-can-set-it-up)), réttindi til að keyra keðjur og réttindi að því sem keðjan gerir.
 
 :::tip[Dæmi um fyrirmæli]
