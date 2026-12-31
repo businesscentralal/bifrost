@@ -68,7 +68,8 @@ færsluskránni, svo yfirfarðu línurnar fyrst.
 ## Leiðrétta ranga bókun {#correct-a-wrong-posting}
 
 Á meðan pöntunin er **útgefin** er hægt að bakfæra ranga afkastafærslu í heild, nema hún sé á síðustu aðgerðinni
-og hafi verið bókuð um leið og afköst. Biddu aðstoðarmanninn um það og staðfestu fjöldann eins og við bókun.
+og hafi verið bókuð um leið og afköst. Reglur Business Central sjálfs gilda áfram, til dæmis um undirverktakavinnu.
+Biddu aðstoðarmanninn um það og staðfestu fjöldann eins og við bókun.
 
 :::tip[Dæmi um fyrirmæli]
 „Bakfærðu afkastafærsluna sem þú varst að bóka á aðgerð 10 í framleiðslupöntun GUIDE-886-PROD. Sýndu mér fjöldann fyrst.“

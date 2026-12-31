@@ -120,7 +120,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 4. Skoðið síðuna **Item Ledger Entries** aftur.
 
 ### Væntar niðurstöður
-- Forskoðunin sýnir færslurnar sem bókun myndi búa til og vörufærslur eru óbreyttar eftir hana.
+- Forskoðunin sýnir færslurnar sem bókun myndi búa til og birgðafærslur eru óbreyttar eftir hana.
 - Án staðfests fjölda er bókuninni hafnað og ekkert er bókað.
 - Eftir staðfesta bókun eru birgðafærslurnar fyrir afköst og notkun á síðunni.
 

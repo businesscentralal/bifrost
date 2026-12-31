@@ -44,7 +44,7 @@ This version is not yet available on Microsoft AppSource.
 - Calculating a warehouse physical inventory and creating warehouse journal lines no longer write lines with a document number that Business Central cannot register. When the journal batch has a number series, the lines get its next number, another document number is refused, and so is a batch that already holds lines with another number. A batch without a number series works as before.
 - When creating an inventory pick, inventory put-away or inventory movement fails, no document is left behind. Before, a header or lines could remain.
 - Writing to other tables through Bifröst, and listing tables and fields, no longer fails with a permission error for a user who has neither `BIFROST Read ori` nor `BIFROST Full ori`.
-- Refusals and descriptions name permission sets that an administrator can find and assign, `BIFROST Read ori` and `BIFROST Full ori`. Before, some named sets that are not in the list of permission sets.
+- The descriptions that an assistant reads name permission sets that an administrator can find and assign, `BIFROST Read ori` and `BIFROST Full ori`. Before, some named sets that are not in the list of permission sets.
 
 ## 28.3.5 — 1 December 2026
 
