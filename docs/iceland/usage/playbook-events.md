@@ -31,7 +31,8 @@ Without a filter, the playbook starts at every status change of that kind of ret
 An event is reported when the status of a return that already exists has changed and the change is saved.
 Each return whose status changed gives one event, with its final status. One operation can change several
 returns: fetching a VAT period again from Skatturinn, for example, gives one event for each return it
-reverses.
+reverses. A withholding return that is validated and submitted in one request is the exception: it gives two
+events, first with the status **Validated** and then with **Submitted**.
 
 | Event | Reported when the return |
 |---|---|

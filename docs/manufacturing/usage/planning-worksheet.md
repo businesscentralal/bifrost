@@ -27,7 +27,7 @@ These suggestions are carried out on **Planned** and **Firm Planned** production
 
 - **Cancel** suggestions are skipped. Bifröst Manufacturing never deletes a production order or an order line this way. Handle those orders yourself in Business Central.
 - **Released** orders are not changed. If an accepted suggestion points at a released order, the whole request is refused before anything is confirmed, and nothing is changed. Handle released orders in Business Central.
-- Suggestions that are not accepted, and suggestions for purchase, transfer or assembly, are skipped and listed with the reason. Carry those out from the inventory planning worksheet.
+- Suggestions that are not accepted, and suggestions for purchase, transfer or assembly, are left as they are. Without a selection they are not listed. If you pick such a line yourself, it is skipped and listed with the reason. Carry out purchase, transfer and assembly suggestions from the inventory planning worksheet.
 
 ## Carry out the suggestions
 
