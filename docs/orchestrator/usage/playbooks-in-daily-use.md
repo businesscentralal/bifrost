@@ -49,7 +49,6 @@ flowchart LR
 7. **Quiet when all is well.** A message is sent only when something needs a person.
 
 For arithmetic, use a **Transform** step, not a model. Leave the model to judge, not to calculate.
-Calculations in a **Transform** step need Bifröst Orchestrator 28.0.9 or later.
 
 The playbooks that run every working day check the Icelandic calendar first and end quietly on a public
 holiday.

@@ -15,16 +15,16 @@ breytir verðinu.
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Verð á milljón inntakstákna** | Áætlað verð fyrir hverja milljón token sem eru send inn. |
-| **Verð á milljón úttakstákna** | Áætlað verð fyrir hverja milljón token sem berast. |
+| **Verð á milljón inntakstákna** | Áætlað verð fyrir hverja milljón tákna sem eru send inn. |
+| **Verð á milljón úttakstákna** | Áætlað verð fyrir hverja milljón tákna sem berast. |
 | **Gjaldmiðill notkunar** | Gjaldmiðillinn sem kostnaðurinn er reiknaður í. |
-| **Inntakstákn þessa mánaðar** | Token sem voru send inn til þessa líkans í þessum mánuði, í völdum gjaldmiðli, úr nákvæmu skránni og dagsamtölunum. |
-| **Úttakstákn þessa mánaðar** | Token sem bárust frá líkaninu, talin á sama hátt. |
+| **Inntakstákn þessa mánaðar** | Tákn sem voru send inn til þessa líkans í þessum mánuði, í völdum gjaldmiðli, úr nákvæmu skránni og dagsamtölunum. |
+| **Úttakstákn þessa mánaðar** | Tákn sem bárust frá líkaninu, talin á sama hátt. |
 | **Kostnaður þessa mánaðar** | Áætlaður kostnaður þessa líkans í þessum mánuði, í völdum gjaldmiðli. Upphæðir í öðrum gjaldmiðli eru ekki lagðar við. |
 
-**Notkunarskrá** opnar lista yfir köllin: token inn og út, token úr skyndiminni og token í röksemdafærslu þegar veitandinn
+**Notkunarskrá** opnar lista yfir köllin: tákn inn og út, tákn úr skyndiminni og tákn í röksemdafærslu þegar veitandinn
 skilar þeim, tímalengd, líkan, hvaðan kallið kom, hver spurði og hvort það tókst. Spurningin, svarið,
-skrár og lyklar eru ekki geymd. Ef veitandinn skilar ekki fjölda token segir skráin það.
+skrár og lyklar eru ekki geymd. Ef veitandinn skilar ekki fjölda tákna segir skráin það.
 
 Á notkunarskránni:
 
@@ -56,8 +56,8 @@ Copilot keyrir á auðlindum sem Microsoft rekur, svo þessir reitir eru ekki no
 | --- | --- |
 | **Grunnslóð** | Slóð API-veitandans. Fyllt út fyrir veitendur með fasta slóð; fyrir Azure OpenAI og sérsniðið LLM skráirðu þína eigin. |
 | **Tímamörk (sekúndur)** | Hve lengi er beðið eftir svari, í sekúndum. `0` notar sjálfgildi veitandans. |
-| **Hámarksfjöldi tákna** | Lengsta svar sem líkanið má gefa; talið í token. `0` notar sjálfgildi veitandans. |
-| **Samhengistákn** | Hversu mikið samtal líkanið getur tekið við í einu, samhengisgluggi þess; talið í token. Bifröst notar það til að ákveða hversu mikið af fyrra samtali er sent með hverri spurningu; núverandi spurning er alltaf send. Autt (`0`) notar sjálfgildi veitandans: 32.000 token fyrir sérsniðið LLM, 128.000 fyrir OpenAI, Azure OpenAI, xAI og Google Gemini, og 200.000 fyrir Anthropic. Stilltu það á samhengisglugga líkansins þegar þú notar líkan með minni eða stærri glugga en það, til dæmis líkan sem þú keyrir sjálf(ur). |
+| **Hámarksfjöldi tákna** | Lengsta svar sem líkanið má gefa; talið í táknum. `0` notar sjálfgildi veitandans. |
+| **Samhengistákn** | Hversu mikið samtal líkanið getur tekið við í einu, samhengisgluggi þess; talið í táknum. Bifröst notar það til að ákveða hversu mikið af fyrra samtali er sent með hverri spurningu; núverandi spurning er alltaf send. Autt (`0`) notar sjálfgildi veitandans: 32.000 tákn fyrir sérsniðið LLM, 128.000 fyrir OpenAI, Azure OpenAI, xAI og Google Gemini, og 200.000 fyrir Anthropic. Stilltu það á samhengisglugga líkansins þegar þú notar líkan með minni eða stærri glugga en það, til dæmis líkan sem þú keyrir sjálf(ur). |
 | **Stærðarmörk viðhengja í bætum** | Mesta magn gagna, í bætum, sem skrárnar sem fylgja einni spurningu mega samtals vera. Autt (`0`) leyfir 100 MB. Spurningu með stærri skrár er hafnað áður en kallað er á veitandann, svo ekkert er rukkað. |
 | **Spjallslóð** | Fyrir Azure OpenAI: slóð spjallendapunktsins. Hún er valfrjáls. Hafðu hana auða til að kalla á chat completions-endapunkt uppsetningarinnar sem er nefnd í **Líkan**; fyrir líkan á Responses API skráirðu `/openai/v1/responses`. Reiturinn er lokaður fyrir aðra veitendur; kallað er á sérsniðið LLM á `/v1/chat/completions`. |
 | **Líkanaslóð** | Fyrir Azure OpenAI: slóðin sem telur upp líkön auðlindarinnar, fyrir uppflettinguna í **Líkan**. Hún er valfrjáls. Þegar hún er auð hefur uppflettingin engin líkön að sýna og þú slærð heiti uppsetningarinnar inn í **Líkan**. |
