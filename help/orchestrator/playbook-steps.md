@@ -216,6 +216,10 @@ the run goes on, for example the G/L account on each line of a purchase invoice.
    number 60. The step that prepared the list keeps the original lines.
 5. Choose **Verify** on the card.
 
+A step after the confirmation should always check that the accounts and dimension values exist, because a
+line can be changed to any value of the right type. When it is fine to have a document before the
+confirmation, a draft document that the user corrects in Business Central is the better choice.
+
 While the run waits, select it in the **Playbook Execution Log** or open its card, and choose **Prepared
 Lines**. A changed value is shown in bold and in colour. Choose the button in the field to see the original
 value. With more than ten properties, **Next Columns** and **Previous Columns** show the others. Choose

@@ -221,6 +221,10 @@ keyrslan heldur áfram, til dæmis fjárhagslykilinn á hverri línu innkauparei
    60. Skrefið sem undirbjó listann heldur upphaflegu línunum.
 5. Veldu **Sannreyna** á spjaldinu.
 
+Skref á eftir staðfestingunni ætti alltaf að athuga að fjárhagslyklarnir og víddargildin séu til, því breyta
+má línu í hvaða gildi sem er af réttri tegund. Ef í lagi er að skjal verði til fyrir staðfestinguna er betra
+að búa til drög að skjali sem notandinn leiðréttir í Business Central.
+
 Veldu keyrsluna í **Keyrsluskrá keðju** meðan hún bíður, eða opnaðu spjald hennar, og veldu **Tilbúnar línur**.
 Breytt gildi er feitletrað og í lit. Veldu hnappinn í reitnum til að sjá upphaflega gildið. Ef eigindirnar
 eru fleiri en tíu sýna **Næstu dálkar** og **Fyrri dálkar** hinar. Veldu **Í lagi** til að vista
