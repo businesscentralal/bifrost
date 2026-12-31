@@ -41,6 +41,6 @@ hjálp lokna og lokar leiðsögninni.
 ## Eftir leiðsögnina {#after-the-guide}
 
 Öllu sem leiðsögnin stillir má breyta síðar í
-[Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/), sem sýnir líka lokadag
+[Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/), sem sýnir líka lokadag
 skírteinisins og opnar rakningarsíðurnar. Ef banki sýnir **Vantar** undir **Leyndarmál** þar hefur
 lykilorð, skírteini eða API-lykill sem hann þarf ekki verið skráður.

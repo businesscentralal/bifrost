@@ -47,6 +47,9 @@ The **Event** field lists the events of the apps that are installed. Bifrost Orc
 | Webhook | **Webhook Received** | In the background or at once |
 | Checks before release and posting | **Sales Document: Before Release**, **Sales Document: Before Posting**, **Purchase Document: Before Release**, **Purchase Document: Before Posting** | At once, always |
 
+Bifröst Iceland adds five events for returns that change status. See
+[Start a playbook when the status of a return changes](/iceland/usage/playbook-events/).
+
 Bifröst Projects adds events for field visits, follow-up requests and time sheet usage; see
 [Start a playbook from project work](/projects/usage/playbook-events/).
 
@@ -121,8 +124,8 @@ preview: you do those on the page afterwards. By hand:
    Most events only allow **Async**. For a line that runs at once, set **If the Check Cannot Run**.
    Both are explained in [In the background or at once](#in-the-background-or-at-once).
 7. Choose **Preview**. It shows what the line would send to the playbook for a real example. Nothing
-   is run. For a sent posted shipment whose sell-to and bill-to customers differ, it shows the bill-to
-   customer, and a note under the request names both.
+   is run. For **Document Sent**, when the example is a posted shipment whose sell-to and bill-to
+   customers differ, it shows the bill-to customer, and a note under the request names both.
 8. Turn on **Enabled**. The line is checked at that moment: the event's app is installed, the playbook
    exists, and the filter, settings and parameters are valid. When you change a line later, it is
    turned off and you turn it on again.

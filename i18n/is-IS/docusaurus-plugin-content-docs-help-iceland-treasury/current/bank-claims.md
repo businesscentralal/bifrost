@@ -8,7 +8,7 @@ bankareikningnum sem hún er greidd inn á. Undir listanum sýnir **Færslur** v
 valin krafa innheimtir og **Greiðslur kröfu** greiðslurnar sem bankinn gaf upp vegna hennar. Síðan er
 fyrir bókarann sem fylgir eftir því sem viðskiptamenn skulda.
 
-Opnaðu hana með aðgerðinni **Kröfur í banka** í [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/).
+Opnaðu hana með aðgerðinni **Kröfur í banka** í [Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/).
 Síðan er aðeins til lestrar: Bifröst skrifar hana þegar krafa er stofnuð, henni breytt eða hún felld
 niður í bankanum, þegar krafan er lesin aftur og þegar greiðslur hennar eru skráðar.
 

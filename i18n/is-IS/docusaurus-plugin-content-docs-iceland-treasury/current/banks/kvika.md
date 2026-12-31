@@ -32,7 +32,7 @@ Bifröst skráir ekki bunka erlendra greiðslna í Kviku banka.
 
 1. **Samning við Kviku banka** um vefþjónusturnar sem þú notar, með notandanafni, lykilorði og
    biðlaraskírteini (`.pfx`-skjali með eigin lykilorði).
-2. **Línu Kviku banka í [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)**:
+2. **Línu Kviku banka í [Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/)**:
    hafðu hana virka, skráðu notandanafn fyrirtækisins og notaðu svo **Skrá lykilorð fyrirtækis** og
    **Skrá skírteini**. **Leyndarmál** sýnir **Fullskráð** þegar hvort tveggja er vistað.
 3. **Eigin innskráningu, ef notendur þínir hafa sína eigin í bankanum.** Hver notandi skráir eigið
@@ -54,7 +54,7 @@ Bifröst skráir ekki bunka erlendra greiðslna í Kviku banka.
   [Innfærsla yfirlits — samantekt](/help/iceland-treasury/statement-import-summary/) sýnir síðan
   innfærðar línur og stöður, og varar við ef þær stemma ekki við bankann.
 - Greiðslubunkar, kröfur, kröfubunkar og greiðslur krafna birtast á rakningarsíðunum sem opnaðar eru úr
-  **Bifröst Ísland Fjárstýring - uppsetning**; sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
+  **Uppsetningu Bifröst fjárstýringar**; sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
   Yfirlit sem sýnir greiðslu merkir hana greidda.
 
   :::tip[Dæmi um fyrirmæli]
@@ -76,7 +76,7 @@ Bifröst skráir ekki bunka erlendra greiðslna í Kviku banka.
 
 :::
 
-1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Kvika banki sé virk og að **Leyndarmál** sýni **Fullskráð**.
+1. Opnaðu **Uppsetningu Bifröst fjárstýringar** og athugaðu að línan fyrir Kvika banki sé virk og að **Leyndarmál** sýni **Fullskráð**.
 2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Kviku banka og að **Innflutningssnið bankayfirlits** sé `KVIKA-FEED-IN`.
 3. Opnaðu **Afstemming bankareikninga**, veldu bankareikninginn og veldu **Flytja inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
 
@@ -112,6 +112,6 @@ Bifröst skráir ekki bunka erlendra greiðslna í Kviku banka.
 
 ## Næstu skref {#next-steps}
 
-- [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)
+- [Uppsetning Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/)
 - [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/)
 - [Yfirlit yfir Bifröst Ísland Fjárstýringu](/iceland-treasury/)

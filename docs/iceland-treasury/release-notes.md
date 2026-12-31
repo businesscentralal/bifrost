@@ -27,7 +27,7 @@ This version is not yet available on Microsoft AppSource.
 - **Payments to employees.** A payment can name an employee or an employee ledger entry as its source, like a vendor or a vendor ledger entry.
 - **Card receipts and electronic documents from Landsbankinn** can be fetched as a file that the next step of a playbook uses, instead of in the answer.
 - **Card payments: in the app, not released.** The pages for saved cards, card charges, refunds, payment links for posted sales invoices and card settlements are in this version, but no card provider is released, and every call to a provider is refused in production. In a sandbox, only Teya can be tried, with Teya's test environment: payment links, and charges on cards that are already stored. A new card cannot be saved at Teya from Business Central yet. ValitorPay, Straumur and Verifone have no test address yet, and card settlements cannot be read yet.
-- **On the Bifröst page:** **Bifrost Iceland Treasury Setup** is under **Setup**, with the setup pages for cards. The card and expense card pages are under **Apps**. Most card pages are not found in search; open them from the **Bifröst** page. **Card Charge Lines** and **Card Charge Attempts** open from **Card Charge Batches**.
+- **On the Bifröst page:** **Bifrost Iceland Treasury Setup** is under **Setup**, with **Straumur Setup** and **Verifone Setup**. The other card and expense card pages are under **Cards**, and **Card Activity Log** is with the other logs. Most card pages are not found in search; open them from the **Bifröst** page. **Card Charge Lines** and **Card Charge Attempts** open from **Card Charge Batches**.
 
 ### Changed
 

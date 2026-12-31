@@ -48,6 +48,8 @@ Not yet available on Microsoft AppSource.
   the values. Values already stored on the contribution line are used when the fund asks for them. A
   missing or invalid field is named so you can correct it and check again. If the fund's list of fields
   cannot be read, the return is not sent as XML instead.
+- Start a playbook when the status of a VAT, PAYE, capital income tax or collector return, or of an annual
+  statement, changes. See [the five events](/iceland/usage/playbook-events/). Needs Bifröst Orchestrator.
 
 ### Changed
 

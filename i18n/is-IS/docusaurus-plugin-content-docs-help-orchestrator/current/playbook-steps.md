@@ -63,7 +63,7 @@ er unninn síðar. Skref getur spurt aftur með jöfnu millibili þar til svari�
    dæmis að afhendingarstaðan sé _delivered_.
 4. Veldu **Sannreyna** á spjaldinu.
 
-Milli tilrauna hefur keyrslan stöðuna _Bíður_ og verkröðin heldur henni áfram. Fyrri skref keyra ekki aftur.
+Milli tilrauna hefur keyrslan stöðuna _Bíður_ og vinnsluröðin heldur henni áfram. Fyrri skref keyra ekki aftur.
 Þegar Lokið-skilyrðin eru sönn heldur keðjan áfram. Ef skrefið mistekst eða tilraunirnar klárast fer skrefið
 sína misbrestsleið.
 

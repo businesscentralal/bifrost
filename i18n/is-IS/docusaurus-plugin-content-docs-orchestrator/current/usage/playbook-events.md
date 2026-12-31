@@ -47,6 +47,9 @@ Reiturinn **Atburður** sýnir atburði þeirra forrita sem eru uppsett. Bifrös
 | Vefkrókur | **Vefkrókur móttekinn** | Í bakgrunni eða strax |
 | Athuganir fyrir útgáfu og bókun | **Söluskjal: fyrir útgáfu**, **Söluskjal: fyrir bókun**, **Innkaupaskjal: fyrir útgáfu**, **Innkaupaskjal: fyrir bókun** | Alltaf strax |
 
+Bifröst Ísland bætir við fimm atburðum fyrir skil sem skipta um stöðu. Sjá
+[Ræsa keðju þegar staða skila breytist](/iceland/usage/playbook-events/).
+
 Bifröst verkefni bæta við atburðum fyrir vettvangsheimsóknir, eftirfylgnibeiðnir og notkun á
 tímaskýrslum; sjá [Ræsa keðju út frá verkefnavinnu](/projects/usage/playbook-events/).
 
@@ -122,8 +125,8 @@ hafa enga forskoðun: það gerir þú á síðunni á eftir. Í höndunum:
    **Í bakgrunni**. Fyrir línu sem keyrir strax skaltu stilla **Ef athugun er ekki möguleg**. Hvoru
    tveggja er lýst í [Í bakgrunni eða strax](#in-the-background-or-at-once).
 7. Veldu **Forskoða**. Þá sérðu hvað línan myndi senda keðjunni fyrir raunverulegt dæmi. Ekkert er
-   keyrt. Þegar bókuð afhending er send og selt er til annars viðskiptamanns en reikningsfært er á sýnir
-   hún viðskiptamanninn sem reikningsfært er á, og athugasemd undir beiðninni nefnir báða.
+   keyrt. Ef atburðurinn er **Skjal sent** og dæmið er bókuð afhending þar sem selt er til annars
+   viðskiptamanns en reikningsfært er á, sýnir forskoðunin viðskiptamanninn sem reikningsfært er á, og athugasemd undir beiðninni nefnir báða.
 8. Hakaðu við **Virk**. Línan er prófuð á þeirri stundu: forrit atburðarins er uppsett, keðjan er til
    og sían, stillingarnar og færibreyturnar eru gildar. Þegar þú breytir línu síðar er slökkt á henni
    og þú kveikir á henni aftur.

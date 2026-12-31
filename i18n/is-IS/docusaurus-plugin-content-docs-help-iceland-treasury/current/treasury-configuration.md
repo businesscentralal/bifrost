@@ -9,7 +9,7 @@ notuð, hve margar færslur fara í eina sendingu, lægstu fjárhæðir og sjál
 síða er fyrir kerfisstjórann sem setur fjárstýringuna upp.
 
 Opnaðu síðuna með **Stillingar fjárstýringar** á
-[Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/). Síðan hefur eina færslu.
+[Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/). Síðan hefur eina færslu.
 Allir notendur fjárstýringar geta lesið hana; til að breyta henni þarf heimildasamstæðuna `BIFROST TAdmin ori`.
 
 ## Skilgreiningar {#definitions}
