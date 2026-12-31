@@ -253,7 +253,7 @@
           },
           "askFor": {
             "en": "Ask for the model’s context window in tokens; set Context Tokens to that value on the model card. If unclear, ask your consultant.",
-            "is": "Biðjið um samhengisglugga líkansins í tókum; stillið Samhengistákn á það gildi á líkanaspjaldinu. Ef óljóst er, spurðu ráðgjafann þinn."
+            "is": "Biðjið um samhengisglugga líkansins í táknum; stillið Samhengistákn á það gildi á líkanaspjaldinu. Ef óljóst er, spurðu ráðgjafann þinn."
           }
         }
       ],
