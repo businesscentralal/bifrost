@@ -175,8 +175,8 @@ stöðum:
   hefur hvort tveggja. Fjarlægðu annað þeirra.
 - XML-textinn, og XSLT-skjal úr fyrra skrefi, getur verið auðkenni skrár í tímabundinni geymslu, XML-texti eða base64. Bætin verða að vera
   UTF-8.
-- Skrá í tímabundinni geymslu er lesin en ekki fjarlægð, svo að skref sem endurtekur sig getur notað hana fyrir hverja
-  röð. Aðeins notandinn sem setti skrána þangað getur lesið hana, og varðveislustefnan eyðir henni síðar.
+- **Umbreyta XML** les skrá í tímabundinni geymslu en fjarlægir hana ekki, svo að skref sem endurtekur sig getur notað
+  hana fyrir hverja röð. Aðeins notandinn sem setti skrána þangað getur lesið hana, og varðveislustefnan eyðir henni síðar.
 - Fyrra skrefið verður að geyma gildið: tilgreindu það í **Niðurstöðuskráningarslóðir** á því skrefi.
 - Engar færibreytur eru í boði. Settu gildi úr keyrslunni fyrst í XML-textann með **Rita XML**.
 - Bil og línuskil í XML-textanum haldast, einnig á milli eininga í inndregnu XML. Bil og línuskil sem standa ein á milli
@@ -214,8 +214,8 @@ stöðum:
 
 Mörkin á niðurstöðunni hafna niðurstöðu sem er þegar orðin til; þau geta ekki stöðvað XSLT-skjalið á meðan það keyrir.
 Sniðmátum sem eru samanlagt of stór er líka hafnað. Sniðmát sem endurtekur sig fyrir hvert stig í XML-textanum er talið einu
-sinni fyrir hvert stig. **Sannreyna** þekkir ekki XML-textann, svo að XSLT-skjal getur staðist **Sannreyna** en verið hafnað
-í keyrslu með djúpu XML.
+sinni fyrir hvert stig. **Sannreyna** þekkir ekki XML-textann, svo að XSLT-skjali sem stenst **Sannreyna** getur samt verið
+hafnað í keyrslu með djúpu XML.
 
 :::warning
 

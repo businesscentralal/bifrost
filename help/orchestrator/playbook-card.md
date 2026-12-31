@@ -172,7 +172,8 @@ always text. To use it as data, add a **Parse XML** mapping that reads `@_row.` 
 - Use either a stylesheet on the row or a path in **Argument 1**, not both. **Verify** reports a row that has both.
   Remove one of them.
 - The XML, and a stylesheet from an earlier step, can be the identifier of a file in temporary storage, XML text or base64. The bytes must be UTF-8.
-- A file in temporary storage is read and not removed, so a repeating step can use it for every row. Only the user who
+- **Transform XML** reads a file in temporary storage and does not remove it, so a repeating step can use it for every
+  row. Only the user who
   put the file there can read it, and the retention policy deletes it later.
 - The earlier step must keep the value: name it in **Result Log Paths** of that step.
 - There are no parameters. Put values from the run in the XML first, with **Write XML**.
