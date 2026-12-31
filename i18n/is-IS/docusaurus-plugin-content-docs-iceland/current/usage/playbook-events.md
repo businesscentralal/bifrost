@@ -33,6 +33,11 @@ sem skipta um stöðu gefa einn atburð, með endanlegri stöðu. Ein aðgerð g
 þegar virðisaukaskattstímabil er sótt aftur til Skattsins kemur til dæmis einn atburður fyrir hverja skýrslu
 sem er bakfærð.
 
+Tvær beiðnir eru undantekning og gefa tvo atburði fyrir sömu skil. Staðgreiðsluskilagrein sem er villuprófuð og
+skilað í sömu beiðni gefur fyrst atburð með stöðunni **Staðfest** og síðan annan með **Skilað**. Staðfest
+virðisaukaskattsskýrsla sem er villuprófuð aftur með breyttum fjárhæðum gefur fyrst atburð með stöðunni **Opið** og
+síðan, ef engar villur finnast, annan með **Staðfest**.
+
 | Atburður | Verður þegar |
 |---|---|
 | **Staða virðisaukaskattsskýrslu breytt** | skýrslan er villuprófuð án villna (staðan verður **Staðfest**) eða henni skilað, hún er bakfærð af því að hún var leiðrétt eða sótt aftur, eða hún opnast aftur af því að fjárhæðum var breytt, sendingu hennar var eytt úr prófunarumhverfi Skattsins eða Skatturinn hafnaði henni þegar hún var villuprófuð aftur |

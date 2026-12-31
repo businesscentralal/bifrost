@@ -33,6 +33,11 @@ Each return whose status changed gives one event, with its final status. One ope
 returns: fetching a VAT period again from Skatturinn, for example, gives one event for each return it
 reverses.
 
+Two requests are exceptions and give two events for the same return. A withholding return that is validated and
+submitted in one request gives one event with the status **Validated** and then one with **Submitted**. A validated
+VAT return that is validated again with changed amounts gives one with **Open** and then, if no errors are found,
+one with **Validated**.
+
 | Event | Reported when the return |
 |---|---|
 | **VAT Return Status Changed** | is validated without errors or submitted, is reversed because it was corrected or fetched again, or is opened again because its amounts changed, its submission was deleted from Skatturinn's test environment, or Skatturinn refused it when it was validated again |

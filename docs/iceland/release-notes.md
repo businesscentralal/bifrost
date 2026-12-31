@@ -74,6 +74,13 @@ Not yet available on Microsoft AppSource.
 
 - The unreleased Auðkenni authentication integration and its setup controls.
 
+### Fixed
+
+- A VAT return that Skatturinn refuses when it is validated now stays **Open**, with Skatturinn's text, and can be
+  corrected and validated again. Before, it became **Validated** and could be submitted. A return that was marked
+  **Validated** with such a text before the update counts as not validated: submitting it is refused until it has
+  been validated again. Submitted returns do not change.
+
 ## 28.1.2 — 31 October 2026
 
 ### Fixed
