@@ -107,9 +107,9 @@ report has no Word layout. This applies to that PDF only. The layout your compan
 You can ask for another language with a code from the page **Languages**.
 
 Printing changes nothing in Business Central. When there is nothing to print, for example a shortage list for
-an order that is not short of anything, you get a message that says so instead of an empty page. You need
-Bifröst's `BIFROST Read ori` or `BIFROST Full ori`, and a Business Central role that lets you read production
-orders and report selections and run the report.
+an order that is not short of anything, you get a message that says so instead of an empty page. You need one of
+the permission sets `BIFROST Read ori`, `BIFROST Mfg ori` or `BIFROST Full ori`, and a Business Central role that
+lets you read production orders and report selections and run the report.
 
 ## Finish the order
 
