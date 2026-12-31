@@ -32,5 +32,6 @@ the extension. If they are disabled, use **Enable HTTP Client Requests** if your
 it, or ask an administrator to enable them in **Extension Settings**. Choose **Verify** after the
 setting changes, then continue and finish.
 
-Finishing this wizard does not create a file account or a storage connection. Return to Attachments
+Bifröst Attachments sends no HTTP requests itself, so you do not need this wizard to use a storage
+connection. Finishing it does not create a file account or a storage connection. Return to Attachments
 setup to configure those and test the connection.

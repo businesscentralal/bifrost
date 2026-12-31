@@ -49,6 +49,43 @@ Selecting the sample attachment downloads its content from the storage connectio
 
 ![The downloaded sample attachment opened in the browser](/img/guides/en-us/attachments-stored-attachments-opened.png)
 
+## List the attachments of a record {#list-the-attachments-of-a-record}
+
+Your assistant can list what is attached to one record, for example a customer, a project or a sales invoice. The list only reads: it does not open the files, and no storage connection is needed. You need **Bifrost Storage** and the right to read the record and its attachments.
+
+1. Name the record. The newest attachment comes first.
+
+   :::tip[Example prompt]
+
+   “List the attachments of customer GUIDE-C1, newest first, with size and who added them.”
+
+   :::
+
+2. Read the list. For each attachment it gives the file name, the kind, the size, when it was captured and by whom, the caption, and whether its content is kept in storage.
+3. Ask for one kind if the list is long: photo, signature, document or voice note.
+
+   :::tip[Example prompt]
+
+   “Which photos are attached to customer GUIDE-C1? Show the caption and when each one was taken.”
+
+   :::
+
+4. A list holds 100 attachments unless you ask for another number, at most 1,000 at a time. Ask for the next ones if the answer says that there are more.
+
+   :::tip[Example prompt]
+
+   “Show the next attachments of customer GUIDE-C1.”
+
+   :::
+
+Kind, capture time and caption are stored only when the file is attached through Bifröst with them. An attachment added on the page in Business Central has none of them: it is in the full list, placed by the time it was added, but not in a list of one kind.
+
+:::tip[Example prompt]
+
+“Attach guide-visit.jpg from GUIDE-TEST to customer GUIDE-C1 as a photo taken today at 10:15, with the caption Front door.”
+
+:::
+
 ## Incoming document attachments
 
 1. Open the intended **Incoming Document** and add a sample attachment.

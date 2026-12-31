@@ -56,6 +56,9 @@ tímaskýrslum; sjá [Ræsa keðju út frá verkefnavinnu](/projects/usage/playb
 Bifröst Subscription Billing bætir við atburðum fyrir skjölin sem reikningskeyrsla stofnar; sjá
 [Ræsa keðju út frá reikningskeyrslu](/subscription-billing/usage/playbook-events/).
 
+Bifröst Attachments bætir við atburðum fyrir skrár sem Bifröst skrifar í geymslu og fyrir innflutning
+gagnaskipta; sjá [Ræsa keðju út frá skrá eða innflutningi](/attachments/usage/playbook-events/).
+
 Veldu atburðinn eftir því hvaða stund þú átt við:
 
 - **Bókuð skjöl.** Einn atburður fyrir hvert bókað skjal, svo að bókun sem afhendir og reikningsfærir
