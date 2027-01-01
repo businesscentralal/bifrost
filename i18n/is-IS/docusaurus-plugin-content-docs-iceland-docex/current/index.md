@@ -33,7 +33,7 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   niðurstöður prófana á því, eða opnaðu það eins og viðtakandinn sér það.
 - **Tekið á móti reikningum sem skjölum á innleið.** Sjáðu reikningana og kreditreikningana sem bíða
   þín, og sæktu hvern þeirra inn í Business Central sem skjal á innleið, með PDF-skjali og öðrum
-  viðhengjum. Skjal er aðeins sótt einu sinni. Þegar innkaupaskjalið hefur verið stofnað lætur þú
+  viðhengjum. Skjal er aðeins sótt einu sinni. Þegar innkaupaskjalið eða færslubókarlínurnar hafa verið stofnaðar lætur þú
   skjalaskiptanetið vita að skjalið hafi verið móttekið. Það er sérstakt skref hjá Advania, Unimaze og Centara.
 - **Gert innkaupaskjöl eða færslubókarlínur úr mótteknum reikningum.** Lánardrottinn finnst eftir
   kennitölu, Peppol-kóðum er varpað yfir í þína kóða, línur eru bókaðar á reikningana sem þú ákveður, og
@@ -109,10 +109,11 @@ Gott að vita um Centara:
 - Skjal er sent einu sinni. Sending sem mistekst er ekki endurtekin sjálfkrafa, og bókuðu skjali sem
   þegar hefur verið sent er hafnað.
 - Þegar innhólfið er lesið breytist ekkert, hvorki í Business Central né hjá Centara. Innhólfið sýnir
-  skjölin sem Centara hefur ekki fengið að vita af, þau elstu fyrst og mest 100 í einu: reikninga,
+  skjölin sem þú hefur ekki enn látið Centara vita að þú hafir tekið við, þau elstu fyrst og að hámarki 100 í einu: reikninga,
   kreditreikninga, pantanir, afhendingarseðla og svör. Skjal fer aðeins af listanum þegar Centara fær
   að vita að það hafi verið móttekið.
-- Svör kaupandans eru líka í innhólfinu, hvert með skjalinu sem það svarar. Svar við reikningi eða
+- Svör kaupandans eru líka í innhólfinu, með tilvísun í skjalið sem hvert þeirra svarar þegar Centara
+  gefur hana upp. Svar við reikningi eða
   kreditreikningi er vistað á bókaða skjalinu þegar afhendingarstaðan er uppfærð, ekki þegar innhólfið
   er lesið. Uppfærðu afhendingarstöðuna fyrst og láttu Centara síðan vita að svarið hafi verið móttekið.
 - Svar við pöntun birtist aðeins í innhólfinu, þar sem aðstoðarmaðurinn getur lesið það. Ekkert er

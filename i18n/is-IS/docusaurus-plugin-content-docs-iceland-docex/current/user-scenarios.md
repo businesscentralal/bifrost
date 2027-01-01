@@ -235,7 +235,7 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 - Skrefi 6 er hafnað: reikningurinn hefur þegar verið sendur; ekkert er sent
 - Skref 7 telur upp reikningana sem bíða; ekkert er stofnað
 - Skref 9 sýnir skjalið á innleið með rafræna reikninginn í viðhengi og kennitölu birgisins útfyllta, og innkaupareikning á lánardrottininn
-- Skref 10 skilar sama skjali á innleið; ekkert annað er búið til
+- Skref 10 skilar sama skjali á innleið; ekki er búið til annað skjal
 - Skref 11 staðfestir; reikningurinn birtist ekki lengur meðal reikninga sem bíða
 
 ---

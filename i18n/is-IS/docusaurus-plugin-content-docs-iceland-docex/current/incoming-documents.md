@@ -45,7 +45,7 @@ hann á sama hátt.
 | 3 | **Yfirfarðu það.** Lánardrottinn finnst eftir kennitölu, kóðum er varpað í gegnum BIS30 kóðavörpun, og upphæðin verður að stemma við þá upphæð sem birgirinn biður um að fá greidda. | | Berðu rafræna reikninginn saman við frumritið: lánardrottin, dagsetningar, línur, VSK og upphæð. |
 | 4 | **Gerðu innkaupaskjalið.** | Innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar **Bókunaraðferð skjala á innleið** hjá lánardrottninum segir svo. Línur sem eru ekki vörur fá fjárhagsreikning úr VSK fjárhagsreikn.vörpun lánardrottins: úr línunni með sama VSK%, annars úr 0% línu lánardrottinsins. Ef hvorug er til ræður **Vörpun texta á reikning**. | Það sama. |
 | 5 | **Yfirfarðu og bókaðu** innkaupaskjalið eða færslubókarlínurnar í Business Central eins og venjulega. | | |
-| 6 | **Ljúktu málinu gagnvart birgjanum.** | Láttu skjalaskiptanetið vita að þú hafir tekið við skjalinu. Það er sérstakt skref hjá Advania, Unimaze og Centara og skjalið er áfram á lista netsins þar til það er gert. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
+| 6 | **Ljúktu málinu gagnvart birgjanum.** | Láttu skjalaskiptanetið vita að þú hafir tekið við skjalinu. Það er sérstakt skref hjá Advania, Unimaze og Centara og skjalið er áfram á lista netsins yfir skjöl sem bíða þar til það er gert. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
 
 ## Á síðunum {#on-the-pages}
 
@@ -124,8 +124,8 @@ og má ekki vera lokaður.
 
 ## Svara birgjanum {#answer-the-supplier}
 
-Þegar rafræni reikningurinn kom um **Advania**, **Unimaze** eða **Centara** skaltu láta netið vita að þú
-hafir tekið við honum þegar innkaupaskjalið eða færslubókarlínurnar hafa verið stofnaðar. Það er
+Þegar innkaupaskjalið eða færslubókarlínurnar hafa verið stofnaðar skaltu láta netið vita að þú hafir
+tekið við rafræna reikningnum, ef hann kom um **Advania**, **Unimaze** eða **Centara**. Það er
 sérstakt skref og skjalið er áfram á lista netsins yfir skjöl sem bíða þar til það er gert. Skjal sem
 er enn á listanum er ekki sótt inn í annað sinn.
 
@@ -144,7 +144,7 @@ honum. Þegar þú hafnar skaltu gefa upp ástæðuna og hvað birgirinn á að 
 
 :::
 
-Þegar ekki er hægt að birta skjal í innhólfi **Centara** á listanum sýnir aðstoðarmaðurinn þér villuna.
+Ef ekki er hægt að sýna skjal úr innhólfi **Centara** á listanum sýnir aðstoðarmaðurinn þér villuna.
 Skjalið er áfram í innhólfinu þar til þú ákveður að merkja það móttekið, og aðstoðarmaðurinn getur
 geymt afrit af því fyrst.
 

@@ -33,8 +33,8 @@ with [How Bifröst works](/documentation/how-it-works/).*
   validation results, or open it as the recipient sees it.
 - **Receive invoices as incoming documents.** See the invoices and credit notes waiting for you, and bring
   each one into Business Central as an incoming document, with its PDF and other attached files. A
-  document is brought in only once. When the purchase document has been created you tell the network
-  that the document was received. It is a step of its own with Advania, Unimaze and Centara.
+  document is brought in only once. When the purchase document or the journal lines have been created you
+  tell the network that the document was received. It is a step of its own with Advania, Unimaze and Centara.
 - **Turn received invoices into purchase documents or journal lines.** The vendor is found by its
   kennitala, Peppol codes are translated into your own codes, lines are posted to the accounts you
   decide, and the total matches the amount the supplier asks to be paid. For each vendor you choose
@@ -108,10 +108,11 @@ Good to know about Centara:
 - A document is sent once. A failed send is not repeated automatically, and a posted document that has
   already been sent is refused.
 - Reading the inbox changes nothing, in Business Central or at Centara. The inbox lists the documents
-  that Centara has not been told about, the oldest first and at most 100 at a time: invoices, credit
-  notes, orders, despatch advices and answers. A document leaves the list only when Centara is told
+  that you have not yet told Centara you received, the oldest first and at most 100 at a time: invoices,
+  credit notes, orders, despatch advices and answers. A document leaves the list only when Centara is told
   that it was received.
-- The buyer's answers are in the inbox too, each with the document it answers. An answer to an invoice
+- The buyer's answers are in the inbox too, with a reference to the document each one answers when
+  Centara gives it. An answer to an invoice
   or a credit memo is stored on the posted document when the delivery status is updated, not when the
   inbox is read. Update the delivery status first, and then tell Centara that the answer was received.
 - An answer to an order is only listed in the inbox, where your assistant can read it. Nothing is
