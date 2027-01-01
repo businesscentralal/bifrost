@@ -40,10 +40,10 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 |---|---|---|---|
 | 1 | **Bring the document in.** An incoming document is created with the file attached. | The e-invoice is brought in with its XML and PDF. A document is brought in only once. | The file is added as a new incoming document, for example from an e-mail or a scan. |
 | 2 | **Make an e-invoice of it.** | Not needed: the XML is the e-invoice. | The assistant reads the invoice and renders it as a Peppol BIS 3.0 e-invoice. The XML is added to the same incoming document and becomes its main file; the original file stays attached. |
-| 3 | **Check it.** The vendor is found by kennitala, codes are translated through the BIS30 Code Map, and the total must match the amount the supplier asks to be paid. | | Compare the e-invoice with the original: vendor, dates, lines, VAT and total. |
+| 3 | **Check it.** The vendor is found by kennitala, codes are translated through the BIS30 Code Map, and the total must match the total of the e-invoice including VAT. | | Compare the e-invoice with the original: vendor, dates, lines, VAT and total. |
 | 4 | **Create the purchase document.** | A purchase invoice or credit memo, or general journal lines when the vendor's **Incoming Doc. Posting Mode** says so. Lines that are not items get their G/L account from the Vendor VAT G/L Account Map: the line with the same VAT %, or else the vendor's 0% line. Without either, **Text-to-Account Mapping** decides. | The same. |
 | 5 | **Review and post** the purchase document or journal lines in Business Central as usual. | | |
-| 6 | **Close the loop with the supplier.** | Tell the network that you received the document. It is a step of its own with Advania, Unimaze and Centara, and the document stays on the network's list of waiting documents until it is done. With InExchange you take the document off the list in the same way, but InExchange itself is not told. Through Unimaze and InExchange you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
+| 6 | **Close the loop with the supplier.** | Tell the network that you received the document. It is a step of its own with Advania, Unimaze and Centara, and the document stays on the network's list of waiting documents until it is done. With InExchange you take the document off the list in the same way, but InExchange itself is not told. Through Unimaze, Centara and InExchange you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
 
 ## On the pages {#on-the-pages}
 
@@ -104,7 +104,7 @@ blocked.
 5. For expense lines, open **VAT G/L Account Map** and add one line per VAT % the supplier uses. Pick
    the G/L account. **VAT %** fills in from the vendor and the account.
 6. Create the purchase document from the incoming document, yourself or by asking your assistant. The
-   total must match the amount the supplier asks to be paid, and each line's VAT must match the
+   total must match the total of the e-invoice including VAT, and each line's VAT must match the
    account. If it does not, Business Central refuses the document. Correct the map or the e-invoice and
    create it again.
 
@@ -131,8 +131,10 @@ still on the list is not brought in a second time.
 
 :::
 
-Through **Unimaze** and **InExchange** you can also tell the supplier that the invoice has been paid, or
-reject it. When you reject, give the reason and what the supplier should do.
+Through **Unimaze**, **Centara** and **InExchange** you can also tell the supplier that the invoice has been paid, or
+reject it. When you reject, give the reason and what the supplier should do. The table in
+[Answer the supplier](./usage/receive-with-playbook.md#answer-the-supplier) shows which answers each
+network carries.
 
 :::tip[Example prompt]
 
@@ -306,7 +308,7 @@ despatch advices, and statements and remittance advices. A purchase order can be
 
 ## Good to know
 
-- Business Central refuses a document whose total does not match the amount to pay, or whose lines land on
+- Business Central refuses a document whose total does not match the total of the e-invoice including VAT, or whose lines land on
   an account with a different VAT. Fix the map or the e-invoice and process the document again.
 - An incoming document keeps all its files. The original PDF, scan or photo stays on it after the e-invoice
   is added, so you can always see what the supplier sent.

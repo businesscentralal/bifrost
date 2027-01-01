@@ -37,7 +37,7 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   skjalaskiptanetið vita að skjalið hafi verið móttekið. Það er sérstakt skref hjá Advania, Unimaze og Centara.
 - **Gert innkaupaskjöl eða færslubókarlínur úr mótteknum reikningum.** Lánardrottinn finnst eftir
   kennitölu, Peppol-kóðum er varpað yfir í þína kóða, línur eru bókaðar á reikningana sem þú ákveður, og
-  upphæðin stemmir við þá upphæð sem birgirinn biður um að fá greidda. Fyrir hvern lánardrottin velur þú
+  upphæðin stemmir við heildarupphæð rafræna reikningsins með VSK. Fyrir hvern lánardrottin velur þú
   á milli innkaupareiknings og færslubókarlína.
 - **Tekið inn reikninga á pappír, í PDF og á mynd.** Reikningur sem berst sem PDF-skjal, skönnun eða
   ljósmynd fer inn í Business Central sem skjal á innleið. Aðstoðarmaðurinn les hann og breytir honum í rafrænan
@@ -47,8 +47,8 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
 - **Búið til XML fyrir rafræna reikninga.** Búðu til Peppol BIS 3.0 XML (UBL) fyrir reikninga,
   kreditreikninga, pantanir, afhendingarseðla og yfirlit, og geymdu það sem viðhengi við skjal eða sem skjal
   á innleið.
-- **Svarað birgjanum.** Láttu birgi vita í gegnum Unimaze eða InExchange að reikningur hafi verið greiddur, eða hafnaðu
-  honum með ástæðu og því sem birgirinn á að gera.
+- **Svarað birgjanum.** Láttu birgi vita í gegnum Unimaze, Centara eða InExchange að reikningur hafi verið greiddur, eða
+  hafnaðu honum með ástæðu og því sem birgirinn á að gera.
 - **Svarað reikningi eða pöntun** með reikningssvari (Invoice Response) eða pöntunarsvari (Order
   Response) á Peppol BIS 3 sniði. Viðtakandinn þarf að hafa virkjað móttöku svara, og svari á öðrum
   staðli er hafnað áður en nokkuð er sent.
@@ -141,8 +141,9 @@ Gott að vita um Centara:
   gefur hana upp. Svar við reikningi eða
   kreditreikningi er vistað á bókaða skjalinu þegar afhendingarstaðan er uppfærð, ekki þegar innhólfið
   er lesið. Uppfærðu afhendingarstöðuna fyrst og láttu Centara síðan vita að svarið hafi verið móttekið.
-- Svar við pöntun birtist aðeins í innhólfinu, þar sem aðstoðarmaðurinn getur lesið það. Ekkert er
-  vistað í Business Central, því þar er ekkert skjal til að sýna svarið á.
+- Svar við pöntun birtist í innhólfinu, þar sem aðstoðarmaðurinn getur lesið það. Það er ekki vistað
+  á innkaupa- eða söluskjali. Þegar beðið er um það getur skrefið sem sækir svarið geymt skrána sem
+  skjal á innleið; það stofnar ekki pöntun eða breytir henni.
 - Greint er frá skjali í innhólfinu sem ekki er hægt að birta á listanum, ásamt ástæðunni, í hvert sinn
   sem innhólfið er lesið, þar til þú ákveður að merkja það móttekið.
 - Centara á ekkert PDF af svari.
