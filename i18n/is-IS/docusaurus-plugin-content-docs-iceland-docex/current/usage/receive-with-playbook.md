@@ -124,8 +124,9 @@ svarið heldur keyrslan áfram með heimildum þess sem svaraði.
 
 **Það sem er eftir handa manneskju.** Að yfirfara og bóka innkaupaskjölin og lagfæra skjölin sem
 enduðu með villu. Slíkt skjal er áfram skjal á innleið þar til manneskja hefur lagfært það. Eftir
-lagfæringuna svarar þú keyrslunni sem bíður, eða hafnar henni og stofnar innkaupaskjalið sjálf(ur) úr
-skjalinu á innleið; næsta keyrsla lætur þá netið vita.
+lagfæringuna svarar þú keyrslunni sem bíður; hún stofnar þá skjalið og lætur netið vita. Þú getur líka
+hafnað henni og stofnað innkaupaskjalið sjálf(ur) úr skjalinu á innleið; næsta keyrsla lætur þá netið
+vita.
 
 **Það sem getur farið úrskeiðis.**
 
@@ -181,8 +182,8 @@ Heildarupphæð sem stemmir ekki fer alltaf til manneskju, án tillögu.
 
 Lagfæringarnar eru vistaðar og afgangur keyrslunnar unninn með heimildum þess sem svarar. Gefðu þeim
 sem svara heimild að töflunum sem lagfæringarnar skrifa í, til að stofna innkaupaskjölin eða
-færslubókarlínurnar og til að nota mállíkanið. Skráðu reitina sem lagfæringarnar skrifa í
-breytingaskrána, svo að hægt sé að rekja hverja breytingu; sjá
+færslubókarlínurnar og til að nota mállíkanið. Láttu breytingaskrána ná til
+reitanna sem lagfæringarnar breyta, svo að hægt sé að rekja hverja breytingu; sjá
 [Breytingaskrárverndin](/documentation/end-customers/data-access/#the-changelog-write-guard).
 
 ## 2. Svara birgjanum {#answer-the-supplier}

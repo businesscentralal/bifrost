@@ -127,8 +127,9 @@ lines, and the status of the document at the network. Nothing is posted.
 
 **What is left for a person.** To review and post the purchase documents, and to correct the documents
 that ended with an error. Such a document stays as an incoming document until a person has corrected
-it. After the correction, answer the run that waits, or reject it and create the purchase document from
-the incoming document yourself; the next run then tells the network.
+it. After the correction, answer the run that waits; it then creates the document and tells the
+network. Or reject it and create the purchase document from the incoming document yourself; the next
+run then tells the network.
 
 **What can go wrong.**
 
