@@ -22,7 +22,7 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Editable List** | On a **Wait for Confirmation** step: the path to a list from an earlier step that the reader may change while the run waits. The column is hidden until you add it with **Personalize**. See [Let the reader change lines](#change-lines). |
 | **Line Key** | The property that identifies a line in **Editable List**. The column is hidden until you add it. |
 | **Editable Properties** | The properties that may be changed in **Editable List**, separated by commas. The column is hidden until you add it. |
-| **Editable File** | The path to a file in temporary storage that has the list, for example `@20.stagingId`. **Editable List** is then the name of the list in the file. Blank when the list is in the workspace. See [Let the reader take lines out of a file](#remove-lines). The column is hidden until you add it. |
+| **Editable File** | The workspace path to the file that an earlier step prepared in temporary storage and that has the list, written in the same way as in **Confirmation Files**. **Editable List** is then the name of the list in the file. Blank when the list is in the workspace. See [Let the reader take lines out of a file](#remove-lines). The column is hidden until you add it. |
 | **Lines May Be Removed** | The reader may take lines out of the list before confirming. The column is hidden until you add it. |
 | **Shown Properties** | The properties the reader sees but cannot change, separated by commas, in the order they are shown. The column is hidden until you add it. |
 | **Total Property** | A number property that is added up over the lines that are left. The column is hidden until you add it. |
@@ -261,8 +261,8 @@ A confirmation step can also show the lines of a file that an earlier step made,
 of them out. A payment file is the usual example: the reader removes the payments that should not be sent and
 confirms the rest.
 
-1. In **Editable File**, write the path to the file, for example `@20.stagingId`. The file is kept with the run
-   and need not be in **Confirmation Files** too.
+1. In **Editable File**, write the workspace path to the file that the earlier step prepared. The file is kept
+   with the run and need not be in **Confirmation Files** too.
 2. In **Editable List**, write the name of the list in the file, such as `rows`. Leave it blank when the file
    itself is the list.
 3. In **Line Key**, write the name of the property that identifies a line. In a payment file from Bifröst

@@ -22,7 +22,7 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Breytanlegur listi** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: slóðin að lista úr fyrra skrefi sem lesandinn má breyta meðan keyrslan bíður. Dálkurinn er falinn þar til þú bætir honum við með **Sérsníða**. Sjá [Leyfa lesandanum að breyta línum](#change-lines). |
 | **Lykill línu** | Eigindin sem auðkennir línu í **Breytanlegur listi**. Dálkurinn er falinn þar til þú bætir honum við. |
 | **Breytanlegar eigindir** | Eigindirnar sem má breyta í **Breytanlegur listi**, aðskildar með kommum. Dálkurinn er falinn þar til þú bætir honum við. |
-| **Breytanleg skrá** | Slóðin að skrá í tímabundinni geymslu sem geymir listann, til dæmis `@20.stagingId`. **Breytanlegur listi** er þá heiti listans í skránni. Autt þegar listinn er í vinnusvæðinu. Sjá [Leyfa lesandanum að taka línur úr skrá](#remove-lines). Dálkurinn er falinn þar til þú bætir honum við. |
+| **Breytanleg skrá** | Slóðin í vinnusvæðinu að skránni sem fyrra skref útbjó í tímabundinni geymslu og geymir listann, skrifuð á sama hátt og í **Skrár til staðfestingar**. **Breytanlegur listi** er þá heiti listans í skránni. Autt þegar listinn er í vinnusvæðinu. Sjá [Leyfa lesandanum að taka línur úr skrá](#remove-lines). Dálkurinn er falinn þar til þú bætir honum við. |
 | **Fjarlægja má línur** | Lesandinn má taka línur úr listanum áður en hann staðfestir. Dálkurinn er falinn þar til þú bætir honum við. |
 | **Sýndar eigindir** | Eigindirnar sem lesandinn sér en getur ekki breytt, aðskildar með kommum, í þeirri röð sem þær birtast. Dálkurinn er falinn þar til þú bætir honum við. |
 | **Samtölueigind** | Tölueigind sem er lögð saman yfir línurnar sem eftir eru. Dálkurinn er falinn þar til þú bætir honum við. |
@@ -263,8 +263,8 @@ orð á borð við password, secret, credential eða apikey, því gildi hennar 
 Staðfestingarskref getur líka sýnt línurnar í skrá sem fyrra skref bjó til og leyft lesandanum að taka sumar þeirra
 út. Greiðsluskrá er algengasta dæmið: lesandinn fjarlægir þær greiðslur sem á ekki að senda og staðfestir hinar.
 
-1. Skrifaðu í **Breytanleg skrá** slóðina að skránni, til dæmis `@20.stagingId`. Skráin er geymd með keyrslunni og
-   þarf ekki líka að vera í **Skrár til staðfestingar**.
+1. Skrifaðu í **Breytanleg skrá** slóðina í vinnusvæðinu að skránni sem fyrra skrefið útbjó. Skráin er geymd með
+   keyrslunni og þarf ekki líka að vera í **Skrár til staðfestingar**.
 2. Skrifaðu í **Breytanlegur listi** heiti listans í skránni, til dæmis `rows`. Hafðu reitinn auðan þegar skráin er
    sjálf listinn.
 3. Skrifaðu í **Lykill línu** heiti eigindarinnar sem auðkennir línu. Í greiðsluskrá úr Bifröst Iceland Treasury er
