@@ -169,8 +169,8 @@ always text. To use it as data, add a **Parse XML** mapping that reads `@_row.` 
 | **Import Stylesheet** | Reads the stylesheet from a file in UTF-8. A stylesheet that is already on the row is replaced. |
 | **Export Stylesheet** | Saves the stylesheet of the row as a file. |
 
-- Use either a stylesheet on the row or a path in **Argument 1**, not both. **Verify** reports a row that has both.
-  Remove one of them.
+- Use either a stylesheet on the row or a path in **Argument 1**, not both. **Verify** reports a row that has both,
+  and the run stops. Remove one of them.
 - The XML, and a stylesheet from an earlier step, can be the identifier of a file in temporary storage, XML text or base64. The bytes must be UTF-8.
 - **Transform XML** reads a file in temporary storage and does not remove it, so a repeating step can use it for every
   row. Only the user who

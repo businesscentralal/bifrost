@@ -234,11 +234,13 @@ má breyta: skrifaðu annað sem lesandinn þarf að vita, til dæmis heildarupp
 
 Veldu **Í lagi** til að vista breytingarnar; keyrslan bíður áfram. **Staðfesta** opnar sömu línur aftur: veldu
 **Í lagi** til að vista síðustu breytingar og staðfesta keyrsluna, eða **Hætta við** til að láta hana bíða áfram.
+Ef annar notandi breytir línunum meðan þú ert með síðuna opna opnast hún aftur með nýjustu línunum og þínum breytingum
+ofan á og nefnir gildin sem þið breyttuð bæði: yfirfarðu línurnar og veldu aftur **Í lagi**.
 
 Notandinn sem ræsti keyrsluna getur breytt línunum, líka með aðstoðarmanni. Á síðunni getur notandi með
 heimildasamstæðuna **Bifröst staðfesta tilbúnar keyrslur** einnig breytt þeim. Hver breyting gefur listanum
-nýja útgáfu. Ef annar hefur breytt línunum eftir að þú last þær er breytingu þinni eða staðfestingu hafnað
-og keyrslan bíður enn: lestu línurnar fyrst aftur.
+nýja útgáfu. Ef annar hefur breytt línunum eftir að þær voru lesnar er breytingu með aðstoðarmanni, eða
+staðfestingu án þinna eigin breytinga, hafnað og keyrslan bíður enn: lestu línurnar fyrst aftur.
 
 Atburðaskrá skrefa geymir upphaflegu línurnar og hverja breytingu: gamla gildið, nýja gildið, notandann og
 tímann. Í **Lykill línu** og **Breytanlegar eigindir** er ekki hægt að tilgreina eigind með heiti sem inniheldur
