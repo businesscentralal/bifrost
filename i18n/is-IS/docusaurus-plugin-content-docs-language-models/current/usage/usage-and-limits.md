@@ -39,7 +39,7 @@ Kostnaður er áætlun út frá verði á mállíkanaspjaldinu, í notkunargjald
 
 ## Lesa notkunarskrána {#read-the-usage-log}
 
-1. Opnaðu mállíkanaspjald og veldu **Notkunarskrá** til að sjá köll þess. Til að skoða sögu fyrirtækisins skaltu opna [síðuna **Bifröst**](/help/foundation/bifrost/) og velja **Forrit** og síðan **Notkunarskrá mállíkana**. Notkunarsíðurnar finnast ekki í leitinni og á síðunni **Bifröst** birtist hver þessara aðgerða aðeins þeim notendum sem geta notað síðuna sem hún opnar.
+1. Opnaðu mállíkanaspjald og veldu **Notkunarskrá** til að sjá köll þess. Til að skoða sögu fyrirtækisins skaltu opna [síðuna **Bifröst**](/help/foundation/bifrost/) og velja **Ferill** og síðan **Notkunarskrá mállíkana**. Notkunarsíðurnar finnast ekki í leitinni og á síðunni **Bifröst** birtist hver þessara aðgerða aðeins þeim notendum sem geta notað síðuna sem hún opnar.
 2. Síaðu eftir dagsetningu, mállíkani, notanda eða uppruna kalls. Athugaðu hvort kallið tókst og skoðaðu villuupplýsingar áður en þú túlkar fjölda tákna.
 
    :::tip[Dæmi um fyrirmæli]

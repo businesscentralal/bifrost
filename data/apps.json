@@ -62,7 +62,7 @@
         {
           "value": {
             "en": "Connection Prompt (Environment Name, Company Id and Entra Tenant Id)",
-            "is": "Biðja um Tengingu (Heiti umhverfis, Kenni fyrirtækis og Entra leigjandakenni)"
+            "is": "Tengingartexti (Heiti umhverfis, Kenni fyrirtækis og Entra leigjandakenni)"
           },
           "whose": {
             "en": "The customer's selected Business Central environment and company",
@@ -74,7 +74,7 @@
           },
           "askFor": {
             "en": "The Connection Prompt from the Environment section of Bifrost Setup for each company the user should work in. Copy the generated text rather than inventing identifiers.",
-            "is": "Textann Biðja um Tengingu úr hlutanum Umhverfi á Uppsetningu Bifröst fyrir hvert fyrirtæki sem notandinn á að vinna í. Afritaðu tilbúna textann í stað þess að búa til kennin."
+            "is": "Tengingartextann úr hlutanum Umhverfi á Uppsetningu Bifröst fyrir hvert fyrirtæki sem notandinn á að vinna í. Afritaðu tilbúna textann í stað þess að búa til kennin."
           },
           "issuerUrl": "https://docs.bifrost.origo.is/en-us/help/foundation/bifrost-setup/"
         }

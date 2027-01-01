@@ -8,7 +8,7 @@ sidebar_position: 8
 launafulltrúa sem undirbýr sérstök skil á bifreiðahlunnindum. Síðan er ekki notuð fyrir árlegan launamiða, sem sækir
 upplýsingar um bifreiðar í launafærslur.
 
-Opnaðu hana á [síðunni **Bifröst**](/help/foundation/bifrost/): veldu **Uppsetning** í valmyndastikunni og
+Opnaðu hana á [síðunni **Bifröst**](/help/foundation/bifrost/): veldu **Fletta** í valmyndastikunni og
 síðan **Bifreiðagögn**. Síðan finnst ekki í leitinni. Skráðu eina línu fyrir hverja bifreið og
 starfsmann á tekjuári. Skil bifreiðahlunninda eru byggð með vinnuferli Bifröst-aðstoðarmannsins, ekki á síðunni **Gagnaskil**, sem er
 skrifvarin. Opnaðu **Gagnaskil** á eftir til að yfirfara niðurstöðuna.

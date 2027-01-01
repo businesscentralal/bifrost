@@ -41,7 +41,7 @@ Engin tilkynning er um vantandi auðkenni: auðkenni sem hefur ekki verið skrá
 | **Mánaðarlegur skilaboðakvóti fyrirtækis** | Hámarksfjöldi gjaldskyldra skilaboða sem fyrirtækið má nota í almanaksmánuði, á hvorri leyfistegundinni sem er. `0` þýðir engin takmörk. Gildir ekki í sandkassa. Þegar kvótanum er náð er köllum hafnað til næsta mánaðar. Í áskrift telur hann ekki forritsskráningarskilaboð. Talið út frá Bifröst-skilaboðum mánaðarins, svo geymdu Bifröst-skilaboð í minnst 31 dag í varðveislustefnunni. Sjá [Hvernig mánaðarlegu kvótarnir eru taldir](/licensing/license-types/#how-monthly-quotas-are-counted). Aðeins notendur með BIFROST Full ori eða SUPER geta breytt Mánaðarlegum skilaboðakvóta fyrirtækis á uppsetningarspjaldi Bifröst. Leyfisstjóri án þessara uppsetningarheimilda getur skoðað kvótann en ekki breytt honum, heldur ekki í breytingaham. Tilraun til að þvinga vistun er hafnað og vistaður kvóti helst óbreyttur. |
 | **Upphafskvóti skilaboða notanda** | Undir *Sýna meira*. Mánaðarlegi skilaboðakvótinn sem hver ný notandauppsetning Bifröst fær. `0` þýðir engin takmörk. Breyting á gildinu breytir ekki núverandi notendum. |
 
-Flipinn **Umhverfi** (aðeins í skýinu) sýnir **Heiti umhverfis**, **Kenni fyrirtækis**, **Entra leigjandakenni**, **Vefslóð verkefna-API** og **Vefslóð biðraðar-API** þessa fyrirtækis ásamt **Biðja um Tengingu**, texta sem þú getur límt inn í gervigreindaraðstoðarmann til að tengja hann við þetta umhverfi.
+Flipinn **Umhverfi** (aðeins í skýinu) sýnir **Heiti umhverfis**, **Kenni fyrirtækis**, **Entra leigjandakenni**, **Vefslóð verkefna-API** og **Vefslóð biðraðar-API** þessa fyrirtækis ásamt **Tengingartexta**, texta sem þú getur límt inn í gervigreindaraðstoðarmann til að tengja hann við þetta umhverfi.
 
 Undir **Tiltækar skilaboðategundir** er bent á aðgerðina **Skilaboðagerðir**, sem opnar [Bifröst-skilaboðagerðir](/help/foundation/bifrost-message-types/). Þar sérðu hvað er virkt fyrir þig og hvers vegna. [Leyfisspjaldið](/help/foundation/license-fact-box/) birtist leyfisstjórum.
 
@@ -146,15 +146,17 @@ Afritaðu þessi skilaboð og sendu þau til þeirra sem aðstoða við uppsetni
 
 ```text
 Við viljum fyrst setja Bifröst Foundation upp í Business Central-sandkassa.
-Kerfisstjóri Business Central: settu Foundation upp, ljúktu uppsetningarleiðsögninni fyrir fyrirtækið og úthlutaðu nauðsynlegum notendaheimildum.
+Kerfisstjóri Business Central með SUPER: settu Foundation upp og ljúktu uppsetningarleiðsögninni fyrir fyrirtækið. Úthlutaðu kerfisstjóra Bifröst heimildasamstæðunni BIFROST Full ori og hverjum notanda sem kallar í Bifröst heimildasamstæðunni BIFROST API ori. Hver notandi þarf líka sínar venjulegu heimildir fyrir gögnin sem hann vinnur með.
 Entra-kerfisstjóri: farðu yfir heimildirnar sem óskað er eftir með Opna heimildasíðu og samþykktu þær fyrir stofnunina okkar.
-Kerfisstjóri Business Central: láttu hvern notanda fá slóð MCP-þjónsins, textann Biðja um Tengingu fyrir rétt fyrirtæki og tengil á uppsetningarleiðbeiningar notenda.
-Hver notandi: tengdu aðstoðarmanninn þinn og skráðu þig inn sem þú sjálf(ur). Spurðu „Hver er ég í Business Central?“ og athugaðu notanda, umhverfi og fyrirtæki áður en þú heldur áfram.
+Kerfisstjóri Business Central: láttu hvern notanda fá slóð MCP-þjónsins, Tengingartextann fyrir rétt fyrirtæki og tengil á uppsetningarleiðbeiningar notenda.
+Hver notandi með BIFROST API ori: tengdu aðstoðarmanninn þinn og skráðu þig inn sem þú sjálf(ur). Spurðu „Hver er ég í Business Central?“ og athugaðu notanda, umhverfi og fyrirtæki áður en þú heldur áfram.
 Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál með tölvupósti eða í spjalli.
 Ef uppsetningargildi vantar eða er óljóst skaltu spyrja ráðgjafann þinn.
 ```
 
-Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central með **Leyndarmál** og **Skrá...**. Aldrei senda leyndarmál með tölvupósti eða í spjalli. Ekki bæta lykilorðum, lyklum eða access token við slóðina eða tengitextann. Sjá [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/).
+`SUPER` nær yfir öll skref kerfisstjórans. Án þess þarf hann `D365 EXTENSION MGT` til að setja forritið upp, `SECURITY` til að úthluta heimildum, og fyrir uppsetningarleiðsögnina `BIFROST Full ori` og skrifheimild á töfluna NAV App Setting. Sjá [Uppsetningu](/setup/) og [Heimildasamstæður og hlið](/documentation/end-customers/permissions/).
+
+Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central með **Leyndarmál** og **Skrá...**. Aldrei senda leyndarmál með tölvupósti eða í spjalli. Ekki bæta lykilorðum, lyklum eða access token við slóðina eða Tengingartextann. Sjá [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/).
 
 ## Prófaðu þetta
 

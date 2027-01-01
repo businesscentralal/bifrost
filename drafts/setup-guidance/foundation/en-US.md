@@ -26,10 +26,10 @@ Every proposed cell in the following table is **CONFIRMED**.
 ```text
 CONFIRMED — proposed kick-off message
 We want to set up Bifröst Foundation in a Business Central sandbox first.
-Business Central administrator: install Foundation, finish the Setup Wizard for the company and assign the users the permissions they need.
+Business Central administrator with SUPER: install Foundation and finish the Setup Wizard for the company. Assign BIFROST Full ori to the Bifröst administrator and BIFROST API ori to each user who calls Bifröst. Each user also needs their ordinary permissions for the data they work with.
 Entra administrator: review the consent requested through Open Authorization Page and approve it for our organisation.
 Business Central administrator: give each user the MCP server address, the Connection Prompt for the intended company and the link to the user setup guide.
-Each user: connect your assistant and sign in as yourself. Ask “Who am I in Business Central?” and check the user, environment and company before continuing.
+Each user with BIFROST API ori: connect your assistant and sign in as yourself. Ask “Who am I in Business Central?” and check the user, environment and company before continuing.
 The customer enters any required secret on the Business Central page. Never send secrets by email or chat.
 If a setup value is missing or unclear, ask your consultant.
 ```

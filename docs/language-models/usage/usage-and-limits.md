@@ -39,7 +39,7 @@ Cost is an estimate from the prices on the language model card, in the model's u
 
 ## Read the usage log
 
-1. Open a language model card and choose **Usage log** to see its calls. To review the company history, open the [**Bifröst** page](/help/foundation/bifrost/) and choose **Apps** and then **LLM Usage Log**. The usage pages are not found in search, and the **Bifröst** page shows each of these actions only to users who can use its page.
+1. Open a language model card and choose **Usage log** to see its calls. To review the company history, open the [**Bifröst** page](/help/foundation/bifrost/) and choose **History** and then **LLM Usage Log**. The usage pages are not found in search, and the **Bifröst** page shows each of these actions only to users who can use its page.
 2. Filter by date, language model, user or invocation source. Check **Success** and the error information before interpreting token counts.
 
    :::tip[Example prompt]

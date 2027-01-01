@@ -73,7 +73,7 @@ export const companyStepsIs: Step[] = [
     frames: [
       {title: 'Athugaðu uppsetninguna', body: <>Uppsetning Bifröst opnast án uppsetningartilkynningar, og hver sem kallar hefur heimildirnar úr skrefi 2, með aðeins þau bókunarhlið sem hann þarf.</>},
       {title: 'Tengdu þig fyrst', body: <>Farðu í gegnum <b>Hver notandi</b> hér fyrir neðan sem fyrsti notandinn, og spurðu <i>„Hver er ég í Business Central?“</i>. Kallið birtist á síðunni <b>Bifröst skilaboð</b>, með þig sem þann sem kallar. Svo <Link to="/try-it-out/">prófaðu eitthvað raunverulegt</Link>, frá einfaldri spurningu til breytingar sem þú forskoðar fyrst.</>},
-      {title: 'Bjóddu notendunum', body: <>Sendu hverjum notanda hvaða aðstoðarmann fyrirtækið notar og <b>slóð MCP-þjónsins</b>; tengilinn á þessa síðu; <b>Biðja um Tengingu</b> úr Uppsetningu Bifröst (<i>Umhverfi</i>-hlutanum) fyrir hvert fyrirtæki sem hann vinnur í, þar sem notendur með aðeins <code>BIFROST API ori</code> geta ekki opnað Uppsetningu Bifröst; og <Link to="/documentation/end-customers/users/">Notaðu Bifröst</Link>.</>},
+      {title: 'Bjóddu notendunum', body: <>Sendu hverjum notanda hvaða aðstoðarmann fyrirtækið notar og <b>slóð MCP-þjónsins</b>; tengilinn á þessa síðu; <b>Tengingartextann</b> úr Uppsetningu Bifröst (<i>Umhverfi</i>-hlutanum) fyrir hvert fyrirtæki sem hann vinnur í, þar sem notendur með aðeins <code>BIFROST API ori</code> geta ekki opnað Uppsetningu Bifröst; og <Link to="/documentation/end-customers/users/">Notaðu Bifröst</Link>.</>},
       {title: 'Byrjaðu smátt', body: <>Bjóddu fáeinum notendum fyrst, aðeins með <code>BIFROST API ori</code>, svo aðstoðarmaðurinn geti svarað og undirbúið en ekki bókað. Skoðaðu <b>Bifröst skilaboð</b> eftir viku, gefðu svo bókunarhlið þeim fáu sem eiga að bóka, og bjóddu hinum. Héðan í frá: <Link to="/documentation/end-customers/administrators/">Fyrir kerfisstjóra</Link>.</>},
     ],
   },
@@ -133,7 +133,7 @@ export const pickFramesIs = (name: string, usesUrl: boolean): Frame[] => [
 ];
 
 export const firstQuestionFramesIs: Frame[] = [
-  {title: 'Segðu aðstoðarmanninum hvar hann á að vinna', body: <>Límdu inn <b>Biðja um Tengingu</b> sem kerfisstjórinn sendi þér, svo aðstoðarmaðurinn viti umhverfi og fyrirtæki. Ef þú getur opnað Uppsetningu Bifröst, afritaðu það úr <i>Umhverfi</i>-hlutanum. Hvert fyrirtæki hefur sína eigin; til að skipta, límdu hina inn, eða biddu aðstoðarmanninn að telja upp fyrirtækin þín.</>},
+  {title: 'Segðu aðstoðarmanninum hvar hann á að vinna', body: <>Límdu inn <b>Tengingartextann</b> sem kerfisstjórinn sendi þér, svo aðstoðarmaðurinn viti umhverfi og fyrirtæki. Ef þú getur opnað Uppsetningu Bifröst, afritaðu hann úr <i>Umhverfi</i>-hlutanum. Hvert fyrirtæki hefur sinn eigin tengingartexta; til að skipta, límdu hinn inn, eða biddu aðstoðarmanninn að telja upp fyrirtækin þín.</>},
   {title: 'Spurðu hver þú ert', img: s('claude-answer-whoami.png'), alt: 'Svarið við „Hver er ég í Business Central?“ í Claude', body: <>Spurðu <i>„Hver er ég í Business Central?“</i>. Í fyrsta sinn spyr aðstoðarmaðurinn áður en hann notar Bifröst-verkfæri: veldu <b>Allow once</b>. Svarið á að nefna þinn eigin notanda og fyrirtækið sem þú áttir við. Ef þetta er raunumhverfið, farðu varlega með allt sem breytir gögnum.</>},
   {title: 'Ef svarið er ekki rétt', body: <ul style={{margin: 0, paddingLeft: 18}}>
     <li><b>Rangt fyrirtæki:</b> biddu aðstoðarmanninn að skipta um fyrirtæki.</li>

@@ -8,7 +8,7 @@ sidebar_position: 8
 for the payroll accountant who prepares the separate car benefits statement (bifreiðahlunnindi). It is not used by
 the annual wage statement, which takes its vehicle details from the payroll entries.
 
-Open it on the [**Bifröst** page](/help/foundation/bifrost/): choose **Setup** in the menu bar and then
+Open it on the [**Bifröst** page](/help/foundation/bifrost/): choose **Navigate** in the menu bar and then
 **Car Benefit Data**. The page is not found in search. Enter one row per car and employee for
 a tax year. The car benefits statement is built through the Bifröst assistant workflow, not on the **Gagnaskil** page, which is
 read-only. Open **Gagnaskil** afterwards to review the result.

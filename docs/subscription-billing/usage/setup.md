@@ -17,7 +17,7 @@ In **Subscription Contract Setup**, set at least one of the subscription, custom
 
 ## Run the assisted setup
 
-1. Open **Assisted Setup** and choose **Set up Bifrost Subscription Billing**. You can also start it on the **Bifröst** page: choose **Setup** in the menu bar, then **Set up Subscription Billing**. The same action is under **Related**.
+1. Open **Assisted Setup** and choose **Set up Bifrost Subscription Billing**. You can also start it on the **Bifröst** page: choose **Setup** in the menu bar, then **Subscription Billing Setup**. The same action is under **Related**.
 2. On the welcome step, choose **Show operations** to inspect the available operations. Opening this list does not create a contract or run billing. Return to the wizard when finished.
 3. Choose **Next** and review access. Users need their Foundation permissions and `BIFROST SubBil ori`. This grants access to the operations within the user’s existing access to business data.
 
