@@ -36,7 +36,7 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Næsta skref (árangur)** | Skrefið sem haldið er áfram í þegar skrefið tekst. `0` lýkur keðjunni. Óvirkt eða sleppt skref heldur líka áfram hingað. |
 | **Næsta skref (misbrestur)** | Skrefið sem haldið er áfram í þegar skrefið mistekst. `0` lýkur keðjunni. |
 | **Stöðva við villu hlutar** | Stöðvar keðjuna þegar einn hlutur í ítrun mistekst, í stað þess að halda áfram með hina hlutina. |
-| **Hætta við fyrsta árangur** | Fyrir endurtekið athugunarskref (**Check**) sem sendir skeyti: fyrsti hluturinn sem heppnast lýkur skrefinu og ekki er kallað fyrir hlutina á eftir honum. Ef færsla finnst ekki, eða árangursskilyrði er ekki uppfyllt, er næsti hlutur reyndur; allar aðrar villur láta skrefið mistakast. Síðari skref lesa hlutinn sem heppnaðist með `@<step>.first.item` og `@<step>.first.response`. |
+| **Hætta við fyrsta árangur** | Fyrir endurtekið skref af tegundinni **Athugun** sem sendir skeyti: fyrsti hluturinn sem heppnast lýkur skrefinu og ekki er kallað fyrir hlutina á eftir honum. Ef færsla finnst ekki, eða árangursskilyrði er ekki uppfyllt, er næsti hlutur reyndur; allar aðrar villur láta skrefið mistakast. Síðari skref lesa hlutinn sem heppnaðist með `@<step>.first.item` og `@<step>.first.response`. |
 | **Bóka eftir skref** | Vistar skrefið strax þegar virkt (sjálfgefið). Slökktu aðeins til að hópa samhæf skref; sjá [Vista samhæf skref saman](#commit-after-step). |
 | **Reyna þar til lokið** | Reynir skrefið aftur þar til **Lokið**-skilyrði þess eru sönn. Sjá [Reyna aftur þar til lokið er](#try-again-until-done). |
 | **Reyna á (mínútna) fresti** | Fjöldi mínútna milli tilrauna, frá 1 upp í 1440. |
@@ -149,7 +149,7 @@ Fyrir aðrar skrár fær aðstoðarmaðurinn heitið, gerðina og stærðina.
 
 | Hver | Staðfesta | Hafna | Hvar |
 | --- | --- | --- | --- |
-| Notandinn sem ræsti keyrsluna | Já | Já | Í keyrsluskránni eða með aðstoðarmanni sem er skráður inn sem sá notandi |
+| Notandinn sem ræsti keyrsluna | Já | Já | Í keyrsluskránni eða upplýsingum um keðjukeyrslu, eða með aðstoðarmanni sem er skráður inn sem sá notandi |
 | Annar notandi með heimildasamstæðuna **Bifröst staðfesta tilbúnar keyrslur** | Já | Já | Aðeins í Business Central: í keyrsluskránni eða upplýsingum um keðjukeyrslu |
 | Annar notandi með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum** | Nei | Já | Aðeins í Business Central: í keyrsluskránni eða upplýsingum um keðjukeyrslu |
 
@@ -183,7 +183,8 @@ Eftir **Staðfesta**:
   Keyrslan notar nýju tilvísanirnar í öllum síðari skrefum. Eftir það eru skrárnar geymdar jafn lengi
   og aðrar skrár í tímabundinni geymslu.
 - Í Business Central heldur keyrslan áfram sem bakgrunnsverk þegar þú mátt stofna
-  vinnsluraðarfærslur. Annars segja skilaboð þér að hún haldi áfram í þinni eigin setu.
+  vinnsluraðarfærslur. Annars, eða þegar síðara skref afritar gögn meðan kveikt er á uppsetningarham,
+  segja skilaboð þér að hún haldi áfram í þinni eigin setu.
 - Með aðstoðarmanni heldur keyrslan áfram á meðan aðstoðarmaðurinn bíður, eða sem bakgrunnsverk
   þegar þú biður um það.
 - Staðfestingu er hafnað þegar keðjunni var breytt meðan keyrslan beið. Hafnaðu keyrslunni, eða láttu
@@ -194,7 +195,7 @@ Aðstoðarmaður getur skráð ástæðu með svarinu, allt að 2.048 stafi. **S
 Business Central skrá enga ástæðu.
 
 Þegar tíminn er liðinn getur enginn staðfest keyrsluna. Næst þegar stjórnunarvinnsla Bifröst stjórnandans keyrir,
-eða þegar einhver reynir að svara, er henni lokað með stöðuna _Hætt við_. **Villuboð** segja þá hvenær
+eða þegar einhver reynir að svara, er keyrslunni lokað með stöðuna _Hætt við_. **Villuboð** segja þá hvenær
 staðfestingin rann út, ekkert síðara skref keyrir og geymdu skránum er eytt.
 
 Ef setunni sem heldur staðfestri keyrslu áfram lýkur áður en keyrslunni lýkur mistekst keyrslan og hún

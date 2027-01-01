@@ -146,7 +146,7 @@ JSON. For any other file, the assistant gets the name, the type and the size.
 
 | Who | Confirm | Reject | Where |
 | --- | --- | --- | --- |
-| The user who started the run | Yes | Yes | In the execution log, or through an assistant that is signed in as that user |
+| The user who started the run | Yes | Yes | In the execution log or the execution detail, or through an assistant that is signed in as that user |
 | Another user with the permission set **Bifrost Confirm Prepared Runs** | Yes | Yes | In Business Central only: the execution log or the execution detail |
 | Another user with the permission set **Bifrost Reject Prepared Runs** | No | Yes | In Business Central only: the execution log or the execution detail |
 
@@ -179,7 +179,8 @@ After **Confirm**:
   uses the new references in every later step. From then on the files are kept as long as other files
   in temporary storage.
 - In Business Central the run goes on as a background job when you may create job queue entries.
-  Otherwise a message tells you that it goes on in your own session.
+  Otherwise, or when a later step copies data while setup mode is on, a message tells you that it goes
+  on in your own session.
 - Through an assistant the run goes on while the assistant waits, or as a background job when you
   ask for that.
 - A confirmation is refused when the playbook was changed while the run waited. Reject the run, or
