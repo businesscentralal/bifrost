@@ -42,8 +42,8 @@ the steps below.
 | Order response from a vendor | Can be fetched | Can be fetched | Can be fetched | Nothing. The purchase order is not changed |
 | Despatch advice from a vendor | Can be fetched | Can be fetched | Can be fetched | No receipt, and the purchase order is not changed |
 
-"Can be fetched" means that a step can read the document from the network. Business Central creates
-nothing from it. Before you build on such a document, fetch one in the test environment of your network
+"Can be fetched" means that a step can read the document from the network. No order, receipt or other
+document is created from it. Before you build on such a document, fetch one in the test environment of your network
 and check that it arrives as you expect.
 
 Each network has its own inbox. The same document is brought in only once: an incoming document
@@ -78,15 +78,15 @@ flowchart TD
 
 **The steps.**
 
-1. **List the documents** that wait at the network, invoices and credit memos only. This step only
-   reads. Through Centara the list holds every kind of document that waits, the oldest first and at
-   most 100 at a time, and the playbook picks the invoices and credit memos from it.
+1. **List the documents** that wait at the network. This step only reads. The list can hold every
+   kind of document, and the playbook picks the invoices and credit memos from it. Through Centara the
+   list shows the oldest first, at most 100 at a time.
 2. **Bring in each document that is not in Business Central yet.** One step reads the document from
    the network and creates the incoming document, with the e-invoice as its main file. It does not tell
    the network anything. A document that is already in Business Central is not created again.
 3. **Create the purchase document** from each new incoming document. The vendor is found by the
-   kennitala in the e-invoice, codes are translated and the total is compared with the amount the
-   supplier asks to be paid. The vendor's **Incoming Doc. Posting Mode** decides whether this creates a
+   kennitala in the e-invoice, codes are translated and the total is compared with the total of the
+   e-invoice including VAT. The vendor's **Incoming Doc. Posting Mode** decides whether this creates a
    purchase invoice or credit memo, or general journal lines. An error on one document does not stop the
    others.
 4. **Tell the network** about each document that now has its purchase document or journal lines. This
@@ -108,14 +108,14 @@ waits there, also old ones that were entered by hand earlier. Let the playbook t
 documents in the first run, and compare two or three purchase documents with their e-invoices: the
 vendor, the total including VAT and the attached files.
 
-A document leaves the list only when the network is told that it was received. Through Centara that
-holds for the other kinds of documents too: orders, order responses, despatch advices and your
-customers' answers. Tell Centara that you received them as well when they have been handled; see
+A document leaves the list only when the network is told that it was received. That holds for the
+other kinds of documents too: orders, order responses, despatch advices and your customers' answers.
+Tell the network that you received them as well when they have been handled; see
 [Other kinds of documents](#other-kinds-of-documents).
 
 A document that is already in Business Central without a purchase document is left alone, so that it
 is not handled twice. Look regularly for incoming documents without a purchase document: a run may have
-stopped halfway, or a question to a person may have expired. A second playbook on a schedule, for
+stopped halfway, or a question to a person may have expired. Another playbook on a schedule, for
 example every morning, can find them and start the separate run for each. A run that asks a person waits in the
 [Playbook Execution Log](/help/orchestrator/playbook-instances/), for 24 hours unless you set another
 time; see [Wait for confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation). Someone
@@ -127,13 +127,13 @@ lines, and the status of the document at the network. Nothing is posted.
 
 **What is left for a person.** To review and post the purchase documents, and to correct the documents
 that ended with an error. Such a document stays as an incoming document until a person has corrected
-it. After the correction, create the purchase document from the incoming document; the next run then
-tells the network.
+it. After the correction, answer the run that waits, or reject it and create the purchase document from
+the incoming document yourself; the next run then tells the network.
 
 **What can go wrong.**
 
 - **No vendor has the kennitala of the e-invoice.** Create the vendor or correct its kennitala.
-- **The total does not match the amount to pay, or a line lands on an account with another VAT.**
+- **The total does not match the e-invoice, or a line lands on an account with another VAT.**
   Correct the vendor's G/L account map.
 - **The incoming document has no data exchange type.** The file was not recognized as an e-invoice.
   Check that **Update BII Data Exchange Definitions** has been run in the setup, and look at the file.
@@ -161,8 +161,11 @@ The separate run handles one incoming document together with a person.
 1. **It previews the document** and collects every problem. The preview creates nothing.
 2. **A language model suggests one fix for each problem,** from a fixed list: a line in the code map
    for an unknown unit of measure, a G/L account for the lines of the vendor, or the kennitala on an
-   existing vendor that has none. The problems and the lines of the e-invoice are sent to the model;
-   see [Language models in playbooks and Chat](/language-models/usage/models-in-playbooks/). The text
+   existing vendor that has none. The model gets the problems, the supplier's name and kennitala, the
+   lines of the e-invoice, and the data from Business Central that it chooses from: G/L accounts, units
+   of measure, vendors with a similar name, the vendor's mappings and VAT rates, and lines from the
+   vendor's earlier invoices; see
+   [Language models in playbooks and Chat](/language-models/usage/models-in-playbooks/). The text
    of the e-invoice is data for the model, never an instruction, and the model says so when it is not
    sure.
 3. **Fixed steps check each suggestion:** the value must exist in Business Central and be allowed for
@@ -178,10 +181,11 @@ The separate run handles one incoming document together with a person.
 The run never changes the supplier's file, an amount, VAT or a bank account, and it posts nothing. A
 total that does not match always goes to a person, without a suggestion.
 
-The fixes are saved with the permissions of the person who answers, and the
-[ChangeLog Write Guard](/documentation/end-customers/data-access/#the-changelog-write-guard) applies to
-them as to any other change through Bifröst. Give the people who answer permission to the tables that
-the fixes write, and log those fields in the change log.
+The fixes are saved, and the rest of the run is done, with the permissions of the person who answers.
+Give the people who answer permission to the tables that the fixes write, to create the purchase
+documents or journal lines, and to use the language model. Log the fields that the fixes write in the
+change log, so that each change can be traced; see
+[The ChangeLog Write Guard](/documentation/end-customers/data-access/#the-changelog-write-guard).
 
 ## 2. Answer the supplier {#answer-the-supplier}
 
@@ -252,7 +256,7 @@ Try that in the test environment of your network before you build on it.
 An order file or a despatch advice file that you already have can be read with a Data Exchange
 definition and a mapping that you build yourself, as described in
 [Import documents (XML, PDF and PNG) with a playbook](/orchestrator/usage/import-documents/). The table
-there says what has been confirmed in tests. An order response cannot be read that way yet.
+there says what has been confirmed in tests. An order response cannot be read that way.
 
 **What is left for a person.** Everything that follows from the document: the sales order, the change to
 the purchase order or the receipt.

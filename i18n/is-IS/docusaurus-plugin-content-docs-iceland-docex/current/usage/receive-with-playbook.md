@@ -42,8 +42,8 @@ frá skrefunum hér á eftir.
 | Pöntunarsvar frá lánardrottni | Hægt að sækja | Hægt að sækja | Hægt að sækja | Ekkert. Innkaupapöntuninni er ekki breytt |
 | Afhendingarseðill frá lánardrottni | Hægt að sækja | Hægt að sækja | Hægt að sækja | Engin móttaka, og innkaupapöntuninni er ekki breytt |
 
-„Hægt að sækja“ þýðir að skref getur lesið skjalið frá netinu. Business Central stofnar ekkert úr
-því. Áður en þú byggir á slíku skjali skaltu sækja eitt í prófunarumhverfi netsins þíns og athuga að
+„Hægt að sækja“ þýðir að skref getur lesið skjalið frá netinu. Engin pöntun, móttaka eða annað skjal
+er stofnað úr því. Áður en þú byggir á slíku skjali skaltu sækja eitt í prófunarumhverfi netsins þíns og athuga að
 það berist eins og þú átt von á.
 
 Hvert net er með sitt innhólf. Sama skjal er aðeins sótt einu sinni: skjal á innleið man frá hvaða
@@ -76,15 +76,15 @@ flowchart TD
 
 **Skrefin.**
 
-1. **Teldu upp skjölin** sem bíða hjá netinu, aðeins reikninga og kreditreikninga. Þetta skref les
-   aðeins. Hjá Centara sýnir listinn allar gerðir skjala sem bíða, þau elstu fyrst og að hámarki 100 í
-   einu, og keðjan velur reikningana og kreditreikningana úr honum.
+1. **Teldu upp skjölin** sem bíða hjá netinu. Þetta skref les aðeins. Á listanum geta verið allar
+   gerðir skjala og keðjan velur reikningana og kreditreikningana úr honum. Hjá Centara sýnir listinn
+   elstu skjölin fyrst, að hámarki 100 í einu.
 2. **Sæktu hvert skjal sem er ekki enn í Business Central.** Eitt skref les skjalið frá netinu og
    stofnar skjalið á innleið, með rafræna reikninginn sem aðalskrá. Það lætur netið ekki vita af neinu.
    Skjal sem er þegar í Business Central er ekki stofnað aftur.
 3. **Stofnaðu innkaupaskjalið** úr hverju nýju skjali á innleið. Lánardrottinn finnst eftir
    kennitölunni í rafræna reikningnum, kóðar eru þýddir og heildarupphæðin er borin saman við
-   upphæðina sem birgirinn biður um að fá greidda. **Bókunaraðferð skjala á innleið** hjá
+   heildarupphæð rafræna reikningsins með VSK. **Bókunaraðferð skjala á innleið** hjá
    lánardrottninum ræður því hvort úr verður innkaupareikningur eða kreditreikningur, eða
    færslubókarlínur. Villa í einu skjali stöðvar ekki hin.
 4. **Láttu netið vita** af hverju skjali sem er nú með innkaupaskjal eða færslubókarlínur. Það á
@@ -105,14 +105,14 @@ líka gömul skjöl sem voru skráð handvirkt áður. Láttu keðjuna taka aðe
 keyrslunni og berðu tvö eða þrjú innkaupaskjöl saman við rafrænu reikningana: lánardrottininn,
 heildarupphæðina með VSK og viðhengdu skrárnar.
 
-Skjal fer aðeins af listanum þegar netið fær að vita að það hafi verið móttekið. Hjá Centara á það
-líka við um aðrar gerðir skjala: pantanir, pöntunarsvör, afhendingarseðla og svör viðskiptamanna. Láttu
-Centara líka vita að þú hafir tekið við þeim þegar þau hafa verið afgreidd; sjá
+Skjal fer aðeins af listanum þegar netið fær að vita að það hafi verið móttekið. Það á líka við um
+aðrar gerðir skjala: pantanir, pöntunarsvör, afhendingarseðla og svör viðskiptamanna. Láttu netið líka
+vita að þú hafir tekið við þeim þegar þau hafa verið afgreidd; sjá
 [Aðrar gerðir skjala](#other-kinds-of-documents).
 
 Skjal sem er þegar í Business Central án innkaupaskjals er látið í friði, svo það sé ekki afgreitt
 tvisvar. Leitaðu reglulega að skjölum á innleið án innkaupaskjals: keyrsla getur hafa stöðvast í miðju
-kafi eða spurning til manneskju runnið út. Önnur keðja á tímaáætlun, til dæmis á hverjum morgni, getur
+kafi eða spurning til manneskju runnið út. Enn önnur keðja á tímaáætlun, til dæmis á hverjum morgni, getur
 fundið þau og ræst sérstöku keyrsluna fyrir hvert þeirra. Keyrsla sem spyr manneskju bíður í
 [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/), í 24 klukkustundir nema þú stillir annan
 tíma; sjá [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation). Annar en
@@ -124,13 +124,14 @@ svarið heldur keyrslan áfram með heimildum þess sem svaraði.
 
 **Það sem er eftir handa manneskju.** Að yfirfara og bóka innkaupaskjölin og lagfæra skjölin sem
 enduðu með villu. Slíkt skjal er áfram skjal á innleið þar til manneskja hefur lagfært það. Eftir
-lagfæringuna stofnar þú innkaupaskjalið úr skjalinu á innleið; næsta keyrsla lætur þá netið vita.
+lagfæringuna svarar þú keyrslunni sem bíður, eða hafnar henni og stofnar innkaupaskjalið sjálf(ur) úr
+skjalinu á innleið; næsta keyrsla lætur þá netið vita.
 
 **Það sem getur farið úrskeiðis.**
 
 - **Enginn lánardrottinn er með kennitöluna í rafræna reikningnum.** Stofnaðu lánardrottininn eða
   leiðréttu kennitölu hans.
-- **Heildarupphæðin stemmir ekki við upphæðina til greiðslu, eða lína lendir á reikningi með öðrum
+- **Heildarupphæðin stemmir ekki við rafræna reikninginn, eða lína lendir á reikningi með öðrum
   VSK.** Leiðréttu vörpun fjárhagsreikninga lánardrottins.
 - **Skjalið á innleið er ekki með gagnaskiptagerð.** Skráin þekktist ekki sem rafrænn reikningur.
   Athugaðu að **Uppfæra BII gagnaskiptaskilgreiningar** hafi verið keyrt í uppsetningunni og skoðaðu
@@ -159,9 +160,11 @@ Sérstaka keyrslan afgreiðir eitt skjal á innleið ásamt manneskju.
 1. **Hún forskoðar skjalið** og safnar öllum vandamálunum. Forskoðunin stofnar ekkert.
 2. **Mállíkan stingur upp á einni lagfæringu fyrir hvert vandamál,** af föstum lista: línu í
    kóðavörpuninni fyrir óþekkta mælieiningu, fjárhagsreikningi fyrir línur lánardrottinsins eða
-   kennitölu á lánardrottin sem er til en hefur enga. Vandamálin og línur rafræna reikningsins eru
-   send til líkansins; sjá [Mállíkön í keðjum og spjalli](/language-models/usage/models-in-playbooks/).
-   Textinn í rafræna reikningnum er gögn fyrir líkanið, aldrei fyrirmæli, og líkanið segir frá því
+   kennitölu á lánardrottin sem er til en hefur enga. Líkanið fær vandamálin, heiti og kennitölu
+   birgisins, línur rafræna reikningsins og þau gögn úr Business Central sem það velur úr:
+   fjárhagsreikninga, mælieiningar, lánardrottna með svipuðu heiti, varpanir og VSK-prósentur
+   lánardrottinsins og línur úr fyrri reikningum hans; sjá
+   [Mállíkön í keðjum og spjalli](/language-models/usage/models-in-playbooks/). Textinn í rafræna reikningnum er gögn fyrir líkanið, aldrei fyrirmæli, og líkanið segir frá því
    þegar það er ekki visst.
 3. **Föst skref yfirfara hverja tillögu:** gildið verður að vera til í Business Central og leyfilegt
    fyrir lagfæringuna. Tillaga sem stenst það ekki er ekki sýnd.
@@ -176,10 +179,11 @@ Sérstaka keyrslan afgreiðir eitt skjal á innleið ásamt manneskju.
 Keyrslan breytir aldrei skrá birgisins, upphæð, VSK eða bankareikningi, og hún bókar ekkert.
 Heildarupphæð sem stemmir ekki fer alltaf til manneskju, án tillögu.
 
-Lagfæringarnar eru vistaðar með heimildum þess sem svarar, og
-[Breytingaskrárverndin](/documentation/end-customers/data-access/#the-changelog-write-guard) gildir um
-þær eins og um aðrar breytingar í gegnum Bifröst. Gefðu þeim sem svara heimild að töflunum sem
-lagfæringarnar skrifa í og skráðu þá reiti í breytingaskrána.
+Lagfæringarnar eru vistaðar og afgangur keyrslunnar unninn með heimildum þess sem svarar. Gefðu þeim
+sem svara heimild að töflunum sem lagfæringarnar skrifa í, til að stofna innkaupaskjölin eða
+færslubókarlínurnar og til að nota mállíkanið. Skráðu reitina sem lagfæringarnar skrifa í
+breytingaskrána, svo að hægt sé að rekja hverja breytingu; sjá
+[Breytingaskrárverndin](/documentation/end-customers/data-access/#the-changelog-write-guard).
 
 ## 2. Svara birgjanum {#answer-the-supplier}
 
@@ -249,7 +253,7 @@ Prófaðu það í prófunarumhverfi netsins þíns áður en þú byggir á þv
 Pöntunarskrá eða afhendingarseðil sem þú ert þegar með er hægt að lesa með gagnaskiptaskilgreiningu og
 vörpun sem þú smíðar, eins og lýst er í
 [Flytja inn skjöl (XML, PDF og PNG) með keðju](/orchestrator/usage/import-documents/). Taflan þar segir
-hvað hefur verið staðfest í prófunum. Pöntunarsvar er ekki enn hægt að lesa þannig.
+hvað hefur verið staðfest í prófunum. Pöntunarsvar er ekki hægt að lesa þannig.
 
 **Það sem er eftir handa manneskju.** Allt sem leiðir af skjalinu: sölupöntunin, breytingin á
 innkaupapöntuninni eða móttakan.
