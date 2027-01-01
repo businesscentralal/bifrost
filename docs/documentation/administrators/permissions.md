@@ -74,7 +74,7 @@ On **Permission Sets**, search for *BIFROST* to see them all.
 |---|---|---|
 | `BIFROST API ori` | Every person or integration that calls Bifröst | Calling Bifröst, the user's own messages, memory and notes, and the setup Bifröst reads to answer (currencies, prices, VAT posting setup). It also includes reading the change log entries ([see above](#does-a-bifröst-permission-set-give-a-user-more-rights)). No other business data |
 | `BIFROST Read ori` | Support staff | Looking at Bifröst's pages and logs, and the user's own messages. It changes no settings |
-| `BIFROST Full ori` | Bifröst administrators | All of Bifröst's own data and pages, including every user's messages. Not the posting, approval, licensing, force, chat or session-source gates: an administrator assigns those explicitly, also to themselves. It does include the inbound-webhook gate |
+| `BIFROST Full ori` | Bifröst administrators | All of Bifröst's own data and pages, including every user's messages. Not the posting, approval, licensing, force, chat or session-source gates: an administrator assigns those explicitly, also to themselves. It does include the inbound-webhook gate and the webhook management gate, but not **External Events - Subscribe** |
 
 **Gates**: each opens one kind of action. They hold no data.
 
@@ -89,6 +89,7 @@ On **Permission Sets**, search for *BIFROST* to see them all.
 | `BIFROST LicAdm ori` | The licensing actions on Bifrost Setup, and usage. See [License administrator access](#license-administrator-access) |
 | `BIFROST Force ori` | Forcing a change past the ChangeLog Write Guard when it is set to **Via force**, and, in every guard setting, changing the [company configuration fields](/documentation/end-customers/data-access/#company-configuration-fields) while a company is set up. Only for the people who set up companies |
 | `BIFROST Webhook ori` | Receiving inbound webhooks: for the identity that forwards them into Business Central |
+| `BIFROST WebhAdm ori` | Managing webhooks and business event subscriptions. It includes the Microsoft set **External Events - Subscribe**. It does not open receiving inbound webhooks |
 | `BIFROST Chat ori` | Opening Bifröst chat, which [Bifröst Language Models](/language-models/#permission-sets) provides |
 | `BIFROST SrcApOwn ori` | Approving a tool (session source) for oneself |
 | `BIFROST SrcApAdm ori` | Approving tools for any user |
@@ -121,7 +122,7 @@ What follows from this:
   permission to post sales documents *and* `BIFROST GL Post ori`. Previewing a posting needs the gate too.
 - **Gates work through security groups** like any permission set: assign the gate to the group. Except
   `BIFROST ReqLgAdm ori`: assign it to the user directly.
-- **`BIFROST Full ori` opens no posting gate** (only the inbound-webhook gate). An administrator who posts through
+- **`BIFROST Full ori` opens no posting gate** (only the two webhook gates). An administrator who posts through
   Bifröst needs the posting gates too.
 
 :::warning SUPER and Bifröst
@@ -155,6 +156,7 @@ missing 'BIFROST GL Post ori' permission set*, and tells the user to ask an admi
 | A buyer who sends orders for approval | `BIFROST API ori`, `BIFROST ApprAdm ori` |
 | An integration (Entra application) | `BIFROST API ori`, and only the gates of what it does. Never SUPER |
 | The identity that forwards webhooks | `BIFROST API ori`, `BIFROST Webhook ori` |
+| A person who manages webhooks | `BIFROST API ori`, `BIFROST WebhAdm ori` |
 | Support staff | `BIFROST Read ori` |
 | A license administrator | `BIFROST LicAdm ori`; also `BIFROST API ori` to read usage or licensing through an assistant |
 | A Bifröst administrator | `BIFROST Full ori`, `BIFROST LicAdm ori`; `BIFROST ReqLgAdm ori` only while debugging |
