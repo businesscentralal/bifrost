@@ -45,7 +45,7 @@ hann á sama hátt.
 | 3 | **Yfirfarðu það.** Lánardrottinn finnst eftir kennitölu, kóðum er varpað í gegnum BIS30 kóðavörpun, og upphæðin verður að stemma við þá upphæð sem birgirinn biður um að fá greidda. | | Berðu rafræna reikninginn saman við frumritið: lánardrottin, dagsetningar, línur, VSK og upphæð. |
 | 4 | **Gerðu innkaupaskjalið.** | Innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar **Bókunaraðferð skjala á innleið** hjá lánardrottninum segir svo. Línur sem eru ekki vörur fá fjárhagsreikning úr VSK fjárhagsreikn.vörpun lánardrottins: úr línunni með sama VSK%, annars úr 0% línu lánardrottinsins. Ef hvorug er til ræður **Vörpun texta á reikning**. | Það sama. |
 | 5 | **Yfirfarðu og bókaðu** innkaupaskjalið eða færslubókarlínurnar í Business Central eins og venjulega. | | |
-| 6 | **Ljúktu málinu gagnvart birgjanum.** | Hjá Advania og Unimaze staðfestir þú móttökuna við skjalaskiptanetið. Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef lánardrottinn er stilltur á það. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
+| 6 | **Ljúktu málinu gagnvart birgjanum.** | Láttu skjalaskiptanetið vita að þú hafir tekið við skjalinu. Það er sérstakt skref hjá Advania, Unimaze og Centara og skjalið er áfram á lista netsins þar til það er gert. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
 
 ## Á síðunum {#on-the-pages}
 
@@ -86,8 +86,8 @@ og má ekki vera lokaður.
 
    :::
 
-   Um Centara er innkaupaskjalið stofnað í sama skrefi hjá lánardrottnum sem eru stilltir á
-   **Innkaupaskjal**, svo settu lánardrottininn og vörpunina upp fyrst (skref 4 og 5).
+   Þegar skjal er sótt inn er aðeins skjalið á innleið stofnað. Ekkert innkaupaskjal er stofnað og
+   netið fær ekkert að vita, og það er eins hjá Advania, Unimaze og Centara.
 
 2. Ef skjalið er PDF-skjal, skönnun eða ljósmynd skaltu biðja aðstoðarmanninn að gera rafrænan reikning
    úr því, og bera niðurstöðuna saman við frumritið.
@@ -124,9 +124,19 @@ og má ekki vera lokaður.
 
 ## Svara birgjanum {#answer-the-supplier}
 
-Þegar rafræni reikningurinn kom um **Advania** eða **Unimaze** skaltu láta netið vita að þú hafir tekið
-við honum, svo sama skjal sé ekki sótt aftur. Í gegnum **Unimaze** getur þú líka látið birgjann vita að
-reikningurinn hafi verið greiddur, eða hafnað honum. Þegar þú hafnar skaltu gefa upp ástæðuna og hvað birgirinn á að gera.
+Þegar rafræni reikningurinn kom um **Advania**, **Unimaze** eða **Centara** skaltu láta netið vita að þú
+hafir tekið við honum þegar innkaupaskjalið eða færslubókarlínurnar hafa verið stofnaðar. Það er
+sérstakt skref og skjalið er áfram á lista netsins yfir skjöl sem bíða þar til það er gert. Skjal sem
+er enn á listanum er ekki sótt inn í annað sinn.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Láttu Centara vita að við höfum tekið við reikningi 2026-118.“
+
+:::
+
+Í gegnum **Unimaze** getur þú líka látið birgjann vita að reikningurinn hafi verið greiddur, eða hafnað
+honum. Þegar þú hafnar skaltu gefa upp ástæðuna og hvað birgirinn á að gera.
 
 :::tip[Dæmi um fyrirmæli]
 
@@ -134,11 +144,9 @@ reikningurinn hafi verið greiddur, eða hafnað honum. Þegar þú hafnar skalt
 
 :::
 
-**Centara** fær að vita að skjal hafi verið móttekið þegar Business Central hefur lokið við það. Hjá
-lánardrottni með **Bókunaraðferð skjala á innleið** stillta á **Innkaupaskjal** er innkaupaskjalið
-stofnað í sama skrefi og Centara fær ekki að vita af móttökunni fyrr en það hefur tekist. Ef eitthvað
-mistekst er skjalið áfram í innhólfi Centara þar til orsökin er lagfærð eða þú ákveður að merkja það
-móttekið. Aðstoðarmaðurinn sýnir þér villuna og getur geymt afrit af skjalinu fyrst.
+Þegar ekki er hægt að birta skjal í innhólfi **Centara** á listanum sýnir aðstoðarmaðurinn þér villuna.
+Skjalið er áfram í innhólfinu þar til þú ákveður að merkja það móttekið, og aðstoðarmaðurinn getur
+geymt afrit af því fyrst.
 
 PDF-skjal, skönnun eða ljósmynd á ekkert net að svara.
 

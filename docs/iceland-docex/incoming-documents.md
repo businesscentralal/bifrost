@@ -43,7 +43,7 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 | 3 | **Check it.** The vendor is found by kennitala, codes are translated through the BIS30 Code Map, and the total must match the amount the supplier asks to be paid. | | Compare the e-invoice with the original: vendor, dates, lines, VAT and total. |
 | 4 | **Create the purchase document.** | A purchase invoice or credit memo, or general journal lines when the vendor's **Incoming Doc. Posting Mode** says so. Lines that are not items get their G/L account from the Vendor VAT G/L Account Map: the line with the same VAT %, or else the vendor's 0% line. Without either, **Text-to-Account Mapping** decides. | The same. |
 | 5 | **Review and post** the purchase document or journal lines in Business Central as usual. | | |
-| 6 | **Close the loop with the supplier.** | With Advania and Unimaze, confirm the receipt to the network. Centara is told only when the incoming document, and the purchase document where the vendor is set up for one, has been created. Through Unimaze you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
+| 6 | **Close the loop with the supplier.** | Tell the network that you received the document. It is a step of its own with Advania, Unimaze and Centara, and the document stays on the network's list until it is done. Through Unimaze you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
 
 ## On the pages {#on-the-pages}
 
@@ -84,8 +84,8 @@ blocked.
 
    :::
 
-   Through Centara the purchase document is created in the same step for vendors on **Purchase
-   Document**, so set up the vendor and the map (steps 4 and 5) first.
+   Bringing a document in creates the incoming document only. It creates no purchase document and
+   tells the network nothing, and it is the same with Advania, Unimaze and Centara.
 
 2. If the document is a PDF, a scan or a photo, ask the assistant to make an e-invoice of it, and
    compare the result with the original.
@@ -120,9 +120,19 @@ blocked.
 
 ## Answer the supplier {#answer-the-supplier}
 
-When the e-invoice came through **Advania** or **Unimaze**, tell the network that you received it, so
-the same document is not brought in again. Through **Unimaze** you can also tell the supplier that the
-invoice has been paid, or reject it. When you reject, give the reason and what the supplier should do.
+When the e-invoice came through **Advania**, **Unimaze** or **Centara**, tell the network that you
+received it once the purchase document or the journal lines have been created. It is a step of its own,
+and the document stays on the network's list of waiting documents until it is done. A document that is
+still on the list is not brought in a second time.
+
+:::tip[Example prompt]
+
+“Tell Centara that we have received invoice 2026-118.”
+
+:::
+
+Through **Unimaze** you can also tell the supplier that the invoice has been paid, or reject it. When
+you reject, give the reason and what the supplier should do.
 
 :::tip[Example prompt]
 
@@ -130,11 +140,9 @@ invoice has been paid, or reject it. When you reject, give the reason and what t
 
 :::
 
-**Centara** is told that a document was received once Business Central has finished with it. For a
-vendor whose **Incoming Doc. Posting Mode** is **Purchase Document**, the purchase document is created
-in the same step, and Centara is told only after that has succeeded. If something fails, the document
-stays in the Centara inbox until the cause is corrected or you decide to mark it as received. Your
-assistant shows you the error and can keep a copy of the document first.
+When a document in the **Centara** inbox cannot be listed, your assistant shows you the error. The
+document stays in the inbox until you decide to mark it as received, and the assistant can keep a copy
+of it first.
 
 A PDF, a scan or a photo has no network to answer.
 
