@@ -35,7 +35,7 @@ Not yet available on Microsoft AppSource.
 - Leave out pension, rehabilitation fund, union dues and union fund percentages when the collector publishes
   a default. A percentage you give always wins, and the payslip lines show where each percentage came from.
   Without a default the calculation is refused and says why. Tested only against a simulated collector.
-- Keep the company cars that employees use privately in **Car Benefit Data**. Open it from **Setup** on
+- Keep the company cars that employees use privately in **Car Benefit Data**. Open it from **Navigate** on
   the **Bifröst** page. You see the action when your permissions let you open the page.
 - Preview and import late-tax claim files, review skipped or duplicate lines, and list the claims
   waiting to be deducted.

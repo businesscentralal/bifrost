@@ -24,7 +24,7 @@ This version is not yet available on Microsoft AppSource.
 ### Changed
 
 - **Usage recording is off after the update.** The new setting **Record LLM Usage** on **LLM Usage Setup** is off on a new installation, and the update turns recording off once. **After the update,** turn it on if you want the usage log and the daily usage to be filled. See [Usage and limits](/language-models/usage/usage-and-limits/).
-- **The usage pages are not found in search.** **LLM Usage Log** and **LLM Daily Usage** open from **Apps** on the **Bifröst** page, and **LLM Usage Setup** from **Setup**. An action is shown only to users who can use its page.
+- **The usage pages are not found in search.** **LLM Usage Log** and **LLM Daily Usage** open from **History** on the **Bifröst** page, and **LLM Usage Setup** from **Setup**. An action is shown only to users who can use its page.
 - **Bifrost Language Models Setup** is under **Setup** in the menu bar of the **Bifröst** page.
 - Bifröst Language Models now needs Bifröst Foundation 28.0.26 or later.
 

@@ -15,11 +15,19 @@ This page is for Business Central administrators and users who want to know what
 This version is not yet available on Microsoft AppSource.
 
 ### Added
+- **Menus on the Bifröst page.** A new menu, **Navigate**, holds **Company Memory**, **User Memory**, **Bifrost Translations**, **Bifrost Integration** and **Message Types**. **Messages** is now **History** and holds the logs: **Bifrost Messages**, **Request Log** and **Delete Log**. **Find Apps** moved to **Tools**.
+- **Sync License** is in the **License** menu on the **Bifröst** page.
+- **Security settings on the Bifröst page.** Status shows **ChangeLog Write Guard** and **Require Confirmation for Irreversible Messages**, read-only.
+- **Failed Messages (24 h)** is a new tile on the **Bifröst** page.
+- **Message results and views.** **Bifrost Messages** has a **Result** column and the views **Errors**, **My messages** and **Last 24 hours**.
 - **Language for Bifröst messages per user and group.** A Bifröst group and a user in the User Setup Editor can each have a **Language Code**. When a request does not name a language, Bifröst uses the user's code, then the assigned group's, then the default group's, then Bifrost Setup, the company's language and finally English (United States). A language named in the request always wins. The User Setup Editor shows the effective language and where it comes from.
 - **Dashboard groups.** A dashboard can belong to a dashboard group, and **My Bifrost Dashboards** shows your dashboards under a heading for each group. A group only organises; it gives and removes no access. See [Dashboard groups](/help/foundation/bifrost-dashboards/#dashboard-groups).
 - **Session Sources.** A list of the session sources of all users, where an approval administrator approves a source for another user and revokes a single source. It opens from **Setup** on the **Bifröst** page and from Bifrost Setup, and is not found in search. See [Session Sources](/help/foundation/session-source-approval/#session-sources).
 
 ### Changed
+- **Layout of the Bifröst page.** Activity comes first, then Status, then Connection, which is closed when the page opens.
+- **New names on the Bifröst page.** **Failed Requests (24 h)** is now **Failed Outbound Calls (24 h)**, **Setup Mode Until** is now **Setup Mode**, and **Quota Remaining** is now **Balance at Licensing Service**, shown only for a Trial in Business Central online. **Monthly Quota Limit** is shown only when a limit is set.
+- **Retrying a message.** **Retry Task** and **Run Task** ask before they process a message that has succeeded, and on a failed message they ask unless the message type only reads data. The queue API refuses to retry a message that has succeeded.
 - **Required vendor invoice and credit memo numbers.** When the purchase setup requires a vendor invoice number, posting a purchase invoice, credit memo, or an order or return order that invoices is refused with a clear message naming the missing **Vendor Invoice No.** or **Vendor Cr. Memo No.** until that field is filled in.
 - **Error text in the request log.** When a failed call has HTTP status 0, the calling app supplied a service URL and it gave no error text, the entry in the **Bifrost Request Log** now says that no response was received from the service and how many seconds passed. Before, the error text was empty.
 

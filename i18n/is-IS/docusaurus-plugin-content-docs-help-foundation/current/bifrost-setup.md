@@ -41,7 +41,7 @@ Engin tilkynning er um vantandi auðkenni: auðkenni sem hefur ekki verið skrá
 | **Mánaðarlegur skilaboðakvóti fyrirtækis** | Hámarksfjöldi gjaldskyldra skilaboða sem fyrirtækið má nota í almanaksmánuði, á hvorri leyfistegundinni sem er. `0` þýðir engin takmörk. Gildir ekki í sandkassa. Þegar kvótanum er náð er köllum hafnað til næsta mánaðar. Í áskrift telur hann ekki forritsskráningarskilaboð. Talið út frá Bifröst-skilaboðum mánaðarins, svo geymdu Bifröst-skilaboð í minnst 31 dag í varðveislustefnunni. Sjá [Hvernig mánaðarlegu kvótarnir eru taldir](/licensing/license-types/#how-monthly-quotas-are-counted). Aðeins notendur með BIFROST Full ori eða SUPER geta breytt Mánaðarlegum skilaboðakvóta fyrirtækis á uppsetningarspjaldi Bifröst. Leyfisstjóri án þessara uppsetningarheimilda getur skoðað kvótann en ekki breytt honum, heldur ekki í breytingaham. Tilraun til að þvinga vistun er hafnað og vistaður kvóti helst óbreyttur. |
 | **Upphafskvóti skilaboða notanda** | Undir *Sýna meira*. Mánaðarlegi skilaboðakvótinn sem hver ný notandauppsetning Bifröst fær. `0` þýðir engin takmörk. Breyting á gildinu breytir ekki núverandi notendum. |
 
-Flipinn **Umhverfi** (aðeins í skýinu) sýnir **Heiti umhverfis**, **Kenni fyrirtækis**, **Entra leigjandakenni**, **Vefslóð verkefna-API** og **Vefslóð biðraðar-API** þessa fyrirtækis ásamt **Biðja um Tengingu**, texta sem þú getur límt inn í gervigreindaraðstoðarmann til að tengja hann við þetta umhverfi.
+Flipinn **Umhverfi** (aðeins í skýinu) sýnir **Heiti umhverfis**, **Kenni fyrirtækis**, **Entra leigjandakenni**, **Vefslóð verkefna-API** og **Vefslóð biðraðar-API** þessa fyrirtækis ásamt **Tengingartexta**, texta sem þú getur límt inn í gervigreindaraðstoðarmann til að tengja hann við þetta umhverfi.
 
 Undir **Tiltækar skilaboðategundir** er bent á aðgerðina **Skilaboðagerðir**, sem opnar [Bifröst-skilaboðagerðir](/help/foundation/bifrost-message-types/). Þar sérðu hvað er virkt fyrir þig og hvers vegna. [Leyfisspjaldið](/help/foundation/license-fact-box/) birtist leyfisstjórum.
 
@@ -148,7 +148,7 @@ Afritaðu þessi skilaboð og sendu þau til þeirra sem aðstoða við uppsetni
 Við viljum fyrst setja Bifröst Foundation upp í Business Central-sandkassa.
 Kerfisstjóri Business Central: settu Foundation upp, ljúktu uppsetningarleiðsögninni fyrir fyrirtækið og úthlutaðu nauðsynlegum notendaheimildum.
 Entra-kerfisstjóri: farðu yfir heimildirnar sem óskað er eftir með Opna heimildasíðu og samþykktu þær fyrir stofnunina okkar.
-Kerfisstjóri Business Central: láttu hvern notanda fá slóð MCP-þjónsins, textann Biðja um Tengingu fyrir rétt fyrirtæki og tengil á uppsetningarleiðbeiningar notenda.
+Kerfisstjóri Business Central: láttu hvern notanda fá slóð MCP-þjónsins, Tengingartextann fyrir rétt fyrirtæki og tengil á uppsetningarleiðbeiningar notenda.
 Hver notandi: tengdu aðstoðarmanninn þinn og skráðu þig inn sem þú sjálf(ur). Spurðu „Hver er ég í Business Central?“ og athugaðu notanda, umhverfi og fyrirtæki áður en þú heldur áfram.
 Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál með tölvupósti eða í spjalli.
 Ef uppsetningargildi vantar eða er óljóst skaltu spyrja ráðgjafann þinn.
