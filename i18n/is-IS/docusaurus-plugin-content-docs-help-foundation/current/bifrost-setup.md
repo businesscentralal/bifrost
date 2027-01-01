@@ -98,7 +98,8 @@ Uppsetningarhamur slakar aldrei á öðru. Heimildasamstæður, bókunarathugani
 notendaleyfissamningurinn, leyfis- og kvótaathuganir, lesthömlur, næmi gagna og þínar eigin línur í
 reitaaðgangi gilda áfram. Uppsetning Bifröst, notandauppsetning Bifröst, leyndarmál, notendur og heimildir
 eru áfram varin. Meðan uppsetningarhamur er virkur þarf hver kallari samþykktan uppruna setu, og öll skrif
-eru skráð. Innkomnir vefkrókar eru [undantekning](/foundation/session-approval/#setup-mode) frá samþykkinu.
+eru skráð. Innkomnir vefkrókar eru [undantekning](/foundation/session-approval/#setup-mode): þeir þurfa ekki samþykki vegna
+uppsetningarhams.
 
 Aðeins kerfisstjóri Bifröst (`BIFROST Full ori` eða SUPER) getur hafið eða lokið uppsetningarham. Veldu
 **Hefja uppsetningarham…**. Leiðsögnin hefur tvö skref og engan sérstakan staðfestingarglugga:

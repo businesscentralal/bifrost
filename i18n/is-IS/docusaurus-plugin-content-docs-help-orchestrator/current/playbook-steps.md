@@ -266,7 +266,7 @@ Staðfestingarskref getur líka sýnt línurnar í skrá sem fyrra skref bjó ti
    keyrslunni og þarf ekki líka að vera í **Skrár til staðfestingar**.
 2. Skrifaðu í **Breytanlegur listi** heiti listans í skránni, til dæmis `rows`. Hafðu reitinn auðan þegar skráin er
    sjálf listinn.
-3. Skrifaðu í **Lykill línu** heiti eigindarinnar sem auðkennir línu. Í greiðsluskrá úr Bifröst Ísland Fjárstýring er
+3. Skrifaðu í **Lykill línu** heiti eigindarinnar sem auðkennir línu. Í greiðsluskrá úr Bifröst Ísland Fjárstýringu er
    það `JournalLineId`.
 4. Kveiktu á **Fjarlægja má línur**. Þá má **Breytanlegar eigindir** vera autt, svo aðeins sé hægt að taka út heilar
    línur.
