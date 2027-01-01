@@ -35,6 +35,7 @@ This version is not yet available on Microsoft AppSource.
 - **Bank statement files.** Importing with a Bank Statement Import definition is still refused. The answer now says to load the bank statement file on the bank account reconciliation in Business Central, or through a bank connection.
 - The Icelandic name of the action **Storage Setup Wizard** is **Uppsetningarleiðsögn geymslu**.
 - Bifröst Foundation's setup wizard no longer asks for outgoing HTTP requests for Bifröst Attachments, because the app sends none itself. It shows **Not needed** for the app, or **Enabled** when outgoing HTTP requests are already turned on for it.
+- The Attachments setup wizard no longer asks for outgoing HTTP requests. It has two steps, an introduction and the storage connections, and opens the pages where you register a file account and create a connection.
 - Bifröst Attachments now needs Bifröst Foundation 28.0.26 or later.
 
 ### Fixed
