@@ -27,9 +27,11 @@ skaltu virkja hana áður en viðhengin eru endurheimt.
 
 ## Uppsetningarleiðsögn viðhengja {#attachments-setup-wizard}
 
-Uppsetningarleiðsögn viðhengja opnar einnig þessa hjálp. Hún kannar hvort HTTP-beiðnir séu virkar
-fyrir viðbótina. Ef þær eru óvirkar, veldu **Virkja HTTP-biðlarabeiðnir** ef heimildir leyfa, eða biddu
-kerfisstjóra að virkja þær í **Stillingum viðbótar**. Veldu **Staðfesta** eftir breytingu, haltu áfram og ljúktu.
+Valfrjáls uppsetningarleiðsögn viðhengja opnar einnig þessa hjálp. Hún hefur tvö skref: inngang og **Geymslutengingu**. Veldu **Áfram** eftir innganginn til að sjá lista yfir geymslutengingar sem ekki er hægt að breyta þar. **Uppsetningarleiðsögn geymslu** opnar síðuna þar sem þú skráir skráareikning; **Uppsetning Bifröst geymslu** opnar síðuna þar sem þú stofnar eða breytir tengingu. **Ljúka** merkir uppsetningunni lokið, jafnvel án tengingar.
+
+Ef uppsetningu er þegar lokið opnast leiðsögnin á **Geymslutengingu**; veldu **Til baka** til að lesa innganginn.
+
+Geymslutengillinn er sérstakt forrit. Ef hann nær ekki sambandi við geymsluna gæti kerfisstjóri þurft að kveikja á **Leyfa HttpClient-beiðnir** fyrir tengilforritið í **Viðbótastjórnun**.
 
 Bifröst Attachments sendir engar HTTP-beiðnir sjálft og því þarftu ekki þessa leiðsögn til að nota
 geymslutengingu. Hún stofnar hvorki skráareikning né geymslutengingu. Farðu aftur í uppsetningu viðhengja til að
