@@ -146,15 +146,17 @@ Afritaðu þessi skilaboð og sendu þau til þeirra sem aðstoða við uppsetni
 
 ```text
 Við viljum fyrst setja Bifröst Foundation upp í Business Central-sandkassa.
-Kerfisstjóri Business Central: settu Foundation upp, ljúktu uppsetningarleiðsögninni fyrir fyrirtækið og úthlutaðu nauðsynlegum notendaheimildum.
+Kerfisstjóri Business Central með SUPER: settu Foundation upp og ljúktu uppsetningarleiðsögninni fyrir fyrirtækið. Úthlutaðu kerfisstjóra Bifröst heimildasamstæðunni BIFROST Full ori og hverjum notanda sem kallar í Bifröst heimildasamstæðunni BIFROST API ori. Hver notandi þarf líka sínar venjulegu heimildir fyrir gögnin sem hann vinnur með.
 Entra-kerfisstjóri: farðu yfir heimildirnar sem óskað er eftir með Opna heimildasíðu og samþykktu þær fyrir stofnunina okkar.
 Kerfisstjóri Business Central: láttu hvern notanda fá slóð MCP-þjónsins, Tengingartextann fyrir rétt fyrirtæki og tengil á uppsetningarleiðbeiningar notenda.
-Hver notandi: tengdu aðstoðarmanninn þinn og skráðu þig inn sem þú sjálf(ur). Spurðu „Hver er ég í Business Central?“ og athugaðu notanda, umhverfi og fyrirtæki áður en þú heldur áfram.
+Hver notandi með BIFROST API ori: tengdu aðstoðarmanninn þinn og skráðu þig inn sem þú sjálf(ur). Spurðu „Hver er ég í Business Central?“ og athugaðu notanda, umhverfi og fyrirtæki áður en þú heldur áfram.
 Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál með tölvupósti eða í spjalli.
 Ef uppsetningargildi vantar eða er óljóst skaltu spyrja ráðgjafann þinn.
 ```
 
-Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central með **Leyndarmál** og **Skrá...**. Aldrei senda leyndarmál með tölvupósti eða í spjalli. Ekki bæta lykilorðum, lyklum eða access token við slóðina eða tengitextann. Sjá [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/).
+`SUPER` nær yfir öll skref kerfisstjórans. Án þess þarf hann `D365 EXTENSION MGT` til að setja forritið upp, `SECURITY` til að úthluta heimildum, og fyrir uppsetningarleiðsögnina `BIFROST Full ori` og skrifheimild á töfluna NAV App Setting. Sjá [Uppsetningu](/setup/) og [Heimildasamstæður og hlið](/documentation/end-customers/permissions/).
+
+Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central með **Leyndarmál** og **Skrá...**. Aldrei senda leyndarmál með tölvupósti eða í spjalli. Ekki bæta lykilorðum, lyklum eða access token við slóðina eða Tengingartextann. Sjá [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/).
 
 ## Prófaðu þetta
 

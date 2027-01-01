@@ -17,7 +17,7 @@ Allir reitir í eftirfarandi tillögu eru **CONFIRMED**.
 | **CONFIRMED:** Samþykki stofnunar fyrir Origo Bifrost | **CONFIRMED:** Microsoft Entra-stofnun viðskiptavinarins | **CONFIRMED:** Global Administrator eða Application Administrator | **CONFIRMED:** Fara yfir og samþykkja heimildir með Opna heimildasíðu í skrefi 5 í uppsetningarleiðsögninni. Biddu um að samþykkið sé veitt, ekki um auðkenni stjórnandans. | **CONFIRMED:** [Microsoft: grant tenant-wide admin consent](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent) |
 | **CONFIRMED:** Tengingartexti (Heiti umhverfis, Kenni fyrirtækis og Entra leigjandakenni) | **CONFIRMED:** Valið Business Central-umhverfi og fyrirtæki viðskiptavinarins | **CONFIRMED:** Kerfisstjóri Business Central | **CONFIRMED:** Tengingartextann úr hlutanum Umhverfi á Uppsetningu Bifröst fyrir hvert fyrirtæki sem notandinn á að vinna í. Afritaðu tilbúna textann í stað þess að búa til kennin. | **CONFIRMED:** Búið til í Business Central; [hjálp fyrir Uppsetningu Bifröst](https://docs.bifrost.origo.is/is-is/help/foundation/bifrost-setup/) |
 
-**CONFIRMED — leyndarmál:** Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central með **Leyndarmál** og **Skrá...**. Aldrei senda leyndarmál með tölvupósti eða í spjalli. Ekki bæta lykilorðum, lyklum eða aðgangstáknum við slóðina eða tilbúna tengitextann. Heimild: [Leyndarmál forrita Bifröst](../../../i18n/is-IS/docusaurus-plugin-content-docs-help-foundation/current/bifrost-app-secrets.md) og AC08 í máli #242.
+**CONFIRMED — leyndarmál:** Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central með **Leyndarmál** og **Skrá...**. Aldrei senda leyndarmál með tölvupósti eða í spjalli. Ekki bæta lykilorðum, lyklum eða aðgangstáknum við slóðina eða tilbúna Tengingartextann. Heimild: [Leyndarmál forrita Bifröst](../../../i18n/is-IS/docusaurus-plugin-content-docs-help-foundation/current/bifrost-app-secrets.md) og AC08 í máli #242.
 
 ## Upphafsskilaboð — CONFIRMED (H2)
 
@@ -26,10 +26,10 @@ Allir reitir í eftirfarandi tillögu eru **CONFIRMED**.
 ```text
 CONFIRMED — tillaga að upphafsskilaboðum
 Við viljum fyrst setja Bifröst Foundation upp í Business Central-sandkassa.
-Kerfisstjóri Business Central: settu Foundation upp, ljúktu uppsetningarleiðsögninni fyrir fyrirtækið og úthlutaðu nauðsynlegum notendaheimildum.
+Kerfisstjóri Business Central með SUPER: settu Foundation upp og ljúktu uppsetningarleiðsögninni fyrir fyrirtækið. Úthlutaðu kerfisstjóra Bifröst heimildasamstæðunni BIFROST Full ori og hverjum notanda sem kallar í Bifröst heimildasamstæðunni BIFROST API ori. Hver notandi þarf líka sínar venjulegu heimildir fyrir gögnin sem hann vinnur með.
 Entra-stjórnandi: farðu yfir heimildirnar sem óskað er eftir með Opna heimildasíðu og samþykktu þær fyrir stofnunina okkar.
 Kerfisstjóri Business Central: láttu hvern notanda fá slóð MCP-þjónsins, Tengingartextann fyrir rétt fyrirtæki og tengil á uppsetningarleiðbeiningar notenda.
-Hver notandi: tengdu aðstoðarmanninn þinn og skráðu þig inn sem þú sjálf(ur). Spurðu „Hver er ég í Business Central?“ og athugaðu notanda, umhverfi og fyrirtæki áður en þú heldur áfram.
+Hver notandi með BIFROST API ori: tengdu aðstoðarmanninn þinn og skráðu þig inn sem þú sjálf(ur). Spurðu „Hver er ég í Business Central?“ og athugaðu notanda, umhverfi og fyrirtæki áður en þú heldur áfram.
 Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál með tölvupósti eða í spjalli.
 Ef uppsetningargildi vantar eða er óljóst skaltu spyrja ráðgjafann þinn.
 ```

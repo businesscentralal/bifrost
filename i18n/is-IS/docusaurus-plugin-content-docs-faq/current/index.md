@@ -72,7 +72,7 @@ samþykki, sjá [Samþykki nýs aðstoðarmanns](/documentation/end-customers/us
   sýna sandkassa líka.
 - **Nýtt fyrirtæki eða umhverfi:** biddu aðstoðarmanninn að endurnýja fyrirtækjalistann.
 - **Fyrirtæki í öðrum leigjanda:** límdu
-  [tengitexta fyrirtækisins](/setup/#first-question) inn í spjallið.
+  [Tengingartexta fyrirtækisins](/setup/#first-question) inn í spjallið.
 
 Ef þú finnur fyrirtækið enn ekki skaltu biðja kerfisstjórann að athuga aðganginn þinn og hvort
 Bifröst hafi verið sett upp í fyrirtækinu.

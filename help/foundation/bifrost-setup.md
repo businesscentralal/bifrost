@@ -145,13 +145,15 @@ Copy this message and send it to the people who help with setup. It contains no 
 
 ```text
 We want to set up Bifröst Foundation in a Business Central sandbox first.
-Business Central administrator: install Foundation, finish the Setup Wizard for the company and assign the users the permissions they need.
+Business Central administrator with SUPER: install Foundation and finish the Setup Wizard for the company. Assign BIFROST Full ori to the Bifröst administrator and BIFROST API ori to each user who calls Bifröst. Each user also needs their ordinary permissions for the data they work with.
 Entra administrator: review the consent requested through Open Authorization Page and approve it for our organisation.
 Business Central administrator: give each user the MCP server address, the Connection Prompt for the intended company and the link to the user setup guide.
-Each user: connect your assistant and sign in as yourself. Ask “Who am I in Business Central?” and check the user, environment and company before continuing.
+Each user with BIFROST API ori: connect your assistant and sign in as yourself. Ask “Who am I in Business Central?” and check the user, environment and company before continuing.
 The customer enters any required secret on the Business Central page. Never send secrets by email or chat.
 If a setup value is missing or unclear, ask your consultant.
 ```
+
+`SUPER` covers all the administrator's steps. Without it, the administrator needs `D365 EXTENSION MGT` to install the app, `SECURITY` to assign permissions, and for the Setup Wizard `BIFROST Full ori` and write permission on the table NAV App Setting. See [Set it up](/setup/) and [Permission sets and gates](/documentation/end-customers/permissions/).
 
 The customer enters any required secret on the Business Central page, using **Secrets** and **Set...**. Never send secrets by email or chat, and do not add passwords, keys or tokens to the connection address or the Connection Prompt. See [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/).
 
