@@ -229,12 +229,14 @@ shows the line key and the properties that may change: put anything else the rea
 amount, in **Confirmation Text**.
 
 Choose **OK** to save the changes; the run keeps waiting. **Confirm** opens the same lines once more: choose
-**OK** to save any last changes and confirm the run, or **Cancel** to leave it waiting.
+**OK** to save any last changes and confirm the run, or **Cancel** to leave it waiting. If someone else
+changes the lines while you have the page open, it opens again with the newest lines and your changes on
+top, and names the values you both changed: check the lines and choose **OK** again.
 
 The user who started the run can change the lines, also through an assistant. On the page, a user with the
 permission set **Bifrost Confirm Prepared Runs** can change them too. Each change gives the list a new
-version. If someone else has changed the lines since you read them, your change or confirmation is
-refused and the run still waits: read the lines again first.
+version. If someone else has changed the lines since they were read, a change through an assistant, or a
+confirmation without changes of your own, is refused and the run still waits: read the lines again first.
 
 The step log keeps the original lines and every change: the old value, the new value, the user and the time.
 **Line Key** and **Editable Properties** cannot name a property whose name contains a word such as password,
