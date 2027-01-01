@@ -86,9 +86,9 @@ settu lesskref á undan henni. Dæmi eru í [Umbreyta gögnum í keðju](./trans
 
 - Stór gögn ferðast ekki í svörunum. Skref skrifar þau í skrá í tímabundinni geymslu og skilar auðkenni,
   og næsta skref tekur við auðkenninu.
-- Skrá í tímabundinni geymslu tilheyrir notandanum sem kallar og er ætluð til notkunar einu sinni.
-  Skrefið sem notar hana fjarlægir hana. Ekki nota sama auðkennið tvisvar: búðu til nýja skrá í hverri
-  umferð.
+- Skrá í tímabundinni geymslu tilheyrir notandanum sem kallar. Flestar aðgerðir fjarlægja skrána þegar
+  þær hafa notað hana; **Umbreyta XML** les hana og lætur hana vera. Ekki nota sama auðkennið tvisvar
+  nema hjálp aðgerðarinnar segi annað: búðu til nýja skrá í hverri umferð.
 - Skref getur endurtekið sig fyrir hvert atriði í lista sem fyrra skref skilaði. Ákveddu hvort eitt
   atriði sem bregst á að stöðva keyrsluna eða aðeins koma fram í skýrslu.
 

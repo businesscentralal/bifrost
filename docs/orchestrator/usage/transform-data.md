@@ -291,9 +291,8 @@ look it up.
 
 A stylesheet that starts itself without end would stop the Business Central service for everyone. The app
 therefore refuses a stylesheet unless it can see that it ends, and it refuses parts of XSLT and stylesheets
-that are too large. A stylesheet that passes can still use much time and memory, and nobody can prove that every
-stylesheet that stops the service is refused. Use only stylesheets from people you trust, and test them in a
-sandbox first.
+that are too large. A stylesheet can use much time and memory. Use only stylesheets from people you
+trust, and test them in a sandbox first.
 
 :::
 

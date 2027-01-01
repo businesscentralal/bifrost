@@ -59,12 +59,17 @@ the right to run playbooks and the rights for what the playbook does. If the pla
 on the way, the return is not stopped or delayed; see
 [In the background or at once](/orchestrator/usage/playbook-events/#in-the-background-or-at-once).
 
-There is one exception. If the app that receives the event raises an error that it does not handle itself,
-the user gets an error and the new status is not saved, also when the return has already been sent. Check with
-Skatturinn whether the return arrived before you send it again. A contribution return that was being sent or
-reversed stays **Unknown**: ask the collector, and then follow
-[When the outcome is unknown](/iceland/usage/skilagrein/#when-the-outcome-is-unknown) or, for a reversal,
-[Record the answer after an unknown reversal](/iceland/usage/skilagrein/#record-the-answer-after-an-unknown-reversal).
+There is one exception. If an app that receives the event raises an error that it does not handle itself, the
+result depends on what changed the status:
+
+- **A request that cannot be undone**: Skatturinn has received the return, its submission was deleted from
+  Skatturinn's test environment, or a contribution return was sent to a collector or its reversal was requested,
+  also when no usable answer came (the status is then **Unknown**). The new status is saved, and the answer you
+  get includes the error. Do not send the return again because of this error. The event is not reported again,
+  so check whether the playbook started, and run it yourself if it did not.
+- **Any other change**, for example when a return is validated or reopened. You get an error and the new
+  status is not saved.
+
 Correct the cause, or turn off the line for the event on **Bifrost Playbook Events**.
 
 ### Contribution returns without an answer {#returns-without-an-answer}
@@ -73,7 +78,7 @@ A contribution return gives one event, after the collector has answered. If no u
 status is **Unknown**. If the session stops while the return is being sent, the status also stays
 **Unknown**, but then there is no event. Do not rely on a playbook alone to find these returns.
 
-When you later record the collector's answer about a reversal, an event is reported with the new status.
+When you later [record the collector's answer about a reversal](/iceland/usage/skilagrein/#record-the-answer-after-an-unknown-reversal), an event is reported with the new status.
 Opening an unknown submission again as a new draft gives none. What to do with such a return is in
 [When the outcome is unknown](/iceland/usage/skilagrein/#when-the-outcome-is-unknown).
 

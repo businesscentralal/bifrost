@@ -89,7 +89,7 @@ The loading panel shows the current source and completed dataset count. It disap
 
 For each source that finishes, the panel shows its pages, rows and time in milliseconds. **Cancel** keeps the sources that already loaded and lists the sources that did not load. Only one refresh runs at a time: **Refresh** and **Live** start nothing while a refresh is running, and the next **Live** refresh is due one interval after the previous one ended.
 
-An Excel export is limited only by Excel itself: a sheet can hold 1,048,576 rows including the header row and 16,384 columns. A table that is larger is refused and the message names it. Large exports are staged temporarily and the staged file is deleted after use.
+An Excel export is limited only by Excel itself: a sheet can hold 1,048,576 rows including the header row and 16,384 columns. A table that is larger is refused and the message names it. Large exports are held in temporary storage, and the file is deleted after use.
 
 ## PDF and clipboard
 

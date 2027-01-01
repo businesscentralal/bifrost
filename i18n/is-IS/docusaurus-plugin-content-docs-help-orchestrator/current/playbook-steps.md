@@ -119,7 +119,7 @@ heldur keyrslunni áfram: hún bíður eftir svari þar til tíminn í **Rennur 
 Ef keðjunni er eytt er keyrslunni lokað með stöðuna _Hætt við_ og geymdu skránum eytt.
 **Keyra núna** segir þér að keðjan bíði eftir svari í keyrsluskránni.
 
-Skrárnar sem **Skrár til staðfestingar** tilgreinir eru færðar úr safni tímabundinna skráa Bifrastar og
+Skrárnar sem **Skrár til staðfestingar** tilgreinir eru færðar úr tímabundinni geymslu Bifrastar og
 geymdar með keyrslunni, allar eða engin. Ef slóð geymir enga tilvísun í skrá, eða skrá vantar eða
 tilheyrir öðrum notanda, mistekst keyrslan á þessu skrefi og engin skrá er færð. Leiðréttu slóðina og
 ræstu nýja keyrslu.
@@ -127,10 +127,12 @@ ræstu nýja keyrslu.
 ### Lesa það sem var undirbúið {#read-what-was-prepared}
 
 Opnaðu [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/) og veldu yfirlitið
-**Bíður staðfestingar**. Flokkurinn **Staðfesting** sýnir titilinn, textann og **Rennur út** fyrir valda
-keyrslu. Notandinn sem ræsti keyrsluna, og notandi sem má staðfesta hana, sjá einnig **Vinnusvæði**:
-gildin sem keðjan hefur safnað, með leyndarmál hulin. **Tilbúnar skrár** sýnir hverja geymda skrá með heiti, efnisgerð, stærð og fjölda
-raða.
+**Bíður staðfestingar**. Upplýsingareiturinn **Staðfesting** sýnir titilinn, textann og **Rennur út** fyrir
+valda keyrslu og upplýsingareiturinn **Tilbúnar skrár** sýnir hverja geymda skrá með heiti, efnisgerð, stærð
+og fjölda raða. Opnaðu keyrsluna til að sjá sömu upplýsingar í flokknum **Staðfesting** á síðunni
+[Upplýsingar um keðjukeyrslu](/help/orchestrator/playbook-instance-card/#confirmation). Þar sjá notandinn sem ræsti
+keyrsluna, og notandi sem má staðfesta hana, einnig **Vinnusvæði**: gildin sem keðjan hefur safnað, með
+leyndarmál hulin.
 
 Innihald skrár er ekki sýnt á síðu. Aðeins notandinn sem ræsti keyrsluna getur beðið aðstoðarmann að
 lesa raðirnar, eina síðu af röðum í einu. Annar notandi sem staðfestir sér heitið, stærðina og fjölda
@@ -177,9 +179,9 @@ Eftir **Staðfesta**:
 
 - Keyrslan heldur áfram með skrefinu í **Næsta skref (árangur)**, með gildunum sem hún hafði safnað.
   Skrefin á undan biðinni keyra ekki aftur.
-- Geymdu skrárnar fara aftur í safn tímabundinna skráa Bifrastar, óbreyttar, með nýjum tilvísunum.
+- Geymdu skrárnar fara aftur í tímabundna geymslu Bifrastar, óbreyttar, með nýjum tilvísunum.
   Keyrslan notar nýju tilvísanirnar í öllum síðari skrefum. Eftir það eru skrárnar geymdar jafn lengi
-  og aðrar tímabundnar skrár.
+  og aðrar skrár í tímabundinni geymslu.
 - Í Business Central heldur keyrslan áfram sem bakgrunnsverk þegar þú mátt stofna
   vinnsluraðarfærslur. Annars segja skilaboð þér að hún haldi áfram í þinni eigin setu.
 - Með aðstoðarmanni heldur keyrslan áfram á meðan aðstoðarmaðurinn bíður, eða sem bakgrunnsverk
@@ -247,7 +249,7 @@ orð á borð við password, secret, credential eða apikey, því gildi hennar 
 Keðja til að prófa skrefið með, í sýnifyrirtæki:
 
 1. Fyrsta skrefið les þrjá viðskiptamenn.
-2. Annað skrefið vistar raðirnar sem tímabundna skrá.
+2. Annað skrefið vistar raðirnar í skrá í tímabundinni geymslu.
 3. Skref af gerðinni **Bíða eftir staðfestingu** tilgreinir þá skrá í **Skrár til staðfestingar** og
    rennur út eftir 24 klukkustundir.
 4. Eftir staðfestinguna les næsta skref skrána aftur og tvö skref af gerðinni **Umbreyting** breyta
@@ -298,7 +300,7 @@ Skref af gerðinni **Skilaboð** getur keyrt aðra keðju og beðið þar til he
 
 - **Hver keðja er með sín eigin gildi:** keðjan sem er keyrð sér ekki gildi keðjunnar sem kallar á hana, aðeins beiðnina sem skrefið sendir. Keðjan sem kallar heldur gildunum sem hún hefur geymt, hver sem útkoman er.
 - **Lesa niðurstöðuna:** síðari skref lesa niðurstöðuna úr svari skrefsins. Tilgreindu hvað á að geyma í **Niðurstöðuskráningarslóðir**.
-- **Þegar keðjan sem er keyrð mistekst:** keyrslu keðjunnar sem kallar lýkur þá líka með stöðuna _Mistókst_, jafnvel þótt skrefið sjálft sé með stöðuna _Lokið_ eða sé **Athugun** sem svaraði já. **Villuboð** á línu skrefsins í [Atburðaskrá keðjuskrefa](/help/orchestrator/playbook-step-logs/) gefa ástæðuna. Ef skrefið mistekst vegna eigin árangursskilyrðis nefna **Villuboð** skilyrðið og ástæðan er í keyrslu keðjunnar sem var keyrð. Ef keðjunni sem er keyrð lauk með skrefinu **Stöðva með villu** mistekst skrefið með sama texta og fylgir leið sinni fyrir misbrest. Skref sem endurtekur sig fyrir hvern hlut heldur áfram með hina hlutina. **Stöðva við villu hlutar** stöðvar það aðeins við hlut þar sem skrefið sjálft mistekst: vegna eigin árangursskilyrðis eða vegna þess að keðjunni sem var keyrð lauk með skrefinu **Stöðva með villu**.
+- **Þegar keðjan sem er keyrð mistekst:** keyrslu keðjunnar sem kallar lýkur þá líka með stöðuna _Mistókst_, jafnvel þótt skrefið sjálft sé með stöðuna _Lokið_ eða sé **Athugun** sem svaraði já. **Villuboð** á línu skrefsins í [Atburðaskrá keðjuskrefa](/help/orchestrator/playbook-step-logs/) gefa ástæðuna. Ef skrefið mistekst vegna eigin árangursskilyrðis nefna **Villuboð** skilyrðið og gefa síðan villu keðjunnar sem var keyrð. Ef keðjunni sem er keyrð lauk með skrefinu **Stöðva með villu** mistekst skrefið með sama texta og fylgir leið sinni fyrir misbrest. Skref sem endurtekur sig fyrir hvern hlut heldur áfram með hina hlutina. **Stöðva við villu hlutar** stöðvar það aðeins við hlut þar sem skrefið sjálft mistekst: vegna eigin árangursskilyrðis eða vegna þess að keðjunni sem var keyrð lauk með skrefinu **Stöðva með villu**.
 - **Þegar slík villa á ekki að telja:** kveiktu á **Undanskilja frá stöðu keyrslu** á skrefinu.
 
 ## Vista samhæf skref saman {#commit-after-step}

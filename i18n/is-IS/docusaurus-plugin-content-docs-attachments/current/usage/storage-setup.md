@@ -19,13 +19,17 @@ Skráareikningur geymir stillingar fyrir veitandann. Geymslutenging í Bifröst 
 
 ![Uppsetning viðhengja með geymsluaðgerðum og tómum lista yfir tengingar](/img/guides/is-is/attachments-storage-setup-settings.png)
 
-Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu innganginn, veldu **Áfram**, virkjaðu HTTP-beiðnir eða fáðu kerfisstjóra til þess, veldu **Staðfesta** og ljúktu síðan leiðsögninni. Þetta skráir ekki skráareikning og þú þarft ekki leiðsögnina til að nota geymslutengingu. Sjá [uppsetningu viðhengja](/help/attachments/attachments-setup/) og [hjálp við geymsluuppsetningu](/help/attachments/storage-setup/).
+Sérstök uppsetningarleiðsögn viðhengja er valfrjáls og hefur tvö skref: inngang og skrefið **Geymslutenging**. Lestu innganginn og veldu **Áfram** til að sjá lista yfir geymslutengingar sem ekki er hægt að breyta þar. Þaðan opnar **Uppsetningarleiðsögn geymslu** síðuna þar sem þú skráir skráareikning og **Uppsetning Bifröst geymslu** síðuna þar sem þú stofnar eða breytir tengingu.
 
-![Uppsetningarleiðsögn viðhengja: velkomin](/img/guides/is-is/attachments-storage-setup-http-welcome.png)
+Veldu **Ljúka** til að merkja að uppsetningunni sé lokið, jafnvel þótt engin tenging sé til. Ef uppsetningu er þegar lokið opnast leiðsögnin á skrefinu **Geymslutenging**; veldu **Til baka** til að lesa innganginn. Leiðsögnin sjálf stofnar hvorki skráareikning né geymslutengingu og þú þarft hana ekki til að nota geymslutengingu.
 
-![Uppsetningarleiðsögn viðhengja: HTTP-biðlarabeiðnir virkar](/img/guides/is-is/attachments-storage-setup-wizard-http-checked.png)
+Geymslutengillinn er sérstakt forrit. Ef hann nær ekki sambandi við geymsluna gæti kerfisstjóri þurft að kveikja á **Leyfa HttpClient-beiðnir** fyrir tengilforritið í **Viðbótastjórnun**.
 
-![Uppsetningarleiðsögn viðhengja: uppsetningu lokið](/img/guides/is-is/attachments-storage-setup-wizard-finish.png)
+Sjá [uppsetningu viðhengja](/help/attachments/attachments-setup/) og [hjálp við leiðsögnina](/help/attachments/storage-setup/#attachments-setup-wizard).
+
+![Uppsetningarleiðsögn viðhengja: inngangur](/img/guides/is-is/attachments-storage-setup-wizard-introduction.png)
+
+![Uppsetningarleiðsögn viðhengja: geymslutenging með einni sýnitengingu](/img/guides/is-is/attachments-storage-setup-wizard-connection.png)
 
 ## Skrá skráareikning {#register-the-file-account}
 
@@ -40,7 +44,7 @@ Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu inngangi
 
    :::
 
-Tengillinn ræður hvaða stillingar og athuganir reikningurinn þarf. Ef tenging tekst ekki skaltu leiðrétta reikningsstillingar og heimildir hjá veitandanum áður en þú stofnar Bifröst tengingu.
+Tengillinn ræður hvaða stillingar og athuganir reikningurinn þarf. Ef tenging tekst ekki skaltu leiðrétta reikningsstillingar og heimildir hjá veitandanum áður en þú stofnar Bifröst tengingu. Geymslutengillinn er sérstakt forrit. Ef hann nær ekki sambandi við geymsluna gæti kerfisstjóri þurft að kveikja á **Leyfa HttpClient-beiðnir** fyrir tengilforritið í **Viðbótastjórnun**.
 
 ![Upphafssíða uppsetningarleiðsagnar fyrir skráareikninga áður en tengill er valinn](/img/guides/is-is/attachments-storage-setup-wizard-welcome.png)
 

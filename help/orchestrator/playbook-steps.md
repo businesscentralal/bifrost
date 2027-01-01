@@ -117,17 +117,19 @@ continues the run: it waits for an answer until the time in **Expires after (hou
 playbook is deleted, the run is closed with the status _Cancelled_ and the kept files are deleted.
 **Run Now** tells you that the playbook waits for an answer in the execution log.
 
-The files named in **Confirmation Files** are moved out of Bifröst's staged files and kept with the run,
+The files named in **Confirmation Files** are moved out of Bifröst's temporary storage and kept with the run,
 all of them or none. If a path holds no file reference, or a file is missing or belongs to another
 user, the run fails at this step and no file is moved. Correct the path and start a new run.
 
 ### Read what was prepared
 
 Open the [Playbook Execution Log](/help/orchestrator/playbook-instances/) and choose the view
-**Waiting for Confirmation**. For the selected run, the **Confirmation** group shows the title, the text
-and **Expires At**. The user who started the run, and a user who may confirm it, also see **Workspace**:
-the values the playbook has collected, with secrets masked. **Prepared Files** lists each kept file with its name, content type,
-size and number of rows.
+**Waiting for Confirmation**. For the selected run, the **Confirmation** FactBox shows the title, the text
+and **Expires At**, and the **Prepared Files** FactBox lists each kept file with its name, content type,
+size and number of rows. Open the run to see the same details in the **Confirmation** group of
+[Playbook Execution Detail](/help/orchestrator/playbook-instance-card/#confirmation). There, the user who started
+the run, and a user who may confirm it, also see **Workspace**: the values the playbook has collected, with
+secrets masked.
 
 The content of a file is not shown on a page. Only the user who started the run can ask an assistant to
 read the rows, one page of rows at a time. Another user who confirms sees the name, the size and the
@@ -173,9 +175,9 @@ After **Confirm**:
 
 - The run goes on with the step in **Next Step No. (Success)**, with the values it had collected. The
   steps before the wait do not run again.
-- The kept files go back to Bifröst's staged files, unchanged, with new file references. The run uses
-  the new references in every later step. From then on the files are kept as long as other staged
-  files.
+- The kept files go back to Bifröst's temporary storage, unchanged, with new file references. The run
+  uses the new references in every later step. From then on the files are kept as long as other files
+  in temporary storage.
 - In Business Central the run goes on as a background job when you may create job queue entries.
   Otherwise a message tells you that it goes on in your own session.
 - Through an assistant the run goes on while the assistant waits, or as a background job when you
@@ -291,7 +293,7 @@ A **Message** step can run another playbook and wait until it ends. Your assista
 
 - **Each playbook has its own values:** the called playbook does not see the values of the calling playbook, only the request that the step sends. The calling playbook keeps the values it has stored, whatever the outcome.
 - **Read the result:** later steps read the result from the answer of the step. Name what to keep in **Result Log Paths**.
-- **When the called playbook fails:** the run of the calling playbook also ends as _Failed_, even when the step itself is _Completed_ or is a **Check** step that answered yes. **Error Text** on the line of the step in the [Playbook Step Log](/help/orchestrator/playbook-step-logs/) gives the reason. If the step fails because of its own success condition, **Error Text** names the condition, and the reason is in the run of the called playbook. If the called playbook ended with a **Stop with error** step, the step fails with the same text and follows its failure path. A step that repeats for each item goes on with the other items. **Stop On Item Error** stops it only at an item where the step itself fails: because of its own success condition, or because the called playbook ended with a **Stop with error** step.
+- **When the called playbook fails:** the run of the calling playbook also ends as _Failed_, even when the step itself is _Completed_ or is a **Check** step that answered yes. **Error Text** on the line of the step in the [Playbook Step Log](/help/orchestrator/playbook-step-logs/) gives the reason. If the step fails because of its own success condition, **Error Text** names the condition and then gives the error of the called playbook. If the called playbook ended with a **Stop with error** step, the step fails with the same text and follows its failure path. A step that repeats for each item goes on with the other items. **Stop On Item Error** stops it only at an item where the step itself fails: because of its own success condition, or because the called playbook ended with a **Stop with error** step.
 - **When such a failure should not count:** turn on **Exclude From Run Status** on the step.
 
 ## Save compatible steps together {#commit-after-step}

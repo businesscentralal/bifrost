@@ -60,7 +60,7 @@ Uppsetningin er sameiginleg fyrir verk fyrirtækisins, en viðtakandi er valinn 
 
 ## Sækja skýrslu sem er vistuð til síðari nota {#staged-report-output}
 
-Skýrsla skilar yfirleitt skránni beint. Biðlari eða aðstoðarmaður getur í staðinn beðið Bifröst um að vista myndaða skrá til síðari nota og skila tilvísun, heiti, sniði, efnisgerð og stærð. Skrá yfir **1 MiB (1.048.576 bætum)** er vistuð sjálfkrafa, einnig þegar óskað var eftir beinu svari. Biðlarar þurfa að geta tekið við báðum svörum. Skrá yfir **25 MB** er hafnað og ekkert vistað; þrengdu skýrslusíur eða skiptu verkinu upp.
+Skýrsla skilar yfirleitt skránni beint. Biðlari eða aðstoðarmaður getur í staðinn beðið Bifröst um að setja myndaða skrá í tímabundna geymslu og skila tilvísun, heiti, sniði, efnisgerð og stærð. Skrá yfir **1 MiB (1.048.576 bætum)** fer sjálfkrafa í tímabundna geymslu, einnig þegar óskað var eftir beinu svari. Biðlarar þurfa að geta tekið við báðum svörum. Skrá yfir **25 MB** er hafnað og ekkert geymt; þrengdu skýrslusíur eða skiptu verkinu upp.
 
 :::tip[Dæmi um fyrirmæli]
 
@@ -68,8 +68,8 @@ Skýrsla skilar yfirleitt skránni beint. Biðlari eða aðstoðarmaður getur �
 
 :::
 
-Skráin er í **safni tímabundinna skráa Bifrastar**. Síðari aðgerð sem tekur við tímabundnum skrám sækir bætin úr safninu með tilvísuninni úr svarinu, sem notandinn sem stofnaði skrána. Engin almenn niðurhalsaðgerð er í stjórnandanum; biddu um beint skýrslusvar þegar þú þarft að yfirfara litla skrá. Tilvísun er ekki skjalið sjálft. Í keðju þarf að varðveita tilvísunina í niðurstöðuslóðum skrefs svo síðara skref geti notað hana; forðastu að afrita efni skjalsins í annála.
+Skráin er í **tímabundinni geymslu Bifrastar**. Síðari aðgerð sem tekur við skrá úr tímabundinni geymslu sækir bætin þaðan með tilvísuninni úr svarinu, sem notandinn sem stofnaði skrána. Engin almenn niðurhalsaðgerð er í Bifröst Orchestrator; biddu um beint skýrslusvar þegar þú þarft að yfirfara litla skrá. Tilvísun er ekki skjalið sjálft. Í keðju þarf að varðveita tilvísunina í niðurstöðuslóðum skrefs svo síðara skref geti notað hana; forðastu að afrita efni skjalsins í annála.
 
-Yfirfarðu skrána áður en hún er send eða notuð í tímasettri vinnslu. Vistun skýrslu sendir hana ekki til viðtakanda.
+Yfirfarðu skrána áður en hún er send eða notuð í tímasettri vinnslu. Skýrsla er ekki send viðtakanda þótt hún sé sett í tímabundna geymslu.
 
 Sjá einstakar stillingar í [Uppsetningu Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/). Næst skaltu [setja verk undir eftirlit](./job-queue-supervision.md) eða [tímasetja keðju](./playbooks.md) og yfirfara tilkynningarnar áður en keyrsla hefst.

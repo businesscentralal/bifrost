@@ -35,7 +35,7 @@ flowchart LR
    en eina færslu er hafnað áður en nokkuð er skrifað, svo skrá fær aldrei rangan haus.
 2. **Flyttu út.** Veldu hvert skráin fer:
    - **Tímabundin geymsla:** svarið skilar auðkenni og næsta skref tekur við því. Notaðu þetta þegar
-     skráin er aðeins notuð innan keðjunnar. Skráin er notuð einu sinni.
+     skráin er aðeins notuð innan keðjunnar. Flestar aðgerðir fjarlægja skrána þegar þær hafa notað hana.
    - **Geymslumappa:** skráin er geymd þar. Notaðu nýtt skráarheiti í hverri keyrslu.
 
    :::tip[Dæmi um fyrirmæli]

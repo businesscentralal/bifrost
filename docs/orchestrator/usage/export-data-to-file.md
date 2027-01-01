@@ -35,7 +35,7 @@ flowchart LR
    more than one record is refused before anything is written, so a file never gets the wrong header.
 2. **Export.** Choose where the file goes:
    - **Temporary storage:** the answer returns an identifier, and the next step takes it. Use this when
-     the file is only needed inside the playbook. The file is used once.
+     the file is only needed inside the playbook. Most operations remove the file when they have used it.
    - **A storage folder:** the file is kept there. Use a new file name for each run.
 
    :::tip[Example prompt]
