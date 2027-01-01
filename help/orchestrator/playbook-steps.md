@@ -19,6 +19,9 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Confirmation Title** | On a **Wait for Confirmation** step: the title the reader sees before answering. See [Wait for confirmation](#wait-for-confirmation). |
 | **Confirmation Text** | On a **Wait for Confirmation** step: the explanation shown under the title. |
 | **Confirmation Files** | On a **Wait for Confirmation** step: the files that are kept with the run while it waits, as workspace paths separated by commas. |
+| **Editable List** | On a **Wait for Confirmation** step: the path to a list from an earlier step that the reader may change while the run waits. The column is hidden until you add it with **Personalize**. See [Let the reader change lines](#change-lines). |
+| **Line Key** | The property that identifies a line in **Editable List**. The column is hidden until you add it. |
+| **Editable Properties** | The properties that may be changed in **Editable List**, separated by commas. The column is hidden until you add it. |
 | **Expires after (hours)** | On a **Wait for Confirmation** step: how long the run waits for an answer, from 1 to 720 hours (30 days). The default is 24. |
 | **Step Kind** | **Message** calls a Bifröst operation. **Transform** prepares data locally using the **Transform Fields** part on the card. **Stop with error** ends the run at once as failed, with the text in **Error Text**; no later step runs, and steps that already ran are not undone. **Wait for Confirmation** stops the run until a person has confirmed what the playbook prepared; see [Wait for confirmation](#wait-for-confirmation). Choosing **Transform**, **Stop with error** or **Wait for Confirmation** clears **Message Type**. |
 | **Error Text** | On a **Stop with error** step: the error the run ends with. The text can refer to the request and to the answers of earlier steps in the same way as a request template. The step calls no operation. Reach it through **Next Step No. (Failure)** of a **Check** step, or give it a **Start** condition, so that it runs only when the run should stop. |
@@ -114,17 +117,19 @@ continues the run: it waits for an answer until the time in **Expires after (hou
 playbook is deleted, the run is closed with the status _Cancelled_ and the kept files are deleted.
 **Run Now** tells you that the playbook waits for an answer in the execution log.
 
-The files named in **Confirmation Files** are moved out of Bifröst's staged files and kept with the run,
+The files named in **Confirmation Files** are moved out of Bifröst's temporary storage and kept with the run,
 all of them or none. If a path holds no file reference, or a file is missing or belongs to another
 user, the run fails at this step and no file is moved. Correct the path and start a new run.
 
 ### Read what was prepared
 
 Open the [Playbook Execution Log](/help/orchestrator/playbook-instances/) and choose the view
-**Waiting for Confirmation**. For the selected run, the **Confirmation** group shows the title, the text
-and **Expires At**. The user who started the run, and a user who may confirm it, also see **Workspace**:
-the values the playbook has collected, with secrets masked. **Prepared Files** lists each kept file with its name, content type,
-size and number of rows.
+**Waiting for Confirmation**. For the selected run, the **Confirmation** FactBox shows the title, the text
+and **Expires At**, and the **Prepared Files** FactBox lists each kept file with its name, content type,
+size and number of rows. Open the run to see the same details in the **Confirmation** group of
+[Playbook Execution Detail](/help/orchestrator/playbook-instance-card/#confirmation). There, the user who started
+the run, and a user who may confirm it, also see **Workspace**: the values the playbook has collected, with
+secrets masked.
 
 The content of a file is not shown on a page. Only the user who started the run can ask an assistant to
 read the rows, one page of rows at a time. Another user who confirms sees the name, the size and the
@@ -170,9 +175,9 @@ After **Confirm**:
 
 - The run goes on with the step in **Next Step No. (Success)**, with the values it had collected. The
   steps before the wait do not run again.
-- The kept files go back to Bifröst's staged files, unchanged, with new file references. The run uses
-  the new references in every later step. From then on the files are kept as long as other staged
-  files.
+- The kept files go back to Bifröst's temporary storage, unchanged, with new file references. The run
+  uses the new references in every later step. From then on the files are kept as long as other files
+  in temporary storage.
 - In Business Central the run goes on as a background job when you may create job queue entries.
   Otherwise a message tells you that it goes on in your own session.
 - Through an assistant the run goes on while the assistant waits, or as a background job when you
@@ -197,12 +202,52 @@ log also says who confirmed the run, when, and who started it. See
 is kept for as long as the run is kept. A retention policy for the execution log leaves out the runs
 that wait for confirmation, and deletes a run that was answered like any other run.
 
+### Let the reader change lines {#change-lines}
+
+A confirmation step can show a list that an earlier step prepared and let the reader correct it before
+the run goes on, for example the G/L account on each line of a purchase invoice.
+
+1. In **Editable List**, write the path to the list in the playbook's workspace, for example
+   `@50.result`. The list holds at most 1,000 lines.
+2. In **Line Key**, write the name of the property that identifies a line, such as the one that holds
+   the line number. Every line needs its own value.
+3. In **Editable Properties**, name the properties that may change, separated by commas, such as the
+   ones that hold the account number, the dimension value and the description. Nothing else can be
+   changed, and lines cannot be added or removed.
+4. Let the later steps read the confirmed lines from the confirmation step: `@60.data` when the step has
+   number 60. The step that prepared the list keeps the original lines.
+5. Choose **Verify** on the card.
+
+A step after the confirmation should always check that the accounts and dimension values exist, because a
+line can be changed to any value of the right type. When it is fine to have a document before the
+confirmation, a draft document that the user corrects in Business Central is the better choice.
+
+While the run waits, select it in the **Playbook Execution Log** or open its card, and choose **Prepared
+Lines**. A changed value is shown in bold and in colour. Choose the button in the field to see the original
+value. With more than ten properties, **Next Columns** and **Previous Columns** show the others. The page
+shows the line key and the properties that may change: put anything else the reader needs, such as a total
+amount, in **Confirmation Text**.
+
+Choose **OK** to save the changes; the run keeps waiting. **Confirm** opens the same lines once more: choose
+**OK** to save any last changes and confirm the run, or **Cancel** to leave it waiting. If someone else
+changes the lines while you have the page open, it opens again with the newest lines and your changes on
+top, and names the values you both changed: check the lines and choose **OK** again.
+
+The user who started the run can change the lines, also through an assistant. On the page, a user with the
+permission set **Bifrost Confirm Prepared Runs** can change them too. Each change gives the list a new
+version. If someone else has changed the lines since they were read, a change through an assistant, or a
+confirmation without changes of your own, is refused and the run still waits: read the lines again first.
+
+The step log keeps the original lines and every change: the old value, the new value, the user and the time.
+**Line Key** and **Editable Properties** cannot name a property whose name contains a word such as password,
+secret, credential or apikey, because its value is masked. **Verify** reports this.
+
 ### Example: review a file, then count its rows {#example-review-a-file}
 
 A playbook to try the step with, in a demo company:
 
 1. The first step reads three customers.
-2. The second stores the rows as a staged file.
+2. The second stores the rows as a file in temporary storage.
 3. A **Wait for Confirmation** step names that file in **Confirmation Files** and expires after 24 hours.
 4. After the confirmation, the next step reads the file again, and two **Transform** steps turn it into
    rows and count them. The count is 3.
@@ -243,6 +288,15 @@ When a rule cannot be written as a filter ("is this customer set up correctly?")
 - **Run it without a timeout:** a run started with **Run Now**, on a schedule or by queuing it has no client timeout. An assistant or system that starts a playbook and waits for the answer can time out first; for long runs it should queue the playbook instead of waiting.
 - **Safe to schedule:** a verdict playbook writes nothing, so it is safe to schedule once you have tried it. A playbook that acts on the verdict adds its own write step, which you control separately.
 - **For an assistant:** an assistant connected to Bifröst reads the installed operations and their worked examples live, with `list_domains`, `describe_domains` and `describe_message_type`.
+
+## Run another playbook from a step {#run-another-playbook}
+
+A **Message** step can run another playbook and wait until it ends. Your assistant can set up such a step.
+
+- **Each playbook has its own values:** the called playbook does not see the values of the calling playbook, only the request that the step sends. The calling playbook keeps the values it has stored, whatever the outcome.
+- **Read the result:** later steps read the result from the answer of the step. Name what to keep in **Result Log Paths**.
+- **When the called playbook fails:** the run of the calling playbook also ends as _Failed_, even when the step itself is _Completed_ or is a **Check** step that answered yes. **Error Text** on the line of the step in the [Playbook Step Log](/help/orchestrator/playbook-step-logs/) gives the reason. If the step fails because of its own success condition, **Error Text** names the condition and then gives the error of the called playbook. If the called playbook ended with a **Stop with error** step, the step fails with the same text and follows its failure path. A step that repeats for each item goes on with the other items. **Stop On Item Error** stops it only at an item where the step itself fails: because of its own success condition, or because the called playbook ended with a **Stop with error** step.
+- **When such a failure should not count:** turn on **Exclude From Run Status** on the step.
 
 ## Save compatible steps together {#commit-after-step}
 

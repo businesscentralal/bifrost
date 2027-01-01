@@ -9,7 +9,7 @@ með stöðunni sem bankinn gaf síðast upp. Undir listanum sýnir **Greiðslur
 fylgir greiðslum eftir þar til þær eru greiddar.
 
 Opnaðu hana með aðgerðinni **Greiðslubunkar í banka** í
-[Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/). Síðan er aðeins til
+[Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/). Síðan er aðeins til
 lestrar: Bifröst skrifar hana þegar bunki er skráður, þegar niðurstaða hans er lesin í bankanum og þegar
 yfirlit sýnir greiðslu. Nýjasti bunkinn er efst.
 

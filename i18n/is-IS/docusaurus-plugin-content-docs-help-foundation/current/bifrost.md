@@ -52,10 +52,9 @@ Skjámyndirnar sýna aðgerðir sem eru tiltækar í einni uppsetningu. Færslur
 | --- | --- |
 | **Mælaborð** | [Mælaborð Bifröst](/help/foundation/bifrost-dashboards/), listi yfir öll mælaborð. |
 | **Bifröst keðjur** | Þegar Bifröst stjórnandi er uppsettur: [listi yfir keðjur](/help/orchestrator/playbooks/). |
-| **Mín Bifröst mælaborð** | [Þinn eigin listi yfir mælaborð](/help/foundation/bifrost-dashboards/#my-dashboards). |
 | **Bifröst skilaboð** | Skiptur hnappur. Veldu hnappinn sjálfan til að skoða biðröðina í [Bifröst skilaboðum](/help/foundation/bifrost-messages/). Veldu örina fyrir **Annál beiðna** til að rannsaka útleiðarbeiðnir, **Skilaboðagerðir** til að sjá [hvaða aðgerðir eru virkar fyrir þig](/help/foundation/bifrost-message-types/) og **Eyðingarannál**. |
 | **Uppsetning** | [Uppsetning Bifröst](/help/foundation/bifrost-setup/). **Uppruni seta** opnar [uppruna seta allra notenda](/help/foundation/session-source-approval/#session-sources); aðeins samþykktarstjóri sér aðgerðina og listinn finnst ekki í leitinni. Uppsett Bifröst-forrit sem hefur uppsetningarsíðu bætir uppsetningaraðgerð sinni við þennan flokk og við **Tengt > Uppsetning** og getur bætt þar við öðrum síðum forritsins. |
-| **Verkfæri** | **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst** og **Samþætting Bifröst**. Uppsett Bifröst-forrit getur bætt eigin síðum við hér, til dæmis síðunni **Notkunarlínur tímaskýrslna** úr Bifröst verkefnum. |
+| **Verkfæri** | **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst** og **Samþætting Bifröst**. Uppsett Bifröst-forrit getur bætt eigin síðum við hér. |
 | **Leyfi** | **Tengingastaða** og **Leyfisnotkun**, fyrir leyfisstjóra í Business Central í skýinu. Síður fyrir umsjón samstarfsaðila og viðskiptavina, aðeins í fyrirtæki sem er skráð til að nota þær. |
 | **Forrit** | **Finna forrit** opnar listann [Bifröst-forrit](/help/foundation/bifrost-apps/). Uppsett Bifröst-forrit getur bætt eigin síðum við hér, til dæmis síðunum **Notkunarskrá mállíkana** og **Dagleg mállíkananotkun** úr Bifröst mállíkönum. |
 | **Tengingar** | Tenglar sem hjálpa þér að finna Bifröst í verslun aðstoðarmannsins. |

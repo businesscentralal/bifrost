@@ -48,7 +48,6 @@ flowchart LR
 7. **Þögn þegar allt er í lagi.** Skilaboð eru aðeins send þegar eitthvað þarfnast manneskju.
 
 Notaðu skref af gerðinni **Umbreyting** fyrir útreikninga, ekki mállíkan. Láttu líkanið meta, ekki reikna.
-Útreikningar í skrefi af gerðinni **Umbreyting** þurfa Bifröst Orchestrator 28.0.9 eða nýrri.
 
 Keðjurnar sem keyra alla virka daga athuga fyrst íslenska dagatalið og ljúka hljóðlega á almennum
 frídegi.

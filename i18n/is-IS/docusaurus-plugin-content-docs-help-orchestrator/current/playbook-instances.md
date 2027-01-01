@@ -7,7 +7,8 @@ sidebar_position: 8
 
 **Keyrsluskrá keðju** sýnir keyrslur keðja, flokkaðar eftir keðju með nýjustu keyrsluna efst. Byrjaðu
 hér þegar þú þarft að vita hvort keðja keyrði eða hvers vegna hún mistókst. Listanum er ekki hægt að
-breyta. Opnaðu línu til að sjá keyrsluna skref fyrir skref á
+breyta og hann er eina efni síðunnar; upplýsingareitir við hlið hans sýna nánari upplýsingar um keyrslu sem
+bíður staðfestingar. Opnaðu línu til að sjá keyrsluna skref fyrir skref á
 [Upplýsingar um keðjukeyrslu](/help/orchestrator/playbook-instance-card/).
 
 Opnaðu skrána með **Keyrsluskrá keðju** á hnappnum **Bifröst skilaboð** í valmyndastikunni á síðunni **Bifröst**,
@@ -24,7 +25,9 @@ síðan **Stöðva keyrslu sem bíður** til að stöðva hana.
 Keyrsla með stöðuna _Bíður staðfestingar_ hefur stöðvast á skrefi af gerðinni
 [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) og heldur fyrst
 áfram þegar hún er staðfest. Veldu yfirlitið **Bíður staðfestingar** til að sjá þessar keyrslur. Veldu
-keyrslu, lestu flokkinn **Staðfesting** og veldu **Staðfesta** eða **Hafna**. Notandinn sem ræsti
+keyrslu, lestu upplýsingareitina **Staðfesting** og **Tilbúnar skrár** og veldu **Staðfesta** eða **Hafna**. Þegar skrefið er með breytanlegan
+lista sýnir **Tilbúnar línur** línurnar og leyfir þér að breyta þeim gildum sem keðjan leyfir; sjá
+[Leyfa lesandanum að breyta línum](/help/orchestrator/playbook-steps/#change-lines). Notandinn sem ræsti
 keyrsluna, eða notandi með heimildasamstæðuna **Bifröst staðfesta tilbúnar keyrslur**, getur staðfest hana
 eða hafnað henni. Notandi með heimildasamstæðuna **Bifröst hafna tilbúnum keyrslum** getur aðeins hafnað
 henni. Afgangur keyrslunnar notar heimildir þess sem staðfestir; sjá
@@ -41,23 +44,25 @@ notendur ræstu. Keyrslur sem þú mátt aðeins hafna eru ekki taldar með.
 Veldu töluna til að opna þennan lista með nákvæmlega þeim keyrslum. Hlutinn er falinn fyrir notanda sem má
 ekki lesa keðjukeyrslur.
 
-**Keyrslur sem bíða** á þessari síðu er önnur talning: þar er talin hver keyrsla sem bíður staðfestingar í
-listanum eins og hann er afmarkaður núna, líka keyrslur sem þú mátt ekki staðfesta. Þegar þú opnar
-listann úr **Keyrslur til staðfestingar** getur talan því verið hærri en fjöldi keyrslna sem þú sérð.
-
 ## Staðfesting {#confirmation}
 
-Flokkurinn sýnir staðfestingu valinnar keyrslu. Að frátöldum reitnum **Keyrslur sem bíða** er hann auður
-þegar sú keyrsla bíður ekki staðfestingar.
+Tveir upplýsingareitir við hlið listans, **Staðfesting** og **Tilbúnar skrár**, sýna eftir hverju valin
+keyrsla bíður. Þeir birtast aðeins þegar sú keyrsla hefur stöðuna _Bíður staðfestingar_. Þegar afmörkun eða
+leit tæmir listann sýna þeir engar upplýsingar, en heiti þeirra geta staðið eftir.
+
+**Staðfesting** hefur þessa reiti:
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Keyrslur sem bíða** | Fjöldi keyrslna sem bíða staðfestingar í listanum eins og hann er afmarkaður núna. |
 | **Titill** | Titillinn sem keðjan undirbjó. |
-| **Texti** | Skýringin sem keðjan undirbjó. |
+| **Texti** | Skýringin sem keðjan undirbjó. Hún er sýnd án reitarheitis. |
 | **Rennur út** | Hvenær svarfrestinum lýkur. |
-| **Vinnusvæði** | Gildin sem keðjan hefur safnað, með leyndarmál hulin. Sýnt notandanum sem ræsti keyrsluna og notendum sem mega staðfesta hana. |
-| **Tilbúnar skrár** | Skrárnar sem eru geymdar með keyrslunni: **Skráarheiti**, **Efnisgerð**, **Stærð** í bætum og **Raðir**. Innihald skrár er ekki sýnt. |
+
+**Tilbúnar skrár** sýnir skrárnar sem eru geymdar með keyrslunni: **Skráarheiti**, **Efnisgerð**, **Stærð** í
+bætum og **Raðir**. Listinn er auður þegar keyrslan hefur engar skrár. Innihald skrár er ekki sýnt.
+
+Gildin sem keðjan hefur safnað eru ekki á þessari síðu. Opnaðu keyrsluna til að sjá þau í **Vinnusvæði** á
+[Upplýsingar um keðjukeyrslu](/help/orchestrator/playbook-instance-card/#confirmation).
 
 ## Reitir {#fields}
 

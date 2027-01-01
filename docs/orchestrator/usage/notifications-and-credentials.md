@@ -60,7 +60,7 @@ The setup is shared by jobs in the company; recipients belong to individual supe
 
 ## Retrieve a report saved for later use {#staged-report-output}
 
-A report normally returns its file directly. A caller or assistant can instead ask Bifröst to stage the rendered file and return a file reference, its name, format, content type and size. A file above **1 MiB (1,048,576 bytes)** is staged automatically, including when the caller asked for a direct result. Callers must handle either form of answer. A file above **25 MB** is refused and nothing is staged; narrow the report filters or split the work.
+A report normally returns its file directly. A caller or assistant can instead ask Bifröst to put the rendered file in temporary storage and return a file reference, its name, format, content type and size. A file above **1 MiB (1,048,576 bytes)** goes to temporary storage automatically, including when the caller asked for a direct result. Callers must handle either form of answer. A file above **25 MB** is refused and nothing is stored; narrow the report filters or split the work.
 
 :::tip[Example prompt]
 
@@ -68,8 +68,8 @@ A report normally returns its file directly. A caller or assistant can instead a
 
 :::
 
-The file is held in **Bifröst's staged files**. A later operation that accepts staged files retrieves the bytes from that store using the returned reference, as the user who created the file. There is no general file-download action in Orchestrator; ask for a direct report result when you need to review a small file. A reference is not the document itself. In a playbook, retain that reference in the step's result log paths so a later step can use it; avoid copying document content into logs.
+The file is held in **Bifröst's temporary storage**. A later operation that accepts a file from temporary storage retrieves the bytes from there using the returned reference, as the user who created the file. There is no general file-download action in Orchestrator; ask for a direct report result when you need to review a small file. A reference is not the document itself. In a playbook, retain that reference in the step's result log paths so a later step can use it; avoid copying document content into logs.
 
-Review the file before sending it or using it in a scheduled routine. Staging a report does not send it to a recipient.
+Review the file before sending it or using it in a scheduled routine. Putting a report in temporary storage does not send it to a recipient.
 
 For the individual settings, see [Orchestrator Setup](/help/orchestrator/orchestrator-setup/). Next, [supervise a job](./job-queue-supervision.md) or [schedule a playbook](./playbooks.md#schedule-the-checked-routine) and review its notification settings before it runs.

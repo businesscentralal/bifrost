@@ -34,9 +34,9 @@ A document can start with only a header, but it needs lines before release or po
 
 ![An open purchase order for Docs Test Vendor with a Docs Test Item line and quantity two.](/img/guides/en-us/purchase-documents-created-order.png)
 
-### Create many lines from a staged file
+### Create many lines from a file in temporary storage {#create-many-lines-from-a-staged-file}
 
-For large volumes, the integration can send a staged JSON file instead of the lines themselves. One call then creates the document and all its lines. Each record names the line fields it sets, including extension fields and dimensions. Every record is checked before the document is created. If one record is refused, nothing is created, no document number is used and the file is kept. After a successful call the file is deleted, so it cannot create the same document twice. The created lines can also be returned as a staged file.
+For large volumes, the integration can put the lines in a JSON file in temporary storage and send its identifier instead of the lines themselves. One call then creates the document and all its lines. Each record names the line fields it sets, including extension fields and dimensions. Every record is checked before the document is created. If one record is refused, nothing is created, no document number is used and the file is kept. After a successful call the file is deleted, so it cannot create the same document twice. The created lines can also be returned as a file in temporary storage.
 
 - State the line type in every record. A record without a type is read as a comment line and needs a description. If it also has a number or a quantity, the whole document is refused.
 - Quantities and amounts that only posting or a calculation fills in, such as received and invoiced quantities, cannot be set from the file.

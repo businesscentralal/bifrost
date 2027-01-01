@@ -47,12 +47,9 @@ Bifröst skráir ekki bunka erlendra greiðslna í sparisjóðunum.
 
 1. **Samning við sparisjóðinn þinn** um vefþjónusturnar sem þú notar, með notandanafni, lykilorði og
    biðlaraskírteini (`.pfx`-skjali með eigin lykilorði).
-2. **Línuna Sparisjóðir í [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)**:
+2. **Línuna Sparisjóðir í [Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/)**:
    hafðu hana virka, skráðu notandanafn fyrirtækisins og notaðu svo **Skrá lykilorð fyrirtækis** og
-   **Skrá skírteini**. **Leyndarmál** sýnir **Fullskráð** þegar hvort tveggja er vistað. Hafðu
-   **SOAP-undirritari** auðan nema sparisjóðurinn biðji þig um að nota WSE2 eða WSE3. Auður reitur notar
-   WSE3. Aðeins er hægt að breyta reitnum fyrir Íslandsbanka, Kviku banka og sparisjóðina; á öðrum
-   línum er hann aðeins til lestrar.
+   **Skrá skírteini**. **Leyndarmál** sýnir **Fullskráð** þegar hvort tveggja er vistað.
 3. **Eigin innskráningu, ef notendur þínir hafa sína eigin í sparisjóðnum.** Hver notandi skráir eigið
    notandanafn og lykilorð á síðunni **Uppsetning notanda Bifröst**; sjá
    [Bankaaðgangur notanda](/help/iceland-treasury/bank-user-setup/).
@@ -75,7 +72,7 @@ Bifröst skráir ekki bunka erlendra greiðslna í sparisjóðunum.
   [Innfærsla yfirlits — samantekt](/help/iceland-treasury/statement-import-summary/) sýnir síðan
   innfærðar línur og stöður, og varar við ef þær stemma ekki við bankann.
 - Greiðslubunkar, kröfur, kröfubunkar og greiðslur krafna birtast á rakningarsíðunum sem opnaðar eru úr
-  **Bifröst Ísland Fjárstýring - uppsetning**, með **Sparisjóðir** sem banka; sjá
+  **Uppsetningu Bifröst fjárstýringar**, með **Sparisjóðir** sem banka; sjá
   [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/). Yfirlit sem sýnir greiðslu merkir hana
   greidda.
 
@@ -98,7 +95,7 @@ Bifröst skráir ekki bunka erlendra greiðslna í sparisjóðunum.
 
 :::
 
-1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Sparisjóðir sé virk og að **Leyndarmál** sýni **Fullskráð**.
+1. Opnaðu **Uppsetningu Bifröst fjárstýringar** og athugaðu að línan fyrir Sparisjóðir sé virk og að **Leyndarmál** sýni **Fullskráð**.
 2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá sparisjóðnum þínum og að **Innflutningssnið bankayfirlits** sé `SPAR-FEED-IN`.
 3. Opnaðu **Afstemming bankareikninga**, veldu bankareikninginn og veldu **Flytja inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
 
@@ -134,6 +131,6 @@ Bifröst skráir ekki bunka erlendra greiðslna í sparisjóðunum.
 
 ## Næstu skref {#next-steps}
 
-- [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)
+- [Uppsetning Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/)
 - [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/)
 - [Yfirlit yfir Bifröst Ísland Fjárstýringu](/iceland-treasury/)

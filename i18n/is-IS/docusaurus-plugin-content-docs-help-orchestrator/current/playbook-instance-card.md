@@ -60,6 +60,10 @@ Flokkurinn **Staðfesting** birtist meðan keyrslan hefur stöðuna _Bíður sta
 | **Vinnusvæði** | Gildin sem keðjan hefur safnað, með leyndarmál hulin. Sýnt notandanum sem ræsti keyrsluna og notendum sem mega staðfesta hana. |
 | **Tilbúnar skrár** | Skrárnar sem eru geymdar með keyrslunni: **Skráarheiti**, **Efnisgerð**, **Stærð** í bætum og **Raðir**. Innihald skrár er ekki sýnt. |
 
+Þegar skrefið er með breytanlegan lista opnar **Tilbúnar línur** línurnar svo þú getir breytt þeim áður en
+þú staðfestir. **Staðfesta** opnar línurnar líka fyrst og keyrslan er staðfest þegar þú velur **Í lagi**. Sjá
+[Leyfa lesandanum að breyta línum](/help/orchestrator/playbook-steps/#change-lines).
+
 Veldu **Staðfesta** til að láta keyrsluna halda áfram, eða **Hafna** til að ljúka henni án þess að
 síðara skref keyri. Notandinn sem ræsti keyrsluna, eða notandi með heimildasamstæðuna
 **Bifröst staðfesta tilbúnar keyrslur**, getur staðfest hana eða hafnað henni. Notandi með
@@ -78,6 +82,13 @@ notar heimildir þess sem staðfestir; sjá
 ## Villa {#error}
 
 Flokkurinn **Villa** birtist aðeins þegar keyrslunni lauk með villu. **Villuboð** geymir villuboðin.
+
+Þegar skrefi er hafnað með lista yfir vandamál enda villuboðin á fyrsta vandamálinu og, ef vandamálin eru fleiri, fjölda
+hinna, til dæmis _Lánardrottinn "V-9300" er læstur. (1 til viðbótar)_. Til að sjá allan listann velurðu línuna sem
+mistókst í **Atburðaskrá skrefa** og lest **Svar móttekið** í upplýsingareitnum **Valið skref**. Ef skrefið
+keyrði aðra keðju er listinn í keyrslu þeirrar keðju: opnaðu hana í
+[Keyrsluskrá keðju](/help/orchestrator/playbook-instances/). Villuboðin eru
+vistuð á tungumáli keyrslunnar og eru ekki þýdd fyrir lesanda sem notar annað tungumál.
 
 ## Atburðaskrá skrefa {#step-log}
 

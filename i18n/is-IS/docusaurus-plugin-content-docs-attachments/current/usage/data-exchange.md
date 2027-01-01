@@ -136,11 +136,73 @@ Haltu þessum mörkum aðskildum; þau eru ekki ein mörk:
 
 Innflutningur á skrá úr geymslu les alla skrána inn í minni. Ef lesturinn mistekst verður engin færsla til og ekkert er stytt án þess að það komi fram. Skráalistinn sýnir ekki skráarstærðir, svo athugaðu mjög stóra skrá í geymslureikningnum áður en þú flytur hana inn.
 
+## Flytja færslur út sem JSON, CSV eða XML {#export-records-as-json-csv-or-xml}
+
+Skilgreining af **Tegund** **Almennur útflutningur** getur skrifað færslur í skrá fyrir annað kerfi. **Skráargerð** og **Les/skrifar codeunit** á skilgreiningunni ráða því hvernig skráin lítur út. Bifröst Attachments býður upp á þrjár kóðaeiningar:
+
+| Skrá | **Skráargerð** | **Les/skrifar codeunit** | Það sem er skrifað |
+|---|---|---|---|
+| JSON | **Json** | 10035207 | Listar af færslum með nefndum gildum. **Slóð** dálks gefur heitið, listann og földuðu hlutina. Skráin er alltaf UTF-8. |
+| CSV | **Breytilegur texti** | 10035208 | Ein röð fyrir hverja færslu, öll gildi í gæsalöppum. **Dálkaskiltákn**, **Skipting á milli lína** og **Skráarkóðun** skilgreiningarinnar eru notuð. Dálkaheiti eru ekki skrifuð. |
+| XML með mörgum hausum | **Xml** | 10035209 | Ein skrá með mörgum hausum, til dæmis reikningum, þar sem hver haus er aðeins með sínar línur. |
+
+Fyrir XML-skrá með einum haus virkar staðlaða kóðaeiningin **Export Generic XML** (1283) líka.
+
+1. Í **Skilgreiningar gagnaskipta** skaltu setja upp sérstaka skilgreiningu fyrir útflutninginn með línuskilgreiningum, dálkum og reitavörpunum og velja kóðaeininguna úr töflunni. Byrjaðu með fáa dálka.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Sýndu útflutningsskilgreininguna GUIDE-JSON: skráargerð, kóðaeiningu sem skrifar, línuskilgreiningar og dálka.“
+
+   :::
+
+2. Flyttu út nokkrar færslur sem þú þekkir. Tilgreindu skilgreininguna, færslurnar og nýju skrána.
+
+   JSON:
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Flyttu viðskiptamenn GUIDE-C1 og GUIDE-C2 út með skilgreiningunni GUIDE-JSON í GUIDE-TEST sem guide-customers.json. Ekki skrifa yfir skrá sem er til.“
+
+   :::
+
+   CSV:
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Flyttu viðskiptamenn GUIDE-C1 og GUIDE-C2 út með skilgreiningunni GUIDE-CSV í GUIDE-TEST sem guide-customers.csv. Ekki skrifa yfir skrá sem er til.“
+
+   :::
+
+   XML:
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Flyttu viðhengi viðskiptamanna GUIDE-C1 og GUIDE-C2 út með skilgreiningunni GUIDE-XML í GUIDE-TEST sem guide-customers.xml, með hvern viðskiptamann sem haus. Ekki skrifa yfir skrá sem er til.“
+
+   :::
+
+3. Ef ekki er hægt að skrifa skrá eftir skilgreiningunni er ekkert skrifað og svarið nefnir öll vandamál sem fundust í henni. Leiðréttu þau og flyttu út aftur.
+4. Opnaðu skrána og berðu fjölda færslna og nokkur gildi saman við Business Central áður en annað kerfi notar hana.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Lestu guide-customers.json í GUIDE-TEST og berðu nöfnin saman við viðskiptamenn GUIDE-C1 og GUIDE-C2.“
+
+   :::
+
+Gott að vita:
+
+- **Tölur og dagsetningar.** Í JSON gefur dálkur með **Tegund gagna** **Tugabrot** eða **Boole** tölu eða satt/ósatt sem fer ekki eftir tungumáli. Í CSV er tala eða dagsetning án gildis í **Gagnasnið** skrifuð eins og Business Central sýnir notandanum hana, til dæmis 1.500,5. Settu gildi í **Gagnasnið** þegar hitt kerfið þarf fast snið.
+- **Haus skrárinnar.** Þegar skrá er með haus úr annarri töflu skaltu segja aðstoðarmanninum hvaða færsla það er. Útflutningnum er hafnað ef margar færslur passa við haus sem rúmar aðeins eina.
+- **Línur sem tilheyra haus í XML.** Línuskilgreining línanna er með línuskilgreiningu haussins í **Yfirkóði** og reitavörpun lykilsins vísar á töflu og reit haussins. Síður Business Central sýna ekki þessa markreiti og því eru þeir settir með því að [flytja skilgreininguna inn](#export-or-import-a-definition).
+- **Heimildir.** Þú þarft **Bifröst gagnaskipti**, réttindi í Business Central til að stofna gagnaskiptafærslur, réttindi til að lesa allar töflur í skilgreiningunni og **Bifröst geymsla** þegar skráin fer í geymslutengingu.
+
 ## Útflutningur og greiðslubækur {#exports-and-payment-journals}
 
 Fyrir almennan gagnaútflutning skaltu velja útflutningsskilgreiningu, færslurnar sem á að flytja út og nýja áfangaskrá. Keyrðu samþykkta aðgerð og skoðaðu síðan úttakið í völdum geymslureikningi.
 
-Aðstoðarmaður sem þarf skrána aðeins í næsta skref getur beðið Bifröst um að flytja færslurnar út í bráðabirgðageymslu í stað áfangastaðar. Skráin fer þá í bráðabirgðageymslu notandans sem kallar, í sama fyrirtæki, líka þegar hún er stærri en 1 MB, og svarið skilar auðkenni skráarinnar í bráðabirgðageymslu. Slíkan útflutning er ekki hægt að sameina geymsluáfangastað eða skrá sem er felld beint inn í svarið.
+Aðstoðarmaður sem þarf skrána aðeins í næsta skref getur beðið Bifröst um að flytja færslurnar út í tímabundna geymslu í stað áfangastaðar. Skráin fer þá í tímabundna geymslu notandans sem kallar, í sama fyrirtæki, líka þegar hún er stærri en 1 MB, og svarið skilar auðkenni skráarinnar í tímabundinni geymslu. Slíkan útflutning er ekki hægt að sameina geymsluáfangastað eða skrá sem er felld beint inn í svarið.
 
 Fyrir útflutning greiðslna:
 

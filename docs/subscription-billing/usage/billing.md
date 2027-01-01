@@ -62,4 +62,4 @@ Open each created sales invoice and confirm the customer, dates, currency, lines
 
 Before posting, an incorrect proposal or its unposted documents can be removed using the billing actions. After posting, use Business Central’s standard cancellation or correction process. Do not try to undo a posted invoice by deleting a proposal.
 
-For charges based on consumption, continue with [Usage-based billing](usage-based-billing.md). See the [overview](../index.md) for other contract operations and [validation scenarios](../user-scenarios.md) for the existing test walkthrough.
+For charges based on consumption, continue with [Usage-based billing](usage-based-billing.md). To start a playbook when a run has created its documents, see [Start a playbook from a billing run](playbook-events.md). See the [overview](../index.md) for other contract operations and [validation scenarios](../user-scenarios.md) for the existing test walkthrough.

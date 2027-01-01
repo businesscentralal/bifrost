@@ -136,6 +136,68 @@ Keep these limits apart; they are not one limit:
 
 Importing a stored file reads the whole file into memory. If the read fails, no entry is created and nothing is silently cut off. The file list does not show file sizes, so check a very large file in the storage account before you import it.
 
+## Export records as JSON, CSV or XML {#export-records-as-json-csv-or-xml}
+
+A definition with the **Type** **Generic Export** can write records to a file for another system. **File Type** and **Reading/Writing Codeunit** on the definition decide what the file looks like. Bifröst Attachments has three codeunits to choose from:
+
+| File | **File Type** | **Reading/Writing Codeunit** | What it writes |
+|---|---|---|---|
+| JSON | **Json** | 10035207 | Lists of records with named values. The **Path** of a column gives the name, the list and the nested objects. The file is always UTF-8. |
+| CSV | **Variable Text** | 10035208 | One row for each record, every value in double quotes. **Column Separator**, **Line Separator** and **File Encoding** of the definition are used. Column names are not written. |
+| XML with several headers | **Xml** | 10035209 | One file with several headers, for example invoices, each with only its own lines. |
+
+For an XML file with one header, the standard codeunit **Export Generic XML** (1283) also works.
+
+1. On **Data Exchange Definitions**, set up a separate definition for the export with the line definitions, columns and field mappings, and choose the codeunit from the table. Start from a small number of columns.
+
+   :::tip[Example prompt]
+
+   “Show the export definition GUIDE-JSON: file type, writing codeunit, line definitions and columns.”
+
+   :::
+
+2. Export a few records you know. Name the definition, the records and the new file.
+
+   JSON:
+
+   :::tip[Example prompt]
+
+   “Export customers GUIDE-C1 and GUIDE-C2 with the definition GUIDE-JSON to GUIDE-TEST as guide-customers.json. Do not replace an existing file.”
+
+   :::
+
+   CSV:
+
+   :::tip[Example prompt]
+
+   “Export customers GUIDE-C1 and GUIDE-C2 with the definition GUIDE-CSV to GUIDE-TEST as guide-customers.csv. Do not replace an existing file.”
+
+   :::
+
+   XML:
+
+   :::tip[Example prompt]
+
+   “Export the attachments of customers GUIDE-C1 and GUIDE-C2 with the definition GUIDE-XML to GUIDE-TEST as guide-customers.xml, with each customer as a header. Do not replace an existing file.”
+
+   :::
+
+3. If the definition cannot be written, nothing is written, and the answer names every problem it found in the definition. Correct them and export again.
+4. Open the file, and compare the number of records and a few values with Business Central before another system uses it.
+
+   :::tip[Example prompt]
+
+   “Read guide-customers.json in GUIDE-TEST and compare the names with customers GUIDE-C1 and GUIDE-C2.”
+
+   :::
+
+What to know:
+
+- **Numbers and dates.** In JSON, a column with the **Data Type** **Decimal** or **Boolean** gives a number or true/false that does not depend on the language. In CSV, a number or date without a **Data Format** is written the way Business Central shows it to the user, for example 1,500.5. Set a **Data Format** when the other system needs a fixed format.
+- **The header of the file.** When a file has a header from another table, tell the assistant which record it is. The export is refused if several records fit a header that can hold only one.
+- **Lines that belong to a header in XML.** The line definition of the lines has the line definition of the header as its **Parent Code**, and the field mapping of the key points to the table and field of the header. The Business Central pages do not show those target fields, so they are set by [importing the definition](#export-or-import-a-definition).
+- **Permissions.** You need **Bifrost Data Exchange**, the Business Central right to create data exchange entries, the right to read every table in the definition, and **Bifrost Storage** when the file goes to a storage connection.
+
 ## Exports and payment journals
 
 For a general data export, choose the export definition, the records to export and a new destination file. Run the approved operation, then inspect the output in the selected storage account.

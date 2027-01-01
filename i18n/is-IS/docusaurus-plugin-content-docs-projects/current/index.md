@@ -33,6 +33,8 @@ viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 Byrjaðu á [Verkefni, verkhlutar og áætlunarlínur](usage/projects-and-planning.md) og haltu svo áfram í
 [Tímaskýrslur](usage/time-sheets.md) eða [Vettvangsheimsóknir og eftirfylgni](usage/field-service.md).
 Leiðbeiningarnar fylgja röð vinnunnar; tengdar hjálparsíður útskýra einstaka reiti.
+[Ræsa keðju út frá verkefnavinnu](usage/playbook-events.md) lýsir atburðunum sem geta ræst keðju í
+Bifröst stjórnanda.
 
 ## Hvað þú getur gert {#what-you-can-do}
 
@@ -68,8 +70,8 @@ Leiðbeiningarnar fylgja röð vinnunnar; tengdar hjálparsíður útskýra eins
   vikunnar, bætir við línum og stundum, les hana til baka ásamt athugasemdum við höfnun og sendir hana
   inn. Aðeins eigandi tímaskýrslu sendir línur hennar inn.
 - **Samþykkjendur ákveða.** Samþykkjandinn sem er skráður á tímaskýrsluna sér línurnar sem bíða hans og
-  samþykkir þær eða hafnar þeim, línu fyrir línu eða alla skýrsluna, með ástæðu þegar hann hafnar. Enginn
-  samþykkir eigin tímaskýrslu.
+  samþykkir þær eða hafnar þeim, línu fyrir línu eða alla skýrsluna, með ástæðu þegar hann hafnar. Hver það
+  er ræðst af samþykkjandanum sem er settur á forðann í Business Central.
 - **Kerfisstjórar stýra tímabilinu.** Stofnaðu tímaskýrslur fyrir valda forða og tímabil, fylltu þær út
   frá verkefnaáætlun eða síðustu tímaskýrslu, skráðu fjarvistir, opnaðu línur aftur, bókaðu samþykktar
   línur í gegnum verkbók og settu bókaðar tímaskýrslur í safn.

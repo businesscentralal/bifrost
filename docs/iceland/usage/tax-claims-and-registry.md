@@ -39,7 +39,7 @@ or a duplicate line is skipped individually; review the skipped reasons rather t
 When the preview is correct, import the file and keep the import identifier. Filter the claims list
 by that import to reconcile its lines with the file total. Claims start **Open** and can later be
 **Deducted** or **Returned**. The list is read-only; do not try to repair an imported claim directly
-there. A staged upload is consumed even by a preview, so upload it again for the actual import.
+there. A file in temporary storage is used up even by a preview, so upload it again for the actual import.
 The [field help](/help/iceland/tax-claims/) explains each column and filter.
 
 ## The national registry and fade reasons

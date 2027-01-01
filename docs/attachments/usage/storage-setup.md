@@ -14,18 +14,22 @@ A file account holds the provider configuration. A Bifröst storage connection s
 ## Open Attachments setup
 
 1. Open **Bifrost Setup** and choose **Bifrost Attachments Setup** in **Apps**. You can also open it on the **Bifröst** page, from **Setup** in the menu bar or from **Related**.
-2. If setup is incomplete, choose **Setup Wizard** and complete the shared Bifröst setup. An administrator must allow the required HTTP requests.
+2. If setup is incomplete, choose **Setup Wizard** and complete the shared Bifröst setup. Bifröst Attachments sends no HTTP requests itself, so the wizard does not ask for them for this app.
 3. Return to **Bifrost Attachments Setup**. Its **Storage Connections** section shows the connections already configured.
 
 ![Attachments setup with the storage actions and an empty connection list](/img/guides/en-us/attachments-storage-setup-settings.png)
 
-The separate Attachments setup wizard checks HTTP access: read its welcome, choose **Next**, enable HTTP requests or ask an administrator to do so, choose **Verify**, then continue and finish. Completing that wizard does not register a file account. See [Attachments setup](/help/attachments/attachments-setup/) and [wizard help](/help/attachments/storage-setup/#attachments-setup-wizard).
+The optional Attachments setup wizard has two steps: an introduction and **Storage connection**. Read the introduction and choose **Next** to see the read-only list of storage connections. From there, **Storage Setup Wizard** opens the page where you register a file account, and **Bifrost Storage Setup** opens the page where you create or edit a connection.
 
-![Attachments setup wizard: welcome](/img/guides/en-us/attachments-storage-setup-http-welcome.png)
+Choose **Finish** to mark the assisted setup complete, even if no connection exists. If setup is already complete, the wizard opens on **Storage connection**; choose **Back** to read the introduction. The wizard itself creates no file account or storage connection, and you do not need it to use a storage connection.
 
-![Attachments setup wizard: HTTP client requests enabled](/img/guides/en-us/attachments-storage-setup-wizard-http-checked.png)
+The storage connector is a separate app. If it cannot reach the storage, an administrator may need to turn on **Allow HttpClient Requests** for the connector app in **Extension Management**.
 
-![Attachments setup wizard: setup complete](/img/guides/en-us/attachments-storage-setup-wizard-finish.png)
+See [Attachments setup](/help/attachments/attachments-setup/) and [wizard help](/help/attachments/storage-setup/#attachments-setup-wizard).
+
+![Attachments setup wizard: introduction](/img/guides/en-us/attachments-storage-setup-wizard-introduction.png)
+
+![Attachments setup wizard: Storage connection with one sample connection](/img/guides/en-us/attachments-storage-setup-wizard-connection.png)
 
 ## Register the file account
 
@@ -40,7 +44,7 @@ The separate Attachments setup wizard checks HTTP access: read its welcome, choo
 
    :::
 
-The connector determines the account settings and checks. If it cannot connect, resolve the account configuration and provider permissions before creating a Bifröst connection.
+The connector determines the account settings and checks. If it cannot connect, resolve the account configuration and provider permissions before creating a Bifröst connection. The storage connector is a separate app. If it cannot reach the storage, an administrator may need to turn on **Allow HttpClient Requests** for the connector app in **Extension Management**.
 
 ![The file account wizard welcomes you before you choose a connector](/img/guides/en-us/attachments-storage-setup-wizard-welcome.png)
 

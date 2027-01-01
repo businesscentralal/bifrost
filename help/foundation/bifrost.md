@@ -52,10 +52,9 @@ The screenshots show the actions available in one installation. The entries you 
 | --- | --- |
 | **Dashboards** | [Bifrost Dashboards](/help/foundation/bifrost-dashboards/), the list of all dashboards. |
 | **Bifrost Playbooks** | With Bifröst Orchestrator installed: the [list of playbooks](/help/orchestrator/playbooks/). |
-| **My Bifrost Dashboards** | [Your own list of dashboards](/help/foundation/bifrost-dashboards/#my-dashboards). |
 | **Bifrost Messages** | A split button. Choose the button itself to inspect the queue in [Bifrost Messages](/help/foundation/bifrost-messages/). Choose the arrow for **Request Log** to investigate outbound requests, **Message Types** to see [which operations are enabled for you](/help/foundation/bifrost-message-types/), and **Delete Log**. |
 | **Setup** | [Bifrost Setup](/help/foundation/bifrost-setup/). **Session Sources** opens the [session sources of all users](/help/foundation/session-source-approval/#session-sources); only an approval administrator sees it, and the list is not found in search. An installed Bifröst app that has a setup page adds its setup action to this group and to **Related > Setup**, and can add other pages of the app there. |
-| **Tools** | **Company Memory**, **User Memory**, **Bifrost Translations** and **Bifrost Integration**. An installed Bifröst app can add its own pages here, such as **Time Sheet Usage Lines** from Bifröst Projects. |
+| **Tools** | **Company Memory**, **User Memory**, **Bifrost Translations** and **Bifrost Integration**. An installed Bifröst app can add its own pages here. |
 | **License** | **Connection Status** and **License Usage**, for license administrators in Business Central online. The partner and customer management pages, only in a company that is registered for them. |
 | **Apps** | **Find Apps** opens the [Bifrost Apps](/help/foundation/bifrost-apps/) list. An installed Bifröst app can add its own pages here, such as **LLM Usage Log** and **LLM Daily Usage** from Bifröst Language Models. |
 | **Connectors** | Links that help you find Bifröst in your assistant's store. |

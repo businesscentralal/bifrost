@@ -49,6 +49,43 @@ Tilraunaskrá sem er vistuð í gegnum prófunarbakendann án skilríkja situr �
 
 ![Sótt tilraunaviðhengi opnað í vafranum](/img/guides/is-is/attachments-stored-attachments-opened.png)
 
+## Lista viðhengi færslu {#list-the-attachments-of-a-record}
+
+Aðstoðarmaðurinn getur listað það sem er viðhengt einni færslu, til dæmis viðskiptamanni, verkefni eða sölureikningi. Listinn les aðeins: hann opnar ekki skrárnar og ekki þarf geymslutengingu. Þú þarft **Bifröst geymsla** og réttindi til að lesa færsluna og viðhengi hennar.
+
+1. Tilgreindu færsluna. Nýjasta viðhengið kemur fyrst.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Listaðu viðhengi viðskiptamanns GUIDE-C1, þau nýjustu fyrst, með stærð og hver bætti þeim við.“
+
+   :::
+
+2. Lestu listann. Fyrir hvert viðhengi sýnir hann skráarheiti, tegund, stærð, hvenær það var tekið og af hverjum, myndatexta og hvort innihaldið er geymt í geymslu.
+3. Biddu um eina tegund ef listinn er langur: ljósmynd, undirskrift, skjal eða raddskilaboð.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Hvaða myndir eru viðhengdar viðskiptamanni GUIDE-C1? Sýndu myndatextann og hvenær hver þeirra var tekin.“
+
+   :::
+
+4. Listi sýnir 100 viðhengi nema þú biðjir um annan fjölda, mest 1.000 í einu. Biddu um þau næstu ef svarið segir að fleiri séu til.
+
+   :::tip[Dæmi um fyrirmæli]
+
+   „Sýndu næstu viðhengi viðskiptamanns GUIDE-C1.“
+
+   :::
+
+Tegund, tökutími og myndatexti eru aðeins vistuð þegar skráin er hengd við í gegnum Bifröst með þeim upplýsingum. Viðhengi sem var bætt við á síðunni í Business Central hefur ekkert af þessu: það er í heildarlistanum, raðað eftir því hvenær því var bætt við, en ekki í lista yfir eina tegund.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Hengdu guide-visit.jpg úr GUIDE-TEST við viðskiptamann GUIDE-C1 sem mynd sem var tekin í dag kl. 10:15, með myndatextanum Aðalinngangur.“
+
+:::
+
 ## Viðhengi innkominna skjala {#incoming-document-attachments}
 
 1. Opnaðu rétt innkomið skjal og bættu við tilraunaviðhengi.
@@ -67,6 +104,20 @@ Tilraunaskrá sem er vistuð í gegnum prófunarbakendann án skilríkja situr �
 Innkomið skjal getur notað aðalviðhengi úr geymslu við skilgreinda gagnaskiptavinnslu. Valin tegund og skilgreining gagnaskipta þurfa eftir sem áður að passa við skrána. Skjalið hér að neðan notar tilraunaskrána incoming-note.txt úr prófunarbakendanum án skilríkja. Engar greiðsluupplýsingar lánardrottins eru útfylltar.
 
 ![Innkomið skjal með aðalviðhengi úr geymslu](/img/guides/is-is/attachments-incoming-document.png)
+
+## Þegar skjal er bókað, því breytt í annað skjal eða færsla endurnefnd {#when-a-document-is-posted-converted-or-renamed}
+
+Business Central afritar viðhengi þegar þú bókar innkaupa- eða söluskjal, breytir tilboði í pöntun eða sölureikning, breytir standandi pöntun í pöntun eða endurnefnir viðskiptamann. Afrit af viðhengi í geymslu opnast eins og upprunalega viðhengið og bæði nota sömu skrána í geymslunni.
+
+- Þegar viðhengi er eytt, eða innihald þess flutt aftur í Business Central, hefur það aðeins áhrif á það viðhengi. Skráin er áfram í geymslunni á meðan annað viðhengi notar hana.
+- Þegar síðasta viðhengið er fjarlægt er skránni aðeins eytt ef Bifröst stofnaði hana. Skrá sem var þegar í geymslunni áður en hún var hengd við er varðveitt.
+- Notendur geta bókað skjöl með viðhengjum í geymslu og eytt þeim án nokkurra geymsluheimilda í Bifröst. Ef slíkur notandi eyðir síðasta viðhenginu sem notar skrá er skráin áfram í geymslunni.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Sýndu viðhengi bókaða innkaupareikningsins GUIDE-472-PI og segðu mér hver þeirra eru geymd í geymslu.“
+
+:::
 
 ## Ef ekki er hægt að opna skrána {#if-the-file-cannot-be-opened}
 

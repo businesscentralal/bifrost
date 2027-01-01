@@ -49,7 +49,7 @@ Hún breytir gögnum keðjunnar en ekki færslum í Business Central.
 | **Markslóð** | Hvert gildið fer í niðurstöðunni. Notaðu punkta á milli hluta og eina markslóð fyrir hverja vörpun. |
 | **Upprunaslóð** | Hvaðan gildið er lesið í inntaki skrefsins, eða **@-slóð** á gildi sem keyrslan hefur þegar safnað. Þarf ekki fyrir **Fasti**. |
 | **Aðgerð** | Hvað er gert við gildið. Sjá [Aðgerðir í vörpunum](#operations). |
-| **Viðfang 1** | Fer eftir aðgerðinni: textinn, seinna gildið, nákvæmnin, eigindið sem á að leggja saman, varagildið, seinni listinn, sniðið, dagsetningarreglan, seinni dagsetningin, upphafsstaðan, mynstrið, listinn sem leitað er í, eigindið sem er lesið, slóðirnar sem eru alltaf listar eða heiti ystu einingarinnar. |
+| **Viðfang 1** | Fer eftir aðgerðinni: textinn, seinna gildið, nákvæmnin, eigindið sem á að leggja saman, varagildið, seinni listinn, sniðið, dagsetningarreglan, seinni dagsetningin, upphafsstaðan, mynstrið, listinn sem leitað er í, eigindið sem er lesið, slóðirnar sem eru alltaf listar, heiti ystu einingarinnar eða slóðin á XSLT-skjal. |
 | **Viðfang 2** | Fer eftir aðgerðinni: nýi textinn, stefna námundunar, nákvæmni í **Deila**, þriðji listinn, menningarheitið, lengdin, hópur eða hópar í mynstri, eigindið sem borið er saman eða `RemovePrefixes`. |
 | **Viðfang 3** | Notað í þremur aðgerðum: stefna námundunar í **Deila**, eigindið sem **Fletta upp** skilar og `KeepDuplicates` í **Sækja allt með reglulegri segð**. |
 
@@ -89,6 +89,7 @@ og notaðu síðan niðurstöðuna í síðara skrefi eins og svar aðgerðar.
 | **Afmörkunartexti** | Breytir einu eigindi allra færslna í lista í Business Central-afmörkun sem velur færslurnar með þeim gildum. | Eigindið sem er lesið úr hverri færslu. | |
 | **Þátta XML** | Les XML-texta í hlut sem síðara skref getur notað. Sjá [Lesa og skrifa XML](#read-and-write-xml). | Slóðirnar sem eru alltaf listar, aðskildar með kommum. Má vera autt. | Autt, eða `RemovePrefixes`. |
 | **Rita XML** | Skrifar hlut eða gildi sem XML-texta. | Heiti ystu einingarinnar. | |
+| **Umbreyta XML** | Umbreytir XML með XSLT 1.0 skjali í texta, HTML eða annað XML. Sjá [Umbreyta XML með XSLT-skjali](#convert-xml-with-a-stylesheet). | Autt fyrir XSLT-skjalið á línunni, eða **@-slóð** á XSLT-skjal úr fyrra skrefi. | Verður að vera autt. |
 | **Sníða tölu**, **Sníða dagsetningu** | Skrifar tölu eða dagsetningu sem texta. | .NET-sniðstrengur, til dæmis `0.00` eða `dd.MM.yyyy`, ekki Business Central-snið á borð við `<Day,2>.<Month,2>.<Year4>`. | .NET-menningarheiti, til dæmis `is-IS`, valið úr uppflettingunni, eða **@-slóð** á menningarheiti eða tungumálakóða. Autt gefur hlutlausan texta. |
 
 Í útreikningi eru tölur skrifaðar með punkti sem tugabrotsmerki: `0.5`, ekki `0,5`. Gildi sem vantar eða er ekki tala
@@ -148,6 +149,80 @@ Til að skrifa þáttað skjal aftur skaltu láta **Upprunaslóð** vísa á inn
 - Forskeyti á borð við `cbc:` haldast í heitunum. `RemovePrefixes` í **Viðfang 2** fjarlægir þau.
 - Texta sem er ekki gilt XML, auðum texta og skjalgerðarlýsingu (DTD) er hafnað. Skilaboðin vitna ekki í
   innihaldið.
+
+#### Umbreyta XML með XSLT-skjali {#convert-xml-with-a-stylesheet}
+
+**Umbreyta XML** umbreytir XML með XSLT 1.0 skjali í annað XML-snið, textaskrá eða HTML. Niðurstaðan er alltaf texti. Til að
+nota hana sem gögn skaltu bæta við vörpun með **Þátta XML** sem les `@_row.` og síðan markslóðina. Í leiðbeiningunum er
+[heilt dæmi](/orchestrator/usage/transform-data/#xslt).
+
+**Upprunaslóð** er XML-textinn. **Viðfang 2** og **Viðfang 3** verða að vera auð. XSLT-skjalið kemur af einum af þremur
+stöðum:
+
+| XSLT-skjalið er | Viðfang 1 |
+| --- | --- |
+| Á línunni sjálfri. Notaðu aðgerðirnar hér að neðan. | Autt. |
+| Skrá í tímabundinni geymslu. Fyrra skref geymir auðkenni hennar. | **@-slóð** á auðkennið. |
+| Gildi úr fyrra skrefi, til dæmis reitur í töflu eða minnisatriði í fyrirtækisminni. | **@-slóð** á gildið. |
+
+| Aðgerð í **Reitaumbreytingar** | Hvað hún gerir |
+| --- | --- |
+| **Breyta XSLT-skjali** | Sýnir XSLT-skjal línunnar svo að þú getir breytt því. Hreinsaðu textann til að fjarlægja það. |
+| **Flytja inn XSLT-skjal** | Les XSLT-skjalið úr skrá í UTF-8. XSLT-skjali sem er þegar á línunni er skipt út. |
+| **Flytja út XSLT-skjal** | Vistar XSLT-skjal línunnar sem skrá. |
+
+- Notaðu annaðhvort XSLT-skjal á línunni eða slóð í **Viðfang 1**, ekki hvort tveggja. **Sannreyna** tilkynnir línu sem
+  hefur hvort tveggja og keyrslan stöðvast. Fjarlægðu annað þeirra.
+- XML-textinn, og XSLT-skjal úr fyrra skrefi, getur verið auðkenni skrár í tímabundinni geymslu, XML-texti eða base64. Bætin verða að vera
+  UTF-8.
+- **Umbreyta XML** les skrá í tímabundinni geymslu en fjarlægir hana ekki, svo að skref sem endurtekur sig getur notað
+  hana fyrir hverja röð. Aðeins notandinn sem setti skrána þangað getur lesið hana, og varðveislustefnan eyðir henni síðar.
+- Fyrra skrefið verður að geyma gildið: tilgreindu það í **Niðurstöðuskráningarslóðir** á því skrefi.
+- Engar færibreytur eru í boði. Settu gildi úr keyrslunni fyrst í XML-textann með **Rita XML**.
+- Bil og línuskil í XML-textanum haldast, einnig á milli eininga í inndregnu XML. Bil og línuskil sem standa ein á milli
+  eininga í XSLT-skjalinu eru ekki skrifuð; settu þau í `xsl:text`. Línuskil í textaúttaki eru CR LF. Notaðu
+  **Skipta út texta** eða **Skipta út með reglulegri segð** á eftir ef viðtakandinn þarf aðeins LF.
+- **Sannreyna** athugar XSLT-skjal sem er á línunni. Þegar XSLT-skjalið kemur úr fyrra skrefi er aðeins slóðin athuguð;
+  skjalið sjálft er athugað í hverri keyrslu.
+
+**Hverju er hafnað**
+
+- **Endalausum XSLT-skjölum.** XSLT-skjal sem ræsir sjálft sig endalaust myndi stöðva Business Central-þjónustuna fyrir
+  alla. Sniðmát má því eingöngu ræsa sjálft sig aftur, beint eða í gegnum önnur, á leiðinni niður: með
+  `xsl:apply-templates` eða `xsl:for-each` sem velja undireiningar eða eigindi, til dæmis `Line`, `*`, `@*|node()` eða
+  `a/b[@x=1]`. Hring með `.`, `..`, `/`, `//`, öðrum ási, falli eða breytu í valinu, utan hornklofa, er hafnað. Sama gildir um hring í
+  gegnum altæka breytu og hring sem er aðeins úr `xsl:call-template`. Villuboðin nefna sniðmátið. Athugunin skoðar ekki
+  hvaða einingar sniðmát passar við og getur því hafnað XSLT-skjali sem myndi enda.
+- **Einingum og föllum.** `xsl:include`, `xsl:import`, `xsl:apply-imports`, `xsl:strip-space`, `xsl:message` sem stöðvar
+  keyrsluna, viðbótareiningum, öllu úr `msxsl`, `document()`, öllum föllum með forskeyti, annarri útgáfu en 1.0, annarri kóðun úttaks en UTF-8 og
+  skjalgerðarlýsingu (DTD).
+- **Öllu sem fer yfir þessi mörk:**
+
+| Hvað | Mest |
+| --- | --- |
+| XSLT-skjalið | 250.000 stafir |
+| XML-textinn | 1.000.000 stafir og 60 hreiðruð stig |
+| Niðurstaðan | 10.000.000 stafir |
+| Eitt eigindi með segð | 250 stafir, með `//` í mesta lagi 8 sinnum |
+| `xsl:when` í einu `xsl:choose` | 100 |
+| Sniðmát; hver hluti af match með lóðréttu striki á milli er talinn | 200 |
+| Altækar breytur, færibreytur og eigindasöfn samtals | 200 |
+| Hreiðruð stig eininga í XSLT-skjalinu | 50 |
+| Breytur, færibreytur og sendar færibreytur (`xsl:with-param`) í einu sniðmáti | 50 |
+| Keðja sniðmáta fyrir sömu einingu | 9 |
+| Köll úr einu sniðmáti fyrir sömu einingu | 10.000 |
+
+Mörkin á niðurstöðunni hafna niðurstöðu sem er þegar orðin til; þau geta ekki stöðvað XSLT-skjalið á meðan það keyrir.
+Sniðmátum sem eru samanlagt of stór er líka hafnað. Sniðmát sem endurtekur sig fyrir hvert stig í XML-textanum er talið einu
+sinni fyrir hvert stig. **Sannreyna** þekkir ekki XML-textann, svo að XSLT-skjali sem stenst **Sannreyna** getur samt verið
+hafnað í keyrslu með djúpu XML.
+
+:::warning
+
+XSLT-skjal getur notað mikinn tíma og mikið minni. Notaðu aðeins XSLT-skjöl frá fólki sem þú treystir og prófaðu þau
+fyrst í sandkassa.
+
+:::
 
 #### Mynstur {#patterns}
 

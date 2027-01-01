@@ -14,17 +14,33 @@ Settu upp [mállíkan](/language-models/usage/model-setup/). Úthlutaðu `BIFROS
 
 ## Velja rétt mörk {#choose-the-right-limit}
 
-**Uppsetning mállíkananotkunar** stýrir því hvort köll eru skráð og hvernig skráð notkun er þjöppuð. Sjálfgefið er slökkt á skráningu: kveiktu á **Skrá notkun mállíkana** til að skrá ný köll. Þar er ekki stillt kostnaðarhámark eða kvóti á token.
+**Uppsetning mállíkananotkunar** stýrir því hvort köll eru skráð og hvernig skráð notkun er þjöppuð. Sjálfgefið er slökkt á skráningu: kveiktu á **Skrá notkun mállíkana** til að skrá ný köll. Þar er ekki stillt kostnaðarhámark eða kvóti á tákn.
 
 - Á mállíkanaspjaldinu takmarkar **Hámarksfjöldi tákna** lengd svars og **Samhengistákn** ráða hversu mikið af samtalinu má senda líkaninu. Skoðaðu reiti hvers veitanda í [hjálp spjaldsins](/help/language-models/bifrost-lang-model-card/).
 - Fyrir verkferli sem biður mállíkan að fletta upp gögnum eru hámörk og sjálfgefin gildi fyrir verkfæraköll, umferðir, stærð niðurstaðna og keyrslutíma í **Uppsetningu Bifröst mállíkana**. Umferð er beiðni til líkanaveitandans. Sjálfgefin gildi gilda þegar verkferlið velur ekki mörk og mega ekki fara yfir hámörk fyrirtækisins. Sjá [hjálp uppsetningarinnar](/help/language-models/language-models-setup/).
 - Veitandinn getur sett eigin kvóta eða tíðnimörk á reikninginn. Farðu yfir þær stillingar með þeim sem sér um aðganginn hjá veitandanum.
 - Aðgerðir sem aðstoðarmaðurinn framkvæmir í Business Central teljast einnig til notkunar Bifrastar. Sjá skilaboðakvóta í [Notkun og gjaldtöku](/licensing/usage-and-billing/).
 
+## Fá tilkynningu þegar farið er yfir mánaðarleg mörk {#get-notified-when-a-monthly-limit-is-passed}
+
+Með keðjum getur mállíkan látið vita þegar notkun þess í almanaksmánuði nær mörkum sem þú velur, til dæmis svo að ábyrgðaraðili fái tilkynningu. Þetta er tilkynning en ekki lokun: köll í líkanið halda áfram.
+
+1. Kveiktu á **Skrá notkun mállíkana** í **Uppsetningu mállíkananotkunar**. Sjálfgefið er slökkt, og ekkert er tilkynnt á meðan.
+2. Veldu atburðinn **Mörkum notkunar náð** á línu á síðunni **Keðjuatburðir Bifrastar** og notaðu **Töflusía** til að velja mállíkönin.
+3. Opnaðu uppsetningu atburðarins og veldu **Tegund marka**, **Kostnaður** eða **Tákn**, og **Mörk**. Til að breyta þeim þarf `BIFROST LLM Use ori`.
+
+Ef þú kveikir á línunni áður en hvort tveggja hefur verið fyllt út keyrir hún ekki. **Stillingar** á línunni og uppsetningarsíðan segja þá hvað vantar: tegund marka, mörkin eða hvort tveggja.
+
+Þessi tilkynning krefst forritsins Bifröst stjórnandi. Keðjan keyrir í bakgrunni sem sá notandi sem gerði kallið sem fór yfir mörkin. Í [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/) er lýst hvernig línan er sett upp og hvaða heimildir sá notandi þarf.
+
+Hvert líkan er talið fyrir sig og atburðurinn er tilkynntur einu sinni þegar samtala mánaðarins fer yfir mörkin. Bættu við einni línu fyrir hver mörk, til dæmis einni við 80 og annarri við 100. Nýr mánuður byrjar á núlli.
+
+Kostnaður er áætlun út frá verði á mállíkanaspjaldinu, í notkunargjaldmiðli líkansins. Líkan án verðs hefur engan kostnað og því næst kostnaðarmark aldrei fyrir það. Tákn eru inntaks- og úttakstákn samanlagt. Ef varðveisluregla eyðir notkun yfirstandandi mánaðar lækkar samtalan og hægt er að fara aftur yfir mörkin.
+
 ## Lesa notkunarskrána {#read-the-usage-log}
 
 1. Opnaðu mállíkanaspjald og veldu **Notkunarskrá** til að sjá köll þess. Til að skoða sögu fyrirtækisins skaltu opna [síðuna **Bifröst**](/help/foundation/bifrost/) og velja **Forrit** og síðan **Notkunarskrá mállíkana**. Notkunarsíðurnar finnast ekki í leitinni og á síðunni **Bifröst** birtist hver þessara aðgerða aðeins þeim notendum sem geta notað síðuna sem hún opnar.
-2. Síaðu eftir dagsetningu, mállíkani, notanda eða uppruna kalls. Athugaðu hvort kallið tókst og skoðaðu villuupplýsingar áður en þú túlkar fjölda token.
+2. Síaðu eftir dagsetningu, mállíkani, notanda eða uppruna kalls. Athugaðu hvort kallið tókst og skoðaðu villuupplýsingar áður en þú túlkar fjölda tákna.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -32,19 +48,19 @@ Settu upp [mállíkan](/language-models/usage/model-setup/). Úthlutaðu `BIFROS
 
    :::
 
-3. Skoðaðu token inn og út, ásamt token úr skyndiminni eða röksemdafærslu þegar veitandinn skilar þeim. Token eru textabrotin sem líkanið vinnur með.
-4. Athugaðu hvort notkun vanti. Vöntun notkunarupplýsinga staðfestir ekki að kall hafi verið ókeypis. Misheppnuð köll hafa engin skráð token.
+3. Skoðaðu tákn inn og út, ásamt táknum úr skyndiminni eða röksemdafærslu þegar veitandinn skilar þeim. Tákn eru textabrotin sem líkanið vinnur með.
+4. Athugaðu hvort notkun vanti. Vöntun notkunarupplýsinga staðfestir ekki að kall hafi verið ókeypis. Misheppnuð köll hafa engin skráð tákn.
 5. Berðu aðeins saman kostnað í sama gjaldmiðli. Mánaðarsamtöl spjaldsins innihalda bæði nákvæmar kallfærslur og þjöppuð dagsamtöl fyrir mállíkanið og valinn notkunargjaldmiðil.
 
    :::tip[Dæmi um fyrirmæli]
 
-   „Hvaða mállíkan notaði flest token í desember og hvað kostaði það?“
+   „Hvaða mállíkan notaði flest tákn í desember og hvað kostaði það?“
 
    :::
 
 ![Notkunarskrá mállíkana með dæmaköllum](/img/guides/is-is/lm-usage-log.png)
 
-Í **Notkun og verð** á mállíkanaspjaldinu skráir kerfisstjóri verð á hverja milljón token inn og út og notkunargjaldmiðil. Skráður kostnaður er áætlun miðað við verðið þegar kallið fór fram. Verðbreyting endurreiknar ekki sögulegan kostnað. Notaðu yfirlit veitandans til að stemma af raunveruleg gjöld.
+Í **Notkun og verð** á mállíkanaspjaldinu skráir kerfisstjóri verð á hverja milljón tákna inn og út og notkunargjaldmiðil. Skráður kostnaður er áætlun miðað við verðið þegar kallið fór fram. Verðbreyting endurreiknar ekki sögulegan kostnað. Notaðu yfirlit veitandans til að stemma af raunveruleg gjöld.
 
 Notkunarfærslur geyma upplýsingar um köll en ekki kvaðningar, svör, skráainnihald eða API-lykla. Aðgerðin **Leiðbeiningar um notkun** á skránni útskýrir einnig skráningu og þjöppun.
 
@@ -69,7 +85,7 @@ Notkunarfærslur geyma upplýsingar um köll en ekki kvaðningar, svör, skráai
 
 3. Ákveddu hvort kveikja eigi á **Geyma notanda í dagsamtölum**. Sjálfgefið er slökkt, þannig að dagsamtöl geyma ekki auðkenni notanda. Ef kveikt er á reitnum haldast samtöl eftir notanda.
 4. Farðu aftur í skrána og veldu **Þjappa notkun** þegar þú ert tilbúin(n) að skipta eldri nákvæmum færslum út fyrir dagsamtöl.
-5. Veldu **Dagsamtöl** til að skoða niðurstöðuna á **Dagleg mállíkananotkun**. Berðu saman dagsetningu, mállíkan, gjaldmiðil, fjölda kalla og fjölda villna ásamt samtölum token og kostnaðar.
+5. Veldu **Dagsamtöl** til að skoða niðurstöðuna á **Dagleg mállíkananotkun**. Berðu saman dagsetningu, mállíkan, gjaldmiðil, fjölda kalla og fjölda villna ásamt samtölum tákna og kostnaðar.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -83,7 +99,7 @@ Notkunarfærslur geyma upplýsingar um köll en ekki kvaðningar, svör, skráai
 
 **Þjappa notkun nær yfir allt fyrirtækið þótt notkunarskráin sé síuð.** Aðgerðin fjarlægir þær nákvæmu færslur sem hún hefur lagt saman. Sía sem þú notar til að skoða eitt mállíkan takmarkar ekki þjöppunina.
 
-Biddu kerfisstjóra Business Central um að tímasetja þjöppun í verkröð ef hún á að keyra reglulega. Láttu hana keyra á undan varðveisluvinnslu svo dagsagan verði til áður en eldri nákvæmum köllum er eytt.
+Biddu kerfisstjóra Business Central um að tímasetja þjöppun í vinnsluröð ef hún á að keyra reglulega. Láttu hana keyra á undan varðveisluvinnslu svo dagsagan verði til áður en eldri nákvæmum köllum er eytt.
 
 ## Stilla varðveislureglur {#set-retention-policies}
 

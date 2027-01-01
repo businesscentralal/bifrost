@@ -112,10 +112,8 @@ flowchart LR
    eða án netfangs, er ekki á listanum og fær engan tölvupóst.
 3. **Einn viðskiptamaður í einu.** Aðalkeðjan keyrir minni keðju fyrir hvern viðskiptamann á listanum.
    Settu allt sem umferð þarf í sjálfa færslu listans: viðskiptamannsnúmerið, dagsetningarnar tvær og
-   efnislínuna. Skrefið sem ræsir minni keðjuna les aðeins núverandi færslu listans (`@_current`). Keðja
-   sem er keyrð úr skrefi kemur í stað þess sem keðjan sem kallar á hana hefur geymt úr fyrri skrefum
-   sínum, svo að frá og með annarri umferð gefur tilvísun í fyrra skref gildi viðskiptamannsins á
-   undan, eða ekkert.
+   efnislínuna. Skrefið sem ræsir minni keðjuna les aðeins núverandi færslu listans (`@_current`). Minni
+   keðjan er með sín eigin gildi og aðalkeðjan heldur því sem hún hefur geymt úr fyrri skrefum sínum.
 4. **Tölurnar.** Minni keðjan les stöðu viðskiptamannsins í upphafi tímabilsins, viðskiptamannafærslur
    tímabilsins og stöðuna í lok þess. Ákveddu hvort yfirlitið sýnir upphæðir í þínum eigin gjaldmiðli
    eða í gjaldmiðli hverrar færslu, og lestu þá reiti. Staða getur líka breyst vegna einhvers sem er
@@ -142,10 +140,11 @@ og ekkert árangursskilyrði er til staðar. Ef líkanið svarar ekki, svar þes
 drögunum er hafnað, fær sá viðskiptamaður engan tölvupóst; drögum án viðtakanda er hafnað. Hinir
 viðskiptamennirnir halda áfram. Keyrsluskrá minni
 keðjunnar sýnir hvaða viðskiptamenn brugðust og hvers vegna. Umferð sem bregst lætur skrefið sem ræsti
-hana ekki bregðast af sjálfu sér: settu árangursskilyrði á stöðu umferðarinnar á það skref ef
-aðalkeyrslan á að sýna bilunina, og kveiktu á **Stöðva við villu hlutar** ef keyrslan á að stöðvast
-þar. Með því skilyrði og án **Stöðva við villu hlutar** fá hinir viðskiptamennirnir samt drögin sín og
-aðalkeyrslunni lýkur með stöðunni **Mistókst**.
+hana ekki bregðast af sjálfu sér, nema minni keðjunni hafi lokið með skrefinu **Stöðva með villu**, og
+hinir viðskiptamennirnir fá samt drögin sín. Aðalkeyrslunni lýkur engu að síður með stöðunni
+**Mistókst** og villa hennar nefnir skrefið og ástæðuna. Settu árangursskilyrði á stöðu umferðarinnar á
+skrefið ef skrefið sjálft á að sýna bilunina; villa skrefsins nefnir þá skilyrðið og ástæðan er í
+keyrslu minni keðjunnar. Kveiktu líka á **Stöðva við villu hlutar** ef keyrslan á að stöðvast þar.
 
 **Eftir sendingu.** Skoðaðu **Úthólf tölvupósts**. Tölvupóstur sem ekki tókst að senda er enn þar.
 
@@ -158,9 +157,9 @@ stöðvaðist á miðri leið skaltu fyrst skoða keyrsluskrána og **Úthólf t
 **Formúla næsta keyrsludags** `CM+10D` og **Upphafstími**. Fyrsta keyrslan kemur daginn sem þú
 tímasetur keðjuna: strax ef **Upphafstími** er liðinn, annars á þeim tíma. Ef stjórnunarvinnsla Bifröst
 Orchestrator er með **Upphafstími** eða **Lokatími** bíður keðja sem er tímasett utan þess tíma eftir
-fyrstu keyrslunni þar til stjórnunarvinnslan keyrir. Stjórnunarvinnsla sem var búin til fyrir útgáfu
-28.0.9 er með **Upphafstími** 08:00 nema einhver hafi breytt því; sjá hjálpina fyrir
-[Tímasetja keðju](/help/orchestrator/schedule-playbook/). Eftir hverja keyrslu er sú
+fyrstu keyrslunni þar til stjórnunarvinnslan keyrir.
+[Tímasetja keðju](/help/orchestrator/schedule-playbook/) sýnir skilaboð þegar tímaáætlun hefst utan
+þess tíma. Eftir hverja keyrslu er sú
 næsta 10. dag næsta mánaðar, einnig þegar keyrslan sjálf er þann 10. Tímasettu því keðjuna þann 10., á
 meðan enn er slökkt á sendingarskrefinu. Sú fyrsta keyrsla býr aðeins til drög. Lestu þau og sendu þau,
 og kveiktu svo á sendingarskrefinu fyrir mánuðina sem á eftir koma.
@@ -263,8 +262,6 @@ tölvupóstur aftur yfir daga hennar.
 tölvupóstreikning í Business Central. Notandinn sem keðjan keyrir sem þarf heimildasamstæðurnar í
 [Það sem þú þarft](/language-models/usage/models-in-playbooks/#what-you-need) og heimild til að lesa
 viðskiptamannafærslur, virðisfærslur, vörur og uppsetningu upprunakóða (**Source Code Setup**).
-Dagsetningarútreikningur í skrefi af gerðinni **Umbreyting**, og lestur á því hvenær síðasta keyrsla sem
-tókst hófst, þurfa Bifröst Orchestrator 28.0.9 eða nýrri.
 
 :::tip[Dæmi um fyrirmæli]
 

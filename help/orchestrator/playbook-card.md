@@ -49,7 +49,7 @@ in a new JSON object. It changes the playbook's data, without changing Business 
 | **Target Path** | Where to put the value in the result. Use dots to separate nested fields, and give each mapping a distinct target. |
 | **Source Path** | Where to read the value in the step's input, or an **@ path** to a value the run has already collected. Not needed for **Constant**. |
 | **Operation** | What is done with the value. See [Operations](#operations). |
-| **Argument 1** | Depends on the operation: the text, the second value, the precision, the property to add up, the fallback, the second list, the format, the date formula, the second date, the start position, the pattern, the list to search, the property to read, the paths that are always lists or the name of the outer element. |
+| **Argument 1** | Depends on the operation: the text, the second value, the precision, the property to add up, the fallback, the second list, the format, the date formula, the second date, the start position, the pattern, the list to search, the property to read, the paths that are always lists, the name of the outer element or the path to a stylesheet. |
 | **Argument 2** | Depends on the operation: the replacement text, the rounding direction, the precision of **Divide**, a third list, the culture, the length, the group or groups of a pattern, the property to match or `RemovePrefixes`. |
 | **Argument 3** | Used by three operations: the rounding direction of **Divide**, the property that **Lookup** returns, and `KeepDuplicates` for **Regex Extract All**. |
 
@@ -89,6 +89,7 @@ then use the result in a later step as you would an operation's answer.
 | **Filter Text** | Turns one property of every entry in a list into a Business Central filter that selects the records with those values. | The property to read from each entry. | |
 | **Parse XML** | Reads XML text into an object that a later step can use. See [Read and write XML](#read-and-write-xml). | The paths that are always lists, separated by commas. Can be empty. | Empty, or `RemovePrefixes`. |
 | **Write XML** | Writes an object or a value as XML text. | The name of the outer element. | |
+| **Transform XML** | Converts XML with an XSLT 1.0 stylesheet into text, HTML or other XML. See [Convert XML with a stylesheet](#convert-xml-with-a-stylesheet). | Empty for the stylesheet on the row, or an **@ path** to a stylesheet from an earlier step. | Must be empty. |
 | **Format Number**, **Format Date** | Writes a number or a date as text. | A .NET format string such as `0.00` or `dd.MM.yyyy`, not a Business Central format such as `<Day,2>.<Month,2>.<Year4>`. | A .NET culture name such as `is-IS`, picked from the lookup, or an **@ path** to a culture name or a language code. Empty gives neutral text. |
 
 In a calculation, write numbers with a dot for decimals: `0.5`, not `0,5`. A value that is missing or is not a number
@@ -147,6 +148,77 @@ it. To write a parsed document back, point **Source Path** at the content of the
 - Prefixes such as `cbc:` stay in the names. `RemovePrefixes` in **Argument 2** removes them.
 - Text that is not valid XML, an empty text and a document type definition (DTD) are refused. The message does not quote
   the content.
+
+#### Convert XML with a stylesheet {#convert-xml-with-a-stylesheet}
+
+**Transform XML** converts XML with an XSLT 1.0 stylesheet into another XML format, a text file or HTML. The result is
+always text. To use it as data, add a **Parse XML** mapping that reads `@_row.` followed by the target path. The guide has
+[a complete example](/orchestrator/usage/transform-data/#xslt).
+
+**Source Path** is the XML. **Argument 2** and **Argument 3** must be empty. The stylesheet comes from one of three places:
+
+| The stylesheet is | Argument 1 |
+| --- | --- |
+| On the row itself. Use the actions below. | Empty. |
+| A file in temporary storage. An earlier step keeps its identifier. | The **@ path** to the identifier. |
+| A value from an earlier step, for example a field in a table or a note in company memory. | The **@ path** to the value. |
+
+| Action on **Transform Fields** | What it does |
+| --- | --- |
+| **Edit Stylesheet** | Shows the stylesheet of the row so that you can change it. Clear the text to remove it. |
+| **Import Stylesheet** | Reads the stylesheet from a file in UTF-8. A stylesheet that is already on the row is replaced. |
+| **Export Stylesheet** | Saves the stylesheet of the row as a file. |
+
+- Use either a stylesheet on the row or a path in **Argument 1**, not both. **Verify** reports a row that has both,
+  and the run stops. Remove one of them.
+- The XML, and a stylesheet from an earlier step, can be the identifier of a file in temporary storage, XML text or base64. The bytes must be UTF-8.
+- **Transform XML** reads a file in temporary storage and does not remove it, so a repeating step can use it for every
+  row. Only the user who
+  put the file there can read it, and the retention policy deletes it later.
+- The earlier step must keep the value: name it in **Result Log Paths** of that step.
+- There are no parameters. Put values from the run in the XML first, with **Write XML**.
+- White space in the XML is kept, also between the elements of indented XML. In the stylesheet, spaces and line breaks
+  that stand alone between elements are not written; put them in `xsl:text`. Line breaks in text output are CR LF. Use **Replace Text** or **Regex Replace** afterwards if the receiver needs LF only.
+- **Verify** checks a stylesheet on the row. For a stylesheet from an earlier step it checks only the path; the
+  stylesheet itself is checked in each run.
+
+**What is refused**
+
+- **Endless stylesheets.** A stylesheet that starts itself without end would stop the Business Central service for
+  everyone. A template may therefore start itself again, directly or through others, only on the way down: with
+  `xsl:apply-templates` or `xsl:for-each` that select children or attributes, for example `Line`, `*`, `@*|node()` or
+  `a/b[@x=1]`. A circle with `.`, `..`, `/`, `//`, another axis, a function or a variable in the selection, outside square brackets, is refused.
+  So is a circle through a global variable, and a circle of `xsl:call-template` only. The message names the template. The
+  check does not look at which elements a match fits, so it can refuse a stylesheet that would end.
+- **Elements and functions.** `xsl:include`, `xsl:import`, `xsl:apply-imports`, `xsl:strip-space`, `xsl:message` that
+  stops the run, extension elements, everything from `msxsl`, `document()`, every function with a prefix, a version other than 1.0, an output
+  encoding other than UTF-8, and a document type definition (DTD).
+- **Anything over these limits:**
+
+| What | At most |
+| --- | --- |
+| The stylesheet | 250,000 characters |
+| The XML | 1,000,000 characters and 60 nested levels |
+| The result | 10,000,000 characters |
+| One attribute with an expression | 250 characters, with `//` at most 8 times |
+| `xsl:when` in one `xsl:choose` | 100 |
+| Templates; every part of a match with a vertical bar between counts | 200 |
+| Global variables, parameters and attribute sets together | 200 |
+| Nested levels of elements in the stylesheet | 50 |
+| Variables, parameters and passed parameters (`xsl:with-param`) in one template | 50 |
+| A chain of templates for the same element | 9 |
+| Calls from one template for the same element | 10,000 |
+
+The limit on the result refuses a result that is already made; it cannot stop the stylesheet while it runs. Templates
+that are too large together are refused too. A template that repeats for each level of the XML counts once for each
+level. **Verify** does not know the XML, so a stylesheet can pass **Verify** and still be refused in a run with deep XML.
+
+:::warning
+
+A stylesheet can use much time and memory. Use only stylesheets from people you trust, and test them in a sandbox
+first.
+
+:::
 
 #### Patterns {#patterns}
 

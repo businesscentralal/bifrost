@@ -47,6 +47,18 @@ The **Event** field lists the events of the apps that are installed. Bifrost Orc
 | Webhook | **Webhook Received** | In the background or at once |
 | Checks before release and posting | **Sales Document: Before Release**, **Sales Document: Before Posting**, **Purchase Document: Before Release**, **Purchase Document: Before Posting** | At once, always |
 
+Bifröst Iceland adds five events for returns that change status. See
+[Start a playbook when the status of a return changes](/iceland/usage/playbook-events/).
+
+Bifröst Projects adds events for field visits, follow-up requests and time sheet usage; see
+[Start a playbook from project work](/projects/usage/playbook-events/).
+
+Bifröst Subscription Billing adds events for the documents that a billing run creates; see
+[Start a playbook from a billing run](/subscription-billing/usage/playbook-events/).
+
+Bifröst Attachments adds events for files that Bifröst writes to storage and for data exchange imports; see
+[Start a playbook from a file or an import](/attachments/usage/playbook-events/).
+
 Choose the event by the moment you mean:
 
 - **Documents posted.** One event for each posted document, so a posting that ships and invoices gives
@@ -62,6 +74,14 @@ Choose the event by the moment you mean:
   order. Such a profile needs a line that is turned on: without one, sending with the profile is
   refused. To send the document as UBL this way, see
   [Send UBL documents with Send in Business Central](/iceland-docex/usage/send-from-business-central/).
+
+  For a posted sales shipment, which customer the playbook gets depends on how it is sent:
+
+  | How it is sent | Customer in the event |
+  |---|---|
+  | **Post and Send** on the sales order | The sell-to customer |
+  | **Send** on the posted shipment | The bill-to customer |
+
 - **Records.** A record of a table you choose is inserted, modified, deleted or renamed, whether a
   person, an import or a job did it. Tables of Bifröst itself, users and permissions, and other system
   tables cannot be chosen.
@@ -107,7 +127,8 @@ preview: you do those on the page afterwards. By hand:
    Most events only allow **Async**. For a line that runs at once, set **If the Check Cannot Run**.
    Both are explained in [In the background or at once](#in-the-background-or-at-once).
 7. Choose **Preview**. It shows what the line would send to the playbook for a real example. Nothing
-   is run.
+   is run. For **Document Sent**, when the example is a posted shipment whose sell-to and bill-to
+   customers differ, it shows the bill-to customer, and a note under the request names both.
 8. Turn on **Enabled**. The line is checked at that moment: the event's app is installed, the playbook
    exists, and the filter, settings and parameters are valid. When you change a line later, it is
    turned off and you turn it on again.
@@ -323,6 +344,9 @@ headers are kept with the run, so the sender must not put a key in them.
 If the line runs at once and stops, the sender gets an error and may deliver again. Use **Async**, or
 **Continue**, when a failed run must not reach the sender.
 
+The other system can also be another Business Central that sends business events. That cannot be used yet;
+[Business events](./business-events.md#from-one-business-central-to-another) explains why and how it will work.
+
 Ask your assistant to show what a line would send for a webhook.
 
 :::tip[Example prompt]
@@ -367,4 +391,5 @@ Assign them next to the sets people already have; see
 - [Bifrost Playbooks: Playbook events](/help/orchestrator/playbooks/#playbook-events) for the details of each field.
 - [What a playbook needs to work](./what-a-playbook-needs.md) before you build the playbook.
 - [Send UBL documents with Send in Business Central](/iceland-docex/usage/send-from-business-central/) for the event **Document Sent** from start to finish.
+- [Business events](./business-events.md) to let Business Central tell other systems when something happens.
 - [Playbooks in daily use](./playbooks-in-daily-use.md) for more examples.

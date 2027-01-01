@@ -48,6 +48,8 @@ Not yet available on Microsoft AppSource.
   the values. Values already stored on the contribution line are used when the fund asks for them. A
   missing or invalid field is named so you can correct it and check again. If the fund's list of fields
   cannot be read, the return is not sent as XML instead.
+- Start a playbook when the status of a VAT, PAYE, capital income tax or collector return, or of an annual
+  statement, changes. See [the five events](/iceland/usage/playbook-events/). Needs Bifröst Orchestrator.
 
 ### Changed
 
@@ -71,6 +73,13 @@ Not yet available on Microsoft AppSource.
 ### Removed
 
 - The unreleased Auðkenni authentication integration and its setup controls.
+
+### Fixed
+
+- A VAT return that Skatturinn refuses when it is validated now stays **Open**, with Skatturinn's text, and can be
+  corrected and validated again. Before, it became **Validated** and could be submitted. A return that was marked
+  **Validated** with such a text before the update counts as not validated: submitting it is refused until it has
+  been validated again. Submitted returns do not change.
 
 ## 28.1.2 — 31 October 2026
 

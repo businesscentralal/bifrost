@@ -108,10 +108,9 @@ flowchart LR
    address, is not on the list and gets no e-mail.
 3. **One customer at a time.** The main playbook runs a smaller playbook for each customer on the list.
    Put everything a round needs in the list entry itself: the customer number, the two dates, the
-   subject. The step that starts the smaller playbook reads only the current entry (`@_current`). A
-   playbook that is run from a step replaces what the calling playbook has kept from its earlier steps,
-   so from the second round on a reference to an earlier step gives the value of the customer before,
-   or nothing.
+   subject. The step that starts the smaller playbook reads only the current entry (`@_current`). The
+   smaller playbook has its own values, and the main playbook keeps what it has stored from its earlier
+   steps.
 4. **The figures.** The smaller playbook reads the customer's balance at the start of the period, the
    customer ledger entries of the period and the balance at the end. Decide whether the statement shows
    amounts in your local currency or in the currency of each entry, and read those fields. A balance
@@ -135,10 +134,11 @@ their answer. A step whose success condition does not hold takes its failure pat
 **Verify** warns about an **Action** step without a success condition. If the model does not answer, its answer does not pass the
 check, or the draft is refused, that customer gets no e-mail; a draft without a recipient is refused. The other customers go on. The
 execution log of the smaller playbook shows which customers failed and why. A failed round does not by
-itself fail the step that started it: give that step a success condition on the status of the round if
-the main run should show the failure, and set **Stop On Item Error** if the run should stop there.
-With that condition and without **Stop On Item Error**, the other customers still get their drafts and
-the main run ends as **Failed**.
+itself fail the step that started it, unless the smaller playbook ended with a **Stop with error** step,
+and the other customers still get their drafts. The main run ends as **Failed** all the same, and its
+error names the step and the reason. Give the step a success condition on the status of the round if the
+step itself should show the failure; the error of the step then names the condition, and the reason is
+in the run of the smaller playbook. Set **Stop On Item Error** as well if the run should stop there.
 
 **After sending.** Look in **Email Outbox**. An e-mail that could not be sent is still there.
 
@@ -151,9 +151,9 @@ are missing.
 **Next Run Date Formula** `CM+10D` and a **Starting Time**. The first run comes on the day you schedule
 the playbook: at once when the **Starting Time** has passed, otherwise at that time. If the management
 job queue entry of Bifröst Orchestrator has a **Starting Time** or an **Ending Time**, a playbook that is
-scheduled outside those hours waits for its first run until the management job runs. A management job
-that was created before version 28.0.9 has a **Starting Time** of 08:00 unless someone changed it; see
-the help of [Schedule Playbook](/help/orchestrator/schedule-playbook/). After each run, the
+scheduled outside those hours waits for its first run until the management job runs.
+[Schedule Playbook](/help/orchestrator/schedule-playbook/) shows a message when a schedule starts
+outside those hours. After each run, the
 next one is on the 10th of the following month, also when the run itself is on the 10th. So schedule
 the playbook on the 10th, while the send step is still off. That first run makes drafts only. Read them
 and send them yourself, and then turn the send step on for the months that follow.
@@ -254,9 +254,7 @@ failed. If you read from the last successful run, the next e-mail covers its day
 **Needs:** Bifröst Foundation, Bifröst Orchestrator, Bifröst Language Models with a model set up, and an
 e-mail account in Business Central. The user the playbook runs as needs the permission sets in
 [What you need](/language-models/usage/models-in-playbooks/#what-you-need) and permission to read
-customer ledger entries, value entries, items and **Source Code Setup**. A date calculation in a
-**Transform** step, and reading when the last successful run started, need Bifröst Orchestrator 28.0.9
-or later.
+customer ledger entries, value entries, items and **Source Code Setup**.
 
 :::tip[Example prompt]
 

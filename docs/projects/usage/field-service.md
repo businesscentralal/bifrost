@@ -31,7 +31,7 @@ See [Technician Setup](/help/projects/technician-setup/) for the fields and perm
 
 Visits, parts recorded from a van, customer sign-off, visit reports and follow-up requests can identify the resource explicitly. It must be a resource whose time-sheet owner is the signed-in user. An unknown resource or one owned by someone else is refused.
 
-When no resource is chosen, the same rule applies to recording visits and parts, van stock, follow-up requests, the technician's planned day and creating the user's own time sheet:
+When no resource is chosen, the same rule applies to recording visits and parts, visit sign-off and visit reports, van stock, follow-up requests, the technician's planned day and creating the user's own time sheet:
 
 1. The **Resource No.** in the user's [Bifröst user setup](/help/foundation/bifrost-user-setup-editor/) is used.
 2. If that field is blank, or names a resource that no longer exists, the user's only owned resource is used.
@@ -39,9 +39,7 @@ When no resource is chosen, the same rule applies to recording visits and parts,
 
 If the user setup names a resource owned by someone else, the request is refused until the setup is corrected or a resource is chosen. The same happens when that resource does not use time sheets and the request needs them.
 
-Visit sign-off and visit reports do not use the resource in the user setup. A user who owns several resources must choose one in the request, even when the user setup names one.
-
-The chosen resource determines the time sheet and van setup used. For an existing visit, it must also match that visit's resource; choosing another resource does not transfer a visit or grant access to it. The same resource choice applies when stopping or completing the visit and when requesting follow-up work. For its report or signature, a user who owns several resources must choose the visit's resource in the request.
+The chosen resource determines the time sheet and van setup used. For an existing visit, it must also match that visit's resource; choosing another resource does not transfer a visit or grant access to it. The same resource choice applies when stopping or completing the visit and when requesting follow-up work.
 
 :::tip[Example prompt]
 “Show which of my resources I can use for field visits.”
@@ -100,4 +98,4 @@ Technicians can request work but cannot decide it. New follow-up task numbers us
 
 ## Next steps
 
-Use [Projects, tasks and planning lines](projects-and-planning.md) to plan and invoice the follow-up work. Return to the [Projects overview](../index.md) for the app's other workflows.
+Use [Projects, tasks and planning lines](projects-and-planning.md) to plan and invoice the follow-up work. To start a playbook when a visit is completed or a follow-up request gets a new status, see [Start a playbook from project work](playbook-events.md). Return to the [Projects overview](../index.md) for the app's other workflows.

@@ -70,6 +70,9 @@ Central samstarfsaðilann þinn varðandi verð.
 
 Byrjaðu á [uppsetningu](usage/setup.md) og haltu svo áfram í [Reikningstillögur og reikninga](usage/billing.md) eða [Reikningagerð eftir notkun](usage/usage-based-billing.md). Forritið hefur leiðsögn um uppsetningu og aðgerðasíðu. Niðurstöður reikningagerðar birtast á stöðluðu síðum áskriftareikningagerðar. Í [hjálp við uppsetningu](/help/subscription-billing/subscription-billing-setup/) er útskýrt hvernig leiðsögnin er notuð.
 
+[Ræsa keðju út frá reikningskeyrslu](usage/playbook-events.md) lýsir atburðunum sem geta ræst keðju í
+Bifröst stjórnanda.
+
 ## Gott að vita {#good-to-know}
 
 - **Það vinnur sem þú.** Heimildasamstæðurnar leyfa notanda aðeins að keyra aðgerðir þessa forrits. Þær

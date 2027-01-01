@@ -47,6 +47,18 @@ Reiturinn **Atburður** sýnir atburði þeirra forrita sem eru uppsett. Bifrös
 | Vefkrókur | **Vefkrókur móttekinn** | Í bakgrunni eða strax |
 | Athuganir fyrir útgáfu og bókun | **Söluskjal: fyrir útgáfu**, **Söluskjal: fyrir bókun**, **Innkaupaskjal: fyrir útgáfu**, **Innkaupaskjal: fyrir bókun** | Alltaf strax |
 
+Bifröst Ísland bætir við fimm atburðum fyrir skil sem skipta um stöðu. Sjá
+[Ræsa keðju þegar staða skila breytist](/iceland/usage/playbook-events/).
+
+Bifröst verkefni bæta við atburðum fyrir vettvangsheimsóknir, eftirfylgnibeiðnir og notkun á
+tímaskýrslum; sjá [Ræsa keðju út frá verkefnavinnu](/projects/usage/playbook-events/).
+
+Bifröst Subscription Billing bætir við atburðum fyrir skjölin sem reikningskeyrsla stofnar; sjá
+[Ræsa keðju út frá reikningskeyrslu](/subscription-billing/usage/playbook-events/).
+
+Bifröst Attachments bætir við atburðum fyrir skrár sem Bifröst skrifar í geymslu og fyrir innflutning
+gagnaskipta; sjá [Ræsa keðju út frá skrá eða innflutningi](/attachments/usage/playbook-events/).
+
 Veldu atburðinn eftir því hvaða stund þú átt við:
 
 - **Bókuð skjöl.** Einn atburður fyrir hvert bókað skjal, svo að bókun sem afhendir og reikningsfærir
@@ -63,6 +75,14 @@ Veldu atburðinn eftir því hvaða stund þú átt við:
   kveikt er á: án hennar er sendingu með forstillingunni hafnað. Um það að senda skjalið sem UBL á
   þennan hátt, sjá
   [Senda UBL-skjöl með Senda í Business Central](/iceland-docex/usage/send-from-business-central/).
+
+  Fyrir bókaða söluafhendingu fer það eftir því hvernig hún er send hvaða viðskiptamann keðjan fær:
+
+  | Hvernig hún er send | Viðskiptamaður í atburðinum |
+  |---|---|
+  | **Bóka og senda** á sölupöntuninni | Viðskiptamaðurinn sem selt er til |
+  | **Senda** á bókuðu afhendingunni | Viðskiptamaðurinn sem reikningsfært er á |
+
 - **Færslur.** Færsla í töflu sem þú velur er stofnuð, henni breytt, eytt eða hún endurnefnd, hvort
   sem notandi, innlestur eða verk gerði það. Ekki er hægt að velja töflur Bifrastar sjálfrar, töflur
   notenda og heimilda eða aðrar kerfistöflur.
@@ -108,7 +128,8 @@ hafa enga forskoðun: það gerir þú á síðunni á eftir. Í höndunum:
    **Í bakgrunni**. Fyrir línu sem keyrir strax skaltu stilla **Ef athugun er ekki möguleg**. Hvoru
    tveggja er lýst í [Í bakgrunni eða strax](#in-the-background-or-at-once).
 7. Veldu **Forskoða**. Þá sérðu hvað línan myndi senda keðjunni fyrir raunverulegt dæmi. Ekkert er
-   keyrt.
+   keyrt. Ef atburðurinn er **Skjal sent** og dæmið er bókuð afhending þar sem selt er til annars
+   viðskiptamanns en reikningsfært er á, sýnir forskoðunin viðskiptamanninn sem reikningsfært er á, og athugasemd undir beiðninni nefnir báða.
 8. Hakaðu við **Virk**. Línan er prófuð á þeirri stundu: forrit atburðarins er uppsett, keðjan er til
    og sían, stillingarnar og færibreyturnar eru gildar. Þegar þú breytir línu síðar er slökkt á henni
    og þú kveikir á henni aftur.
@@ -325,6 +346,9 @@ hausar geymast með keyrslunni, svo sendandinn má ekki setja lykil þar.
 Ef línan keyrir strax og stöðvar fær sendandinn villu og gæti sent aftur. Notaðu **Í bakgrunni**, eða
 **Halda áfram**, þegar misheppnuð keyrsla má ekki berast sendandanum.
 
+Hitt kerfið getur líka verið annað Business Central sem sendir viðskiptaatburði. Það er ekki hægt að nota enn;
+[Viðskiptaatburðir](./business-events.md#from-one-business-central-to-another) skýrir hvers vegna og hvernig það mun virka.
+
 Biddu aðstoðarmanninn að sýna hvað lína myndi senda fyrir vefkrók.
 
 :::tip[Dæmi um fyrirmæli]
@@ -368,4 +392,5 @@ keyra keðjur eða að því sem keðja gerir. Úthlutaðu þeim með þeim sams
 - [Bifröst keðjur: Keðjuatburðir](/help/orchestrator/playbooks/#playbook-events) fyrir nánari lýsingu á hverjum reit.
 - [Það sem keðja þarf til að virka](./what-a-playbook-needs.md) áður en þú smíðar keðjuna.
 - [Senda UBL-skjöl með Senda í Business Central](/iceland-docex/usage/send-from-business-central/) um atburðinn **Skjal sent** frá upphafi til enda.
+- [Viðskiptaatburðir](./business-events.md) til að láta Business Central segja öðrum kerfum þegar eitthvað gerist.
 - [Keðjur í daglegri notkun](./playbooks-in-daily-use.md) með fleiri dæmum.

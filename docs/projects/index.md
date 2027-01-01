@@ -33,6 +33,8 @@ This page is for the people who decide on the app and set it up. Bifröst Projec
 Start with [Projects, tasks and planning lines](usage/projects-and-planning.md), then follow
 [Time sheets](usage/time-sheets.md) or [Field visits and follow-ups](usage/field-service.md).
 These guides describe the work in order; the linked help pages explain individual fields.
+[Start a playbook from project work](usage/playbook-events.md) describes the events that can start a
+playbook in Bifröst Orchestrator.
 
 ## What you can do
 
@@ -65,8 +67,8 @@ These guides describe the work in order; the linked help pages explain individua
   for the week, adds lines and hours, reads it back with any rejection comments, and submits it. Only the
   owner of a time sheet submits its lines.
 - **Approvers decide.** The approver named on a time sheet sees the lines waiting for them, and approves
-  or rejects them, per line or for the whole sheet, with a reason when rejecting. Nobody approves their own
-  time sheet.
+  or rejects them, per line or for the whole sheet, with a reason when rejecting. Who that is
+  comes from the approver set on the resource in Business Central.
 - **Administrators run the period.** Create time sheets for chosen resources and periods, fill them from
   project planning or from the previous time sheet, register absence, reopen lines, post approved lines
   through a project journal and archive posted time sheets.

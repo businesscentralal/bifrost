@@ -32,8 +32,8 @@ Niðurstöðurnar eru staðfestar á stöðluðum síðum Business Central.
 
 ## Prófunarnotendur {#test-users}
 
-Sviðsmynd 4 þarf tvo notendur í Business Central, því enginn getur samþykkt eigin tímaskýrslu:
-**starfsmann** sem á tímaskýrsluna og **samþykkjanda**. Hinar sviðsmyndirnar eru keyrðar sem einn
+Sviðsmynd 4 þarf tvo notendur í Business Central, því sviðsmyndin athugar líka að notanda sem er ekki samþykkjandinn sé hafnað:
+**starfsmann** sem á tímaskýrsluna og **samþykkjanda**. Sviðsmynd 6 notar sömu tvo notendur. Hinar sviðsmyndirnar eru keyrðar sem einn
 notandi. Úthlutaðu heimildasamstæðunum sem eru taldar upp neðst á síðunni.
 
 ---
@@ -156,7 +156,7 @@ notandi. Úthlutaðu heimildasamstæðunum sem eru taldar upp neðst á síðunn
 2. Biddu aðstoðarmanninn: „Stöðvaðu heimsóknina núna.“
 3. Biddu aðstoðarmanninn: „Ljúktu heimsókninni á verkefninu TEST-PROJ, verkhluta 1000, ég ók 42 km, skipt var um dæluna.“
 4. Opnaðu tímaskýrslu starfsmannsins
-5. Opnaðu „Notkunarlínur tímaskýrslna“ undir „Verkfæri“ á síðunni „Bifröst“
+5. Veldu „Notkunarlínur“
 
 ### Væntar niðurstöður {#expected-results-4}
 - Skref 1: Aðstoðarmaðurinn staðfestir að heimsókn sé í gangi, hafin fyrir klukkustund

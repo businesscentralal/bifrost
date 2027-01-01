@@ -69,6 +69,9 @@ Central partner.
 
 Start with the [setup guide](usage/setup.md), then follow [Billing proposals and invoices](usage/billing.md) or [Usage-based billing](usage/usage-based-billing.md). The app has an assisted setup wizard and an operations page. Billing results appear in the standard Subscription Billing pages. The [setup help](/help/subscription-billing/subscription-billing-setup/) explains the wizard’s controls.
 
+[Start a playbook from a billing run](usage/playbook-events.md) describes the events that can start a
+playbook in Bifröst Orchestrator.
+
 ## Good to know
 
 - **It acts as you.** The permission sets let a user run this app's operations only. They do not

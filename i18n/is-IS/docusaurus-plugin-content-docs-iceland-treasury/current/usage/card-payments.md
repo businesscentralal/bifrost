@@ -13,7 +13,7 @@ fylgjast með kortakeyrslum og uppgjörum.
 ## Settu upp kortaþjónustuna
 
 1. Á síðunni [**Bifröst**](/help/foundation/bifrost/) velurðu **Uppsetning** og síðan **Uppsetning Verifone** eða
-   **Uppsetning Straumur**. **Bifröst Ísland Fjárstýring - uppsetning** opnast á línu þeirrar
+   **Uppsetning Straumur**. **Uppsetning Bifröst fjárstýringar** opnast á línu þeirrar
    kortaþjónustu. Fylltu út reitina í hópnum **Verifone** eða **Straumur**. Uppsetningarsíðurnar tvær
    finnast ekki í leit.
    Í **Uppsetning Straumur** er ekki lengur vefkrókalykill eða HMAC-lykill til að færa inn.
@@ -26,15 +26,15 @@ fylgjast með kortakeyrslum og uppgjörum.
 
 **Með Verifone**
 
-1. Á síðunni **Bifröst** velurðu **Forrit** og síðan **Greiðslusíður Verifone**. Þú getur líka valið
-   **Greiðslusíður Verifone** á **Bifröst Ísland Fjárstýring - uppsetning**.
+1. Á síðunni **Bifröst** velurðu **Kort** og síðan **Greiðslusíður Verifone**. Þú getur líka valið
+   **Greiðslusíður Verifone** á **Uppsetningu Bifröst fjárstýringar**.
 2. Veldu viðskiptamanninn og veldu **Ný greiðslusíða**. Business Central býr til síðu hjá Verifone þar sem
    viðskiptamaðurinn slær inn kortið og sýnir vefslóð hennar. Sendu viðskiptamanninum vefslóðina.
 3. Þegar viðskiptamaðurinn hefur lokið við síðuna skaltu velja **Sækja kort**. Kortalykillinn er skráður á viðskiptamanninn.
 
 **Með Straumur**
 
-1. Á síðunni **Bifröst** velurðu **Forrit** og síðan **Kortatenglar Straumur**, og velur
+1. Á síðunni **Bifröst** velurðu **Kort** og síðan **Kortatenglar Straumur**, og velur
    **Nýr kortatengill**. Sendu viðskiptamanninum tengilinn; hann skráir kortið á síðu Straumur.
 2. Þegar viðskiptamaðurinn hefur vistað kortið skaltu velja tengilinn og **Athuga kort**. Þá er Straumur spurður hvort kortið hafi verið vistað og kortið vistað á viðskiptamanninn ef svo er. Ekkert er athugað sjálfkrafa.
 
@@ -121,7 +121,7 @@ Endurgreiðsla og úrlausn óvissrar skuldfærslu eru gerðar í tveimur skrefum
 (af þér eða aðstoðarmanninum þínum); ekkert er sent til kortaþjónustunnar. Síðan **staðfestir** notandi með
 heimildasamstæðuna `BIFROST TCharge ori` aðgerðina einu sinni á **Endurgreiðslur korta**. Aðeins staðfestingin hefur samband við þjónustuaðilann.
 
-1. Á síðunni **Bifröst** velurðu **Forrit** og síðan **Endurgreiðslur korta**. Hver lína er endurgreiðsla eða úrlausn með upphæð, gjaldmiðli, stöðu og
+1. Á síðunni **Bifröst** velurðu **Kort** og síðan **Endurgreiðslur korta**. Hver lína er endurgreiðsla eða úrlausn með upphæð, gjaldmiðli, stöðu og
    þeim sem undirbjó hana.
 2. Veldu undirbúna línu og veldu **Staðfesta og senda**. Lestu spurninguna vandlega: peningar hreyfast hjá
    kortaþjónustunni og Business Central getur ekki afturkallað það. Veldu **Hætta við undirbúning** ef aðgerðin
@@ -140,10 +140,10 @@ heimildasamstæðuna `BIFROST TCharge ori` aðgerðina einu sinni á **Endurgrei
   Úrlausn skuldfærir viðskiptavininn aldrei.
 - **Bókun.** Bókunartilvísanir endurgreiðslu eru skráðar einu sinni og ekki hægt að breyta þeim síðar, svo
   bókhaldsferlið ykkar geti bókað endurgreiðsluna og staðfest hana einu sinni. Bifröst Ísland Fjárstýring bókar endurgreiðsluna ekki sjálf í fjárhag.
-- Endurgreiðslur eru í boði fyrir Valitor Pay. Fyrir aðra kortaþjónustuaðila er aðgerðinni hafnað því engin
+- Endurgreiðslur eru í boði fyrir Rapyd. Fyrir aðra kortaþjónustuaðila er aðgerðinni hafnað því engin
   endurgreiðsla er tengd enn.
 
-Hver endurgreiðsla og úrlausn er skráð í kortavirknisskrá.
+Hver endurgreiðsla og úrlausn er skráð í **Ferilskrá kortaaðgerða**, sem þú opnar af síðunni **Bifröst**.
 
 ## Gott að vita
 
