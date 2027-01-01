@@ -120,5 +120,6 @@ Notaðu seinni leiðina þegar þú þarft skrána sjálfa, til dæmis til að g
 
 - [Senda rafræna reikninga](./send-invoices.md): einn reikningur í einu, og stöðugildin
 - [Senda UBL-skjöl með Senda í Business Central](./send-from-business-central.md): forstillingin, atburðurinn og keðjan
+- [Taka á móti rafrænum skjölum með keðju](./receive-with-playbook.md): reikningar frá netinu og svör til birgis
 - [Búa til og keyra keðjur](/orchestrator/usage/playbooks/)
 - [Það sem keðja þarf til að virka](/orchestrator/usage/what-a-playbook-needs/)

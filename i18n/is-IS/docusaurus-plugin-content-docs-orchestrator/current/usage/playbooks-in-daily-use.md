@@ -124,7 +124,9 @@ bókunargrunnur er lokaður, er reikningurinn ekki bókaður og bíður eftir ma
 **Þetta dæmi bókar.** Það bókar innkaupareikning eftir forskoðun og athugun, án þess að manneskja líti á
 hvern og einn. Þú ákveður hvort keðja má bóka. Leiðbeiningarnar
 [Flytja inn skjöl (XML, PDF og PNG)](./import-documents.md) enda á óbókuðu skjali og þar er best að
-byrja.
+byrja. Leiðbeiningarnar
+[Taka á móti rafrænum skjölum með keðju](/iceland-docex/usage/receive-with-playbook/) enda þar líka,
+fyrir rafræna reikninga frá neti.
 
 **Hvenær hún keyrir.** Á virkum dögum, eitt stig á eftir öðru frá morgni og fram á síðdegi.
 

@@ -268,4 +268,5 @@ More causes on the side of the network are in
 - [Start a playbook when something happens](/orchestrator/usage/playbook-events/): every event, and the fields of a line
 - [Send e-invoices with a playbook](./send-with-playbook.md): the send step, the delivery status and the networks
 - [Send e-invoices](./send-invoices.md): the network setup and the status values
+- [Receive e-documents with a playbook](./receive-with-playbook.md): the other direction
 - [What a playbook needs to work](/orchestrator/usage/what-a-playbook-needs/)

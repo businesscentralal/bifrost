@@ -124,7 +124,9 @@ invoice is not posted and waits for a person.
 **This example posts.** It posts a purchase invoice after a preview and a check, without a person
 looking at each one. Whether a playbook may post is yours to decide. The guide
 [Import documents (XML, PDF and PNG)](./import-documents.md) stops at an unposted document, and that is
-the place to start.
+the place to start. The guide
+[Receive e-documents with a playbook](/iceland-docex/usage/receive-with-playbook/) also stops there,
+for e-invoices from a network.
 
 **When it runs.** On working days, one stage after another from the morning to late afternoon.
 

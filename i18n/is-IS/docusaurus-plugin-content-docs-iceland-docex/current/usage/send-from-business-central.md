@@ -273,4 +273,5 @@ Fleiri orsakir sem tengjast netinu eru í
 - [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/): allir atburðirnir og reitir línu
 - [Senda rafræna reikninga með keðju](./send-with-playbook.md): sendingarskrefið, afhendingarstaðan og netin
 - [Senda rafræna reikninga](./send-invoices.md): uppsetning netsins og stöðugildin
+- [Taka á móti rafrænum skjölum með keðju](./receive-with-playbook.md): hin áttin
 - [Það sem keðja þarf til að virka](/orchestrator/usage/what-a-playbook-needs/)

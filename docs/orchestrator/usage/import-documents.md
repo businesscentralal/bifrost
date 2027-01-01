@@ -86,6 +86,7 @@ with your own documents before you rely on them.
 ## Next steps
 
 - [Import a file with a playbook](./file-import.md)
+- [Receive e-documents with a playbook](/iceland-docex/usage/receive-with-playbook/), when the documents come from an e-invoice network
 - [Reconcile a vendor statement](./reconcile-vendor-statement.md)
 - [Playbooks in daily use: examples](./playbooks-in-daily-use.md), with an example that goes on from an unposted invoice to posting
 - [Language models in playbooks and Chat](/language-models/usage/models-in-playbooks/)
