@@ -80,7 +80,7 @@ export function WhenItSaysNo(): ReactNode {
 export function GoodHabits(): ReactNode {
   const t = useT();
   const habits: Array<[string, string]> = [
-    [t('Start with the Connection Prompt', 'Byrjaðu á tengingartextanum'), t('Your administrator gives it to you. Check the company in the first answer.', 'Kerfisstjórinn lætur þig fá það. Athugaðu fyrirtækið í fyrsta svarinu.')],
+    [t('Start with the Connection Prompt', 'Byrjaðu á tengingartextanum'), t('Your administrator gives it to you. Check the company in the first answer.', 'Kerfisstjórinn lætur þig fá hann. Athugaðu fyrirtækið í fyrsta svarinu.')],
     [t('Say "show me first"', 'Segðu „sýndu mér fyrst“'), t('Before anything that posts, sends or deletes.', 'Á undan öllu sem bókar, sendir eða eyðir.')],
     [t('Ask for links', 'Biddu um tengla'), t('Open the records when the answer matters.', 'Opnaðu færslurnar þegar svarið skiptir máli.')],
     [t('One task per chat', 'Eitt verk í hverju spjalli'), t('A long chat makes it easier for the assistant to mix things up.', 'Langt spjall auðveldar aðstoðarmanninum að rugla hlutum saman.')],

@@ -133,7 +133,7 @@ export const pickFramesIs = (name: string, usesUrl: boolean): Frame[] => [
 ];
 
 export const firstQuestionFramesIs: Frame[] = [
-  {title: 'Segðu aðstoðarmanninum hvar hann á að vinna', body: <>Límdu inn <b>Tengingartextann</b> sem kerfisstjórinn sendi þér, svo aðstoðarmaðurinn viti umhverfi og fyrirtæki. Ef þú getur opnað Uppsetningu Bifröst, afritaðu það úr <i>Umhverfi</i>-hlutanum. Hvert fyrirtæki hefur sína eigin; til að skipta, límdu hina inn, eða biddu aðstoðarmanninn að telja upp fyrirtækin þín.</>},
+  {title: 'Segðu aðstoðarmanninum hvar hann á að vinna', body: <>Límdu inn <b>Tengingartextann</b> sem kerfisstjórinn sendi þér, svo aðstoðarmaðurinn viti umhverfi og fyrirtæki. Ef þú getur opnað Uppsetningu Bifröst, afritaðu hann úr <i>Umhverfi</i>-hlutanum. Hvert fyrirtæki hefur sinn eigin tengingartexta; til að skipta, límdu hinn inn, eða biddu aðstoðarmanninn að telja upp fyrirtækin þín.</>},
   {title: 'Spurðu hver þú ert', img: s('claude-answer-whoami.png'), alt: 'Svarið við „Hver er ég í Business Central?“ í Claude', body: <>Spurðu <i>„Hver er ég í Business Central?“</i>. Í fyrsta sinn spyr aðstoðarmaðurinn áður en hann notar Bifröst-verkfæri: veldu <b>Allow once</b>. Svarið á að nefna þinn eigin notanda og fyrirtækið sem þú áttir við. Ef þetta er raunumhverfið, farðu varlega með allt sem breytir gögnum.</>},
   {title: 'Ef svarið er ekki rétt', body: <ul style={{margin: 0, paddingLeft: 18}}>
     <li><b>Rangt fyrirtæki:</b> biddu aðstoðarmanninn að skipta um fyrirtæki.</li>
