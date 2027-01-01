@@ -31,7 +31,7 @@ A run with the status _Waiting for Confirmation_ has stopped at a
 [Wait for Confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) step and goes on only
 when it is confirmed. Choose the view **Waiting for Confirmation** to list these runs. Select a run, read
 the **Confirmation** and **Prepared Files** FactBoxes, and choose **Confirm** or **Reject**. When the step has an editable list,
-**Prepared Lines** shows the lines and lets you change the values the playbook allows; see
+**Prepared Lines** shows the lines and lets you change the values, or remove the lines, that the playbook allows; see
 [Let the reader change lines](/help/orchestrator/playbook-steps/#change-lines). The user who started the run, or a user
 with the permission set **Bifrost Confirm Prepared Runs**, can confirm or reject it. A user with the
 permission set **Bifrost Reject Prepared Runs** can only reject it. The rest of the run uses the permissions

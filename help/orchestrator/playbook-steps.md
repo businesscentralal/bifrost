@@ -22,6 +22,11 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Editable List** | On a **Wait for Confirmation** step: the path to a list from an earlier step that the reader may change while the run waits. The column is hidden until you add it with **Personalize**. See [Let the reader change lines](#change-lines). |
 | **Line Key** | The property that identifies a line in **Editable List**. The column is hidden until you add it. |
 | **Editable Properties** | The properties that may be changed in **Editable List**, separated by commas. The column is hidden until you add it. |
+| **Editable File** | The workspace path to the file that an earlier step prepared in temporary storage and that has the list, written in the same way as in **Confirmation Files**. **Editable List** is then the name of the list in the file. Blank when the list is in the workspace. See [Let the reader take lines out of a file](#remove-lines). The column is hidden until you add it. |
+| **Lines May Be Removed** | The reader may take lines out of the list before confirming. The column is hidden until you add it. |
+| **Shown Properties** | The properties the reader sees but cannot change, separated by commas, in the order they are shown. The column is hidden until you add it. |
+| **Total Property** | A number property that is added up over the lines that are left. The column is hidden until you add it. |
+| **Total By** | A property, such as the currency, that gives one total for each of its values. Needs **Total Property**. The column is hidden until you add it. |
 | **Expires after (hours)** | On a **Wait for Confirmation** step: how long the run waits for an answer, from 1 to 720 hours (30 days). The default is 24. |
 | **Step Kind** | **Message** calls a Bifröst operation. **Transform** prepares data locally using the **Transform Fields** part on the card. **Stop with error** ends the run at once as failed, with the text in **Error Text**; no later step runs, and steps that already ran are not undone. **Wait for Confirmation** stops the run until a person has confirmed what the playbook prepared; see [Wait for confirmation](#wait-for-confirmation). Choosing **Transform**, **Stop with error** or **Wait for Confirmation** clears **Message Type**. |
 | **Error Text** | On a **Stop with error** step: the error the run ends with. The text can refer to the request and to the answers of earlier steps in the same way as a request template. The step calls no operation. Reach it through **Next Step No. (Failure)** of a **Check** step, or give it a **Start** condition, so that it runs only when the run should stop. |
@@ -209,12 +214,15 @@ A confirmation step can show a list that an earlier step prepared and let the re
 the run goes on, for example the G/L account on each line of a purchase invoice.
 
 1. In **Editable List**, write the path to the list in the playbook's workspace, for example
-   `@50.result`. The list holds at most 1,000 lines.
+   `@50.result`. There is no limit on the number of lines, but we suggest at most 5,000
+   lines here and 10,000 in a [file](#remove-lines), the largest lists that have been timed.
+   These timings were measured in a test environment.
 2. In **Line Key**, write the name of the property that identifies a line, such as the one that holds
    the line number. Every line needs its own value.
 3. In **Editable Properties**, name the properties that may change, separated by commas, such as the
    ones that hold the account number, the dimension value and the description. Nothing else can be
-   changed, and lines cannot be added or removed.
+   changed, and lines cannot be added. In **Shown Properties**, name what the reader needs to see without
+   changing it, such as the amount.
 4. Let the later steps read the confirmed lines from the confirmation step: `@60.data` when the step has
    number 60. The step that prepared the list keeps the original lines.
 5. Choose **Verify** on the card.
@@ -226,8 +234,13 @@ confirmation, a draft document that the user corrects in Business Central is the
 While the run waits, select it in the **Playbook Execution Log** or open its card, and choose **Prepared
 Lines**. A changed value is shown in bold and in colour. Choose the button in the field to see the original
 value. With more than ten properties, **Next Columns** and **Previous Columns** show the others. The page
-shows the line key and the properties that may change: put anything else the reader needs, such as a total
-amount, in **Confirmation Text**.
+shows the shown properties first, then those that may change, then the line key. Above the lines are the
+number of lines left and the totals, when the step has **Total Property**.
+
+To find lines, write a text in **Search** or filter from the heading of a column; the filter window calls the
+columns Column 1 to Column 10. Search, filters and sorting use the text that is shown, so a filter on an
+interval of amounts does not work as on a number. **Next Columns** and **Previous Columns** clear the search
+and the filters on the columns.
 
 Choose **OK** to save the changes; the run keeps waiting. **Confirm** opens the same lines once more: choose
 **OK** to save any last changes and confirm the run, or **Cancel** to leave it waiting. If someone else
@@ -240,8 +253,42 @@ version. If someone else has changed the lines since they were read, a change th
 confirmation without changes of your own, is refused and the run still waits: read the lines again first.
 
 The step log keeps the original lines and every change: the old value, the new value, the user and the time.
-**Line Key** and **Editable Properties** cannot name a property whose name contains a word such as password,
+The settings for the lines cannot name a property whose name contains a word such as password,
 secret, credential or apikey, because its value is masked. **Verify** reports this.
+
+### Let the reader take lines out of a file {#remove-lines}
+
+A confirmation step can also show the lines of a file that an earlier step made, and let the reader take some
+of them out. A payment file is the usual example: the reader removes the payments that should not be sent and
+confirms the rest.
+
+1. In **Editable File**, write the workspace path to the file that the earlier step prepared. The file is kept
+   with the run and need not be in **Confirmation Files** too.
+2. In **Editable List**, write the name of the list in the file, such as `rows`. Leave it blank when the file
+   itself is the list.
+3. In **Line Key**, write the name of the property that identifies a line. In a payment file from Bifröst
+   Iceland Treasury it is `JournalLineId`.
+4. Turn on **Lines May Be Removed**. **Editable Properties** can then be blank, so that only whole lines can
+   be taken out.
+5. In **Shown Properties**, name what the reader needs to see, such as the recipient, the account, the amount
+   and the due date, and in **Total Property** the amount.
+6. Choose **Verify** on the card.
+
+**Lines May Be Removed** also works for a list in the workspace, without a file.
+
+On **Prepared Lines**, select lines and choose **Remove Lines**. A removed line stays in the list with the
+status _Removed_ until the run is confirmed, and **Put Back Lines** brings it back. Removing a line drops the
+changes to it that you have not saved yet. When every line is removed, the run cannot be confirmed: put a line
+back or reject the run.
+
+**Confirm** makes a new file with the lines that are left, in the same order, and the later steps use that file.
+A file without changes stays exactly the same. Everything outside the list is kept, so a count or a total
+elsewhere in the file is not calculated again. In a changed file a number can be written in another way, and a
+number with more than about 15 digits can lose digits: keep such values as text. Later steps read the lines
+that are left at `@30.data` and the removed ones at `@30.removed`, when the confirmation step has number 30.
+
+Nothing is written back to the records the file came from. A removed payment keeps its journal line and comes
+with the next export.
 
 ### Example: review a file, then count its rows {#example-review-a-file}
 

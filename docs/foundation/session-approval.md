@@ -89,6 +89,8 @@ A caller is the AI host used by a session. **Caller** appears only when one is r
 
 While the company is in **Setup Mode**, every new session needs manual approval, including sessions for Automatic users. Only sources approved during that window get setup access, and those approvals end with the window. Follow [Setup Mode](/foundation/setup-mode/) for starting and ending the window and the checks that remain in force.
 
+Incoming webhooks from other systems are an exception, because nobody is there to approve them: they need no approval because of Setup Mode, and they get no setup access without one. If **Approval Type** is **Manual** for the user that delivers the webhooks, the source still needs approval, in Setup Mode and outside it.
+
 ## Take approval back for a caller {#take-approval-back}
 
 1. An administrator who may change callers opens **Bifrost Setup › Callers**.
