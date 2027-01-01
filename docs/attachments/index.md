@@ -43,6 +43,11 @@ Your administrator assigns **Bifrost Storage** for the storage features and **Bi
 for data exchange features, alongside the Foundation permissions needed for your work. Your file
 account also needs permission at the storage provider.
 
+Reading an attachment needs neither permission set. A user who may open an attachment in Business Central
+gets its content, also when the file is in external storage; managing connections and stored files still
+requires **Bifrost Storage**. If the file cannot be read, such a user sees a general message and contacts
+the administrator.
+
 File operations can change or delete files in the selected account. Use an account and a base path
 appropriate for the company, and check the connection before allowing a routine to use it. Treat
 **Base Path** as a path prefix; manage access rights on the account and at the storage provider.
