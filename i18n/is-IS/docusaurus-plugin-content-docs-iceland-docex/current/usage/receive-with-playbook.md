@@ -37,14 +37,19 @@ frá skrefunum hér á eftir.
 | Gerð skjals | Advania | Unimaze | Centara | Það sem Business Central stofnar |
 |---|---|---|---|---|
 | Reikningur og kreditreikningur frá lánardrottni | Já | Já | Já | Skjal á innleið með rafræna reikningnum og PDF-skrám hans, og úr því innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar lánardrottinn er settur upp fyrir þær |
-| Svar viðskiptamanns við reikningi eða kreditreikningi sem þú sendir | Nei. Advania flytur ekki slík svör | Hægt að sækja. Svarið sjálft er ekki geymt í Business Central | Hægt að sækja | Í gegnum Centara: nýjasta svarið er geymt á bókaða sölureikningnum eða kreditreikningnum. Ekkert skjal er stofnað |
-| Pöntun frá viðskiptamanni | Hægt að sækja | Hægt að sækja | Hægt að sækja | Engin sölupöntun. Sjá [Aðrar gerðir skjala](#other-kinds-of-documents) |
-| Pöntunarsvar frá lánardrottni | Hægt að sækja | Hægt að sækja | Hægt að sækja | Ekkert. Innkaupapöntuninni er ekki breytt |
-| Afhendingarseðill frá lánardrottni | Hægt að sækja | Hægt að sækja | Hægt að sækja | Engin móttaka, og innkaupapöntuninni er ekki breytt |
+| Svar viðskiptamanns við reikningi eða kreditreikningi sem þú sendir | Nei. Advania flytur ekki slík svör | Forritið getur sótt skjalið, ekki staðfest í prófunum. Svarið sjálft er ekki geymt í Business Central | Já | Í gegnum Centara: nýjasta svarið er geymt á bókaða sölureikningnum eða kreditreikningnum. Ekkert skjal er stofnað |
+| Pöntun frá viðskiptamanni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Já | Engin sölupöntun. Sjá [Aðrar gerðir skjala](#other-kinds-of-documents) |
+| Pöntunarsvar frá lánardrottni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Já | Ekkert. Innkaupapöntuninni er ekki breytt |
+| Afhendingarseðill frá lánardrottni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Engin móttaka, og innkaupapöntuninni er ekki breytt |
 
-„Hægt að sækja“ þýðir að skref getur lesið skjalið frá netinu. Engin pöntun, móttaka eða annað skjal
-er stofnað úr því. Áður en þú byggir á slíku skjali skaltu sækja eitt í prófunarumhverfi netsins þíns og athuga að
-það berist eins og þú átt von á.
+„Já“ þýðir að skjalið hefur verið sótt frá netinu í prófunum. „Forritið getur sótt skjalið, ekki
+staðfest í prófunum“ þýðir að skref getur lesið skjalið frá netinu, en það hefur ekki verið staðfest í
+prófun á móti netinu. Áður en þú byggir á slíku skjali skaltu sækja eitt í prófunarumhverfi netsins
+þíns og athuga að það berist eins og þú átt von á. „Nei“ þýðir að netið flytur ekki skjalið.
+
+Síðasti dálkurinn segir hvað Business Central stofnar úr skjalinu. Úr pöntun, pöntunarsvari eða
+afhendingarseðli stofnar það ekkert, líka þar sem „Já“ stendur í dálki netsins. Taflan sýnir aðeins
+þau skjöl sem þessar leiðbeiningar lýsa.
 
 Hvert net er með sitt innhólf. Sama skjal er aðeins sótt einu sinni: skjal á innleið man frá hvaða
 skjali netsins það kom, og önnur tilraun finnur það í stað þess að stofna annað.
@@ -197,7 +202,7 @@ kerfi birgisins getur lesið: samþykkt, hafnað eða greitt.
 | Svar | Advania | Unimaze | Centara |
 |---|---|---|---|
 | Samþykkt | Nei | Nei | Já |
-| Hafnað, með ástæðu | Nei | Já | Já |
+| Hafnað, með ástæðu | Nei | Forritið getur sent svarið, ekki staðfest í prófunum | Já |
 | Greitt | Nei | Já | Já |
 
 Sendu fyrstu svörin í prófunarumhverfi netsins og athugaðu hjá birginum eða netinu að þau hafi
@@ -248,8 +253,8 @@ tímaáætlunin sem fylgist með stöðu sendra skjala; sjá
   eftir það.
 
 **Pantanir, pöntunarsvör og afhendingarseðlar.** Forritin eru ekki með skref sem gerir sölupöntun,
-breytingu á innkaupapöntun eða móttöku úr slíku skjali sem er sótt frá neti. Skref getur sótt þau.
-Prófaðu það í prófunarumhverfi netsins þíns áður en þú byggir á því.
+breytingu á innkaupapöntun eða móttöku úr slíku skjali sem er sótt frá neti. Skref getur sótt þau;
+[taflan hér að ofan](#what-each-network-can-receive) segir hjá hvaða netum það er staðfest í prófunum.
 
 Pöntunarskrá eða afhendingarseðil sem þú ert þegar með er hægt að lesa með gagnaskiptaskilgreiningu og
 vörpun sem þú smíðar, eins og lýst er í

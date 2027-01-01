@@ -37,14 +37,20 @@ the steps below.
 | Kind of document | Advania | Unimaze | Centara | What Business Central creates |
 |---|---|---|---|---|
 | Invoice and credit memo from a vendor | Yes | Yes | Yes | An incoming document with the e-invoice and its PDF files, and from it a purchase invoice or credit memo, or general journal lines when the vendor is set up for them |
-| The customer's answer to an invoice or credit memo you sent | No. Advania does not carry such answers | Can be fetched. The answer itself is not stored in Business Central | Can be fetched | Through Centara: the latest answer is stored on the posted sales invoice or credit memo. No document is created |
-| Order from a customer | Can be fetched | Can be fetched | Can be fetched | No sales order. See [Other kinds of documents](#other-kinds-of-documents) |
-| Order response from a vendor | Can be fetched | Can be fetched | Can be fetched | Nothing. The purchase order is not changed |
-| Despatch advice from a vendor | Can be fetched | Can be fetched | Can be fetched | No receipt, and the purchase order is not changed |
+| The customer's answer to an invoice or credit memo you sent | No. Advania does not carry such answers | The app can fetch it, not confirmed in tests. The answer itself is not stored in Business Central | Yes | Through Centara: the latest answer is stored on the posted sales invoice or credit memo. No document is created |
+| Order from a customer | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | Yes | No sales order. See [Other kinds of documents](#other-kinds-of-documents) |
+| Order response from a vendor | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | Yes | Nothing. The purchase order is not changed |
+| Despatch advice from a vendor | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | No receipt, and the purchase order is not changed |
 
-"Can be fetched" means that a step can read the document from the network. No order, receipt or other
-document is created from it. Before you build on such a document, fetch one in the test environment of your network
-and check that it arrives as you expect.
+"Yes" means that the document has been fetched from the network in tests. "The app can fetch it, not
+confirmed in tests" means that a step can read the document from the network, but no test against the
+network has confirmed it. Before you build on such a document, fetch one in the test environment of
+your network and check that it arrives as you expect. "No" means that the network does not carry the
+document.
+
+The last column says what Business Central creates from the document. From an order, an order response
+or a despatch advice it creates nothing, also where the column of the network says "Yes". The table
+lists only the documents that this guide describes.
 
 Each network has its own inbox. The same document is brought in only once: an incoming document
 remembers which document of the network it came from, and a second attempt finds it instead of creating
@@ -199,7 +205,7 @@ decision. A schedule can send "paid" for invoices that were paid since the last 
 | Answer | Advania | Unimaze | Centara |
 |---|---|---|---|
 | Accepted | No | No | Yes |
-| Rejected, with a reason | No | Yes | Yes |
+| Rejected, with a reason | No | The app can send it, not confirmed in tests | Yes |
 | Paid | No | Yes | Yes |
 
 Send the first answers in the test environment of the network, and check with the supplier or the
@@ -251,8 +257,8 @@ that follows the status of sent documents; see
   told that it was received. Let the playbook read the delivery status first and tell Centara after it.
 
 **Orders, order responses and despatch advices.** The apps have no step that turns one of these, taken
-from a network, into a sales order, a change to a purchase order or a receipt. A step can fetch them.
-Try that in the test environment of your network before you build on it.
+from a network, into a sales order, a change to a purchase order or a receipt. A step can fetch them;
+[the table above](#what-each-network-can-receive) says for which networks that is confirmed in tests.
 
 An order file or a despatch advice file that you already have can be read with a Data Exchange
 definition and a mapping that you build yourself, as described in

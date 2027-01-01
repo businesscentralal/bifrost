@@ -37,7 +37,7 @@ with [How Bifröst works](/documentation/how-it-works/).*
   tell the network that the document was received. It is a step of its own with Advania, Unimaze and Centara.
 - **Turn received invoices into purchase documents or journal lines.** The vendor is found by its
   kennitala, Peppol codes are translated into your own codes, lines are posted to the accounts you
-  decide, and the total matches the amount the supplier asks to be paid. For each vendor you choose
+  decide, and the total matches the total of the e-invoice including VAT. For each vendor you choose
   between a purchase invoice and general journal lines.
 - **Bring in paper, PDF and photographed invoices too.** An invoice that arrives as a PDF, a scan or a
   photo goes into Business Central as an incoming document. Your assistant reads it and turns it into an
@@ -46,8 +46,8 @@ with [How Bifröst works](/documentation/how-it-works/).*
   [Incoming documents from start to finish](/iceland-docex/incoming-documents/).
 - **Create e-invoice XML.** Create Peppol BIS 3.0 XML (UBL) for invoices, credit notes, orders, despatch
   advices and statements, and keep it as an attachment on a document or as an incoming document.
-- **Answer the supplier.** Tell a supplier through Unimaze that an invoice has been paid, or reject it with
-  a reason and what the supplier should do.
+- **Answer the supplier.** Tell a supplier through Unimaze or Centara that an invoice has been paid, or reject
+  it with a reason and what the supplier should do.
 - **Answer an invoice or an order** with a Peppol BIS 3 Invoice Response or Order Response. The
   receiver must have turned responses on, and a response in another standard is refused before
   anything is sent.
