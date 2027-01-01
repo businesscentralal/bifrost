@@ -47,12 +47,14 @@ If you are not a Bifröst administrator, you see only your own messages in every
 | Action | Description |
 | --- | --- |
 | **Retry Task** | Re-schedules the background task to reprocess the selected message. Use when a task has failed. The message runs with the permissions of the user who chooses the action. See [Processing a message again](#processing-a-message-again). |
-| **Run Task** | Processes the selected message synchronously in the current session instead of waiting for the scheduled background task. Available when the message has no background task. The message runs with the permissions of the user who chooses the action. |
-| **Cancel Task** | Cancels the scheduled background task. The task is removed from the task scheduler. |
+| **Run Task** | Processes the selected message synchronously in the current session. Available only when **Task Id** is empty. The identifier stays on the message after a background task finishes, so the action remains disabled until **Cancel Task** clears it. The message runs with the permissions of the user who chooses the action. |
+| **Cancel Task** | Cancels the scheduled background task and clears **Task Id**. It also clears the identifier when the task has already finished, making **Run Task** available. |
 
 #### Processing a message again
 
-A second run can create or post the same data again. **Retry Task** and **Run Task** therefore ask first. The default answer is **No**, which changes nothing.
+A second run can create or post the same data again. If the task is still waiting or running, **Retry Task** asks no confirmation question: it reports that the task is running and schedules nothing. Wait for it to finish or use **Cancel Task** first.
+
+When a task is no longer waiting or running, **Retry Task** and **Run Task** use the confirmation rules below. **Run Task** also requires an empty **Task Id**. The default answer to a confirmation question is **No**, which changes nothing.
 
 | The message | Question |
 | --- | --- |

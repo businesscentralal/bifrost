@@ -17,13 +17,13 @@ Síðan opnast á virknivísunum.
 | **Virk verkefni** | Opna skilaboð frá síðustu 48 klukkustundum sem hafa bakgrunnsverkefni í bið eða í vinnslu. |
 | **Notaður mánaðarkvóti** | Opna skilaboð sem teljast í kvóta fyrirtækisins í þessum almanaksmánuði. Vísirinn telur allt fyrirtækið; notandi sem er ekki kerfisstjóri sér aðeins eigin skilaboð í listanum. |
 | **Hámark mánaðarkvóta** | Opna Uppsetningu Bifröst til að skoða eða breyta kvóta fyrirtækisins. Vísirinn sést aðeins þegar hámark er stillt. |
-| **Inneign hjá leyfisþjónustu** | Opna Leyfisnotkun. Vísirinn sýnir inneign notendapotts sem leyfisþjónustan skilaði síðast. Hann sést aðeins fyrir reynsluleyfi í Business Central á netinu þegar tala er þekkt. |
+| **Inneign hjá leyfisþjónustu** | Opna Leyfisnotkun. Vísirinn sýnir inneign notendapotts sem leyfisþjónustan skilaði síðast. Hann sést aðeins fyrir prufuleyfi í Business Central á netinu þegar tala er þekkt. |
 
-Þegar Bifröst stjórnandi er uppsettur er hlutinn **Keðjukeyrslur** einnig á síðunni. Hann sýnir **Keyrslur til staðfestingar**, keðjukeyrslurnar sem bíða þinnar staðfestingar. Sjá [Keyrslur til staðfestingar](/help/orchestrator/playbook-instances/#runs-to-confirm).
+Þegar Bifröst stjórnandi er uppsettur er hlutinn **Keðjukeyrslur** einnig á síðunni. Hann sýnir **Keyrslur (24 klst.)**, **Misheppnaðar keyrslur (24 klst.)**, **Í keyrslu núna**, **Bíða næstu tilraunar** og **Keyrslur til staðfestingar**. Veldu tölu til að opna viðeigandi keyrslur. **Keyrslur til staðfestingar** telur keyrslur sem eru ekki útrunnar og þú mátt staðfesta. Sjá [Keyrslur til staðfestingar](/help/orchestrator/playbook-instances/#runs-to-confirm) um síur og heimildir.
 
 Fyrirtækiskvótinn og inneign notendapottsins eru aðskilin mörk. Sjá [Hvernig mánaðarkvótarnir eru taldir](/licensing/license-types/#how-monthly-quotas-are-counted) áður en kvóta er breytt.
 
-## Staða
+## Staða {#status}
 
 | Reitur | Lýsing |
 | --- | --- |
@@ -36,9 +36,9 @@ Fyrirtækiskvótinn og inneign notendapottsins eru aðskilin mörk. Sjá [Hverni
 
 **Breytingaskrárvernd** og **Krefjast staðfestingar fyrir óafturkræf skilaboð** eru skrifvarin hér. Veldu gildið til að opna Uppsetningu Bifröst, þar sem kerfisstjóri getur breytt því.
 
-[Upplýsingareitur leyfis](/help/foundation/license-fact-box/) birtist leyfiskerfisstjórum. Reitirnir fara eftir uppsetningunni. Sjá [leyfistegundir](/licensing/license-types/) til að skilja stöðuna og kvótana.
+[Upplýsingareitur leyfis](/help/foundation/license-fact-box/) birtist leyfisstjórum. Reitirnir fara eftir uppsetningunni. Sjá [leyfistegundir](/licensing/license-types/) til að skilja stöðuna og kvótana.
 
-## Tenging
+## Tenging {#connection}
 
 Þessi hluti er lokaður þegar síðan opnast.
 
@@ -68,14 +68,14 @@ Skjámyndirnar sýna aðgerðir í einni uppsetningu. Hvaða færslur þú sér�
 | **Fletta** | Gögn: **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst**, **Samþætting Bifröst** og **Skilaboðagerðir**, sem sýna [hvaða aðgerðir eru virkar fyrir þig](/help/foundation/bifrost-message-types/). Uppsett forrit bæta gagnasíðum sínum hér við, til dæmis **Bifreiðagögn** (Bifröst Ísland). |
 | **Uppsetning** | [Uppsetningu Bifröst](/help/foundation/bifrost-setup/). **Uppruni seta** opnar [uppruna seta allra notenda](/help/foundation/session-source-approval/#session-sources); aðeins samþykktarkerfisstjóri sér aðgerðina og listinn finnst ekki í leit. Uppsett Bifröst-forrit með uppsetningarsíðu bætir uppsetningaraðgerð sinni í þennan flokk og í **Tengt > Uppsetning**. |
 | **Verkfæri** | **Finna forrit** opnar listann [Bifröst-forrit](/help/foundation/bifrost-apps/). Uppsett forrit bæta verkfærum sínum hér við, til dæmis **Töflugögnum** úr Bifröst stjórnanda. |
-| **Leyfi** | **Samstilla leyfi** les leyfið aftur frá leyfisþjónustunni, eins og í Uppsetningu Bifröst, fyrir leyfiskerfisstjóra. **Tengingastaða** og **Leyfisnotkun** eru fyrir leyfiskerfisstjóra í Business Central á netinu. Umsjónarsíður samstarfsaðila og viðskiptavina birtast aðeins í fyrirtæki sem er skráð fyrir þær. |
+| **Leyfi** | **Samstilla leyfi** les leyfið aftur frá leyfisþjónustunni, eins og í Uppsetningu Bifröst, fyrir leyfisstjóra. **Tengingastaða** og **Leyfisnotkun** eru fyrir leyfisstjóra í Business Central á netinu. Umsjónarsíður samstarfsaðila og viðskiptavina birtast aðeins í fyrirtæki sem er skráð fyrir þær. |
 | **Kort** | Þegar Bifröst Ísland Fjárstýring er uppsett: kortasíður forritsins. |
 | **Tengingar** | Tenglar sem hjálpa þér að finna Bifröst í verslun aðstoðarmannsins. |
 
 Uppsett Bifröst-forrit getur einnig bætt eigin flokki við valmyndastikuna. Bifröst CSP bætir til dæmis við flokknum **CSP** með listum sínum.
 
-**Tengt** veitir einnig aðgang að þessum síðum. **Bifröst skilaboð**, **Annáll beiðna** og **Eyðingaskrá** eru talin beint upp og hinar síðurnar eru í flokkunum **Fletta** (með minnissíðurnar tvær undir **Minni**), **Uppsetning** og **Verkfæri**. Síður sem uppsett forrit bæta undir **Forrit**, til dæmis kortasíðurnar, eru í flokknum **Forrit**. Þú sérð aðeins færslur sem eiga við uppsetningu þína og heimildir. **Tengingastaða** og **Leyfisnotkun** birtast ekki í uppsetningu á staðnum eða fyrir DEV-viðbót í sandkassa á netinu. Leyfiskerfisstjóraheimild þarf til að opna umsjónarsíður samstarfsaðila og viðskiptavina. **Tengingar** birtast í raunumhverfi Business Central á netinu. Undir **Tengt** eru sömu tenglar í flokknum **Forritaverslanir fyrir gervigreindarvirkja**.
+**Tengt** veitir einnig aðgang að þessum síðum. **Bifröst skilaboð**, **Annáll beiðna**, **Eyðingaskrá**, **Mælaborð**, **Tengingastaða**, **Leyfisnotkun** og umsjónarsíður samstarfsaðila og viðskiptavina eru talin beint upp. Uppsett forrit bæta einnig við beinum færslum: **Bifröst keðjur** og **Keyrsluskrá keðju** (Bifröst stjórnandi), **Notkunarskrá mállíkana** og **Dagleg mállíkananotkun** (Bifröst mállíkön) og **Ferilskrá kortaaðgerða** (Bifröst Ísland Fjárstýring). Aðrar færslur eru í flokkunum **Fletta** (með minnissíðurnar tvær undir **Minni**), **Uppsetning** og **Verkfæri**. Síður sem uppsett forrit bæta undir **Forrit**, til dæmis kortasíðurnar, eru í flokknum **Forrit**. Þú sérð aðeins færslur sem eiga við uppsetningu þína og heimildir. **Tengingastaða** og **Leyfisnotkun** birtast ekki í uppsetningu á staðnum eða fyrir DEV-viðbót í sandkassa á netinu. Leyfisstjórnunarheimild þarf til að opna umsjónarsíður samstarfsaðila og viðskiptavina. **Tengingar** birtast í raunumhverfi Business Central á netinu. Undir **Tengt** eru sömu tenglar í flokknum **Forritaverslanir fyrir gervigreindarvirkja**.
 
-Upplýsingareitirnir [Virk bakgrunnsverkefni](/help/foundation/active-tasks-fact-box/) og [Bakgrunnslotur](/help/foundation/bg-sessions-fact-box/) hjálpa þér að fylgjast með vinnslu.
+Upplýsingareitirnir [Virk bakgrunnsverkefni](/help/foundation/active-tasks-fact-box/) og [Bakgrunnslotur](/help/foundation/bg-sessions-fact-box/) hjálpa þér að fylgjast með vinnslu. Báðir eru faldir sjálfgefið; notaðu **Sérstilla** til að bæta þeim á síðuna.
 
 Við bilanagreiningu skaltu byrja á vísinum **Misheppnuð skilaboð (24 klst.)** eða **Misheppnuð köll út (24 klst.)** og skoða síðan skilaboðin eða annálinn áður en uppsetningu er breytt.

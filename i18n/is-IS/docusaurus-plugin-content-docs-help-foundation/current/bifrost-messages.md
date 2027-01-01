@@ -30,7 +30,7 @@ Síðan **Bifröst skilaboð** sýnir öll Bifröst skilaboð sem kerfið hefur 
 
 Notaðu **Sérstilla** til að birta falinn dálk.
 
-## Yfirlit
+## Yfirlit {#views}
 
 | Yfirlit | Sýnir |
 | --- | --- |
@@ -46,13 +46,15 @@ Ef þú ert ekki kerfisstjóri Bifröst sérðu aðeins þín eigin skilaboð í
 
 | Aðgerð | Lýsing |
 | --- | --- |
-| **Reyna vinnslu aftur** | Enduráætlar bakgrunnsvinnsluna til að vinna aftur úr völdum skilaboðum. Notaðu þegar vinnsla hefur mistekist. Unnið er úr skilaboðunum með heimildum þess notanda sem velur aðgerðina. Sjá [Unnið aftur úr skilaboðum](#unnið-aftur-úr-skilaboðum). |
-| **Keyra vinnslu** | Vinnur úr völdum skilaboðum samstillt í núverandi lotu í stað þess að bíða eftir áætluðu bakgrunnsvinnslunni. Í boði þegar skilaboðin hafa ekkert bakgrunnsverkefni. Unnið er úr skilaboðunum með heimildum þess notanda sem velur aðgerðina. |
-| **Hætta við bakgrunnsverkefni** | Hættir við áætlaða bakgrunnsvinnslu. Verkefnið er fjarlægt úr verkáætlun. |
+| **Reyna vinnslu aftur** | Enduráætlar bakgrunnsvinnsluna til að vinna aftur úr völdum skilaboðum. Notaðu þegar vinnsla hefur mistekist. Unnið er úr skilaboðunum með heimildum þess notanda sem velur aðgerðina. Sjá [Unnið aftur úr skilaboðum](#processing-a-message-again). |
+| **Keyra vinnslu** | Vinnur úr völdum skilaboðum samstillt í núverandi lotu. Aðeins í boði þegar **Kenni bakgrunnsverkefnis** er autt. Kennið helst á skilaboðunum eftir að bakgrunnsverkefni lýkur, svo aðgerðin er óvirk þar til **Hætta við bakgrunnsverkefni** hreinsar það. Unnið er úr skilaboðunum með heimildum þess notanda sem velur aðgerðina. |
+| **Hætta við bakgrunnsverkefni** | Hættir við áætlaða bakgrunnsvinnslu og hreinsar **Kenni bakgrunnsverkefnis**. Kennið er einnig hreinsað þegar verkefninu er þegar lokið og þá verður **Keyra vinnslu** virk. |
 
-#### Unnið aftur úr skilaboðum
+#### Unnið aftur úr skilaboðum {#processing-a-message-again}
 
-Önnur keyrsla getur stofnað eða bókað sömu gögn aftur. Þess vegna spyrja **Reyna vinnslu aftur** og **Keyra vinnslu** fyrst. Sjálfgefna svarið er **Nei** og þá breytist ekkert.
+Önnur keyrsla getur stofnað eða bókað sömu gögn aftur. Ef verkefnið er enn í bið eða í gangi spyr **Reyna vinnslu aftur** ekki um staðfestingu: aðgerðin tilkynnir að verkefnið sé í gangi og áætlar ekkert nýtt verkefni. Bíddu þar til verkefninu lýkur eða veldu fyrst **Hætta við bakgrunnsverkefni**.
+
+Þegar verkefnið er ekki lengur í bið eða í gangi nota **Reyna vinnslu aftur** og **Keyra vinnslu** staðfestingarreglurnar hér að neðan. **Keyra vinnslu** krefst þess einnig að **Kenni bakgrunnsverkefnis** sé autt. Sjálfgefna svarið við staðfestingarspurningu er **Nei** og þá breytist ekkert.
 
 | Skilaboðin | Spurning |
 | --- | --- |

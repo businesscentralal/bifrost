@@ -15,7 +15,7 @@ Notaðu þessa API-síðu til að senda Bifröst skilaboð í ósamstillta vinns
 -   Býr til Bifröst skilaboðafærslu fyrir núverandi notanda.
 -   Setur vinnsluna í bakgrunn og skilar tilvísun í skilaboðin.
 
-## Vinnsla skilaboða reynd aftur
+## Vinnsla skilaboða reynd aftur {#retrying-a-message}
 
 Aðgerðin `Microsoft.NAV.RetryTask` á skilaboðum í biðröð vinnur aftur úr þeim í bakgrunni.
 
