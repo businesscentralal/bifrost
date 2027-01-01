@@ -107,7 +107,7 @@ An incoming document can use a stored main attachment in its configured data exc
 
 ## When a document is posted, converted or renamed
 
-Business Central copies attachments when you post a purchase or sales document, make a quote or blanket order into an order, or rename a customer. A copy of a stored attachment opens like the original, and both use the same file in storage.
+Business Central copies attachments when you post a purchase or sales document, make a quote into an order or a sales invoice, make a blanket order into an order, or rename a customer. A copy of a stored attachment opens like the original, and both use the same file in storage.
 
 - Deleting an attachment, or moving its content back into Business Central, affects only that attachment. The file stays in storage while another attachment uses it.
 - When the last attachment is removed, the file is deleted only if Bifröst created it. A file that was already in storage before it was attached is kept.
@@ -115,7 +115,7 @@ Business Central copies attachments when you post a purchase or sales document, 
 
 :::tip[Example prompt]
 
-“List the attachments on the posted purchase invoice we just selected, and tell me which of them are kept in storage.”
+“List the attachments on posted purchase invoice GUIDE-472-PI, and tell me which of them are kept in storage.”
 
 :::
 

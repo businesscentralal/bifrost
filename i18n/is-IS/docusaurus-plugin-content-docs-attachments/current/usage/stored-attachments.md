@@ -107,7 +107,7 @@ Innkomið skjal getur notað aðalviðhengi úr geymslu við skilgreinda gagnask
 
 ## Þegar skjal er bókað, því breytt í annað skjal eða færsla endurnefnd {#when-a-document-is-posted-converted-or-renamed}
 
-Business Central afritar viðhengi þegar þú bókar innkaupa- eða söluskjal, breytir tilboði eða standandi pöntun í pöntun eða endurnefnir viðskiptamann. Afrit af viðhengi í geymslu opnast eins og upprunalega viðhengið og bæði nota sömu skrána í geymslunni.
+Business Central afritar viðhengi þegar þú bókar innkaupa- eða söluskjal, breytir tilboði í pöntun eða sölureikning, breytir standandi pöntun í pöntun eða endurnefnir viðskiptamann. Afrit af viðhengi í geymslu opnast eins og upprunalega viðhengið og bæði nota sömu skrána í geymslunni.
 
 - Þegar viðhengi er eytt, eða innihald þess flutt aftur í Business Central, hefur það aðeins áhrif á það viðhengi. Skráin er áfram í geymslunni á meðan annað viðhengi notar hana.
 - Þegar síðasta viðhengið er fjarlægt er skránni aðeins eytt ef Bifröst stofnaði hana. Skrá sem var þegar í geymslunni áður en hún var hengd við er varðveitt.
@@ -115,7 +115,7 @@ Business Central afritar viðhengi þegar þú bókar innkaupa- eða söluskjal,
 
 :::tip[Dæmi um fyrirmæli]
 
-„Sýndu viðhengi bókaða innkaupareikningsins sem við völdum og segðu mér hver þeirra eru geymd í geymslu.“
+„Sýndu viðhengi bókaða innkaupareikningsins GUIDE-472-PI og segðu mér hver þeirra eru geymd í geymslu.“
 
 :::
 
