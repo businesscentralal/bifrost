@@ -23,8 +23,8 @@ Keyrsla með stöðuna _Bíður_ er á milli tilrauna skrefs sem er
 síðan **Stöðva keyrslu sem bíður** til að stöðva hana.
 
 **Loka yfirgefnum keyrslum** lokar keyrslum sem eru með stöðuna _Í keyrslu_ og hófust fyrir meira en 24
-klukkustundum. Aðgerðin spyr fyrst og merkir þær síðan sem _Mistókst_, með villutexta og lokatíma. Keyrsla
-sem var staðfest eða er verið að reyna aftur, og seta vinnur enn að, er látin ósnert. Engu er eytt og
+klukkustundum. Aðgerðin spyr fyrst og merkir þær síðan sem _Mistókst_, með villutexta og lokatíma. Ef seta
+vinnur enn að keyrslu sem var staðfest eða er að reyna skref aftur er keyrslan látin ósnert. Engu er eytt og
 skrefaskráin helst. Til að loka aðeins keyrslum einnar keðju skaltu fyrst afmarka listann á **Kóði
 keðju**.
 
@@ -85,4 +85,4 @@ Gildin sem keðjan hefur safnað eru ekki á þessari síðu. Opnaðu keyrsluna 
 | **Skref keyrð** | Fjöldi skrefa sem keyrðu. |
 | **Skref mistókst** | Fjöldi skrefa sem mistókust. |
 | **Hlutir unnir** | Fjöldi hluta sem skref unnu þegar þau endurtóku sig yfir fylki. |
-| **Villuboð** | Hvers vegna keyrslan mistókst, var hafnað eða hætt var við hana. |
+| **Villuboð** | Hvers vegna keyrslan mistókst, henni var hafnað eða hætt var við hana. |

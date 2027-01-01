@@ -22,8 +22,8 @@ A run with the status _Waiting_ is between attempts of a step that is
 **Stop Waiting Run** to stop it.
 
 **Close Abandoned Runs** closes runs that have the status _Running_ and started more than 24 hours ago. It
-asks first, and then marks them as _Failed_, with an error text and a completion time. A run that was
-confirmed or is being tried again, and that a session is still working on, is left alone. Nothing is
+asks first, and then marks them as _Failed_, with an error text and a completion time. If a
+session is still working on a run that was confirmed or that is trying a step again, the run is left alone. Nothing is
 deleted, and the step log stays. To close only the runs of one playbook, filter the list on **Playbook
 Code** first.
 
