@@ -172,7 +172,7 @@ stöðum:
 | **Flytja út XSLT-skjal** | Vistar XSLT-skjal línunnar sem skrá. |
 
 - Notaðu annaðhvort XSLT-skjal á línunni eða slóð í **Viðfang 1**, ekki hvort tveggja. **Sannreyna** tilkynnir línu sem
-  hefur hvort tveggja. Fjarlægðu annað þeirra.
+  hefur hvort tveggja og keyrslan stöðvast. Fjarlægðu annað þeirra.
 - XML-textinn, og XSLT-skjal úr fyrra skrefi, getur verið auðkenni skrár í tímabundinni geymslu, XML-texti eða base64. Bætin verða að vera
   UTF-8.
 - **Umbreyta XML** les skrá í tímabundinni geymslu en fjarlægir hana ekki, svo að skref sem endurtekur sig getur notað
