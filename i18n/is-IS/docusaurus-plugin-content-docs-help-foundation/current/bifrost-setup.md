@@ -41,7 +41,7 @@ Engin tilkynning er um vantandi auðkenni: auðkenni sem hefur ekki verið skrá
 | **Mánaðarlegur skilaboðakvóti fyrirtækis** | Hámarksfjöldi gjaldskyldra skilaboða sem fyrirtækið má nota í almanaksmánuði, á hvorri leyfistegundinni sem er. `0` þýðir engin takmörk. Gildir ekki í sandkassa. Þegar kvótanum er náð er köllum hafnað til næsta mánaðar. Í áskrift telur hann ekki forritsskráningarskilaboð. Talið út frá Bifröst-skilaboðum mánaðarins, svo geymdu Bifröst-skilaboð í minnst 31 dag í varðveislustefnunni. Sjá [Hvernig mánaðarlegu kvótarnir eru taldir](/licensing/license-types/#how-monthly-quotas-are-counted). Aðeins notendur með BIFROST Full ori eða SUPER geta breytt Mánaðarlegum skilaboðakvóta fyrirtækis á uppsetningarspjaldi Bifröst. Leyfisstjóri án þessara uppsetningarheimilda getur skoðað kvótann en ekki breytt honum, heldur ekki í breytingaham. Tilraun til að þvinga vistun er hafnað og vistaður kvóti helst óbreyttur. |
 | **Upphafskvóti skilaboða notanda** | Undir *Sýna meira*. Mánaðarlegi skilaboðakvótinn sem hver ný notandauppsetning Bifröst fær. `0` þýðir engin takmörk. Breyting á gildinu breytir ekki núverandi notendum. |
 
-Flipinn **Umhverfi** (aðeins í skýinu) sýnir **Heiti umhverfis**, **Kenni fyrirtækis**, **Entra leigjandakenni**, **Vefslóð verkefna-API** og **Vefslóð biðraðar-API** þessa fyrirtækis ásamt **Biðja um Tengingu**, texta sem þú getur límt inn í gervigreindaraðstoðarmann til að tengja hann við þetta umhverfi.
+Flipinn **Umhverfi** (aðeins í skýinu) sýnir **Heiti umhverfis**, **Kenni fyrirtækis**, **Entra leigjandakenni**, **Vefslóð verkefna-API** og **Vefslóð biðraðar-API** þessa fyrirtækis ásamt **Tengingartexta**, texta sem þú getur límt inn í gervigreindaraðstoðarmann til að tengja hann við þetta umhverfi.
 
 Undir **Tiltækar skilaboðategundir** er bent á aðgerðina **Skilaboðagerðir**, sem opnar [Bifröst-skilaboðagerðir](/help/foundation/bifrost-message-types/). Þar sérðu hvað er virkt fyrir þig og hvers vegna. [Leyfisspjaldið](/help/foundation/license-fact-box/) birtist leyfisstjórum.
 
@@ -65,6 +65,7 @@ birt í raunumhverfi í skýinu notar þessa AppSource-birtingu.
 | Skilaboð | **Skilaboðagerðir** | Opnar [Bifröst-skilaboðagerðir](/help/foundation/bifrost-message-types/), með upplýsingaspjöldunum Tiltækileiki og Hópar. |
 | | **Bifröst skilaboð** | Skilaboðin í biðröðinni. |
 | | **Annáll beiðna** | Útleiðar HTTP-beiðnir þínar - sjá [Annáll beiðna Bifröst](/help/foundation/bifrost-request-log/). |
+| | **Uppruni seta** | Samþykktur uppruni seta og uppruni sem bíður, fyrir alla notendur. Aðeins samþykktarstjóri getur opnað listann. Sjá [Uppruni seta](/help/foundation/session-source-approval/#session-sources). |
 | | **Eyðingaskrá** / **Uppsetning eyðingaskráningar** | Endurskoðunarskrá yfir eyddar færslur og uppsetning hennar. |
 | Uppsetning | **Uppsetning notenda** | Uppsetning fyrir hvern notanda: tengdar færslur, hópur, kerfisleiðbeiningar, mánaðarlegur skilaboðakvóti - sjá [Uppsetning notenda](/help/foundation/bifrost-user-setup-list/). |
 | | **Kallarar** | Opnar listann **Bifrastarkallarar** fyrir þetta fyrirtæki: hvaða gervigreindarforrit (kallarar) mega fá samþykkt uppruna setu hér. Listinn birtist ekki í Leit; opnaðu hann með þessari aðgerð. Sjá [Bifrastarkallarar](/help/foundation/session-source-approval/#bifrost-callers). |
@@ -72,18 +73,19 @@ birt í raunumhverfi í skýinu notar þessa AppSource-birtingu.
 | | **Reitaaðgangur** | Opnar [yfirlit reitaaðgangs](/help/foundation/bifrost-field-accesses/): les- og skriflínur allra notenda og forrita. |
 | | **Næmi reita** | Flokkun fyrirtækisins á reitum sem viðkvæmum eða persónulegum - sjá [Næmi reita Bifröst](/help/foundation/bifrost-field-accesses/#field-sensitivities). |
 | | **Undanþágur breytingaskrárverndar**, **Uppsetning breytingaskrár**, **Varðveislureglur** | Undanþágur frá breytingaskrárvernd, hvaða reiti breytingaskráin nær yfir og sjálfvirk hreinsun. Geymdu Bifröst-skilaboð í minnst 31 dag ef þú notar mánaðarlegu kvótana. |
+| | **Virkja ráðlagðar varðveislureglur** | Býr til og virkjar ráðlagðar varðveislureglur annálstaflna Bifröst í einu skrefi, eftir að þú staðfestir. Virkri reglu sem fyrir er er ekki breytt; óvirk regla sem hefur tímabil eða línur er virkjuð og tímabil hennar helst óbreytt. Krefst heimildasamstæðunnar Retention Pol. Admin eða SUPER. Tímabilin eru talin upp undir [Varðveislureglur](/help/foundation/bifrost-setup-wizard/#retention-policies). |
 | | **Fjarlægja skráningar varðveislureglna** | Keyrðu hana í hverju fyrirtæki áður en þú fjarlægir Bifröst. Hún eyðir varðveislureglum annálstaflna Bifröst; engum Bifröst-gögnum er eytt. Krefst heimildasamstæðunnar Retention Pol. Admin eða SUPER. |
 | | **Leyndarmál** | Leyndarmálin sem öll uppsett Bifröst-forrit þurfa - sjá [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/). |
 | Leyfi | **Uppsetningarleiðsögn** | Opnar [uppsetningarleiðsögnina](/help/foundation/bifrost-setup-wizard/). |
 | | **Samstilla** | Tilkynnir óskráða notkun til leyfisþjónustunnar og uppfærir stöðu leyfisins. Daglega bakgrunnsverkið tilkynnir aðeins notkun. |
 | | **Afturkalla samþykki notendaleyfissamnings** | Dregur samþykki leyfissamningsins til baka fyrir þetta fyrirtæki; köllum er hafnað þar til leiðsögnin hefur verið keyrð aftur. |
-| | **Tengingastaða** | Birtist fyrir uppsetningu úr AppSource í Business Central í skýinu, þar á meðal DEV-viðbót í raunumhverfi í skýinu. Falin fyrir staðbundna uppsetningu og fyrir DEV-viðbót í SaaS-sandkassa. Hvort náist í leyfisþjónustuna, hvaða tengingarleyndarmál eru aðgengileg, hvort uppurinn pottur loki á skilaboð, og keypt og skráð heildargildi leigjandans. |
+| | **Tengingastaða** | Birtist fyrir uppsetningu úr AppSource í Business Central í skýinu, þar á meðal DEV-viðbót í raunumhverfi í skýinu. Falin fyrir staðbundna uppsetningu og fyrir DEV-viðbót í SaaS-sandkassa. Sýnir umhverfið, hvort hægt sé að lesa tengingarleyndarmálin og hver þeirra eru til staðar. |
 | | **Leyfisnotkun** | Birtist og er falin í sömu tilvikum og **Tengingastaða**. Notkunarfærslur leigjandans - sjá [Notkunarfærslur Bifröst](/help/foundation/license-usage/). |
 | Aðgerðir | **Hefja uppsetningarham…** | Opnar leiðsögnina **Uppsetningarhamur** - sjá [Uppsetningarhamur](#setup-mode). Aðeins fyrir kerfisstjóra Bifröst. |
 | Tengingar | **Anthropic Claude**, **Microsoft Copilot**, **OpenAI ChatGPT** | Opna Bifröst-tenginguna í verslun hvers aðstoðarmanns. |
 | Minni | **Minni**, **Notandaminni** | Minnisfærslur fyrir fyrirtækið og fyrir notandann. |
 | | **Þýðingar Bifröst**, **Samþætting Bifröst** | Þýðingar og samþættingarskráin. |
-| Forrit | **Finna forrit** | Opnar listann Bifröst-forrit í Business Central, sem sýnir öll forrit sem byggja á Bifröst, hver þeirra eru uppsett, hvort nýrri útgáfa sé á AppSource og tengla á AppSource, skjölun og útgáfuupplýsingar; sjá [Bifröst-forrit](/help/foundation/bifrost-apps/). Uppsett Bifröst-forrit bæta eigin uppsetningaraðgerð við þennan flokk. |
+| Forrit | **Finna forrit** | Opnar listann Bifröst-forrit í Business Central, sem sýnir öll forrit sem byggja á Bifröst, hver þeirra eru uppsett, hvort nýrri útgáfa sé á AppSource og tengla á AppSource, skjölun og útgáfuupplýsingar; sjá [Bifröst-forrit](/help/foundation/bifrost-apps/). Sum uppsett Bifröst-forrit bæta eigin uppsetningaraðgerð við þennan flokk. Hvert forrit með uppsetningarsíðu bætir aðgerð við undir **Uppsetning** á [síðunni **Bifröst**](/help/foundation/bifrost/). |
 
 ## Uppsetningarhamur {#setup-mode}
 
@@ -144,15 +146,17 @@ Afritaðu þessi skilaboð og sendu þau til þeirra sem aðstoða við uppsetni
 
 ```text
 Við viljum fyrst setja Bifröst Foundation upp í Business Central-sandkassa.
-Kerfisstjóri Business Central: settu Foundation upp, ljúktu uppsetningarleiðsögninni fyrir fyrirtækið og úthlutaðu nauðsynlegum notendaheimildum.
+Kerfisstjóri Business Central með SUPER: settu Foundation upp og ljúktu uppsetningarleiðsögninni fyrir fyrirtækið. Úthlutaðu kerfisstjóra Bifröst heimildasamstæðunni BIFROST Full ori og hverjum notanda sem kallar í Bifröst heimildasamstæðunni BIFROST API ori. Hver notandi þarf líka sínar venjulegu heimildir fyrir gögnin sem hann vinnur með.
 Entra-kerfisstjóri: farðu yfir heimildirnar sem óskað er eftir með Opna heimildasíðu og samþykktu þær fyrir stofnunina okkar.
-Kerfisstjóri Business Central: láttu hvern notanda fá slóð MCP-þjónsins, textann Biðja um Tengingu fyrir rétt fyrirtæki og tengil á uppsetningarleiðbeiningar notenda.
-Hver notandi: tengdu aðstoðarmanninn þinn og skráðu þig inn sem þú sjálf(ur). Spurðu „Hver er ég í Business Central?“ og athugaðu notanda, umhverfi og fyrirtæki áður en þú heldur áfram.
+Kerfisstjóri Business Central: láttu hvern notanda fá slóð MCP-þjónsins, Tengingartextann fyrir rétt fyrirtæki og tengil á uppsetningarleiðbeiningar notenda.
+Hver notandi með BIFROST API ori: tengdu aðstoðarmanninn þinn og skráðu þig inn sem þú sjálf(ur). Spurðu „Hver er ég í Business Central?“ og athugaðu notanda, umhverfi og fyrirtæki áður en þú heldur áfram.
 Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central. Aldrei senda leyndarmál með tölvupósti eða í spjalli.
 Ef uppsetningargildi vantar eða er óljóst skaltu spyrja ráðgjafann þinn.
 ```
 
-Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central með **Leyndarmál** og **Skrá...**. Aldrei senda leyndarmál með tölvupósti eða í spjalli. Ekki bæta lykilorðum, lyklum eða access token við slóðina eða tengitextann. Sjá [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/).
+`SUPER` nær yfir öll skref kerfisstjórans. Án þess þarf hann `D365 EXTENSION MGT` til að setja forritið upp, `SECURITY` til að úthluta heimildum, og fyrir uppsetningarleiðsögnina `BIFROST Full ori` og skrifheimild á töfluna NAV App Setting. Sjá [Uppsetningu](/setup/) og [Heimildasamstæður og hlið](/documentation/end-customers/permissions/).
+
+Viðskiptavinurinn skráir hvert nauðsynlegt leyndarmál á síðunni í Business Central með **Leyndarmál** og **Skrá...**. Aldrei senda leyndarmál með tölvupósti eða í spjalli. Ekki bæta lykilorðum, lyklum eða access token við slóðina eða Tengingartextann. Sjá [Leyndarmál forrita Bifröst](/help/foundation/bifrost-app-secrets/).
 
 ## Prófaðu þetta
 

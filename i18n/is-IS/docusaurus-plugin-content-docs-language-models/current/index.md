@@ -73,16 +73,16 @@ finna svarið í gögnunum þínum.
 - **Dæmi.** *„Er þessi viðskiptamaður rétt uppsettur fyrir bókun sölureikninga?“* Svarið er úrskurður og,
   ef hann er nei, þeir uppsetningarreitir sem eru rangir.
 - **Hvaða réttindi.** Það keyrir sem notandinn sem sjálfvirka ferlið keyrir sem, innan heimilda hans og
-  verndar Bifröst. Tímasett keyrsla notar notanda verkraðarinnar, sem þarf lesaðgang að öllu sem
+  verndar Bifröst. Tímasett keyrsla notar notanda vinnsluraðarinnar, sem þarf lesaðgang að öllu sem
   spurningin snertir.
 - **Aðeins lestur.** Það breytir aldrei gögnum. Það getur ekki ræst annað líkanskall eða keðju.
 - **Takmörk.** Það stöðvast eftir takmarkaðan fjölda uppflettinga og umferða og svarar þá með því sem það
   hefur. Keyrsla hefur engin tímamörk. Takmörkin eru sett fyrir hverja beiðni innan fastra hámarka;
   hjálpin með aðgerðinni sýnir þau.
 - **Hvað þarf til.** Heimildasamstæðurnar `BIFROST Chat ori` og `BIFROST LLM Chat ori`, mállíkan með
-  API-lykli og veitu sem styður uppflettingar. Copilot er ekki stutt fyrir þetta. Ef þetta virkar ekki skaltu
+  API-lykli og veitanda sem styður uppflettingar. Copilot er ekki stutt fyrir þetta. Ef þetta virkar ekki skaltu
   velja annað mállíkan í Bifröst-notendauppsetningunni eða biðja kerfisstjóra um heimildasamstæðurnar.
-- **Hvað verður um gögnin.** Veita líkansins fær það sem uppflettingarnar skila, eins og í spjallinu en án
+- **Hvað verður um gögnin.** Veitandi líkansins fær það sem uppflettingarnar skila, eins og í spjallinu en án
   þess að nokkur fylgist með. Skrá yfir uppflettingarnar er aðeins skilað þegar beiðnin biður um hana.
   Bifrost mállíkön vista skrána ekki sérstaklega. Skilaboðaskrá Bifröst geymir beiðnina og svarið, þar á meðal
   skrána yfir uppflettingarnar ef henni er skilað, þar til þeim er eytt samkvæmt varðveislureglum.
@@ -98,17 +98,17 @@ Settu **Bifrost Language Models** upp við hlið Bifröst Foundation, af [AppSou
 Central samstarfsaðilann þinn. Það þarf Business Central 28.0 eða nýrra. Um verð: hafðu samband við
 Business Central samstarfsaðilann þinn.
 
-Þegar forritið er sett upp eða uppfært verður það veita spjalls Bifröst, nema annað forrit sjái þegar um
+Þegar forritið er sett upp eða uppfært verður það veitandi spjalls Bifröst, nema annað forrit sjái þegar um
 spjallið.
 
 ## Uppsetning {#set-it-up}
 
 ### Uppsetning með leiðsögn {#set-up-with-the-wizard}
 
-Fljótlegast er að nota leiðsögnina **Setja upp Bifröst mállíkön** í **Aðstoðuð uppsetning**. Hún opnast líka með **Uppsetningarleiðsögn** á **Uppsetning Bifröst mállíkana**. Hún leiðir kerfisstjóra Business Central í gegnum skrefin hér fyrir neðan, frá velkomusíðu til **Ljúka**:
+Fljótlegast er að nota leiðsögnina **Setja upp Bifröst mállíkön** í **Uppsetning með hjálp**. Hún opnast líka með **Uppsetningarleiðsögn** á **Uppsetning Bifröst mállíkana**. Hún leiðir kerfisstjóra Business Central í gegnum skrefin hér fyrir neðan, frá velkomusíðu til **Ljúka**:
 
-1. **HTTP fyrir þetta forrit.** Leiðsögnin sýnir hvort forritið má ná í veiturnar um netið. Ef ekki, opnar **Virkja HTTP í Bifröst uppsetningu** uppsetningarleiðsögn Bifröst, sem kveikir á því fyrir öll Bifröst-forrit. Copilot þarf það ekki.
-2. **Mállíkan.** Veldu Copilot, sem mælt er með, eða aðra veitu. Hér má líka velja **Sjálfgefið mállíkan**. Fyrir Copilot útskýrir leiðsögnin hvernig kveikt er á **Bifröst Copilot** í **Copilot og eiginleikar fulltrúa**, og **Frumstilla Copilot** býr til tilbúið líkan. Fyrir aðra veitu opnar hún mállíkönin og API-lykla þeirra.
+1. **HTTP fyrir þetta forrit.** Leiðsögnin sýnir hvort forritið má ná í veitendurna um netið. Ef ekki, opnar **Virkja HTTP í Bifröst uppsetningu** uppsetningarleiðsögn Bifröst, sem kveikir á því fyrir öll Bifröst-forrit. Copilot þarf það ekki.
+2. **Mállíkan.** Veldu Copilot, sem mælt er með, eða annan veitanda. Hér má líka velja **Sjálfgefið mállíkan**. Fyrir Copilot útskýrir leiðsögnin hvernig kveikt er á **Bifröst Copilot** í **Copilot og eiginleikar fulltrúa**, og **Frumstilla Copilot** býr til tilbúið líkan. Fyrir annan veitanda opnar hún mállíkönin og API-lykla þeirra.
 3. **Spjallveitandi.** Ef ekkert forrit svarar spjalli enn gerir **Nota Bifröst mállíkön fyrir spjall** þetta forrit að því sem svarar því. Ef annað forrit gerir það þegar nefnir skrefið það; kerfisstjóri getur breytt því í **Uppsetning Bifröst**.
 4. **Notendur.** Veldu þau sem mega spjalla. Leiðsögnin gefur þeim heimildasamstæðurnar fyrir spjall og, ef þú vilt, mállíkanið sem þau spjalla við. Til að veita heimildasamstæðurnar þarf kerfisstjóra sem má úthluta heimildum.
 
@@ -118,9 +118,9 @@ Einnig má setja forritið upp skref fyrir skref:
 
 | Skref | Hvað | Hver |
 |---|---|---|
-| 1 | Veldu veitu. Copilot þarf ekkert utan Business Central. Fyrir aðra veitu skaltu hafa API-lykil hennar tilbúinn, og fyrir Azure OpenAI eða eigið líkan slóð þess. | Kerfisstjóri Business Central |
-| 2 | Keyrðu uppsetningarleiðsögn Bifröst (**Uppsetningarleiðsögn** á **Uppsetning Bifröst**) ef það hefur ekki verið gert síðan forritið var sett upp. Hún leyfir forritinu að ná í veiturnar um netið. | Kerfisstjóri Business Central |
-| 3 | Á **Uppsetning Bifröst** skaltu velja **Uppsetning Bifröst mállíkana** í flokknum **Forrit** og síðan **Mállíkön**. Búðu til mállíkan með kóða, veitu og hæfni. Fyrir Copilot býr **Frumstilla Copilot-sjálfgildi** á listanum til tilbúið líkan. | Kerfisstjóri Business Central |
+| 1 | Veldu veitanda. Copilot þarf ekkert utan Business Central. Fyrir annan veitanda skaltu hafa API-lykil hans tilbúinn, og fyrir Azure OpenAI eða eigið líkan slóð þess. | Kerfisstjóri Business Central |
+| 2 | Keyrðu uppsetningarleiðsögn Bifröst (**Uppsetningarleiðsögn** á **Uppsetning Bifröst**) ef það hefur ekki verið gert síðan forritið var sett upp. Hún leyfir forritinu að ná í veitendurna um netið. | Kerfisstjóri Business Central |
+| 3 | Á **Uppsetning Bifröst** skaltu velja **Uppsetning Bifröst mállíkana** í flokknum **Forrit** og síðan **Mállíkön**. Búðu til mállíkan með kóða, veitanda og hæfni. Fyrir Copilot býr **Frumstilla Copilot-sjálfgildi** á listanum til tilbúið líkan. | Kerfisstjóri Business Central |
 | 4 | Skráðu API-lykilinn á spjaldi mállíkansins: sameiginlegan lykil fyrir allt fyrirtækið, eða persónulegan lykil sem hver notandi skráir. | Kerfisstjóri, eða hver notandi |
 | 5 | Úthlutaðu heimildasamstæðunum (hér fyrir neðan) og veldu **Kóða mállíkans** sem hver og einn spjallar við í notandauppsetningu Bifröst. | Kerfisstjóri Business Central |
 | 6 | Opnaðu viðskiptamann, vöru eða sölupöntun: **Spjalla með Bifröst** birtist í upplýsingareitasvæðinu. | Hver notandi |
@@ -162,7 +162,7 @@ Hjálp hverrar síðu segir nánar frá:
 - **Slóð líkansins er varin.** Grunnslóð og slóðum mállíkans er aðeins hægt að breyta á spjaldi þess í
   Business Central, ekki af gervigreindarfulltrúa í gegnum Bifröst, svo fulltrúi getur ekki sent lykil
   eitthvert annað.
-- **Samtölin þín fara til veitunnar sem þú velur**, samkvæmt samningi þínum við hana. Sjá
+- **Samtölin þín fara til veitandans sem þú velur**, samkvæmt samningi þínum við hann. Sjá
   [Hvert gögnin þín fara](/documentation/how-it-works/#where-your-data-goes).
 - **Skilaboðategundir.** Aðgerðirnar sem þetta forrit bætir við eru taldar upp með öllum hinum af
   MCP-verkfærunum (`list_message_types`, `describe_message_type`) og á síðunni **Tiltækar

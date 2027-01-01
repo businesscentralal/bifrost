@@ -8,7 +8,7 @@ sidebar_position: 1
 uses and enters the credentials the services need. Everything for Umsjá, Síminn, Skatturinn and
 Skilagrein is on this one page.
 
-Open it from the list of installed apps on [Bifrost Setup](/help/foundation/bifrost-setup/). There is one setup record per company. The **Bifrost Iceland Connector Setup**
+Open it from the **Apps** group on [Bifrost Setup](/help/foundation/bifrost-setup/), or on the [**Bifröst** page](/help/foundation/bifrost/) from **Setup** in the menu bar. There is one setup record per company. The **Bifrost Iceland Connector Setup**
 guide, started from **Assisted Setup**, shows the choices of this page step by step (the client types, the
 Umsjá license, the sender ID and payroll), so this page describes it too. The guide takes no passwords: enter them
 here or on **Setup › Secrets** in Bifrost Setup.
@@ -97,7 +97,7 @@ them with **Set New Version Credentials** on the same page. See [Skilagrein Coll
 | **Iceland Setup Wizard** | Opens the **Bifrost Iceland Connector Setup** wizard at its first step: the connector clients and payroll. |
 | **Set up payroll** | Opens the **Bifrost Iceland Connector Setup** wizard at its Payroll step; see [Payroll](#payroll). |
 | **Skilagrein Collectors** | Opens the list of collectors. |
-| **National Registry Entries** | Shown when the Umsjá client is enabled. Opens the local copy of the national registry; see [National Registry Entries](/help/iceland/iceland-umsja-registry/). |
+| **National Registry Entries** | Shown when your permissions let you open the list. Opens the local copy of the national registry; see [National Registry Entries](/help/iceland/iceland-umsja-registry/). |
 
 ## Secure connection status
 

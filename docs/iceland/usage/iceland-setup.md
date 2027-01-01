@@ -13,8 +13,8 @@ once per company. The [overview](/iceland/) lists what each service needs from y
 
 ![The Bifröst Iceland setup wizard, welcome step](/img/guides/en-us/iceland-iceland-setup-setup-wizard.png)
 
-1. Search for **Bifrost Iceland Connector Setup** (or start it from **Assisted Setup**, or with
-   **Iceland Setup Wizard** on **Bifrost Iceland Setup**).
+1. Open **Bifrost Iceland Setup** and choose **Iceland Setup Wizard**, or open **Assisted Setup** and
+   choose **Set up Bifrost Iceland connectors**. Both open **Bifrost Iceland Connector Setup**.
 2. The first step explains that outgoing HTTP requests and stored credentials are set once for all
    Bifröst apps. Do that first if you have not, because the Icelandic connections cannot reach any
    service without it: allow HTTP requests in the
@@ -83,7 +83,7 @@ payroll is set with the payroll permission sets; see [Payroll](/iceland/usage/pa
 
 ## Connection status and the price list
 
-You can also open **Bifrost Iceland Setup** from **Related** on the Bifröst overview, immediately after **Bifrost Setup**.
+You can also open **Bifrost Iceland Setup** on the **Bifröst** page, from **Setup** in the menu bar or from **Related**, immediately after **Bifrost Setup**.
 The read-only connection-status line shows **Connected** only when the connection works and all required
 settings are available. **Not connected** means the connection or required secrets need attention;
 **Not connected (not an AppSource install)** is expected on a local server or a development installation.

@@ -16,7 +16,7 @@ description: "Settu upp undirverktöku, reiknaðu og framkvæmdu vinnublaðið, 
 2. Bættu við sjálfgildum fyrirtækisins ef þú vilt: upplýsingalínu framleiðslupöntunar á innkaupapöntunum undirverktaka, innkaupsverði íhluta (**Standard** eða **Prod. Order Component**), flutningstíma íhluta, til dæmis **2D**, og sjálfgefinni staðsetningu íhluta (**Purchase**, **Company** eða **Manufacturing**).
 3. Opnaðu **Framleiðsluuppsetningu** og athugaðu gildin.
 
-**Niðurstaða:** sniðmát, hópur og sjálfgildi eru vistuð. Í Business Central 29 eða nýrri er aðstoðuð uppsetning undirverktaka frá Microsoft merkt lokin. Í Business Central 28.5, sem hefur enga slíka aðstoðaða uppsetningu, eru aðeins gildin vistuð og þú færð viðvörun um það.
+**Niðurstaða:** sniðmát, hópur og sjálfgildi eru vistuð. Aðstoðuð uppsetning undirverktaka frá Microsoft er merkt lokin.
 
 ## Skipuleggðu og pantaðu aðgerðir hjá undirverktökum {#plan-and-order-subcontracted-operations}
 

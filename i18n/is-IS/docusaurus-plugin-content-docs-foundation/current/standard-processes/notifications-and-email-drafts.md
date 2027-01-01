@@ -53,7 +53,7 @@ Sjá almennar aðgangskröfur í [Heimildum](/documentation/end-customers/permis
 
 ![Samþykktartilkynning sýnir efni, meginmál og aðgerðina Sýna tengda færslu; notandakenni eru hulin.](/img/guides/is-is/notifications-and-email-drafts-note-card.png)
 
-Það að lesa tilkynningu, opna spjaldið eða merkja hana sem lesna samþykkir ekki skjalið. Notaðu samþykktarferli skjalsins til að samþykkja, hafna eða úthluta beiðninni öðrum.
+Það að lesa tilkynningu, opna spjaldið eða merkja hana sem lesna samþykkir ekki skjalið. Notaðu samþykktarferli skjalsins til að samþykkja beiðnina, hafna henni eða framselja hana öðrum.
 
 ### Haltu samtalinu áfram {#continue-the-conversation}
 
@@ -96,6 +96,8 @@ Athugaðu fyrst tilkynningaaðferð, tegund og tímaáætlun fyrir viðtakandann
 ![Drög að tölvupósti eru opin til yfirferðar með tilbúnum sendanda, viðtakanda, efni og texta.](/img/guides/is-is/notifications-and-email-drafts-draft.png)
 
 Undirbúningurinn vistar drög í úthólfinu en sendir þau ekki. Sviðsmynd tölvupósts ræður hvaða uppsetti reikningur er notaður. Ef enginn viðeigandi reikningur er til skaltu biðja kerfisstjóra um að laga tölvupóstsuppsetninguna.
+
+Með Bifröst Orchestrator getur aðstoðarmaður eða keðja líka sent drög. Í [Hver má láta Bifröst senda drög](/orchestrator/usage/reports-by-email/#who-may-send-a-draft) sérðu fyrir hvaða notendur Bifröst sendir drög.
 
 Ef undirbúningur virðist mistakast eða beiðni rennur út á tíma skaltu athuga úthólfið áður en þú biður aftur um sömu drög. Endurtekin beiðni getur stofnað önnur drög.
 

@@ -8,14 +8,15 @@ sidebar_position: 3
 kerfisstjórann sem setur upp vettvangsþjónustu. Þegar bíll er skráður getur aðstoðarmaður tæknimannsins
 séð hvað er í bílnum og skráð vörurnar sem voru notaðar í heimsókn, teknar af birgðum bílsins.
 
-Leitaðu að **Uppsetning tæknimanna** í Business Central til að opna síðuna. Bættu við einni línu fyrir
+Opnaðu síðuna á [síðunni **Bifröst**](/help/foundation/bifrost/), með hnappnum **Uppsetning** í valmyndastikunni eða úr
+**Tengt**. Hún finnst ekki í leit. Aðgerðin birtist notendum sem hafa réttindi á síðuna. Bættu við einni línu fyrir
 hvern tæknimann.
 
 ![Uppsetning tæknimanna](/img/projects/is-is/technician-setup.png)
 
 ## Fleiri en einn forði {#more-than-one-resource}
 
-Notandi getur átt fleiri en einn tæknimannsforða. Hver forði hefur eigin uppsetningarlínu og staðsetningu bíls. Hægt er að velja hvaða eigin forða á að nota fyrir heimsóknir, vörur úr bíl, undirritun og skýrslur heimsókna og eftirfylgnibeiðnir. Ef notandinn á fleiri en einn og enginn er valinn biður beiðnin um val áður en nokkuð er skráð. Vali á forða annars eiganda er hafnað. Sjá [Val á forða](/projects/usage/field-service/#choosing-the-resource).
+Notandi getur átt fleiri en einn tæknimannsforða. Hver forði hefur eigin uppsetningarlínu og staðsetningu bíls. Hægt er að velja hvaða eigin forða á að nota fyrir heimsóknir, vörur úr bíl, undirritun og skýrslur heimsókna og eftirfylgnibeiðnir. Ef enginn er valinn er forðinn í reitnum **Forðanr.** í notandauppsetningu Bifröst notaður. Ef sá reitur er auður og notandinn á fleiri en einn forða biður beiðnin um val áður en nokkuð er skráð. Vali á forða annars eiganda er hafnað. Sjá [Val á forða](/projects/usage/field-service/#choosing-the-resource).
 
 ## Reitir {#fields}
 

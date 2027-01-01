@@ -13,8 +13,9 @@ gera einu sinni fyrir hvert fyrirtæki. Í [yfirlitinu](/iceland/) kemur fram hv
 
 ![Uppsetningarleiðsögn Bifröst Ísland, fyrsta skref](/img/guides/is-is/iceland-iceland-setup-setup-wizard.png)
 
-1. Leitaðu að **Uppsetning tenginga Bifröst Ísland** (eða ræstu hana úr **Aðstoð við uppsetningu**, eða
-   með **Uppsetningarleiðsögn Íslands** á **Uppsetning Bifröst Ísland**).
+1. Opnaðu **Uppsetning Bifröst Ísland** og veldu **Uppsetningarleiðsögn Íslands**, eða opnaðu
+   **Uppsetning með hjálp** og veldu **Setja upp tengingar Bifröst Ísland**. Báðar leiðir opna
+   **Uppsetning tenginga Bifröst Ísland**.
 2. Fyrsta skrefið segir að HTTP-útleið og geymdar innskráningarupplýsingar séu stilltar einu sinni fyrir
    öll Bifröst-forrit. Gerðu það fyrst ef það hefur ekki verið gert, því íslensku tengingarnar ná ekki til
    neinnar þjónustu án þess: leyfðu HTTP-beiðnir í
@@ -84,11 +85,12 @@ launaheimildasamstæðunum; sjá [Laun](/iceland/usage/payroll/).
 
 ## Tengistaða og verðskrá {#connection-status-and-the-price-list}
 
-Einnig má opna **Uppsetningu Bifröst Ísland** úr **Tengt** valmynd á yfirlitssíðu Bifröst, strax á eftir **Uppsetning Bifröst**. Lesreiturinn **Lykilhirsla** sýnir **Tengt** aðeins þegar forritið nær í hirsluna og öll
-nauðsynleg leyndarmál eru til. **Ótengt** merkir að athuga þurfi tengingu eða leyndarmál;
-**Ótengt (ekki AppSource-uppsetning)** er eðlilegt á staðbundnum þjóni eða þróunaruppsetningu.
-**Endurnýja lykilhirslu** athugar stöðuna aftur án þess að sýna heiti eða gildi leyndarmála.
-Staðbundnar uppsetningar og þróunaruppsetningar lesa ekki lykilhirslu forritsins.
+Einnig má opna **Uppsetning Bifröst Ísland** á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**, strax á eftir **Uppsetning Bifröst**.
+Lesreiturinn með tengistöðunni sýnir **Tengt** aðeins þegar tengingin virkar og allar nauðsynlegar
+stillingar eru tiltækar. **Ekki tengt** merkir að athuga þurfi tenginguna eða nauðsynleg leyndarmál;
+**Ekki tengt (ekki AppSource uppsetning)** er eðlilegt á staðbundnum þjóni eða þróunaruppsetningu.
+Notaðu endurnýjunaraðgerðina til að athuga stöðuna aftur án þess að sýna heiti eða gildi leyndarmála.
+Þessi tenging er aðeins í boði í AppSource-uppsetningu í Business Central í skýinu.
 
 **Verðskrá** er stjórnunarsíða Origo sem er aðeins aðgengileg í heimiluðu raunumhverfi Origo með
 **BIFROST Full** eða **SUPER** aðgangi. Utan þeirra skilyrða er eðlilegt að aðgerðin sjáist ekki.
@@ -98,7 +100,7 @@ Veldu **Loka** eða **Opna** til að breyta aðgengi. Ef annar notandi hefur bre
 hana aftur áður en þú breytir; síðan hafnar yfirskrift á úreltri línu.
 
 :::tip[Dæmi um fyrirmæli]
-„Útskýrðu hvers vegna lykilhirsla er ótengd í staðbundinni þróunaruppsetningu og hvort Verðskrá eigi að vera tiltæk. Ekki tengjast þjónustuveitu.“
+„Útskýrðu hvers vegna tenging forritsins er ekki tiltæk í staðbundinni þróunaruppsetningu og hvort Verðskrá eigi að vera tiltæk. Ekki tengjast þjónustuveitu.“
 :::
 
 ## Nova SMS {#nova-sms}

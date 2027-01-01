@@ -33,8 +33,8 @@ with [How Bifröst works](/documentation/how-it-works/).*
   validation results, or open it as the recipient sees it.
 - **Receive invoices as incoming documents.** See the invoices and credit notes waiting for you, and bring
   each one into Business Central as an incoming document, with its PDF and other attached files. A
-  document is brought in only once. With Advania and Unimaze you then confirm to the network that it was
-  received. Centara is told only when the incoming document, and the purchase document where the vendor is set up for one, has been created.
+  document is brought in only once. When the purchase document or the journal lines have been created you
+  tell the network that the document was received. It is a step of its own with Advania, Unimaze and Centara.
 - **Turn received invoices into purchase documents or journal lines.** The vendor is found by its
   kennitala, Peppol codes are translated into your own codes, lines are posted to the accounts you
   decide, and the total matches the amount the supplier asks to be paid. For each vendor you choose
@@ -117,10 +117,10 @@ Centara is a document exchange network next to Advania, InExchange and Unimaze. 
   **Delivery Failed**. The status stays so until a newer answer with a recognised code other than a
   rejection arrives, and then it follows the delivery status again. An answer with an unknown code does
   not change that. An answer that says paid posts no payment.
-- **Receive invoices and credit notes** from your Centara inbox as incoming documents. Centara is told
-  only when the incoming document, and the purchase document where the vendor is set up for one, has
-  been created. If something fails, the document stays in the inbox until the cause is corrected or you
-  decide to mark it as received.
+- **Receive invoices and credit notes** from your Centara inbox as incoming documents, in the same
+  steps as with Advania and Unimaze: see what is waiting, bring each document in, create the purchase
+  document from it, and then tell Centara that the document was received. A document stays in the inbox
+  until Centara is told.
 - **Check a recipient before you send.** Look up whether a company, by its kennitala, is registered on
   Peppol, and which kinds of document it can receive.
 
@@ -132,12 +132,18 @@ Good to know about Centara:
   with an invoice or a credit note can be PDF, PNG, JPEG, CSV, XLSX or ODS.
 - A document is sent once. A failed send is not repeated automatically, and a posted document that has
   already been sent is refused.
-- An answer to an order is only reported to the person or assistant that reads the inbox, with its
-  reason. Nothing is stored in Business Central, because it has no document to show the answer on.
-  Centara is told that the answer was received when the inbox is read in the usual way. If you ask only
-  to look at what is in the inbox, or ask that Centara is not told, the answer stays in the inbox.
-- An answer that matches no sent document stays in the Centara inbox. The reason why is reported each
-  time the inbox is read, until you decide to mark the answer as received.
+- Reading the inbox changes nothing, in Business Central or at Centara. The inbox lists the documents
+  that you have not yet told Centara you received, the oldest first and at most 100 at a time: invoices,
+  credit notes, orders, despatch advices and answers. A document leaves the list only when Centara is told
+  that it was received.
+- The buyer's answers are in the inbox too, with a reference to the document each one answers when
+  Centara gives it. An answer to an invoice
+  or a credit memo is stored on the posted document when the delivery status is updated, not when the
+  inbox is read. Update the delivery status first, and then tell Centara that the answer was received.
+- An answer to an order is only listed in the inbox, where your assistant can read it. Nothing is
+  stored in Business Central, because it has no document to show the answer on.
+- A document in the inbox that cannot be listed is reported with the reason each time the inbox is
+  read, until you decide to mark it as received.
 - Centara has no PDF of an answer.
 - Updating the delivery status also reads new answers. For a document that is already delivered, or whose
   delivery failed, an update that names no document finds only the answers Centara received in the last

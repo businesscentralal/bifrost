@@ -7,7 +7,7 @@ title: "Greiðslur krafna í banka"
 og bankareikningnum sem féð barst inn á. Síðan er fyrir bókarann sem parar greiðslur viðskiptamanna.
 
 Opnaðu hana með aðgerðinni **Greiðslur krafna í banka** í
-[Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/). Sömu greiðslur birtast
+[Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/). Sömu greiðslur birtast
 fyrir eina kröfu undir **Greiðslur kröfu** á síðunni [Kröfur í banka](/help/iceland-treasury/bank-claims/). Síðan
 er aðeins til lestrar: Bifröst skráir hverja greiðslu einu sinni, þegar greiðslur krafna eru lesnar í
 bankanum. Samþætting eða aðstoðarmaður getur uppfært reiti skráðrar greiðslu, til dæmis bókunarupplýsingar,

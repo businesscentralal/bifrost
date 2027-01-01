@@ -23,9 +23,9 @@ samsetningarpöntunum, vörubókum, vörufærslum og vöruspjaldinu.
 
 ## Hvað þú getur gert {#what-you-can-do}
 
-- **Flutt birgðir milli birgðageymslna.** Stofnaðu, losaðu, opnaðu aftur og bókaðu
+- **Flutt birgðir milli birgðageymslna.** Stofnaðu, gefðu út, opnaðu aftur og bókaðu
   flutningspantanir, forskoðaðu bókunina fyrst og lestu tölfræði þeirra.
-- **Sett saman vörur.** Stofnaðu samsetningarpantanir, endurnýjaðu línur þeirra, losaðu, opnaðu
+- **Sett saman vörur.** Stofnaðu samsetningarpantanir, endurnýjaðu línur þeirra, gefðu út, opnaðu
   aftur, forskoðaðu og bókaðu þær, og afturkallaðu bókaða samsetningu.
 - **Séð lotur, raðnúmer og pakka.** Lestu vörurakningu á skjalalínu eða opnar færslur vöru og sjáðu
   hve mikið er eftir af hverri lotu, hverju raðnúmeri eða pakka.
@@ -64,8 +64,8 @@ samsetningarpöntunum, vörubókum, vörufærslum og vöruspjaldinu.
 ## Sæktu forritið {#get-it}
 
 Settu **Bifrost Inventory** upp við hlið Bifröst Foundation, af [AppSource](https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_inventory%7CPAPPID.02701c94-c962-4825-92c7-ef9f70311a2b) eða í gegnum Business
-Central samstarfsaðilann þinn. Það þarf Business Central 28.3 eða nýrra, Essentials eða Premium, og
-Bifröst Foundation 28.0.3.530 eða nýrra. Hafðu samband við Business Central samstarfsaðilann þinn
+Central samstarfsaðilann þinn. Það þarf Business Central 28.0 eða nýrra, Essentials eða Premium, og
+Bifröst Foundation 28.0.26.0 eða nýrra. Hafðu samband við Business Central samstarfsaðilann þinn
 varðandi verð.
 
 ## Uppsetning {#set-it-up}
@@ -92,7 +92,7 @@ Hjálp uppsetningarsíðunnar segir nánar frá: [Uppsetning birgða](/help/inve
 - **Bókun er sérstök heimild.** Til að bóka flutnings- og samsetningarpantanir, bóka eða forskoða
   endurflokkunar- og endurmatsbækur, keyra kostnaðarleiðréttingu og bóka birgðakostnað í fjárhag þarf
   `BIFROST InvPost ori` til viðbótar við lestrar- og skrifheimildirnar. Samþætting getur stofnað og
-  losað skjöl án þess að geta bókað þau.
+  gefið út skjöl án þess að geta bókað þau.
 - **Slökkva má á hverju sviði.** Svið sem slökkt er á í **Uppsetning birgða** er ekki á lista
   aðstoðarmanna í því fyrirtæki. Rofinn stýrir því hvað er sýnt; heimildir Business Central
   stýra aðgangi þegar aðgerð er kölluð.
@@ -101,4 +101,4 @@ Hjálp uppsetningarsíðunnar segir nánar frá: [Uppsetning birgða](/help/inve
   Bifröst; hann notar aðgerðir þessa forrits, sem halda eigin athugunum Business Central.
 - **Skilaboðategundir.** Aðgerðirnar sem þetta forrit bætir við eru taldar upp með öllum hinum af
   MCP-verkfærunum (`list_domains`, `describe_domains`, `describe_message_type`) og á síðunni
-  **Bifrost Message Types**, og hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.
+  **Bifröst-skilaboðagerðir**, og hver þeirra útskýrir sig sjálf með `Help.Implementation.Get`.

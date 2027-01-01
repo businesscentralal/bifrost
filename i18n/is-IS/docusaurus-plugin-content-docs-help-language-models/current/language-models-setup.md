@@ -13,7 +13,7 @@ Mestur hluti síðunnar sýnir stöðu og hverju þeirra gilda er viðhaldið á
 
 ## Mállíkön {#language-models}
 
-Mállíkan tengir spjallið við veitu (Copilot, OpenAI, Azure OpenAI, sérsniðið LLM, Anthropic, xAI eða
+Mállíkan tengir spjallið við veitanda (Copilot, OpenAI, Azure OpenAI, sérsniðið LLM, Anthropic, xAI eða
 Google Gemini) og ber hæfnina: leiðbeiningarnar sem eru sendar með hverju spjalli.
 
 | Reitur | Lýsing |
@@ -40,14 +40,14 @@ Til að breyta þessum reitum þarf skrifheimild á mörk spurninga. Bæði `BIF
 | --- | --- |
 | **Hámark verkfærakalla í spurningu** | Flest verkfærakköll sem ein spurning má nota, frá 1 til 999. Staðalgildið er 40. |
 | **Sjálfgefinn fjöldi verkfærakalla í spurningu** | Verkfæraköllin sem spurning má nota þegar hún setur engin mörk. 1 eða fleiri, og ekki yfir hámarkinu. Staðalgildið er 15. |
-| **Hámark umferða í spurningu** | Flestar beiðnir til veitunnar (umferðir) sem ein spurning má nota, frá 1 til 999. Staðalgildið er 20. |
+| **Hámark umferða í spurningu** | Flestar beiðnir til veitandans (umferðir) sem ein spurning má nota, frá 1 til 999. Staðalgildið er 20. |
 | **Sjálfgefinn fjöldi umferða í spurningu** | Umferðirnar sem spurning má nota þegar hún setur engin mörk. 1 eða fleiri, og ekki yfir hámarkinu. Staðalgildið er 10. |
 | **Hámark stafa í verkfæraniðurstöðu** | Flestir stafir einnar verkfæraniðurstöðu sem eru sendir líkaninu, 1 eða fleiri. Staðalgildið er 20.000. |
 | **Sjálfgefinn fjöldi stafa í verkfæraniðurstöðu** | Stafir einnar verkfæraniðurstöðu sem eru sendir líkaninu þegar spurningin setur engin mörk. 1 eða fleiri, og ekki yfir hámarkinu. Staðalgildið er 8.000. |
 
 ## API-lyklar {#api-keys}
 
-Allir API-lyklar veitna eru geymdir í leyndarmálageymslu Bifröst, ekki á síðum þessa forrits. Hvert
+Allir API-lyklar veitenda eru geymdir í leyndarmálageymslu Bifröst, ekki á síðum þessa forrits. Hvert
 mállíkan hefur sameiginlegan lykil fyrir allt fyrirtækið og persónulegan lykil fyrir hvern notanda.
 
 | Reitur | Lýsing |
@@ -64,12 +64,12 @@ mállíkan hefur sameiginlegan lykil fyrir allt fyrirtækið og persónulegan ly
 | **Uppsetningarleiðsögn** | Opnar uppsetningarleiðsögn mállíkana, *Setja upp Bifröst mállíkön*. Sjá [Uppsetning með leiðsögn](/language-models/#set-up-with-the-wizard). |
 | **Uppsetningarleiðsögn Bifröst** | Opnar [uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/), sem leyfir öllum Bifröst-forritum að ná út á netið. Hún biður ekki um auðkenni: skráðu þau á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst. |
 
-## Samband við veiturnar {#reaching-the-providers}
+## Samband við veitendurna {#reaching-the-providers}
 
 OpenAI, Azure OpenAI, sérsniðið LLM, Anthropic, xAI og Google Gemini eru sótt um netið, svo forritið
 verður að mega senda HTTP-beiðnir. Copilot þarf þess ekki. Uppsetningarleiðsögn Bifröst leyfir það
 fyrir öll uppsett Bifröst-forrit í einu. Þangað til sýnir **Uppsetning Bifröst** tilkynningu með
-aðgerðinni **Hefja uppsetningarleiðsögn**, og spjall við einhverja þessara veitna mistekst með boðum um
+aðgerðinni **Hefja uppsetningarleiðsögn**, og spjall við einhvern þessara veitenda mistekst með boðum um
 að HTTP-beiðnir séu ekki leyfðar fyrir viðbótina.
 
 ## Fyrstu skref {#getting-started}
@@ -80,7 +80,7 @@ að HTTP-beiðnir séu ekki leyfðar fyrir viðbótina.
    og hæfni, eða veldu **Frumstilla Copilot-sjálfgildi** til að fá tilbúið Copilot-líkan.
 3. Skráðu sameiginlega API-lykilinn á spjaldi líkansins, eða láttu hvern notanda skrá persónulegan lykil.
 4. Gefðu hverjum sem má spjalla heimildasamstæðurnar `BIFROST Chat ori` og `BIFROST LLM Rd ori`, og
-   `BIFROST LLM Chat ori` fyrir aðra veitu en Copilot.
+   `BIFROST LLM Chat ori` fyrir annan veitanda en Copilot.
 5. Veldu **Kóða mállíkans** sem hver og einn spjallar við í
    [notandauppsetningu Bifröst](/help/foundation/bifrost-user-setup-editor/) viðkomandi.
 6. Opnaðu viðskiptamann, vöru eða söluskjal og spurðu spurningar í **Spjalla með Bifröst**.

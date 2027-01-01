@@ -85,7 +85,7 @@ Bifröst færir Business Central út í aðstoðarmanninn sem fólk notar nú þ
 
 ### Stjórn
 
-Forritið vinnur sem innskráði notandinn. Heimildasamstæður þess víkka ekki aðgang að gögnum Subscription Billing. Til að bóka reikningsskjöl þarf sérstöku heimildasamstæðuna **Bókun áskriftareikninga** (`BIFROST SubPost ori`). Innkaupareikningur er aðeins bókaður með reikningsnúmeri lánardrottins sjálfs.
+Forritið vinnur sem innskráði notandinn. Heimildasamstæður þess víkka ekki aðgang að gögnum Subscription Billing. Til að bóka reikningsskjöl þarf sérstöku heimildasamstæðuna **Bókun áskriftarreikninga** (`BIFROST SubPost ori`). Innkaupareikningur er aðeins bókaður með reikningsnúmeri lánardrottins sjálfs.
 
 Áskrift lýkur með lokadagsetningu. Óbókaða samningslínu má fjarlægja, og tengingu áskriftarpakka við vöru má fjarlægja. Bókuð skjöl eru ekki fjarlægð. Afturköllun reikningskeyrslu sem er ekki bókuð hreinsar tillögu keyrslunnar og eyðir óbókuðu skjölunum sem keyrslan stofnaði.
 
@@ -106,4 +106,4 @@ Ef skref mistekst er vinnan bakfærð og skýr villa kemur til baka, nema í mag
 - Microsoft Dynamics 365 Business Central, Essentials eða Premium, í þeirri útgáfu sem forrit Microsoft, Subscription Billing, krefst
 - Subscription Billing frá Microsoft, uppsett og stillt
 - Bifrost Foundation frá Origo (fáanlegt sérstaklega á AppSource)
-- Heimildasamstæðan **Bifrost Sub. Billing** (`BIFROST SubBil ori`) á notandanum eða þjónustunni sem kallar, og **Bókun áskriftareikninga** (`BIFROST SubPost ori`) hjá þeim sem mega bóka
+- Heimildasamstæðan **Bifröst - áskriftir** (`BIFROST SubBil ori`) á notandanum eða þjónustunni sem kallar, og **Bókun áskriftarreikninga** (`BIFROST SubPost ori`) hjá þeim sem mega bóka

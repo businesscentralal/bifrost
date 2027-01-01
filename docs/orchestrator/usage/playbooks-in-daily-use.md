@@ -49,7 +49,6 @@ flowchart LR
 7. **Quiet when all is well.** A message is sent only when something needs a person.
 
 For arithmetic, use a **Transform** step, not a model. Leave the model to judge, not to calculate.
-Calculations in a **Transform** step need Bifröst Orchestrator 28.0.9 or later.
 
 The playbooks that run every working day check the Icelandic calendar first and end quietly on a public
 holiday.
@@ -96,6 +95,9 @@ e-mail account in Business Central.
 
 :::
 
+For a report with figures, to yourself or to customers, see
+[Reports by e-mail with a playbook](./reports-by-email.md).
+
 ## 3. Purchase invoices, from inbox to posted {#purchase-invoices}
 
 **What it does.** One small playbook for each stage. Each stage picks up whatever is ready, so a document
@@ -122,7 +124,9 @@ invoice is not posted and waits for a person.
 **This example posts.** It posts a purchase invoice after a preview and a check, without a person
 looking at each one. Whether a playbook may post is yours to decide. The guide
 [Import documents (XML, PDF and PNG)](./import-documents.md) stops at an unposted document, and that is
-the place to start.
+the place to start. The guide
+[Receive e-documents with a playbook](/iceland-docex/usage/receive-with-playbook/) also stops there,
+for e-invoices from a network.
 
 **When it runs.** On working days, one stage after another from the morning to late afternoon.
 
@@ -239,5 +243,6 @@ Iceland and Bifröst Subscription Billing.
 
 - [What a playbook needs to work](./what-a-playbook-needs.md)
 - [Build and run playbooks](./playbooks.md)
+- [Reports by e-mail with a playbook: examples](./reports-by-email.md)
 - [Language models in playbooks and Chat](/language-models/usage/models-in-playbooks/)
 - [Import documents (XML, PDF and PNG)](./import-documents.md)

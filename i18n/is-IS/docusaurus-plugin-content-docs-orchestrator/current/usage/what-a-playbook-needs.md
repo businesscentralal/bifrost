@@ -39,10 +39,14 @@ tiltæk.
 |---|---|
 | Sá sem býr til, keyrir og tímasetur keðjur | `BIFROST PlaybAdm ori` |
 | Sá sem aðeins les keðjur og keyrsluskrá þeirra | `BIFROST PlaybVw ori` |
+| Sá sem má staðfesta keyrslu, eða hafna henni, sem annar notandi ræsti og sem bíður staðfestingar | `BIFROST PlaybCnf ori` og heimildir fyrir skrefunum á eftir biðinni |
+| Sá sem má hafna keyrslu sem annar notandi ræsti og sem bíður staðfestingar | `BIFROST PlaybRej ori` |
+| Notandinn sem keðjan keyrir sem, þegar hún sendir drög að tölvupósti sem annar notandi stofnaði | `BIFROST EmailSnd ori`; sjá [Hver má láta Bifröst senda drög](./reports-by-email.md#who-may-send-a-draft) |
 | Notandinn sem keðjan keyrir sem | Heimildasamstæður og hlið Bifröst fyrir hverja aðgerð í keðjunni, til dæmis hliðið fyrir bókun í fjárhag |
 
 Keðja keyrir sem notandinn sem keyrir hana; tímasett keðja sem notandinn sem vinnsluraðarfærsla hennar
-keyrir sem. Veittu þeim notanda það sem skrefin þurfa og ekki meira. Í töflur sem kerfisstjórinn ver,
+keyrir sem. Eftir [staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) notar afgangur
+keyrslunnar heimildir þess sem staðfesti. Veittu hvorum notanda það sem skrefin hans þurfa og ekki meira. Í töflur sem kerfisstjórinn ver,
 til dæmis uppsetningartöflur, er aðeins hægt að skrifa í samþykktri lotu í uppsetningarham. Sjá
 [Heimildasamstæður og hlið](/documentation/end-customers/permissions/) og
 [Stjórnaðu því hvað fulltrúar lesa og breyta](/documentation/end-customers/data-access/).
@@ -64,17 +68,27 @@ flowchart LR
 | **Framkvæma** | Skref kallar á aðgerð sem stofnar, breytir, bókar eða sendir | Já |
 
 Umbreyting vinnur með gögnin sem keyrslan hefur þegar safnað. Hún getur ekki lesið úr Business Central;
-settu lesskref á undan henni.
+settu lesskref á undan henni. Dæmi eru í [Umbreyta gögnum í keðju](./transform-data.md).
 
 ## Gögn milli skrefa
 
 - Seinna skref getur notað hvaða gildi sem er úr svari fyrra skrefs og úr beiðninni sem keyrslan var
   ræst með.
+- Fyrra skrefið þarf að geyma gildi sem seinna skref les. Hvað skref geymir er stillt í **Niðurstöðuskráningarslóðir**
+  á skrefinu: fylltu reitinn út eða biddu aðstoðarmanninn að láta skrefið geyma gildin sem þú þarft. **Sannreyna** segir frá seinna skrefi
+  sem les gildi sem skrefið geymir ekki. Ekki þarf að geyma lista sem seinna skref endurtekur sig yfir.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Láttu skref 10 í keðjunni GUIDE-CLAIM geyma viðskiptamannsnúmerið fyrir seinni skref, sannreyndu svo keðjuna og segðu mér hvað kemur fram.“
+
+  :::
+
 - Stór gögn ferðast ekki í svörunum. Skref skrifar þau í skrá í tímabundinni geymslu og skilar auðkenni,
   og næsta skref tekur við auðkenninu.
-- Skrá í tímabundinni geymslu tilheyrir notandanum sem kallar og er ætluð til notkunar einu sinni.
-  Skrefið sem notar hana fjarlægir hana. Ekki nota sama auðkennið tvisvar: búðu til nýja skrá í hverri
-  umferð.
+- Skrá í tímabundinni geymslu tilheyrir notandanum sem kallar. Flestar aðgerðir fjarlægja skrána þegar
+  þær hafa notað hana; **Umbreyta XML** les hana og lætur hana vera. Ekki nota sama auðkennið tvisvar
+  nema hjálp aðgerðarinnar segi annað: búðu til nýja skrá í hverri umferð.
 - Skref getur endurtekið sig fyrir hvert atriði í lista sem fyrra skref skilaði. Ákveddu hvort eitt
   atriði sem bregst á að stöðva keyrsluna eða aðeins koma fram í skýrslu.
 

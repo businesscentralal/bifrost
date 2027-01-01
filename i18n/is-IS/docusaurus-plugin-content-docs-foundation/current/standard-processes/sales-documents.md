@@ -56,6 +56,16 @@ Ef svar aðstoðarmannsins berst ekki skaltu athuga hvort skjalið sé þegar ti
 
 ![Sölupöntun fyrir Docs Test Customer með línu fyrir Docs Test Item.](/img/guides/is-is/sales-documents-created.png)
 
+### Stofna margar línur úr skrá í tímabundinni geymslu {#create-many-lines-from-a-staged-file}
+
+Þegar línurnar eru margar getur samþættingin sett þær í JSON-skrá í tímabundinni geymslu og sent auðkenni hennar í stað línanna sjálfra. Eitt kall stofnar þá skjalið og allar línur þess. Hver færsla tilgreinir reitina sem hún setur á línuna, þar á meðal viðbótarreiti og víddir. Allar færslur eru athugaðar áður en skjalið er stofnað. Ef einni færslu er hafnað er ekkert stofnað, ekkert skjalsnúmer notað og skráin geymd. Eftir kall sem tekst er skránni eytt, svo hún getur ekki stofnað sama skjalið tvisvar. Stofnuðu línunum má einnig skila sem skrá í tímabundinni geymslu.
+
+- Tilgreindu tegund línunnar í hverri færslu. Færsla án tegundar er lesin sem athugasemdarlína og þarf lýsingu. Ef hún er líka með númer eða magn er öllu skjalinu hafnað.
+- Magn og fjárhæðir sem aðeins bókun eða útreikningur fyllir út, til dæmis afhent og reikningsfært magn, er ekki hægt að setja úr skránni.
+- Ef Business Central stöðvar stofnunina eftir athuganirnar verða skjalið og línur þess ekki til og skráin er geymd. Númeraröð sem leyfir eyður getur þá hafa notað eitt númer.
+
+Fjöldi færslna er ekki takmarkaður með föstu hámarki, en lengri tíma tekur að stofna stór skjöl.
+
 ## Gefðu út, opnaðu aftur, afritaðu eða stofnaðu pöntun
 
 | Verk | Hvað á að yfirfara á eftir |
@@ -208,6 +218,8 @@ Ef forstillingu vantar, hún vistar á disk eða biður um tölvupóststillingar
 **Í biðröð** merkir að tölvupósturinn bíði í úthólfi. **Sent** merkir að hann hafi farið frá Business Central, ekki að viðskiptamaður hafi fengið hann. **Mistókst** merkir að yfirfara þurfi ástæðuna áður en reynt er aftur. Forstilling án tölvupóstsendingar getur lokið vinnslu án þess að stofna sendan tölvupóst. Staða rafrænna skjalaskipta staðfestir ekki afhendingu tölvupósts.
 
 Ekki senda aftur eingöngu vegna þess að svar aðstoðarmannsins barst ekki: önnur árangursrík beiðni sendir skjalið aftur.
+
+Forstilling þar sem **Bifröst keðja** er valin í **Rafrænt skjal** ræsir keðju fyrir hvert skjal sem er sent með henni. Sjá [Senda UBL-skjöl með Senda í Business Central](/iceland-docex/usage/send-from-business-central/).
 
 
 ![Viðskiptamannaspjald með forstillingu skjalasendingar fyrir Docs Test Email Profile.](/img/guides/is-is/sales-documents-customer-profile.png)

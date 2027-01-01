@@ -221,8 +221,11 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 4. Opnaðu bókaða sölureikninginn og skoðaðu „Staða skjalaskipta“
 5. Spyrðu aðstoðarmanninn: „Uppfærðu afhendingarstöðu reikninganna sem ég sendi um Centara.“
 6. Biddu aðstoðarmanninn að senda sama reikning aftur um Centara
-7. Spyrðu aðstoðarmanninn: „Hvaða reikningar bíða okkar hjá Centara? Sæktu þá inn í Business Central sem skjöl á innleið.“
-8. Opnaðu „Skjöl á innleið“ og endurtaktu síðan skref 7
+7. Spyrðu aðstoðarmanninn: „Hvaða reikningar bíða okkar hjá Centara?“
+8. Spyrðu aðstoðarmanninn: „Sæktu reikning [skjalanr.] inn í Business Central sem skjal á innleið og búðu til innkaupareikninginn.“
+9. Opnaðu „Skjöl á innleið“ og innkaupareikninginn sem var búinn til
+10. Biddu aðstoðarmanninn að sækja sama reikning aftur
+11. Spyrðu aðstoðarmanninn: „Láttu Centara vita að við höfum tekið við þessum reikningi.“ og endurtaktu síðan skref 7
 
 ### Væntar niðurstöður {#expected-results-9}
 - Skref 1 segir að tengingin við Centara hafi tekist
@@ -230,8 +233,10 @@ kall til skjalaskiptanets er líka skráð í **Annál beiðna**, með innskrán
 - Skref 3 staðfestir að Centara hafi tekið við reikningnum; skref 4 sýnir „Sent til skjalaskiptaþjónustu“
 - Skref 5 les stöðuna hjá Centara og uppfærir bókaða reikninginn þegar hann hefur verið afhentur eða afhending hefur mistekist
 - Skrefi 6 er hafnað: reikningurinn hefur þegar verið sendur; ekkert er sent
-- Skref 7 telur upp reikningana sem bíða og stofnar eitt skjal á innleið fyrir hvern, með rafræna reikninginn í viðhengi og kennitölu birgisins útfyllta, og innkaupareikninginn fyrir það
-- Skref 8 sýnir nýju skjölin á innleið; þegar skref 7 er endurtekið verður ekkert nýtt til
+- Skref 7 telur upp reikningana sem bíða; ekkert er stofnað
+- Skref 9 sýnir skjalið á innleið með rafræna reikninginn í viðhengi og kennitölu birgisins útfyllta, og innkaupareikning á lánardrottininn
+- Skref 10 skilar sama skjali á innleið; ekki er búið til annað skjal
+- Skref 11 staðfestir; reikningurinn birtist ekki lengur meðal reikninga sem bíða
 
 ---
 

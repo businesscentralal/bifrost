@@ -13,6 +13,8 @@ Foundation is marked `available` in the existing app catalogue. This packet name
 
 The first table includes a consent step and generated connection details, rather than claiming Foundation needs an external provider secret. The Connection Prompt uses the captions from the current bilingual setup help; the confirmed packet retains those captions.
 
+**Correction, 1 January 2027 (pull request #914):** the kick-off message in both languages now names the permission set of each role: SUPER for the Business Central administrator, `BIFROST Full ori` for the Bifröst administrator and `BIFROST API ori` for each user. The sets come from [the permission guide](../../../docs/documentation/administrators/permissions.md). The rest of the confirmed wording is unchanged, except the Icelandic caption Tengingartexti for Connection Prompt.
+
 ## Where confirmed text will go
 
 The packet remains outside the published site. Publication is a separate change after docs approval and merge; it does not require another Foundation content-confirmation request. Follow the [catalogue source-of-truth direction](https://github.com/businesscentralal/bifrost/issues/242#issuecomment-7443138248):

@@ -22,7 +22,7 @@ skiptir yfir í **Raunumhverfi**.
    [Uppsetningarleiðsögn Bifröst](/help/foundation/bifrost-setup-wizard/). Ekkert fer til
    skjalaskiptanets fyrr en HTTP-beiðnir eru leyfðar.
 2. Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning skjalaskipta** í flokknum **Forrit**. Sama síða
-   opnast af síðunni **Bifröst**, undir **Tengt**, **Uppsetning skjalaskipta**. Hjálpin við síðuna er
+   opnast á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**. Hjálpin við síðuna er
    [Uppsetning skjalaskipta](/help/iceland-docex/docex-setup/).
 3. Fyrir netið sem þú notar velur þú prófunarumhverfið, slærð innskráningarupplýsingarnar inn í reitina
    í flokki netsins og prófar tenginguna. Reitirnir eru faldir. Geymt lykilorð, API lykill eða
@@ -130,7 +130,8 @@ fyrir þig. Um Advania, InExchange og Unimaze getur þú líka beðið um sögu 
 - **Viðskiptamaðurinn getur ekki tekið við þessu skjali.** Athugun viðtakanda segir það. Sendu ekki
   fyrr en viðskiptamaðurinn er skráður fyrir rafræna reikninga, eða sendu á annan hátt.
 - **Netið svaraði ekki.** Kallið er skráð á síðunni **Annáll beiðna Bifröst**, með innskráningarupplýsingarnar
-  huldar. Lestu stöðu skjalsins áður en þú reynir aftur, svo sami reikningur fari ekki út tvisvar.
+  huldar. Spyrðu netið hvort það hafi tekið við skjalinu áður en þú reynir aftur, svo sami reikningur
+  fari ekki út tvisvar. Bókaða skjalið er þá ekki merkt sem sent, jafnvel þótt netið hafi tekið við því.
 
 ## Næstu skref {#where-to-go-next}
 

@@ -5,13 +5,14 @@ title: "Bifrost Customer Management"
 
 **Bifrost Customer Management** lists the Customers of a Partner with their
 month-to-date usage, and is where the Partner invites and cancels its customers. It opens from
-**Customer Management** on the [Bifrost Setup](/help/foundation/bifrost-setup/) page and requires the
+**Customer Management** on the [Bifrost Setup](/help/foundation/bifrost-setup/) page or the
+[Bifröst](/help/foundation/bifrost/) page, and requires the
 Partner role and license administration permission.
 
 A Vendor opens it only from **View Customers** on [Partner Management](/help/foundation/partner-management/),
 for the customers of the selected Partner. That view is read-only: **Invite Customer** and
 **Cancel Customer** are not offered. A Vendor that is not also a Partner does not see **Customer
-Management** on Bifrost Setup.
+Management** on either page.
 
 The **View** field at the top shows whose customers are listed.
 

@@ -43,7 +43,7 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 | 3 | **Check it.** The vendor is found by kennitala, codes are translated through the BIS30 Code Map, and the total must match the amount the supplier asks to be paid. | | Compare the e-invoice with the original: vendor, dates, lines, VAT and total. |
 | 4 | **Create the purchase document.** | A purchase invoice or credit memo, or general journal lines when the vendor's **Incoming Doc. Posting Mode** says so. Lines that are not items get their G/L account from the Vendor VAT G/L Account Map: the line with the same VAT %, or else the vendor's 0% line. Without either, **Text-to-Account Mapping** decides. | The same. |
 | 5 | **Review and post** the purchase document or journal lines in Business Central as usual. | | |
-| 6 | **Close the loop with the supplier.** | With Advania and Unimaze, confirm the receipt to the network. Centara is told only when the incoming document, and the purchase document where the vendor is set up for one, has been created. An InExchange invoice is marked as handled only after the same has been created. Through Unimaze and InExchange you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
+| 6 | **Close the loop with the supplier.** | Tell the network that you received the document. It is a step of its own with Advania, Unimaze and Centara, and the document stays on the network's list of waiting documents until it is done. An InExchange invoice is marked as handled only after the incoming document, and the purchase document where the vendor is set up for one, has been created. Through Unimaze and InExchange you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
 
 ## On the pages {#on-the-pages}
 
@@ -84,7 +84,10 @@ blocked.
 
    :::
 
-   Through Centara and InExchange the purchase document is created in the same step for vendors on **Purchase
+   Bringing a document in creates the incoming document only. It creates no purchase document and
+   tells the network nothing, and it is the same with Advania, Unimaze and Centara.
+
+   Through InExchange the purchase document is created in the same step for vendors on **Purchase
    Document**, so set up the vendor and the map (steps 4 and 5) first.
 
 2. If the document is a PDF, a scan or a photo, ask the assistant to make an e-invoice of it, and
@@ -120,9 +123,19 @@ blocked.
 
 ## Answer the supplier {#answer-the-supplier}
 
-When the e-invoice came through **Advania** or **Unimaze**, tell the network that you received it, so
-the same document is not brought in again. Through **Unimaze** and **InExchange** you can also tell the
-supplier that the invoice has been paid, or reject it. When you reject, give the reason and what the supplier should do.
+When the e-invoice came through **Advania**, **Unimaze** or **Centara**, tell the network that you
+received it once the purchase document or the journal lines have been created. It is a step of its own,
+and the document stays on the network's list of waiting documents until it is done. A document that is
+still on the list is not brought in a second time.
+
+:::tip[Example prompt]
+
+“Tell Centara that we have received invoice 2026-118.”
+
+:::
+
+Through **Unimaze** and **InExchange** you can also tell the supplier that the invoice has been paid, or
+reject it. When you reject, give the reason and what the supplier should do.
 
 :::tip[Example prompt]
 
@@ -139,13 +152,14 @@ Through InExchange you can tell the supplier that an invoice is paid, or reject 
 accepts invoice replies on Peppol. If not, nothing is sent and you contact the supplier another way. A
 rejection is final: the same document cannot be rejected twice.
 
-**Centara** is told that a document was received once Business Central has finished with it. For a
-vendor whose **Incoming Doc. Posting Mode** is **Purchase Document**, the purchase document is created
-in the same step, and Centara is told only after that has succeeded. If something fails, the document
-stays in the Centara inbox until the cause is corrected or you decide to mark it as received. Your
-assistant shows you the error and can keep a copy of the document first.
+When a document in the **Centara** inbox cannot be listed, your assistant shows you the error. The
+document stays in the inbox until you decide to mark it as received, and the assistant can keep a copy
+of it first.
 
 A PDF, a scan or a photo has no network to answer.
+
+To let a playbook fetch the documents and answer the supplier on a schedule, see
+[Receive e-documents with a playbook](./usage/receive-with-playbook.md).
 
 ## UBL rendering
 
@@ -157,10 +171,30 @@ despatch advices, and statements and remittance advices. A purchase order can be
 - **A despatch advice has two formats.** You can write it as Peppol BIS 3.0, which is used when you name no
   format, or as Peppol BIS 2.0. IS e-reikningur BII1 has no despatch advice: a request for one is refused before
   anything is written or stored.
+- **A despatch advice needs no currency** (from version 28.0.3), in Peppol BIS 3.0 or Peppol BIS 2.0. If you supply
+  one, it is accepted, but it is not checked and not written to the file. An invoice response needs none either,
+  and neither does an order response in IS e-reikningur BII1 (from version 28.0.3). A currency you supply for one
+  of these responses is accepted, but it is not written to the file. For every other document, a currency is
+  still required when you supply the data yourself. An order made straight from a purchase order in Business
+  Central takes the currency of that purchase order, or the local currency when the purchase order names none.
+- **A despatch advice is refused when one of these values is missing** (from version 28.0.3). In Peppol BIS 3.0:
+  the electronic address of the customer, and on every line the delivered quantity, its unit, the seller's item
+  number and the number of the order line that is despatched. In Peppol BIS 2.0: the delivered quantity on
+  every line. The refusal names each of them that is missing, and nothing is rendered or stored.
 - A statement and a remittance advice exist only as Peppol BIS 3.0. Peppol BIS 2.0 and IS e-reikningur BII1
   are refused before anything is written or stored.
 - An invoice response can be Peppol BIS 3.0 or Peppol BIS 2.0. IS e-reikningur BII1 is refused the same way,
   before anything is written or stored.
+- **Which kinds of invoice and credit note you can render depends on the format you choose.** Peppol BIS 3.0
+  does not allow every kind:
+  - A self-billed invoice or credit note, one that the buyer issues on the seller's behalf, cannot be rendered
+    in Peppol BIS 3.0.
+  - A partial invoice is accepted in Peppol BIS 3.0 only when both parties are German.
+  - A corrected invoice is accepted in Peppol BIS 3.0 only when both parties are German or both are Slovak.
+
+  A kind that the chosen format does not allow for these parties is refused with a message that says what is
+  allowed, before anything is rendered or stored. Your assistant can read the exact list for each format from
+  the help of the installed app.
 - An order response, a catalogue and an invoice response in Peppol BIS 3.0 use the identifiers Peppol
   publishes for that document. A catalogue in IS e-reikningur BII1 or Peppol BIS 2.0, and an invoice response
   in Peppol BIS 2.0, use the identifiers of that format.
@@ -172,6 +206,11 @@ despatch advices, and statements and remittance advices. A purchase order can be
   has no separate field for another party name in a catalogue. The registered name is used when you supply it,
   otherwise the party's ordinary name. Catalogues in Peppol BIS 2.0 and IS e-reikningur BII1 still show the
   ordinary party name.
+- **An invoice or credit note in Peppol BIS 3.0 carries the registered name of the supplier and the customer.**
+  The registered name is used when you supply it, otherwise the party's ordinary name. When the supplier or the
+  customer has neither name, the document is still rendered, and the answer warns about each party without a
+  name, because the receiver may reject the document. This applies to Peppol BIS 3.0 only: in Peppol BIS 2.0 and
+  IS e-reikningur BII1 the registered name is written only when you supply it.
 - **A catalogue can say how long it is valid** (from version 28.0.3). Give the first day of the period, the last
   day or both, and they are written in the catalogue. Peppol BIS 3.0 needs at least one of the two dates. Peppol
   BIS 2.0 and IS e-reikningur BII1 also render without a period.

@@ -55,7 +55,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 **Svið:** Kjarnavirkni
 
 ### Skref
-1. Opnið síðuna **Bifrost Message Types** í Business Central.
+1. Opnið síðuna **Bifröst-skilaboðagerðir** í Business Central.
 2. Spyrjið aðstoðarmanninn: „Hvað getur þú gert í framleiðslu?“
 
 ### Væntar niðurstöður
@@ -120,9 +120,9 @@ description: "The scenarios Microsoft's validation team executes to certify this
 4. Skoðið síðuna **Item Ledger Entries** aftur.
 
 ### Væntar niðurstöður
-- Forskoðunin sýnir færslurnar sem bókun myndi búa til og vörufærslur eru óbreyttar eftir hana.
+- Forskoðunin sýnir færslurnar sem bókun myndi búa til og birgðafærslur eru óbreyttar eftir hana.
 - Án staðfests fjölda er bókuninni hafnað og ekkert er bókað.
-- Eftir staðfesta bókun eru afkasta- og notkunarfærslurnar á síðunni.
+- Eftir staðfesta bókun eru birgðafærslurnar fyrir afköst og notkun á síðunni.
 
 ---
 
@@ -147,11 +147,11 @@ description: "The scenarios Microsoft's validation team executes to certify this
 **Svið:** Kjarnavirkni
 
 ### Skref
-1. Biðjið aðstoðarmanninn: „Bakfærðu afkastafærsluna sem við bókuðum.“ Staðfestið fjöldann sem hann tilkynnir.
+1. Biðjið aðstoðarmanninn: „Bakfærðu birgðafærsluna fyrir afköstin sem við bókuðum.“ Staðfestið fjöldann sem hann tilkynnir.
 2. Skoðið síðuna **Item Ledger Entries**.
 
 ### Væntar niðurstöður
-- Leiðréttingarfærsla fyrir alla afkastafærsluna birtist og upprunalega færslan er merkt sem bakfærð.
+- Leiðréttingarfærsla á móti allri birgðafærslunni fyrir afköstin birtist og upprunalega færslan er merkt sem bakfærð.
 - Án staðfests fjölda er ekkert bakfært.
 
 ---

@@ -39,7 +39,7 @@ Fyrirtækjaupplýsingar. Ógildri skrá er hafnað í heild án vistunar. Í ann
 Þegar forskoðun er rétt flyturðu skrána inn og geymir innlestrarauðkennið. Síaðu **Kröfur þinggjalda og útsvars**
 eftir því til að stemma línur af við samtölu skrárinnar. Ný krafa er **Opin** og getur síðar orðið
 **Dregin frá** eða **Skilað**. Listinn er skrifvarinn; leiðréttu ekki innlesna kröfu beint þar.
-Skrá í tímabundinni skráageymslu er notuð einu sinni, einnig við forskoðun; hlaða þarf henni upp aftur
+Skrá í tímabundinni geymslu er notuð einu sinni, einnig við forskoðun; hlaða þarf henni upp aftur
 fyrir eiginlegan innlestur. [Reitahjálpin](/help/iceland/tax-claims/) útskýrir dálka og síur.
 
 ## Þjóðskrá og ástæður útfalls {#the-national-registry-and-fade-reasons}
@@ -49,7 +49,8 @@ fjölskyldutengslum og ástæðu útfalls þegar færsla er ekki lengur í gildi
 staðbundna afritið. Þjóðskrá hefur persónuupplýsingar og er sameiginleg öllum fyrirtækjum í umhverfinu;
 veittu aðgang aðeins þeim sem þurfa hann.
 
-Opnaðu **Einingar þjóðskrár** í leit til að skoða staðbundna listann.
+Opnaðu **Einingar þjóðskrár** á **Uppsetning Bifröst Ísland** til að skoða staðbundna listann. Listinn
+finnst ekki í leitinni.
 
 ![Einingar þjóðskrár](/img/guides/is-is/iceland-tax-claims-and-registry-registry-list.png)
 

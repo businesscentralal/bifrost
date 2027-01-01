@@ -5,7 +5,8 @@ sidebar_position: 1
 ---
 
 **Uppsetning Bifröst viðhengja** safnar saman geymslutengingum og uppsetningu skráareikninga fyrir
-forritið. Opnaðu síðuna úr hópnum **Forrit** á **Uppsetning Bifröst**.
+forritið. Opnaðu síðuna úr hópnum **Forrit** á **Uppsetning Bifröst**, eða á síðunni **Bifröst** með
+hnappnum **Uppsetning** í valmyndastikunni.
 
 Hlutinn **Geymslutengingar** sýnir uppsettar tengingar. Hver tenging tengir kóða við skráareikning í
 Business Central. Opnaðu [Uppsetning Bifröst geymslu](/help/attachments/storage-setup/) til að viðhalda þeim.
@@ -17,7 +18,7 @@ Business Central. Opnaðu [Uppsetning Bifröst geymslu](/help/attachments/storag
 | **Uppsetningarleiðsögn geymslu** | Opnar leiðsögn Business Central fyrir nýjan skráargeymslureikning. |
 | **Uppsetning geymslu** | Opnar skráða skráareikninga. Aðgangsupplýsingar þeirra eru viðhaldnar í reikningsuppsetningu Business Central. |
 | **Uppsetning Bifröst geymslu** | Opnar lista forritsins yfir geymslutengingar. |
-| **Uppsetningarleiðsögn** | Opnar Bifröst leiðsögn sem leyfir HTTP-beiðnir fyrir uppsett Bifröst forrit. Hún biður ekki um auðkenni: skráðu þau á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst. |
+| **Uppsetningarleiðsögn** | Opnar sameiginlega uppsetningarleiðsögn Bifröst fyrir fyrirtækið. Bifröst Attachments sendir engar HTTP-beiðnir sjálft og því sýnir leiðsögnin **Ekki þörf** fyrir forritið, eða **Virkt** ef þegar er kveikt á þeim fyrir það. Leiðsögnin biður ekki um auðkenni: skráðu þau á **Uppsetning › Leyndarmál** í Uppsetningu Bifröst. |
 | **Hreinsa upphleðslulotur** | Fjarlægir yfirgefnar upphleðslulotur og geymda búta þeirra. |
 
 Notaðu **Hreinsa upphleðslulotur** þegar hreinsa þarf yfirgefnar upphleðslur. Aðgerðin eyðir

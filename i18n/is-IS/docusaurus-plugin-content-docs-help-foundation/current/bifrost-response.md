@@ -14,4 +14,4 @@ Upplýsingareiturinn **Svar Bifröst** birtist hægra megin á [Bifröst skilabo
 ## Athugasemdir
 
 -   Ef svargögnin eru mjög stór (yfir 30.000 stafir) sýnir upplýsingareiturinn skilaboð í staðinn. Notaðu **Sækja skrá** aðgerðina til að sækja öll gögnin.
--   Svargögnin eru aðeins tiltæk eftir að unnið hefur verið úr skilaboðunum (staða: _Bakgrunnsverkefni lokið_).
+-   Svargögnin eru aðeins tiltæk eftir að unnið hefur verið úr skilaboðunum (staða: _Lokið_).

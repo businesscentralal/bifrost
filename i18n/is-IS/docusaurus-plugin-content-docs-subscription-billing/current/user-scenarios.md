@@ -29,7 +29,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 1. Setjið **Bifrost Foundation** upp og virkjið það — sjá uppsetningarleiðbeiningar Foundation-appsins.
 2. Setjið **Subscription Billing** (Microsoft) upp og keyrið leiðsagnaruppsetningu þess, svo Subscription Contract Setup, númeraraðir og reikningssniðmát séu til.
 3. Setjið **Bifrost Subscription Billing** upp.
-4. Úthlutið prófunarnotandanum heimildasamstæðunni **Bifrost Sub. Billing** (`BIFROST SubBil ori`), auk heimilda hans í Bifröst Foundation.
+4. Úthlutið prófunarnotandanum heimildasamstæðunni **Bifröst - áskriftir** (`BIFROST SubBil ori`), auk heimilda hans í Bifröst Foundation.
 5. Tengið gervigreindaraðstoðarmann (til dæmis Copilot, ChatGPT eða Claude) við sandkassann í gegnum MCP-þjón Bifrastar, eins og lýst er í [Tengdu gervigreindaraðstoðarmanninn](/setup/#connect-your-ai). Hver beiðni aðstoðarmannsins er skráð á síðunni **Bifröst skilaboð** í Business Central.
 
 ### Uppsetning fyrirtækis sem síðari sviðsmyndir byggja á
@@ -67,7 +67,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 1. Opnið **Extension Management**.
 2. Staðfestið að **Bifrost Subscription Billing** sé á listanum og uppsett.
 3. Staðfestið að forsendan **Bifrost Foundation** sé uppsett og birtist fyrir ofan.
-4. Opnið **Notendur**, veljið prófunarnotandann og staðfestið að hægt sé að úthluta heimildasamstæðunni **Bifrost Sub. Billing**.
+4. Opnið **Notendur**, veljið prófunarnotandann og staðfestið að hægt sé að úthluta heimildasamstæðunni **Bifröst - áskriftir**.
 
 ### Væntar niðurstöður
 - Viðbótin setst upp án villna.
@@ -80,7 +80,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 **Svið:** Kjarnavirkni
 
 ### Skref
-1. Opnið síðuna **Bifrost Message Types** í Business Central.
+1. Opnið síðuna **Bifröst-skilaboðagerðir** í Business Central.
 2. Spyrjið aðstoðarmanninn: „Hvað getur þú gert í Subscription Billing?“
 
 ### Væntar niðurstöður
@@ -191,7 +191,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 **Svið:** Kjarnavirkni
 
 ### Skref
-1. Farið yfir aðgerðir Subscription Billing á síðunni **Bifrost Message Types** úr sviðsmynd 2.
+1. Farið yfir aðgerðir Subscription Billing á síðunni **Bifröst-skilaboðagerðir** úr sviðsmynd 2.
 
 ### Væntar niðurstöður
 - Engin aðgerð eyðir áskrift eða áskriftarsamningi. Áskrift lýkur með lokadagsetningu.
@@ -205,15 +205,19 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 **Svið:** Heimildaprófun
 
 ### Undirbúningur
-1. Búið til notanda **án** heimildasamstæðunnar `BIFROST SubBil ori`, aðeins með aðgang að Bifröst Foundation.
+1. Notið notanda sem getur notað Subscription Billing og hefur heimildir í Business Central til að bóka sölureikninga, en hefur **ekki** heimildasamstæðuna **Bókun áskriftarreikninga** (`BIFROST SubPost ori`).
+2. Hafið óbókaða sölureikninginn úr sviðsmynd 5 tiltækan. Ef hann er ekki til skal endurtaka sviðsmynd 5.
+3. Ljúkið bókunaruppsetningunni í töflunni undir [Forsendur](#uppsetning-fyrirtækis-sem-síðari-sviðsmyndir-byggja-á).
 
 ### Skref
-1. Tengið gervigreindaraðstoðarmanninn sem þann notanda og biðjið hann að búa til reikningstillögu fyrir reikningssniðmát sem er til.
-2. Úthlutið `BIFROST SubBil ori` og reynið aftur.
+1. Tengið gervigreindaraðstoðarmanninn sem þann notanda og biðjið hann: „Bókaðu óbókaða áskriftarreikninginn 1001 fyrir samning CC000010.“ (Notið reikningsnúmerið og samningsnúmerið úr sviðsmynd 5.)
+2. Opnið **Sölureikninga** í biðlaranum og finnið reikninginn.
+3. Úthlutið notandanum `BIFROST SubPost ori`. Breytið engu öðru.
+4. Biðjið aðstoðarmanninn aftur um það sama.
 
 ### Væntar niðurstöður
-- Án heimildasamstæðunnar mistekst beiðnin með skýrri heimildavillu og ekkert er skrifað.
-- Með henni tekst beiðnin — háð eigin heimildum notandans á töflum Subscription Billing, sem þessi viðbót víkkar ekki.
+- Án heimildasamstæðunnar er reikningurinn ekki bókaður og er áfram í **Sölureikningum**. Aðstoðarmaðurinn segir að bókun hafi verið hafnað: *„Bókun hafnað: vantar heimildasettið 'BIFROST SubPost ori'.“* Hann getur í staðinn sagt að aðgerðin sé ekki í boði fyrir þennan notanda. Hvort tveggja þýðir að heimildasamstæðuna vantar.
+- Með heimildasamstæðunni er reikningurinn bókaður og aðstoðarmaðurinn gefur upp númer bókaða reikningsins.
 
 ---
 
@@ -224,7 +228,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 ### Skref
 1. Opnið **Extension Management**.
 2. Fjarlægið **Bifrost Subscription Billing**.
-3. Opnið síðuna **Bifrost Message Types** aftur.
+3. Opnið síðuna **Bifröst-skilaboðagerðir** aftur.
 
 ### Væntar niðurstöður
 - Viðbótin er fjarlægð án villu.
@@ -237,7 +241,7 @@ Innflutningur notkunargagna les skrána í gegnum almennan notkunargagnatengil M
 
 Þegar öllum sviðsmyndum er lokið:
 
-1. Eyðið eða bókið óbókaða sölureikninginn sem varð til í sviðsmynd 5.
+1. Eyðið eða bókið óbókaða sölureikninga sem eftir eru úr sviðsmynd 5. Reikningurinn sem var notaður í sviðsmynd 10 er þegar bókaður.
 2. Hreinsið allar línur reikningstillögu sem standa eftir undir sniðmátinu úr sviðsmynd 4.
 3. Fjarlægið prófunarnotandann sem var búinn til í sviðsmynd 10.
 4. Fjarlægið viðbótina, ef það var ekki gert í sviðsmynd 11.

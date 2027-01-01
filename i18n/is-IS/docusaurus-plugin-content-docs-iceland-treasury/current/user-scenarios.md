@@ -19,8 +19,7 @@ prófunarauðkenni fyrir einn banka og aðstoðarmann sem er tengdur við Bifrö
 sparisjóðanna, og innheimtufyrirtækjanna Gjaldskila og InKasso.
 
 **Útvegið:** Origo lætur fylgja umsókninni notandanafn, lykilorð, biðlaraskírteini (`.pfx`) og lykilorð
-skírteinis fyrir einn banka, og reikningsnúmer prófunarreiknings í þeim banka. Þau eru skráð í **Bifröst
-Ísland Fjárstýring - uppsetning** með **Skrá lykilorð fyrirtækis** og **Skrá skírteini** og geymd í
+skírteinis fyrir einn banka, og reikningsnúmer prófunarreiknings í þeim banka. Þau eru skráð í **Uppsetningu Bifröst fjárstýringar** með **Skrá lykilorð fyrirtækis** og **Skrá skírteini** og geymd í
 varinni geymslu; síðan sýnir aðeins hvort þau séu vistuð.
 
 Sviðsmyndir 1 til 5 og 8 þurfa engin auðkenni.
@@ -54,7 +53,7 @@ kall til banka er líka skráð á síðunni **Annáll beiðna Bifröst**, með 
 
 ### Væntar niðurstöður {#expected-results}
 - Viðbótin er sett upp án villna
-- „Bifröst Ísland Fjárstýring - uppsetning“ opnast með einni línu fyrir hvern banka og innheimtufyrirtæki: „Landsbankinn“, „Arion banki“, „Íslandsbanki“, „Kvika banki“, „Sparisjóðir“, „Gjaldskil“ og „InKasso“
+- „Uppsetning Bifröst fjárstýringar“ opnast með einni línu fyrir hvern banka og innheimtufyrirtæki: „Landsbankinn“, „Arion banki“, „Íslandsbanki“, „Kvika banki“, „Sparisjóðir“, „Gjaldskil“ og „InKasso“
 - Hver lína er virk og sýnir „Vantar“ undir „Leyndarmál“
 
 ---
@@ -72,7 +71,7 @@ kall til banka er líka skráð á síðunni **Annáll beiðna Bifröst**, með 
 3. Veljið „Áfram“ í upphafsskrefinu
 4. Veljið „Áfram“ að skrefinu „Arion banki“ (öðru bankaskrefinu, á eftir „Landsbankinn“) og sláið inn notandanafn í „Notandanafn“
 5. Veljið „Áfram“ þar til komið er að skrefinu „InKasso“ og veljið svo „Ljúka“
-6. Opnið „Bifröst Ísland Fjárstýring - uppsetning“ aftur
+6. Opnið „Uppsetningu Bifröst fjárstýringar“ aftur
 
 ### Væntar niðurstöður {#expected-results-1}
 - Leiðsögnin sýnir eitt skref fyrir hvern banka og innheimtufyrirtæki, hvert með „Virkt“, „Notandanafn“ og „Lykilorð fyrirtækis“; hvert bankaskref sýnir einnig „Skírteini“, skrefin „Gjaldskil“ og „InKasso“ gera það ekki, og aðeins skref Landsbankans sýnir „API-lykill“
@@ -90,7 +89,7 @@ kall til banka er líka skráð á síðunni **Annáll beiðna Bifröst**, með 
 1. Ljúkið sviðsmynd 1
 
 ### Skref {#steps-2}
-1. Í „Bifröst Ísland Fjárstýring - uppsetning“, veljið línu „Landsbankinn“
+1. Í „Uppsetningu Bifröst fjárstýringar“, veljið línu „Landsbankinn“
 2. Veljið „Skrá lykilorð fyrirtækis“, sláið inn hvaða gildi sem er í „Gildi“ og veljið „Í lagi“
 3. Veljið „Skrá API-lykil“, sláið inn hvaða gildi sem er og veljið „Í lagi“
 4. Veljið línu „Arion banki“ og skoðið aðgerðirnar
@@ -130,7 +129,7 @@ kall til banka er líka skráð á síðunni **Annáll beiðna Bifröst**, með 
 1. Ljúkið sviðsmynd 1
 
 ### Skref {#steps-4}
-1. Í „Bifröst Ísland Fjárstýring - uppsetning“, veljið „Greiðslubunkar í banka“
+1. Í „Uppsetningu Bifröst fjárstýringar“, veljið „Greiðslubunkar í banka“
 2. Lokið henni og veljið „Kröfur í banka“, „Kröfubunkar í banka“, „Greiðslur krafna í banka“ og „Ferilskrá bankaaðgerða“ hverja á eftir annarri
 
 ### Væntar niðurstöður {#expected-results-4}
@@ -178,7 +177,7 @@ kall til banka er líka skráð á síðunni **Annáll beiðna Bifröst**, með 
 ### Væntar niðurstöður {#expected-results-6}
 - Aðstoðarmaðurinn svarar með gengi bankans í dag
 - Aðstoðarmaðurinn svarar hvort reikningurinn sé til
-- Báðar beiðnirnar eru skráðar á síðunni „Bifröst skilaboð“ með stöðuna „Bakgrunnsverkefni lokið“
+- Báðar beiðnirnar eru skráðar á síðunni „Bifröst skilaboð“ með stöðuna „Lokið“ og niðurstöðuna „Tókst“
 
 ---
 
@@ -202,6 +201,6 @@ kall til banka er líka skráð á síðunni **Annáll beiðna Bifröst**, með 
 
 ## Frágangur {#cleanup}
 
-1. Í „Bifröst Ísland Fjárstýring - uppsetning“, veljið „Hreinsa leyndarmál fyrirtækis“ á hverri bankalínu sem hefur leyndarmál
+1. Í „Uppsetningu Bifröst fjárstýringar“, veljið „Hreinsa leyndarmál fyrirtækis“ á hverri bankalínu sem hefur leyndarmál
 2. Eyðið prófunarafstemmingunum
 3. Fjarlægið „Bifrost Iceland Treasury“ og síðan „Bifrost Foundation“ ef prófunarumhverfið er endurnýtt

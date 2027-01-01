@@ -5,7 +5,7 @@ sidebar_label: "Bifrost Orchestrator Setup"
 sidebar_position: 17
 ---
 
-Open **Bifröst > Setup > Bifrost Orchestrator Setup** to configure Orchestrator (the **Setup** button on the menu bar, or **Related > Setup > Other**). The action follows **Bifrost Setup**, and **Bifrost Playbooks** follows it. **Playbook Execution Log** sits with **Request Log**: it is on the **Bifrost Messages** button on the menu bar. **Table Data** and **Copy Tables Mapping** are in the **Tools** group of **Bifröst**, next to Company Memory, User Memory, Translations and Integration; use the **Tools** button on the menu bar. **Table Data Worksheet** is hidden on the Bifröst page, because **Table Data** replaces it. If you need the worksheet, open **Bifrost Playbooks**, then **Related > Tools > Table Data Worksheet**. **Bifrost Setup > Apps** retains the setup entry.
+Open **Bifröst > Setup > Bifrost Orchestrator Setup** to configure Orchestrator (the **Setup** button on the menu bar, or **Related > Setup > Other**). The action follows **Bifrost Setup**, and **Playbook Events** follows it. **Bifrost Playbooks** is on the menu bar, next to **Dashboards**. **Playbook Execution Log** sits with **Request Log**: both are under **History** on the menu bar. **Table Data** and **Copy Tables Mapping** are in the **Tools** group of **Bifröst**, next to **Find Apps**; use the **Tools** button on the menu bar. **Company Memory**, **User Memory**, **Bifrost Translations** and **Bifrost Integration** are under **Navigate**. **Table Data Worksheet** is hidden on the Bifröst page, because **Table Data** replaces it. If you need the worksheet, open **Bifrost Playbooks**, then **Related > Tools > Table Data Worksheet**. **Bifrost Setup > Apps** retains the setup entry.
 
 **Bifrost Orchestrator Setup** is the setup page of Bifrost Orchestrator, for the administrator who sets
 the app up. It holds the settings of the management job queue entry that monitors and restarts the
@@ -50,6 +50,7 @@ Orchestrator supervises, with its object, schedule, notification and status. Ope
 | **Clear Telegram Bot Token** | Removes the stored bot token after you confirm. |
 | **Setup Wizard** | Opens the [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/), which allows HTTP requests for all Bifröst apps and walks through each app’s setup. |
 | **Bifrost Playbooks** | Opens [Bifrost Playbooks](/help/orchestrator/playbooks/). |
+| **Playbook Events** | Opens [Bifrost Playbook Events](/help/orchestrator/playbooks/#playbook-events), the events that start a playbook. Shown to users with permission to open the page. |
 | **Playbook Execution Log** | Opens the [Playbook Execution Log](/help/orchestrator/playbook-instances/). |
 | **App Secrets** | Opens [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/) filtered to Bifrost Orchestrator: every secret the app needs and whether a value has been entered. |
 | **Job Queue Entries** | Opens the standard [Job Queue Entries](/help/orchestrator/job-queue-entries/) list. |

@@ -35,6 +35,8 @@ Not yet available on Microsoft AppSource.
 - Leave out pension, rehabilitation fund, union dues and union fund percentages when the collector publishes
   a default. A percentage you give always wins, and the payslip lines show where each percentage came from.
   Without a default the calculation is refused and says why. Tested only against a simulated collector.
+- Keep the company cars that employees use privately in **Car Benefit Data**. Open it from **Navigate** on
+  the **Bifröst** page. You see the action when your permissions let you open the page.
 - Preview and import late-tax claim files, review skipped or duplicate lines, and list the claims
   waiting to be deducted.
 - Select Nova for SMS, store its credentials through protected setup actions and review delivery
@@ -46,6 +48,8 @@ Not yet available on Microsoft AppSource.
   the values. Values already stored on the contribution line are used when the fund asks for them. A
   missing or invalid field is named so you can correct it and check again. If the fund's list of fields
   cannot be read, the return is not sent as XML instead.
+- Start a playbook when the status of a VAT, PAYE, capital income tax or collector return, or of an annual
+  statement, changes. See [the five events](/iceland/usage/playbook-events/). Needs Bifröst Orchestrator.
 
 ### Changed
 
@@ -61,11 +65,21 @@ Not yet available on Microsoft AppSource.
   extra-payment confirmation, SMS sending and deletion of VAT test data are described as writes,
   rather than irreversible operations. Their actual effects and correction or resend options still
   matter. Posting the VAT settlement remains irreversible.
+- **National Registry Entries** is no longer found in search. Open it from **Bifrost Iceland Setup**,
+  where the action no longer depends on the Umsjá connection being set up. You see the action when your
+  permissions let you open the page.
 - Requires Bifröst Foundation **28.0.26** or later.
 
 ### Removed
 
 - The unreleased Auðkenni authentication integration and its setup controls.
+
+### Fixed
+
+- A VAT return that Skatturinn refuses when it is validated now stays **Open**, with Skatturinn's text, and can be
+  corrected and validated again. Before, it became **Validated** and could be submitted. A return that was marked
+  **Validated** with such a text before the update counts as not validated: submitting it is refused until it has
+  been validated again. Submitted returns do not change.
 
 ## 28.1.2 — 31 October 2026
 

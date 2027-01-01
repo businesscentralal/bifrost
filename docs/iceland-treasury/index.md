@@ -71,7 +71,7 @@ with [How Bifröst works](/documentation/how-it-works/).*
 
 Install **Bifrost Iceland Treasury** next to Bifröst Foundation, from AppSource or through your Business
 Central partner. It is for companies in Iceland. It needs Business Central 28.0 or later, Essentials or
-Premium, and Bifröst Foundation 28.0.2.523 or later. For the price, contact your Business Central partner.
+Premium, and Bifröst Foundation 28.0.26.0 or later. For the price, contact your Business Central partner.
 
 You also need an agreement with each bank for the web services you use, and the user name, password and
 client certificate the bank issues for them (and an API key at Landsbankinn). The claim collection
@@ -94,9 +94,7 @@ On **Bifrost Iceland Treasury Setup**, the **Information** FactBox keeps the sec
 and shows **User name**, **My authorization** and **Authentication** for the selected bank. The user name
 is your own or the company default, and a password is not shown. **Set My Bank Authorization** asks for
 your user name and your authorization together. A blank user name keeps the company default. **Clear My
-Bank Authorization** can also clear that user name. **SOAP Signer** can be changed only for Íslandsbanki,
-Kvika banki and Sparisjóðir; on other rows it is read-only. Leave it blank unless the bank tells you
-to use WSE2 or WSE3. Administrators can
+Bank Authorization** can also clear that user name. Administrators can
 use **Copy Certificate To...** to copy a company certificate and its password to another bank, with
 confirmation before replacing an existing certificate. See the [setup help](/help/iceland-treasury/treasury-setup/)
 for the status meanings and steps.

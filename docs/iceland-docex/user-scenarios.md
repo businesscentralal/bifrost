@@ -220,8 +220,11 @@ Request Log**, with the credentials masked.
 4. Open the posted sales invoice and look at "Document Exchange Status"
 5. Ask the assistant: "Update the delivery status of the invoices I sent through Centara."
 6. Ask the assistant to send the same invoice again through Centara
-7. Ask the assistant: "Which invoices are waiting for us in Centara? Bring them into Business Central as incoming documents."
-8. Open "Incoming Documents", then repeat step 7
+7. Ask the assistant: "Which invoices are waiting for us in Centara?"
+8. Ask the assistant: "Bring the invoice [document no.] into Business Central as an incoming document and create the purchase invoice."
+9. Open "Incoming Documents" and the purchase invoice that was created
+10. Ask the assistant to bring in the same invoice again
+11. Ask the assistant: "Tell Centara that we have received that invoice.", then repeat step 7
 
 ### Expected Results
 - Step 1 says that the connection to Centara succeeded
@@ -229,8 +232,10 @@ Request Log**, with the credentials masked.
 - Step 3 confirms that Centara accepted the invoice; step 4 shows "Sent to Document Exchange Service"
 - Step 5 reads the status from Centara and updates the posted invoice when it has been delivered or has failed
 - Step 6 is refused: the invoice has already been sent; nothing is sent
-- Step 7 lists the waiting invoices and creates one incoming document for each, with the e-invoice attached and the supplier's kennitala filled in, and the purchase invoice for it
-- Step 8 shows the new incoming documents; repeating step 7 creates nothing new
+- Step 7 lists the waiting invoices; nothing is created
+- Step 9 shows the incoming document with the e-invoice attached and the supplier's kennitala filled in, and a purchase invoice for the vendor
+- Step 10 returns the same incoming document; no second one is created
+- Step 11 confirms; the invoice no longer appears among the waiting invoices
 
 ---
 

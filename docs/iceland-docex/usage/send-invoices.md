@@ -21,7 +21,7 @@ before you switch to **Production**.
    [Bifrost Setup Wizard](/help/foundation/bifrost-setup-wizard/). Nothing reaches a network until HTTP
    requests are allowed.
 2. Open **Bifrost Setup** and choose **Document Exchange Setup** in the **Apps** group. The same page
-   opens from the **Bifröst** page, under **Related**, **Document Exchange Setup**. The help for the
+   opens on the **Bifröst** page, from **Setup** in the menu bar or from **Related**. The help for the
    page is [Document Exchange Setup](/help/iceland-docex/docex-setup/).
 3. For the network you use, choose the test environment, enter the credentials in the fields of that
    network's group and run the connection test. The credential fields are masked. A stored password,
@@ -125,8 +125,9 @@ Through Advania, InExchange and Unimaze you can also ask for the history of a do
 - **The customer cannot receive that document.** The recipient check says so. Do not send until the
   customer is registered for e-invoices, or send another way.
 - **The network did not answer.** The call is on the **Bifrost Request Log**, with the credentials
-  masked. Read the status of the document before you try again, so the same invoice does not go out
-  twice.
+  masked. Ask the network whether it received the document before you try again, so the same invoice
+  does not go out twice. The posted document is not marked as sent in this case, even if the network
+  received it.
 
 ## Where to go next {#where-to-go-next}
 

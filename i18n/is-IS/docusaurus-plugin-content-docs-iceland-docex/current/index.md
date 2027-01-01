@@ -33,8 +33,8 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   niðurstöður prófana á því, eða opnaðu það eins og viðtakandinn sér það.
 - **Tekið á móti reikningum sem skjölum á innleið.** Sjáðu reikningana og kreditreikningana sem bíða
   þín, og sæktu hvern þeirra inn í Business Central sem skjal á innleið, með PDF-skjali og öðrum
-  viðhengjum. Skjal er aðeins sótt einu sinni. Hjá Advania og Unimaze staðfestir þú síðan móttökuna við
-  skjalaskiptanetið. Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef lánardrottinn er stilltur á það.
+  viðhengjum. Skjal er aðeins sótt einu sinni. Þegar innkaupaskjalið eða færslubókarlínurnar hafa verið stofnaðar lætur þú
+  skjalaskiptanetið vita að skjalið hafi verið móttekið. Það er sérstakt skref hjá Advania, Unimaze og Centara.
 - **Gert innkaupaskjöl eða færslubókarlínur úr mótteknum reikningum.** Lánardrottinn finnst eftir
   kennitölu, Peppol-kóðum er varpað yfir í þína kóða, línur eru bókaðar á reikningana sem þú ákveður, og
   upphæðin stemmir við þá upphæð sem birgirinn biður um að fá greidda. Fyrir hvern lánardrottin velur þú
@@ -118,10 +118,10 @@ Centara er skjalaskiptanet við hlið Advania, InExchange og Unimaze. Um Centara
   **Afhending mistókst**. Staðan helst þannig þar til nýrra svar með þekktum kóða, annað en höfnun,
   berst og þá fylgir hún aftur afhendingarstöðunni. Svar með óþekktum kóða breytir því ekki. Svar um að
   reikningurinn sé greiddur bókar enga greiðslu.
-- **Tekið á móti reikningum og kreditreikningum** úr innhólfinu þínu hjá Centara sem skjölum á innleið.
-  Centara fær staðfestingu þegar skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef
-  lánardrottinn er stilltur á það. Ef eitthvað mistekst er skjalið áfram í innhólfinu þar til orsökin
-  er lagfærð eða þú ákveður að merkja það móttekið.
+- **Tekið á móti reikningum og kreditreikningum** úr innhólfinu þínu hjá Centara sem skjölum á innleið,
+  í sömu skrefum og hjá Advania og Unimaze: þú sérð hvað bíður, sækir hvert skjal inn, stofnar
+  innkaupaskjalið úr því og lætur Centara síðan vita að skjalið hafi verið móttekið. Skjal er áfram í
+  innhólfinu þar til Centara fær að vita af móttökunni.
 - **Athugað viðtakanda áður en þú sendir.** Flettu upp hvort fyrirtæki, eftir kennitölu þess, sé skráð
   á Peppol og hvaða tegundum skjala það getur tekið við.
 
@@ -133,13 +133,18 @@ Gott að vita um Centara:
   reikningi eða kreditreikningi mega vera PDF, PNG, JPEG, CSV, XLSX eða ODS.
 - Skjal er sent einu sinni. Sending sem mistekst er ekki endurtekin sjálfkrafa, og bókuðu skjali sem
   þegar hefur verið sent er hafnað.
-- Svar við pöntun er aðeins birt þeim einstaklingi eða aðstoðarmanni sem les innhólfið, ásamt ástæðu
-  þess. Ekkert er vistað í Business Central, því þar er ekkert skjal til að sýna svarið á. Centara
-  fær staðfestingu á móttöku svarsins þegar innhólfið er lesið á venjulegan hátt. Ef þú biður aðeins um að
-  skoða það sem er í innhólfinu, eða biður um að Centara fái ekki staðfestingu, verður svarið eftir í
-  innhólfinu.
-- Svar sem passar ekki við neitt sent skjal verður eftir í innhólfinu hjá Centara. Greint er frá ástæðunni
-  í hvert sinn sem innhólfið er lesið, þar til þú ákveður að merkja svarið móttekið.
+- Þegar innhólfið er lesið breytist ekkert, hvorki í Business Central né hjá Centara. Innhólfið sýnir
+  skjölin sem þú hefur ekki enn látið Centara vita að þú hafir tekið við, þau elstu fyrst og að hámarki 100 í einu: reikninga,
+  kreditreikninga, pantanir, afhendingarseðla og svör. Skjal fer aðeins af listanum þegar Centara fær
+  að vita að það hafi verið móttekið.
+- Svör kaupandans eru líka í innhólfinu, með tilvísun í skjalið sem hvert þeirra svarar þegar Centara
+  gefur hana upp. Svar við reikningi eða
+  kreditreikningi er vistað á bókaða skjalinu þegar afhendingarstaðan er uppfærð, ekki þegar innhólfið
+  er lesið. Uppfærðu afhendingarstöðuna fyrst og láttu Centara síðan vita að svarið hafi verið móttekið.
+- Svar við pöntun birtist aðeins í innhólfinu, þar sem aðstoðarmaðurinn getur lesið það. Ekkert er
+  vistað í Business Central, því þar er ekkert skjal til að sýna svarið á.
+- Greint er frá skjali í innhólfinu sem ekki er hægt að birta á listanum, ásamt ástæðunni, í hvert sinn
+  sem innhólfið er lesið, þar til þú ákveður að merkja það móttekið.
 - Centara á ekkert PDF af svari.
 - Þegar afhendingarstaða er uppfærð eru ný svör líka lesin. Ef skjal er þegar afhent, eða afhending þess
   mistókst, finnur uppfærsla sem nefnir ekkert skjal aðeins þau svör sem bárust Centara síðustu 30 daga.
@@ -203,4 +208,4 @@ Byrjaðu í prófunarumhverfi netsins og sendu skjal frá upphafi til enda áðu
   skjalaskipta**.
 - **Skilaboðategundir.** Aðgerðirnar sem þetta forrit bætir við eru taldar upp með öllum hinum af
   MCP-verkfærunum (`list_domains`, `describe_domains`, `describe_message_type`) og á síðunni
-  **Bifrost Message Types**, og hver þeirra útskýrir sig sjálf í gegnum `Help.Implementation.Get`.
+  **Bifröst-skilaboðagerðir**, og hver þeirra útskýrir sig sjálf í gegnum `Help.Implementation.Get`.

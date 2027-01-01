@@ -35,7 +35,7 @@ banka, hvað þú setur upp og hvað þú sérð í Business Central á eftir.
 
 1. **Samning við Arion banka** um vefþjónusturnar sem þú notar, með notandanafni, lykilorði og
    biðlaraskírteini (`.pfx`-skjali með eigin lykilorði).
-2. **Línu Arion banka í [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)**:
+2. **Línu Arion banka í [Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/)**:
    hafðu hana virka, skráðu notandanafn fyrirtækisins og notaðu svo **Skrá lykilorð fyrirtækis** og
    **Skrá skírteini**. **Leyndarmál** sýnir **Fullskráð** þegar hvort tveggja er vistað.
 3. **Eigin innskráningu, ef notendur þínir hafa sína eigin í bankanum.** Hver notandi skráir eigið
@@ -58,7 +58,7 @@ banka, hvað þú setur upp og hvað þú sérð í Business Central á eftir.
   [Innfærsla yfirlits — samantekt](/help/iceland-treasury/statement-import-summary/) sýnir síðan
   innfærðar línur og stöður, og varar við ef þær stemma ekki við bankann.
 - Greiðslubunkar, kröfur, kröfubunkar og greiðslur krafna birtast á rakningarsíðunum sem opnaðar eru úr
-  **Bifröst Ísland Fjárstýring - uppsetning**; sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
+  **Uppsetningu Bifröst fjárstýringar**; sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
 
   :::tip[Dæmi um fyrirmæli]
 
@@ -80,11 +80,17 @@ Lykilorð og skírteini flytjast ekki. Skráðu þau einu sinni eftir skiptin.
 
 ## Skref fyrir skref: fyrsta yfirlitið
 
-Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
+Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér á eftir. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn og gefur honum dagsetningu yfirlitsins sækir Bifröst yfirlitið til Arion banka með innflutningssniði reikningsins. Lesið er frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann, eða þann fjölda daga sem skráður er fyrir innflutning færslna á bankareikningnum, ef fjöldi er skráður. Aðstoðarmaður sem tengist Business Central utan frá er ekki spurður um upphafsdagsetningu. Í [Bifröst-spjalli](/language-models/chat/) inni í Business Central skaltu flytja fyrsta yfirlit bankareiknings inn á síðu bankaafstemmingarinnar. Biddu aðeins einu sinni um þetta. Ef fyrsta beiðnin flutti inn línur bætir önnur beiðni fyrir sama bankareikning ekki við þá afstemmingu: hún stofnar aðra afstemmingu og keyrir innflutninginn aftur. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
 
-1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Arion banki sé virk og að **Leyndarmál** sýni **Fullskráð**.
+:::tip[Dæmi um fyrirmæli]
+
+„Hefðu bankaafstemmingu fyrir bankareikninginn BANK-01 með dagsetningu yfirlits 31. janúar 2027.“
+
+:::
+
+1. Opnaðu **Uppsetningu Bifröst fjárstýringar** og athugaðu að línan fyrir Arion banki sé virk og að **Leyndarmál** sýni **Fullskráð**.
 2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Arion banka og að **Innflutningssnið bankayfirlits** sé `ARION-FEED-IN`.
-3. Opnaðu **bankaafstemmingar**, veldu bankareikninginn og veldu **Lesa inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
+3. Opnaðu **Afstemming bankareikninga**, veldu bankareikninginn og veldu **Flytja inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -118,6 +124,6 @@ Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á s�
 
 ## Næstu skref {#next-steps}
 
-- [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)
+- [Uppsetning Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/)
 - [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/)
 - [Yfirlit yfir Bifröst Ísland Fjárstýringu](/iceland-treasury/)

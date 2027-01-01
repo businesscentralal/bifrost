@@ -15,7 +15,7 @@ sitt eigið líkan. Mállíkan sem er sett upp í Business Central þarf á tvei
 Þessi síða sýnir hvað hvort um sig þarf. Um stofnun líkans, sjá [Setja upp mállíkön](./model-setup.md).
 Um val á líkani, sjá [Mælt með: Microsoft Foundry í þínu eigin Azure](./microsoft-foundry.md).
 
-## Það sem þú þarft
+## Það sem þú þarft {#what-you-need}
 
 | Þú þarft | Fyrir spjall | Fyrir keðjuskref |
 |---|---|---|
@@ -70,7 +70,7 @@ ekki áhrif á hvaða líkan les reikningana þína.
 notanda sem er að vinna í biðlaranum: ekki í bakgrunni og ekki þegar ytri aðstoðarmaður eða kerfi ræsir
 keðjuna. Copilot tekur heldur ekki við skrám og styður ekki uppflettingu gagna.
 
-## Hvert gögnin fara
+## Hvert gögnin fara {#where-the-data-goes}
 
 Það sem skref sendir til líkans fer út úr Business Central til veitanda þess líkans: spurningin,
 textinn eða skráin og, þegar beðið er um úrskurð, það sem uppflettingarnar skila. Sama gildir um Bifröst
@@ -81,13 +81,13 @@ spjall. Þess vegna:
 - mundu að skilmálar veitandans ráða því hvernig hann fer með það sem hann fær.
 
 Bifröst geymir lykil veitandans í leyndarmálageymslu sinni, og notkunarskráin skráir hvert kall: hver
-spurði, hvaða líkan, token og tímalengd. Spurningin, svarið og skrárnar eru ekki geymd í
+spurði, hvaða líkan, tákn og tímalengd. Spurningin, svarið og skrárnar eru ekki geymd í
 notkunarskránni. Beiðni og svar keðjuskrefs eru geymd í skrefaskrá keðjunnar, eins og fyrir öll önnur
 skref. Sjá [Notkun, mörk og skrár](./usage-and-limits.md).
 
 ## Kostnaður og mörk
 
-- Veitandinn rukkar fyrir hvert kall til líkans, eftir fjölda token. Skref sem endurtekur sig fyrir hverja
+- Veitandinn rukkar fyrir hvert kall til líkans, eftir fjölda tákna. Skref sem endurtekur sig fyrir hverja
   færslu gerir eitt kall fyrir hverja færslu, svo takmarkaðu það sem fyrra skrefið les.
 - Hver uppfletting sem líkanið gerir er Bifröst-skilaboð, talin eins og öll önnur. Sjá
   [Notkun og reikningsfærsla](/licensing/usage-and-billing/).
@@ -103,3 +103,4 @@ skref. Sjá [Notkun, mörk og skrár](./usage-and-limits.md).
 - [Flytja inn skjöl (XML, PDF og PNG) með keðju](/orchestrator/usage/import-documents/)
 - [Það sem keðja þarf til að virka](/orchestrator/usage/what-a-playbook-needs/)
 - [Keðjur í daglegri notkun: dæmi](/orchestrator/usage/playbooks-in-daily-use/)
+- [Skýrslur í tölvupósti með keðju: dæmi](/orchestrator/usage/reports-by-email/)

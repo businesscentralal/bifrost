@@ -34,8 +34,14 @@ clear which objects the task touches, record the task.
 A recording uses Business Central's own permission recorder. Only the user who does the task records it,
 in their own session and company.
 
+The user who records needs the permission set `BIFROST CSPRec ori` (**Bifrost CSP Recording**). An
+administrator assigns it before the user opens the recording. The set does not make the user a support
+or CSP user. `BIFROST CSP ori` and `BIFROST CSPFull ori` include it. The user also needs a Business
+Central license that lets them open the **CSP Permission Recording** page.
+
 1. The support or CSP user asks the assistant to prepare a recording for the user, with a short
-   description of the task. The recording is created with status **Requested**.
+   description of the task. The recording is created with status **Requested**. If the user cannot record
+   in that company, the assistant says so and what to do: add the permission set or check the license.
 
    :::tip[Example prompt]
 
@@ -51,15 +57,19 @@ in their own session and company.
 4. **Recorded Permissions** lists every object the task used, with the read, insert, modify, delete and
    execute permission the task needed (None, Direct or Indirect). **Recorded Objects** shows how many.
 
+   The support or CSP user can ask the assistant about the result.
+
    :::tip[Example prompt]
 
-   “What did my recording find, and is any access missing?”
+   “What did GUIDE-USER-A’s recording find, and is any access missing?”
 
    :::
 
-5. Choose **Prepare proposal**. Business Central compares the recording with the user's current permissions
-   and prepares one change request: a new permission set with what is missing, and its assignment to the
-   user. The confirmation page opens,
+5. The support or CSP user opens the same link and chooses **Prepare proposal**. Business Central compares the recording with the user's current permissions
+   and prepares one change request. It first looks for permission sets that come with the installed
+   apps, at most two, that give as much as possible of what is missing, and proposes to assign them to the user. What they do
+   not cover goes into a new permission set, which is assigned to the user as well. Permission sets that
+   give wide access, such as `SUPER` and `SECURITY`, are not proposed. The confirmation page opens,
    and the change request is linked on the recording. If nothing is missing, no request is created.
 6. An administrator reviews and applies the request as described in
    [Review and confirm a change request](review-change-requests.md). Recording itself never assigns

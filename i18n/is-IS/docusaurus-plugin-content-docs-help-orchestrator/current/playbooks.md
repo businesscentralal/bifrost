@@ -5,18 +5,19 @@ sidebar_label: "Bifröst keðjur"
 sidebar_position: 9
 ---
 
-Opnaðu **Bifröst > Uppsetning > Uppsetning Bifröst stjórnanda** til að stilla stjórnandann (hnappurinn **Uppsetning** í valmyndastikunni, eða **Tengt > Uppsetning > Annað**). Aðgerðin er á eftir **Uppsetning Bifröst** og **Bifröst keðjur** koma þar á eftir. **Keyrsluskrá keðju** er hjá **Annál beiðna**: hún er á hnappnum **Bifröst skilaboð** í valmyndastikunni. **Töflugögn** og **Töfluafritun - vörpun** eru í hópnum **Verkfæri** á síðunni **Bifröst**, með minni fyrirtækis, minni notanda, þýðingum og samþættingu; notaðu hnappinn **Verkfæri** í valmyndastikunni. **Vinnublað töflugagna** er falið á síðunni Bifröst því **Töflugögn** koma í þess stað. Ef þú þarft vinnublaðið skaltu opna **Bifröst keðjur** og síðan **Tengt > Verkfæri > Vinnublað töflugagna**. **Uppsetning Bifröst > Forrit** heldur uppsetningaraðgerðinni.
+Opnaðu **Bifröst > Uppsetning > Uppsetning Bifröst stjórnanda** til að stilla stjórnandann (hnappurinn **Uppsetning** í valmyndastikunni, eða **Tengt > Uppsetning > Annað**). Aðgerðin er á eftir **Uppsetning Bifröst** og **Keðjuatburðir** koma þar á eftir. **Bifröst keðjur** eru í valmyndastikunni, við hliðina á **Mælaborð**. **Keyrsluskrá keðju** er hjá **Annál beiðna**: báðar skrárnar eru undir **Ferill** í valmyndastikunni. **Töflugögn** og **Töfluafritun - vörpun** eru í hópnum **Verkfæri** á síðunni **Bifröst**, við hliðina á **Finna forrit**; notaðu hnappinn **Verkfæri** í valmyndastikunni. **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst** og **Samþætting Bifröst** eru undir **Fletta**. **Vinnublað töflugagna** er falið á síðunni Bifröst því **Töflugögn** koma í þess stað. Ef þú þarft vinnublaðið skaltu opna **Bifröst keðjur** og síðan **Tengt > Verkfæri > Vinnublað töflugagna**. **Uppsetning Bifröst > Forrit** heldur uppsetningaraðgerðinni.
 
 **Keðja** er fast ferli sem Bifröst stjórnandi keyrir skref fyrir skref. Hvert skref kallar annaðhvort á
 Bifröst-aðgerð í Business Central eða umbreytir gögnum á staðnum. Niðurstaða skrefs getur fyllt út inntak síðara skrefs,
 og skref getur verið endurtekið fyrir hvert stak í fylki eða ráðið hvaða skref keyrir næst. Keðja getur keyrt þegar þú velur **Keyra
-núna**, eftir tímaáætlun, eða þegar aðstoðarmaður eða annað kerfi biður um það.
+núna**, eftir tímaáætlun, þegar aðstoðarmaður eða annað kerfi biður um það, eða þegar [atburður](#playbook-events) verður.
 
-**Bifröst keðjur** sýnir keðjur fyrirtækisins ásamt niðurstöðu síðustu keyrslu þeirra. Listinn er opnaður
-af [Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/). Veldu **Nýtt**, eða opnaðu
+**Bifröst keðjur** sýnir keðjur fyrirtækisins ásamt niðurstöðu síðustu keyrslu þeirra. Listinn finnst í leitinni
+og er opnaður af [síðunni **Bifröst**](/help/foundation/bifrost/) og af
+[Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/). Veldu **Nýtt**, eða opnaðu
 línu, til að vinna á spjaldinu [Bifröst keðja](/help/orchestrator/playbook-card/).
 
-Til að undirbúa gögn í skrefi af tegundinni **Umbreyting** bætir þú við vörpunum í [Reitaumbreytingum](/help/orchestrator/playbook-card/#transform-fields).
+Til að undirbúa gögn í skrefi af gerðinni **Umbreyting** bætir þú við vörpunum í [Reitaumbreytingum](/help/orchestrator/playbook-card/#transform-fields). Dæmi eru í leiðbeiningunum [Umbreyta gögnum í keðju](/orchestrator/usage/transform-data/).
 
 ## Reitir {#fields}
 
@@ -32,17 +33,17 @@ Til að undirbúa gögn í skrefi af tegundinni **Umbreyting** bætir þú við 
 | Aðgerð | Lýsing |
 | --- | --- |
 | **Keyrsluskrá** | Opnar [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/) síaða á valda keðju. |
+| **Keðjuatburðir** | Opnar [Keðjuatburðir Bifrastar](/help/orchestrator/playbooks/#playbook-events), atburðina sem ræsa keðju. Birtist notendum sem hafa heimild til að opna síðuna. |
 
 Afritunaráætlun hefur verið aflögð. Leiðsögn í hana og myndun keðju hafa verið fjarlægðar; eldri gögn haldast og gömlu aðgerðirnar gera ekkert. Notaðu [töfluvörpun fyrir yfirtöku eldri gagna](/orchestrator/usage/table-data/#take-over-legacy-data).
 
 ## Keðjuatburðir {#playbook-events}
 
-Þessi virkni er ekki enn komin í útgáfuna á Microsoft AppSource.
-
-Lína á síðunni **Keðjuatburðir Bifrastar** ræsir keðju þegar atburður verður í öðru forriti.
+Veldu **Keðjuatburðir** á **Bifröst keðjur** til að opna **Keðjuatburðir Bifrastar**; síðan finnst ekki í leitinni. Lína á henni ræsir keðju þegar atburður verður: skjal er bókað, gefið út eða sent, samþykktar er óskað, færsla breytist eða vefkrókur berst. Leiðbeiningarnar [Ræsa keðju þegar eitthvað gerist](/orchestrator/usage/playbook-events/) telja atburðina upp og sýna dæmi.
 
 ### Uppsetning línu {#set-up-a-line}
 
+- **Setja upp atburð** opnar leiðbeiningar sem búa línurnar til skref fyrir skref. Fyrir sent skjal spyrja þær líka um skjölin og forstillingu skjalasendingar og geta búið til nýja forstillingu. Sjá [Með leiðbeiningunum Setja upp atburð](/orchestrator/usage/playbook-events/#set-up-event).
 - Veldu atburðinn, keðjuna, töfluafmörkun ef við á, færibreytur, hvort keyrt sé í bakgrunni eða strax og töf í sekúndum.
 - Línan er yfirfarin þegar kveikt er á henni: forrit atburðarins er uppsett, keðjan er til og afmörkun og færibreytur eru gildar. Slökkt er á línu sem er breytt.
 - Afmörkunin er metin út frá gildunum á þeirri stundu sem atburðurinn verður. Ekki er hægt að nota reiknaða reiti.

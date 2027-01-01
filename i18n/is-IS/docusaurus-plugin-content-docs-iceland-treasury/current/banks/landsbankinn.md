@@ -41,7 +41,7 @@ Landsbankanum, hvað þú setur upp og hvað þú sérð í Business Central á 
 1. **Samning við Landsbankann** um vefþjónusturnar sem þú notar, með notandanafni og lykilorði,
    biðlaraskírteini (`.pfx`-skjali með eigin lykilorði) og API-lykli. Þú stofnar API-lykilinn í
    netbankanum; sjá [Sækja API-lykil](#get-the-api-key).
-2. **Línu Landsbankans í [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)**:
+2. **Línu Landsbankans í [Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/)**:
    hafðu hana virka, skráðu notandanafn fyrirtækisins og notaðu svo **Skrá lykilorð fyrirtækis**, **Skrá
    skírteini** og **Skrá API-lykil**. **Leyndarmál** sýnir **Fullskráð** þegar allt er vistað.
 3. **Eigin innskráningu, ef notendur þínir hafa sína eigin í bankanum.** Hver notandi skráir eigið
@@ -76,7 +76,7 @@ API-lykillinn tilheyrir *kerfisaðgangi* sem þú stofnar í netbanka fyrirtækj
 
 Skráðu svo lykilinn í Business Central:
 
-1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og veldu línuna **Landsbankinn**.
+1. Opnaðu **Uppsetningu Bifröst fjárstýringar** og veldu línuna **Landsbankinn**.
 2. Veldu **Aðgerðir** > **Leyndarmál** > **Skrá API-lykil** og límdu lykilinn inn. Hann er vistaður í
    varinni geymslu og er ekki sýndur aftur.
 3. Athugaðu að **Leyndarmál** á línunni sýni **Fullskráð**. Til þess þarf lykilorð fyrirtækis og skírteini líka að vera skráð.
@@ -88,16 +88,16 @@ Ef þú byrjar að nota nýja þjónustu síðar skaltu bæta heimildinni við s
 ## Hvað þú sérð í Business Central {#what-you-see-in-business-central}
 
 - **Flytja inn bankayfirlit** í afstemmingu bankareiknings sækir yfirlitið eða kortafærslurnar.
-  Tímabilið hefst daginn eftir síðasta bókaða yfirlit; í fyrsta sinn er spurt um
-  [upphafsdagsetningu](/help/iceland-treasury/date-input-dialog/).
+  Tímabilið hefst daginn eftir síðasta bókaða yfirlit. Í fyrsta sinn er spurt um
+  [upphafsdagsetningu](/help/iceland-treasury/date-input-dialog/) fyrir reikningsyfirlit; innflutningur
+  kortafærslna spyr ekki og les eitt ár aftur í tímann.
   Veldu síðan **Sýna samantekt** í tilkynningunni til að opna síðuna
   [Innfærsla yfirlits — samantekt](/help/iceland-treasury/statement-import-summary/). Hún sýnir innfærðar
   línur og stöður. Fyrir bankareikning varar hún líka við ef opnunarstaðan stemmir ekki við síðasta yfirlit.
 - **Kortafærslur** berast án stöðu frá bankanum. Samantektin sýnir opnunarstöðuna sem er skráð á afstemminguna
   og reiknaða lokastöðu: **Staða síðasta yfirlits** að viðbættri samtölu allra yfirlitslína. Innflutningurinn
   skráir útkomuna í reitinn **Lokastaða yfirlits**. Berðu hana saman við stöðu kortsins í netbankanum.
-- Greiðslubunkar, kröfur og greiðslur krafna birtast á rakningarsíðunum sem opnaðar eru úr **Bifröst
-  Ísland Fjárstýring - uppsetning**; sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
+- Greiðslubunkar, kröfur og greiðslur krafna birtast á rakningarsíðunum sem opnaðar eru úr **Uppsetningu Bifröst fjárstýringar**; sjá [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/).
 
   :::tip[Dæmi um fyrirmæli]
 
@@ -120,11 +120,17 @@ Lykilorð, skírteini og API-lyklar flytjast ekki. Skráðu þau einu sinni efti
 
 ## Skref fyrir skref: fyrsta yfirlitið
 
-Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
+Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér á eftir. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn og gefur honum dagsetningu yfirlitsins sækir Bifröst yfirlitið til Landsbankans með innflutningssniði reikningsins. Fyrir reikningsyfirlit (`LBI-FEED-IN`) er lesið frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann. Fyrir kort (`LBI-CARD-IN`) hefst tímabilið á sama hátt en getur náð til dagsins í dag, og aldrei er spurt um upphafsdagsetningu. Aðstoðarmaður sem tengist Business Central utan frá er ekki spurður um upphafsdagsetningu. Í [Bifröst-spjalli](/language-models/chat/) inni í Business Central skaltu flytja fyrsta yfirlit bankareiknings inn á síðu bankaafstemmingarinnar. Biddu aðeins einu sinni um þetta. Ef fyrsta beiðnin flutti inn línur bætir önnur beiðni fyrir sama bankareikning ekki við þá afstemmingu: hún stofnar aðra afstemmingu og keyrir innflutninginn aftur. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
 
-1. Opnaðu **Bifröst Ísland Fjárstýring - uppsetning** og athugaðu að línan fyrir Landsbankinn sé virk og að **Leyndarmál** sýni **Fullskráð**.
+:::tip[Dæmi um fyrirmæli]
+
+„Hefðu bankaafstemmingu fyrir bankareikninginn BANK-01 með dagsetningu yfirlits 31. janúar 2027.“
+
+:::
+
+1. Opnaðu **Uppsetningu Bifröst fjárstýringar** og athugaðu að línan fyrir Landsbankinn sé virk og að **Leyndarmál** sýni **Fullskráð**.
 2. Opnaðu bankareikningsspjaldið í Business Central. Athugaðu að **Númer bankareiknings** sé reikningurinn hjá Landsbankanum og að **Innflutningssnið bankayfirlits** sé `LBI-FEED-IN`.
-3. Opnaðu **bankaafstemmingar**, veldu bankareikninginn og veldu **Lesa inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
+3. Opnaðu **Afstemming bankareikninga**, veldu bankareikninginn og veldu **Flytja inn bankayfirlit**. Í fyrsta sinn skaltu skrá upphafsdagsetningu þegar spurt er.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -158,6 +164,6 @@ Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á s�
 
 ## Næstu skref {#next-steps}
 
-- [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/)
+- [Uppsetning Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/)
 - [Greiðslur og kröfur](/iceland-treasury/payments-and-claims/)
 - [Yfirlit yfir Bifröst Ísland Fjárstýringu](/iceland-treasury/)

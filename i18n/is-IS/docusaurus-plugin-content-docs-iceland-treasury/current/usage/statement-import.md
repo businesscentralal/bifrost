@@ -8,19 +8,19 @@ description: "Færðu bankayfirlit frá íslenska bankanum þínum inn í bankaa
 # Innfærsla bankayfirlits í bankaafstemmingu
 
 Notaðu þessar leiðbeiningar til að sækja yfirlit frá bankanum í **bankaafstemmingu** og afstemma það. Þetta virkar eins hjá
-öllum bönkum sem forritið styður. Hver banki hefur sitt innlestrarsnið og forritið bætir við því sem það þarf ofan á
+öllum bönkum sem forritið styður. Hver banki hefur sitt innflutningssnið og forritið bætir við því sem það þarf ofan á
 staðlaða innfærslu í Business Central.
 
 ## Áður en þú byrjar
 
-- Bankinn er settur upp á [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/) (sjá [Uppsetning](/iceland-treasury/#set-it-up)).
-- Bankareikningurinn í Business Central hefur **innlestrarsnið bankayfirlits** bankans og **bankareikningsnúmer** hans.
+- Bankinn er settur upp á [Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/) (sjá [Uppsetning](/iceland-treasury/#set-it-up)).
+- Bankareikningurinn í Business Central hefur **Innflutningssnið bankayfirlits** bankans og reikningsnúmerið í bankanum í **Númer bankareiknings**.
 - Þú hefur heimildasamstæðuna `BIFROST TStmt ori` eða `BIFROST Full ori`.
 
 ## Skref
 
-1. Opnaðu **bankaafstemmingar** og veldu bankareikninginn.
-2. Veldu **Lesa inn bankayfirlit**. Business Central sækir yfirlitið frá bankanum með innlestrarsniði reikningsins.
+1. Opnaðu **Afstemming bankareikninga** og veldu bankareikninginn.
+2. Veldu **Flytja inn bankayfirlit**. Business Central sækir yfirlitið frá bankanum með innflutningssniði reikningsins.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -71,7 +71,7 @@ Central.
 
 1. Settu Kardio upp sem kortaþjónustu. Reitirnir eru undir [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards).
 2. Stofnaðu bankareikning fyrir kortið og veldu `KARDIO-CARD-IN` í **Innflutningssnið bankayfirlits**. Ef sniðið
-   vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Kardio á síðunni **Bifröst Ísland Fjárstýring - uppsetning**.
+   vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Kardio á síðunni **Uppsetning Bifröst fjárstýringar**.
 3. Settu kortakóðann frá Kardio í reitinn **Númer bankareiknings**. Há- og lágstafir skipta ekki máli. Reiturinn
    tekur 30 stafi: ef kóðinn er lengri skaltu setja inn fyrstu 30 stafina. Innflutningurinn stöðvast ef þeir eiga við
    fleiri en eitt kort með færslur á tímabilinu.
@@ -120,7 +120,7 @@ Business Central.
 
 1. Settu Síminn Pay upp sem kortaþjónustu. Reitirnir eru undir [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards).
 2. Stofnaðu bankareikning fyrir kortið og veldu `SIMINN-CARD-IN` í **Innflutningssnið bankayfirlits**. Ef sniðið
-   vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Síminn Pay á síðunni **Bifröst Ísland Fjárstýring - uppsetning**.
+   vantar skaltu velja **Endurbyggja uppsetningargögn** á línu Síminn Pay á síðunni **Uppsetning Bifröst fjárstýringar**.
 3. Settu kortakóðann frá Síminn Pay í reitinn **Númer bankareiknings**. Há- og lágstafir skipta ekki máli. Reiturinn
    tekur 30 stafi: ef kóðinn er lengri skaltu setja inn fyrstu 30 stafina. Innflutningurinn stöðvast ef þeir eiga við
    fleiri en eitt kort með færslur á tímabilinu.
@@ -180,7 +180,13 @@ sem þú lest, svo þú þarft ekki að merkja neitt handvirkt. Sjá [Greiðslur
 - Yfirlit er aðeins fært inn í bankaafstemminguna; Bifröst bókar það ekki.
 - Aðvörun á samantektinni stöðvar ekki innfærsluna. Berðu saman reiknuðu stöðuna og stöðuna frá bankanum áður en þú bókar.
 - Innfærsla sendir ekkert til bankans; hún les aðeins.
-- Aðstoðarmaðurinn les afstemminguna; sjálfan innflutninginn byrjar þú á síðu bankaafstemmingarinnar.
+- Þú getur hafið innflutninginn á síðu bankaafstemmingarinnar eins og í skrefunum hér að ofan. Aðstoðarmaður getur líka hafið hann: þegar þú biður hann að hefja bankaafstemmingu fyrir bankareikninginn og gefur honum dagsetningu yfirlitsins sækir Bifröst yfirlitið til bankans með innflutningssniði reikningsins. Fyrir reikningsyfirlit frá Arion banka, Íslandsbanka, Kviku banka, Landsbankanum eða sparisjóði er lesið frá deginum eftir síðasta bókaða yfirlit til dagsetningar yfirlitsins, og aldrei lengra en til gærdagsins. Ef bankareikningurinn hefur ekkert bókað yfirlit er lesið eitt ár aftur í tímann, eða hjá Arion banka þann fjölda daga sem skráður er fyrir innflutning færslna á bankareikningnum, ef fjöldi er skráður. Innflutningur kortafærslna frá Landsbankanum, Kardio eða Síminn Pay les til dagsetningar yfirlitsins, aldrei lengra en til dagsins í dag, og spyr ekki um upphafsdagsetningu. Um innflutning kreditkortafærslna frá Arion banka gilda sömu reglur og um reikningsyfirlit þaðan. Aðstoðarmaður sem tengist Business Central utan frá er ekki spurður um upphafsdagsetningu. Í [Bifröst-spjalli](/language-models/chat/) inni í Business Central skaltu flytja fyrsta yfirlit bankareiknings inn á síðu bankaafstemmingarinnar. Biddu aðeins einu sinni um þetta. Ef fyrsta beiðnin flutti inn línur bætir önnur beiðni fyrir sama bankareikning ekki við þá afstemmingu: hún stofnar aðra afstemmingu og keyrir innflutninginn aftur. Sjá [Stemma af bankareikning](/foundation/standard-processes/bank-reconciliation/).
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Hefðu bankaafstemmingu fyrir bankareikninginn BANK-01 með dagsetningu yfirlits 31. janúar 2027.“
+
+  :::
 
 ## Næstu skref
 

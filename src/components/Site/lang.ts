@@ -10,7 +10,8 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
  * permission set = heimildasamstæða; gate = hlið; preview = forskoðun;
  * release notes = útgáfuskýringar; Production = raunumhverfi; setup wizard = uppsetningarleiðsögn;
  * the Bifrost Messages page = Bifröst skilaboð;
- * token stays "token" in Icelandic (not tóki), uninflected: access token, refresh token.
+ * token: the unit a language model counts is "tákn", as the app shows it; an access token, a refresh token
+ * and a card token stay "token" in Icelandic (not tóki), uninflected.
  * The vocabulary table in the documentation rules is the canonical list; this comment repeats the words used here.
  * Names that the product shows (fields, pages, actions) are written as the product shows them.
  */

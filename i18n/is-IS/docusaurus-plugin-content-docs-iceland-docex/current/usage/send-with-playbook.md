@@ -10,7 +10,9 @@ description: "Sendu einn bókaðan reikning eða kreditreikning, eða allt sem e
 Þessar leiðbeiningar sýna hvernig keðja sendir bókaða sölureikninga og kreditreikninga sem rafræna
 reikninga og fylgist með stöðu þeirra, og hvað hvert skref þarf. Þetta er yfirlit yfir verkflæðið. Um
 það að senda einn reikning með því að biðja aðstoðarmanninn þinn, og um merkingu stöðugildanna, sjá
-[Senda rafræna reikninga](./send-invoices.md).
+[Senda rafræna reikninga](./send-invoices.md). Um það að ræsa keðjuna þegar notandi velur **Senda** eða
+**Bóka og senda** í Business Central, sjá
+[Senda UBL-skjöl með Senda í Business Central](./send-from-business-central.md).
 
 ## Það sem þú þarft
 
@@ -37,7 +39,7 @@ flowchart TD
   E -. "afhending mistókst" .-> P
 ```
 
-## Skrefin
+## Skrefin {#the-steps}
 
 1. **Finndu skjölin.** Til að senda eitt skjal fær keyrslan númer þess. Til að senda allt sem er ósent
    les fyrsta skrefið bókuðu reikningana þar sem **Auðkenni skjalaskipta** er autt, eftir afmörkun sem þú
@@ -56,7 +58,8 @@ flowchart TD
 
 3. **Sendu.** Eitt skref sendir eitt skjal um eitt net. Notaðu eina keðju fyrir hvert net, eða eina
    grein fyrir hvert net innan keðju. Þegar eitt skjal af mörgum bregst eru hin samt send, og næsta
-   keyrsla tekur aðeins þau sem eru enn ósend.
+   keyrsla tekur aðeins þau sem eru enn ósend. Skjal sem netið svaraði ekki fyrir er eitt þeirra; sjá
+   [Það sem getur farið úrskeiðis](#what-can-go-wrong).
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -100,18 +103,23 @@ Notaðu seinni leiðina þegar þú þarft skrána sjálfa, til dæmis til að g
 - **Prufusendingar.** Notaðu prófunarumhverfi netsins fyrst. Sum prófunarumhverfi leyfa aðeins fáar
   sendingar.
 
-## Það sem getur farið úrskeiðis
+## Það sem getur farið úrskeiðis {#what-can-go-wrong}
 
 - **Þegar sent.** Skrefið bregst áður en kallað er á netið. Lestu stöðuna í stað þess að senda aftur.
 - **Netið hafnar skjalinu.** Skrefið bregst með skilaboðum netsins og bókaða skjalið er áfram **Ekki
   sent**. Leiðréttu gögnin og keyrðu aftur.
 - **Ekkert svar frá netinu.** Athugaðu hvort útsendar HTTP-beiðnir séu leyfðar fyrir forritið. Í nýrri
-  uppsetningu er slökkt á þeim. Sjá [Áður en þú byrjar](./send-invoices.md#before-you-start).
+  uppsetningu er slökkt á þeim. Sjá [Áður en þú byrjar](./send-invoices.md#before-you-start). Netið
+  gæti hafa tekið við skjalinu þótt bókaða skjalið sé ekki merkt sem sent, og næsta keyrsla myndi þá
+  senda það aftur. Spyrðu netið fyrst og hafðu skjalið utan afmörkunarinnar þar til svarið liggur
+  fyrir.
 - **Tímasetningin keyrir ekki.** Athugaðu vinnsluröðina. Sjá
   [Hafa eftirlit með vinnsluröðum](/orchestrator/usage/job-queue-supervision/).
 
 ## Næstu skref
 
 - [Senda rafræna reikninga](./send-invoices.md): einn reikningur í einu, og stöðugildin
+- [Senda UBL-skjöl með Senda í Business Central](./send-from-business-central.md): forstillingin, atburðurinn og keðjan
+- [Taka á móti rafrænum skjölum með keðju](./receive-with-playbook.md): reikningar frá netinu og svör til birgis
 - [Búa til og keyra keðjur](/orchestrator/usage/playbooks/)
 - [Það sem keðja þarf til að virka](/orchestrator/usage/what-a-playbook-needs/)

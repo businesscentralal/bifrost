@@ -20,7 +20,7 @@ export function TryPrep(): ReactNode {
         <ol>
           <li><b style={{display: 'inline'}}>Stofnaðu sandkassa</b> með sýnigögnum í Business Central admin center, eða notaðu einn sem þú átt þegar.</li>
           <li><b style={{display: 'inline'}}>Fylgdu <Link to="/setup/">Uppsetningu</Link> í þeim sandkassa.</b> Ef notandinn þinn hefur SUPER hefur hann þegar það sem Bifröst þarf; annars gefðu honum <code>BIFROST API ori</code>, og <code>BIFROST GL Post ori</code> fyrir forskoðun bókana. Takmörkun reita og varðveisla (skref 4) mega bíða á meðan þú notar sýnigögn; gerðu það áður en raunveruleg gögn koma.</li>
-          <li><b style={{display: 'inline'}}>Beindu aðstoðarmanninum að sandkassanum:</b> límdu <b style={{display: 'inline'}}>Biðja um Tengingu</b> úr Uppsetningu Bifröst inn í spjallið, og spurðu <i>„Hver er ég í Business Central?“</i></li>
+          <li><b style={{display: 'inline'}}>Beindu aðstoðarmanninum að sandkassanum:</b> límdu <b style={{display: 'inline'}}>Tengingartextann</b> úr Uppsetningu Bifröst inn í spjallið, og spurðu <i>„Hver er ég í Business Central?“</i></li>
         </ol>,
       )}
     </div>

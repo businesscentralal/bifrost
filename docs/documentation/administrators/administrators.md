@@ -71,7 +71,8 @@ and access.
 - **[Bifrost Messages](/help/foundation/bifrost-messages/)** (**Messages › Bifrost Messages**) keeps every call
   Bifröst receives, with the request, the response and the caller, so it holds whatever data those calls returned.
 - **[Request Log](/help/foundation/bifrost-request-log/)** (**Messages › Request Log**) keeps the calls Bifröst apps
-  make to other systems, masked unless debug mode is on. It is given a one-month retention policy automatically.
+  make to other systems, masked unless debug mode is on. It gets a one-month retention policy when an administrator opens
+  **Retention Policies** from Bifrost Setup or enables the recommended policies.
 
   ![Bifrost Request Log](/img/guides/en-us/request-log.png)
 
@@ -89,7 +90,8 @@ request log. Turn it on only while troubleshooting, and off again afterwards. Ch
 
 :::caution Be aware
 - **Retention is yours to set.** Use **Setup › Retention Policies**. **Bifrost Messages has no retention period
-  until you set one**, so messages are kept until you do.
+  until you set one**, so messages are kept until you do. **Enable Recommended Retention Policies** on Bifrost
+  Setup gives it three months when it has no policy yet.
 - **Keep at least 31 days** of Bifrost Messages if you use monthly message quotas.
 - **Access is yours to set.** Anyone with `BIFROST Full ori` (or SUPER) can open every message on Bifrost
   Messages. A holder of `BIFROST Read ori` sees only their own messages. Give `BIFROST Full ori` only to the people
@@ -143,8 +145,9 @@ Both are filled by integrations; you normally only look at them.
 
 ## Other Bifröst apps
 
-Each Bifröst app adds capabilities of its own. Once installed, each adds an action to the
-**Apps** group on Bifrost Setup, which opens its own setup page. **Apps › Find Apps** opens the Bifröst Apps list in Business Central, which shows which apps are installed and whether a newer version is on AppSource; the public [list of apps](/apps/) is also on this site.
+Each Bifröst app adds capabilities of its own. An app that has a setup page adds an action for it on the
+**Bifröst** page, under **Setup** in the menu bar and under **Related**. Some apps also add one to the
+**Apps** group on Bifrost Setup. **Apps › Find Apps** opens the Bifröst Apps list in Business Central, which shows which apps are installed and whether a newer version is on AppSource; the public [list of apps](/apps/) is also on this site.
 
 ![The Apps group](/img/guides/en-us/menu-apps.png)
 
@@ -217,10 +220,10 @@ find a call, open **Bifrost Messages** and filter on the user and the time.
 | *The field belongs to the company configuration* | One of the [company configuration fields](/documentation/end-customers/data-access/#company-configuration-fields) | Set up the company as a user with `BIFROST Force ori`, and ask the agent to force the change |
 | The table cannot be read or changed | One of the [tables Bifröst always protects](/documentation/end-customers/data-access/#what-bifröst-always-protects), or the user has no permission to it in Business Central | Use the Business Central page instead, or give the permission |
 | Bifröst refuses calls for the company | The setup wizard has not been finished in this company, or the license agreement was revoked | Run the setup wizard (**Licensing › Setup Wizard**) and choose **Finish**; see [step 2, Set up Business Central](/setup/#business-central) |
-| *Bifrost trial has not been started* | Online in production on a Prepaid license, the trial starts when the setup wizard is finished. A Subscription license needs no trial | Finish the setup wizard, or choose **Licensing › Sync**; see [Prepaid](/licensing/license-types/#prepaid) |
+| *Bifrost trial has not been started* | Online in production on the **Trial** license type, the trial is activated when the setup wizard is finished. A Subscription license needs no trial | Finish the setup wizard, or choose **Licensing › Sync**; see [Trial](/licensing/license-types/#prepaid) |
 | The allowance is used up | The user's or the company's monthly message quota is reached | Raise the quota, or wait for the next calendar month; see [Monthly quotas](/licensing/license-types/#monthly-quotas) |
-| Calls are refused, and the License pane shows no messages left | The prepaid messages are used up | Contact your Business Central partner; see [Prepaid](/licensing/license-types/#prepaid) |
-| Answers carry a warning about the quota, or Bifrost Setup says the license quota is running low | A monthly quota or a prepaid pool is close to its end | Look at the License pane and **License Usage**; see [Monthly quotas](/licensing/license-types/#monthly-quotas) and [Prepaid](/licensing/license-types/#prepaid) |
+| Calls are refused, and the License pane shows no messages left | The trial messages, and any messages bought after the trial, are used up | Contact your Business Central partner; see [Trial](/licensing/license-types/#prepaid) |
+| Answers carry a warning about the quota, or Bifrost Setup says the license quota is running low | A monthly quota, or a message pool on the **Trial** license type, is close to its end | Look at the License pane and **License Usage**; see [Monthly quotas](/licensing/license-types/#monthly-quotas) and [Trial](/licensing/license-types/#prepaid) |
 | Something was posted that should not have been, or a call failed with a technical error | - | Find the call on **Bifrost Messages**: the request, the answer and the caller. A failed call's answer says what went wrong |
 | The License pane looks out of date | - | **Licensing › Sync**, then **Licensing › Connection Status** |
 | A new Bifröst app does not work | Outbound HTTP is off for it, or its secrets are not set | Run the setup wizard again; check **Setup › Secrets** |

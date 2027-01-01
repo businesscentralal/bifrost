@@ -62,9 +62,43 @@ bankans þar til hún er greidd, og hvar þú sérð hvert skref í Business Cen
 - **Ein úttekt fyrir bunkann.** Bankinn getur tekið heildarupphæð bunkans af greiðslureikningnum í einni
   úttekt (ein lína á yfirliti), eða eina úttekt fyrir hverja greiðslu (ein lína hver, sjálfgefið).
 - **Fyrir hvað greiðslan er.** Greiðsla getur tilgreint hvað hún greiðir í Business Central: bókaðan
-  innkaupareikning, lánardrottna- eða viðskiptamannafærslu, lánardrottin, línu í greiðslubók,
-  fjárhagsreikning eða bankareikning. Bifröst athugar að færslan sé til áður en kallað er á bankann og
-  geymir hana með greiðslunni. Hún er aldrei send til bankans.
+  innkaupareikning, lánardrottna- eða starfsmannafærslu, línu í greiðslubók, lánardrottin, viðskiptamann,
+  starfsmann, fjárhagsreikning eða bankareikning. Bifröst athugar að færslan sé til áður en kallað er á
+  bankann og geymir hana með greiðslunni. Hún er aldrei send til bankans.
+- **Bifröst athugar hvort þegar er verið að greiða það sama.** Þegar greiðsla tilgreinir bókaðan
+  innkaupareikning, lánardrottna- eða starfsmannafærslu eða línu í greiðslubók leitar Bifröst að virkum
+  greiðslum fyrir það sama áður en kallað er á bankann. Það á við um alla banka, bæði innlendar og
+  erlendar greiðslur. Bókaður innkaupareikningur og lánardrottnafærsla hans teljast það sama. Greiðsla er
+  virk á meðan hún er **Óframkvæmd**, eða **Greidd** og ekki merkt **Bókað** á greiðslunni, og hefur
+  ekki verið bakfærð. **Bókað** er fyllt út þegar færslubókarlína sem er tengd greiðslunni er bókuð
+  (sjá [Bókun](#posting)); greidd greiðsla sem þú bókar með annarri færslubókarlínu er áfram virk.
+  - Færslu má greiða í hlutum. Beiðninni er hafnað þegar virku greiðslurnar og nýja greiðslan eru
+    samanlagt hærri en eftirstöðvar færslunnar. Þegar nýja greiðslan eða virk greiðsla er í öðrum
+    gjaldmiðli en færslan nægir ein virk greiðsla á færslunni til að nýju greiðslunni sé hafnað.
+  - Línu í greiðslubók sem er á virkri greiðslu er hafnað. Færslurnar sem línan er jöfnuð við eru
+    athugaðar á sama hátt.
+  - Greiðslur í sömu beiðni sem greiða sömu færslu eru lagðar saman á sama hátt. Línu í greiðslubók má
+    aðeins tilgreina einu sinni í hverri beiðni.
+  - Ef einni greiðslu er hafnað er allri beiðninni hafnað og ekkert er sent til bankans.
+  - Þegar virk greiðsla er ástæðan kemur hún fram í höfnuninni: bankinn, bunkinn, línan og staða hennar.
+    Lestu fyrst niðurstöðu þeirrar greiðslu. Ef bankinn er ekki með hana skaltu
+    [bakfæra rakningarfærslu hennar](/iceland-treasury/tracking-reversal/) og senda greiðsluna aftur.
+    Þegar önnur greiðsla í sömu beiðni er ástæðan kemur sú greiðsla fram í höfnuninni: fjarlægðu aðra
+    þeirra eða lækkaðu upphæðirnar í það sem er útistandandi.
+  - Greiðsla með stöðuna **Villa**, **Eytt** eða **Fjarlægð í banka** stöðvar ekki nýja greiðslu.
+  - Ef svar bankans við greiðslubeiðni barst þér ekki, til dæmis vegna þess að kallið rann út á tíma,
+    skaltu líta í netbankann áður en þú sendir beiðnina aftur.
+  - Þegar bankinn hefur greitt færslu og bókun þeirrar greiðslu var bakfærð eftir það er nýrri greiðslu
+    hafnað og manneskja ákveður hvað er útistandandi.
+- **Þegar svar bankans glatast.** Greiðsla sem tilgreinir lánardrottna- eða starfsmannafærslu, bókaðan
+  innkaupareikning eða línu í greiðslubók er skráð áður en kallað er á bankann. Ef bankinn gefur þá ekkert
+  skýrt svar er bunkinn áfram í Business Central með stöðuna **Óþekkt** og nýrri greiðslu sömu færslu er
+  hafnað, því bankinn gæti þegar verið með þá fyrri. Leitaðu að bunkanum í netbankanum. Ef bankinn er með
+  hann skaltu láta hann vera. Ef bankinn er ekki með hann skaltu losa bunkann; þá er hægt að senda
+  greiðsluna aftur. Ef bankinn tók við bunkanum en sagði ekki hvað varð um eina af greiðslunum skaltu
+  leita að greiðslunni í netbankanum. Losaðu aðeins þá greiðslu og aðeins ef bankinn er ekki með hana.
+  Losaðu þá aldrei allan bunkann. Ef um aðra greiðslu er að ræða skaltu líta í netbankann áður en þú
+  sendir hana aftur.
 - **Erlendar greiðslur þurfa flokkunarlykil Seðlabankans** fyrir hverja greiðslu, sem segir Seðlabanka
   Íslands til hvers greiðslan er. Landsbankinn tekur þriggja stafa bókstafalykla, til dæmis `VAR` fyrir
   vörur, `THJ` fyrir þjónustu, `INN` fyrir millifærslu á reikning í eigin nafni og `LAU` fyrir laun.

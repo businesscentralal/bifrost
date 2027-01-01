@@ -47,8 +47,7 @@ flowchart LR
    sinnum á kvöldi skilur aldrei eftir hálfan bunka þegar eitthvað bregst.
 7. **Þögn þegar allt er í lagi.** Skilaboð eru aðeins send þegar eitthvað þarfnast manneskju.
 
-Notaðu skref af tegundinni **Umbreyting** fyrir útreikninga, ekki mállíkan. Láttu líkanið meta, ekki reikna.
-Útreikningar í skrefi af tegundinni **Umbreyting** þurfa Bifröst Orchestrator 28.0.9 eða nýrri.
+Notaðu skref af gerðinni **Umbreyting** fyrir útreikninga, ekki mállíkan. Láttu líkanið meta, ekki reikna.
 
 Keðjurnar sem keyra alla virka daga athuga fyrst íslenska dagatalið og ljúka hljóðlega á almennum
 frídegi.
@@ -95,6 +94,9 @@ tölvupóstreikning í Business Central.
 
 :::
 
+Um skýrslu með tölum, til þín eða til viðskiptamanna, sjá
+[Skýrslur í tölvupósti með keðju](./reports-by-email.md).
+
 ## 3. Innkaupareikningar, frá innhólfi til bókunar {#purchase-invoices}
 
 **Hvað hún gerir.** Ein lítil keðja fyrir hvert stig. Hvert stig tekur það sem er tilbúið, svo skjal sem
@@ -122,7 +124,9 @@ bókunargrunnur er lokaður, er reikningurinn ekki bókaður og bíður eftir ma
 **Þetta dæmi bókar.** Það bókar innkaupareikning eftir forskoðun og athugun, án þess að manneskja líti á
 hvern og einn. Þú ákveður hvort keðja má bóka. Leiðbeiningarnar
 [Flytja inn skjöl (XML, PDF og PNG)](./import-documents.md) enda á óbókuðu skjali og þar er best að
-byrja.
+byrja. Leiðbeiningarnar
+[Taka á móti rafrænum skjölum með keðju](/iceland-docex/usage/receive-with-playbook/) enda þar líka,
+fyrir rafræna reikninga frá neti.
 
 **Hvenær hún keyrir.** Á virkum dögum, eitt stig á eftir öðru frá morgni og fram á síðdegi.
 
@@ -239,5 +243,6 @@ Bifröst Ísland og Bifröst Subscription Billing.
 
 - [Það sem keðja þarf til að virka](./what-a-playbook-needs.md)
 - [Búa til og keyra keðjur](./playbooks.md)
+- [Skýrslur í tölvupósti með keðju: dæmi](./reports-by-email.md)
 - [Mállíkön í keðjum og spjalli](/language-models/usage/models-in-playbooks/)
 - [Flytja inn skjöl (XML, PDF og PNG)](./import-documents.md)

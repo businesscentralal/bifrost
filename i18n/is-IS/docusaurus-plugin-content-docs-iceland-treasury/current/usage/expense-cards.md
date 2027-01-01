@@ -12,7 +12,7 @@ lánardrottna og víddir, stofna óbókuð skjöl úr þeim, bóka skjölin og t
 
 ## Áður en þú byrjar
 
-- Bankinn eða kortaþjónustan er sett upp á [**Bifröst Ísland Fjárstýring - uppsetning**](/help/iceland-treasury/treasury-setup/).
+- Bankinn eða kortaþjónustan er sett upp á [**Uppsetningu Bifröst fjárstýringar**](/help/iceland-treasury/treasury-setup/).
   Kardio og Síminn Pay er lýst undir [Fyrirtækjakort](/help/iceland-treasury/treasury-setup/#company-cards).
 - Þú hefur heimildasamstæðuna `BIFROST TCard ori`. Til að bóka úr færslulistanum þarf einnig
   `BIFROST TCrdPost ori` og eigin bókunarheimildir í Business Central. Sjá
@@ -21,7 +21,7 @@ lánardrottna og víddir, stofna óbókuð skjöl úr þeim, bóka skjölin og t
 
 ## Varpaðu færslunum
 
-Opnaðu **Varpanir fyrirtækjakorta**. Hver lína varpar gildi frá kortaþjónustunni á Business Central. Hafðu **Uppruna** auðan
+Á síðunni [**Bifröst**](/help/foundation/bifrost/) velurðu **Kort** og síðan **Varpanir fyrirtækjakorta**. Síðan finnst ekki í leit. Hver lína varpar gildi frá kortaþjónustunni á Business Central. Hafðu **Uppruna** auðan
 fyrir sjálfgefna vörpun sem gildir fyrir allar þjónustuveitur. Línur af tegundinni **Söluaðili** og **Uppsetning uppruna**
 þurfa alltaf **Uppruna**.
 
@@ -45,7 +45,7 @@ fyrir sjálfgefna vörpun sem gildir fyrir allar þjónustuveitur. Línur af teg
 
 | Skjal | Varpanir sem það þarf |
 | --- | --- |
-| Færslubókarlína | Lína af tegundinni **Flokkur** með kostnaðarreikningnum og lína af tegundinni **Kort** með mótreikningnum. Ef engin flokkslína finnst er reikningur kortalínunnar notaður, og síðan reikningur korthafalínunnar. Ef kortalínan hefur engan mótreikning er mótreikningur korthafalínunnar notaður. Mótreikningurinn má ekki vera starfsmaður. |
+| Færslubókarlína | Lína af tegundinni **Flokkur** með kostnaðarreikningnum og lína af tegundinni **Kort** með mótreikningnum. Ef engin flokkslína finnst er reikningur kortalínunnar notaður, og síðan reikningur korthafalínunnar. Ef kortalínan hefur engan mótreikning er mótreikningur korthafalínunnar notaður. Mótreikningurinn má ekki vera starfsmaður. Bankareikningur með gjaldmiðilskóða verður að vera í gjaldmiðli kortafærslunnar. |
 | Færslubókarlína fyrir einkanotkun | Lína af tegundinni **Korthafi** með **Starfsmannsnr.**, og mótreikningurinn eins og fyrir aðrar færslubókarlínur. Línan fer á reikning starfsmannsins en ekki á kostnaðarreikning. |
 | Innkaupareikningur | Það sama og færslubókarlína, og einnig lína af tegundinni **Söluaðili** með **Lánardrottinsnr.** og lína af tegundinni **Uppsetning uppruna** með **Greiðsluháttarkóða**. Mótreikningur þess greiðsluháttar verður að vera sami fjárhagsreikningur og mótreikningur kortsins, og sá reikningur má ekki vera lokaður og verður að leyfa beina bókun. |
 
@@ -98,6 +98,9 @@ Hver færsla fær skjal á innleið og eitt óbókað skjal:
 - **Færslubók fjárhags** stofnar eina bókarlínu í keyrslunni og staðan verður **Bókarlína stofnuð**.
 - **Innkaupareikningur** stofnar einn innkaupareikning á lánardrottin söluaðilans og staðan verður
   **Reikningur stofnaður**. Færsla sem er merkt **Einkanotkun** getur ekki orðið innkaupareikningur. Veldu **Færslubók fjárhags** fyrir hana.
+
+Skjalið er í gjaldmiðli kortafærslunnar, líka þegar lánardrottinn, viðskiptamaður eða starfsmaður er með annan
+gjaldmiðil. Færsla án gjaldmiðils er í staðbundnum gjaldmiðli.
 
 Þegar þjónustuveitan afhendir kvittanir, eins og Landsbankinn gerir, eru þær hengdar við skjalið á innleið.
 Ef vörpun vantar fyrir einhverja línuna stöðvast aðgerðin og skilaboðin segja hvað þarf að ljúka við.

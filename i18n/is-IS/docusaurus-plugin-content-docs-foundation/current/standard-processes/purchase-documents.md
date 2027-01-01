@@ -32,6 +32,17 @@ Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-
 
 Hægt er að stofna skjal með haus einum saman, en það þarf línur áður en það er gefið út eða bókað. Þegar aðstoðarmaðurinn stofnar skjal með línum kemur ógild lína í veg fyrir alla stofnunina. Skoðaðu villuna áður en þú reynir aftur.
 
+### Stofna margar línur úr skrá í tímabundinni geymslu {#create-many-lines-from-a-staged-file}
+
+Þegar línurnar eru margar getur samþættingin sett þær í JSON-skrá í tímabundinni geymslu og sent auðkenni hennar í stað línanna sjálfra. Eitt kall stofnar þá skjalið og allar línur þess. Hver færsla tilgreinir reitina sem hún setur á línuna, þar á meðal viðbótarreiti og víddir. Allar færslur eru athugaðar áður en skjalið er stofnað. Ef einni færslu er hafnað er ekkert stofnað, ekkert skjalsnúmer notað og skráin geymd. Eftir kall sem tekst er skránni eytt, svo hún getur ekki stofnað sama skjalið tvisvar. Stofnuðu línunum má einnig skila sem skrá í tímabundinni geymslu.
+
+- Tilgreindu tegund línunnar í hverri færslu. Færsla án tegundar er lesin sem athugasemdarlína og þarf lýsingu. Ef hún er líka með númer eða magn er öllu skjalinu hafnað.
+- Magn og fjárhæðir sem aðeins bókun eða útreikningur fyllir út, til dæmis móttekið og reikningsfært magn, er ekki hægt að setja úr skránni.
+- Ef Business Central stöðvar stofnunina eftir athuganirnar verða skjalið og línur þess ekki til og skráin er geymd. Númeraröð sem leyfir eyður getur þá hafa notað eitt númer.
+- Ef kallið rofnar getur skjalið samt hafa verið stofnað. Athugaðu hvort það sé til áður en þú sendir línurnar aftur.
+
+Fjöldi færslna er ekki takmarkaður með föstu hámarki, en lengri tíma tekur að stofna stór skjöl.
+
 ## Gefa út, opna aftur, afrita og búa til pöntun
 
 Aðgerðin **Gefa út** breytir stöðu tilbúins skjals í **Útgefið**. Veldu **Enduropna** áður en þú breytir viðskiptaupplýsingum sem krefjast opins skjals; staðan verður þá **Opið**. Takmarkaðar breytingar sem lýst er á tengdu yfirlitssíðunni þurfa ekki enduropnun. Opin samþykktarbeiðni kemur í veg fyrir þessar aðgerðir. Ljúktu fyrst samþykktarferlinu eða afturkallaðu beiðnina samkvæmt verklagi fyrirtækisins. Útgáfa kemur ekki í stað nauðsynlegs samþykkis.
