@@ -70,7 +70,8 @@ flowchart TD
 **Skrefin.**
 
 1. **Teldu upp skjölin** sem bíða hjá netinu, aðeins reikninga og kreditreikninga. Þetta skref les
-   aðeins.
+   aðeins. Hjá Centara sýnir listinn allar gerðir skjala sem bíða, þau elstu fyrst og að hámarki 100 í
+   einu, og keðjan velur reikningana og kreditreikningana úr honum.
 2. **Sæktu hvert skjal sem er ekki enn í Business Central.** Eitt skref les skjalið frá netinu og
    stofnar skjalið á innleið, með rafræna reikninginn sem aðalskrá. Það lætur netið ekki vita af neinu.
    Skjal sem er þegar í Business Central er ekki stofnað aftur.
@@ -88,6 +89,10 @@ flowchart TD
 6. **Endaðu á stuttum lista:** stofnað, þegar til staðar, og sett í afgreiðslu.
 
 Skrefin eru þau sömu fyrir Advania, Unimaze og Centara. Notaðu eina keðju fyrir hvert net.
+
+Hjá Centara fer skjal aðeins af listanum þegar Centara fær að vita að það hafi verið móttekið. Það á
+líka við um aðrar gerðir skjala: pantanir, afhendingarseðla og svör viðskiptamanna. Láttu Centara líka
+vita af þeim þegar þau hafa verið afgreidd; sjá [Aðrar gerðir skjala](#other-kinds-of-documents).
 
 Skjal sem er þegar í Business Central án innkaupaskjals er látið í friði, svo það sé ekki afgreitt
 tvisvar. Leitaðu reglulega að skjölum á innleið án innkaupaskjals: keyrsla getur hafa stöðvast í miðju
@@ -182,6 +187,9 @@ tímaáætlunin sem fylgist með stöðu sendra skjala; sjá
 - Höfnun setur **Staða skjalaskipta** á **Afhending mistókst**. Staðan helst þannig þar til nýrra svar
   með þekktum kóða, annað en höfnun, berst; þá fylgir hún afhendingarstöðunni aftur.
 - „Greitt“ bókar enga greiðslu.
+- Svarið er líka í innhólfinu hjá Centara, sem sérstakt skjal, og er þar áfram þar til Centara fær að
+  vita að það hafi verið móttekið. Láttu keðjuna lesa afhendingarstöðuna fyrst og láta Centara vita
+  eftir það.
 
 **Pantanir, pöntunarsvör og afhendingarseðlar.** Forritin eru ekki með skref sem gerir sölupöntun,
 breytingu á innkaupapöntun eða móttöku úr slíku skjali sem er sótt frá neti. Forritið getur sótt þau,

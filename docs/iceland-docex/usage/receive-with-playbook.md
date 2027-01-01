@@ -72,7 +72,8 @@ flowchart TD
 **The steps.**
 
 1. **List the documents** that wait at the network, invoices and credit memos only. This step only
-   reads.
+   reads. Through Centara the list holds every kind of document that waits, the oldest first and at
+   most 100 at a time, and the playbook picks the invoices and credit memos from it.
 2. **Bring in each document that is not in Business Central yet.** One step reads the document from
    the network and creates the incoming document, with the e-invoice as its main file. It does not tell
    the network anything. A document that is already in Business Central is not created again.
@@ -91,6 +92,11 @@ flowchart TD
 6. **End with a short list:** created, already there, and started for handling.
 
 The steps are the same for Advania, Unimaze and Centara. Use one playbook for each network.
+
+Through Centara a document leaves the list only when Centara is told that it was received. That holds
+for the other kinds of documents too: orders, despatch advices and the answers of your customers. Tell
+Centara about them as well when they have been handled; see
+[Other kinds of documents](#other-kinds-of-documents).
 
 A document that is already in Business Central without a purchase document is left alone, so that it
 is not handled twice. Look regularly for incoming documents without a purchase document: a run may have
@@ -186,6 +192,8 @@ that follows the status of sent documents; see
   newer answer with a recognized code that is not a rejection arrives; then it follows the delivery
   status again.
 - "Paid" posts no payment.
+- The answer is also in the Centara inbox, as a document of its own, and stays there until Centara is
+  told that it was received. Let the playbook read the delivery status first and tell Centara after it.
 
 **Orders, order responses and despatch advices.** The apps have no step that turns one of these, taken
 from a network, into a sales order, a change to a purchase order or a receipt. The app can fetch them,
