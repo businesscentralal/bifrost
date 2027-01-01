@@ -42,10 +42,10 @@ hann á sama hátt.
 |---|---|---|---|
 | 1 | **Sæktu skjalið inn.** Skjal á innleið er stofnað með skránni í viðhengi. | Rafræni reikningurinn er sóttur með XML-skránni og PDF-skjalinu. Skjal er aðeins sótt einu sinni. | Skráin er sett inn sem nýtt skjal á innleið, til dæmis úr tölvupósti eða skönnun. |
 | 2 | **Gerðu rafrænan reikning úr því.** | Þarf ekki: XML-skráin er rafræni reikningurinn. | Aðstoðarmaðurinn les reikninginn og myndar hann sem rafrænan reikning á Peppol BIS 3.0 sniði. XML-skránni er bætt við sama skjal á innleið og hún verður aðalskrá þess; upprunalega skráin er áfram í viðhengi. |
-| 3 | **Yfirfarðu það.** Lánardrottinn finnst eftir kennitölu, kóðum er varpað í gegnum BIS30 kóðavörpun, og upphæðin verður að stemma við þá upphæð sem birgirinn biður um að fá greidda. | | Berðu rafræna reikninginn saman við frumritið: lánardrottin, dagsetningar, línur, VSK og upphæð. |
+| 3 | **Yfirfarðu það.** Lánardrottinn finnst eftir kennitölu, kóðum er varpað í gegnum BIS30 kóðavörpun, og upphæðin verður að stemma við heildarupphæð rafræna reikningsins með VSK. | | Berðu rafræna reikninginn saman við frumritið: lánardrottin, dagsetningar, línur, VSK og upphæð. |
 | 4 | **Gerðu innkaupaskjalið.** | Innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar **Bókunaraðferð skjala á innleið** hjá lánardrottninum segir svo. Línur sem eru ekki vörur fá fjárhagsreikning úr VSK fjárhagsreikn.vörpun lánardrottins: úr línunni með sama VSK%, annars úr 0% línu lánardrottinsins. Ef hvorug er til ræður **Vörpun texta á reikning**. | Það sama. |
 | 5 | **Yfirfarðu og bókaðu** innkaupaskjalið eða færslubókarlínurnar í Business Central eins og venjulega. | | |
-| 6 | **Ljúktu málinu gagnvart birgjanum.** | Láttu skjalaskiptanetið vita að þú hafir tekið við skjalinu. Það er sérstakt skref hjá Advania, Unimaze og Centara og skjalið er áfram á lista netsins yfir skjöl sem bíða þar til það er gert. Í gegnum Unimaze getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
+| 6 | **Ljúktu málinu gagnvart birgjanum.** | Láttu skjalaskiptanetið vita að þú hafir tekið við skjalinu. Það er sérstakt skref hjá Advania, Unimaze og Centara og skjalið er áfram á lista netsins yfir skjöl sem bíða þar til það er gert. Í gegnum Unimaze og Centara getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
 
 ## Á síðunum {#on-the-pages}
 
@@ -108,7 +108,7 @@ og má ekki vera lokaður.
    sem birgirinn notar. Veldu fjárhagsreikninginn. **VSK%** fyllist út frá lánardrottninum og
    reikningnum.
 6. Stofnaðu innkaupaskjalið út frá skjalinu á innleið, á eigin spýtur eða með því að biðja
-   aðstoðarmanninn. Upphæðin verður að stemma við þá upphæð sem birgirinn biður um að fá greidda, og VSK
+   aðstoðarmanninn. Upphæðin verður að stemma við heildarupphæð rafræna reikningsins með VSK, og VSK
    hverrar línu verður að stemma við reikninginn. Ef svo er ekki hafnar Business Central skjalinu.
    Leiðréttu vörpunina eða rafræna reikninginn og stofnaðu skjalið aftur.
 
@@ -135,8 +135,10 @@ er enn á listanum er ekki sótt inn í annað sinn.
 
 :::
 
-Í gegnum **Unimaze** getur þú líka látið birgjann vita að reikningurinn hafi verið greiddur, eða hafnað
-honum. Þegar þú hafnar skaltu gefa upp ástæðuna og hvað birgirinn á að gera.
+Í gegnum **Unimaze** og **Centara** getur þú líka látið birgjann vita að reikningurinn hafi verið
+greiddur, eða hafnað honum. Þegar þú hafnar skaltu gefa upp ástæðuna og hvað birgirinn á að gera.
+Taflan í [Svara birgjanum](./usage/receive-with-playbook.md#answer-the-supplier) sýnir hvaða svör
+hvert net flytur.
 
 :::tip[Dæmi um fyrirmæli]
 
@@ -305,7 +307,7 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
 
 ## Gott að vita {#good-to-know}
 
-- Business Central hafnar skjali þar sem upphæðin stemmir ekki við upphæðina sem á að greiða, eða þar sem
+- Business Central hafnar skjali þar sem upphæðin stemmir ekki við heildarupphæð rafræna reikningsins með VSK, eða þar sem
   línur lenda á reikningi með annan VSK. Lagaðu vörpunina eða rafræna reikninginn og vinndu skjalið
   aftur.
 - Skjal á innleið heldur öllum skrám sínum. Upprunalega PDF-skjalið, skönnunin eða ljósmyndin er áfram á því eftir að
