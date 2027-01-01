@@ -63,6 +63,7 @@ Ef þú lokar leiðsögninni án þess að velja **Ljúka** breytist ekkert. **L
 aðstoðarmann að óska eftir samþykki og samþykktu hann síðan á venjulegu samþykktarsíðunni. **Á meðan uppsetningarhamur er
 virkur þarf handvirkt samþykki fyrir allar nýjar setur**, jafnvel hjá notendum sem eru með samþykkisstefnuna Sjálfvirkt, og
 aðeins upprunar sem þú samþykkir á meðan glugginn er opinn fá uppsetningaraðgang. Fyrri samþykki flytjast ekki yfir.
+Innkomnir vefkrókar eru [undantekning](/foundation/session-approval/#setup-mode) frá þessu samþykki.
 
 :::tip[Dæmi um fyrirmæli]
 „Óskaðu eftir samþykki fyrir þessa setu aðstoðarmannsins og gefðu mér tengil til að samþykkja hana í Business Central.“

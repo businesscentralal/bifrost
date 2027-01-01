@@ -219,8 +219,7 @@ Staðfestingarskref getur sýnt lista sem fyrra skref undirbjó og leyft lesanda
 keyrslan heldur áfram, til dæmis fjárhagslykilinn á hverri línu innkaupareiknings.
 
 1. Skrifaðu í **Breytanlegur listi** slóðina að listanum í vinnusvæði keðjunnar, til dæmis `@50.result`.
-   Fjöldi lína er ekki takmarkaður, en við mælum með mest 5.000 línum hér og 10.000 í [skrá](#remove-lines),
-   sem eru stærstu listarnir sem hafa verið tímamældir. Tímamælingarnar voru gerðar í prófunarumhverfi.
+   Fjöldi lína er ekki takmarkaður, en við mælum með mest 5.000 línum hér og 10.000 í [skrá](#remove-lines).
 2. Skrifaðu í **Lykill línu** heiti eigindarinnar sem auðkennir línu, til dæmis þeirrar sem geymir
    línunúmerið. Hver lína þarf sitt eigið gildi.
 3. Tilgreindu í **Breytanlegar eigindir** þær eigindir sem má breyta, aðskildar með kommum, til dæmis þær
@@ -267,7 +266,7 @@ Staðfestingarskref getur líka sýnt línurnar í skrá sem fyrra skref bjó ti
    keyrslunni og þarf ekki líka að vera í **Skrár til staðfestingar**.
 2. Skrifaðu í **Breytanlegur listi** heiti listans í skránni, til dæmis `rows`. Hafðu reitinn auðan þegar skráin er
    sjálf listinn.
-3. Skrifaðu í **Lykill línu** heiti eigindarinnar sem auðkennir línu. Í greiðsluskrá úr Bifröst Iceland Treasury er
+3. Skrifaðu í **Lykill línu** heiti eigindarinnar sem auðkennir línu. Í greiðsluskrá úr Bifröst Ísland Fjárstýring er
    það `JournalLineId`.
 4. Kveiktu á **Fjarlægja má línur**. Þá má **Breytanlegar eigindir** vera autt, svo aðeins sé hægt að taka út heilar
    línur.

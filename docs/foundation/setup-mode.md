@@ -59,7 +59,8 @@ wizard is told that only a Bifröst administrator can manage Setup Mode. Normal 
 Closing the wizard without choosing **Finish** changes nothing. Finish does not approve any source. After it, ask each
 assistant to request approval, then approve it on the usual approval page. **While Setup Mode is on, every new session
 needs manual approval**, even for users whose Session Approval policy is Automatic, and only a source you approve
-during the window gets setup access. Earlier approvals do not carry over.
+during the window gets setup access. Earlier approvals do not carry over. Incoming webhooks are an
+[exception](/foundation/session-approval/#setup-mode) from this approval.
 
 :::tip[Example prompt]
 “Request approval for this assistant session and give me the link to approve it in Business Central.”

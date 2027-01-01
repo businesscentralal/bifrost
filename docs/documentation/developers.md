@@ -96,7 +96,7 @@ called on the message, for example `POST …/queues({id})/Microsoft.NAV.GetStatu
 | Action | What it does |
 |---|---|
 | `GetStatus` | Says whether the message is still running or done |
-| `RetryTask` | Runs the same message again, for example after the setup it needed has been fixed |
+| `RetryTask` | Runs a message again that failed, never ran or was cancelled, for example after the setup it needed has been fixed. A message that has succeeded is refused |
 | `CancelTask` | Cancels a message that has not run yet |
 
 ## Get told when it is done

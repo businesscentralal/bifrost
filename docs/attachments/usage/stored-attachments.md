@@ -111,7 +111,7 @@ Business Central copies attachments when you post a purchase or sales document, 
 
 - Deleting an attachment, or moving its content back into Business Central, affects only that attachment. The file stays in storage while another attachment uses it.
 - When the last attachment is removed, the file is deleted only if Bifröst created it. A file that was already in storage before it was attached is kept.
-- Users can post and delete documents with stored attachments without any Bifröst storage permission. If such a user deletes the last attachment that uses a file, the file stays in storage.
+- Users can open stored attachments, and post and delete documents with them, without any Bifröst storage permission. If such a user deletes the last attachment that uses a file, the file stays in storage.
 
 :::tip[Example prompt]
 
