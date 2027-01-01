@@ -35,7 +35,7 @@ used yet: receiving business events from another Business Central.
 
 :::note[Not ready yet]
 
-The public address for receiving events in Business Central is not ready yet. The section
+The public address for receiving business events from another Business Central is not ready yet. The section
 [From one Business Central to another](#from-one-business-central-to-another) shows how it will work.
 
 :::
@@ -131,8 +131,8 @@ A subscription does not expire. Delete it when nobody uses it any more.
 ## From one Business Central to another {#from-one-business-central-to-another}
 
 The other system can also be Business Central. The event then arrives as **Webhook Received**, and an event
-line starts a playbook. **This cannot be used yet:** the public address for receiving events in
-Business Central is not ready yet.
+line starts a playbook. **This cannot be used yet:** the public address for receiving business events
+from another Business Central is not ready yet.
 
 ```mermaid
 flowchart TD

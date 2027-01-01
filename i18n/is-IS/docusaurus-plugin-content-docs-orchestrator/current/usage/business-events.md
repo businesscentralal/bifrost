@@ -36,7 +36,7 @@ hægt að nota enn: að taka við viðskiptaatburðum úr öðru Business Centra
 
 :::note[Ekki tilbúið enn]
 
-Opinbera slóðin til að taka við atburðum í Business Central er ekki tilbúin enn. Kaflinn
+Opinbera slóðin til að taka við viðskiptaatburðum úr öðru Business Central er ekki tilbúin enn. Kaflinn
 [Úr einu Business Central í annað](#from-one-business-central-to-another) sýnir hvernig þetta mun virka.
 
 :::
@@ -133,8 +133,8 @@ fyrir því hver sendi atburðinn: hver sem þekkir slóðina og leyndarmálið 
 ## Úr einu Business Central í annað {#from-one-business-central-to-another}
 
 Hitt kerfið getur líka verið Business Central. Þá berst atburðurinn sem **Vefkrókur móttekinn** og atburðarlína
-ræsir keðju. **Þetta er ekki hægt að nota enn:** opinbera slóðin til að taka við atburðum í
-Business Central er ekki tilbúin enn.
+ræsir keðju. **Þetta er ekki hægt að nota enn:** opinbera slóðin til að taka við viðskiptaatburðum
+úr öðru Business Central er ekki tilbúin enn.
 
 ```mermaid
 flowchart TD
