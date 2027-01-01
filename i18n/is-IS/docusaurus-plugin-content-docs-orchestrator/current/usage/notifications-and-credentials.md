@@ -70,6 +70,6 @@ Skýrsla skilar yfirleitt skránni beint. Biðlari eða aðstoðarmaður getur �
 
 Skráin er í **tímabundinni geymslu Bifrastar**. Síðari aðgerð sem tekur við skrá úr tímabundinni geymslu sækir bætin þaðan með tilvísuninni úr svarinu, sem notandinn sem stofnaði skrána. Engin almenn niðurhalsaðgerð er í Bifröst Orchestrator; biddu um beint skýrslusvar þegar þú þarft að yfirfara litla skrá. Tilvísun er ekki skjalið sjálft. Í keðju þarf að varðveita tilvísunina í niðurstöðuslóðum skrefs svo síðara skref geti notað hana; forðastu að afrita efni skjalsins í annála.
 
-Yfirfarðu skrána áður en hún er send eða notuð í tímasettri vinnslu. Skýrsla sem er sett í tímabundna geymslu er ekki send viðtakanda.
+Yfirfarðu skrána áður en hún er send eða notuð í tímasettri vinnslu. Skýrsla er ekki send viðtakanda þótt hún sé sett í tímabundna geymslu.
 
 Sjá einstakar stillingar í [Uppsetningu Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/). Næst skaltu [setja verk undir eftirlit](./job-queue-supervision.md) eða [tímasetja keðju](./playbooks.md) og yfirfara tilkynningarnar áður en keyrsla hefst.

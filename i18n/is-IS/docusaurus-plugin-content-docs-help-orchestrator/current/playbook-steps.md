@@ -249,7 +249,7 @@ orð á borð við password, secret, credential eða apikey, því gildi hennar 
 Keðja til að prófa skrefið með, í sýnifyrirtæki:
 
 1. Fyrsta skrefið les þrjá viðskiptamenn.
-2. Annað skrefið vistar raðirnar sem tímabundna skrá.
+2. Annað skrefið vistar raðirnar í skrá í tímabundinni geymslu.
 3. Skref af gerðinni **Bíða eftir staðfestingu** tilgreinir þá skrá í **Skrár til staðfestingar** og
    rennur út eftir 24 klukkustundir.
 4. Eftir staðfestinguna les næsta skref skrána aftur og tvö skref af gerðinni **Umbreyting** breyta
