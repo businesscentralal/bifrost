@@ -87,9 +87,9 @@ InExchange er skjalaskiptanet við hlið Advania, Unimaze og Centara. Um InExcha
   upp vandamálin. Ekkert er sent.
 - **Fylgst með afhendingarstöðu** skjalanna sem þú sendir um InExchange, og sent aftur reikning sem
   mistókst.
-- **Tekið á móti reikningum** sem skjölum á innleið. Reikningur er ekki merktur afgreiddur hjá
-  InExchange fyrr en skjalið á innleið hefur verið stofnað, og innkaupaskjalið líka ef lánardrottinn er
-  stilltur á það.
+- **Tekið á móti reikningum** sem skjölum á innleið. Næsta skref er að stofna innkaupaskjalið eða
+  færslubókarlínurnar og síðan merkir þú reikninginn afgreiddan. Merkingin er aðeins geymd í Business
+  Central: InExchange fær ekkert að vita.
 - **Svarað birgjanum.** Láttu birgi vita að móttekinn reikningur hafi verið greiddur, eða hafnaðu
   reikningi eða kreditreikningi. Höfnun er endanleg: ekki er hægt að hafna sama skjali aftur.
   Aðeins er hægt að senda svarið ef birgirinn tekur við reikningssvörum á Peppol. Annars er ekkert sent og þú hefur samband við birginn á annan hátt.

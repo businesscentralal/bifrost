@@ -87,8 +87,9 @@ can:
   Nothing is sent.
 - **Follow the delivery status** of the documents you sent through InExchange, and send a failed
   invoice again.
-- **Receive invoices** as incoming documents. An invoice is marked as handled at InExchange only after
-  the incoming document, and the purchase document where the vendor is set up for one, has been created.
+- **Receive invoices** as incoming documents. Creating the purchase document or the
+  journal lines is the next step, and then you mark the invoice as handled. The mark is kept in Business
+  Central only: InExchange is not told.
 - **Answer the supplier.** Tell a supplier that a received invoice has been paid, or reject an invoice
   or a credit note. A rejection is final: a second rejection of the same document is refused.
   The answer can be sent only if the supplier accepts invoice replies on Peppol. If not, nothing is sent and you contact the supplier another way.
