@@ -14,11 +14,18 @@ Open the log with **Playbook Execution Log** on the **Bifrost Messages** button 
 next to **Request Log** (see [Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/)), or with **Execution Log** on a
 playbook, which filters it to that playbook.
 
-The **Status** column is colored: completed runs green, failed runs red and running runs yellow.
+The **Status** column is colored: completed runs green, failed runs red, and runs with the status
+_Running_ or _Waiting_ yellow.
 
 A run with the status _Waiting_ is between attempts of a step that is
 [tried again until done](/help/orchestrator/playbook-steps/#try-again-until-done). Select it and choose
 **Stop Waiting Run** to stop it.
+
+**Close Abandoned Runs** closes runs that have the status _Running_ and started more than 24 hours ago. It
+asks first, and then marks them as _Failed_, with an error text and a completion time. If a
+session is still working on a run that was confirmed or that is trying a step again, the run is left alone. Nothing is
+deleted, and the step log stays. To close only the runs of one playbook, filter the list on **Playbook
+Code** first.
 
 A run with the status _Waiting for Confirmation_ has stopped at a
 [Wait for Confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) step and goes on only
@@ -42,11 +49,14 @@ other users started. Runs that you may only reject are not counted.
 Choose the number to open this list with exactly those runs. The part is hidden for a user who may not
 read playbook runs.
 
+The part also shows **Runs (24 h)** and **Failed Runs (24 h)**, the runs that started in the last 24
+hours, and **Running Now** and **Waiting**, the runs that are running or wait for their next attempt.
+Choose a number to open the list with those runs.
+
 ## Confirmation
 
 Two FactBoxes next to the list, **Confirmation** and **Prepared Files**, show what the selected run waits
-for. They are shown only when that run has the status _Waiting for Confirmation_. When a filter or a search
-empties the list, they show no details, but their captions can remain.
+for. They are shown only when that run has the status _Waiting for Confirmation_.
 
 **Confirmation** has these fields:
 
@@ -74,4 +84,4 @@ The values the playbook has collected are not on this page. Open the run to see 
 | **Steps Executed** | The number of steps that ran. |
 | **Steps Failed** | The number of steps that failed. |
 | **Items Processed** | The number of items handled by steps that repeat over an array. |
-| **Error Text** | The error message when the run failed. |
+| **Error Text** | Why the run failed, was rejected or was cancelled. |

@@ -16,11 +16,17 @@ hjá **Annál beiðna** (sjá [Uppsetning Bifröst stjórnanda](/help/orchestrat
 sem síar hana á þá keðju.
 
 Dálkurinn **Staða** er litaður: keyrslur sem lauk eru grænar, keyrslur sem mistókust rauðar og keyrslur
-í gangi gular.
+með stöðuna _Í keyrslu_ eða _Bíður_ gular.
 
 Keyrsla með stöðuna _Bíður_ er á milli tilrauna skrefs sem er
 [reynt aftur þar til því er lokið](/help/orchestrator/playbook-steps/#try-again-until-done). Veldu hana og
 síðan **Stöðva keyrslu sem bíður** til að stöðva hana.
+
+**Loka yfirgefnum keyrslum** lokar keyrslum sem eru með stöðuna _Í keyrslu_ og hófust fyrir meira en 24
+klukkustundum. Aðgerðin spyr fyrst og merkir þær síðan sem _Mistókst_, með villutexta og lokatíma. Ef seta
+vinnur enn að keyrslu sem var staðfest eða er að reyna skref aftur er keyrslan látin ósnert. Engu er eytt og
+skrefaskráin helst. Til að loka aðeins keyrslum einnar keðju skaltu fyrst afmarka listann á **Kóði
+keðju**.
 
 Keyrsla með stöðuna _Bíður staðfestingar_ hefur stöðvast á skrefi af gerðinni
 [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) og heldur fyrst
@@ -44,11 +50,14 @@ notendur ræstu. Keyrslur sem þú mátt aðeins hafna eru ekki taldar með.
 Veldu töluna til að opna þennan lista með nákvæmlega þeim keyrslum. Hlutinn er falinn fyrir notanda sem má
 ekki lesa keðjukeyrslur.
 
+Hlutinn sýnir einnig **Keyrslur (24 klst.)** og **Misheppnaðar keyrslur (24 klst.)**, keyrslur sem hófust
+á síðasta sólarhring, og **Í keyrslu núna** og **Bíða næstu tilraunar**, keyrslur sem eru í keyrslu eða
+bíða næstu tilraunar. Veldu tölu til að opna listann með þeim keyrslum.
+
 ## Staðfesting {#confirmation}
 
 Tveir upplýsingareitir við hlið listans, **Staðfesting** og **Tilbúnar skrár**, sýna eftir hverju valin
-keyrsla bíður. Þeir birtast aðeins þegar sú keyrsla hefur stöðuna _Bíður staðfestingar_. Þegar afmörkun eða
-leit tæmir listann sýna þeir engar upplýsingar, en heiti þeirra geta staðið eftir.
+keyrsla bíður. Þeir birtast aðeins þegar sú keyrsla hefur stöðuna _Bíður staðfestingar_.
 
 **Staðfesting** hefur þessa reiti:
 
@@ -76,4 +85,4 @@ Gildin sem keðjan hefur safnað eru ekki á þessari síðu. Opnaðu keyrsluna 
 | **Skref keyrð** | Fjöldi skrefa sem keyrðu. |
 | **Skref mistókst** | Fjöldi skrefa sem mistókust. |
 | **Hlutir unnir** | Fjöldi hluta sem skref unnu þegar þau endurtóku sig yfir fylki. |
-| **Villuboð** | Villuboðin þegar keyrslan mistókst. |
+| **Villuboð** | Hvers vegna keyrslan mistókst, henni var hafnað eða hætt var við hana. |
