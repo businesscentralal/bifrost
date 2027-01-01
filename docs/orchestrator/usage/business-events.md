@@ -31,11 +31,11 @@ The message is sent only after the change is saved. If the change is rolled back
 ## What you can use today {#what-you-can-use-today}
 
 You can manage subscriptions now, and send events to any receiver that takes them. One part cannot be
-used yet: receiving events in Business Central.
+used yet: receiving business events from another Business Central.
 
 :::note[Not ready yet]
 
-The public address for receiving events in Business Central is not ready yet. The section
+The public address for receiving business events from another Business Central is not ready yet. The section
 [From one Business Central to another](#from-one-business-central-to-another) shows how it will work.
 
 :::
@@ -73,7 +73,7 @@ The list depends on the apps that are installed. The names of the events are in 
 
 :::tip[Example prompt]
 
-“Show the business event subscriptions in this company, with the event, the address and the status.”
+“Show the business event subscriptions in this company, with the event and the address.”
 
 :::
 
@@ -131,8 +131,8 @@ A subscription does not expire. Delete it when nobody uses it any more.
 ## From one Business Central to another {#from-one-business-central-to-another}
 
 The other system can also be Business Central. The event then arrives as **Webhook Received**, and an event
-line starts a playbook. **This cannot be used yet:** the public address for receiving events in
-Business Central is not ready yet.
+line starts a playbook. **This cannot be used yet:** the public address for receiving business events
+from another Business Central is not ready yet.
 
 ```mermaid
 flowchart TD
@@ -172,7 +172,7 @@ This applies to every receiver:
 - **Business Central tries again** when the receiver does not answer, or answers with an error. It sends the
   same event again about every half a minute, for about 5 minutes after the event happened.
 - **An event can be lost.** If the receiver does not answer with success in that time, the event does not come
-  again. The subscription still looks active, and nothing in it shows that an event was lost. Do not let an
+  again. The subscription is still in the list, and nothing in it shows that an event was lost. Do not let an
   event be the only way to find work: let a scheduled playbook look for what was missed.
 - **The ID belongs to the sending company.** The same customer has another ID in another company. A playbook
   in the receiving company must first find the number of the customer in the sending company.

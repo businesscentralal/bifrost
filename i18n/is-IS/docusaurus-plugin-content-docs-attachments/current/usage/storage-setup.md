@@ -19,9 +19,9 @@ Skráareikningur geymir stillingar fyrir veitandann. Geymslutenging í Bifröst 
 
 ![Uppsetning viðhengja með geymsluaðgerðum og tómum lista yfir tengingar](/img/guides/is-is/attachments-storage-setup-settings.png)
 
-Sérstök uppsetningarleiðsögn viðhengja er valfrjáls og hefur tvö skref: inngang og **Geymslutengingu**. Lestu innganginn og veldu **Áfram** til að sjá lista yfir geymslutengingar sem ekki er hægt að breyta þar. Þaðan opnar **Uppsetningarleiðsögn geymslu** síðuna þar sem þú skráir skráareikning og **Uppsetning Bifröst geymslu** síðuna þar sem þú stofnar eða breytir tengingu.
+Sérstök uppsetningarleiðsögn viðhengja er valfrjáls og hefur tvö skref: inngang og skrefið **Geymslutenging**. Lestu innganginn og veldu **Áfram** til að sjá lista yfir geymslutengingar sem ekki er hægt að breyta þar. Þaðan opnar **Uppsetningarleiðsögn geymslu** síðuna þar sem þú skráir skráareikning og **Uppsetning Bifröst geymslu** síðuna þar sem þú stofnar eða breytir tengingu.
 
-Veldu **Ljúka** til að merkja uppsetningunni lokið, jafnvel þótt engin tenging sé til. Ef uppsetningu er þegar lokið opnast leiðsögnin á **Geymslutengingu**; veldu **Til baka** til að lesa innganginn. Leiðsögnin sjálf stofnar hvorki skráareikning né geymslutengingu og þú þarft hana ekki til að nota geymslutengingu.
+Veldu **Ljúka** til að merkja að uppsetningunni sé lokið, jafnvel þótt engin tenging sé til. Ef uppsetningu er þegar lokið opnast leiðsögnin á skrefinu **Geymslutenging**; veldu **Til baka** til að lesa innganginn. Leiðsögnin sjálf stofnar hvorki skráareikning né geymslutengingu og þú þarft hana ekki til að nota geymslutengingu.
 
 Geymslutengillinn er sérstakt forrit. Ef hann nær ekki sambandi við geymsluna gæti kerfisstjóri þurft að kveikja á **Leyfa HttpClient-beiðnir** fyrir tengilforritið í **Viðbótastjórnun**.
 

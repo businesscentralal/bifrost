@@ -63,7 +63,7 @@ leiðinni eru skilin hvorki stöðvuð né tafin; sjá
 Á þessu er ein undantekning. Ef forrit sem tekur við atburðinum gefur villu sem það meðhöndlar ekki sjálft fer
 niðurstaðan eftir því hvað breytti stöðunni:
 
-- **Beiðni sem ekki er hægt að afturkalla**: Skatturinn hefur tekið við skilunum, sendingunni var eytt úr
+- **Beiðni sem ekki er hægt að afturkalla**: Skatturinn hefur tekið við skilunum, sendingu þeirra var eytt úr
   prófunarumhverfi Skattsins, eða iðgjaldaskilagrein var send innheimtuaðila eða beðið var um bakfærslu hennar,
   líka þegar ekkert nothæft svar barst (staðan er þá **Óþekkt**). Nýja staðan er vistuð og villan fylgir svarinu
   sem þú færð. Ekki senda skilin aftur vegna þessarar villu. Atburðurinn kemur ekki aftur. Kannaðu því hvort
@@ -79,7 +79,7 @@ Iðgjaldaskilagrein gefur einn atburð, eftir að innheimtuaðilinn hefur svara�
 nýja staðan **Óþekkt**. Ef lotan stöðvast á meðan verið er að senda skilagreinina verður staðan líka áfram
 **Óþekkt**, en þá kemur enginn atburður. Treystu því ekki á keðju eina til að finna þessar skilagreinar.
 
-Þegar þú skráir síðar svar innheimtuaðilans um bakfærslu verður atburður með nýju stöðunni. Það gefur engan
+Þegar þú [skráir síðar svar innheimtuaðilans um bakfærslu](/iceland/usage/skilagrein/#record-the-answer-after-an-unknown-reversal) verður atburður með nýju stöðunni. Það gefur engan
 atburð að opna óþekkta sendingu aftur sem nýtt uppkast. Hvað á að gera við slíka skilagrein er í
 [Þegar niðurstaðan er óþekkt](/iceland/usage/skilagrein/#when-the-outcome-is-unknown).
 

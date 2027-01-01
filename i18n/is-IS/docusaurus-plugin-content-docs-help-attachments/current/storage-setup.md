@@ -27,9 +27,9 @@ skaltu virkja hana áður en viðhengin eru endurheimt.
 
 ## Uppsetningarleiðsögn viðhengja {#attachments-setup-wizard}
 
-Valfrjáls uppsetningarleiðsögn viðhengja opnar einnig þessa hjálp. Hún hefur tvö skref: inngang og **Geymslutengingu**. Veldu **Áfram** eftir innganginn til að sjá lista yfir geymslutengingar sem ekki er hægt að breyta þar. **Uppsetningarleiðsögn geymslu** opnar síðuna þar sem þú skráir skráareikning; **Uppsetning Bifröst geymslu** opnar síðuna þar sem þú stofnar eða breytir tengingu. **Ljúka** merkir uppsetningunni lokið, jafnvel án tengingar.
+Valfrjáls uppsetningarleiðsögn viðhengja opnar einnig þessa hjálp. Hún hefur tvö skref: inngang og skrefið **Geymslutenging**. Veldu **Áfram** eftir innganginn til að sjá lista yfir geymslutengingar sem ekki er hægt að breyta þar. **Uppsetningarleiðsögn geymslu** opnar síðuna þar sem þú skráir skráareikning; **Uppsetning Bifröst geymslu** opnar síðuna þar sem þú stofnar eða breytir tengingu. **Ljúka** merkir að uppsetningunni sé lokið, jafnvel án tengingar.
 
-Ef uppsetningu er þegar lokið opnast leiðsögnin á **Geymslutengingu**; veldu **Til baka** til að lesa innganginn.
+Ef uppsetningu er þegar lokið opnast leiðsögnin á skrefinu **Geymslutenging**; veldu **Til baka** til að lesa innganginn.
 
 Geymslutengillinn er sérstakt forrit. Ef hann nær ekki sambandi við geymsluna gæti kerfisstjóri þurft að kveikja á **Leyfa HttpClient-beiðnir** fyrir tengilforritið í **Viðbótastjórnun**.
 
