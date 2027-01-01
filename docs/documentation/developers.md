@@ -116,7 +116,7 @@ raises no event, because the answer is ready when the call returns.
 You subscribe the same way as to any Business Central business event: with the business events
 API, which posts to a URL you give, or with a Power Automate flow. See Microsoft's
 [Business events on Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/business-events-overview).
-The subscribing identity needs the **Ext. Events – Subscr** permission set and read permission on Bifröst's
+The subscribing identity needs the `Ext. Events - Subscr` permission set and read permission on Bifröst's
 messages, for example through `BIFROST Read ori`. You can also manage the subscriptions with an assistant; see
 [Business events](/orchestrator/usage/business-events/).
 

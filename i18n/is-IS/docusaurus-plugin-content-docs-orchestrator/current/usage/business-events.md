@@ -32,7 +32,7 @@ Skeytið er ekki sent fyrr en breytingin hefur verið vistuð. Ef hætt er við 
 ## Það sem þú getur notað í dag {#what-you-can-use-today}
 
 Þú getur séð um áskriftir núna og sent atburði til hvaða viðtakanda sem tekur við þeim. Einn hluta er ekki
-hægt að nota enn: að taka við atburðum í Business Central.
+hægt að nota enn: að taka við viðskiptaatburðum úr öðru Business Central.
 
 :::note[Ekki tilbúið enn]
 
@@ -73,7 +73,7 @@ Listinn fer eftir því hvaða forrit eru uppsett.
 
 :::tip[Dæmi um fyrirmæli]
 
-„Sýndu áskriftir að viðskiptaatburðum í þessu fyrirtæki, með atburði, slóð og stöðu.“
+„Sýndu áskriftir að viðskiptaatburðum í þessu fyrirtæki, með atburði og slóð.“
 
 :::
 
@@ -176,7 +176,7 @@ hennar og hvernig keðjan keyrir.
 - **Business Central reynir aftur** þegar viðtakandinn svarar ekki eða svarar með villu. Sami atburður er
   sendur aftur á um það bil hálfrar mínútu fresti, í um 5 mínútur eftir að hann varð.
 - **Atburður getur tapast.** Ef viðtakandinn staðfestir ekki móttöku á þeim tíma kemur atburðurinn ekki aftur.
-  Áskriftin lítur samt út fyrir að vera virk og ekkert í henni sýnir að atburður hafi tapast. Láttu atburð ekki
+  Áskriftin er áfram í listanum og ekkert í henni sýnir að atburður hafi tapast. Láttu atburð ekki
   vera einu leiðina til að finna verkefni: láttu keðju á tímaáætlun leita að því sem fór fram hjá.
 - **Auðkennið tilheyrir fyrirtækinu sem sendir.** Sami viðskiptamaður er með annað auðkenni í öðru fyrirtæki.
   Keðja í fyrirtækinu sem tekur við þarf fyrst að finna númer viðskiptamannsins í fyrirtækinu sem sendir.

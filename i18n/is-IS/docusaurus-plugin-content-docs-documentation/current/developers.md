@@ -115,7 +115,7 @@ tilbúið þegar kallinu lýkur.
 Þú gerist áskrifandi eins og að hverjum öðrum viðskiptaatburði í Business Central: með vefþjónustu viðskiptaatburða, sem
 sendir á slóð sem þú gefur upp, eða með Power Automate flæði. Sjá
 [Business events on Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/business-events-overview)
-(á ensku) hjá Microsoft. Auðkennið sem gerist áskrifandi þarf heimildasamstæðuna **Ext. Events – Subscr** og
+(á ensku) hjá Microsoft. Auðkennið sem gerist áskrifandi þarf heimildasamstæðuna `Ext. Events - Subscr` og
 lesheimild á skilaboðum Bifröst, til dæmis með `BIFROST Read ori`. Þú getur líka séð um áskriftirnar með
 aðstoðarmanni; sjá [Viðskiptaatburðir](/orchestrator/usage/business-events/).
 

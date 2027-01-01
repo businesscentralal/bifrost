@@ -78,7 +78,7 @@ A contribution return gives one event, after the collector has answered. If no u
 status is **Unknown**. If the session stops while the return is being sent, the status also stays
 **Unknown**, but then there is no event. Do not rely on a playbook alone to find these returns.
 
-When you later record the collector's answer about a reversal, an event is reported with the new status.
+When you later [record the collector's answer about a reversal](/iceland/usage/skilagrein/#record-the-answer-after-an-unknown-reversal), an event is reported with the new status.
 Opening an unknown submission again as a new draft gives none. What to do with such a return is in
 [When the outcome is unknown](/iceland/usage/skilagrein/#when-the-outcome-is-unknown).
 
