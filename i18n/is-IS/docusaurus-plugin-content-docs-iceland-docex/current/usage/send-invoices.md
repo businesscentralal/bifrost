@@ -109,7 +109,7 @@ ekki verið afhentir.“
 | **Sent til skjalaskiptaþjónustu** | Netið tók við skjalinu. |
 | **Tenging við viðtakanda bíður** | Netið er með skjalið og er enn að afhenda það. Á við um Advania og Unimaze. |
 | **Afhent viðtakanda** | Skjalið er komið til viðtakanda. |
-| **Afhending mistókst** | Netið gat ekki afhent skjalið. Hjá InExchange getur það líka þýtt að viðskiptamaðurinn hafi hafnað reikningnum. |
+| **Afhending mistókst** | Netið gat ekki afhent skjalið. Hjá InExchange og Centara getur það líka þýtt að viðskiptamaðurinn hafi hafnað reikningnum eða kreditreikningnum. |
 
 Þegar þú nefnir ekkert skjal eru aðeins skjöl athuguð sem eru enn með stöðuna **Sent til
 skjalaskiptaþjónustu** eða **Tenging við viðtakanda bíður**. Tímasett keyrsla getur gert sömu athugun

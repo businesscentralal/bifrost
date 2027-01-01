@@ -111,17 +111,20 @@ schedule for each network and company, so that two runs do not take the same doc
 time.
 
 Through InExchange the last step differs: the document is marked as handled in Business Central only,
-and InExchange is not told. Give the first run the date to read from. Without it the list holds
-everything InExchange keeps from this year and the last, also invoices that are already booked.
+and InExchange is not told. Give every run the date to read from, for example the day you start using
+InExchange. The date is not remembered between runs. Without it the list shows everything InExchange
+keeps from this year and the last, also invoices that are already booked, until each is marked as
+handled.
 
 Before the first run, look at what waits at the network. The first run brings in every document that
 waits there, also old ones that were entered by hand earlier. Let the playbook take only a few
 documents in the first run, and compare two or three purchase documents with their e-invoices: the
 vendor, the total including VAT and the attached files.
 
-A document leaves the list only when the network is told that it was received. That holds for the
-other kinds of documents too: orders, order responses, despatch advices and your customers' answers.
-Tell the network that you received them as well when they have been handled; see
+A document leaves the list only when the network is told that it was received or, with InExchange,
+when it is marked as handled in Business Central. That holds for the other kinds of documents too:
+orders, order responses, despatch advices and your customers' answers. Do the same for them when they
+have been handled; see
 [Other kinds of documents](#other-kinds-of-documents).
 
 A document that is already in Business Central without a purchase document is left alone, so that it
@@ -134,7 +137,7 @@ other than the user the playbook runs as needs the permission set `BIFROST Playb
 After the answer the run continues with the permissions of the person who answered.
 
 **What it changes.** Incoming documents, unposted purchase invoices and credit memos or unposted journal
-lines, and the status of the document at the network. Nothing is posted.
+lines, and, except with InExchange, the status of the document at the network. Nothing is posted.
 
 **What is left for a person.** To review and post the purchase documents, and to correct the documents
 that ended with an error. Such a document stays as an incoming document until a person has corrected
@@ -227,7 +230,7 @@ network that they arrived.
 4. **Through InExchange:** one step sends the answer for the received document, paid or rejected. After
    a rejection, no further answer to the same document is accepted.
 
-**What it changes.** Nothing in Business Central. The supplier gets the answer through the network.
+**What it changes.** No document in Business Central. The supplier gets the answer through the network.
 "Paid" posts no payment, and "rejected" does not delete the purchase document.
 
 **What is left for a person.** To decide on a rejection and write the reason, and to handle the purchase
@@ -250,8 +253,8 @@ document in Business Central after it.
 
 ## 3. Other kinds of documents {#other-kinds-of-documents}
 
-**The customer's answer to an invoice you sent.** Through Centara the step that reads the delivery
-status of sent documents also reads the latest answer to each of them. What starts it is the schedule
+**The customer's answer to an invoice you sent.** Through Centara and InExchange the step that reads the
+delivery status of sent documents also reads the customers' answers to them. What starts it is the schedule
 that follows the status of sent documents; see
 [Send e-invoices with a playbook](./send-with-playbook.md#the-steps).
 
@@ -263,6 +266,9 @@ that follows the status of sent documents; see
 - "Paid" posts no payment.
 - The answer is also in the Centara inbox, as a document of its own, and stays there until Centara is
   told that it was received. Let the playbook read the delivery status first and tell Centara after it.
+- Through InExchange, register **Invoice replies** in the receiving profile first. The answer is also on
+  the list of waiting documents. Let the playbook read the delivery status first and mark the answer as
+  handled after it. An answer that is marked first is not stored on the posted document.
 
 **Orders, order responses and despatch advices.** The apps have no step that turns one of these, taken
 from a network, into a sales order, a change to a purchase order or a receipt. A step can fetch them;

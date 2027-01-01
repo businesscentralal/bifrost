@@ -150,13 +150,20 @@ Ef rafræni reikningurinn kom um **InExchange** skaltu biðja aðstoðarmanninn 
 innkaupaskjalið eða færslubókarlínurnar hafa verið stofnaðar. Það er sérstakt skref og reikningurinn er
 áfram á listanum yfir skjöl sem bíða þar til það er gert. Merkingin er aðeins geymd í fyrirtækinu þínu í
 Business Central: InExchange fær ekkert að vita og staðan þar breytist ekki. Reikningur sem var
-afgreiddur á vef InExchange er því áfram á listanum þar til þú merkir hann hér. Í fyrsta sinn skaltu segja
-aðstoðarmanninum frá hvaða degi á að lesa. Annars sýnir listinn líka eldri reikninga sem þú hefur þegar
-bókað.
+afgreiddur á vef InExchange er því áfram á listanum þar til þú merkir hann hér.
 
 :::tip[Dæmi um fyrirmæli]
 
 „Merktu reikning 2026-118 frá InExchange afgreiddan.“
+
+:::
+
+Í hvert sinn sem þú biður um reikningana sem bíða hjá InExchange skaltu segja aðstoðarmanninum frá hvaða
+degi á að lesa. Annars sýnir listinn líka eldri reikninga sem þú hefur þegar bókað en ekki merkt afgreidda.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Hvaða reikningar bíða okkar hjá InExchange, mótteknir frá 1. janúar 2027?“
 
 :::
 

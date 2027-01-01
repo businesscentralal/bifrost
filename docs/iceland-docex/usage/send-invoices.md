@@ -104,7 +104,7 @@ delivered.”
 | **Sent to Document Exchange Service** | The network accepted the document. |
 | **Pending Connection to Recipient** | The network has the document and is still delivering it. Used by Advania and Unimaze. |
 | **Delivered to Recipient** | The recipient's side has the document. |
-| **Delivery Failed** | The network could not deliver the document. With InExchange it can also mean that the customer rejected the invoice. |
+| **Delivery Failed** | The network could not deliver the document. With InExchange and Centara it can also mean that the customer rejected the invoice or credit memo. |
 
 When you name no document, only documents that are still **Sent to Document Exchange Service** or
 **Pending Connection to Recipient** are checked. A scheduled routine can do the same check for you.

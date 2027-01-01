@@ -107,17 +107,20 @@ Skrefin eru þau sömu fyrir Advania, Unimaze og Centara. Notaðu eina keðju fy
 tímaáætlun fyrir hvert net og fyrirtæki, svo að tvær keyrslur taki ekki sama skjalið á sama tíma.
 
 Í gegnum InExchange er síðasta skrefið öðruvísi: skjalið er aðeins merkt afgreitt í Business Central og
-InExchange fær ekkert að vita. Gefðu fyrstu keyrslunni dagsetninguna sem á að lesa frá. Án hennar geymir
-listinn allt sem InExchange á frá þessu ári og því síðasta, líka reikninga sem þegar eru bókaðir.
+InExchange fær ekkert að vita. Gefðu hverri keyrslu dagsetninguna sem á að lesa frá, til dæmis daginn sem
+þú byrjar að nota InExchange. Dagsetningin er ekki geymd á milli keyrslna. Án hennar sýnir listinn allt
+sem InExchange á frá þessu ári og því síðasta, líka reikninga sem þegar eru bókaðir, þar til hver þeirra
+er merktur afgreiddur.
 
 Skoðaðu hvað bíður hjá netinu fyrir fyrstu keyrsluna. Fyrsta keyrslan sækir öll skjöl sem bíða þar,
 líka gömul skjöl sem voru skráð handvirkt áður. Láttu keðjuna taka aðeins fáein skjöl í fyrstu
 keyrslunni og berðu tvö eða þrjú innkaupaskjöl saman við rafrænu reikningana: lánardrottininn,
 heildarupphæðina með VSK og viðhengdu skrárnar.
 
-Skjal fer aðeins af listanum þegar netið fær að vita að það hafi verið móttekið. Það á líka við um
-aðrar gerðir skjala: pantanir, pöntunarsvör, afhendingarseðla og svör viðskiptamanna. Láttu netið líka
-vita að þú hafir tekið við þeim þegar þau hafa verið afgreidd; sjá
+Skjal fer aðeins af listanum þegar netið fær að vita að það hafi verið móttekið eða, hjá InExchange,
+þegar það er merkt afgreitt í Business Central. Það á líka við um aðrar gerðir skjala: pantanir,
+pöntunarsvör, afhendingarseðla og svör viðskiptamanna. Gerðu það sama við þau þegar þau hafa verið
+afgreidd; sjá
 [Aðrar gerðir skjala](#other-kinds-of-documents).
 
 Skjal sem er þegar í Business Central án innkaupaskjals er látið í friði, svo það sé ekki afgreitt
@@ -130,7 +133,7 @@ notandinn sem keðjan keyrir sem þarf heimildasamstæðuna `BIFROST PlaybCnf or
 svarið heldur keyrslan áfram með heimildum þess sem svaraði.
 
 **Það sem dæmið breytir.** Skjöl á innleið, óbókaðir innkaupareikningar og kreditreikningar eða
-óbókaðar færslubókarlínur, og staða skjalsins hjá netinu. Ekkert er bókað.
+óbókaðar færslubókarlínur, og, nema hjá InExchange, staða skjalsins hjá netinu. Ekkert er bókað.
 
 **Það sem er eftir handa manneskju.** Að yfirfara og bóka innkaupaskjölin og lagfæra skjölin sem
 enduðu með villu. Slíkt skjal er áfram skjal á innleið þar til manneskja hefur lagfært það. Eftir
@@ -223,7 +226,7 @@ borist.
 4. **Í gegnum InExchange:** eitt skref sendir svarið við móttekna skjalinu, greitt eða hafnað. Eftir
    höfnun er ekki tekið við öðru svari við sama skjali.
 
-**Það sem dæmið breytir.** Engu í Business Central. Birgirinn fær svarið í gegnum netið. „Greitt“ bókar
+**Það sem dæmið breytir.** Engu skjali í Business Central. Birgirinn fær svarið í gegnum netið. „Greitt“ bókar
 enga greiðslu og „hafnað“ eyðir ekki innkaupaskjalinu.
 
 **Það sem er eftir handa manneskju.** Að ákveða höfnun og skrifa ástæðuna, og að afgreiða
@@ -245,8 +248,8 @@ innkaupaskjalið í Business Central á eftir.
 
 ## 3. Aðrar gerðir skjala {#other-kinds-of-documents}
 
-**Svar viðskiptamanns við reikningi sem þú sendir.** Í gegnum Centara les skrefið sem les
-afhendingarstöðu sendra skjala líka nýjasta svarið við hverju þeirra. Það sem ræsir þetta er
+**Svar viðskiptamanns við reikningi sem þú sendir.** Í gegnum Centara og InExchange les skrefið sem les
+afhendingarstöðu sendra skjala líka svör viðskiptamanna við þeim. Það sem ræsir þetta er
 tímaáætlunin sem fylgist með stöðu sendra skjala; sjá
 [Senda rafræna reikninga með keðju](./send-with-playbook.md#the-steps).
 
@@ -258,6 +261,9 @@ tímaáætlunin sem fylgist með stöðu sendra skjala; sjá
 - Svarið er líka í innhólfinu hjá Centara, sem sérstakt skjal, og er þar áfram þar til Centara fær að
   vita að það hafi verið móttekið. Láttu keðjuna lesa afhendingarstöðuna fyrst og láta Centara vita
   eftir það.
+- Í gegnum InExchange þarf fyrst að skrá **Reikningssvör** í móttökusniðinu. Svarið er líka á listanum
+  yfir skjöl sem bíða. Láttu keðjuna lesa afhendingarstöðuna fyrst og merkja svarið afgreitt eftir það.
+  Svar sem er merkt á undan er ekki geymt á bókaða skjalinu.
 
 **Pantanir, pöntunarsvör og afhendingarseðlar.** Forritin eru ekki með skref sem gerir sölupöntun,
 breytingu á innkaupapöntun eða móttöku úr slíku skjali sem er sótt frá neti. Skref getur sótt þau;

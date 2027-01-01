@@ -91,7 +91,7 @@ flowchart TD
 Use the first way where it is available: it has fewer steps and the network step applies its own checks.
 Use the second way when you need the file itself, for example to keep it with the posted document.
 
-All three networks support the first way for invoices and credit memos.
+All four networks support the first way for invoices and credit memos.
 
 ## What differs between the networks
 

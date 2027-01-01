@@ -91,7 +91,7 @@ flowchart TD
 Notaðu fyrri leiðina þar sem hún er í boði: hún hefur færri skref og netskrefið beitir eigin athugunum.
 Notaðu seinni leiðina þegar þú þarft skrána sjálfa, til dæmis til að geyma hana með bókaða skjalinu.
 
-Öll þrjú netin styðja fyrri leiðina fyrir reikninga og kreditreikninga.
+Öll fjögur netin styðja fyrri leiðina fyrir reikninga og kreditreikninga.
 
 ## Það sem er ólíkt milli neta
 
