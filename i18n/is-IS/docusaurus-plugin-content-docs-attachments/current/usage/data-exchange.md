@@ -202,7 +202,7 @@ Gott að vita:
 
 Fyrir almennan gagnaútflutning skaltu velja útflutningsskilgreiningu, færslurnar sem á að flytja út og nýja áfangaskrá. Keyrðu samþykkta aðgerð og skoðaðu síðan úttakið í völdum geymslureikningi.
 
-Aðstoðarmaður sem þarf skrána aðeins í næsta skref getur beðið Bifröst um að flytja færslurnar út í bráðabirgðageymslu í stað áfangastaðar. Skráin fer þá í bráðabirgðageymslu notandans sem kallar, í sama fyrirtæki, líka þegar hún er stærri en 1 MB, og svarið skilar auðkenni skráarinnar í bráðabirgðageymslu. Slíkan útflutning er ekki hægt að sameina geymsluáfangastað eða skrá sem er felld beint inn í svarið.
+Aðstoðarmaður sem þarf skrána aðeins í næsta skref getur beðið Bifröst um að flytja færslurnar út í tímabundna geymslu í stað áfangastaðar. Skráin fer þá í tímabundna geymslu notandans sem kallar, í sama fyrirtæki, líka þegar hún er stærri en 1 MB, og svarið skilar auðkenni skráarinnar í tímabundinni geymslu. Slíkan útflutning er ekki hægt að sameina geymsluáfangastað eða skrá sem er felld beint inn í svarið.
 
 Fyrir útflutning greiðslna:
 

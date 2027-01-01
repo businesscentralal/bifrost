@@ -31,11 +31,11 @@ Hér lærir þú að undirbúa losun til bókunar, yfirfara væntanlegar færslu
 
 Ef sömu línum er bætt við aftur verða til fleiri línur. Ef svar berst ekki skaltu skoða keyrsluna áður en þú biður um að bæta línunum við aftur.
 
-### Bæta við mörgum línum úr vistaðri skrá {#add-many-lines-from-a-staged-file}
+### Bæta við mörgum línum úr skrá í tímabundinni geymslu {#add-many-lines-from-a-staged-file}
 
-Þegar línurnar eru margar getur samþættingin sent vistaða JSON-skrá í stað línanna sjálfra. Hver færsla tilgreinir reitina sem hún setur á línuna, þar á meðal reiti eins og tegund skjals og viðbótarreiti. Bókunardagur og reikningur eru nauðsynlegir. Eins og í stökum línum inniheldur færsla annaðhvort gildi fyrir losun, vatn eða úrgang eða inntak fyrir formúlu, aldrei hvort tveggja. Víddir í færslu koma í stað sjálfgefinna vídda reikningsins.
+Þegar línurnar eru margar getur samþættingin sett þær í JSON-skrá í tímabundinni geymslu og sent auðkenni hennar í stað línanna sjálfra. Hver færsla tilgreinir reitina sem hún setur á línuna, þar á meðal reiti eins og tegund skjals og viðbótarreiti. Bókunardagur og reikningur eru nauðsynlegir. Eins og í stökum línum inniheldur færsla annaðhvort gildi fyrir losun, vatn eða úrgang eða inntak fyrir formúlu, aldrei hvort tveggja. Víddir í færslu koma í stað sjálfgefinna vídda reikningsins.
 
-Allar færslur eru athugaðar áður en nokkru er bætt við. Ef einni færslu er hafnað er engu bætt við, svarið nefnir færsluna og reitinn og skráin er geymd. Eftir kall sem tekst er skránni eytt, svo hún getur ekki bætt sömu línunum við tvisvar. Einnig má skila línunum sem bætt var við sem vistaðri skrá.
+Allar færslur eru athugaðar áður en nokkru er bætt við. Ef einni færslu er hafnað er engu bætt við, svarið nefnir færsluna og reitinn og skráin er geymd. Eftir kall sem tekst er skránni eytt, svo hún getur ekki bætt sömu línunum við tvisvar. Einnig má skila línunum sem bætt var við sem skrá í tímabundinni geymslu.
 
 ## Athugaðu og leiðréttu {#check-and-correct}
 

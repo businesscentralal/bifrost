@@ -290,9 +290,8 @@ fletta þeim upp.
 
 XSLT-skjal sem ræsir sjálft sig endalaust myndi stöðva Business Central-þjónustuna fyrir alla. Forritið hafnar því
 XSLT-skjali nema það sjái að keyrslan endi, og það hafnar líka hlutum af XSLT og of stórum skjölum. XSLT-skjal
-sem er samþykkt getur samt notað mikinn tíma og mikið minni, og enginn getur sannað að öllum skjölum sem stöðva
-þjónustuna sé hafnað. Notaðu aðeins XSLT-skjöl frá fólki sem þú treystir og prófaðu þau fyrst í
-sandkassa.
+getur notað mikinn tíma og mikið minni. Notaðu aðeins XSLT-skjöl frá fólki sem þú
+treystir og prófaðu þau fyrst í sandkassa.
 
 :::
 

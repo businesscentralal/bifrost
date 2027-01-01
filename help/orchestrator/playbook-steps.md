@@ -117,7 +117,7 @@ continues the run: it waits for an answer until the time in **Expires after (hou
 playbook is deleted, the run is closed with the status _Cancelled_ and the kept files are deleted.
 **Run Now** tells you that the playbook waits for an answer in the execution log.
 
-The files named in **Confirmation Files** are moved out of Bifröst's staged files and kept with the run,
+The files named in **Confirmation Files** are moved out of Bifröst's temporary storage and kept with the run,
 all of them or none. If a path holds no file reference, or a file is missing or belongs to another
 user, the run fails at this step and no file is moved. Correct the path and start a new run.
 
@@ -175,9 +175,9 @@ After **Confirm**:
 
 - The run goes on with the step in **Next Step No. (Success)**, with the values it had collected. The
   steps before the wait do not run again.
-- The kept files go back to Bifröst's staged files, unchanged, with new file references. The run uses
-  the new references in every later step. From then on the files are kept as long as other staged
-  files.
+- The kept files go back to Bifröst's temporary storage, unchanged, with new file references. The run
+  uses the new references in every later step. From then on the files are kept as long as other files
+  in temporary storage.
 - In Business Central the run goes on as a background job when you may create job queue entries.
   Otherwise a message tells you that it goes on in your own session.
 - Through an assistant the run goes on while the assistant waits, or as a background job when you
