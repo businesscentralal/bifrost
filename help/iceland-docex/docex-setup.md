@@ -45,8 +45,10 @@ You enter the credentials in the fields of each group. The fields are masked.
 | --- | --- |
 | Advania | The user name and password of the Advania web service user. |
 | Unimaze | The user name and password. To sign in with an API key instead, leave the user name empty and enter the key in **Password or API Key**. |
-| InExchange | The company UUID and the user API key from InExchange. Leave **Software Key** empty and the app uses its own key, which needs the secure connection. Fill it in only if Origo gives you a key. |
+| InExchange | The company UUID and the user API key from InExchange. Leave **Software Key** empty and the app uses its own key, which needs the secure connection. Fill it in only if Origo gives you a key: the key you enter is then used instead of the app's own. |
 | Centara | The client ID and client secret from Centara's customer portal. Centara needs no API key. |
+
+![The InExchange group with the environment set to Test. The company UUID and the user API key are stored and masked. Orders, invoice replies, and invoices and credit notes are ticked under Receiving profile.](/img/iceland-docex/en-us/docex-setup-inexchange.png)
 
 Credentials are kept in the Bifröst secret store. They are not copied from an earlier app or an upgrade:
 enter them again after installing.
@@ -61,10 +63,11 @@ enter them again after installing.
 | **Unimaze** | **Clear Credentials** | Removes the user name and the password or API key for the selected environment, after you confirm. |
 | | **Test Unimaze Connection** | Signs in to Unimaze and shows the company's party on the network, found by the **Registration No.** on **Company Information**, and how many messages are in the inbox and unread, or says why the connection failed and what to check. |
 | **InExchange** | **Clear Credentials** | Removes the company UUID, the user API key and the software key for the selected environment, after you confirm. |
-| | **Test InExchange Connection** | Signs in to InExchange and shows the name of the company the credentials belong to, or says why the connection failed. It also reads what the company is registered to receive and updates the **Receiving profile** fields. |
-| | **Read Receiving Profiles** | Reads what the company is registered to receive and sets the **Receiving profile** fields to match. Ticks you have not registered are removed. Nothing is changed on the network. |
+| | **Test InExchange Connection** | Signs in to InExchange and shows the name of the company the credentials belong to, or says why the connection failed, with the error code from InExchange when there is one. The result also names the environment, the address that was called and where each key came from, never the key itself. The test also reads what the company is registered to receive and updates the **Receiving profile** fields. |
+| | **Read Receiving Profiles** | Reads what the company is registered to receive and sets the **Receiving profile** fields to match. Ticks you have not registered are removed. The result shows whether each registration is active, pending or in error. Nothing is changed on the network. |
 | | **Preview Receiving Profiles** | Shows what **Register Receiving Profiles** would add. Nothing is sent. |
 | | **Register Receiving Profiles** | Registers the kinds of document you ticked that are not registered yet. Existing registrations are kept. |
+| | **Webhook** | Opens the company's [webhooks at InExchange](#inexchange-webhooks) for the selected environment, where you register and delete them. |
 | **Centara** | **Clear Credentials** | Removes the client ID and client secret for the selected environment, after you confirm. |
 | | **Test Centara Connection** | Signs in to Centara with the client ID and client secret and reads one sent document, and says whether the connection succeeded or why it failed. |
 | **General** | Refresh secure connection status | Checks the secure connection again and updates its status. |
@@ -82,14 +85,39 @@ The **Receiving profile** fields in the **InExchange** group decide which kinds 
 companies can send you through InExchange: **Orders**, **Order replies**, **Catalogues**, **Catalogue
 replies**, **Despatch advices**, **Reminders**, **Invoice replies** and **Invoices and credit notes**.
 
-1. Choose **Read Receiving Profiles**. The fields show what is registered today.
+1. Choose **Read Receiving Profiles**. The fields show what is registered today. You cannot preview or
+   register before this has been done once.
 2. Tick the kinds of document you want to receive.
 3. Choose **Preview Receiving Profiles** to see what would be added, in **Receiving Profile Result**.
 4. Choose **Register Receiving Profiles**. Only what is missing is added, and existing registrations are
    kept. Registering changes how other companies reach yours on Peppol, so check the preview first.
 
+**Receiving Profile Result** shows the status of each registration. The company can receive a kind of
+document when its registration is active. While it is pending, the company cannot receive those documents
+yet: read the receiving profiles again later. If it is in error, the result shows the reason InExchange
+gave.
+
 Removing a tick does not remove a registration. Only invoices and credit notes become incoming documents.
 Your assistant can read the other kinds, but they are not stored in Business Central.
+
+## InExchange webhooks {#inexchange-webhooks}
+
+With a webhook, InExchange calls an address you choose when a document arrives for the company. You need
+one only if a system of yours should be told at once. Receiving works without it.
+
+Choose **Webhook** in the **InExchange** action group. The list opens when InExchange has answered. It
+shows the company's webhooks for the selected environment: address, events, and whether the address has a
+query. Passwords and query values are never shown.
+
+- **Register Webhook** asks for an **Address** that starts with `https://` and a **Password** of 32 to 100
+  characters: English letters, digits, `-` or `_`. You confirm before anything is registered. InExchange
+  signs in to the address with the user name `bifrost` and this password. The password is not stored in
+  Business Central.
+- **To change the password**, register the same address again with the new password. The new webhook is
+  registered before the old one is removed.
+- **Delete Webhook** deletes the selected webhook at InExchange after you confirm.
+
+You need the permission set `BIFROST Full ori`.
 
 ## Copying a company to a sandbox
 

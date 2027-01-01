@@ -44,8 +44,10 @@ Hvert net hefur eigin flokk með reit fyrir umhverfi og reitum fyrir innskránin
 | --- | --- |
 | Advania | Notandanafn og lykilorð vefþjónustunotandans hjá Advania. |
 | Unimaze | Notandanafn og lykilorð. Til að skrá þig inn með API lykli í staðinn skilur þú notandanafnið eftir autt og slærð lykilinn inn í **Lykilorð eða API lykill**. |
-| InExchange | Fyrirtækisauðkenni (UUID) og API lykill notanda frá InExchange. Ef reiturinn **Hugbúnaðarlykill** er auður notar forritið sinn eigin lykil, og til þess þarf örugga tengingu. Fylltu hann aðeins út ef Origo lætur þig fá lykil. |
+| InExchange | Fyrirtækisauðkenni (UUID) og API lykill notanda frá InExchange. Ef reiturinn **Hugbúnaðarlykill** er auður notar forritið sinn eigin lykil, og til þess þarf örugga tengingu. Fylltu hann aðeins út ef Origo lætur þig fá lykil: þá er sá lykill notaður í stað lykils forritsins. |
 | Centara | Biðlaraauðkenni og biðlaraleyndarmál úr þjónustugátt Centara. Centara þarf engan API lykil. |
+
+![Flokkurinn InExchange með umhverfið stillt á Prófun. Fyrirtækisauðkennið (UUID) og API lykill notanda eru geymd og falin. Hakað er við Pantanir, Reikningssvör og Reikningar og kreditreikningar undir Móttökusnið.](/img/iceland-docex/is-is/docex-setup-inexchange.png)
 
 Innskráningarupplýsingar eru geymdar í leyndarmálageymslu Bifröst. Þær eru ekki afritaðar úr eldra forriti
 eða við uppfærslu: sláðu þær aftur inn eftir uppsetningu.
@@ -60,10 +62,11 @@ eða við uppfærslu: sláðu þær aftur inn eftir uppsetningu.
 | **Unimaze** | **Hreinsa innskráningarupplýsingar** | Fjarlægir notandanafn og lykilorð eða API lykil fyrir valið umhverfi, eftir að þú staðfestir. |
 | | **Prófa Unimaze tengingu** | Skráir sig inn hjá Unimaze og sýnir aðila fyrirtækisins á netinu, sem finnst eftir **Kennitala fyrirtækis** í **Fyrirtækjaupplýsingum**, og hve mörg skeyti eru í innhólfinu og ósótt, eða segir hvers vegna tengingin mistókst og hvað á að athuga. |
 | **InExchange** | **Hreinsa innskráningarupplýsingar** | Fjarlægir fyrirtækisauðkenni (UUID), API lykil notanda og hugbúnaðarlykil fyrir valið umhverfi, eftir að þú staðfestir. |
-| | **Prófa InExchange tengingu** | Skráir sig inn hjá InExchange og sýnir nafn fyrirtækisins sem innskráningarupplýsingarnar tilheyra, eða segir hvers vegna tengingin mistókst. Hún les líka hvað fyrirtækið er skráð til að taka á móti og uppfærir reitina undir **Móttökusnið**. |
-| | **Lesa móttökusnið** | Les hvað fyrirtækið er skráð til að taka á móti og stillir reitina undir **Móttökusnið** eftir því. Hök sem þú hefur ekki skráð hverfa. Engu er breytt á netinu. |
+| | **Prófa InExchange tengingu** | Skráir sig inn hjá InExchange og sýnir nafn fyrirtækisins sem innskráningarupplýsingarnar tilheyra, eða segir hvers vegna tengingin mistókst, með villukóða InExchange ef hann fylgir. Niðurstaðan nefnir líka umhverfið, slóðina sem kallað var í og hvaðan hver lykill kom, en aldrei lykilinn sjálfan. Prófunin les líka hvað fyrirtækið er skráð til að taka á móti og uppfærir reitina undir **Móttökusnið**. |
+| | **Lesa móttökusnið** | Les hvað fyrirtækið er skráð til að taka á móti og stillir reitina undir **Móttökusnið** eftir því. Hök sem þú hefur ekki skráð hverfa. Niðurstaðan sýnir hvort hver skráning er virk, í bið eða með villu. Engu er breytt á netinu. |
 | | **Forskoða móttökusnið** | Sýnir hverju **Skrá móttökusnið** myndi bæta við. Ekkert er sent. |
 | | **Skrá móttökusnið** | Skráir þær tegundir skjala sem þú hakaðir við og eru ekki skráðar enn. Fyrri skráningar haldast. |
+| | **Vefkrókur** | Opnar [vefkróka fyrirtækisins hjá InExchange](#inexchange-webhooks) fyrir valið umhverfi. Þar skráir þú þá og eyðir þeim. |
 | **Centara** | **Hreinsa innskráningarupplýsingar** | Fjarlægir biðlaraauðkenni og biðlaraleyndarmál fyrir valið umhverfi, eftir að þú staðfestir. |
 | | **Prófa Centara tengingu** | Skráir sig inn hjá Centara með biðlaraauðkenni og biðlaraleyndarmáli og les eitt sent skjal, og segir hvort tengingin tókst eða hvers vegna hún mistókst. |
 | **Almennt** | Endurnýja stöðu öruggrar tengingar | Athugar öruggu tenginguna aftur og uppfærir stöðu hennar. |
@@ -81,14 +84,38 @@ Reitirnir undir **Móttökusnið** í flokknum **InExchange** ráða því hvað
 geta sent þér um InExchange: **Pantanir**, **Pöntunarsvör**, **Vörulistar**, **Vörulistasvör**,
 **Afhendingartilkynningar**, **Áminningar**, **Reikningssvör** og **Reikningar og kreditreikningar**.
 
-1. Veldu **Lesa móttökusnið**. Reitirnir sýna hvað er skráð í dag.
+1. Veldu **Lesa móttökusnið**. Reitirnir sýna hvað er skráð í dag. Ekki er hægt að forskoða eða skrá fyrr en
+   þetta hefur verið gert einu sinni.
 2. Hakaðu við þær tegundir skjala sem þú vilt taka á móti.
 3. Veldu **Forskoða móttökusnið** til að sjá hverju yrði bætt við, í **Niðurstaða móttökusniða**.
 4. Veldu **Skrá móttökusnið**. Aðeins því sem vantar er bætt við og fyrri skráningar haldast. Skráningin
    breytir því hvernig önnur fyrirtæki ná til þín á Peppol, svo skoðaðu forskoðunina fyrst.
 
+**Niðurstaða móttökusniða** sýnir stöðu hverrar skráningar. Fyrirtækið getur tekið á móti tegund skjala
+þegar skráning hennar er virk. Á meðan skráningin er í bið getur fyrirtækið ekki enn tekið á móti þeim
+skjölum: lestu móttökusniðin aftur síðar. Ef villa er í skráningunni sýnir niðurstaðan ástæðuna sem
+InExchange gaf upp.
+
 Skráning fellur ekki niður þótt þú takir hakið af. Aðeins reikningar og kreditreikningar verða að skjölum
 á innleið. Aðstoðarmaðurinn getur lesið aðrar tegundir, en þær eru ekki vistaðar í Business Central.
+
+## Vefkrókar InExchange {#inexchange-webhooks}
+
+Með vefkrók kallar InExchange á vefslóð sem þú velur þegar skjal berst fyrirtækinu. Þú þarft hann aðeins ef
+annað kerfi hjá þér á að fá að vita það strax. Móttaka virkar án hans.
+
+Veldu **Vefkrókur** í aðgerðaflokknum **InExchange**. Listinn opnast þegar InExchange hefur svarað. Hann sýnir
+vefkróka fyrirtækisins fyrir valið umhverfi: vefslóð, atburði og hvort vefslóðin hafi fyrirspurn. Lykilorð og
+gildi fyrirspurna eru aldrei sýnd.
+
+- **Skrá vefkrók** biður um **Vefslóð** sem byrjar á `https://` og **Lykilorð** sem er 32 til 100 stafir:
+  enskir bókstafir, tölustafir, `-` eða `_`. Þú staðfestir áður en nokkuð er skráð. InExchange skráir sig inn
+  á vefslóðina með notandanafninu `bifrost` og þessu lykilorði. Lykilorðið er ekki geymt í Business Central.
+- **Til að skipta um lykilorð** skráir þú sömu vefslóð aftur með nýja lykilorðinu. Nýi vefkrókurinn er skráður
+  áður en sá gamli er fjarlægður.
+- **Eyða vefkrók** eyðir völdum vefkrók hjá InExchange eftir að þú staðfestir.
+
+Þú þarft heimildasamstæðuna `BIFROST Full ori`.
 
 ## Fyrirtæki afritað í prófunarumhverfi {#copy-to-sandbox}
 
