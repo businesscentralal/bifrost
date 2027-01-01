@@ -93,9 +93,9 @@ flowchart TD
 
 The steps are the same for Advania, Unimaze and Centara. Use one playbook for each network.
 
-Through Centara a document leaves the list only when Centara is told that it was received. That holds
-for the other kinds of documents too: orders, despatch advices and the answers of your customers. Tell
-Centara about them as well when they have been handled; see
+A document leaves the list only when the network is told that it was received. Through Centara that
+holds for the other kinds of documents too: orders, order responses, despatch advices and your
+customers' answers. Tell Centara that you received them as well when they have been handled; see
 [Other kinds of documents](#other-kinds-of-documents).
 
 A document that is already in Business Central without a purchase document is left alone, so that it

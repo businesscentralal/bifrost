@@ -90,9 +90,10 @@ flowchart TD
 
 Skrefin eru þau sömu fyrir Advania, Unimaze og Centara. Notaðu eina keðju fyrir hvert net.
 
-Hjá Centara fer skjal aðeins af listanum þegar Centara fær að vita að það hafi verið móttekið. Það á
-líka við um aðrar gerðir skjala: pantanir, afhendingarseðla og svör viðskiptamanna. Láttu Centara líka
-vita af þeim þegar þau hafa verið afgreidd; sjá [Aðrar gerðir skjala](#other-kinds-of-documents).
+Skjal fer aðeins af listanum þegar netið fær að vita að það hafi verið móttekið. Hjá Centara á það
+líka við um aðrar gerðir skjala: pantanir, pöntunarsvör, afhendingarseðla og svör viðskiptamanna. Láttu
+Centara líka vita að þú hafir tekið við þeim þegar þau hafa verið afgreidd; sjá
+[Aðrar gerðir skjala](#other-kinds-of-documents).
 
 Skjal sem er þegar í Business Central án innkaupaskjals er látið í friði, svo það sé ekki afgreitt
 tvisvar. Leitaðu reglulega að skjölum á innleið án innkaupaskjals: keyrsla getur hafa stöðvast í miðju
