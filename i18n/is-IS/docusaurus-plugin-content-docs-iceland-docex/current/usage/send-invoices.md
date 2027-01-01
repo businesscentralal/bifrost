@@ -117,8 +117,15 @@ fyrir þig. Um Advania, InExchange og Unimaze getur þú líka beðið um sögu 
 
 ## Algengar villur {#common-errors}
 
-- **Afhending um InExchange mistókst.** Biddu aðstoðarmanninn að senda reikninginn aftur. Það er aðeins
-  hægt ef InExchange tók við reikningnum og tilkynnti síðan að afhending hefði mistekist.
+- **Afhending um InExchange mistókst.** Biddu aðstoðarmanninn að senda reikninginn eða kreditreikninginn
+  aftur. Það er aðeins hægt ef InExchange tók við skjalinu og tilkynnti síðan að afhending hefði mistekist.
+
+  :::tip[Dæmi um fyrirmæli]
+
+  „Sendu bókaðan sölureikning 103037 aftur um InExchange. Afhendingin mistókst.“
+
+  :::
+
 - **Þegar sent.** Sendingunni er hafnað og aðstoðarmaðurinn segir þér gildið í **Staða skjalaskipta**.
   Bókaða skjalið er óbreytt. Kannaðu hjá viðtakandanum hvort skjalið hafi borist og biddu kerfisstjóra
   Business Central að ákveða næsta skref.

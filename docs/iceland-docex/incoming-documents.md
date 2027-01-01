@@ -146,11 +146,20 @@ When the e-invoice came through **InExchange**, ask your assistant to mark it as
 document or the journal lines have been created. It is a step of its own, and the invoice stays on the
 list of waiting documents until it is done. The mark is kept in your company in Business Central only:
 InExchange is not told, and the status there does not change. An invoice that was handled on the
-InExchange website is therefore still on the list until you mark it here.
+InExchange website is therefore still on the list until you mark it here. The first time, tell your
+assistant from which date to read. Otherwise the list also shows older invoices that you have already
+booked.
+
+:::tip[Example prompt]
+
+“Mark invoice 2026-118 from InExchange as handled.”
+
+:::
 
 Through InExchange you can tell the supplier that an invoice is paid, or reject it, only if the supplier
 accepts invoice replies on Peppol. If not, nothing is sent and you contact the supplier another way. A
-rejection is final: the same document cannot be rejected twice.
+rejection is final: after it you can neither reject the document again nor report it as paid. Send the
+first answer in the InExchange test environment, and check with the supplier that it arrived.
 
 When a document in the **Centara** inbox cannot be listed, your assistant shows you the error. The
 document stays in the inbox until you decide to mark it as received, and the assistant can keep a copy

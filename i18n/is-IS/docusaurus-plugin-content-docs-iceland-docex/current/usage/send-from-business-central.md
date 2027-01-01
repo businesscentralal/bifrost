@@ -44,7 +44,7 @@ fyrst. Atburðurinn kemur á eftir, einu sinni fyrir hvert skjal.
 | Þú þarft | Hvers vegna |
 |---|---|
 | Bifröst Foundation, Bifröst Orchestrator og Bifröst Ísland DocEx | Orchestrator er með atburðinn og keyrir keðjuna. DocEx býr UBL-skjalið til og talar við netið |
-| Net sem er sett upp og prófað: Advania, Unimaze eða Centara | Sjá [Áður en þú byrjar](./send-invoices.md#before-you-start). Byrjaðu í prófunarumhverfi netsins |
+| Net sem er sett upp og prófað: Advania, InExchange, Unimaze eða Centara | Sjá [Áður en þú byrjar](./send-invoices.md#before-you-start). Byrjaðu í prófunarumhverfi netsins |
 | Kennitölur | **Kennitala fyrirtækis** í **Fyrirtækjaupplýsingum** og kennitala hvers viðskiptamanns eða lánardrottins sem fær skjal. Netin finna sendanda og viðtakanda eftir þeim |
 | Keðju sem virkar þegar þú keyrir hana handvirkt | Sjá [Búa til og keyra keðjur](/orchestrator/usage/playbooks/) |
 | `BIFROST EventAdm ori` og heimild til að breyta forstillingum skjalasendingar | Fyrir þann sem setur þetta upp. `BIFROST EventAdm ori` veitir engin réttindi að forstillingunum |
@@ -58,8 +58,8 @@ Atburðurinn nær yfir sex skjöl. Þetta geta forritin gert við hvert þeirra:
 
 | Skjal | Notandinn velur | UBL-skjal | Net |
 |---|---|---|---|
-| Bókaður sölureikningur | **Bóka og senda** á reikningnum eða pöntuninni, eða **Senda** á bókaða reikningnum | Reikningur á Peppol BIS 3.0 sniði. Eitt skref býr hann til út frá númeri bókaða reikningsins og sendir hann | Advania, Unimaze eða Centara |
-| Bókaður sölukreditreikningur | **Bóka og senda** á kreditreikningnum, eða **Senda** á bókaða kreditreikningnum | Kreditreikningur á Peppol BIS 3.0 sniði, á sama hátt | Advania, Unimaze eða Centara |
+| Bókaður sölureikningur | **Bóka og senda** á reikningnum eða pöntuninni, eða **Senda** á bókaða reikningnum | Reikningur á Peppol BIS 3.0 sniði. Eitt skref býr hann til út frá númeri bókaða reikningsins og sendir hann | Advania, InExchange, Unimaze eða Centara |
+| Bókaður sölukreditreikningur | **Bóka og senda** á kreditreikningnum, eða **Senda** á bókaða kreditreikningnum | Kreditreikningur á Peppol BIS 3.0 sniði, á sama hátt | Advania, InExchange, Unimaze eða Centara |
 | Innkaupapöntun | **Senda** á innkaupapöntuninni | Pöntun. Eitt skref býr skrána til út frá númeri innkaupapöntunarinnar | Skráin er búin til. Afhending hennar til nets hefur ekki verið staðfest í prófunum, og Advania tekur ekki við pöntunum |
 | Bókuð söluafhending | **Senda** á bókuðu afhendingunni, eða **Bóka og senda** á pöntun sem afhendir | Afhendingarseðill. Skref lesa afhendinguna og línur hennar og eitt skref býr skrána til úr þeim gögnum | Skráin er búin til. Afhending hennar til nets hefur ekki verið staðfest í prófunum |
 | Sölutilboð | Aðstoðarmaður eða keðja sendir tilboðið með forstillingunni | Ekkert. DocEx er ekki með skref sem býr til UBL-skjal úr sölutilboði | |

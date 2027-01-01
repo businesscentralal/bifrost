@@ -81,12 +81,12 @@ enter them again after installing.
 
 ## InExchange receiving profile {#inexchange}
 
-The **Receiving profile** fields in the **InExchange** group decide which kinds of document other
-companies can send you through InExchange: **Orders**, **Order replies**, **Catalogues**, **Catalogue
+The **Receiving profile** fields in the **InExchange** group show, and let you choose, which kinds of
+document other companies can send you through InExchange: **Orders**, **Order replies**, **Catalogues**, **Catalogue
 replies**, **Despatch advices**, **Reminders**, **Invoice replies** and **Invoices and credit notes**.
 
 1. Choose **Read Receiving Profiles**. The fields show what is registered today. You cannot preview or
-   register before this has been done once.
+   register before the profiles have been read once; **Test InExchange Connection** reads them too.
 2. Tick the kinds of document you want to receive.
 3. Choose **Preview Receiving Profiles** to see what would be added, in **Receiving Profile Result**.
 4. Choose **Register Receiving Profiles**. Only what is missing is added, and existing registrations are
@@ -94,11 +94,13 @@ replies**, **Despatch advices**, **Reminders**, **Invoice replies** and **Invoic
 
 **Receiving Profile Result** shows the status of each registration. The company can receive a kind of
 document when its registration is active. While it is pending, the company cannot receive those documents
-yet: read the receiving profiles again later. If it is in error, the result shows the reason InExchange
-gave.
+yet: read the receiving profiles again later. If it is in error, the result shows the reason when InExchange
+gave one.
 
-Removing a tick does not remove a registration. Only invoices and credit notes become incoming documents.
-Your assistant can read the other kinds, but they are not stored in Business Central.
+Removing a tick does not remove a registration. Invoices and credit notes are brought in as incoming
+documents and become purchase documents or journal lines. A reply to an invoice you sent is stored on the
+posted document when the delivery status is updated. Before you build on another kind of document, fetch
+one in the InExchange test environment and check that it arrives as you expect.
 
 ## InExchange webhooks {#inexchange-webhooks}
 
@@ -114,7 +116,8 @@ query. Passwords and query values are never shown.
   signs in to the address with the user name `bifrost` and this password. The password is not stored in
   Business Central.
 - **To change the password**, register the same address again with the new password. The new webhook is
-  registered before the old one is removed.
+  registered before the old one is removed. If the address has more than one webhook, or one for other
+  events, delete those first.
 - **Delete Webhook** deletes the selected webhook at InExchange after you confirm.
 
 You need the permission set `BIFROST Full ori`.

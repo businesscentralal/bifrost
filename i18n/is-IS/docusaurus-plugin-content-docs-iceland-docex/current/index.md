@@ -27,7 +27,7 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   rafrænan reikning á Peppol BIS 3.0 sniði, með PDF-skjali ef þú vilt. Bókaða skjalið er merkt sent, og
   skjali sem þegar hefur verið sent er hafnað, svo það fari ekki út tvisvar fyrir mistök.
   Aðstoðarmaðurinn eða keðja þarf aðeins númer bókaða skjalsins: forritið býr til rafræna
-  reikninginn úr því og sendir hann í gegnum Advania, Unimaze eða Centara í einu skrefi.
+  reikninginn úr því og sendir hann í gegnum Advania, InExchange, Unimaze eða Centara í einu skrefi.
 - **Fylgst með því sem þú sendir.** Sæktu afhendingarstöðu sendra reikninga og kreditreikninga inn í
   Business Central, svo bókaða skjalið sýni hvort það hafi verið afhent. Lestu sögu skjals og
   niðurstöður prófana á því, eða opnaðu það eins og viðtakandinn sér það.
@@ -35,6 +35,7 @@ Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).*
   þín, og sæktu hvern þeirra inn í Business Central sem skjal á innleið, með PDF-skjali og öðrum
   viðhengjum. Skjal er aðeins sótt einu sinni. Þegar innkaupaskjalið eða færslubókarlínurnar hafa verið stofnaðar lætur þú
   skjalaskiptanetið vita að skjalið hafi verið móttekið. Það er sérstakt skref hjá Advania, Unimaze og Centara.
+  Hjá InExchange merkir þú skjalið aðeins afgreitt í Business Central.
 - **Gert innkaupaskjöl eða færslubókarlínur úr mótteknum reikningum.** Lánardrottinn finnst eftir
   kennitölu, Peppol-kóðum er varpað yfir í þína kóða, línur eru bókaðar á reikningana sem þú ákveður, og
   upphæðin stemmir við heildarupphæð rafræna reikningsins með VSK. Fyrir hvern lánardrottin velur þú
@@ -85,20 +86,24 @@ InExchange er skjalaskiptanet við hlið Advania, Unimaze og Centara. Um InExcha
   InExchange tekur við skjali er bókaða skjalið merkt sent og geymir auðkenni InExchange fyrir það.
 - **Yfirfarið rafrænan reikning án þess að senda hann.** InExchange yfirfer rafræna reikninginn og telur
   upp vandamálin. Ekkert er sent.
-- **Fylgst með afhendingarstöðu** skjalanna sem þú sendir um InExchange, og sent aftur reikning sem
-  mistókst.
-- **Tekið á móti reikningum** sem skjölum á innleið. Næsta skref er að stofna innkaupaskjalið eða
+- **Fylgst með afhendingarstöðu** skjalanna sem þú sendir um InExchange, og sent aftur reikning eða
+  kreditreikning sem mistókst.
+- **Tekið á móti svari viðskiptamanns** við reikningi eða kreditreikningi sem þú sendir og séð það á
+  bókaða skjalinu þegar afhendingarstaðan er uppfærð. Höfnun setur **Staða skjalaskipta** á
+  **Afhending mistókst**. Skráðu fyrst **Reikningssvör** í móttökusniðinu.
+- **Tekið á móti reikningum og kreditreikningum** sem skjölum á innleið. Næsta skref er að stofna innkaupaskjalið eða
   færslubókarlínurnar og síðan merkir þú reikninginn afgreiddan. Merkingin er aðeins geymd í Business
   Central: InExchange fær ekkert að vita.
 - **Svarað birgjanum.** Láttu birgi vita að móttekinn reikningur hafi verið greiddur, eða hafnaðu
-  reikningi eða kreditreikningi. Höfnun er endanleg: ekki er hægt að hafna sama skjali aftur.
-  Aðeins er hægt að senda svarið ef birgirinn tekur við reikningssvörum á Peppol. Annars er ekkert sent og þú hefur samband við birginn á annan hátt.
+  reikningi eða kreditreikningi. Höfnun er endanleg: eftir hana er hvorki hægt að hafna skjalinu aftur
+  né tilkynna það greitt. Aðeins er hægt að senda svarið ef birgirinn tekur við reikningssvörum á
+  Peppol. Annars er ekkert sent og þú hefur samband við birginn á annan hátt.
 - **Athugað viðtakanda áður en þú sendir.** Flettu fyrirtæki upp eftir rafrænu reikningsfangi, kennitölu eða
-  nafni.
+  VSK-númeri, eða nafni.
 - **Valið hvað þú tekur á móti.** Í **Uppsetning skjalaskipta** hakar þú við þær tegundir skjala sem
   fyrirtækið tekur á móti um InExchange og skráir þær hjá InExchange.
 
-Settu InExchange upp í [Uppsetning skjalaskipta](/help/iceland-docex/docex-setup/#inexchange): veldu
+Settu InExchange upp í [Uppsetning skjalaskipta](/help/iceland-docex/docex-setup/#credentials): veldu
 umhverfið, sláðu inn **Fyrirtækisauðkenni (UUID)** og **API lykill notanda**, og veldu **Prófa InExchange
 tengingu**.
 

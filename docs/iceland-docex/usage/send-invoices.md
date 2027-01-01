@@ -112,8 +112,15 @@ Through Advania, InExchange and Unimaze you can also ask for the history of a do
 
 ## Common errors {#common-errors}
 
-- **Delivery through InExchange failed.** Ask your assistant to send the invoice again. This works only
-  when InExchange accepted the invoice and then reported it as failed.
+- **Delivery through InExchange failed.** Ask your assistant to send the invoice or credit memo again.
+  This works only when InExchange accepted the document and then reported it as failed.
+
+  :::tip[Example prompt]
+
+  “Send posted sales invoice 103037 through InExchange again. The delivery failed.”
+
+  :::
+
 - **Already sent.** The send is refused, and the assistant tells you the current **Document Exchange
   Status**. The
   posted document is unchanged. Check with the recipient whether the document arrived, and ask a

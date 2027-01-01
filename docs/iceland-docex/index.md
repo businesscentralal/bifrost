@@ -27,7 +27,7 @@ with [How Bifröst works](/documentation/how-it-works/).*
   BIS 3.0 e-invoice, with its PDF if you want. The posted document is marked as sent, and a document that
   has already been sent is refused, so it does not go out twice by mistake.
   Your assistant or a playbook only needs the number of the posted document: the app creates the
-  e-invoice from it and sends it through Advania, Unimaze or Centara in one step.
+  e-invoice from it and sends it through Advania, InExchange, Unimaze or Centara in one step.
 - **Follow what you sent.** Bring the delivery status of sent invoices and credit memos into Business
   Central, so the posted document shows whether it was delivered. Read a document's history and
   validation results, or open it as the recipient sees it.
@@ -35,6 +35,7 @@ with [How Bifröst works](/documentation/how-it-works/).*
   each one into Business Central as an incoming document, with its PDF and other attached files. A
   document is brought in only once. When the purchase document or the journal lines have been created you
   tell the network that the document was received. It is a step of its own with Advania, Unimaze and Centara.
+  With InExchange you mark the document as handled in Business Central only.
 - **Turn received invoices into purchase documents or journal lines.** The vendor is found by its
   kennitala, Peppol codes are translated into your own codes, lines are posted to the accounts you
   decide, and the total matches the total of the e-invoice including VAT. For each vendor you choose
@@ -86,19 +87,23 @@ can:
 - **Check an e-invoice without sending it.** InExchange checks the e-invoice and lists the problems.
   Nothing is sent.
 - **Follow the delivery status** of the documents you sent through InExchange, and send a failed
-  invoice again.
-- **Receive invoices** as incoming documents. Creating the purchase document or the
+  invoice or credit memo again.
+- **Receive the customer's answer** to an invoice or credit memo you sent, and see it on the posted
+  document when the delivery status is updated. A rejection sets **Document Exchange Status** to
+  **Delivery Failed**. Register **Invoice replies** in the receiving profile first.
+- **Receive invoices and credit notes** as incoming documents. Creating the purchase document or the
   journal lines is the next step, and then you mark the invoice as handled. The mark is kept in Business
   Central only: InExchange is not told.
 - **Answer the supplier.** Tell a supplier that a received invoice has been paid, or reject an invoice
-  or a credit note. A rejection is final: a second rejection of the same document is refused.
-  The answer can be sent only if the supplier accepts invoice replies on Peppol. If not, nothing is sent and you contact the supplier another way.
-- **Check a recipient before you send.** Look up a company by its e-invoice address, its business ID or
-  its name.
+  or a credit note. A rejection is final: after it you can neither reject the document again nor
+  report it as paid. The answer can be sent only if the supplier accepts invoice replies on Peppol. If
+  not, nothing is sent and you contact the supplier another way.
+- **Check a recipient before you send.** Look up a company by its e-invoice address, its kennitala or VAT
+  number, or its name.
 - **Choose what you receive.** On **Document Exchange Setup** you tick the kinds of document the company
   receives through InExchange and register them on the network.
 
-Set InExchange up on [Document Exchange Setup](/help/iceland-docex/docex-setup/#inexchange): choose the
+Set InExchange up on [Document Exchange Setup](/help/iceland-docex/docex-setup/#credentials): choose the
 environment, enter the **Company UUID** and the **User API Key**, and choose **Test InExchange
 Connection**.
 

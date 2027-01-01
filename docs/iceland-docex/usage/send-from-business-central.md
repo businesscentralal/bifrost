@@ -43,7 +43,7 @@ comes afterwards, once for each document.
 | You need | Why |
 |---|---|
 | Bifröst Foundation, Bifröst Orchestrator and Bifröst Iceland DocEx | Orchestrator has the event and runs the playbook. DocEx creates the UBL document and talks to the network |
-| A network that is set up and tested: Advania, Unimaze or Centara | See [Before you start](./send-invoices.md#before-you-start). Start on the network's test environment |
+| A network that is set up and tested: Advania, InExchange, Unimaze or Centara | See [Before you start](./send-invoices.md#before-you-start). Start on the network's test environment |
 | Registration numbers | **Registration No.** on **Company Information**, and the registration number of each customer or vendor that gets a document. The networks find sender and recipient by them |
 | A playbook that works when you run it by hand | See [Build and run playbooks](/orchestrator/usage/playbooks/) |
 | `BIFROST EventAdm ori`, and permission to change document sending profiles | For the person who sets this up. `BIFROST EventAdm ori` gives no right to the profiles |
@@ -57,8 +57,8 @@ The event covers six documents. This is what the apps can do with each of them:
 
 | Document | The user chooses | UBL document | Networks |
 |---|---|---|---|
-| Posted sales invoice | **Post and Send** on the invoice or the order, or **Send** on the posted invoice | Invoice in Peppol BIS 3.0. One step creates it from the number of the posted invoice and sends it | Advania, Unimaze or Centara |
-| Posted sales credit memo | **Post and Send** on the credit memo, or **Send** on the posted credit memo | Credit note in Peppol BIS 3.0, in the same way | Advania, Unimaze or Centara |
+| Posted sales invoice | **Post and Send** on the invoice or the order, or **Send** on the posted invoice | Invoice in Peppol BIS 3.0. One step creates it from the number of the posted invoice and sends it | Advania, InExchange, Unimaze or Centara |
+| Posted sales credit memo | **Post and Send** on the credit memo, or **Send** on the posted credit memo | Credit note in Peppol BIS 3.0, in the same way | Advania, InExchange, Unimaze or Centara |
 | Purchase order | **Send** on the purchase order | Order. One step creates the file from the number of the purchase order | The file is created. Handing it to a network is not confirmed in tests, and Advania does not accept orders |
 | Posted sales shipment | **Send** on the posted shipment, or **Post and Send** on an order that ships | Despatch advice. Steps read the shipment and its lines, and one step creates the file from that data | The file is created. Handing it to a network is not confirmed in tests |
 | Sales quote | An assistant or a playbook sends the quote with the profile | None. DocEx has no step that creates a UBL document from a sales quote | |

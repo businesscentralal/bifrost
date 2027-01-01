@@ -150,11 +150,20 @@ Ef rafræni reikningurinn kom um **InExchange** skaltu biðja aðstoðarmanninn 
 innkaupaskjalið eða færslubókarlínurnar hafa verið stofnaðar. Það er sérstakt skref og reikningurinn er
 áfram á listanum yfir skjöl sem bíða þar til það er gert. Merkingin er aðeins geymd í fyrirtækinu þínu í
 Business Central: InExchange fær ekkert að vita og staðan þar breytist ekki. Reikningur sem var
-afgreiddur á vef InExchange er því áfram á listanum þar til þú merkir hann hér.
+afgreiddur á vef InExchange er því áfram á listanum þar til þú merkir hann hér. Í fyrsta sinn skaltu segja
+aðstoðarmanninum frá hvaða degi á að lesa. Annars sýnir listinn líka eldri reikninga sem þú hefur þegar
+bókað.
+
+:::tip[Dæmi um fyrirmæli]
+
+„Merktu reikning 2026-118 frá InExchange afgreiddan.“
+
+:::
 
 Í gegnum InExchange getur þú aðeins látið birgjann vita að reikningur sé greiddur, eða hafnað honum, ef
 birgirinn tekur við reikningssvörum á Peppol. Annars er ekkert sent og þú hefur samband við birginn á
-annan hátt. Höfnun er endanleg: sama skjali er ekki hægt að hafna tvisvar.
+annan hátt. Höfnun er endanleg: eftir hana er hvorki hægt að hafna skjalinu aftur né tilkynna það greitt.
+Sendu fyrsta svarið í prófunarumhverfi InExchange og athugaðu hjá birgjanum að það hafi borist.
 
 Ef ekki er hægt að sýna skjal úr innhólfi **Centara** á listanum sýnir aðstoðarmaðurinn þér villuna.
 Skjalið er áfram í innhólfinu þar til þú ákveður að merkja það móttekið, og aðstoðarmaðurinn getur

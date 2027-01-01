@@ -80,12 +80,12 @@ eða við uppfærslu: sláðu þær aftur inn eftir uppsetningu.
 
 ## Móttökusnið InExchange {#inexchange}
 
-Reitirnir undir **Móttökusnið** í flokknum **InExchange** ráða því hvaða tegundir skjala önnur fyrirtæki
-geta sent þér um InExchange: **Pantanir**, **Pöntunarsvör**, **Vörulistar**, **Vörulistasvör**,
+Reitirnir undir **Móttökusnið** í flokknum **InExchange** sýna hvaða tegundir skjala önnur fyrirtæki
+geta sent þér um InExchange, og þar velur þú þær: **Pantanir**, **Pöntunarsvör**, **Vörulistar**, **Vörulistasvör**,
 **Afhendingartilkynningar**, **Áminningar**, **Reikningssvör** og **Reikningar og kreditreikningar**.
 
 1. Veldu **Lesa móttökusnið**. Reitirnir sýna hvað er skráð í dag. Ekki er hægt að forskoða eða skrá fyrr en
-   þetta hefur verið gert einu sinni.
+   móttökusniðin hafa verið lesin einu sinni; **Prófa InExchange tengingu** les þau líka.
 2. Hakaðu við þær tegundir skjala sem þú vilt taka á móti.
 3. Veldu **Forskoða móttökusnið** til að sjá hverju yrði bætt við, í **Niðurstaða móttökusniða**.
 4. Veldu **Skrá móttökusnið**. Aðeins því sem vantar er bætt við og fyrri skráningar haldast. Skráningin
@@ -93,11 +93,13 @@ geta sent þér um InExchange: **Pantanir**, **Pöntunarsvör**, **Vörulistar**
 
 **Niðurstaða móttökusniða** sýnir stöðu hverrar skráningar. Fyrirtækið getur tekið á móti tegund skjala
 þegar skráning hennar er virk. Á meðan skráningin er í bið getur fyrirtækið ekki enn tekið á móti þeim
-skjölum: lestu móttökusniðin aftur síðar. Ef villa er í skráningunni sýnir niðurstaðan ástæðuna sem
-InExchange gaf upp.
+skjölum: lestu móttökusniðin aftur síðar. Ef villa er í skráningunni sýnir niðurstaðan ástæðuna ef
+InExchange gaf hana upp.
 
-Skráning fellur ekki niður þótt þú takir hakið af. Aðeins reikningar og kreditreikningar verða að skjölum
-á innleið. Aðstoðarmaðurinn getur lesið aðrar tegundir, en þær eru ekki vistaðar í Business Central.
+Skráning fellur ekki niður þótt þú takir hakið af. Reikningar og kreditreikningar eru sóttir sem skjöl á
+innleið og verða að innkaupaskjölum eða færslubókarlínum. Svar við reikningi sem þú sendir er vistað á
+bókaða skjalinu þegar afhendingarstaðan er uppfærð. Áður en þú byggir á annarri tegund skjals skaltu sækja
+eitt slíkt í prófunarumhverfi InExchange og athuga að það berist eins og þú býst við.
 
 ## Vefkrókar InExchange {#inexchange-webhooks}
 
@@ -112,7 +114,8 @@ gildi fyrirspurna eru aldrei sýnd.
   enskir bókstafir, tölustafir, `-` eða `_`. Þú staðfestir áður en nokkuð er skráð. InExchange skráir sig inn
   á vefslóðina með notandanafninu `bifrost` og þessu lykilorði. Lykilorðið er ekki geymt í Business Central.
 - **Til að skipta um lykilorð** skráir þú sömu vefslóð aftur með nýja lykilorðinu. Nýi vefkrókurinn er skráður
-  áður en sá gamli er fjarlægður.
+  áður en sá gamli er fjarlægður. Ef vefslóðin er með fleiri en einn vefkrók, eða vefkrók fyrir aðra
+  atburði, þarf að eyða þeim fyrst.
 - **Eyða vefkrók** eyðir völdum vefkrók hjá InExchange eftir að þú staðfestir.
 
 Þú þarft heimildasamstæðuna `BIFROST Full ori`.

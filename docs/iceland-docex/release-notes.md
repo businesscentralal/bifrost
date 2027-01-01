@@ -24,9 +24,9 @@ This page is for the people who decide on the app and run it. It lists the versi
 
 ### InExchange
 
-- **InExchange is a new document exchange network.** Send posted sales invoices and credit memos as Peppol BIS 3.0 e-invoices, check an e-invoice without sending it, read the delivery status of what you sent and send a failed invoice again.
-- **Receive invoices from InExchange** as incoming documents. You create the purchase document or the journal lines from it, and then mark the invoice as handled in Business Central. InExchange is not told. Tell the supplier that an invoice has been paid, or reject it.
-- **Document Exchange Setup** has an **InExchange** group: choose **Production** or **Test**, enter the **Company UUID** and the **User API Key**, and choose **Test InExchange Connection**. Under **Receiving profile** you tick the kinds of document the company receives and register them with **Register Receiving Profiles**. **Webhook** registers an address that InExchange calls when a document arrives.
+- **InExchange is a new document exchange network.** Send posted sales invoices and credit memos as Peppol BIS 3.0 e-invoices, check an e-invoice without sending it, read the delivery status of what you sent and send a failed invoice or credit memo again. A customer's answer to an invoice is stored on the posted document when the delivery status is updated.
+- **Receive invoices and credit notes from InExchange** as incoming documents. You create the purchase document or the journal lines from it, and then mark the invoice as handled in Business Central. InExchange is not told. Tell the supplier that an invoice has been paid, or reject it.
+- **Document Exchange Setup** has an **InExchange** group: choose **Production** or **Test**, enter the **Company UUID** and the **User API Key**, and choose **Test InExchange Connection**. Under **Receiving profile** you tick the kinds of document the company receives and register them with **Register Receiving Profiles**. **Webhook** opens the list where you register and delete the addresses that InExchange calls when a document arrives.
 
 ### Document Exchange Setup
 

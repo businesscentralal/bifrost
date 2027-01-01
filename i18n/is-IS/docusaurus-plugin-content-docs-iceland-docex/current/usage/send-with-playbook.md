@@ -21,7 +21,7 @@ reikninga og fylgist með stöðu þeirra, og hvað hvert skref þarf. Þetta er
 | Bifröst Foundation og Bifröst Ísland DocEx | DocEx býr til rafræna reikninginn og talar við netið |
 | Bifröst Orchestrator | Hann keyrir keðjuna og tímasetur hana |
 | Bifröst Attachments | Aðeins þegar keðjan býr sjálf til skrá rafræna reikningsins og sendir hana áfram. Sjá [Tvær leiðir til að senda](#two-ways-to-send) |
-| Net sem er sett upp og prófað: Advania, Unimaze eða Centara | Sjá [Áður en þú byrjar](./send-invoices.md#before-you-start) |
+| Net sem er sett upp og prófað: Advania, InExchange, Unimaze eða Centara | Sjá [Áður en þú byrjar](./send-invoices.md#before-you-start) |
 | Kennitölur fyrirtækisins og viðskiptamannanna | Netin finna sendanda og viðtakanda eftir þeim |
 | Heimild til að senda skjöl í gegnum DocEx og til að keyra keðjur | Keðjan keyrir sem notandinn sem ræsir hana, eða sem notandinn sem tímasetning hennar keyrir sem. Sjá [Heimildir](/iceland-docex/#permissions) |
 | Vinnsluröð sem er í gangi, fyrir tímasetta keðju | Tímasetning sem er stofnuð á meðan vinnsluröðin er ekki í gangi gerir ekkert |
@@ -85,7 +85,7 @@ flowchart TD
 
 | Leið | Hvað keðjan gerir | Staðfest í prófunum fyrir |
 |---|---|---|
-| **Netskrefið býr til rafræna reikninginn** | Eitt skref tekur númer bókaða skjalsins, býr til rafræna reikninginn og sendir hann | Advania, Unimaze og Centara: reikninga og kreditreikninga, beint út frá númeri bókaða skjalsins |
+| **Netskrefið býr til rafræna reikninginn** | Eitt skref tekur númer bókaða skjalsins, býr til rafræna reikninginn og sendir hann | Advania, InExchange, Unimaze og Centara: reikninga og kreditreikninga, beint út frá númeri bókaða skjalsins |
 | **Keðjan býr til skrána** | Skref lesa bókaða skjalið, búa til skrá rafræna reikningsins og hengja hana við bókaða skjalið. Síðasta skrefið skilar skránni til netsins | Unimaze: reikninga. Skráin var rétt búin til fyrir reikninga og kreditreikninga án afsláttar í Peppol BIS Billing 3.0 |
 
 Notaðu fyrri leiðina þar sem hún er í boði: hún hefur færri skref og netskrefið beitir eigin athugunum.
