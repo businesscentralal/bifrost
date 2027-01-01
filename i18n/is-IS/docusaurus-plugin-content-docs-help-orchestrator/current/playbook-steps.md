@@ -127,10 +127,12 @@ ræstu nýja keyrslu.
 ### Lesa það sem var undirbúið {#read-what-was-prepared}
 
 Opnaðu [Keyrsluskrá keðju](/help/orchestrator/playbook-instances/) og veldu yfirlitið
-**Bíður staðfestingar**. Flokkurinn **Staðfesting** sýnir titilinn, textann og **Rennur út** fyrir valda
-keyrslu. Notandinn sem ræsti keyrsluna, og notandi sem má staðfesta hana, sjá einnig **Vinnusvæði**:
-gildin sem keðjan hefur safnað, með leyndarmál hulin. **Tilbúnar skrár** sýnir hverja geymda skrá með heiti, efnisgerð, stærð og fjölda
-raða.
+**Bíður staðfestingar**. Upplýsingareiturinn **Staðfesting** sýnir titilinn, textann og **Rennur út** fyrir
+valda keyrslu og upplýsingareiturinn **Tilbúnar skrár** sýnir hverja geymda skrá með heiti, efnisgerð, stærð
+og fjölda raða. Opnaðu keyrsluna til að sjá sömu upplýsingar í flokknum **Staðfesting** á síðunni
+[Upplýsingar um keðjukeyrslu](/help/orchestrator/playbook-instance-card/#confirmation). Þar sjá notandinn sem ræsti
+keyrsluna, og notandi sem má staðfesta hana, einnig **Vinnusvæði**: gildin sem keðjan hefur safnað, með
+leyndarmál hulin.
 
 Innihald skrár er ekki sýnt á síðu. Aðeins notandinn sem ræsti keyrsluna getur beðið aðstoðarmann að
 lesa raðirnar, eina síðu af röðum í einu. Annar notandi sem staðfestir sér heitið, stærðina og fjölda
