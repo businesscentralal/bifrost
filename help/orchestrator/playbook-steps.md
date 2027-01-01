@@ -124,10 +124,12 @@ user, the run fails at this step and no file is moved. Correct the path and star
 ### Read what was prepared
 
 Open the [Playbook Execution Log](/help/orchestrator/playbook-instances/) and choose the view
-**Waiting for Confirmation**. For the selected run, the **Confirmation** group shows the title, the text
-and **Expires At**. The user who started the run, and a user who may confirm it, also see **Workspace**:
-the values the playbook has collected, with secrets masked. **Prepared Files** lists each kept file with its name, content type,
-size and number of rows.
+**Waiting for Confirmation**. For the selected run, the **Confirmation** FactBox shows the title, the text
+and **Expires At**, and the **Prepared Files** FactBox lists each kept file with its name, content type,
+size and number of rows. Open the run to see the same details in the **Confirmation** group of
+[Playbook Execution Detail](/help/orchestrator/playbook-instance-card/#confirmation). There, the user who started
+the run, and a user who may confirm it, also see **Workspace**: the values the playbook has collected, with
+secrets masked.
 
 The content of a file is not shown on a page. Only the user who started the run can ask an assistant to
 read the rows, one page of rows at a time. Another user who confirms sees the name, the size and the

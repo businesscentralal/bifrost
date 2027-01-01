@@ -6,7 +6,8 @@ sidebar_position: 8
 ---
 
 The **Playbook Execution Log** lists playbook runs, grouped by playbook with the newest run first. Start
-here when you need to know whether a playbook ran, or why it failed. The list is read-only. Open a line
+here when you need to know whether a playbook ran, or why it failed. The list is read-only, and it is the
+only content of the page; FactBoxes next to it show the details of a run that waits for confirmation. Open a line
 to see the run step by step on [Playbook Execution Detail](/help/orchestrator/playbook-instance-card/).
 
 Open the log with **Playbook Execution Log** on the **Bifrost Messages** button of the **Bifröst** menu bar,
@@ -22,7 +23,7 @@ A run with the status _Waiting_ is between attempts of a step that is
 A run with the status _Waiting for Confirmation_ has stopped at a
 [Wait for Confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) step and goes on only
 when it is confirmed. Choose the view **Waiting for Confirmation** to list these runs. Select a run, read
-the **Confirmation** group, and choose **Confirm** or **Reject**. When the step has an editable list,
+the **Confirmation** and **Prepared Files** FactBoxes, and choose **Confirm** or **Reject**. When the step has an editable list,
 **Prepared Lines** shows the lines and lets you change the values the playbook allows; see
 [Let the reader change lines](/help/orchestrator/playbook-steps/#change-lines). The user who started the run, or a user
 with the permission set **Bifrost Confirm Prepared Runs**, can confirm or reject it. A user with the
@@ -41,23 +42,25 @@ other users started. Runs that you may only reject are not counted.
 Choose the number to open this list with exactly those runs. The part is hidden for a user who may not
 read playbook runs.
 
-**Waiting Runs** on this page is a different count: it counts every run that waits for confirmation in the
-list as it is filtered now, also the runs you may not confirm. When you open the list from
-**Runs to Confirm**, it can therefore be higher than the number of runs you see.
-
 ## Confirmation
 
-The group shows the confirmation of the selected run. Apart from **Waiting Runs**, it is empty when
-that run does not wait for confirmation.
+Two FactBoxes next to the list, **Confirmation** and **Prepared Files**, show what the selected run waits
+for. They are shown only when that run has the status _Waiting for Confirmation_. When a filter or a search
+empties the list, they show no details, but their captions can remain.
+
+**Confirmation** has these fields:
 
 | Field | Description |
 | --- | --- |
-| **Waiting Runs** | The number of runs that wait for confirmation in the list as it is filtered now. |
 | **Title** | The title the playbook prepared. |
-| **Text** | The explanation the playbook prepared. |
+| **Text** | The explanation the playbook prepared. It is shown without a field name. |
 | **Expires At** | When the time to answer ends. |
-| **Workspace** | The values the playbook has collected, with secrets masked. Shown to the user who started the run and to users who may confirm it. |
-| **Prepared Files** | The files kept with the run: **File Name**, **Content Type**, **Size** in bytes and **Rows**. The content of a file is not shown. |
+
+**Prepared Files** lists the files kept with the run: **File Name**, **Content Type**, **Size** in bytes and
+**Rows**. The list is empty when the run has no files. The content of a file is not shown.
+
+The values the playbook has collected are not on this page. Open the run to see them in **Workspace** on
+[Playbook Execution Detail](/help/orchestrator/playbook-instance-card/#confirmation).
 
 ## Fields
 
