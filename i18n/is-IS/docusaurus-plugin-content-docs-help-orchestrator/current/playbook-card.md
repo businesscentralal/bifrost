@@ -219,9 +219,8 @@ hafnað í keyrslu með djúpu XML.
 
 :::warning
 
-XSLT-skjal sem er samþykkt getur samt notað mikinn tíma og mikið minni, til dæmis með hreiðruðum `xsl:for-each` yfir margar
-einingar eða breytum sem tvöfalda texta. Enginn getur sannað að öllum XSLT-skjölum sem stöðva þjónustuna sé hafnað. Notaðu
-aðeins XSLT-skjöl frá fólki sem þú treystir og prófaðu þau fyrst í sandkassa.
+XSLT-skjal getur notað mikinn tíma og mikið minni. Notaðu aðeins XSLT-skjöl frá fólki sem þú treystir og prófaðu þau
+fyrst í sandkassa.
 
 :::
 

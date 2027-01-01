@@ -89,7 +89,7 @@ Hleðslusvæðið sýnir núverandi gagnagjafa og fjölda gagnasafna sem hafa hl
 
 Fyrir hvern gagnagjafa sem lýkur sýnir svæðið fjölda síðna, línur og tíma í millisekúndum. **Hætta við** heldur gagnagjöfum sem þegar hafa hlaðist og telur upp þá sem hlóðust ekki. Aðeins ein uppfærsla keyrir í einu: **Uppfæra** og **Í beinni** ræsa ekkert á meðan uppfærsla stendur yfir og næsta uppfærsla í beinni er á dagskrá einu bili eftir að sú fyrri lauk.
 
-Útflutningur í Excel takmarkast aðeins af Excel sjálfu: blað rúmar 1.048.576 línur að haus meðtöldum og 16.384 dálka. Stærri tafla er hafnað og skilaboðin nefna hana. Stórir útflutningar eru geymdir tímabundið og eytt eftir notkun.
+Útflutningur í Excel takmarkast aðeins af Excel sjálfu: blað rúmar 1.048.576 línur að haus meðtöldum og 16.384 dálka. Stærri töflu er hafnað og skilaboðin nefna hana. Stórir útflutningar eru geymdir í tímabundinni geymslu og skránni er eytt eftir notkun.
 
 ## PDF og klemmuspjald {#pdf-and-clipboard}
 
