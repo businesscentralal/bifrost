@@ -220,7 +220,7 @@ keyrslan heldur áfram, til dæmis fjárhagslykilinn á hverri línu innkauparei
 
 1. Skrifaðu í **Breytanlegur listi** slóðina að listanum í vinnusvæði keðjunnar, til dæmis `@50.result`.
    Fjöldi lína er ekki takmarkaður, en við mælum með mest 5.000 línum hér og 10.000 í [skrá](#remove-lines),
-   sem eru stærstu listarnir sem hafa verið tímamældir.
+   sem eru stærstu listarnir sem hafa verið tímamældir. Tímamælingarnar voru gerðar í prófunarumhverfi.
 2. Skrifaðu í **Lykill línu** heiti eigindarinnar sem auðkennir línu, til dæmis þeirrar sem geymir
    línunúmerið. Hver lína þarf sitt eigið gildi.
 3. Tilgreindu í **Breytanlegar eigindir** þær eigindir sem má breyta, aðskildar með kommum, til dæmis þær
