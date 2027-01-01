@@ -119,7 +119,7 @@ heldur keyrslunni áfram: hún bíður eftir svari þar til tíminn í **Rennur 
 Ef keðjunni er eytt er keyrslunni lokað með stöðuna _Hætt við_ og geymdu skránum eytt.
 **Keyra núna** segir þér að keðjan bíði eftir svari í keyrsluskránni.
 
-Skrárnar sem **Skrár til staðfestingar** tilgreinir eru færðar úr safni tímabundinna skráa Bifrastar og
+Skrárnar sem **Skrár til staðfestingar** tilgreinir eru færðar úr tímabundinni geymslu Bifrastar og
 geymdar með keyrslunni, allar eða engin. Ef slóð geymir enga tilvísun í skrá, eða skrá vantar eða
 tilheyrir öðrum notanda, mistekst keyrslan á þessu skrefi og engin skrá er færð. Leiðréttu slóðina og
 ræstu nýja keyrslu.
@@ -179,9 +179,9 @@ Eftir **Staðfesta**:
 
 - Keyrslan heldur áfram með skrefinu í **Næsta skref (árangur)**, með gildunum sem hún hafði safnað.
   Skrefin á undan biðinni keyra ekki aftur.
-- Geymdu skrárnar fara aftur í safn tímabundinna skráa Bifrastar, óbreyttar, með nýjum tilvísunum.
+- Geymdu skrárnar fara aftur í tímabundna geymslu Bifrastar, óbreyttar, með nýjum tilvísunum.
   Keyrslan notar nýju tilvísanirnar í öllum síðari skrefum. Eftir það eru skrárnar geymdar jafn lengi
-  og aðrar tímabundnar skrár.
+  og aðrar skrár í tímabundinni geymslu.
 - Í Business Central heldur keyrslan áfram sem bakgrunnsverk þegar þú mátt stofna
   vinnsluraðarfærslur. Annars segja skilaboð þér að hún haldi áfram í þinni eigin setu.
 - Með aðstoðarmanni heldur keyrslan áfram á meðan aðstoðarmaðurinn bíður, eða sem bakgrunnsverk

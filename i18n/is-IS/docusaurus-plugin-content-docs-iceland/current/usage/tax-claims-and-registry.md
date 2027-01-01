@@ -39,7 +39,7 @@ Fyrirtækjaupplýsingar. Ógildri skrá er hafnað í heild án vistunar. Í ann
 Þegar forskoðun er rétt flyturðu skrána inn og geymir innlestrarauðkennið. Síaðu **Kröfur þinggjalda og útsvars**
 eftir því til að stemma línur af við samtölu skrárinnar. Ný krafa er **Opin** og getur síðar orðið
 **Dregin frá** eða **Skilað**. Listinn er skrifvarinn; leiðréttu ekki innlesna kröfu beint þar.
-Skrá í tímabundinni skráageymslu er notuð einu sinni, einnig við forskoðun; hlaða þarf henni upp aftur
+Skrá í tímabundinni geymslu er notuð einu sinni, einnig við forskoðun; hlaða þarf henni upp aftur
 fyrir eiginlegan innlestur. [Reitahjálpin](/help/iceland/tax-claims/) útskýrir dálka og síur.
 
 ## Þjóðskrá og ástæður útfalls {#the-national-registry-and-fade-reasons}

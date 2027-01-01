@@ -66,9 +66,9 @@ Athugaðu birgðageymslur og vöruhúsakröfur áður en þú notar hana til að
 
 ![Bókuð flutningsmóttaka](/img/guides/is-is/inventory-stock-counts-and-moves-posted-transfer.png)
 
-### Stofna margar línur úr vistaðri skrá {#create-many-lines-from-a-staged-file}
+### Stofna margar línur úr skrá í tímabundinni geymslu {#create-many-lines-from-a-staged-file}
 
-Þegar línurnar eru margar getur samþættingin sent vistaða JSON-skrá í stað línanna sjálfra. Eitt kall stofnar þá flutningspöntunina og allar línur hennar. Hver færsla tilgreinir reitina sem hún setur á línuna, þar á meðal viðbótarreiti og víddir. Allar færslur eru athugaðar áður en pöntunin er stofnuð. Ef einni færslu er hafnað er ekkert stofnað, ekkert skjalsnúmer notað og skráin geymd. Eftir kall sem tekst er skránni eytt, svo hún getur ekki stofnað sömu pöntun tvisvar. Stofnuðu línunum má einnig skila sem vistaðri skrá.
+Þegar línurnar eru margar getur samþættingin sett þær í JSON-skrá í tímabundinni geymslu og sent auðkenni hennar í stað línanna sjálfra. Eitt kall stofnar þá flutningspöntunina og allar línur hennar. Hver færsla tilgreinir reitina sem hún setur á línuna, þar á meðal viðbótarreiti og víddir. Allar færslur eru athugaðar áður en pöntunin er stofnuð. Ef einni færslu er hafnað er ekkert stofnað, ekkert skjalsnúmer notað og skráin geymd. Eftir kall sem tekst er skránni eytt, svo hún getur ekki stofnað sömu pöntun tvisvar. Stofnuðu línunum má einnig skila sem skrá í tímabundinni geymslu.
 
 - Tilgreindu vöru og magn í hverri færslu.
 - Birgðageymslurnar og val um beinan flutning koma úr pöntuninni, ekki úr skránni.

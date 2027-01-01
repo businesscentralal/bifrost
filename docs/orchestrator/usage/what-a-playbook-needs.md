@@ -87,8 +87,9 @@ read step before it. For worked examples, see [Transform data in a playbook](./t
 
 - Large data does not travel in the answers. A step writes it to a file in temporary storage and returns
   an identifier, and the next step takes the identifier.
-- A file in temporary storage is the calling user's own and is meant to be used once. The step that uses
-  it removes it. Do not use the same identifier twice: create a new file in each round.
+- A file in temporary storage is the calling user's own. Most operations remove the file when they have
+  used it; **Transform XML** reads it and leaves it. Unless the help of an operation says otherwise, do
+  not use the same identifier twice: create a new file in each round.
 - A step can repeat for each item of a list that an earlier step returned. Decide whether one failed item
   should stop the run or only be reported.
 

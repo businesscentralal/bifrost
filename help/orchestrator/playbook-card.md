@@ -216,8 +216,8 @@ level. **Verify** does not know the XML, so a stylesheet can pass **Verify** and
 :::warning
 
 A stylesheet that passes can still use much time and memory, for example with nested `xsl:for-each` over many
-elements or variables that double a text. Nobody can prove that every stylesheet that stops the service is refused. Use
-only stylesheets from people you trust, and test them in a sandbox first.
+elements or variables that double a text. Use only stylesheets from people you trust, and test them in a sandbox
+first.
 
 :::
 
