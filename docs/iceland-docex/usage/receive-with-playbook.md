@@ -37,9 +37,9 @@ the steps below.
 | Kind of document | Advania | Unimaze | Centara | What Business Central creates |
 |---|---|---|---|---|
 | Invoice and credit memo from a vendor | Yes | Yes | Yes | An incoming document with the e-invoice and its PDF files, and from it a purchase invoice or credit memo, or general journal lines when the vendor is set up for them |
-| The customer's answer to an invoice or credit memo you sent | No. Advania does not carry such answers | The app can fetch it, not confirmed in tests. The answer itself is not stored in Business Central | Yes | Through Centara: the latest answer is stored on the posted sales invoice or credit memo. No document is created |
+| The customer's answer to an invoice or credit memo you sent | No. Advania does not carry such answers | The app can fetch it, not confirmed in tests. The answer is not stored on the posted sales invoice or credit memo | Yes | Through Centara: the latest answer is stored on the posted sales invoice or credit memo. No new purchase or sales document is created |
 | Order from a customer | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | Yes | No sales order. See [Other kinds of documents](#other-kinds-of-documents) |
-| Order response from a vendor | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | Yes | Nothing. The purchase order is not changed |
+| Order response from a vendor | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | Yes | No new purchase document, and the purchase order is not changed |
 | Despatch advice from a vendor | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | No receipt, and the purchase order is not changed |
 
 "Yes" means that the document has been fetched from the network in tests. "The app can fetch it, not
@@ -48,9 +48,10 @@ network has confirmed it. Before you build on such a document, fetch one in the 
 your network and check that it arrives as you expect. "No" means that the network does not carry the
 document.
 
-The last column says what Business Central creates from the document. From an order, an order response
-or a despatch advice it creates nothing, also where the column of the network says "Yes". The table
-lists only the documents that this guide describes.
+The last column says what Business Central creates from the document. For any kind that can be fetched,
+the step can keep the file as an incoming document when asked. From an order, an order response or a
+despatch advice it creates no order, receipt or other purchase or sales document, also where the column
+of the network says "Yes". The table lists only the documents that this guide describes.
 
 Each network has its own inbox. The same document is brought in only once: an incoming document
 remembers which document of the network it came from, and a second attempt finds it instead of creating

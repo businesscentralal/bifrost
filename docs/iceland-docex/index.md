@@ -115,8 +115,9 @@ Good to know about Centara:
   Centara gives it. An answer to an invoice
   or a credit memo is stored on the posted document when the delivery status is updated, not when the
   inbox is read. Update the delivery status first, and then tell Centara that the answer was received.
-- An answer to an order is only listed in the inbox, where your assistant can read it. Nothing is
-  stored in Business Central, because it has no document to show the answer on.
+- An answer to an order is listed in the inbox, where your assistant can read it. It is not stored
+  on a purchase or sales document. When asked, the step that fetches it can keep the file as an incoming
+  document; it does not create or change an order.
 - A document in the inbox that cannot be listed is reported with the reason each time the inbox is
   read, until you decide to mark it as received.
 - Centara has no PDF of an answer.

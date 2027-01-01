@@ -37,9 +37,9 @@ frá skrefunum hér á eftir.
 | Gerð skjals | Advania | Unimaze | Centara | Það sem Business Central stofnar |
 |---|---|---|---|---|
 | Reikningur og kreditreikningur frá lánardrottni | Já | Já | Já | Skjal á innleið með rafræna reikningnum og PDF-skrám hans, og úr því innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar lánardrottinn er settur upp fyrir þær |
-| Svar viðskiptamanns við reikningi eða kreditreikningi sem þú sendir | Nei. Advania flytur ekki slík svör | Forritið getur sótt skjalið, ekki staðfest í prófunum. Svarið sjálft er ekki geymt í Business Central | Já | Í gegnum Centara: nýjasta svarið er geymt á bókaða sölureikningnum eða kreditreikningnum. Ekkert skjal er stofnað |
+| Svar viðskiptamanns við reikningi eða kreditreikningi sem þú sendir | Nei. Advania flytur ekki slík svör | Forritið getur sótt skjalið, ekki staðfest í prófunum. Svarið er ekki geymt á bókaða sölureikningnum eða kreditreikningnum | Já | Í gegnum Centara: nýjasta svarið er geymt á bókaða sölureikningnum eða kreditreikningnum. Ekkert nýtt innkaupa- eða söluskjal er stofnað |
 | Pöntun frá viðskiptamanni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Já | Engin sölupöntun. Sjá [Aðrar gerðir skjala](#other-kinds-of-documents) |
-| Pöntunarsvar frá lánardrottni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Já | Ekkert. Innkaupapöntuninni er ekki breytt |
+| Pöntunarsvar frá lánardrottni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Já | Ekkert nýtt innkaupaskjal, og innkaupapöntuninni er ekki breytt |
 | Afhendingarseðill frá lánardrottni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Engin móttaka, og innkaupapöntuninni er ekki breytt |
 
 „Já“ þýðir að skjalið hefur verið sótt frá netinu í prófunum. „Forritið getur sótt skjalið, ekki
@@ -47,9 +47,10 @@ staðfest í prófunum“ þýðir að skref getur lesið skjalið frá netinu, 
 prófun á móti netinu. Áður en þú byggir á slíku skjali skaltu sækja eitt í prófunarumhverfi netsins
 þíns og athuga að það berist eins og þú átt von á. „Nei“ þýðir að netið flytur ekki skjalið.
 
-Síðasti dálkurinn segir hvað Business Central stofnar úr skjalinu. Úr pöntun, pöntunarsvari eða
-afhendingarseðli stofnar það ekkert, líka þar sem „Já“ stendur í dálki netsins. Taflan sýnir aðeins
-þau skjöl sem þessar leiðbeiningar lýsa.
+Síðasti dálkurinn segir hvað Business Central stofnar úr skjalinu. Fyrir allar gerðir sem hægt er að
+sækja getur skrefið geymt skrána sem skjal á innleið þegar beðið er um það. Úr pöntun, pöntunarsvari eða
+afhendingarseðli stofnar það enga pöntun, móttöku eða annað innkaupa- eða söluskjal, líka þar sem „Já“
+stendur í dálki netsins. Taflan sýnir aðeins þau skjöl sem þessar leiðbeiningar lýsa.
 
 Hvert net er með sitt innhólf. Sama skjal er aðeins sótt einu sinni: skjal á innleið man frá hvaða
 skjali netsins það kom, og önnur tilraun finnur það í stað þess að stofna annað.

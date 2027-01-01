@@ -116,8 +116,9 @@ Gott að vita um Centara:
   gefur hana upp. Svar við reikningi eða
   kreditreikningi er vistað á bókaða skjalinu þegar afhendingarstaðan er uppfærð, ekki þegar innhólfið
   er lesið. Uppfærðu afhendingarstöðuna fyrst og láttu Centara síðan vita að svarið hafi verið móttekið.
-- Svar við pöntun birtist aðeins í innhólfinu, þar sem aðstoðarmaðurinn getur lesið það. Ekkert er
-  vistað í Business Central, því þar er ekkert skjal til að sýna svarið á.
+- Svar við pöntun birtist í innhólfinu, þar sem aðstoðarmaðurinn getur lesið það. Það er ekki vistað
+  á innkaupa- eða söluskjali. Þegar beðið er um það getur skrefið sem sækir svarið geymt skrána sem
+  skjal á innleið; það stofnar ekki pöntun eða breytir henni.
 - Greint er frá skjali í innhólfinu sem ekki er hægt að birta á listanum, ásamt ástæðunni, í hvert sinn
   sem innhólfið er lesið, þar til þú ákveður að merkja það móttekið.
 - Centara á ekkert PDF af svari.
