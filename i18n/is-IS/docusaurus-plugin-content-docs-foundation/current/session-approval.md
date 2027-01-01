@@ -89,6 +89,8 @@ Kallari er gervigreindarforritið sem setan notar. **Kallari** birtist aðeins �
 
 Meðan fyrirtækið er í **Uppsetningarham** þarf hver ný seta handvirkt samþykki, einnig hjá notendum með sjálfvirkt samþykki. Aðeins upprunar sem eru samþykktir innan þess tímabils fá uppsetningaraðgang og það samþykki lýkur með tímabilinu. Sjá [Uppsetningarham](/foundation/setup-mode/) til að hefja og ljúka tímabilinu og kynna þér hvaða varnir gilda áfram.
 
+Innkomnir vefkrókar frá öðrum kerfum eru undantekning, því enginn er til staðar til að samþykkja þá: þeir þurfa ekki samþykki vegna uppsetningarhams og fá ekki uppsetningaraðgang án þess. Ef **Tegund samþykktar** er **Handvirkt** hjá notandanum sem afhendir vefkrókana þarf uppruninn áfram samþykki, bæði í uppsetningarham og utan hans.
+
 ## Taktu samþykki til baka fyrir kallara {#take-approval-back}
 
 1. Kerfisstjóri sem má breyta köllurum opnar **Uppsetning Bifröst › Kallarar**.
