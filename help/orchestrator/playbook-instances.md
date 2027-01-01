@@ -14,11 +14,16 @@ Open the log with **Playbook Execution Log** on the **Bifrost Messages** button 
 next to **Request Log** (see [Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/)), or with **Execution Log** on a
 playbook, which filters it to that playbook.
 
-The **Status** column is colored: completed runs green, failed runs red and running runs yellow.
+The **Status** column is colored: completed runs green, failed runs red, and runs with the status
+_Running_ or _Waiting_ yellow.
 
 A run with the status _Waiting_ is between attempts of a step that is
 [tried again until done](/help/orchestrator/playbook-steps/#try-again-until-done). Select it and choose
 **Stop Waiting Run** to stop it.
+
+**Close Abandoned Runs** closes the runs in the list that have the status _Running_ and started more than
+24 hours ago. It asks first, and then marks each of them as _Failed_, with an error text and a completion
+time. Nothing is deleted, and the step log stays. Filter the list first to close only some of them.
 
 A run with the status _Waiting for Confirmation_ has stopped at a
 [Wait for Confirmation](/help/orchestrator/playbook-steps/#wait-for-confirmation) step and goes on only

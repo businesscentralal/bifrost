@@ -16,11 +16,15 @@ hjá **Annál beiðna** (sjá [Uppsetning Bifröst stjórnanda](/help/orchestrat
 sem síar hana á þá keðju.
 
 Dálkurinn **Staða** er litaður: keyrslur sem lauk eru grænar, keyrslur sem mistókust rauðar og keyrslur
-í gangi gular.
+með stöðuna _Í keyrslu_ eða _Bíður_ gular.
 
 Keyrsla með stöðuna _Bíður_ er á milli tilrauna skrefs sem er
 [reynt aftur þar til því er lokið](/help/orchestrator/playbook-steps/#try-again-until-done). Veldu hana og
 síðan **Stöðva keyrslu sem bíður** til að stöðva hana.
+
+**Loka yfirgefnum keyrslum** lokar þeim keyrslum á listanum sem eru með stöðuna _Í keyrslu_ og hófust fyrir
+meira en 24 klukkustundum. Aðgerðin spyr fyrst og merkir síðan hverja þeirra sem _Mistókst_, með villutexta
+og lokatíma. Engu er eytt og skrefaskráin helst. Afmarkaðu listann fyrst til að loka aðeins sumum þeirra.
 
 Keyrsla með stöðuna _Bíður staðfestingar_ hefur stöðvast á skrefi af gerðinni
 [Bíða eftir staðfestingu](/help/orchestrator/playbook-steps/#wait-for-confirmation) og heldur fyrst
