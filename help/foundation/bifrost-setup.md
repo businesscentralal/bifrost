@@ -98,7 +98,7 @@ Setup Mode never relaxes the rest. Permission sets, posting checks, session sour
 License Agreement, license and quota checks, read restrictions, Data Sensitivity and your own Field Access
 lines still apply. Bifrost Setup, Bifrost User Setup, secrets, users and permissions stay protected. While
 Setup Mode is on, every caller needs an approved session source, and every write is logged. Incoming
-webhooks are an [exception](/foundation/session-approval/#setup-mode).
+webhooks are an [exception](/foundation/session-approval/#setup-mode): they need no approval because of Setup Mode.
 
 Only a Bifröst administrator (`BIFROST Full ori` or SUPER) can start or end Setup Mode. Choose
 **Start Setup Mode…**. The wizard has two steps and no separate confirmation dialog:

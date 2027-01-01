@@ -215,8 +215,7 @@ the run goes on, for example the G/L account on each line of a purchase invoice.
 
 1. In **Editable List**, write the path to the list in the playbook's workspace, for example
    `@50.result`. There is no limit on the number of lines, but we suggest at most 5,000
-   lines here and 10,000 in a [file](#remove-lines), the largest lists that have been timed.
-   These timings were measured in a test environment.
+   lines here and 10,000 in a [file](#remove-lines).
 2. In **Line Key**, write the name of the property that identifies a line, such as the one that holds
    the line number. Every line needs its own value.
 3. In **Editable Properties**, name the properties that may change, separated by commas, such as the
