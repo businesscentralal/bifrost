@@ -138,11 +138,16 @@ vita.
 
 - **Enginn lánardrottinn er með kennitöluna í rafræna reikningnum.** Stofnaðu lánardrottininn eða
   leiðréttu kennitölu hans.
-- **Heildarupphæðin stemmir ekki við rafræna reikninginn, eða lína lendir á reikningi með öðrum
-  VSK.** Leiðréttu vörpun fjárhagsreikninga lánardrottins.
+- **Heildarupphæðin stemmir ekki við rafræna reikninginn, eða lína lendir á fjárhagsreikningi eða
+  vöru með aðra VSK-prósentu.** Leiðréttu vörpun fjárhagsreikninga lánardrottins, eða settu annan VSK
+  vörubókunarflokk á fjárhagsreikninginn eða vöruna. Þegar VSK-prósenta er önnur nefnir villan línuna
+  og hvað ber á milli.
 - **Skjalið á innleið er ekki með gagnaskiptagerð.** Skráin þekktist ekki sem rafrænn reikningur.
   Athugaðu að **Uppfæra BII gagnaskiptaskilgreiningar** hafi verið keyrt í uppsetningunni og skoðaðu
-  skrána.
+  skrána. Ef skráin er rafrænn reikningur og skjalið á innleið er enn með stöðuna **Nýtt** skaltu biðja
+  aðstoðarmanninn að sækja sama skjalið aftur: þá er leitað að gerðinni á ný og ekkert annað skjal á
+  innleið er stofnað. Keðjan gerir þetta ekki, því skjalið er þegar í Business Central. Þú getur líka
+  valið gagnaskiptagerðina á skjalinu á innleið.
 - **Samþykkja þarf skjalið á innleið eða gefa það út fyrst.** Þegar Business Central er sett upp
   þannig fyrir skjöl á innleið er ekkert stofnað fyrr en það er búið. Láttu keðjuna athuga þetta
   fyrst, svo að hún stöðvist áður en hún sækir nokkuð.

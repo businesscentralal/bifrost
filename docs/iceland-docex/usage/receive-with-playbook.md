@@ -141,10 +141,15 @@ run then tells the network.
 **What can go wrong.**
 
 - **No vendor has the kennitala of the e-invoice.** Create the vendor or correct its kennitala.
-- **The total does not match the e-invoice, or a line lands on an account with another VAT.**
-  Correct the vendor's G/L account map.
+- **The total does not match the e-invoice, or a line lands on an account or item with another
+  VAT %.** Correct the vendor's G/L account map, or give the account or item another VAT product
+  posting group. For a VAT % that differs, the error names the line and what differs.
 - **The incoming document has no data exchange type.** The file was not recognized as an e-invoice.
   Check that **Update BII Data Exchange Definitions** has been run in the setup, and look at the file.
+  If the file is an e-invoice and the incoming document still has the status **New**, ask your
+  assistant to bring the same document in again: the type is looked for again, and no second incoming
+  document is created. The playbook does not do this, because the document is already in Business
+  Central. You can also choose the data exchange type on the incoming document yourself.
 - **The incoming document must be approved or released first.** When Business Central is set up to
   require that for incoming documents, nothing is created until it is done. Let the playbook check
   this first, so that it stops before it fetches anything.
