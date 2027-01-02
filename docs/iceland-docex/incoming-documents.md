@@ -336,12 +336,21 @@ despatch advices, and statements and remittance advices. A purchase order can be
   or item has 0% VAT, the document is created and the VAT becomes part of the cost. An account or item
   with reverse charge VAT takes only lines with 0% VAT: a line with VAT stops the document, and the
   error then says reverse charge instead of a second percentage.
-- Some documents are not checked in this way: a line without a VAT %, documents of vendors whose
+- Some lines and documents are not checked in this way: a line without a VAT %, documents of vendors whose
   documents become journal lines, and every document in a company without a VAT registration number.
-- A discount on the whole invoice goes only on lines with the same VAT % as the discount. No purchase
-  document is created when the discount is split between VAT rates, when no line has its VAT %, or
-  when it, or a part of it, has no VAT % and the lines have different ones. Create the purchase
-  document manually then.
+- A discount on the whole invoice goes only on lines with the same VAT % as the discount. When the
+  invoice has discounts at several VAT rates, the discounts of each rate are added together and shared
+  between the lines with that rate, by the amount of each line after its line discount. Charges and
+  lines without a VAT % get no share. When the account or item has 0% VAT, the discount includes VAT,
+  as the cost does.
+- No purchase document is created when no line has the VAT % of a discount, or when a discount, or a
+  part of it, has no VAT % and the lines have different ones. With discounts at several VAT rates,
+  none is created either when one of them is negative or when they do not add up to the discount total
+  of the e-invoice. The error names each VAT % that no line has. Create the purchase document manually
+  then. A data exchange definition of your own that does not read the amount of each discount still
+  stops an invoice with discounts at several VAT rates.
+- If you change a line on the purchase document afterwards, Business Central calculates the discount
+  again and can move it between lines with different VAT rates. Check the discount before you post.
 - An incoming document keeps all its files. The original PDF, scan or photo stays on it after the e-invoice
   is added, so you can always see what the supplier sent.
 - Everything runs as the caller, within the limits the administrator sets, and every call is logged on

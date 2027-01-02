@@ -35,6 +35,7 @@ This page is for the people who decide on the app and run it. It lists the versi
 
 ### Other changes
 
+- **VAT check on incoming invoices.** When a purchase document is created from an incoming invoice or credit note, the VAT % of every line and charge is compared with the VAT % of its account or item. If they differ, no purchase document is created, and the error names the line, the account or item and both percentages. Choose another account in the vendor's **VAT G/L Account Map**, or give the account or item another VAT product posting group. An account or item with 0% VAT is the exception: the VAT of the line then becomes part of the cost.
 - **Icelandic search phrases.** Every operation carries everyday Icelandic search phrases, for example "senda reikning" or "sækja PDF", so an assistant finds the right one when you ask in Icelandic.
 - **Unimaze needs its connector app and a license.** Unimaze operations need the Unimaze connector app and a valid Bifröst license for the environment. Without them, a request is refused with a clear next step before anything is sent to Unimaze.
 - **Order totals and units.** A UBL order for a purchase order now carries its expected total from the lines (line amounts, invoice discount and amounts without VAT) instead of 0.00. Orders, order responses and catalogues send each unit as its international standard code, for example EA for a piece. A line without a unit gets C62, and a unit of measure without an international standard code is refused, naming the line and the unit.
