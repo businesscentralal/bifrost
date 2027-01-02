@@ -349,19 +349,21 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   prósentunnar.
 - Sumar línur og sum skjöl eru ekki athuguð á þennan hátt: lína án VSK-prósentu, skjöl lánardrottna þar sem skjölin
   verða að færslubókarlínum, og öll skjöl í fyrirtæki án VSK-númers.
+  Reglurnar um afslætti hér á eftir gilda ekki heldur um þessi skjöl.
 - Afsláttur af öllum reikningnum fer aðeins á línur með sömu VSK-prósentu og afslátturinn. Þegar
   afslættir á reikningnum eru með fleiri en eina VSK-prósentu eru afslættir hverrar prósentu lagðir
-  saman og þeim skipt á línurnar með þá prósentu, eftir upphæð hverrar línu að frádregnum
-  línuafslætti. Gjöld og línur án VSK-prósentu fá engan hlut. Þegar fjárhagsreikningurinn eða varan er
+  saman og þeim skipt á línurnar með þá prósentu, í hlutfalli við upphæð hverrar línu að frádregnum
+  línuafslætti. Gjöld og línur án VSK-prósentu fá engan hluta af afslættinum. Þegar fjárhagsreikningurinn eða varan er
   með 0% VSK er afslátturinn með VSK, eins og kostnaðurinn.
-- Ekkert innkaupaskjal er stofnað þegar engin lína er með VSK-prósentu afsláttar, eða þegar afsláttur,
-  eða hluti hans, er án VSK-prósentu og línurnar eru með ólíkar prósentur. Þegar afslættirnir eru með
-  fleiri en eina VSK-prósentu er það heldur ekki stofnað þegar einn þeirra er neikvæður eða þegar þeir
-  stemma ekki við heildarafslátt rafræna reikningsins. Villan nefnir hverja VSK-prósentu sem engin
-  lína er með. Stofnaðu þá innkaupaskjalið handvirkt. Eigin gagnaskiptaskilgreining sem les ekki upphæð
-  hvers afsláttar stöðvar áfram reikning með afslætti á fleiri en einni VSK-prósentu.
-- Ef þú breytir línu á innkaupaskjalinu eftir á reiknar Business Central afsláttinn aftur og getur
-  fært hann á milli lína með ólíkar VSK-prósentur. Athugaðu afsláttinn áður en þú bókar.
+- Ekkert innkaupaskjal er stofnað þegar engin lína er með sömu VSK-prósentu og afsláttur, eða þegar
+  afsláttur, eða hluti hans, er án VSK-prósentu og línurnar eru ekki allar með sömu VSK-prósentu. Séu
+  afslættirnir með fleiri en eina VSK-prósentu er það heldur ekki stofnað ef einn þeirra er neikvæður
+  eða ef þeir stemma ekki við heildarafslátt rafræna reikningsins. Stofnaðu þá innkaupaskjalið
+  handvirkt. Ef þú notar eigin gagnaskiptaskilgreiningu verður hún að lesa upphæð hvers afsláttar;
+  annars stöðvast reikningur með afslætti á fleiri en einni VSK-prósentu.
+- Þegar afslættir á reikningnum eru með fleiri en eina VSK-prósentu og þú breytir línu á
+  innkaupaskjalinu eftir á reiknar Business Central afsláttinn upp á nýtt og getur fært hann á milli
+  lína með ólíkar VSK-prósentur. Athugaðu afsláttinn áður en þú bókar.
 - Skjal á innleið heldur öllum skrám sínum. Upprunalega PDF-skjalið, skönnunin eða ljósmyndin er áfram á því eftir að
   rafræna reikningnum er bætt við, svo þú sérð alltaf hvað birgirinn sendi.
 - Allt keyrir sem sá sem kallar, innan þeirra marka sem kerfisstjórinn setur, og hvert kall er skráð á
