@@ -2,7 +2,7 @@
 title: "Taka á móti rafrænum skjölum með keðju"
 sidebar_label: "Taka á móti með keðju"
 sidebar_position: 4
-description: "Dæmi um keðjur sem sækja rafræna reikninga og önnur UBL-skjöl frá Advania, Unimaze og Centara: frá netinu að óbókuðu innkaupaskjali, svör til birgis og hvað hvert net getur tekið á móti."
+description: "Dæmi um keðjur sem sækja rafræna reikninga og önnur UBL-skjöl frá Advania, InExchange, Unimaze og Centara: frá netinu að óbókuðu innkaupaskjali, svör til birgis og hvað hvert net getur tekið á móti."
 ---
 
 # Taka á móti rafrænum skjölum með keðju
@@ -27,20 +27,20 @@ frá skrefunum hér á eftir.
 |---|---|
 | Bifröst Foundation, Bifröst Orchestrator og Bifröst Ísland DocEx | DocEx talar við netið og sækir skjalið. Foundation stofnar innkaupaskjalið og getur forskoðað það. Orchestrator keyrir og tímasetur keðjuna |
 | Bifröst Language Models og sjálfgefið mállíkan, þegar keyrslan fyrir skjal með villu á að stinga upp á lagfæringum | Án þess virkar sú keyrsla samt, og hver spurning kemur án tillögu. Sjá [Skjal sem endar með villu](#a-document-that-ends-with-an-error) |
-| Net sem er sett upp og prófað: Advania, Unimaze eða Centara | Sjá [Áður en þú byrjar](./send-invoices.md#before-you-start). Byrjaðu í prófunarumhverfi netsins |
+| Net sem er sett upp og prófað: Advania, InExchange, Unimaze eða Centara | Sjá [Áður en þú byrjar](./send-invoices.md#before-you-start). Byrjaðu í prófunarumhverfi netsins |
 | Uppsetninguna fyrir skjöl á innleið | Kennitölu hvers lánardrottins, kóðavörpunina, vörpun fjárhagsreikninga lánardrottins og **Bókunaraðferð skjala á innleið**. Sjá [Áður en þú byrjar](../incoming-documents.md#before-you-start) |
 | Heimild til að taka á móti skjölum í gegnum DocEx, stofna innkaupaskjöl og keyra keðjur | Tímasett keðja keyrir sem notandi vinnsluraðarfærslunnar. Sjá [Það sem keðja þarf til að virka](/orchestrator/usage/what-a-playbook-needs/#permissions) |
 | Vinnsluröð sem er í gangi | Tímaáætlun sem er stofnuð á meðan vinnsluröðin er ekki í gangi gerir ekkert. Sjá [Hafa eftirlit með vinnsluröðum](/orchestrator/usage/job-queue-supervision/) |
 
 ## Það sem hvert net getur tekið á móti {#what-each-network-can-receive}
 
-| Gerð skjals | Advania | Unimaze | Centara | Það sem Business Central stofnar |
-|---|---|---|---|---|
-| Reikningur og kreditreikningur frá lánardrottni | Já | Já | Já | Skjal á innleið með rafræna reikningnum og PDF-skrám hans, og úr því innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar lánardrottinn er settur upp fyrir þær |
-| Svar viðskiptamanns við reikningi eða kreditreikningi sem þú sendir | Nei. Advania flytur ekki slík svör | Forritið getur sótt skjalið, ekki staðfest í prófunum. Svarið er ekki geymt á bókaða sölureikningnum eða kreditreikningnum | Já | Í gegnum Centara: nýjasta svarið er geymt á bókaða sölureikningnum eða kreditreikningnum. Ekkert nýtt innkaupa- eða söluskjal er stofnað |
-| Pöntun frá viðskiptamanni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Já | Engin sölupöntun. Sjá [Aðrar gerðir skjala](#other-kinds-of-documents) |
-| Pöntunarsvar frá lánardrottni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Já | Ekkert nýtt innkaupaskjal, og innkaupapöntuninni er ekki breytt |
-| Afhendingarseðill frá lánardrottni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Engin móttaka, og innkaupapöntuninni er ekki breytt |
+| Gerð skjals | Advania | InExchange | Unimaze | Centara | Það sem Business Central stofnar |
+|---|---|---|---|---|---|
+| Reikningur og kreditreikningur frá lánardrottni | Já | Já | Já | Já | Skjal á innleið með rafræna reikningnum og PDF-skrám hans, og úr því innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar lánardrottinn er settur upp fyrir þær |
+| Svar viðskiptamanns við reikningi eða kreditreikningi sem þú sendir | Nei. Advania flytur ekki slík svör | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum. Svarið er ekki geymt á bókaða sölureikningnum eða kreditreikningnum | Já | Í gegnum Centara: nýjasta svarið er geymt á bókaða sölureikningnum eða kreditreikningnum. Í gegnum InExchange: svarið er geymt á bókaða skjalinu þegar afhendingarstaðan er uppfærð. Ekkert nýtt innkaupa- eða söluskjal er stofnað |
+| Pöntun frá viðskiptamanni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Já | Engin sölupöntun. Sjá [Aðrar gerðir skjala](#other-kinds-of-documents) |
+| Pöntunarsvar frá lánardrottni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Já | Ekkert nýtt innkaupaskjal, og innkaupapöntuninni er ekki breytt |
+| Afhendingarseðill frá lánardrottni | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Forritið getur sótt skjalið, ekki staðfest í prófunum | Engin móttaka, og innkaupapöntuninni er ekki breytt |
 
 „Já“ þýðir að skjalið hefur verið sótt frá netinu í prófunum. „Forritið getur sótt skjalið, ekki
 staðfest í prófunum“ þýðir að skref getur lesið skjalið frá netinu, en það hefur ekki verið staðfest í
@@ -106,14 +106,21 @@ flowchart TD
 Skrefin eru þau sömu fyrir Advania, Unimaze og Centara. Notaðu eina keðju fyrir hvert net, með einni
 tímaáætlun fyrir hvert net og fyrirtæki, svo að tvær keyrslur taki ekki sama skjalið á sama tíma.
 
+Í gegnum InExchange er síðasta skrefið öðruvísi: skjalið er aðeins merkt afgreitt í Business Central og
+InExchange fær ekkert að vita. Gefðu hverri keyrslu dagsetninguna sem á að lesa frá, til dæmis daginn sem
+þú byrjar að nota InExchange. Dagsetningin er ekki geymd á milli keyrslna. Án hennar sýnir listinn allt
+sem InExchange á frá þessu ári og því síðasta, líka reikninga sem þegar eru bókaðir, þar til hver þeirra
+er merktur afgreiddur.
+
 Skoðaðu hvað bíður hjá netinu fyrir fyrstu keyrsluna. Fyrsta keyrslan sækir öll skjöl sem bíða þar,
 líka gömul skjöl sem voru skráð handvirkt áður. Láttu keðjuna taka aðeins fáein skjöl í fyrstu
 keyrslunni og berðu tvö eða þrjú innkaupaskjöl saman við rafrænu reikningana: lánardrottininn,
 heildarupphæðina með VSK og viðhengdu skrárnar.
 
-Skjal fer aðeins af listanum þegar netið fær að vita að það hafi verið móttekið. Það á líka við um
-aðrar gerðir skjala: pantanir, pöntunarsvör, afhendingarseðla og svör viðskiptamanna. Láttu netið líka
-vita að þú hafir tekið við þeim þegar þau hafa verið afgreidd; sjá
+Skjal fer aðeins af listanum þegar netið fær að vita að það hafi verið móttekið eða, hjá InExchange,
+þegar það er merkt afgreitt í Business Central. Það á líka við um aðrar gerðir skjala: pantanir,
+pöntunarsvör, afhendingarseðla og svör viðskiptamanna. Gerðu það sama við þau þegar þau hafa verið
+afgreidd; sjá
 [Aðrar gerðir skjala](#other-kinds-of-documents).
 
 Skjal sem er þegar í Business Central án innkaupaskjals er látið í friði, svo það sé ekki afgreitt
@@ -126,7 +133,7 @@ notandinn sem keðjan keyrir sem þarf heimildasamstæðuna `BIFROST PlaybCnf or
 svarið heldur keyrslan áfram með heimildum þess sem svaraði.
 
 **Það sem dæmið breytir.** Skjöl á innleið, óbókaðir innkaupareikningar og kreditreikningar eða
-óbókaðar færslubókarlínur, og staða skjalsins hjá netinu. Ekkert er bókað.
+óbókaðar færslubókarlínur, og, nema hjá InExchange, staða skjalsins hjá netinu. Ekkert er bókað.
 
 **Það sem er eftir handa manneskju.** Að yfirfara og bóka innkaupaskjölin og lagfæra skjölin sem
 enduðu með villu. Slíkt skjal er áfram skjal á innleið þar til manneskja hefur lagfært það. Eftir
@@ -205,11 +212,11 @@ kerfi birgisins getur lesið: samþykkt, hafnað eða greitt.
 **Það sem ræsir dæmið.** Manneskja, eða keðja sem manneskja ræsir, þegar hafnað er: ástæðan er
 ákvörðun. Tímaáætlun getur sent „greitt“ fyrir reikninga sem voru greiddir frá síðustu keyrslu.
 
-| Svar | Advania | Unimaze | Centara |
-|---|---|---|---|
-| Samþykkt | Nei | Nei | Já |
-| Hafnað, með ástæðu | Nei | Forritið getur sent svarið, ekki staðfest í prófunum | Já |
-| Greitt | Nei | Já | Já |
+| Svar | Advania | InExchange | Unimaze | Centara |
+|---|---|---|---|---|
+| Samþykkt | Nei | Nei | Nei | Já |
+| Hafnað, með ástæðu | Nei | Forritið getur sent svarið, ekki staðfest í prófunum | Forritið getur sent svarið, ekki staðfest í prófunum | Já |
+| Greitt | Nei | Forritið getur sent svarið, ekki staðfest í prófunum | Já | Já |
 
 Sendu fyrstu svörin í prófunarumhverfi netsins og athugaðu hjá birginum eða netinu að þau hafi
 borist.
@@ -221,8 +228,10 @@ borist.
    með sér ástæðuna og hvað birgirinn á að gera.
 3. **Í gegnum Centara:** eitt skref skrifar svarið sem UBL-reikningssvar og það næsta sendir það.
    Svarið tilgreinir reikninginn með númeri hans, dagsetningu og gerð.
+4. **Í gegnum InExchange:** eitt skref sendir svarið við móttekna skjalinu, greitt eða hafnað. Eftir
+   höfnun er ekki tekið við öðru svari við sama skjali.
 
-**Það sem dæmið breytir.** Engu í Business Central. Birgirinn fær svarið í gegnum netið. „Greitt“ bókar
+**Það sem dæmið breytir.** Engu skjali í Business Central. Birgirinn fær svarið í gegnum netið. „Greitt“ bókar
 enga greiðslu og „hafnað“ eyðir ekki innkaupaskjalinu.
 
 **Það sem er eftir handa manneskju.** Að ákveða höfnun og skrifa ástæðuna, og að afgreiða
@@ -230,11 +239,11 @@ innkaupaskjalið í Business Central á eftir.
 
 **Það sem getur farið úrskeiðis.**
 
-- **Birgirinn tekur ekki við svörum.** Í gegnum Centara er svarið aðeins afhent þegar viðtakandinn
-  hefur kveikt á svörum. Annars hafnar netið því og ekkert er sent.
+- **Birgirinn tekur ekki við svörum.** Í gegnum Centara og InExchange er svarið aðeins afhent þegar
+  viðtakandinn hefur kveikt á svörum. Annars er því hafnað og ekkert er sent.
 - **Svarið er sent tvisvar.** Keðja sem keyrir eftir tímaáætlun þarf sína eigin leið til að vita hvaða
   reikningum hún hefur svarað, til dæmis síu á dagsetningu. Business Central heldur ekki utan um svör
-  sem voru send.
+  sem voru send, nema að höfnun í gegnum InExchange er geymd og ekkert frekara svar við því skjali er sent.
 
 :::tip[Dæmi um fyrirmæli]
 
@@ -244,8 +253,8 @@ innkaupaskjalið í Business Central á eftir.
 
 ## 3. Aðrar gerðir skjala {#other-kinds-of-documents}
 
-**Svar viðskiptamanns við reikningi sem þú sendir.** Í gegnum Centara les skrefið sem les
-afhendingarstöðu sendra skjala líka nýjasta svarið við hverju þeirra. Það sem ræsir þetta er
+**Svar viðskiptamanns við reikningi sem þú sendir.** Í gegnum Centara og InExchange les skrefið sem les
+afhendingarstöðu sendra skjala líka svör viðskiptamanna við þeim. Það sem ræsir þetta er
 tímaáætlunin sem fylgist með stöðu sendra skjala; sjá
 [Senda rafræna reikninga með keðju](./send-with-playbook.md#the-steps).
 
@@ -257,6 +266,9 @@ tímaáætlunin sem fylgist með stöðu sendra skjala; sjá
 - Svarið er líka í innhólfinu hjá Centara, sem sérstakt skjal, og er þar áfram þar til Centara fær að
   vita að það hafi verið móttekið. Láttu keðjuna lesa afhendingarstöðuna fyrst og láta Centara vita
   eftir það.
+- Í gegnum InExchange þarf fyrst að skrá **Reikningssvör** í móttökusniðinu. Svarið er líka á listanum
+  yfir skjöl sem bíða. Láttu keðjuna lesa afhendingarstöðuna fyrst og merkja svarið afgreitt eftir það.
+  Svar sem er merkt á undan er ekki geymt á bókaða skjalinu.
 
 **Pantanir, pöntunarsvör og afhendingarseðlar.** Forritin eru ekki með skref sem gerir sölupöntun,
 breytingu á innkaupapöntun eða móttöku úr slíku skjali sem er sótt frá neti. Skref getur sótt þau;

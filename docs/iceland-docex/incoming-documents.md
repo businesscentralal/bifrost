@@ -5,7 +5,7 @@ sidebar_label: "Incoming documents"
 sidebar_position: 2
 sidebar_custom_props:
   top: true
-description: "Handle every incoming invoice in Business Central with your assistant: e-invoices from Advania, Unimaze and Centara, and PDF, scanned or photographed invoices turned into Peppol BIS 3.0 e-invoices with UBL rendering."
+description: "Handle every incoming invoice in Business Central with your assistant: e-invoices from Advania, InExchange, Unimaze and Centara, and PDF, scanned or photographed invoices turned into Peppol BIS 3.0 e-invoices with UBL rendering."
 ---
 
 # Incoming documents from start to finish
@@ -13,7 +13,7 @@ description: "Handle every incoming invoice in Business Central with your assist
 **Every supplier invoice goes the same way, whatever it arrives as.** Together with
 [Bifröst Foundation](/foundation/), Bifröst Iceland DocEx lets your assistant take an incoming
 document from the first file to a purchase invoice or journal lines in Business Central. An e-invoice
-from Advania, Unimaze or Centara is read as it is. An invoice that arrives as a PDF, a scan or a photo is first turned into
+from Advania, InExchange, Unimaze or Centara is read as it is. An invoice that arrives as a PDF, a scan or a photo is first turned into
 a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it the same way.
 
 ## What each app does
@@ -21,7 +21,7 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 | App | What it adds |
 |---|---|
 | **Bifröst Foundation** | Creates an incoming document from a file, adds more files to it, chooses which file is the main one, reads the document and its files, and creates the purchase invoice, credit memo or journal lines from it. |
-| **Bifröst Iceland DocEx** | Brings e-invoices in from Advania, Unimaze and Centara, renders a UBL e-invoice from the data of a PDF, scanned or photographed invoice, finds the vendor by kennitala, translates Peppol codes and decides the G/L accounts. |
+| **Bifröst Iceland DocEx** | Brings e-invoices in from Advania, InExchange, Unimaze and Centara, renders a UBL e-invoice from the data of a PDF, scanned or photographed invoice, finds the vendor by kennitala, translates Peppol codes and decides the G/L accounts. |
 
 ## Before you start
 
@@ -43,7 +43,7 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 | 3 | **Check it.** The vendor is found by kennitala, codes are translated through the BIS30 Code Map, and the total must match the total of the e-invoice including VAT. | | Compare the e-invoice with the original: vendor, dates, lines, VAT and total. |
 | 4 | **Create the purchase document.** | A purchase invoice or credit memo, or general journal lines when the vendor's **Incoming Doc. Posting Mode** says so. Lines that are not items get their G/L account from the Vendor VAT G/L Account Map: the line with the same VAT %, or else the vendor's 0% line. Without either, **Text-to-Account Mapping** decides. | The same. |
 | 5 | **Review and post** the purchase document or journal lines in Business Central as usual. | | |
-| 6 | **Close the loop with the supplier.** | Tell the network that you received the document. It is a step of its own with Advania, Unimaze and Centara, and the document stays on the network's list of waiting documents until it is done. Through Unimaze and Centara you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
+| 6 | **Close the loop with the supplier.** | Tell the network that you received the document. It is a step of its own with Advania, Unimaze and Centara, and the document stays on the network's list of waiting documents until it is done. With InExchange you take the document off the list in the same way, but InExchange itself is not told. Through Unimaze, Centara and InExchange you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
 
 ## On the pages {#on-the-pages}
 
@@ -85,7 +85,7 @@ blocked.
    :::
 
    Bringing a document in creates the incoming document only. It creates no purchase document and
-   tells the network nothing, and it is the same with Advania, Unimaze and Centara.
+   tells the network nothing, and it is the same with Advania, InExchange, Unimaze and Centara.
 
 2. If the document is a PDF, a scan or a photo, ask the assistant to make an e-invoice of it, and
    compare the result with the original.
@@ -135,7 +135,7 @@ still on the list is not brought in a second time.
 
 :::
 
-Through **Unimaze** and **Centara** you can also tell the supplier that the invoice has been paid, or
+Through **Unimaze**, **Centara** and **InExchange** you can also tell the supplier that the invoice has been paid, or
 reject it. When you reject, give the reason and what the supplier should do. The table in
 [Answer the supplier](./usage/receive-with-playbook.md#answer-the-supplier) shows which answers each
 network carries.
@@ -145,6 +145,32 @@ network carries.
 “Tell the supplier through Unimaze that invoice 2026-118 has been paid.”
 
 :::
+
+When the e-invoice came through **InExchange**, ask your assistant to mark it as handled once the purchase
+document or the journal lines have been created. It is a step of its own, and the invoice stays on the
+list of waiting documents until it is done. The mark is kept in your company in Business Central only:
+InExchange is not told, and the status there does not change. An invoice that was handled on the
+InExchange website is therefore still on the list until you mark it here.
+
+:::tip[Example prompt]
+
+“Mark invoice 2026-118 from InExchange as handled.”
+
+:::
+
+Each time you ask for the invoices that wait at InExchange, tell your assistant from which date to read.
+Otherwise the list also shows older invoices that you have already booked but not marked as handled.
+
+:::tip[Example prompt]
+
+“Which invoices are waiting for us at InExchange, received from 1 January 2027?”
+
+:::
+
+Through InExchange you can tell the supplier that an invoice is paid, or reject it, only if the supplier
+accepts invoice replies on Peppol. If not, nothing is sent and you contact the supplier another way. A
+rejection is final: after it you can neither reject the document again nor report it as paid. Send the
+first answer in the InExchange test environment, and check with the supplier that it arrived.
 
 When a document in the **Centara** inbox cannot be listed, your assistant shows you the error. The
 document stays in the inbox until you decide to mark it as received, and the assistant can keep a copy

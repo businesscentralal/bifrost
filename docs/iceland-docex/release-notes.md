@@ -22,6 +22,12 @@ This page is for the people who decide on the app and run it. It lists the versi
 - An invoice to a customer without a kennitala in its registration number is refused before anything is sent.
 - A document can be up to 20 MB with its files embedded, in practice about 15 MB of files. Files sent with an invoice or a credit note can be PDF, PNG, JPEG, CSV, XLSX or ODS.
 
+### InExchange
+
+- **InExchange is a new document exchange network.** Send posted sales invoices and credit memos as Peppol BIS 3.0 e-invoices, check an e-invoice without sending it, read the delivery status of what you sent and send a failed invoice or credit memo again. A customer's answer to an invoice or credit memo is stored on the posted document when the delivery status is updated.
+- **Receive invoices and credit notes from InExchange** as incoming documents. You create the purchase document or the journal lines from it, and then mark the invoice as handled in Business Central. InExchange is not told. Tell the supplier that an invoice has been paid, or reject it.
+- **Document Exchange Setup** has an **InExchange** group: choose **Production** or **Test**, enter the **Company UUID** and the **User API Key**, and choose **Test InExchange Connection**. Under **Receiving profile** you tick the kinds of document the company receives and register them with **Register Receiving Profiles**. **Webhook** opens the list where you register and delete the addresses that InExchange calls when a document arrives.
+
 ### Document Exchange Setup
 
 - **Credentials are entered in fields on the page.** Each network group has masked fields for its user name or client ID and for its password, API key or client secret. A stored secret shows as eight dots and is never shown again. Typing a new value replaces the stored one, and clearing a field removes the value after you confirm. The separate actions for entering each value are gone.

@@ -2,7 +2,7 @@
 title: "Receive e-documents with a playbook"
 sidebar_label: "Receive with a playbook"
 sidebar_position: 4
-description: "Examples of playbooks that fetch e-invoices and other UBL documents from Advania, Unimaze and Centara: from the network to an unposted purchase document, answers to the supplier, and what each network can receive."
+description: "Examples of playbooks that fetch e-invoices and other UBL documents from Advania, InExchange, Unimaze and Centara: from the network to an unposted purchase document, answers to the supplier, and what each network can receive."
 ---
 
 # Receive e-documents with a playbook
@@ -27,20 +27,20 @@ the steps below.
 |---|---|
 | Bifröst Foundation, Bifröst Orchestrator and Bifröst Iceland DocEx | DocEx talks to the network and brings the document in. Foundation creates the purchase document and can preview it. Orchestrator runs and schedules the playbook |
 | Bifröst Language Models and a default language model, when the run for a document with an error should suggest fixes | Without it that run still works, and each question comes without a suggestion. See [A document that ends with an error](#a-document-that-ends-with-an-error) |
-| A network that is set up and tested: Advania, Unimaze or Centara | See [Before you start](./send-invoices.md#before-you-start). Start in the test environment of the network |
+| A network that is set up and tested: Advania, InExchange, Unimaze or Centara | See [Before you start](./send-invoices.md#before-you-start). Start in the test environment of the network |
 | The setup for incoming documents | The kennitala of each vendor, the code map, the vendor's G/L account map and **Incoming Doc. Posting Mode**. See [Before you start](../incoming-documents.md#before-you-start) |
 | Permission to receive documents through DocEx, to create purchase documents and to run playbooks | A scheduled playbook runs as the user of its job queue entry. See [What a playbook needs to work](/orchestrator/usage/what-a-playbook-needs/#permissions) |
 | A job queue that runs | A schedule that is created while the job queue is not running does nothing. See [Supervise the job queue](/orchestrator/usage/job-queue-supervision/) |
 
 ## What each network can receive {#what-each-network-can-receive}
 
-| Kind of document | Advania | Unimaze | Centara | What Business Central creates |
-|---|---|---|---|---|
-| Invoice and credit memo from a vendor | Yes | Yes | Yes | An incoming document with the e-invoice and its PDF files, and from it a purchase invoice or credit memo, or general journal lines when the vendor is set up for them |
-| The customer's answer to an invoice or credit memo you sent | No. Advania does not carry such answers | The app can fetch it, not confirmed in tests. The answer is not stored on the posted sales invoice or credit memo | Yes | Through Centara: the latest answer is stored on the posted sales invoice or credit memo. No new purchase or sales document is created |
-| Order from a customer | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | Yes | No sales order. See [Other kinds of documents](#other-kinds-of-documents) |
-| Order response from a vendor | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | Yes | No new purchase document, and the purchase order is not changed |
-| Despatch advice from a vendor | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | No receipt, and the purchase order is not changed |
+| Kind of document | Advania | InExchange | Unimaze | Centara | What Business Central creates |
+|---|---|---|---|---|---|
+| Invoice and credit memo from a vendor | Yes | Yes | Yes | Yes | An incoming document with the e-invoice and its PDF files, and from it a purchase invoice or credit memo, or general journal lines when the vendor is set up for them |
+| The customer's answer to an invoice or credit memo you sent | No. Advania does not carry such answers | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests. The answer is not stored on the posted sales invoice or credit memo | Yes | Through Centara: the latest answer is stored on the posted sales invoice or credit memo. Through InExchange: the answer is stored on the posted document when the delivery status is updated. No new purchase or sales document is created |
+| Order from a customer | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | Yes | No sales order. See [Other kinds of documents](#other-kinds-of-documents) |
+| Order response from a vendor | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | Yes | No new purchase document, and the purchase order is not changed |
+| Despatch advice from a vendor | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | The app can fetch it, not confirmed in tests | No receipt, and the purchase order is not changed |
 
 "Yes" means that the document has been fetched from the network in tests. "The app can fetch it, not
 confirmed in tests" means that a step can read the document from the network, but no test against the
@@ -110,14 +110,21 @@ The steps are the same for Advania, Unimaze and Centara. Use one playbook for ea
 schedule for each network and company, so that two runs do not take the same document at the same
 time.
 
+Through InExchange the last step differs: the document is marked as handled in Business Central only,
+and InExchange is not told. Give every run the date to read from, for example the day you start using
+InExchange. The date is not remembered between runs. Without it the list shows everything InExchange
+keeps from this year and the last, also invoices that are already booked, until each is marked as
+handled.
+
 Before the first run, look at what waits at the network. The first run brings in every document that
 waits there, also old ones that were entered by hand earlier. Let the playbook take only a few
 documents in the first run, and compare two or three purchase documents with their e-invoices: the
 vendor, the total including VAT and the attached files.
 
-A document leaves the list only when the network is told that it was received. That holds for the
-other kinds of documents too: orders, order responses, despatch advices and your customers' answers.
-Tell the network that you received them as well when they have been handled; see
+A document leaves the list only when the network is told that it was received or, with InExchange,
+when it is marked as handled in Business Central. That holds for the other kinds of documents too:
+orders, order responses, despatch advices and your customers' answers. Do the same for them when they
+have been handled; see
 [Other kinds of documents](#other-kinds-of-documents).
 
 A document that is already in Business Central without a purchase document is left alone, so that it
@@ -130,7 +137,7 @@ other than the user the playbook runs as needs the permission set `BIFROST Playb
 After the answer the run continues with the permissions of the person who answered.
 
 **What it changes.** Incoming documents, unposted purchase invoices and credit memos or unposted journal
-lines, and the status of the document at the network. Nothing is posted.
+lines, and, except with InExchange, the status of the document at the network. Nothing is posted.
 
 **What is left for a person.** To review and post the purchase documents, and to correct the documents
 that ended with an error. Such a document stays as an incoming document until a person has corrected
@@ -208,11 +215,11 @@ document of its own that the supplier's system can read: accepted, rejected or p
 **What starts it.** A person, or a playbook that a person starts, for a rejection: the reason is a
 decision. A schedule can send "paid" for invoices that were paid since the last run.
 
-| Answer | Advania | Unimaze | Centara |
-|---|---|---|---|
-| Accepted | No | No | Yes |
-| Rejected, with a reason | No | The app can send it, not confirmed in tests | Yes |
-| Paid | No | Yes | Yes |
+| Answer | Advania | InExchange | Unimaze | Centara |
+|---|---|---|---|---|
+| Accepted | No | No | No | Yes |
+| Rejected, with a reason | No | The app can send it, not confirmed in tests | The app can send it, not confirmed in tests | Yes |
+| Paid | No | The app can send it, not confirmed in tests | Yes | Yes |
 
 Send the first answers in the test environment of the network, and check with the supplier or the
 network that they arrived.
@@ -225,8 +232,10 @@ network that they arrived.
    rejection carries the reason and what the supplier should do.
 3. **Through Centara:** one step writes the answer as a UBL invoice response, and the next sends it. The
    answer names the invoice by its number, its date and its type.
+4. **Through InExchange:** one step sends the answer for the received document, paid or rejected. After
+   a rejection, no further answer to the same document is accepted.
 
-**What it changes.** Nothing in Business Central. The supplier gets the answer through the network.
+**What it changes.** No document in Business Central. The supplier gets the answer through the network.
 "Paid" posts no payment, and "rejected" does not delete the purchase document.
 
 **What is left for a person.** To decide on a rejection and write the reason, and to handle the purchase
@@ -234,11 +243,12 @@ document in Business Central after it.
 
 **What can go wrong.**
 
-- **The supplier does not accept answers.** Through Centara the answer is delivered only when the
-  receiver has turned answers on. Otherwise the network refuses it and nothing is sent.
+- **The supplier does not accept answers.** Through Centara and InExchange the answer is delivered only
+  when the receiver has turned answers on. Otherwise it is refused and nothing is sent.
 - **The answer is sent twice.** A playbook that runs on a schedule needs its own way to know which
   invoices it has answered, for example a filter on a date. Business Central does not keep track of
-  answers that were sent.
+  answers that were sent, except that a rejection through InExchange is remembered and no further answer
+  to that document is sent.
 
 :::tip[Example prompt]
 
@@ -248,8 +258,8 @@ document in Business Central after it.
 
 ## 3. Other kinds of documents {#other-kinds-of-documents}
 
-**The customer's answer to an invoice you sent.** Through Centara the step that reads the delivery
-status of sent documents also reads the latest answer to each of them. What starts it is the schedule
+**The customer's answer to an invoice you sent.** Through Centara and InExchange the step that reads the
+delivery status of sent documents also reads the customers' answers to them. What starts it is the schedule
 that follows the status of sent documents; see
 [Send e-invoices with a playbook](./send-with-playbook.md#the-steps).
 
@@ -261,6 +271,9 @@ that follows the status of sent documents; see
 - "Paid" posts no payment.
 - The answer is also in the Centara inbox, as a document of its own, and stays there until Centara is
   told that it was received. Let the playbook read the delivery status first and tell Centara after it.
+- Through InExchange, register **Invoice replies** in the receiving profile first. The answer is also on
+  the list of waiting documents. Let the playbook read the delivery status first and mark the answer as
+  handled after it. An answer that is marked first is not stored on the posted document.
 
 **Orders, order responses and despatch advices.** The apps have no step that turns one of these, taken
 from a network, into a sales order, a change to a purchase order or a receipt. A step can fetch them;

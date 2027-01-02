@@ -20,7 +20,7 @@ the playbook when a user chooses **Send** or **Post and Send** in Business Centr
 | Bifröst Foundation and Bifröst Iceland DocEx | DocEx builds the e-invoice and talks to the network |
 | Bifröst Orchestrator | It runs and schedules the playbook |
 | Bifröst Attachments | Only when the playbook creates the e-invoice file itself and passes it on. See [Two ways to send](#two-ways-to-send) |
-| A network that is set up and tested: Advania, Unimaze or Centara | See [Before you start](./send-invoices.md#before-you-start) |
+| A network that is set up and tested: Advania, InExchange, Unimaze or Centara | See [Before you start](./send-invoices.md#before-you-start) |
 | The company's and the customers' registration numbers | The networks find sender and recipient by them |
 | Permission to send documents through DocEx and to run playbooks | The playbook runs as the user who starts it, or as the user its schedule runs as. See [Permissions](/iceland-docex/#permissions) |
 | A job queue that runs, for a scheduled playbook | A schedule that is created while the job queue is not running does nothing |
@@ -85,13 +85,13 @@ flowchart TD
 
 | Way | What the playbook does | Confirmed in tests for |
 |---|---|---|
-| **The network step builds the e-invoice** | One step takes the number of the posted document, builds the e-invoice and sends it | Advania, Unimaze and Centara: invoices and credit memos, directly by posted document number |
+| **The network step builds the e-invoice** | One step takes the number of the posted document, builds the e-invoice and sends it | Advania, InExchange, Unimaze and Centara: invoices and credit memos, directly by posted document number |
 | **The playbook creates the file** | Steps read the posted document, create the e-invoice file and attach it to the posted document. A last step submits the file to the network | Unimaze: invoices. The file was created correctly for invoices and credit memos without discounts in Peppol BIS Billing 3.0 |
 
 Use the first way where it is available: it has fewer steps and the network step applies its own checks.
 Use the second way when you need the file itself, for example to keep it with the posted document.
 
-All three networks support the first way for invoices and credit memos.
+All four networks support the first way for invoices and credit memos.
 
 ## What differs between the networks
 
