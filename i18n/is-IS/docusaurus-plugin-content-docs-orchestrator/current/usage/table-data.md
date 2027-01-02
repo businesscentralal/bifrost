@@ -80,6 +80,37 @@ Excel-forskoðunin vinnur með fyrirhugaðar línur áður en þær eru skrifað
 
 ![Excel-aðgerðir til að flytja töflufærslur út og inn](/img/guides/is-is/orchestrator-table-data-import.png)
 
+### JSON-skráarsnið {#json-file-format}
+
+**Vinna með töflugögn** vistar JSON-útflutning sem **TableData.json**. Skráin inniheldur einn lykil fyrir hverja útflutta töflu og gildi hans er fylki af færslum. Töflu- og reitalyklar nota ensk heiti þar sem bil eru fjarlægð og sum greinarmerki fjarlægð eða þeim skipt út fyrir undirstrik; haltu lyklunum úr útflutningnum, líka þegar þú vinnur á íslensku.
+
+Hver færsla inniheldur:
+
+- `RecordSystemId`: einkvæmt kerfisauðkenni færslunnar.
+- `PrimaryKeyFields`: hlutur sem inniheldur heiti og gildi aðallykilsreita.
+- `Fields`: hlutur sem inniheldur heiti og gildi annarra útfluttra reita.
+- Valfrjálsa eiginleika `CreatedAt`, `CreatedBy`, `ModifiedAt` og `ModifiedBy` þegar eftirlitsreitir eru teknir með og þú hefur lesaðgang að þeim.
+
+Þetta stytta dæmi sýnir tilbúinn greiðsluskilmála; raunverulegur útflutningur getur innihaldið fleiri reiti:
+
+```json
+{
+  "PaymentTerms": [
+    {
+      "RecordSystemId": "11111111-2222-4333-8444-555555555555",
+      "PrimaryKeyFields": {
+        "Code": "GUIDE-30D"
+      },
+      "Fields": {
+        "Description": "Net 30 days"
+      }
+    }
+  ]
+}
+```
+
+Byrjaðu á eigin útflutningi, varðveittu uppbyggingu og gagnagerðir og breyttu aðeins fyrirhuguðum færslum og reitum. Útflutt keðja er sérstök skrá: notaðu **Flytja inn keðju**, eins og lýst er í [Búa til og keyra keðjur](./playbooks.md#stofna-keðju-eða-endurnýta-útflutta-keðju).
+
 ## Taka yfir eldri gögn {#take-over-legacy-data}
 
 **Töfluafritun - vörpun** kemur í stað aflagðrar afritunaráætlunar og myndunar keðju úr henni. Eldri gögn áætlana haldast en gömlu aðgerðirnar gera ekkert. Vörpun skilgreinir afritunina; hún flytur engin gögn við stofnun.

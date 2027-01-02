@@ -13,6 +13,21 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BASELINE = 'tools/public-names-baseline.json';
 const ALLOWED_NAMES = new Set(['Help.MessageTypes.Get', 'Help.Implementation.Get']);
 const ENVELOPE = new Set(['status', 'error', 'code', 'parameter']);
+// PR #696 / issue #152: exported file keys, never message request parameters.
+const TABLE_DATA_FILE_KEYS = {
+  'docs/orchestrator/usage/table-data.md | parameter | PaymentTerms': 1,
+  'docs/orchestrator/usage/table-data.md | parameter | RecordSystemId': 1,
+  'docs/orchestrator/usage/table-data.md | parameter | PrimaryKeyFields': 1,
+  'docs/orchestrator/usage/table-data.md | parameter | Code': 1,
+  'docs/orchestrator/usage/table-data.md | parameter | Fields': 1,
+  'docs/orchestrator/usage/table-data.md | parameter | Description': 1,
+  'i18n/is-IS/docusaurus-plugin-content-docs-orchestrator/current/usage/table-data.md | parameter | PaymentTerms': 1,
+  'i18n/is-IS/docusaurus-plugin-content-docs-orchestrator/current/usage/table-data.md | parameter | RecordSystemId': 1,
+  'i18n/is-IS/docusaurus-plugin-content-docs-orchestrator/current/usage/table-data.md | parameter | PrimaryKeyFields': 1,
+  'i18n/is-IS/docusaurus-plugin-content-docs-orchestrator/current/usage/table-data.md | parameter | Code': 1,
+  'i18n/is-IS/docusaurus-plugin-content-docs-orchestrator/current/usage/table-data.md | parameter | Fields': 1,
+  'i18n/is-IS/docusaurus-plugin-content-docs-orchestrator/current/usage/table-data.md | parameter | Description': 1,
+};
 // Start with check-docs.mjs's expression, widened to two or more PascalCase parts.
 const MESSAGE_TYPE_NAME = /(?<![\w./-])(?!(?:Origo|Microsoft|System)\.)[A-Z][A-Za-z0-9]*(?:\.[A-Z][A-Za-z0-9]*)+(?![\w-]|\.[A-Za-z0-9_])/g;
 const CAMEL_CASE = /(?<![\p{L}\p{N}_])[a-z]+(?:[A-Z][A-Za-z0-9]*)+(?![\p{L}\p{N}_])/gu;
@@ -244,20 +259,39 @@ export function builtBaselineErrors(hits, baseline, root = ROOT) {
   return Object.entries(countHits(hits)).flatMap(([key, count]) => count > (allowed[key] ?? 0)
     ? [`${key}: ${count} rendered occurrence(s), ${allowed[key] ?? 0} held occurrences allowed`] : []);
 }
+/** Exact exported-file allowances stay separate from the shrinking held-app baseline. */
+export function publicNameErrors(hits, baseline, {base = null, root = ROOT, built = false} = {}) {
+  const allowed = {};
+  for (const [key, count] of Object.entries(TABLE_DATA_FILE_KEYS)) {
+    const [file, kind, value] = key.split(' | ');
+    const target = built ? sourceRoute(file, readFileSync(path.join(root, file), 'utf8')) : file;
+    allowed[`${target} | ${kind} | ${value}`] = count;
+  }
+  const current = countHits(hits);
+  const errors = [];
+  for (const [key, count] of Object.entries(allowed)) {
+    const actual = current[key] ?? 0;
+    if (actual > count) errors.push(`${key}: ${actual} occurrence(s), ${count} exported-file occurrence(s) allowed`);
+    if (actual < count) errors.push(`${key}: stale exported-file allowance; expected ${count}, found ${actual}`);
+  }
+  const remaining = hits.filter(hit => !Object.hasOwn(allowed, `${hit.file} | ${hit.kind} | ${hit.value}`));
+  return errors.concat(built ? builtBaselineErrors(remaining, baseline, root) : baselineErrors(countHits(remaining), baseline, base));
+}
+
 function main() {
   const hits = auditSources();
   if (process.argv.includes('--list')) { for (const hit of hits) console.log(JSON.stringify(hit)); return; }
   const baseline = JSON.parse(readFileSync(path.join(ROOT, BASELINE), 'utf8'));
-  const errors = baselineErrors(countHits(hits), baseline, baseBaseline());
+  const errors = publicNameErrors(hits, baseline, {base: baseBaseline()});
   if (!process.argv.includes('--source-only')) {
     const option = process.argv.indexOf('--built');
     const built = auditBuilt(path.resolve(option >= 0 ? process.argv[option + 1] : path.join(ROOT, 'build')));
-    errors.push(...builtBaselineErrors(built.hits, baseline));
+    errors.push(...publicNameErrors(built.hits, baseline, {built: true}));
     console.log(`check-public-names: inspected ${built.pages} built HTML pages.`);
   }
   if (errors.length) {
     console.error(`check-public-names: ${errors.length} error(s)\n${errors.join('\n')}`);
     process.exitCode = 1;
-  } else console.log(`check-public-names: OK (${sourceFiles().length} reader sources; ${hits.length} held source occurrence(s)).`);
+  } else console.log(`check-public-names: OK (${sourceFiles().length} reader sources; ${hits.length} audited source occurrence(s)).`);
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
