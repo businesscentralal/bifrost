@@ -136,8 +136,8 @@ A refund and the resolution of an uncertain charge are done in two steps. First 
   fully reversed or never took place. Any other answer leaves the charge **Unknown**. A resolution never charges the customer.
 - **Posting.** The posting references of a refund are recorded once and cannot be changed afterwards, so your
   accounting process can post the refund and acknowledge it once. Bifröst Treasury does not post the refund to the ledger by itself.
-- Refunds are connected only for Rapyd, and Rapyd is not released yet: the confirmation is refused and
-  nothing is sent. For other card providers the operation is refused because no refund is connected yet.
+- Refunds are connected only for Rapyd, and Rapyd is not released yet: in production the confirmation is
+  refused and nothing is sent. For other card providers the operation is refused because no refund is connected yet.
 
 Every refund and resolution is recorded in **Card Activity Log**, which you open from the **Bifröst** page.
 

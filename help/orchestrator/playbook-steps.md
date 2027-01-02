@@ -136,7 +136,8 @@ size and number of rows. Open the run to see the same details in the **Confirmat
 the run, and a user who may confirm it, also see **Workspace**: the values the playbook has collected, with
 secrets masked.
 
-The content of a file is not shown on a page. Only the user who started the run can ask an assistant to
+The content of a file is not shown on a page, except the lines of an [editable file](#remove-lines) on
+**Prepared Lines**. Only the user who started the run can ask an assistant to
 read the rows, one page of rows at a time. Another user who confirms sees the name, the size and the
 number of rows, so put what that user needs to know in **Confirmation Text**. Rows can be read from a file that holds a list of rows as
 JSON. For any other file, the assistant gets the name, the type and the size.
@@ -180,7 +181,8 @@ After **Confirm**:
 
 - The run goes on with the step in **Next Step No. (Success)**, with the values it had collected. The
   steps before the wait do not run again.
-- The kept files go back to Bifröst's temporary storage, unchanged, with new file references. The run
+- The kept files go back to Bifröst's temporary storage with new file references. They are unchanged, except
+  an [editable file](#remove-lines) whose lines were removed or changed. The run
   uses the new references in every later step. From then on the files are kept as long as other files
   in temporary storage.
 - In Business Central the run goes on as a background job when you may create job queue entries.
@@ -277,12 +279,12 @@ confirms the rest.
 **Lines May Be Removed** also works for a list in the workspace, without a file.
 
 The run fails before it waits when the file is not JSON with that list, when a property named in **Shown
-Properties**, **Total Property** or **Total By** is on no line of the list, or when a value of **Total
+Properties**, **Total Property** or **Total By** is on no line of a list that has lines, or when a value of **Total
 Property** is not a number or the numbers are too large to add up.
 
 On **Prepared Lines**, select lines and choose **Remove Lines**. A removed line stays in the list with the
-status _Removed_ until the run is confirmed, and **Put Back Lines** brings it back. Removing a line drops the
-changes to it that you have not saved yet. When every line is removed, the run cannot be confirmed: put a line
+status _Removed_ until the run is confirmed, and **Put Back Lines** brings it back. Changes to a line that you
+have not saved yet are not saved if the line is still removed when you choose **OK**. When every line is removed, the run cannot be confirmed: put a line
 back or reject the run.
 
 **Confirm** makes a new file with the lines that are left, in the same order, and the changed values, and the

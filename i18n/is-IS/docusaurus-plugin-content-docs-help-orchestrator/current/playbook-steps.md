@@ -139,7 +139,8 @@ og fjölda raða. Opnaðu keyrsluna til að sjá sömu upplýsingar í flokknum 
 keyrsluna, og notandi sem má staðfesta hana, einnig **Vinnusvæði**: gildin sem keðjan hefur safnað, með
 leyndarmál hulin.
 
-Innihald skrár er ekki sýnt á síðu. Aðeins notandinn sem ræsti keyrsluna getur beðið aðstoðarmann að
+Innihald skrár er ekki sýnt á síðu, nema línurnar í [breytanlegri skrá](#remove-lines) á síðunni
+**Tilbúnar línur**. Aðeins notandinn sem ræsti keyrsluna getur beðið aðstoðarmann að
 lesa raðirnar, eina síðu af röðum í einu. Annar notandi sem staðfestir sér heitið, stærðina og fjölda
 raða. Skrifaðu því það sem sá notandi þarf að vita í **Texti staðfestingar**. Raðir er hægt að lesa úr skrá sem geymir lista af röðum sem JSON.
 Fyrir aðrar skrár fær aðstoðarmaðurinn heitið, gerðina og stærðina.
@@ -184,7 +185,8 @@ Eftir **Staðfesta**:
 
 - Keyrslan heldur áfram með skrefinu í **Næsta skref (árangur)**, með gildunum sem hún hafði safnað.
   Skrefin á undan biðinni keyra ekki aftur.
-- Geymdu skrárnar fara aftur í tímabundna geymslu Bifrastar, óbreyttar, með nýjum tilvísunum.
+- Geymdu skrárnar fara aftur í tímabundna geymslu Bifrastar með nýjum tilvísunum. Þær eru óbreyttar, nema
+  [breytanleg skrá](#remove-lines) þar sem línur voru fjarlægðar eða þeim breytt.
   Keyrslan notar nýju tilvísanirnar í öllum síðari skrefum. Eftir það eru skrárnar geymdar jafn lengi
   og aðrar skrár í tímabundinni geymslu.
 - Í Business Central heldur keyrslan áfram sem bakgrunnsverk þegar þú mátt stofna
@@ -277,12 +279,12 @@ Staðfestingarskref getur líka sýnt línurnar í skrá sem fyrra skref bjó ti
 **Fjarlægja má línur** virkar líka fyrir lista í vinnusvæðinu, án skrár.
 
 Keyrslan mistekst áður en hún bíður ef skráin er ekki JSON með þeim lista, ef eigind sem er tilgreind í **Sýndar
-eigindir**, **Samtölueigind** eða **Samtala eftir** er ekki í neinni línu listans, eða ef gildi í
+eigindir**, **Samtölueigind** eða **Samtala eftir** er ekki í neinni línu lista sem hefur línur, eða ef gildi í
 **Samtölueigind** er ekki tala eða tölurnar eru of stórar til að leggja saman.
 
 Veldu línur á síðunni **Tilbúnar línur** og síðan **Fjarlægja línur**. Fjarlægð lína er áfram í listanum með stöðuna
-_Fjarlægð_ þar til keyrslan er staðfest og **Setja línur aftur inn** skilar henni. Þegar lína er fjarlægð falla niður
-þær breytingar á henni sem þú hefur ekki vistað. Ef allar línur eru fjarlægðar er ekki hægt að staðfesta keyrsluna:
+_Fjarlægð_ þar til keyrslan er staðfest og **Setja línur aftur inn** skilar henni. Breytingar á línu sem þú hefur
+ekki vistað eru ekki vistaðar ef línan er enn fjarlægð þegar þú velur **Í lagi**. Ef allar línur eru fjarlægðar er ekki hægt að staðfesta keyrsluna:
 settu línu aftur inn eða hafnaðu keyrslunni.
 
 **Staðfesta** býr til nýja skrá með línunum sem eftir eru, í sömu röð, og breyttu gildunum, og síðari skref nota
