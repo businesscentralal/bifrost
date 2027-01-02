@@ -111,10 +111,11 @@ og má ekki vera lokaður.
    aðstoðarmanninn. Upphæðin verður að stemma við heildarupphæð rafræna reikningsins með VSK, og
    VSK-prósenta hverrar línu verður að vera sú sama og VSK-prósenta fjárhagsreikningsins eða vörunnar.
    Ef upphæðin stemmir ekki hafnar Business Central skjalinu. Ef VSK-prósenta er önnur er ekkert
-   innkaupaskjal stofnað, og villan nefnir línuna, reikninginn eða vöruna og báðar prósenturnar.
-   Leiðréttu vörpunina eða rafræna reikninginn, eða settu annan VSK vörubókunarflokk á reikninginn eða
-   vöruna, og stofnaðu skjalið aftur. Reikningur eða vara með 0% VSK er undantekningin: þá verður VSK
-   línunnar hluti af kostnaðinum.
+   innkaupaskjal stofnað, og villan nefnir línuna, fjárhagsreikninginn eða vöruna og báðar prósenturnar.
+   Leiðréttu vörpunina eða rafræna reikninginn, eða settu annan VSK vörubókunarflokk á
+   fjárhagsreikninginn eða vöruna, og stofnaðu skjalið aftur. Fjárhagsreikningur eða vara með 0% VSK er
+   undantekningin: þá verður VSK línunnar hluti af kostnaðinum. Sjá [Gott að vita](#good-to-know) um
+   bakfærðan VSK og afslætti.
 
    :::tip[Dæmi um fyrirmæli]
 
@@ -314,14 +315,17 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
 - Business Central hafnar skjali þar sem upphæðin stemmir ekki við heildarupphæð rafræna reikningsins með VSK.
   Lagaðu vörpunina eða rafræna reikninginn og vinndu skjalið aftur.
 - Ekkert innkaupaskjal er stofnað þegar VSK-prósenta línu eða gjalds er önnur en VSK-prósenta
-  fjárhagsreikningsins eða vörunnar. Villan nefnir línuna, reikninginn eða vöruna og báðar prósenturnar.
-  Veldu annan reikning í vörpuninni, eða settu annan VSK vörubókunarflokk á reikninginn eða vöruna.
-  Þegar reikningurinn eða varan er með 0% VSK er skjalið stofnað og VSK verður hluti af kostnaðinum.
-  Lína án VSK-prósentu er ekki athuguð, og ekki heldur skjöl lánardrottna þar sem skjölin verða að
-  færslubókarlínum.
+  fjárhagsreikningsins eða vörunnar. Villan nefnir línuna, fjárhagsreikninginn eða vöruna og báðar
+  prósenturnar. Veldu annan fjárhagsreikning í vörpuninni, eða settu annan VSK vörubókunarflokk á
+  fjárhagsreikninginn eða vöruna. Þegar fjárhagsreikningurinn eða varan er með 0% VSK er skjalið stofnað
+  og VSK verður hluti af kostnaðinum. Fjárhagsreikningur eða vara með bakfærðum VSK tekur aðeins við
+  línum með 0% VSK: lína með VSK stöðvar skjalið og þá nefnir villan bakfærðan VSK í stað seinni
+  prósentunnar.
+- Sum skjöl eru ekki athuguð á þennan hátt: lína án VSK-prósentu, skjöl lánardrottna þar sem skjölin
+  verða að færslubókarlínum, og öll skjöl í fyrirtæki án VSK-númers.
 - Afsláttur af öllum reikningnum fer aðeins á línur með sömu VSK-prósentu og afslátturinn. Ekkert
   innkaupaskjal er stofnað þegar afslátturinn skiptist á fleiri en eina VSK-prósentu, þegar engin lína
-  er með VSK-prósentu hans, eða þegar hann er án VSK-prósentu og línurnar eru með ólíkar prósentur.
+  er með VSK-prósentu hans, eða þegar hann, eða hluti hans, er án VSK-prósentu og línurnar eru með ólíkar prósentur.
   Stofnaðu þá innkaupaskjalið handvirkt.
 - Skjal á innleið heldur öllum skrám sínum. Upprunalega PDF-skjalið, skönnunin eða ljósmyndin er áfram á því eftir að
   rafræna reikningnum er bætt við, svo þú sérð alltaf hvað birgirinn sendi.

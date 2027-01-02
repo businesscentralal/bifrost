@@ -34,8 +34,10 @@ lánardrottininn.
   prósentu.
 - Fyrir lánardrottna án færslna hér varpar þú línum eftir texta þeirra með **Vörpun texta á reikning** í
   Business Central.
-- Fyrir innkaupaskjal velur þú reikning með sömu VSK-prósentu og línan, annars er ekkert innkaupaskjal
-  stofnað. Reikningur með 0% VSK er undantekningin: þá verður VSK línunnar hluti af kostnaðinum.
+- Fyrir innkaupaskjal velur þú fjárhagsreikning með sömu VSK-prósentu og línan, annars er ekkert
+  innkaupaskjal stofnað. Fjárhagsreikningur með 0% VSK er undantekningin: þá verður VSK línunnar hluti
+  af kostnaðinum. Fjárhagsreikningur með bakfærðum VSK tekur aðeins við línum með 0% VSK, hvað sem
+  **VSK%** sýnir hér: lína með VSK stöðvar skjalið.
 - Hvort skjöl lánardrottins verða að innkaupareikningi eða færslubókarlínum er stillt í **Bókunaraðferð
   skjala á innleið** á lánardrottnaspjaldinu.
 

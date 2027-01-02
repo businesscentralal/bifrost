@@ -33,7 +33,8 @@ or from the vendor card, the vendor list and the incoming documents, where it op
   **Text-to-Account Mapping**.
 - For a purchase document, choose an account whose VAT % is the same as the line's, or no purchase
   document is created. An account with 0% VAT is the exception: the VAT of the line then becomes part
-  of the cost.
+  of the cost. An account with reverse charge VAT takes only lines with 0% VAT, whatever **VAT %**
+  shows here: a line with VAT stops the document.
 - Whether a vendor's documents become a purchase invoice or general journal lines is set in
   **Incoming Doc. Posting Mode** on the vendor card.
 

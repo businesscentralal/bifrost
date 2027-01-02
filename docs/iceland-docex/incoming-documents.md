@@ -109,7 +109,8 @@ blocked.
    document. If a VAT % differs, no purchase document is created, and the error names the line, the
    account or item and both percentages. Correct the map or the e-invoice, or give the account or item
    another VAT product posting group, and create it again. An account or item with 0% VAT is the
-   exception: the VAT of the line then becomes part of the cost.
+   exception: the VAT of the line then becomes part of the cost. See [Good to know](#good-to-know) for
+   reverse charge VAT and discounts.
 
    :::tip[Example prompt]
 
@@ -306,11 +307,15 @@ despatch advices, and statements and remittance advices. A purchase order can be
 - No purchase document is created when the VAT % of a line or charge differs from the VAT % of its
   account or item. The error names the line, the account or item and both percentages. Choose another
   account in the map, or give the account or item another VAT product posting group. When the account
-  or item has 0% VAT, the document is created and the VAT becomes part of the cost. A line without a
-  VAT % is not checked, and neither are documents of vendors whose documents become journal lines.
+  or item has 0% VAT, the document is created and the VAT becomes part of the cost. An account or item
+  with reverse charge VAT takes only lines with 0% VAT: a line with VAT stops the document, and the
+  error then says reverse charge instead of a second percentage.
+- Some documents are not checked in this way: a line without a VAT %, documents of vendors whose
+  documents become journal lines, and every document in a company without a VAT registration number.
 - A discount on the whole invoice goes only on lines with the same VAT % as the discount. No purchase
   document is created when the discount is split between VAT rates, when no line has its VAT %, or
-  when it has no VAT % and the lines have different ones. Create the purchase document manually then.
+  when it, or a part of it, has no VAT % and the lines have different ones. Create the purchase
+  document manually then.
 - An incoming document keeps all its files. The original PDF, scan or photo stays on it after the e-invoice
   is added, so you can always see what the supplier sent.
 - Everything runs as the caller, within the limits the administrator sets, and every call is logged on
