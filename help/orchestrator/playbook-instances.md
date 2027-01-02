@@ -39,6 +39,9 @@ of the user who confirms; see
 [Confirm or reject](/help/orchestrator/playbook-steps/#confirm-or-reject). A rejected run has the status
 _Rejected_, and a run that nobody answered in time has the status _Cancelled_.
 
+When the step [asks for a value](/help/orchestrator/playbook-steps/#ask-for-a-value), **Confirm** opens a
+dialog where you choose or type it. Cancel leaves the run waiting.
+
 ## Runs to Confirm on the Bifröst page {#runs-to-confirm}
 
 The **Playbook Runs** part of the [Bifröst](/help/foundation/bifrost/) page shows **Runs to Confirm**: the

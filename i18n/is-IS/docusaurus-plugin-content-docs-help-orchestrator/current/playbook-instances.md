@@ -40,6 +40,9 @@ henni. Afgangur keyrslunnar notar heimildir þess sem staðfestir; sjá
 [Staðfesta eða hafna](/help/orchestrator/playbook-steps/#confirm-or-reject). Keyrsla sem var hafnað hefur
 stöðuna _Hafnað_ og keyrsla sem enginn svaraði í tæka tíð hefur stöðuna _Hætt við_.
 
+Þegar skrefið [spyr um gildi](/help/orchestrator/playbook-steps/#ask-for-a-value) opnar **Staðfesta** glugga
+þar sem þú velur gildið eða skrifar það. Ef hætt er við bíður keyrslan áfram.
+
 ## Keyrslur til staðfestingar á síðunni Bifröst {#runs-to-confirm}
 
 Hlutinn **Keðjukeyrslur** á síðunni [Bifröst](/help/foundation/bifrost/) sýnir **Keyrslur til staðfestingar**:

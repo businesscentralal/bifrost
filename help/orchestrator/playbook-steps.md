@@ -28,6 +28,13 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Total Property** | A number property that is added up over the lines that are left. The column is hidden until you add it. |
 | **Total By** | A property, such as the currency, that gives one total for each of its values. Needs **Total Property**. The column is hidden until you add it. |
 | **Expires after (hours)** | On a **Wait for Confirmation** step: how long the run waits for an answer, from 1 to 720 hours (30 days). The default is 24. |
+| **Answer Name** | On a **Wait for Confirmation** step: a name for the value the reader chooses or types. Leave it blank when the step asks for no value. See [Ask for a value](#ask-for-a-value). |
+| **Answer Label** | The question text next to the value. When it is blank, the answer name is shown. |
+| **Choices From** | Where the choices come from, for example `@50.result`. Leave it blank when there are no choices. |
+| **Choice Property** | The property to show when each choice is an object. |
+| **Allow Another Value** | Lets the reader type a value that is not one of the choices. |
+| **Answer Required** | The run cannot be confirmed without a value. |
+| **Answer Pattern** | A regular expression that a typed value must match in full. A value from the list is not checked. |
 | **Step Kind** | **Message** calls a Bifröst operation. **Transform** prepares data locally using the **Transform Fields** part on the card. **Stop with error** ends the run at once as failed, with the text in **Error Text**; no later step runs, and steps that already ran are not undone. **Wait for Confirmation** stops the run until a person has confirmed what the playbook prepared; see [Wait for confirmation](#wait-for-confirmation). Choosing **Transform**, **Stop with error** or **Wait for Confirmation** clears **Message Type**. |
 | **Error Text** | On a **Stop with error** step: the error the run ends with. The text can refer to the request and to the answers of earlier steps in the same way as a request template. The step calls no operation. Reach it through **Next Step No. (Failure)** of a **Check** step, or give it a **Start** condition, so that it runs only when the run should stop. |
 | **Message Type** | The operation a **Message** step runs. The operations installed in Business Central are listed on the **Bifrost Message Types** page. |
@@ -114,6 +121,29 @@ let the event line run in the background.
 Name every file from before the wait that a later step uses, because a file that is not kept with
 the run can expire while the run waits. **Verify** can warn about a file that is not named; the
 warning names both steps.
+
+### Ask for a value {#ask-for-a-value}
+
+A confirmation step can ask the reader to choose or type one value, for example which license plate an
+invoice belongs to.
+
+1. Show the columns **Answer Name**, **Answer Label**, **Choices From**, **Choice Property**,
+   **Allow Another Value**, **Answer Required** and **Answer Pattern** with page customization. They are
+   hidden at first.
+2. Write an **Answer Name**, for example `plate`.
+3. Fill in **Choices From** to offer a list, turn on **Allow Another Value** to let the reader type, or do both.
+   A list has at most 1,000 choices, and equal choices are shown once.
+4. In a later step, use the value with `@60.answer.plate`, where 60 is the number of the confirmation step. It is
+   empty text when no value was given.
+
+**Confirm** then opens a dialog with the question. Cancel leaves the run waiting. **Reject** asks for
+no value. A value that breaks a rule is refused with the reason, and the run still waits.
+
+The value is always used as plain text. The [Playbook Step Log](/help/orchestrator/playbook-step-logs/)
+shows it with who answered and when. A value whose name looks like a password or a key is masked there.
+
+If a value is required but there are no choices and no other value is allowed, the step fails instead
+of waiting.
 
 ### While the run waits
 

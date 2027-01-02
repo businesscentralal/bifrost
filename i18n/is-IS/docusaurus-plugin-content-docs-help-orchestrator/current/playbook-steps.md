@@ -28,6 +28,13 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Samtölueigind** | Tölueigind sem er lögð saman yfir línurnar sem eftir eru. Dálkurinn er falinn þar til þú bætir honum við. |
 | **Samtala eftir** | Eigind, til dæmis gjaldmiðill, sem gefur eina samtölu fyrir hvert gildi sitt. Krefst **Samtölueigindar**. Dálkurinn er falinn þar til þú bætir honum við. |
 | **Rennur út eftir (klst.)** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: hve lengi keyrslan bíður eftir svari, frá 1 upp í 720 klukkustundir (30 daga). Sjálfgefið er 24. |
+| **Heiti svars** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: heiti gildisins sem lesandinn velur eða skrifar. Hafðu reitinn auðan þegar skrefið spyr ekki um gildi. Sjá [Spyrja um gildi](#ask-for-a-value). |
+| **Skýring svars** | Spurningin sem birtist við gildið. Þegar reiturinn er auður birtist heiti svarsins. |
+| **Valkostir úr** | Hvaðan valkostirnir koma, til dæmis `@50.result`. Hafðu reitinn auðan þegar engir valkostir eru. |
+| **Eigind valkosts** | Eigindin sem á að sýna þegar hver valkostur er hlutur. |
+| **Leyfa annað gildi** | Lesandinn má skrifa gildi sem er ekki meðal valkostanna. |
+| **Svar nauðsynlegt** | Ekki er hægt að staðfesta keyrsluna án gildis. |
+| **Mynstur svars** | Regluleg segð sem innslegið gildi verður að passa við að fullu. Gildi úr listanum er ekki athugað. |
 | **Gerð skrefs** | **Skilaboð** kallar á Bifröst-aðgerð. **Umbreyting** undirbýr gögn staðbundið með hlutanum **Reitaumbreytingar** á spjaldinu. **Stöðva með villu** lýkur keyrslunni strax sem misheppnaðri, með textanum í **Villutexti**; ekkert síðara skref keyrir og skref sem þegar hafa keyrt eru ekki afturkölluð. **Bíða eftir staðfestingu** stöðvar keyrsluna þar til manneskja hefur staðfest það sem keðjan undirbjó; sjá [Bíða eftir staðfestingu](#wait-for-confirmation). Ef **Umbreyting**, **Stöðva með villu** eða **Bíða eftir staðfestingu** er valin hreinsast **Skilaboðagerð**. |
 | **Villutexti** | Í skrefinu **Stöðva með villu**: villan sem keyrslunni lýkur með. Textinn getur vísað í beiðnina og í svör fyrri skrefa á sama hátt og sniðmát beiðni. Skrefið kallar ekki á aðgerð. Láttu **Næsta skref (misbrestur)** í skrefi af tegundinni **Athugun** vísa á það, eða settu á það skilyrði af tegundinni **Upphaf**, svo að það keyri aðeins þegar keyrslan á að stöðvast. |
 | **Skilaboðagerð** | Aðgerðin sem skref af gerðinni **Skilaboð** keyrir. Aðgerðirnar sem eru uppsettar í Business Central eru taldar upp á síðunni **Bifröst-skilaboðagerðir**. |
@@ -116,6 +123,29 @@ beint, settu hana í biðröð eða tímasettu hana, eða láttu atburðarlínun
 Tilgreindu hverja skrá frá því fyrir biðina sem síðara skref notar, því skrá sem er ekki geymd með
 keyrslunni getur runnið út meðan keyrslan bíður. **Sannreyna** getur varað við skrá sem er ekki
 tilgreind og nefnir þá bæði skrefin.
+
+### Spyrja um gildi {#ask-for-a-value}
+
+Staðfestingarskref getur beðið lesandann um að velja eða skrifa eitt gildi, til dæmis hvaða bílnúmeri
+reikningur tilheyrir.
+
+1. Birtu dálkana **Heiti svars**, **Skýring svars**, **Valkostir úr**, **Eigind valkosts**,
+   **Leyfa annað gildi**, **Svar nauðsynlegt** og **Mynstur svars** með sérstillingu síðunnar. Þeir eru
+   faldir í upphafi.
+2. Skrifaðu **Heiti svars**, til dæmis `plate`.
+3. Fylltu út **Valkostir úr** til að bjóða lista, kveiktu á **Leyfa annað gildi** til að lesandinn geti skrifað
+   gildi, eða gerðu hvort tveggja. Listi hefur mest 1.000 valkosti og eins valkostir birtast einu sinni.
+4. Notaðu gildið í síðara skrefi með `@60.answer.plate`, þar sem 60 er númer staðfestingarskrefsins. Það er
+   auður texti þegar ekkert gildi var gefið.
+
+**Staðfesta** opnar þá glugga með spurningunni. Ef hætt er við bíður keyrslan áfram. **Hafna** spyr ekki um
+gildi. Gildi sem brýtur reglu er hafnað með ástæðunni og keyrslan bíður enn.
+
+Gildið er alltaf notað sem venjulegur texti. [Atburðaskrá keðjuskrefa](/help/orchestrator/playbook-step-logs/)
+sýnir það ásamt því hver svaraði og hvenær. Gildi með heiti sem líkist lykilorði eða lykli er hulið þar.
+
+Ef gildi er nauðsynlegt en engir valkostir eru til og annað gildi er ekki leyft mistekst skrefið í stað
+þess að bíða.
 
 ### Meðan keyrslan bíður {#while-the-run-waits}
 
