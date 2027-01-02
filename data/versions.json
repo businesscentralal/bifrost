@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "apps": [
     {
       "appId": "7505e808-6e52-4b96-a328-82573391297a",
@@ -173,6 +173,15 @@
       "appSourceUrl": "https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_csp%7CPAPPID.8f42bceb-ae75-4611-b786-3775d870a86c",
       "brief": "Bifrost CSP - support and CSP message types, with approvals",
       "description": "Bifröst message types for partner support and Microsoft Cloud Solution Provider (CSP) work in Business Central, including the approval steps that support and CSP requests need. A prepared change is confirmed on the CSP Change Confirmation page, opened from a link."
+    },
+    {
+      "appId": "a83ef9e7-287e-4a1d-922c-c30686c4fd5d",
+      "name": "Bifrost ODBC",
+      "version": "28.0.0.43",
+      "released": "2026-12-23",
+      "releaseNotes": "https://docs.bifrost.origo.is/en-us/odbc/release-notes",
+      "brief": "Bifrost ODBC - read any ODBC data source through the local agent",
+      "description": "Bifröst message types and an AL API that let an agent read data from any ODBC data source next to the customer's Business Central, through the Bifröst local agent and Azure Relay. Read-only for agents."
     }
   ]
 }

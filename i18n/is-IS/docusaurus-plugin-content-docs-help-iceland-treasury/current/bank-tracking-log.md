@@ -7,7 +7,7 @@ title: "Ferilskrá bankaaðgerða"
 greiðslu eða kröfu, með stöðunni eftir hana. Hún er fyrir fjármálasviðið og kerfisstjórann sem vilja vita
 hvað varð um bunka eða kröfu, og hvenær.
 
-Opnaðu hana með aðgerðinni **Ferilskrá bankaaðgerða** í [Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/).
+Opnaðu hana með aðgerðinni **Ferilskrá bankaaðgerða** í [Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/).
 Skráin er aðeins til lestrar og Bifröst skrifar hana. Kall sem bankinn hafnaði er ekki í henni; það er á
 síðunni **Annáll beiðna Bifröst**.
 

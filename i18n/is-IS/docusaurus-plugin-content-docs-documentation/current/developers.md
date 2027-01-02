@@ -15,10 +15,10 @@ með þig frá tómum Entra-leigjanda að fyrsta kalli; hugmyndirnar eru í [Hve
 ## Áður en þú byrjar {#before-you-start}
 
 Kerfisstjóri þarf fyrst að hafa keyrt uppsetningarleiðsögnina í hverju fyrirtæki sem þú munt kalla í, í
-[skrefi 2 í Settu það upp](/setup/business-central/). Þangað til hafnar Bifröst köllum fyrir það fyrirtæki.
+[skrefi 2 í Settu það upp](/setup/#business-central). Þangað til hafnar Bifröst köllum fyrir það fyrirtæki.
 
-Samþætting þarf hvorki [skref 3, Samþykktu einu sinni](/setup/consent/), né skrefin
-[Fyrir hvern notanda](/setup/pick-your-assistant/): þau eru fyrir gervigreindaraðstoðarmenn. Hún skráir sig inn með eigin
+Samþætting þarf hvorki [skref 3, Samþykki einu sinni](/setup/#consent), né skrefin
+[Fyrir hvern notanda](/setup/#pick-your-assistant): þau eru fyrir gervigreindaraðstoðarmenn. Hún skráir sig inn með eigin
 Entra forriti.
 
 ## Skráðu samþættinguna {#register-your-integration}
@@ -27,9 +27,9 @@ Kerfið þitt kallar í Bifröst sem **Microsoft Entra forrit**: eigið auðkenn
 OAuth client credentials flæðinu, sem Business Central kallar þjónustu-til-þjónustu auðkenningu.
 
 1. **Skráðu forritið í Microsoft Entra ID.** Gefðu því biðlaraleyndarmál og forritsheimildina fyrir API-in (fullur aðgangur; leiðbeiningar Microsoft hér að neðan nefna hana) á
-   **Dynamics 365 Business Central**, og veittu stjórnandasamþykki. Microsoft lýsir hverju skrefi í
+   **Dynamics 365 Business Central**, og veittu samþykki kerfisstjóra. Microsoft lýsir hverju skrefi í
    [Using service-to-service authentication](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/administration/automation-apis-using-s2s-authentication)
-   (á ensku). Umfang (scope) tókans er `https://api.businesscentral.dynamics.com/.default`.
+   (á ensku). Umfang (scope) *token* er `https://api.businesscentral.dynamics.com/.default`.
 2. **Bættu því við í Business Central** á síðunni **Microsoft Entra forrit**: biðlarakenni þess og lýsingu, og gerðu
    það virkt (stöðureiturinn).
 3. **Gefðu því heimildir** á sama spjaldi: `BIFROST API ori`, heimildir Business Central fyrir gögnin sem það vinnur
@@ -95,7 +95,7 @@ biðröðin hefur þrjár aðgerðir sem kallað er í á skilaboðunum, til dæ
 | Aðgerð | Hvað hún gerir |
 |---|---|
 | `GetStatus` | Segir hvort skilaboðin eru enn í keyrslu eða lokið |
-| `RetryTask` | Keyrir sömu skilaboð aftur, til dæmis eftir að uppsetningin sem þau þurftu hefur verið löguð |
+| `RetryTask` | Keyrir aftur skilaboð sem mistókust, voru aldrei keyrð eða hætt var við, til dæmis eftir að uppsetningin sem þau þurftu hefur verið löguð. Skilaboðum sem tókust er hafnað |
 | `CancelTask` | Hættir við skilaboð sem hafa ekki keyrt enn |
 
 ## Fáðu að vita þegar því er lokið {#get-told-when-it-is-done}
@@ -115,12 +115,13 @@ tilbúið þegar kallinu lýkur.
 Þú gerist áskrifandi eins og að hverjum öðrum viðskiptaatburði í Business Central: með vefþjónustu viðskiptaatburða, sem
 sendir á slóð sem þú gefur upp, eða með Power Automate flæði. Sjá
 [Business events on Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/business-events-overview)
-(á ensku) hjá Microsoft. Auðkennið sem gerist áskrifandi þarf heimildasamstæðuna **Ext. Events – Subscr** og
-lesheimild á skilaboðum Bifröst, til dæmis með `BIFROST Read ori`.
+(á ensku) hjá Microsoft. Auðkennið sem gerist áskrifandi þarf heimildasamstæðuna `Ext. Events - Subscr` og
+lesheimild á skilaboðum Bifröst, til dæmis með `BIFROST Read ori`. Þú getur líka séð um áskriftirnar með
+aðstoðarmanni; sjá [Viðskiptaatburðir](/orchestrator/usage/business-events/).
 
 ## Stýrðu því frá gervigreindarfulltrúa {#drive-it-from-an-ai-agent}
 
-Tengdu gervigreindaraðstoðarmann í gegnum Bifröst MCP-þjóninn: sjá [Tengdu aðstoðarmanninn](/setup/connect-your-ai/).
+Tengdu gervigreindaraðstoðarmann í gegnum Bifröst MCP-þjóninn: sjá [Tengdu aðstoðarmanninn](/setup/#connect-your-ai).
 Aðstoðarmaðurinn les uppsettar aðgerðir og lýsingar þeirra úr Business Central sjálfu.
 
 ## Finndu hvað aðgerð gerir {#find-what-an-operation-does}
@@ -130,7 +131,7 @@ MCP-þjónsins nota sama orð (`list_domains`, `describe_domains`).
 
 Skráin er lifandi: fulltrúi eða kerfi spyr Bifröst hvaða aðgerðir eru til (`Help.MessageTypes.Get`) og les lýsingu og
 samning hverrar þeirrar (`Help.Implementation.Get`). Það svar er alltaf rétt fyrir þitt umhverfi. Sami listi er á síðunni
-**Bifrost Message Types** í Business Central, og MCP-verkfærin `describe_domains` og `describe_message_type` lesa hann
+**Bifröst-skilaboðagerðir** í Business Central, og MCP-verkfærin `describe_domains` og `describe_message_type` lesa hann
 líka.
 
 ## Byggðu eigin aðgerðir {#build-your-own-operations}

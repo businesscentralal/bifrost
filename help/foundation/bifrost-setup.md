@@ -21,7 +21,7 @@ Every setup notification of the Bifröst family appears here, never on another a
 | _Bifrost … license quota is running low_ | Shown when a Trial pool has fewer than 200 messages left. |
 | _Request Debug Mode is ON_ | A reminder to switch off **Request Debug Mode** after troubleshooting. |
 
-There is no notification for missing credentials: a credential that has not been entered disables the message types that need it. Enter credentials from **Secrets** or in the wizard.
+There is no notification for missing credentials: a credential that has not been entered disables the message types that need it. Enter credentials on **Setup › Secrets**; the setup wizard does not ask for them.
 
 ## Fields
 
@@ -38,7 +38,7 @@ There is no notification for missing credentials: a credential that has not been
 | **Request Debug Mode** | Stores full, unmasked request and response bodies in the [Request Log](/help/foundation/bifrost-request-log/). Use only while troubleshooting. Requires the `BIFROST ReqLgAdm ori` permission set. |
 | **Respect Data Sensitivity** | Shown under *Show more*. Whether the fields classified on [Bifrost Field Sensitivities](/help/foundation/bifrost-field-accesses/#field-sensitivities) are hidden from every user: **Off** (default) hides nothing, **Sensitive** hides the Sensitive fields, **Sensitive + Personal** hides both. A **None** line in Field Access opens a hidden field for one user. |
 | **Require Confirmation for Irreversible Messages** | Shown under *Show more*. On (default): a request that cannot be undone must state how many records it expects to change. A stated number is always checked, and when it does not match, nothing is run. An administrator can turn the requirement off for the company. |
-| **Company Monthly Message Quota** | The most chargeable messages the company may use in a calendar month, on either license type. `0` means no limit. Not enforced in a sandbox. When the quota is reached, calls are refused until the next month. On Subscription it does not count App Registration messages. Counted from the Bifrost Messages of the month, so keep at least 31 days of Bifrost Messages in the retention policy. See [How the monthly quotas are counted](/licensing/license-types/#how-monthly-quotas-are-counted). Only users with BIFROST Full ori or SUPER can change Company Monthly Message Quota on the Bifröst Setup card. A license administrator without either setup role can view the quota but cannot change it, including in edit mode. A forced save is refused and leaves the stored quota unchanged. |
+| **Company Monthly Message Quota** | The most chargeable messages the company may use in a calendar month, on either license type. `0` means no limit. Not enforced in a sandbox. When the quota is reached, calls are refused until the next month. On Subscription it does not count App Registration messages. Counted from the Bifrost Messages of the month, so keep at least 31 days of Bifrost Messages in the retention policy. See [How the monthly quotas are counted](/licensing/license-types/#how-monthly-quotas-are-counted). Only users with BIFROST Full ori or SUPER can change Company Monthly Message Quota on the Bifrost Setup card. A license administrator without either setup role can view the quota but cannot change it, including in edit mode. A forced save is refused and leaves the stored quota unchanged. |
 | **Initial User Monthly Message Quota** | Shown under *Show more*. The monthly message quota that each new Bifröst user setup gets. `0` means no limit. Changing it does not change existing users. |
 
 The **Environment** group (online only) shows the **Environment Name**, **Company Id**, **Entra Tenant Id**, the **Task API Url** and **Queue API Url** of this company, and a **Connection Prompt** you can paste into an AI assistant to connect it to this environment.
@@ -65,6 +65,7 @@ published into an online production environment uses this AppSource display.
 | Messages | **Message Types** | Opens [Bifrost Message Types](/help/foundation/bifrost-message-types/), including Availability and Groups FactBoxes. |
 | | **Bifrost Messages** | The messages in the queue. |
 | | **Request Log** | Your outbound HTTP requests - see [Bifrost Request Log](/help/foundation/bifrost-request-log/). |
+| | **Session Sources** | The approved and pending session sources of all users. Only an approval administrator can open the list. See [Session Sources](/help/foundation/session-source-approval/#session-sources). |
 | | **Delete Log** / **Delete Setup** | The audit log of deleted records and its setup. |
 | Setup | **User Setup** | Per-user setup: linked records, group, system prompt, monthly message quota - see [User Setup](/help/foundation/bifrost-user-setup-list/). |
 | | **Callers** | Opens the **Bifrost Callers** list for this company: which AI hosts (callers) may get session source approvals here. The list is not shown in Tell Me; open it from this action. See [Bifrost Callers](/help/foundation/session-source-approval/#bifrost-callers). |
@@ -72,18 +73,19 @@ published into an online production environment uses this AppSource display.
 | | **Field Access** | Opens the [Field Access Overview](/help/foundation/bifrost-field-accesses/): the read and write lines of every user and application. |
 | | **Field Sensitivities** | The company's classification of fields as Sensitive or Personal - see [Bifrost Field Sensitivities](/help/foundation/bifrost-field-accesses/#field-sensitivities). |
 | | **ChangeLog Guard Exceptions**, **Change Log Setup**, **Retention Policies** | Change-log guard exceptions, change-log coverage and automatic clean-up. Keep at least 31 days of Bifrost Messages when you use the monthly quotas. |
+| | **Enable Recommended Retention Policies** | Creates and enables the recommended retention policies of the Bifröst log tables in one step, after you confirm. A policy that is already enabled is kept as it is; a disabled policy that has a period or lines is enabled, with its period unchanged. Needs the Retention Pol. Admin permission set or SUPER. The periods are listed under [Retention policies](/help/foundation/bifrost-setup-wizard/#retention-policies). |
 | | **Remove Retention Registrations** | Run it in each company before you uninstall Bifröst. It removes the retention policies of the Bifröst log tables; no Bifröst data is deleted. Needs the Retention Pol. Admin permission set or SUPER. |
 | | **Secrets** | The secrets every installed Bifröst application needs - see [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/). |
 | Licensing | **Setup Wizard** | Opens the [Setup Wizard](/help/foundation/bifrost-setup-wizard/). |
 | | **Sync** | Reports pending usage to the licensing service and refreshes the license status. The daily background task only reports usage. |
 | | **Revoke EULA Approval** | Withdraws the license agreement approval for this company; calls are refused until the wizard is run again. |
-| | **Connection Status** | Shown for an AppSource installation on Business Central online, including a DEV extension in online production. Hidden for an on-premises installation and for a DEV extension in an online sandbox. Whether the licensing service can be reached, which connection secrets are available, whether an exhausted pool blocks messages, and the purchased and reported totals of the tenant. |
+| | **Connection Status** | Shown for an AppSource installation on Business Central online, including a DEV extension in online production. Hidden for an on-premises installation and for a DEV extension in an online sandbox. Shows the environment, whether the connection secrets can be read, and which of them are present. |
 | | **License Usage** | Shown and hidden in the same cases as **Connection Status**. The usage entries of your tenant - see [Bifrost Usage Entries](/help/foundation/license-usage/). |
 | Actions | **Start Setup Mode…** | Opens the **Setup Mode** wizard - see [Setup Mode](#setup-mode). Bifröst administrators only. |
 | Connectors | **Anthropic Claude**, **Microsoft Copilot**, **OpenAI ChatGPT** | Open the Bifröst connector in each AI assistant's store. |
 | Memory | **Memory**, **User Memory** | Company- and user-scoped memory records. |
 | | **Bifrost Translations**, **Bifrost Integration** | Translations and the integration log. |
-| Apps | **Find Apps** | Opens the Bifröst Apps list in Business Central, which shows every application built on Bifröst, which ones are installed, whether a newer version is on AppSource, and links to AppSource, the documentation and the release notes; see [Bifröst Apps](/help/foundation/bifrost-apps/). Installed Bifröst applications add their own setup action to this group. |
+| Apps | **Find Apps** | Opens the Bifröst Apps list in Business Central, which shows every application built on Bifröst, which ones are installed, whether a newer version is on AppSource, and links to AppSource, the documentation and the release notes; see [Bifröst Apps](/help/foundation/bifrost-apps/). Some installed Bifröst apps add their own setup action to this group. Every app with a setup page adds one under **Setup** on the [**Bifröst** page](/help/foundation/bifrost/). |
 
 ## Setup Mode {#setup-mode}
 
@@ -95,7 +97,8 @@ approval does not grant setup access.
 Setup Mode never relaxes the rest. Permission sets, posting checks, session source approval, the End-User
 License Agreement, license and quota checks, read restrictions, Data Sensitivity and your own Field Access
 lines still apply. Bifrost Setup, Bifrost User Setup, secrets, users and permissions stay protected. While
-Setup Mode is on, every caller needs an approved session source, and every write is logged.
+Setup Mode is on, every caller needs an approved session source, and every write is logged. Incoming
+webhooks are an [exception](/foundation/session-approval/#setup-mode): they need no approval because of Setup Mode.
 
 Only a Bifröst administrator (`BIFROST Full ori` or SUPER) can start or end Setup Mode. Choose
 **Start Setup Mode…**. The wizard has two steps and no separate confirmation dialog:
@@ -143,13 +146,15 @@ Copy this message and send it to the people who help with setup. It contains no 
 
 ```text
 We want to set up Bifröst Foundation in a Business Central sandbox first.
-Business Central administrator: install Foundation, finish the Setup Wizard for the company and assign the users the permissions they need.
+Business Central administrator with SUPER: install Foundation and finish the Setup Wizard for the company. Assign BIFROST Full ori to the Bifröst administrator and BIFROST API ori to each user who calls Bifröst. Each user also needs their ordinary permissions for the data they work with.
 Entra administrator: review the consent requested through Open Authorization Page and approve it for our organisation.
 Business Central administrator: give each user the MCP server address, the Connection Prompt for the intended company and the link to the user setup guide.
-Each user: connect your assistant and sign in as yourself. Ask “Who am I in Business Central?” and check the user, environment and company before continuing.
+Each user with BIFROST API ori: connect your assistant and sign in as yourself. Ask “Who am I in Business Central?” and check the user, environment and company before continuing.
 The customer enters any required secret on the Business Central page. Never send secrets by email or chat.
 If a setup value is missing or unclear, ask your consultant.
 ```
+
+`SUPER` covers all the administrator's steps. Without it, the administrator needs `D365 EXTENSION MGT` to install the app, `SECURITY` to assign permissions, and for the Setup Wizard `BIFROST Full ori` and write permission on the table NAV App Setting. See [Set it up](/setup/) and [Permission sets and gates](/documentation/end-customers/permissions/).
 
 The customer enters any required secret on the Business Central page, using **Secrets** and **Set...**. Never send secrets by email or chat, and do not add passwords, keys or tokens to the connection address or the Connection Prompt. See [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/).
 

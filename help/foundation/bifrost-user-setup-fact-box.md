@@ -12,7 +12,6 @@ linked records, so you can check the setup at a glance.
 
 | Field | Description |
 | --- | --- |
-| **System Prompt** | A preview of the user's system prompt. |
 | **Chargeable messages this month** | The user's chargeable messages in the current company from the first of this month through today. Choose the count to see the messages. |
 | **Chargeable messages last month** | The user's chargeable messages in the current company in the whole previous calendar month. Choose the count to see the messages. |
 | **G/L Account**, **Employee**, **Customer**, **Vendor**, **Resource**, **Salesperson**, **Contact**, **Location** | The names of the linked records. |

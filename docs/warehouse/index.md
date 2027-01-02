@@ -31,7 +31,7 @@ and put-aways, their registered and posted documents, and bin contents.
 - **Pick goods.** Create the pick for a warehouse shipment and register it when the goods are picked.
 - **Ship goods.** Create warehouse shipments from released sales orders and transfer orders, preview the
   posting and post the shipment, with or without invoicing the sales order.
-- **Print documents (coming in an upcoming release).** Get a warehouse pick, put-away, movement, receipt, shipment or posted document as a
+- **Print documents.** Get a warehouse pick, put-away, movement, receipt, shipment or posted document as a
   PDF through the warehouse report selection, without changing the print count.
 
 :::tip[Example prompt]
@@ -47,25 +47,24 @@ and put-aways, their registered and posted documents, and bin contents.
 ## Get it
 
 Install **Bifrost Warehouse** next to Bifröst Foundation, from [AppSource](https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_warehouse%7CPAPPID.47acac54-3873-496f-9e88-157f36413e89) or through your Business
-Central partner. It needs Business Central 28.3 or later, Essentials or Premium, and Bifröst
-Foundation 28.0.3.530 or later. For the price, contact your Business Central partner.
+Central partner. It needs Business Central 28.0 or later, Essentials or Premium, and Bifröst
+Foundation 28.0.26.0 or later. For the price, contact your Business Central partner.
 
 ## Set it up
 
-Open **Set up Bifrost Warehouse** from **Related** on the Bifröst page or from **Assisted Setup**. See the [setup guide](./usage/warehouse-setup.md) and [wizard help](/help/warehouse/warehouse-setup-wizard/).
+On the **Bifröst** page, choose **Setup** in the menu bar, then **Warehouse Setup**; the same action is under **Related**. It opens the guide **Set up Bifrost Warehouse**, which you can also open from **Assisted Setup**. See the [setup guide](./usage/warehouse-setup.md) and [wizard help](/help/warehouse/warehouse-setup-wizard/).
 
 | Step | What | Who |
 |---|---|---|
 | 1 | Install Bifröst Foundation and complete its setup, then install **Bifrost Warehouse**. | Business Central administrator |
-| 2 | Make sure the people and services that call it have Bifröst's `BIFROST Read ori` or `BIFROST Full ori`; Bifrost Warehouse adds its permissions to those sets. Reading needs `BIFROST Read ori`; creating receipts, shipments, picks and put-aways needs `BIFROST Full ori`. | Business Central administrator |
+| 2 | Make sure the people and services that call it have Bifröst's `BIFROST Read ori` or `BIFROST Full ori`; Bifrost Warehouse adds its permissions to those sets. Reading needs `BIFROST Read ori`; creating receipts, shipments, picks and put-aways needs `BIFROST Full ori`. These two sets give no rights to Business Central's own tables: the user also needs a permission set with read or write rights to the warehouse tables. A refusal names the missing tables and rights. | Business Central administrator |
 | 3 | Assign **Warehouse Posting Gate** (`BIFROST WhsePost ori`) only to those who may post receipts and shipments and register picks and put-aways. | Business Central administrator |
 | 4 | Assign **Whse Invoice Gate** (`BIFROST WhseInv ori`) as well to those who may invoice the sales order when they post a shipment. | Business Central administrator |
 | 5 | Check the Business Central setup the work needs: locations that require receipts, shipments, picks and put-aways, bins, warehouse employees, and posting setup for the source documents. | Business Central administrator or partner |
 
 ## Good to know
 
-- **It acts as you.** Every call runs with the caller's own Business Central permissions and is
-  logged on **Bifrost Messages**.
+- **It acts as you.** Every call runs as the caller, within the limits the administrator sets, and is logged on **Bifrost Messages**.
 - **Posting is a separate permission.** Posting receipts and shipments and registering picks and
   put-aways need `BIFROST WhsePost ori` on top of the read and write sets, and invoicing a shipment
   also needs `BIFROST WhseInv ori`. Creating warehouse documents can be given to an integration that

@@ -4,12 +4,12 @@ title: "Bifröst undirverktakar"
 sidebar_label: "Yfirlit"
 sidebar_position: 1
 slug: /
-description: "Stýrðu undirverktakaforriti Microsoft úr aðstoð eða samþættingu: undirverktakavinnublað, innkaupapantanir undirverktaka, afhendingarlistar, undirverktakaverð og verk í vinnslu hjá undirverktökum."
+description: "Stýrðu undirverktakaforriti Microsoft úr aðstoðarmanni eða samþættingu: undirverktakavinnublað, innkaupapantanir undirverktaka, afhendingarlistar, undirverktakaverð og verk í vinnslu hjá undirverktökum."
 ---
 
 # Bifröst undirverktakar
 
-Bifröst undirverktakar gerir framleiðsluskipuleggjendum og innkaupafólki kleift að stýra undirverktakaforriti Microsoft í Business Central úr aðstoð eða samþættingu. Reiknaðu undirverktakavinnublaðið, skoðaðu línur þess, breyttu samþykktum línum í innkaupapantanir undirverktaka, útbúðu afhendingarlista fyrir undirverktakann, beittu undirverktakaverðum aftur og leiðréttu eða opnaðu aftur verk í vinnslu (WIP) hjá undirverktökum. Hvert skref keyrir í gegnum undirverktakavirkni Business Central sjálfs, svo niðurstaðan er sú sama og á stöðluðu síðunum.
+Bifröst undirverktakar gerir framleiðsluskipuleggjendum og innkaupafólki kleift að stýra undirverktakaforriti Microsoft í Business Central úr aðstoðarmanni eða samþættingu. Reiknaðu undirverktakavinnublaðið, skoðaðu línur þess, breyttu samþykktum línum í innkaupapantanir undirverktaka, útbúðu afhendingarlista fyrir undirverktakann, beittu undirverktakaverðum aftur og leiðréttu eða opnaðu aftur verk í vinnslu (WIP) hjá undirverktökum. Hvert skref keyrir í gegnum undirverktakavirkni Business Central sjálfs, svo niðurstaðan er sú sama og á stöðluðu síðunum.
 
 Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? Byrjaðu á [Hvernig Bifröst virkar](/documentation/how-it-works/).
 
@@ -17,7 +17,7 @@ Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 
 ## Hvað þú getur gert {#what-you-can-do}
 
-- **Setja upp undirverktöku.** Vistaðu sniðmát og hóp undirverktakavinnublaðs á framleiðsluuppsetningu og, ef þú vilt, sjálfgildi fyrirtækisins fyrir innkaupapantanir undirverktaka: hvort þær fá upplýsingalínu framleiðslupöntunar, hvaðan innkaupsverð íhluta kemur, flutningstíma íhluta og sjálfgefna staðsetningu íhluta. Í Business Central 29 eða nýrri lýkur þetta einnig aðstoðaðri uppsetningu undirverktaka frá Microsoft. Endurtekið kall með sömu gildum breytir engu.
+- **Setja upp undirverktöku.** Vistaðu sniðmát og hóp undirverktakavinnublaðs á framleiðsluuppsetningu og, ef þú vilt, sjálfgildi fyrirtækisins fyrir innkaupapantanir undirverktaka: hvort þær fá upplýsingalínu framleiðslupöntunar, hvaðan innkaupsverð íhluta kemur, flutningstíma íhluta og sjálfgefna staðsetningu íhluta. Þetta lýkur einnig aðstoðaðri uppsetningu undirverktaka frá Microsoft. Endurtekið kall með sömu gildum breytir engu.
 - **Reikna undirverktakavinnublaðið.** Fylltu einn hóp vinnublaðsins með fyrirhuguðum línum úr aðgerðum útgefinna framleiðslupantana á vinnustöðvum undirverktaka. Hópurinn er tæmdur fyrst.
 - **Skoða vinnublaðslínu.** Lestu eina línu vinnublaðsins ásamt vöru hennar, vinnustöð og aðgerð framleiðslupöntunarinnar að baki henni í einu svari. Engu er breytt.
 - **Búa til innkaupapantanir undirverktaka.** Framkvæmdu samþykktar línur eins hóps á vinnublaðinu. Business Central býr til innkaupapantanirnar og fjarlægir þær línur; línur sem ekki eru samþykktar verða eftir á vinnublaðinu.
@@ -32,9 +32,9 @@ Viðbótarforrit ofan á [Bifröst Foundation](/foundation/). Nýr í Bifröst? 
 
 ## Áður en þú byrjar {#before-you-start}
 
-1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoð þína eða samþættingu.
-2. Settu upp undirverktakaforrit Microsoft og Bifröst undirverktaka í Business Central 28.5 eða nýrri, með Bifröst Foundation 28.0.19 eða nýrri. Undirverktakaforritið kom fyrst í Business Central 28.5, svo ekki er hægt að setja forritið upp í eldri útgáfum.
-3. Biddu stjórnanda um heimildirnar sem þú þarft:
+1. Fylgdu [Settu upp](/setup/) til að undirbúa Foundation og tengja aðstoðarmann þinn eða samþættingu.
+2. Settu upp undirverktakaforrit Microsoft og Bifröst undirverktaka í Business Central 29.0 eða nýrri, með Bifröst Foundation 28.0.26.0 eða nýrri.
+3. Biddu kerfisstjóra um heimildirnar sem þú þarft:
    - `BIFROST SC Read ori` les vinnublaðslínur og útbýr afhendingarlista. Hún getur engu breytt.
    - `BIFROST SC Full ori` bætir við uppsetningu undirverktöku, útreikningi og framkvæmd vinnublaðsins, verðbeitingu og leiðréttingu og enduropnun verka í vinnslu.
    - `BIFROST Read ori` og `BIFROST Full ori` í Foundation innihalda þessar samstæður.

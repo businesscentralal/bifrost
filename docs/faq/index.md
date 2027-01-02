@@ -55,9 +55,9 @@ See [Where your data goes](/documentation/how-it-works/#where-your-data-goes) an
 
 Options include Claude, Microsoft 365 Copilot where available to your organisation, and ChatGPT or
 another assistant where remote MCP connectors are allowed. See
-[Pick your assistant](/setup/pick-your-assistant/#which-assistant) for current options and setup.
+[Set it up](/setup/#pick-your-assistant) for current options and setup.
 
-A Microsoft Entra administrator [gives consent once](/setup/consent/) for your organisation, and
+A Microsoft Entra administrator [gives consent once](/setup/#consent) for your organisation, and
 your Business Central administrator gives you Bifröst permissions. In a managed AI workspace, an
 administrator may also need to add or approve the connector. If Business Central asks for separate
 approval, see [Approving a new assistant](/documentation/end-customers/users/#approving-a-new-assistant).
@@ -70,7 +70,7 @@ approval, see [Approving a new assistant](/documentation/end-customers/users/#ap
 - **A sandbox:** it's hidden from the company list by default. Ask your assistant to include sandboxes.
 - **A newly created company or environment:** ask the assistant to refresh the company list.
 - **A company in another tenant:** paste its
-  [Connection Prompt](/setup/first-question/#tell-the-assistant-where-to-work) into the chat.
+  [Connection Prompt](/setup/#first-question) into the chat.
 
 If you still can't find it, ask your administrator to check your access and that Bifröst is set up
 in that company.
@@ -124,7 +124,7 @@ a similar name does not mean that the settings or permissions are shared.
 | [Scheduler](/orchestrator/) (Bifröst Orchestrator) | Runs work on a schedule and supervises the job queue. | Your Business Central. |
 | [Chat](/language-models/chat/) (Bifröst Language Models) | Lets you chat beside your Business Central records using a model you choose. Language Models also supplies AI support for Playbooks. | Your Business Central, calling the model provider you configure. |
 | [Bifröst Attachments](/attachments/) | Lets assistants and routines work with files through the accounts you configure, and with Business Central data exchange. | The app and setup are in Business Central; files are in the connected storage. |
-| [Bifröst ODBC](/odbc/) — coming soon | Gives read-only access to approved external databases. | Setup in Business Central, with a local agent beside the external database. |
+| [Bifröst ODBC](/odbc/) | Gives read-only access to approved external databases. | Setup in Business Central, with a local agent beside the external database. |
 
 The skill on the language model card is for Bifröst's own use. It is never sent to outside assistants;
 see [the Language Models skill answer](#terms-language-model-skill).
@@ -172,7 +172,7 @@ sequenceDiagram
   BC-->>You: Approve this assistant once (if required)
 ```
 
-Follow [Consent once](/setup/consent/), [Connect your assistant](/setup/connect-your-ai/) and
+Follow [Consent once](/setup/#consent), [Connect your assistant](/setup/#connect-your-ai) and
 [Approve Session Source](/help/foundation/session-source-approval/) for the setup and approval steps.
 
 </details>
@@ -191,7 +191,7 @@ For changes, the assistant can preview first: for example, show the entries a po
 without posting them. In production it must confirm before submitting a change. If something goes
 wrong, the error explains what to do next; the assistant can correct the request or ask you.
 
-**From your question to an answer, with your permissions throughout:**
+**From your question to an answer, with permissions checked:**
 
 ```mermaid
 sequenceDiagram
@@ -340,7 +340,7 @@ Its storage and activation depend on the assistant.
 </details>
 
 <details id="terms-choose">
-<summary>Which one should I use?</summary>
+<summary>Memory, system prompt or skill: which should I use for what?</summary>
 
 | What you need | Where it belongs |
 |---|---|
@@ -365,7 +365,7 @@ Through an **on-behalf-of** exchange. When a user signs in, Microsoft Entra ID i
 the Bifröst MCP server. To call Business Central, the server exchanges it for a Business Central token on the
 user's behalf. The user's token is not passed straight through.
 
-As a result, every call runs as the signed-in user, and the user's own permissions always apply.
+As a result, every call runs as the signed-in user.
 
 </details>
 
@@ -403,12 +403,12 @@ service data.
 <summary>How long does a user's access last, and how is it ended?</summary>
 
 An assistant can stay connected without a new sign-in while Microsoft Entra ID allows renewal. It
-continues to act on the signed-in user's behalf, with that user's permissions.
+continues to act on the signed-in user's behalf.
 
 - **For one user:** disable the user or revoke the user's sessions in Microsoft Entra ID. The next refresh fails
   and the user has to sign in again.
 - **For the whole organisation:** disable or delete the *Origo Bifrost* enterprise application; see
-  [Withdraw it](/setup/consent/#withdraw-it).
+  [step 3, Consent once](/setup/#consent).
 
 </details>
 
@@ -416,7 +416,7 @@ continues to act on the signed-in user's behalf, with that user's permissions.
 <summary>Does Bifröst still ask for Azure Resource Manager permissions?</summary>
 
 No. Bifröst no longer requests or uses Azure Resource Manager (ARM). Your organisation still needs
-to give [consent for Business Central](/setup/consent/#what-the-consent-grants).
+to give [consent for Business Central](/setup/#consent).
 
 If your organisation granted ARM access before, Entra does not revoke that grant automatically.
 Your Entra administrator can revoke **Azure Service Management** without removing the Business Central
@@ -446,5 +446,24 @@ test of Bifröst MCP from 3 to 9 November 2026. It covered the OWASP Top 10 for 
   remediated.
 - **Open findings after the retest:** 0 critical, 0 high, 0 medium, 0 low and 0 informational.
 - **Attestation:** Syndis issued a letter of attestation dated 30 November 2026.
+
+</details>
+
+## Certification {#certification}
+
+<details id="iso-27001">
+<summary>Is Origo certified for information security (ISO/IEC 27001)?</summary>
+
+Yes. BSI has certified Origo's information security management system against ISO/IEC 27001:2022
+(certificate no. IS 80473). The scope covers all business processes, services and operations within
+Origo, including software and digital solutions.
+
+- **Registered since:** 20 October 2004.
+- **Valid:** effective 31 December 2025, expires 30 December 2028.
+- **Latest revision:** 30 November 2026.
+
+The certificate relates to Origo's information security management system, not to individual
+products or services. [Download the certificate (PDF)](/certificates/Origo-ISO-27001-IS-80473.pdf).
+You can check a printed copy at [www.bsigroup.com/ClientDirectory](https://www.bsigroup.com/ClientDirectory).
 
 </details>

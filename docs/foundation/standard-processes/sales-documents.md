@@ -56,6 +56,16 @@ If the assistant loses its response, check whether the document already exists b
 
 ![A sales order for Docs Test Customer with a line for Docs Test Item.](/img/guides/en-us/sales-documents-created.png)
 
+### Create many lines from a file in temporary storage {#create-many-lines-from-a-staged-file}
+
+For large volumes, the integration can put the lines in a JSON file in temporary storage and send its identifier instead of the lines themselves. One call then creates the document and all its lines. Each record names the line fields it sets, including extension fields and dimensions. Every record is checked before the document is created. If one record is refused, nothing is created, no document number is used and the file is kept. After a successful call the file is deleted, so it cannot create the same document twice. The created lines can also be returned as a file in temporary storage.
+
+- State the line type in every record. A record without a type is read as a comment line and needs a description. If it also has a number or a quantity, the whole document is refused.
+- Quantities and amounts that only posting or a calculation fills in, such as shipped and invoiced quantities, cannot be set from the file.
+- If Business Central stops the creation after the checks, the document and its lines are not created and the file is kept. A number series that allows gaps can then have used one number.
+
+There is no fixed limit on the number of records, but large documents take longer to create.
+
 ## Release, reopen, copy or make an order
 
 | Task | What to review afterwards |
@@ -208,6 +218,8 @@ A missing profile, a profile that saves to disk, or an email profile that prompt
 **Queued** means that the email is waiting in Email Outbox. **Sent** means it left Business Central, not that the customer received it. **Failed** means you need to review the reported reason before trying again. A profile without an email channel can complete without creating a sent email. **Document Exchange Status** concerns electronic document exchange and does not establish email delivery.
 
 Do not resend merely because the assistant's response was lost: a second successful request sends the document again.
+
+A profile whose **Electronic Document** is **Bifröst Playbook** starts a playbook for each document that is sent with it. See [Send UBL documents with Send in Business Central](/iceland-docex/usage/send-from-business-central/).
 
 
 ![The customer card with Document Sending Profile set to Docs Test Email Profile.](/img/guides/en-us/sales-documents-customer-profile.png)

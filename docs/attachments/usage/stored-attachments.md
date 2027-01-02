@@ -49,6 +49,43 @@ Selecting the sample attachment downloads its content from the storage connectio
 
 ![The downloaded sample attachment opened in the browser](/img/guides/en-us/attachments-stored-attachments-opened.png)
 
+## List the attachments of a record {#list-the-attachments-of-a-record}
+
+Your assistant can list what is attached to one record, for example a customer, a project or a sales invoice. The list only reads: it does not open the files, and no storage connection is needed. You need **Bifrost Storage** and the right to read the record and its attachments.
+
+1. Name the record. The newest attachment comes first.
+
+   :::tip[Example prompt]
+
+   “List the attachments of customer GUIDE-C1, newest first, with size and who added them.”
+
+   :::
+
+2. Read the list. For each attachment it gives the file name, the kind, the size, when it was captured and by whom, the caption, and whether its content is kept in storage.
+3. Ask for one kind if the list is long: photo, signature, document or voice note.
+
+   :::tip[Example prompt]
+
+   “Which photos are attached to customer GUIDE-C1? Show the caption and when each one was taken.”
+
+   :::
+
+4. A list holds 100 attachments unless you ask for another number, at most 1,000 at a time. Ask for the next ones if the answer says that there are more.
+
+   :::tip[Example prompt]
+
+   “Show the next attachments of customer GUIDE-C1.”
+
+   :::
+
+Kind, capture time and caption are stored only when the file is attached through Bifröst with them. An attachment added on the page in Business Central has none of them: it is in the full list, placed by the time it was added, but not in a list of one kind.
+
+:::tip[Example prompt]
+
+“Attach guide-visit.jpg from GUIDE-TEST to customer GUIDE-C1 as a photo taken today at 10:15, with the caption Front door.”
+
+:::
+
 ## Incoming document attachments
 
 1. Open the intended **Incoming Document** and add a sample attachment.
@@ -67,6 +104,20 @@ Selecting the sample attachment downloads its content from the storage connectio
 An incoming document can use a stored main attachment in its configured data exchange processing. The selected data exchange type and definition must still match the file. The document below uses the sample file incoming-note.txt from the credential-free test backend. No vendor payment details are filled in.
 
 ![Incoming document whose main attachment is the stored sample file](/img/guides/en-us/attachments-incoming-document.png)
+
+## When a document is posted, converted or renamed
+
+Business Central copies attachments when you post a purchase or sales document, make a quote into an order or a sales invoice, make a blanket order into an order, or rename a customer. A copy of a stored attachment opens like the original, and both use the same file in storage.
+
+- Deleting an attachment, or moving its content back into Business Central, affects only that attachment. The file stays in storage while another attachment uses it.
+- When the last attachment is removed, the file is deleted only if Bifröst created it. A file that was already in storage before it was attached is kept.
+- Users can open stored attachments, and post and delete documents with them, without any Bifröst storage permission. If such a user deletes the last attachment that uses a file, the file stays in storage.
+
+:::tip[Example prompt]
+
+“List the attachments on posted purchase invoice GUIDE-472-PI, and tell me which of them are kept in storage.”
+
+:::
 
 ## If the file cannot be opened
 

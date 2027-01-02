@@ -31,16 +31,36 @@ Ef kallarinn er ekki leyfður sýnir síðan þessa viðvörun: *Þetta er nýr 
 Veldu **Samþykkja** til að leyfa upprunann, eða **Hætta við** til að loka síðunni án þess að
 samþykkja hann. Þar til þú samþykkir hann er skilaboðum frá upprunanum hafnað. Ef kallarinn er ekki
 leyfður er **Samþykkja** hafnað þar til kallarinn er leyfður — annaðhvort með **Leyfa þennan kallara**
-ef þú hefur heimild, eða af stjórnanda á **Bifrastarkallarar**. Notandi án þeirrar heimildar sér
+ef þú hefur heimild, eða af kerfisstjóra á **Bifrastarkallarar**. Notandi án þeirrar heimildar sér
 viðvörunina og getur ekki samþykkt setuna.
 
-Ef slökkt er á **Leyft** fyrir kallara á **Bifrastarkallarar** fara allir uppruna setu sem samþykktir
+Ef slökkt er á **Leyft** fyrir kallara á **Bifrastarkallarar** fara allir upprunar setu sem samþykktir
 voru undir þeim kallara í þessu fyrirtæki aftur í bið. Ef kveikt er aftur á **Leyft** eru þeir ekki
 samþykktir sjálfkrafa; hver notandi þarf að samþykkja aftur.
 
 Listinn stjórnar því hvaða forrit ná til Business Central í gegnum MCP. Hann er ekki öryggismörk
-gagnvart biðlara sem kallar beint á Cloud Events; sá biðlari þarf áfram auðkennt Entra-auðkenni,
+gagnvart biðlara sem kallar beint á Cloud Events; sá biðlari þarf áfram heimilað Entra-auðkenni,
 samþykkt Bifröst-forrit og samþykki uppruna setu fyrir hvern notanda.
+
+## Uppruni seta {#session-sources}
+
+**Uppruni seta** sýnir samþykktan uppruna seta og uppruna sem bíður, fyrir alla notendur. Þessi hjálparsíða opnast einnig þaðan. Opnaðu listann með **Uppruni seta** undir **Uppsetning** á [síðunni **Bifröst**](/help/foundation/bifrost/) eða með **Uppruni seta** á [Uppsetning Bifröst](/help/foundation/bifrost-setup/). Listinn finnst ekki í leitinni. Aðeins samþykktarstjóri getur opnað hann, til dæmis notandi með heimildasamstæðuna `BIFROST SrcApAdm ori`.
+
+| Reitur | Lýsing |
+| --- | --- |
+| **Notandi** | Notandinn sem uppruni setunnar tilheyrir. |
+| **Uppruni** | Uppruni skilaboða setunnar. |
+| **Kóði kallara** | Kallarinn sem uppruni setunnar var skráður undir. |
+| **Lýsing** | Lýsingin sem var skráð fyrir uppruna setunnar. |
+| **Samþykkt þann** | Hvenær uppruni setunnar var samþykktur. Autt gildi þýðir að uppruninn bíður samþykktar. |
+| **Samþykkt af** | Notandinn sem samþykkti uppruna setunnar. Berðu saman við **Notandi** til að sjá hvort notandinn samþykkti upprunann sjálfur. |
+| **Uppsetningarhamur** | Hvort uppruni setunnar var samþykktur í [uppsetningarham](/foundation/setup-mode/) og hefur uppsetningaraðgang fram að lokatímanum. |
+| **Uppsetningarhamur til** | Hvenær uppsetningaraðgangi lýkur fyrir þennan uppruna setu. |
+
+| Aðgerð | Lýsing |
+| --- | --- |
+| **Samþykkja** | Samþykkir valinn uppruna setu sem bíður, fyrir notanda hans. Ef kallari upprunans er ekki leyfður skaltu fyrst leyfa hann á **Bifrastarkallarar**. |
+| **Afturkalla** | Eftir að þú staðfestir bíður samþykktur uppruni setu aftur samþykktar, og uppruni setu sem bíður er fjarlægður af listanum. |
 
 ## Bifrastarkallarar {#bifrost-callers}
 
@@ -52,7 +72,7 @@ hann birtist ekki í Leit.
 | --- | --- |
 | **Kóði** | Kóði kallarans sem gervigreindarforritið sendir þegar það biður um samþykkt setu. |
 | **Lýsing** | Hvað kallarinn er. |
-| **Leyft** | Hvort þessi kallari megi fá samþykkt setu í þessu fyrirtæki. Ef slökkt er á þessu fara allir uppruna setu sem samþykktir voru undir kallaranum aftur í bið. |
+| **Leyft** | Hvort þessi kallari megi fá samþykkt setu í þessu fyrirtæki. Ef slökkt er á þessu fara allir upprunar setu sem samþykktir voru undir kallaranum aftur í bið. |
 
 Eftir uppsetningu eða uppfærslu eru þekktu gervigreindarforritin bætt við einu sinni sem leyfð; listinn er á
 [Uppsetning Bifröst](/help/foundation/bifrost-setup/#callers). Færsla sem er þegar til staðar er látin í friði,

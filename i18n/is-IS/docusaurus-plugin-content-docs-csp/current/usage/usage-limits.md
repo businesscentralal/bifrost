@@ -10,7 +10,7 @@ nú þegar. Þessi síða bætir ekki við nýju marki, nýrri viðvörun eða n
 
 ## Hvað þú getur lesið
 
-Biddu aðstoðina um notkunarmörkin. Svarið inniheldur:
+Biddu aðstoðarmanninn um notkunarmörkin. Svarið inniheldur:
 
 - **mánaðarlega kvóta fyrirtækisins** og **upphafskvóta notanda** (kvótann sem nýr Bifröst-notandi fær);
 - **gjaldskyldan fjölda fyrirtækisins í þessum mánuði**;
@@ -21,7 +21,7 @@ Lesturinn breytir engu. Hann er gjaldskyldur, eins og aðrir CSP-lestrar, og und
 
 ## Hvað þú getur breytt
 
-Biddu aðstoðina um að undirbúa breytingu á einu eða fleiri af eftirfarandi:
+Biddu aðstoðarmanninn um að undirbúa breytingu á einu eða fleiri af eftirfarandi:
 
 - mánaðarlegum kvóta fyrirtækisins;
 - upphafskvóta notanda (kvótar núverandi notenda standa óbreyttir);

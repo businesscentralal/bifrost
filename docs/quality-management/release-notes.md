@@ -40,6 +40,6 @@ These notes help quality teams and administrators review what the app changes. T
 
 ### Requirements
 
-This version requires Bifröst Foundation **28.0.15.6** or later and Microsoft's Quality Management app **28.5.0.0** or later, on a compatible Business Central version.
+This version requires Bifröst Foundation **28.0.19.0** or later and Microsoft's Quality Management app **29.0.0.0** or later, on Business Central 29.
 
 See the [overview](/quality-management/) for setup and the [user scenarios](/quality-management/user-scenarios/) for review steps before changing stock or creating returns.

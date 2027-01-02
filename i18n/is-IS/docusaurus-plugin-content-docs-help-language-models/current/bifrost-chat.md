@@ -5,7 +5,7 @@ title: "Spjalla með Bifröst"
 
 **Spjalla með Bifröst** er gervigreindaraðstoðarmaður í upplýsingareitasvæði síðunnar sem þú ert á.
 Spurðu á venjulegu máli; aðstoðarmaðurinn les lifandi gögn úr Business Central til að svara og vinnur
-sem þú, innan þinna heimilda. Business Central bætir þessari hjálp við síðurnar sem sýna spjallið, við hlið hjálpar síðunnar sjálfrar.
+sem þú, innan þeirra marka sem kerfisstjórinn setur. Business Central bætir þessari hjálp við síðurnar sem sýna spjallið, við hlið hjálpar síðunnar sjálfrar.
 
 ## Hvar þú finnur það {#where-you-find-it}
 
@@ -39,9 +39,9 @@ villuboð koma, nema í notandauppsetningu Bifröst hjá þér: þar birtist spj
 
 | Skilyrði | Hver sér um það |
 | --- | --- |
-| Heimildasamstæðan `BIFROST Chat ori`, ásamt `BIFROST LLM Rd ori`, og `BIFROST LLM Chat ori` fyrir aðra veitu en Copilot | Kerfisstjórinn þinn |
-| Mállíkan valið í **Kóði mállíkans** í notandauppsetningu Bifröst hjá þér | Kerfisstjórinn þinn, eða þú |
-| Líkan sem getur svarað: API-lykill fyrir veitu þess (sameiginlegur eða þinn eigin), eða kveikt á Copilot | Kerfisstjórinn þinn, eða þú |
+| Heimildasamstæðan `BIFROST Chat ori`, ásamt `BIFROST LLM Rd ori`, og `BIFROST LLM Chat ori` fyrir annan veitanda en Copilot | Kerfisstjórinn þinn |
+| Mállíkan valið í **Kóði mállíkans** í notandauppsetningu Bifröst hjá þér, á hópnum þínum eða á sjálfgefna hópnum (þinn eigin kóði gildir fremur) | Kerfisstjórinn þinn, eða þú |
+| Líkan sem getur svarað: API-lykill fyrir veitanda þess (sameiginlegur eða þinn eigin), eða kveikt á Copilot | Kerfisstjórinn þinn, eða þú |
 
 ## Hvernig hann svarar {#how-it-answers}
 
@@ -54,8 +54,7 @@ skref.
 - **Tölur koma úr gögnunum þínum.** Aðstoðarmanninum er sagt að nefna aldrei viðskiptatölu sem hann hefur
   ekki lesið. Ef svar inniheldur tölur sem hann hefur ekki lesið í þeirri umferð biður Bifröst hann einu
   sinni að sannreyna þær í Business Central eða segja að hann geti það ekki.
-- **Hann vinnur sem þú.** Hann getur aðeins lesið og breytt því sem þú gætir sjálf(ur), innan varna
-  Bifröst. Hvert kall er skráð á **Bifröst skilaboð**.
+- **Hann vinnur sem þú.** Hann vinnur innan þeirra marka sem kerfisstjórinn setur. Hvert kall er skráð á **Bifröst skilaboð**.
 - **Hann svarar á þínu tungumáli**, tungumáli Business Central-setunnar þinnar.
 - **Það sem hann man.** Biddu hann að muna eitthvað og hann geymir það fyrir næstu samtöl. Hann les líka
   það sem hefur verið geymt fyrir allt fyrirtækið.
@@ -80,5 +79,5 @@ skref.
 ## Sjá einnig {#see-also}
 
 - [Spjalla með Bifröst í Business Central](/language-models/chat/): fyrstu skref, spurningar og hvað á að gera þegar eitthvað fer úrskeiðis
-- [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/): veita, líkan, lykill og hæfni
+- [Bifröst mállíkan](/help/language-models/bifrost-lang-model-card/): veitandi, líkan, lykill og hæfni
 - [Bifröst mállíkön](/language-models/): hvað forritið gerir og hvernig það er sett upp

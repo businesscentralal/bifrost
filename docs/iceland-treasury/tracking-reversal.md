@@ -30,6 +30,12 @@ characters. The reason is kept with the reversal. The installed operations are l
 Central. Reversing needs its own permission set, `BIFROST TReverse ori`; see
 [Permissions](/iceland-treasury/#permissions).
 
+:::tip[Example prompt]
+
+“Mark the payment batch GUIDE-477-A as reversed in Business Central, with the reason: registered by mistake and refused by the bank.”
+
+:::
+
 ## What a reversal covers
 
 You can reverse a single line or a whole family of records:
@@ -58,6 +64,13 @@ Reversed records are hidden by default, so the working lists show only what is s
 - On the tracking pages, a **Reversed** field marks the record, and **Show/Hide Reversed** brings reversed
   records back into the list or hides them again. Showing them does not change their status at the bank.
 - Lists read through an assistant leave reversed records out unless the request asks for them.
+
+  :::tip[Example prompt]
+
+  “Show me this month's payment batches, including the reversed ones.”
+
+  :::
+
 - Reversed records offer no next steps and are not refreshed from the bank, and statement matching skips them.
 - A claim that was reversed here is not reopened when the bank later reports it as active.
 - The ordinary create and change operations cannot set the Reversed field directly.

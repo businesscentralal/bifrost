@@ -172,8 +172,8 @@ say so. That is the edge of what is installed, not a fault.
 ### Every app moves the edge
 
 Operations come from apps, and they all join the same catalogue, behind the same permissions and
-the same log. Other Bifröst apps add domains of their own. Each has its own setup page, reached from
-the **Apps** group on Bifröst Setup, its own help, and keeps its credentials in the shared secret
+the same log. Other Bifröst apps add domains of their own. An app with a setup page of its own adds it under
+**Setup** on the **Bifröst** page. Each app has its own help and keeps its credentials in the shared secret
 store; see the [app list](/apps/).
 
 The assistant combines operations from different apps in one conversation.

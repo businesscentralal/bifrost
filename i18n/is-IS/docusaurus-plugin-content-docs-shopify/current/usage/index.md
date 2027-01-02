@@ -7,7 +7,7 @@ description: "Skref fyrir skref leiðbeiningar um daglega vinnu með Bifröst Sh
 
 # Notkunarleiðbeiningar
 
-Skref fyrir skref leiðbeiningar um vinnuna með Bifröst Shopify. Settu forritið upp fyrst: sjá [Áður en þú byrjar](/shopify/#before-you-start). Forritið hefur engar eigin síður, svo þú biður aðstoðina eða samþættinguna um verkið og ferð yfir niðurstöðuna á síðum Shopify Connector og hefðbundnum síðum Business Central.
+Skref fyrir skref leiðbeiningar um vinnuna með Bifröst Shopify. Settu forritið upp fyrst: sjá [Áður en þú byrjar](/shopify/#before-you-start). Forritið hefur engar eigin síður, svo þú biður aðstoðarmanninn eða samþættinguna um verkið og ferð yfir niðurstöðuna á síðum Shopify Connector og hefðbundnum síðum Business Central.
 
 :::tip[Dæmi um fyrirmæli]
 „Skoðaðu opnar Shopify pantanir og greiðslutillögur fyrir verslunina GUIDE og segðu mér hvað þarf athygli mína í dag.“

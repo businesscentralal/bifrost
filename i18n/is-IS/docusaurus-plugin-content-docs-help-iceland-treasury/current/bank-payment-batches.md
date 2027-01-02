@@ -9,7 +9,7 @@ með stöðunni sem bankinn gaf síðast upp. Undir listanum sýnir **Greiðslur
 fylgir greiðslum eftir þar til þær eru greiddar.
 
 Opnaðu hana með aðgerðinni **Greiðslubunkar í banka** í
-[Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/). Síðan er aðeins til
+[Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/). Síðan er aðeins til
 lestrar: Bifröst skrifar hana þegar bunki er skráður, þegar niðurstaða hans er lesin í bankanum og þegar
 yfirlit sýnir greiðslu. Nýjasti bunkinn er efst.
 
@@ -45,7 +45,7 @@ yfirlit sýnir greiðslu. Nýjasti bunkinn er efst.
 | **Greidd upphæð**, **Gjaldmiðill greiðslu**, **Vaxtadagur**, **Gengi**, **Greidd upphæð (ISK)**, **Kostnaður (ISK)** | Það sem bankinn gefur upp sem greitt, einkum fyrir erlendar greiðslur. |
 | **Uppruni greiðslu** | Hvernig Bifröst veit að greiðslan er greidd: **Reikningsyfirlit** (yfirlit úttektarreikningsins), **Niðurstaða banka** eða **Kvittun**. |
 | **Greidd** | Hvenær greiðslan var staðfest greidd. |
-| **Tegund uppruna**, **Upprunanúmer**, **Upprunaskjal**, **Upprunafærsla**, **Sniðmát upprunabókar**, **Keyrsla upprunabókar**, **Línunúmer upprunabókar** | Hvað greiðslan greiðir, þegar skráningin tilgreindi það: innkaupareikningur, lánardrottna- eða viðskiptamannafærsla, lánardrottinn, lína í greiðslubók, fjárhagsreikningur eða bankareikningur. |
+| **Tegund uppruna**, **Upprunanúmer**, **Upprunaskjal**, **Upprunafærsla**, **Sniðmát upprunabókar**, **Keyrsla upprunabókar**, **Línunúmer upprunabókar** | Hvað greiðslan greiðir, þegar skráningin tilgreindi það: innkaupareikningur, lánardrottna- eða starfsmannafærsla, lína í greiðslubók, lánardrottinn, viðskiptamaður, starfsmaður, fjárhagsreikningur eða bankareikningur. |
 | **Fylgiskjalsnúmer**, **Bókunardagsetning**, **Bókað**, **Bókað þann**, **Heiti færslubókarsniðmáts**, **Heiti færslubókarkeyrslu**, **Línunúmer færslubókar** | Fyrir bókun í Business Central. Bifröst bókar ekki, svo þessir reitir eru auðir. |
 
 ## Kostnaður greiðslna {#payment-charges}
