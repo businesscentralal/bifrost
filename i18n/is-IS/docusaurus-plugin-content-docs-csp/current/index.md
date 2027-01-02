@@ -46,7 +46,7 @@ Lestur skilar gögnum og skrifar ekkert. Hann keyrir með heimildum þess sem ka
 - **Breytingarbeiðnir:** staða undirbúinnar breytingarbeiðni.
 - **Notkunarmörk:** mánaðarlegur skilaboðakvóti fyrirtækis, kvótinn sem nýr Bifröst-notandi fær, og gjaldskyldur fjöldi skilaboða í þessum mánuði. Þegar notandi er nefndur skilar lesturinn líka kvóta og fjölda þess notanda. 0 þýðir ótakmarkað. Sjá [Setja og lesa notkunarmörk](usage/usage-limits.md).
 
-Sum gildi eru ekki aðgengileg forriti í Business Central á netinu, til dæmis töflustærðir. Svarið nefnir þá gildið sem ekki var hægt að lesa.
+Sum gildi eru ekki aðgengileg forriti í Business Central á netinu, til dæmis töflustærðir. Í svarinu kemur þá fram hvað ekki var hægt að lesa.
 
 ### Hvað breytingarbeiðni getur gert {#what-a-change-request-can-do}
 
