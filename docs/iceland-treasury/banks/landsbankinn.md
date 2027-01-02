@@ -53,7 +53,9 @@ what you set up, and what you see in Business Central afterwards.
 5. **Claims.** The claimant must have accepted Landsbankinn's claim terms in the online bank. Create a
    claim template there or through Bifröst, and set the claim identifier and last claim number on a
    [Payment Method](/help/iceland-treasury/payment-methods/) for each collection agreement. The claimant's
-   kennitala is read from **Company Information**.
+   kennitala is read from **Registration No.** in **Company Information**. Fill it in: when it is blank
+   and the request names no kennitala, Bifröst refuses to create claims and to list received documents
+   and unpaid bills, and sends nothing to the bank.
 6. **Permissions.** Assign the [permission sets](/iceland-treasury/#permissions) for what each user may
    do.
 

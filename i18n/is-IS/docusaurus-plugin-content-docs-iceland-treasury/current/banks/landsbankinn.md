@@ -54,7 +54,9 @@ Landsbankanum, hvað þú setur upp og hvað þú sérð í Business Central á 
 5. **Kröfur.** Kröfuhafinn þarf að hafa samþykkt kröfuskilmála Landsbankans í netbankanum. Stofnaðu
    kröfusniðmát þar eða í gegnum Bifröst, og skráðu kröfuauðkennið og síðasta kröfunúmer á
    greiðslumáta ([Greiðsluhættir](/help/iceland-treasury/payment-methods/)) fyrir hvern innheimtusamning. Kennitala
-   kröfuhafans er lesin af síðunni **Stofngögn**.
+   kröfuhafans er lesin úr reitnum **Kennitala fyrirtækis** á síðunni **Stofngögn**. Fylltu hann út: þegar hann er
+   auður og engin kennitala er í beiðninni neitar Bifröst að stofna kröfur og að sækja lista yfir móttekin
+   skjöl og ógreidda reikninga, og sendir ekkert til bankans.
 6. **Heimildir.** Úthlutaðu [heimildasamstæðunum](/iceland-treasury/#permissions) fyrir það sem hver
    notandi má gera.
 
