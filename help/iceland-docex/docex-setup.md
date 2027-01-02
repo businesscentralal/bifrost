@@ -63,10 +63,10 @@ enter them again after installing.
 | **Unimaze** | **Clear Credentials** | Removes the user name and the password or API key for the selected environment, after you confirm. |
 | | **Test Unimaze Connection** | Signs in to Unimaze and shows the company's party on the network, found by the **Registration No.** on **Company Information**, and how many messages are in the inbox and unread, or says why the connection failed and what to check. |
 | **InExchange** | **Clear Credentials** | Removes the company UUID, the user API key and the software key for the selected environment, after you confirm. |
-| | **Test InExchange Connection** | Signs in to InExchange and shows the name of the company the credentials belong to, or says why the connection failed. The result also names the environment, the address that was called and where each key came from, never the key itself: see [If the InExchange connection test fails](#inexchange-connection-test). The test also reads what the company is registered to receive and updates the **Receiving profile** fields. |
-| | **Read Receiving Profiles** | Reads what the company is registered to receive and sets the **Receiving profile** fields to match. Ticks you have not registered are removed. The result shows whether each registration is active, pending or in error. Nothing is changed on the network. |
-| | **Preview Receiving Profiles** | Shows what **Register Receiving Profiles** would add. Nothing is sent. |
-| | **Register Receiving Profiles** | Registers the kinds of document you ticked that are not registered yet. Existing registrations are kept. |
+| | **Test InExchange Connection** | Signs in to InExchange and shows the name of the company the credentials belong to, or says why the connection failed. The result also names the environment, the address that was called and where each key came from, never the key itself: see [If the InExchange connection test fails](#inexchange-connection-test). The test also reads the receiving profiles that InExchange lists for the company, updates the **Receiving profile** fields and shows whether each profile is active, pending or in error at InExchange. |
+| | **Read Receiving Profiles** | Reads the receiving profiles that InExchange lists for the company and sets the **Receiving profile** fields to match. A kind of document is ticked when InExchange lists its profile, whatever the status of the profile; other ticks are removed. The result shows whether each profile is active, pending or in error at InExchange. Nothing is changed on the network. |
+| | **Preview Receiving Profiles** | Shows what **Register Receiving Profiles** would add, and whether each profile that InExchange already lists is active, pending or in error. Nothing is sent. |
+| | **Register Receiving Profiles** | Sends the kinds of document you ticked that InExchange does not list yet. A profile that InExchange already lists is not sent again, even when it is pending or in error, and existing registrations are not removed. The result shows whether each profile is active, pending or in error at InExchange. |
 | | **Webhook** | Opens the company's [webhooks at InExchange](#inexchange-webhooks) for the selected environment, where you register and delete them. |
 | **Centara** | **Clear Credentials** | Removes the client ID and client secret for the selected environment, after you confirm. |
 | | **Test Centara Connection** | Signs in to Centara with the client ID and client secret and reads one sent document, and says whether the connection succeeded or why it failed. |
@@ -104,21 +104,39 @@ through the text before you send it to the person who helps you.
 
 ## InExchange receiving profile {#inexchange}
 
-The **Receiving profile** fields in the **InExchange** group show, and let you choose, which kinds of
-document other companies can send you through InExchange: **Orders**, **Order replies**, **Catalogues**, **Catalogue
+The **Receiving profile** fields in the **InExchange** group show which receiving profiles InExchange
+lists for the company, and let you choose which kinds of document you want to receive through InExchange: **Orders**, **Order replies**, **Catalogues**, **Catalogue
 replies**, **Despatch advices**, **Reminders**, **Invoice replies** and **Invoices and credit notes**.
 
-1. Choose **Read Receiving Profiles**. The fields show what is registered today. You cannot preview or
-   register before the profiles have been read once; **Test InExchange Connection** reads them too.
+1. Choose **Read Receiving Profiles**. The fields show which profiles InExchange lists for the company
+   today. A kind of document is ticked when InExchange lists its profile, also when the profile is pending
+   or in error. You cannot preview or register before the profiles have been read once; **Test InExchange
+   Connection** reads them too.
 2. Tick the kinds of document you want to receive.
 3. Choose **Preview Receiving Profiles** to see what would be added, in **Receiving Profile Result**.
-4. Choose **Register Receiving Profiles**. Only what is missing is added, and existing registrations are
-   kept. Registering changes how other companies reach yours on Peppol, so check the preview first.
+4. Choose **Register Receiving Profiles**. Only what InExchange does not list yet is sent. A profile that
+   InExchange already lists is not sent again, even when it is pending or in error, and existing
+   registrations are not removed. Registering changes how other companies reach yours on Peppol, so check
+   the preview first.
 
-**Receiving Profile Result** shows the status of each registration. The company can receive a kind of
-document when its registration is active. While it is pending, the company cannot receive those documents
-yet: read the receiving profiles again later. If it is in error, the result shows the reason when InExchange
-gave one.
+After each of these actions, and after **Test InExchange Connection**, **Receiving Profile Result** shows
+the status InExchange gives each profile. The company can receive a kind of document when its profile is
+active. While a profile is pending, the company cannot receive those documents yet: read the receiving
+profiles again later. If a profile is in error, the result shows the reason when InExchange gave one. The
+preview shows the status of the profiles InExchange already lists, not of those it would add.
+
+Profiles with the same status share a line, and profiles in error have one line for each reason. The
+lines use the names of the profiles as InExchange writes them, for example `INVOICE_AND_CREDIT_NOTE`:
+
+| Status | Line in the result |
+| --- | --- |
+| Active | _"Active: [names of the profiles]."_ |
+| Pending | _"Pending: [names of the profiles]. The company cannot receive these documents yet. Read the receiving profiles again later."_ |
+| Error, with a reason | _"Error: [names of the profiles]. Reason: [the reason from InExchange]"_ |
+| Error, without a reason | _"Error: [names of the profiles]. InExchange gave no reason."_ |
+
+The reason is the text InExchange sent. It is not translated. InExchange can give a profile another status
+than these three, and the result then shows that status as InExchange wrote it.
 
 Removing a tick does not remove a registration. Invoices and credit notes are brought in as incoming
 documents and become purchase documents or journal lines. A reply to an invoice you sent is stored on the
