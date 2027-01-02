@@ -38,7 +38,7 @@ Hver þessara aðgerða vinnur með samþykkt eða hafnað magn einnar skoðunar
 
 **Uppsetning**
 
-- **Afritað skoðunarsniðmát** í nýjan sniðmátskóða með öllum línum þess og niðurstöðuskilyrðum. Fyrirliggjandi sniðmáti er aldrei breytt.
+- **Afritað skoðunarsniðmát** í nýjan sniðmátskóða með öllum línum þess og niðurstöðuskilyrðum. Afritunin skrifar aldrei yfir sniðmát: sniðmátskóða sem er þegar í notkun er hafnað.
 - **Tímasett stofnunarreglur** eins tímaáætlunarflokks með einni endurtekinni verkbiðraðarfærslu. Færslan er stofnuð í bið nema þú biðjir um að hún sé virkjuð.
 
 :::tip[Dæmi um fyrirmæli]
