@@ -22,9 +22,9 @@ Skref sem ítra yfir fylki eru inndregin og óvirk skref eru daufari. Veldu skre
 | **Breytanlegur listi** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: slóðin að lista úr fyrra skrefi sem lesandinn má breyta meðan keyrslan bíður. Dálkurinn er falinn þar til þú bætir honum við með **Sérsníða**. Sjá [Leyfa lesandanum að breyta línum](#change-lines). |
 | **Lykill línu** | Eigindin sem auðkennir línu í **Breytanlegur listi**. Dálkurinn er falinn þar til þú bætir honum við. |
 | **Breytanlegar eigindir** | Eigindirnar sem má breyta í **Breytanlegur listi**, aðskildar með kommum. Dálkurinn er falinn þar til þú bætir honum við. |
-| **Breytanleg skrá** | Slóðin í vinnusvæðinu að skránni sem fyrra skref útbjó í tímabundinni geymslu og geymir listann, skrifuð á sama hátt og í **Skrár til staðfestingar**. **Breytanlegur listi** er þá heiti listans í skránni. Autt þegar listinn er í vinnusvæðinu. Sjá [Leyfa lesandanum að taka línur úr skrá](#remove-lines). Dálkurinn er falinn þar til þú bætir honum við. |
+| **Breytanleg skrá** | Slóðin í vinnusvæðinu að JSON-skránni sem fyrra skref útbjó í tímabundinni geymslu og geymir listann, skrifuð á sama hátt og í **Skrár til staðfestingar**. **Breytanlegur listi** er þá heiti listans í skránni. Autt þegar listinn er í vinnusvæðinu. Sjá [Leyfa lesandanum að taka línur úr skrá](#remove-lines). Dálkurinn er falinn þar til þú bætir honum við. |
 | **Fjarlægja má línur** | Lesandinn má taka línur úr listanum áður en hann staðfestir. Dálkurinn er falinn þar til þú bætir honum við. |
-| **Sýndar eigindir** | Eigindirnar sem lesandinn sér en getur ekki breytt, aðskildar með kommum, í þeirri röð sem þær birtast. Dálkurinn er falinn þar til þú bætir honum við. |
+| **Sýndar eigindir** | Eigindirnar sem lesandinn sér en getur ekki breytt, aðskildar með kommum, í þeirri röð sem þær birtast. Eigind getur ekki verið bæði hér og í **Breytanlegar eigindir**. Dálkurinn er falinn þar til þú bætir honum við. |
 | **Samtölueigind** | Tölueigind sem er lögð saman yfir línurnar sem eftir eru. Dálkurinn er falinn þar til þú bætir honum við. |
 | **Samtala eftir** | Eigind, til dæmis gjaldmiðill, sem gefur eina samtölu fyrir hvert gildi sitt. Krefst **Samtölueigindar**. Dálkurinn er falinn þar til þú bætir honum við. |
 | **Rennur út eftir (klst.)** | Í skrefi af gerðinni **Bíða eftir staðfestingu**: hve lengi keyrslan bíður eftir svari, frá 1 upp í 720 klukkustundir (30 daga). Sjálfgefið er 24. |
@@ -139,9 +139,10 @@ og fjölda raða. Opnaðu keyrsluna til að sjá sömu upplýsingar í flokknum 
 keyrsluna, og notandi sem má staðfesta hana, einnig **Vinnusvæði**: gildin sem keðjan hefur safnað, með
 leyndarmál hulin.
 
-Innihald skrár er ekki sýnt á síðu. Aðeins notandinn sem ræsti keyrsluna getur beðið aðstoðarmann að
-lesa raðirnar, eina síðu af röðum í einu. Annar notandi sem staðfestir sér heitið, stærðina og fjölda
-raða. Skrifaðu því það sem sá notandi þarf að vita í **Texti staðfestingar**. Raðir er hægt að lesa úr skrá sem geymir lista af röðum sem JSON.
+Innihald skrár er ekki sýnt á síðu, nema línurnar í [breytanlegri skrá](#remove-lines): þær eru á síðunni
+**Tilbúnar línur** og í atburðaskrá skrefa. Aðeins notandinn sem ræsti keyrsluna getur beðið aðstoðarmann að
+lesa raðirnar, eina síðu af röðum í einu. Af öðrum skrám sér annar notandi sem staðfestir heitið, stærðina
+og fjölda raða. Skrifaðu því það sem sá notandi þarf að vita í **Texti staðfestingar**. Raðir er hægt að lesa úr skrá sem geymir lista af röðum sem JSON.
 Fyrir aðrar skrár fær aðstoðarmaðurinn heitið, gerðina og stærðina.
 
 :::tip[Dæmi um fyrirmæli]
@@ -184,7 +185,8 @@ Eftir **Staðfesta**:
 
 - Keyrslan heldur áfram með skrefinu í **Næsta skref (árangur)**, með gildunum sem hún hafði safnað.
   Skrefin á undan biðinni keyra ekki aftur.
-- Geymdu skrárnar fara aftur í tímabundna geymslu Bifrastar, óbreyttar, með nýjum tilvísunum.
+- Geymdu skrárnar fara aftur í tímabundna geymslu Bifrastar með nýjum tilvísunum. Þær eru óbreyttar, nema
+  [breytanleg skrá](#remove-lines) þar sem línur voru fjarlægðar eða þeim breytt.
   Keyrslan notar nýju tilvísanirnar í öllum síðari skrefum. Eftir það eru skrárnar geymdar jafn lengi
   og aðrar skrár í tímabundinni geymslu.
 - Í Business Central heldur keyrslan áfram sem bakgrunnsverk þegar þú mátt stofna
@@ -236,8 +238,8 @@ að búa til drög að skjali sem notandinn leiðréttir í Business Central.
 Veldu keyrsluna í **Keyrsluskrá keðju** meðan hún bíður, eða opnaðu spjald hennar, og veldu **Tilbúnar línur**.
 Breytt gildi er feitletrað og í lit. Veldu hnappinn í reitnum til að sjá upphaflega gildið. Ef eigindirnar
 eru fleiri en tíu sýna **Næstu dálkar** og **Fyrri dálkar** hinar. Síðan sýnir fyrst sýndu eigindirnar, síðan
-þær sem má breyta og loks lykil línu. Fyrir ofan línurnar sést hve margar línur eru eftir og samtölurnar, þegar
-skrefið er með **Samtölueigind**.
+þær sem má breyta og loks lykil línu. Fyrir ofan línurnar sést hve margar línur eru eftir og, þegar skrefið er
+með **Samtölueigind**, samtölurnar.
 
 Til að finna línur skaltu skrifa texta í **Leita** eða afmarka í dálkfyrirsögn; afmörkunarglugginn kallar dálkana
 Dálk 1 til Dálk 10. Leit, afmarkanir og röðun nota textann sem sést, svo afmörkun á upphæðabil virkar ekki eins og á
@@ -254,7 +256,7 @@ nýja útgáfu. Ef annar hefur breytt línunum eftir að þær voru lesnar er br
 staðfestingu án þinna eigin breytinga, hafnað og keyrslan bíður enn: lestu línurnar fyrst aftur.
 
 Atburðaskrá skrefa geymir upphaflegu línurnar og hverja breytingu: gamla gildið, nýja gildið, notandann og
-tímann. Í stillingunum fyrir línurnar er ekki hægt að tilgreina eigind með heiti sem inniheldur
+tímann. Hún geymir líka hverja línu sem var fjarlægð eða sett aftur inn, með notandanum og tímanum. Í stillingunum fyrir línurnar er ekki hægt að tilgreina eigind með heiti sem inniheldur
 orð á borð við password, secret, credential eða apikey, því gildi hennar er hulið. **Sannreyna** segir frá því.
 
 ### Leyfa lesandanum að taka línur úr skrá {#remove-lines}
@@ -262,8 +264,8 @@ orð á borð við password, secret, credential eða apikey, því gildi hennar 
 Staðfestingarskref getur líka sýnt línurnar í skrá sem fyrra skref bjó til og leyft lesandanum að taka sumar þeirra
 út. Greiðsluskrá er algengasta dæmið: lesandinn fjarlægir þær greiðslur sem á ekki að senda og staðfestir hinar.
 
-1. Skrifaðu í **Breytanleg skrá** slóðina í vinnusvæðinu að skránni sem fyrra skrefið útbjó. Skráin er geymd með
-   keyrslunni og þarf ekki líka að vera í **Skrár til staðfestingar**.
+1. Skrifaðu í **Breytanleg skrá** slóðina í vinnusvæðinu að skránni sem fyrra skrefið útbjó. Skráin verður að
+   vera JSON. Hún er geymd með keyrslunni og þarf ekki líka að vera í **Skrár til staðfestingar**.
 2. Skrifaðu í **Breytanlegur listi** heiti listans í skránni, til dæmis `rows`. Hafðu reitinn auðan þegar skráin er
    sjálf listinn.
 3. Skrifaðu í **Lykill línu** heiti eigindarinnar sem auðkennir línu. Í greiðsluskrá úr Bifröst Ísland Fjárstýringu er
@@ -276,15 +278,20 @@ Staðfestingarskref getur líka sýnt línurnar í skrá sem fyrra skref bjó ti
 
 **Fjarlægja má línur** virkar líka fyrir lista í vinnusvæðinu, án skrár.
 
+Keyrslan mistekst áður en hún bíður ef skráin er ekki JSON með þeim lista, ef eigind sem er tilgreind í **Sýndar
+eigindir**, **Samtölueigind** eða **Samtala eftir** er ekki í neinni línu lista sem hefur línur, eða ef gildi í
+**Samtölueigind** er ekki tala eða tölurnar eru of stórar til að leggja saman.
+
 Veldu línur á síðunni **Tilbúnar línur** og síðan **Fjarlægja línur**. Fjarlægð lína er áfram í listanum með stöðuna
-_Fjarlægð_ þar til keyrslan er staðfest og **Setja línur aftur inn** skilar henni. Þegar lína er fjarlægð falla niður
-þær breytingar á henni sem þú hefur ekki vistað. Ef allar línur eru fjarlægðar er ekki hægt að staðfesta keyrsluna:
+_Fjarlægð_ þar til keyrslan er staðfest og **Setja línur aftur inn** skilar henni. Breytingar á línu sem þú hefur
+ekki vistað eru ekki vistaðar ef línan er enn fjarlægð þegar þú velur **Í lagi**. Ef allar línur eru fjarlægðar er ekki hægt að staðfesta keyrsluna:
 settu línu aftur inn eða hafnaðu keyrslunni.
 
-**Staðfesta** býr til nýja skrá með línunum sem eftir eru, í sömu röð, og síðari skref nota þá skrá. Skrá sem var ekki
+**Staðfesta** býr til nýja skrá með línunum sem eftir eru, í sömu röð, og breyttu gildunum, og síðari skref nota
+þá skrá. Skrá sem var ekki
 breytt helst nákvæmlega eins. Allt utan listans helst óbreytt, svo fjöldi eða samtala annars staðar í skránni er ekki
 reiknuð aftur. Í breyttri skrá getur tala verið skrifuð á annan hátt og tala með fleiri en um 15 tölustafi getur misst
-tölustafi: geymdu slík gildi sem texta. Síðari skref lesa línurnar sem eftir eru í `@30.data` og þær fjarlægðu í
+tölustafi, líka í línu sem enginn breytti: geymdu slík gildi sem texta. Síðari skref lesa línurnar sem eftir eru í `@30.data` og þær fjarlægðu í
 `@30.removed` þegar staðfestingarskrefið er númer 30.
 
 Engu er skilað til baka í færslurnar sem skráin var búin til úr. Fjarlægð greiðsla heldur færslubókarlínunni sinni og

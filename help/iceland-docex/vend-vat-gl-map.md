@@ -28,8 +28,9 @@ or from the vendor card, the vendor list and the incoming documents, where it op
 
 ## Tips
 
-- An entry for a reverse charge account that shows another percentage than 0 was added in an earlier
-  version. Delete it and add it again.
+- An entry for a reverse charge account that shows another percentage than 0 has an old percentage, for
+  example from an earlier version. Delete it and add it again. A vendor can have only one entry for each
+  VAT %, so this is not possible when the vendor already has another entry for 0%.
 - The VAT % follows from the account you choose, so add one entry per account: choosing another G/L
   account is what gives another VAT %.
 - If a vendor sends lines at several VAT rates, add an entry for an account at each rate.

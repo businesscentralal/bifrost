@@ -30,8 +30,9 @@ lánardrottininn.
 
 ## Ábendingar {#tips}
 
-- Færsla fyrir reikning með bakfærðan VSK sem sýnir aðra prósentu en 0 var stofnuð í eldri útgáfu. Eyddu
-  henni og stofnaðu hana aftur.
+- Færsla fyrir reikning með bakfærðan VSK sem sýnir aðra prósentu en 0 er með gamla prósentu, til dæmis
+  úr eldri útgáfu. Eyddu henni og stofnaðu hana aftur. Lánardrottinn getur aðeins haft eina færslu fyrir
+  hverja VSK-prósentu, svo þetta er ekki hægt ef hann er þegar með aðra færslu fyrir 0%.
 - VSK-prósentan fylgir reikningnum sem þú velur, svo bættu við einni færslu á hvern reikning: annar
   fjárhagsreikningur gefur aðra VSK-prósentu.
 - Ef lánardrottinn sendir línur með mismunandi VSK-prósentum bætir þú við færslu fyrir reikning með hverja

@@ -140,8 +140,9 @@ heimildasamstæðuna `BIFROST TCharge ori` aðgerðina einu sinni á **Endurgrei
   Úrlausn skuldfærir viðskiptavininn aldrei.
 - **Bókun.** Bókunartilvísanir endurgreiðslu eru skráðar einu sinni og ekki hægt að breyta þeim síðar, svo
   bókhaldsferlið ykkar geti bókað endurgreiðsluna og staðfest hana einu sinni. Bifröst Ísland Fjárstýring bókar endurgreiðsluna ekki sjálf í fjárhag.
-- Endurgreiðslur eru í boði fyrir Rapyd. Fyrir aðra kortaþjónustuaðila er aðgerðinni hafnað því engin
-  endurgreiðsla er tengd enn.
+- Endurgreiðslur eru aðeins tengdar fyrir Rapyd, og Rapyd hefur ekki verið gefið út enn: í raunumhverfi
+  er staðfestingunni hafnað og ekkert er sent. Fyrir aðra kortaþjónustuaðila er aðgerðinni hafnað því engin endurgreiðsla
+  er tengd enn.
 
 Hver endurgreiðsla og úrlausn er skráð í **Ferilskrá kortaaðgerða**, sem þú opnar af síðunni **Bifröst**.
 

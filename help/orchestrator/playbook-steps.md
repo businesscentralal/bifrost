@@ -22,9 +22,9 @@ Steps that iterate over an array are indented, and disabled steps are dimmed. Se
 | **Editable List** | On a **Wait for Confirmation** step: the path to a list from an earlier step that the reader may change while the run waits. The column is hidden until you add it with **Personalize**. See [Let the reader change lines](#change-lines). |
 | **Line Key** | The property that identifies a line in **Editable List**. The column is hidden until you add it. |
 | **Editable Properties** | The properties that may be changed in **Editable List**, separated by commas. The column is hidden until you add it. |
-| **Editable File** | The workspace path to the file that an earlier step prepared in temporary storage and that has the list, written in the same way as in **Confirmation Files**. **Editable List** is then the name of the list in the file. Blank when the list is in the workspace. See [Let the reader take lines out of a file](#remove-lines). The column is hidden until you add it. |
+| **Editable File** | The workspace path to the JSON file that an earlier step prepared in temporary storage and that has the list, written in the same way as in **Confirmation Files**. **Editable List** is then the name of the list in the file. Blank when the list is in the workspace. See [Let the reader take lines out of a file](#remove-lines). The column is hidden until you add it. |
 | **Lines May Be Removed** | The reader may take lines out of the list before confirming. The column is hidden until you add it. |
-| **Shown Properties** | The properties the reader sees but cannot change, separated by commas, in the order they are shown. The column is hidden until you add it. |
+| **Shown Properties** | The properties the reader sees but cannot change, separated by commas, in the order they are shown. A property cannot be both here and in **Editable Properties**. The column is hidden until you add it. |
 | **Total Property** | A number property that is added up over the lines that are left. The column is hidden until you add it. |
 | **Total By** | A property, such as the currency, that gives one total for each of its values. Needs **Total Property**. The column is hidden until you add it. |
 | **Expires after (hours)** | On a **Wait for Confirmation** step: how long the run waits for an answer, from 1 to 720 hours (30 days). The default is 24. |
@@ -136,9 +136,10 @@ size and number of rows. Open the run to see the same details in the **Confirmat
 the run, and a user who may confirm it, also see **Workspace**: the values the playbook has collected, with
 secrets masked.
 
-The content of a file is not shown on a page. Only the user who started the run can ask an assistant to
-read the rows, one page of rows at a time. Another user who confirms sees the name, the size and the
-number of rows, so put what that user needs to know in **Confirmation Text**. Rows can be read from a file that holds a list of rows as
+The content of a file is not shown on a page, except the lines of an [editable file](#remove-lines): they are on
+**Prepared Lines** and in the step log. Only the user who started the run can ask an assistant to
+read the rows, one page of rows at a time. Of any other file, another user who confirms sees the name, the
+size and the number of rows, so put what that user needs to know in **Confirmation Text**. Rows can be read from a file that holds a list of rows as
 JSON. For any other file, the assistant gets the name, the type and the size.
 
 :::tip[Example prompt]
@@ -180,7 +181,8 @@ After **Confirm**:
 
 - The run goes on with the step in **Next Step No. (Success)**, with the values it had collected. The
   steps before the wait do not run again.
-- The kept files go back to Bifröst's temporary storage, unchanged, with new file references. The run
+- The kept files go back to Bifröst's temporary storage with new file references. They are unchanged, except
+  an [editable file](#remove-lines) whose lines were removed or changed. The run
   uses the new references in every later step. From then on the files are kept as long as other files
   in temporary storage.
 - In Business Central the run goes on as a background job when you may create job queue entries.
@@ -233,8 +235,8 @@ confirmation, a draft document that the user corrects in Business Central is the
 While the run waits, select it in the **Playbook Execution Log** or open its card, and choose **Prepared
 Lines**. A changed value is shown in bold and in colour. Choose the button in the field to see the original
 value. With more than ten properties, **Next Columns** and **Previous Columns** show the others. The page
-shows the shown properties first, then those that may change, then the line key. Above the lines are the
-number of lines left and the totals, when the step has **Total Property**.
+shows the shown properties first, then those that may change, then the line key. Above the lines is the
+number of lines left and, when the step has **Total Property**, the totals.
 
 To find lines, write a text in **Search** or filter from the heading of a column; the filter window calls the
 columns Column 1 to Column 10. Search, filters and sorting use the text that is shown, so a filter on an
@@ -252,6 +254,7 @@ version. If someone else has changed the lines since they were read, a change th
 confirmation without changes of your own, is refused and the run still waits: read the lines again first.
 
 The step log keeps the original lines and every change: the old value, the new value, the user and the time.
+It also keeps each line that was removed or put back, with the user and the time.
 The settings for the lines cannot name a property whose name contains a word such as password,
 secret, credential or apikey, because its value is masked. **Verify** reports this.
 
@@ -261,8 +264,8 @@ A confirmation step can also show the lines of a file that an earlier step made,
 of them out. A payment file is the usual example: the reader removes the payments that should not be sent and
 confirms the rest.
 
-1. In **Editable File**, write the workspace path to the file that the earlier step prepared. The file is kept
-   with the run and need not be in **Confirmation Files** too.
+1. In **Editable File**, write the workspace path to the file that the earlier step prepared. The file must be
+   JSON. It is kept with the run and need not be in **Confirmation Files** too.
 2. In **Editable List**, write the name of the list in the file, such as `rows`. Leave it blank when the file
    itself is the list.
 3. In **Line Key**, write the name of the property that identifies a line. In a payment file from Bifröst
@@ -275,15 +278,20 @@ confirms the rest.
 
 **Lines May Be Removed** also works for a list in the workspace, without a file.
 
-On **Prepared Lines**, select lines and choose **Remove Lines**. A removed line stays in the list with the
-status _Removed_ until the run is confirmed, and **Put Back Lines** brings it back. Removing a line drops the
-changes to it that you have not saved yet. When every line is removed, the run cannot be confirmed: put a line
-back or reject the run.
+The run fails before it waits when the file is not JSON with that list, when a property named in **Shown
+Properties**, **Total Property** or **Total By** is on no line of a list that has lines, or when a value of **Total
+Property** is not a number or the numbers are too large to add up.
 
-**Confirm** makes a new file with the lines that are left, in the same order, and the later steps use that file.
+On **Prepared Lines**, select lines and choose **Remove Lines**. A removed line stays in the list with the
+status _Removed_ until the run is confirmed, and **Put Back Lines** brings it back. Changes to a line that you
+have not saved yet are not saved if the line is still removed when you choose **OK**. When every line is
+removed, the run cannot be confirmed: put a line back or reject the run.
+
+**Confirm** makes a new file with the lines that are left, in the same order, and the changed values, and the
+later steps use that file.
 A file without changes stays exactly the same. Everything outside the list is kept, so a count or a total
 elsewhere in the file is not calculated again. In a changed file a number can be written in another way, and a
-number with more than about 15 digits can lose digits: keep such values as text. Later steps read the lines
+number with more than about 15 digits can lose digits, also in a line that nobody changed: keep such values as text. Later steps read the lines
 that are left at `@30.data` and the removed ones at `@30.removed`, when the confirmation step has number 30.
 
 Nothing is written back to the records the file came from. A removed payment keeps its journal line and comes
