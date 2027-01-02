@@ -31,6 +31,21 @@ the template you choose. The entry is ready to run; it is not blocked.
 | **Retry Policy** | How failures are retried: _Always_, _Three Times_ or _Never_. The dialog opens with _Always_. |
 | **Emit Telemetry** | Emits telemetry for every run of the entry. |
 
+## When the first run can wait
+
+The management job queue entry starts new schedules, and restarts a job after an error. If it has a
+**Starting Time** or an **Ending Time** and your schedule starts outside those hours, the schedule is
+saved and a message tells you the hours. The first run, and a restart after an error, can then wait
+until the management job runs. Other runs start at their own time.
+
+To change the hours, open **Job Queue Orchestrator Status** on
+[Bifrost Orchestrator Setup](/help/orchestrator/orchestrator-setup/) and then the job queue entry.
+Choose **Set On Hold**, clear or change **Starting Time** and **Ending Time**, and choose
+**Set Status to Ready**.
+
+A management job that was created before version 28.0.9 keeps the hours it has now. If it still has the
+old default **Starting Time**, 08:00, it keeps that time until you change or clear it.
+
 ## Tips
 
 - A playbook can be scheduled once. To change the schedule later, choose **Orchestrator Entry** on the

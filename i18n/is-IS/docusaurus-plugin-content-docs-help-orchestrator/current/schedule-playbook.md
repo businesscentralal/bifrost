@@ -31,6 +31,22 @@ sniðmátsins sem þú velur. Færslan er tilbúin til keyrslu; hún er ekki lok
 | **Endurprófunarreglur** | Hvernig villur eru endurprófaðar: _Alltaf_, _Þrisvar sinnum_ eða _Aldrei_. Glugginn opnast með _Alltaf_. |
 | **Senda fjarmælingar** | Sendir fjarmælingar fyrir hverja keyrslu færslunnar. |
 
+## Þegar fyrsta keyrsla getur beðið {#when-the-first-run-can-wait}
+
+Stjórnunarvinnsluraðafærslan ræsir nýjar tímaáætlanir og endurræsir verk eftir villu. Ef hún hefur
+**Upphafstíma** eða **Lokatíma** og áætlunin þín byrjar utan þess tíma er áætlunin vistuð og skilaboð
+segja þér hvenær stjórnunarverkið keyrir. Fyrsta keyrsla, og endurræsing eftir villu, geta þá beðið þar
+til stjórnunarverkið keyrir. Aðrar keyrslur hefjast á sínum tíma.
+
+Til að breyta tímunum opnar þú **Staða vinnsluraðara** á
+[Uppsetning Bifröst stjórnanda](/help/orchestrator/orchestrator-setup/) og síðan vinnsluraðafærsluna.
+Veldu **Setja í bið**, hreinsaðu eða breyttu **Upphafstíma** og **Lokatíma** og veldu
+**Breyta Staða í Tilbúið**.
+
+Stjórnunarverk sem var stofnað fyrir útgáfu 28.0.9 heldur þeim tímum sem það hefur núna. Ef það er enn
+með gamla sjálfgefna **Upphafstímann**, kl. 08:00, heldur það honum þar til þú breytir honum eða
+hreinsar hann.
+
 ## Ábendingar {#tips}
 
 - Keðju er aðeins hægt að tímasetja einu sinni. Til að breyta áætluninni síðar velur þú
