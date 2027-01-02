@@ -62,10 +62,10 @@ eða við uppfærslu: sláðu þær aftur inn eftir uppsetningu.
 | **Unimaze** | **Hreinsa innskráningarupplýsingar** | Fjarlægir notandanafn og lykilorð eða API lykil fyrir valið umhverfi, eftir að þú staðfestir. |
 | | **Prófa Unimaze tengingu** | Skráir sig inn hjá Unimaze og sýnir aðila fyrirtækisins á netinu, sem finnst eftir **Kennitala fyrirtækis** í **Fyrirtækjaupplýsingum**, og hve mörg skeyti eru í innhólfinu og ósótt, eða segir hvers vegna tengingin mistókst og hvað á að athuga. |
 | **InExchange** | **Hreinsa innskráningarupplýsingar** | Fjarlægir fyrirtækisauðkenni (UUID), API lykil notanda og hugbúnaðarlykil fyrir valið umhverfi, eftir að þú staðfestir. |
-| | **Prófa InExchange tengingu** | Skráir sig inn hjá InExchange og sýnir nafn fyrirtækisins sem innskráningarupplýsingarnar tilheyra, eða segir hvers vegna tengingin mistókst. Niðurstaðan nefnir líka umhverfið, slóðina sem kallað var í og hvaðan hver lykill kom, en aldrei lykilinn sjálfan: sjá [Ef prófun á InExchange tengingu mistekst](#inexchange-connection-test). Prófunin les líka hvað fyrirtækið er skráð til að taka á móti og uppfærir reitina undir **Móttökusnið**. |
-| | **Lesa móttökusnið** | Les hvað fyrirtækið er skráð til að taka á móti og stillir reitina undir **Móttökusnið** eftir því. Hök sem þú hefur ekki skráð hverfa. Niðurstaðan sýnir hvort hver skráning er virk, í bið eða með villu. Engu er breytt á netinu. |
-| | **Forskoða móttökusnið** | Sýnir hverju **Skrá móttökusnið** myndi bæta við. Ekkert er sent. |
-| | **Skrá móttökusnið** | Skráir þær tegundir skjala sem þú hakaðir við og eru ekki skráðar enn. Fyrri skráningar haldast. |
+| | **Prófa InExchange tengingu** | Skráir sig inn hjá InExchange og sýnir nafn fyrirtækisins sem innskráningarupplýsingarnar tilheyra, eða segir hvers vegna tengingin mistókst. Niðurstaðan nefnir líka umhverfið, slóðina sem kallað var í og hvaðan hver lykill kom, en aldrei lykilinn sjálfan: sjá [Ef prófun á InExchange tengingu mistekst](#inexchange-connection-test). Prófunin les líka móttökusniðin sem InExchange er með á skrá fyrir fyrirtækið, uppfærir reitina undir **Móttökusnið** og sýnir hvort hvert snið er virkt, í bið eða með villu hjá InExchange. |
+| | **Lesa móttökusnið** | Les móttökusniðin sem InExchange er með á skrá fyrir fyrirtækið og stillir reitina undir **Móttökusnið** eftir því. Hakað er við tegund skjala þegar InExchange er með snið hennar á skrá, hver sem staða sniðsins er; önnur hök hverfa. Niðurstaðan sýnir hvort hvert snið er virkt, í bið eða með villu hjá InExchange. Engu er breytt á netinu. |
+| | **Forskoða móttökusnið** | Sýnir hverju **Skrá móttökusnið** myndi bæta við, og hvort hvert snið sem InExchange er þegar með á skrá er virkt, í bið eða með villu. Ekkert er sent. |
+| | **Skrá móttökusnið** | Sendir þær tegundir skjala sem þú hakaðir við og InExchange er ekki með á skrá enn. Snið sem InExchange er þegar með á skrá er ekki sent aftur, heldur ekki þegar það er í bið eða með villu, og fyrri skráningar eru ekki fjarlægðar. Niðurstaðan sýnir hvort hvert snið er virkt, í bið eða með villu hjá InExchange. |
 | | **Vefkrókur** | Opnar [vefkróka fyrirtækisins hjá InExchange](#inexchange-webhooks) fyrir valið umhverfi. Þar skráir þú þá og eyðir þeim. |
 | **Centara** | **Hreinsa innskráningarupplýsingar** | Fjarlægir biðlaraauðkenni og biðlaraleyndarmál fyrir valið umhverfi, eftir að þú staðfestir. |
 | | **Prófa Centara tengingu** | Skráir sig inn hjá Centara með biðlaraauðkenni og biðlaraleyndarmáli og les eitt sent skjal, og segir hvort tengingin tókst eða hvers vegna hún mistókst. |
@@ -107,17 +107,35 @@ Reitirnir undir **Móttökusnið** í flokknum **InExchange** sýna hvaða tegun
 geta sent þér um InExchange, og þar velur þú þær: **Pantanir**, **Pöntunarsvör**, **Vörulistar**, **Vörulistasvör**,
 **Afhendingartilkynningar**, **Áminningar**, **Reikningssvör** og **Reikningar og kreditreikningar**.
 
-1. Veldu **Lesa móttökusnið**. Reitirnir sýna hvað er skráð í dag. Ekki er hægt að forskoða eða skrá fyrr en
-   móttökusniðin hafa verið lesin einu sinni; **Prófa InExchange tengingu** les þau líka.
+1. Veldu **Lesa móttökusnið**. Reitirnir sýna hvaða snið InExchange er með á skrá fyrir fyrirtækið í dag.
+   Hakað er við tegund skjala þegar InExchange er með snið hennar á skrá, líka þegar sniðið er í bið eða
+   með villu. Ekki er hægt að forskoða eða skrá fyrr en móttökusniðin hafa verið lesin einu sinni; **Prófa
+   InExchange tengingu** les þau líka.
 2. Hakaðu við þær tegundir skjala sem þú vilt taka á móti.
 3. Veldu **Forskoða móttökusnið** til að sjá hverju yrði bætt við, í **Niðurstaða móttökusniða**.
-4. Veldu **Skrá móttökusnið**. Aðeins því sem vantar er bætt við og fyrri skráningar haldast. Skráningin
-   breytir því hvernig önnur fyrirtæki ná til þín á Peppol, svo skoðaðu forskoðunina fyrst.
+4. Veldu **Skrá móttökusnið**. Aðeins það sem InExchange er ekki með á skrá enn er sent. Snið sem
+   InExchange er þegar með á skrá er ekki sent aftur, heldur ekki þegar það er í bið eða með villu, og
+   fyrri skráningar eru ekki fjarlægðar. Skráningin breytir því hvernig önnur fyrirtæki ná til þín á
+   Peppol, svo skoðaðu forskoðunina fyrst.
 
-**Niðurstaða móttökusniða** sýnir stöðu hverrar skráningar. Fyrirtækið getur tekið á móti tegund skjala
-þegar skráning hennar er virk. Á meðan skráningin er í bið getur fyrirtækið ekki enn tekið á móti þeim
-skjölum: lestu móttökusniðin aftur síðar. Ef villa er í skráningunni sýnir niðurstaðan ástæðuna ef
-InExchange gaf hana upp.
+Eftir hverja þessara aðgerða, og eftir **Prófa InExchange tengingu**, sýnir **Niðurstaða móttökusniða**
+stöðuna sem InExchange gefur hverju sniði. Fyrirtækið getur tekið á móti tegund skjala þegar snið hennar
+er virkt. Á meðan snið er í bið getur fyrirtækið ekki enn tekið á móti þeim skjölum: lestu móttökusniðin
+aftur síðar. Ef snið er með villu sýnir niðurstaðan ástæðuna ef InExchange gaf hana upp. Forskoðunin
+sýnir stöðu þeirra sniða sem InExchange er þegar með á skrá, ekki þeirra sem yrði bætt við.
+
+Í niðurstöðunni er ein lína fyrir hverja stöðu, með heitum sniðanna eins og InExchange skrifar þau, til
+dæmis `INVOICE_AND_CREDIT_NOTE`:
+
+| Staða | Lína í niðurstöðunni |
+| --- | --- |
+| Virk | _„Virk: [heiti sniðanna].“_ |
+| Í bið | _„Í bið: [heiti sniðanna]. Fyrirtækið getur ekki tekið á móti þessum skjölum enn. Lestu móttökusniðin aftur síðar.“_ |
+| Villa, með ástæðu | _„Villa: [heiti sniðanna]. Ástæða: [ástæðan frá InExchange]“_ |
+| Villa, án ástæðu | _„Villa: [heiti sniðanna]. InExchange gaf enga ástæðu.“_ |
+
+Ástæðan er textinn sem InExchange sendi. Hann er ekki þýddur. InExchange getur gefið sniði aðra stöðu en
+þessar þrjár, og þá sýnir niðurstaðan þá stöðu eins og InExchange skrifaði hana.
 
 Skráning fellur ekki niður þótt þú takir hakið af. Reikningar og kreditreikningar eru sóttir sem skjöl á
 innleið og verða að innkaupaskjölum eða færslubókarlínum. Svar við reikningi sem þú sendir er vistað á
