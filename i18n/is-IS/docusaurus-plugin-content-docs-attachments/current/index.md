@@ -43,6 +43,11 @@ Kerfisstjóri úthlutar **Bifröst geymsla** fyrir geymsluaðgerðir og **Bifrö
 gagnaskipti, ásamt þeim Foundation heimildum sem starfið krefst. Skráareikningurinn þarf einnig
 viðeigandi heimildir hjá geymsluveitanda.
 
+Hvoruga heimildasamstæðuna þarf til að lesa viðhengi. Notandi sem má opna viðhengi í Business Central fær
+innihald þess, líka þegar skráin er í ytri geymslu; umsjón með tengingum og skrám í geymslu krefst áfram
+**Bifröst geymsla**. Ef ekki tekst að lesa skrána sér slíkur notandi almenn skilaboð og hefur samband við
+kerfisstjóra.
+
 Skráaraðgerðir geta breytt eða eytt skrám á völdum reikningi. Veldu reikning og grunnslóð sem henta
 fyrirtækinu og prófaðu tenginguna áður en verkferli fær að nota hana. **Grunnslóð** er slóðarforskeyti;
 aðgangsheimildir eru stilltar á reikningnum og hjá geymsluveitanda.

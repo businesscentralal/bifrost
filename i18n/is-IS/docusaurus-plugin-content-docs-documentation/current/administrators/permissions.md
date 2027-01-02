@@ -73,7 +73,7 @@ er hér að neðan. Þetta er aðskilið frá því að aðgerð noti heimildir 
 |---|---|---|
 | `BIFROST API ori` | Hvern þann einstakling eða samþættingu sem kallar í Bifröst | Að kalla í Bifröst, eigin skilaboð notandans, minni og athugasemdir, og uppsetninguna sem Bifröst les til að svara (gjaldmiðlar, verð, VSK-bókunargrunnur). Hún veitir líka lestur breytingaskrárfærslna ([sjá ofar](#does-a-bifröst-permission-set-give-a-user-more-rights)). Engin önnur viðskiptagögn |
 | `BIFROST Read ori` | Þjónustufólk | Að skoða síður og annála Bifröst, og eigin skilaboð notandans. Hún breytir engum stillingum |
-| `BIFROST Full ori` | Kerfisstjórar Bifröst | Öll eigin gögn og síður Bifröst, þar á meðal skilaboð allra notenda. Ekki bókunar-, samþykktar-, leyfis-, þvingunar-, spjall- eða upprunahliðin: kerfisstjóri úthlutar þeim sérstaklega, líka sjálfum sér. Hún inniheldur þó hliðið fyrir innkomna vefkróka og hliðið fyrir umsjón vefkróka, en ekki **External Events - Subscribe** |
+| `BIFROST Full ori` | Kerfisstjórar Bifröst | Öll eigin gögn og síður Bifröst, þar á meðal skilaboð allra notenda. Ekki bókunar-, samþykktar-, leyfis-, þvingunar-, spjall- eða upprunahliðin: kerfisstjóri úthlutar þeim sérstaklega, líka sjálfum sér. Hún inniheldur þó hliðið fyrir innkomna vefkróka og hliðið fyrir umsjón vefkróka, en ekki `Ext. Events - Subscr` |
 
 **Hlið**: hvert opnar eina tegund aðgerða. Þau geyma engin gögn.
 
@@ -88,7 +88,7 @@ er hér að neðan. Þetta er aðskilið frá því að aðgerð noti heimildir 
 | `BIFROST LicAdm ori` | Leyfisaðgerðirnar á Uppsetningu Bifröst, og notkun. Sjá [Aðgangur leyfisstjóra](#license-administrator-access) |
 | `BIFROST Force ori` | Að þvinga breytingu framhjá breytingaskrárvernd þegar hún er stillt á **Með þvingunarheimild**, og, í öllum stillingum verndarinnar, að breyta [grunnstillingarreitum fyrirtækisins](/documentation/end-customers/data-access/#company-configuration-fields) meðan það er sett upp. Aðeins fyrir þá sem setja upp fyrirtæki |
 | `BIFROST Webhook ori` | Að taka á móti vefkrókum: fyrir auðkennið sem framsendir þá inn í Business Central |
-| `BIFROST WebhAdm ori` | Að hafa umsjón með vefkrókum og áskriftum að viðskiptaatburðum. Hún inniheldur Microsoft-samstæðuna **External Events - Subscribe**. Hún opnar ekki móttöku innkominna vefkróka |
+| `BIFROST WebhAdm ori` | Að hafa umsjón með vefkrókum og áskriftum að viðskiptaatburðum. Hún inniheldur Microsoft-heimildasamstæðuna `Ext. Events - Subscr` (External Events - Subscribe). Hún opnar ekki móttöku innkominna vefkróka |
 | `BIFROST Chat ori` | Að opna spjall Bifröst, sem [Bifröst mállíkön](/language-models/#permission-sets) bjóða |
 | `BIFROST SrcApOwn ori` | Að samþykkja verkfæri (uppruna setu) fyrir sjálfan sig |
 | `BIFROST SrcApAdm ori` | Að samþykkja verkfæri fyrir hvaða notanda sem er |

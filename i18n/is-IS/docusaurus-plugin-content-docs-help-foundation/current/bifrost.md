@@ -30,7 +30,7 @@ Fyrirtækiskvótinn og inneign notendapottsins eru aðskilin mörk. Sjá [Hverni
 | **Tegund leyfis** | Leyfistegund fyrirtækisins. |
 | **Staða leyfis** | Leyfisstaðan sem er staðfest á staðnum. Birtist í uppsetningu á staðnum. |
 | **Uppsetningarhamur** | _Óvirkur_, eða _Virkur til_ með dagsetningu og tíma þegar uppsetningarglugganum lýkur. Ræstu eða breyttu uppsetningarham í [Uppsetningu Bifröst](/help/foundation/bifrost-setup/#setup-mode). |
-| **Villuleitarstilling beiðna** | Varar við þegar annáll beiðna geymir allt innihald ómaskað. Breyttu stillingunni í Uppsetningu Bifröst og slökktu á henni eftir villuleit. |
+| **Villuleitarstilling beiðna** | Varar við þegar annáll beiðna geymir allt innihald óhulið. Breyttu stillingunni í Uppsetningu Bifröst og slökktu á henni eftir villuleit. |
 | **Breytingaskrárvernd** | Hvort gervigreindaraðstoðarmenn og samþættingar geti breytt reitum sem breytingaskráin rekur ekki þegar skrifað er beint í töflur. Birtist í viðvörunarlit þegar gildið er _Opið_. |
 | **Krefjast staðfestingar fyrir óafturkræf skilaboð** | Hvort skilaboð sem ekki er hægt að afturkalla, til dæmis bókun, þurfi að tilgreina hve margar færslur þau hafa áhrif á áður en þau keyra. Birtist í viðvörunarlit þegar slökkt er á þessu. |
 
@@ -56,7 +56,7 @@ Valmyndastikan raðar aðgerðunum eftir verkefnum, í þessari röð:
 
 ![Valmyndastika Bifröst með Mælaborð, Bifröst keðjur, Ferill, Fletta, Uppsetning, Verkfæri og Leyfi](/img/help/foundation/bifrost-1039-1-menubar.png)
 
-![Valmyndin Ferill með Bifröst skilaboðum, Annáli beiðna, Eyðingaskrá, Keyrsluskrá keðju, Notkunarskrá mállíkana og Dagleg mállíkananotkun](/img/help/foundation/bifrost-1039-2-history.png)
+![Valmyndin Ferill með Bifröst skilaboðum, Annáli beiðna, Eyðingaskrá, Keyrsluskrá keðju, Notkunarskrá mállíkana og Daglegri mállíkananotkun](/img/help/foundation/bifrost-1039-2-history.png)
 
 Skjámyndirnar sýna aðgerðir í einni uppsetningu. Hvaða færslur þú sérð fer eftir uppsetningu og heimildum.
 
@@ -66,7 +66,7 @@ Skjámyndirnar sýna aðgerðir í einni uppsetningu. Hvaða færslur þú sér�
 | **Bifröst keðjur** | Þegar Bifröst stjórnandi er uppsettur: [listann yfir keðjur](/help/orchestrator/playbooks/). |
 | **Ferill** | Skrárnar: [Bifröst skilaboð](/help/foundation/bifrost-messages/) til að skoða biðröðina, **Annáll beiðna** til að rannsaka útleiðarbeiðnir og **Eyðingaskrá**. Uppsett forrit bæta sínum skrám hér við, til dæmis **Keyrsluskrá keðju** (Bifröst stjórnandi), **Ferilskrá kortaaðgerða** (Bifröst Ísland Fjárstýring) og **Notkunarskrá mállíkana** og **Dagleg mállíkananotkun** (Bifröst mállíkön). |
 | **Fletta** | Gögn: **Minni fyrirtækis**, **Notandaminni**, **Þýðingar Bifröst**, **Samþætting Bifröst** og **Skilaboðagerðir**, sem sýna [hvaða aðgerðir eru virkar fyrir þig](/help/foundation/bifrost-message-types/). Uppsett forrit bæta gagnasíðum sínum hér við, til dæmis **Bifreiðagögn** (Bifröst Ísland). |
-| **Uppsetning** | [Uppsetningu Bifröst](/help/foundation/bifrost-setup/). **Uppruni seta** opnar [uppruna seta allra notenda](/help/foundation/session-source-approval/#session-sources); aðeins samþykktarkerfisstjóri sér aðgerðina og listinn finnst ekki í leit. Uppsett Bifröst-forrit með uppsetningarsíðu bætir uppsetningaraðgerð sinni í þennan flokk og í **Tengt > Uppsetning**. |
+| **Uppsetning** | [Uppsetningu Bifröst](/help/foundation/bifrost-setup/). **Uppruni seta** opnar [uppruna seta allra notenda](/help/foundation/session-source-approval/#session-sources); aðeins samþykktarstjóri sér aðgerðina og listinn finnst ekki í leit. Uppsett Bifröst-forrit með uppsetningarsíðu bætir uppsetningaraðgerð sinni í þennan flokk og í **Tengt > Uppsetning**. |
 | **Verkfæri** | **Finna forrit** opnar listann [Bifröst-forrit](/help/foundation/bifrost-apps/). Uppsett forrit bæta verkfærum sínum hér við, til dæmis **Töflugögnum** úr Bifröst stjórnanda. |
 | **Leyfi** | **Samstilla leyfi** les leyfið aftur frá leyfisþjónustunni, eins og í Uppsetningu Bifröst, fyrir leyfisstjóra. **Tengingastaða** og **Leyfisnotkun** eru fyrir leyfisstjóra í Business Central á netinu. Umsjónarsíður samstarfsaðila og viðskiptavina birtast aðeins í fyrirtæki sem er skráð fyrir þær. |
 | **Kort** | Þegar Bifröst Ísland Fjárstýring er uppsett: kortasíður forritsins. |

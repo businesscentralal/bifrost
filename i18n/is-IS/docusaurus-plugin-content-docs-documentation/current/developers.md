@@ -95,7 +95,7 @@ biðröðin hefur þrjár aðgerðir sem kallað er í á skilaboðunum, til dæ
 | Aðgerð | Hvað hún gerir |
 |---|---|
 | `GetStatus` | Segir hvort skilaboðin eru enn í keyrslu eða lokið |
-| `RetryTask` | Keyrir sömu skilaboð aftur, til dæmis eftir að uppsetningin sem þau þurftu hefur verið löguð |
+| `RetryTask` | Keyrir aftur skilaboð sem mistókust, voru aldrei keyrð eða hætt var við, til dæmis eftir að uppsetningin sem þau þurftu hefur verið löguð. Skilaboðum sem tókust er hafnað |
 | `CancelTask` | Hættir við skilaboð sem hafa ekki keyrt enn |
 
 ## Fáðu að vita þegar því er lokið {#get-told-when-it-is-done}
