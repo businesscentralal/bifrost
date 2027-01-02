@@ -14,8 +14,8 @@ Sjá [hverju má breyta eftir bókun eða meðan beðið er samþykkis](changes-
 1. Athugaðu bókunarflokka, greiðsluskilmála, gjaldmiðil og víddir viðskiptamanns. Viðskiptamaðurinn má ekki vera lokaður fyrir þeim aðgerðum sem þú ætlar að framkvæma.
 2. Athugaðu vörur eða reikninga á línunum, bókunarflokka þeirra og viðeigandi grunn fyrir almenna bókun, VSK-bókun og birgðabókun. Settu upp númeraraðir fyrir þær tegundir skjala sem þú notar.
 3. Gakktu úr skugga um að bókunardagsetning sé leyfileg og að kröfur birgðageymslunnar um vöruhúsavinnslu séu uppfylltar.
-4. Fáðu nauðsynleg [aðgangsréttindi](/documentation/end-customers/permissions/) hjá stjórnanda. Undirbúningur skjals og bókun þess krefjast ólíkra réttinda.
-5. Fyrir PDF-skjal skaltu athuga **Skýrsluval - Sala** og skýrsluval viðskiptamanns. Fyrir tölvupóst þarf stjórnandi einnig að hafa sett upp tölvupóstreikning og viðeigandi **Forstillingu skjalasendingar**.
+4. Fáðu nauðsynleg [aðgangsréttindi](/documentation/end-customers/permissions/) hjá kerfisstjóra. Undirbúningur skjals og bókun þess krefjast ólíkra réttinda.
+5. Fyrir PDF-skjal skaltu athuga **Skýrsluval - Sala** og skýrsluval viðskiptamanns. Fyrir tölvupóst þarf kerfisstjóri einnig að hafa sett upp tölvupóstreikning og viðeigandi **Forstillingu skjalasendingar**.
 
 Dæmin hér nota viðskiptamanninn **Docs Test Customer** og vöruna **Docs Test Item**. Í þínu fyrirtæki skaltu nota viðskiptamanninn og vöruna sem salan á við.
 
@@ -56,6 +56,16 @@ Ef svar aðstoðarmannsins berst ekki skaltu athuga hvort skjalið sé þegar ti
 
 ![Sölupöntun fyrir Docs Test Customer með línu fyrir Docs Test Item.](/img/guides/is-is/sales-documents-created.png)
 
+### Stofna margar línur úr skrá í tímabundinni geymslu {#create-many-lines-from-a-staged-file}
+
+Þegar línurnar eru margar getur samþættingin sett þær í JSON-skrá í tímabundinni geymslu og sent auðkenni hennar í stað línanna sjálfra. Eitt kall stofnar þá skjalið og allar línur þess. Hver færsla tilgreinir reitina sem hún setur á línuna, þar á meðal viðbótarreiti og víddir. Allar færslur eru athugaðar áður en skjalið er stofnað. Ef einni færslu er hafnað er ekkert stofnað, ekkert skjalsnúmer notað og skráin geymd. Eftir kall sem tekst er skránni eytt, svo hún getur ekki stofnað sama skjalið tvisvar. Stofnuðu línunum má einnig skila sem skrá í tímabundinni geymslu.
+
+- Tilgreindu tegund línunnar í hverri færslu. Færsla án tegundar er lesin sem athugasemdarlína og þarf lýsingu. Ef hún er líka með númer eða magn er öllu skjalinu hafnað.
+- Magn og fjárhæðir sem aðeins bókun eða útreikningur fyllir út, til dæmis afhent og reikningsfært magn, er ekki hægt að setja úr skránni.
+- Ef Business Central stöðvar stofnunina eftir athuganirnar verða skjalið og línur þess ekki til og skráin er geymd. Númeraröð sem leyfir eyður getur þá hafa notað eitt númer.
+
+Fjöldi færslna er ekki takmarkaður með föstu hámarki, en lengri tíma tekur að stofna stór skjöl.
+
 ## Gefðu út, opnaðu aftur, afritaðu eða stofnaðu pöntun
 
 | Verk | Hvað á að yfirfara á eftir |
@@ -93,7 +103,7 @@ Við afritun skaltu tilgreina bæði upprunaskjal og fyrirhugað markskjal. Fyri
 
 ![Sölupöntun sem varð til þegar samþykktu tilboði var breytt í pöntun.](/img/guides/is-is/sales-documents-make-order.png)
 
-## Forskoðaðu bókun og bókaðu síðan
+## Forskoðaðu bókun og bókaðu síðan {#preview-posting-then-post}
 
 1. Biddu um forskoðun bókunar á sölupöntun, sölureikningi, sölukreditreikningi eða söluskilapöntun. Tilboð og standandi pantanir þurfa fyrst að verða að pöntun eða öðru skjali sem hægt er að bóka.
 
@@ -135,7 +145,7 @@ Bókunarvalið á myndinni er í Business Central. Þegar þú vinnur í gegnum 
 
 ![Viðskiptamannafærslur síaðar á Docs Test Customer, þar á meðal bókaði reikningurinn.](/img/guides/is-is/sales-documents-customer-ledger.png)
 
-## Afturkallaðu eða leiðréttu bókað skjal
+## Afturkallaðu eða leiðréttu bókað skjal {#cancel-or-correct-a-posted-document}
 
 | Beiðni | Skjöl sem verða til | Næsta verk |
 |---|---|---|
@@ -209,6 +219,8 @@ Ef forstillingu vantar, hún vistar á disk eða biður um tölvupóststillingar
 
 Ekki senda aftur eingöngu vegna þess að svar aðstoðarmannsins barst ekki: önnur árangursrík beiðni sendir skjalið aftur.
 
+Forstilling þar sem **Bifröst keðja** er valin í **Rafrænt skjal** ræsir keðju fyrir hvert skjal sem er sent með henni. Sjá [Senda UBL-skjöl með Senda í Business Central](/iceland-docex/usage/send-from-business-central/).
+
 
 ![Viðskiptamannaspjald með forstillingu skjalasendingar fyrir Docs Test Email Profile.](/img/guides/is-is/sales-documents-customer-profile.png)
 
@@ -218,7 +230,7 @@ Ekki senda aftur eingöngu vegna þess að svar aðstoðarmannsins barst ekki: �
 
 - Business Central-leyfið þitt og nauðsynleg Bifröst-réttindi gilda. Bókun krefst réttinda til fjárhagsbókunar og birgðabókunar þegar það á við.
 - Töflu- og reitaréttindi, reitaaðgangur Bifröst og uppsettar ritvarnir gilda um breytingar. Niðurstaða getur sleppt reitum sem þú mátt ekki lesa.
-- Kröfur um samþykki, fyrirframgreiðslu, bókunartímabil og vöruhúsavinnslu gilda áfram, ásamt takmörkunum viðskiptamanns og vöru. Fáðu stjórnanda til að leysa ástæðu höfnunar.
+- Kröfur um samþykki, fyrirframgreiðslu, bókunartímabil og vöruhúsavinnslu gilda áfram, ásamt takmörkunum viðskiptamanns og vöru. Fáðu kerfisstjóra til að leysa ástæðu höfnunar.
 - Stofnun, breyting, útgáfa, bókun og sending eru aðskilin skref. Villa í síðara skrefi afturkallar ekki fyrri verk sem tókust.
 
 Farðu aftur í [Hefðbundin ferli](./index.md) til að velja annað verk eða skoðaðu [undirbúning færslubóka](./journal-preparation.md) fyrir vinnu sem á heima í færslubók.

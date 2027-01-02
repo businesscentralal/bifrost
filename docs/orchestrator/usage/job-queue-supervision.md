@@ -37,8 +37,6 @@ The [standard entry card](/help/orchestrator/job-queue-entry-card/) shows whethe
 
 ![Job queue entry card with the Add to Bifrost Orchestrator action](/img/guides/en-us/orchestrator-job-queue-supervision-entry-card.png)
 
-![Orchestrator entry card with schedule, retry policy and notification settings](/img/guides/en-us/orchestrator-job-queue-supervision-scheduled-entry.png)
-
 ## Reuse a recurring schedule
 
 1. On Orchestrator Setup, choose **Recurring Templates**, then create a template with a code and a useful description.
@@ -69,9 +67,9 @@ A template is a reusable schedule, not a copy of the job itself. See [Recurring 
 
 2. Set **Notification Type** and, when required, **Notification Recipient**. Check the recipient carefully: this is where job information is sent.
 3. Open **Activity Log** to see the supervisor's actions, if activity logging is enabled. Open **Job Queue Entry** to inspect the job's own status and error information.
-4. Correct the cause of the failure before you retry. **Reschedule** removes the existing job queue entry so the supervisor can recreate it on its next pass. **Schedule Now** recreates it for an immediate run. Neither action is available while the supervised entry is blocked.
+4. Correct the cause of the failure before you retry. **Reschedule** removes the existing job queue entry so the supervisor can recreate it on its next pass once **Earliest Start Date/Time** is reached. **Schedule Now** removes the current job queue entry and schedules a replacement now if **Earliest Start Date/Time** has been reached; otherwise the management job waits until it is due. Neither action is available while the supervised entry is blocked.
 5. Use **Run once (foreground)** only when you intend to execute the job immediately. It runs a copy once and can change business data.
 
-**Restart Job Queue** on setup restarts the management job; it is different from rescheduling one supervised job. E-mail and Telegram need their own setup: continue with [notifications and credentials](./notifications-and-credentials.md).
+**Restart Job Queue** on setup restarts the management job; it is different from rescheduling one supervised job. E-mail and Telegram need their own setup: continue with [report presets and notifications](./notifications-and-credentials.md).
 
 Next: [build and run playbooks](./playbooks.md), then use the same supervision tools to review their scheduled runs.

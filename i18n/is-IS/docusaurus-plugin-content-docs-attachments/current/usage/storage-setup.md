@@ -3,35 +3,39 @@ title: "Tengja skráageymslu"
 sidebar_position: 1
 ---
 
-Stjórnendur nota geymslutengingu til að velja hvaða skráareikning í Business Central aðstoðarmaður eða verkferli má nota. Settu tenginguna upp og prófaðu hana áður en hún er notuð fyrir viðhengi eða inn- og útflutning.
+Kerfisstjórar nota geymslutengingu til að velja hvaða skráareikning í Business Central aðstoðarmaður eða verkferli má nota. Settu tenginguna upp og prófaðu hana áður en hún er notuð fyrir viðhengi eða inn- og útflutning.
 
 ## Áður en þú byrjar {#before-you-start}
 
-Fáðu **Bifröst geymsla** og þær Foundation heimildir sem starfið krefst hjá stjórnanda. Skráareikningurinn þarf einnig viðeigandi heimildir hjá geymsluveitanda. Veldu reikning og möppu sem ætluð eru fyrirtækinu og ákveðið hver má lesa, skipta út og fjarlægja skrár.
+Fáðu **Bifröst geymsla** og þær Foundation heimildir sem starfið krefst hjá kerfisstjóra. Skráareikningurinn þarf einnig viðeigandi heimildir hjá geymsluveitanda. Veldu reikning og möppu sem ætluð eru fyrirtækinu og ákveðið hver má lesa, skipta út og fjarlægja skrár.
 
 Skráareikningur geymir stillingar fyrir veitandann. Geymslutenging í Bifröst vísar á þann reikning og gefur honum kóða sem aðstoðarmenn og verkferlar geta notað. Stofnun annars stofnar ekki hitt.
 
 ## Opna uppsetningu viðhengja {#open-attachments-setup}
 
-1. Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning Bifröst viðhengja** í **Forrit**. Einnig má opna síðuna úr **Tengt** á **Bifröst** síðunni.
-2. Ef uppsetningu er ólokið skaltu velja **Uppsetningarleiðsögn** og ljúka sameiginlegri uppsetningu Bifröst. Stjórnandi þarf að leyfa nauðsynlegar HTTP-beiðnir.
+1. Opnaðu **Uppsetning Bifröst** og veldu **Uppsetning Bifröst viðhengja** í **Forrit**. Einnig má opna hana á síðunni **Bifröst**, með hnappnum **Uppsetning** í valmyndastikunni eða úr **Tengt**.
+2. Ef uppsetningu er ólokið skaltu velja **Uppsetningarleiðsögn** og ljúka sameiginlegri uppsetningu Bifröst. Bifröst Attachments sendir engar HTTP-beiðnir sjálft og því biður leiðsögnin ekki um þær fyrir þetta forrit.
 3. Farðu aftur í **Uppsetning Bifröst viðhengja**. Hlutinn **Geymslutengingar** sýnir tengingar sem þegar hafa verið settar upp.
 
 ![Uppsetning viðhengja með geymsluaðgerðum og tómum lista yfir tengingar](/img/guides/is-is/attachments-storage-setup-settings.png)
 
-Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu innganginn, veldu **Áfram**, virkjaðu HTTP-beiðnir eða fáðu stjórnanda til þess, veldu **Staðfesta** og ljúktu síðan leiðsögninni. Þetta skráir ekki skráareikning. Sjá [uppsetningu viðhengja](/help/attachments/attachments-setup/) og [hjálp við geymsluuppsetningu](/help/attachments/storage-setup/).
+Sérstök uppsetningarleiðsögn viðhengja er valfrjáls og hefur tvö skref: inngang og skrefið **Geymslutenging**. Lestu innganginn og veldu **Áfram** til að sjá lista yfir geymslutengingar sem ekki er hægt að breyta þar. Þaðan opnar **Uppsetningarleiðsögn geymslu** síðuna þar sem þú skráir skráareikning og **Uppsetning Bifröst geymslu** síðuna þar sem þú stofnar eða breytir tengingu.
 
-![Uppsetningarleiðsögn viðhengja: velkomin](/img/guides/is-is/attachments-storage-setup-http-welcome.png)
+Veldu **Ljúka** til að merkja að uppsetningunni sé lokið, jafnvel þótt engin tenging sé til. Ef uppsetningu er þegar lokið opnast leiðsögnin á skrefinu **Geymslutenging**; veldu **Til baka** til að lesa innganginn. Leiðsögnin sjálf stofnar hvorki skráareikning né geymslutengingu og þú þarft hana ekki til að nota geymslutengingu.
 
-![Uppsetningarleiðsögn viðhengja: HTTP-biðlarabeiðnir virkar](/img/guides/is-is/attachments-storage-setup-wizard-http-checked.png)
+Geymslutengillinn er sérstakt forrit. Ef hann nær ekki sambandi við geymsluna gæti kerfisstjóri þurft að kveikja á **Leyfa HttpClient-beiðnir** fyrir tengilforritið í **Viðbótastjórnun**.
 
-![Uppsetningarleiðsögn viðhengja: uppsetningu lokið](/img/guides/is-is/attachments-storage-setup-wizard-finish.png)
+Sjá [uppsetningu viðhengja](/help/attachments/attachments-setup/) og [hjálp við leiðsögnina](/help/attachments/storage-setup/#attachments-setup-wizard).
+
+![Uppsetningarleiðsögn viðhengja: inngangur](/img/guides/is-is/attachments-storage-setup-wizard-introduction.png)
+
+![Uppsetningarleiðsögn viðhengja: geymslutenging með einni sýnitengingu](/img/guides/is-is/attachments-storage-setup-wizard-connection.png)
 
 ## Skrá skráareikning {#register-the-file-account}
 
-1. Í **Uppsetning Bifröst viðhengja** skaltu velja **Leiðsagnarforrit geymsluuppsetningar**.
-2. Veldu geymslutengilinn sem stjórnandi hefur undirbúið. Valkostir fara eftir þeim tenglum sem hafa verið settir upp í Business Central.
-3. Fylgdu skrefum tengilsins til að gefa reikningnum heiti og stilla hann. Stjórnandi færir inn aðgangsupplýsingar veitandans; þær eiga ekki heima í samtali við aðstoðarmann.
+1. Í **Uppsetning Bifröst viðhengja** skaltu velja **Uppsetningarleiðsögn geymslu**.
+2. Veldu geymslutengilinn sem kerfisstjóri hefur undirbúið. Valkostir fara eftir þeim tenglum sem hafa verið settir upp í Business Central.
+3. Fylgdu skrefum tengilsins til að gefa reikningnum heiti og stilla hann. Kerfisstjóri færir inn aðgangsupplýsingar veitandans; þær eiga ekki heima í samtali við aðstoðarmann.
 4. Ljúktu leiðsögninni. Veldu **Uppsetning geymslu** og staðfestu að skráði reikningurinn birtist.
 
    :::tip[Dæmi um fyrirmæli]
@@ -40,9 +44,9 @@ Sérstök uppsetningarleiðsögn viðhengja athugar HTTP-aðgang: lestu inngangi
 
    :::
 
-Tengillinn ræður hvaða stillingar og athuganir reikningurinn þarf. Ef tenging tekst ekki skaltu leiðrétta reikningsstillingar og heimildir hjá veitandanum áður en þú stofnar Bifröst tengingu.
+Tengillinn ræður hvaða stillingar og athuganir reikningurinn þarf. Ef tenging tekst ekki skaltu leiðrétta reikningsstillingar og heimildir hjá veitandanum áður en þú stofnar Bifröst tengingu. Geymslutengillinn er sérstakt forrit. Ef hann nær ekki sambandi við geymsluna gæti kerfisstjóri þurft að kveikja á **Leyfa HttpClient-beiðnir** fyrir tengilforritið í **Viðbótastjórnun**.
 
-![Upphafssíða leiðsagnarforrits fyrir skráareikninga áður en tengill er valinn](/img/guides/is-is/attachments-storage-setup-wizard-welcome.png)
+![Upphafssíða uppsetningarleiðsagnar fyrir skráareikninga áður en tengill er valinn](/img/guides/is-is/attachments-storage-setup-wizard-welcome.png)
 
 Síðurnar á eftir þessari upphafssíðu tilheyra tenglinum sem þú velur. Þær eru ekki sýndar hér, því skráning Azure Blob, Azure File Share eða SharePoint krefst aðgangsupplýsinga veitanda. Undirbúðu þann reikning fyrir fyrirtækið sérstaklega. Geymslutengingin hér að neðan notar reikning sem þegar hefur verið skráður.
 

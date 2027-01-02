@@ -18,7 +18,7 @@ Bifröst vistar breytingar á þessum færslum á sama hátt og þegar færslum 
 | Færsla | Það sem þarf að athuga |
 |---|---|
 | Viðskiptamannafærsla | Eindagar, afslættir, greiðsluupplýsingar og jöfnunarreitir hér að neðan krefjast þess að færslan sé **Opin**. Einnig má breyta **Í bið** og **Lýsing** á lokaðri færslu. |
-| Lánardrottnafærsla | Sama skilyrði um opna færslu gildir. Reitir sem geta beint greiðslu annað þurfa viðbótarsamþykki stjórnanda, eins og lýst er hér að neðan. |
+| Lánardrottnafærsla | Sama skilyrði um opna færslu gildir. Reitir sem geta beint greiðslu annað þurfa viðbótarsamþykki kerfisstjóra, eins og lýst er hér að neðan. |
 | Starfsmannafærsla | Jöfnunarreitir og greiðslufyrirmæli hér að neðan krefjast opinnar færslu. Notaðu greiðsluferli starfsmanna fyrir greiðsluna sjálfa. |
 | Fjárhagsfærsla | Breyta má **Lýsing**. Leiðréttu víddir með [Bifröst Dimensions](/dimensions/usage/correct-dimensions/); notaðu leiðréttingar- eða bakfærslu fyrir bókhaldsbreytingar. |
 | VSK-færsla | Breyta má **VSK-dagur**, **Reikningsfærslu/Greiðsla-til nr.**, **Sendist-til/pönt.aðseturskóði**, **ESB-þríhyrn.viðsk.**, **Lands-/svæðiskóði**, **VSK-númer**. Villuprófanir Business Central vegna VSK gilda áfram; þetta breytir ekki **Upphæð** eða **Grunnur**. |
@@ -33,7 +33,7 @@ Meðan færslan er opin má breyta **Eindagi**, **Dagsetning greiðsluafsláttar
 „Settu opnu lánardrottnafærsluna fyrir GUIDE369-VINV í bið með gildinu REV í Í bið og sýndu mér niðurstöðuna.“
 :::
 
-Á lánardrottnafærslum eru **Greiðslutilvísun**, **Bankareikningur viðtakanda**, **Greiðslukóði** sjálfgefið lokaðir fyrir venjulegum breytingum í gegnum aðstoðarmann til að verjast því að greiðslum sé beint annað. Stjórnandi getur opnað viðeigandi reit fyrir tiltekinn notanda á síðunni **Yfirlit reitaaðgangs Bifröst**, eftir að hafa yfirfarið beiðnina. Að opna aðgang fellir ekki niður skilyrðið um opna færslu eða aðrar villuprófanir.
+Á lánardrottnafærslum eru **Greiðslutilvísun**, **Bankareikningur viðtakanda**, **Greiðslukóði** sjálfgefið lokaðir fyrir venjulegum breytingum í gegnum aðstoðarmann til að verjast því að greiðslum sé beint annað. Kerfisstjóri getur opnað viðeigandi reit fyrir tiltekinn notanda á síðunni **Yfirlit reitaaðgangs Bifröst**, eftir að hafa yfirfarið beiðnina. Að opna aðgang fellir ekki niður skilyrðið um opna færslu eða aðrar villuprófanir.
 
 Reitirnir **Kenni jöfnunar** og **Upphæð til jöfnunar** á viðskiptamanna- og lánardrottnafærslum eru sjálfgefið undanþegnir breytingaskrárvernd. Aðrar breytingar þurfa áfram að samræmast aðgangsstillingum fyrirtækisins. Ekki er hægt að breyta eindaga lokaðrar færslu með þessum hætti; athugaðu fyrst hvort leiðrétta þurfi jöfnun greiðslunnar. Ekki gera ráð fyrir að lokuð færsla hafi breyst þótt beiðninni sé lokið.
 
@@ -102,9 +102,9 @@ Bifröst getur breytt tilteknum upplýsingum meðan skjal er í stöðunni **Bí
 
 ## Reitaaðgangur og grunnstillingar fyrirtækis
 
-**Breytingaskrárvernd** í **Uppsetning Bifröst** ræður hvaða reitum venjuleg breyting má ná til. Ef hún hafnar breytingu skaltu biðja stjórnanda að yfirfara skráningu reitanna í breytingaskrá eða heimila undanþágu vegna vinnunnar. Samþykki skjals er aðskilið frá heimild til að breyta reit.
+**Breytingaskrárvernd** í **Uppsetning Bifröst** ræður hvaða reitum venjuleg breyting má ná til. Ef hún hafnar breytingu skaltu biðja kerfisstjóra að yfirfara skráningu reitanna í breytingaskrá eða heimila undanþágu vegna vinnunnar. Samþykki skjals er aðskilið frá heimild til að breyta reit.
 
-Grunnstillingar fyrirtækis eru lokaðar fyrir daglegum breytingum: bókunartímabil, lokuð eða dagsetningarlæst reikningstímabil, númeraraðir og VSK- og skráningarnúmer fyrirtækisins. Biddu stjórnandann sem ber ábyrgð á uppsetningunni að gera meðvitaða breytingu í Business Central. Ekki breyta þessum stillingum til að komast fram hjá höfnun viðskiptafærslu.
+Grunnstillingar fyrirtækis eru lokaðar fyrir daglegum breytingum: bókunartímabil, lokuð eða dagsetningarlæst reikningstímabil, númeraraðir og VSK- og skráningarnúmer fyrirtækisins. Biddu kerfisstjórann sem ber ábyrgð á uppsetningunni að gera meðvitaða breytingu í Business Central. Ekki breyta þessum stillingum til að komast fram hjá höfnun viðskiptafærslu.
 
 Notaðu [víddaleiðréttingu Bifröst Dimensions](/dimensions/usage/correct-dimensions/) fyrir víddir bókaðra færslna og yfirfarðu viðkomandi færslur; breyting á lýsingu eða haus leiðréttir ekki bókaðar víddir.
 

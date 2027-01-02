@@ -8,7 +8,7 @@ Use this guide to take a week's work from a time sheet through approval and post
 ## Prepare the resource and period
 
 1. Have an administrator set up the employee's resource with **Use Time Sheet**, a time-sheet owner and an approver. Use the unit of measure intended for the hours being recorded.
-2. Check that the user has the permissions for their part of the process: recording, approval or posting. The owner and approver must be different people for the assistant's approval process.
+2. Check that the user has the permissions for their part of the process: recording, approval or posting. The approver set on the resource is the one who approves its time. Choose an approver who is not the owner if nobody should approve their own time.
 3. Check the **Time sheets** switch in [Projects Setup](/help/projects/projects/). Enable **Time sheet usage** too if people will record parts or other resource usage.
 
 ## Reading time sheets
@@ -58,7 +58,7 @@ Where a general reader has a justified need, an administrator can open [Bifrost 
 3. Reject a line that needs correction and give the owner a useful reason. The owner checks the comments, corrects the work and submits it again.
 
    :::tip[Example prompt]
-   “The owner and the approver on that time sheet are the same person. Which lines are waiting for approval, and why should the assistant not approve them?”
+   “Who is the approver named on that time sheet, and which of its lines are waiting for approval?”
    :::
 
 4. Check the status before moving on. Submission alone is not approval, and approval alone does not post the work.
@@ -74,8 +74,8 @@ Parts, kilometres and other resource usage are separate from the hours. Ask the 
 :::
 
 1. As the owner, check the usage and submit it.
-2. As the named approver, check and approve or reject it. The owner cannot approve their own usage.
-3. Open [Time Sheet Usage Lines](/help/projects/ts-usage-lines/) to check the result. It is a read-only list; recording and approval happen through the assistant or integration.
+2. As the named approver, check and approve or reject it. Only the approver named on the time sheet can decide.
+3. To check the result, choose **Usage Lines** on the time sheet, on the selected time sheet in the manager's list or on the archived time sheet. The list [Time Sheet Usage Lines](/help/projects/ts-usage-lines/) opens with the lines of that time sheet. Posted lines stay there as history. The list is read-only; recording and approval happen through the assistant or integration.
 
 ![Usage line recorded for the synthetic technician](/img/guides/en-us/projects-time-sheets-usage-lines.png)
 
@@ -101,4 +101,4 @@ Time sheet usage also has its own process: submission, approval, rejection, tran
 
 ## Next steps
 
-See [Projects, tasks and planning lines](projects-and-planning.md) for invoicing, or [Field visits and follow-ups](field-service.md) for time recorded during a visit. The [usage-line help](/help/projects/ts-usage-lines/) explains each status and field.
+See [Projects, tasks and planning lines](projects-and-planning.md) for invoicing, or [Field visits and follow-ups](field-service.md) for time recorded during a visit. The [usage-line help](/help/projects/ts-usage-lines/) explains each status and field. To start a playbook when usage gets a new status, see [Start a playbook from project work](playbook-events.md).

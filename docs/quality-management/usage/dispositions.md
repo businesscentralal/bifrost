@@ -31,6 +31,21 @@ Ask your administrator to prepare the locations, bins, journal batches and wareh
 | Negative adjustment | Item journal lines, or posted entries if immediate posting was requested | At posting; stock is reduced. |
 | Vendor return | Unposted purchase return order | Through the normal purchase return posting procedure. |
 
+### Quantity limits
+
+A quantity that is too large is refused before anything is prepared or posted. The explanation names the highest quantity that is accepted.
+
+| Work | Highest quantity |
+| --- | --- |
+| Negative adjustment | The stock on hand, and no more than the inspected quantity if that is above 0. |
+| Lot, serial or package number change, or a new expiration date | The stock on hand. |
+| Transfer | The inspected quantity, if that is above 0. |
+
+- If the inspected (source) quantity of the inspection is 0, it sets no limit. A negative adjustment then has only the stock limit, and a transfer gets no limit from the inspection.
+- You can write off more than the failed quantity when you state the quantity, for example a whole lot that was inspected by sample.
+- Stock on hand is counted at the location and bin for the item, variant and tracking number. Reservations, picks and lines that wait in a journal are not subtracted.
+- The stock limit is the same for prepared and posted work. Journal lines can be prepared only when the goods are in stock. The limit is not checked again when you post prepared lines, so review them together.
+
 ## Put-away and move
 
 1. Select the inspection and tell the assistant whether to use the passed or failed quantity. For a move, identify the destination location or bin, for example a separate inspection or quarantine bin.
@@ -58,6 +73,8 @@ Creating a put-away does not register or post it. Releasing an internal put-away
 3. Open each returned transfer order. Check transfer-from and transfer-to locations, item, quantity, bins and tracking details.
 4. Release, ship and receive the order through your normal transfer procedure after review.
 
+You can name the bin at the destination where the goods should go, for example a quarantine bin. It is set on every transfer line as the planned bin. With a warehouse receipt, the bin on the receipt header comes first. If you name no bin, Business Central uses the item's default bin at the destination, or leaves the bin empty. The request is refused, and nothing is created, if the bin does not exist at the destination, or if the destination does not require bins or uses directed put-away and pick.
+
 **Check:** the created transfer orders are unposted and unshipped. Creating them does not move the stock. Check for an existing order before retrying, because another successful request can create another order.
 
 ![Unshipped transfer proposal for three synthetic units.](/img/guides/en-us/quality-management-dispositions-transfer.png)
@@ -78,7 +95,7 @@ Use a negative adjustment when the goods are to be written off. Obtain the requi
 3. Open the item journal and check the negative adjustment lines, quantity, posting date, document reference, location and tracking.
 4. Post the reviewed lines through the normal item journal procedure. If immediate posting was requested instead, review the posted item entries and their quantities.
 
-**Check:** prepared journal lines have not yet reduced stock. A posted negative adjustment has reduced it. A repeated request does not reverse a write-off; use the normal Business Central correction procedure for posted entries.
+**Check:** prepared journal lines have not yet reduced stock. A posted negative adjustment has reduced it. A repeated request does not reverse a write-off; use the normal Business Central correction procedure for posted entries. A negative adjustment that was posted at once is refused when the same request is sent again, with the time of the first posting, so the goods are not written off twice.
 
 ![Unposted negative adjustment for three synthetic units.](/img/guides/en-us/quality-management-dispositions-adjustment.png)
 

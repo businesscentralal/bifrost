@@ -11,20 +11,20 @@ Ask your assistant to prepare and match a bank account reconciliation through Bi
 
 1. Complete [Bifröst setup](/setup/) and connect your assistant. The caller needs `BIFROST API ori`, access to the relevant business data and any session approval required by your administrator.
 2. Create the bank account, set up its bank account posting group and post the transactions you want to reconcile. Identify the bank account and statement clearly in every request.
-3. Set up the account's **Bank Statement Import Format** if you want to import a statement. Foundation uses that format; country-specific bank imports depend on the installed apps. Without a format, it creates an empty reconciliation for you to complete in Business Central.
+3. Decide how the statement lines reach the reconciliation. The assistant does not load a bank statement file. Import a file in Business Central, with **Import Bank Statement** on the bank account reconciliation, or let a bank connection fetch the statement. A bank connection comes with an installed app, for example [Bifröst Iceland Treasury](/iceland-treasury/usage/statement-import/). In both cases the account's **Bank Statement Import Format** names the format. Without a format, the assistant creates an empty reconciliation for you to complete in Business Central.
 4. For posting through Bifröst, the caller also needs `BIFROST GL Post ori` and the relevant Business Central posting permissions. Reading and matching do not themselves post entries. Ask your administrator to review [permission sets and gates](/documentation/end-customers/permissions/).
 
 ![The G/L posting permission set used for bank reconciliation](/img/guides/en-us/bank-reconciliation-permissions.png)
 
 ## Create or reuse a reconciliation
 
-Ask your assistant to start a bank reconciliation for the bank account and give it the statement date. Bifröst reuses an open reconciliation for that account only when it has no statement lines; otherwise it creates a new one. It then imports lines if a statement-import format is configured.
+Ask your assistant to start a bank reconciliation for the bank account and give it the statement date. Bifröst reuses an open reconciliation for that account only when it has no statement lines; otherwise it creates a new one. If the bank account has a **Bank Statement Import Format**, Bifröst runs that import when it starts the reconciliation. This suits a format that fetches the statement through a bank connection. Bifröst does not take a statement file. If the account's format reads a file, do not start with the assistant: create the reconciliation and import the file in Business Central, then ask the assistant to continue with it.
 
 :::tip[Example prompt]
 “Start a bank reconciliation for bank account DOCSBANK with statement date 31 January 2027.”
 :::
 
-Open **Bank Account Reconciliations** in Business Central and check the account, statement number and date. This workflow handles **Bank Reconciliation**, rather than **Payment Application**.
+Open **Bank Account Reconciliations** in Business Central and check the account, statement number and date. This workflow handles **Bank Reconciliation**, rather than **Payment Application**. Payment reconciliation journals are handled in Business Central only, not through the assistant.
 
 ![The reconciliation created for Docs Test Bank](/img/guides/en-us/bank-reconciliation-list.png)
 

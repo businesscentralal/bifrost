@@ -4,8 +4,8 @@ title: "Set Secret"
 ---
 
 The **Set Secret** dialog is where you enter the value of a secret for a Bifröst application. It
-opens from [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/), from the wizard's
-[credentials](/help/foundation/wizard-credentials/) step, or from an application's setup page.
+opens from [Bifrost App Secrets](/help/foundation/bifrost-app-secrets/) or from an application's
+setup page.
 
 | Field | Description |
 | --- | --- |

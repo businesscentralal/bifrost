@@ -19,7 +19,7 @@ description: "The scenarios Microsoft's validation team executes to certify this
 Vélmennislykillinn er sleginn inn með **Skrá Telegram-vélmennislykil** á síðunni „Uppsetning Bifröst
 stjórnanda“ og er geymdur í leyndarmálageymslu Bifröst í Business Central; síðan sýnir aðeins hvort hann
 sé skráður. Spjallauðkennið er slegið inn fyrir hvern notanda í reitinn **Telegram-spjallauðkenni** í
-Bifröst-notandauppsetningu hans (Bifröst notandauppsetning, Bifrost Foundation).
+Bifröst-notandauppsetningu hans (Uppsetning notanda Bifröst, Bifrost Foundation).
 
 Fyrir tölvupósttilkynningar þarf að setja upp tölvupóstreikning í Business Central.
 
@@ -29,8 +29,8 @@ Fyrir tölvupósttilkynningar þarf að setja upp tölvupóstreikning í Busines
 
 Sumar sviðsmyndir eru keyrðar í gegnum aðstoðarmann (til dæmis Copilot, ChatGPT eða Claude) sem er
 tengdur við sandkassann í gegnum MCP-þjón Bifröst, eins og lýst er í
-[Tengdu aðstoðarmanninn](/setup/connect-your-ai/). Hver beiðni aðstoðarmannsins er skráð á síðunni
-**Bifrost Messages** í Business Central, þar sem prófandinn getur skoðað stöðu hennar og niðurstöðu.
+[Tengdu aðstoðarmanninn](/setup/#connect-your-ai). Hver beiðni aðstoðarmannsins er skráð á síðunni
+**Bifröst skilaboð** í Business Central, þar sem prófandinn getur skoðað stöðu hennar og niðurstöðu.
 
 ---
 
@@ -46,7 +46,7 @@ tengdur við sandkassann í gegnum MCP-þjón Bifröst, eins og lýst er í
 ### Skref {#steps}
 1. Opnið síðuna „Uppsetning Bifröst“ úr leitarstikunni
 2. Ef síðan sýnir tilkynninguna um HTTP-biðlarabeiðnir, veljið „Hefja uppsetningarleiðsögn“ í henni og ljúkið leiðsögninni
-3. Opnið síðuna „Aðstoðuð uppsetning“ úr leitarstikunni og ræsið „Uppsetning Bifröst stjórnanda“
+3. Opnið síðuna „Uppsetning með hjálp“ úr leitarstikunni og ræsið „Uppsetning Bifröst stjórnanda“
 4. Staðfestið að skref 1 (Velkomin í Bifröst stjórnanda) birtist og veljið „Áfram“
 5. Staðfestið að skref 2 (Virkja HTTP-biðlarabeiðnir) sýni núverandi stöðu
 6. Ef þær eru ekki virkar, veljið „Virkja HTTP-biðlarabeiðnir“ og síðan „Staðfesta“
@@ -243,14 +243,14 @@ tengdur við sandkassann í gegnum MCP-þjón Bifröst, eins og lýst er í
 
 ---
 
-## Heimildasöfn {#permission-sets}
+## Heimildasamstæður {#permission-sets}
 
-Sviðsmyndirnar hér að ofan nota eitt eða fleiri af eftirfarandi úthlutanlegu heimildasöfnum, auk heimildasafna Bifrost Foundation:
+Sviðsmyndirnar hér að ofan nota eina eða fleiri af eftirfarandi úthlutanlegum heimildasamstæðum, auk heimildasamstæðna Bifrost Foundation:
 
-| Heimildasafn | Veitir |
+| Heimildasamstæða | Veitir |
 | --- | --- |
 | `BIFROST Orchestr ori` | Fulla notkun Bifröst stjórnanda |
-| `BIFROST OrchSet ori` | Uppsetninguna, auðkenni biðlara, endurtekningarsniðmát, uppsetningarleiðsögnina og leyndarmál forritsins |
+| `BIFROST OrchSet ori` | Uppsetninguna, endurtekningarsniðmát, uppsetningarleiðsögnina og leyndarmál forritsins |
 | `BIFROST OrchMgt ori` | Eftirlit með, keyrslu og endurræsingu vinnsluraðarfærslna, og lestur uppsetningarinnar |
 | `BIFROST PlaybAdm ori` | Smíði, keyrslu og tímasetningu keðja, keyrsluskrá þeirra og forsendur skýrslna |
 | `BIFROST PlaybVw ori` | Skoðun keðja og keyrsluskrár þeirra |

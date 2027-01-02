@@ -26,7 +26,7 @@ Síðan **Útgáfur mælaborðs** gerir notendum kleift að skoða eldri skilgre
 | **Sækja HTML** | Sækir vistuðu HTML-skilgreininguna án viðskiptagagna. |
 | **Eyða** | Eftir að þú staðfestir valinn fjölda er aðeins völdum vistuðum útgáfum eytt. Núverandi mælaborði er ekki eytt. Eyddan feril er ekki lengur hægt að endurheimta. |
 
-Skoðun krefst lesheimildar. Endurheimt og eyðing krefjast heimildar til að stjórna mælaborðum og útgáfum þeirra, svo sem heimildasamstæðunnar `BIFROST Dash ori`. Ef þú getur ekki notað aðgerð skaltu biðja stjórnandann þinn að kanna heimildirnar.
+Skoðun krefst lesheimildar. Endurheimt og eyðing krefjast heimildar til að stjórna mælaborðum og útgáfum þeirra, svo sem heimildasamstæðunnar `BIFROST Dash ori`. Ef þú getur ekki notað aðgerð skaltu biðja kerfisstjórann þinn að kanna heimildirnar.
 
 ## Endurheimta eldra útlit {#restore-a-previous-layout}
 

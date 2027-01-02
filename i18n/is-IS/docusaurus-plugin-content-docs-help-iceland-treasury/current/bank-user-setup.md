@@ -9,7 +9,7 @@ Bifröst Ísland Fjárstýring bætir flokki fyrir hvern banka og innheimtufyrir
 fyrir kerfisstjórann sem aðstoðar hann.
 
 Sjálfgefið notar hvert kall til banka notandanafn og lykilorð fyrirtækisins úr
-[Bifröst Ísland Fjárstýring - uppsetning](/help/iceland-treasury/treasury-setup/). Þegar bankinn hefur
+[Uppsetningu Bifröst fjárstýringar](/help/iceland-treasury/treasury-setup/). Þegar bankinn hefur
 látið þig fá eigin innskráningu skráir þú hana hér og köllin þín nota hana í staðinn.
 
 Þú getur skráð sama notandanafn af þeirri uppsetningarsíðu. **Skrá mína bankaauðkenningu** biður um
@@ -24,7 +24,7 @@ Opnaðu **Uppsetning notanda Bifröst** og svo þinn eigin notanda.
 
 | Reitur | Lýsing |
 | --- | --- |
-| **... notandanafn** | Þitt eigið notandanafn í bankanum eða hjá innheimtufyrirtækinu, til dæmis **Arion banki notandanafn**. Hafðu það autt til að nota notandanafn fyrirtækisins. Flokkarnir **Gjaldskil** og **InKasso** virka eins. |
+| **... notandanafn** | Þitt eigið notandanafn í bankanum eða hjá innheimtufyrirtækinu, til dæmis **Notandanafn hjá Arion banka**. Hafðu það autt til að nota notandanafn fyrirtækisins. Flokkarnir **Gjaldskil** og **InKasso** virka eins. |
 | **Persónulegt lykilorð geymt** | Hvort þitt eigið lykilorð sé vistað. Gildið er aldrei sýnt. |
 | **Persónulegur API-lykill geymdur** | Aðeins Landsbankinn. Hvort þinn eigin API-lykill sé vistaður. |
 

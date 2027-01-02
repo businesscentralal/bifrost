@@ -33,6 +33,8 @@ This page is for the people who decide on the app and set it up. Bifröst Projec
 Start with [Projects, tasks and planning lines](usage/projects-and-planning.md), then follow
 [Time sheets](usage/time-sheets.md) or [Field visits and follow-ups](usage/field-service.md).
 These guides describe the work in order; the linked help pages explain individual fields.
+[Start a playbook from project work](usage/playbook-events.md) describes the events that can start a
+playbook in Bifröst Orchestrator.
 
 ## What you can do
 
@@ -65,8 +67,8 @@ These guides describe the work in order; the linked help pages explain individua
   for the week, adds lines and hours, reads it back with any rejection comments, and submits it. Only the
   owner of a time sheet submits its lines.
 - **Approvers decide.** The approver named on a time sheet sees the lines waiting for them, and approves
-  or rejects them, per line or for the whole sheet, with a reason when rejecting. Nobody approves their own
-  time sheet.
+  or rejects them, per line or for the whole sheet, with a reason when rejecting. Who that is
+  comes from the approver set on the resource in Business Central.
 - **Administrators run the period.** Create time sheets for chosen resources and periods, fill them from
   project planning or from the previous time sheet, register absence, reopen lines, post approved lines
   through a project journal and archive posted time sheets.
@@ -127,7 +129,7 @@ These guides describe the work in order; the linked help pages explain individua
 ## Get it
 
 Install **Bifrost Projects** next to Bifröst Foundation, from AppSource or through your Business Central
-partner. It needs Business Central 28.0 or later, Essentials or Premium, and Bifröst Foundation 28.0.15.0 or
+partner. It needs Business Central 28.0 or later, Essentials or Premium, and Bifröst Foundation 28.0.26.0 or
 later. For the price, contact your Business Central partner.
 
 ## Set it up
@@ -135,7 +137,7 @@ later. For the price, contact your Business Central partner.
 | Step | What | Who |
 |---|---|---|
 | 1 | Install Bifröst Foundation and complete its setup, then install **Bifrost Projects**. | Business Central administrator |
-| 2 | Open **Projects Setup** and check that **Enabled** is on for this company. It is on when the app is installed. | Business Central administrator |
+| 2 | Open **Projects Setup**, check that **Enabled** is on for this company, and under **Domains** turn on what the company uses: **Project operations**, **Time sheets**, **Time sheet usage**, **Field service and van**, **Follow-up requests** and **Reports and statistics**. **Enabled** is on when the app is installed, but every domain is off until you turn it on, and an operation whose domain is off is not available. The guide **Set up Bifrost Projects**, which you open from the page, sets the same switches. After an update the domains can already be on; see [Domains](/help/projects/projects/#domains). | Business Central administrator |
 | 3 | Assign the permission sets below to the people and services that use the app. | Business Central administrator |
 | 4 | Check the Business Central setup the work needs: project number series and posting groups, WIP methods, project journal templates and batches, and **Archive Projects** in Business Central's own project setup if projects are to be archived. | Business Central administrator or partner |
 | 5 | For time sheets: the time sheet settings in **Resources Setup**, and resources that use time sheets, each with a time sheet owner and an approver. | Business Central administrator |
@@ -168,7 +170,7 @@ employee absence in Business Central, so assign it only to the people who admini
 
 ## Good to know
 
-- **It acts as you.** Every call runs with the caller's own Business Central permissions and is logged on
+- **It acts as you.** Every call runs as the caller, within the limits the administrator sets, and is logged on
   **Bifrost Messages**. An operation the caller has no permission for is not offered to the assistant.
 - **Posting needs `BIFROST Full ori`.** Posting WIP, reversing posted WIP, posting item usage and
   archiving a project version need `BIFROST Full ori` on top of the caller's Business Central

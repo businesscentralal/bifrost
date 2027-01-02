@@ -16,10 +16,10 @@ operations. This page takes you from an empty Entra tenant to a first call; the 
 ## Before you start
 
 An administrator has to have run the setup wizard in each company you will call, in
-[step 2 of Set it up](/setup/business-central/). Until it has run, Bifröst refuses calls for that company.
+[step 2 of Set it up](/setup/#business-central). Until it has run, Bifröst refuses calls for that company.
 
-An integration does not need [step 3, Consent once](/setup/consent/), or the steps
-[For each user](/setup/pick-your-assistant/): those are for AI assistants. It signs in with its own Entra application.
+An integration does not need [step 3, Consent once](/setup/#consent), or the steps
+[For each user](/setup/#pick-your-assistant): those are for AI assistants. It signs in with its own Entra application.
 
 ## Register your integration
 
@@ -96,7 +96,7 @@ called on the message, for example `POST …/queues({id})/Microsoft.NAV.GetStatu
 | Action | What it does |
 |---|---|
 | `GetStatus` | Says whether the message is still running or done |
-| `RetryTask` | Runs the same message again, for example after the setup it needed has been fixed |
+| `RetryTask` | Runs a message again that failed, never ran or was cancelled, for example after the setup it needed has been fixed. A message that has succeeded is refused |
 | `CancelTask` | Cancels a message that has not run yet |
 
 ## Get told when it is done
@@ -116,12 +116,13 @@ raises no event, because the answer is ready when the call returns.
 You subscribe the same way as to any Business Central business event: with the business events
 API, which posts to a URL you give, or with a Power Automate flow. See Microsoft's
 [Business events on Business Central](https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/business-events-overview).
-The subscribing identity needs the **Ext. Events – Subscr** permission set and read permission on Bifröst's
-messages, for example through `BIFROST Read ori`.
+The subscribing identity needs the `Ext. Events - Subscr` permission set and read permission on Bifröst's
+messages, for example through `BIFROST Read ori`. You can also manage the subscriptions with an assistant; see
+[Business events](/orchestrator/usage/business-events/).
 
 ## Drive it from an AI agent
 
-Connect an AI assistant through the Bifröst MCP server: see [Connect your assistant](/setup/connect-your-ai/).
+Connect an AI assistant through the Bifröst MCP server: see [Connect your assistant](/setup/#connect-your-ai).
 The assistant reads the installed operations and their descriptions from Business Central itself.
 
 ## Find what an operation does

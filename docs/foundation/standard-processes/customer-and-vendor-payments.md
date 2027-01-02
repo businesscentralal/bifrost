@@ -126,7 +126,7 @@ The start date is required. The end date defaults to today. The whole matching l
 
 ### Statements
 
-A statement is the customer's statement of account, rendered as a PDF by Business Central's Standard Statement report. The default period is the last 30 days through today. You can set the start and the end; the start has to be on or before the end. Entries are selected by due date unless you ask for posting date.
+A statement is the customer's statement of account, rendered as a PDF by Business Central's Standard Statement report. The default period is the last 30 days through today. You can set the start and the end; the start has to be on or before the end. The statement prints an ageing band only when you ask for one, calculated by due date or by posting date.
 
 Check the customer, period and entries on the PDF before sharing it.
 

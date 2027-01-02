@@ -4,7 +4,7 @@ title: "Chat via Bifrost"
 ---
 
 **Chat via Bifrost** is an AI assistant in the FactBox pane of the page you are on. Ask in plain language;
-the assistant reads live Business Central data to answer and works as you, within your permissions. Business Central adds this help to the pages that show the chat, next to the help of the page itself.
+the assistant reads live Business Central data to answer and works as you, within the limits your administrator sets. Business Central adds this help to the pages that show the chat, next to the help of the page itself.
 
 ## Where you find it
 
@@ -39,7 +39,7 @@ no error message, except on your Bifröst user setup: there the chat always show
 | Requirement | Who sees to it |
 | --- | --- |
 | The `BIFROST Chat ori` permission set, with `BIFROST LLM Rd ori`, and `BIFROST LLM Chat ori` for any provider other than Copilot | Your administrator |
-| A language model chosen in **Language Model Code** on your Bifröst user setup | Your administrator, or you |
+| A language model chosen in **Language Model Code** on your Bifröst user setup, on your Bifröst group or on the default group (your own code wins) | Your administrator, or you |
 | A model that can answer: an API key for its provider (shared, or your own), or Copilot turned on | Your administrator, or you |
 
 ## How it answers
@@ -52,7 +52,7 @@ device. The chat shows which tool it is calling while it works, and one question
 - **Figures come from your data.** The assistant is told never to state a business figure it has not read.
   When an answer contains figures that the assistant has not read in that turn, Bifröst asks it once to
   check them against Business Central or to say that it cannot.
-- **It works as you.** It can read and change only what you could yourself, within Bifröst's protections.
+- **It works as you.** It works within the limits your administrator sets.
   Every call is logged on **Bifrost Messages**.
 - **It answers in your language**, the language of your Business Central session.
 - **What it remembers.** Ask it to remember a preference and it keeps it for your next conversations. It

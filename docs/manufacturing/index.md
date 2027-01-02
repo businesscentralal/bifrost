@@ -36,8 +36,12 @@ It runs Business Central's own manufacturing logic. The results appear in the st
   production order before you release it.
 - **Move an order through its statuses.** Change the status, check whether an order can be finished,
   finish it, or reopen a finished order once.
+- **Print shop-floor documents.** Get the job card, material requisition, shortage list or picking list of
+  an order as a PDF.
 - **Post output and consumption.** Look at the production journal an order would produce, preview
   the posting without keeping anything, and post it.
+- **Plan and record capacity.** Calculate the calendar of work centers and machine centers, see their load by
+  day, week or month, and post setup time, run time, stop time and scrap on released orders.
 - **Correct a posting.** Reverse a posted output or consumption entry as a whole.
 
 Schedule the routine steps from your own automation and deal only with the exceptions.
@@ -50,7 +54,7 @@ Schedule the routine steps from your own automation and deal only with the excep
 
 | Domain | Capabilities |
 |---|---|
-| **Manufacturing** | Production orders and their statuses, production BOMs and routings with their versions, where-used, component availability and statistics, the production journal, and corrections of posted output and consumption |
+| **Manufacturing** | Production orders and their statuses, production BOMs and routings with their versions, where-used, component availability and statistics, the production journal, the calendars and load of work centers and machine centers, capacity time, and corrections of posted output and consumption |
 
 ## Get it
 
@@ -71,19 +75,28 @@ The app has no pages of its own: its results appear in the standard manufacturin
 ## Usage guide
 
 - [Production orders from start to finish](./usage/production-orders.md)
+- [Carry out production suggestions from the planning worksheet](./usage/planning-worksheet.md)
 - [Post consumption and output](./usage/production-journal.md)
+- [Calculate the capacity calendar](./usage/capacity-calendar.md)
+- [See the load of a work center or a machine center](./usage/capacity-load.md)
+- [Post capacity time](./usage/capacity-posting.md)
 
 ## Good to know
 
 - **It acts as you.** The permission sets let a user run this app's operations only. They do not
   widen access to manufacturing data; the user's own permissions still apply.
 - **Posting is a separate permission.** Changing the status of an order, finishing it, posting the
-  production journal and reversing a posting need `BIFROST MfgPost ori` on top of the main permission
+  production journal or capacity time, and reversing a posting need `BIFROST MfgPost ori` on top of the main permission
   set, so planning and posting can be given to different people.
 - **Anything that posts asks for a count first.** The operation tells you how many records it
   would affect and does nothing until the count is confirmed.
 - **Reopening is allowed once.** A finished order can be reopened once, and only when no output or
   valuation date blocks it.
+- **Setup Mode opens the status of production BOMs and routings.** While
+  [Setup Mode](/foundation/setup-mode/) is on, an approved assistant can write the **Status** of a production BOM, a
+  routing and their versions together with the rest of the record. Business Central still runs its certification
+  checks. A version can be closed this way; the production BOM or routing itself can only be closed on its page in
+  Business Central. The status of a production order stays closed.
 - **If a step fails,** the work is rolled back and a clear error comes back, in English or
   Icelandic. Everything runs inside Business Central; no external service or credential is involved.
 

@@ -54,4 +54,12 @@ Ef ekki er hægt að stofna tínslu skaltu athuga hvort birgðir séu tiltækar 
 
 Bókun breytir birgðum og upprunapöntun. Skoðaðu bókuð skjöl áður en aðgerð er endurtekin eftir rof. Ef aðeins hluti pöntunarinnar var afhentur skaltu halda áfram með óafgreidda magnið.
 
+## Prenta vöruhúsaskjal sem PDF {#print-a-warehouse-document-as-pdf}
+
+Aðstoðarmaðurinn þinn getur sótt eina vöruhúsatínslu, frágang, hreyfingu, birgðatínslu, birgðafrágang, birgðahreyfingu, vöruhúsamóttöku, vöruhúsaafhendingu, bókaða móttöku eða bókaða afhendingu sem PDF. Notuð er fyrsta skýrslan í skýrsluvali vöruhúss í Business Central, á tungumáli kallsins. Prentunarteljari skjalsins helst óbreyttur og með stöðluðum skýrslum Business Central er ekkert vistað. Sérsniðin skýrsla eða skýrsluviðbót sem skrifar eigin gögn getur samt vistað þau, svo yfirfarðu slíkar skýrslur áður en þú treystir á þetta.
+
+- Þú þarft lestrarsamstæðu Bifröst (`BIFROST Read ori`). Þitt eigið hlutverk í Business Central þarf auk þess að leyfa þér að lesa skjalið og skýrsluval vöruhúss, lesa það sem skýrslan les og keyra völdu skýrsluna. Heimildasamstæður Bifröst veita ekki þau réttindi.
+- Stöðluð PDF-skjöl fyrir tínslu, frágang og hreyfingu (einnig birgðaskjölin) þurfa engan skrifaðgang. Þín eigin skýrsla sem skrifar gögn getur þurft hann.
+- Skráðar aðgerðir eru ekki prentaðar.
+
 Farðu aftur í [Taka á móti og ganga frá](./receive-and-put-away.md), [uppsetningu vöruhúss](./warehouse-setup.md) eða á [yfirlit vöruhúss](/warehouse/).

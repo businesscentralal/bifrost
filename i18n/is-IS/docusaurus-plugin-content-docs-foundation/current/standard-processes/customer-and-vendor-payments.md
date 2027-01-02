@@ -126,7 +126,7 @@ Upphafsdagsetning er nauðsynleg. Lokadagsetning er í dag ef henni er sleppt. �
 
 ### Reikningsyfirlit {#statements}
 
-Reikningsyfirlit er yfirlit viðskiptamannsins, birt sem PDF með staðlaðri yfirlitsskýrslu Business Central. Sjálfgefið tímabil er síðustu 30 dagarnir fram til dagsins í dag. Þú getur stillt upphaf og lok. Upphafið verður að vera sama dag eða á undan lokinu. Færslur eru valdar eftir gjalddaga nema þú biðjir um bókunardagsetningu.
+Reikningsyfirlit er yfirlit viðskiptamannsins, birt sem PDF með staðlaðri yfirlitsskýrslu Business Central. Sjálfgefið tímabil er síðustu 30 dagarnir fram til dagsins í dag. Þú getur stillt upphaf og lok. Upphafið verður að vera sama dag eða á undan lokinu. Aldursgreining er aðeins prentuð á yfirlitið þegar þú biður um hana, reiknuð eftir gjalddaga eða bókunardagsetningu.
 
 Athugaðu viðskiptamann, tímabil og færslur á PDF-skjalinu áður en þú deilir því.
 

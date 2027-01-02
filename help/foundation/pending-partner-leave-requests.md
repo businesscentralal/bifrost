@@ -4,8 +4,8 @@ title: "Pending Partner Leave Requests"
 ---
 
 **Pending Partner Leave Requests** lists the requests your Partners sent with **Request to Leave
-Vendor**. It opens from the Bifröst Setup action of the same name, or from the notification *Pending
-partner leave request(s) are waiting for review*, and requires the Vendor role and licence
+Vendor**. It opens from the Bifrost Setup action of the same name, or from the notification *Pending
+partner leave request(s) are waiting for review*, and requires the Vendor role and license
 administration permission.
 
 | Field | Description |

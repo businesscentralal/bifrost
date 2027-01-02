@@ -10,7 +10,7 @@ description: "Approve an assistant's session in Business Central, understand who
 
 When your assistant says **approval required**, open its approval link in Business Central and approve the session source you trust. A session source identifies the assistant or integration asking to work as you. Approval lets you decide which sources may make business requests using your account; your usual Business Central permissions still apply.
 
-This approval is separate from signing in to the connector and allowing the assistant to use a tool. See [Connect your assistant](/setup/connect-your-ai/) for those steps.
+This approval is separate from signing in to the connector and allowing the assistant to use a tool. See [Connect your assistant](/setup/#connect-your-ai) for those steps.
 
 ## Choose automatic or manual approval {#choose-approval}
 
@@ -71,7 +71,7 @@ The assistant checks approval again from time to time. An approval made in the b
 | `BIFROST SrcApOwn ori` | Approve your own session sources. |
 | `BIFROST SrcApAdm ori` | Administrative session approval permission. |
 
-Each user approves their own sessions through the approval page: it shows the signed-in user's sources. An administrator can help with permissions and callers; the page does not offer a way to select another user's source. See [Permission sets and gates](/documentation/end-customers/permissions/) before assigning access.
+Each user approves their own sessions through the approval page: it shows the signed-in user's sources. An administrator can help with permissions and callers; the page does not offer a way to select another user's source. An approval administrator can also approve a waiting source for another user on [Session Sources](/help/foundation/session-source-approval/#session-sources). See [Permission sets and gates](/documentation/end-customers/permissions/) before assigning access.
 
 :::tip[Example prompt]
 “Can I approve my own assistant session in this company, or do I need an administrator to do it?”
@@ -89,13 +89,15 @@ A caller is the AI host used by a session. **Caller** appears only when one is r
 
 While the company is in **Setup Mode**, every new session needs manual approval, including sessions for Automatic users. Only sources approved during that window get setup access, and those approvals end with the window. Follow [Setup Mode](/foundation/setup-mode/) for starting and ending the window and the checks that remain in force.
 
+Incoming webhooks from other systems are an exception, because nobody is there to approve them: they need no approval because of Setup Mode, and they get no setup access without one. If **Approval Type** is **Manual** for the user that delivers the webhooks, the source still needs approval, in Setup Mode and outside it.
+
 ## Take approval back for a caller {#take-approval-back}
 
 1. An administrator who may change callers opens **Bifrost Setup › Callers**.
 2. Turn off **Allowed** for the caller concerned.
 3. Every session source approved under that caller in this company returns to waiting for approval. Turning the caller on again does not re-approve those sources; each user must approve again.
 
-This affects all sources approved under that caller, not just your session. Business Central currently has no page for listing your approved sources or withdrawing a single source's approval. This caller action does not cover a source without a recorded caller.
+This affects all sources approved under that caller, not just your session. To take back the approval of a single source, an approval administrator opens [Session Sources](/help/foundation/session-source-approval/#session-sources), selects the source and chooses **Revoke**. The source then waits for approval again. This caller action does not cover a source without a recorded caller.
 
 ## Explain why a request was stopped {#explain-stopped-request}
 

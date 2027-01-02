@@ -49,9 +49,7 @@ Bifröst does not register foreign payment batches at the savings banks.
    a client certificate (a `.pfx` file with its own password).
 2. **The Sparisjóðir row on [Bifrost Iceland Treasury Setup](/help/iceland-treasury/treasury-setup/)**:
    leave it enabled, enter the company user name, then use **Set Company Password** and **Set
-   Certificate**. **Secrets** shows **Complete** when both are stored. Leave **SOAP Signer** blank unless
-   the savings bank tells you to use WSE2 or WSE3. Blank uses WSE3. You can change the field only for
-   Íslandsbanki, Kvika banki and Sparisjóðir; on other rows it is read-only.
+   Certificate**. **Secrets** shows **Complete** when both are stored.
 3. **Personal logins, if your users have their own at the savings bank.** Each user enters their own user
    name and password on **Bifrost User Setup**; see
    [Bank credentials for your user](/help/iceland-treasury/bank-user-setup/).
@@ -76,8 +74,59 @@ Bifröst does not register foreign payment batches at the savings banks.
   **Bifrost Iceland Treasury Setup**, with **Sparisjóðir** as the bank; see
   [Payments and claims](/iceland-treasury/payments-and-claims/). A statement that shows a payment marks it
   paid.
+
+  :::tip[Example prompt]
+
+  “Which of our payment batches are still waiting for approval at the bank?”
+
+  :::
+
 - The **Customer Ledger Entry Details** FactBox shows the claim that collects an entry.
 - Every call to the savings bank is logged on the **Bifrost Request Log**, with passwords masked.
+
+## Step by step: import your first statement
+
+You can start the import on the bank reconciliation page, as in the steps below. An assistant can also start it: when you ask it to start a bank reconciliation for the bank account and give it the statement date, Bifröst fetches the statement from the savings bank with the account's import format. The fetch reads from the day after the last posted statement to the statement date, and never later than yesterday. If the bank account has no posted statement, it reads one year back. An assistant that is connected from outside Business Central is not asked for a start date. In [Bifrost Chat](/language-models/chat/) inside Business Central, import the first statement of a bank account on the bank reconciliation page. Ask for this once. When the first request has imported lines, a second request for the same bank account does not add to that reconciliation: it creates another one and runs the import again. See [Reconcile a bank account](/foundation/standard-processes/bank-reconciliation/).
+
+:::tip[Example prompt]
+
+“Start a bank reconciliation for bank account BANK-01 with statement date 31 January 2027.”
+
+:::
+
+1. Open **Bifrost Iceland Treasury Setup** and check that the Sparisjóðir row is enabled and that **Secrets** shows **Complete**.
+2. Open the bank account card in Business Central. Check that **Bank Account No.** is the savings bank account and that **Bank Statement Import Format** is `SPAR-FEED-IN`.
+3. Open **Bank Account Reconciliations**, choose the bank account and choose **Import Bank Statement**. The first time, enter the start date when it asks.
+
+   :::tip[Example prompt]
+
+   “How many lines are in the open bank reconciliation for our savings bank account?”
+
+   :::
+
+4. Read the **Statement Import Summary**. If it warns, compare the calculated balance with the balance the bank reported before you go on.
+
+   :::tip[Example prompt]
+
+   “Does the balance on the imported statement agree with the balance the bank reported?”
+
+   :::
+
+5. Close the summary and reconcile the lines as usual, with **Match Automatically** or by hand.
+
+   :::tip[Example prompt]
+
+   “Show me the lines in this bank reconciliation that have not been matched yet.”
+
+   :::
+
+6. Open **Bank Payment Batches** to see that payments shown on the statement are marked **Paid**.
+
+   :::tip[Example prompt]
+
+   “Which payments from last week are now marked as paid?”
+
+   :::
 
 ## Next steps
 

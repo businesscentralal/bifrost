@@ -13,7 +13,7 @@ Every proposed cell in the following table is **CONFIRMED**.
 
 | Value | Whose it is | Who at the customer | What to ask for | Issuer's page / documented source |
 | --- | --- | --- | --- | --- |
-| **CONFIRMED:** Bifröst MCP server address | **CONFIRMED:** The Bifröst service used to connect the customer's assistant | **CONFIRMED:** Business Central administrator | **CONFIRMED:** The server address shown at step 5 of the Setup Wizard. Ask your consultant if it is missing or looks wrong. | **CONFIRMED:** [Bifröst connection guide](https://docs.bifrost.origo.is/en-us/setup/consent/#what-you-get-from-the-setup-wizard) |
+| **CONFIRMED:** Bifröst MCP server address | **CONFIRMED:** The Bifröst service used to connect the customer's assistant | **CONFIRMED:** Business Central administrator | **CONFIRMED:** The server address shown at step 5 of the Setup Wizard. Ask your consultant if it is missing or looks wrong. | **CONFIRMED:** [Bifröst connection guide](https://docs.bifrost.origo.is/en-us/setup/#consent) |
 | **CONFIRMED:** Organisation consent for Origo Bifrost | **CONFIRMED:** The customer's Microsoft Entra organisation | **CONFIRMED:** Global Administrator or Application Administrator | **CONFIRMED:** Review and approve the permissions using Open Authorization Page in step 5 of the Setup Wizard. Ask for completion of consent, not an administrator's credentials. | **CONFIRMED:** [Microsoft: grant tenant-wide admin consent](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent) |
 | **CONFIRMED:** Connection Prompt (Environment Name, Company Id and Entra Tenant Id) | **CONFIRMED:** The customer's selected Business Central environment and company | **CONFIRMED:** Business Central administrator | **CONFIRMED:** The Connection Prompt from the Environment section of Bifrost Setup for each company the user should work in. Copy the generated text rather than inventing identifiers. | **CONFIRMED:** Generated in Business Central; [Bifrost Setup help](https://docs.bifrost.origo.is/en-us/help/foundation/bifrost-setup/) |
 
@@ -26,10 +26,10 @@ Every proposed cell in the following table is **CONFIRMED**.
 ```text
 CONFIRMED — proposed kick-off message
 We want to set up Bifröst Foundation in a Business Central sandbox first.
-Business Central administrator: install Foundation, finish the Setup Wizard for the company and assign the users the permissions they need.
+Business Central administrator with SUPER: install Foundation and finish the Setup Wizard for the company. Assign BIFROST Full ori to the Bifröst administrator and BIFROST API ori to each user who calls Bifröst. Each user also needs their ordinary permissions for the data they work with.
 Entra administrator: review the consent requested through Open Authorization Page and approve it for our organisation.
 Business Central administrator: give each user the MCP server address, the Connection Prompt for the intended company and the link to the user setup guide.
-Each user: connect your assistant and sign in as yourself. Ask “Who am I in Business Central?” and check the user, environment and company before continuing.
+Each user with BIFROST API ori: connect your assistant and sign in as yourself. Ask “Who am I in Business Central?” and check the user, environment and company before continuing.
 The customer enters any required secret on the Business Central page. Never send secrets by email or chat.
 If a setup value is missing or unclear, ask your consultant.
 ```
@@ -45,7 +45,7 @@ These are proposals for the optional fields already added by #273. They are not 
 | `tryFirst` | CONFIRMED | Who am I in Business Central? |
 | `examples.everyday` | CONFIRMED | Which customers have the highest balance due? |
 | `examples.advanced` | CONFIRMED | Which sales orders are past their shipment date? Group them by customer, with the amount outstanding. |
-| `scenario` | CONFIRMED | Ask your assistant about Business Central data and prepare work within your own permissions. |
+| `scenario` | CONFIRMED | Ask your assistant about Business Central data and prepare work within the limits your administrator sets. |
 
 Sources: [first question](../../../docs/setup/users/first-question.md), [published example prompts](../../../docs/try-it-out/index.md#what-to-ask-first) and [Foundation overview](../../../docs/foundation/index.md). Limits: 120 characters for `tryFirst` and each example, 160 for `scenario`.
 

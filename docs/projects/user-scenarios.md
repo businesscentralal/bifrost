@@ -23,7 +23,7 @@ it depends on, is installed from AppSource in the same sandbox.
 ## AI assistant
 
 Most scenarios are run through an AI assistant (for example Copilot, ChatGPT or Claude) connected to the
-sandbox through the Bifröst MCP server, as described in [Connect your assistant](/setup/connect-your-ai/).
+sandbox through the Bifröst MCP server, as described in [Connect your assistant](/setup/#connect-your-ai).
 Every request the assistant makes is logged on the **Bifrost Messages** page in Business Central, where
 the tester can check its status and result. The results are checked on the standard Business Central
 pages.
@@ -32,8 +32,8 @@ pages.
 
 ## Test users
 
-Scenario 4 needs two Business Central users, because nobody can approve their own time sheet: an
-**employee** who owns the time sheet, and an **approver**. The other scenarios run as one user. Assign the
+Scenario 4 needs two Business Central users, because the scenario also checks that a user who is not the approver is refused: an
+**employee** who owns the time sheet, and an **approver**. Scenario 6 uses the same two users. The other scenarios run as one user. Assign the
 permission sets listed at the end of this page.
 
 ---
@@ -48,17 +48,21 @@ permission sets listed at the end of this page.
 3. Install the "Bifrost Projects" extension
 
 ### Steps
-1. Open "Bifrost Setup" from the search bar and find "Bifrost Projects" in the list of installed apps
-2. Search for "Projects Setup" and open the page that belongs to Bifrost Projects (it has the "General" and "Field service" groups)
+1. Open "Bifrost Setup" from the search bar, choose "Apps" and then "Find Apps", and find "Bifrost Projects" in the list
+2. Search for "Bifrost", open the page, and choose "Setup" and then "Projects Setup" (the page has the "General", "Domains" and "Field service" groups)
 3. Verify that "Enabled" is selected
-4. Verify the default values in "Field service": "Rounding Minutes" = 1, "Client Time Tolerance Hours" = 24, "Allow Unplanned Tasks" not selected
-5. Choose the help icon on the page
+4. Verify that none of the six switches under "Domains" is selected: "Project operations", "Time sheets", "Time sheet usage", "Field service and van", "Follow-up requests" and "Reports and statistics"
+5. Select all six switches under "Domains"
+6. Verify the default values in "Field service": "Rounding Minutes" = 1, "Client Time Tolerance Hours" = 24, "Allow Unplanned Tasks" not selected
+7. Choose the help icon on the page
 
 ### Expected Results
 - Step 1: Bifrost Projects is listed as installed
 - Step 3: Projects is enabled for the company after installation
-- Step 4: The field service fields show their defaults
-- Step 5: The help page for Projects Setup opens on docs.bifrost.origo.is
+- Step 4: Every domain is off after installation
+- Step 5: All six domains are on; the later scenarios need them
+- Step 6: The field service fields show their defaults
+- Step 7: The help page for Projects Setup opens on docs.bifrost.origo.is
 
 ---
 
@@ -152,7 +156,7 @@ permission sets listed at the end of this page.
 2. Ask the assistant: "Stop the visit now."
 3. Ask the assistant: "Complete the visit on project TEST-PROJ task 1000, I drove 42 km, the pump was replaced."
 4. Open the employee's time sheet
-5. Open "Time Sheet Usage Lines"
+5. Choose "Usage Lines"
 
 ### Expected Results
 - Step 1: The assistant confirms that a visit is running, started one hour ago

@@ -41,15 +41,15 @@ engu eftir: að forskoðun lokinni eru höfuðbækurnar eins og áður. Notaðu 
 
 ## Bóka
 
-Bókun bókarinnar býr til notkunar- og afkastafærslur. Forskoðunin og bókunin stöðvast með villulista þegar
+Bókun bókarinnar býr til birgðafærslur fyrir notkun og afköst. Forskoðunin og bókunin stöðvast með villulista þegar
 uppsetning er ófullnægjandi, til dæmis *Gen. Prod. Posting Group must have a value* þegar vinnustöð aðgerðar hefur
 enga almenna framleiðslubókunarflokk, eða þegar íhlutur á enga birgðir. Lagfærðu uppsetninguna og keyrðu
 forskoðunina aftur. Tvær reglur gilda:
 
 - **Fjöldi kemur fyrst.** Beiðnin segir hversu margar bókarlínur hún myndi bóka og ekkert er bókað fyrr en
   fjöldinn er staðfestur.
-- **Bókun er sérstök heimild.** Notandinn þarf bókunarheimildarsafnið (`BIFROST MfgPost ori`) auk aðalsafnsins.
-  Án þess segir svarið frá því og nefnir heimildarsafnið sem stjórnandi þarf að úthluta.
+- **Bókun er sérstök heimild.** Notandinn þarf bókunarheimildasamstæðuna (`BIFROST MfgPost ori`) auk aðalheimildasamstæðunnar.
+  Án hennar segir svarið frá því og nefnir heimildasamstæðuna sem kerfisstjóri þarf að úthluta.
 
 Ef bókun mistekst er öll vinnan dregin til baka. Leiðréttu vöruna, uppsetninguna eða færsluna sem skilaboð
 Business Central nefna og reyndu aftur.
@@ -65,11 +65,11 @@ tengt framleiðslupöntuninni.
 
 ![Birgðafærslur pöntunarinnar eftir bókun: afköst 5, notkun -10](/img/guides/is-is/manufacturing-production-journal-ledger.png)
 
-## Bakfæra bókun
+## Bakfæra bókun {#reverse-a-posting}
 
 Röng bókun er leiðrétt í heild, aldrei línu fyrir línu:
 
-1. Veldu bókuðu afkasta- eða notkunarfærsluna.
+1. Veldu bókuðu birgðafærsluna fyrir afköst eða notkun.
 2. Staðfestu nákvæman fjölda færslna sem verða bakfærðar.
 3. Bakfærslan er bókuð og vísar á upprunalegu færsluna, svo leiðréttingin er rekjanleg.
 

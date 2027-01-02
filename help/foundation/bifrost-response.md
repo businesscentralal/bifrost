@@ -14,4 +14,4 @@ The **Bifrost Response** FactBox appears on the right side of the [Bifrost Messa
 ## Notes
 
 -   If the response data is very large (over 30,000 characters), the FactBox shows a message instead of the full content. Use the **Download File** action to retrieve the complete data.
--   The response is only available after the message has been processed (status: _Task completed_).
+-   The response is only available after the message has been processed (status: _Completed_).

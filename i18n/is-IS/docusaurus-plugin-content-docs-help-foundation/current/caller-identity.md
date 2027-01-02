@@ -3,24 +3,19 @@ id: caller-identity
 title: "Auðkenni kallara"
 ---
 
-Síðan **Auðkenni kallara** sýnir lista yfir skráða ytri kallara sem hafa aðgang að Bifröst API. Hvert auðkenni er tengt nafni, leyfi og skilgreiningum sem stýra því hvaða skilaboðagerðir kallarinn má nota.
+Upplýsingareiturinn **Auðkenni kallara** sýnir hver stofnaði Bifröst-skilaboð. Hann breytir notandakenni kerfisins í læsilegt nafn og segir hvort kallarinn er notandi eða Microsoft Entra forrit.
 
-## Reitir
+## Reitir {#fields}
 
 | Reitur | Lýsing |
 | --- | --- |
-| **Kóði** | Einkvæmt auðkenni kallarans. |
-| **Nafn** | Lýsandi nafn á kallaranum. |
-| **Virkt** | Hvort kallarinn er virkur og getur sent beiðnir. |
-| **Takmarkað við skilaboðagerð** | Ef valið, getur kallarinn aðeins notað tiltekna skilaboðagerð. |
+| **Nafn** | Birtingarnafn notandans eða forritsins sem stofnaði skilaboðin. |
+| **Tegund** | Hvort kallarinn er notandi eða Microsoft Entra forrit. |
 
-## Aðgerðir
+## Hvernig þetta virkar {#how-it-works}
 
-| Aðgerð | Lýsing |
-| --- | --- |
-| **Nýtt** | Býr til nýtt auðkenni. |
-| **Eyða** | Eyðir völdu auðkenni. |
+Upplýsingareiturinn notar reitinn `SystemCreatedBy` á skilaboðafærslunni til að fletta upp auðkenni kallarans í skrám notenda og forrita. Þannig sést í endurskoðun hvaða samþætting eða notandi setti hver skilaboð af stað.
 
-## Sjá einnig
+## Sjá einnig {#see-also}
 
--   [Bifröst uppsetning](/help/foundation/bifrost-setup/) – Aðalstillingar viðbótarinnar
+-   [Bifröst skilaboð](/help/foundation/bifrost-messages/) – Listi skilaboða

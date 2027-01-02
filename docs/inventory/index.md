@@ -63,8 +63,8 @@ item ledger entries and the item card.
 ## Get it
 
 Install **Bifrost Inventory** next to Bifröst Foundation, from [AppSource](https://marketplace.microsoft.com/en-US/product/dynamics-365-business-central/PUBID.origo%7CAID.origo_bifrost_inventory%7CPAPPID.02701c94-c962-4825-92c7-ef9f70311a2b) or through your Business
-Central partner. It needs Business Central 28.3 or later, Essentials or Premium, and Bifröst
-Foundation 28.0.3.530 or later. For the price, contact your Business Central partner.
+Central partner. It needs Business Central 28.0 or later, Essentials or Premium, and Bifröst
+Foundation 28.0.26.0 or later. For the price, contact your Business Central partner.
 
 ## Set it up
 
@@ -86,8 +86,7 @@ The help of the setup page has the details: [Inventory Setup](/help/inventory/in
 
 ## Good to know
 
-- **It acts as you.** Every call runs with the caller's own Business Central permissions and is
-  logged on **Bifrost Messages**.
+- **It acts as you.** Every call runs as the caller, within the limits the administrator sets, and is logged on **Bifrost Messages**.
 - **Posting is a separate permission.** Posting transfer and assembly orders, posting or previewing
   reclassification and revaluation journals, running cost adjustment and posting inventory cost to the
   general ledger need `BIFROST InvPost ori` on top of the read and write sets. Creating and releasing

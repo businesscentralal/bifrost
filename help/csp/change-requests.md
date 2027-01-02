@@ -2,7 +2,9 @@
 title: "CSP Change Requests"
 ---
 
-Use **CSP Change Requests** to find prepared changes and see which ones still need a decision.
+Use **CSP Change Requests** to find prepared changes and see which ones still need a decision. Search for the page, or open it from **CSP** in the menu bar of the [**Bifröst** page](/help/foundation/bifrost/).
+
+**Requested By Display Name** and **Confirmed By Display Name** show the full name of the user beside the user name. They are read from the user record when the page opens and are not stored with the request. They are empty when there is no name, no user record or you have no access to users. A full name is personal data.
 
 **Waiting for a Decision** shows open requests, **My Requests** shows the requests you prepared, and **All Requests** removes those filters. Select a request to inspect the proposed change in **Preview**, including the values before and after. Review the status, requester, expiry and any warning before making a decision.
 

@@ -20,6 +20,19 @@ bank until it is paid, and where you see each step in Business Central.
    payment batches to Arion banki, Íslandsbanki or Landsbankinn.
    Bifröst checks the batch before it calls the bank: a name that contains *STP* is refused, and so is a
    date of forward payment in the past. When no date is given, the batch is for today.
+
+   :::tip[Example prompt]
+
+   “Which payment batches were created this week?”
+
+   :::
+
+   :::tip[Example prompt]
+
+   “Which payments in the batch are missing a vendor bank account?”
+
+   :::
+
 2. **Approve and pay it at the bank.** At Arion banki, Íslandsbanki and Landsbankinn the batch now waits in the bank's
    online banking. A person at your company with the right to approve payments there approves it and the
    bank pays it. At Kvika banki and the savings banks whether it waits depends on the rights the bank gives your web-service
@@ -30,6 +43,13 @@ bank until it is paid, and where you see each step in Business Central.
    bank refused shows its error, and the refused payments can be registered again as a new batch.
    Íslandsbanki stops answering for a domestic batch once it is approved; its status becomes **Unknown**
    and the statement shows when it is paid.
+
+   :::tip[Example prompt]
+
+   “Has the bank completed the last payment batch we sent?”
+
+   :::
+
 4. **See that it is paid.** A payment is paid when the statement of the account it is paid from shows
    it. Every statement Bifröst reads, and every bank reconciliation import, is checked against the open
    payments of that account: a matching debit marks the payment **Paid**, with the statement reference,
@@ -41,9 +61,43 @@ bank until it is paid, and where you see each step in Business Central.
 - **One withdrawal for the batch.** The bank can take the batch total from the paying account in one
   withdrawal (one statement line), or one withdrawal per payment (one line each, the default).
 - **What the payment is for.** A payment can name the Business Central record it pays: a posted purchase
-  invoice, a vendor or customer ledger entry, a vendor, a payment journal line, a G/L account or a bank
-  account. Bifröst checks that the record exists before it calls the bank, and keeps it on the payment.
-  It is never sent to the bank.
+  invoice, a vendor or employee ledger entry, a payment journal line, a vendor, a customer, an employee,
+  a G/L account or a bank account. Bifröst checks that the record exists before it calls the bank, and
+  keeps it on the payment. It is never sent to the bank.
+- **Bifröst checks whether the record is already being paid.** When a payment names a posted
+  purchase invoice, a vendor or employee ledger entry, or a payment journal line, Bifröst looks for live
+  payments of the same record before it calls the bank. It does so at every bank, for domestic and
+  foreign payments. A posted purchase invoice and its vendor ledger entry count as the same record. A
+  payment is live while it is **Pending**, or **Paid** and not marked **Posted** on the payment, and it
+  has not been reversed. **Posted** is filled in when a journal line linked to the payment is posted
+  (see [Posting](#posting)); a paid payment that you post from another journal line stays live.
+  - A ledger entry can be paid in parts. The request is refused when the live payments and the new
+    payment together are more than the remaining amount of the entry. When the new payment or a live
+    payment is in another currency than the entry, any live payment of the entry refuses the new one.
+  - A payment journal line that is on a live payment is refused. The ledger entries that the line is
+    applied to are checked in the same way.
+  - Payments in one request that pay the same ledger entry are counted together in the same way, and a
+    payment journal line can be named only once in a request.
+  - One refused payment refuses the whole request, and nothing is sent to the bank.
+  - When a live payment is the reason, the refusal names it: the bank, the batch, the line and its
+    status. Read the result of that payment first. If the bank does not have it,
+    [reverse its tracking record](/iceland-treasury/tracking-reversal/) and send the payment again. When
+    another payment of the same request is the reason, the refusal names that payment: remove one of the
+    two, or lower the amounts to what is owed.
+  - A payment with the status **Error**, **Cancelled** or **Removed at bank** does not stop a new one.
+  - When the bank's answer to a payment request did not reach you, for example because the call timed
+    out, look in the online bank before you send the request again.
+  - When the bank has paid an entry and the posting of that payment was reversed afterwards, a new
+    payment is refused, and a person decides what is owed.
+- **When the bank's answer is lost.** A payment that names a vendor or employee ledger entry, a posted
+  purchase invoice or a payment journal line is recorded before the bank is called. If the bank then
+  gives no clear answer, the batch stays in Business Central with the status **Unknown** and a new payment
+  of the same entry is refused, because the bank may already have the first one. Look for the batch in the
+  online bank. If the bank has it, leave it. If the bank does not have it, release the batch; then the
+  payment can be sent again. If the bank took the batch but did not say what it did with one of the
+  payments, look for that payment in the online bank and release only that payment, and only if the bank
+  does not have it. Never release the whole batch then. For any other payment, look in the online bank
+  before you send it again.
 - **Foreign payments need a Central Bank category key** (*flokkunarlykill*) for each payment, which
   tells the Central Bank of Iceland what the payment is for. Landsbankinn takes the three-letter keys,
   for example `VAR` for goods, `THJ` for services, `INN` for a transfer to an account in your own name
@@ -58,6 +112,12 @@ bank until it is paid, and where you see each step in Business Central.
 - [Bank Payments](/help/iceland-treasury/bank-payments/): single payments, opened from **Find entries** (Navigate).
 - [Bank Tracking Log](/help/iceland-treasury/bank-tracking-log/): every action at a bank, with the
   status after it.
+
+![Bank Payment Batches](/img/guides/en-us/iceland-treasury-payments-and-claims-batches.png)
+
+![Bank Payments](/img/guides/en-us/iceland-treasury-payments-and-claims-lines.png)
+
+![Bank Tracking Log](/img/guides/en-us/iceland-treasury-payments-and-claims-tracking.png)
 
 ## A claim, start to finish
 
@@ -74,10 +134,29 @@ bank until it is paid, and where you see each step in Business Central.
 3. **Follow it.** The claim and its ledger entries are kept in Business Central, and the customer ledger
    entry shows the claim's account, date and status in its FactBox. Changing or cancelling the claim at
    the bank updates it.
+
+   :::tip[Example prompt]
+
+   “Which open claims are more than 30 days past their due date?”
+
+   :::
+
+   :::tip[Example prompt]
+
+   “Which claims have been cancelled?”
+
+   :::
+
 4. **Register the payments.** Reading the claim payments at the bank registers each payment once,
    against its claim. A claim is **Partially Paid** or **Paid** only from the payments registered against
    it, and **Expired** when the bank's cancellation date has passed. When the bank reports a cancelled
    claim as open again, for example because it was reactivated in the online bank, the claim reopens.
+
+   :::tip[Example prompt]
+
+   “Which claims were paid this month, and which are still open?”
+
+   :::
 
 A claim collection agency handles claims the same way as a bank, and its claims show on the same pages,
 with the agency as the bank.
@@ -89,13 +168,21 @@ with the agency as the bank.
 - [Bank Claim Payments](/help/iceland-treasury/bank-claim-payments/): every payment the banks and agencies reported.
 - The [Customer Ledger Entry Details FactBox](/help/iceland-treasury/customer-ledger-factbox/).
 
+![Bank Claims](/img/guides/en-us/iceland-treasury-payments-and-claims-claims.png)
+
+![Customer Ledger Entries with the claim in the details FactBox](/img/guides/en-us/iceland-treasury-payments-and-claims-ledger.png)
+
 ## Posting
 
 The tracking pages have fields for posting in Business Central: document number, posting date,
-journal template, batch and line, and **Posted**. Bifröst Iceland Treasury does not post payments or
-claim payments, so these fields are blank. Post payments and claim payments in Business Central as you
-do today. The bank account each batch is paid from, and each claim is paid into, is shown so you can
-find them.
+journal template, batch and line, and **Posted**. For payments and claim payments, Bifröst Iceland Treasury does not create journal
+lines or post by itself. A playbook or an agent can put the lines in a journal and post them through
+Bifröst, and posting then fills in these fields. See
+[Vendor payments from the journal to the posted bank result](/iceland-treasury/usage/vendor-payments/)
+and [Claims from open invoices to posted payments](/iceland-treasury/usage/claims/). Until you use such a
+routine the fields are blank, and you post payments and claim payments in Business Central as you do
+today. The bank account each batch is paid from, and each claim is paid into, is shown so you can find
+them.
 
 ## Next steps
 
@@ -104,3 +191,4 @@ find them.
   [Sparisjóðir](/iceland-treasury/banks/sparisjodir/)
 - The claim collection agencies: [Gjaldskil](/iceland-treasury/agencies/gjaldskil/) · [InKasso](/iceland-treasury/agencies/inkasso/)
 - [Permission sets](/iceland-treasury/#permissions) for payments and claims
+- [Usage guide](/iceland-treasury/usage/): [statement import](/iceland-treasury/usage/statement-import/), [card payments](/iceland-treasury/usage/card-payments/), [expense cards](/iceland-treasury/usage/expense-cards/)

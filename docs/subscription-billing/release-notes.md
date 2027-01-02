@@ -10,6 +10,38 @@ description: "What changed in each version of Bifröst Subscription Billing publ
 
 This page is for the people who decide on the app and run it. It lists the versions of Bifröst Subscription Billing published on Microsoft AppSource, newest first. To see the version installed in your company, open **Extension Management** in Business Central.
 
+## 28.0.5 — DATE
+
+This version is not yet available on Microsoft AppSource.
+
+### Added
+
+- **Events that can start a playbook.** With Bifröst Orchestrator, a playbook can start when a billing run creates a contract invoice or credit memo, and when a billing run of customer contracts has created its documents. See [Start a playbook from a billing run](/subscription-billing/usage/playbook-events/).
+
+### Changed
+
+- **Check after the update: two more operations need the posting permission set.** Creating billing documents that are posted in the same step, and releasing deferrals, now need **Sub. Billing Posting** (`BIFROST SubPost ori`), as posting billing documents already did. Without it the request is refused and nothing is created, released or posted. Creating billing documents without posting them works as before. Assign the set to the users who post through an assistant or an integration.
+- The action on the **Bifröst** page that opens the setup guide is named **Subscription Billing Setup** and is under **Setup**. The guide keeps its title, **Set up Subscription Billing**.
+- The setup wizard no longer has a step for outgoing HTTP requests, because the app sends none. Bifröst Foundation's setup wizard shows **Not needed** for the app, or **Enabled** when outgoing HTTP requests are already turned on for it.
+- **Currency on a contract in setup mode.** While Bifröst Foundation's setup mode is active, the **Currency Code** of a customer or vendor subscription contract can be set through Bifröst. Set the currency before you add the lines. On a contract that has lines, the code can only be cleared, and the lines then go back to amounts in the local currency. A change of the bill-to customer or the pay-to vendor that would set a currency on such a contract is refused in setup mode too, on a vendor contract even when the currency is the same. Outside setup mode the field is closed as before.
+- More requests that cannot succeed are refused before anything is changed, with the value that caused the refusal and what to do next, in English and Icelandic. Examples: an exchange rate update without a rate for the date, a renewal quote when a renewal quote or order already exists, a price update proposal without a date, a merge of a closed contract line, and a billing document number that does not exist or is already posted.
+- **Read-only users.** The setup help now says what the read-only permission set does not stop: a user who also has a permission set that grants every codeunit, such as `D365 BUS FULL ACCESS`, can still change subscription data that the user may change in Business Central. Posting still needs the posting set. To stop such a user, an administrator uses **Disabled Message Types** on the user's Bifröst group. Nothing changed in the permission sets.
+- The descriptions that an assistant reads were corrected: every error has a code, and the examples can be sent as they are written.
+- The operations of the app run only through Bifröst. Another extension that calls them directly is refused with the license error.
+- Bifröst Subscription Billing now needs Bifröst Foundation 28.0.26 or later.
+
+### Fixed
+
+- A price update proposal from a template without filters no longer includes subscription lines that are excluded from price updates, lines of the other partner, or lines whose next price update is after the chosen date. Templates with filters were not affected.
+- Previewing or creating a contract invoice is refused with a clear reason when the unit of measure of a subscription is empty or is not set up on the item that is invoiced. Before, the preview showed an amount, and creating the invoice ended with Business Central's own error.
+- When creating billing documents fails and no document was created, the answer says so, says that the billing proposal is unchanged, and names the blocked customer or vendor when that is the cause. Before, the text said that documents still existed.
+- Importing usage data reports an error, with the reason, when an imported line or one of its billing lines failed. Before, only the status of the import itself counted, so a failed line could go unnoticed. Connecting usage data to subscriptions gives a reason for every entry it skips.
+- Extending a subscription while naming a standard package that is applied automatically is refused. Before, every line of the package was created twice.
+- Extending a subscription with a supplier reference that does not exist is refused. Before, the number was stored on the new subscription lines.
+- Creating subscription lines with an end date before the start date is refused, before any line is created.
+- When the user lacks a Business Central permission that an operation needs, for example to read billing templates, the answer names the missing permission. Before, the request could fail with a system error.
+- Reading and writing other tables through Bifröst no longer fails with a permission error for a user who has none of the Subscription Billing permission sets.
+
 ## 28.0.4 — 14 December 2026
 
 ### Added
@@ -56,7 +88,7 @@ This page is for the people who decide on the app and run it. It lists the versi
 - When processing a usage data import fails, the import and its file are kept, and the answer says how to delete or retry it. Processing now reports an error when its own lines are in error, even if the import header shows none.
 - When posting billing documents fails part-way, the answer lists which documents were posted, which failed and which were not tried. Documents that were already posted stay posted.
 - Refusal texts no longer end without a full stop in date format messages, and always name both accepted parameters where either may be given.
-- A license administrator with restricted rights can now open Bifröst Setup and see Subscription Billing listed there.
+- A license administrator with restricted rights can now open Bifrost Setup and see Subscription Billing listed there.
 
 ## 28.0.1 — 25 October 2026
 
