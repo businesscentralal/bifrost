@@ -340,6 +340,12 @@ despatch advices, and statements and remittance advices. A purchase order can be
 - Some lines and documents are not checked in this way: a line without a VAT %, documents of vendors whose
   documents become journal lines, and every document in a company without a VAT registration number.
   The rules on discounts below do not apply to those documents either.
+- A charge on the whole invoice, such as freight, uses the VAT % the lines share when the VAT % of the
+  charges cannot be read from the e-invoice, or when it is not given for every charge. If the lines do
+  not share one VAT %, no purchase document is created, even if the account of the charge has the right
+  VAT. The error names each such charge. Create the purchase document manually, or ask the supplier for
+  an e-invoice with a VAT % on every charge. If you use a data exchange definition of your own, it must
+  read the VAT % of each charge.
 - A discount on the whole invoice goes only on lines with the same VAT % as the discount. When the
   invoice has discounts at several VAT rates, the discounts of each rate are added together and shared
   between the lines with that rate, in proportion to the amount of each line after its line discount. Charges and

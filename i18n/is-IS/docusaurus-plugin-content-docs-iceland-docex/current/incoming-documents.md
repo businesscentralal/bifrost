@@ -351,6 +351,12 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
 - Sumar línur og sum skjöl eru ekki athuguð á þennan hátt: lína án VSK-prósentu, skjöl lánardrottna þar sem skjölin
   verða að færslubókarlínum, og öll skjöl í fyrirtæki án VSK-númers.
   Reglurnar um afslætti hér á eftir gilda ekki heldur um þessi skjöl.
+- Gjald á öllum reikningnum, til dæmis flutningsgjald, notar VSK-prósentuna sem línurnar eiga
+  sameiginlega þegar ekki er hægt að lesa VSK-prósentu gjaldanna úr rafræna reikningnum eða þegar hana
+  vantar á eitthvert gjaldanna. Ef línurnar hafa enga sameiginlega VSK-prósentu er ekkert innkaupaskjal
+  stofnað, jafnvel þótt fjárhagsreikningur gjaldsins sé með réttan VSK. Villan nefnir hvert slíkt gjald.
+  Stofnaðu innkaupaskjalið handvirkt eða biddu birginn um rafrænan reikning með VSK-prósentu á hverju
+  gjaldi. Ef þú notar eigin gagnaskiptaskilgreiningu verður hún að lesa VSK-prósentu hvers gjalds.
 - Afsláttur af öllum reikningnum fer aðeins á línur með sömu VSK-prósentu og afslátturinn. Þegar
   afslættir á reikningnum eru með fleiri en eina VSK-prósentu eru afslættir hverrar prósentu lagðir
   saman og þeim skipt á línurnar með þá prósentu, í hlutfalli við upphæð hverrar línu að frádregnum
