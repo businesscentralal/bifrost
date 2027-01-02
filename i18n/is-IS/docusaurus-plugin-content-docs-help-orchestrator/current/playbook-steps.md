@@ -139,10 +139,10 @@ og fjölda raða. Opnaðu keyrsluna til að sjá sömu upplýsingar í flokknum 
 keyrsluna, og notandi sem má staðfesta hana, einnig **Vinnusvæði**: gildin sem keðjan hefur safnað, með
 leyndarmál hulin.
 
-Innihald skrár er ekki sýnt á síðu, nema línurnar í [breytanlegri skrá](#remove-lines) á síðunni
-**Tilbúnar línur**. Aðeins notandinn sem ræsti keyrsluna getur beðið aðstoðarmann að
-lesa raðirnar, eina síðu af röðum í einu. Annar notandi sem staðfestir sér heitið, stærðina og fjölda
-raða. Skrifaðu því það sem sá notandi þarf að vita í **Texti staðfestingar**. Raðir er hægt að lesa úr skrá sem geymir lista af röðum sem JSON.
+Innihald skrár er ekki sýnt á síðu, nema línurnar í [breytanlegri skrá](#remove-lines): þær eru á síðunni
+**Tilbúnar línur** og í atburðaskrá skrefa. Aðeins notandinn sem ræsti keyrsluna getur beðið aðstoðarmann að
+lesa raðirnar, eina síðu af röðum í einu. Af öðrum skrám sér annar notandi sem staðfestir heitið, stærðina
+og fjölda raða. Skrifaðu því það sem sá notandi þarf að vita í **Texti staðfestingar**. Raðir er hægt að lesa úr skrá sem geymir lista af röðum sem JSON.
 Fyrir aðrar skrár fær aðstoðarmaðurinn heitið, gerðina og stærðina.
 
 :::tip[Dæmi um fyrirmæli]

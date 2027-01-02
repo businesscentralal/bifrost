@@ -136,10 +136,10 @@ size and number of rows. Open the run to see the same details in the **Confirmat
 the run, and a user who may confirm it, also see **Workspace**: the values the playbook has collected, with
 secrets masked.
 
-The content of a file is not shown on a page, except the lines of an [editable file](#remove-lines) on
-**Prepared Lines**. Only the user who started the run can ask an assistant to
-read the rows, one page of rows at a time. Another user who confirms sees the name, the size and the
-number of rows, so put what that user needs to know in **Confirmation Text**. Rows can be read from a file that holds a list of rows as
+The content of a file is not shown on a page, except the lines of an [editable file](#remove-lines): they are on
+**Prepared Lines** and in the step log. Only the user who started the run can ask an assistant to
+read the rows, one page of rows at a time. Of any other file, another user who confirms sees the name, the
+size and the number of rows, so put what that user needs to know in **Confirmation Text**. Rows can be read from a file that holds a list of rows as
 JSON. For any other file, the assistant gets the name, the type and the size.
 
 :::tip[Example prompt]
@@ -284,8 +284,8 @@ Property** is not a number or the numbers are too large to add up.
 
 On **Prepared Lines**, select lines and choose **Remove Lines**. A removed line stays in the list with the
 status _Removed_ until the run is confirmed, and **Put Back Lines** brings it back. Changes to a line that you
-have not saved yet are not saved if the line is still removed when you choose **OK**. When every line is removed, the run cannot be confirmed: put a line
-back or reject the run.
+have not saved yet are not saved if the line is still removed when you choose **OK**. When every line is
+removed, the run cannot be confirmed: put a line back or reject the run.
 
 **Confirm** makes a new file with the lines that are left, in the same order, and the changed values, and the
 later steps use that file.
