@@ -41,7 +41,7 @@ a Peppol BIS 3.0 e-invoice with **UBL rendering**, so Business Central reads it 
 | 1 | **Bring the document in.** An incoming document is created with the file attached. | The e-invoice is brought in with its XML and PDF. A document is brought in only once. | The file is added as a new incoming document, for example from an e-mail or a scan. |
 | 2 | **Make an e-invoice of it.** | Not needed: the XML is the e-invoice. | The assistant reads the invoice and renders it as a Peppol BIS 3.0 e-invoice. The XML is added to the same incoming document and becomes its main file; the original file stays attached. |
 | 3 | **Check it.** The vendor is found by kennitala, codes are translated through the BIS30 Code Map, and the total must match the total of the e-invoice including VAT. | | Compare the e-invoice with the original: vendor, dates, lines, VAT and total. |
-| 4 | **Create the purchase document.** | A purchase invoice or credit memo, or general journal lines when the vendor's **Incoming Doc. Posting Mode** says so. Lines that are not items get their G/L account from the Vendor VAT G/L Account Map: the line with the same VAT %, or else the vendor's 0% line. Without either, **Text-to-Account Mapping** decides. | The same. |
+| 4 | **Create the purchase document.** | A purchase invoice or credit memo, or general journal lines when the vendor's **Incoming Doc. Posting Mode** says so. Lines that are not items get their G/L account from the Vendor VAT G/L Account Map: the line with the same VAT %, or else the vendor's 0% line, unless its account has reverse charge VAT. Without either, **Text-to-Account Mapping** decides. | The same. |
 | 5 | **Review and post** the purchase document or journal lines in Business Central as usual. | | |
 | 6 | **Close the loop with the supplier.** | Tell the network that you received the document. It is a step of its own with Advania, Unimaze and Centara, and the document stays on the network's list of waiting documents until it is done. With InExchange you take the document off the list in the same way, but InExchange itself is not told. Through Unimaze, Centara and InExchange you can also tell the supplier the invoice is paid, or reject it with a reason. | Not needed. |
 
@@ -69,7 +69,8 @@ The app adds a few fields and actions to the pages you already use. It does not 
 **Incoming Doc. Posting Mode** decides what **Create Document** builds for that vendor. **Purchase
 Document** creates a purchase invoice or credit memo. **G/L Journal** creates general journal lines.
 Lines that are not items take their G/L account from the map: the line whose **VAT %** matches, or else
-the vendor's line with 0%. When the vendor has neither, **Text-to-Account Mapping** decides. A G/L
+the vendor's line with 0%, unless the account of that line has reverse charge VAT. When the vendor has
+neither, **Text-to-Account Mapping** decides. A G/L
 account on the map must have **Gen. Posting Type** **Purchase**, allow direct posting and not be
 blocked.
 

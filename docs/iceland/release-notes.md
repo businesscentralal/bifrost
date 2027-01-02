@@ -68,6 +68,9 @@ Not yet available on Microsoft AppSource.
 - **National Registry Entries** is no longer found in search. Open it from **Bifrost Iceland Setup**,
   where the action no longer depends on the Umsjá connection being set up. You see the action when your
   permissions let you open the page.
+- The VAT statement preview takes one date, or one period with both a start date and an end date. A date
+  filter that is open at one end, or that names several periods, is refused with how to send it. Without
+  a date filter the preview is not limited by date, as before.
 - Requires Bifröst Foundation **28.0.26** or later.
 
 ### Removed

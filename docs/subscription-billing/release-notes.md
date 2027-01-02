@@ -36,6 +36,7 @@ This version is not yet available on Microsoft AppSource.
 - Previewing or creating a contract invoice is refused with a clear reason when the unit of measure of a subscription is empty or is not set up on the item that is invoiced. Before, the preview showed an amount, and creating the invoice ended with Business Central's own error.
 - When creating billing documents fails and no document was created, the answer says so, says that the billing proposal is unchanged, and names the blocked customer or vendor when that is the cause. Before, the text said that documents still existed.
 - Importing usage data reports an error, with the reason, when an imported line or one of its billing lines failed. Before, only the status of the import itself counted, so a failed line could go unnoticed. Connecting usage data to subscriptions gives a reason for every entry it skips.
+- Extending a subscription while naming a standard package of the item is refused, because that package is applied automatically. Before, every line of the package was created twice.
 - Extending a subscription with a supplier reference that does not exist is refused. Before, the number was stored on the new subscription lines.
 - Creating subscription lines with an end date before the start date is refused, before any line is created.
 - When the user lacks a Business Central permission that an operation needs, for example to read billing templates, the answer names the missing permission. Before, the request could fail with a system error.

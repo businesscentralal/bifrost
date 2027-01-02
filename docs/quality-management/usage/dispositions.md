@@ -95,7 +95,7 @@ Use a negative adjustment when the goods are to be written off. Obtain the requi
 3. Open the item journal and check the negative adjustment lines, quantity, posting date, document reference, location and tracking.
 4. Post the reviewed lines through the normal item journal procedure. If immediate posting was requested instead, review the posted item entries and their quantities.
 
-**Check:** prepared journal lines have not yet reduced stock. A posted negative adjustment has reduced it. A repeated request does not reverse a write-off; use the normal Business Central correction procedure for posted entries.
+**Check:** prepared journal lines have not yet reduced stock. A posted negative adjustment has reduced it. A repeated request does not reverse a write-off; use the normal Business Central correction procedure for posted entries. A negative adjustment that was posted at once is refused when the same request is sent again, with the time of the first posting, so the goods are not written off twice.
 
 ![Unposted negative adjustment for three synthetic units.](/img/guides/en-us/quality-management-dispositions-adjustment.png)
 

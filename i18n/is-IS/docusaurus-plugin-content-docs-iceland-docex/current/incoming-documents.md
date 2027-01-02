@@ -43,7 +43,7 @@ hann á sama hátt.
 | 1 | **Sæktu skjalið inn.** Skjal á innleið er stofnað með skránni í viðhengi. | Rafræni reikningurinn er sóttur með XML-skránni og PDF-skjalinu. Skjal er aðeins sótt einu sinni. | Skráin er sett inn sem nýtt skjal á innleið, til dæmis úr tölvupósti eða skönnun. |
 | 2 | **Gerðu rafrænan reikning úr því.** | Þarf ekki: XML-skráin er rafræni reikningurinn. | Aðstoðarmaðurinn les reikninginn og myndar hann sem rafrænan reikning á Peppol BIS 3.0 sniði. XML-skránni er bætt við sama skjal á innleið og hún verður aðalskrá þess; upprunalega skráin er áfram í viðhengi. |
 | 3 | **Yfirfarðu það.** Lánardrottinn finnst eftir kennitölu, kóðum er varpað í gegnum BIS30 kóðavörpun, og upphæðin verður að stemma við heildarupphæð rafræna reikningsins með VSK. | | Berðu rafræna reikninginn saman við frumritið: lánardrottin, dagsetningar, línur, VSK og upphæð. |
-| 4 | **Gerðu innkaupaskjalið.** | Innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar **Bókunaraðferð skjala á innleið** hjá lánardrottninum segir svo. Línur sem eru ekki vörur fá fjárhagsreikning úr VSK fjárhagsreikn.vörpun lánardrottins: úr línunni með sama VSK%, annars úr 0% línu lánardrottinsins. Ef hvorug er til ræður **Vörpun texta á reikning**. | Það sama. |
+| 4 | **Gerðu innkaupaskjalið.** | Innkaupareikningur eða kreditreikningur, eða færslubókarlínur þegar **Bókunaraðferð skjala á innleið** hjá lánardrottninum segir svo. Línur sem eru ekki vörur fá fjárhagsreikning úr VSK fjárhagsreikn.vörpun lánardrottins: úr línunni með sama VSK%, annars úr 0% línu lánardrottinsins, nema reikningur hennar sé með bakfærðan VSK. Ef hvorug er til ræður **Vörpun texta á reikning**. | Það sama. |
 | 5 | **Yfirfarðu og bókaðu** innkaupaskjalið eða færslubókarlínurnar í Business Central eins og venjulega. | | |
 | 6 | **Ljúktu málinu gagnvart birgjanum.** | Láttu skjalaskiptanetið vita að þú hafir tekið við skjalinu. Það er sérstakt skref hjá Advania, Unimaze og Centara og skjalið er áfram á lista netsins yfir skjöl sem bíða þar til það er gert. Hjá InExchange tekur þú skjalið af listanum á sama hátt, en InExchange sjálft fær ekkert að vita. Í gegnum Unimaze, Centara og InExchange getur þú líka látið birgjann vita að reikningurinn sé greiddur, eða hafnað honum með ástæðu. | Þarf ekki. |
 
@@ -71,7 +71,8 @@ við listann **Skjöl á innleið**.
 **Bókunaraðferð skjala á innleið** ræður því hvað **Stofna skjal** býr til fyrir þann lánardrottin.
 **Innkaupaskjal** býr til innkaupareikning eða kreditreikning. **Fjárhagsbók** býr til færslubókarlínur.
 Línur sem eru ekki vörur fá fjárhagsreikning úr vörpuninni: úr línunni þar sem **VSK%** stemmir, annars
-úr línu lánardrottinsins með 0%. Ef lánardrottinn á hvoruga ræður **Vörpun texta á reikning**.
+úr línu lánardrottinsins með 0%, nema reikningur þeirrar línu sé með bakfærðan VSK. Ef lánardrottinn á
+hvoruga ræður **Vörpun texta á reikning**.
 Fjárhagsreikningur í vörpuninni verður að hafa almennu bókunartegundina **Innkaup**, leyfa beina bókun
 og má ekki vera lokaður.
 
@@ -344,7 +345,7 @@ afhendingarseðla, og yfirlit og greiðslutilkynningar. Innkaupapöntun er hægt
   fjárhagsreikningsins eða vörunnar. Villan nefnir línuna, fjárhagsreikninginn eða vöruna og báðar
   prósenturnar. Veldu annan fjárhagsreikning í vörpuninni, eða settu annan VSK vörubókunarflokk á
   fjárhagsreikninginn eða vöruna. Þegar fjárhagsreikningurinn eða varan er með 0% VSK er skjalið stofnað
-  og VSK verður hluti af kostnaðinum. Fjárhagsreikningur eða vara með bakfærðum VSK tekur aðeins við
+  og VSK verður hluti af kostnaðinum. Fjárhagsreikningur eða vara með bakfærðan VSK tekur aðeins við
   línum með 0% VSK: lína með VSK stöðvar skjalið og þá nefnir villan bakfærðan VSK í stað seinni
   prósentunnar.
 - Sumar línur og sum skjöl eru ekki athuguð á þennan hátt: lína án VSK-prósentu, skjöl lánardrottna þar sem skjölin

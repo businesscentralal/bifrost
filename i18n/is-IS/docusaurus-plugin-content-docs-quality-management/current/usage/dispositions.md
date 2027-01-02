@@ -95,7 +95,7 @@ Notaðu neikvæða birgðaleiðréttingu þegar afskrifa á vörurnar. Fáðu ti
 3. Opnaðu vörufærslubókina og athugaðu línur neikvæðrar leiðréttingar, magn, bókunardagsetningu, skjalatilvísun, birgðastað og rekjanleika.
 4. Bókaðu yfirfarnar línur samkvæmt venjulegu vörufærslubókarferli. Ef óskað var eftir tafarlausri bókun skaltu þess í stað yfirfara bókaðar vörufærslur og magn þeirra.
 
-**Athugaðu:** undirbúnar færslubókarlínur hafa ekki enn lækkað birgðir. Bókuð neikvæð leiðrétting hefur gert það. Endurtekin beiðni bakfærir ekki afskrift; notaðu hefðbundið leiðréttingarferli Business Central fyrir bókaðar færslur.
+**Athugaðu:** undirbúnar færslubókarlínur hafa ekki enn lækkað birgðir. Bókuð neikvæð leiðrétting hefur gert það. Endurtekin beiðni bakfærir ekki afskrift; notaðu hefðbundið leiðréttingarferli Business Central fyrir bókaðar færslur. Neikvæðri leiðréttingu sem var bókuð strax er hafnað þegar sama beiðni er send aftur, með tíma fyrri bókunarinnar, svo vörurnar séu ekki afskrifaðar tvisvar.
 
 ![Óbókuð neikvæð birgðaleiðrétting fyrir þrjár tilbúnar einingar.](/img/guides/is-is/quality-management-dispositions-adjustment.png)
 
