@@ -44,6 +44,7 @@ This page is for the people who decide on the app and run it. It lists the versi
 - **Despatch advice without a currency.** A despatch advice in Peppol BIS 3.0 or Peppol BIS 2.0 is rendered without a currency. A currency you supply is accepted, but it is not checked and not written to the file.
 - **Despatch advice with missing values.** A despatch advice is refused when it lacks a value it cannot be written without: in Peppol BIS 3.0 the electronic address of the customer and, on every line, the quantity, the unit, the seller's item number and the order line number; in Peppol BIS 2.0 the quantity on every line. The refusal names each of them that is missing, and nothing is rendered or stored. Before, such a despatch advice was rendered as an invalid file.
 - **E-invoice XML.** Line allowances and charges, rounding, the tax point date and references to earlier invoices are written correctly, and orders carry their VAT total.
+- **Statements and remittance advices.** One without lines, and a remittance advice with more than one payment, is refused before anything is rendered or stored. A payment without a payment means code is written with code 1 (not defined). The totals are now where the UBL 2.1 standard has them.
 - **Requirements.** Bifröst Foundation 28.0.26 or later.
 
 ## 28.0.2 — 21 November 2026
