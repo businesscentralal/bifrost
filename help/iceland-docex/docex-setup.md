@@ -63,7 +63,7 @@ enter them again after installing.
 | **Unimaze** | **Clear Credentials** | Removes the user name and the password or API key for the selected environment, after you confirm. |
 | | **Test Unimaze Connection** | Signs in to Unimaze and shows the company's party on the network, found by the **Registration No.** on **Company Information**, and how many messages are in the inbox and unread, or says why the connection failed and what to check. |
 | **InExchange** | **Clear Credentials** | Removes the company UUID, the user API key and the software key for the selected environment, after you confirm. |
-| | **Test InExchange Connection** | Signs in to InExchange and shows the name of the company the credentials belong to, or says why the connection failed, with the error code from InExchange when there is one. The result also names the environment, the address that was called and where each key came from, never the key itself. The test also reads what the company is registered to receive and updates the **Receiving profile** fields. |
+| | **Test InExchange Connection** | Signs in to InExchange and shows the name of the company the credentials belong to, or says why the connection failed. The result also names the environment, the address that was called and where each key came from, never the key itself: see [If the InExchange connection test fails](#inexchange-connection-test). The test also reads what the company is registered to receive and updates the **Receiving profile** fields. |
 | | **Read Receiving Profiles** | Reads what the company is registered to receive and sets the **Receiving profile** fields to match. Ticks you have not registered are removed. The result shows whether each registration is active, pending or in error. Nothing is changed on the network. |
 | | **Preview Receiving Profiles** | Shows what **Register Receiving Profiles** would add. Nothing is sent. |
 | | **Register Receiving Profiles** | Registers the kinds of document you ticked that are not registered yet. Existing registrations are kept. |
@@ -78,6 +78,26 @@ enter them again after installing.
 | | **VAT G/L Account Map** | Opens the [Vendor VAT G/L Account Map](/help/iceland-docex/vend-vat-gl-map/). |
 
 ![The message after Test Unimaze Connection: connected to the Unimaze Test environment as the company's party, with the number of messages in the inbox and how many are not yet in Business Central](/img/iceland-docex/en-us/test-unimaze-connection.png)
+
+## If the InExchange connection test fails {#inexchange-connection-test}
+
+The result of **Test InExchange Connection** has three parts. Read them in this order.
+
+1. **The environment and the address.** The first line names the environment, Production or Test, and
+   the address that was called. Production and Test are two separate services with separate keys: a test
+   key works only in Test and a production key only in Production. If the keys are refused, check first
+   that **InExchange Environment** is the one your keys were issued for.
+2. **Where each value came from.** The company UUID and the user API key are either from the setup or
+   not stored. The software key is from the setup when you entered one; otherwise it is the app's own key. A
+   value that is not stored has to be entered before the test can succeed. The values themselves are never
+   shown.
+3. **The answer.** When the service refuses the request, the message gives the HTTP status, for example
+   400 or 401, and after it the error code and text the service sent, when it sent any.
+
+The same error text is kept in the [Bifrost Request Log](/help/foundation/bifrost-request-log/), on the
+entry for the call. Keys, tokens and sign-in values are removed from the text the service sent before it is
+shown or stored, and a long text is shortened. You can copy the text to the person who helps you without
+giving a key away.
 
 ## InExchange receiving profile {#inexchange}
 

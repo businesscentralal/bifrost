@@ -62,7 +62,7 @@ eða við uppfærslu: sláðu þær aftur inn eftir uppsetningu.
 | **Unimaze** | **Hreinsa innskráningarupplýsingar** | Fjarlægir notandanafn og lykilorð eða API lykil fyrir valið umhverfi, eftir að þú staðfestir. |
 | | **Prófa Unimaze tengingu** | Skráir sig inn hjá Unimaze og sýnir aðila fyrirtækisins á netinu, sem finnst eftir **Kennitala fyrirtækis** í **Fyrirtækjaupplýsingum**, og hve mörg skeyti eru í innhólfinu og ósótt, eða segir hvers vegna tengingin mistókst og hvað á að athuga. |
 | **InExchange** | **Hreinsa innskráningarupplýsingar** | Fjarlægir fyrirtækisauðkenni (UUID), API lykil notanda og hugbúnaðarlykil fyrir valið umhverfi, eftir að þú staðfestir. |
-| | **Prófa InExchange tengingu** | Skráir sig inn hjá InExchange og sýnir nafn fyrirtækisins sem innskráningarupplýsingarnar tilheyra, eða segir hvers vegna tengingin mistókst, með villukóða InExchange ef hann fylgir. Niðurstaðan nefnir líka umhverfið, slóðina sem kallað var í og hvaðan hver lykill kom, en aldrei lykilinn sjálfan. Prófunin les líka hvað fyrirtækið er skráð til að taka á móti og uppfærir reitina undir **Móttökusnið**. |
+| | **Prófa InExchange tengingu** | Skráir sig inn hjá InExchange og sýnir nafn fyrirtækisins sem innskráningarupplýsingarnar tilheyra, eða segir hvers vegna tengingin mistókst. Niðurstaðan nefnir líka umhverfið, slóðina sem kallað var í og hvaðan hver lykill kom, en aldrei lykilinn sjálfan: sjá [Ef prófun á InExchange tengingu mistekst](#inexchange-connection-test). Prófunin les líka hvað fyrirtækið er skráð til að taka á móti og uppfærir reitina undir **Móttökusnið**. |
 | | **Lesa móttökusnið** | Les hvað fyrirtækið er skráð til að taka á móti og stillir reitina undir **Móttökusnið** eftir því. Hök sem þú hefur ekki skráð hverfa. Niðurstaðan sýnir hvort hver skráning er virk, í bið eða með villu. Engu er breytt á netinu. |
 | | **Forskoða móttökusnið** | Sýnir hverju **Skrá móttökusnið** myndi bæta við. Ekkert er sent. |
 | | **Skrá móttökusnið** | Skráir þær tegundir skjala sem þú hakaðir við og eru ekki skráðar enn. Fyrri skráningar haldast. |
@@ -77,6 +77,26 @@ eða við uppfærslu: sláðu þær aftur inn eftir uppsetningu.
 | | **VSK fjárhagsreikn.vörpun** | Opnar [VSK fjárhagsreikn.vörpun lánardrottins](/help/iceland-docex/vend-vat-gl-map/). |
 
 ![Skilaboðin eftir Prófa Unimaze tengingu: tengt við prófunarumhverfi Unimaze sem aðili fyrirtækisins, með fjölda skeyta í innhólfinu og hve mörg hafa ekki verið sótt í Business Central](/img/iceland-docex/is-is/test-unimaze-connection.png)
+
+## Ef prófun á InExchange tengingu mistekst {#inexchange-connection-test}
+
+Niðurstaða **Prófa InExchange tengingu** er í þremur hlutum. Lestu þá í þessari röð.
+
+1. **Umhverfið og slóðin.** Fyrsta línan nefnir umhverfið, Raunumhverfi eða Prófun, og slóðina sem
+   kallað var í. Raunumhverfi og Prófun eru tvær aðskildar þjónustur með aðskilda lykla: prófunarlykill
+   virkar aðeins í Prófun og raunlykill aðeins í Raunumhverfi. Ef lyklunum er hafnað skaltu fyrst athuga
+   að **InExchange umhverfi** sé það umhverfi sem lyklarnir þínir voru gefnir út fyrir.
+2. **Hvaðan hvert gildi kom.** Fyrirtækisauðkennið (UUID) og API lykill notanda eru annaðhvort úr
+   uppsetningunni eða ekki vistuð. Hugbúnaðarlykillinn er úr uppsetningunni ef þú skráðir hann; annars er
+   það lykill forritsins sjálfs. Gildi sem er ekki vistað þarf að skrá áður en prófunin getur tekist.
+   Gildin sjálf eru aldrei sýnd.
+3. **Svarið.** Þegar þjónustan hafnar beiðninni sýna skilaboðin HTTP-stöðuna, til dæmis 400 eða 401, og
+   á eftir henni villukóðann og textann sem þjónustan sendi, ef hún sendi eitthvað.
+
+Sami villutexti er geymdur í [Annál beiðna Bifröst](/help/foundation/bifrost-request-log/), á færslu
+kallsins. Lyklar, aðgangstákn og innskráningargildi eru fjarlægð úr textanum sem þjónustan sendi áður en hann
+er sýndur eða vistaður, og langur texti er styttur. Þú getur því afritað textann til þess sem aðstoðar þig
+án þess að láta lykil af hendi.
 
 ## Móttökusnið InExchange {#inexchange}
 
