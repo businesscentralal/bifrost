@@ -80,6 +80,8 @@ Aðstoðarmaðurinn getur listað það sem er viðhengt einni færslu, til dæm
 
 Tegund, tökutími og myndatexti eru aðeins vistuð þegar skráin er hengd við í gegnum Bifröst með þeim upplýsingum. Viðhengi sem var bætt við á síðunni í Business Central hefur ekkert af þessu: það er í heildarlistanum, raðað eftir því hvenær því var bætt við, en ekki í lista yfir eina tegund.
 
+Þegar Business Central afritar viðhengi, af því að þú bókar innkaupa- eða söluskjal, breytir tilboði eða standandi pöntun í pöntun eða reikning eða endurnefnir viðskiptamann, heldur afritið tegundinni, tökutímanum, sendandanum og myndatextanum. Þegar öðru viðhenginu er eytt breytast upplýsingar hins ekki. Skjöl sem voru bókuð með eldri útgáfu appsins fá upplýsingarnar ekki til baka.
+
 :::tip[Dæmi um fyrirmæli]
 
 „Hengdu guide-visit.jpg úr GUIDE-TEST við viðskiptamann GUIDE-C1 sem mynd sem var tekin í dag kl. 10:15, með myndatextanum Aðalinngangur.“

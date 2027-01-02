@@ -80,6 +80,8 @@ Your assistant can list what is attached to one record, for example a customer, 
 
 Kind, capture time and caption are stored only when the file is attached through Bifröst with them. An attachment added on the page in Business Central has none of them: it is in the full list, placed by the time it was added, but not in a list of one kind.
 
+When Business Central copies an attachment, because you post a purchase or sales document, make a quote or blanket order into an order or invoice, or rename a customer, the copy keeps the kind, capture time, sender and caption. Deleting one of the attachments does not change the details of the other. Documents posted with an earlier version of the app do not get their details back.
+
 :::tip[Example prompt]
 
 “Attach guide-visit.jpg from GUIDE-TEST to customer GUIDE-C1 as a photo taken today at 10:15, with the caption Front door.”
