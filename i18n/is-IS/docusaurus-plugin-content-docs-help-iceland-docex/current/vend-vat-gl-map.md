@@ -12,6 +12,8 @@ reikningi bókast, eftir lánardrottni og VSK-prósentu, svo hver lína lendi á
 fjárhagsreikning sinn fyrst hér: færsluna fyrir lánardrottininn og VSK-prósentu línunnar, eða annars
 færslu lánardrottinsins fyrir 0 %. Aðeins þegar lánardrottinn hefur enga samsvarandi færslu ræður
 **Vörpun texta á reikning** í Business Central.
+Reikningur með bakfærðan VSK tekur aðeins við línum án VSK: hann er ekki notaður sem 0 % færsla fyrir línu
+sem er með VSK.
 
 Opnaðu síðuna með aðgerðinni **VSK fjárhagsreikn.vörpun** á [Uppsetning skjalaskipta](/help/iceland-docex/docex-setup/),
 eða af lánardrottnaspjaldinu, lánardrottnalistanum og skjölum á innleið, þar sem hún opnast síuð á
@@ -23,11 +25,13 @@ lánardrottininn.
 | --- | --- |
 | **Nr. lánardrottins** | Lánardrottinninn sem færslan á við um. |
 | **Nr. fjárhagsreiknings** | Fjárhagsreikningurinn fyrir línur með þessari VSK-prósentu. Reikningurinn þarf að hafa **Almenna bókunartegund** Innkaup og **Beina bókun** á, og má ekki vera lokaður. |
-| **VSK %** | Ekki hægt að breyta. Reiknað út frá **VSK viðsk.bókunarflokki** lánardrottins og **VSK vörubókunarflokki** fjárhagsreikningsins. |
+| **VSK %** | Ekki hægt að breyta. Reiknað út frá **VSK viðsk.bókunarflokki** lánardrottins og **VSK vörubókunarflokki** fjárhagsreikningsins. 0 fyrir reikning með bakfærðan VSK. |
 | **Lýsing** | Valfrjáls lýsing. |
 
 ## Ábendingar {#tips}
 
+- Færsla fyrir reikning með bakfærðan VSK sem sýnir aðra prósentu en 0 var stofnuð í eldri útgáfu. Eyddu
+  henni og stofnaðu hana aftur.
 - VSK-prósentan fylgir reikningnum sem þú velur, svo bættu við einni færslu á hvern reikning: annar
   fjárhagsreikningur gefur aðra VSK-prósentu.
 - Ef lánardrottinn sendir línur með mismunandi VSK-prósentum bætir þú við færslu fyrir reikning með hverja
