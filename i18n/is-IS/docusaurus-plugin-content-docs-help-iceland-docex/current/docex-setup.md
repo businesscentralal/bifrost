@@ -87,16 +87,19 @@ Niðurstaða **Prófa InExchange tengingu** er í þremur hlutum. Lestu þá í 
    virkar aðeins í Prófun og raunlykill aðeins í Raunumhverfi. Ef lyklunum er hafnað skaltu fyrst athuga
    að **InExchange umhverfi** sé það umhverfi sem lyklarnir þínir voru gefnir út fyrir.
 2. **Hvaðan hvert gildi kom.** Fyrirtækisauðkennið (UUID) og API lykill notanda eru annaðhvort úr
-   uppsetningunni eða ekki vistuð. Hugbúnaðarlykillinn er úr uppsetningunni ef þú skráðir hann; annars er
-   það lykill forritsins sjálfs. Gildi sem er ekki vistað þarf að skrá áður en prófunin getur tekist.
-   Gildin sjálf eru aldrei sýnd.
+   uppsetningunni eða ekki vistuð, og bæði þarf að skrá áður en prófunin getur tekist. Hugbúnaðarlykillinn
+   er úr uppsetningunni ef þú skráðir hann; annars notar forritið eigin lykil, sem krefst
+   [öruggrar tengingar](#secure-connection-status). Ef niðurstaðan segir að hugbúnaðarlykillinn sé ekki
+   vistaður gat forritið ekki sótt eigin lykil: athugaðu öruggu tenginguna, eða skráðu hugbúnaðarlykil ef
+   Origo hefur látið þig fá hann. Gildin sjálf eru aldrei sýnd.
 3. **Svarið.** Þegar þjónustan hafnar beiðninni sýna skilaboðin HTTP-stöðuna, til dæmis 400 eða 401, og
    á eftir henni villukóðann og textann sem þjónustan sendi, ef hún sendi eitthvað.
 
-Sami villutexti er geymdur í [Annál beiðna Bifröst](/help/foundation/bifrost-request-log/), á færslu
-kallsins. Lyklar, aðgangstákn og innskráningargildi eru fjarlægð úr textanum sem þjónustan sendi áður en hann
-er sýndur eða vistaður, og langur texti er styttur. Þú getur því afritað textann til þess sem aðstoðar þig
-án þess að láta lykil af hendi.
+Þegar þjónustan hafnaði beiðninni er sami villutexti geymdur í
+[Annál beiðna Bifröst](/help/foundation/bifrost-request-log/), á færslu kallsins. Þar sér hver notandi
+aðeins eigin færslur, svo sá sem keyrði prófunina opnar annálinn. Lyklar, token og innskráningargildi eru
+fjarlægð úr textanum sem þjónustan sendi áður en hann er sýndur eða vistaður, og langur texti er styttur.
+Lestu textann yfir áður en þú sendir hann til þess sem aðstoðar þig.
 
 ## Móttökusnið InExchange {#inexchange}
 

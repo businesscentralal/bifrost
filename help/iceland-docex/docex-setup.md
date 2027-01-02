@@ -88,16 +88,19 @@ The result of **Test InExchange Connection** has three parts. Read them in this 
    key works only in Test and a production key only in Production. If the keys are refused, check first
    that **InExchange Environment** is the one your keys were issued for.
 2. **Where each value came from.** The company UUID and the user API key are either from the setup or
-   not stored. The software key is from the setup when you entered one; otherwise it is the app's own key. A
-   value that is not stored has to be entered before the test can succeed. The values themselves are never
-   shown.
+   not stored, and both have to be entered before the test can succeed. The software key is from the setup
+   when you entered one; otherwise the app uses its own key, which needs the
+   [secure connection](#secure-connection-status). If the result says that the software key is not stored,
+   the app could not get its own key: check the secure connection, or enter a software key if Origo has
+   given you one. The values themselves are never shown.
 3. **The answer.** When the service refuses the request, the message gives the HTTP status, for example
    400 or 401, and after it the error code and text the service sent, when it sent any.
 
-The same error text is kept in the [Bifrost Request Log](/help/foundation/bifrost-request-log/), on the
-entry for the call. Keys, tokens and sign-in values are removed from the text the service sent before it is
-shown or stored, and a long text is shortened. You can copy the text to the person who helps you without
-giving a key away.
+When the service refused the request, the same error text is kept in the
+[Bifrost Request Log](/help/foundation/bifrost-request-log/), on the entry for the call. Each user sees only
+their own entries there, so the person who ran the test opens the log. Keys, tokens and sign-in values are
+removed from the text the service sent before it is shown or stored, and a long text is shortened. Look
+through the text before you send it to the person who helps you.
 
 ## InExchange receiving profile {#inexchange}
 
