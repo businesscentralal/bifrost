@@ -38,7 +38,7 @@ Each of these works on the passed or failed quantity of one inspection, or a par
 
 **Setup**
 
-- **Copy an inspection template** to a new template code, with all its lines and result conditions. An existing template is never changed.
+- **Copy an inspection template** to a new template code, with all its lines and result conditions. The copy never overwrites a template: a template code that is already in use is refused.
 - **Schedule the generation rules** of a schedule group with one recurring job queue entry. The job is created on hold unless you ask for it to be activated.
 
 :::tip[Example prompt]

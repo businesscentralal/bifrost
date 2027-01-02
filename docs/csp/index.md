@@ -46,7 +46,7 @@ A read returns data and writes nothing. It runs with the caller's own permission
 - **Change requests:** the status of a prepared change request.
 - **Usage limits:** the company monthly message quota, the quota given to a new Bifrost user, and this month's chargeable message count. When you name a user, the read also returns that user's quota and count. 0 means unlimited. See [Set and read usage limits](usage/usage-limits.md).
 
-Some values are not available to an app in Business Central online, such as table sizes. The response says so instead of returning an empty value.
+Some values are not available to an app in Business Central online, such as table sizes. The response then names the value that could not be read.
 
 ### What a change request can do
 
