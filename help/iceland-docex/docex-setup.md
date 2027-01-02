@@ -66,7 +66,7 @@ enter them again after installing.
 | | **Test InExchange Connection** | Signs in to InExchange and shows the name of the company the credentials belong to, or says why the connection failed. The result also names the environment, the address that was called and where each key came from, never the key itself: see [If the InExchange connection test fails](#inexchange-connection-test). The test also reads the receiving profiles that InExchange lists for the company, updates the **Receiving profile** fields and shows whether each profile is active, pending or in error at InExchange. |
 | | **Read Receiving Profiles** | Reads the receiving profiles that InExchange lists for the company and sets the **Receiving profile** fields to match. A kind of document is ticked when InExchange lists its profile, whatever the status of the profile; other ticks are removed. The result shows whether each profile is active, pending or in error at InExchange. Nothing is changed on the network. |
 | | **Preview Receiving Profiles** | Shows what **Register Receiving Profiles** would add, and whether each profile that InExchange already lists is active, pending or in error. Nothing is sent. |
-| | **Register Receiving Profiles** | Sends the kinds of document you ticked that InExchange does not list yet. A profile that InExchange already lists is not sent again, also when it is pending or in error, and existing registrations are not removed. The result shows whether each profile is active, pending or in error at InExchange. |
+| | **Register Receiving Profiles** | Sends the kinds of document you ticked that InExchange does not list yet. A profile that InExchange already lists is not sent again, even when it is pending or in error, and existing registrations are not removed. The result shows whether each profile is active, pending or in error at InExchange. |
 | | **Webhook** | Opens the company's [webhooks at InExchange](#inexchange-webhooks) for the selected environment, where you register and delete them. |
 | **Centara** | **Clear Credentials** | Removes the client ID and client secret for the selected environment, after you confirm. |
 | | **Test Centara Connection** | Signs in to Centara with the client ID and client secret and reads one sent document, and says whether the connection succeeded or why it failed. |
@@ -104,8 +104,8 @@ through the text before you send it to the person who helps you.
 
 ## InExchange receiving profile {#inexchange}
 
-The **Receiving profile** fields in the **InExchange** group show, and let you choose, which kinds of
-document other companies can send you through InExchange: **Orders**, **Order replies**, **Catalogues**, **Catalogue
+The **Receiving profile** fields in the **InExchange** group show which receiving profiles InExchange
+lists for the company, and let you choose which kinds of document you want to receive through InExchange: **Orders**, **Order replies**, **Catalogues**, **Catalogue
 replies**, **Despatch advices**, **Reminders**, **Invoice replies** and **Invoices and credit notes**.
 
 1. Choose **Read Receiving Profiles**. The fields show which profiles InExchange lists for the company
@@ -115,7 +115,7 @@ replies**, **Despatch advices**, **Reminders**, **Invoice replies** and **Invoic
 2. Tick the kinds of document you want to receive.
 3. Choose **Preview Receiving Profiles** to see what would be added, in **Receiving Profile Result**.
 4. Choose **Register Receiving Profiles**. Only what InExchange does not list yet is sent. A profile that
-   InExchange already lists is not sent again, also when it is pending or in error, and existing
+   InExchange already lists is not sent again, even when it is pending or in error, and existing
    registrations are not removed. Registering changes how other companies reach yours on Peppol, so check
    the preview first.
 
@@ -125,8 +125,8 @@ active. While a profile is pending, the company cannot receive those documents y
 profiles again later. If a profile is in error, the result shows the reason when InExchange gave one. The
 preview shows the status of the profiles InExchange already lists, not of those it would add.
 
-The result has one line for each status, with the names of the profiles as InExchange writes them, for
-example `INVOICE_AND_CREDIT_NOTE`:
+Profiles with the same status share a line, and profiles in error have one line for each reason. The
+lines use the names of the profiles as InExchange writes them, for example `INVOICE_AND_CREDIT_NOTE`:
 
 | Status | Line in the result |
 | --- | --- |

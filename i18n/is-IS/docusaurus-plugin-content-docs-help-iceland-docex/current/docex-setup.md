@@ -65,7 +65,7 @@ eða við uppfærslu: sláðu þær aftur inn eftir uppsetningu.
 | | **Prófa InExchange tengingu** | Skráir sig inn hjá InExchange og sýnir nafn fyrirtækisins sem innskráningarupplýsingarnar tilheyra, eða segir hvers vegna tengingin mistókst. Niðurstaðan nefnir líka umhverfið, slóðina sem kallað var í og hvaðan hver lykill kom, en aldrei lykilinn sjálfan: sjá [Ef prófun á InExchange tengingu mistekst](#inexchange-connection-test). Prófunin les líka móttökusniðin sem InExchange er með á skrá fyrir fyrirtækið, uppfærir reitina undir **Móttökusnið** og sýnir hvort hvert snið er virkt, í bið eða með villu hjá InExchange. |
 | | **Lesa móttökusnið** | Les móttökusniðin sem InExchange er með á skrá fyrir fyrirtækið og stillir reitina undir **Móttökusnið** eftir því. Hakað er við tegund skjala þegar InExchange er með snið hennar á skrá, hver sem staða sniðsins er; önnur hök hverfa. Niðurstaðan sýnir hvort hvert snið er virkt, í bið eða með villu hjá InExchange. Engu er breytt á netinu. |
 | | **Forskoða móttökusnið** | Sýnir hverju **Skrá móttökusnið** myndi bæta við, og hvort hvert snið sem InExchange er þegar með á skrá er virkt, í bið eða með villu. Ekkert er sent. |
-| | **Skrá móttökusnið** | Sendir þær tegundir skjala sem þú hakaðir við og InExchange er ekki með á skrá enn. Snið sem InExchange er þegar með á skrá er ekki sent aftur, heldur ekki þegar það er í bið eða með villu, og fyrri skráningar eru ekki fjarlægðar. Niðurstaðan sýnir hvort hvert snið er virkt, í bið eða með villu hjá InExchange. |
+| | **Skrá móttökusnið** | Sendir þær tegundir skjala sem þú hakaðir við og InExchange er ekki með á skrá enn. Snið sem InExchange er þegar með á skrá er ekki sent aftur, jafnvel þótt það sé í bið eða með villu, og fyrri skráningar eru ekki fjarlægðar. Niðurstaðan sýnir hvort hvert snið er virkt, í bið eða með villu hjá InExchange. |
 | | **Vefkrókur** | Opnar [vefkróka fyrirtækisins hjá InExchange](#inexchange-webhooks) fyrir valið umhverfi. Þar skráir þú þá og eyðir þeim. |
 | **Centara** | **Hreinsa innskráningarupplýsingar** | Fjarlægir biðlaraauðkenni og biðlaraleyndarmál fyrir valið umhverfi, eftir að þú staðfestir. |
 | | **Prófa Centara tengingu** | Skráir sig inn hjá Centara með biðlaraauðkenni og biðlaraleyndarmáli og les eitt sent skjal, og segir hvort tengingin tókst eða hvers vegna hún mistókst. |
@@ -103,8 +103,8 @@ Lestu textann yfir áður en þú sendir hann til þess sem aðstoðar þig.
 
 ## Móttökusnið InExchange {#inexchange}
 
-Reitirnir undir **Móttökusnið** í flokknum **InExchange** sýna hvaða tegundir skjala önnur fyrirtæki
-geta sent þér um InExchange, og þar velur þú þær: **Pantanir**, **Pöntunarsvör**, **Vörulistar**, **Vörulistasvör**,
+Reitirnir undir **Móttökusnið** í flokknum **InExchange** sýna hvaða móttökusnið InExchange er með á skrá
+fyrir fyrirtækið, og þar velur þú hvaða tegundir skjala þú vilt taka á móti um InExchange: **Pantanir**, **Pöntunarsvör**, **Vörulistar**, **Vörulistasvör**,
 **Afhendingartilkynningar**, **Áminningar**, **Reikningssvör** og **Reikningar og kreditreikningar**.
 
 1. Veldu **Lesa móttökusnið**. Reitirnir sýna hvaða snið InExchange er með á skrá fyrir fyrirtækið í dag.
@@ -113,8 +113,8 @@ geta sent þér um InExchange, og þar velur þú þær: **Pantanir**, **Pöntun
    InExchange tengingu** les þau líka.
 2. Hakaðu við þær tegundir skjala sem þú vilt taka á móti.
 3. Veldu **Forskoða móttökusnið** til að sjá hverju yrði bætt við, í **Niðurstaða móttökusniða**.
-4. Veldu **Skrá móttökusnið**. Aðeins það sem InExchange er ekki með á skrá enn er sent. Snið sem
-   InExchange er þegar með á skrá er ekki sent aftur, heldur ekki þegar það er í bið eða með villu, og
+4. Veldu **Skrá móttökusnið**. Aðeins er sent það sem InExchange er ekki enn með á skrá. Snið sem
+   InExchange er þegar með á skrá er ekki sent aftur, jafnvel þótt það sé í bið eða með villu, og
    fyrri skráningar eru ekki fjarlægðar. Skráningin breytir því hvernig önnur fyrirtæki ná til þín á
    Peppol, svo skoðaðu forskoðunina fyrst.
 
@@ -124,8 +124,8 @@ er virkt. Á meðan snið er í bið getur fyrirtækið ekki enn tekið á móti
 aftur síðar. Ef snið er með villu sýnir niðurstaðan ástæðuna ef InExchange gaf hana upp. Forskoðunin
 sýnir stöðu þeirra sniða sem InExchange er þegar með á skrá, ekki þeirra sem yrði bætt við.
 
-Í niðurstöðunni er ein lína fyrir hverja stöðu, með heitum sniðanna eins og InExchange skrifar þau, til
-dæmis `INVOICE_AND_CREDIT_NOTE`:
+Snið með sömu stöðu eru saman í línu, og snið með villu fá eina línu fyrir hverja ástæðu. Í línunum eru
+heiti sniðanna eins og InExchange skrifar þau, til dæmis `INVOICE_AND_CREDIT_NOTE`:
 
 | Staða | Lína í niðurstöðunni |
 | --- | --- |
