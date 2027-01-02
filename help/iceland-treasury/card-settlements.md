@@ -19,7 +19,7 @@ The import is in the app but not released. The two actions below are hidden unti
 
 The message shows how many settlements and lines were added and how many lines were matched to a card charge. A day is stored whole or not at all. Reading a day again adds only what is new. Nothing is posted.
 
-If a store fails, the other stores are still read, and the message names the store, the day and the reason. Each import also writes one row in the card activity log.
+If a store fails, the other stores are still read, and the message names the store, the day and the reason. Each import also writes one row in the **Card Activity Log**.
 
 A line can arrive before its settlement. It is stored, and it shows on the settlement when the settlement arrives.
 

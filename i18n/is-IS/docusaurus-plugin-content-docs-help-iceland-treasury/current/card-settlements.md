@@ -19,7 +19,7 @@ Innflutningurinn er í appinu en hefur ekki verið gefinn út. Aðgerðirnar tv�
 
 Skilaboðin sýna hve mörg uppgjör og margar línur bættust við og hve margar línur voru paraðar við skuldfærslu. Dagur er vistaður í heild eða alls ekki. Ef dagur er lesinn aftur bætist aðeins það nýja við. Ekkert er bókað.
 
-Ef lestur mistekst fyrir eina verslun eru hinar samt lesnar og skilaboðin segja frá versluninni, deginum og ástæðunni. Hver innflutningur skráir líka eina línu í aðgerðaskrá korta.
+Ef lestur mistekst fyrir eina verslun eru hinar samt lesnar og skilaboðin segja frá versluninni, deginum og ástæðunni. Hver innflutningur skráir líka eina línu í **Ferilskrá kortaaðgerða**.
 
 Lína getur borist á undan uppgjöri sínu. Hún er þá vistuð og birtist á uppgjörinu þegar það berst.
 
