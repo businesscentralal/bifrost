@@ -104,9 +104,12 @@ blocked.
 5. For expense lines, open **VAT G/L Account Map** and add one line per VAT % the supplier uses. Pick
    the G/L account. **VAT %** fills in from the vendor and the account.
 6. Create the purchase document from the incoming document, yourself or by asking your assistant. The
-   total must match the total of the e-invoice including VAT, and each line's VAT must match the
-   account. If it does not, Business Central refuses the document. Correct the map or the e-invoice and
-   create it again.
+   total must match the total of the e-invoice including VAT, and the VAT % of each line must be the
+   same as the VAT % of its account or item. If the total differs, Business Central refuses the
+   document. If a VAT % differs, no purchase document is created, and the error names the line, the
+   account or item and both percentages. Correct the map or the e-invoice, or give the account or item
+   another VAT product posting group, and create it again. An account or item with 0% VAT is the
+   exception: the VAT of the line then becomes part of the cost.
 
    :::tip[Example prompt]
 
@@ -298,8 +301,16 @@ despatch advices, and statements and remittance advices. A purchase order can be
 
 ## Good to know
 
-- Business Central refuses a document whose total does not match the total of the e-invoice including VAT, or whose lines land on
-  an account with a different VAT. Fix the map or the e-invoice and process the document again.
+- Business Central refuses a document whose total does not match the total of the e-invoice including VAT.
+  Fix the map or the e-invoice and process the document again.
+- No purchase document is created when the VAT % of a line or charge differs from the VAT % of its
+  account or item. The error names the line, the account or item and both percentages. Choose another
+  account in the map, or give the account or item another VAT product posting group. When the account
+  or item has 0% VAT, the document is created and the VAT becomes part of the cost. A line without a
+  VAT % is not checked, and neither are documents of vendors whose documents become journal lines.
+- A discount on the whole invoice goes only on lines with the same VAT % as the discount. No purchase
+  document is created when the discount is split between VAT rates, when no line has its VAT %, or
+  when it has no VAT % and the lines have different ones. Create the purchase document manually then.
 - An incoming document keeps all its files. The original PDF, scan or photo stays on it after the e-invoice
   is added, so you can always see what the supplier sent.
 - Everything runs as the caller, within the limits the administrator sets, and every call is logged on

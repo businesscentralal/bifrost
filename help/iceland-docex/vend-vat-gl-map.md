@@ -30,8 +30,10 @@ or from the vendor card, the vendor list and the incoming documents, where it op
   account is what gives another VAT %.
 - If a vendor sends lines at several VAT rates, add an entry for an account at each rate.
 - For vendors without entries here, map lines by their text with Business Central's
-  **Text-to-Account Mapping**. Choose an account whose VAT matches the line's VAT %, or Business Central
-  refuses the document.
+  **Text-to-Account Mapping**.
+- For a purchase document, choose an account whose VAT % is the same as the line's, or no purchase
+  document is created. An account with 0% VAT is the exception: the VAT of the line then becomes part
+  of the cost.
 - Whether a vendor's documents become a purchase invoice or general journal lines is set in
   **Incoming Doc. Posting Mode** on the vendor card.
 
